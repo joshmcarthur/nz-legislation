@@ -10,9 +10,9 @@ gazetted: "2004-08-12"
 
 # Credit Contracts and Consumer Finance Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/240/en/2024-06-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/240/en/2024-07-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 June 2024
+**Version as at:** 31 July 2024
 
 Silvia Cartwright, Governor-General
 
@@ -568,360 +568,145 @@ National Consumer Credit Protection Regulations 2010 r 79B (Aust)
 
 #### 4AC Purposes
 
-[Regulations 4AD to 4AO](#LMS627535) apply for the purposes of [section 9C(3)(a)(ii) and (5A)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM6501318) of the Act.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 4AC: inserted, on 1 December 2021, by [regulation 4](../2020/296-credit-contracts-and-consumer-finance-lender-inquiries-into-suitability-and.md#LMS428122) of the Credit Contracts and Consumer Finance (Lender Inquiries into Suitability and Affordability) Amendment Regulations 2020 (LI 2020/296).
+- Regulation 4AC: revoked, on 31 July 2024, by [regulation 4](../2024/120-credit-contracts-and-consumer-finance-amendment-regulations-no-2-2024.md#LMS964135) of the Credit Contracts and Consumer Finance Amendment Regulations (No 2) 2024 (SL 2024/120).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS627535"></a>
 
 #### 4AD Outline
 
-(1) [Regulations 4AE to 4AO](#LMS627645) set out requirements for making reasonable inquiries about whether it is likely that the borrower will make the payments under the agreement without suffering substantial hardship, which in general terms are as follows:
-
-|  |  |  |
-| --- | --- | --- |
-| 1 | If the borrower will rely on income to make the payments under the agreement, or if the agreement is a high-cost consumer credit contract,— | [regulation 4AF](#LMS627660) applies and full income and expense estimates are required (*see* [regulations 4AJ to 4AN](#LMS627673)) |
-| 2 | If the lender knows that the borrower will rely on means other than income to make the payments under the agreement,— | [regulation 4AI](#LMS627671) applies |
-| 3 | If both 1 and 2 apply,— | both [regulation 4AF](#LMS627660) and [regulation 4AI](#LMS627671) apply. |
-
-(2) Exceptions and a presumption also apply (*see* [regulations 4AG](#LMS627662), [4AH](#LMS627669), and [4AO](#LMS627755)).
-
-(3) This regulation is only a guide to the general scheme and effect of [regulations 4AE to 4AO](#LMS627645).
-
 <details><summary>Amendment history</summary>
 
-- Regulation 4AD: inserted, on 1 December 2021, by [regulation 4](../2020/296-credit-contracts-and-consumer-finance-lender-inquiries-into-suitability-and.md#LMS428122) of the Credit Contracts and Consumer Finance (Lender Inquiries into Suitability and Affordability) Amendment Regulations 2020 (LI 2020/296).
+- Regulation 4AD: revoked, on 31 July 2024, by [regulation 4](../2024/120-credit-contracts-and-consumer-finance-amendment-regulations-no-2-2024.md#LMS964135) of the Credit Contracts and Consumer Finance Amendment Regulations (No 2) 2024 (SL 2024/120).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS627645"></a>
 
 #### 4AE Interpretation
 
-In this regulation and [regulations 4AC to 4AO](#LMS627533), unless the context otherwise requires,—
-
-**bank account** means any account with a registered bank or other financial institution that is of a type that is ordinarily used for the payment of relevant expenses
-
-**income** means net income from any source after tax, KiwiSaver or other superannuation contributions, and other similar deductions
-
-**listed outgoings** means any of the following:
-
-- (a) fixed financial commitments, including accommodation costs, insurance, rates, body corporate fees, school fees, and child support that is payable under the [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150):
-- (b) payments of any debts (whether existing debts or payments under the agreement being entered into or materially changed):
-- (c) essential living expenses, including necessary expenses for utilities, food and groceries, personal expenses (such as clothing and personal care), and other costs associated with dependants if applicable (such as child care), medical expenses, and transport expenses:
-- (d) any non-discretionary regular or frequently recurring outgoings that are material to the estimate of relevant expenses (excluding savings and investments)
-
-**relevant expenses**—
-
-- (a) means any listed outgoings that are in respect of the relevant period (whether or not they fall due to be paid in or after the relevant period); but
-- (b) in the case of a consumer credit contract that is not a high-cost consumer credit contract, may exclude any listed outgoings to the extent that the lender knows that the borrower will rely on means other than income to meet those outgoings
-
-**relevant period** means the period starting with the date on which the agreement is likely to be entered into or materially changed and ending with the earlier of 1 year after that date or the date on which the agreement is likely to terminate.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 4AE: inserted, on 1 December 2021, by [regulation 4](../2020/296-credit-contracts-and-consumer-finance-lender-inquiries-into-suitability-and.md#LMS428122) of the Credit Contracts and Consumer Finance (Lender Inquiries into Suitability and Affordability) Amendment Regulations 2020 (LI 2020/296).
-- Regulation 4AE **listed outgoings** paragraph (c): replaced, on 4 May 2023, by [regulation 4](../2023/47-credit-contracts-and-consumer-finance-amendment-regulations-2023.md#LMS824812) of the Credit Contracts and Consumer Finance Amendment Regulations 2023 (SL 2023/47).
-- Regulation 4AE **listed outgoings** paragraph (d): replaced, on 4 May 2023, by [regulation 4](../2023/47-credit-contracts-and-consumer-finance-amendment-regulations-2023.md#LMS824812) of the Credit Contracts and Consumer Finance Amendment Regulations 2023 (SL 2023/47).
+- Regulation 4AE: revoked, on 31 July 2024, by [regulation 4](../2024/120-credit-contracts-and-consumer-finance-amendment-regulations-no-2-2024.md#LMS964135) of the Credit Contracts and Consumer Finance Amendment Regulations (No 2) 2024 (SL 2024/120).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS627660"></a>
 
 #### 4AF General rule: full income and expense estimates required in certain cases
 
-(1) This regulation applies to—
-
-- (a) a high-cost consumer credit contract; and
-- (b) a consumer credit contract unless the lender knows that the borrower will rely wholly on means other than income to make payments under the contract.
-
-(2) The lender must—
-
-- (a) make reasonable inquiries to enable the lender to estimate over the relevant period—
-  - (i) the borrower’s likely income on a weekly, fortnightly, or monthly basis (*see* [regulation 4AJ](#LMS627673)); and
-  - (ii) the borrower’s likely relevant expenses on a corresponding basis (*see* [regulations 4AK to 4AN](#LMS627675)); and
-- (b) be satisfied on reasonable grounds that it is likely the borrower will make the payments under the agreement without suffering substantial hardship, because the borrower’s likely income exceeds their likely relevant expenses and 1 or both of the following applies:
-  - (i) there is a reasonable surplus to adequately address the risk that likely income may be overestimated, that likely relevant expenses may be underestimated, or that the borrower may need to incur other expenses that cause them to suffer substantial hardship:
-  - (ii) the lender’s estimates of likely income and likely relevant expenses include reasonable buffers or adjustments to adequately address the risk that likely income may be overestimated, that likely relevant expenses may be underestimated, or that the borrower may need to incur other expenses that cause them to suffer substantial hardship.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 4AF: inserted, on 1 December 2021, by [regulation 4](../2020/296-credit-contracts-and-consumer-finance-lender-inquiries-into-suitability-and.md#LMS428122) of the Credit Contracts and Consumer Finance (Lender Inquiries into Suitability and Affordability) Amendment Regulations 2020 (LI 2020/296).
+- Regulation 4AF: revoked, on 31 July 2024, by [regulation 4](../2024/120-credit-contracts-and-consumer-finance-amendment-regulations-no-2-2024.md#LMS964135) of the Credit Contracts and Consumer Finance Amendment Regulations (No 2) 2024 (SL 2024/120).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS627662"></a>
 
 #### 4AG Exception to general rule if obvious no hardship
 
-[Regulation 4AF](#LMS627660) does not apply if—
-
-- (a) the lender makes inquiries that are sufficient to establish that it is obvious in the circumstances of the particular case that the borrower will make the payments under the agreement without suffering substantial hardship, so as to make the inquiries required by [regulation 4AF](#LMS627660) disproportionate; and
-- (b) the agreement is not a high-cost consumer credit contract.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 4AG: inserted, on 1 December 2021, by [regulation 4](../2020/296-credit-contracts-and-consumer-finance-lender-inquiries-into-suitability-and.md#LMS428122) of the Credit Contracts and Consumer Finance (Lender Inquiries into Suitability and Affordability) Amendment Regulations 2020 (LI 2020/296).
+- Regulation 4AG: revoked, on 31 July 2024, by [regulation 4](../2024/120-credit-contracts-and-consumer-finance-amendment-regulations-no-2-2024.md#LMS964135) of the Credit Contracts and Consumer Finance Amendment Regulations (No 2) 2024 (SL 2024/120).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS627669"></a>
 
 #### 4AH Exception to general rules for certain variations and replacements of existing contracts
 
-(1) [Regulations 4AF](#LMS627660) and [4AI](#LMS627671) do not apply if—
-
-- (a) the lender is varying (or proposing to vary) an existing consumer credit contract with a borrower or replacing (or proposing to replace) an existing consumer credit contract with a borrower, in whole or in part, with a new consumer credit contract with the same lender; and
-- (b) the lender will not make an additional advance to the borrower under the varied or replaced contract that the lender did not take into account when previously satisfying itself as to the matters in [section 9C(3)(a)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM6501318) of the Act; and
-- (c) either—
-  - (i) the borrower’s total credit limit will not increase under the varied or replaced contract; or
-  - (ii) the borrower’s total credit limit under the varied or replaced contract will increase only to the extent reasonably necessary to allow for the postponement or reduction of existing repayments to reduce financial difficulties that the borrower is experiencing or reasonably expects to experience.
-
-(2) In subclause (1), unless the context otherwise requires, **total credit limit** is calculated as follows:
-
-a + b
-
-where—
-
-*a* is the maximum unpaid balances permitted under all revolving credit contracts between the lender and the borrower
-
-*b* is the unpaid balance on all other credit contracts between the lender and the borrower immediately before the variation or replacement.
-
-**Change of lenders**
-
-(3) [Regulations 4AF](#LMS627660) and [4AI](#LMS627671) do not apply if the borrower is replacing (or proposing to replace) 1 or more existing consumer credit contracts with a lender (**lender A**) and entering (or proposing to enter) into 1 or more new consumer credit contracts with another lender (**lender B**) and—
-
-- (a) the borrower’s total credit limit—
-  - (i) will not increase; or
-  - (ii) will increase only to the extent reasonably necessary to allow for the postponement or reduction of existing payments to reduce financial difficulties that the borrower is experiencing or reasonably expects to experience; and
-- (b) 1 or both of the following apply:
-  - (i) the annual interest rates on the new contracts are lower than the annual interest rates on all of the replaced contracts:
-  - (ii) the total monthly repayments under the new credit contracts will be equal to or lower than the total monthly repayments under the replaced credit contracts.
-
-(4) For the purposes of subclause (3),—
-
-- (a) the relevant monthly repayments on revolving credit contracts must be calculated on the assumptions that,—
-  - (i) in the case of repayments on a credit card, the borrower will make repayments equal to whichever is the greater of the following:
-    - (A) the minimum required payment:
-    - (B) an amount sufficient to repay the unpaid balance within no more than 3 years:
-    - (C) if the information required to make a calculation under subsubparagraph (A) or (B) is not readily accessible to lender B, payments equal to at least 3.8% of the total credit limit:
-  - (ii) in the case of a revolving credit contract that is a home loan, the borrower will pay the unpaid balance within no more than 30 years from the date on which the loan is taken out:
-  - (iii) in the case of any other revolving credit contract, the borrower will make payments sufficient to pay, within a reasonable period, the total amount advanced to the borrower under the contract:
-- (b) **total monthly repayments** means the sum of the payments required under each contract, expressed on a monthly basis.
-
-  **Example**
-
-  **Example**
-
-  **Total monthly repayments**
-
-  Borrower A is refinancing 3 contracts that have monthly payments of $150, $200, and $300 respectively. The total monthly payments on the 3 contracts are $650.
-
-(5) For the purpose of subclause (3), the **total credit limit** is calculated as follows:
-
-a + b
-
-where—
-
-*a* is the sum of the maximum unpaid balances permitted under all revolving credit contracts (including existing contracts being refinanced, or new contracts being entered into, as the case may be)
-
-*b* is the sum of the unpaid balances on all other credit contracts (including existing contracts being refinanced, or new contracts being entered into, as the case may be).
-
 <details><summary>Amendment history</summary>
 
-- Regulation 4AH: inserted, on 1 December 2021, by [regulation 4](../2020/296-credit-contracts-and-consumer-finance-lender-inquiries-into-suitability-and.md#LMS428122) of the Credit Contracts and Consumer Finance (Lender Inquiries into Suitability and Affordability) Amendment Regulations 2020 (LI 2020/296).
-- Regulation 4AH(2): amended, on 4 May 2023, by [regulation 5(1)](../2023/47-credit-contracts-and-consumer-finance-amendment-regulations-2023.md#LMS824818) of the Credit Contracts and Consumer Finance Amendment Regulations 2023 (SL 2023/47).
-- Regulation 4AH(3) heading: inserted, on 4 May 2023, by [regulation 5(2)](../2023/47-credit-contracts-and-consumer-finance-amendment-regulations-2023.md#LMS824818) of the Credit Contracts and Consumer Finance Amendment Regulations 2023 (SL 2023/47).
-- Regulation 4AH(3): inserted, on 4 May 2023, by [regulation 5(2)](../2023/47-credit-contracts-and-consumer-finance-amendment-regulations-2023.md#LMS824818) of the Credit Contracts and Consumer Finance Amendment Regulations 2023 (SL 2023/47).
-- Regulation 4AH(4): inserted, on 4 May 2023, by [regulation 5(2)](../2023/47-credit-contracts-and-consumer-finance-amendment-regulations-2023.md#LMS824818) of the Credit Contracts and Consumer Finance Amendment Regulations 2023 (SL 2023/47).
-- Regulation 4AH(5): inserted, on 4 May 2023, by [regulation 5(2)](../2023/47-credit-contracts-and-consumer-finance-amendment-regulations-2023.md#LMS824818) of the Credit Contracts and Consumer Finance Amendment Regulations 2023 (SL 2023/47).
+- Regulation 4AH: revoked, on 31 July 2024, by [regulation 4](../2024/120-credit-contracts-and-consumer-finance-amendment-regulations-no-2-2024.md#LMS964135) of the Credit Contracts and Consumer Finance Amendment Regulations (No 2) 2024 (SL 2024/120).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS627671"></a>
 
 #### 4AI General rule in other cases
 
-(1) This regulation applies to a consumer credit contract if the lender knows that the borrower will rely, wholly or in part, on means other than income to make payments under the agreement (for example, if the borrower will rely on the proceeds of the sale of an asset to pay a bridging loan).
-
-(2) The lender must—
-
-- (a) make reasonable inquiries into any other means by which the borrower intends to make payments under the agreement; and
-- (b) be satisfied on reasonable grounds that it is likely that those other means will enable the borrower to make those payments under the agreement without suffering substantial hardship.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 4AI: inserted, on 1 December 2021, by [regulation 4](../2020/296-credit-contracts-and-consumer-finance-lender-inquiries-into-suitability-and.md#LMS428122) of the Credit Contracts and Consumer Finance (Lender Inquiries into Suitability and Affordability) Amendment Regulations 2020 (LI 2020/296).
+- Regulation 4AI: revoked, on 31 July 2024, by [regulation 4](../2024/120-credit-contracts-and-consumer-finance-amendment-regulations-no-2-2024.md#LMS964135) of the Credit Contracts and Consumer Finance Amendment Regulations (No 2) 2024 (SL 2024/120).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS627673"></a>
 
 #### 4AJ Lenders must estimate borrower’s likely income
 
-(1) This regulation applies for the purposes of [regulation 4AF](#LMS627660).
-
-(2) The lender, when estimating the borrower’s likely income under that regulation, must—
-
-- (a) make an estimate of the borrower’s likely income in accordance with subclause (3); and
-- (b) ask the borrower about any likely changes to their income.
-
-(3) An estimate of the borrower’s likely income under subclause (2)(a) must be based on either or both of the following:
-
-- (a) asking the borrower about each source of income and then—
-  - (i) verifying this based on reliable evidence; or
-  - (ii) if verification is not reasonably practicable, considering whether the source and amount are realistic; or
-  - (iii) if the borrower will not rely, wholly or in part, on that income to make the payments under the agreement, disregarding that income; or
-- (b) recent and reliable information that the lender holds about the borrower’s income, and confirming with the borrower that the amounts reflect the borrower’s income.
-
-(4) The lender must estimate the borrower’s likely income after taking into account the results of complying with the obligations in this regulation and other reasonable inquiries required by [section 9C(3)(a)(ii)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM6501318) of the Act.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 4AJ: inserted, on 1 December 2021, by [regulation 4](../2020/296-credit-contracts-and-consumer-finance-lender-inquiries-into-suitability-and.md#LMS428122) of the Credit Contracts and Consumer Finance (Lender Inquiries into Suitability and Affordability) Amendment Regulations 2020 (LI 2020/296).
+- Regulation 4AJ: revoked, on 31 July 2024, by [regulation 4](../2024/120-credit-contracts-and-consumer-finance-amendment-regulations-no-2-2024.md#LMS964135) of the Credit Contracts and Consumer Finance Amendment Regulations (No 2) 2024 (SL 2024/120).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS627675"></a>
 
 #### 4AK Lenders must do initial estimate of borrower’s likely relevant expenses
 
-(1) This regulation sets out the first stage of an estimate of likely relevant expenses under [regulation 4AF(2)(a)(ii)](#LMS627660).
-
-(2) The lender, when estimating a borrower’s likely relevant expenses under that regulation, must—
-
-- (a) make an initial estimate of the borrower’s likely relevant expenses based on 1 or more of the following:
-  - (i) asking the borrower about their relevant expenses and ensuring, to the extent that the initial estimate is based on this information (rather than on information under subparagraph (ii) or (iii) or paragraph (c)), that the information is obtained in sufficient detail to minimise the risk of relevant expenses being missed or underestimated to an extent that is material to the estimate:
-  - (ii) obtaining from the borrower recent transaction records, for a period of at least 90 days, from the bank account or accounts from which those expenses have been paid, and confirming with the borrower that the amounts reflect the borrower’s likely relevant expenses:
-  - (iii) recent and reliable information that the lender holds about the borrower’s relevant expenses, and confirming with the borrower that the amounts reflect the borrower’s likely relevant expenses; and
-- (b) *\[Revoked\]*
-- (c) make reasonable inquiries, in accordance with subclause (3), about whether any financial commitments may have been omitted from the initial estimate.
-
-(3) **Reasonable inquiries** under subclause (2)(c) must include,—
-
-- (a) in the case of a high-cost consumer credit contract, obtaining a credit report and obtaining from the borrower recent transaction records, for a period of at least 90 days, from the bank account or accounts from which expenses have been paid:
-- (b) in the case of any other consumer credit contract, either or both of the following:
-  - (i) in the case of a borrower who has an existing consumer credit contract with the lender, asking the borrower whether they have taken on any additional financial commitments since the most recent consumer credit contract with that lender was entered into or materially changed:
-  - (ii) obtaining a credit report, unless the lender has already obtained a credit report within the preceding 60 days or, since obtaining the last credit report, has been continuously subscribed to a service that sends notifications to the lender that are relevant to identifying the borrower’s financial commitments.
-
-(4) In this regulation, unless the context otherwise requires, **obtain a credit report** means to obtain from a credit reporter (within the meaning of the Credit Reporting Privacy Code 2020) credit information that is relevant to identifying the borrower’s financial commitments.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 4AK: inserted, on 1 December 2021, by [regulation 4](../2020/296-credit-contracts-and-consumer-finance-lender-inquiries-into-suitability-and.md#LMS428122) of the Credit Contracts and Consumer Finance (Lender Inquiries into Suitability and Affordability) Amendment Regulations 2020 (LI 2020/296).
-- Regulation 4AK(2)(a)(i): replaced, on 7 July 2022, by [regulation 5(1)](../2022/177-credit-contracts-and-consumer-finance-amendment-regulations-2022.md#LMS697214) of the Credit Contracts and Consumer Finance Amendment Regulations 2022 (SL 2022/177).
-- Regulation 4AK(2)(b): revoked, on 7 July 2022, by [regulation 5(2)](../2022/177-credit-contracts-and-consumer-finance-amendment-regulations-2022.md#LMS697214) of the Credit Contracts and Consumer Finance Amendment Regulations 2022 (SL 2022/177).
+- Regulation 4AK: revoked, on 31 July 2024, by [regulation 4](../2024/120-credit-contracts-and-consumer-finance-amendment-regulations-no-2-2024.md#LMS964135) of the Credit Contracts and Consumer Finance Amendment Regulations (No 2) 2024 (SL 2024/120).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS627678"></a>
 
 #### 4AL How to calculate certain relevant expenses
 
-(1) This regulation is part of an estimate of likely relevant expenses under [regulation 4AF(2)(a)(ii)](#LMS627660).
-
-**Revolving credit contracts**
-
-(2) Relevant expenses in respect of a payment under any revolving credit contract that has a credit limit must be determined as if—
-
-- (a) the borrower will make regular monthly payments calculated as if the credit limit is borrowed (and, for a credit card, as if those borrowings are at the relevant purchase interest rate); and
-- (b) in the case of a credit card, the borrower will make payments equal to—
-  - (i) the minimum required payment or an amount sufficient to repay the credit contract within no more than 3 years, whichever is greater; or
-  - (ii) if the information required to make either calculation in subparagraph (i) is not readily accessible to the lender, at least 3.8% of the credit limit; and
-- (c) in the case of a revolving credit contract that is a home loan, the borrower will repay the credit contract within no more than 30 years; and
-- (d) in the case of any other revolving credit contract, the borrower will make payments sufficient to pay, within a reasonable period, the total amount advanced to the borrower under the contract.
-
-(2A) Subclause (2) does not apply in respect of a buy-now, pay-later contract.
-
-**Calculation if lump sum payments required**
-
-(3) Subclause (4) applies if any credit contract requires the borrower to make 1 or more lump sum payments (instead of, or in addition to, regular payments).
-
-(4) Relevant expenses must be determined as if lump sum payments are spread evenly over the period—
-
-- (a) that begins on the following date:
-  - (i) the date on which the contract under which the lump sum payments are required is or was entered into; or
-  - (ii) the date on which the borrower is or was most recently required to pay a lump sum payment under that contract; and
-- (b) that ends on the date on which the borrower is required to make the lump sum payment.
-
-**Example**
-
-**Examples**
-
-**Example 1**
-
-On 1 November 2021, B enters into a consumer credit contract that requires them to make a lump sum payment of $5,200 on 1 November 2022. The lender under that contract, when estimating the relevant expenses in respect of that contract, must assume that B will contribute $100 each week.
-
-**Example 2**
-
-On 1 December 2021, D enters into a consumer credit contract that requires them to make a lump sum payment of $4,000 on 1 February 2022. D intends to sell their car to pay the loan, and so intends to rely wholly on means other than income to make the $4,000 payment. The contract is not a high-cost consumer credit contract. The lump sum payment is not a relevant expense (*see* regulation 4AE) and therefore does not need to be evenly spread.
-
-**Example 3**
-
-On 1 October 2022, E enters into a consumer credit contract that requires them to make 2 lump sum payments of $5,200 each, the first on 1 October 2023 and the second on 1 October 2024. E applies for further credit on 1 April 2023. The lender under the new April 2023 contract must estimate the relevant expenses in respect of the existing October 2022 contract as follows.
-
-The first lump sum payment due on 1 October 2023 must be spread evenly between 1 October 2022 and 1 October 2023 (ie, the lender must assume that E has relevant expenses of $100 each week between 1 April 2023 and 1 October 2023 in respect of the first lump sum payment).
-
-The second lump sum payment due on 1 October 2024 may be spread evenly—
-
-- between 1 October 2022 and 1 October 2024 (ie, the lender may assume that E has relevant expenses of $50 each week between 1 April 2023 and 1 October 2024 in respect of the second lump sum payment); or
-- between 1 October 2023 and 1 October 2024 (ie, the lender may assume that E has relevant expenses of $100 each week between 1 October 2023 and 1 October 2024 in respect of the second lump sum payment).
-
 <details><summary>Amendment history</summary>
 
-- Regulation 4AL: inserted, on 1 December 2021, by [regulation 4](../2020/296-credit-contracts-and-consumer-finance-lender-inquiries-into-suitability-and.md#LMS428122) of the Credit Contracts and Consumer Finance (Lender Inquiries into Suitability and Affordability) Amendment Regulations 2020 (LI 2020/296).
-- Regulation 4AL(2A): inserted, on 4 May 2023, by [regulation 6](../2023/47-credit-contracts-and-consumer-finance-amendment-regulations-2023.md#LMS824819) of the Credit Contracts and Consumer Finance Amendment Regulations 2023 (SL 2023/47).
+- Regulation 4AL: revoked, on 31 July 2024, by [regulation 4](../2024/120-credit-contracts-and-consumer-finance-amendment-regulations-no-2-2024.md#LMS964135) of the Credit Contracts and Consumer Finance Amendment Regulations (No 2) 2024 (SL 2024/120).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS627680"></a>
 
 #### 4AM Lenders must adjust initial estimate of borrower’s likely relevant expenses
 
-(1) This regulation is the second stage of an estimate of likely relevant expenses under [regulation 4AF(2)(a)(ii)](#LMS627660).
-
-(2) The lender must, to the extent that the initial estimate was based on asking the borrower about relevant expenses under [regulation 4AK(2)(a)(i)](#LMS627675), or if there is a significant risk that the initial estimate materially underestimates relevant expenses, do 1 or more of the following for the affected expenses:
-
-- (a) verify the amount of the expense with reliable evidence, which may include all or any of the following:
-  - (i) recent transaction records, for a period of at least 90 days, from a bank account from which those expenses have been paid:
-  - (ii) a copy of a contract or invoice:
-  - (iii) any other reliable evidence:
-- (b) for benchmarkable expenses, use the higher of the initial estimate and the benchmark:
-- (c) if neither of the steps in paragraphs (a) and (b) is reasonably practicable, adjust the expense by estimating a reasonable cost for the expense.
-
-(3) The lender must consider whether the relevant expenses are at a level that would be below a reasonable minimum cost of living for a person in similar circumstances to those of the borrower and, if so, increase the amount of the expense to a reasonable minimum cost.
-
-(4) *See* [regulation 4AN](#LMS627747) for benchmarkable expenses.
-
-(5) The lender must estimate the likely relevant expenses after taking into account the results of complying with the obligations in [regulations 4AK](#LMS627675) and [4AL](#LMS627678) and this regulation and other reasonable inquiries required by [section 9C(3)(a)(ii)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM6501318) of the Act.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 4AM: inserted, on 1 December 2021, by [regulation 4](../2020/296-credit-contracts-and-consumer-finance-lender-inquiries-into-suitability-and.md#LMS428122) of the Credit Contracts and Consumer Finance (Lender Inquiries into Suitability and Affordability) Amendment Regulations 2020 (LI 2020/296).
+- Regulation 4AM: revoked, on 31 July 2024, by [regulation 4](../2024/120-credit-contracts-and-consumer-finance-amendment-regulations-no-2-2024.md#LMS964135) of the Credit Contracts and Consumer Finance Amendment Regulations (No 2) 2024 (SL 2024/120).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS627747"></a>
 
 #### 4AN Benchmarkable expenses
 
-(1) An expense is a **benchmarkable expense** if it, individually or as a group of expenses, is an expense for which the lender may use statistical information about household expenditure, including utilities, food and groceries, and transport expenses (including fuel, warrant of fitness, vehicle registration, vehicle repairs, and vehicle maintenance).
-
-(2) Statistical information can be used only if it meets the following requirements:
-
-- (a) it must be based on statistical information about individual or household expenses that has been collected and analysed using a robust statistical methodology (for example, based on the Statistics New Zealand Household Economic Survey):
-- (b) it must be recent:
-- (c) it must be reasonable to use in the circumstances, including that there must be a low risk that the benchmark will be materially lower than the particular borrower’s likely relevant expenses.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 4AN: inserted, on 1 December 2021, by [regulation 4](../2020/296-credit-contracts-and-consumer-finance-lender-inquiries-into-suitability-and.md#LMS428122) of the Credit Contracts and Consumer Finance (Lender Inquiries into Suitability and Affordability) Amendment Regulations 2020 (LI 2020/296).
+- Regulation 4AN: revoked, on 31 July 2024, by [regulation 4](../2024/120-credit-contracts-and-consumer-finance-amendment-regulations-no-2-2024.md#LMS964135) of the Credit Contracts and Consumer Finance Amendment Regulations (No 2) 2024 (SL 2024/120).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS627755"></a>
 
@@ -936,9 +721,23 @@ The second lump sum payment due on 1 October 2024 may be spread evenly—
 - (a) the borrower has remedied the default in payment; or
 - (b) the borrower will be able to immediately remedy the default in payment, in addition to meeting their other relevant expenses.
 
+(4) In this regulation, unless the context otherwise requires,—
+
+**listed outgoings** means any of the following:
+
+- (a) fixed financial commitments, including accommodation costs, insurance, rates, body corporate fees, school fees, and child support that is payable under the [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150):
+- (b) payments of any debts (whether existing debts or payments under the agreement being entered into or materially changed):
+- (c) essential living expenses, including necessary expenses for utilities, food and groceries, personal expenses (such as clothing and personal care), other costs associated with dependants if applicable (such as child care), medical expenses, and transport expenses:
+- (d) any non-discretionary regular or frequently recurring outgoings that are material to the estimate of relevant expenses (excluding savings and investments)
+
+**relevant expenses** means any listed outgoings that are in respect of the relevant period (whether or not they fall due to be paid in or after the relevant period)
+
+**relevant period** means the period starting with the date on which the agreement is likely to be entered into or materially changed and ending with the earlier of 1 year after that date and the date on which the agreement is likely to terminate.
+
 <details><summary>Amendment history</summary>
 
 - Regulation 4AO: inserted, on 1 December 2021, by [regulation 4](../2020/296-credit-contracts-and-consumer-finance-lender-inquiries-into-suitability-and.md#LMS428122) of the Credit Contracts and Consumer Finance (Lender Inquiries into Suitability and Affordability) Amendment Regulations 2020 (LI 2020/296).
+- Regulation 4AO(4): inserted, on 31 July 2024, by [regulation 5](../2024/120-credit-contracts-and-consumer-finance-amendment-regulations-no-2-2024.md#LMS964142) of the Credit Contracts and Consumer Finance Amendment Regulations (No 2) 2024 (SL 2024/120).
 
 </details>
 
@@ -2338,7 +2137,7 @@ A person (**C**) is exempt from the certification requirement under [section 131
 - (b) the directors and senior managers of R are exempt from the duty under [section 59B](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS626460) of the Act; and
 - (c) if the condition in subclause (3) is met, R is exempt from the requirement to provide an annual return under [section 116AAA](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS626623) of the Act.
 
-(3) The condition is that the information required under [regulation 29(4)(a), (b), and (d)(i)](#LMS627791) to be contained in C’s annual return must be presented in a way that—
+(3) The condition is that the information required under [regulation 29(4)(a), (b), and (d)](#LMS627791) to be contained in C’s annual return must be presented in a way that—
 
 - (a) separates out the information in respect of consumer credit contracts described in subclause (1) from that of other contracts; and
 - (b) breaks down the information in respect of consumer credit contracts described in subclause (1) by assignor of the contracts.
@@ -2352,6 +2151,7 @@ A person (**C**) is exempt from the certification requirement under [section 131
 - Regulation 28: inserted, on 1 October 2021, by [regulation 7](../2021/279-credit-contracts-and-consumer-finance-exemptions-annual-returns-and-other.md#LMS550336) of the Credit Contracts and Consumer Finance (Exemptions, Annual Returns, and Other Matters) Amendment Regulations 2021 (LI 2021/279).
 - Regulation 28(2): replaced, on 25 April 2024, by [regulation 6(1)](../2024/30-credit-contracts-and-consumer-finance-amendment-regulations-2024.md#LMS945585) of the Credit Contracts and Consumer Finance Amendment Regulations 2024 (SL 2024/30).
 - Regulation 28(3): replaced, on 25 April 2024, by [regulation 6(2)](../2024/30-credit-contracts-and-consumer-finance-amendment-regulations-2024.md#LMS945585) of the Credit Contracts and Consumer Finance Amendment Regulations 2024 (SL 2024/30).
+- Regulation 28(3): amended, on 31 July 2024, by [regulation 7](../2024/120-credit-contracts-and-consumer-finance-amendment-regulations-no-2-2024.md#LMS964144) of the Credit Contracts and Consumer Finance Amendment Regulations (No 2) 2024 (SL 2024/120).
 - Regulation 28(3A): inserted, on 25 April 2024, by [regulation 6(2)](../2024/30-credit-contracts-and-consumer-finance-amendment-regulations-2024.md#LMS945585) of the Credit Contracts and Consumer Finance Amendment Regulations 2024 (SL 2024/30).
 - Regulation 28(4): inserted, on 1 December 2021, by [regulation 8](../2021/279-credit-contracts-and-consumer-finance-exemptions-annual-returns-and-other.md#LMS550337) of the Credit Contracts and Consumer Finance (Exemptions, Annual Returns, and Other Matters) Amendment Regulations 2021 (LI 2021/279).
 
@@ -2380,13 +2180,12 @@ A person (**C**) is exempt from the certification requirement under [section 131
 - (a) the number of high-cost consumer credit contracts and related consumer credit contracts entered into; and
 - (b) the number of other credit contracts entered into that are consumer credit contracts or contracts that the creditor has treated as consumer credit contracts; and
 - (c) the number of material changes (within the meaning of [section 9C(8)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM6501318) of the Act) to credit contracts that are consumer credit contracts or contracts that the creditor has treated as consumer credit contracts; and
-- (d) for each type of credit contract entered into, or material change to a credit contract, that is described in paragraphs (a) to (c),—
-  - (i) the total dollar amount to be advanced, or total credit limit, as applicable; and
-  - (ii) the number of times that the creditor has relied on each exception in these regulations (*see* [regulations 4AF(1)(b)](#LMS627660), [4AG](#LMS627662), and [4AH](#LMS627669)) from the requirements in either or both of [regulation 4AF](#LMS627660) (general rule: full income and expense estimates required in certain cases) and [4AI](#LMS627671) (general rule in other cases).
+- (d) for each type of credit contract entered into, or material change to a credit contract, that is described in paragraphs (a) to (c), the total dollar amount to be advanced, or total credit limit, as applicable.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 29: inserted, on 1 December 2021, by [regulation 9](../2021/279-credit-contracts-and-consumer-finance-exemptions-annual-returns-and-other.md#LMS550340) of the Credit Contracts and Consumer Finance (Exemptions, Annual Returns, and Other Matters) Amendment Regulations 2021 (LI 2021/279).
+- Regulation 29(4)(d): replaced, on 31 July 2024, by [regulation 8](../2024/120-credit-contracts-and-consumer-finance-amendment-regulations-no-2-2024.md#LMS964145) of the Credit Contracts and Consumer Finance Amendment Regulations (No 2) 2024 (SL 2024/120).
 
 </details>
 
@@ -2608,13 +2407,9 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 [Credit Contracts and Consumer Finance Amendment Regulations 2024](../2024/30-credit-contracts-and-consumer-finance-amendment-regulations-2024.md#LMS945564) (SL 2024/30)
 
-[Credit Contracts and Consumer Finance Amendment Regulations 2023](../2023/47-credit-contracts-and-consumer-finance-amendment-regulations-2023.md#LMS824805) (SL 2023/47)
-
 [Credit Contracts and Consumer Finance (Exemption for Emergency Relief) Amendment Regulations (No 2) 2023](../2023/9-credit-contracts-and-consumer-finance-exemption-for-emergency-relief-amendment.md#LMS817417) (SL 2023/9)
 
 [Credit Contracts and Consumer Finance (Exemption for Emergency Relief) Amendment Regulations 2023](../2023/7-credit-contracts-and-consumer-finance-exemption-for-emergency-relief-amendment.md#LMS816465) (SL 2023/7)
-
-[Credit Contracts and Consumer Finance Amendment Regulations 2022](../2022/177-credit-contracts-and-consumer-finance-amendment-regulations-2022.md#LMS697206) (SL 2022/177)
 
 [Credit Contracts and Consumer Finance (Exemptions, Annual Returns, and Other Matters) Amendment Regulations 2021](../2021/279-credit-contracts-and-consumer-finance-exemptions-annual-returns-and-other.md#LMS550315) (LI 2021/279)
 
