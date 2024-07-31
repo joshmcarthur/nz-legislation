@@ -10,9 +10,9 @@ gazetted: "1998-09-24"
 
 # Student Allowances Regulations 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/277/en/2024-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/277/en/2024-07-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2024
+**Version as at:** 31 July 2024
 
 Michael Hardie Boys, Governor-General
 
@@ -2130,7 +2130,7 @@ SR 1991/295 r 52
 
 (3) If the student is under 24, childless, not living in a parental home, and the average gross weekly income of the student’s parents or parent exceeds $1,315.65, the value of the basic grant payable for a week to the student specified in item 4 of the table in subclause (1) is reduced by the amount calculated in accordance with the following formula:
 
-(30.30303% × (the amount of item A up to a maximum of $292.74)) + (27.93296% × (any amount of item A exceeding $292.74))
+(30.30303% × (the amount of item A up to a maximum of $191.20)) + (27.93296% × (any amount of item A exceeding $191.20))
 
 where—
 
@@ -2138,7 +2138,7 @@ where—
 
 (4) If the student is under 24, childless, living in a parental home, and the average gross weekly income of the student’s parents or parent exceeds $1,315.65, the value of the basic grant payable for a week to the student specified in item 5 of the table in subclause (1) is reduced by the amount calculated in accordance with the following formula:
 
-(30.30303% × (the amount of item A up to a maximum of $114.25)) + (27.93296% × (any amount of item A exceeding $114.25))
+(30.30303% × (the amount of item A up to a maximum of $12.71)) + (27.93296% × (any amount of item A exceeding $12.71))
 
 where—
 
@@ -2151,6 +2151,8 @@ where—
 <details><summary>Amendment history</summary>
 
 - Schedule 2 clause 3: replaced, on 1 April 2024, by [regulation 6](../2024/14-student-allowances-amendment-regulations-2024.md#LMS937643) (and see [regulation 4](../2024/14-student-allowances-amendment-regulations-2024.md#LMS937641) for application) of the Student Allowances Amendment Regulations 2024 (SL 2024/14).
+- Schedule 2 clause 3(3): amended, on 31 July 2024, by [regulation 4(1)](../2024/125-student-allowances-amendment-regulations-no-2-2024.md#LMS968856) of the Student Allowances Amendment Regulations (No 2) 2024 (SL 2024/125).
+- Schedule 2 clause 3(4): amended, on 31 July 2024, by [regulation 4(2)](../2024/125-student-allowances-amendment-regulations-no-2-2024.md#LMS968856) of the Student Allowances Amendment Regulations (No 2) 2024 (SL 2024/125).
 
 </details>
 
@@ -2387,6 +2389,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Student Allowances Amendment Regulations (No 2) 2024](../2024/125-student-allowances-amendment-regulations-no-2-2024.md#LMS968850) (SL 2024/125)
 
 [Student Allowances Amendment Regulations 2024](../2024/14-student-allowances-amendment-regulations-2024.md#LMS937635) (SL 2024/14)
 
