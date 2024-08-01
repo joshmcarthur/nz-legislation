@@ -10,7 +10,13 @@ gazetted: "2024-06-20"
 
 # Local Government Members (2024/25) Determination 2024
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/124-local-government-members-2024-25-determination-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2024/124-local-government-members-2024-25-determination-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2024/124-local-government-members-2024-25-determination-2024.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2024/124/en/2024-06-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/124-local-government-members-2024-25-determination-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2024/124-local-government-members-2024-25-determination-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2024/124-local-government-members-2024-25-determination-2024.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2024/124/en/2024-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 August 2024
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This determination is made by the Remuneration Authority under the [Remuneration Authority Act 1977](../../../act/public/1977/110-higher-salaries-commission-act-1977.md#DLM15636) and [clauses 6](../../../act/public/2002/84-local-government-act-2002.md#DLM175653) and [7A](../../../act/public/2002/84-local-government-act-2002.md#DLM4929927) of [Schedule 7](../../../act/public/2002/84-local-government-act-2002.md#DLM175643) of the [Local Government Act 2002](../../../act/public/2002/84-local-government-act-2002.md#DLM170872), after having regard to the matters specified in [clause 7](../../../act/public/2002/84-local-government-act-2002.md#DLM175654) of that schedule.
 
@@ -212,14 +218,14 @@ For the purposes of payment of allowances under [clauses 11 to 14](#LMS968163), 
 (3) The allowance payable to a member for eligible travel is,—
 
 - (a) for a petrol or diesel vehicle,—
-  - (i) 95 cents per kilometre for the first 14,000 kilometres of eligible travel in the determination term; and
-  - (ii) 34 cents per kilometre after the first 14,000 kilometres of eligible travel in the determination term:
+  - (i) $1.04 per kilometre for the first 14,000 kilometres of eligible travel in the determination term; and
+  - (ii) 35 cents per kilometre after the first 14,000 kilometres of eligible travel in the determination term:
 - (b) for a petrol hybrid vehicle,—
-  - (i) 95 cents per kilometre for the first 14,000 kilometres of eligible travel in the determination term; and
-  - (ii) 20 cents per kilometre after the first 14,000 kilometres of eligible travel in the determination term:
+  - (i) $1.04 per kilometre for the first 14,000 kilometres of eligible travel in the determination term; and
+  - (ii) 21 cents per kilometre after the first 14,000 kilometres of eligible travel in the determination term:
 - (c) for an electric vehicle,—
-  - (i) 95 cents per kilometre for the first 14,000 kilometres of eligible travel in the determination term; and
-  - (ii) 11 cents per kilometre after the first 14,000 kilometres of eligible travel in the determination term.
+  - (i) $1.04 per kilometre for the first 14,000 kilometres of eligible travel in the determination term; and
+  - (ii) 12 cents per kilometre after the first 14,000 kilometres of eligible travel in the determination term.
 
 (4) However, if a member of a local authority travels from a place where the member permanently or temporarily resides that is outside the local authority area, to the local authority area on local authority business, the member is only eligible for a vehicle-kilometre allowance for eligible travel after the member crosses the boundary of the local authority area.
 
@@ -227,6 +233,17 @@ For the purposes of payment of allowances under [clauses 11 to 14](#LMS968163), 
 
 - (a) the member’s primary place of residence was outside the local authority area at the time of the local election, or an exceptional circumstance beyond the member’s control requires them to move outside the local authority area; and
 - (b) the Remuneration Authority determines, on an application from the member and having considered the recommendation of the mayor or regional council chairperson, that subclause (4) does not apply.
+
+<details><summary>Amendment history</summary>
+
+- Clause 11(3)(a)(i): amended (with effect on 1 July 2024), on 1 August 2024, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/160-local-government-members-2024-25-amendment-determination-2024.md) of the Local Government Members (2024/25) Amendment Determination 2024 (SL 2024/160).
+- Clause 11(3)(a)(ii): amended (with effect on 1 July 2024), on 1 August 2024, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/160-local-government-members-2024-25-amendment-determination-2024.md) of the Local Government Members (2024/25) Amendment Determination 2024 (SL 2024/160).
+- Clause 11(3)(b)(i): amended (with effect on 1 July 2024), on 1 August 2024, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/160-local-government-members-2024-25-amendment-determination-2024.md) of the Local Government Members (2024/25) Amendment Determination 2024 (SL 2024/160).
+- Clause 11(3)(b)(ii): amended (with effect on 1 July 2024), on 1 August 2024, by [clause 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/160-local-government-members-2024-25-amendment-determination-2024.md) of the Local Government Members (2024/25) Amendment Determination 2024 (SL 2024/160).
+- Clause 11(3)(c)(i): amended (with effect on 1 July 2024), on 1 August 2024, by [clause 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/160-local-government-members-2024-25-amendment-determination-2024.md) of the Local Government Members (2024/25) Amendment Determination 2024 (SL 2024/160).
+- Clause 11(3)(c)(ii): amended (with effect on 1 July 2024), on 1 August 2024, by [clause 4(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/160-local-government-members-2024-25-amendment-determination-2024.md) of the Local Government Members (2024/25) Amendment Determination 2024 (SL 2024/160).
+
+</details>
 
 <a id="LMS968164"></a>
 
@@ -1507,14 +1524,15 @@ The [Local Government Members (2023/24) Determination 2023](https://github.com/j
 | **Office** | **Annual remuneration ($)** |
 | --- | --- |
 | Mayor | 166,705 |
-| Deputy Mayor | 92,854 |
-| Chairpersons Strategy and Operations Committee, Te Huinga Taumatua and Finance, and Audit and Risk Committee (3) | 67,530 |
-| Deputy Chairperson Strategy and Operations Committee | 61,903 |
-| Chairpersons CCOs Committee, Strategic Projects Committee, and Community Development Committee (3) | 64,716 |
-| Deputy Chairperson CCOs Committee and Community Development Committee (2) | 59,651 |
-| Age and Accessibility Working Party Chairperson | 59,088 |
-| Clifton Community Board appointee (October 2022–30 April 2024)/Waitara Community Board appointee (1 May 2024–October 2025) | 59,088 |
-| Councillor with no additional responsibilities | 56,275 |
+| Deputy Mayor | 92,912 |
+| Chairpersons Strategy and Operations Committee, Te Huinga Taumatua and Finance, and Audit and Risk Committee (3) | 67,572 |
+| Deputy Chairperson Strategy and Operations Committee | 61,941 |
+| Chairpersons CCOs Committee, Strategic Projects Committee, and Community Development Committee (3) | 64,757 |
+| Deputy Chairperson CCOs Committee | 59,689 |
+| Age and Accessibility Working Party Chairperson | 59,126 |
+| Waitara Community Board appointee (1 May 2024–October 2025) | 59,126 |
+| Puketapu-Bell Block Community Board appointee | 59,126 |
+| Councillor with no additional responsibilities | 56,310 |
 | Councillor (minimum allowable remuneration) | 50,327 |
 
 <a id="LMS968382"></a>
@@ -2607,6 +2625,19 @@ The [Local Government Members (2023/24) Determination 2023](https://github.com/j
 | Councillor with no additional responsibilities | 59,132 |
 | Councillor (minimum allowable remuneration) | 55,842 |
 
+<details><summary>Amendment history</summary>
+
+- Schedule Part 2: amended (with effect on 1 July 2024), on 1 August 2024, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/160-local-government-members-2024-25-amendment-determination-2024.md) of the Local Government Members (2024/25) Amendment Determination 2024 (SL 2024/160).
+- Schedule Part 2: amended (with effect on 1 July 2024), on 1 August 2024, by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/160-local-government-members-2024-25-amendment-determination-2024.md) of the Local Government Members (2024/25) Amendment Determination 2024 (SL 2024/160).
+- Schedule Part 2: amended (with effect on 1 July 2024), on 1 August 2024, by [clause 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/160-local-government-members-2024-25-amendment-determination-2024.md) of the Local Government Members (2024/25) Amendment Determination 2024 (SL 2024/160).
+- Schedule Part 2: amended (with effect on 1 July 2024), on 1 August 2024, by [clause 5(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/160-local-government-members-2024-25-amendment-determination-2024.md) of the Local Government Members (2024/25) Amendment Determination 2024 (SL 2024/160).
+- Schedule Part 2: amended (with effect on 1 July 2024), on 1 August 2024, by [clause 5(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/160-local-government-members-2024-25-amendment-determination-2024.md) of the Local Government Members (2024/25) Amendment Determination 2024 (SL 2024/160).
+- Schedule Part 2: amended (with effect on 1 July 2024), on 1 August 2024, by [clause 5(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/160-local-government-members-2024-25-amendment-determination-2024.md) of the Local Government Members (2024/25) Amendment Determination 2024 (SL 2024/160).
+- Schedule Part 2: amended (with effect on 1 July 2024), on 1 August 2024, by [clause 5(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/160-local-government-members-2024-25-amendment-determination-2024.md) of the Local Government Members (2024/25) Amendment Determination 2024 (SL 2024/160).
+- Schedule Part 2: amended (with effect on 1 July 2024), on 1 August 2024, by [clause 5(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/160-local-government-members-2024-25-amendment-determination-2024.md) of the Local Government Members (2024/25) Amendment Determination 2024 (SL 2024/160).
+
+</details>
+
 Dated at Wellington this 18th day of June 2024.
 
 Geoff Summers,<br>Chairperson.
@@ -2618,6 +2649,10 @@ Vern Walsh,<br>Member.
 <a id="LMS968599"></a>
 
 ## Explanatory memorandum
+
+**Note: The following explanatory memorandum should be read in conjunction with the explanatory memorandum(s) appended to the:**
+
+- Local Government Members (2024/25) Amendment Determination 2024
 
 **This memorandum is not part of the determination but is intended to indicate its general effect.**
 
@@ -2734,6 +2769,30 @@ Because the triennial local elections will be held in 2025, the Authority will u
 
 The outcomes of the full review will inform the determination that will take effect from 1 July 2025 and the governance remuneration pools, remuneration, allowances, and hearing fees that will take effect, and apply to all local government members, from the day after polling day for the 2025 local elections.
 
+**Note: The preceding statement of reasons should be read in conjunction with the statement(s) of reasons appended to the:**
+
+- Local Government Members (2024/25) Amendment Determination 2024
+
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 20 June 2024.
+
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Local Government Members (2024/25) Determination 2024 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+[Local Government Members (2024/25) Amendment Determination 2024](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/160-local-government-members-2024-25-amendment-determination-2024.md) (SL 2024/160)
