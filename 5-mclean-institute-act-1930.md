@@ -9,17 +9,21 @@ assent: "1930-10-11"
 
 # McLean Institute Act 1930
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/1930/5-mclean-institute-act-1930.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1930/5-mclean-institute-act-1930.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/1930/5-mclean-institute-act-1930.md) · [Official version](https://www.legislation.govt.nz/act/private/1930/5/en/1930-10-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/1930/5-mclean-institute-act-1930.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1930/5-mclean-institute-act-1930.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/1930/5-mclean-institute-act-1930.md) · [Official version](https://www.legislation.govt.nz/act/private/1930/5/en/2024-08-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 October 1930
+**Version as at:** 2 August 2024
 
 **Assent:** 11 October 1930
 
 **Commencement:** 11 October 1930
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+Changes authorised by [subpart 2](../../public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+<details><summary>Amendment history</summary>
+
+- McLean Institute Act 1930: repealed, on 2 August 2024, by [section 8(b)](../2024/1-mclean-institute-trust-variation-act-2024.md#LMS858647) of the McLean Institute (Trust Variation) Act 2024 (2024 No 1 (P)).
+
+</details>
 
 An Act to confer upon the McLean Institute further powers for the purpose of enabling it to carry out more effectually the trusts of the will of Allan McLean, deceased
 
@@ -86,18 +90,16 @@ In addition to and in modification of the powers conferred on the Institute by t
 
 This Act is hereby declared to be a private Act.
 
-**Reprints notes**
+**Consolidation notes**
 
 ### 1 General
 
-This is a reprint of the McLean Institute Act 1930 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the McLean Institute Act 1930 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-### 2 Legal status
+### 2 About this consolidation
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+This consolidation is not an official version of the legislation under [section 78](../../public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
 
-### 3 Editorial and format changes
+### 3 Amendments incorporated in this consolidation
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
-
-### 4 Amendments incorporated in this reprint
+McLean Institute (Trust Variation) Act 2024 (2024 No 1 (P)): [section 8(b)](../2024/1-mclean-institute-trust-variation-act-2024.md#LMS858647)
