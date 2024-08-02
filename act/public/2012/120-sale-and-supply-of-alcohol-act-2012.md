@@ -9,9 +9,9 @@ assent: "2012-12-18"
 
 # Sale and Supply of Alcohol Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/120/en/2024-05-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/120/en/2024-08-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 May 2024
+**Version as at:** 2 August 2024
 
 **Assent:** 18 December 2012
 
@@ -397,6 +397,11 @@ This Act is the Sale and Supply of Alcohol Act 2012.
 
 **wine**, except in [section 58(3)](#DLM3951532), means a product that is grape wine or fruit or vegetable wine within the meaning of section 58(3)
 
+**winery cellar door** means retail premises operated by a person for the purposes of selling grape wine (as defined in [section 58(3)](#DLM3951532)) that is made by or on behalf of that person—
+
+- (a) on those retail premises; or
+- (b) from produce harvested from land occupied by that person
+
 **working day** means a day of the week other than—
 
 - (a) a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, Te Rā Aro ki a Matariki/Matariki Observance Day, and Labour Day; and
@@ -417,6 +422,7 @@ This Act is the Sale and Supply of Alcohol Act 2012.
 - Section 5(1) **RNZRSA**: inserted, on 14 April 2016, by [section 4(1)](../2016/15-sale-and-supply-of-alcohol-anzac-day-trading-hours-for-licensed-rnzrsa-clubs.md#DLM6808906) of the Sale and Supply of Alcohol (Anzac Day Trading Hours for Licensed RNZRSA Clubs) Amendment Act 2016 (2016 No 15).
 - Section 5(1) **RNZRSA club**: inserted, on 14 April 2016, by [section 4(1)](../2016/15-sale-and-supply-of-alcohol-anzac-day-trading-hours-for-licensed-rnzrsa-clubs.md#DLM6808906) of the Sale and Supply of Alcohol (Anzac Day Trading Hours for Licensed RNZRSA Clubs) Amendment Act 2016 (2016 No 15).
 - Section 5(1) **trade competitor**: inserted, on 31 August 2023, by [section 4](../2023/60-sale-and-supply-of-alcohol-community-participation-amendment-act-2023.md#LMS791374) of the Sale and Supply of Alcohol (Community Participation) Amendment Act 2023 (2023 No 60).
+- Section 5(1) **winery cellar door**: inserted, on 2 August 2024, by [section 4](../2024/29-sale-and-supply-of-alcohol-winery-cellar-door-tasting-amendment-act-2024.md#LMS758784) of the Sale and Supply of Alcohol (Winery Cellar Door Tasting) Amendment Act 2024 (2024 No 29).
 - Section 5(1) **working day**: replaced, on 13 December 2016, by [section 4](../2016/101-sale-and-supply-of-alcohol-display-of-low-alcohol-beverages-and-other-remedial.md#DLM6964801) of the Sale and Supply of Alcohol (Display of Low-alcohol Beverages and Other Remedial Matters) Amendment Act 2016 (2016 No 101).
 - Section 5(1) **working day** paragraph (a): replaced, on 12 April 2022, by [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 
@@ -599,9 +605,21 @@ In addition to doing the things stated in [section 14](#DLM3339476), the holder 
 
 (1) On the premises an off-licence is held for, the licensee can sell alcohol for consumption somewhere else.
 
-(2) While the premises an off-licence is held for are open for the sale of alcohol for consumption somewhere else, the licensee can also supply alcohol free, as a sample, for consumption on the premises.
+(2) While the premises an off-licence is held for are open for the sale of alcohol for consumption somewhere else, the licensee can also do one or both of the following:
+
+- (a) supply alcohol free, as a sample, for consumption on the premises:
+- (b) sell alcohol, as a sample, for consumption on the premises, if—
+  - (i) the premises are a winery cellar door; and
+  - (ii) the alcohol sample is grape wine (as defined in [section 58(3)](#DLM3951532)); and
+  - (iii) each sample contains no more than 35 millilitres of wine.
 
 1989 No 63 [s 29(1), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 17(2): replaced, on 2 August 2024, by [section 5](../2024/29-sale-and-supply-of-alcohol-winery-cellar-door-tasting-amendment-act-2024.md#LMS758787) of the Sale and Supply of Alcohol (Winery Cellar Door Tasting) Amendment Act 2024 (2024 No 29).
+
+</details>
 
 <a id="DLM3339480"></a>
 
@@ -798,13 +816,20 @@ Any club can hold a club licence.
   - (ii) at least 85% of the annual income of the person to whom it is to be issued is (in the opinion of the licensing authority or licensing committee concerned) expected to be earned from the remote sale of alcohol; or
 - (d) for premises where (in the opinion of the licensing authority or licensing committee concerned) the principal business carried on is the manufacture of alcohol; or
 - (e) for premises that (in the opinion of the licensing authority or licensing committee concerned) are a supermarket with a floor area of at least 1 000 m<sup>2</sup> (including any separate departments set aside for such foodstuffs as fresh meat, fresh fruit and vegetables, and delicatessen items); or
-- (f) for premises that (in the opinion of the licensing authority or licensing committee concerned) are a grocery store.
+- (f) for premises that (in the opinion of the licensing authority or licensing committee concerned) are a grocery store; or
+- (g) for premises that (in the opinion of the licensing authority or licensing committee concerned) are a winery cellar door.
 
 (2) Premises for which (by virtue of [section 350(b)(i)](#DLM3339896)) an off-licence must not be issued except to a licensing trust can still be premises for which (by virtue of subsection (1)) an off-licence may be issued.
 
 (3) [Section 36](#DLM3858112) overrides subsection (1).
 
 1989 No 63 [s 36(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 32(1)(g): inserted, on 2 August 2024, by [section 6](../2024/29-sale-and-supply-of-alcohol-winery-cellar-door-tasting-amendment-act-2024.md#LMS758788) of the Sale and Supply of Alcohol (Winery Cellar Door Tasting) Amendment Act 2024 (2024 No 29).
+
+</details>
 
 <a id="DLM3858100"></a>
 
@@ -1629,6 +1654,32 @@ The holder of a club licence must take all practicable steps to ensure that—
 #### 62 No bring-your-own alcohol in clubs
 
 The holder of a club licence must ensure that, while the premises are open for the sale or supply of alcohol, no person consumes on the premises any alcohol not sold or supplied on the premises by the licensee.
+
+<a id="LMS981908"></a>
+
+#### 62A Snack food to be available when samples sold from winery cellar doors
+
+(1) This section applies to a person who—
+
+- (a) holds an off-licence in respect of a winery cellar door; and
+- (b) sells grape wine, as a sample, for consumption at the winery cellar door.
+
+(2) The person must ensure that, at all times when the winery cellar door is open for the sale of grape wine as described in subsection (1)(b), a reasonable range of snack food is available for sale and consumption at the winery cellar door—
+
+- (a) at reasonable prices; and
+- (b) within a reasonable time of being ordered.
+
+(3) In this section,—
+
+**grape wine** has the meaning given in [section 58(3)](#DLM3951532)
+
+**snack food** has the meaning given in [section 33(1)](#DLM3858100).
+
+<details><summary>Amendment history</summary>
+
+- Section 62A: inserted, on 2 August 2024, by [section 7](../2024/29-sale-and-supply-of-alcohol-winery-cellar-door-tasting-amendment-act-2024.md#LMS941674) of the Sale and Supply of Alcohol (Winery Cellar Door Tasting) Amendment Act 2024 (2024 No 29).
+
+</details>
 
 ### Requirements imposed as conditions
 
@@ -2513,11 +2564,17 @@ The licensing authority or licensing committee concerned may issue a licence sub
 
 - (a) stating the days on which and the hours during which alcohol may be sold or delivered; and
 - (b) if there are in force regulations under this Act empowering the authority or committee to determine for premises of different kinds different levels of licensing fee prescribed by the regulations, stating the fees payable for the licensing of the premises concerned; and
-- (c) stating (directly or by description) a place or places on the premises at which drinking water is to be freely available to customers, while alcohol is being supplied free as a sample on the premises.
+- (c) stating (directly or by description) a place or places on the premises at which drinking water is to be freely available to customers, while alcohol is being supplied free or sold, as a sample, on the premises.
 
 (3) In deciding the conditions under subsection (2)(a) subject to which a licence is to be issued, the licensing authority or licensing committee concerned may have regard to the site of the premises in relation to neighbouring land use.
 
 (4) Subsection (1)(b) is subject to the [Human Rights Act 1993](../1993/82-human-rights-act-1993.md#DLM304211).
+
+<details><summary>Amendment history</summary>
+
+- Section 116(2)(c): amended, on 2 August 2024, by [section 8](../2024/29-sale-and-supply-of-alcohol-winery-cellar-door-tasting-amendment-act-2024.md#LMS941638) of the Sale and Supply of Alcohol (Winery Cellar Door Tasting) Amendment Act 2024 (2024 No 29).
+
+</details>
 
 <a id="DLM3339592"></a>
 
@@ -8405,6 +8462,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Sale and Supply of Alcohol (Winery Cellar Door Tasting) Amendment Act 2024](../2024/29-sale-and-supply-of-alcohol-winery-cellar-door-tasting-amendment-act-2024.md#LMS758767) (2024 No 29)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
