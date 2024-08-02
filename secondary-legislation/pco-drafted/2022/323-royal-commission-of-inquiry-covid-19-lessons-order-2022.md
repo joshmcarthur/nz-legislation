@@ -10,9 +10,9 @@ gazetted: "2022-12-08"
 
 # Royal Commission of Inquiry (COVID-19 Lessons) Order 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/323-royal-commission-of-inquiry-covid-19-lessons-order-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/323-royal-commission-of-inquiry-covid-19-lessons-order-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/323-royal-commission-of-inquiry-covid-19-lessons-order-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/323/en/2023-10-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/323-royal-commission-of-inquiry-covid-19-lessons-order-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/323-royal-commission-of-inquiry-covid-19-lessons-order-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/323-royal-commission-of-inquiry-covid-19-lessons-order-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/323/en/2024-08-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 October 2023
+**Version as at:** 2 August 2024
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -26,7 +26,7 @@ To—
 
 Professor Antony Blakely, of Melbourne, specialist in epidemiology and public health, Research Professor, Population Interventions Unit and Scalable Health Intervention Evaluation (SHINE), Centre for Epidemiology and Biostatistics, Melbourne School of Population and Global Health, University of Melbourne,
 
-Hon Hekia Parata (Ngati Porou, Ngai Tahu), of Ruatoria, former Member of Parliament, and current Chair/Moderator of Education Policy Reform Dialogues, OECD, Dublin, Education Policy Ministerial 2022, Paris, and Chair of Tā Harawira Gardiner Centre for the Child, Te Whare Wānanga o Awanuiārangi,
+Grant Maxwell Illingworth, KC, of Auckland, Barrister,
 
 John Whitehead, CNZM, KStJ, of Wellington, economist, former Secretary to the Treasury, former Executive Director on the Board of the World Bank Group, and current Chancellor and Board Chair of the Order of St. John:
 
@@ -43,6 +43,12 @@ This Order in Council, constituting Our Commission, is made—
 |  |
 | --- |
 | \*SR 1983/225 |
+
+<details><summary>Amendment history</summary>
+
+- Preamble: amended, on 2 August 2024, by [clause 4](../2024/159-royal-commission-of-inquiry-covid-19-lessons-amendment-order-2024.md#LMS979857) of the Royal Commission of Inquiry (COVID-19 Lessons) Amendment Order 2024 (SL 2024/159).
+
+</details>
 
 <a id="LMS792969"></a>
 
@@ -81,10 +87,16 @@ The matter of public importance that is the subject of the inquiry is the lesson
 (1) The following persons are appointed to be the members of the inquiry:
 
 - (a) Professor Antony Blakely:
-- (b) Hon Hekia Parata:
+- (b) Grant Maxwell Illingworth, KC:
 - (c) John Whitehead, CNZM, KStJ.
 
 (2) The person who is to be the chairperson of the inquiry is Professor Antony Blakely.
+
+<details><summary>Amendment history</summary>
+
+- Clause 6(1)(b): amended, on 2 August 2024, by [clause 5](../2024/159-royal-commission-of-inquiry-covid-19-lessons-amendment-order-2024.md#LMS979858) of the Royal Commission of Inquiry (COVID-19 Lessons) Amendment Order 2024 (SL 2024/159).
+
+</details>
 
 <a id="LMS792976"></a>
 
@@ -250,11 +262,11 @@ The inquiry must—
 
 (1) The inquiry may begin considering evidence on 1 February 2023.
 
-(2) The inquiry must deliver its report by 30 September 2024.
+(2) The inquiry must deliver its report by 28 November 2024.
 
 <details><summary>Amendment history</summary>
 
-- Schedule clause 10(2): amended, on 5 October 2023, by [clause 4](../2023/249-royal-commission-of-inquiry-covid-19-lessons-amendment-order-2023.md#LMS891687) of the Royal Commission of Inquiry (COVID-19 Lessons) Amendment Order 2023 (SL 2023/249).
+- Schedule clause 10(2): amended, on 2 August 2024, by [clause 6](../2024/159-royal-commission-of-inquiry-covid-19-lessons-amendment-order-2024.md#LMS979859) of the Royal Commission of Inquiry (COVID-19 Lessons) Amendment Order 2024 (SL 2024/159).
 
 </details>
 
@@ -294,4 +306,4 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-[Royal Commission of Inquiry (COVID-19 Lessons) Amendment Order 2023](../2023/249-royal-commission-of-inquiry-covid-19-lessons-amendment-order-2023.md#LMS891680) (SL 2023/249)
+[Royal Commission of Inquiry (COVID-19 Lessons) Amendment Order 2024](../2024/159-royal-commission-of-inquiry-covid-19-lessons-amendment-order-2024.md#LMS979850) (SL 2024/159)
