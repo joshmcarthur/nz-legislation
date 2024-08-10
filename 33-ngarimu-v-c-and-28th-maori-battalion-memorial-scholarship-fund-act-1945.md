@@ -9,17 +9,17 @@ assent: "1945-12-06"
 
 # Ngarimu VC and 28th (Māori) Battalion Memorial Scholarship Fund Act 1945
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1945/33-ngarimu-v-c-and-28th-maori-battalion-memorial-scholarship-fund-act-1945.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1945/33-ngarimu-v-c-and-28th-maori-battalion-memorial-scholarship-fund-act-1945.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1945/33-ngarimu-v-c-and-28th-maori-battalion-memorial-scholarship-fund-act-1945.md) · [Official version](https://www.legislation.govt.nz/act/public/1945/33/en/2016-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1945/33-ngarimu-v-c-and-28th-maori-battalion-memorial-scholarship-fund-act-1945.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1945/33-ngarimu-v-c-and-28th-maori-battalion-memorial-scholarship-fund-act-1945.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1945/33-ngarimu-v-c-and-28th-maori-battalion-memorial-scholarship-fund-act-1945.md) · [Official version](https://www.legislation.govt.nz/act/public/1945/33/en/2024-08-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 October 2016
+**Version as at:** 10 August 2024
 
 **Assent:** 7 December 1945
 
 **Commencement:** 7 December 1945
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Education.
 
@@ -120,18 +120,26 @@ In this Act, unless the context otherwise requires,—
 - (d) the members of Parliament representing the Māori electoral districts:
 - (e) up to 4 people (preferably people who have served in the Armed Forces) to be appointed by the Governor-General to represent each of the companies that make up the 28th (Māori) Battalion:
 - (f) 1 Māori to be nominated by the descendants of Hamuera Ngarimu and Maraea Ngarimu and appointed by the Governor-General:
-- (g) 1 Māori who has received assistance from the Fund to undertake tertiary education, and who has successfully completed that education, to be appointed by the Governor-General.
+- (g) 1 Māori who has received assistance from the Fund to undertake tertiary education, and who has successfully completed that education, to be appointed by the Governor-General:
+- (h) 1 Māori who has served or is currently serving in the Armed Forces to be appointed by the Governor-General.
 
 (3) The Board—
 
 - (a) is a body corporate, with perpetual succession and a common seal; and
 - (b) is capable of holding real and personal property and of doing and suffering all that bodies corporate may do and suffer.
 
+(3A) The Board is the successor to the 28th Maori Battalion (NZ) Association Incorporated.
+
 (4) Despite subsection (2), the Board consisting of those people specified in subsection (2) before the commencement of [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of Part 2 of the Education Legislation Act 2016 may continue to perform the functions and exercise the powers of the Board under this Act until the Board described in subsection (2) is assembled.
+
+(5) In this section, **Armed Forces** has the same meaning as in [section 2(1)](../1990/28-defence-act-1990.md#DLM204978) of the Defence Act 1990.
 
 <details><summary>Amendment history</summary>
 
 - Section 4: replaced, on 29 October 2016, by [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
+- Section 4(2)(h): inserted, on 10 August 2024, by [section 4(1)](../2024/30-regulatory-systems-education-amendment-act-2024.md#LMS824042) of the Regulatory Systems (Education) Amendment Act 2024 (2023 No 30).
+- Section 4(3A): inserted, on 10 August 2024, by [section 4(2)](../2024/30-regulatory-systems-education-amendment-act-2024.md#LMS824042) of the Regulatory Systems (Education) Amendment Act 2024 (2023 No 30).
+- Section 4(5): inserted, on 10 August 2024, by [section 4(3)](../2024/30-regulatory-systems-education-amendment-act-2024.md#LMS824042) of the Regulatory Systems (Education) Amendment Act 2024 (2023 No 30).
 
 </details>
 
@@ -259,7 +267,12 @@ The following people are disqualified from being members of the Board:
 
 #### 7 Functions of Board
 
-(1) The general function of the Board shall be to administer the Fund in accordance with the provisions of this Act for the purpose of granting assistance for the education of any Māori, or for the purpose of promoting the study and encouraging the maintenance of the Māori language and of Māori history, tradition, and culture.
+(1) The general functions of the Board are—
+
+- (a) to administer the Fund in accordance with the provisions of this Act for the purpose of granting assistance for the education of any Māori, or for the purpose of promoting the study and encouraging the maintenance of the Māori language and of Māori history, tradition, and culture; and
+- (b) to perform or exercise any other function, duty, or power conferred on it by or under other legislation.
+
+(1A) *See* [section 18A(3)(b)(iv)](../1981/47-flags-emblems-and-names-protection-act-1981.md#DLM5799800) of the Flags, Emblems, and Names Protection Act 1981, which sets out the function of the Board to approve persons, classes of persons, or associations who may use any emblem, words, name, title, style, or designation relating to the 28th Māori Battalion or the 28th Maori Battalion (NZ) Association Incorporated.
 
 (2) Without limiting subsection (1), the Board may apply money towards all or any of the following purposes:
 
@@ -273,7 +286,8 @@ The following people are disqualified from being members of the Board:
 
 <details><summary>Amendment history</summary>
 
-- Section 7(1): amended, on 29 October 2016, by [section 70(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
+- Section 7(1): replaced, on 10 August 2024, by [section 5](../2024/30-regulatory-systems-education-amendment-act-2024.md#LMS824043) of the Regulatory Systems (Education) Amendment Act 2024 (2024 No 30).
+- Section 7(1A): inserted, on 10 August 2024, by [section 5](../2024/30-regulatory-systems-education-amendment-act-2024.md#LMS824043) of the Regulatory Systems (Education) Amendment Act 2024 (2024 No 30).
 - Section 7(2): replaced, on 29 October 2016, by [section 70(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
 
 </details>
@@ -459,21 +473,25 @@ The Board must ensure that, within 5 months after the end of the financial year,
 
 </details>
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Ngarimu VC and 28th (Māori) Battalion Memorial Scholarship Fund Act 1945 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Ngarimu VC and 28th (Māori) Battalion Memorial Scholarship Fund Act 1945 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Education) Amendment Act 2024 (2024 No 30): [Part 1](../2024/30-regulatory-systems-education-amendment-act-2024.md#LMS824047)
 
 Education Legislation Act 2016 (2016 No 72): [sections 61–74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md)
 
