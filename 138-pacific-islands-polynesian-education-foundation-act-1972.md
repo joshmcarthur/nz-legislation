@@ -9,9 +9,9 @@ assent: "1972-10-19"
 
 # Pacific Education Foundation Act 1972
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/138-pacific-islands-polynesian-education-foundation-act-1972.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1972/138-pacific-islands-polynesian-education-foundation-act-1972.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1972/138-pacific-islands-polynesian-education-foundation-act-1972.md) · [Official version](https://www.legislation.govt.nz/act/public/1972/138/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/138-pacific-islands-polynesian-education-foundation-act-1972.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1972/138-pacific-islands-polynesian-education-foundation-act-1972.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1972/138-pacific-islands-polynesian-education-foundation-act-1972.md) · [Official version](https://www.legislation.govt.nz/act/public/1972/138/en/2024-08-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 10 August 2024
 
 **Former title:** Pacific Islands Polynesian Education Foundation Act 1972
 
@@ -49,7 +49,7 @@ This Act is the Pacific Education Foundation Act 1972.
 
 #### 2 Interpretation
 
-In this Act, unless the context otherwise requires,—
+(1) In this Act, unless the context otherwise requires,—
 
 **Board** means the Board of the Foundation
 
@@ -69,19 +69,36 @@ In this Act, unless the context otherwise requires,—
 
 **Minister** means the Minister of Education
 
-**Pacific person** means—
+**Ministry** means the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
-- (a) a person living in New Zealand who is both—
-  - (i) a native of the Cook Islands, Fiji, Kiribati, Niue, Samoa, Tokelau, Tonga, or Tuvalu; and
-  - (ii) a New Zealand citizen or a person who has been granted permanent residence or who has been permitted to enter New Zealand with the intention of permanent residence; and
-- (b) a descendant of a person described in paragraph (a)
+**other education agencies** means the following agencies:
 
-**public service** has the same meaning as in [section 10](../2020/40-public-service-act-2020.md#LMS223340) of the Public Service Act 2020.
+- (a) the Education Review Office:
+- (b) NZQA:
+- (c) TEC:
+- (d) the Teaching Council:
+- (e) the Ministry for Pacific Peoples
+
+**Pacific person** means a person who is living in New Zealand and who—
+
+- (a) is a New Zealand citizen or has been granted permanent residence or has been permitted to enter New Zealand with the intention of gaining permanent residence; and
+- (b) has indigenous Pacific cultural heritage from a place listed in [Schedule 2](#LMS983553)
+
+**public service** has the same meaning as in [section 10](../2020/40-public-service-act-2020.md#LMS223340) of the Public Service Act 2020
+
+**Treaty of Friendship** means the Treaty of Friendship between the Government of New Zealand and the Government of Western Samoa done at Apia on 1 August 1962.
+
+(2) In this Act, **NZQA**, **TEC**, and **Teaching Council** have the same meanings as in [section 10(1)](../2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020.
 
 <details><summary>Amendment history</summary>
 
 - Section 2: replaced, on 29 October 2016, by [section 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
-- Section 2 **public service**: replaced, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 2(1) **Ministry**: inserted, on 10 August 2024, by [section 9(2)](../2024/30-regulatory-systems-education-amendment-act-2024.md#LMS824061) of the Regulatory Systems (Education) Amendment Act 2024 (2024 No 30).
+- Section 2(1) **other education agencies**: inserted, on 10 August 2024, by [section 9(2)](../2024/30-regulatory-systems-education-amendment-act-2024.md#LMS824061) of the Regulatory Systems (Education) Amendment Act 2024 (2024 No 30).
+- Section 2(1) **Pacific person**: replaced, on 10 August 2024, by [section 9(1)](../2024/30-regulatory-systems-education-amendment-act-2024.md#LMS824061) of the Regulatory Systems (Education) Amendment Act 2024 (2024 No 30).
+- Section 2(1) **public service**: replaced, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 2(1) **Treaty of Friendship**: inserted, on 10 August 2024, by [section 9(2)](../2024/30-regulatory-systems-education-amendment-act-2024.md#LMS824061) of the Regulatory Systems (Education) Amendment Act 2024 (2024 No 30).
+- Section 2(2): inserted, on 10 August 2024, by [section 9(3)](../2024/30-regulatory-systems-education-amendment-act-2024.md#LMS824061) of the Regulatory Systems (Education) Amendment Act 2024 (2024 No 30).
 
 </details>
 
@@ -119,9 +136,12 @@ The transitional, savings, and related provisions (if any) set out in [Schedule 
 
 (3) The Foundation shall be a body corporate with perpetual succession and a common seal, and shall be capable of holding real and personal property and of doing and suffering all that bodies corporate may do and suffer.
 
+(4) In establishing and continuing the Foundation, this Act recognises the Crown’s unique relationship with the Cook Islands, Niue, and Tokelau and, through the Treaty of Friendship, with Samoa.
+
 <details><summary>Amendment history</summary>
 
 - Section 4(1): replaced, on 29 October 2016, by [section 81](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
+- Section 4(4): inserted, on 10 August 2024, by [section 10](../2024/30-regulatory-systems-education-amendment-act-2024.md#LMS824062) of the Regulatory Systems (Education) Amendment Act 2024 (2024 No 30).
 
 </details>
 
@@ -129,11 +149,14 @@ The transitional, savings, and related provisions (if any) set out in [Schedule 
 
 #### 5 Purpose of Foundation
 
-The general purpose of the Foundation shall be to promote and encourage the better education of Pacific people and to provide financial assistance for that purpose.
+The general purpose of the Foundation is to promote and encourage the better education of Pacific people by—
+
+- (a) providing information and advice to the Minister, the Ministry, and other education agencies on matters relating to the educational success of Pacific people; and
+- (b) providing financial assistance for that purpose, including the administration and award of Tulī Takes Flight scholarships that are part of the goodwill gesture of reconciliation that accompanied the New Zealand Government’s apology to Pacific families and communities impacted by the Dawn Raids.
 
 <details><summary>Amendment history</summary>
 
-- Section 5: amended, on 29 October 2016, by [section 82](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
+- Section 5: replaced, on 10 August 2024, by [section 11](../2024/30-regulatory-systems-education-amendment-act-2024.md#LMS824064) of the Regulatory Systems (Education) Amendment Act 2024 (2024 No 30).
 
 </details>
 
@@ -191,17 +214,19 @@ The general purpose of the Foundation shall be to promote and encourage the bett
 
 - (a) the Secretary for Education:
 - (b) the chief executive of the Ministry for Pacific Peoples:
-- (c) the manager at the Ministry of Education who has responsibility for the education of Pacific peoples:
-- (d) 5 other members, to be appointed jointly by the Minister and the Minister for Pacific Peoples after consultation with those Pacific communities that the Ministers consider it appropriate to consult.
+- (c) *\[Repealed\]*
+- (d) 6 other members, to be appointed jointly by the Minister and the Minister for Pacific Peoples after consultation with those Pacific communities that the Ministers consider it appropriate to consult.
+
+(2A) A member appointed under subsection (2)(d) must be resident in New Zealand during their term of office.
 
 (3) If a member who is an employee of the public service is absent from any meeting, the member may authorise another employee to attend the meeting in the member’s place (and the employee is, for the purposes of the meeting, a member of the Board).
 
-(4) If a member appointed under subsection (2)(d) is absent from any meeting, the member may authorise any other person to attend the meeting in the member’s place (and the person is, for the purposes of the meeting, a member of the Board).
+(4) *\[Repealed\]*
 
 (5) A member appointed under subsection (2)(d)—
 
-- (a) must be appointed for a 3-year term; and
-- (b) is eligible for reappointment at the expiry of the 3-year term; and
+- (a) holds office for a term of up to 4 years; and
+- (b) may be reappointed; and
 - (c) may at any time be removed from the Board by the Minister for inability to perform the duties of a Board member, bankruptcy, neglect of duty, or misconduct proved to the satisfaction of the Minister; and
 - (d) may at any time resign from the Board by notice in writing to the Minister.
 
@@ -217,22 +242,40 @@ The general purpose of the Foundation shall be to promote and encourage the bett
 <details><summary>Amendment history</summary>
 
 - Section 8: replaced, on 29 October 2016, by [section 85](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
+- Section 8(2)(c): repealed, on 10 August 2024, by [section 12(1)](../2024/30-regulatory-systems-education-amendment-act-2024.md#LMS824065) of the Regulatory Systems (Education) Amendment Act 2024 (2024 No 30).
+- Section 8(2)(d): amended, on 10 August 2024, by [section 12(2)](../2024/30-regulatory-systems-education-amendment-act-2024.md#LMS824065) of the Regulatory Systems (Education) Amendment Act 2024 (2024 No 30).
+- Section 8(2A): inserted, on 10 August 2024, by [section 12(3)](../2024/30-regulatory-systems-education-amendment-act-2024.md#LMS824065) of the Regulatory Systems (Education) Amendment Act 2024 (2024 No 30).
 - Section 8(3): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 8(4): repealed, on 10 August 2024, by [section 12(4)](../2024/30-regulatory-systems-education-amendment-act-2024.md#LMS824065) of the Regulatory Systems (Education) Amendment Act 2024 (2024 No 30).
+- Section 8(5)(a): replaced, on 10 August 2024, by [section 12(5)](../2024/30-regulatory-systems-education-amendment-act-2024.md#LMS824065) of the Regulatory Systems (Education) Amendment Act 2024 (2024 No 30).
+- Section 8(5)(b): replaced, on 10 August 2024, by [section 12(5)](../2024/30-regulatory-systems-education-amendment-act-2024.md#LMS824065) of the Regulatory Systems (Education) Amendment Act 2024 (2024 No 30).
 
 </details>
 
 <a id="DLM7023558"></a>
 
-#### 8A Board to elect chairperson and deputy chairperson
+#### 8A Chairperson and deputy chairperson
 
-Every year, at a meeting of the Board, the members of the Board must elect—
+The Minister and the Minister for Pacific Peoples, acting jointly, may appoint—
 
 - (a) 1 member to be chairperson of the Board; and
 - (b) 1 member to be deputy chairperson of the Board.
 
 <details><summary>Amendment history</summary>
 
-- Section 8A: inserted, on 29 October 2016, by [section 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
+- Section 8A: replaced, on 10 August 2024, by [section 13](../2024/30-regulatory-systems-education-amendment-act-2024.md#LMS824068) of the Regulatory Systems (Education) Amendment Act 2024 (2024 No 30).
+
+</details>
+
+<a id="LMS983529"></a>
+
+#### 8B Letter of expectations
+
+The Minister and the Minister for Pacific Peoples, acting jointly, may provide a letter of expectations to the Board that sets out the Ministers’ expectations regarding the Foundation’s strategic direction and specific priorities, and that may require the Board to have regard to specific education policies in its advice to the Minister, the Ministry, and other education agencies.
+
+<details><summary>Amendment history</summary>
+
+- Section 8B: inserted, on 10 August 2024, by [section 13](../2024/30-regulatory-systems-education-amendment-act-2024.md#LMS824068) of the Regulatory Systems (Education) Amendment Act 2024 (2024 No 30).
 
 </details>
 
@@ -266,7 +309,7 @@ Every year, at a meeting of the Board, the members of the Board must elect—
 
 #### 10 Meetings of Board
 
-(1) Meetings of the Board shall be held at least once in every year at such times and places as the Board from time to time determines.
+(1) Meetings of the Board must be held at least 3 times a year at the times and places that the Board determines.
 
 (2) The chairperson may at any time call a special meeting of the Board.
 
@@ -286,6 +329,7 @@ provided that in the event of an equality of votes the chairperson has both a de
 
 <details><summary>Amendment history</summary>
 
+- Section 10(1): replaced, on 10 August 2024, by [section 14](../2024/30-regulatory-systems-education-amendment-act-2024.md#LMS824069) of the Regulatory Systems (Education) Amendment Act 2024 (2024 No 30).
 - Section 10(2): amended, on 29 October 2016, by [section 88(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
 - Section 10(3): amended, on 29 October 2016, by [section 88(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
 - Section 10(3): amended, on 29 October 2016, by [section 88(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
@@ -474,7 +518,7 @@ Notwithstanding the terms of any trust affecting any such land, the Board may le
 
 - (a) all money contributed by contributors, whether in trust or otherwise:
 - (b) all money paid to the Foundation by way of grants, subsidies, donations, and gifts under [section 20](#DLM409269) or otherwise except—
-  - (i) the interest arising from government securities issued pursuant to subsection (2) of the said section 20:
+  - (i) the interest arising from government securities issued pursuant to subsection (2) of the said [section 20](#DLM409269):
   - (ii) the income arising from any shares, debentures, or other like securities issued to or held on behalf of the Foundation and being the subject of a gift to the Foundation:
   - (iii) any money paid to the Foundation in the form of an annuity or with an express direction by the donor that it is to be applied as income:
   - (iv) any subsidy paid in respect of any income or money referred to in subparagraphs (ii) and (iii):
@@ -538,7 +582,7 @@ The Board may invest any money held by or on behalf of the Foundation, whether a
 - (o) the making of such other provision as the Board thinks expedient in order to further the purposes for which the Foundation is established:
 - (p) the improvement, development, or the making of effective and profitable use of any land or other property held by or on behalf of the Foundation, the purchase or other acquisition of other property to be used with it, and all proper expenses of management of any such property:
 - (q) the payment of costs of administration of the affairs of the Foundation, including its committees and agencies and the provision of office accommodation and equipment:
-- (r) the making for any purposes not hereinbefore mentioned or otherwise specifically mentioned in this Act of payments not exceeding in the aggregate the sum of $500 in any one financial year.
+- (r) the making of a payment (or payments) not exceeding $10,000 in any one financial year for any purposes not otherwise specified in this section or another provision of this Act.
 
 (2) The Board may apply such part of the capital of the Foundation as consists of money for all or any of the purposes referred to in paragraph (p) of subsection (1) and, subject to the provisions of this Act, may, in addition, convert into money any of that capital which does not consist of money and apply the money resulting from the conversion for those purposes.
 
@@ -559,6 +603,7 @@ The Board may invest any money held by or on behalf of the Foundation, whether a
 - Section 24(1)(k): amended, on 29 October 2016, by [section 95(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
 - Section 24(1)(l): repealed, on 29 October 2016, by [section 95(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
 - Section 24(1)(n): amended, on 29 October 2016, by [section 95(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
+- Section 24(1)(r): replaced, on 10 August 2024, by [section 15](../2024/30-regulatory-systems-education-amendment-act-2024.md#LMS824070) of the Regulatory Systems (Education) Amendment Act 2024 (2024 No 30).
 - Section 24(3): inserted, on 9 October 1975, by section 2 of the Pacific Islands Polynesian Education Foundation Amendment Act 1975 (1975 No 96).
 
 </details>
@@ -646,7 +691,7 @@ The Board must ensure that, within 3 months after the end of the financial year,
 
 (1) The Board must ensure that the financial statements of the Foundation are audited.
 
-(2) The Foundation is a public entity as defined in section 4 of the Public Audit Act 2001 and, in accordance with that Act, the Auditor-General is its auditor.
+(2) The Foundation is a public entity as defined in [section 4](../2001/10-public-audit-act-2001.md#DLM88548) of the Public Audit Act 2001 and, in accordance with that Act, the Auditor-General is its auditor.
 
 <details><summary>Amendment history</summary>
 
@@ -658,18 +703,15 @@ The Board must ensure that, within 3 months after the end of the financial year,
 
 #### 30 Annual report
 
-(1) The Board shall, not later than 31 December in each year, furnish to the Minister and to the Minister for Pacific Peoples, a report of its proceedings and operations for its preceding financial year, together with a copy of the financial statements of the Foundation for that year with the report of the Auditor-General thereon.
+(1) The Board must, no later than 31 December in each year, provide the Minister and the Minister for Pacific Peoples with an annual report on its operations and proceedings during the previous financial year, together with a copy of the financial statements of the Foundation for that year and an audit report on those statements.
 
-(2) A copy of the report and of the financial statements with the report of the Auditor-General thereon shall be laid before Parliament as soon as practicable after their receipt by the Minister.
+(2) The annual report must include information about the advice the Foundation has provided to, or interactions the Foundation has had with, the Ministry and other education agencies in that financial year.
+
+(3) The Minister must present a copy of the annual report and the financial statements (along with the audit report) to the House of Representatives as soon as practicable after receiving them.
 
 <details><summary>Amendment history</summary>
 
-- Section 30(1): amended, on 29 October 2016, by [section 99(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
-- Section 30(1): amended, on 29 October 2016, by [section 99(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
-- Section 30(1): amended, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
-- Section 30(1): amended, on 1 July 2001, pursuant to [section 52](../2001/10-public-audit-act-2001.md#DLM88956) of the Public Audit Act 2001 (2001 No 10).
-- Section 30(2): amended, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
-- Section 30(2): amended, on 1 July 2001, pursuant to [section 52](../2001/10-public-audit-act-2001.md#DLM88956) of the Public Audit Act 2001 (2001 No 10).
+- Section 30: replaced, on 10 August 2024, by [section 16](../2024/30-regulatory-systems-education-amendment-act-2024.md#LMS824072) of the Regulatory Systems (Education) Amendment Act 2024 (2024 No 30).
 
 </details>
 
@@ -746,6 +788,41 @@ The Board must ensure that, within 3 months after the end of the financial year,
 
 </details>
 
+<a id="LMS983535"></a>
+
+#### 35 Amendments to Schedule 2 by Order in Council
+
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, amend [Schedule 2](#LMS983553) to—
+
+- (a) add the name of a place to the schedule:
+- (b) delete the name of a place listed in the schedule:
+- (c) update or correct the name of a place listed in the schedule to reflect the official name of the place.
+
+(2) Before making a recommendation under subsection (1)(a) or (b), the Minister must take into account the following matters:
+
+- (a) the location of the place:
+- (b) the number of people estimated to be living in New Zealand that have indigenous Pacific cultural heritage from the place:
+- (c) the results of any consultation with the people described in paragraph (b):
+- (d) any other matters that the Minister considers relevant to determining whether the place is a place of indigenous Pacific cultural heritage.
+
+(3) An order made under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 35: inserted, on 10 August 2024, by [section 17](../2024/30-regulatory-systems-education-amendment-act-2024.md#LMS824074) of the Regulatory Systems (Education) Amendment Act 2024 (2024 No 30).
+
+</details>
+
 <a id="DLM7024370"></a>
 
 ## Schedule 1 Transitional, savings, and related provisions
@@ -766,11 +843,17 @@ The Board must ensure that, within 3 months after the end of the financial year,
 
 #### 1 Interpretation
 
-In this schedule,—
+In this Part,—
 
 **amendment Act** means the [Education Legislation Act 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md)
 
 **commencement date** means the commencement date of the amendment Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 1: amended, on 10 August 2024, by [section 18(1)](../2024/30-regulatory-systems-education-amendment-act-2024.md#LMS824075) of the Regulatory Systems (Education) Amendment Act 2024 (2024 No 30).
+
+</details>
 
 <a id="DLM7024377"></a>
 
@@ -786,6 +869,101 @@ Despite [section 8A](#DLM7023558),—
 
 - (a) the first election of a chairperson and a deputy chairperson is not required to take place until the year after the year in which the amendment Act commences; and
 - (b) the chairman and deputy chairman of the Board before the commencement date continue to hold office (as chairperson and deputy chairperson) until the first election is held.
+
+<a id="LMS983546"></a>
+
+## Part 2 Provisions relating to Regulatory Systems (Education) Amendment Act 2024
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2: inserted, on 10 August 2024, by [section 18(2)(a)](../2024/30-regulatory-systems-education-amendment-act-2024.md#LMS824075) of the Regulatory Systems (Education) Amendment Act 2024 (2024 No 30).
+
+</details>
+
+<a id="LMS983544"></a>
+
+#### 4 Interpretation
+
+In this Part,—
+
+**amendment Act** means the [Regulatory Systems (Education) Amendment Act 2024](../2024/30-regulatory-systems-education-amendment-act-2024.md#LMS824031)
+
+**commencement** means the date on which the amendment Act comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 4: inserted, on 10 August 2024, by [section 18(2)(a)](../2024/30-regulatory-systems-education-amendment-act-2024.md#LMS824075) of the Regulatory Systems (Education) Amendment Act 2024 (2024 No 30).
+
+</details>
+
+<a id="LMS983545"></a>
+
+#### 5 Transitional provision for Board members holding office under section 8(2)(d) before commencement
+
+(1) This clause applies to a Board member holding office under [section 8(2)(d)](#DLM409252) immediately before commencement.
+
+(2) Despite [section 12](../2024/30-regulatory-systems-education-amendment-act-2024.md#LMS824065) of the amendment Act,—
+
+- (a) the Board member continues in office on and after commencement but only for the remainder of the term for which they were appointed under section 8(5)(a) (as it read immediately before commencement); and
+- (b) nothing in [section 8(2A)](#DLM409252) (as inserted by the amendment Act) applies to the Board member during the remainder of that term.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 5: inserted, on 10 August 2024, by [section 18(2)(a)](../2024/30-regulatory-systems-education-amendment-act-2024.md#LMS824075) of the Regulatory Systems (Education) Amendment Act 2024 (2024 No 30).
+
+</details>
+
+<a id="LMS983553"></a>
+
+## Schedule 2 Places of indigenous Pacific cultural heritage
+
+[ss 2(1)](#DLM409230), [35](#LMS983535)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2: inserted, on 10 August 2024, by [section 19](../2024/30-regulatory-systems-education-amendment-act-2024.md#LMS824076) of the Regulatory Systems (Education) Amendment Act 2024 (2024 No 30).
+
+</details>
+
+American Samoa
+
+Cook Islands
+
+Federated States of Micronesia
+
+Fiji
+
+French Polynesia
+
+Hawaii
+
+Kiribati
+
+Nauru
+
+Niue
+
+Papua New Guinea
+
+Pitcairn Island
+
+Rabi
+
+Rotuma
+
+Samoa
+
+Solomon Islands
+
+Tokelau
+
+Tonga
+
+Tuvalu
+
+Vanuatu
+
+Wallis and Futuna
 
 **Notes**
 
@@ -805,6 +983,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Regulatory Systems (Education) Amendment Act 2024 (2024 No 30): [Part 2](../2024/30-regulatory-systems-education-amendment-act-2024.md#LMS824077)
+
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
@@ -820,8 +1000,6 @@ Relationships (Statutory References) Act 2005 (2005 No 3): [section 7](../2005/3
 Local Government Act 2002 (2002 No 84): [section 262](../2002/84-local-government-act-2002.md#DLM174088)
 
 Public Trust Act 2001 (2001 No 100): [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529)
-
-Public Audit Act 2001 (2001 No 10): [sections 52](../2001/10-public-audit-act-2001.md#DLM88956), [53](../2001/10-public-audit-act-2001.md#DLM88957)
 
 Pacific Islands Polynesian Education Foundation Amendment Act 1975 (1975 No 96)
 
