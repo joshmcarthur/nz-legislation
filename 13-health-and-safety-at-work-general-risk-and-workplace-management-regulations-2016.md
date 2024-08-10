@@ -10,9 +10,9 @@ gazetted: "2016-02-18"
 
 # Health and Safety at Work (General Risk and Workplace Management) Regulations 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/13-health-and-safety-at-work-general-risk-and-workplace-management-regulations-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/13-health-and-safety-at-work-general-risk-and-workplace-management-regulations-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/13-health-and-safety-at-work-general-risk-and-workplace-management-regulations-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/13/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/13-health-and-safety-at-work-general-risk-and-workplace-management-regulations-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/13-health-and-safety-at-work-general-risk-and-workplace-management-regulations-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/13-health-and-safety-at-work-general-risk-and-workplace-management-regulations-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/13/en/2024-08-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2020
+**Version as at:** 10 August 2024
 
 Jerry Mateparae, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 15th day of February 2016
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
@@ -1091,12 +1091,12 @@ SR 1995/167 [rr 58](../1995/167-health-and-safety-in-employment-regulations-1995
 
 <a id="DLM6727614"></a>
 
-#### 51 Duty to ensure Police vet obtained before worker has unsupervised access to children
+#### 51 Duty to ensure Police vet obtained before worker begins work at centre
 
-(1) A PCBU who is required to obtain a Police vet under [regulation 50](#DLM6727360) must—
+(1) A PCBU who is required to obtain a Police vet of a person under [regulation 50](#DLM6727360) must—
 
-- (a) apply for the Police vet no later than 2 weeks after the worker begins working at the centre; and
-- (b) obtain the Police vet before the worker has, or is likely to have, unsupervised access to children at the centre during normal opening hours.
+- (a) obtain the Police vet before the person begins working at the limited-attendance child-care centre; and
+- (b) consider the information contained in the Police vet to assess whether the person would pose a risk to the safety of children if they were to carry out work at the centre during normal opening hours.
 
 (2) A PCBU who contravenes this regulation commits an offence and is liable on conviction,—
 
@@ -1104,6 +1104,13 @@ SR 1995/167 [rr 58](../1995/167-health-and-safety-in-employment-regulations-1995
 - (b) for any other person, to a fine not exceeding $50,000.
 
 1992 No 96 [s 13D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 51 heading: amended, on 10 August 2024, by [section 23(1)](../../../act/public/2024/30-regulatory-systems-education-amendment-act-2024.md#LMS824083) of the Regulatory Systems (Education) Amendment Act 2024 (2024 No 30).
+- Regulation 51(1): replaced, on 10 August 2024, by [section 23(2)](../../../act/public/2024/30-regulatory-systems-education-amendment-act-2024.md#LMS824083) of the Regulatory Systems (Education) Amendment Act 2024 (2024 No 30).
+
+</details>
 
 <a id="DLM6727615"></a>
 
@@ -1165,25 +1172,29 @@ Revoke [Parts 5 to 7](../1995/167-health-and-safety-in-employment-regulations-19
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 18 February 2016.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Health and Safety at Work (General Risk and Workplace Management) Regulations 2016 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Health and Safety at Work (General Risk and Workplace Management) Regulations 2016 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Education) Amendment Act 2024 (2024 No 30): [section 23](../../../act/public/2024/30-regulatory-systems-education-amendment-act-2024.md#LMS824083)
 
 Privacy Act 2020 (2020 No 31): [section 217](../../../act/public/2020/31-privacy-act-2020.md#LMS23706)
 
