@@ -9,9 +9,9 @@ assent: "1981-10-14"
 
 # Flags, Emblems, and Names Protection Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/47-flags-emblems-and-names-protection-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/47-flags-emblems-and-names-protection-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/47-flags-emblems-and-names-protection-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/47/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/47-flags-emblems-and-names-protection-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/47-flags-emblems-and-names-protection-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/47-flags-emblems-and-names-protection-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/47/en/2024-08-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 10 August 2024
 
 **Assent:** 15 October 1981
 
@@ -73,7 +73,7 @@ and also includes any other officer acting on behalf of any officer referred to 
 
 **representation**, in relation to any emblem or coat of arms, means any printed or other visual representation of the emblem or coat of arms
 
-**Royal** means relating to Her Majesty or any other member of the Royal Family
+**Royal** means relating to the Sovereign or any other member of the Royal Family
 
 **the Royal New Zealand Air Force Ensign** means the flag described in the notice published in the *Gazette* on 14 September 1939 at page 2496 under the heading Royal New Zealand Air Force Ensign.
 
@@ -86,6 +86,7 @@ and also includes any other officer acting on behalf of any officer referred to 
 - Section 2 **registering authority** paragraph (g): amended, on 20 August 2003, by [section 201](../2002/49-trade-marks-act-2002.md#DLM165256) of the Trade Marks Act 2002 (2002 No 49).
 - Section 2 **registering authority** paragraph (h): replaced, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Section 2 **registering authority** paragraph (k): replaced, on 22 October 2003, by [section 3(3)](../2003/73-flags-emblems-and-names-protection-amendment-act-2003.md#DLM217036) of the Flags, Emblems, and Names Protection Amendment Act 2003 (2003 No 73).
+- Section 2 **Royal**: editorial change made by the PCO, on 16 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 
 </details>
 
@@ -165,11 +166,18 @@ Nothing in this Part shall derogate from the use ascribed to the Customs flag by
 
 <a id="DLM52206"></a>
 
-#### 8 Saving of Her Majesty’s powers to approve alteration of New Zealand Flag
+#### 8 Saving of the Sovereign's powers to approve alteration of New Zealand Flag
 
-Nothing in this Part shall limit or affect Her Majesty’s powers to approve, or authorise the approval of, the alteration of the New Zealand Flag for any official purposes by the placement thereon of any letter, emblem, or representation.
+Nothing in this Part shall limit or affect the Sovereign's powers to approve, or authorise the approval of, the alteration of the New Zealand Flag for any official purposes by the placement thereon of any letter, emblem, or representation.
 
 Flags Act 1953 s 6 (Aust)
+
+<details><summary>Amendment history</summary>
+
+- Section 8 heading: editorial change made by the PCO, on 16 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 8: editorial change made by the PCO, on 16 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="DLM52207"></a>
 
@@ -238,26 +246,30 @@ Flags Act 1953 s 7 (Aust)
 
 #### 12 Unauthorised use of Royal and vice-regal emblems
 
-(1) Every person commits an offence against this Act who, without the authority of Her Majesty or (as the case may require) the Governor-General, displays or exhibits or otherwise uses any representation to which this subsection applies in such a manner as to be likely to cause any person to believe that he does so under the authority, sanction, approval, appointment, or patronage of Her Majesty or the Governor-General.
+(1) Every person commits an offence against this Act who, without the authority of the Sovereign or (as the case may require) the Governor-General, displays or exhibits or otherwise uses any representation to which this subsection applies in such a manner as to be likely to cause any person to believe that he does so under the authority, sanction, approval, appointment, or patronage of the Sovereign or the Governor-General.
 
 (2) Subsection (1) applies to the following:
 
-- (a) any representation of the Coat of Arms of Her Majesty or any other member of the Royal Family:
+- (a) any representation of the Coat of Arms of the Sovereign or any other member of the Royal Family:
 - (b) any representation of any Royal crown or Royal coronet or Royal cypher or Royal badge:
 - (c) any representation of the Royal Standard, or the Sovereign’s personal flag for New Zealand:
 - (d) any representation of the Governor-General’s flag:
 - (e) any representation that so closely resembles any thing referred to in any of paragraphs (a) to (d) as to be likely to cause any person to believe that it is that thing.
 
-(3) In any prosecution for an offence against this section the onus of proving that any representation was used with the authority of Her Majesty or the Governor-General shall be on the defendant.
+(3) In any prosecution for an offence against this section the onus of proving that any representation was used with the authority of the Sovereign or the Governor-General shall be on the defendant.
 
 (4) Nothing in this section shall limit or affect—
 
 - (a) the [Commercial Use of Royal Photographs Rules 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1962/81-commercial-use-of-royal-photographs-rules-1962.md) (SR 1962/81):
-- (b) [section 24](../2002/49-trade-marks-act-2002.md#DLM164472) of the Trade Marks Act 2002 (which relates to the representation in trade marks of Her Majesty or any members of the Royal Family).
+- (b) [section 24](../2002/49-trade-marks-act-2002.md#DLM164472) of the Trade Marks Act 2002 (which relates to the representation in trade marks of the Sovereign or any members of the Royal Family).
 
 <details><summary>Amendment history</summary>
 
+- Section 12(1): editorial change made by the PCO, on 16 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 12(2)(a): editorial change made by the PCO, on 16 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 12(3): editorial change made by the PCO, on 16 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 12(4)(b): replaced, on 20 August 2003, by [section 201](../2002/49-trade-marks-act-2002.md#DLM165256) of the Trade Marks Act 2002 (2002 No 49).
+- Section 12(4)(b): editorial change made by the PCO, on 16 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 
 </details>
 
@@ -265,7 +277,7 @@ Flags Act 1953 s 7 (Aust)
 
 #### 13 Unauthorised use of State emblems
 
-(1) Subject to subsection (3), every person commits an offence against this Act who displays or exhibits or otherwise uses any representation to which this subsection applies in such a manner as to be likely to cause any person to believe that he does so under the authority, sanction, approval, appointment, or patronage of Her Majesty’s Government, or of any Minister of the Crown, or of any government department.
+(1) Subject to subsection (3), every person commits an offence against this Act who displays or exhibits or otherwise uses any representation to which this subsection applies in such a manner as to be likely to cause any person to believe that he does so under the authority, sanction, approval, appointment, or patronage of the Sovereign's Government, or of any Minister of the Crown, or of any government department.
 
 (2) Subsection (1) applies to the following:
 
@@ -279,6 +291,12 @@ Flags Act 1953 s 7 (Aust)
 - (a) authorised by or under any other Act; or
 - (b) with the prior written consent of the Minister; or
 - (c) by an officer of the Crown acting in the course of his official duties.
+
+<details><summary>Amendment history</summary>
+
+- Section 13(1): editorial change made by the PCO, on 16 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="DLM52217"></a>
 
@@ -296,7 +314,7 @@ Flags Act 1953 s 7 (Aust)
 - (a) the word Royal:
 - (b) the word Government:
 - (c) any other word or statement that claims or implies the patronage of—
-  - (i) Her Majesty or any other member of the Royal Family; or
+  - (i) the Sovereign or any other member of the Royal Family; or
   - (ii) the Governor-General; or
   - (iii) the House of Representatives; or
   - (iv) the Government; or
@@ -307,8 +325,8 @@ Flags Act 1953 s 7 (Aust)
 (4) Subsection (1) does not apply to the use of any word or statement—
 
 - (a) expressly authorised by or under any other Act, or by—
-  - (i) Her Majesty or the Governor-General in any case to which paragraph (a) of subsection (3) applies; or
-  - (ii) Her Majesty, in any case to which subparagraph (i) of paragraph (c) of that subsection applies; or
+  - (i) the Sovereign or the Governor-General in any case to which paragraph (a) of subsection (3) applies; or
+  - (ii) the Sovereign, in any case to which subparagraph (i) of paragraph (c) of that subsection applies; or
   - (iii) the Governor-General, in any case to which subparagraph (ii) of that paragraph applies; or
   - (iv) the Speaker of the House of Representatives, in any case to which subparagraph (iii) of that paragraph applies; or
   - (v) the Minister if subsection (3)(b) or (c)(iv) applies; or
@@ -318,6 +336,9 @@ Flags Act 1953 s 7 (Aust)
 
 <details><summary>Amendment history</summary>
 
+- Section 14(3)(c)(i): editorial change made by the PCO, on 16 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 14(4)(a)(i): editorial change made by the PCO, on 16 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 14(4)(a)(ii): editorial change made by the PCO, on 16 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 14(4)(a)(v): replaced, on 22 October 2003, by [section 7](../2003/73-flags-emblems-and-names-protection-amendment-act-2003.md#DLM217044) of the Flags, Emblems, and Names Protection Amendment Act 2003 (2003 No 73).
 
 </details>
@@ -810,19 +831,28 @@ Protection of Name and Badge of Toc H, Incorporated (*Gazette* 1939, p 2011)
 
 <a id="DLM52266"></a>
 
-## Schedule 2A Emblems of 28th Maori Battalion (NZ) Association Incorporated
+## Schedule 2A Emblems of 28th Māori Battalion and 28th Maori Battalion (NZ) Association Incorporated
 
 [s 18A](#DLM5799800)
 
 <details><summary>Amendment history</summary>
 
 - Schedule 2A: replaced, on 5 December 2013, by [section 5](../2013/117-flags-emblems-and-names-protection-amendment-act-2013.md#DLM5622209) of the Flags, Emblems, and Names Protection Amendment Act 2013 (2013 No 117).
+- Schedule 2A heading: amended, on 10 August 2024, by [section 7(1)](../2024/30-regulatory-systems-education-amendment-act-2024.md#LMS824046) of the Regulatory Systems (Education) Amendment Act 2024 (2024 No 30).
 
 </details>
 
-![Emblem of the 28th Maori Battalion](47-flags-emblems-and-names-protection-act-1981/emblem10.jpg)
+![Emblem of the 28th Maori Battalion](47-flags-emblems-and-names-protection-act-1981/regsyssched1g1v2.jpg)
 
-![Emblem of the 28th Maori Battalion](47-flags-emblems-and-names-protection-act-1981/emblem20.jpg)
+![Emblem of the 28th Maori Battalion (NZ) Association Incorporated](47-flags-emblems-and-names-protection-act-1981/emblem10.jpg)
+
+![Emblem of the 28th Maori Battalion (NZ) Association Incorporated](47-flags-emblems-and-names-protection-act-1981/emblem20.jpg)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2A: amended, on 10 August 2024, by [section 7(2)](../2024/30-regulatory-systems-education-amendment-act-2024.md#LMS824046) of the Regulatory Systems (Education) Amendment Act 2024 (2024 No 30).
+
+</details>
 
 <a id="DLM52294"></a>
 
@@ -970,6 +1000,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Education) Amendment Act 2024 (2024 No 30): [section 7](../2024/30-regulatory-systems-education-amendment-act-2024.md#LMS824046)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
