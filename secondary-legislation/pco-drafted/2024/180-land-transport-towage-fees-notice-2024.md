@@ -10,7 +10,7 @@ gazetted: "2024-08-29"
 
 # Land Transport (Towage Fees) Notice 2024
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/180-land-transport-towage-fees-notice-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2024/180-land-transport-towage-fees-notice-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2024/180-land-transport-towage-fees-notice-2024.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2024/180/en/2024-08-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/180-land-transport-towage-fees-notice-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2024/180-land-transport-towage-fees-notice-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2024/180-land-transport-towage-fees-notice-2024.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2024/180/en/2024-08-26B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 This notice is made by the Secretary for Transport under [section 2(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM433619) of the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612).
 
@@ -93,7 +93,7 @@ The Ministry of Transport produced a regulatory impact statement on 11 June 2024
 
 A copy of this regulatory impact statement can be found at—
 
-- https://www.transport.govt.nz/about-us/what-we-do/regulatory-impact-assessment
+- https://www.transport.govt.nz/documents-and-publications/results?Keyword=&TopicID=&DocumentTypeID=16&SortBy=NewestToOldest&action\_results=Search
 - https://treasury.govt.nz/publications/informationreleases/ris
 
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
