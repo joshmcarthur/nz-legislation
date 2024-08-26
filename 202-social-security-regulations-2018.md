@@ -10,9 +10,9 @@ gazetted: "2018-10-18"
 
 # Social Security Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2024-06-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2024-08-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 June 2024
+**Version as at:** 26 August 2024
 
 Patsy Reddy, Governor-General
 
@@ -76,8 +76,10 @@ These regulations are the Social Security Regulations 2018.
 
 **emergency housing contribution** means an amount that—
 
-- (a) is a contribution to the cost of emergency housing assistance paid to or for the credit of a person under the Special Needs Grants Programme; and
+- (a) is a contribution to the cost of emergency housing assistance paid to or for the credit of a person under the Emergency Housing Grants Programme; and
 - (b) is under the terms and conditions of that programme payable as an expense by, or recoverable as a debt of the kind referred to in [regulation 206(d)](#LMS96762) from, the person to or for the credit of whom that assistance is paid
+
+**Emergency Housing Grants Programme** means the Emergency Housing Grants Programme approved and established under [section 101](../../../act/public/2018/32-social-security-act-2018.md#DLM6783311) of the Act
 
 **family violence** includes, but is not limited to, family violence as that term is defined in [section 9](../../../act/public/2018/46-family-violence-act-2018.md#LMS112966) of the Family Violence Act 2018
 
@@ -116,6 +118,8 @@ These regulations are the Social Security Regulations 2018.
 <details><summary>Amendment history</summary>
 
 - Regulation 3(1) **emergency housing contribution**: inserted, on 30 March 2020, by [regulation 4](../2020/20-social-security-emergency-housing-and-transitional-housing-amendment.md#LMS311273) of the Social Security (Emergency Housing and Transitional Housing) Amendment Regulations 2020 (LI 2020/20).
+- Regulation 3(1) **emergency housing contribution** paragraph (a): amended, on 26 August 2024, by [regulation 4(1)](../2024/137-social-security-emergency-housing-amendment-regulations-2024.md#LMS973601) of the Social Security (Emergency Housing) Amendment Regulations 2024 (SL 2024/137).
+- Regulation 3(1) **Emergency Housing Grants Programme**: inserted, on 26 August 2024, by [regulation 4(2)](../2024/137-social-security-emergency-housing-amendment-regulations-2024.md#LMS973601) of the Social Security (Emergency Housing) Amendment Regulations 2024 (SL 2024/137).
 - Regulation 3(1) **family violence**: amended, on 1 July 2019, by [regulation 4](../2019/99-social-security-family-violence-amendment-regulations-2019.md#LMS193938) of the Social Security (Family Violence) Amendment Regulations 2019 (LI 2019/99).
 - Regulation 3(1) **public transport service**: inserted, on 10 October 2022, by [regulation 4](../2022/251-social-security-amendment-regulations-no-2-2022.md#LMS741995) of the Social Security Amendment Regulations (No 2) 2022 (SL 2022/251).
 - Regulation 3(1) **Special Needs Grants Programme**: inserted, on 30 March 2020, by [regulation 4](../2020/20-social-security-emergency-housing-and-transitional-housing-amendment.md#LMS311273) of the Social Security (Emergency Housing and Transitional Housing) Amendment Regulations 2020 (LI 2020/20).
@@ -4866,13 +4870,14 @@ The following sums are debts due to the Crown:
 - (a) relevant considerations specified in debt recovery directions given under [regulation 211](#LMS96770); and
 - (b) all other relevant considerations.
 
-(4) Despite subclauses (1)(a) and (3), the rate of recovery of a debt that is an emergency housing contribution must be one that is not inconsistent with the provisions of the Special Needs Grants Programme (as those terms are defined in [regulation 3(1)](#LMS96236)) about recovery of a debt of that kind.
+(4) Despite subclauses (1)(a) and (3), the rate of recovery of a debt that is an emergency housing contribution must be one that is not inconsistent with the provisions of the Emergency Housing Grants Programme (as those terms are defined in [regulation 3(1)](#LMS96236)) about recovery of a debt of that kind.
 
 1964 No 136 [s 86(1BA)(a), (1BB)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
 <details><summary>Amendment history</summary>
 
 - Regulation 209(4): inserted, on 30 March 2020, by [regulation 6](../2020/20-social-security-emergency-housing-and-transitional-housing-amendment.md#LMS311277) of the Social Security (Emergency Housing and Transitional Housing) Amendment Regulations 2020 (LI 2020/20).
+- Regulation 209(4): amended, on 26 August 2024, by [regulation 5](../2024/137-social-security-emergency-housing-amendment-regulations-2024.md#LMS973602) of the Social Security (Emergency Housing) Amendment Regulations 2024 (SL 2024/137).
 
 </details>
 
@@ -7196,6 +7201,71 @@ The amendments apply, after the commencement, only to—
 
 </details>
 
+<a id="LMS984934"></a>
+
+## Part 13 Provisions relating to Social Security (Emergency Housing) Amendment Regulations 2024
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 13: inserted, on 26 August 2024, by [regulation 6(a)](../2024/137-social-security-emergency-housing-amendment-regulations-2024.md#LMS973603) of the Social Security (Emergency Housing) Amendment Regulations 2024 (SL 2024/137).
+
+</details>
+
+<a id="LMS984931"></a>
+
+#### 19 Definitions for this Part
+
+In this Part,—
+
+**amendment regulations** means the [Social Security (Emergency Housing) Amendment Regulations 2024](../2024/137-social-security-emergency-housing-amendment-regulations-2024.md#LMS973592)
+
+**amendments** means the amendments made to these regulations by the amendment regulations
+
+**emergency housing assistance** means assistance of that kind paid to or for the credit of a person under—
+
+- (a) the Special Needs Grants Programme (as defined in [regulation 3(1)](#LMS96236), as in force immediately before 26 August 2024); or
+- (b) the Emergency Housing Grants Programme (as defined in [regulation 3(1)](#LMS96236), as in force on and after 26 August 2024)
+
+**emergency housing contribution** has the meaning given to it in [regulation 3(1)](#LMS96236) (as in force at the relevant time).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 19: inserted, on 26 August 2024, by [regulation 6(a)](../2024/137-social-security-emergency-housing-amendment-regulations-2024.md#LMS973603) of the Social Security (Emergency Housing) Amendment Regulations 2024 (SL 2024/137).
+
+</details>
+
+<a id="LMS984932"></a>
+
+#### 20 Amendments apply only to assistance applied for on or after 26 August 2024
+
+The amendments apply only to the following:
+
+- (a) emergency housing assistance applied for on or after 26 August 2024:
+- (b) an emergency housing contribution in respect of assistance of that kind.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 20: inserted, on 26 August 2024, by [regulation 6(a)](../2024/137-social-security-emergency-housing-amendment-regulations-2024.md#LMS973603) of the Social Security (Emergency Housing) Amendment Regulations 2024 (SL 2024/137).
+
+</details>
+
+<a id="LMS984933"></a>
+
+#### 21 Saving for assistance applied for before 26 August 2024
+
+The following continue to be subject to these regulations (as in force immediately before 26 August 2024):
+
+- (a) emergency housing assistance—
+  - (i) applied for before 26 August 2024; and
+  - (ii) granted before, on, or after that date:
+- (b) an emergency housing contribution in respect of assistance of that kind.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 21: inserted, on 26 August 2024, by [regulation 6(a)](../2024/137-social-security-emergency-housing-amendment-regulations-2024.md#LMS973603) of the Social Security (Emergency Housing) Amendment Regulations 2024 (SL 2024/137).
+
+</details>
+
 <a id="LMS96977"></a>
 
 ## Schedule 2 Rates of childcare and OSCAR subsidies
@@ -8901,6 +8971,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Social Security (Emergency Housing) Amendment Regulations 2024](../2024/137-social-security-emergency-housing-amendment-regulations-2024.md#LMS973592) (SL 2024/137)
 
 [Social Security (Childcare Subsidy) Amendment Regulations 2024](../2024/50-social-security-childcare-subsidy-amendment-regulations-2024.md#LMS952200) (SL 2024/50)
 
