@@ -10,7 +10,9 @@ gazetted: "2023-08-31"
 
 # Plumbers, Gasfitters, and Drainlayers (Self-Contained Vehicles) Regulations 2023
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/217-plumbers-gasfitters-and-drainlayers-self-contained-vehicles-regulations-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/217-plumbers-gasfitters-and-drainlayers-self-contained-vehicles-regulations-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2023/217-plumbers-gasfitters-and-drainlayers-self-contained-vehicles-regulations-2023.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/217/en/2023-08-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/217-plumbers-gasfitters-and-drainlayers-self-contained-vehicles-regulations-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/217-plumbers-gasfitters-and-drainlayers-self-contained-vehicles-regulations-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2023/217-plumbers-gasfitters-and-drainlayers-self-contained-vehicles-regulations-2023.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/217/en/2024-08-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 29 August 2024
 
 Cindy Kiro, Governor-General
 
@@ -20,11 +22,17 @@ At Wellington this 28th day of August 2023
 
 Present:<br>Her Excellency the Governor-General in Council
 
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
+
 These regulations are made under [sections 172(1A)](../../../act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397783), [172A](../../../act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#LMS859168), and [172B](../../../act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#LMS859171) of the [Plumbers, Gasfitters, and Drainlayers Act 2006](../../../act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM396777)—
 
 - (a) on the advice and with the consent of the Executive Council; and
 - (b) on the recommendation of the Minister of Tourism made—
-  - (i) after consultation in accordance with clause 2 of Schedule 1AA of that Act; and
+  - (i) after consultation in accordance with [clause 2](../../../act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#LMS926599) of [Schedule 1AA](../../../act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#LMS926602) of that Act; and
   - (ii) on being satisfied of the matter set out in [section 172C(1)(b)](../../../act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#LMS859183) of that Act.
 
 **Regulations**
@@ -53,17 +61,17 @@ In these regulations, unless the context otherwise requires,—
 
 **Board** means the Plumbers, Gasfitters, and Drainlayers Board
 
-**certificate of self-containment** means a certificate issued under section 87U(3)(d) of the Act
+**certificate of self-containment** means a certificate issued under [section 87U(3)(d)](../../../act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#LMS926493) of the Act
 
 **enforcement officer** has the same meaning as in [section 4](../../../act/public/2011/61-freedom-camping-act-2011.md#DLM3742822) of the Freedom Camping Act 2011
 
 **greywater** means the wastewater described in paragraph (a)(ii) of the definition of wastewater
 
-**self-containment certification authority** or **authority** means a person appointed under section 87C of the Act, or reappointed under section 87E of the Act, as a self-containment certification authority
+**self-containment certification authority** or **authority** means a person appointed under [section 87C](../../../act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#LMS926467) of the Act, or reappointed under [section 87E](../../../act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#LMS926469) of the Act, as a self-containment certification authority
 
 **self-containment levy** means a levy described in [section 172B](../../../act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#LMS859171) of the Act
 
-**warrant card** means a warrant card described in section 87X(1)(b) of the Act
+**warrant card** means a warrant card described in [section 87X(1)(b)](../../../act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#LMS926497) of the Act
 
 **wastewater**—
 
@@ -90,7 +98,7 @@ The transitional, savings, and related provisions (if any) set out in [Schedule 
 
 #### 5 Information to be provided by applicant for appointment as self-containment certification authority
 
-A person who applies for appointment as a self-containment certification authority under section 87C of the Act must provide the Board with the following information:
+A person who applies for appointment as a self-containment certification authority under [section 87C](../../../act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#LMS926467) of the Act must provide the Board with the following information:
 
 - (a) the applicant’s legal name:
 - (b) the applicant’s trading name (if applicable and if different from their legal name):
@@ -115,15 +123,15 @@ A person who applies for appointment as a self-containment certification authori
 
 #### 6 Requirements for appointment as self-containment certification authority
 
-Before appointing a person as a self-containment certification authority under section 87C of the Act, the Board must be satisfied that the person has, or will have, procedures in place to—
+Before appointing a person as a self-containment certification authority under [section 87C](../../../act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#LMS926467) of the Act, the Board must be satisfied that the person has, or will have, procedures in place to—
 
 - (a) enable persons to apply to be appointed as motor vehicle inspectors, including having detailed information on each step of that process and on how the proposed authority will ensure that applicants meet the competency requirements set out in [regulation 11](#LMS881761); and
-- (b) ensure that the motor vehicle inspectors appointed by the authority, in making certification decisions, have regard to, or comply with, as the case requires, any notices issued by the Board under section 87F of the Act or other guidance or directions issued by the Board; and
+- (b) ensure that the motor vehicle inspectors appointed by the authority, in making certification decisions, have regard to, or comply with, as the case requires, any notices issued by the Board under [section 87F](../../../act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#LMS926471) of the Act or other guidance or directions issued by the Board; and
 - (c) ensure that those inspectors are provided with technical advice and assistance on the requirements for self-containment inspection and certification set out in [Part 2](#LMS881778), including the specifications set out in [regulations 16 to 20](#LMS881772), and how to interpret these; and
 - (d) monitor the performance of those inspectors to ensure that they are consistently making correct certification decisions and that inspections are robust; and
 - (e) assess the ongoing competency of those inspectors; and
 - (f) carry out the following activities (supported by suitable record-keeping processes and information technology facilities):
-  - (i) recording inspection details in the national register of self-contained motor vehicles established under section 87Z of the Act:
+  - (i) recording inspection details in the national register of self-contained motor vehicles established under [section 87Z](../../../act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#LMS926501) of the Act:
   - (ii) reviewing inspection details before a certificate of self-containment and warrant card are issued:
   - (iii) issuing certificates of self-containment and warrant cards; and
 - (g) if the applicant is involved in processing the self-containment certification of vehicles it owns, properly manage any conflicts of interest and maintain impartiality; and
@@ -142,7 +150,7 @@ The evidential requirements that must be met in order for the Board to be satisf
 
 #### 8 Timing of application for reappointment as self-containment certification authority
 
-If an authority wishes to be reappointed under section 87E of the Act, it must apply to the Board no earlier than 3 months prior to the date on which the 5-year term of the authority’s appointment expires.
+If an authority wishes to be reappointed under [section 87E](../../../act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#LMS926469) of the Act, it must apply to the Board no earlier than 3 months prior to the date on which the 5-year term of the authority’s appointment expires.
 
 <a id="LMS881758"></a>
 
@@ -167,7 +175,7 @@ An authority applying for reappointment must complete and give to the Board a de
 
 #### 11 Competency requirements for appointment as motor vehicle inspector
 
-Before appointing a person as a motor vehicle inspector under section 87T of the Act an authority must be satisfied that the person demonstrates competency in the following matters:
+Before appointing a person as a motor vehicle inspector under [section 87T](../../../act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#LMS926490) of the Act an authority must be satisfied that the person demonstrates competency in the following matters:
 
 - (a) knowledge and understanding of the requirements for self-containment and specifications for facilities of self-contained motor vehicles set out in [Part 2](#LMS881778) of these regulations; and
 - (b) knowledge and understanding of how to correctly interpret those requirements and specifications when inspecting a motor vehicle; and
@@ -192,7 +200,7 @@ The objective of this Part is to protect the natural environment from contaminat
 
 #### 13 Requirements for self-containment
 
-The requirements for self-containment for a self-contained motor vehicle as referred to in section 87U(4)(b) of the Act are as follows:
+The requirements for self-containment for a self-contained motor vehicle as referred to in [section 87U(4)(b)](../../../act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#LMS926493) of the Act are as follows:
 
 - (a) a water supply system that stores and conveys water in a secure manner that prevents contamination of the water:
 - (b) a fixed toilet that collects human waste securely and hygienically:
@@ -227,7 +235,7 @@ The requirements for self-containment for a self-contained motor vehicle as refe
 
 #### 15 Critical self-containment elements
 
-The facilities set out in [regulation 13](#LMS881766) are the critical self-containment elements referred to in section 87X(3)(a) of the Act.
+The facilities set out in [regulation 13](#LMS881766) are the critical self-containment elements referred to in [section 87X(3)(a)](../../../act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#LMS926497) of the Act.
 
 ### Specifications for facilities of self-contained motor vehicles
 
@@ -260,7 +268,7 @@ In order to meet the requirement for self-containment relating to a water supply
 
 (1) In order to meet the requirement for self-containment relating to toilets in [regulation 13(b)](#LMS881766), a motor vehicle must have toilets that—
 
-- (a) are fit for purpose; and
+- (a) are fit for purpose and installed in accordance with their design and specifications; and
 - (b) are fixed to the motor vehicle with the base of the toilet rigidly mounted in position and do not require removal in order to empty human waste; and
 - (c) drain or flush directly into—
   - (i) a suitably designed and fitted blackwater tank; or
@@ -270,6 +278,12 @@ In order to meet the requirement for self-containment relating to a water supply
 
 - (a) if the toilet is a cassette-type toilet, a removable cassette:
 - (b) if the toilet is a waterless toilet, a removable chamber.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17(1)(a): amended, on 29 August 2024, by [regulation 4](../2024/144-plumbers-gasfitters-and-drainlayers-self-contained-vehicles-amendment.md#LMS978801) of the Plumbers, Gasfitters, and Drainlayers (Self-Contained Vehicles) Amendment Regulations 2024 (SL 2024/144).
+
+</details>
 
 <a id="LMS881775"></a>
 
@@ -307,7 +321,7 @@ In order to meet the requirement for self-containment relating to a water supply
 
 #### 20 Ventilation system specifications
 
-In order to meet the requirement for self-containment relating to a ventilation system in [regulation 13(h)](#LMS881766), a motor vehicle must have a ventilation system that—
+(1) In order to meet the requirement for self-containment relating to a ventilation system in [regulation 13(h)](#LMS881766), a motor vehicle must have a ventilation system that—
 
 - (a) ensures unpleasant or unhealthy odours and foul air easily escape to the exterior of the motor vehicle; and
 - (b) ventilates wastewater storage tanks directly to the exterior of the motor vehicle to ensure that foul air and noxious gases do not accumulate inside the tanks; and
@@ -316,6 +330,14 @@ In order to meet the requirement for self-containment relating to a ventilation 
   - (ii) terminate outside the motor vehicle and away from doors, windows, or openings; and
   - (iii) are fitted with a means to prevent the entry of birds and vermin into the system; and
 - (d) includes pipes connecting sanitary appliances and sanitary fixtures to wastewater storage tanks that are fitted with a means of limiting the escape of foul air and noxious gases from the tanks to the interior of the motor vehicle, such as a water trap.
+
+(2) The requirements in subclause (1)(b) and (c) do not apply to a wastewater storage tank that is a removable blackwater holding tank within the meaning of [regulation 17(2)](#LMS881774).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 20(2): inserted, on 29 August 2024, by [regulation 5](../2024/144-plumbers-gasfitters-and-drainlayers-self-contained-vehicles-amendment.md#LMS978802) of the Plumbers, Gasfitters, and Drainlayers (Self-Contained Vehicles) Amendment Regulations 2024 (SL 2024/144).
+
+</details>
 
 <a id="LMS881784"></a>
 
@@ -327,7 +349,7 @@ In order to meet the requirement for self-containment relating to a ventilation 
 
 #### 21 Details to be set out in certificate of self-containment
 
-A certificate of self-containment issued under section 87U(3)(d) of the Act must include the following information:
+A certificate of self-containment issued under [section 87U(3)(d)](../../../act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#LMS926493) of the Act must include the following information:
 
 - (a) the name of the owner of the motor vehicle:
 - (b) a statement that the motor vehicle holds a certificate of self-containment:
@@ -363,7 +385,7 @@ A certificate of self-containment issued under section 87U(3)(d) of the Act must
 
 #### 23 Display of warrant card
 
-(1) This regulation applies to a person using a motor vehicle who is required to display a warrant card under section 87Y of the Act.
+(1) This regulation applies to a person using a motor vehicle who is required to display a warrant card under [section 87Y](../../../act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#LMS926498) of the Act.
 
 (2) The person must display the warrant card—
 
@@ -389,8 +411,8 @@ A certificate of self-containment issued under section 87U(3)(d) of the Act must
 
 (1) A person must pay the fee for the amount set out in subclause (2) if—
 
-- (a) the person applies under section 87C(1) of the Act to the Board to be appointed as a self-containment certification authority:
-- (b) the person applies under section 87E(1) to the Board to be reappointed as a self-containment certification authority.
+- (a) the person applies under [section 87C(1)](../../../act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#LMS926467) of the Act to the Board to be appointed as a self-containment certification authority:
+- (b) the person applies under [section 87E(1)](../../../act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#LMS926469) to the Board to be reappointed as a self-containment certification authority.
 
 (2) The amount of the fee is $375.
 
@@ -406,8 +428,8 @@ A certificate of self-containment issued under section 87U(3)(d) of the Act must
 
 (1) A person must pay the levy for the amount set out in subclause (2) if—
 
-- (a) the person applies under section 87U(1) of the Act to a self-containment certification authority for a certificate of self-containment for a motor vehicle:
-- (b) the person applies under section 87V(1) to any self-containment certification authority to renew a current certificate of self-containment for a motor vehicle.
+- (a) the person applies under [section 87U(1)](../../../act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#LMS926493) of the Act to a self-containment certification authority for a certificate of self-containment for a motor vehicle:
+- (b) the person applies under [section 87V(1)](../../../act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#LMS926494) to any self-containment certification authority to renew a current certificate of self-containment for a motor vehicle.
 
 (2) The amount of the levy is $104.35.
 
@@ -428,6 +450,18 @@ The Board may refund or waive some or all of a fee or levy that is payable under
 - (a) the refund or waiver is necessary to correct an administrative error; or
 - (b) it is unreasonable or unfair in the circumstances to recover, in whole or part, the fee or levy.
 
+<a id="LMS985493"></a>
+
+#### 27 Self-containment certification authority may refund levy if criteria for certificate of self-containment not met
+
+A self-containment certification authority may refund a levy paid under [regulation 25(1)](#LMS881788) in relation to an application if, after following the process specified in [section 87U(3)](../../../act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#LMS926493) of the Act, it is not satisfied that the application meets the criteria in section 87U(4) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 27: inserted, on 29 August 2024, by [regulation 6](../2024/144-plumbers-gasfitters-and-drainlayers-self-contained-vehicles-amendment.md#LMS978804) of the Plumbers, Gasfitters, and Drainlayers (Self-Contained Vehicles) Amendment Regulations 2024 (SL 2024/144).
+
+</details>
+
 <a id="LMS881794"></a>
 
 ## Schedule 1 Transitional, savings, and related provisions
@@ -439,6 +473,28 @@ The Board may refund or waive some or all of a fee or levy that is payable under
 ## Part 1 Provisions relating to these regulations as made
 
 There are no transitional, savings, or related provisions in these regulations as made.
+
+<a id="LMS985494"></a>
+
+## Part 2 Provision relating to Plumbers, Gasfitters, and Drainlayers (Self-Contained Vehicles) Amendment Regulations 2024
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2: inserted, on 29 August 2024, by [regulation 7(a)](../2024/144-plumbers-gasfitters-and-drainlayers-self-contained-vehicles-amendment.md#LMS978805) of the Plumbers, Gasfitters, and Drainlayers (Self-Contained Vehicles) Amendment Regulations 2024 (SL 2024/144).
+
+</details>
+
+<a id="LMS985496"></a>
+
+#### 1 Refund of levies by self-containment certification authority
+
+A self-containment certification authority may only refund a levy under [regulation 27](#LMS985493) if the application to which the levy relates was made on or after 29 August 2024.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 1: inserted, on 29 August 2024, by [regulation 7(a)](../2024/144-plumbers-gasfitters-and-drainlayers-self-contained-vehicles-amendment.md#LMS978805) of the Plumbers, Gasfitters, and Drainlayers (Self-Contained Vehicles) Amendment Regulations 2024 (SL 2024/144).
+
+</details>
 
 <a id="LMS881796"></a>
 
@@ -462,63 +518,26 @@ The evidence required to satisfy the Board that the requirements in [regulation 
 
 Rachel Hayward,<br>Clerk of the Executive Council.
 
-<a id="LMS881799"></a>
-
-## Explanatory note
-
-**This note is not part of the regulations, but is intended to indicate their general effect.**
-
-These regulations, which come into force on 6 December 2023, relate to matters necessary for implementing the certification of self-contained vehicles.
-
-*[Part 1](#LMS881762)* sets out the process for appointing self-containment authorities and motor vehicle inspectors.
-
-*[Regulation 5](#LMS881753)* sets out the information that must be contained in an application to the Plumbers, Gasfitters, and Drainlayers Board (the **Board**) for appointment as a self-containment certification authority (an **authority**).
-
-*[Regulation 6](#LMS881754)* provides that the Board must be satisfied that the applicant has procedures in place to address all the matters set out in *[regulation 5](#LMS881753)*.
-
-*[Regulation 7](#LMS881755)* provides that the evidence required to satisfy the Board of the matters in *[regulation 6](#LMS881754)* is set out in *[Schedule 2](#LMS881796)*.
-
-*[Regulations 8 to 10](#LMS881757)* set out the timing and information requirements for an application for reappointment as an authority.
-
-*[Regulation 11](#LMS881761)* specifies the competency requirements that a person must demonstrate in order to be appointed as a motor vehicle inspector by an authority.
-
-*[Part 2](#LMS881778)* contains the requirements for self-containment certification and the specifications for facilities of self-contained motor vehicles.
-
-*[Regulation 12](#LMS881764)* provides that the objective of this Part is to protect the natural environment by ensuring that certified self-contained motor vehicles provide facilities for containing waste and providing fresh water.
-
-*[Regulations 13](#LMS881766) and [14](#LMS881769)* list the facilities that qualify motor vehicles for self-containment certification, including a water supply system, a fixed toilet, and a wastewater system, and provide detail as to the natures of these facilities.
-
-*[Regulation 15](#LMS881770)* provides that the facilities set out in *[regulation 13](#LMS881766)* are critical self-containment elements for the purposes of section 87X(3)(a) of the Plumbers, Gasfitters, and Drainlayers Act 2006.
-
-*[Regulations 16 to 20](#LMS881772)* set out the specifications that must be met by the required facilities in *[regulation 13](#LMS881766)*.
-
-*[Part 3](#LMS881784)* specifies the requirements for certificates of self-containment and warrant cards, including—
-
-- the information self-containment certificates must contain (*[regulation 21](#LMS881780)*):
-- the form, content, and display of warrant cards (*[regulations 22](#LMS881782) and [23](#LMS881783)*).
-
-*[Part 4](#LMS881791)* specifies the amount of the fees and levies payable under these regulations, including the following:
-
-- the fee payable to the Board by a person who applies to be appointed or reappointed as an authority (*[regulation 24](#LMS881786)*):
-- the levy payable to an authority by a person who applies for a certificate of self-containment, or a renewal of this certificate (*[regulation 25](#LMS881788)*).
-
-Under *[regulation 26](#LMS881790)* the Board may refund or waive some or all of a fee or levy.
-
-*[Schedule 1](#LMS881794)* provides for any transitional, savings, and related provisions. There are no transitional, savings, or related provisions in these regulations as made.
-
-*[Schedule 2](#LMS881796)* sets out the evidence that must be included in an application for appointment as an authority.
-
-**Regulatory impact statement**
-
-The Ministry of Business, Innovation and Employment produced a regulatory impact statement on 9 November 2022 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of this regulatory impact statement can be found at—
-
-- https://www.mbie.govt.nz/dmsdocument/26456-regulatory-impact-statement-freedom-camping-regulations-nov-22-pdf
-- https://treasury.govt.nz/publications/informationreleases/ris
-
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 31 August 2023.
 
-These regulations are administered by the Ministry of Business, Innovation, and Employment.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Plumbers, Gasfitters, and Drainlayers (Self-Contained Vehicles) Regulations 2023 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+[Plumbers, Gasfitters, and Drainlayers (Self-Contained Vehicles) Amendment Regulations 2024](../2024/144-plumbers-gasfitters-and-drainlayers-self-contained-vehicles-amendment.md#LMS978795) (SL 2024/144)
