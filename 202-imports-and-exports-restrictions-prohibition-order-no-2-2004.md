@@ -10,9 +10,9 @@ gazetted: "2004-07-01"
 
 # Imports and Exports (Restrictions) Prohibition Order (No 2) 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/202/en/2023-10-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/202/en/2024-08-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 October 2023
+**Version as at:** 30 August 2024
 
 Dame Sian Elias, Administrator of the Government
 
@@ -513,6 +513,7 @@ Toxaphene
 | Polychlorinated biphenyls (PCB) |
 | Polychlorinated terphenyls (PCT) |
 | Short-chain chlorinated paraffins |
+| Terbufos |
 | Tetraethyl lead |
 | Tetramethyl lead |
 | Toxaphene |
@@ -523,6 +524,7 @@ Toxaphene
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2: amended, on 30 August 2024, by [clause 4](../2024/155-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md#LMS970885) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2024 (SL 2024/155).
 - Schedule 2: amended, on 5 October 2023, by [clause 5](../2023/234-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md#LMS880027) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2023 (SL 2023/234).
 - Schedule 2: amended, on 21 November 2019, by [clause 4](../2019/251-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md#LMS254115) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2019 (LI 2019/251).
 - Schedule 2: amended, on 18 December 2018, by [clause 7](../2018/257-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md#LMS133876) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2018 (LI 2018/257).
@@ -994,8 +996,6 @@ This order comes into force on 16 August 2013.
 
 Michael Webster,<br>for Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
-
 Date of notification in *Gazette*: 15 August 2013.
 
 **Notes**
@@ -1015,6 +1015,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this reprint
+
+[Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2024](../2024/155-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md#LMS970879) (SL 2024/155)
 
 [Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2023](../2023/234-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md#LMS880020) (SL 2023/234)
 
