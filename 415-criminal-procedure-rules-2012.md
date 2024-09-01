@@ -10,9 +10,9 @@ gazetted: "2012-12-20"
 
 # Criminal Procedure Rules 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/415/en/2022-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/415/en/2024-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2022
+**Version as at:** 1 September 2024
 
 Jerry Mateparae, Governor-General
 
@@ -973,7 +973,7 @@ When a proceeding is adjourned for case review under [section 54](../../../act/p
 (2) The prosecutor must file in the court hearing the proceeding a notice that—
 
 - (a) identifies the protocol offence and the class of the protocol offence:
-- (b) states whether the proceeding must be transferred to the High Court because the defendant is charged with a stage-3 offence:
+- (b) *\[Revoked\]*
 - (c) states the appropriate court for trial:
 - (d) identifies any jointly charged defendant:
 - (e) states whether a protocol determination has already been made against a jointly charged defendant:
@@ -987,11 +987,13 @@ When a proceeding is adjourned for case review under [section 54](../../../act/p
 - (a) 5 working days before the date of the case review hearing; or
 - (b) before the date specified by the court for the filing of the notice.
 
-(5) In this rule, **stage-3 offence** has the same meaning as in [section 86A](../../../act/public/2002/9-sentencing-act-2002.md#DLM3023002) of the Sentencing Act 2002.
+(5) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
 - Rule 4.14: inserted, on 15 August 2016, by [rule 7](../2016/162-criminal-procedure-amendment-rules-2016.md#DLM6880311) of the Criminal Procedure Amendment Rules 2016 (LI 2016/162).
+- Rule 4.14(2)(b): revoked, on 1 September 2024, by [rule 4(1)](../2024/145-criminal-procedure-amendment-rules-2024.md#LMS976726) of the Criminal Procedure Amendment Rules 2024 (SL 2024/145).
+- Rule 4.14(5): revoked, on 1 September 2024, by [rule 4(2)](../2024/145-criminal-procedure-amendment-rules-2024.md#LMS976726) of the Criminal Procedure Amendment Rules 2024 (SL 2024/145).
 
 </details>
 
@@ -1320,12 +1322,13 @@ This subpart applies to sentencing hearings—
 
 #### 6.1 Location of rules providing for access to court documents
 
-The rules providing for access to documents in the custody or control of the High Court, Court of Appeal, or Supreme Court in criminal proceedings are set out in the [District Court (Access to Court Documents) Rules 2017](../2017/186-district-court-access-to-court-documents-rules-2017.md#DLM7377600).
+(1) The rules providing for access to documents in the custody or control of the District Court in criminal proceedings are set out in the [District Court (Access to Court Documents) Rules 2017](../2017/186-district-court-access-to-court-documents-rules-2017.md#DLM7377600).
+
+(2) The rules providing for access to documents in the custody or control of the High Court, Court of Appeal, or Supreme Court in criminal proceedings are set out in the [Senior Courts (Access to Court Documents) Rules 2017](../2017/193-senior-courts-access-to-court-documents-rules-2017.md#DLM7379844).
 
 <details><summary>Amendment history</summary>
 
-- Rule 6.1: replaced, on 1 September 2017, by [rule 18(2)](../2017/193-senior-courts-access-to-court-documents-rules-2017.md#DLM7379891) of the Senior Courts (Access to Court Documents) Rules 2017 (LI 2017/193).
-- Rule 6.1: amended, on 20 May 2021, by [rule 9](../2021/87-criminal-procedure-amendment-rules-2021.md#LMS476731) of the Criminal Procedure Amendment Rules 2021 (LI 2021/87).
+- Rule 6.1: replaced, on 1 September 2024, by [rule 5](../2024/145-criminal-procedure-amendment-rules-2024.md#LMS976728) of the Criminal Procedure Amendment Rules 2024 (SL 2024/145).
 
 </details>
 
@@ -1934,6 +1937,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Criminal Procedure Amendment Rules 2024](../2024/145-criminal-procedure-amendment-rules-2024.md#LMS976720) (SL 2024/145)
 
 [Criminal Procedure Amendment Rules 2021](../2021/87-criminal-procedure-amendment-rules-2021.md#LMS476720) (LI 2021/87)
 
