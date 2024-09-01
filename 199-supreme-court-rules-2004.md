@@ -10,9 +10,9 @@ gazetted: "2004-06-30"
 
 # Supreme Court Rules 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/199-supreme-court-rules-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/199-supreme-court-rules-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/199-supreme-court-rules-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/199/en/2022-04-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/199-supreme-court-rules-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/199-supreme-court-rules-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/199-supreme-court-rules-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/199/en/2024-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 April 2022
+**Version as at:** 1 September 2024
 
 Dame Sian Elias, Administrator of the Government
 
@@ -136,6 +136,36 @@ Unless these rules provide otherwise, these rules apply to every application or 
 - Rule 5(1A): inserted, on 1 May 2009, by [rule 4](../2009/63-supreme-court-amendment-rules-2009.md#DLM1922307) of the Supreme Court Amendment Rules 2009 (SR 2009/63).
 - Rule 5(1A): amended, on 14 June 2018, by [rule 6(1)](../2018/71-supreme-court-amendment-rules-2018.md#LMS41257) of the Supreme Court Amendment Rules 2018 (LI 2018/71).
 - Rule 5(2): amended, on 14 June 2018, by [rule 6(2)](../2018/71-supreme-court-amendment-rules-2018.md#LMS41257) of the Supreme Court Amendment Rules 2018 (LI 2018/71).
+
+</details>
+
+<a id="LMS986171"></a>
+
+#### 5A Registrar’s powers
+
+(1) The Registrar may, unless otherwise directed by a Judge,—
+
+- (a) exercise any power given to the Registrar by these rules, an Act, or regulations:
+- (b) decline to accept a document for filing—
+  - (i) that contains plainly abusive material unless that material is removed:
+  - (ii) if the Court lacks jurisdiction in the matter to which the document relates:
+- (c) extend the time for complying with any rule, direction, or order of the Court—
+  - (i) by consent; or
+  - (ii) by up to 5 working days in any other case.
+
+(2) The Registrar’s power under subclause (1)(c)—
+
+- (a) may be exercised before the time for complying with the rule, direction, or order ends or after that time has ended; and
+- (b) is in addition to any express power to extend time under these rules.
+
+(3) A Judge may—
+
+- (a) review the Registrar’s exercise of any power, on an informal application made by a person affected within 20 working days after the date of the Registrar’s decision; and
+- (b) confirm, modify, or revoke that decision.
+
+<details><summary>Amendment history</summary>
+
+- Rule 5A: inserted, on 1 September 2024, by [rule 4](../2024/142-supreme-court-amendment-rules-2024.md#LMS976437) of the Supreme Court Amendment Rules 2024 (SL 2024/142).
 
 </details>
 
@@ -897,18 +927,23 @@ The case on appeal in a civil appeal must be filed electronically unless the Cou
 
 #### 36 Written submissions on appeals
 
-(1) Each party to an appeal must file in the Registry the party's written submissions, which must be contained in a document of not more than 30 pages that sets out—
+(1) Each party to an appeal must file in the Registry the party’s written submissions, which must be contained in a document that has a table of contents and sets out—
 
-- (a) at the beginning of the document, a summary of the argument; and
+- (a) a summary of the argument; and
 - (b) a narrative of facts relevant to the issues on appeal; and
-- (c) the party's submissions; and
-- (d) at the end of the document, a list of authorities to be cited by the party.
+- (c) the party’s submissions; and
+- (d) the relief sought (and any costs order sought by the party).
 
-(2) The appellant’s written submissions must be accompanied by a chronology.
+(2) The document referred to in subclause (1) containing a party’s written submissions must be of no more than 30 pages, excluding the table of contents.
+
+(2AAA) A party’s written submissions must be accompanied by—
+
+- (a) a list of the authorities to be cited by the party; and
+- (b) a chronology.
 
 (2A) If all parties are represented by counsel, those counsel must use reasonable endeavours to agree on the chronology by the date on which the appellant’s written submissions must be filed.
 
-(2B) If counsel are unable to agree on the chronology, the respondent’s written submissions must be accompanied by a marked-up copy of the appellant’s chronology that highlights areas of disagreement.
+(2B) If counsel are unable to agree on the chronology, the chronology in the respondent’s written submissions must be a marked-up copy of the appellant’s chronology that highlights areas of disagreement.
 
 (3) The appellant’s written submissions must be filed and served on the other party not later than—
 
@@ -930,9 +965,11 @@ SR 2001/371 [r 27](../2001/371-court-of-appeal-criminal-rules-2001.md#DLM96214)
 
 <details><summary>Amendment history</summary>
 
-- Rule 36(2): replaced, on 14 June 2018, by [rule 26](../2018/71-supreme-court-amendment-rules-2018.md#LMS41279) of the Supreme Court Amendment Rules 2018 (LI 2018/71).
+- Rule 36(1): replaced, on 1 September 2024, by [rule 5(1)](../2024/142-supreme-court-amendment-rules-2024.md#LMS976438) of the Supreme Court Amendment Rules 2024 (SL 2024/142).
+- Rule 36(2): replaced, on 1 September 2024, by [rule 5(1)](../2024/142-supreme-court-amendment-rules-2024.md#LMS976438) of the Supreme Court Amendment Rules 2024 (SL 2024/142).
+- Rule 36(2AAA): inserted, on 1 September 2024, by [rule 5(1)](../2024/142-supreme-court-amendment-rules-2024.md#LMS976438) of the Supreme Court Amendment Rules 2024 (SL 2024/142).
 - Rule 36(2A): inserted, on 14 June 2018, by [rule 26](../2018/71-supreme-court-amendment-rules-2018.md#LMS41279) of the Supreme Court Amendment Rules 2018 (LI 2018/71).
-- Rule 36(2B): inserted, on 14 June 2018, by [rule 26](../2018/71-supreme-court-amendment-rules-2018.md#LMS41279) of the Supreme Court Amendment Rules 2018 (LI 2018/71).
+- Rule 36(2B): replaced, on 1 September 2024, by [rule 5(2)](../2024/142-supreme-court-amendment-rules-2024.md#LMS976438) of the Supreme Court Amendment Rules 2024 (SL 2024/142).
 - Rule 36(3): replaced, on 14 June 2018, by [rule 26](../2018/71-supreme-court-amendment-rules-2018.md#LMS41279) of the Supreme Court Amendment Rules 2018 (LI 2018/71).
 - Rule 36(4): substituted, on 1 May 2009, by [rule 9(1)](../2009/63-supreme-court-amendment-rules-2009.md#DLM1922314) of the Supreme Court Amendment Rules 2009 (SR 2009/63).
 - Rule 36(5A): inserted, on 1 May 2009, by [rule 9(2)](../2009/63-supreme-court-amendment-rules-2009.md#DLM1922314) of the Supreme Court Amendment Rules 2009 (SR 2009/63).
@@ -1270,96 +1307,66 @@ For the purposes of the amendments made to these rules (the **principal rules**)
 
 [r 12](#DLM270846)
 
-<a id="LMS51441"></a>
+In the Supreme Court of New Zealand I Te Kōti Mana Nui o Aotearoa
 
-###### In the Supreme Court of New Zealand I Te Kōti Mana Nui o Aotearoa
+Between \[*name*\]
 
-###### \[*Identify proceeding to which application relates*\]
+(applicant)
 
-###### To the Registrar of the Supreme Court
+And \[*name*\]
 
-I, \[*full name*\], the \[*state your role in the proceeding, eg, appellant*\] in the proceeding identified above, give you notice that I apply for the leave of the Supreme Court to appeal to the Court against \[*state particulars of the decision against which you wish to appeal, including the date on which, and the court where, it was given; if that decision was given on appeal, also state particulars of every decision previously given in the proceeding on matters relevant to that appeal, and the date on which, and the court where, the decision (or each decision) was given*\].
-
-- 1 What are the specific grounds of your proposed appeal?
-- 2 Why should the Supreme Court give leave to hear and determine your proposed appeal? In giving your reasons, refer to the criteria set out in [section 74](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759413) of the Senior Courts Act 2016.\*
-- 3 What judgment do you seek from the Supreme Court?
-- 4 If the decision you wish to appeal against was not made by the Court of Appeal, what exceptional circumstances justify taking the proposed appeal directly to the Supreme Court?
-- 5 You have 20 working days from the date of the decision against which you wish to appeal in which to file your application. (If you are the respondent, the time for filing your application is 15 working days after the appellant's application is served on you.) The Court may extend this time. If your application is out of time, what are your reasons for saying that the Court should nevertheless extend the time and consider your application?
-
-\[*Your attention is drawn to [rule 16](#DLM270850) of the Supreme Court Rules 2004, which requires you to provide a copy of every decision given in the proceeding.*\]
-
-Dated this \[*date*\] day of \[*month*\] \[*year*\].
-
-\_\_\_\_ <br>Signature of applicant
-
-The address for service is \[*insert address*\]:
-
-###### \*[Section 74](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759413) of the Senior Courts Act 2016 provides as follows:
-
-|  |  |
-| --- | --- |
-| **74** | **Criteria for leave to appeal** |
-| (1) | The Supreme Court must not give leave to appeal to it unless it is satisfied that it is necessary in the interests of justice for the Court to hear and determine the appeal. |
-| (2) | It is necessary in the interests of justice for the Supreme Court to hear and determine a proposed appeal if—<br>- (a) the appeal involves a matter of general or public importance; or<br>- (b) a substantial miscarriage of justice may have occurred, or may occur unless the appeal is heard; or<br>- (c) the appeal involves a matter of general commercial significance. |
-| (3) | For the purposes of subsection (2)(a), a significant issue relating to the Treaty of Waitangi is a matter of general or public importance. |
-| (4) | The Supreme Court must not give leave to appeal to it against an order made by the Court of Appeal on an interlocutory application unless satisfied that it is necessary in the interests of justice for the Supreme Court to hear and determine the proposed appeal before the proceeding concerned is concluded. |
-| (5) | Subsection (2) does not limit the generality of subsection (1) and subsection (3) does not limit the generality of subsection (2)(a). |
-
-<details><summary>Amendment history</summary>
-
-- Schedule 1 form 1: amended, on 7 April 2022, by [rule 16(1)](../2022/61-supreme-court-amendment-rules-2022.md#LMS650013) of the Supreme Court Amendment Rules 2022 (SL 2022/61).
-- Schedule 1 form 1: amended, on 7 April 2022, by [rule 16(2)](../2022/61-supreme-court-amendment-rules-2022.md#LMS650013) of the Supreme Court Amendment Rules 2022 (SL 2022/61).
-- Schedule 1 form 1: amended, on 14 June 2018, by [rule 34(1)](../2018/71-supreme-court-amendment-rules-2018.md#LMS41291) of the Supreme Court Amendment Rules 2018 (LI 2018/71).
-- Schedule 1 form 1: amended, on 14 June 2018, by [rule 34(2)(a)](../2018/71-supreme-court-amendment-rules-2018.md#LMS41291) of the Supreme Court Amendment Rules 2018 (LI 2018/71).
-- Schedule 1 form 1: amended, on 14 June 2018, by [rule 34(2)(b)](../2018/71-supreme-court-amendment-rules-2018.md#LMS41291) of the Supreme Court Amendment Rules 2018 (LI 2018/71).
-- Schedule 1 form 1: amended, on 14 June 2018, by [rule 34(3)(a)](../2018/71-supreme-court-amendment-rules-2018.md#LMS41291) of the Supreme Court Amendment Rules 2018 (LI 2018/71).
-- Schedule 1 form 1: amended, on 14 June 2018, by [rule 34(3)(b)](../2018/71-supreme-court-amendment-rules-2018.md#LMS41291) of the Supreme Court Amendment Rules 2018 (LI 2018/71).
-- Schedule 1 form 1: amended, on 14 June 2018, by [rule 34(3)(c)](../2018/71-supreme-court-amendment-rules-2018.md#LMS41291) of the Supreme Court Amendment Rules 2018 (LI 2018/71).
-- Schedule 1 form 1: amended, on 14 June 2018, by [rule 34(3)(d)](../2018/71-supreme-court-amendment-rules-2018.md#LMS41291) of the Supreme Court Amendment Rules 2018 (LI 2018/71).
-- Schedule 1 form 1: amended, on 14 June 2018, by [rule 34(3)(e)](../2018/71-supreme-court-amendment-rules-2018.md#LMS41291) of the Supreme Court Amendment Rules 2018 (LI 2018/71).
-
-</details>
-
-<a id="DLM1843701"></a>
-
-### 2 Notice of application for leave to bring criminal appeal
-
-[r 12](#DLM270846)
-
-<a id="LMS51452"></a>
-
-###### In the Supreme Court of New Zealand I Te Kōti Mana Nui o Aotearoa
-
-###### \[*Identify proceeding to which application relates*\]
+(respondent)
 
 ###### To the Registrar of the Supreme Court
 
-I, \[*full name*\], the \[*state your role in the proceeding, eg, defendant, prosecutor*\] in the proceeding identified above, give you notice that I apply for the leave of the Supreme Court to appeal to the Court against \[*state particulars of the decision against which you wish to appeal, including the date on which, and the court where, it was given; if that decision was given on appeal, also state particulars of every decision (eg, conviction or sentence) previously given in the proceeding on matters relevant to that appeal, and the date on which, and the court where, the decision (or each decision) was given*\].
+I, \[*full name*\], give you notice that I apply for the leave of the Supreme Court to appeal to the Court against the following decision:
 
-- 1 What are the specific grounds of your proposed appeal?
-- 2 Why should the Supreme Court give leave to hear your proposed appeal? In giving your reasons, refer to the criteria set out in [section 74](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759413) of the Senior Courts Act 2016.\*
-- 3 What judgment do you seek from the Supreme Court?
-- 4 If the decision you wish to appeal against was not made by the Court of Appeal, what exceptional circumstances justify taking the proposed appeal directly to the Supreme Court?
-- 5 You have 20 working days from the date of the decision against which you wish to appeal in which to file your application. (If you are the respondent, the time for filing your application is 15 working days after the appellant's application is served on you.) The Court may extend this time. If your application is out of time, what are your reasons for saying that the Court should nevertheless extend the time and consider your application?
+Case name:
 
-\[*Answer questions 6 to 8 if you are the defendant or person convicted*\]
+Court that made the decision:
 
-|  |  |  |
-| --- | --- | --- |
-| 6 | (a) | Is any lawyer now acting for you? |
-|  | (b) | If so, give his or her name and address and electronic address, if any (such as an email address, or a fax address, or both): |
-|  | (c) | Have you applied, or do you intend to apply, to the Legal Services Commissioner for a grant of legal aid? |
+No: \[*for example:* \[*2024*\] *NZCA 123*\]
 
-- 7 If you are currently in a prison, which one?
-- 8 If you do not currently have a lawyer, what is your current postal address and electronic address, if any (such as an email address, or a fax address, or both)?
+Date of decision:
 
-Dated this \[*date*\] day of \[*month*\] \[*year*\].
+- (1) The specific grounds of my proposed appeal are: \[*state grounds*\].\*
 
-\_\_\_\_ <br>Signature of applicant
+|  |
+| --- |
+| \*Rule 15(2) requires that if the appeal relates only to part of a decision, that part must be identified. |
 
-\[*If applicable, insert address for service*\]:
+- (2) It is necessary in the interests of justice for the Supreme Court to hear and determine my proposed appeal because \[*state the reason identifying the ground in [section 74(2)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759413) of the Senior Courts Act 2016 relied on*\].
+- (3) The judgment I seek from the Supreme Court is: \[*specify*\].
 
-###### \*[Section 74](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759413) of the Senior Courts Act 2016 provides as follows:
+*Include the following paragraph if the decision you wish to appeal against was not made by the Court of Appeal.*
+
+- (4) The application for leave to appeal is made directly to this Court against a decision of a court other than the Court of Appeal. The exceptional circumstances that justify taking the proposed appeal directly to this Court are: \[*specify*\].\*
+
+|  |
+| --- |
+| \**See* section 75 of the Senior Courts Act 2016. |
+
+*Include the following paragraph if your application is outside the filing deadline.*
+
+- (5) This application is filed outside the filing period. The Court should extend the time for filing and considering my application because: \[*state reasons*\].\*
+
+|  |
+| --- |
+| \* Rule 11 states that if the enactment under which your application for leave to appeal is brought states a time for filing the application, that time applies. Otherwise, you have 20 working days from the date of the decision you wish to appeal to file your application for leave. If you are the respondent and you also want to apply for leave to appeal, the time for filing your application under rule 11 is 15 working days after the applicant’s application is served on you. The Court may extend the time to file an application for either party. |
+
+*Your attention is drawn to [rule 16](#DLM270850), which requires you to provide a copy of the decision appealed against and every other relevant decision given in the proceeding.*
+
+Dated this \[*day/month/year*\].
+
+Signature:
+
+(applicant or applicant’s lawyer)
+
+Address for service:
+
+###### **Note**
+
+[Section 74](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759413) of the Senior Courts Act 2016 provides as follows:
 
 |  |  |
 | --- | --- |
@@ -1372,19 +1379,100 @@ Dated this \[*date*\] day of \[*month*\] \[*year*\].
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 form 2: amended, on 7 April 2022, by [rule 16(1)](../2022/61-supreme-court-amendment-rules-2022.md#LMS650013) of the Supreme Court Amendment Rules 2022 (SL 2022/61).
-- Schedule 1 form 2: amended, on 14 June 2018, by [rule 35(1)](../2018/71-supreme-court-amendment-rules-2018.md#LMS41293) of the Supreme Court Amendment Rules 2018 (LI 2018/71).
-- Schedule 1 form 2: amended, on 14 June 2018, by [rule 35(2)](../2018/71-supreme-court-amendment-rules-2018.md#LMS41293) of the Supreme Court Amendment Rules 2018 (LI 2018/71).
-- Schedule 1 form 2: amended, on 14 June 2018, by [rule 35(3)(a)](../2018/71-supreme-court-amendment-rules-2018.md#LMS41293) of the Supreme Court Amendment Rules 2018 (LI 2018/71).
-- Schedule 1 form 2: amended, on 14 June 2018, by [rule 35(3)(b)](../2018/71-supreme-court-amendment-rules-2018.md#LMS41293) of the Supreme Court Amendment Rules 2018 (LI 2018/71).
-- Schedule 1 form 2: amended, on 14 June 2018, by [rule 35(3)(c)(i)](../2018/71-supreme-court-amendment-rules-2018.md#LMS41293) of the Supreme Court Amendment Rules 2018 (LI 2018/71).
-- Schedule 1 form 2: amended, on 14 June 2018, by [rule 35(3)(c)(ii)](../2018/71-supreme-court-amendment-rules-2018.md#LMS41293) of the Supreme Court Amendment Rules 2018 (LI 2018/71).
-- Schedule 1 form 2: amended, on 14 June 2018, by [rule 35(3)(d)](../2018/71-supreme-court-amendment-rules-2018.md#LMS41293) of the Supreme Court Amendment Rules 2018 (LI 2018/71).
-- Schedule 1 form 2: amended, on 14 June 2018, by [rule 35(3)(e)](../2018/71-supreme-court-amendment-rules-2018.md#LMS41293) of the Supreme Court Amendment Rules 2018 (LI 2018/71).
-- Schedule 1 form 2: amended, on 1 July 2013, by [rule 18(1)](../2013/185-supreme-court-amendment-rules-2013.md#DLM5186961) of the Supreme Court Amendment Rules 2013 (SR 2013/185).
-- Schedule 1 form 2: amended, on 1 July 2013, by [rule 18(2)](../2013/185-supreme-court-amendment-rules-2013.md#DLM5186961) of the Supreme Court Amendment Rules 2013 (SR 2013/185).
-- Schedule 1 form 2: amended, on 1 July 2013, by [rule 18(3)](../2013/185-supreme-court-amendment-rules-2013.md#DLM5186961) of the Supreme Court Amendment Rules 2013 (SR 2013/185).
-- Schedule 1 form 2: amended, on 1 July 2013, by [rule 18(4)](../2013/185-supreme-court-amendment-rules-2013.md#DLM5186961) of the Supreme Court Amendment Rules 2013 (SR 2013/185).
+- Schedule 1 form 1: replaced, on 1 September 2024, by [rule 6](../2024/142-supreme-court-amendment-rules-2024.md#LMS976439) of the Supreme Court Amendment Rules 2024 (SL 2024/142).
+
+</details>
+
+<a id="DLM1843701"></a>
+
+### 2 Notice of application for leave to bring criminal appeal
+
+[r 12](#DLM270846)
+
+In the Supreme Court of New Zealand I Te Kōti Mana Nui o Aotearoa
+
+Between \[*name*\]
+
+(applicant)
+
+And \[*name*\]
+
+(respondent)
+
+###### To the Registrar of the Supreme Court
+
+I, \[*full name*\], give you notice that I apply for the leave of the Supreme Court to appeal to the Court against the following decision:
+
+Case name:
+
+Court that made the decision:
+
+No: \[*for example:* \[*2024*\] *NZCA 123*\]
+
+Date of decision:
+
+- (1) The specific grounds of my proposed appeal are: \[*state grounds*\].\*
+
+|  |
+| --- |
+| \*Rule 15(2) requires that if the appeal relates only to part of a decision, that part must be identified. If your proposed appeal is an appeal against conviction, an appeal against sentence, or an appeal against both conviction and sentence, state clearly which of these your proposed appeal is. |
+
+- (2) It is necessary in the interests of justice for the Supreme Court to hear and determine my proposed appeal because \[*state the reason identifying the ground in [section 74(2)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759413) of the Senior Courts Act 2016 relied on*\].
+- (3) The judgment I seek from the Supreme Court is: \[*specify*\].
+
+*Include the following paragraph if the decision you wish to appeal against was not made by the Court of Appeal.*
+
+- (4) The application for leave to appeal is made directly to this Court against a decision of a court other than the Court of Appeal. The exceptional circumstances that justify taking the proposed appeal directly to the Supreme Court are: \[*specify*\].\*
+
+|  |
+| --- |
+| \**See* section 75 of the Senior Courts Act 2016. |
+
+*Include the following paragraph if your application is outside the filing deadline.*
+
+- (5) This application is filed outside the filing period. The Court should extend the time for filing and considering my application because: \[*state reasons*\].\*
+
+|  |
+| --- |
+| \*[Rule 11](#DLM270845) states that if the enactment under which your application for leave to appeal is brought states a time for filing the application, that time applies. Otherwise, you have 20 working days from the date of the decision you wish to appeal to file your application for leave. If you are the respondent and you also want to apply for leave to appeal, the time for filing your application under rule 11 is 15 working days after the applicant’s application is served on you. The Court may extend the time to file an application for either party. |
+
+*Include the following paragraphs if you are the defendant or person convicted.*
+
+Is any lawyer now acting for you? \[*yes/no*\]
+
+If a lawyer is acting for you,—
+
+- state their name and address and electronic address, if any (such as an email address):
+- have you applied, or do you intend to apply, to the Legal Services Commissioner for a grant of legal aid? \[*yes/no*\]
+
+If you are currently in a prison, state which one:
+
+If you do not currently have a lawyer, state your current postal address and electronic address, if any (such as an email address):
+
+Dated this \[*day/month/year*\].
+
+Signature:
+
+(applicant or applicant’s lawyer)
+
+Address for service:
+
+###### **Note**
+
+[Section 74](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759413) of the Senior Courts Act 2016 provides as follows:
+
+|  |  |
+| --- | --- |
+| **74** | **Criteria for leave to appeal** |
+| (1) | The Supreme Court must not give leave to appeal to it unless it is satisfied that it is necessary in the interests of justice for the court to hear and determine the appeal. |
+| (2) | It is necessary in the interests of justice for the Supreme Court to hear and determine a proposed appeal if—<br>- (a) the appeal involves a matter of general or public importance; or<br>- (b) a substantial miscarriage of justice may have occurred, or may occur unless the appeal is heard; or<br>- (c) the appeal involves a matter of general commercial significance. |
+| (3) | For the purposes of subsection (2)(a), a significant issue relating to the Treaty of Waitangi is a matter of general or public importance. |
+| (4) | The Supreme Court must not give leave to appeal to it against an order made by the Court of Appeal on an interlocutory application unless satisfied that it is necessary in the interests of justice for the Supreme Court to hear and determine the proposed appeal before the proceeding concerned is concluded. |
+| (5) | Subsection (2) does not limit the generality of subsection (1) and subsection (3) does not limit the generality of subsection (2)(a). |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 2: replaced, on 1 September 2024, by [rule 6](../2024/142-supreme-court-amendment-rules-2024.md#LMS976439) of the Supreme Court Amendment Rules 2024 (SL 2024/142).
 
 </details>
 
@@ -1452,6 +1540,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Supreme Court Amendment Rules 2024](../2024/142-supreme-court-amendment-rules-2024.md#LMS976430) (SL 2024/142)
 
 [Supreme Court Amendment Rules 2022](../2022/61-supreme-court-amendment-rules-2022.md#LMS649992) (SL 2022/61)
 
