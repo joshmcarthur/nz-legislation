@@ -10,7 +10,9 @@ gazetted: "2017-08-10"
 
 # Senior Courts (Access to Court Documents) Rules 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/193-senior-courts-access-to-court-documents-rules-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/193-senior-courts-access-to-court-documents-rules-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/193-senior-courts-access-to-court-documents-rules-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/193/en/2017-08-07B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/193-senior-courts-access-to-court-documents-rules-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/193-senior-courts-access-to-court-documents-rules-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/193-senior-courts-access-to-court-documents-rules-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/193/en/2024-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 September 2024
 
 Patsy Reddy, Governor-General
 
@@ -19,6 +21,12 @@ Patsy Reddy, Governor-General
 At Wellington this 7th day of August 2017
 
 Present:<br>Her Excellency the Governor-General in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These rules are administered by the Ministry of Justice.
 
 These rules are made under [section 386(1)](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360605) of the [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3359902) and [section 148](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759504) of the [Senior Courts Act 2016](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759202)—
 
@@ -286,7 +294,7 @@ Any right or permission given by or under these rules to access a document, a co
 - (c) gives reasons for asking to access the document, which must set out the purpose for which the access is sought; and
 - (d) sets out any conditions of the right of access that the person proposes as conditions that he or she would be prepared to meet were a Judge to impose those conditions (for example, conditions that prevent or restrict the person from disclosing the document or contents of the document, or conditions that enable the person to view but not copy the document).
 
-(3) The Registrar must promptly give a copy of the request to the parties to the relevant proceeding or appeal, or to their lawyers.
+(3) The Registrar must promptly give a copy of the request to the parties to the relevant proceeding or appeal, or to their lawyers, but redacted to the extent necessary to prevent disclosure of the address of the person who made the request.
 
 (4) A Judge may dispense with the requirement in subclause (3) if it would be impractical to require notice to be served.
 
@@ -306,6 +314,12 @@ Any right or permission given by or under these rules to access a document, a co
 - (c) refer the request to a Registrar for determination by that Registrar.
 
 (8) Without limiting the powers in subclause (7), the Judge may refuse a request for access under this rule solely for the reason that the request does not comply with subclause (2)(a), (b), (c), or (d).
+
+<details><summary>Amendment history</summary>
+
+- Rule 11(3): amended, on 1 September 2024, by [rule 4](../2024/143-senior-courts-access-to-court-documents-amendment-rules-2024.md#LMS976637) of the Senior Courts (Access to Court Documents) Amendment Rules 2024 (SL 2024/143).
+
+</details>
 
 ### Determining requests for access
 
@@ -424,26 +438,26 @@ The [Court of Appeal (Access to Court Documents) Rules 2009](https://github.com/
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="DLM7379896"></a>
-
-## Explanatory note
-
-*This note is not part of the rules, but is intended to indicate their general effect.*
-
-These rules come into force on 1 September 2017. They replace [subpart 2](../2016/225-high-court-rules-2016.md#DLM6951250) of Part 3 of the High Court Rules 2016, the substantive provisions of [Part 6](../2012/415-criminal-procedure-rules-2012.md#DLM4914133) of the Criminal Procedure Rules 2012, and the [Court of Appeal (Access to Court Documents) Rules 2009](../2012/415-criminal-procedure-rules-2012.md#DLM4914716), which set out rules about access to documents in the control and custody of the court that relate to proceedings (**court documents**).
-
-There is a concern that the existing rules governing access to court documents are unduly complex and do not give sufficient guidance about the approach to be adopted when assessing requests by the public for access to court documents. These rules, therefore,—
-
-- simplify the provisions setting out the court documents that may be accessed, and by whom, how, and when they may be accessed:
-- include more specific guidance about how Judges are to balance different considerations when assessing those requests (*[rules 12 and 13](#DLM7379820)*):
-- apply to the High Court, Court of Appeal, and Supreme Court so that there is consistent treatment of court documents in proceedings throughout the court process, from the original filing of a proceeding to the disposition of any final appeal, and there is improved accessibility of the rules for users.
-
-Under these rules, all substantive decisions on requests for access to documents by members of the public will be made by a Judge, rather than by a Registrar, unless a Judge first considers the request and decides that it is appropriate for the request to be referred to a Registrar for determination under *[rule 11(7)(c)](#DLM7379817)*.
-
-It is intended that a parallel set of rules will be enacted for the District Court at the same time as these rules, and, as a consequence, [Part 3](../2014/179-district-courts-rules-2014.md#DLM6124947) of the District Court Rules 2014 (access to court documents) will be revoked.
-
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 10 August 2017.
 
-These rules are administered by the Ministry of Justice.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Senior Courts (Access to Court Documents) Rules 2017 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+[Senior Courts (Access to Court Documents) Amendment Rules 2024](../2024/143-senior-courts-access-to-court-documents-amendment-rules-2024.md#LMS976631) (SL 2024/143)
