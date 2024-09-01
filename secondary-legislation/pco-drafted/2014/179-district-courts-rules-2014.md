@@ -10,9 +10,9 @@ gazetted: "2014-05-29"
 
 # District Court Rules 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/179/en/2023-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/179/en/2024-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2023
+**Version as at:** 1 September 2024
 
 **Former title:** District Courts Rules 2014
 
@@ -80,7 +80,7 @@ The objective of these rules is to secure the just, speedy, and inexpensive dete
 
 (1) In these rules, unless the context otherwise requires,—
 
-**Act** means, except in [Part 20](#DLM4909110), the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md)
+**Act** means, except in [Part 20](#DLM4909110), the [District Court Act 2016](../../../act/public/2016/49-district-court-act-2016.md#DLM6942200)
 
 **address for service**—
 
@@ -114,7 +114,7 @@ The objective of these rules is to secure the just, speedy, and inexpensive dete
   - (iii) a photograph, film, or negative; and
 - (b) information electronically recorded or stored, and information derived from that information
 
-**enforce**, in relation to a judgment, means enforce or execute the judgment under [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act
+**enforce**, in relation to a judgment, means enforce or execute the judgment under [Part 10](../../../act/public/2016/49-district-court-act-2016.md#DLM6942456) of the Act
 
 to **file**, in relation to any document, means to file the document under [rule 5.1A](#LMS824784) in the proper registry of the court
 
@@ -194,7 +194,9 @@ to **file**, in relation to any document, means to file the document under [rule
 
 <details><summary>Amendment history</summary>
 
+- Rule 1.4(1) **Act**: replaced, on 1 September 2024, by [rule 4](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976874) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
 - Rule 1.4(1) **application without notice**: inserted, on 1 September 2017, by [rule 4](../2017/187-district-court-amendment-rules-2017.md#DLM7373108) of the District Court Amendment Rules 2017 (LI 2017/187).
+- Rule 1.4(1) **enforce**: amended, on 1 September 2024, by [rule 9](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976881) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
 - Rule 1.4(1) to **file**: replaced, on 23 March 2023, by [rule 4](../2023/14-district-court-electronic-filing-amendment-rules-2023.md#LMS814618) of the District Court (Electronic Filing) Amendment Rules 2023 (SL 2023/14).
 - Rule 1.4(1) **HCF**: amended, on 18 October 2016, by [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Rule 1.4(1) **High Court Rules**: amended, on 18 October 2016, by [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
@@ -214,21 +216,24 @@ to **file**, in relation to any document, means to file the document under [rule
 
 (1) These rules apply to—
 
-- (a) civil proceedings taken in the District Court under the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md); and
+- (a) civil proceedings taken in the District Court under the [District Court Act 2016](../../../act/public/2016/49-district-court-act-2016.md#DLM6942200); and
 - (b) unless otherwise provided in these rules or any other enactment, other civil proceedings taken in the District Court or before a Judge.
 
-(2) These rules do not apply to proceedings to which the [Family Courts Rules 2002](../2002/261-family-courts-rules-2002.md#DLM142994) apply, namely—
+(2) These rules do not apply to proceedings to which the [Family Court Rules 2002](../2002/261-family-courts-rules-2002.md#DLM142994) apply, namely—
 
 - (a) proceedings in the Family Court; or
 - (b) proceedings in the District Court acting under—
   - (i) [section 151](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151058) of the Oranga Tamariki Act 1989; or
-  - (ii) [section 15](../../../act/public/1980/161-family-courts-act-1980.md#DLM42292) of the Family Courts Act 1980.
+  - (ii) [section 15](../../../act/public/1980/161-family-courts-act-1980.md#DLM42292) of the Family Court Act 1980.
 
 [HCR 1.4(1)–(3)](../2016/225-high-court-rules-2016.md#DLM6951195); SR 2009/257 [r 1.5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
 
 <details><summary>Amendment history</summary>
 
+- Rule 1.5(1)(a): amended, on 1 September 2024, by [rule 9](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976881) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
+- Rule 1.5(2): amended, on 1 September 2024, by [rule 9](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976881) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
 - Rule 1.5(2)(b)(i): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Rule 1.5(2)(b)(ii): amended, on 1 September 2024, by [rule 9](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976881) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
 
 </details>
 
@@ -1825,9 +1830,9 @@ A party’s name that is incorrectly stated in pleadings or changed by marriage,
 
 In this rule and [rules 4.58 to 4.64](#DLM4874189), unless the context otherwise requires,—
 
-**applicant** means a person entitled under [section 94](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) or [111](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act to apply to the court for relief by way of interpleader
+**applicant** means a person entitled under [section 179](../../../act/public/2016/49-district-court-act-2016.md#DLM6942537) or [211](../../../act/public/2016/49-district-court-act-2016.md#DLM6942599) of the Act to apply to the court for relief by way of interpleader
 
-**claimant** means a person claiming against an applicant in terms of [section 94](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) or [111](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act
+**claimant** means a person claiming against an applicant in terms of [section 179](../../../act/public/2016/49-district-court-act-2016.md#DLM6942537) or [211](../../../act/public/2016/49-district-court-act-2016.md#DLM6942599) of the Act
 
 **execution creditor** means a person who has issued an enforcement process under [Part 19](#DLM6117472)
 
@@ -1835,11 +1840,18 @@ In this rule and [rules 4.58 to 4.64](#DLM4874189), unless the context otherwise
 
 [HCR 4.57](../2016/225-high-court-rules-2016.md#DLM6951376)
 
+<details><summary>Amendment history</summary>
+
+- Rule 4.57 **applicant**: amended, on 1 September 2024, by [rule 9](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976881) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
+- Rule 4.57 **claimant**: amended, on 1 September 2024, by [rule 9](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976881) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
+
+</details>
+
 <a id="DLM4874189"></a>
 
 #### 4.58 Right to interplead
 
-(1) When a person (**A**) is under a liability for any debt or other cause of action, money, or chattels for or in respect of which A is or expects to be sued by 2 or more persons making adverse claims, A may apply to the court in accordance with [rules 4.59 to 4.64](#DLM4874190) for relief by way of interpleader under [section 111](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act.
+(1) When a person (**A**) is under a liability for any debt or other cause of action, money, or chattels for or in respect of which A is or expects to be sued by 2 or more persons making adverse claims, A may apply to the court in accordance with [rules 4.59 to 4.64](#DLM4874190) for relief by way of interpleader under [section 211](../../../act/public/2016/49-district-court-act-2016.md#DLM6942599) of the Act.
 
 (2) If a person (**B**) who is not a person against whom an enforcement process under [Part 19](#DLM6117472) is issued claims money or chattels taken or intended to be taken by an officer giving effect to that process, or the proceeds or value of those chattels, the officer may apply to the court, serving notice on the execution creditor, the execution debtor, and B in accordance with [rules 4.59 to 4.64](#DLM4874190), for relief under [rule 4.63](#DLM4874194).
 
@@ -1849,6 +1861,12 @@ In this rule and [rules 4.58 to 4.64](#DLM4874189), unless the context otherwise
 - (b) whether or not a proceeding has been commenced against the officer in respect of the money or chattels.
 
 [HCR 4.58](../2016/225-high-court-rules-2016.md#DLM6951385)
+
+<details><summary>Amendment history</summary>
+
+- Rule 4.58(1): amended, on 1 September 2024, by [rule 9](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976881) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
+
+</details>
 
 <a id="DLM4874190"></a>
 
@@ -2009,17 +2027,21 @@ In this rule and [rules 4.58 to 4.64](#DLM4874189), unless the context otherwise
 
 (5) A Judge may, if satisfied that an emergency in the place at which the registry of the court in question is situated means that the filing of documents other than electronically would cause, or risk causing, disruption to the orderly and safe dispatch of the court’s business, require that any document required or intended to be filed in the registry of the court be filed in accordance with subclause (2)(b) or (c).
 
-(6) In the event of any inconsistency between any provision of this rule and any other provision of these rules or any other enactment, this rule prevails.
+(6) Subject to subclause (7), in the event of any inconsistency between any provision of this rule and any other provision of these rules or any other enactment, this rule prevails.
 
-(7) Subject to subclause (8), in the event of any inconsistency between any provision of this rule and any other provision of these rules or any other enactment, this rule prevails.
+(6) *\[Revoked\]*
 
-(8) This rule is subject to [rule 5.1B](#LMS824788).
+(7) This rule is subject to [rule 5.1B](#LMS824788).
 
 [HCR 5.1A](../2016/225-high-court-rules-2016.md#LMS336489)
 
 <details><summary>Amendment history</summary>
 
 - Rule 5.1A: inserted, on 23 March 2023, by [rule 9](../2023/14-district-court-electronic-filing-amendment-rules-2023.md#LMS814633) of the District Court (Electronic Filing) Amendment Rules 2023 (SL 2023/14).
+- Rule 5.1A(6) (former subclause number (7)): renumbered, on 1 September 2024, by [rule 4(3)](../2024/141-district-court-amendment-rules-2024.md#LMS976739) of the District Court Amendment Rules 2024 (SL 2024/141).
+- Rule 5.1A(6) (former subclause number (7)): amended, on 1 September 2024, by [rule 4(2)](../2024/141-district-court-amendment-rules-2024.md#LMS976739) of the District Court Amendment Rules 2024 (SL 2024/141).
+- Rule 5.1A(6): revoked, on 1 September 2024, by [rule 4(1)](../2024/141-district-court-amendment-rules-2024.md#LMS976739) of the District Court Amendment Rules 2024 (SL 2024/141).
+- Rule 5.1A(7) (former subclause number (8)): renumbered, on 1 September 2024, by [rule 4(3)](../2024/141-district-court-amendment-rules-2024.md#LMS976739) of the District Court Amendment Rules 2024 (SL 2024/141).
 
 </details>
 
@@ -2065,31 +2087,39 @@ In this rule and [rules 4.58 to 4.64](#DLM4874189), unless the context otherwise
 
 <a id="DLM4891444"></a>
 
-#### 5.2 Transfer under section 43 of Act
+#### 5.2 Transfer of proceedings to High Court under section 86 or 87 of Act
 
-(1) A notice under [section 43(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act must be in [form 8](#DLM6119603) and must be filed by the defendant not later than 5 working days after service of the notice of proceeding on the defendant, including the day of service.
+(1) A notice under [section 86(2)](../../../act/public/2016/49-district-court-act-2016.md#DLM6942384) of the Act must be in [form 8](#DLM6119603) and must be filed by the defendant not later than 10 working days after service of the notice of proceeding on the defendant.
 
-(2) A notice under [section 43(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act must be in [form 9](#DLM6119606) and must be filed by the defendant not later than 5 working days after service of the notice of proceeding on the defendant, including the day of service.
+(2) If under [section 88(2)](../../../act/public/2016/49-district-court-act-2016.md#DLM6942386) of the Act an order is made transferring the proceeding to the High Court on the condition that the defendant give security for the costs of the proceeding in the High Court, the order must be in [form 10](#DLM6119608).
 
-(3) An order transferring a proceeding must be in [form 10](#DLM6119608).
+<details><summary>Amendment history</summary>
 
-SR 2009/257 [r 3.2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+- Rule 5.2: replaced, on 1 September 2024, by [rule 5](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976876) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
+
+</details>
 
 <a id="DLM4891445"></a>
 
 #### 5.3 Papers to be forwarded to High Court
 
-On the making of an order transferring a proceeding from a District Court to the High Court, the Registrar must forward all papers in the proceeding to the Registrar of the High Court whose registry is named in the order.
+On the making of an order transferring a proceeding from the District Court to the High Court, the Registrar must forward all papers in the proceeding to the Registrar of the High Court whose registry is named in the order.
 
 SR 2009/257 [r 3.3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 5.3: amended, on 1 September 2024, by [rule 9](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976881) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
+
+</details>
 
 ### Proceedings transferred from High Court
 
 <a id="DLM4891447"></a>
 
-#### 5.4 Transfer under section 46 of Act
+#### 5.4 Transfer of proceedings from High Court
 
-(1) This rule applies to proceedings transferred to the court by the High Court under [section 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act.
+(1) This rule applies to proceedings transferred to the court by the High Court under [section 94](../../../act/public/2016/49-district-court-act-2016.md#DLM6942392) of the Act.
 
 (2) A Judge—
 
@@ -2100,6 +2130,13 @@ SR 2009/257 [r 3.3](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
   - (iii) make any directions he or she considers appropriate.
 
 SR 2009/257 [r 3.4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 5.4 heading: replaced, on 1 September 2024, by [rule 9](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976881) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
+- Rule 5.4(1): amended, on 1 September 2024, by [rule 9](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976881) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
+
+</details>
 
 <a id="DLM4874200"></a>
 
@@ -2115,9 +2152,15 @@ SR 2009/257 [r 3.4](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (3) Despite subclause (1), a document presented for filing by a party who is not represented by a lawyer may be received and corrected by a Registrar, with the consent of that party.
 
-(4) Nothing in [subpart 2](#DLM4874200) or [3](#DLM4874211) of this Part or in [subpart 2](#DLM4890267) of Part 11 applies to a document to which any provision or [Part 19](#DLM6117472) of these rules (Enforcement) or [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act applies.
+(4) Nothing in [subpart 2](#DLM4874200) or [3](#DLM4874211) of this Part or in [subpart 2](#DLM4890267) of Part 11 applies to a document to which any provision or [Part 19](#DLM6117472) of these rules (Enforcement) or [Part 10](../../../act/public/2016/49-district-court-act-2016.md#DLM6942456) of the Act applies.
 
 [HCR 5.2](../2016/225-high-court-rules-2016.md#DLM6951397)
+
+<details><summary>Amendment history</summary>
+
+- Rule 5.5(4): amended, on 1 September 2024, by [rule 9](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976881) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
+
+</details>
 
 <a id="DLM4874202"></a>
 
@@ -2630,7 +2673,7 @@ A solicitor by whom, or on whose behalf, a document is filed in the court is to 
 - (b) in the case of a notice under subclause (1)(a) or (b), must contain the information about the new solicitor required by [rule 5.47(1)(b) to (e)](#DLM4874252); and
 - (c) in the case of a party referred to in subclause (1)(c), must state that the party’s intention is to act in person and state the party's preferred method of service (being a method of service prescribed by [rule 6.1(1)(d)](#DLM4874294)).
 
-(4) For the purpose of the proceeding, the change of representation takes effect on the filing of an affidavit proving service in accordance with subclause (1).
+(4) *\[Revoked\]*
 
 (5) A party may change that party’s address for service by—
 
@@ -2639,11 +2682,18 @@ A solicitor by whom, or on whose behalf, a document is filed in the court is to 
 
 (6) A change of address for service may be combined with a notice under subclause (1).
 
-(7) A notice of change of address for service need not be filed under subclause (5)(a) if an affidavit is filed under subclause (4).
+(7) *\[Revoked\]*
 
 (8) [Form 11](#DLM6119713) may be used.
 
 [HCR 5.40](../2016/225-high-court-rules-2016.md#DLM6951450)
+
+<details><summary>Amendment history</summary>
+
+- Rule 5.43(4): revoked, on 1 September 2024, by [rule 5(1)](../2024/141-district-court-amendment-rules-2024.md#LMS976740) of the District Court Amendment Rules 2024 (SL 2024/141).
+- Rule 5.43(7): revoked, on 1 September 2024, by [rule 5(2)](../2024/141-district-court-amendment-rules-2024.md#LMS976740) of the District Court Amendment Rules 2024 (SL 2024/141).
+
+</details>
 
 <a id="DLM4874248"></a>
 
@@ -3697,6 +3747,8 @@ This subpart (which contains rules on service out of New Zealand) does not apply
 
 (1) Unless otherwise ordered by a Judge, no later than 10 working days after a judicial settlement conference is held under [rule 7.3](#DLM6119966), the Registrar must fix the date for the second case management conference for the proceeding.
 
+(1A) The second case management conference must, if practicable, be presided over by the same Judge who presided over the judicial settlement conference.
+
 (2) The agenda for the second case management conference is set out in [Part B](#DLM6119974) of Schedule 3.
 
 (3) The parties must either file a joint memorandum addressing the [Part B](#DLM6119974) of Schedule 3 matters no later than 10 working days before the conference, or file separate memoranda addressing those matters in accordance with this rule.
@@ -3710,6 +3762,12 @@ This subpart (which contains rules on service out of New Zealand) does not apply
 (7) The second case management conference may be adjourned if the Judge declines to certify that the proceeding is ready for allocation of a hearing or trial date by the Registrar.
 
 (8) It is the duty of all parties to a proceeding for which a date for hearing or trial has been allocated to notify the Registrar, without delay, if the proceeding is settled.
+
+<details><summary>Amendment history</summary>
+
+- Rule 7.4(1A): inserted, on 1 September 2024, by [rule 6](../2024/141-district-court-amendment-rules-2024.md#LMS976741) of the District Court Amendment Rules 2024 (SL 2024/141).
+
+</details>
 
 <a id="DLM6119613"></a>
 
@@ -4297,7 +4355,7 @@ A Judge may make an interlocutory order subject to any just terms or conditions,
 - (a) must provide for the commencement of the proceeding; and
 - (b) may be granted on any further terms that the Judge thinks just.
 
-(3) An interlocutory injunction to which [section 42(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act applies (restraining a party to a proceeding from removing from New Zealand, or otherwise dealing with, assets in New Zealand) must be in [form 21](#DLM6120659).
+(3) An interlocutory injunction to which [section 21(2)](../../../act/public/2016/49-district-court-act-2016.md#DLM6942298) of the Act applies (restraining a party to a proceeding from removing from New Zealand, or otherwise dealing with, assets in New Zealand) must be in [form 21](#DLM6120659).
 
 (4) For the purposes of subclause (3),—
 
@@ -4323,6 +4381,12 @@ A Judge may make an interlocutory order subject to any just terms or conditions,
 (5) This subpart does not affect the jurisdiction of the court under any enactment to make an order freezing assets.
 
 [HCR 7.53](../2016/225-high-court-rules-2016.md#DLM6951670), [32.3](../2016/225-high-court-rules-2016.md#DLM6953044), [32.5](../2016/225-high-court-rules-2016.md#DLM6953047), [32.6(3) to (5)](../2016/225-high-court-rules-2016.md#DLM6953049), [32.7–32.10](../2016/225-high-court-rules-2016.md#DLM6953050)
+
+<details><summary>Amendment history</summary>
+
+- Rule 7.45(3): amended, on 1 September 2024, by [rule 9](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976881) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
+
+</details>
 
 <a id="DLM4980753"></a>
 
@@ -4487,7 +4551,7 @@ A receiver must file accounts at the intervals or on the dates specified in dire
 - (b) the appointment of another receiver; and
 - (c) the payment of costs.
 
-(3) If a receiver does not comply with a requirement under these rules or an order or direction of a Judge to pay into court a sum shown by the accounts as due from the receiver, a Judge may order the receiver to pay interest at the rate prescribed under [section 62B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act.
+(3) If a receiver does not comply with a requirement under these rules or an order or direction of a Judge to pay into court a sum shown by the accounts as due from the receiver, a Judge may order the receiver to pay interest in accordance with [Schedule 2](../../../act/public/2016/51-interest-on-money-claims-act-2016.md#DLM6943385) of the Interest on Money Claims Act 2016.
 
 (4) This rule does not limit the powers of the court to enforce orders.
 
@@ -4497,6 +4561,7 @@ A receiver must file accounts at the intervals or on the dates specified in dire
 
 <details><summary>Amendment history</summary>
 
+- Rule 7.57(3): amended, on 1 September 2024, by [rule 9](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976881) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
 - Rule 7.57(4): amended, on 26 August 2020, by [rule 5](../2020/123-district-court-contempt-of-court-amendment-rules-2020.md#LMS355393) of the District Court (Contempt of Court) Amendment Rules 2020 (LI 2020/123).
 
 </details>
@@ -4740,9 +4805,15 @@ When an application is made under [rule 7.61](#DLM4980771), a Judge may give any
 
 (5) Subclauses (2) and (3) do not apply if the court finds that the agreement has no effect or is inoperative or incapable of being performed.
 
-(6) This rule does not affect [section 61](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act.
+(6) This rule does not affect [sections 111](../../../act/public/2016/49-district-court-act-2016.md#DLM6942420) and [112](../../../act/public/2016/49-district-court-act-2016.md#DLM6942421) of the Act.
 
 [HCR 7.80](../2016/225-high-court-rules-2016.md#DLM6951708)
+
+<details><summary>Amendment history</summary>
+
+- Rule 7.71(6): amended, on 1 September 2024, by [rule 9](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976881) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
+
+</details>
 
 <a id="DLM4874437"></a>
 
@@ -6566,8 +6637,8 @@ If it appears to the taker that the person making the affidavit is wholly or par
 
 - (aa) a Registrar of the High Court:
 - (a) a Deputy Registrar of the High Court:
-- (b) a Registrar of a District Court:
-- (c) a Deputy Registrar of a District Court
+- (b) a Registrar of the District Court:
+- (c) a Deputy Registrar of the District Court
 
 **solicitor** means a person enrolled as a barrister and solicitor of the High Court.
 
@@ -6578,6 +6649,8 @@ If it appears to the taker that the person making the affidavit is wholly or par
 - Rule 9.75(1): amended, on 1 September 2017, by [rule 12(1)](../2017/187-district-court-amendment-rules-2017.md#DLM7373119) of the District Court Amendment Rules 2017 (LI 2017/187).
 - Rule 9.75(2): replaced, on 1 September 2017, by [rule 12(2)](../2017/187-district-court-amendment-rules-2017.md#DLM7373119) of the District Court Amendment Rules 2017 (LI 2017/187).
 - Rule 9.75(4)(aa): inserted, on 1 July 2015, by [rule 7](../2015/103-district-courts-amendment-rules-2015.md#DLM6464455) of the District Courts Amendment Rules 2015 (LI 2015/103).
+- Rule 9.75(4)(b): amended, on 1 September 2024, by [rule 9](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976881) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
+- Rule 9.75(4)(c): amended, on 1 September 2024, by [rule 9](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976881) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
 
 </details>
 
@@ -7346,9 +7419,15 @@ The defendant is entitled to judgment for the excess if a counterclaim is proved
 
 #### 11.22 Interest on judgment debt
 
-A judgment debt carries interest as provided in [section 65A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act.
+A judgment debt carries interest in accordance with [Schedule 2](../../../act/public/2016/51-interest-on-money-claims-act-2016.md#DLM6943385) of the Interest on Money Claims Act 2016.
 
 [HCR 11.27](../2016/225-high-court-rules-2016.md#DLM6952066)
+
+<details><summary>Amendment history</summary>
+
+- Rule 11.22: amended, on 1 September 2024, by [rule 9](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976881) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
+
+</details>
 
 <a id="DLM4890287"></a>
 
@@ -7626,10 +7705,16 @@ A judgment given against a party who does not appear at the hearing of an applic
 
 In this Part, **unlawful occupier** means a person who—
 
-- (a) occupies or continues to occupy land of the plaintiff without the licence or consent of the plaintiff or the plaintiff’s predecessor in title or in any other circumstances where [section 31(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act applies; and
+- (a) occupies or continues to occupy land of the plaintiff without the licence or consent of the plaintiff or the plaintiff’s predecessor in title or in any other circumstances where [section 79](../../../act/public/2016/49-district-court-act-2016.md#DLM6942376) of the Act applies; and
 - (b) is not a tenant or subtenant holding over after the termination of a tenancy or subtenancy.
 
 [HCR 13.1](../2016/225-high-court-rules-2016.md#DLM6952092)
+
+<details><summary>Amendment history</summary>
+
+- Rule 13.1(a): amended, on 1 September 2024, by [rule 9](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976881) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
+
+</details>
 
 <a id="DLM4915603"></a>
 
@@ -7750,10 +7835,15 @@ A Judge may order that an unlawful occupier who is not a defendant be made a def
 - (c) costs should be assessed by applying the appropriate daily recovery rate to the time considered reasonable for each step reasonably required in relation to the proceeding or interlocutory application:
 - (d) an appropriate daily recovery rate should normally be two-thirds of the daily rate considered reasonable in relation to the proceeding or interlocutory application:
 - (e) what is an appropriate daily recovery rate and what is a reasonable time should not depend on the skill or experience of the solicitor or counsel involved or on the time actually spent by the solicitor or counsel involved or on the costs actually incurred by the party claiming costs:
-- (f) an award of costs should not exceed the costs incurred by the party claiming costs:
+- (f) an award of costs should not exceed the costs incurred by the party claiming costs (not being a party acting in person):
 - (g) so far as possible the determination of costs should be predictable and expeditious.
 
 (2) Despite subclause (1)(f), costs for legal professional services provided in relation to a proceeding may be awarded to a party under this Part even though the services are provided under a conditional fee agreement.
+
+(2A) In subclause (1)(f), **party acting in person**—
+
+- (a) means a party who is without a solicitor on the record and who represents their own personal interests; and
+- (b) includes a party who is a lawyer and who represents their own personal interests.
 
 (3) In subclause (2), **conditional fee agreement** means an agreement under which a party to a proceeding and a person who provides legal professional services agree that, in relation to the liability of the party to the proceeding for some or all of the person’s fees and expenses, these are payable depending on the outcome of the proceeding.
 
@@ -7761,7 +7851,9 @@ A Judge may order that an unlawful occupier who is not a defendant be made a def
 
 <details><summary>Amendment history</summary>
 
+- Rule 14.2(1)(f): amended, on 1 September 2024, by [rule 7(1)](../2024/141-district-court-amendment-rules-2024.md#LMS976743) of the District Court Amendment Rules 2024 (SL 2024/141).
 - Rule 14.2(2): inserted, on 1 September 2017, by [rule 13](../2017/187-district-court-amendment-rules-2017.md#DLM7373120) of the District Court Amendment Rules 2017 (LI 2017/187).
+- Rule 14.2(2A): inserted, on 1 September 2024, by [rule 7(2)](../2024/141-district-court-amendment-rules-2024.md#LMS976743) of the District Court Amendment Rules 2024 (SL 2024/141).
 - Rule 14.2(3): inserted, on 1 September 2017, by [rule 13](../2017/187-district-court-amendment-rules-2017.md#DLM7373120) of the District Court Amendment Rules 2017 (LI 2017/187).
 
 </details>
@@ -8010,19 +8102,29 @@ If opposite parties are awarded costs against each other, their respective costs
 
 #### 14.17 Solicitor acting in person
 
-A solicitor who is a party to a proceeding and acts in person is entitled to solicitors’ costs.
+<details><summary>Amendment history</summary>
 
-SR 2009/257 [r 4.17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+- Rule 14.17: revoked, on 1 September 2024, by [rule 8](../2024/141-district-court-amendment-rules-2024.md#LMS976744) of the District Court Amendment Rules 2024 (SL 2024/141).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM4908726"></a>
 
 #### 14.18 Proceeding transferred from High Court
 
-(1) This rule applies if a proceeding has been transferred from the High Court to the District Court and the amount remaining in dispute at the date on which the Registrar receives the documents referred to in [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act is less than the amount originally claimed.
+(1) This rule applies if a proceeding has been transferred from the High Court to the District Court and the amount remaining in dispute at the date on which the Registrar receives the documents referred to in [section 95](../../../act/public/2016/49-district-court-act-2016.md#DLM6942393) of the Act is less than the amount originally claimed.
 
 (2) The costs incurred after that date must be allowed on the scale and subject to the rules applicable to the costs of a proceeding started in the District Court to recover the amount remaining in dispute.
 
 SR 2009/257 [r 4.18](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 14.18(1): amended, on 1 September 2024, by [rule 9](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976881) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
+
+</details>
 
 <a id="DLM4908727"></a>
 
@@ -8564,9 +8666,15 @@ A court ordering an account of the debts of a deceased person may order—
 - (b) the date from which the debts carry interest (for example, from the date of the order); and
 - (c) the rate of interest for each debt, which may be—
   - (i) the rate prescribed by the instrument or instruments creating the debt or debts; or
-  - (ii) if no rate is so prescribed, the rate prescribed by or under [section 62B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act.
+  - (ii) if no rate is so prescribed, the rate calculated in accordance with [Schedule 2](../../../act/public/2016/51-interest-on-money-claims-act-2016.md#DLM6943385) of the Interest on Money Claims Act 2016.
 
 [HCR 16.20](../2016/225-high-court-rules-2016.md#DLM6952215)
+
+<details><summary>Amendment history</summary>
+
+- Rule 16.20(c)(ii): amended, on 1 September 2024, by [rule 9](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976881) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
+
+</details>
 
 <a id="DLM4890412"></a>
 
@@ -8713,9 +8821,9 @@ The court may order the immediate payment of a party’s share to that party—
 
 <a id="DLM6129701"></a>
 
-#### 16.34 Report under section 62 or 62A of Act
+#### 16.34 Report under section 113 or 115 of Act
 
-(1) A report under [section 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) or [62A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act—
+(1) A report under [section 113](../../../act/public/2016/49-district-court-act-2016.md#DLM6942422) or [115](../../../act/public/2016/49-district-court-act-2016.md#DLM6942424) of the Act—
 
 - (a) must be in writing; and
 - (b) must be filed in the registry of the court; and
@@ -8734,6 +8842,13 @@ The court may order the immediate payment of a party’s share to that party—
 
 SR 2009/257 [r 3.77](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
 
+<details><summary>Amendment history</summary>
+
+- Rule 16.34 heading: amended, on 1 September 2024, by [rule 9](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976881) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
+- Rule 16.34(1): amended, on 1 September 2024, by [rule 9](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976881) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
+
+</details>
+
 ### Abandonment of excess
 
 <a id="DLM6129703"></a>
@@ -8742,9 +8857,15 @@ SR 2009/257 [r 3.77](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 (1) This rule applies if, on taking an account, it appears that a plaintiff is entitled to a larger amount than $200,000, and the plaintiff has not by the plaintiff's notice of claim or statement of claim abandoned the excess over $200,000.
 
-(2) The plaintiff may, if the defendant does not agree to extend the jurisdiction of the court under [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act, by leave of the court abandon the excess over $200,000, and judgment may be entered accordingly.
+(2) The plaintiff may, if the defendant does not agree to extend the jurisdiction of the court under [section 81](../../../act/public/2016/49-district-court-act-2016.md#DLM6942378) of the Act, by leave of the court abandon the excess over $200,000, and judgment may be entered accordingly.
 
 SR 2009/257 [r 3.78](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 16.35(2): amended, on 1 September 2024, by [rule 9](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976881) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
+
+</details>
 
 <a id="DLM6119659"></a>
 
@@ -9244,9 +9365,15 @@ SR 2009/257 [r 14.24](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 (2) When this subclause applies, the court—
 
 - (a) may order party B to repay to party A some or all of the amount paid by party A; and
-- (b) may also order party B to pay to party A interest at a rate no greater than the rate prescribed by or under [section 62B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 on the sum ordered to be repaid.
+- (b) may also order party B to pay to party A interest on the sum ordered to be repaid calculated in accordance with (or on a basis that ensures it does not exceed interest calculated in accordance with) [Schedule 2](../../../act/public/2016/51-interest-on-money-claims-act-2016.md#DLM6943385) of the Interest on Money Claims Act 2016.
 
 [HCR 20.20](../2016/225-high-court-rules-2016.md#DLM6952472)
+
+<details><summary>Amendment history</summary>
+
+- Rule 18.26(2)(b): amended, on 1 September 2024, by [rule 9](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976881) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
+
+</details>
 
 <a id="DLM6129739"></a>
 
@@ -9283,9 +9410,15 @@ SR 1992/109 [r 564](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (3) The Registrar must, unless the Judge directs otherwise, ensure that personal property that has been directed to be sold by private contract is sold in accordance with the Judge's directions.
 
-(4) This rule does not apply to enforcement issued under [section 79(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act.
+(4) This rule does not apply to enforcement issued under [section 133(a)](../../../act/public/2016/49-district-court-act-2016.md#DLM6942460) of the Act.
 
 SR 1992/109 [r 565](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 19.2(4): amended, on 1 September 2024, by [rule 9](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976881) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
+
+</details>
 
 <a id="DLM6129743"></a>
 
@@ -9409,23 +9542,13 @@ SR 1992/109 [r 571(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/
 
 #### 19.10 Discharge of person under section 98 of Act
 
-(1) This rule applies if an order has been made under [section 98](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act for the discharge of any person arrested or confined in prison under [section 79(2) or (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act.
+<details><summary>Amendment history</summary>
 
-(2) The Registrar of the court must send a copy of the order to the prison manager or bailiff who has custody of the person.
+- Rule 19.10: revoked, on 1 September 2024, by [rule 6](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976877) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
 
-(3) The prison manager or bailiff must, on receipt of the copy of the order, promptly discharge the person in custody.
+</details>
 
-(4) If the terms of a discharge referred to in subclause (1) include liability to rearrest if the terms are not complied with,—
-
-- (a) the party entitled to the benefit of the judgment or order may, if the terms are not complied with, apply to the court on notice; and
-- (b) the court may order the person to be rearrested and imprisoned for that part of the term of imprisonment that remains unserved at the time of that person’s discharge.
-
-(5) If an order is made under subclause (4)(b), an order must be issued and delivered to the bailiff authorising—
-
-- (a) the bailiff to rearrest the person; and
-- (b) the prison manager to receive and detain that person for the remainder of the term of imprisonment or until that person is sooner discharged in due course of law.
-
-SR 1992/109 [r 571(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+*\[Revoked\]*
 
 <a id="DLM6129749"></a>
 
@@ -9484,7 +9607,7 @@ SR 1992/109 [r 576](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 #### 19.14 Application for civil enforcement process
 
-(1) This rule applies to any application for a civil enforcement process to which this Part or [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act applies.
+(1) This rule applies to any application for a civil enforcement process to which this Part or [Part 10](../../../act/public/2016/49-district-court-act-2016.md#DLM6942456) of the Act applies.
 
 (2) The application must be in a form approved in accordance with the Act (if any) or prescribed by these rules.
 
@@ -9498,6 +9621,12 @@ SR 1992/109 [r 576](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 SR 2009/257 [rr 15.17.2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), 15.17.3
 
+<details><summary>Amendment history</summary>
+
+- Rule 19.14(1): amended, on 1 September 2024, by [rule 9](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976881) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
+
+</details>
+
 ### Assessment of judgment debtors
 
 <a id="DLM6129753"></a>
@@ -9506,22 +9635,31 @@ SR 2009/257 [rr 15.17.2](https://github.com/joshmcarthur/nz-legislation/blob/gui
 
 (1) This rule applies if—
 
-- (a) a financial assessment hearing or a hearing under [section 84D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act is to be held; and
+- (a) a financial assessment hearing or a hearing under [section 148](../../../act/public/2016/49-district-court-act-2016.md#DLM6942482) of the Act is to be held; and
 - (b) the judgment debtor resides or carries on business 35 km or more from the registry of the court—
-  - (i) from which the request to the judgment debtor under [section 84C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act is made by the court or a Registrar; or
-  - (ii) in which an application relating to the judgment debtor is filed under [section 84E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act.
+  - (i) from which the request to the judgment debtor under [section 147](../../../act/public/2016/49-district-court-act-2016.md#DLM6942481) of the Act is made by the court or a Registrar; or
+  - (ii) in which an application relating to the judgment debtor is filed under [section 149](../../../act/public/2016/49-district-court-act-2016.md#DLM6942483) of the Act.
 
 (2) The court or a Registrar may order that the hearing be held before the court at the place nearest, or at any place (whether or not a court) near, to where the judgment debtor resides or carries on business.
 
-(3) A Registrar must appoint a date and time for the hearing and arrange for service of the notice of hearing in accordance with [section 108A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act.
+(3) A Registrar must appoint a date and time for the hearing and arrange for service of the notice of hearing in accordance with [section 208](../../../act/public/2016/49-district-court-act-2016.md#DLM6942585) of the Act.
 
 SR 2009/257 [r 15.15](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 19.15(1)(a): amended, on 1 September 2024, by [rule 9](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976881) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
+- Rule 19.15(1)(b)(i): amended, on 1 September 2024, by [rule 9](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976881) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
+- Rule 19.15(1)(b)(ii): amended, on 1 September 2024, by [rule 9](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976881) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
+- Rule 19.15(3): amended, on 1 September 2024, by [rule 9](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976881) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
+
+</details>
 
 <a id="DLM6129754"></a>
 
 #### 19.16 Non-appearance of judgment creditor or witness at assessment
 
-(1) Whether or not a judgment creditor appears at the financial assessment hearing under [section 84EB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act, the court or a Registrar may, unless subclause (2) applies, make any order or give any direction under [section 84EC](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act.
+(1) Whether or not a judgment creditor appears at the financial assessment hearing under [section 151](../../../act/public/2016/49-district-court-act-2016.md#DLM6942488) of the Act, the court or a Registrar may, unless subclause (2) applies, make any order or give any direction under [section 153](../../../act/public/2016/49-district-court-act-2016.md#DLM6942490) of the Act.
 
 (2) The court or a Registrar may adjourn the assessment if it appears to the court or Registrar that the assessment cannot fairly proceed owing to the absence of either the judgment creditor or a witness.
 
@@ -9532,37 +9670,62 @@ SR 2009/257 [r 15.15](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 
 SR 1992/109 [r 580](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
 
+<details><summary>Amendment history</summary>
+
+- Rule 19.16(1): amended, on 1 September 2024, by [rule 9](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976881) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
+
+</details>
+
 <a id="DLM6129755"></a>
 
 #### 19.17 Record of assessment hearing
 
 (1) The court or a Registrar must keep a record of—
 
-- (a) the date and time of each hearing held under [section 84D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) or [84EB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act; and
-- (b) the terms of anything done by the court or a Registrar under [section 84EC](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act.
+- (a) the date and time of each hearing held under [section 148](../../../act/public/2016/49-district-court-act-2016.md#DLM6942482) or [151](../../../act/public/2016/49-district-court-act-2016.md#DLM6942488) of the Act; and
+- (b) the terms of anything done by the court or a Registrar under [section 153](../../../act/public/2016/49-district-court-act-2016.md#DLM6942490) of the Act.
 
 (2) A copy of the record kept under subclause (1) must be provided to every party to the proceeding.
 
 SR 1992/109 [r 581](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
 
+<details><summary>Amendment history</summary>
+
+- Rule 19.17(1)(a): amended, on 1 September 2024, by [rule 9](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976881) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
+- Rule 19.17(1)(b): amended, on 1 September 2024, by [rule 9](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976881) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
+
+</details>
+
 <a id="DLM6125943"></a>
 
 #### 19.18 Warrant of arrest
 
-A warrant to arrest a judgment debtor (or relevant officer) issued under [section 84EA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act must be in [form 42](#DLM6124001).
+A warrant to arrest a judgment debtor (or relevant officer) issued under [section 150](../../../act/public/2016/49-district-court-act-2016.md#DLM6942485) of the Act must be in [form 42](#DLM6124001).
 
 SR 1992/109 [r 582](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.18](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 19.18: amended, on 1 September 2024, by [rule 9](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976881) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
+
+</details>
 
 <a id="DLM6125945"></a>
 
 #### 19.19 Review of Registrar’s decision
 
-A person applying under [section 84N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act for a review of an order or direction made by a Registrar must—
+A person applying under [section 162](../../../act/public/2016/49-district-court-act-2016.md#DLM6942515) of the Act for a review of an order or direction made by a Registrar must—
 
 - (a) make the notice of application in [form 43](#DLM6124004); and
 - (b) specify in the application the grounds on which it is made in sufficient detail to fully advise the court and other parties of the issues involved.
 
 SR 1992/109 [r 583](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.19](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 19.19: amended, on 1 September 2024, by [rule 9](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976881) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
+
+</details>
 
 ### Contempt of enforcement proceedings
 
@@ -9570,7 +9733,7 @@ SR 1992/109 [r 583](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 #### 19.20 Contempt of enforcement proceedings
 
-(1) An application under [section 84O(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act for an order that the judgment debtor do community work must—
+(1) An application under [section 163(3)](../../../act/public/2016/49-district-court-act-2016.md#DLM6942517) of the Act for an order that the judgment debtor do community work must—
 
 - (a) be in [form 44](#DLM6124006); and
 - (b) specify the grounds on which it is made in sufficient detail to fully advise the court and other parties of the issues involved; and
@@ -9583,11 +9746,19 @@ SR 1992/109 [r 583](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - (a) a copy of the application; and
 - (b) a summons in [form 46](#DLM6124011) requiring the attendance of the judgment debtor at the hearing of the application.
 
-(4) An order for community work issued under [section 84O(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act must be in [form 47](#DLM6124014).
+(4) An order for community work issued under [section 163(3)](../../../act/public/2016/49-district-court-act-2016.md#DLM6942517) of the Act must be in [form 47](#DLM6124014).
 
-(5) A warrant to arrest a judgment debtor issued under [section 84OB(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act must be in [form 48](#DLM6124017).
+(5) A warrant to arrest a judgment debtor issued under [section 165(1)](../../../act/public/2016/49-district-court-act-2016.md#DLM6942519) of the Act must be in [form 48](#DLM6124017).
 
 SR 1992/109 [r 584](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 19.20(1): amended, on 1 September 2024, by [rule 9](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976881) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
+- Rule 19.20(4): amended, on 1 September 2024, by [rule 9](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976881) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
+- Rule 19.20(5): amended, on 1 September 2024, by [rule 9](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976881) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
+
+</details>
 
 <a id="DLM6129757"></a>
 
@@ -9619,11 +9790,17 @@ SR 2009/257 [r 15.22](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 
 In [rules 19.24 to 19.46](#DLM6124020), unless the context otherwise requires,—
 
-**charging order** means an order under [section 96A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act
+**charging order** means an order under [section 184](../../../act/public/2016/49-district-court-act-2016.md#DLM6942548) of the Act
 
 **judgment creditor** means a person who has obtained a judgment or order for the payment of money.
 
 SR 2009/257 [r 15.23](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 19.23 **charging order**: amended, on 1 September 2024, by [rule 9](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976881) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
+
+</details>
 
 <a id="DLM6124020"></a>
 
@@ -9637,9 +9814,15 @@ SR 2009/257 [r 15.23](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 - (b) be accompanied by an affidavit in [form 50](#DLM6124025); and
 - (c) describe the property for which the charging order is sought in sufficient detail so as to identify it.
 
-(3) [Section 96A(1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act specifies which kinds of property may be subject to a charging order.
+(3) [Section 184(2)](../../../act/public/2016/49-district-court-act-2016.md#DLM6942548) of the Act specifies which kinds of property may be subject to a charging order.
 
 SR 1992/109 [r 586](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.24](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 19.24(3): amended, on 1 September 2024, by [rule 9](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976881) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
+
+</details>
 
 <a id="DLM6129765"></a>
 
@@ -9835,9 +10018,15 @@ SR 1992/109 [r 600](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 #### 19.39 Property other than land that may be charged
 
-[Section 96A(1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act specifies which kinds of property other than land may be subject to a charging order.
+[Section 184(2)](../../../act/public/2016/49-district-court-act-2016.md#DLM6942548) of the Act specifies which kinds of property other than land may be subject to a charging order.
 
 SR 1992/109 [r 601](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.39](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 19.39: amended, on 1 September 2024, by [rule 9](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976881) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
+
+</details>
 
 <a id="DLM6129776"></a>
 
@@ -10069,7 +10258,7 @@ SR 1992/109 [r 616](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (2) The inventory and notice must—
 
-- (a) be given or sent in any of the ways specified in [section 108A(1)(a) to (c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act; or
+- (a) be given or sent in any of the ways specified in [section 208(1)](../../../act/public/2016/49-district-court-act-2016.md#DLM6942585) of the Act; or
 - (b) be left at the place where the goods were seized or sent by post addressed to the enforcement debtor at that place.
 
 (3) The inventory must be given or sent at the time, or immediately after, the goods are seized.
@@ -10077,6 +10266,12 @@ SR 1992/109 [r 616](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 (4) The notice must be given or sent at least 24 hours before the time fixed for the sale.
 
 SR 1992/109 [r 617](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.56](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 19.56(2)(a): amended, on 1 September 2024, by [rule 9](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976881) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
+
+</details>
 
 <a id="DLM6129788"></a>
 
@@ -10132,13 +10327,19 @@ SR 1992/109 [r 619(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide
 
 #### 19.60 Application for private sale
 
-(1) At least 48 hours’ notice must be given on any application under [section 89](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act for an order that a sale under a warrant to seize property may be made other than by public auction.
+(1) At least 48 hours’ notice must be given on any application under [section 172](../../../act/public/2016/49-district-court-act-2016.md#DLM6942528) of the Act for an order that a sale under a warrant to seize property may be made other than by public auction.
 
 (2) Notice must be served on the bailiff and on all other parties having an interest in the enforcement.
 
 (3) The court or a Registrar may direct that the costs of any party attending be paid by any other party, or otherwise as the court or Registrar thinks fit in the interests of justice.
 
 SR 1992/109 [r 620](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.60](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 19.60(1): amended, on 1 September 2024, by [rule 9](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976881) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
+
+</details>
 
 ### Delivery of chattels
 
@@ -10644,7 +10845,7 @@ SR 1992/109 [r 648](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 #### 19.89 Notice of claim
 
-(1) Any claim under [section 93](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act to or in respect of the goods seized in enforcement must—
+(1) Any claim under [section 178](../../../act/public/2016/49-district-court-act-2016.md#DLM6942536) of the Act to or in respect of the goods seized in enforcement must—
 
 - (a) be in [form 77](#DLM6124366); and
 - (b) be provided to the bailiff holding the seized property.
@@ -10652,6 +10853,12 @@ SR 1992/109 [r 648](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 (2) The bailiff must lodge the claim in a registry of the court.
 
 SR 1992/109 [r 649](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.89](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 19.89(1): amended, on 1 September 2024, by [rule 9](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976881) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
+
+</details>
 
 <a id="DLM6126618"></a>
 
@@ -10873,9 +11080,9 @@ SR 1992/109 [r 667](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 #### 19.107 How documents may be sent
 
-(1) The following provisions apply for the purposes of this Part and [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act:
+(1) The following provisions apply for the purposes of this Part and [Part 10](../../../act/public/2016/49-district-court-act-2016.md#DLM6942456) of the Act:
 
-- (a) a requirement to send or provide a document or notification is met if the document is delivered, left, or sent in any of the ways specified in [section 108A(1)(a) to (c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act:
+- (a) a requirement to send or provide a document or notification is met if the document is delivered, left, or sent in any of the ways specified in [section 208(1)](../../../act/public/2016/49-district-court-act-2016.md#DLM6942585) of the Act:
 - (b) a record of anything that is required to be kept or made may be kept or made by electronic means:
 - (c) a document or notification may be sent, given, provided, or made by electronic means if the recipient has provided a compatible address for service for the purposes of receiving the document or notification by electronic means.
 
@@ -10916,6 +11123,13 @@ SR 1992/109 [r 667](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 (4) This rule overrides [Part 6](#DLM4874292).
 
 SR 2009/257 [r 15.107](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 19.107(1): amended, on 1 September 2024, by [rule 9](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976881) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
+- Rule 19.107(1)(a): amended, on 1 September 2024, by [rule 9](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976881) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
+
+</details>
 
 <a id="DLM6129827"></a>
 
@@ -11121,6 +11335,7 @@ A person who becomes a defendant to a proceeding by being served under a directi
 - (o) [Part 3A](../../../act/public/1956/65-health-act-1956.md#DLM307296) and [section 126](../../../act/public/1956/65-health-act-1956.md#DLM308473) of the Health Act 1956:
 - (p) [section 105](../../../act/public/1998/110-land-transport-act-1998.md#DLM435080) of the Land Transport Act 1998:
 - (q) [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/80-layby-sales-act-1971.md) of the Layby Sales Act 1971:
+- (r) [sections 90](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94727) and [90A](../../../act/public/2001/35-local-electoral-act-2001.md#LMS906931) of the Local Electoral Act 2001:
 - (r) *\[Revoked\]*
 - (s) [section 14(4)](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263018) of the Mental Health (Compulsory Assessment and Treatment) Act 1992:
 - (t) [sections 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md), [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md), and [16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) of the Minors’ Contracts Act 1969:
@@ -11143,6 +11358,7 @@ SR 2009/257 [r 6.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 - Rule 20.13(1)(d): replaced, on 24 December 2020, by [section 109](../../../act/public/2020/23-arms-legislation-act-2020.md#LMS256877) of the Arms Legislation Act 2020 (2020 No 23).
 - Rule 20.13(1)(o): amended, on 4 January 2017, by [section 20(1)](../../../act/public/2016/35-health-protection-amendment-act-2016.md#DLM6459818) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+- Rule 20.13(1)(r): inserted, on 1 September 2024, by [rule 9](../2024/141-district-court-amendment-rules-2024.md#LMS976745) of the District Court Amendment Rules 2024 (SL 2024/141).
 - Rule 20.13(1)(r): revoked, on 14 August 2018, by [section 38](../../../act/public/2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS25422) of the Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22).
 - Rule 20.13(1)(x): revoked, on 4 January 2017, by [section 20(2)](../../../act/public/2016/35-health-protection-amendment-act-2016.md#DLM6459818) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 
@@ -11801,9 +12017,15 @@ SR 2009/257 [r 7.35](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 (2) On transfer, the proceeding continues as if it had been originally filed in the court to which it has been transferred.
 
-(3) This rule applies with any necessary modifications to the transfer of a proceeding to the High Court under [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947.
+(3) This rule applies with any necessary modifications to the transfer of a proceeding to the High Court under [sections 86 to 89](../../../act/public/2016/49-district-court-act-2016.md#DLM6942384) of the District Court Act 2016.
 
 SR 2009/257 [r 7.36](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 20.57(3): amended, on 1 September 2024, by [rule 9](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976881) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
+
+</details>
 
 <a id="DLM4890563"></a>
 
@@ -12159,9 +12381,15 @@ SR 2009/257 [r 9.2](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 #### 20.80 Application of other rules and practice of court
 
-The other Parts of these rules, the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md), and the general practice of the court (including the procedure and practice in chambers) apply if this Part applies except in so far as they are modified by, or inconsistent with, the Act or this Part.
+The other Parts of these rules, the [District Court Act 2016](../../../act/public/2016/49-district-court-act-2016.md#DLM6942200), and the general practice of the court (including the procedure and practice in chambers) apply if this Part applies except in so far as they are modified by, or inconsistent with, the Act or this Part.
 
 SR 2009/257 [r 9.3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 20.80: amended, on 1 September 2024, by [rule 9](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976881) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
+
+</details>
 
 ### Review of adjudicator’s determination in respect of owner who is not respondent
 
@@ -12302,9 +12530,15 @@ SR 2009/257 [r 10.2](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 #### 20.91 Application of other rules and practice of court
 
-The other Parts of these rules, the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md), and the general practice of the court (including the procedure and practice in chambers) apply if this Part applies except in so far as they are modified by, or inconsistent with, the Act or this Part.
+The other Parts of these rules, the [District Court Act 2016](../../../act/public/2016/49-district-court-act-2016.md#DLM6942200), and the general practice of the court (including the procedure and practice in chambers) apply if this Part applies except in so far as they are modified by, or inconsistent with, the Act or this Part.
 
 SR 2009/257 [r 10.3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 20.91: amended, on 1 September 2024, by [rule 9](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976881) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
+
+</details>
 
 <a id="DLM4891211"></a>
 
@@ -12393,9 +12627,15 @@ SR 2009/257 [r 10.9](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 (1) The court may, on the application of any party, make an order for the inspection by a court expert, or by any party or witness, of any ship or other property, whether real or personal, if the inspection is necessary or desirable for the purpose of obtaining full information or evidence in connection with any issue in the proceeding.
 
-(2) Nothing in subclause (1) limits the court's powers under the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) or these rules.
+(2) Nothing in subclause (1) limits the court's powers under the [District Court Act 2016](../../../act/public/2016/49-district-court-act-2016.md#DLM6942200) or these rules.
 
 SR 2009/257 [r 10.10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 20.98(2): amended, on 1 September 2024, by [rule 9](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976881) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
+
+</details>
 
 <a id="DLM6129137"></a>
 
@@ -12544,22 +12784,22 @@ At the same time as the originating application is filed, the plaintiff must fil
 
 <a id="DLM6126697"></a>
 
-#### 21.1 Proceedings on complaint of assault or rescue
+#### 21.1 Proceedings on complaint of rescue
 
 (1) This rule applies if—
 
-- (a) it is alleged that any person has—
-  - (i) assaulted an officer of the court while that officer was carrying out his or her duties; or
-  - (ii) rescued or attempted to rescue any goods seized under the process of the court; and
+- (a) it is alleged that any person has rescued or attempted to rescue any goods seized under the process of the court; and
 - (b) the alleged offender has not been taken into custody and brought before a Judge.
 
 (2) The Registrar must issue a summons to the alleged offender in [form 107](#DLM6125540).
 
 (3) The summons must be served on the alleged offender personally at least 2 working days before the day of hearing appointed in the summons.
 
-(4) An order made under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) or [87](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act must be in [form 108](#DLM6125542).
+<details><summary>Amendment history</summary>
 
-SR 2009/257 [r 16.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+- Rule 21.1: replaced, on 1 September 2024, by [rule 7](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976879) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
+
+</details>
 
 <a id="DLM6127801"></a>
 
@@ -12570,42 +12810,68 @@ SR 2009/257 [r 16.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 - (a) the Registrar must issue a summons in [form 109](#DLM6125554) or [110](#DLM6125556); and
 - (b) the summons must be served on the officer personally at least 15 working days before the day of hearing appointed in the summons.
 
-(2) An order made under [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act must be in [form 111](#DLM6125559).
+(2) An order made under [section 70](../../../act/public/2016/49-district-court-act-2016.md#DLM6942362) of the Act must be in [form 111](#DLM6125559).
 
-(3) An order made under [section 105](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act must be in [form 112](#DLM6125561).
+(3) An order made under [section 204](../../../act/public/2016/49-district-court-act-2016.md#DLM6942579) of the Act must be in [form 112](#DLM6125561).
 
 SR 2009/257 [r 16.2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 21.2(2): amended, on 1 September 2024, by [rule 9](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976881) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
+- Rule 21.2(3): amended, on 1 September 2024, by [rule 9](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976881) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
+
+</details>
 
 <a id="DLM6129831"></a>
 
 #### 21.3 Witnesses and costs
 
-On the hearing of a summons or a summary hearing under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md), [19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md), [87](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md), or [105](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act,—
+On the hearing of a summons or a summary hearing under [section 70](../../../act/public/2016/49-district-court-act-2016.md#DLM6942362), [170](../../../act/public/2016/49-district-court-act-2016.md#DLM6942525), or [204](../../../act/public/2016/49-district-court-act-2016.md#DLM6942579) of the Act,—
 
 - (a) witnesses may be summoned and their attendance enforced in the same manner as on the hearing of a proceeding; and
 - (b) the Judge may make an order as to costs as the Judge thinks fit.
 
 SR 2009/257 [r 16.3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
 
+<details><summary>Amendment history</summary>
+
+- Rule 21.3: amended, on 1 September 2024, by [rule 9](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976881) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
+
+</details>
+
 <a id="DLM6127809"></a>
 
 #### 21.4 Non-attendance, etc, of witness
 
-An order made under [section 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act imposing a fine on a person summoned as a witness, or on a person in court who refuses to be sworn or to give evidence, must be in [form 113](#DLM6125563).
+An order made under [section 102](../../../act/public/2016/49-district-court-act-2016.md#DLM6942405) of the Act imposing a fine on a person summoned as a witness, or on a person in court who refuses to be sworn or to give evidence, must be in [form 113](#DLM6125563).
 
 SR 2009/257 [r 16.4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 21.4: amended, on 1 September 2024, by [rule 9](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976881) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
+
+</details>
 
 <a id="DLM6129832"></a>
 
 #### 21.5 Notice before imposing or enforcing fine
 
-(1) In any case to which [section 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act applies, the court may without delay impose the penalty provided in that section.
+(1) In any case to which [section 102](../../../act/public/2016/49-district-court-act-2016.md#DLM6942405) of the Act applies, the court may without delay impose the penalty provided in that section.
 
-(2) Before or after imposing a fine on any person under [section 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act, the Judge may direct the Registrar to give notice to that person stating that if the person has any cause to show why the fine should not be or should not have been imposed, he or she may show cause in person, by affidavit, or otherwise, on a day to be named in the notice.
+(2) Before or after imposing a fine on any person under [section 102](../../../act/public/2016/49-district-court-act-2016.md#DLM6942405) of the Act, the Judge may direct the Registrar to give notice to that person stating that if the person has any cause to show why the fine should not be or should not have been imposed, he or she may show cause in person, by affidavit, or otherwise, on a day to be named in the notice.
 
 (3) The court, after considering the cause shown, may make any order it thinks fit in the interests of justice.
 
 SR 2009/257 [r 16.5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 21.5(1): amended, on 1 September 2024, by [rule 9](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976881) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
+- Rule 21.5(2): amended, on 1 September 2024, by [rule 9](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976881) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
+
+</details>
 
 <a id="DLM6127812"></a>
 
@@ -12629,9 +12895,15 @@ SR 2009/257 [r 16.5](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 (1) If a fine is not paid in accordance with the order of a Judge, the Registrar must immediately report the matter to the Judge.
 
-(2) An order of a Judge under [section 114](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act for the enforcement of a fine under the [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM310742) must be in [form 116](#DLM6125569).
+(2) An order of a Judge under [section 220](../../../act/public/2016/49-district-court-act-2016.md#DLM6942617) of the Act for the enforcement of a fine under the [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM310742) must be in [form 116](#DLM6125569).
 
 SR 2009/257 [r 16.7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 21.7(2): amended, on 1 September 2024, by [rule 9](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976881) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
+
+</details>
 
 <a id="DLM6129141"></a>
 
@@ -12655,7 +12927,13 @@ The [District Courts Rules 2009](https://github.com/joshmcarthur/nz-legislation/
 
 <a id="DLM6129834"></a>
 
-## Part 1 Provisions
+## Part 1 Provisions relating to these rules as made
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1 heading: replaced, on 1 September 2024, by [rule 10(1)](../2024/141-district-court-amendment-rules-2024.md#LMS976746) of the District Court Amendment Rules 2024 (SL 2024/141).
+
+</details>
 
 <a id="DLM6125808"></a>
 
@@ -12681,13 +12959,19 @@ The [District Courts Rules 2009](https://github.com/joshmcarthur/nz-legislation/
 
 #### 2 Proceeding not started by notice of claim or where statement of claim or originating application filed under rule 2.7 of 2009 rules
 
-For every proceeding pending immediately before the commencement of these rules (other than a proceeding to which [clause 1(1)](#DLM6125808) or [3](#DLM6125810) or [clauses 5 to 10](#DLM6125812) of this schedule applies or a proceeding transferred from the High Court under [section 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act),—
+For every proceeding pending immediately before the commencement of these rules (other than a proceeding to which [clause 1(1)](#DLM6125808) or [3](#DLM6125810) or [clauses 5 to 10](#DLM6125812) of this schedule applies or a proceeding transferred from the High Court under [section 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947),—
 
 - (a) a first case management conference under [rule 7.2](#DLM6119980) of these rules must be held unless the proceeding has already been allocated a mode of trial or is or has been subject to a judicial settlement conference; and
 - (b) the first case management conference under [rule 7.2](#DLM6119980) of these rules must be held on a date that is the later of—
   - (i) a date as soon as practicable after the commencement of these rules; and
   - (ii) 50 working days after the filing of the proceeding under the 2009 rules; and
 - (c) the proceeding must thereafter be dealt with under these rules.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 2: amended, on 1 September 2024, by [rule 9](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976881) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
+
+</details>
 
 <a id="DLM6125810"></a>
 
@@ -12747,7 +13031,13 @@ If a judicial settlement conference convened for the proceeding under the 2009 r
 
 #### 7 Proceeding transferred from High Court
 
-Until a final judgment is given in the proceeding, the 2009 rules continue to apply to a proceeding transferred under [section 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act in respect of which a judicial directions conference under [rule 2.48](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) of the 2009 rules was held before the commencement of these rules.
+Until a final judgment is given in the proceeding, the 2009 rules continue to apply to a proceeding transferred under [section 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 in respect of which a judicial directions conference under [rule 2.48](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) of the 2009 rules was held before the commencement of these rules.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 7: amended, on 1 September 2024, by [rule 9](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976881) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
+
+</details>
 
 <a id="DLM6129155"></a>
 
@@ -12833,7 +13123,13 @@ Every reference in these rules to the Youth Court is, until the establishment of
 
 <a id="DLM6125832"></a>
 
-## Part 2 Table
+## Part 2 Table setting out when steps in proceeding are taken
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2 heading: replaced, on 1 September 2024, by [rule 10(2)](../2024/141-district-court-amendment-rules-2024.md#LMS976746) of the District Court Amendment Rules 2024 (SL 2024/141).
+
+</details>
 
 **The dates on which steps taken for purposes of clause 17 are—**
 
@@ -12844,6 +13140,33 @@ Every reference in these rules to the Youth Court is, until the establishment of
 | 3 | Production of documents for inspection | The date on which the affidavit listing those documents is filed |
 | 4 | Inspection of documents | The date on which the affidavit listing those documents is filed |
 | 5 | Preparation for hearing | The first day of the hearing or, if the hearing does not eventuate, the hearing date allocated |
+
+<a id="LMS987140"></a>
+
+## Part 3 Provision relating to District Court Amendment Rules 2024
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 3: inserted, on 1 September 2024, by [rule 10(3)(a)](../2024/141-district-court-amendment-rules-2024.md#LMS976746) of the District Court Amendment Rules 2024 (SL 2024/141).
+
+</details>
+
+<a id="LMS987139"></a>
+
+#### 18 Application of principle in rule 14.2(1)(f) to award of costs made to party acting in person
+
+(1) If an award of costs is made to a party acting in person,—
+
+- (a) the award in respect of the costs incurred by the party before 1 September 2024 is subject to the principle set out in rule 14.2(1)(f) as in force immediately before 1 September 2024; and
+- (b) the award in respect of the costs incurred by the party on or after 1 September 2024 is subject to the principle set out in [rule 14.2(1)(f)](#DLM4908702) as in force on 1 September 2024.
+
+(2) In this clause, **party acting in person** has the meaning set out in [rule 14.2(2A)](#DLM4908702).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 18: inserted, on 1 September 2024, by [rule 10(3)(a)](../2024/141-district-court-amendment-rules-2024.md#LMS976746) of the District Court Amendment Rules 2024 (SL 2024/141).
+
+</details>
 
 <a id="DLM6115733"></a>
 
@@ -13262,11 +13585,17 @@ Date:
 
 Signature:
 
-(defendant/solicitor for defendant or another person\* authorised by [rule 5.42](#DLM4874246) of the District Courts Rules 2014)
+(defendant/solicitor for defendant or another person\* authorised by [rule 5.42](#DLM4874246) of the District Court Rules 2014)
 
 |  |
 | --- |
-| \*Select one. |
+| \*Select one |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 5: amended, on 1 September 2024, by [rule 9](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976881) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
+
+</details>
 
 <a id="DLM5018900"></a>
 
@@ -13338,11 +13667,17 @@ Date:
 
 Signature:
 
-(defendant/solicitor for defendant/\[*another person authorised by [rule 5.42](#DLM4874246) of the District Courts Rules 2014*\*\])
+(defendant/solicitor for defendant/\[*another person authorised by [rule 5.42](#DLM4874246) of the District Court Rules 2014*\*\])
 
 |  |
 | --- |
 | \*Select one. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 7: amended, on 1 September 2024, by [rule 9](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976881) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
+
+</details>
 
 <a id="DLM6119603"></a>
 
@@ -13376,39 +13711,21 @@ Signature:
 
 [r 5.2(2)](#DLM4891444)
 
-*Complete and insert the heading as set out in [form 2](#DLM6119636).*
+<details><summary>Amendment history</summary>
 
-###### **To** the Registrar of the District Court at \[*place*\]
+- Schedule 2 form 9: revoked, on 1 September 2024, by [rule 8(1)](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976880) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
 
-and
-
-**To** \[*full name*\], (plaintiff)
-
-**This document notifies you that** the defendant, \[*full name*\], objects to this proceeding being heard in a District Court and will apply to the District Court at \[*place*\] on \[*date(s)*\] for an order that the proceeding be transferred to the High Court on the grounds that an important question of law or fact/question of title to \[*description of hereditament*\]\* is likely to arise otherwise than incidentally.
-
-|  |
-| --- |
-| \*Select one. |
-
-Date:
-
-Signature:
-
-(defendant/solicitor for defendant\*)
-
-|  |
-| --- |
-| \*Select one. |
+</details>
 
 <a id="DLM6119608"></a>
 
 ### 10 Order transferring proceeding to High Court
 
-[r 5.2(3)](#DLM4891444)
+[r 5.2(2)](#DLM4891444)
 
 *Complete and insert the heading as set out in form 2.*
 
-**The court orders that** on payment by the defendant of the sum of $\[*amount*\] into court/on the defendant entering into a bond in the sum of $\[*amount*\] in a form to be settled by the Registrar\* as security for the costs of the proceeding in the High Court this proceeding be transferred, under section \[*reference*\] of the District Courts Act 1947, to the High Court of New Zealand at \[*place*\].
+**The court orders that** on payment by the defendant of the sum of $\[*amount*\] into court/on the defendant entering into a bond in the sum of $\[*amount*\] in a form to be settled by the Registrar\* as security for the costs of the proceeding in the High Court this proceeding be transferred, under section \[*reference*\] of the [District Court Act 2016](../../../act/public/2016/49-district-court-act-2016.md#DLM6942200), to the High Court of New Zealand at \[*place*\].
 
 |  |
 | --- |
@@ -13423,6 +13740,13 @@ Signature:
 |  |
 | --- |
 | \*Select one. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 10 heading: amended, on 1 September 2024, by [rule 9](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976881) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
+- Schedule 2 form 10: amended, on 1 September 2024, by [rule 9](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976881) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
+
+</details>
 
 <a id="DLM6119713"></a>
 
@@ -13915,7 +14239,7 @@ Signature:
 ###### This document notifies you that—
 
 - (1) The party giving notice \[*name of party giving notice*\], requires you to admit the facts set out in paragraph 4 of this notice. The admissions are for the purpose of this proceeding only.
-- (2) The requirement is made under [rule 8.47](#DLM4874544) of the District Courts Rules 2014.
+- (2) The requirement is made under [rule 8.47](#DLM4874544) of the District Court Rules 2014.
 - (3) If you refuse or neglect to admit the facts within 5 working days after the day on which you are served with this notice, you will have to pay the costs of proving the facts, unless a Judge orders otherwise.
 - (4) The facts that you are required to admit are as follows: \[*specify facts party is required to admit, numbering them if more than 1.*\]
 
@@ -13928,6 +14252,12 @@ Signature:
 |  |
 | --- |
 | \*Select one. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 24: amended, on 1 September 2024, by [rule 9](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976881) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
+
+</details>
 
 <a id="DLM6121261"></a>
 
@@ -14183,11 +14513,17 @@ Date:
 
 Signature:
 
-(applicant/solicitor for applicant/\[*another person authorised by [rule 5.42](#DLM4874246) of the District Courts Rules 2014*\]\*)
+(applicant/solicitor for applicant/\[*another person authorised by [rule 5.42](#DLM4874246) of the District Court Rules 2014*\]\*)
 
 |  |
 | --- |
 | \*Select one. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 30: amended, on 1 September 2024, by [rule 9](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976881) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
+
+</details>
 
 <a id="DLM6121926"></a>
 
@@ -14209,11 +14545,17 @@ Date:
 
 Signature:
 
-(applicant/solicitor for applicant/\[*another person authorised by [rule 5.42](#DLM4874246) of the District Courts Rules 2014*\]\*)
+(applicant/solicitor for applicant/\[*another person authorised by [rule 5.42](#DLM4874246) of the District Court Rules 2014*\]\*)
 
 |  |
 | --- |
 | \*Select one. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 31: amended, on 1 September 2024, by [rule 9](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976881) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
+
+</details>
 
 <a id="DLM6121968"></a>
 
@@ -14283,7 +14625,7 @@ Signature:
 
 *Complete and insert the heading as set out in [form 2](#DLM6119636).*
 
-I, \[*full name*\], Registrar/Deputy Registrar\* of the District Court at \[*place*\] certify that the document attached to this certificate (issued for the purposes of section 66 of the District Courts Act 1947)† is a true copy of the judgment/order\* in the above case, and that the amount of $\[*amount*\] as set out below is now due on the judgment/order\*.
+I, \[*full name*\], Registrar/Deputy Registrar\* of the District Court at \[*place*\] certify that the document attached to this certificate (issued for the purposes of [section 120(2)](../../../act/public/2016/49-district-court-act-2016.md#DLM6942432) of the District Court Act 2016)† is a true copy of the judgment/order\* in the above case, and that the amount of $\[*amount*\] as set out below is now due on the judgment/order\*.
 
 |  |
 | --- |
@@ -14298,9 +14640,9 @@ I, \[*full name*\], Registrar/Deputy Registrar\* of the District Court at \[*pla
 | Costs of this certificate |  |
 | Amount paid into court |  |
 
-###### Omit the following paragraph if the certificate is issued for the purposes of section 66 of the District Courts Act 1947.
+###### Omit the following paragraph if the certificate is issued for the purposes of section 120(2) of the District Court Act 2016.
 
-This certificate is issued under [rule 11.6](#DLM4890262) of the District Courts Rules 2014 for evidential purposes only.
+This certificate is issued under [rule 11.6](#DLM4890262) of the District Court Rules 2014 for evidential purposes only.
 
 Date:
 
@@ -14313,6 +14655,12 @@ Signature:
 | \*Select one. |
 
 Sealed: \[*date*\]
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 35: amended, on 1 September 2024, by [rule 9](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976881) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
+
+</details>
 
 <a id="DLM6371012"></a>
 
@@ -14930,7 +15278,7 @@ between \[*Full name(s)*\] (judgment creditor(s))
 
 and \[*Full name(s)*\] (judgment debtor(s))
 
-I, \[*name*\], the judgment creditor, authorise \[*name, address, occupation*\] to sign on my behalf an application under [section 84O](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 for an order that the judgment debtor/one of the judgment debtors\* do community work for contempt of court.
+I, \[*name*\], the judgment creditor, authorise \[*name, address, occupation*\] to sign on my behalf an application under [section 163](../../../act/public/2016/49-district-court-act-2016.md#DLM6942517) of the District Court Act 2016 for an order that the judgment debtor/one of the judgment debtors\* do community work for contempt of court.
 
 |  |
 | --- |
@@ -14941,6 +15289,12 @@ Date:
 Signature:
 
 (judgment creditor)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 45: amended, on 1 September 2024, by [rule 9](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976881) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
+
+</details>
 
 <a id="DLM6124011"></a>
 
@@ -15186,7 +15540,7 @@ And \[*name*\] (judgment debtor)
 
 ###### **To** the Registrar
 
-- (1) The judgment creditor/duly authorised agent of the judgment creditor\* applies to the District Court at \[*place*\] for the making of a charging order under [section 96A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947.
+- (1) The judgment creditor/duly authorised agent of the judgment creditor\* applies to the District Court at \[*place*\] for the making of a charging order under [section 184](../../../act/public/2016/49-district-court-act-2016.md#DLM6942548) of the District Court Act 2016.
 
   |  |
   | --- |
@@ -15209,6 +15563,12 @@ This application is filed by \[*name*\], whose address for service is at \[*addr
 Application filed: \[*date, time, initials*\]
 
 Order made: \[*date, time, initials*\]
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 49: amended, on 1 September 2024, by [rule 9](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976881) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
+
+</details>
 
 <a id="DLM6124025"></a>
 
@@ -15437,7 +15797,7 @@ and
 
 ###### This document notifies you that—
 
-- (1) The judgment creditor/duly authorised agent of the judgment creditor\* will apply to the District Court at \[*place*\], \[*date, time to be filled in by Registrar*\] for the making of a final charging order under [section 96A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947.
+- (1) The judgment creditor/duly authorised agent of the judgment creditor\* will apply to the District Court at \[*place*\], \[*date, time to be filled in by Registrar*\] for the making of a final charging order under [section 184](../../../act/public/2016/49-district-court-act-2016.md#DLM6942548) of the District Court Act 2016.
 
   |  |
   | --- |
@@ -15466,6 +15826,12 @@ If you need help, consult a solicitor or the staff of the District Court immedia
 ###### Registry hours
 
 The registry of the court is open to the public from 9 am to 5 pm Mondays to Fridays inclusive.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 55: amended, on 1 September 2024, by [rule 9](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976881) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
+
+</details>
 
 <a id="DLM6124060"></a>
 
@@ -16117,7 +16483,7 @@ and \[*Full name(s)*\] (defendant/judgment debtor)
 - (5) *Omit this paragraph if only possession of the land is being sought*. This warrant authorises you to collect from \[*Name of defendant/judgment debtor*\] the sum of $\[*Enforcement total*\] and the further costs of seizure for this warrant by taking any of the following actions:
   - You can seize and sell property of the defendant/judgment debtor (excluding their necessary tools of trade to a value not exceeding $5,000, and excluding their household furniture and clothing up to $10,000).
   - You can seize and remove any money, bank notes, securities for money, bills of exchange, promissory notes, or bonds of the defendant/judgment debtor.
-- (6) Any money received is to be paid immediately to the Registrar of a District Court, and a return completed for this warrant.
+- (6) Any money received is to be paid immediately to a Registrar of the District Court, and a return completed for this warrant.
 
 Issued by: \[*Name*\], Registrar/Deputy Registrar\*
 
@@ -16146,6 +16512,7 @@ Application was made to the Registrar of the court for the issue of this warrant
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 form 64: amended, on 1 September 2024, by [rule 9](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976881) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
 - Schedule 2 form 64: amended, on 1 September 2017, by [rule 15(3)(a)](../2017/187-district-court-amendment-rules-2017.md#DLM7373124) of the District Court Amendment Rules 2017 (LI 2017/187).
 - Schedule 2 form 64: amended, on 1 September 2017, by [rule 15(3)(b)](../2017/187-district-court-amendment-rules-2017.md#DLM7373124) of the District Court Amendment Rules 2017 (LI 2017/187).
 
@@ -17231,7 +17598,7 @@ and
 
 between \[*Full name(s)*\] (third party)
 
-and \[*Full name of judgment creditor*\] and \[*Full name*\] (a bailiff of a District Court)/\[*specify other*\]\* (Respondent(s))
+and \[*Full name of judgment creditor*\] and \[*Full name*\] (a bailiff of the District Court)/\[*specify other*\]\* (Respondent(s))
 
 |  |
 | --- |
@@ -17298,6 +17665,12 @@ You may want to seek legal advice before the hearing. If you decide to seek lega
 ###### Can I have legal representation at the hearing?
 
 You can ask a lawyer to represent you at the hearing. If you want a lawyer to represent you, you need to organise one before the hearing.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 82: amended, on 1 September 2024, by [rule 9](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976881) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
+
+</details>
 
 <a id="DLM6129845"></a>
 
@@ -17485,7 +17858,7 @@ Before me: \[*name, signature*\]
   | --- |
   | \*Select one. |
 
-- (2) I therefore order, under [section 109](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, that, unless the defendant deposits with you, or with the Registrar of the District Court before which he/she\* is brought, the sum of $\[*amount*\], together with costs of $\[*amount*\], to be paid, applied, and disposed of according to the judgment of the court in this proceeding, you immediately bring the defendant before a District Court Judge to be further dealt with according to law.
+- (2) I therefore order, under [section 210](../../../act/public/2016/49-district-court-act-2016.md#DLM6942597) of the District Court Act 2016, that, unless the defendant deposits with you, or with the Registrar of the District Court before which he/she\* is brought, the sum of $\[*amount*\], together with costs of $\[*amount*\], to be paid, applied, and disposed of according to the judgment of the court in this proceeding, you immediately bring the defendant before a District Court Judge to be further dealt with according to law.
 
   |  |
   | --- |
@@ -17498,6 +17871,12 @@ Date:
 Signature:
 
 (District Court Judge)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 85: amended, on 1 September 2024, by [rule 9](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976881) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
+
+</details>
 
 <a id="DLM6124385"></a>
 
@@ -17586,7 +17965,7 @@ and
 **To** the manager of the prison at \[*place*\]
 
 - (1) At the District Court at \[*place, date*\], the defendant was brought before me under a writ of arrest issued at the suit of the plaintiff for the sum of $\[*amount*\] and costs of $\[*amount*\].
-- (2) Acting under [section 109](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, I admitted the defendant to bail in the sum of $\[*amount*\], and \[*specify*\] surety/sureties\* \[*specify*\] in the sum of $\[*amount*\] (each), and I ordered that in default of the bail being given or the amount of $\[*amount*\], with costs of $\[*amount*\], being deposited with the Registrar of the District Court at \[*place*\], the defendant should be detained in the prison at \[*place*\] and be brought from there to the District Court at \[*place, date, time*\].
+- (2) Acting under [section 210](../../../act/public/2016/49-district-court-act-2016.md#DLM6942597) of the District Court Act 2016, I admitted the defendant to bail in the sum of $\[*amount*\], and \[*specify*\] surety/sureties\* \[*specify*\] in the sum of $\[*amount*\] (each), and I ordered that in default of the bail being given or the amount of $\[*amount*\], with costs of $\[*amount*\], being deposited with the Registrar of the District Court at \[*place*\], the defendant should be detained in the prison at \[*place*\] and be brought from there to the District Court at \[*place, date, time*\].
 
   |  |
   | --- |
@@ -17607,6 +17986,12 @@ Signature:
 
 (District Court Judge)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 88: amended, on 1 September 2024, by [rule 9](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976881) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
+
+</details>
+
 <a id="DLM6124391"></a>
 
 ### 89 Consent for summary hearing
@@ -17615,7 +18000,7 @@ Signature:
 
 *Complete and insert the heading as set out in [form 2](#DLM6119636).*
 
-I, the defendant, against whom a writ of arrest has been issued under [section 109](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, consent that the plaintiff's claim may be summarily heard and finally adjudicated immediately/at \[*time, date*\]\*.
+I, the defendant, against whom a writ of arrest has been issued under [section 210](../../../act/public/2016/49-district-court-act-2016.md#DLM6942597) of the District Court Act 2016, consent that the plaintiff's claim may be summarily heard and finally adjudicated immediately/at \[*time, date*\]\*.
 
 |  |
 | --- |
@@ -17632,6 +18017,12 @@ Before me: \[*name, signature*\]
 |  |
 | --- |
 | \*Select one. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 89: amended, on 1 September 2024, by [rule 9](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976881) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
+
+</details>
 
 <a id="DLM6124395"></a>
 
@@ -17713,10 +18104,11 @@ Under the [Harassment Act 1997](../../../act/public/1997/92-harassment-act-1997.
 
 ###### Note
 
-[Rule 20.35](#DLM4890531) of the District Courts Rules 2014 permits the residential address of an applicant for a restraining order or of a protected person to be omitted from this heading if he or she wants the address to be kept confidential from the other parties.
+[Rule 20.35](#DLM4890531) of the District Court Rules 2014permits the residential address of an applicant for a restraining order or of a protected person to be omitted from this heading if he or she wants the address to be kept confidential from the other parties.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 form 91: amended, on 1 September 2024, by [rule 9](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976881) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
 - Schedule 2 form 91: amended, on 1 January 2015, by [rule 9(4)](347-district-courts-amendment-rules-2014.md#DLM6312390) of the District Courts Amendment Rules 2014 (LI 2014/347).
 
 </details>
@@ -17783,7 +18175,7 @@ Signature:
 
 ###### Affidavit in support
 
-An affidavit must be filed with this application. The affidavit must contain sufficient particulars to show the grounds on which you claim to be entitled to the order and to inform the court of the facts relied on. In particular, it must state the matters required to be stated by [rule 20.33](#DLM4890529) of the District Courts Rules 2014.
+An affidavit must be filed with this application. The affidavit must contain sufficient particulars to show the grounds on which you claim to be entitled to the order and to inform the court of the facts relied on. In particular, it must state the matters required to be stated by [rule 20.33](#DLM4890529) of the District Court Rules 2014.
 
 Where the application is made by a representative, the accompanying affidavit or affidavits can be made by anyone with knowledge of the relevant facts.
 
@@ -17798,6 +18190,12 @@ If you need help, consult a lawyer or contact a District Court registry immediat
 ###### Registry hours
 
 The registry of the District Court is open from 9 am to 5 pm on Mondays to Fridays inclusive.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 92: amended, on 1 September 2024, by [rule 9](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976881) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
+
+</details>
 
 <a id="DLM6124937"></a>
 
@@ -18759,37 +19157,15 @@ If you do not file and serve such an application, the Registrar will proceed to 
 
 <a id="DLM6125540"></a>
 
-### 107 Summons for assaulting officer of court or rescuing goods
+### 107 Summons for rescuing goods
 
 [r 21.1(2)](#DLM6126697)
 
-In the District Court at \[*place*\]
+<a id="LMS987287"></a>
 
 ###### **To** \[*name, address*\]
 
-You are summoned to attend at the District Court at \[*place, date, time*\] to answer a complaint made against you by \[*full name*\], an officer of the court, and to show cause why an order should not be made against you under the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) for payment of a sum not exceeding $300 for—
-
-###### Select the statement that applies.
-
-*Statement A*
-
-an assault committed by you on \[*date*\] on the officer while the officer was executing his/her\* duty.
-
-|  |
-| --- |
-| \*Select one. |
-
-###### Statement B
-
-rescuing or attempting to rescue on \[*date*\] certain goods seized under process of this court.
-
-###### Statement C
-
-an assault committed by you on \[*date*\] on the officer while the officer was executing his/her\* duty and for rescuing or attempting to rescue on \[*date*\] certain goods seized under process of this court.
-
-|  |
-| --- |
-| \*Select one. |
+You are summoned to attend at the District Court at \[*place, date, time*\] to answer a complaint made against you by \[*full name*\], an officer of the court, and to show cause why an order should not be made against you, under [section 170](../../../act/public/2016/49-district-court-act-2016.md#DLM6942525) of the District Court Act 2016, for payment of a sum not exceeding $300 for rescuing or attempting to rescue on \[*date*\] certain goods seized under process of this court.
 
 Date:
 
@@ -18800,6 +19176,12 @@ Signature:
 |  |
 | --- |
 | \*Select one. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 107: replaced, on 1 September 2024, by [rule 8(2)](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976880) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
+
+</details>
 
 <a id="DLM6125542"></a>
 
@@ -18807,43 +19189,11 @@ Signature:
 
 [r 21.1(4)](#DLM6126697)
 
-In the District Court at \[*place*\]
+<details><summary>Amendment history</summary>
 
-- (1) This court has adjudged that \[*full name, address*\] pay the sum of $\[*amount*\] and the sum of $\[*amount*\] for costs, amounting in total to a sum of $\[*amount*\] for—
+- Schedule 2 form 108: revoked, on 1 September 2024, by [rule 8(3)](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976880) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
 
-**Select the statement that applies**
-
-**Statement A**
-
-- committing an assault on \[*date*\] on \[*name*\], an officer of this court, while the officer was executing his/her\* duty.
-
-  |  |
-  | --- |
-  | \*Select one. |
-
-**Statement B**
-
-- rescuing or attempting to rescue on \[*date*\] certain goods seized under process of this court.
-
-**Statement C**
-
-- committing an assault on \[*date*\] on \[*name*\], an officer of this court, while the officer was executing his/her\* duty and for rescuing or attempting to rescue on \[*date*\] certain goods seized under process of this court.
-
-  |  |
-  | --- |
-  | \*Select one. |
-
-- (2) This court therefore orders you, \[*name*\], to pay the sum of $\[*amount*\] to the Registrar of this court on \[*date*\].
-
-Date:
-
-Signature:
-
-(Registrar/Deputy Registrar\*)
-
-|  |
-| --- |
-| \*Select one. |
+</details>
 
 <a id="DLM6125554"></a>
 
@@ -18872,7 +19222,7 @@ You are summoned to attend at the District Court at \[*place, date, time*\] to�
 
 **Statement B**
 
-- Answer a complaint made against you by \[*name, address*\] that you have (while acting under colour of the process of the court) not duly paid or accounted for certain money levied by you against \[*name*\] at the suit of \[*name*\] under the authority of the District Courts Act 1947.
+- Answer a complaint made against you by \[*name, address*\] that you have (while acting under colour of the process of the court) not duly paid or accounted for certain money levied by you against \[*name*\] at the suit of \[*name*\] under the authority of the [District Court Act 2016](../../../act/public/2016/49-district-court-act-2016.md#DLM6942200).
 - (2) Show cause why an order should not be made against you under [section 70](../../../act/public/2016/49-district-court-act-2016.md#DLM6942362) of the District Court Act 2016 for—
   - (a) the repayment of the money extorted by you (or for the due payment of the money levied by you), and for the payment of any damages and costs as the District Court Judge thinks just; and
   - (b) the payment of a fine not exceeding $2,000 for each offence so committed by you.
@@ -18889,6 +19239,7 @@ Signature:
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 form 109: amended, on 1 September 2024, by [rule 9](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976881) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
 - Schedule 2 form 109: amended, on 1 September 2017, by [rule 15(4)(a)](../2017/187-district-court-amendment-rules-2017.md#DLM7373124) of the District Court Amendment Rules 2017 (LI 2017/187).
 - Schedule 2 form 109: amended, on 1 September 2017, by [rule 15(4)(b)](../2017/187-district-court-amendment-rules-2017.md#DLM7373124) of the District Court Amendment Rules 2017 (LI 2017/187).
 
@@ -18909,7 +19260,7 @@ Signature:
 You are summoned to attend at the District Court at \[*place, date, time*\] to—
 
 - (a) answer a complaint made against you by \[*name, address*\] that you, being employed to levy an enforcement against the goods and chattels of \[*name*\], did by act or omission lose the opportunity of levying that enforcement; and
-- (b) show cause why an order should not be made against you under [section 105](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 for payment of the damages that \[*name of complainant*\] appears to have sustained by your act or omission.
+- (b) show cause why an order should not be made against you under [section 204](../../../act/public/2016/49-district-court-act-2016.md#DLM6942579) of the District Court Act 2016 for payment of the damages that \[*name of complainant*\] appears to have sustained by your act or omission.
 
 Date:
 
@@ -18920,6 +19271,12 @@ Signature:
 |  |
 | --- |
 | \*Select one. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 110: amended, on 1 September 2024, by [rule 9](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976881) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
+
+</details>
 
 <a id="DLM6125559"></a>
 
@@ -18947,7 +19304,7 @@ In the District Court at \[*place*\]
 
   **Statement B**
 
-  - pay the sum of $\[*amount*\] levied by him/her\* against \[*name, address*\] at the suit of \[*name, address*\] under the authority of the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) and not duly paid over or accounted for by him/her\*; and
+  - pay the sum of $\[*amount*\] levied by him/her\* against \[*name, address*\] at the suit of \[*name, address*\] under the authority of the [District Court Act 2016](../../../act/public/2016/49-district-court-act-2016.md#DLM6942200) and not duly paid over or accounted for by him/her\*; and
 
     |  |
     | --- |
@@ -18976,6 +19333,12 @@ Signature:
 |  |
 | --- |
 | \*Select one. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 111: amended, on 1 September 2024, by [rule 9](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976881) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
+
+</details>
 
 <a id="DLM6125561"></a>
 
@@ -19016,7 +19379,7 @@ Signature:
   **Statement B**
 
   - was duly summoned to attend as a witness in this proceeding at the District Court at \[*place, date*\] and to produce \[*specify documents*\]; and
-  - (b) at the time of being summoned was paid/tendered\* travelling allowances and expenses according to the scale of allowances prescribed by the District Courts Rules 2014.
+  - (b) at the time of being summoned was paid/tendered\* travelling allowances and expenses according to the scale of allowances prescribed by the District Court Rules 2014.
 
     |  |
     | --- |
@@ -19051,6 +19414,12 @@ Signature:
 |  |
 | --- |
 | \*Select one. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 113: amended, on 1 September 2024, by [rule 9](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976881) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
+
+</details>
 
 <a id="DLM6125565"></a>
 
@@ -19323,16 +19692,16 @@ A joint memorandum or separate memoranda must be filed and served in accordance 
 | **Enforcement and other steps** |  | **A** | **B** | **C** |
 | 19 | Enforcement of judgment or order: | 0.4 | 0.4 | 0.4 |
 | 19.1 | Application for charging order | 0.4 | 0.4 | 0.4 |
-| 19.2 | Completion of financial statement under [section 84A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of Act | 0.1 | 0.1 | 0.1 |
-| 19.3 | Application for assessment of financial means under [section 84C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md)of Act | 0.1 | 0.1 | 0.1 |
+| 19.2 | Completion of financial statement under [section 145](../../../act/public/2016/49-district-court-act-2016.md#DLM6942478) of Act | 0.1 | 0.1 | 0.1 |
+| 19.3 | Application for assessment of financial means under [section 147](../../../act/public/2016/49-district-court-act-2016.md#DLM6942481) of Act | 0.1 | 0.1 | 0.1 |
 | 19.4 | Application for financial assessment hearing | 0.1 | 0.1 | 0.1 |
 | 19.5 | Each attendance at financial assessment hearing (if the judgment debtor attends) | 0.1 | 0.1 | 0.1 |
 | 19.6 | Application for arrest warrant if debtor fails to appear at financial assessment hearing or contempt of enforcement proceedings hearing | 0.1 | 0.1 | 0.1 |
 | 19.7 | Application for contempt of enforcement proceedings | 0.2 | 0.2 | 0.2 |
 | 19.8 | Each attendance at contempt of enforcement proceedings hearing (if the judgment debtor attends) | 0.1 | 0.1 | 0.1 |
-| 19.9 | Application for attachment order under [section 84G(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of Act (excluding application to vary, discharge, or suspend attachment order and filing agreed attachment order in accordance with [section 79(5C)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of Act) | 0.1 | 0.1 | 0.1 |
+| 19.9 | Application for attachment order under [section 155(1)(c)](../../../act/public/2016/49-district-court-act-2016.md#DLM6942499) of Act (excluding application to vary, discharge, or suspend attachment order and filing agreed attachment order in accordance with [section 139(2)](../../../act/public/2016/49-district-court-act-2016.md#DLM6942467) of Act) | 0.1 | 0.1 | 0.1 |
 | 19.10 | Application to vary, discharge, or suspend attachment order | 0.1 | 0.1 | 0.1 |
-| 19.11 | Agreeing terms of attachment order and filing agreed attachment order in accordance with [section 79(5C)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of Act | 0.05 | 0.05 | 0.05 |
+| 19.11 | Agreeing terms of attachment order and filing agreed attachment order in accordance with [section 139(2)](../../../act/public/2016/49-district-court-act-2016.md#DLM6942467) of Act | 0.05 | 0.05 | 0.05 |
 | 19.12 | Application for warrant of enforcement: recovery of chattels/seizure of property/recovery of land | 0.2 | 0.2 | 0.2 |
 | 19.13 | Preparing and filing interlocutory application (excluding an application to vary, discharge, or suspend attachment order) and supporting affidavits | 0.25 | 0.4 | 1.0 |
 | 19.14 | Application for warrant of committal | 0.2 | 0.2 | 0.2 |
@@ -19360,6 +19729,10 @@ A joint memorandum or separate memoranda must be filed and served in accordance 
 - Schedule 4 item 3: replaced, on 1 September 2017, by [rule 16(1)](../2017/187-district-court-amendment-rules-2017.md#DLM7373126) of the District Court Amendment Rules 2017 (LI 2017/187).
 - Schedule 4 item 4: replaced, on 1 September 2017, by [rule 16(1)](../2017/187-district-court-amendment-rules-2017.md#DLM7373126) of the District Court Amendment Rules 2017 (LI 2017/187).
 - Schedule 4 item 7.3A: inserted, on 1 September 2017, by [rule 16(2)](../2017/187-district-court-amendment-rules-2017.md#DLM7373126) of the District Court Amendment Rules 2017 (LI 2017/187).
+- Schedule 4 item 19.2: amended, on 1 September 2024, by [rule 9](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976881) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
+- Schedule 4 item 19.3: amended, on 1 September 2024, by [rule 9](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976881) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
+- Schedule 4 item 19.9: amended, on 1 September 2024, by [rule 9](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976881) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
+- Schedule 4 item 19.11: amended, on 1 September 2024, by [rule 9](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976881) of the District Court (Updating References) Amendment Rules 2024 (SL 2024/152).
 - Schedule 4 item 23: replaced, on 20 May 2021, by [rule 14](../2021/80-district-court-amendment-rules-2021.md#LMS476804) of the District Court Amendment Rules 2021 (LI 2021/80).
 - Schedule 4 item 24A: replaced, on 1 July 2015, by [rule 11](../2015/103-district-courts-amendment-rules-2015.md#DLM6464459) of the District Courts Amendment Rules 2015 (LI 2015/103).
 - Schedule 4 note: inserted, on 1 September 2017, by [rule 16(3)](../2017/187-district-court-amendment-rules-2017.md#DLM7373126) of the District Court Amendment Rules 2017 (LI 2017/187).
@@ -19374,17 +19747,33 @@ A joint memorandum or separate memoranda must be filed and served in accordance 
 
 <details><summary>Amendment history</summary>
 
-- Schedule 5: replaced, on 1 August 2019, by [rule 6](../2019/151-district-court-amendment-rules-2019.md#LMS214544) of the District Court Amendment Rules 2019 (LI 2019/151).
+- Schedule 5: replaced, on 1 September 2024, by [rule 11](../2024/141-district-court-amendment-rules-2024.md#LMS976747) of the District Court Amendment Rules 2024 (SL 2024/141).
 
 </details>
 
-**Note:** The following are the appropriate daily recovery rates for the categories of the proceedings referred to in [rule 14.3](#DLM4908703).
+<a id="LMS987221"></a>
 
-| **Category of proceedings referred to in rule 14.3** | **Appropriate daily recovery rate** |
+### Part 1 Rates where party has solicitor on record
+
+|  |  |
 | --- | --- |
-| Category 1 proceedings | $1,270 per day |
-| Category 2 proceedings | $1,910 per day |
-| Category 3 proceedings | $2,820 per day |
+| **Category of proceedings (rule 14.3)** | **Appropriate daily recovery rate ($)** |
+| 1 | 1,270 |
+| 2 | 1,910 |
+| 3 | 2,820 |
+
+<a id="LMS987224"></a>
+
+### Part 2 Rates where party acting in person
+
+|  |  |
+| --- | --- |
+| **Category of proceedings (rule 14.3)** | **Appropriate daily recovery rate ($)** |
+| 1 | 500 |
+| 2 | 500 |
+| 3 | 500 |
+
+**Note**: In this Part, **party acting in person** has the same meaning as in [rule 14.2(2A)](#DLM4908702).
 
 Michael Webster,<br>Clerk of the Executive Council.
 
@@ -19409,6 +19798,10 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[District Court (Updating References) Amendment Rules 2024](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976865) (SL 2024/152)
+
+[District Court Amendment Rules 2024](../2024/141-district-court-amendment-rules-2024.md#LMS976733) (SL 2024/141)
 
 Witnesses and Interpreters Fees, Allowances, and Expenses Regulations 2023 (SL 2023/18): [regulation 16(1)](../2023/18-witnesses-and-interpreters-fees-allowances-and-expenses-regulations-2023.md#LMS814378)
 
