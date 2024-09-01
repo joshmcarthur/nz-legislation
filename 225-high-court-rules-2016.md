@@ -9,9 +9,9 @@ made: "2016-10-18"
 
 # High Court Rules 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/225/en/2023-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/225/en/2024-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2023
+**Version as at:** 1 September 2024
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -2858,7 +2858,7 @@ A solicitor by whom, or on whose behalf, a document is filed in the court is to 
 - (b) in the case of a notice under subclause (1)(a) or (b), must contain the information about the new solicitor required by paragraphs (b) to (e) of [rule 5.44(1)](#DLM6951457); and
 - (c) in the case of a party referred to in subclause (1)(c), must state that the party’s intention is to act in person.
 
-(4) For the purpose of the proceeding, the change of representation takes effect on the filing of an affidavit proving service in accordance with subclause (1) and attaching and verifying a copy of the notice served.
+(4) *\[Revoked\]*
 
 (5) A party may change that party’s address for service by—
 
@@ -2867,7 +2867,7 @@ A solicitor by whom, or on whose behalf, a document is filed in the court is to 
 
 (6) A change of address for service may be combined with a notice under subclause (1).
 
-(7) A notice of change of address for service need not be filed under subclause (5)(a) if an affidavit is filed under subclause (4).
+(7) *\[Revoked\]*
 
 (8) [Form G 11](#DLM6953107) may be used.
 
@@ -2876,7 +2876,9 @@ A solicitor by whom, or on whose behalf, a document is filed in the court is to 
 <details><summary>Amendment history</summary>
 
 - Rule 5.40(1A): inserted, on 24 July 2020, by [rule 5](../2020/125-high-court-amendment-rules-2020.md#LMS361269) of the High Court Amendment Rules 2020 (LI 2020/125).
+- Rule 5.40(4): revoked, on 1 September 2024, by [rule 4(1)](../2024/151-high-court-amendment-rules-2024.md#LMS976192) of the High Court Amendment Rules 2024 (SL 2024/151).
 - Rule 5.40(5)(a): amended, on 11 November 2013, by [rule 4](../2013/425-high-court-amendment-rules-no-3-2013.md#DLM5618643) of the High Court Amendment Rules (No 3) 2013 (SR 2013/425).
+- Rule 5.40(7): revoked, on 1 September 2024, by [rule 4(2)](../2024/151-high-court-amendment-rules-2024.md#LMS976192) of the High Court Amendment Rules 2024 (SL 2024/151).
 
 </details>
 
@@ -9545,10 +9547,15 @@ A Judge may order that an unlawful occupier who is not a defendant be made a def
 - (c) costs should be assessed by applying the appropriate daily recovery rate to the time considered reasonable for each step reasonably required in relation to the proceeding or interlocutory application:
 - (d) an appropriate daily recovery rate should normally be two-thirds of the daily rate considered reasonable in relation to the proceeding or interlocutory application:
 - (e) what is an appropriate daily recovery rate and what is a reasonable time should not depend on the skill or experience of the solicitor or counsel involved or on the time actually spent by the solicitor or counsel involved or on the costs actually incurred by the party claiming costs:
-- (f) an award of costs should not exceed the costs incurred by the party claiming costs:
+- (f) an award of costs should not exceed the costs incurred by the party claiming costs (not being a party acting in person):
 - (g) so far as possible the determination of costs should be predictable and expeditious.
 
 (2) Despite subclause (1)(f), costs for legal professional services provided in relation to a proceeding may be awarded to a party under this Part even though the services are provided under a conditional fee agreement.
+
+(2A) In subclause (1)(f), **party acting in person**—
+
+- (a) means a party who is without a solicitor on the record and who represents their own personal interests; and
+- (b) includes a party who is a lawyer and who represents their own personal interests.
 
 (3) In subclause (2), **conditional fee agreement** means an agreement under which a party to a proceeding and a person who provides legal professional services agree that the party to the proceeding is liable for payment of some or all of the person’s fees and expenses depending on the outcome of the proceeding.
 
@@ -9556,7 +9563,9 @@ A Judge may order that an unlawful occupier who is not a defendant be made a def
 
 <details><summary>Amendment history</summary>
 
+- Rule 14.2(1)(f): amended, on 1 September 2024, by [rule 5(1)](../2024/151-high-court-amendment-rules-2024.md#LMS976194) of the High Court Amendment Rules 2024 (SL 2024/151).
 - Rule 14.2(2): inserted, on 1 September 2017, by [rule 20](../2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md#DLM7374034) of the High Court Rules 2016 Amendment Rules (No 2) 2017 (LI 2017/191).
+- Rule 14.2(2A): inserted, on 1 September 2024, by [rule 5(2)](../2024/151-high-court-amendment-rules-2024.md#LMS976194) of the High Court Amendment Rules 2024 (SL 2024/151).
 - Rule 14.2(3): inserted, on 1 September 2017, by [rule 20](../2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md#DLM7374034) of the High Court Rules 2016 Amendment Rules (No 2) 2017 (LI 2017/191).
 
 </details>
@@ -19392,6 +19401,33 @@ The court may make a search order under [rule 33.2](#DLM6953068) only if the cou
 
 </details>
 
+<a id="LMS986215"></a>
+
+## Part 2 Provision relating to High Court Amendment Rules 2024
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 2: inserted, on 1 September 2024, by [rule 6(a)](../2024/151-high-court-amendment-rules-2024.md#LMS976195) of the High Court Amendment Rules 2024 (SL 2024/151).
+
+</details>
+
+<a id="LMS986214"></a>
+
+#### 3 Application of principle in rule 14.2(1)(f) to award of costs made to party acting in person
+
+(1) If an award of costs is made to a party acting in person,—
+
+- (a) the award in respect of the costs incurred by the party before 1 September 2024 is subject to the principle set out in [rule 14.2(1)(f)](#DLM6952105) as in force immediately before 1 September 2024; and
+- (b) the award in respect of the costs incurred by the party on or after 1 September 2024 is subject to the principle set out in [rule 14.2(1)(f)](#DLM6952105) as in force on 1 September 2024.
+
+(2) In this clause, **party acting in person** has the meaning set out in [rule 14.2(2A)](#DLM6952105).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 3: inserted, on 1 September 2024, by [rule 6(a)](../2024/151-high-court-amendment-rules-2024.md#LMS976195) of the High Court Amendment Rules 2024 (SL 2024/151).
+
+</details>
+
 <a id="DLM6953078"></a>
 
 ## Schedule 1 Forms
@@ -26519,17 +26555,19 @@ Deputy Registrar
 
 <a id="DLM6953317"></a>
 
-## Schedule 2 Appropriate daily recovery rate
+## Schedule 2 Appropriate daily recovery rates
 
 [r 14.4](#DLM6952108)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2: replaced, on 1 August 2019, by [rule 11](../2019/150-high-court-amendment-rules-2019.md#LMS214591) of the High Court Amendment Rules 2019 (LI 2019/150).
+- Schedule 2: replaced, on 1 September 2024, by [rule 7](../2024/151-high-court-amendment-rules-2024.md#LMS976196) of the High Court Amendment Rules 2024 (SL 2024/151).
 
 </details>
 
-**Note**: The following are the appropriate daily recovery rates for the categories of proceedings referred to in [rule 14.3](#DLM6952106).
+<a id="LMS986240"></a>
+
+### Part 1 Rates where party has solicitor on record
 
 |  |  |
 | --- | --- |
@@ -26537,6 +26575,19 @@ Deputy Registrar
 | 1 | 1,590 |
 | 2 | 2,390 |
 | 3 | 3,530 |
+
+<a id="LMS986243"></a>
+
+### Part 2 Rates where party acting in person
+
+|  |  |
+| --- | --- |
+| **Category of proceedings (rule 14.3)** | **Appropriate daily recovery rate ($)** |
+| 1 | 500 |
+| 2 | 500 |
+| 3 | 500 |
+
+**Note**: In this Part, **party acting in person** has the same meaning as in [rule 14.2(2A)](#DLM6952105).
 
 <a id="DLM6953320"></a>
 
@@ -27197,6 +27248,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[High Court Amendment Rules 2024](../2024/151-high-court-amendment-rules-2024.md#LMS976186) (SL 2024/151)
 
 Witnesses and Interpreters Fees, Allowances, and Expenses Regulations 2023 (SL 2023/18): [regulation 16(1)](../2023/18-witnesses-and-interpreters-fees-allowances-and-expenses-regulations-2023.md#LMS814378)
 
