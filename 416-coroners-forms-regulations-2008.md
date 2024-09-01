@@ -10,9 +10,9 @@ gazetted: "2008-10-23"
 
 # Coroners (Forms) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/416-coroners-forms-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/416-coroners-forms-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/416-coroners-forms-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/416/en/2023-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/416-coroners-forms-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/416-coroners-forms-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/416-coroners-forms-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/416/en/2024-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 April 2023
+**Version as at:** 1 September 2024
 
 Anand Satyanand, Governor-General
 
@@ -230,12 +230,12 @@ I am satisfied, on an application in writing made on oath under [section 122(1)/
 
 \[*If issued under [section 122(1)](../../../act/public/2006/38-coroners-act-2006.md#DLM377876) of the Act, include the following.*\]
 
-- (a) a coroner (other than myself) has issued and had served on a person a notice under [section 120](../../../act/public/2006/38-coroners-act-2006.md#DLM377874) of the Act requiring the person, within a time specified in the notice, to give or produce to the coroner any information, class of information, document, class of documents, or other thing, specified in the notice; and
+- (a) a coroner (other than myself) or an associate coroner has issued and had served on a person a notice under [section 120](../../../act/public/2006/38-coroners-act-2006.md#DLM377874) of the Act requiring the person, within a time specified in the notice, to give or produce to the coroner or associate coroner any information, class of information, document, class of documents, or other thing, specified in the notice; and
 - (b) the person has failed to comply with the notice (other than because the person is excused from doing so by [section 121](../../../act/public/2006/38-coroners-act-2006.md#DLM377875) of the Act); and
 
 \[*If issued under [section 122(2)](../../../act/public/2006/38-coroners-act-2006.md#DLM377876) of the Act, include the following.*\]
 
-- (a) a coroner (other than myself) has prepared, for issuing and serving on a person, a notice under [section 120](../../../act/public/2006/38-coroners-act-2006.md#DLM377874) of the Act requiring the person, within a time specified in the notice, to give or produce to the coroner any information, class of information, document, class of documents, or other thing, specified in the notice, but has not issued and served the notice because [section 122(2)(b)](../../../act/public/2006/38-coroners-act-2006.md#DLM377876) of the Act applies; and
+- (a) a coroner (other than myself) or an associate coroner has prepared, for issuing and serving on a person, a notice under [section 120](../../../act/public/2006/38-coroners-act-2006.md#DLM377874) of the Act requiring the person, within a time specified in the notice, to give or produce to the coroner or associate coroner any information, class of information, document, class of documents, or other thing, specified in the notice, but has not issued and served the notice because [section 122(2)(b)](../../../act/public/2006/38-coroners-act-2006.md#DLM377876) of the Act applies; and
 - (b) there are reasonable grounds to believe that a notice of that kind would not be complied with, and that the purpose of a warrant of this kind would be defeated if the warrant were granted after a notice of that kind was issued and served under [section 122(1)](../../../act/public/2006/38-coroners-act-2006.md#DLM377876) of the Act; and
 
 \[*Include the following whether issued under [section 122(1) or 122(2)](../../../act/public/2006/38-coroners-act-2006.md#DLM377876) of the Act.*\]
@@ -262,6 +262,13 @@ Signature:
 
 (District Court Judge)
 
+<details><summary>Amendment history</summary>
+
+- Schedule form 6: amended, on 1 September 2024, by [regulation 4(a)](../2024/150-coroners-forms-amendment-regulations-2024.md#LMS976979) of the Coroners (Forms) Amendment Regulations 2024 (SL 2024/150).
+- Schedule form 6: amended, on 1 September 2024, by [regulation 4(b)](../2024/150-coroners-forms-amendment-regulations-2024.md#LMS976979) of the Coroners (Forms) Amendment Regulations 2024 (SL 2024/150).
+
+</details>
+
 <a id="DLM1659323"></a>
 
 ### Form 7 Warrant for removal of body
@@ -284,7 +291,7 @@ No: \[*specify number/year*\]
 
 I am satisfied on an application in writing made on oath under [section 128(1)](../../../act/public/2006/38-coroners-act-2006.md#DLM377883) of the Coroners Act 2006 (the **Act**) by \[*name*\], a member of the police, that—
 
-- a coroner (other than myself) has given directions about the removal of a body under [section 20](../../../act/public/2006/38-coroners-act-2006.md#DLM377540) of the Act; and
+- a coroner (other than myself) or an associate coroner has given directions about the removal of a body under [section 20](../../../act/public/2006/38-coroners-act-2006.md#DLM377540) of the Act; and
 - there are reasonable grounds to believe that the body is being held in or on \[*specify place, craft, or vehicle*\] contrary to the directions; and
 - the New Zealand Police has, despite having already used negotiation and all other means that are reasonable in the circumstances, failed to secure the release of the body from that place, craft, or vehicle in accordance with the directions.
 
@@ -305,6 +312,12 @@ Date:
 Signature:
 
 (District Court Judge)
+
+<details><summary>Amendment history</summary>
+
+- Schedule form 7: amended, on 1 September 2024, by [regulation 5](../2024/150-coroners-forms-amendment-regulations-2024.md#LMS976980) of the Coroners (Forms) Amendment Regulations 2024 (SL 2024/150).
+
+</details>
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
@@ -329,5 +342,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Coroners (Forms) Amendment Regulations 2024](../2024/150-coroners-forms-amendment-regulations-2024.md#LMS976973) (SL 2024/150)
 
 Coroners Amendment Act 2023 (2023 No 8): [section 36](../../../act/public/2023/8-coroners-amendment-act-2023.md#LMS737324)
