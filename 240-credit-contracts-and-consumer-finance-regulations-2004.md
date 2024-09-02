@@ -10,9 +10,9 @@ gazetted: "2004-08-12"
 
 # Credit Contracts and Consumer Finance Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/240/en/2024-07-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/240/en/2024-09-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 July 2024
+**Version as at:** 2 September 2024
 
 Silvia Cartwright, Governor-General
 
@@ -64,15 +64,32 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS
 
 **Act** means the [Credit Contracts and Consumer Finance Act 2003](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211511)
 
+**BNPL contract** (buy now, pay later contract) means a credit contact—
+
+- (a) that provides credit to enable the debtor to purchase goods or services offered by a third party; and
+- (b) that would be a consumer credit contract in the absence of a declaration under [section 137A(1)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS301509) of the Act, but for the requirements of [section 11(1)(c)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM212749) of the Act; and
+- (c) in respect of which the creditor or any one of their associated persons—
+  - (i) is paid fees by the third party or payment services provider; or
+  - (ii) is required to pay an amount to the third party that is less than the amount to be repaid by the debtor
+
 **fixed interest period** means a period of a fixed rate contract for which a fixed interest rate applies
 
 **fixed interest rate** means the rate of interest that is fixed for the term or any part of the term
 
 **fixed rate contract** means a consumer credit contract that has a fixed interest rate
 
+**new borrower** means a person who on and after 2 September 2024 becomes a debtor, for the first time, with a lender under a BNPL contract between the creditor and that debtor
+
 **term**, in relation to a fixed rate contract, means the period between the first advance made under the contract and the last payment anticipated by the contract.
 
 (2) In these regulations, unless the context otherwise requires, variables contained in formulae are calculated as at the date of full prepayment.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3(1) **BNPL contract**: inserted, on 2 September 2024, by [regulation 4](../2023/221-credit-contracts-and-consumer-finance-buy-now-pay-later-amendment-regulations.md#LMS881879) of the Credit Contracts and Consumer Finance (Buy Now, Pay Later) Amendment Regulations 2023 (SL 2023/221).
+- Regulation 3(1) **new borrower**: inserted, on 2 September 2024, by [regulation 4](../2023/221-credit-contracts-and-consumer-finance-buy-now-pay-later-amendment-regulations.md#LMS881879) of the Credit Contracts and Consumer Finance (Buy Now, Pay Later) Amendment Regulations 2023 (SL 2023/221).
+
+</details>
 
 <a id="DLM277760"></a>
 
@@ -814,6 +831,26 @@ For the purposes of [sections 23(4)](../../../act/public/2003/52-credit-contract
 - Regulation 5A(5): replaced, on 1 December 2021, by [regulation 6(2)](../2020/205-credit-contracts-and-consumer-finance-amendment-regulations-2020.md#LMS364061) of the Credit Contracts and Consumer Finance Amendment Regulations 2020 (LI 2020/205).
 - Regulation 5A(6): replaced, on 1 December 2021, by [regulation 6(2)](../2020/205-credit-contracts-and-consumer-finance-amendment-regulations-2020.md#LMS364061) of the Credit Contracts and Consumer Finance Amendment Regulations 2020 (LI 2020/205).
 - Regulation 5A(7): replaced, on 1 December 2021, by [regulation 6(2)](../2020/205-credit-contracts-and-consumer-finance-amendment-regulations-2020.md#LMS364061) of the Credit Contracts and Consumer Finance Amendment Regulations 2020 (LI 2020/205).
+
+</details>
+
+### BNPL contracts are consumer credit contracts
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 2 September 2024, by [regulation 5](../2023/221-credit-contracts-and-consumer-finance-buy-now-pay-later-amendment-regulations.md#LMS881882) of the Credit Contracts and Consumer Finance (Buy Now, Pay Later) Amendment Regulations 2023 (SL 2023/221).
+
+</details>
+
+<a id="LMS986336"></a>
+
+#### 5B BNPL contracts declared to be consumer credit contracts
+
+It is declared under [section 137A(1)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS301509) of the Act that a BNPL contract is a consumer credit contract.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5B: inserted, on 2 September 2024, by [regulation 5](../2023/221-credit-contracts-and-consumer-finance-buy-now-pay-later-amendment-regulations.md#LMS881882) of the Credit Contracts and Consumer Finance (Buy Now, Pay Later) Amendment Regulations 2023 (SL 2023/221).
 
 </details>
 
@@ -1764,6 +1801,77 @@ A consumer credit contract is exempt from the application of [section 26B(2)(a)]
 
 </details>
 
+<a id="LMS986325"></a>
+
+#### 18J Exemption from requirement for BNPL contracts to make reasonable inquiries that finance or credit will meet borrower’s requirements and objectives
+
+A lender is exempt from the application of [section 9C(3)(a)(i)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM6501318) of the Act in respect of a BNPL contract.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 18J: inserted, on 2 September 2024, by [regulation 6](../2023/221-credit-contracts-and-consumer-finance-buy-now-pay-later-amendment-regulations.md#LMS881887) of the Credit Contracts and Consumer Finance (Buy Now, Pay Later) Amendment Regulations 2023 (SL 2023/221).
+
+</details>
+
+<a id="LMS986338"></a>
+
+#### 18K Exemption for certain BNPL contracts from affordability assessment criteria
+
+(1) A lender is exempt from the application of [section 9C(3)(a)(ii)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM6501318) of the Act in respect of a BNPL contract if the lender complies with subclauses (3) and (4) and, if applicable, (5) of this regulation.
+
+(2) In this regulation, unless the context otherwise requires, **total credit limit**, in relation to a BNPL contract, is the total of the maximum unpaid balances permitted under all BNPL contracts between the borrower and the lender.
+
+(3) The exemption provided by subclause (1) applies in relation to a new borrower only if—
+
+- (a) the lender first obtains information from a credit report (as defined in the Credit Reporting Privacy Code 2020 (the **2020 Code**)) on the borrower in a manner permitted by that code, and that report includes, where available, all information set out in paragraph (e) of the definition of credit information in the 2020 Code, namely,—
+  - (i) the type of credit account of the borrower; and
+  - (ii) the amount of credit extended to the borrower; and
+  - (iii) the capacity of the borrower (for example, account holder, joint account holder, or guarantor); and
+  - (iv) the status of the account as open or closed; and
+  - (v) the date the account was opened; and
+  - (vi) if the account is closed, the date it was closed; and
+  - (vii) details of the credit provider; and
+  - (viii) the credit provider’s client reference number; and
+  - (ix) the repayment history information (as defined in the 2020 Code) in relation to the account; and
+- (b) the lender provides to the credit reporter (as defined in the 2020 Code) all the information referred to in paragraph (a).
+
+(4) The exemption provided by subclause (1) applies only if, while a BNPL contract is in force,—
+
+- (a) the lender discloses to the borrower, in a manner that is clear, concise, and likely to bring the information to the attention of a reasonable person, at the time of each purchase made by the borrower using a BNPL contract between the lender and the borrower,—
+  - (i) the dates and amount of payments required for the purchase; and
+  - (ii) details of any default fees that may be payable under the contract, including how and when those fees would become payable; and
+- (b) the lender has in place at all times a credit policy that—
+  - (i) explains how credit report information will be used by the lender when assessing whether or not to provide credit to a borrower; and
+  - (ii) is complied with by the lender; and
+  - (iii) is available to the Commission on request.
+
+(5) If a lender proposes to increase an existing borrower’s total credit limit, the exemption provided by subclause (1) applies only if—
+
+- (a) the lender obtains information from another credit report on the consumer in a manner provided by the 2020 Code; and
+- (b) that report contains the information set out in subclause (3)(a).
+
+(6) To avoid doubt, a lender is not required to obtain a second or subsequent credit report in respect of the same borrower unless subclause (5) applies.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 18K: inserted, on 2 September 2024, by [regulation 6](../2023/221-credit-contracts-and-consumer-finance-buy-now-pay-later-amendment-regulations.md#LMS881887) of the Credit Contracts and Consumer Finance (Buy Now, Pay Later) Amendment Regulations 2023 (SL 2023/221).
+
+</details>
+
+<a id="LMS986339"></a>
+
+#### 18L Exemption for certain BNPL contracts from requirement under section 17 to give written notice of right to cancel contract under section 27
+
+(1) A lender is exempt from the requirement of [section 17](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM212757) and paragraph (s) of [Schedule 1](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213543) of the Act to give written notice of the right to cancel the contract under [section 27](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM212771) of the Act, if the contract is a BNPL contract.
+
+(2) However, the exemption applies only if the lender discloses details of its cancellation policy to the borrower.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 18L: inserted, on 2 September 2024, by [regulation 6](../2023/221-credit-contracts-and-consumer-finance-buy-now-pay-later-amendment-regulations.md#LMS881887) of the Credit Contracts and Consumer Finance (Buy Now, Pay Later) Amendment Regulations 2023 (SL 2023/221).
+
+</details>
+
 ### Other circumstances in which section 26A of Act (disclosure of transfer of rights of creditor) not to apply
 
 <details><summary>Amendment history</summary>
@@ -2406,6 +2514,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 [Credit Contracts and Consumer Finance Amendment Regulations (No 2) 2024](../2024/120-credit-contracts-and-consumer-finance-amendment-regulations-no-2-2024.md#LMS964129) (SL 2024/120)
 
 [Credit Contracts and Consumer Finance Amendment Regulations 2024](../2024/30-credit-contracts-and-consumer-finance-amendment-regulations-2024.md#LMS945564) (SL 2024/30)
+
+[Credit Contracts and Consumer Finance (Buy Now, Pay Later) Amendment Regulations 2023](../2023/221-credit-contracts-and-consumer-finance-buy-now-pay-later-amendment-regulations.md#LMS881869) (SL 2023/221)
 
 [Credit Contracts and Consumer Finance (Exemption for Emergency Relief) Amendment Regulations (No 2) 2023](../2023/9-credit-contracts-and-consumer-finance-exemption-for-emergency-relief-amendment.md#LMS817417) (SL 2023/9)
 
