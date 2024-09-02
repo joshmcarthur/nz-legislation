@@ -9,7 +9,7 @@ assent: "2024-09-02"
 
 # Firearms Prohibition Orders Legislation Amendment Act 2024
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/34-firearms-prohibition-orders-legislation-amendment-act-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2024/34-firearms-prohibition-orders-legislation-amendment-act-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2024/34-firearms-prohibition-orders-legislation-amendment-act-2024.md) · [Official version](https://www.legislation.govt.nz/act/public/2024/34/en/2024-09-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/34-firearms-prohibition-orders-legislation-amendment-act-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2024/34-firearms-prohibition-orders-legislation-amendment-act-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2024/34-firearms-prohibition-orders-legislation-amendment-act-2024.md) · [Official version](https://www.legislation.govt.nz/act/public/2024/34/en/2024-09-02B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 2 September 2024
 
@@ -49,9 +49,15 @@ This Part amends the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislat
 
 In [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), insert in their appropriate alphabetical order:
 
-> **gang** has the meaning given to it by section 4 of the Gangs Legislation Amendment Act 2024
+> **gang** has the meaning given to it by section 4 of the Gangs Act 2024
 >
 > **organised criminal group** has the meaning given to it by section 98A of the Crimes Act 1961
+
+<details><summary>Amendment history</summary>
+
+- Section 4: editorial change made by the PCO, on 1 November 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(iii)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="LMS939503"></a>
 
