@@ -9,9 +9,9 @@ assent: "2021-10-04"
 
 # Water Services Act 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/36-water-services-act-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2021/36-water-services-act-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2021/36-water-services-act-2021.md) · [Official version](https://www.legislation.govt.nz/act/public/2021/36/en/2024-02-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/36-water-services-act-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2021/36-water-services-act-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2021/36-water-services-act-2021.md) · [Official version](https://www.legislation.govt.nz/act/public/2021/36/en/2024-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 February 2024
+**Version as at:** 3 September 2024
 
 **Assent:** 4 October 2021
 
@@ -3034,6 +3034,10 @@ An enforceable undertaking takes effect and becomes enforceable when the chief e
   - (ii) to classes of wastewater network and their operators; but
 - (b) must not apply to an individual wastewater network or wastewater network operator.
 
+(3A) When making wastewater environmental performance standards under this section, Taumata Arowai must not have regard to the hierarchy of obligations in clause 1.3(5) of the National Policy Statement for Freshwater Management.
+
+(3B) Subsection (3A) applies despite any other provision of this Act.
+
 (4) Wastewater environmental performance standards made under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 **Example**
@@ -3047,6 +3051,42 @@ An enforceable undertaking takes effect and becomes enforceable when the chief e
 | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 138(3A): inserted, on 3 September 2024, by [section 115](../2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS970550) of the Local Government (Water Services Preliminary Arrangements) Act 2024 (2024 No 31).
+- Section 138(3B): inserted, on 3 September 2024, by [section 115](../2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS970550) of the Local Government (Water Services Preliminary Arrangements) Act 2024 (2024 No 31).
+
+</details>
+
+<a id="LMS986815"></a>
+
+#### 138A Repeal of provisions relating to National Policy Statement for Freshwater Management
+
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, repeal [section 138(3A) and (3B)](#LMS556268) and this section.
+
+(2) The Minister may make a recommendation under subsection (1) only when the Minister for the Environment—
+
+- (a) recommends the approval of a new national policy statement under [section 52](../1991/69-resource-management-act-1991.md#DLM233367) of the Resource Management Act 1991 to replace the National Policy Statement for Freshwater Management; or
+- (b) reviews, changes, or revokes the National Policy Statement for Freshwater Management under [section 53(1)](../1991/69-resource-management-act-1991.md#DLM233369) of the Resource Management Act 1991.
+
+(3) An Order in Council made under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 138A: inserted, on 3 September 2024, by [section 116](../2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS970551) of the Local Government (Water Services Preliminary Arrangements) Act 2024 (2024 No 31).
+
+</details>
 
 <a id="LMS556269"></a>
 
@@ -5087,6 +5127,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Local Government (Water Services Preliminary Arrangements) Act 2024 (2024 No 31): [sections 115](../2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS970550), [116](../2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS970551)
 
 Water Services Acts Repeal Act 2024 (2024 No 2): [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md)
 
