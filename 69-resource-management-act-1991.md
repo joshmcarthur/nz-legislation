@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Resource Management Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2024-06-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2024-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 June 2024
+**Version as at:** 3 September 2024
 
 **Assent:** 22 July 1991
 
@@ -11134,11 +11134,14 @@ Except as provided in [section 123A](#DLM4119047) or [125](#DLM235211),—
 
 (4) This section applies subject to[section 125](#DLM235211).
 
+(5) The duration of a coastal permit to which this section applies is subject to any extension that may apply under [subpart 1A](#LMS986845) of Part 7A.
+
 <details><summary>Amendment history</summary>
 
 - Section 123A: inserted, on 1 October 2011, by [section 31](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959759) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 - Section 123A(2)(b): amended, on 19 April 2017, by [section 77(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132681) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 123A(2)(c): inserted, on 19 April 2017, by [section 77(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132681) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 123A(5): inserted, on 3 September 2024, by [section 5](../2024/32-resource-management-extended-duration-of-coastal-permits-for-marine-farms.md#LMS964991) of the Resource Management (Extended Duration of Coastal Permits for Marine Farms) Amendment Act 2024 (2024 No 32).
 
 </details>
 
@@ -15656,6 +15659,341 @@ On and from the date on which the relevant PHT requirement comes into force, no 
 <details><summary>Amendment history</summary>
 
 - Section 165ZFH: inserted, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+
+</details>
+
+<a id="LMS986845"></a>
+
+### Subpart 1A Duration of coastal permits for marine farms extended
+
+<details><summary>Amendment history</summary>
+
+- Subpart 1A: inserted, on 3 September 2024, by [section 4](../2024/32-resource-management-extended-duration-of-coastal-permits-for-marine-farms.md#LMS964989) of the Resource Management (Extended Duration of Coastal Permits for Marine Farms) Amendment Act 2024 (2024 No 32).
+
+</details>
+
+<a id="LMS986837"></a>
+
+#### 165ZFHA Interpretation
+
+In this subpart and [subpart 1B](#LMS986875), unless the context otherwise requires,—
+
+**extant coastal permit** means a coastal permit that—
+
+- (a) is for an aquaculture activity in the coastal marine area; and
+- (b) is current on the date on which this subpart comes into force; and
+- (c) expires earlier than 31 December 2050
+
+**extended permit review of conditions** or **review** means a review carried out under [subpart 1B](#LMS986875)
+
+**replacement permit** means a coastal permit that—
+
+- (a) replaces an extant coastal permit; and
+- (b) has a commencement date later than the date on which this subpart comes into force; and
+- (c) is not being exercised by the permit holder.
+
+<details><summary>Amendment history</summary>
+
+- Section 165ZFHA: inserted, on 3 September 2024, by [section 4](../2024/32-resource-management-extended-duration-of-coastal-permits-for-marine-farms.md#LMS964989) of the Resource Management (Extended Duration of Coastal Permits for Marine Farms) Amendment Act 2024 (2024 No 32).
+
+</details>
+
+<a id="LMS986838"></a>
+
+#### 165ZFHB Application of subpart
+
+This subpart applies to—
+
+- (a) extant coastal permits; and
+- (b) replacement permits; and
+- (c) coastal permits that are in force under [section 165ZH](#DLM236097) on the date when this subpart comes into force; and
+- (d) coastal permits within the meaning of [section 87(c)](#DLM233848)—
+  - (i) to which paragraph (a), (b), or (c) applies; and
+  - (ii) that are in force on the date when this subpart comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Section 165ZFHB: inserted, on 3 September 2024, by [section 4](../2024/32-resource-management-extended-duration-of-coastal-permits-for-marine-farms.md#LMS964989) of the Resource Management (Extended Duration of Coastal Permits for Marine Farms) Amendment Act 2024 (2024 No 32).
+
+</details>
+
+<a id="LMS986839"></a>
+
+#### 165ZFHC Extension of coastal permits for marine farms
+
+(1) The expiry date of the coastal permits to which this subpart applies is extended to whichever is the sooner of—
+
+- (a) the date that is 20 years after the date on which the permit would otherwise expire; and
+- (b) 31 December 2050.
+
+(2) No extension may be made under this subpart that applies beyond 31 December 2050.
+
+(3) The conditions applying to each coastal permit that is extended under this section continue to apply, unless—
+
+- (a) a change to a condition is required as a consequence of extending the duration of the coastal permit; or
+- (b) the coastal permit is subject to an appeal at the date on which this subpart comes into force, in which case the conditions are those set by the decision made on the final appeal.
+
+(4) This section does not affect the power under [subpart 1B](#LMS986875) to undertake a review of the conditions of a coastal permit that is extended under this subsection.
+
+<details><summary>Amendment history</summary>
+
+- Section 165ZFHC: inserted, on 3 September 2024, by [section 4](../2024/32-resource-management-extended-duration-of-coastal-permits-for-marine-farms.md#LMS964989) of the Resource Management (Extended Duration of Coastal Permits for Marine Farms) Amendment Act 2024 (2024 No 32).
+
+</details>
+
+<a id="LMS986840"></a>
+
+#### 165ZFHD Updating of extended coastal permits
+
+(1) If, on the day on which this subpart comes into force, the holder of an extant coastal permit has lodged an application under [section 165ZH](#DLM236097) and at the same time the duration of the extant coastal permit is extended under this subpart, the holder must, not later than 2 months after this subpart comes into force,—
+
+- (a) decide whether—
+  - (i) to continue operating under the extant coastal permit; or
+  - (ii) to continue with the application; and
+- (b) notify the relevant consent authority of that decision.
+
+(2) A consent authority—
+
+- (a) must, within 6 months of this subpart coming into force, update each extant coastal permit to record the expiry date of each, as extended under this subpart; but
+- (b) may, for a period of 2 months after this subpart comes into force, suspend processing applications made under [section 165ZH](#DLM236097) while holders of extant coastal permits make, and give notice of, the decision required under subsection (1).
+
+(3) A permit holder who decides to continue operating under an extant coastal permit as extended under this subpart must withdraw the application lodged under [section 165ZH](#DLM236097) within 2 months of this subpart coming into force.
+
+(4) However, if a permit holder decides to continue with the application lodged under [section 165ZH](#DLM236097), a coastal permit granted under that application does not qualify for the 20-year extension to the expiry date provided for under this subpart.
+
+<details><summary>Amendment history</summary>
+
+- Section 165ZFHD: inserted, on 3 September 2024, by [section 4](../2024/32-resource-management-extended-duration-of-coastal-permits-for-marine-farms.md#LMS964989) of the Resource Management (Extended Duration of Coastal Permits for Marine Farms) Amendment Act 2024 (2024 No 32).
+
+</details>
+
+<a id="LMS986841"></a>
+
+#### 165ZFHE Consent holder must confirm which coastal permit is operational
+
+(1) This section applies to a consent holder who—
+
+- (a) is operating under an extant coastal permit when this subpart comes into force; but
+- (b) already holds a coastal permit to replace the extant coastal permit referred to in paragraph (a).
+
+(2) Not later than 2 months after this subpart comes into force, a permit holder must confirm with the relevant consent authority whether the holder will operate under—
+
+- (a) the extant coastal permit; or
+- (b) a replacement permit.
+
+<details><summary>Amendment history</summary>
+
+- Section 165ZFHE: inserted, on 3 September 2024, by [section 4](../2024/32-resource-management-extended-duration-of-coastal-permits-for-marine-farms.md#LMS964989) of the Resource Management (Extended Duration of Coastal Permits for Marine Farms) Amendment Act 2024 (2024 No 32).
+
+</details>
+
+<a id="LMS986842"></a>
+
+#### 165ZFHF Decision to operate under extant coastal permit
+
+(1) If a permit holder decides to operate under an extant coastal permit (*see* [section 165ZFHE(2)](#LMS986841)), the holder must surrender the replacement permit referred to in [section 165ZFHE(1)(b)](#LMS986841).
+
+(2) The surrender under subsection (1) takes effect when the permit holder receives a written acknowledgement from the consent authority that it has received notice that the replacement permit is surrendered.
+
+<details><summary>Amendment history</summary>
+
+- Section 165ZFHF: inserted, on 3 September 2024, by [section 4](../2024/32-resource-management-extended-duration-of-coastal-permits-for-marine-farms.md#LMS964989) of the Resource Management (Extended Duration of Coastal Permits for Marine Farms) Amendment Act 2024 (2024 No 32).
+
+</details>
+
+<a id="LMS986843"></a>
+
+#### 165ZFHG Decision to operate under replacement permit
+
+(1) This section applies if the holder of an extant coastal permit decides to operate under a replacement permit (*see* [section 165ZFHE(2)](#LMS986841)).
+
+(2) A permit holder is entitled to operate under the extant coastal permit until the replacement permit commences in accordance with the terms of the replacement permit.
+
+(3) A permit holder who surrenders an extant coastal permit and uses a replacement permit under [section 165ZFHE(2)(b)](#LMS986841) remains liable under this Act for—
+
+- (a) any breach of the conditions of the extant coastal permit occurring before that permit is surrendered; and
+- (b) completing any work to give effect to that permit, unless the consent authority directs otherwise when it acknowledges the surrender.
+
+<details><summary>Amendment history</summary>
+
+- Section 165ZFHG: inserted, on 3 September 2024, by [section 4](../2024/32-resource-management-extended-duration-of-coastal-permits-for-marine-farms.md#LMS964989) of the Resource Management (Extended Duration of Coastal Permits for Marine Farms) Amendment Act 2024 (2024 No 32).
+
+</details>
+
+<a id="LMS986844"></a>
+
+#### 165ZFHH Application of extension where coastal permit under appeal
+
+(1) The extension of a coastal permit described in [section 165ZFHC(1)](#LMS986839) applies to a coastal permit that—
+
+- (a) was granted or declined before the date on which this subpart comes into force; and
+- (b) is the subject of an appeal that results in the granting of a coastal permit.
+
+(2) The extension does not apply—
+
+- (a) until all rights of appeal are exhausted; or
+- (b) if, on appeal, the application for a coastal permit is declined or withdrawn.
+
+<details><summary>Amendment history</summary>
+
+- Section 165ZFHH: inserted, on 3 September 2024, by [section 4](../2024/32-resource-management-extended-duration-of-coastal-permits-for-marine-farms.md#LMS964989) of the Resource Management (Extended Duration of Coastal Permits for Marine Farms) Amendment Act 2024 (2024 No 32).
+
+</details>
+
+<a id="LMS986875"></a>
+
+### Subpart 1B Review of conditions applying to extended coastal permits
+
+<details><summary>Amendment history</summary>
+
+- Subpart 1B: inserted, on 3 September 2024, by [section 4](../2024/32-resource-management-extended-duration-of-coastal-permits-for-marine-farms.md#LMS964989) of the Resource Management (Extended Duration of Coastal Permits for Marine Farms) Amendment Act 2024 (2024 No 32).
+
+</details>
+
+<a id="LMS986867"></a>
+
+#### 165ZFHI Power to undertake review
+
+(1) A consent authority may review the conditions of any coastal permit that is extended under [subpart 1A](#LMS986845).
+
+(2) This subpart is in addition to, and does not affect the application of,—
+
+- (a) [sections 127 to 129](#DLM235220), which provide for—
+  - (i) a consent authority to review the conditions of a coastal permit; and
+  - (ii) the holder of a coastal permit to apply to change or cancel any condition of a coastal permit; or
+- (b) [section 133](#DLM235257), which preserves the power of the Environment Court under [Part 12](#DLM238504) to change or cancel a coastal permit by an enforcement order.
+
+(3) A review undertaken under this subpart—
+
+- (a) must commence not later than 2 years after this subpart comes into force; and
+- (b) must not be undertaken more than once in relation to any coastal permit; and
+- (c) must not amend the duration of a coastal permit extended under [section 165ZFHC(1)](#LMS986839), or change the species or consented area to which the coastal permit relates.
+
+(4) Despite [section 36](#DLM233023), a consent authority must bear its own costs of a review undertaken under this subpart, other than any costs arising from a request by the Director-General under [section 165ZFHK(3)](#LMS986870) for information not held by the consent authority in its normal course of business.
+
+<details><summary>Amendment history</summary>
+
+- Section 165ZFHI: inserted, on 3 September 2024, by [section 4](../2024/32-resource-management-extended-duration-of-coastal-permits-for-marine-farms.md#LMS964989) of the Resource Management (Extended Duration of Coastal Permits for Marine Farms) Amendment Act 2024 (2024 No 32).
+
+</details>
+
+<a id="LMS986868"></a>
+
+#### 165ZFHJ Purpose of review
+
+The purpose of undertaking a review is to better promote the sustainable management of the natural and physical resources associated with the marine farm, as long as the review is undertaken in a way that—
+
+- (a) is consistent with [Part 2](#DLM231904); and
+- (b) does not prevent the permit holder from carrying out the aquaculture activity to which the coastal permit relates.
+
+<details><summary>Amendment history</summary>
+
+- Section 165ZFHJ: inserted, on 3 September 2024, by [section 4](../2024/32-resource-management-extended-duration-of-coastal-permits-for-marine-farms.md#LMS964989) of the Resource Management (Extended Duration of Coastal Permits for Marine Farms) Amendment Act 2024 (2024 No 32).
+
+</details>
+
+<a id="LMS986870"></a>
+
+#### 165ZFHK Concurrence of Director-General required for review to proceed
+
+(1) Before a consent authority may undertake a review under this subpart, it must provide a proposal to the Director-General of the Ministry for Primary Industries (the **Director-General**) that sets out how the consent authority considers the proposed review meets the purpose of a review under this subpart.
+
+(2) Not later than 20 working days after receiving a proposal, the Director-General must—
+
+- (a) decide whether to concur with the consent authority that the proposal is consistent with the purpose of the review; and
+- (b) notify the relevant consent authority in writing of that decision.
+
+(3) For the purpose of making that decision, the Director-General may request the relevant consent authority and permit holders to provide information in writing to the Director-General not later than 20 working days after the request is received.
+
+(4) The information requested—
+
+- (a) must be provided as requested, in the case of a request to the consent authority; and
+- (b) may be provided in the case of a request to a permit holder.
+
+(5) The time that the Director-General may need to obtain information from the relevant consent authority and permit holders is in addition to the 20 working days specified in subsection (2).
+
+(6) If the information is not received in full within the time specified in subsection (3), the Director-General may decide whether to concur with the review proposal under subsection (2)(a), taking into account the information received within that time.
+
+<details><summary>Amendment history</summary>
+
+- Section 165ZFHK: inserted, on 3 September 2024, by [section 4](../2024/32-resource-management-extended-duration-of-coastal-permits-for-marine-farms.md#LMS964989) of the Resource Management (Extended Duration of Coastal Permits for Marine Farms) Amendment Act 2024 (2024 No 32).
+
+</details>
+
+<a id="LMS986871"></a>
+
+#### 165ZFHL Process applying to review
+
+(1) Not later than 20 working days after a consent authority has received written notice of the Director-General’s concurrence with the proposed review, the consent authority may initiate a review of the conditions of an extended coastal permit by notifying that intention to—
+
+- (a) any of the following groups or persons if the extended coastal permit applies in their rohe:
+  - (i) iwi authorities:
+  - (ii) post-settlement governance entities:
+  - (iii) Ngā Hapū o Ngāti Porou as defined in [section 10](../2019/19-nga-rohe-moana-o-nga-hapu-o-ngati-porou-act-2019.md#LMS16771) of Ngā Rohe Moana o Ngā Hapū o Ngāti Porou Act 2019:
+  - (iv) iwi and hapū that are party to a Mana Whakahono ā Rohe under this Act:
+  - (v) customary marine title groups (within the meaning of the [Marine and Coastal Area (Takutai Moana) Act 2011](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213102)) that—
+    - (A) hold customary marine title in an area under that Act; or
+    - (B) have applied under that Act for customary marine title but whose application has not yet been determined; and
+- (b) the permit holder.
+
+(2) Groups or persons notified under subsection (1) may make submissions on the proposed review to the relevant consent authority—
+
+- (a) within 20 working days after limited notification was given under subsection (1); and
+- (b) in accordance with [section 96(5) to (7)](#DLM234329).
+
+(3) A consent authority undertaking a review under this subpart must not hold a hearing as part of that review and nothing in [sections 99 to 103B](#DLM234338) applies to a review under this subpart.
+
+<details><summary>Amendment history</summary>
+
+- Section 165ZFHL: inserted, on 3 September 2024, by [section 4](../2024/32-resource-management-extended-duration-of-coastal-permits-for-marine-farms.md#LMS964989) of the Resource Management (Extended Duration of Coastal Permits for Marine Farms) Amendment Act 2024 (2024 No 32).
+
+</details>
+
+<a id="LMS986872"></a>
+
+#### 165ZFHM Decision on review
+
+(1) A consent authority that undertakes a review under this subpart must, not later than 2 years after initiating the review, decide whether to add to, amend, or make no change to, any condition of the coastal permit under review.
+
+(2) In making that decision, the consent authority must—
+
+- (a) apply [section 131](#DLM235252), as far as it is relevant to a review under this subpart (and with any necessary modifications); and
+- (b) consider any submissions received under [section 165ZFHL(2)](#LMS986871).
+
+(3) The consent authority must, as soon as is reasonably practicable, give written notice of the outcome of the review to the persons notified if they made a submission (*see* [section 165ZFHL(1) and (2)](#LMS986871)).
+
+<details><summary>Amendment history</summary>
+
+- Section 165ZFHM: inserted, on 3 September 2024, by [section 4](../2024/32-resource-management-extended-duration-of-coastal-permits-for-marine-farms.md#LMS964989) of the Resource Management (Extended Duration of Coastal Permits for Marine Farms) Amendment Act 2024 (2024 No 32).
+
+</details>
+
+<a id="LMS986873"></a>
+
+#### 165ZFHN Right of appeal
+
+(1) The following persons may appeal to the Environment Court against the whole or part of any decision made by the consent authority in the review of conditions under this subpart:
+
+- (a) the permit holder; and
+- (b) any person or group who was notified under [section 165ZFHL(1)](#LMS986871) and who made a submission under [section 165ZFHL(2)](#LMS986871).
+
+(2) [Section 121](#DLM234897) applies to an appeal under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 165ZFHN: inserted, on 3 September 2024, by [section 4](../2024/32-resource-management-extended-duration-of-coastal-permits-for-marine-farms.md#LMS964989) of the Resource Management (Extended Duration of Coastal Permits for Marine Farms) Amendment Act 2024 (2024 No 32).
+
+</details>
+
+<a id="LMS986874"></a>
+
+#### 165ZFHO Final right of appeal
+
+There is a final right of appeal on a question of law to the High Court, subject to [sections 299 to 304](#DLM238272).
+
+<details><summary>Amendment history</summary>
+
+- Section 165ZFHO: inserted, on 3 September 2024, by [section 4](../2024/32-resource-management-extended-duration-of-coastal-permits-for-marine-farms.md#LMS964989) of the Resource Management (Extended Duration of Coastal Permits for Marine Farms) Amendment Act 2024 (2024 No 32).
 
 </details>
 
@@ -34162,6 +34500,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Resource Management (Extended Duration of Coastal Permits for Marine Farms) Amendment Act 2024](../2024/32-resource-management-extended-duration-of-coastal-permits-for-marine-farms.md#LMS964950) (2024 No 32)
 
 Whakatōhea Claims Settlement Act 2024 (2024 No 15): [section 42](../2024/15-whakatohea-claims-settlement-act-2024.md#LMS379443)
 
