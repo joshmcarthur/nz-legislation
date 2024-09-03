@@ -9,9 +9,9 @@ assent: "2011-10-17"
 
 # Criminal Procedure Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/81-criminal-procedure-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/81/en/2023-11-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/81-criminal-procedure-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/81/en/2024-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 November 2023
+**Version as at:** 3 September 2024
 
 **Assent:** 17 October 2011
 
@@ -4395,6 +4395,24 @@ For the purposes of this subpart, **publication** means publication in the conte
 
 1985 No 120 [s 138(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
 
+<a id="LMS986918"></a>
+
+#### 198A Hearing may be conducted by audiovisual link or audio link
+
+(1) Nothing in [sections 196 to 198](#DLM3360338) limits or affects the ability of a court to conduct a hearing wholly or partly by audiovisual link (**AVL**) or audio link (**AL**) and to require some or all members of the media or the public who wish to observe the hearing to attend by AVL or AL.
+
+(2) For the purposes of subsection (1),—
+
+**audio link** or **AL**, in relation to a proceeding, means facilities that enable audio communication between, or to be received by, participants when some or all of them are not physically present at the place of hearing for all or part of the proceeding
+
+**audiovisual link** or **AVL**, in relation to a proceeding, means facilities that enable both audio and visual communication between, or to be received by, participants when some or all of them are not physically present at the place of hearing for all or part of the proceeding.
+
+<details><summary>Amendment history</summary>
+
+- Section 198A: inserted, on 3 September 2024, by [section 10](../2024/33-courts-remote-participation-amendment-act-2024.md#LMS942227) of the Courts (Remote Participation) Amendment Act 2024 (2024 No 33).
+
+</details>
+
 <a id="DLM3360343"></a>
 
 #### 199 Court must be cleared when complainant gives evidence in cases of sexual nature
@@ -8644,19 +8662,13 @@ In this Part, unless the context otherwise requires,—
 
 #### 1 Hearing may be conducted by audiovisual link or audio link
 
-(1) Nothing in [sections 196 to 198](#DLM3360338) limits or affects the ability of a court to conduct a hearing wholly or partly by audiovisual link (**AVL**) or audio link (**AL**) and to require some or all members of the media or the public who wish to observe the hearing to attend by AVL or AL.
-
-(2) For the purposes of subclause (1),—
-
-**audio link** or **AL**, in relation to a proceeding, means facilities that enable audio communication between, or to be received by, participants when some or all of them are not physically present at the place of hearing for all or part of the proceeding
-
-**audiovisual link** or **AVL**, in relation to a proceeding, means facilities that enable both audio and visual communication between, or to be received by, participants when some or all of them are not physically present at the place of hearing for all or part of the proceeding.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1AB clause 1: inserted, on 21 April 2022, by [section 3](../2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
+- Schedule 1AB clause 1: repealed, on 3 September 2024, by [section 11](../2024/33-courts-remote-participation-amendment-act-2024.md#LMS942228) of the Courts (Remote Participation) Amendment Act 2024 (2024 No 33).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS690913"></a>
 
@@ -18093,7 +18105,9 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Security Information in Proceedings (Repeals and Amendments) Act 2022 (2023 No 22): [sections 13–31](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371563)
+Courts (Remote Participation) Amendment Act 2024 (2024 No 33): [Part 2](../2024/33-courts-remote-participation-amendment-act-2024.md#LMS942229)
+
+Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72): [sections 13–31](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782057)
 
 Three Strikes Legislation Repeal Act 2022 (2022 No 40): [section 14](../2022/40-three-strikes-legislation-repeal-act-2022.md#LMS560010)
 
