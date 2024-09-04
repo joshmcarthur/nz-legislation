@@ -10,9 +10,9 @@ gazetted: "2010-08-12"
 
 # Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/241/en/2023-09-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/241/en/2024-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 September 2023
+**Version as at:** 4 September 2024
 
 Anand Satyanand, Governor-General
 
@@ -2309,6 +2309,7 @@ A citizen of any of the following countries:
 - (e) Costa Rica:
 - (f) Ecuador:
 - (g) Federated States of Micronesia:
+- (ga) Fiji:
 - (h) Indonesia:
 - (i) Kiribati:
 - (j) Nauru:
@@ -2327,6 +2328,12 @@ A citizen of any of the following countries:
 - (w) Vanuatu:
 - (x) Venezuela:
 - (y) a country specified in item 8(1) to (54) of [Schedule 2](#DLM3148162).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 item 12(ga): inserted, on 4 September 2024, by [regulation 4](../2024/146-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2024.md#LMS978634) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2024 (SL 2024/146).
+
+</details>
 
 <a id="DLM3148160"></a>
 
@@ -2931,6 +2938,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2024](../2024/146-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2024.md#LMS978628) (SL 2024/146)
 
 [Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 2) 2023](../2023/191-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#LMS873609) (SL 2023/191)
 
