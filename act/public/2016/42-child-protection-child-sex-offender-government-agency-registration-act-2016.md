@@ -9,9 +9,9 @@ assent: "2016-09-14"
 
 # Child Protection (Child Sex Offender Government Agency Registration) Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/42-child-protection-child-sex-offender-government-agency-registration-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/42-child-protection-child-sex-offender-government-agency-registration-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/42-child-protection-child-sex-offender-government-agency-registration-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/42/en/2023-06-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/42-child-protection-child-sex-offender-government-agency-registration-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/42-child-protection-child-sex-offender-government-agency-registration-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/42-child-protection-child-sex-offender-government-agency-registration-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/42/en/2024-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 June 2023
+**Version as at:** 4 September 2024
 
 **Assent:** 14 September 2016
 
@@ -438,7 +438,7 @@ Child Sex Offenders Registration Act 2006 s 16(1)–(4) (SA)
 
 #### 21 Travel plans to be reported
 
-(1) Subsection (2) applies if a registrable offender intends to travel away from his or her registered residential address, within New Zealand, for more than 48 hours.
+(1) Subsection (2) applies if a registrable offender intends to travel away from his or her registered residential address (*see* subsection (6)), within New Zealand, for more than 48 hours.
 
 (2) At least 48 hours before travelling, the registrable offender must report the intended travel to the Commissioner and must provide the following details:
 
@@ -451,18 +451,52 @@ Child Sex Offenders Registration Act 2006 s 16(1)–(4) (SA)
 
 (4) At least 48 hours before travelling, the registrable offender must report the intended travel to the Commissioner and must provide the following details:
 
+**Date offender intends to travel out of New Zealand**
+
 - (a) the date on which the offender intends to travel out of New Zealand:
-- (b) if the offender intends to return to New Zealand, the date on which the offender intends to return:
-- (c) if the offender does not intend to return to New Zealand, a statement of that intention.
+
+**Offender intends to return to New Zealand**
+
+- (b) if the offender intends to return to New Zealand,—
+  - (i) the date on which the offender intends to return; and
+  - (ii) the name of each country that the offender intends to travel to, and remain in for more than 48 hours; and
+  - (iii) for each of those countries, the specified details (*see* subsection (6)):
+
+**Offender does not intend to return to New Zealand**
+
+- (c) if the offender does not intend to return to New Zealand,—
+  - (i) a statement of that intention; and
+  - (ii) the name of the country that the offender intends to generally reside in after leaving New Zealand.
 
 (5) If exceptional circumstances arise making it impracticable for a registrable offender to whom subsection (2) or (4) applies to make the report 48 hours before he or she travels, it is sufficient compliance with subsection (2) or (4) if the offender reports the required information to the Commissioner—
 
 - (a) as soon as practicable in the circumstances; and
 - (b) before travelling.
 
-(6) For the purposes of subsection (1), in relation to a registrable offender, **travel away from his or her registered residential address** includes travel between registered residential addresses.
+(6) In this section,—
+
+**specified details**, for the purposes of subsection (4)(b)(iii), in relation to a registrable offender, means—
+
+- (a) each address at which the registrable offender intends to stay; and
+- (b) the date on which the offender intends to arrive in the country; and
+- (c) the date on which the offender intends to travel out of the country
+
+**travel away from his or her registered residential address**, for the purposes of subsection (1), in relation to a registrable offender, includes travel between registered residential addresses.
 
 Child Sex Offenders Registration Act 2006 s 17 (SA)
+
+<details><summary>Amendment history</summary>
+
+- Section 21(1): amended, on 4 September 2024, by [section 4(1)](../2024/18-child-protection-child-sex-offender-government-agency-registration-overseas.md#LMS577441) of the Child Protection (Child Sex Offender Government Agency Registration) (Overseas Travel Reporting) Amendment Act 2024 (2024 No 18).
+- Section 21(4)(a) heading: inserted, on 4 September 2024, by [section 4(2)](../2024/18-child-protection-child-sex-offender-government-agency-registration-overseas.md#LMS577441) of the Child Protection (Child Sex Offender Government Agency Registration) (Overseas Travel Reporting) Amendment Act 2024 (2024 No 18).
+- Section 21(4)(a): replaced, on 4 September 2024, by [section 4(2)](../2024/18-child-protection-child-sex-offender-government-agency-registration-overseas.md#LMS577441) of the Child Protection (Child Sex Offender Government Agency Registration) (Overseas Travel Reporting) Amendment Act 2024 (2024 No 18).
+- Section 21(4)(b) heading: inserted, on 4 September 2024, by [section 4(2)](../2024/18-child-protection-child-sex-offender-government-agency-registration-overseas.md#LMS577441) of the Child Protection (Child Sex Offender Government Agency Registration) (Overseas Travel Reporting) Amendment Act 2024 (2024 No 18).
+- Section 21(4)(b): replaced, on 4 September 2024, by [section 4(2)](../2024/18-child-protection-child-sex-offender-government-agency-registration-overseas.md#LMS577441) of the Child Protection (Child Sex Offender Government Agency Registration) (Overseas Travel Reporting) Amendment Act 2024 (2024 No 18).
+- Section 21(4)(c) heading: inserted, on 4 September 2024, by [section 4(2)](../2024/18-child-protection-child-sex-offender-government-agency-registration-overseas.md#LMS577441) of the Child Protection (Child Sex Offender Government Agency Registration) (Overseas Travel Reporting) Amendment Act 2024 (2024 No 18).
+- Section 21(4)(c): replaced, on 4 September 2024, by [section 4(2)](../2024/18-child-protection-child-sex-offender-government-agency-registration-overseas.md#LMS577441) of the Child Protection (Child Sex Offender Government Agency Registration) (Overseas Travel Reporting) Amendment Act 2024 (2024 No 18).
+- Section 21(6): replaced, on 4 September 2024, by [section 4(3)](../2024/18-child-protection-child-sex-offender-government-agency-registration-overseas.md#LMS577441) of the Child Protection (Child Sex Offender Government Agency Registration) (Overseas Travel Reporting) Amendment Act 2024 (2024 No 18).
+
+</details>
 
 <a id="DLM6464000"></a>
 
@@ -743,7 +777,7 @@ Child Protection (Offenders Registration) Act 2000 s 14A(1) (NSW); Sex Offenders
 - (a) he or she is in custody for more than 7 days; or
 - (b) he or she is outside New Zealand, unless he or she is a person to whom [section 33](#DLM6464014) applies or the obligation is under [section 22](#DLM6464000); or
 - (c) the Commissioner has suspended the offender’s reporting obligations under subsection (2); or
-- (d) the offender’s reporting period has ceased to run under section 348A of the Criminal Procedure Act 2011; or
+- (d) the offender’s reporting period has ceased to run under [section 348A](../2011/81-criminal-procedure-act-2011.md#DLM6985108) of the Criminal Procedure Act 2011; or
 - (e) a court order suspending the offender’s reporting obligations under [section 38(4)](#DLM6775607) is in force.
 
 (2) The Commissioner may, on his or her own initiative or on the application of the offender, suspend the reporting obligations of a registrable offender if the Commissioner is satisfied, on reasonable grounds,—
@@ -874,7 +908,9 @@ Child Protection (Offenders Registration) Act 2000 s 19A (NSW)
 
 #### 43 Information sharing between government agencies in interest of public safety
 
-(1) A specified agency may disclose personal information in the register to another specified agency for any of the following purposes:
+(1) A specified agency may disclose personal information about a registrable offender or a corresponding registrable offender (whether or not that information is in the register) to another specified agency for 1 or more of the purposes listed in subsection (1A).
+
+(1A) The purposes are the following:
 
 - (a) monitoring the whereabouts of the offender:
 - (b) verifying personal information reported by the offender:
@@ -900,6 +936,8 @@ Child Protection (Offenders Registration) Act 2000 s 19A (NSW)
 
 <details><summary>Amendment history</summary>
 
+- Section 43(1): replaced, on 4 September 2024, by [section 5](../2024/18-child-protection-child-sex-offender-government-agency-registration-overseas.md#LMS936446) of the Child Protection (Child Sex Offender Government Agency Registration) (Overseas Travel Reporting) Amendment Act 2024 (2024 No 18).
+- Section 43(1A): inserted, on 4 September 2024, by [section 5](../2024/18-child-protection-child-sex-offender-government-agency-registration-overseas.md#LMS936446) of the Child Protection (Child Sex Offender Government Agency Registration) (Overseas Travel Reporting) Amendment Act 2024 (2024 No 18).
 - Section 43(2)(d): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 43(2)(g): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 43(3)(a): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
@@ -1242,11 +1280,11 @@ After [section 348](../2011/81-criminal-procedure-act-2011.md#DLM3360553), inser
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 Part 1 clause 1(1) heading: inserted, on 23 March 2021, by [section 5(2)](../2021/5-child-protection-child-sex-offender-government-agency-registration-amendment.md#LMS464321) of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2021 (2021 No 5).
-- Schedule 1 Part 1 clause 1: replaced (with effect on 14 October 2016), on 8 March 2017, by [section 7](../2017/6-child-protection-child-sex-offender-government-agency-registration-amendment.md#DLM7146422) of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2017 (2017 No 6).
-- Schedule 1 Part 1 clause 1(2) heading: inserted, on 23 March 2021, by [section 5(3)](../2021/5-child-protection-child-sex-offender-government-agency-registration-amendment.md#LMS464321) of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2021 (2021 No 5).
-- Schedule 1 Part 1 clause 1(3) heading: inserted, on 23 March 2021, by [section 5(4)](../2021/5-child-protection-child-sex-offender-government-agency-registration-amendment.md#LMS464321) of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2021 (2021 No 5).
-- Schedule 1 Part 1 clause 1(4) heading: inserted, on 23 March 2021, by [section 5(5)](../2021/5-child-protection-child-sex-offender-government-agency-registration-amendment.md#LMS464321) of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2021 (2021 No 5).
+- Schedule 1 clause 1(1) heading: inserted, on 23 March 2021, by [section 5(2)](../2021/5-child-protection-child-sex-offender-government-agency-registration-amendment.md#LMS464321) of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2021 (2021 No 5).
+- Schedule 1 clause 1: replaced (with effect on 14 October 2016), on 8 March 2017, by [section 7](../2017/6-child-protection-child-sex-offender-government-agency-registration-amendment.md#DLM7146422) of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2017 (2017 No 6).
+- Schedule 1 clause 1(2) heading: inserted, on 23 March 2021, by [section 5(3)](../2021/5-child-protection-child-sex-offender-government-agency-registration-amendment.md#LMS464321) of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2021 (2021 No 5).
+- Schedule 1 clause 1(3) heading: inserted, on 23 March 2021, by [section 5(4)](../2021/5-child-protection-child-sex-offender-government-agency-registration-amendment.md#LMS464321) of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2021 (2021 No 5).
+- Schedule 1 clause 1(4) heading: inserted, on 23 March 2021, by [section 5(5)](../2021/5-child-protection-child-sex-offender-government-agency-registration-amendment.md#LMS464321) of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2021 (2021 No 5).
 
 </details>
 
@@ -1279,7 +1317,7 @@ After [section 348](../2011/81-criminal-procedure-act-2011.md#DLM3360553), inser
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 Part 1 clause 2: inserted (with effect on 14 October 2016), on 8 March 2017, by [section 7](../2017/6-child-protection-child-sex-offender-government-agency-registration-amendment.md#DLM7146422) of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2017 (2017 No 6).
+- Schedule 1 clause 2: inserted (with effect on 14 October 2016), on 8 March 2017, by [section 7](../2017/6-child-protection-child-sex-offender-government-agency-registration-amendment.md#DLM7146422) of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2017 (2017 No 6).
 
 </details>
 
@@ -1298,7 +1336,7 @@ After [section 348](../2011/81-criminal-procedure-act-2011.md#DLM3360553), inser
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 Part 1 clause 3: inserted (with effect on 14 October 2016), on 8 March 2017, by [section 7](../2017/6-child-protection-child-sex-offender-government-agency-registration-amendment.md#DLM7146422) of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2017 (2017 No 6).
+- Schedule 1 clause 3: inserted (with effect on 14 October 2016), on 8 March 2017, by [section 7](../2017/6-child-protection-child-sex-offender-government-agency-registration-amendment.md#DLM7146422) of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2017 (2017 No 6).
 
 </details>
 
@@ -1316,7 +1354,7 @@ After [section 348](../2011/81-criminal-procedure-act-2011.md#DLM3360553), inser
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 Part 1 clause 4: inserted (with effect on 14 October 2016), on 8 March 2017, by [section 7](../2017/6-child-protection-child-sex-offender-government-agency-registration-amendment.md#DLM7146422) of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2017 (2017 No 6).
+- Schedule 1 clause 4: inserted (with effect on 14 October 2016), on 8 March 2017, by [section 7](../2017/6-child-protection-child-sex-offender-government-agency-registration-amendment.md#DLM7146422) of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2017 (2017 No 6).
 
 </details>
 
@@ -1363,7 +1401,7 @@ After [section 348](../2011/81-criminal-procedure-act-2011.md#DLM3360553), inser
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 Part 1 clause 5: inserted, on 23 March 2021, by [section 5(7)](../2021/5-child-protection-child-sex-offender-government-agency-registration-amendment.md#LMS464321) of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2021 (2021 No 5).
+- Schedule 1 clause 5: inserted, on 23 March 2021, by [section 5(7)](../2021/5-child-protection-child-sex-offender-government-agency-registration-amendment.md#LMS464321) of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2021 (2021 No 5).
 
 </details>
 
@@ -1389,7 +1427,7 @@ This clause makes valid, from when it occurred, a registration—
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 Part 1 clause 6: inserted, on 23 March 2021, by [section 5(7)](../2021/5-child-protection-child-sex-offender-government-agency-registration-amendment.md#LMS464321) of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2021 (2021 No 5).
+- Schedule 1 clause 6: inserted, on 23 March 2021, by [section 5(7)](../2021/5-child-protection-child-sex-offender-government-agency-registration-amendment.md#LMS464321) of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2021 (2021 No 5).
 
 </details>
 
@@ -1407,7 +1445,7 @@ This clause makes valid, from when it was made, a registration order—
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 Part 1 clause 7: inserted, on 23 March 2021, by [section 5(7)](../2021/5-child-protection-child-sex-offender-government-agency-registration-amendment.md#LMS464321) of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2021 (2021 No 5).
+- Schedule 1 clause 7: inserted, on 23 March 2021, by [section 5(7)](../2021/5-child-protection-child-sex-offender-government-agency-registration-amendment.md#LMS464321) of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2021 (2021 No 5).
 
 </details>
 
@@ -1431,7 +1469,7 @@ This clause makes valid, from when it was made, a registration order—
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 Part 1 clause 8: inserted, on 23 March 2021, by [section 5(7)](../2021/5-child-protection-child-sex-offender-government-agency-registration-amendment.md#LMS464321) of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2021 (2021 No 5).
+- Schedule 1 clause 8: inserted, on 23 March 2021, by [section 5(7)](../2021/5-child-protection-child-sex-offender-government-agency-registration-amendment.md#LMS464321) of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2021 (2021 No 5).
 
 </details>
 
@@ -1445,7 +1483,7 @@ This clause makes valid, from when it was made, a registration order—
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 Part 1 clause 9: inserted, on 23 March 2021, by [section 5(7)](../2021/5-child-protection-child-sex-offender-government-agency-registration-amendment.md#LMS464321) of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2021 (2021 No 5).
+- Schedule 1 clause 9: inserted, on 23 March 2021, by [section 5(7)](../2021/5-child-protection-child-sex-offender-government-agency-registration-amendment.md#LMS464321) of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2021 (2021 No 5).
 
 </details>
 
@@ -1462,7 +1500,7 @@ This clause makes valid, from when it was made, a registration order—
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 Part 1 clause 10: inserted, on 23 March 2021, by [section 5(7)](../2021/5-child-protection-child-sex-offender-government-agency-registration-amendment.md#LMS464321) of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2021 (2021 No 5).
+- Schedule 1 clause 10: inserted, on 23 March 2021, by [section 5(7)](../2021/5-child-protection-child-sex-offender-government-agency-registration-amendment.md#LMS464321) of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2021 (2021 No 5).
 
 </details>
 
@@ -1477,7 +1515,7 @@ This clause makes valid, from when it was made, a registration order—
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 Part 1 clause 11: inserted, on 23 March 2021, by [section 5(7)](../2021/5-child-protection-child-sex-offender-government-agency-registration-amendment.md#LMS464321) of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2021 (2021 No 5).
+- Schedule 1 clause 11: inserted, on 23 March 2021, by [section 5(7)](../2021/5-child-protection-child-sex-offender-government-agency-registration-amendment.md#LMS464321) of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2021 (2021 No 5).
 
 </details>
 
@@ -1506,7 +1544,92 @@ This clause makes valid, from when it was made, a registration order—
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 Part 1 clause 12: inserted, on 23 March 2021, by [section 5(7)](../2021/5-child-protection-child-sex-offender-government-agency-registration-amendment.md#LMS464321) of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2021 (2021 No 5).
+- Schedule 1 clause 12: inserted, on 23 March 2021, by [section 5(7)](../2021/5-child-protection-child-sex-offender-government-agency-registration-amendment.md#LMS464321) of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2021 (2021 No 5).
+
+</details>
+
+<a id="LMS986401"></a>
+
+## Part 2 Provisions relating to Child Protection (Child Sex Offender Government Agency Registration) (Overseas Travel Reporting) Amendment Act 2024
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2: inserted, on 4 September 2024, by [section 6(a)](../2024/18-child-protection-child-sex-offender-government-agency-registration-overseas.md#LMS936450) of the Child Protection (Child Sex Offender Government Agency Registration) (Overseas Travel Reporting) Amendment Act 2024 (2024 No 18).
+
+</details>
+
+<a id="LMS986397"></a>
+
+#### 13 Interpretation
+
+In this Part,—
+
+**amendment Act** means the [Child Protection (Child Sex Offender Government Agency Registration) (Overseas Travel Reporting) Amendment Act 2024](../2024/18-child-protection-child-sex-offender-government-agency-registration-overseas.md#LMS577432)
+
+**commencement** means the commencement of the amendment Act
+
+**specified registrable offender** means a person—
+
+**Offending before 14 October 2016**
+
+- (a) to whom [clause 1](#DLM6747700) or [5](#LMS469160) applies in respect of a qualifying offence, or a corresponding offence in a foreign jurisdiction, committed before 14 October 2016; or
+
+**Offending on or after 14 October 2016 and before commencement**
+
+- (b) who is a registrable offender, or a corresponding registrable offender, in respect of a qualifying offence, or a corresponding offence in a foreign jurisdiction, committed on or after 14 October 2016 and before commencement; or
+
+**Offending on or after commencement**
+
+- (c) who is a registrable offender, or a corresponding registrable offender, in respect of a qualifying offence, or a corresponding offence in a foreign jurisdiction, committed on or after commencement.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 13: inserted, on 4 September 2024, by [section 6(a)](../2024/18-child-protection-child-sex-offender-government-agency-registration-overseas.md#LMS936450) of the Child Protection (Child Sex Offender Government Agency Registration) (Overseas Travel Reporting) Amendment Act 2024 (2024 No 18).
+
+</details>
+
+<a id="LMS986398"></a>
+
+#### 14 Application of amendments about overseas travel reporting requirements
+
+On or after commencement, [section 21(4)](#DLM6463999) (as amended by the amendment Act) applies only to a specified registrable offender who intends to travel out of New Zealand for more than 48 hours.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 14: inserted, on 4 September 2024, by [section 6(a)](../2024/18-child-protection-child-sex-offender-government-agency-registration-overseas.md#LMS936450) of the Child Protection (Child Sex Offender Government Agency Registration) (Overseas Travel Reporting) Amendment Act 2024 (2024 No 18).
+
+</details>
+
+<a id="LMS986399"></a>
+
+#### 15 Application of amendments about information sharing between government agencies in interest of public safety
+
+On or after commencement, [section 43(1) and (1A)](#DLM6464026) (as inserted by the amendment Act) only authorises a specified agency to disclose personal information about a specified registrable offender (whether or not that information is in the register) to another specified agency.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 15: inserted, on 4 September 2024, by [section 6(a)](../2024/18-child-protection-child-sex-offender-government-agency-registration-overseas.md#LMS936450) of the Child Protection (Child Sex Offender Government Agency Registration) (Overseas Travel Reporting) Amendment Act 2024 (2024 No 18).
+
+</details>
+
+<a id="LMS986400"></a>
+
+#### 16 Clauses 14 and 15 override any inconsistent other law
+
+(1) The following clauses have effect, despite any other law if, or to the extent that, the other law is inconsistent with them:
+
+- (a) [clause 14](#LMS986398):
+- (b) [clause 15](#LMS986399).
+
+(2) In particular, any **other law**, for the purposes of subclause (1), includes any law in all or any of the following:
+
+- (a) [section 6(1) and (2)](../2002/9-sentencing-act-2002.md#DLM135540) of the Sentencing Act 2002:
+- (b) [sections 25(g)](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM225527) and [26(2)](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM225528) of the New Zealand Bill of Rights Act 1990:
+- (c) *D (SC 31/2019) v New Zealand Police* \[2021\] NZSC 2.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 16: inserted, on 4 September 2024, by [section 6(a)](../2024/18-child-protection-child-sex-offender-government-agency-registration-overseas.md#LMS936450) of the Child Protection (Child Sex Offender Government Agency Registration) (Overseas Travel Reporting) Amendment Act 2024 (2024 No 18).
 
 </details>
 
@@ -1581,6 +1704,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Child Protection (Child Sex Offender Government Agency Registration) (Overseas Travel Reporting) Amendment Act 2024](../2024/18-child-protection-child-sex-offender-government-agency-registration-overseas.md#LMS577432) (2024 No 18)
 
 Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57): [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401)
 
