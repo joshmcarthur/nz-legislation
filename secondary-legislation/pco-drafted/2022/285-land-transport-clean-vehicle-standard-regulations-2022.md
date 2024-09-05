@@ -10,9 +10,9 @@ gazetted: "2022-11-01"
 
 # Land Transport (Clean Vehicle Standard) Regulations 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/285-land-transport-clean-vehicle-standard-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/285-land-transport-clean-vehicle-standard-regulations-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/285-land-transport-clean-vehicle-standard-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/285/en/2023-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/285-land-transport-clean-vehicle-standard-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/285-land-transport-clean-vehicle-standard-regulations-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/285-land-transport-clean-vehicle-standard-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/285/en/2024-09-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2023
+**Version as at:** 5 September 2024
 
 Cindy Kiro, Governor-General
 
@@ -70,10 +70,11 @@ In these regulations, unless the context otherwise requires,—
 
 **Director** means the Director of Land Transport appointed under [section 104A](../../../act/public/2003/118-land-transport-management-act-2003.md#LMS475458) of the Land Transport Management Act 2003
 
-**disability vehicle** means a light vehicle that is used for the transportation of a person with a disability and is modified to do either or both of the following:
+**disability vehicle** means a light vehicle that is used for the transportation of a person with a disability and—
 
-- (a) enable a person in a wheelchair to safely enter and exit the vehicle and enable the person and the wheelchair to be safely restrained while the vehicle is moving:
-- (b) provide a person in a wheelchair or of limited mobility with assistance to enter and exit the vehicle through the use of a swivel or swing-out seat
+- (a) is modified to enable a person seated in a wheelchair to safely enter and exit the vehicle; and
+- (b) is modified to enable the person and the wheelchair to be safely restrained while the vehicle is moving; and
+- (c) has been inspected and approved as a disability vehicle by a person appointed under clause 2.2(1)(d) and (e) of the Land Transport Rule: Vehicle Standards Compliance 2002
 
 **expiry date**, in relation to a carbon dioxide credit, means the date, 3 years from the end of the year in which the credits accrue, on which the carbon dioxide credit expires under [section 178(3)](../../../act/public/1998/110-land-transport-act-1998.md#LMS649426) or [183(2)](../../../act/public/1998/110-land-transport-act-1998.md#LMS649434) of the Act
 
@@ -91,8 +92,8 @@ In these regulations, unless the context otherwise requires,—
 
 **Type B vehicle** means—
 
-- (a) a Type B vehicle within the meaning given in [section 172(1)](../../../act/public/1998/110-land-transport-act-1998.md#LMS649413) of the Act:
-- (b) a disability vehicle
+- (a) a Type B vehicle within the meaning given in [section 172(1)](../../../act/public/1998/110-land-transport-act-1998.md#LMS649413) of the Act
+- (b) *\[Revoked\]*
 
 **used**, in relation to a light vehicle, has the meaning given in [section 172(1)](../../../act/public/1998/110-land-transport-act-1998.md#LMS649413) of the Act
 
@@ -105,8 +106,8 @@ In these regulations, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Regulation 3 **disability vehicle**: inserted, on 1 July 2023, by [regulation 4(1)](../2023/94-land-transport-clean-vehicle-standard-amendment-regulations-2023.md#LMS841740) of the Land Transport (Clean Vehicle Standard) Amendment Regulations 2023 (SL 2023/94).
-- Regulation 3 **Type B vehicle**: replaced, on 1 July 2023, by [regulation 4(2)](../2023/94-land-transport-clean-vehicle-standard-amendment-regulations-2023.md#LMS841740) of the Land Transport (Clean Vehicle Standard) Amendment Regulations 2023 (SL 2023/94).
+- Regulation 3 **disability vehicle**: replaced, on 5 September 2024, by [regulation 4(1)](../2024/184-land-transport-clean-vehicle-standard-amendment-regulations-2024.md#LMS984801) of the Land Transport (Clean Vehicle Standard) Amendment Regulations 2024 (2024/184).
+- Regulation 3 **Type B vehicle** paragraph (b): revoked, on 5 September 2024, by [regulation 4(2)](../2024/184-land-transport-clean-vehicle-standard-amendment-regulations-2024.md#LMS984801) of the Land Transport (Clean Vehicle Standard) Amendment Regulations 2024 (2024/184).
 
 </details>
 
@@ -146,7 +147,14 @@ For the purpose of the definition of excluded vehicle in [section 172(1)](../../
 - (b) a vehicle manufactured 40 years or more before the date on which it was certified for entry under the Act:
 - (c) a vehicle specified in paragraph (a) of the definition of low volume vehicle in Part 2 of Land Transport Rule: Vehicle Standards Compliance 2002 that is certified in accordance with the Low Volume Vehicle Code:
 - (d) a motor sport vehicle as defined in Part 2 of Land Transport Rule: Frontal Impact 2001:
-- (e) a vehicle operated by the Defence Force (within the meaning of [section 2](../../../act/public/1990/28-defence-act-1990.md#DLM204978) of the Defence Act 1990) or a visiting force (within the meaning of [section 4(1)](../../../act/public/2004/59-visiting-forces-act-2004.md#DLM302487) of the Visiting Forces Act 2004) intended for deployment on military operations, which include, but are not limited to, humanitarian and disaster relief, non-combatant evacuations, peacekeeping, and combat.
+- (e) a vehicle operated by the Defence Force (within the meaning of [section 2](../../../act/public/1990/28-defence-act-1990.md#DLM204978) of the Defence Act 1990) or a visiting force (within the meaning of [section 4(1)](../../../act/public/2004/59-visiting-forces-act-2004.md#DLM302487) of the Visiting Forces Act 2004) intended for deployment on military operations, which include, but are not limited to, humanitarian and disaster relief, non-combatant evacuations, peacekeeping, and combat:
+- (f) a disability vehicle.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5(f): inserted, on 5 September 2024, by [regulation 5](../2024/184-land-transport-clean-vehicle-standard-amendment-regulations-2024.md#LMS984802) of the Land Transport (Clean Vehicle Standard) Amendment Regulations 2024 (2024/184).
+
+</details>
 
 <a id="LMS773903"></a>
 
@@ -259,7 +267,7 @@ where—
 
 *annual vehicle target* means the annual Type A vehicle target or the annual Type B vehicle target, as the case may be
 
-*l* is the slope of the limit line in accordance with regulation 9(4)
+*l* is the slope of the limit line in accordance with [regulation 9(4)](#LMS773913)
 
 *w* is the weight of the vehicle
 
@@ -541,7 +549,7 @@ In [regulations 21 to 26](#LMS773945),—
   - (ii) the commencement of a proceeding or filing of an application for receivership, liquidation, or bankruptcy of the person:
   - (iii) the appointment by the person of a receiver, a trustee (related to any insolvency or governance concern), a manager, an administrator, or a statutory manager or similar officer in respect of the person or the whole or any material part of their assets (regardless of whether the appointment remains current or was made in the past and has terminated):
   - (iv) the person making, or proposing to make, a general assignment, an arrangement, a scheme, a compromise, or a composition with or for the benefit of their creditors, in respect of the person’s indebtedness generally with a view to avoiding, or in expectation of, insolvency or liquidation (including entering into a compromise in accordance with [Part 14](../../../act/public/1993/105-companies-act-1993.md#DLM321160) of the Companies Act 1993; and
-- (c) for the purposes of regulation 21,—
+- (c) for the purposes of [regulation 21](#LMS773945),—
   - (i) entities are **related parties** of an account holder or proposed account holder (**A**) if the entities, directly or indirectly or through 1 or more intermediaries, exercise control over A or are controlled by, or under common control with, A. Such entities may include, but are not limited to, holding companies, subsidiaries, joint ventures involving entities, and other contractual arrangements involving entities; and
   - (ii) individuals and their close family members or trusts are **related parties** of A if they own, directly or indirectly, an interest in the voting power of A that gives them significant influence over A; and
   - (iii) key management personnel are **related parties** of A if they have authority and responsibility for planning, directing, and controlling the activities of A. Such key management personnel may include, but are not limited to, directors and persons who are not directors but occupy a position that allows them to exercise significant influence over the management or administration of A (for example, a chief executive or chief financial officer); and
@@ -672,7 +680,7 @@ An approval as a category 1 light vehicle importer is granted subject to—
 
 (1) This regulation applies if—
 
-- (a) the Director revokes an account holder’s approval as a category 1 light vehicle importer under regulation 26; or
+- (a) the Director revokes an account holder’s approval as a category 1 light vehicle importer under [regulation 26](#LMS773951); or
 - (b) the account holder requests the Director, in writing, to revoke their approval as a category 1 light vehicle importer.
 
 (2) The revocation takes effect on the date stated in a notice in writing to the account holder.
@@ -820,7 +828,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-[Land Transport (Clean Vehicle Standard) Amendment Regulations 2023](../2023/94-land-transport-clean-vehicle-standard-amendment-regulations-2023.md#LMS841729) (SL 2023/94)
+[Land Transport (Clean Vehicle Standard) Amendment Regulations 2024](../2024/184-land-transport-clean-vehicle-standard-amendment-regulations-2024.md#LMS984791) (SL 2024/184)
 
 Land Transport (Clean Vehicles) Amendment Act (No 2) 2022 (2022 No 64): [section 12](../../../act/public/2022/64-land-transport-clean-vehicles-amendment-act-no-2-2022.md#LMS788082)
 
