@@ -10,9 +10,9 @@ gazetted: "2013-02-21"
 
 # Electronic Identity Verification Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/9-electronic-identity-verification-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/9-electronic-identity-verification-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/9-electronic-identity-verification-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/9/en/2023-01-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/9-electronic-identity-verification-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/9-electronic-identity-verification-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/9-electronic-identity-verification-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/9/en/2024-09-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 January 2023
+**Version as at:** 12 September 2024
 
 Jerry Mateparae, Governor-General
 
@@ -252,6 +252,8 @@ Cypha Limited
 
 Datacom Payment Manager Limited
 
+Early Childhood Council Incorporated
+
 Emma Stanley Law Limited
 
 Employrite Co Limited
@@ -266,9 +268,13 @@ First Credit Union
 
 GE Finance and Insurance
 
+GroU Money Limited
+
 Hospitality New Zealand Incorporated
 
 Insurance Quotes Limited
+
+Kawe Trading Limited
 
 Kiwi-Coin Limited
 
@@ -277,6 +283,8 @@ KlickEx Corporation Limited
 Laidlaw College Incorporated
 
 Medi-map Limited
+
+MyMahi Limited
 
 Nest Kids and Co Limited
 
@@ -328,6 +336,10 @@ TAB NZ
 
 Talentwire Limited
 
+Te Pou Limited
+
+The Carbon Trading Company Limited
+
 The Independent Mortgage Company Limited
 
 The Tenancy Practice Service Limited
@@ -336,12 +348,15 @@ Trade Me Limited
 
 Trustworks New Zealand Limited
 
+Waka Online Limited
+
 Web 3 Limited
 
 Youchooze IT Limited
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 12 September 2024, by [regulation 4](../2024/166-electronic-identity-verification-amendment-regulations-2024.md#LMS982041) of the Electronic Identity Verification Amendment Regulations 2024 (SL 2024/166).
 - Schedule 1: amended, on 5 January 2023, by [regulation 7](../2022/321-electronic-identity-verification-amendment-regulations-2022.md#LMS785543) of the Electronic Identity Verification Amendment Regulations 2022 (SL 2022/321).
 - Schedule 1: amended, on 1 August 2020, by [section 129](../../../act/public/2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 - Schedule 1: amended, on 1 July 2019, by [section 25(2)](../../../act/public/2019/32-racing-reform-act-2019.md#LMS201275) of the Racing Reform Act 2019 (2019 No 32).
@@ -397,6 +412,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Electronic Identity Verification Amendment Regulations 2024](../2024/166-electronic-identity-verification-amendment-regulations-2024.md#LMS982035) (SL 2024/166)
 
 [Electronic Identity Verification Amendment Regulations 2022](../2022/321-electronic-identity-verification-amendment-regulations-2022.md#LMS785533) (SL 2022/321)
 
