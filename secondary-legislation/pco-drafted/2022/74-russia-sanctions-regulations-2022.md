@@ -10,9 +10,9 @@ gazetted: "2022-03-17"
 
 # Russia Sanctions Regulations 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/74/en/2024-07-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/74/en/2024-09-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 July 2024
+**Version as at:** 20 September 2024
 
 Cindy Kiro, Governor-General
 
@@ -938,6 +938,7 @@ Part 5 subpart 1
 | Aktsionernoe Obshchestvo Proton-Elektroteks | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Aleksandrov Scientific Research Technological Institute (NITI) | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Alfa-Bank | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| All-Russia Research Institute of Technical Physics named after Academician E.I. Zababakhin | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | All Russian Children and Youth Military Patriotic Public Movement Youth Army | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | All-Russian Scientific Research Institute of Aviation Materials | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Alrosa | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
@@ -953,6 +954,7 @@ Part 5 subpart 1
 | Bank Dabrabyt | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Bank Otkritie | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Bank Rossiya | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Belarusian Optical-Mechanical Association (BelOMO) | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Belinvest-Engineering | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Belinvestbank | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Belspetsvneshtechnika SFTUE | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
@@ -973,6 +975,7 @@ Part 5 subpart 1
 | Federal Research Center Boreskov Institute of Catalysis | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Federal Security Service of the Russian Federation | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Federal State Budget Educational Institution Artek International Children's Center | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Federal State Unitary Enterprise All-Russian Research Institute of Experimental Physics | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Federal State Unitary Enterprise Dukhov Automatics Research Institute (VNIIA) | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | FSE Tambov Gunpowder Plant | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Gas Industry Insurance Company SOGAZ | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
@@ -1007,6 +1010,7 @@ Part 5 subpart 1
 | Joint Stock Company North Western Regional Center of Almaz Antey Concern Obukhovsky Plant | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Joint Stock Company Obninsk Research and Production Enterprise Technologiya named after A. G. Romashin | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Joint Stock Company ODK-Klimov | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Joint Stock Company Operating Organization of Zaporizhzhya Nuclear Power Plant | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Joint Stock Company Permskiy Zavod Mashinostroitel | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Joint Stock Company Plant Universalmash | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Joint Stock Company Production Association Strela | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
@@ -1074,6 +1078,7 @@ Part 5 subpart 1
 | Minsk Wheeled Tractor Plant (MZKT) | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Moscow Institute of Electromechanics and Automatics JSC | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Moscow Institute of Physics and Technology | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| National Research Centre Kurchatov Institute | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | NewsFront | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Nizhny Novgorod Aviation Plant Sokol | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Novikombank | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
@@ -1095,6 +1100,7 @@ Part 5 subpart 1
 | Open Joint Stock Company KB Radar-Managing Company Holding Radar System | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Open Joint Stock Company Khabarovsk Radio Engineering Plant | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Open Joint Stock Company Moscow Machine Building Plant Avangard | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Open Joint Stock Company “Orsha Aircraft Repair Plant” | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Open Joint Stock Company Start Scientific and Production Enterprise Named After A. Yaskin | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Oplot Battalion | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Ostec-EC Ltd | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
@@ -1219,6 +1225,7 @@ Part 5 subpart 1
 | Aleksandr Vasilyevich Bortnikov | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Aleksandr Viktorovich Moor | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Aleksandr Viktorovich Naumenko | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Aleksandr Viktorovich Vitko | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Aleksandr Vitalevich Lozitsky | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Aleksandr Vladimirovich Dvornikov | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Aleksandr Vladimirovich Gutsan | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
@@ -1255,6 +1262,7 @@ Part 5 subpart 1
 | Alexander Gelyevich Dugin | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Alexander Gennad’yevich Starunsky | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Alexander Ivanovich Bas | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Alexander Ivanovich Moroz | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Alexander Ivanovich Sobol | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Alexander Leonidovich Burkov | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Alexander Mikhailovich Nosatov | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
@@ -1414,7 +1422,9 @@ Part 5 subpart 1
 | Dmitry Utkin | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Dmitry Vitalyevich Bulgakov | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Dmitry Vladimirovich Shmelev | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Dzmitryy Yauhenivich Shautsou | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Eduard Aleksandrovich Basurin | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Ehsan Imaninejad | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Ehsan Rahat Varnosfadrani | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Ekaterina Vladimirovna Filippova | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Ekaterina Yurievna Gubareva | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
@@ -1429,7 +1439,6 @@ Part 5 subpart 1
 | Elmira Abdulbarievna Khaimourzina | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Elvira Sakhipzadovna Nabiullina | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Erkin Rakhmatovich Norov | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
-| Eshan Imaninejad | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Eugene Markovich Shvidler | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Evgenij Evgenievich Lavrenov | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Evgeniy Aleksandrovich Solntsev | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
@@ -1603,6 +1612,7 @@ Part 5 subpart 1
 | Oleg Anatolyevich Eibatov | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Oleg Anatolyevich Plokhoi | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Oleg Borisovich Dobrodeev | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Oleg Evgenievich Romanenko | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Oleg Konstantinovich Akimov | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Oleg Leonidovich Voinov | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Oleg Leonydovych Salyukov | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
@@ -1772,6 +1782,7 @@ Part 5 subpart 1
 | Vladimir Lvovich Kasatonov | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Vladimir Markovich Ryskin | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Vladimir Mikhailovich Bogdanov | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Vladimir Mikhailovich Morozov | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Vladimir Mikhailovich Rushhak | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Vladimir Nikolaevich Antonov | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Vladimir Nikolaevich Kupriyanyuk | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
@@ -1871,6 +1882,9 @@ Part 5 subpart 1
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2: amended, on 20 September 2024, by [regulation 5](../2024/190-russia-sanctions-amendment-regulations-no-4-2024.md#LMS987064) of the Russia Sanctions Amendment Regulations (No 4) 2024 (SL 2024/190).
+- Schedule 2: amended, on 20 September 2024, by [regulation 6(1)](../2024/190-russia-sanctions-amendment-regulations-no-4-2024.md#LMS987065) of the Russia Sanctions Amendment Regulations (No 4) 2024 (SL 2024/190).
+- Schedule 2: amended, on 20 September 2024, by [regulation 6(2)](../2024/190-russia-sanctions-amendment-regulations-no-4-2024.md#LMS987065) of the Russia Sanctions Amendment Regulations (No 4) 2024 (SL 2024/190).
 - Schedule 2: amended, on 12 July 2024, by [regulation 4](../2024/135-russia-sanctions-amendment-regulations-no-3-2024.md#LMS969263) of the Russia Sanctions Amendment Regulations (No 3) 2024 (SL 2024/135).
 - Schedule 2: amended, on 12 July 2024, by [regulation 5](../2024/135-russia-sanctions-amendment-regulations-no-3-2024.md#LMS969264) of the Russia Sanctions Amendment Regulations (No 3) 2024 (SL 2024/135).
 - Schedule 2: amended, on 17 May 2024, by [regulation 4](../2024/61-russia-sanctions-amendment-regulations-no-2-2024.md#LMS956554) of the Russia Sanctions Amendment Regulations (No 2) 2024 (SL 2024/61).
@@ -2910,6 +2924,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Russia Sanctions Amendment Regulations (No 4) 2024](../2024/190-russia-sanctions-amendment-regulations-no-4-2024.md#LMS987053) (SL 2024/190)
 
 [Russia Sanctions Amendment Regulations (No 3) 2024](../2024/135-russia-sanctions-amendment-regulations-no-3-2024.md#LMS969257) (SL 2024/135)
 
