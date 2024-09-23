@@ -9,7 +9,7 @@ assent: "2024-09-23"
 
 # Gangs Act 2024
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/36-gangs-act-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2024/36-gangs-act-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2024/36-gangs-act-2024.md) · [Official version](https://www.legislation.govt.nz/act/public/2024/36/en/2024-09-23B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/36-gangs-act-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2024/36-gangs-act-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2024/36-gangs-act-2024.md) · [Official version](https://www.legislation.govt.nz/act/public/2024/36/en/2024-09-23C/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 23 September 2024
 
@@ -651,17 +651,29 @@ In [section 4(1)](../2011/4-legal-services-act-2011.md#DLM3142733), definition o
 
 > - (cc) by a person who is a respondent to an application under subpart 2 of Part 3 of the Gangs Act 2024, or who is subject to an order under that Act, in respect of an application under that Act; or
 
-### Amendment to District Court Fees Regulations 2009
+### Amendment to District Courts Fees Regulations 2009
+
+<details><summary>Amendment history</summary>
+
+- Heading: editorial change made by the PCO, on 19 November 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(iii)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="LMS964192"></a>
 
 #### 36 Principal regulations
 
-[Section 37](#LMS964193) amends the [District Court Fees Regulations 2009](../../../secondary-legislation/pco-drafted/2009/318-district-courts-fees-regulations-2009.md#DLM2438152).
+[Section 37](#LMS964193) amends the [District Courts Fees Regulations 2009](../../../secondary-legislation/pco-drafted/2009/318-district-courts-fees-regulations-2009.md#DLM2438152).
 
 2024-11-21
 
 [District Courts Fees Regulations 2009](../../../secondary-legislation/pco-drafted/2009/318-district-courts-fees-regulations-2009.md#DLM2438152)
+
+<details><summary>Amendment history</summary>
+
+- Section 36: editorial change made by the PCO, on 19 November 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(iii)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="LMS964193"></a>
 
