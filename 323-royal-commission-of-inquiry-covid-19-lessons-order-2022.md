@@ -10,9 +10,9 @@ gazetted: "2022-12-08"
 
 # Royal Commission of Inquiry (COVID-19 Lessons) Order 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/323-royal-commission-of-inquiry-covid-19-lessons-order-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/323-royal-commission-of-inquiry-covid-19-lessons-order-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/323-royal-commission-of-inquiry-covid-19-lessons-order-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/323/en/2024-08-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/323-royal-commission-of-inquiry-covid-19-lessons-order-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/323-royal-commission-of-inquiry-covid-19-lessons-order-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/323-royal-commission-of-inquiry-covid-19-lessons-order-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/323/en/2024-09-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 August 2024
+**Version as at:** 26 September 2024
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -66,13 +66,37 @@ This order comes into force on the day after the date of its notification in the
 
 #### 3 Interpretation
 
-In this order, unless the context otherwise requires, **inquiry** means the Royal Commission of Inquiry into Lessons Learned from Aotearoa New Zealand’s Response to COVID-19 That Should Be Applied in Preparation for a Future Pandemic.
+In this order, **inquiry** means, as the context requires,—
+
+- (a) both phases of the Royal Commission of Inquiry into Lessons Learned from Aotearoa New Zealand’s Response to COVID-19 That Should Be Applied in Preparation for a Future Pandemic; or
+- (b) phase 1 of that inquiry; or
+- (c) phase 2 of that inquiry.
+
+<details><summary>Amendment history</summary>
+
+- Clause 3: replaced, on 26 September 2024, by [clause 4](../2024/177-royal-commission-of-inquiry-covid-19-lessons-amendment-order-no-2-2024.md#LMS984300) of the Royal Commission of Inquiry (COVID-19 Lessons) Amendment Order (No 2) 2024 (SL 2024/177).
+
+</details>
 
 <a id="LMS792973"></a>
 
 #### 4 Royal Commission of Inquiry established
 
-The Royal Commission of Inquiry into Lessons Learned from Aotearoa New Zealand’s Response to COVID-19 That Should Be Applied in Preparation for a Future Pandemic is established.
+(1) The Royal Commission of Inquiry into Lessons Learned from Aotearoa New Zealand’s Response to COVID-19 That Should Be Applied in Preparation for a Future Pandemic is established.
+
+(2) The inquiry will be carried out in 2 phases (**phase 1** and **phase 2**).
+
+(3) Phase 1 of the inquiry was established on 9 December 2022, began hearing evidence on 1 February 2023, and concludes when the inquiry delivers its report on phase 1 in accordance with [clause 10(2)](#LMS792990) of Schedule 1.
+
+(4) Phase 2 of the inquiry is established on 26 September 2024, may begin hearing evidence on 29 November 2024, and concludes when the inquiry delivers its final report in accordance with [clause 8A](#LMS994305).
+
+<details><summary>Amendment history</summary>
+
+- Clause 4(2): inserted, on 26 September 2024, by [clause 5](../2024/177-royal-commission-of-inquiry-covid-19-lessons-amendment-order-no-2-2024.md#LMS984301) of the Royal Commission of Inquiry (COVID-19 Lessons) Amendment Order (No 2) 2024 (SL 2024/177).
+- Clause 4(3): inserted, on 26 September 2024, by [clause 5](../2024/177-royal-commission-of-inquiry-covid-19-lessons-amendment-order-no-2-2024.md#LMS984301) of the Royal Commission of Inquiry (COVID-19 Lessons) Amendment Order (No 2) 2024 (SL 2024/177).
+- Clause 4(4): inserted, on 26 September 2024, by [clause 5](../2024/177-royal-commission-of-inquiry-covid-19-lessons-amendment-order-no-2-2024.md#LMS984301) of the Royal Commission of Inquiry (COVID-19 Lessons) Amendment Order (No 2) 2024 (SL 2024/177).
+
+</details>
 
 <a id="LMS792974"></a>
 
@@ -82,33 +106,100 @@ The matter of public importance that is the subject of the inquiry is the lesson
 
 <a id="LMS792975"></a>
 
-#### 6 Members and chairperson of inquiry
+#### 6 Members and chairperson of inquiry (phase 1)
 
-(1) The following persons are appointed to be the members of the inquiry:
+(1) The following persons are appointed to be the members of the inquiry during phase 1:
 
 - (a) Professor Antony Blakely:
 - (b) Grant Maxwell Illingworth, KC:
 - (c) John Whitehead, CNZM, KStJ.
 
-(2) The person who is to be the chairperson of the inquiry is Professor Antony Blakely.
+(2) The person who is to be the chairperson of the inquiry during phase 1 is Professor Antony Blakely.
+
+(3) Professor Antony Blakely is appointed as the chairperson of the inquiry during phase 1 from 9 December 2022 until the day on which the inquiry delivers its report on phase 1 in accordance with [clause 10(2)](#LMS792990) of Schedule 1.
 
 <details><summary>Amendment history</summary>
 
+- Clause 6 heading: amended, on 26 September 2024, by [clause 6(1)](../2024/177-royal-commission-of-inquiry-covid-19-lessons-amendment-order-no-2-2024.md#LMS984302) of the Royal Commission of Inquiry (COVID-19 Lessons) Amendment Order (No 2) 2024 (SL 2024/177).
+- Clause 6(1): amended, on 26 September 2024, by [clause 6(2)](../2024/177-royal-commission-of-inquiry-covid-19-lessons-amendment-order-no-2-2024.md#LMS984302) of the Royal Commission of Inquiry (COVID-19 Lessons) Amendment Order (No 2) 2024 (SL 2024/177).
 - Clause 6(1)(b): amended, on 2 August 2024, by [clause 5](../2024/159-royal-commission-of-inquiry-covid-19-lessons-amendment-order-2024.md#LMS979858) of the Royal Commission of Inquiry (COVID-19 Lessons) Amendment Order 2024 (SL 2024/159).
+- Clause 6(2): amended, on 26 September 2024, by [clause 6(2)](../2024/177-royal-commission-of-inquiry-covid-19-lessons-amendment-order-no-2-2024.md#LMS984302) of the Royal Commission of Inquiry (COVID-19 Lessons) Amendment Order (No 2) 2024 (SL 2024/177).
+- Clause 6(3): inserted, on 26 September 2024, by [clause 6(3)](../2024/177-royal-commission-of-inquiry-covid-19-lessons-amendment-order-no-2-2024.md#LMS984302) of the Royal Commission of Inquiry (COVID-19 Lessons) Amendment Order (No 2) 2024 (SL 2024/177).
+
+</details>
+
+<a id="LMS994299"></a>
+
+#### 6A Members and chairperson of inquiry (phase 2)
+
+(1) The following persons are appointed to be the members of the inquiry during phase 2:
+
+- (a) Grant Maxwell Illingworth, KC:
+- (b) Judy Margaret Kavanagh:
+- (c) Anthony Murray Hill.
+
+(2) The person who is to be the chairperson of the inquiry during phase 2 is Grant Maxwell Illingworth, KC.
+
+(3) Grant Maxwell Illingworth, KC is appointed as the chairperson of the inquiry during phase 2 from the day after the day on which the inquiry delivers its report on phase 1 in accordance with [clause 10(2)](#LMS792990) of Schedule 1 until the day on which the inquiry delivers its final report in accordance with [clause 8A](#LMS994305).
+
+<details><summary>Amendment history</summary>
+
+- Clause 6A: inserted, on 26 September 2024, by [clause 7](../2024/177-royal-commission-of-inquiry-covid-19-lessons-amendment-order-no-2-2024.md#LMS984304) of the Royal Commission of Inquiry (COVID-19 Lessons) Amendment Order (No 2) 2024 (SL 2024/177).
 
 </details>
 
 <a id="LMS792976"></a>
 
-#### 7 Date when inquiry may begin considering evidence
+#### 7 Date when inquiry may begin considering evidence for purposes of phase 1
 
-The inquiry may begin considering evidence on 1 February 2023.
+The inquiry may begin considering evidence for the purposes of its phase 1 report on 1 February 2023.
+
+<details><summary>Amendment history</summary>
+
+- Clause 7: replaced, on 26 September 2024, by [clause 8](../2024/177-royal-commission-of-inquiry-covid-19-lessons-amendment-order-no-2-2024.md#LMS984306) of the Royal Commission of Inquiry (COVID-19 Lessons) Amendment Order (No 2) 2024 (SL 2024/177).
+
+</details>
+
+<a id="LMS994302"></a>
+
+#### 7A Date when inquiry may begin considering evidence for purposes of phase 2
+
+The inquiry may begin considering evidence for the purposes of its phase 2 report on 29 November 2024.
+
+<details><summary>Amendment history</summary>
+
+- Clause 7A: inserted, on 26 September 2024, by [clause 9](../2024/177-royal-commission-of-inquiry-covid-19-lessons-amendment-order-no-2-2024.md#LMS984308) of the Royal Commission of Inquiry (COVID-19 Lessons) Amendment Order (No 2) 2024 (SL 2024/177).
+
+</details>
 
 <a id="LMS792977"></a>
 
 #### 8 Terms of reference
 
-The terms of reference for the inquiry are set out in the [Schedule](#LMS792991).
+(1) The terms of reference for phase 1 of the inquiry are set out in [Schedule 1](#LMS792991).
+
+(2) The terms of reference for phase 2 of the inquiry are set out in [Schedule 2](#LMS994320).
+
+<details><summary>Amendment history</summary>
+
+- Clause 8: replaced, on 26 September 2024, by [clause 10](../2024/177-royal-commission-of-inquiry-covid-19-lessons-amendment-order-no-2-2024.md#LMS984310) of the Royal Commission of Inquiry (COVID-19 Lessons) Amendment Order (No 2) 2024 (SL 2024/177).
+
+</details>
+
+<a id="LMS994305"></a>
+
+#### 8A Reporting by inquiry
+
+The inquiry’s final report must be delivered by 26 February 2026 and, in accordance with [section 12](../../../act/public/2013/60-inquiries-act-2013.md#DLM1566145) of the Inquiries Act 2013, must comprise, at a minimum,—
+
+- (a) the findings and any recommendations from the inquiry’s report on phase 1 of the inquiry; and
+- (b) the findings and any recommendations from the inquiry’s report on phase 2 of the inquiry.
+
+<details><summary>Amendment history</summary>
+
+- Clause 8A: inserted, on 26 September 2024, by [clause 11](../2024/177-royal-commission-of-inquiry-covid-19-lessons-amendment-order-no-2-2024.md#LMS984312) of the Royal Commission of Inquiry (COVID-19 Lessons) Amendment Order (No 2) 2024 (SL 2024/177).
+
+</details>
 
 <a id="LMS792979"></a>
 
@@ -118,9 +209,15 @@ For the purposes of [section 4](../../../act/public/2013/60-inquiries-act-2013.m
 
 <a id="LMS792991"></a>
 
-## Schedule Terms of reference
+## Schedule 1 Terms of reference (phase 1)
 
-[cl 8](#LMS792977)
+[cl 8(1)](#LMS792977)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 heading: replaced, on 26 September 2024, by [clause 12(1)](../2024/177-royal-commission-of-inquiry-covid-19-lessons-amendment-order-no-2-2024.md#LMS984314) of the Royal Commission of Inquiry (COVID-19 Lessons) Amendment Order (No 2) 2024 (SL 2024/177).
+
+</details>
 
 <a id="LMS792981"></a>
 
@@ -262,11 +359,249 @@ The inquiry must—
 
 (1) The inquiry may begin considering evidence on 1 February 2023.
 
-(2) The inquiry must deliver its report by 28 November 2024.
+(2) The inquiry must deliver its report on phase 1 to the Minister of Internal Affairs by 28 November 2024.
 
 <details><summary>Amendment history</summary>
 
-- Schedule clause 10(2): amended, on 2 August 2024, by [clause 6](../2024/159-royal-commission-of-inquiry-covid-19-lessons-amendment-order-2024.md#LMS979859) of the Royal Commission of Inquiry (COVID-19 Lessons) Amendment Order 2024 (SL 2024/159).
+- Schedule 1 clause 10(2): replaced, on 26 September 2024, by [clause 12(2)](../2024/177-royal-commission-of-inquiry-covid-19-lessons-amendment-order-no-2-2024.md#LMS984314) of the Royal Commission of Inquiry (COVID-19 Lessons) Amendment Order (No 2) 2024 (SL 2024/177).
+
+</details>
+
+<a id="LMS994320"></a>
+
+## Schedule 2 Terms of reference (phase 2)
+
+[cl 8(2)](#LMS792977)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2: inserted, on 26 September 2024, by [clause 13](../2024/177-royal-commission-of-inquiry-covid-19-lessons-amendment-order-no-2-2024.md#LMS984315) of the Royal Commission of Inquiry (COVID-19 Lessons) Amendment Order (No 2) 2024 (SL 2024/177).
+
+</details>
+
+<a id="LMS994308"></a>
+
+#### 1 Background
+
+(1) The Government has reviewed the scope and operation of the Royal Commission of Inquiry into Lessons Learned from Aotearoa New Zealand’s Response to COVID-19 That Should Be Applied in Preparation for a Future Pandemic (the **inquiry**) and considers that some matters of public concern about that response are not adequately addressed in the inquiry’s phase 1 terms of reference.
+
+(2) Public consultation in 2024 on potential matters for terms of reference for a new or expanded inquiry indicated a broad range of concerns. Some of these are being or will be addressed by phase 1 of the inquiry.
+
+(3) The Government therefore reaffirms its Coalition Agreement commitment to expand the scope of the inquiry.
+
+(4) The Government has established phase 2 of the inquiry to provide further recommendations on actions that will strengthen New Zealand’s pandemic preparedness. Phase 2 of the inquiry will critically assess key decisions taken by the Government in response to COVID-19 during 2021 and 2022, and the associated economic responses.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 1: inserted, on 26 September 2024, by [clause 13](../2024/177-royal-commission-of-inquiry-covid-19-lessons-amendment-order-no-2-2024.md#LMS984315) of the Royal Commission of Inquiry (COVID-19 Lessons) Amendment Order (No 2) 2024 (SL 2024/177).
+
+</details>
+
+<a id="LMS994309"></a>
+
+#### 2 Matter of public importance
+
+The matter of public importance that the inquiry is directed to examine is the lessons learned from Aotearoa New Zealand’s response to COVID-19 that should be applied in preparation for any future pandemic.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 2: inserted, on 26 September 2024, by [clause 13](../2024/177-royal-commission-of-inquiry-covid-19-lessons-amendment-order-no-2-2024.md#LMS984315) of the Royal Commission of Inquiry (COVID-19 Lessons) Amendment Order (No 2) 2024 (SL 2024/177).
+
+</details>
+
+<a id="LMS994310"></a>
+
+#### 3 Purpose of inquiry
+
+The purpose of the inquiry is to strengthen Aotearoa New Zealand’s preparedness for, and response to, any future pandemic by identifying those lessons learned from New Zealand’s response to COVID-19 that should be applied in preparation for any future pandemic.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 3: inserted, on 26 September 2024, by [clause 13](../2024/177-royal-commission-of-inquiry-covid-19-lessons-amendment-order-no-2-2024.md#LMS984315) of the Royal Commission of Inquiry (COVID-19 Lessons) Amendment Order (No 2) 2024 (SL 2024/177).
+
+</details>
+
+<a id="LMS994312"></a>
+
+#### 4 Scope of phase 2 of inquiry
+
+(1) In phase 2, the inquiry must review the key decisions taken by Government in New Zealand’s response to COVID-19 during 2021 and 2022. The review must be limited to decisions regarding—
+
+- the use of vaccines in response to COVID-19, specifically—
+  - vaccine mandates:
+  - the approval of specific COVID-19 vaccines:
+  - vaccine safety, including the monitoring and reporting of adverse reactions:
+- the imposition and maintenance of lockdowns during this period, and specifically the national lockdown in August and September 2021, and the extended lockdown in Auckland and Northland in September 2021:
+- the procurement, development, and distribution of testing and tracing technologies and non-pharmaceutical public health materials, specifically the impact of private sector involvement or non-involvement.
+
+(2) For the purposes of these terms of reference, a **key decision** is a decision that has a potential or actual significant impact on large numbers of people or groups of people, or that has a significant cost at a national or regional level (or both).
+
+(3) In reviewing those decisions, the inquiry must assess—
+
+- whether those decisions were sufficiently informed by advice on any social and economic disruption such decisions were likely to cause, and in particular the effect those decisions might have on—
+  - social division and isolation:
+  - health and education:
+  - inflation, debt, and business activity:
+- whether those decisions reflected the advice that was given to decision makers at the time:
+- whether those decisions took account of the experience and evolving practices from comparable jurisdictions:
+- whether those decisions struck a reasonable balance between COVID-19 public health goals and minimising social and economic disruption:
+- whether those decisions produced unforeseen consequences.
+
+(4) The inquiry may assess these matters, having regard to New Zealand’s circumstances, what was known at the time, and relevant decisions made by comparable jurisdictions.
+
+(5) The inquiry must only consider key decisions made on these matters between February 2021 and October 2022, and not outside those months, though it may have regard to any consequences of those decisions that were not apparent until after October 2022.
+
+(6) Despite subclause (5), the inquiry may consider key decisions made relating to vaccines before February 2021, provided those decisions otherwise fall within these terms of reference.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 4: inserted, on 26 September 2024, by [clause 13](../2024/177-royal-commission-of-inquiry-covid-19-lessons-amendment-order-no-2-2024.md#LMS984315) of the Royal Commission of Inquiry (COVID-19 Lessons) Amendment Order (No 2) 2024 (SL 2024/177).
+
+</details>
+
+<a id="LMS994313"></a>
+
+#### 5 Matters upon which findings and recommendations are sought in phase 2
+
+The inquiry should make, in relation to the matters within the scope of phase 2,—
+
+- findings on whether key decisions were well informed, and whether those decisions had unforeseen consequences:
+- recommendations on considerations that should be taken into account in future decisions to best prepare New Zealand to respond to any future pandemics.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 5: inserted, on 26 September 2024, by [clause 13](../2024/177-royal-commission-of-inquiry-covid-19-lessons-amendment-order-no-2-2024.md#LMS984315) of the Royal Commission of Inquiry (COVID-19 Lessons) Amendment Order (No 2) 2024 (SL 2024/177).
+
+</details>
+
+<a id="LMS994314"></a>
+
+#### 6 Limits to inquiry’s scope in phase 2
+
+(1) The following matters are outside the scope of the inquiry in phase 2:
+
+- particular clinical decisions made by clinicians or by public health authorities during the COVID-19 pandemic:
+- how and when the strategies and other measures devised in response to COVID-19 were implemented or applied in individual cases:
+- the operation of the general regulatory system for vaccines, and the approval of vaccines unrelated to COVID-19:
+- the specific epidemiology of the COVID-19 virus and its variants:
+- the recent reforms to New Zealand’s health system, including the organisational arrangements for public health services:
+- the judgments and decisions of courts and tribunals and independent agencies such as the Ombudsman, the Privacy Commissioner, or the Independent Police Conduct Authority relating to the COVID-19 pandemic:
+- the operation of individual private sector businesses, except where those businesses deliver services integral to a pandemic response:
+- particular decisions taken by the Reserve Bank’s independent monetary policy committee during the COVID-19 pandemic:
+- any adaptation of court procedures by the judiciary during the COVID-19 pandemic:
+- any adaptation of parliamentary processes during the COVID-19 pandemic:
+- the conduct of the general election during the COVID-19 pandemic.
+
+(2) In accordance with [section 11](../../../act/public/2013/60-inquiries-act-2013.md#DLM1566143) of the Inquiries Act 2013, the inquiry does not have the power to determine the civil, criminal, or disciplinary liability of any person.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 6: inserted, on 26 September 2024, by [clause 13](../2024/177-royal-commission-of-inquiry-covid-19-lessons-amendment-order-no-2-2024.md#LMS984315) of the Royal Commission of Inquiry (COVID-19 Lessons) Amendment Order (No 2) 2024 (SL 2024/177).
+
+</details>
+
+<a id="LMS994315"></a>
+
+#### 7 Inquiry procedure in phase 2
+
+(1) In accordance with [section 14](../../../act/public/2013/60-inquiries-act-2013.md#DLM1566149) of the Inquiries Act 2013, the inquiry must comply with the principles of natural justice and avoid unnecessary delay or costs.
+
+(2) The inquiry must operate in a way that—
+
+- does not take a legalistic and adversarial approach:
+- uses information that is publicly available:
+- uses efficient procedures to gather any additional necessary information:
+- ensures that any request for necessary information is specified with due particularity.
+
+(3) Subject to subclause (2), the inquiry may conduct public hearings into any part of its terms of reference only if it considers that such hearings will significantly enhance public confidence in the processes of the inquiry, the conclusions it reaches, and the recommendations it makes.
+
+(4) The inquiry should review investigations, reports, and reviews (both domestic and international) and any other publicly available material relevant to these terms of reference.
+
+(5) The inquiry must not duplicate or repeat work already undertaken in any other investigation, report, or review.
+
+(6) The inquiry is not bound by the conclusions or recommendations of any other investigation, report, or review.
+
+(7) The inquiry should consider international investigations, reports, and reviews and other material, without travelling internationally or inviting persons to travel to New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 7: inserted, on 26 September 2024, by [clause 13](../2024/177-royal-commission-of-inquiry-covid-19-lessons-amendment-order-no-2-2024.md#LMS984315) of the Royal Commission of Inquiry (COVID-19 Lessons) Amendment Order (No 2) 2024 (SL 2024/177).
+
+</details>
+
+<a id="LMS994316"></a>
+
+#### 8 Relationship between phase 1 and phase 2 of the inquiry
+
+(1) Although the matter of public importance for phases 1 and 2 of the inquiry is the same, the terms of reference for phases 1 and 2 of the inquiry are different, and the processes for each phase differ because—
+
+- phase 1 of the inquiry has been conducted in private, with persons appearing before it on conditions of confidentiality:
+- phase 1 of the inquiry has made interim non-publication orders under [section 15](../../../act/public/2013/60-inquiries-act-2013.md#DLM1566150) of the Inquiries Act 2013, and is contemplating permanent non-publication orders under that section:
+- phase 2 of the inquiry may, in accordance with these terms of reference, conduct public hearings.
+
+(2) Phase 2 of the inquiry must consider the report on phase 1 of the inquiry, and any other publicly available information received during phase 1 of the inquiry, but must not duplicate or repeat work undertaken during phase 1 of the inquiry.
+
+(3) Phase 2 of the inquiry may reach different conclusions or make different recommendations from those set out in the report on phase 1 of the inquiry, but only on matters falling within the scope of phase 2 of the inquiry. All findings and recommendations in the report on phase 2 of the inquiry must be based on the evidence available to and received during phase 2 of the inquiry.
+
+(4) Phase 2 of the inquiry will not access or have regard to any material that is subject to orders made by phase 1 of the inquiry under [section 15](../../../act/public/2013/60-inquiries-act-2013.md#DLM1566150) of the Inquiries Act 2013, or to the internal deliberations of phase 1 of the inquiry.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 8: inserted, on 26 September 2024, by [clause 13](../2024/177-royal-commission-of-inquiry-covid-19-lessons-amendment-order-no-2-2024.md#LMS984315) of the Royal Commission of Inquiry (COVID-19 Lessons) Amendment Order (No 2) 2024 (SL 2024/177).
+
+</details>
+
+<a id="LMS994317"></a>
+
+#### 9 Access to inquiry information
+
+The inquiry must restrict access to inquiry information where it considers such steps are required in order to—
+
+- protect the international relations of the Government of New Zealand:
+- protect the confidentiality of information provided to New Zealand on a basis of confidence by any other country or international organisation:
+- avoid prejudice to the maintenance of the law, including the prevention, investigation, and detection of offences:
+- ensure that current or future criminal, civil, disciplinary, or other proceedings are not prejudiced:
+- protect commercially sensitive information, including commercial information subject to an obligation of confidence:
+- protect information for any other reason that the inquiry considers appropriate.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 9: inserted, on 26 September 2024, by [clause 13](../2024/177-royal-commission-of-inquiry-covid-19-lessons-amendment-order-no-2-2024.md#LMS984315) of the Royal Commission of Inquiry (COVID-19 Lessons) Amendment Order (No 2) 2024 (SL 2024/177).
+
+</details>
+
+<a id="LMS994318"></a>
+
+#### 10 Administration
+
+The inquiry must—
+
+- support the relevant department (the Department of Internal Affairs) to meet its administrative and reporting requirements relevant to the inquiry by providing the department with regular information and reports on the administration and finances of the inquiry:
+- provide a quarterly report to the Minister of Internal Affairs on progress on delivery of the findings and recommendations required under these terms of reference that—
+  - sets out the critical activities the inquiry needs to complete:
+  - reports on—
+    - the expected cost of completing the activities:
+    - the expected timing for completing the activities:
+    - the progress towards completing the activities (including costs to date):
+  - explains what steps the inquiry is taking, or proposing to take, to mitigate any risk that it may not complete its activities in accordance with these terms of reference.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 10: inserted, on 26 September 2024, by [clause 13](../2024/177-royal-commission-of-inquiry-covid-19-lessons-amendment-order-no-2-2024.md#LMS984315) of the Royal Commission of Inquiry (COVID-19 Lessons) Amendment Order (No 2) 2024 (SL 2024/177).
+
+</details>
+
+<a id="LMS994319"></a>
+
+#### 11 Timing of phase 2
+
+(1) The inquiry may begin considering evidence relating to the matters that are within the scope of phase 2 on 29 November 2024.
+
+(2) The inquiry must deliver its report on phase 2 by 26 February 2026.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 11: inserted, on 26 September 2024, by [clause 13](../2024/177-royal-commission-of-inquiry-covid-19-lessons-amendment-order-no-2-2024.md#LMS984315) of the Royal Commission of Inquiry (COVID-19 Lessons) Amendment Order (No 2) 2024 (SL 2024/177).
 
 </details>
 
@@ -305,5 +640,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Royal Commission of Inquiry (COVID-19 Lessons) Amendment Order (No 2) 2024](../2024/177-royal-commission-of-inquiry-covid-19-lessons-amendment-order-no-2-2024.md#LMS984291) (SL 2024/177)
 
 [Royal Commission of Inquiry (COVID-19 Lessons) Amendment Order 2024](../2024/159-royal-commission-of-inquiry-covid-19-lessons-amendment-order-2024.md#LMS979850) (SL 2024/159)
