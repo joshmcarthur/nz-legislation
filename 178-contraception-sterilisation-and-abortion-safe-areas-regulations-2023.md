@@ -10,9 +10,9 @@ gazetted: "2023-07-27"
 
 # Contraception, Sterilisation, and Abortion (Safe Areas) Regulations 2023
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/178-contraception-sterilisation-and-abortion-safe-areas-regulations-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/178-contraception-sterilisation-and-abortion-safe-areas-regulations-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2023/178-contraception-sterilisation-and-abortion-safe-areas-regulations-2023.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/178/en/2023-10-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/178-contraception-sterilisation-and-abortion-safe-areas-regulations-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/178-contraception-sterilisation-and-abortion-safe-areas-regulations-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2023/178-contraception-sterilisation-and-abortion-safe-areas-regulations-2023.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/178/en/2024-09-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 October 2023
+**Version as at:** 27 September 2024
 
 Rt Hon Dame Helen Winkelmann, Administrator of the Government
 
@@ -78,6 +78,9 @@ The following are safe areas:
 - (ba) the area described in [clause 2A](#LMS915880) of the Schedule, being—
   - (i) the premises of Thames Hospital; and
   - (ii) an area around those premises; and
+- (bab) the area described in [clause 2AB](#LMS994861) of the Schedule, being—
+  - (i) the premises of Waikato Hospital; and
+  - (ii) an area around those premises; and
 - (bb) the area described in [clause 2B](#LMS915885) of the Schedule, being—
   - (i) the premises of Te Aka Tauawhi Tangata—Women’s Clinic (Rotorua Hospital); and
   - (ii) an area around those premises; and
@@ -86,6 +89,12 @@ The following are safe areas:
   - (ii) an area around those premises; and
 - (bd) the area described in [clause 2D](#LMS915890) of the Schedule, being—
   - (i) the premises of the Women’s Clinic, Palmerston North; and
+  - (ii) an area around those premises; and
+- (be) the area described in [clause 2E](#LMS995520) of the Schedule, being—
+  - (i) the premises of Wairarapa Hospital; and
+  - (ii) an area around those premises; and
+- (bf) the area described in [clause 2F](#LMS995525) of the Schedule, being—
+  - (i) the premises of Hutt Hospital; and
   - (ii) an area around those premises; and
 - (c) the area described in [clause 3](#LMS870334) of the Schedule, being—
   - (i) the premises of the Te Mahoe Unit (Wellington Regional Hospital); and
@@ -106,9 +115,12 @@ The following are safe areas:
 <details><summary>Amendment history</summary>
 
 - Regulation 4(ba): inserted, on 5 October 2023, by [regulation 4(1)](232-contraception-sterilisation-and-abortion-safe-areas-amendment-regulations-2023.md#LMS884183) of the Contraception, Sterilisation, and Abortion (Safe Areas) Amendment Regulations 2023 (SL 2023/232).
+- Regulation 4(bab): inserted, on 27 September 2024, by [regulation 4(1)](../2024/175-contraception-sterilisation-and-abortion-safe-areas-amendment-regulations-2024.md#LMS983426) of the Contraception, Sterilisation, and Abortion (Safe Areas) Amendment Regulations 2024 (2024/175).
 - Regulation 4(bb): inserted, on 5 October 2023, by [regulation 4(1)](232-contraception-sterilisation-and-abortion-safe-areas-amendment-regulations-2023.md#LMS884183) of the Contraception, Sterilisation, and Abortion (Safe Areas) Amendment Regulations 2023 (SL 2023/232).
 - Regulation 4(bc): inserted, on 5 October 2023, by [regulation 4(1)](232-contraception-sterilisation-and-abortion-safe-areas-amendment-regulations-2023.md#LMS884183) of the Contraception, Sterilisation, and Abortion (Safe Areas) Amendment Regulations 2023 (SL 2023/232).
 - Regulation 4(bd): inserted, on 5 October 2023, by [regulation 4(1)](232-contraception-sterilisation-and-abortion-safe-areas-amendment-regulations-2023.md#LMS884183) of the Contraception, Sterilisation, and Abortion (Safe Areas) Amendment Regulations 2023 (SL 2023/232).
+- Regulation 4(be): inserted, on 27 September 2024, by [regulation 4(2)](../2024/175-contraception-sterilisation-and-abortion-safe-areas-amendment-regulations-2024.md#LMS983426) of the Contraception, Sterilisation, and Abortion (Safe Areas) Amendment Regulations 2024 (2024/175).
+- Regulation 4(bf): inserted, on 27 September 2024, by [regulation 4(2)](../2024/175-contraception-sterilisation-and-abortion-safe-areas-amendment-regulations-2024.md#LMS983426) of the Contraception, Sterilisation, and Abortion (Safe Areas) Amendment Regulations 2024 (2024/175).
 - Regulation 4(g): inserted, on 5 October 2023, by [regulation 4(2)](232-contraception-sterilisation-and-abortion-safe-areas-amendment-regulations-2023.md#LMS884183) of the Contraception, Sterilisation, and Abortion (Safe Areas) Amendment Regulations 2023 (SL 2023/232).
 
 </details>
@@ -196,6 +208,39 @@ The following map is indicative only, and if there is any inconsistency between 
 <details><summary>Amendment history</summary>
 
 - Schedule clause 2A: inserted, on 5 October 2023, by [regulation 5(a)](232-contraception-sterilisation-and-abortion-safe-areas-amendment-regulations-2023.md#LMS884184) of the Contraception, Sterilisation, and Abortion (Safe Areas) Amendment Regulations 2023 (SL 2023/232).
+
+</details>
+
+<a id="LMS994861"></a>
+
+#### 2AB Description of Waikato Hospital safe area
+
+The Waikato Hospital safe area is the area enclosed by a line that—
+
+- (a) commences at Normandy Avenue (at 37°48.407′S, 175°17.176′E); then
+- (b) proceeds in a westerly direction to 3A Dowding Street (at 37°48.398′S, 175°17.095′E); then
+- (c) proceeds in a southerly direction to Lorne Street (at 37°48.445′S, 175°17.089′E); then
+- (d) proceeds in a generally westerly direction along the southern side of Lorne Street to the intersection of Kahikatea Drive and Ohaupo Road (at 37°48.504′S, 175°16.798′E); then
+- (e) proceeds in a generally northerly direction along the western side of Ohaupo Road to the intersection of Lake Crescent and Ohaupo Road (at 37°48.266′S, 175°16.767′E); then
+- (f) proceeds in a generally north-easterly direction along Lake Crescent to the intersection of Lake Crescent and Pembroke Street (at 37°48.198′S, 175°16.851′E); then
+- (g) proceeds in a northerly direction to 162A Pembroke Street (at 37°48.134′S, 175°16.849′E); then
+- (h) proceeds in an easterly direction to 20 Valley Terrace (at 37°48.133′S, 175°17.068′E); then
+- (i) proceeds in a south-easterly direction to Graham Park (at 37°48.168′S, 175°17.183′E); then
+- (j) proceeds in an easterly direction to Cobham Drive (at 37°48.178′S, 175°17.263′E); then
+- (k) proceeds in a generally south-westerly direction along Cobham Drive onto Normandy Avenue (at 37°48.401′S, 175°17.207′E); then
+- (l) proceeds in a westerly direction to the point described in paragraph (a).
+
+<a id="LMS994864"></a>
+
+##### Map of Waikato Hospital safe area
+
+The following map is indicative only, and if there is any inconsistency between the map and the description in [clause 2AB](#LMS994861), the description in clause 2AB prevails.
+
+![Map of Waikato Hospital safe area](178-contraception-sterilisation-and-abortion-safe-areas-regulations-2023/consteg4v1.jpg)
+
+<details><summary>Amendment history</summary>
+
+- Clause 2AB: inserted, on 27 September 2024, by [regulation 5(a)](../2024/175-contraception-sterilisation-and-abortion-safe-areas-amendment-regulations-2024.md#LMS983427) of the Contraception, Sterilisation, and Abortion (Safe Areas) Amendment Regulations 2024 (2024/175).
 
 </details>
 
@@ -303,6 +348,75 @@ The following map is indicative only, and if there is any inconsistency between 
 
 </details>
 
+<a id="LMS995520"></a>
+
+#### 2E Description of Wairarapa Hospital safe area
+
+The Wairarapa Hospital safe area is the area enclosed by a line that—
+
+- (a) commences at 96 Blair Street (at 40°56.841′S, 175°40.341′E); then
+- (b) proceeds in a northerly direction to the intersection of Blair Street and Te Ore Ore Road (at 40°56.749′S, 175°40.376′E); then
+- (c) proceeds in a northerly direction to 1C Totara Street (at 40°56.729′S, 175°40.380′E); then
+- (d) proceeds in an easterly direction to 2 Totara Street (at 40°56.729′S, 175°40.394′E); then
+- (e) proceeds in a southerly direction along the eastern side from 4 Totara Street to the intersection of Totara Street and Te Ore Ore Road (at 40°56.753′S, 175°40.391′E); then
+- (f) proceeds in an easterly direction along the northern side of Te Ore Ore Road to the intersection of Te Ore Ore Road and Montgomery Crescent (at 40°56.765′S, 175°40.435′E); then
+- (g) proceeds in a northerly direction to 78 Montgomery Crescent (at 40°56.745′S, 175°40.444′E); then
+- (h) proceeds in an easterly direction to 57 Montgomery Crescent (at 40°56.748′S, 175°40.455′E); then
+- (i) proceeds in a southerly direction to the intersection of Te Ore Ore Road and Montgomery Crescent (at 40°56.769′S, 175°40.448′E); then
+- (j) proceeds in an easterly direction along the northern side of Te Ore Ore Road to the intersection of Te Ore Ore Road and Colombo Road (at 40°56.837′S, 175°40.694′E); then
+- (k) proceeds in a southerly direction along the eastern side of Colombo Road to the intersection of Blair Street and Colombo Road (at 40°57.060′S, 175°40.586′E); then
+- (l) proceeds in a generally north-westerly direction along the western side of Blair Street to the point described in paragraph (a).
+
+<a id="LMS995521"></a>
+
+##### Map of Wairarapa Hospital safe area
+
+The following map is indicative only, and if there is any inconsistency between the map and the description in [clause 2E](#LMS995520), the description in clause 2E prevails.
+
+![Map of Wairarapa Hospital safe area](178-contraception-sterilisation-and-abortion-safe-areas-regulations-2023/consteg5v1.jpg)
+
+<details><summary>Amendment history</summary>
+
+- Clause 2E: inserted, on 27 September 2024, by [regulation 5(b)](../2024/175-contraception-sterilisation-and-abortion-safe-areas-amendment-regulations-2024.md#LMS983427) of the Contraception, Sterilisation, and Abortion (Safe Areas) Amendment Regulations 2024 (2024/175).
+
+</details>
+
+<a id="LMS995525"></a>
+
+#### 2F Description of Hutt Hospital safe area
+
+The Hutt Hospital safe area is the area enclosed by a line that—
+
+- (a) commences at 64 Pilmuir Street (at 41°12.348′S, 174°55.483′E); then
+- (b) proceeds in a westerly direction to the intersection of Kings Crescent and Pilmuir Street (at 41°12.284′S, 174°55.168′E); then
+- (c) proceeds in a northerly direction to 141 Kings Crescent (at 41°12.272′S, 174°55.168′E); then
+- (d) proceeds in a north-easterly direction along the western side of Kings Crescent to 153 Kings Crescent (at 41°12.217′S, 174°55.244′E); then
+- (e) proceeds in a westerly direction to 600 High Street (at 41°12.220′S, 174°55.202′E); then
+- (f) proceeds in a north-easterly direction to 625 High Street (at 41°12.208′S, 174°55.218′E); then
+- (g) proceeds in an easterly direction along the northern side of High Street to the intersection of High Street and Harley Grove (at 41°12.193′S, 174°55.467′E); then
+- (h) proceeds in a north-easterly direction to 1 Harley Grove (at 41°12.190′S, 174°55.469′E); then
+- (i) proceeds in an easterly direction to 15 Harley Grove (at 41°12.190′S, 174°55.479′E); then
+- (j) proceeds in a south-easterly direction to the intersection of Harley Grove and High Street (at 41°12.193′S, 174°55.484′E); then
+- (k) proceeds in an easterly direction to 703 High Street (at 41°12.187′S, 174°55.575′E); then
+- (l) proceeds in a generally southerly direction along the Hutt Hospital premises perimeter to Pilmuir Street (at 41°12.339′S, 174°55.502′E); then
+- (m) proceeds in a southerly direction to 71 Pilmuir Street (at 41°12.350′S, 174°55.502′E); then
+- (n) proceeds in a south-westerly direction to 73 Pilmuir Street (at 41°12.359′S, 174°55.488′E); then
+- (o) proceeds in a northerly direction to the point described in paragraph (a).
+
+<a id="LMS995526"></a>
+
+##### Map of Hutt Hospital safe area
+
+The following map is indicative only, and if there is any inconsistency between the map and the description in [clause 2F](#LMS995525), the description in clause 2F prevails.
+
+![Map of Hutt Hospital safe area](178-contraception-sterilisation-and-abortion-safe-areas-regulations-2023/consteg1v1.jpg)
+
+<details><summary>Amendment history</summary>
+
+- Clause 2F: inserted, on 27 September 2024, by [regulation 5(b)](../2024/175-contraception-sterilisation-and-abortion-safe-areas-amendment-regulations-2024.md#LMS983427) of the Contraception, Sterilisation, and Abortion (Safe Areas) Amendment Regulations 2024 (2024/175).
+
+</details>
+
 <a id="LMS870334"></a>
 
 #### 3 Description of Te Mahoe Unit (Wellington Regional Hospital) safe area
@@ -327,7 +441,7 @@ The Te Mahoe Unit (Wellington Regional Hospital) safe area is the area enclosed 
 
 The following map is indicative only, and if there is any inconsistency between the map and the description in [clause 3](#LMS870334), the description in clause 3 prevails.
 
-![Te Mahoe Unit (Wellington Regional Hospital) safe area](178-contraception-sterilisation-and-abortion-safe-areas-regulations-2023/consteschg3v1.jpg)
+![Te Mahoe Unit (Wellington Regional Hospital) safe area](178-contraception-sterilisation-and-abortion-safe-areas-regulations-2023/consteschg3v2.jpg)
 
 <a id="LMS870337"></a>
 
@@ -354,7 +468,7 @@ The Te Nīkau, Grey Hospital and Health Centre (Greymouth Hospital) safe area is
 
 The following map is indicative only, and if there is any inconsistency between the map and the description in [clause 4](#LMS870337), the description in clause 4 prevails.
 
-![Te Nikau Health and Hospital Centre (Greymouth Hospital) safe area](178-contraception-sterilisation-and-abortion-safe-areas-regulations-2023/consteschg4v1.jpg)
+![Te Nikau Health and Hospital Centre (Greymouth Hospital) safe area](178-contraception-sterilisation-and-abortion-safe-areas-regulations-2023/consteschg4v2.jpg)
 
 <a id="LMS870340"></a>
 
@@ -392,7 +506,7 @@ The Gynaecology Procedure Unit and Christchurch Women’s Hospital (Christchurch
 
 The following map is indicative only, and if there is any inconsistency between the map and the description in [clause 5](#LMS870340), the description in clause 5 prevails.
 
-![Gynaecological Procedure Unit (GPU) and Christchurch Women’s Hospital (Christchurch Hospital) safe area](178-contraception-sterilisation-and-abortion-safe-areas-regulations-2023/consteschg5v1.jpg)
+![Gynaecological Procedure Unit (GPU) and Christchurch Women’s Hospital (Christchurch Hospital) safe area](178-contraception-sterilisation-and-abortion-safe-areas-regulations-2023/consteschg5v2.jpg)
 
 <a id="LMS870343"></a>
 
@@ -470,5 +584,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Contraception, Sterilisation, and Abortion (Safe Areas) Amendment Regulations 2024](../2024/175-contraception-sterilisation-and-abortion-safe-areas-amendment-regulations-2024.md#LMS983420) (SL 2024/175)
 
 [Contraception, Sterilisation, and Abortion (Safe Areas) Amendment Regulations 2023](232-contraception-sterilisation-and-abortion-safe-areas-amendment-regulations-2023.md#LMS884177) (SL 2023/232)
