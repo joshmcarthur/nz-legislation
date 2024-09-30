@@ -9,9 +9,9 @@ assent: "2006-11-07"
 
 # Insolvency Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/55-insolvency-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/55-insolvency-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/55-insolvency-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/55/en/2023-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/55-insolvency-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/55-insolvency-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/55-insolvency-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/55/en/2024-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2023
+**Version as at:** 30 September 2024
 
 **Assent:** 7 November 2006
 
@@ -4354,7 +4354,7 @@ A person who obtained an order for costs against the bankrupt before adjudicatio
 
 #### 276 Provisions concerning preferential payments to employees
 
-(1) The total sum to which priority is to be given under any, or all, of paragraphs (a) to (e) of [section 274(2)](#DLM387286) must not, in the case of any one employee, exceed $25,480 or any greater amount that is prescribed under subsection (2) at the date of adjudication.
+(1) The total sum to which priority is to be given under any, or all, of paragraphs (a) to (e) of [section 274(2)](#DLM387286) must not, in the case of any one employee, exceed $31,820 or any greater amount that is prescribed under subsection (2) at the date of adjudication.
 
 (2) The sum stated in subsection (1) must be adjusted as follows:
 
@@ -4391,7 +4391,7 @@ A person who obtained an order for costs against the bankrupt before adjudicatio
 
 <details><summary>Amendment history</summary>
 
-- Section 276(1): $25,480 is the maximum priority amount, on 30 September 2021, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/257-insolvency-maximum-priority-amount-order-2021.md) of the Insolvency (Maximum Priority Amount) Order 2021 (LI 2021/257).
+- Section 276(1): $31,820 is the maximum priority amount, on 30 September 2024, by [clause 3](../../../secondary-legislation/pco-drafted/2024/170-insolvency-maximum-priority-amount-order-2024.md#LMS983665) of the Insolvency (Maximum Priority Amount) Order 2024 (SL 2024/170).
 - Section 276(2)(c): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 - Section 276(2)(g): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 - Section 276(4)(d): inserted, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
@@ -8796,11 +8796,11 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Insolvency (Maximum Priority Amount) Order 2024 (SL 2024/170): [clause 3](../../../secondary-legislation/pco-drafted/2024/170-insolvency-maximum-priority-amount-order-2024.md#LMS983665)
+
 Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5): [section 223](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749978)
 
 Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
-
-Insolvency (Maximum Priority Amount) Order 2021 (LI 2021/257): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/257-insolvency-maximum-priority-amount-order-2021.md)
 
 Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
 
