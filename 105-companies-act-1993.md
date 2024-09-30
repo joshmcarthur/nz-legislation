@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Companies Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2024-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2024-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2024
+**Version as at:** 30 September 2024
 
 **Assent:** 28 September 1993
 
@@ -17418,7 +17418,7 @@ A liquidator of a company has power to—
 
 #### 3 Provisions concerning preferential payments to employees
 
-(1) The total sum to which priority is to be given under any, or all, of paragraphs (a) to (e) of [clause 1(2)](#DLM323546) must not, in the case of any one employee, exceed $25,480 or any greater amount that is prescribed under subclause (2) at the commencement of the liquidation.
+(1) The total sum to which priority is to be given under any, or all, of paragraphs (a) to (e) of [clause 1(2)](#DLM323546) must not, in the case of any one employee, exceed $31,820 or any greater amount that is prescribed under subclause (2) at the commencement of the liquidation.
 
 (2) The sum stated in subclause (1) must be adjusted as follows:
 
@@ -17453,7 +17453,7 @@ A liquidator of a company has power to—
 
 <details><summary>Amendment history</summary>
 
-- Schedule 7 clause 3(1): $25,480 is the maximum priority amount, on 30 September 2021, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/256-companies-maximum-priority-amount-order-2021.md) of the Companies (Maximum Priority Amount) Order 2021 (LI 2021/256).
+- Schedule 7 clause 3(1): $31,820 is the maximum priority amount, on 30 September 2024, by [clause 3](../../../secondary-legislation/pco-drafted/2024/176-companies-maximum-priority-amount-order-2024.md#LMS983649) of the Companies (Maximum Priority Amount) Order 2024 (SL 2024/176).
 - Schedule 7 clause 3(2)(a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Schedule 7 clause 3(2)(b): amended, on 30 May 2017, by [section 38](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971685) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Schedule 7 clause 3(2)(c): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
@@ -18992,6 +18992,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Companies (Maximum Priority Amount) Order 2024 (SL 2024/176): [clause 3](../../../secondary-legislation/pco-drafted/2024/176-companies-maximum-priority-amount-order-2024.md#LMS983649)
+
 Worker Protection (Migrant and Other Employees) Act 2023 (2023 No 36): [section 24](../2023/36-worker-protection-migrant-and-other-employees-act-2023.md#LMS761203)
 
 [Companies (Directors’ Duties) Amendment Act 2023](../2023/43-companies-directors-duties-amendment-act-2023.md#LMS554174) (2023 No 43)
@@ -19011,8 +19013,6 @@ Russia Sanctions Act 2022 (2022 No 6): [section 34](../2022/6-russia-sanctions-a
 Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39): [section 55(2)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479816)
 
 Financial Reporting (Inflation Adjustments) Regulations 2021 (LI 2021/307): [regulation 9](../../../secondary-legislation/pco-drafted/2021/307-financial-reporting-inflation-adjustments-regulations-2021.md#LMS549141)
-
-Companies (Maximum Priority Amount) Order 2021 (LI 2021/256): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/256-companies-maximum-priority-amount-order-2021.md)
 
 Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
 
