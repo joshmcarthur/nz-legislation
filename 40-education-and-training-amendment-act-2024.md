@@ -9,7 +9,7 @@ assent: "2024-09-30"
 
 # Education and Training Amendment Act 2024
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/40-education-and-training-amendment-act-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2024/40-education-and-training-amendment-act-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2024/40-education-and-training-amendment-act-2024.md) · [Official version](https://www.legislation.govt.nz/act/public/2024/40/en/2024-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/40-education-and-training-amendment-act-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2024/40-education-and-training-amendment-act-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2024/40-education-and-training-amendment-act-2024.md) · [Official version](https://www.legislation.govt.nz/act/public/2024/40/en/2024-09-30B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 30 September 2024
 
@@ -1566,6 +1566,12 @@ Amend the legislation specified in [Schedule 4](#LMS965465) as set out in that s
 
 [Children’s Act 2014](../2014/40-vulnerable-children-act-2014.md#DLM5501600) [Education (Early Childhood Services) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md#DLM1412500) [Education (School Boards) Regulations 2020](../../../secondary-legislation/pco-drafted/2020/193-education-school-boards-regulations-2020.md#LMS382667) [Education (Stand-Down, Suspension, Exclusion, and Expulsion) Rules 1999](../../../secondary-legislation/pco-drafted/1999/202-education-stand-down-suspension-exclusion-and-expulsion-rules-1999.md#DLM288424)
 
+<details><summary>Amendment history</summary>
+
+- Section 77: editorial change made by the PCO, on 21 November 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(iii)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
+
 <a id="LMS965406"></a>
 
 #### 78 Revocation
@@ -1947,7 +1953,7 @@ Revoke [regulation 6(3)(aaa)](../../../secondary-legislation/pco-drafted/2008/20
 
 Revoke [regulation 22(5)(e), (f), and (g)](../../../secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md#DLM1412583).
 
-Revoke [regulation 33(5), (6), and 7(c)](../../../secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md#DLM1412596).
+Revoke [regulation 33(5), (6), and (7)(c)](../../../secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md#DLM1412596).
 
 <a id="LMS965461"></a>
 
