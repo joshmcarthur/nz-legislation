@@ -10,9 +10,9 @@ gazetted: "2004-11-11"
 
 # Building (Forms) Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/385-building-forms-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/385-building-forms-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/385-building-forms-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/385/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/385-building-forms-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/385-building-forms-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/385-building-forms-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/385/en/2024-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 30 September 2024
 
 Silvia Cartwright, Governor-General
 
@@ -187,6 +187,40 @@ The forms specified in the first column of the following table must be used in r
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 1: inserted, on 7 September 2022, by [regulation 5](../2022/175-building-forms-amendment-regulations-2022.md#LMS697662) of the Building (Forms) Amendment Regulations 2022 (2022/175).
+
+</details>
+
+<a id="LMS995646"></a>
+
+## Part 2 Provisions relating to Building (Forms) Amendment Regulations 2024
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2: inserted, on 30 September 2024, by [regulation 4(a)](../2024/148-building-forms-amendment-regulations-2024.md#LMS979119) of the Building (Forms) Amendment Regulations 2024 (SL 2024/148).
+
+</details>
+
+<a id="LMS995644"></a>
+
+#### 2 Amendments to form 2 do not apply to applications for building consent made before 30 September 2024
+
+An application for a building consent made before 30 September 2024 must be dealt with as if the [Building (Forms) Amendment Regulations 2024](../2024/148-building-forms-amendment-regulations-2024.md#LMS979113) had not been made.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 2: inserted, on 30 September 2024, by [regulation 4(a)](../2024/148-building-forms-amendment-regulations-2024.md#LMS979119) of the Building (Forms) Amendment Regulations 2024 (SL 2024/148).
+
+</details>
+
+<a id="LMS995645"></a>
+
+#### 3 Building consent authority may accept unamended form 2 in certain cases
+
+A building consent authority may accept an application for a building consent made on or after 30 September 2024 in [form 2](#DLM1904105) as it was immediately before the [Building (Forms) Amendment Regulations 2024](../2024/148-building-forms-amendment-regulations-2024.md#LMS979113) came into force if the applicant has not attached any alternative plans, specifications, or product certificates.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 3: inserted, on 30 September 2024, by [regulation 4(a)](../2024/148-building-forms-amendment-regulations-2024.md#LMS979119) of the Building (Forms) Amendment Regulations 2024 (SL 2024/148).
 
 </details>
 
@@ -473,7 +507,11 @@ The following documents are attached to this application:
 
 †Plans and specifications \[*list*\]
 
+†Alternative plans and specifications (if the applicant wants to obtain pre-approval for possible product substitutions) \[*list*\]
+
 †Current product certificate(s)
+
+†Alternative product certificate(s) (if the applicant wants to obtain pre-approval for possible product substitutions)
 
 †Current manufacturer’s certificate(s) referred to in [section 45(1)(bb)](../../../act/public/2004/72-building-act-2004.md#DLM306381) of the Act
 
@@ -501,6 +539,8 @@ The following documents are attached to this application:
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 Part 2 form 2: amended, on 30 September 2024, by [regulation 5(1)](../2024/148-building-forms-amendment-regulations-2024.md#LMS979120) of the Building (Forms) Amendment Regulations 2024 (SL 2024/148).
+- Schedule 2 Part 2 form 2: amended, on 30 September 2024, by [regulation 5(2)](../2024/148-building-forms-amendment-regulations-2024.md#LMS979120) of the Building (Forms) Amendment Regulations 2024 (SL 2024/148).
 - Schedule 2 Part 2 form 2: amended, on 7 September 2022, by [regulation 6(2)](../2022/175-building-forms-amendment-regulations-2022.md#LMS697663) of the Building (Forms) Amendment Regulations 2022 (SL 2022/175).
 - Schedule 2 Part 2 form 2: amended, on 12 November 2018, by [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Schedule 2 Part 2 form 2: amended, on 1 March 2012, by [regulation 4(1)](../2011/418-building-forms-amendment-regulations-2011.md#DLM4154528) of the Building (Forms) Amendment Regulations 2011 (SR 2011/418).
@@ -2390,6 +2430,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Building (Forms) Amendment Regulations 2024](../2024/148-building-forms-amendment-regulations-2024.md#LMS979113) (SL 2024/148)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
