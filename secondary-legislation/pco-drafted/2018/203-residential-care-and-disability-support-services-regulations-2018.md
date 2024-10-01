@@ -10,9 +10,9 @@ gazetted: "2018-10-18"
 
 # Residential Care and Disability Support Services Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/203/en/2024-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/203/en/2024-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2024
+**Version as at:** 1 October 2024
 
 Patsy Reddy, Governor-General
 
@@ -530,11 +530,13 @@ The following are exempt assets (*see* [regulation 16](#LMS95902)):
 | 22 | An MSD lump sum payment and income to which [clause 37](#LMS266059) applies | Exempt assets of the person or the person’s spouse or partner | Only for the first 12 months after the payment is made |
 | 23 | A lump sum residential care subsidy refund and any income to which [clause 39](#LMS505659) applies | Exempt assets of the person or the person’s spouse or partner | Only for the first 12 months after the refund is made |
 | 24 | A relevant severe weather event payment and interest to which [clause 41](#LMS922186) applies | Exempt assets of the person or the person’s spouse or partner | Only for the specified period (as defined in [clause 42](#LMS922188)) |
+| 25 | A FamilyBoost payment to which [clause 44](#LMS995846) applies | Exempt assets of the person or the person’s spouse or partner | Only for the first 12 months after the payment is made |
 
 SR 2005/183 [r 10(1), (1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3 clause 1 table: amended, on 1 October 2024, by [regulation 4(1)](../2024/164-residential-care-and-disability-support-services-exempt-assetsfamilyboost.md#LMS981073) of the Residential Care and Disability Support Services (Exempt Assets—FamilyBoost) Amendment Regulations 2024 (SL 2024/164).
 - Schedule 3 clause 1 table: amended, on 6 November 2023, by [regulation 4(1)](../2023/275-residential-care-and-disability-support-services-exempt-assetssevere-weather.md#LMS913203) of the Residential Care and Disability Support Services (Exempt Assets—Severe Weather Events) Amendment Regulations 2023 (SL 2023/275).
 - Schedule 3 clause 1 table: amended, on 11 June 2021, by [regulation 5(1)](../2021/139-residential-care-and-disability-support-services-income-and-cash-assets.md#LMS501400) of the Residential Care and Disability Support Services (Income and Cash Assets Exemption) Amendment Regulations 2021 (LI 2021/139).
 - Schedule 3 clause 1 table: amended, on 13 March 2020, by [regulation 4](../2020/33-residential-care-and-disability-support-services-exempt-assetschristchurch.md#LMS319978) of the Residential Care and Disability Support Services (Exempt Assets—Christchurch Mosques Attack Support Payments) Amendment Regulations 2020 (LI 2020/33).
@@ -1426,6 +1428,40 @@ For a relevant severe weather event payment and interest to which [clause 41](#L
 
 </details>
 
+<a id="LMS995847"></a>
+
+## Part 24 FamilyBoost payments
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 24: inserted, on 1 October 2024, by [regulation 4(2)](../2024/164-residential-care-and-disability-support-services-exempt-assetsfamilyboost.md#LMS981073) of the Residential Care and Disability Support Services (Exempt Assets—FamilyBoost) Amendment Regulations 2024 (SL 2024/164).
+
+</details>
+
+<a id="LMS995845"></a>
+
+#### 43 Interpretation
+
+In this Part, **FamilyBoost payment** means a payment made to a person under [subpart MH](../../../act/public/2007/97-income-tax-act-2007.md#LMS976046) of the Income Tax Act 2007.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 43: inserted, on 1 October 2024, by [regulation 4(2)](../2024/164-residential-care-and-disability-support-services-exempt-assetsfamilyboost.md#LMS981073) of the Residential Care and Disability Support Services (Exempt Assets—FamilyBoost) Amendment Regulations 2024 (SL 2024/164).
+
+</details>
+
+<a id="LMS995846"></a>
+
+#### 44 Payments
+
+This clause applies to a FamilyBoost payment.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 44: inserted, on 1 October 2024, by [regulation 4(2)](../2024/164-residential-care-and-disability-support-services-exempt-assetsfamilyboost.md#LMS981073) of the Residential Care and Disability Support Services (Exempt Assets—FamilyBoost) Amendment Regulations 2024 (SL 2024/164).
+
+</details>
+
 Michael Webster,<br>Clerk of the Executive Council.
 
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
@@ -1449,6 +1485,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Residential Care and Disability Support Services (Exempt Assets—FamilyBoost) Amendment Regulations 2024](../2024/164-residential-care-and-disability-support-services-exempt-assetsfamilyboost.md#LMS981066) (SL 2024/167)
 
 [Residential Care and Disability Support Services Amendment Regulations (No 2) 2024](../2024/79-residential-care-and-disability-support-services-amendment-regulations-no-2-2024.md#LMS961782) (SL 2024/79)
 
