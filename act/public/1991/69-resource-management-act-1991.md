@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Resource Management Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2024-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2024-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 September 2024
+**Version as at:** 1 October 2024
 
 **Assent:** 22 July 1991
 
@@ -7035,23 +7035,6 @@ Each specified territorial authority may, if it considers it appropriate to do s
 
 #### 79AA Application of temporary provisions in respect of section 79
 
-(1) The temporary provisions set out in subsections (2) and (3) apply instead of [section 79(1)](#DLM233814) during the period—
-
-- (a) beginning on the commencement date; and
-- (b) ending with the close of 30 September 2024.
-
-(2) A local authority may commence a review of a provision of any of the following documents it has:
-
-- (a) a regional policy statement:
-- (b) a regional plan:
-- (c) a district plan.
-
-(3) However, any review of a provision that would have taken place under [section 79(1)](#DLM233814) (as it read immediately before the commencement date) if it had not been temporarily suspended must be commenced no later than the close of 30 September 2024.
-
-(4) In this section, **commencement date** means the date on which [Schedule 3](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558124) of the COVID-19 Response (Management Measures) Legislation Act 2021 comes into force.
-
-(5) This section is repealed on 1 October 2024.
-
 2024-10-01
 
 [Resource Management Act 1991](#DLM230264)
@@ -7060,9 +7043,11 @@ Section 79AA repealed
 
 <details><summary>Amendment history</summary>
 
-- Section 79AA: inserted, on 3 November 2021, by Schedule 3 [clause 10](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558122) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
+- Section 79AA: repealed, on 1 October 2024, by section 79AA(5).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM233815"></a>
 
@@ -34821,6 +34806,6 @@ Building Act 1991 (1991 No 150): section 92(1)
 
 Crown Minerals Amendment Act 1991 (1991 No 102): section 2(2)
 
-Resource Management Act 1991 (1991 No 69): [sections 331F(1)](#LMS824415), [392(2)](#DLM240309)
+Resource Management Act 1991 (1991 No 69): [sections 79AA(5)](#LMS594563), [331F(1)](#LMS824415), [392(2)](#DLM240309)
 
 Public Finance Act 1989 (1989 No 44): [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942)
