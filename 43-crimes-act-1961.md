@@ -9,9 +9,9 @@ assent: "1961-11-01"
 
 # Crimes Act 1961
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2023-04-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2024-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 April 2023
+**Version as at:** 1 October 2024
 
 **Assent:** 1 November 1961
 
@@ -5260,7 +5260,7 @@ A person who claims in good faith a right to the possession of a young person un
 
 (3) *\[Repealed\]*
 
-(4) Subsection (1) does not apply to any monitoring of a prisoner call under [section 113](../2004/50-corrections-act-2004.md#DLM296084) of the Corrections Act 2004 or any interception of a private communication if the interception is authorised under [section 189B](../2004/50-corrections-act-2004.md#DLM1955998) of that Act.
+(4) Subsection (1) does not apply to any monitoring of a prisoner call under [section 127I](../2004/50-corrections-act-2004.md#LMS996597) or [127J](../2004/50-corrections-act-2004.md#LMS996598) of the Corrections Act 2004 or any interception of a private communication if the interception is authorised under [section 189B](../2004/50-corrections-act-2004.md#DLM1955998) of that Act.
 
 (5) Subsection (1) does not apply to the interception of private communications by any interception device operated by a person engaged in providing an Internet or other communication service to the public if—
 
@@ -5287,6 +5287,7 @@ A person who claims in good faith a right to the possession of a young person un
 - Section 216B(2)(b): replaced, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 216B(3): repealed, on 18 April 2012, by [section 325(12)](../2012/24-search-and-surveillance-act-2012.md#DLM2137120) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 216B(4): inserted, on 14 October 1999, by section 10(2) of the Penal Institutions Amendment Act 1999 (1999 No 114).
+- Section 216B(4): amended, on 1 October 2024, by [section 52](../2024/41-corrections-amendment-act-2024.md#LMS955569) of the Corrections Amendment Act 2024 (2024 No 41).
 - Section 216B(4): amended, on 3 April 2009, by [section 35(2)(a)](../2009/3-corrections-amendment-act-2009.md#DLM1098397) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 216B(4): amended, on 3 April 2009, by [section 35(2)(b)](../2009/3-corrections-amendment-act-2009.md#DLM1098397) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 216B(4): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
@@ -10647,6 +10648,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Corrections Amendment Act 2024 (2024 No 41): [section 52](../2025/14-customer-and-product-data-act-2025.md#LMS851529)
 
 [Crimes (Child Exploitation Offences) Amendment Act 2023](../2023/16-crimes-child-exploitation-offences-amendment-act-2023.md#LMS531209) (2023 No 16)
 
