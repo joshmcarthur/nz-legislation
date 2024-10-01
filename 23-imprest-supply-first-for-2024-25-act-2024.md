@@ -9,11 +9,25 @@ assent: "2024-06-29"
 
 # Imprest Supply (First for 2024/25) Act 2024
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/23-imprest-supply-first-for-2024-25-act-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2024/23-imprest-supply-first-for-2024-25-act-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2024/23-imprest-supply-first-for-2024-25-act-2024.md) · [Official version](https://www.legislation.govt.nz/act/public/2024/23/en/2024-06-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/23-imprest-supply-first-for-2024-25-act-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2024/23-imprest-supply-first-for-2024-25-act-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2024/23-imprest-supply-first-for-2024-25-act-2024.md) · [Official version](https://www.legislation.govt.nz/act/public/2024/23/en/2024-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2024
 
 **Assent:** 29 June 2024
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Treasury.
+
+<details><summary>Amendment history</summary>
+
+- Imprest Supply (First for 2024/25) Act 2024: repealed, on 1 October 2024, by [section 3](#LMS969576).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -93,10 +107,22 @@ The purposes of this Act are—
 
 (2) Capital injections made under subsection (1) must not exceed in the aggregate the sum of $1,000 million.
 
-**Legislative history**
+**Notes**
 
-2024-06-25 Introduction (Bill 64–1), first reading, second reading, third reading
+### 1 General
 
-2024-06-29 Royal assent
+This is a consolidation of the Imprest Supply (First for 2024/25) Act 2024 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-This Act is administered by the Treasury.
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Imprest Supply (First for 2024/25) Act 2024 (2024 No 23): [section 3](#LMS969576)
