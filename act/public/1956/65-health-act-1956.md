@@ -9,9 +9,9 @@ assent: "1956-10-24"
 
 # Health Act 1956
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/65-health-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/65-health-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/65-health-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/65/en/2024-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/65-health-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/65-health-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/65-health-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/65/en/2024-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 June 2024
+**Version as at:** 1 October 2024
 
 **Assent:** 25 October 1956
 
@@ -8414,6 +8414,8 @@ Highly Pathogenic Avian Influenza (including HPAI subtype H5N1)
 
 Hydatid disease
 
+Invasive group A streptococcal infection
+
 Invasive pneumococcal disease
 
 Leprosy
@@ -8466,6 +8468,7 @@ Yellow fever
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Part 1 Section B: amended, on 1 October 2024, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2024/161-infectious-and-notifiable-diseases-order-2024.md#LMS979171) of the Infectious and Notifiable Diseases Order 2024 (SL 2024/161).
 - Schedule 1 Part 1 Section B: amended, on 9 June 2022, by [clause 4](../../../secondary-legislation/pco-drafted/2022/167-infectious-and-notifiable-diseases-order-2022.md#LMS702237) of the Infectious and Notifiable Diseases Order 2022 (SL 2022/167).
 - Schedule 1 Part 1 Section B: amended, on 11 March 2020, by [clause 3(1)](../../../secondary-legislation/pco-drafted/2020/31-infectious-and-notifiable-diseases-order-no-2-2020.md#LMS321208) of the Infectious and Notifiable Diseases Order (No 2) 2020 (LI 2020/31).
 - Schedule 1 Part 1 Section B: amended, on 30 January 2020, by [clause 3](../../../secondary-legislation/pco-drafted/2020/1-infectious-and-notifiable-diseases-order-2020.md#LMS306888) of the Infectious and Notifiable Diseases Order 2020 (LI 2020/1).
@@ -8588,8 +8591,6 @@ Avian influenza (capable of being transmitted between human beings)
 
 Cholera
 
-COVID-19
-
 Middle East Respiratory Syndrome
 
 Non-seasonal influenza (capable of being transmitted between human beings)
@@ -8604,6 +8605,7 @@ Yellow fever
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Part 3: amended, on 1 October 2024, by [clause 4(2)](../../../secondary-legislation/pco-drafted/2024/161-infectious-and-notifiable-diseases-order-2024.md#LMS979171) of the Infectious and Notifiable Diseases Order 2024 (SL 2024/161).
 - Schedule 1 Part 3: amended, on 11 March 2020, by [clause 3(2)](../../../secondary-legislation/pco-drafted/2020/31-infectious-and-notifiable-diseases-order-no-2-2020.md#LMS321208) of the Infectious and Notifiable Diseases Order (No 2) 2020 (LI 2020/31).
 
 </details>
@@ -9135,6 +9137,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Infectious and Notifiable Diseases Order 2024](../../../secondary-legislation/pco-drafted/2024/161-infectious-and-notifiable-diseases-order-2024.md#LMS979165) (SL 2024/161)
 
 Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5): [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877)
 
