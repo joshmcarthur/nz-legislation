@@ -10,9 +10,9 @@ gazetted: "2008-07-10"
 
 # Education (Early Childhood Services) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/204/en/2024-06-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/204/en/2024-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 June 2024
+**Version as at:** 1 October 2024
 
 Anand Satyanand, Governor-General
 
@@ -58,8 +58,8 @@ In these regulations, unless the context otherwise requires,—
 
 **applicant**, in relation to an application for a licence to operate a licensed early childhood service, means,—
 
-- (a) if an individual has been granted approval under [section 17](../../../act/public/2020/38-education-and-training-act-2020.md#LMS274559) of the Act to apply for a licence to operate the service, that individual:
-- (b) if an entity has been granted approval under [section 17](../../../act/public/2020/38-education-and-training-act-2020.md#LMS274559) of the Act to apply for a licence to operate the service, an individual who is involved in the governance of the entity
+- (a) in the case of a service provider who is an individual, that individual; or
+- (b) in the case of a service provider who is a body corporate or body of persons, an individual acting on behalf of the service provider
 
 **centre** means an early childhood education and care centre within the meaning of [section 10(1)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171311) of the Act
 
@@ -77,8 +77,6 @@ In these regulations, unless the context otherwise requires,—
 
 - (a) provides education and care and comfort directly to children in his or her care; and
 - (b) attends to the health and safety of those children
-
-**excluded early childhood service** has the same meaning as in [section 10(1)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171311) of the Act
 
 **excluded service** means a kōhanga reo affiliated to Te Kōhanga Reo National Trust Board or a playcentre affiliated to Te Whānau Tupu Ngātahi o Aotearoa—Playcentre Aotearoa (other than a kōhanga reo or playcentre that has been approved by the Secretary, after consultation with Te Kōhanga Reo National Trust Board or Te Whānau Tupu Ngātahi o Aotearoa—Playcentre Aotearoa, as a centre that is to comply with the qualification requirements for a teacher led centre)
 
@@ -147,10 +145,10 @@ In these regulations, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Regulation 3 **Act**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
-- Regulation 3 **applicant**: inserted, on 1 February 2023, by [section 74](../../../act/public/2022/38-education-and-training-amendment-act-2022.md#LMS608107) of the Education and Training Amendment Act 2022 (2022 No 38).
+- Regulation 3 **applicant**: replaced, on 1 October 2024, by [section 77](../../../act/public/2024/40-education-and-training-amendment-act-2024.md#LMS965405) of the Education and Training Amendment Act 2024 (2024 No 40).
 - Regulation 3 **centre**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Regulation 3 **early childhood service**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
-- Regulation 3 **excluded early childhood service**: inserted, on 1 February 2023, by [section 74](../../../act/public/2022/38-education-and-training-amendment-act-2022.md#LMS608107) of the Education and Training Amendment Act 2022 (2022 No 38).
+- Regulation 3 **excluded early childhood service**: revoked, on 1 October 2024, by [section 77](../../../act/public/2024/40-education-and-training-amendment-act-2024.md#LMS965405) of the Education and Training Amendment Act 2024 (2024 No 40).
 - Regulation 3 **excluded service**: inserted, on 26 February 2024, by [regulation 4(1)](../2023/200-education-early-childhood-services-amendment-regulations-no-2-2023.md#LMS880049) of the Education (Early Childhood Services) Amendment Regulations (No 2) 2023 (SL 2023/200).
 - Regulation 3 **existing service**: revoked, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Regulation 3 **home-based service qualification**: inserted, on 1 June 2022, by [regulation 4(1)](../2021/420-education-early-childhood-services-amendment-regulations-no-2-2021.md#LMS524893) of the Education (Early Childhood Services) Amendment Regulations (No 2) 2021 (SL 2021/420).
@@ -225,18 +223,13 @@ In these regulations, unless the context otherwise requires,—
 
 (3) Every application for a licence must be accompanied by evidence satisfactory to the Secretary that—
 
-- (aaa) as applicable,—
-  - (i) the early childhood service is an excluded early childhood service; or
-  - (ii) the individual or entity that intends to operate the early childhood service has been granted approval under [section 17](../../../act/public/2020/38-education-and-training-act-2020.md#LMS274559) of the Act to apply for a licence to operate the service and—
-    - (A) that approval has not expired or been revoked; and
-    - (B) the application is consistent with that approval; and
-    - (C) any conditions imposed on that approval under [section 17A](../../../act/public/2020/38-education-and-training-act-2020.md#LMS729721) of the Act have been satisfied; and
+- (aaa) *\[Revoked\]*
 - (a) the service is likely to comply with the relevant provisions of [Part 2](#DLM1412603); and
 - (b) each individual who is an applicant or who is involved in the governance of the proposed service is a fit and proper person to be involved in the governance of the service.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 6(3)(aaa): inserted, on 1 February 2023, by [section 74](../../../act/public/2022/38-education-and-training-amendment-act-2022.md#LMS608107) of the Education and Training Amendment Act 2022 (2022 No 38).
+- Regulation 6(3)(aaa): revoked, on 1 October 2024, by [section 77](../../../act/public/2024/40-education-and-training-amendment-act-2024.md#LMS965405) of the Education and Training Amendment Act 2024 (2024 No 40).
 - Regulation 6(3)(b): replaced, on 1 February 2023, by [section 74](../../../act/public/2022/38-education-and-training-amendment-act-2022.md#LMS608107) of the Education and Training Amendment Act 2022 (2022 No 38).
 
 </details>
@@ -659,7 +652,7 @@ Every licence must be—
 - (c) a mixed licence.
 - (d) *\[Revoked\]*
 
-(3) Every licence for a centre  must authorise the provision of education and care that is—
+(3) Every licence for a centre must authorise the provision of education and care that is—
 
 - (a) teacher led; or
 - (b) parent led; or
@@ -673,9 +666,9 @@ Every licence must be—
 - (b) limiting the numbers of children, or of children of particular ages, that may attend or participate in the service during all or any specified times:
 - (c) imposing additional requirements about the supervision to be provided to children attending or participating in the service:
 - (d) limiting the use of a defined activity space to a specified number of children while maintaining the minimum space requirements set out in [Schedule 4](#DLM1412645) for each child:
-- (e) that are consistent with the approval to apply for a licence granted under [section 17](../../../act/public/2020/38-education-and-training-act-2020.md#LMS274559) of the Act:
-- (f) that are a continuation of any conditions on the approval to apply for a licence imposed under [section 17A](../../../act/public/2020/38-education-and-training-act-2020.md#LMS729721) of the Act:
-- (g) in the case of an excluded early childhood service, that relate to the type of excluded early childhood service.
+- (e) *\[Revoked\]*
+- (f) *\[Revoked\]*
+- (g) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
@@ -683,9 +676,9 @@ Every licence must be—
 - Regulation 22(2)(d): revoked, on 1 February 2009, by [regulation 11(1)](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808314) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
 - Regulation 22(3): amended, on 1 February 2009, by [regulation 11(2)](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808314) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
 - Regulation 22(5)(d): added, on 1 July 2011, by [regulation 8](../2011/198-education-early-childhood-services-amendment-regulations-2011.md#DLM3773538) of the Education (Early Childhood Services) Amendment Regulations 2011 (SR 2011/198).
-- Regulation 22(5)(e): inserted, on 1 February 2023, by [section 74](../../../act/public/2022/38-education-and-training-amendment-act-2022.md#LMS608107) of the Education and Training Amendment Act 2022 (2022 No 38).
-- Regulation 22(5)(f): inserted, on 1 February 2023, by [section 74](../../../act/public/2022/38-education-and-training-amendment-act-2022.md#LMS608107) of the Education and Training Amendment Act 2022 (2022 No 38).
-- Regulation 22(5)(g): inserted, on 1 February 2023, by [section 74](../../../act/public/2022/38-education-and-training-amendment-act-2022.md#LMS608107) of the Education and Training Amendment Act 2022 (2022 No 38).
+- Regulation 22(5)(e): revoked, on 1 October 2024, by [section 77](../../../act/public/2024/40-education-and-training-amendment-act-2024.md#LMS965405) of the Education and Training Amendment Act 2024 (2024 No 40).
+- Regulation 22(5)(f): revoked, on 1 October 2024, by [section 77](../../../act/public/2024/40-education-and-training-amendment-act-2024.md#LMS965405) of the Education and Training Amendment Act 2024 (2024 No 40).
+- Regulation 22(5)(g): revoked, on 1 October 2024, by [section 77](../../../act/public/2024/40-education-and-training-amendment-act-2024.md#LMS965405) of the Education and Training Amendment Act 2024 (2024 No 40).
 
 </details>
 
@@ -1018,15 +1011,9 @@ Every licence must be—
 
 (4A) In reviewing a licence under subclause (2) or (4), the Secretary may consider, to the extent relevant, any matter referred to in [regulations 11(1)](#DLM1412567) and [13](#DLM1412570).
 
-(5) When assessing an application to amend a licence under subclause (2) or (4), the Secretary must consider the matters that the Secretary considers relevant in—
+(5) *\[Revoked\]*
 
-- (a) [sections 17(2)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS274559) and [17A](../../../act/public/2020/38-education-and-training-act-2020.md#LMS729721) of the Act; and
-- (b) [regulation 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/269-education-early-childhood-services-network-approval-regulations-2022.md) of the Education (Early Childhood Services Network Approval) Regulations 2022.
-
-(6) Subclause (5) does not apply to—
-
-- (a) an application to amend a licence for an excluded early childhood education service; or
-- (b) the part of an application that seeks to amend a licence to authorise the service provider to move permanently to new premises.
+(6) *\[Revoked\]*
 
 (7) The Secretary may amend a licence to authorise the service provider to move permanently to new premises if, and only if,—
 
@@ -1035,10 +1022,8 @@ Every licence must be—
   - (ii) [Part 5](../../../act/public/2020/42-urban-development-act-2020.md#LMS291447) of the Urban Development Act 2020; and
 - (b) the relevant application is complete and submitted—
   - (i) no later than 90 days after the date on which the service ceases to operate at the existing premises; and
-  - (ii) no more than 90 days before, and no less than 30 working days before, the intended operating date of the service at the new premises; and
-- (c) the Secretary considers that—
-  - (i) the new premises are located in the same proximate geographical area as the existing premises and serve the same or similar enrolled families or community; and
-  - (ii) the physical size of the new premises and the number of children that can be accommodated within the premises are not materially different to the size and capacity of the existing premises.
+  - (ii) no more than 90 days before, and no less than 30 working days before, the intended operating date of the service at the new premises.
+- (c) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
@@ -1048,9 +1033,10 @@ Every licence must be—
 - Regulation 33(4): amended, on 1 February 2022, by [regulation 13(3)](../2021/169-education-early-childhood-services-amendment-regulations-2021.md#LMS510073) of the Education (Early Childhood Services) Amendment Regulations 2021 (LI 2021/169).
 - Regulation 33(4A): inserted, on 1 February 2022, by [regulation 13(4)](../2021/169-education-early-childhood-services-amendment-regulations-2021.md#LMS510073) of the Education (Early Childhood Services) Amendment Regulations 2021 (LI 2021/169).
 - Regulation 33(4A): amended, on 28 August 2023, by [regulation 4(2)](../2023/177-education-early-childhood-services-amendment-regulations-2023.md#LMS870941) of the Education (Early Childhood Services) Amendment Regulations 2023 (SL 2023/177).
-- Regulation 33(5): replaced, on 28 August 2023, by [regulation 4(3)](../2023/177-education-early-childhood-services-amendment-regulations-2023.md#LMS870941) of the Education (Early Childhood Services) Amendment Regulations 2023 (SL 2023/177).
-- Regulation 33(6): inserted, on 28 August 2023, by [regulation 4(3)](../2023/177-education-early-childhood-services-amendment-regulations-2023.md#LMS870941) of the Education (Early Childhood Services) Amendment Regulations 2023 (SL 2023/177).
+- Regulation 33(5): revoked, on 1 October 2024, by [section 77](../../../act/public/2024/40-education-and-training-amendment-act-2024.md#LMS965405) of the Education and Training Amendment Act 2024 (2024 No 40).
+- Regulation 33(6): revoked, on 1 October 2024, by [section 77](../../../act/public/2024/40-education-and-training-amendment-act-2024.md#LMS965405) of the Education and Training Amendment Act 2024 (2024 No 40).
 - Regulation 33(7): inserted, on 28 August 2023, by [regulation 4(3)](../2023/177-education-early-childhood-services-amendment-regulations-2023.md#LMS870941) of the Education (Early Childhood Services) Amendment Regulations 2023 (SL 2023/177).
+- Regulation 33(7)(c): revoked, on 1 October 2024, by [section 77](../../../act/public/2024/40-education-and-training-amendment-act-2024.md#LMS965405) of the Education and Training Amendment Act 2024 (2024 No 40).
 
 </details>
 
@@ -1970,6 +1956,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Education and Training Amendment Act 2024 (2024 No 40): [section 77](../../../act/public/2024/40-education-and-training-amendment-act-2024.md#LMS965405)
 
 [Education (Early Childhood Services) Amendment Regulations 2024](../2024/76-education-early-childhood-services-amendment-regulations-2024.md#LMS961196) (SL 2024/76)
 
