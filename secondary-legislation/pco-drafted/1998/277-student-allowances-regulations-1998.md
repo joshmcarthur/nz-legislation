@@ -10,9 +10,9 @@ gazetted: "1998-09-24"
 
 # Student Allowances Regulations 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/277/en/2024-07-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/277/en/2024-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 July 2024
+**Version as at:** 1 October 2024
 
 Michael Hardie Boys, Governor-General
 
@@ -117,6 +117,8 @@ Pursuant to [sections 303](https://github.com/joshmcarthur/nz-legislation/blob/g
 - (b) to the extent that it would otherwise be included in family scheme income under that Act, any income of the kind referred to in [section MB 11(1)](../../../act/public/2007/97-income-tax-act-2007.md#DLM3661995) of that Act derived by any dependent child (within the meaning of [section YA 1](../../../act/public/2007/97-income-tax-act-2007.md#DLM1520575) of that Act); or
 - (c) any income of the kind referred to in [section MB 12](../../../act/public/2007/97-income-tax-act-2007.md#DLM3661997) of that Act
 
+**FamilyBoost payment** means a payment made to a person under [subpart MH](../../../act/public/2007/97-income-tax-act-2007.md#LMS976046) of the Income Tax Act 2007
+
 **foreign-sourced amount** has the same meaning as in [section YA 1](../../../act/public/2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
 **full-time course** means any recognised course of study approved by the chief executive as a full-time course forming part of a recognised programme
@@ -208,7 +210,8 @@ Pursuant to [sections 303](https://github.com/joshmcarthur/nz-legislation/blob/g
 - (i) does not include a Kāinga Ora energy subsidy paid in relation to the student; and
 - (j) does not include—
   - (i) any relevant severe weather event payment made to the student on or after 6 November 2022; and
-  - (ii) any interest derived (directly or indirectly) by the student from the payment during the specified period
+  - (ii) any interest derived (directly or indirectly) by the student from the payment during the specified period; and
+- (k) does not include any FamilyBoost payment made to the student
 
 **predecessor in title**, in relation to Health New Zealand, has the meaning given to it by [section 2(1)](../../../act/public/1993/23-health-reforms-transitional-provisions-act-1993.md#DLM294922) of the Health Sector (Transfers) Act 1993
 
@@ -306,7 +309,8 @@ Pursuant to [sections 303](https://github.com/joshmcarthur/nz-legislation/blob/g
 - (i) does not include a Kāinga Ora energy subsidy paid in relation to the spouse or partner; and
 - (j) does not include—
   - (i) any relevant severe weather event payment made to the spouse or partner on or after 6 November 2022; and
-  - (ii) any interest derived (directly or indirectly) by the spouse or partner from the payment during the specified period
+  - (ii) any interest derived (directly or indirectly) by the spouse or partner from the payment during the specified period; and
+- (k) does not include any FamilyBoost payment made to the spouse or partner
 
 **spouse**, in relation to an applicant, means a person who is legally married to that applicant if—
 
@@ -376,7 +380,8 @@ SR 1991/295 r 2
 - Regulation 2(1) **dependent student** paragraph (a): amended, on 1 July 2015, by [regulation 4(2)](../2015/135-student-allowances-amendment-regulations-no-2-2015.md#DLM6486033) of the Student Allowances Amendment Regulations (No 2) 2015 (LI 2015/135).
 - Regulation 2(1) **dependent student** paragraph (b): amended, on 1 January 2009, by [regulation 4(1)](../2008/282-student-allowances-amendment-regulations-no-2-2008.md#DLM1486407) of the Student Allowances Amendment Regulations (No 2) 2008 (SR 2008/282).
 - Regulation 2(1) **DHB** and **disability support services**: inserted, on 1 January 2019, by [regulation 4(1)](../2018/178-student-allowances-amendment-regulations-no-2-2018.md#LMS83859) of the Student Allowances Amendment Regulations (No 2) 2018 (LI 2018/178).
-- Regulation 2(1) **family scheme income**: inserted, on 1 October 2011 (applying to allowances for courses of study that commence on or after 1 January 2012 (whether the allowance was first payable to students before, on, or after that date)), by [regulation 5(6)](../2011/288-student-allowances-amendment-regulations-no-2-2011.md#DLM3946724)of the Student Allowances Amendment Regulations (No 2) 2011 (SR 2011/288).
+- Regulation 2(1) **family scheme income**: inserted, on 1 October 2011 (applying to allowances for courses of study that commence on or after 1 January 2012 (whether the allowance was first payable to students before, on, or after that date)), by [regulation 5(6)](../2011/288-student-allowances-amendment-regulations-no-2-2011.md#DLM3946724) of the Student Allowances Amendment Regulations (No 2) 2011 (SR 2011/288).
+- Regulation 2(1) **FamilyBoost payment**: inserted, on 1 October 2024, by [regulation 4(1)](../2024/165-student-allowances-income-exemptionsfamilyboost-amendment-regulations-2024.md#LMS981053) of the Student Allowances (Income Exemptions—FamilyBoost) Amendment Regulations 2024 (SL 2024/165).
 - Regulation 2(1) **foreign-sourced amount**: amended, on 1 April 2008 (effective only for 2008–09 income year and later), by [section ZA 2(1)](../../../act/public/2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Regulation 2(1) **Health New Zealand**: inserted, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Regulation 2(1) **income limit**: revoked, on 1 September 2005, by [regulation 4(a)](../2005/254-student-allowances-amendment-regulations-no-3-2005.md#DLM347848) of the Student Allowances Amendment Regulations (No 3) 2005 (SR 2005/254).
@@ -420,6 +425,7 @@ SR 1991/295 r 2
 - Regulation 2(1) **personal income** paragraph (h): inserted, on 1 August 2022, by [regulation 4(2)](../2022/184-student-allowances-income-exemptionscost-of-living-payment-amendment.md#LMS699292) of the Student Allowances (Income Exemptions—Cost of Living Payment) Amendment Regulations 2022 (SL 2022/184).
 - Regulation 2(1) **personal income** paragraph (i): inserted, on 12 May 2023, by [regulation 4(2)](../2023/64-student-allowances-income-exemptionskainga-ora-energy-subsidy-amendment.md#LMS836872) of the Student Allowances (Income Exemptions—Kāinga Ora Energy Subsidy) Amendment Regulations 2023 (SL 2023/64).
 - Regulation 2(1) **personal income** paragraph (j): inserted, on 6 November 2023, by [regulation 4(3)](../2023/276-student-allowances-income-exemptionssevere-weather-events-amendment-regulations.md#LMS913180) of the Student Allowances (Income Exemptions—Severe Weather Events) Amendment Regulations 2023 (SL 2023/276).
+- Regulation 2(1) **personal income** paragraph (k): inserted, on 1 October 2024, by [regulation 4(2)](../2024/165-student-allowances-income-exemptionsfamilyboost-amendment-regulations-2024.md#LMS981053) of the Student Allowances (Income Exemptions—FamilyBoost) Amendment Regulations 2024 (SL 2024/165).
 - Regulation 2(1) **predecessor in title**: inserted, on 1 January 2019, by [regulation 4(1)](../2018/178-student-allowances-amendment-regulations-no-2-2018.md#LMS83859) of the Student Allowances Amendment Regulations (No 2) 2018 (LI 2018/178).
 - Regulation 2(1) **predecessor in title**: amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Regulation 2(1) **programme**: replaced, on 6 September 2012 (applying to allowances for courses of study that commence on or after 1 January 2013 (whether the allowance was first payable to students before, on, or after that date)), by [regulation 5(3)](../2012/212-student-allowances-amendment-regulations-no-2-2012.md#DLM4633909) of the Student Allowances Amendment Regulations (No 2) 2012 (SR 2012/212).
@@ -457,6 +463,7 @@ SR 1991/295 r 2
 - Regulation 2(1) **spousal or partner’s income** paragraph (h): inserted, on 1 August 2022, by [regulation 4(3)](../2022/184-student-allowances-income-exemptionscost-of-living-payment-amendment.md#LMS699292) of the Student Allowances (Income Exemptions—Cost of Living Payment) Amendment Regulations 2022 (SL 2022/184).
 - Regulation 2(1) **spousal or partner’s income** paragraph (i): inserted, on 12 May 2023, by [regulation 4(3)](../2023/64-student-allowances-income-exemptionskainga-ora-energy-subsidy-amendment.md#LMS836872) of the Student Allowances (Income Exemptions—Kāinga Ora Energy Subsidy) Amendment Regulations 2023 (SL 2023/64).
 - Regulation 2(1) **spousal or partner’s income** paragraph (j): inserted, on 6 November 2023, by [regulation 4(5)](../2023/276-student-allowances-income-exemptionssevere-weather-events-amendment-regulations.md#LMS913180) of the Student Allowances (Income Exemptions—Severe Weather Events) Amendment Regulations 2023 (SL 2023/276).
+- Regulation 2(1) **spousal or partner’s income** paragraph (k): inserted, on 1 October 2024, by [regulation 4(3)](../2024/165-student-allowances-income-exemptionsfamilyboost-amendment-regulations-2024.md#LMS981053) of the Student Allowances (Income Exemptions—FamilyBoost) Amendment Regulations 2024 (SL 2024/165).
 - Regulation 2(1) **spouse**: substituted, on 1 April 2007, by [regulation 9](../2006/356-student-allowances-amendment-regulations-no-3-2006.md#DLM418349) of the Student Allowances Amendment Regulations (No 3) 2006 (SR 2006/356).
 - Regulation 2(1) **spouse**: amended, on 1 October 2011 (applying to allowances for courses of study that commence on or after 1 January 2012 (whether the allowance was first payable to students before, on, or after that date)), by [regulation 5(4)](../2011/288-student-allowances-amendment-regulations-no-2-2011.md#DLM3946724) of the Student Allowances Amendment Regulations (No 2) 2011 (SR 2011/288).
 - Regulation 2(1) **spouse**: amended, on 1 October 2011 (applying to allowances for courses of study that commence on or after 1 January 2012 (whether the allowance was first payable to students before, on, or after that date)), by [regulation 5(5)](../2011/288-student-allowances-amendment-regulations-no-2-2011.md#DLM3946724) of the Student Allowances Amendment Regulations (No 2) 2011 (SR 2011/288).
@@ -2389,6 +2396,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Student Allowances (Income Exemptions—FamilyBoost) Amendment Regulations 2024](../2024/165-student-allowances-income-exemptionsfamilyboost-amendment-regulations-2024.md#LMS981043) (SL 2024/165)
 
 [Student Allowances Amendment Regulations (No 2) 2024](../2024/125-student-allowances-amendment-regulations-no-2-2024.md#LMS968850) (SL 2024/125)
 
