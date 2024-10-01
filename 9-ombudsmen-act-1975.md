@@ -9,9 +9,9 @@ assent: "1975-06-26"
 
 # Ombudsmen Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2024-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2024-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2024
+**Version as at:** 1 October 2024
 
 **Assent:** 26 June 1975
 
@@ -1372,6 +1372,8 @@ Callaghan Innovation
 
 Care or custody providers within the meaning of [section 8(1)](../2022/43-oversight-of-oranga-tamariki-system-act-2022.md#LMS591449) of the Oversight of Oranga Tamariki System Act 2022
 
+Charter Schools Authorisation Board established under [section 212A](../2020/38-education-and-training-act-2020.md#LMS997634) of the Education and Training Act 2020
+
 Chartered Professional Engineers Council and every subsidiary of the Chartered Professional Engineers Council
 
 Children and Young People’s Commission
@@ -1578,6 +1580,8 @@ Small Electricity Consumers Agency
 
 Social Workers Registration Board
 
+Sponsor as defined in [section 10(1)](../2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020
+
 Sport and Recreation New Zealand
 
 SPVs (special purpose vehicles) within the meaning of [section 7(1)](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS235113) of the Infrastructure Funding and Financing Act 2020, in their role under that Act and under a levy order made under that Act
@@ -1671,6 +1675,7 @@ WorkSafe New Zealand
 - Schedule 1 Part 2 Careers Service: repealed, on 1 August 2000, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/117-education-change-of-name-of-education-entities-order-2000.md) of the Education (Change of Name of Education Entities) Order 2000 (SR 2000/117).
 - Schedule 1 Part 2 Casino Control Authority: repealed, on 1 July 2004, by [section 374](../2003/51-gambling-act-2003.md#DLM210735) of the Gambling Act 2003 (2003 No 51).
 - Schedule 1 Part 2 Charities Commission: repealed, on 1 July 2012, by [section 16(2)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Schedule 1 Part 2 Charter Schools Authorisation Board established under section 212A of the Education and Training Act 2020: inserted, on 1 October 2024, by [section 72](../2024/40-education-and-training-amendment-act-2024.md#LMS965396) of the Education and Training Amendment Act 2024 (2024 No 40).
 - Schedule 1 Part 2 Chartered Professional Engineers Council and every subsidiary of the Chartered Professional Engineers Council: inserted, on 1 July 2002, by [section 69(1)](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM145116) of the Chartered Professional Engineers of New Zealand Act 2002 (2002 No 17).
 - Schedule 1 Part 2 Children and Young People’s Commission: inserted, on 1 July 2023, by [section 41](../2022/44-children-and-young-peoples-commission-act-2022.md#LMS733241) of the Children and Young People’s Commission Act 2022 (2022 No 44).
 - Schedule 1 Part 2 Children's Commissioner: repealed, on 1 July 2023, by [section 41](../2022/44-children-and-young-peoples-commission-act-2022.md#LMS733241) of the Children and Young People’s Commission Act 2022 (2022 No 44).
@@ -1916,6 +1921,7 @@ WorkSafe New Zealand
 - Schedule 1 Part 2 Southern Response Earthquake Services Limited: repealed, on 18 July 2013, by [section 57](../2013/50-public-finance-amendment-act-2013.md#DLM5326333) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Schedule 1 Part 2 Special Education Service Board: repealed, on 1 August 2000, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/117-education-change-of-name-of-education-entities-order-2000.md) of the Education (Change of Name of Education Entities) Order 2000 (SR 2000/117).
 - Schedule 1 Part 2 Specialist Education Services Board: repealed, on 25 October 2001, by [section 94(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Schedule 1 Part 2 Sponsor as defined in section 10(1) of the Education and Training Act 2020: inserted, on 1 October 2024, by [section 72](../2024/40-education-and-training-amendment-act-2024.md#LMS965396) of the Education and Training Amendment Act 2024 (2024 No 40).
 - Schedule 1 Part 2 Sponsors (within the meaning of section 2(1) of the Education Act 1989) when performing a standing-down, suspension, exclusion, or expulsion function: repealed, on 24 October 2018, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md) of the Education Amendment Act 2018 (2018 No 40).
 - Schedule 1 Part 2 Sport and Recreation New Zealand: inserted, on 1 January 2003, by [section 62](../2002/38-sport-and-recreation-new-zealand-act-2002.md#DLM157684) of the Sport and Recreation New Zealand Act 2002 (2002 No 38).
 - Schedule 1 Part 2 SPVs (special purpose vehicles): inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
@@ -2273,6 +2279,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Education and Training Amendment Act 2024 (2024 No 40): [section 72](../2024/40-education-and-training-amendment-act-2024.md#LMS965396)
 
 New Zealand Superannuation and Retirement Income (Controlling Interests) Amendment Act 2024 (2024 No 16): [section 11](../2024/16-new-zealand-superannuation-and-retirement-income-controlling-interests.md#LMS755350)
 
