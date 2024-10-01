@@ -10,9 +10,9 @@ gazetted: "2018-10-18"
 
 # Social Security Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2024-08-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2024-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 August 2024
+**Version as at:** 1 October 2024
 
 Patsy Reddy, Governor-General
 
@@ -2945,7 +2945,7 @@ In [regulations 119 to 123](#LMS96548),—
 
 The rate of the benefit or benefits that would otherwise be payable under NZ benefits legislation (as defined in [section 187](../../../act/public/2018/32-social-security-act-2018.md#DLM6783495) of the Act) to a person affected by the receipt of an overseas pension must be reduced under [section 189(1)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783504) of the Act by the amount of the overseas pension to be deducted, as that amount is determined by MSD under this subpart and [subpart 4](#LMS96601).
 
-1964 No 136 s 70(1)
+1964 No 136 [s 70(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
 <a id="LMS96549"></a>
 
@@ -3727,7 +3727,7 @@ SR 2013/249 [r 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (a) is absent from New Zealand; but
 - (b) is being paid a veteran’s pension in a specified Pacific country (not under any adopted reciprocity agreement but) under [section 191](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537707) of the Veterans’ Support Act 2014.
 
-SR 2013/249 r 9
+SR 2013/249 [r 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/249-social-security-effect-on-benefit-of-warrant-to-arrestexcluded-beneficiaries.md)
 
 <a id="LMS96661"></a>
 
@@ -6048,7 +6048,7 @@ SR 2012/210 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (g) services that facilitate access to other services that will assist the beneficiary to prepare for employment (such as transport and childcare services):
 - (h) services for identifying, and helping with, arrangements for overcoming factors that impede a beneficiary’s entering or continuing in employment, or both, including (but not limited to) domestic and social circumstances, health or disability conditions, drug or alcohol use, transport, childcare, and workplace facilities.
 
-SR 2012/210 r 5A
+SR 2012/210 [r 5A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/210-social-security-youth-supportcontracts-and-information-sharing-with-service.md)
 
 <a id="LMS96903"></a>
 
@@ -6067,7 +6067,7 @@ SR 2012/210 r 5A
 - (c) services for educating a beneficiary on how to report on the beneficiary’s compliance with the beneficiary’s social obligations under [section 135(b)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783371) of the Act:
 - (d) services for assisting, monitoring, or reporting on a beneficiary’s compliance with the beneficiary’s social obligations under [sections 131 to 135](../../../act/public/2018/32-social-security-act-2018.md#DLM6783366) of the Act.
 
-SR 2012/210 r 5B
+SR 2012/210 [r 5B](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/210-social-security-youth-supportcontracts-and-information-sharing-with-service.md)
 
 <a id="LMS96904"></a>
 
@@ -6089,7 +6089,7 @@ SR 2012/210 r 5B
 - (g) services that facilitate access to other services that will assist a beneficiary to obtain employment (such as transport and childcare services):
 - (h) services for identifying, and helping with, arrangements for overcoming factors that impede a beneficiary’s entering or continuing in employment, or both, including (but not limited to) domestic and social circumstances, health or disability conditions, drug or alcohol use, transport, childcare, and workplace facilities.
 
-SR 2012/210 r 5C
+SR 2012/210 [r 5C](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/210-social-security-youth-supportcontracts-and-information-sharing-with-service.md)
 
 <a id="LMS96905"></a>
 
@@ -6106,7 +6106,7 @@ SR 2012/210 r 5C
 - (a) services for identifying, and helping with, arrangements for overcoming factors that impede a beneficiary’s entering or continuing in employment, or both, including (but not limited to) domestic and social circumstances, health or disability conditions, drug or alcohol use, transport, childcare, and workplace facilities:
 - (b) services for assessing whether a person is competent in money management or should be referred to budget services.
 
-SR 2012/210 r 5D
+SR 2012/210 [r 5D](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/210-social-security-youth-supportcontracts-and-information-sharing-with-service.md)
 
 <a id="LMS96906"></a>
 
@@ -6123,7 +6123,7 @@ SR 2012/210 r 5D
 - (b) services for assessing what services, activities, or employment are suitable for a beneficiary:
 - (c) services for making a work ability assessment or reassessment for the purposes of [sections 116 to 118](../../../act/public/2018/32-social-security-act-2018.md#DLM6783346) of the Act.
 
-SR 2012/210 r 5E
+SR 2012/210 [r 5E](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/210-social-security-youth-supportcontracts-and-information-sharing-with-service.md)
 
 <a id="LMS96907"></a>
 
@@ -6140,7 +6140,7 @@ SR 2012/210 r 5E
 - (b) services for the provision of activities for the purpose of [section 125](../../../act/public/2018/32-social-security-act-2018.md#DLM6783358), [146(1)(d)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783387), or [324](../../../act/public/2018/32-social-security-act-2018.md#DLM6783799) of the Act:
 - (c) services for the provision of budgeting advice.
 
-SR 2012/210 r 5F
+SR 2012/210 [r 5F](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/210-social-security-youth-supportcontracts-and-information-sharing-with-service.md)
 
 <a id="LMS96924"></a>
 
@@ -6170,7 +6170,7 @@ SR 2012/210 r 5F
 
 **youth worker** means a person with a qualification or training in youth work who is employed in that speciality.
 
-SR 2012/209 rr 3, 4
+SR 2012/209 [rr 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/209-social-security-youth-supportauthorised-agencies-order-2012.md), [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/209-social-security-youth-supportauthorised-agencies-order-2012.md)
 
 <details><summary>Amendment history</summary>
 
@@ -6192,7 +6192,7 @@ The information sharing permitted by [regulations 276 and 277](#LMS96928)—
 - (a) is for the purpose set out in [clause 19](../../../act/public/2018/32-social-security-act-2018.md#DLM6784935) of Schedule 6 of the Act in relation to a [section 373](../../../act/public/2018/32-social-security-act-2018.md#DLM6783883) services contract (as defined in [regulation 264](#LMS96895)); and
 - (b) is subject to [regulation 281](#LMS96935).
 
-SR 2012/210 r 6
+SR 2012/210 [r 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/210-social-security-youth-supportcontracts-and-information-sharing-with-service.md)
 
 <a id="LMS96927"></a>
 
@@ -6200,7 +6200,7 @@ SR 2012/210 r 6
 
 In this subpart, unless the context otherwise requires, **personal information** means personal information to which [clause 20](../../../act/public/2018/32-social-security-act-2018.md#DLM6784936) of Schedule 6 of the Act applies.
 
-SR 2012/210 r 3
+SR 2012/210 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/210-social-security-youth-supportcontracts-and-information-sharing-with-service.md)
 
 <a id="LMS96928"></a>
 
@@ -6215,7 +6215,7 @@ A contracted service provider and its employees may release or disclose to MSD a
 - (b) when a young person transfers from the contracted service provider in question to another, so that MSD may disclose relevant information to the new provider:
 - (c) when a [section 373](../../../act/public/2018/32-social-security-act-2018.md#DLM6783883) services contract (as so defined) terminates, so that MSD may disclose relevant information to a new contracted service provider or use the information in the provision of services of the kind referred to in [section 365(1)(a)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783871) of the Act.
 
-SR 2012/210 r 7
+SR 2012/210 [r 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/210-social-security-youth-supportcontracts-and-information-sharing-with-service.md)
 
 <a id="LMS96929"></a>
 
@@ -6228,7 +6228,7 @@ MSD and MSD employees may release or disclose to a contracted service provider p
   - (i) the information is requested by the contracted service provider; and
   - (ii) the information is relevant to the young person’s involvement in the contracted youth service; for example, information about the young person’s education, involvement with the department responsible for administering the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087), and involvement with Work and Income (which means that part of MSD responsible for administering the Act).
 
-SR 2012/210 r 8
+SR 2012/210 [r 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/210-social-security-youth-supportcontracts-and-information-sharing-with-service.md)
 
 ### Information sharing for purposes of section 373 services contract
 
@@ -6241,7 +6241,7 @@ The information sharing permitted by [regulations 279](#LMS96932) and [280](#LMS
 - (a) for the purpose set out in [clause 19](../../../act/public/2018/32-social-security-act-2018.md#DLM6784935) of Schedule 6 of the Act in relation to a [section 373](../../../act/public/2018/32-social-security-act-2018.md#DLM6783883) services contract (as defined in [regulation 264](#LMS96895)); and
 - (b) is subject to [regulation 281](#LMS96935).
 
-SR 2012/210 r 9
+SR 2012/210 [r 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/210-social-security-youth-supportcontracts-and-information-sharing-with-service.md)
 
 <a id="LMS96932"></a>
 
@@ -6264,7 +6264,7 @@ SR 2012/210 r 9
 - (c) other services to which a young person has been referred:
 - (d) the relevant circumstances of a young person on leaving the contracted youth service (including whether the young person or the young person’s partner has given birth to a child).
 
-SR 2012/210 r 10
+SR 2012/210 [r 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/210-social-security-youth-supportcontracts-and-information-sharing-with-service.md)
 
 <a id="LMS96933"></a>
 
@@ -6278,7 +6278,7 @@ SR 2012/210 r 10
 - (b) relevant information about the young person’s involvement with the department responsible for administering the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087):
 - (c) relevant information about the young person’s involvement with Work and Income (which means that part of MSD responsible for administering the Act).
 
-SR 2012/210 r 11
+SR 2012/210 [r 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/210-social-security-youth-supportcontracts-and-information-sharing-with-service.md)
 
 ### Conditions of information sharing
 
@@ -6303,7 +6303,7 @@ Personal information may be released or disclosed under [clause 20](../../../act
   - (xi) includes a process to facilitate the fair, simple, speedy, and efficient resolution of a complaint that a young person’s personal information has been released or disclosed in circumstances not authorised by [regulation 277](#LMS96929) or [279](#LMS96932) or has been dealt with in a way not authorised by this regulation; and
   - (xii) includes a process for dealing with any breach of the contract.
 
-SR 2012/210 r 12
+SR 2012/210 [r 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/210-social-security-youth-supportcontracts-and-information-sharing-with-service.md)
 
 <details><summary>Amendment history</summary>
 
@@ -6338,7 +6338,7 @@ In this subpart, unless the context otherwise requires,—
 
 **valid**, in relation to a SuperGold Card, means signed by the person to whom it was issued.
 
-SR 2007/209 r 3
+SR 2007/209 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/209-social-security-supergold-card-regulations-2007.md)
 
 <a id="LMS96952"></a>
 
@@ -6436,7 +6436,7 @@ A person is eligible for a SuperGold Card if (and only if) the person—
 - (c) *\[Revoked\]*
 - (d) is under the age of 65 years, and is receiving a veteran’s pension under [section 164](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537734) of the Veterans’ Support Act 2014.
 
-SR 2007/209 r 8
+SR 2007/209 [r 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/209-social-security-supergold-card-regulations-2007.md)
 
 <details><summary>Amendment history</summary>
 
@@ -7460,6 +7460,7 @@ The following are exemptions for the purposes of [sections 68(2)(c)](../../../ac
 | 23 | A child support payment to which [clause 62](#LMS866711) applies | Not cash assets of the person to whom the payment was made | Only for the weeks that, under [Part 3A](../../../act/public/2018/32-social-security-act-2018.md#LMS867964) of Schedule 3 of the Act, the payment is charged as all or any of their weekly income |
 | 24 | A child support payment to which [clause 62](#LMS866711) applies if the person to whom the payment was made was in exceptional circumstances (as defined in [clause 61](#LMS866710)) at all or any times in the weeks that, under [Part 3A](../../../act/public/2018/32-social-security-act-2018.md#LMS867964) of Schedule 3 of the Act, the payment is charged as all or any of their weekly income | Not cash assets of the person to whom the payment was made | Only for 28 days after the weeks that, under [Part 3A](../../../act/public/2018/32-social-security-act-2018.md#LMS867964) of Schedule 3 of the Act, the payment is charged as all or any of their weekly income |
 | 25 | A relevant severe weather event payment and interest to which [clause 66](#LMS922923) applies | Not cash assets of the person to whom the payment was made | Only for the specified period (as defined in [clause 67](#LMS922925)) |
+| 26 | A FamilyBoost payment to which [clause 69](#LMS995746) applies | Not cash assets of the person to whom the payment was made | Only for the first 12 months after the payment is made |
 
 <details><summary>Amendment history</summary>
 
@@ -7476,6 +7477,7 @@ The following are exemptions for the purposes of [sections 68(2)(c)](../../../ac
 - Schedule 8 clause 1 item 23: inserted, on 1 July 2023, by [section 58](../../../act/public/2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825457) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 8 clause 1 item 24: inserted, on 1 July 2023, by [section 58](../../../act/public/2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825457) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 8 clause 1 item 25: inserted, on 6 November 2023, by [regulation 4(1)](../2023/274-social-security-cash-assets-and-income-exemptionssevere-weather-events.md#LMS913283) of the Social Security (Cash Assets and Income Exemptions—Severe Weather Events) Amendment Regulations 2023 (SL 2023/274).
+- Schedule 8 clause 1 item 26: inserted, on 1 October 2024, by [regulation 4(1)](../2024/163-social-security-cash-assets-and-income-exemptionsfamilyboost-amendment.md#LMS981018) of the Social Security (Cash Assets and Income Exemptions—FamilyBoost) Amendment Regulations 2024 (SL 2024/163).
 
 </details>
 
@@ -7518,6 +7520,7 @@ The following are exemptions for the purposes of [subpart 16](../../../act/publi
 | 24 | A child support payment to which [clause 62](#LMS866711) applies | Not cash assets of the person to whom the payment was made | Only for the weeks that, under [Part 3A](../../../act/public/2018/32-social-security-act-2018.md#LMS867964) of Schedule 3 of the Act, the payment is charged as all or any of their weekly income |
 | 25 | A child support payment to which [clause 62](#LMS866711) applies if the person to whom it was made was in exceptional circumstances (as defined in [clause 61](#LMS866710)) at all or any times in the weeks that, under [Part 3A](../../../act/public/2018/32-social-security-act-2018.md#LMS867964) of Schedule 3 of the Act, the payment is charged as all or any of their weekly income | Not cash assets of the person to whom the payment was made | Only for 28 days after the weeks that, under [Part 3A](../../../act/public/2018/32-social-security-act-2018.md#LMS867964) of Schedule 3 of the Act, the payment is charged as all or any of their weekly income |
 | 26 | A relevant severe weather event payment and interest to which [clause 66](#LMS922923) applies | Not cash assets of the person to whom the payment was made | Only for the specified period (as defined in [clause 67](#LMS922925)) |
+| 27 | A FamilyBoost payment to which [clause 69](#LMS995746) applies | Not cash assets of the person to whom the payment was made | Only for the first 12 months after the payment is made |
 
 <details><summary>Amendment history</summary>
 
@@ -7534,6 +7537,7 @@ The following are exemptions for the purposes of [subpart 16](../../../act/publi
 - Schedule 8 clause 2 item 24: inserted, on 1 July 2023, by [section 59](../../../act/public/2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825459) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 8 clause 2 item 25: inserted, on 1 July 2023, by [section 59](../../../act/public/2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825459) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 8 clause 2 item 26: inserted, on 6 November 2023, by [regulation 4(2)](../2023/274-social-security-cash-assets-and-income-exemptionssevere-weather-events.md#LMS913283) of the Social Security (Cash Assets and Income Exemptions—Severe Weather Events) Amendment Regulations 2023 (SL 2023/274).
+- Schedule 8 clause 2 item 27: inserted, on 1 October 2024, by [regulation 4(2)](../2024/163-social-security-cash-assets-and-income-exemptionsfamilyboost-amendment.md#LMS981018) of the Social Security (Cash Assets and Income Exemptions—FamilyBoost) Amendment Regulations 2024 (SL 2024/163).
 
 </details>
 
@@ -7562,6 +7566,7 @@ The following are exemptions for the purposes of [regulation 70](#LMS96431):
 | 10 | A lump sum residential care subsidy refund and any income to which [clause 56](#LMS505895) applies | Not chargeable income for the person to whom the payment was made | Only for the first 12 months after the payment is made |
 | 11 | A cost of living payment to which [clause 58](#LMS732267) applies | Not chargeable income for the person to whom the payment was made | Only for the first 12 months after the payment is made |
 | 12 | A relevant severe weather event payment and interest to which [clause 66](#LMS922923) applies | Not chargeable income for the person to whom the payment was made | Only for the specified period (as defined in [clause 67](#LMS922925)) |
+| 13 | A FamilyBoost payment to which [clause 69](#LMS995746) applies | Not chargeable income for the person to whom the payment was made | Only for the first 12 months after the payment is made |
 
 <details><summary>Amendment history</summary>
 
@@ -7575,6 +7580,7 @@ The following are exemptions for the purposes of [regulation 70](#LMS96431):
 - Schedule 8 clause 3 item 10: inserted, on 11 June 2021, by [regulation 4(3)](../2021/138-social-security-income-and-assets-exemption-amendment-regulations-2021.md#LMS501536) of the Social Security (Income and Assets Exemption) Amendment Regulations 2021 (LI 2021/138).
 - Schedule 8 clause 3 item 11: inserted, on 1 August 2022, by [regulation 4(3)](../2022/185-social-security-cash-assets-and-income-exemptionscost-of-living-payment.md#LMS699317) of the Social Security (Cash Assets and Income Exemptions—Cost of Living Payment) Amendment Regulations 2022 (SL 2022/185).
 - Schedule 8 clause 3 item 12: inserted, on 6 November 2023, by [regulation 4(3)](../2023/274-social-security-cash-assets-and-income-exemptionssevere-weather-events.md#LMS913283) of the Social Security (Cash Assets and Income Exemptions—Severe Weather Events) Amendment Regulations 2023 (SL 2023/274).
+- Schedule 8 clause 3 item 13: inserted, on 1 October 2024, by [regulation 4(3)](../2024/163-social-security-cash-assets-and-income-exemptionsfamilyboost-amendment.md#LMS981018) of the Social Security (Cash Assets and Income Exemptions—FamilyBoost) Amendment Regulations 2024 (SL 2024/163).
 
 </details>
 
@@ -7623,6 +7629,7 @@ The following are exemptions for the purposes of the Act (*see* [clause 9](../..
 | 30 | An information share child support payment to which [clause 63](#LMS866718) applies | Not income for the person to whom the payment was made |  |
 | 31 | A general provisions child support payment to which [clause 64](#LMS866720) applies | Not income for the person to whom the payment was made |  |
 | 32 | A relevant severe weather event payment and interest to which [clause 66](#LMS922923) applies | Not income for the person to whom the payment was made | Only for the specified period (as defined in [clause 67](#LMS922925)) |
+| 33 | A FamilyBoost payment to which [clause 69](#LMS995746) applies | Not income for the person to whom the payment was made | Only for the first 12 months after the payment is made |
 
 <details><summary>Amendment history</summary>
 
@@ -7640,6 +7647,7 @@ The following are exemptions for the purposes of the Act (*see* [clause 9](../..
 - Schedule 8 clause 4 item 30: inserted, on 1 July 2023, by [section 60](../../../act/public/2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825461) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 8 clause 4 item 31: inserted, on 1 July 2023, by [section 60](../../../act/public/2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825461) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 8 clause 4 item 32: inserted, on 6 November 2023, by [regulation 4(4)](../2023/274-social-security-cash-assets-and-income-exemptionssevere-weather-events.md#LMS913283) of the Social Security (Cash Assets and Income Exemptions—Severe Weather Events) Amendment Regulations 2023 (SL 2023/274).
+- Schedule 8 clause 4 item 33: inserted, on 1 October 2024, by [regulation 4(4)](../2024/163-social-security-cash-assets-and-income-exemptionsfamilyboost-amendment.md#LMS981018) of the Social Security (Cash Assets and Income Exemptions—FamilyBoost) Amendment Regulations 2024 (SL 2024/163).
 
 </details>
 
@@ -8948,6 +8956,40 @@ For a relevant severe weather event payment and interest to which [clause 66](#L
 
 </details>
 
+<a id="LMS995747"></a>
+
+## Part 39 FamilyBoost payments
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 Part 39: inserted, on 1 October 2024, by [regulation 4(5)](../2024/163-social-security-cash-assets-and-income-exemptionsfamilyboost-amendment.md#LMS981018) of the Social Security (Cash Assets and Income Exemptions—FamilyBoost) Amendment Regulations 2024 (SL 2024/163).
+
+</details>
+
+<a id="LMS995745"></a>
+
+#### 68 Interpretation
+
+In this Part, **FamilyBoost payment** means a payment made to a person under [subpart MH](../../../act/public/2007/97-income-tax-act-2007.md#LMS976046) of the Income Tax Act 2007.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 68: inserted, on 1 October 2024, by [regulation 4(5)](../2024/163-social-security-cash-assets-and-income-exemptionsfamilyboost-amendment.md#LMS981018) of the Social Security (Cash Assets and Income Exemptions—FamilyBoost) Amendment Regulations 2024 (SL 2024/163).
+
+</details>
+
+<a id="LMS995746"></a>
+
+#### 69 Payments
+
+This clause applies to a FamilyBoost payment.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 69: inserted, on 1 October 2024, by [regulation 4(5)](../2024/163-social-security-cash-assets-and-income-exemptionsfamilyboost-amendment.md#LMS981018) of the Social Security (Cash Assets and Income Exemptions—FamilyBoost) Amendment Regulations 2024 (SL 2024/163).
+
+</details>
+
 Michael Webster,<br>Clerk of the Executive Council.
 
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
@@ -8971,6 +9013,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Social Security (Cash Assets and Income Exemptions—FamilyBoost) Amendment Regulations 2024](../2024/163-social-security-cash-assets-and-income-exemptionsfamilyboost-amendment.md#LMS981008) (SL 2024/163)
 
 [Social Security (Emergency Housing) Amendment Regulations 2024](../2024/137-social-security-emergency-housing-amendment-regulations-2024.md#LMS973592) (SL 2024/137)
 
