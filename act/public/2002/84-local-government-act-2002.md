@@ -9,9 +9,9 @@ assent: "2002-12-24"
 
 # Local Government Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2024-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2024-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2024
+**Version as at:** 1 October 2024
 
 **Assent:** 24 December 2002
 
@@ -11147,7 +11147,7 @@ Despite the repeal by this Act of [section 572](../1974/66-local-government-act-
 
 (1) [Sections 21](../1996/83-local-government-amendment-act-no-3-1996.md#DLM394158) and [22](../1996/83-local-government-amendment-act-no-3-1996.md#DLM394159) of the Local Government Amendment Act (No 3) 1996 continue to have effect.
 
-(2) Despite subsection (1) and clauses 60(1) and 61 of [Schedule 3](#DLM174270), if a local authority repays, before its maturity, any loan that is secured by a rate to which clause 60(1) of Schedule 3 refers or any loan in respect of which a rate has been made and levied pursuant to clause 61 of Schedule 3, the provisions of clause 60(1) of Schedule 3 or of clause 61 of Schedule 3 or of both, as the case may require, cease to apply to the rate or the area of land upon which the rate is charged.
+(2) Despite subsection (1) and [clauses 60(1)](#LMS273544) and [61](#LMS273547) of Schedule 3, if a local authority repays, before its maturity, any loan that is secured by a rate to which clause 60(1) of Schedule 3 refers or any loan in respect of which a rate has been made and levied pursuant to clause 61 of Schedule 3, the provisions of clause 60(1) of Schedule 3 or of clause 61 of Schedule 3 or of both, as the case may require, cease to apply to the rate or the area of land upon which the rate is charged.
 
 <a id="DLM174239"></a>
 
@@ -13481,7 +13481,7 @@ When preparing a reorganisation plan or (if [clause 14(4)](#DLM4927107) applies)
 
 - (a) the reorganisation plan is not accompanied by the documentation required by [clause 22B](#LMS273307); or
 - (b) the Commission considers, on reasonable grounds, that—
-  - (i) the provisions in [subparts 1](#DLM4927106)and [1A](#LMS273111) of this Part were not complied with in developing the plan, as required by [clause 22A(2)](#LMS273233); or
+  - (i) the provisions in [subparts 1](#DLM4927106) and [1A](#LMS273111) of this Part were not complied with in developing the plan, as required by [clause 22A(2)](#LMS273233); or
   - (ii) the plan does not have the support of affected communities.
 
 (3) The Commission must not approve the reorganisation plan to which the local authority-led reorganisation application relates if subclause (2)(a) or (b) applies.
@@ -16534,7 +16534,7 @@ In [clauses 6](#DLM175653), [7](#DLM175654), [8](#DLM175655), and [9](#DLM175656
   - (ii) in relation to subclause (1), the attendance of a member by means of audio link or audiovisual link does not reduce the accountability or accessibility of that person in relation to the meeting; and
   - (iii) the requirements of [Part 7](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123071) of the Local Government Official Information and Meetings Act 1987 are met.
 
-(4) Despite subclauses (1) and (3), a member of the local authority who is not physically present at the meeting is not to be counted as present for the purposes of [clause 23](#DLM175683).
+(4) A member of the local authority or committee who attends a meeting by means of audio link or audiovisual link, in accordance with this clause, is to be counted as present for the purposes of [clause 23](#DLM175683).
 
 (5) Nothing in this clause requires a local authority to make technology for an audio link or audiovisual link available.
 
@@ -16553,33 +16553,13 @@ In [clauses 6](#DLM175653), [7](#DLM175654), [8](#DLM175655), and [9](#DLM175656
 <details><summary>Amendment history</summary>
 
 - Schedule 7 clause 25A: inserted, on 8 August 2014, by [section 71](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707308) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Schedule 7 clause 25A(4): replaced, on 1 October 2024, by [section 49(6)](../2023/57-local-government-electoral-legislation-act-2023.md#LMS721835) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
 
 </details>
 
 <a id="LMS824472"></a>
 
 #### 25B Modifications to clause 25A during period 12 February 2023 to 30 September 2024
-
-(1) Subclauses (2) to (4) apply instead of [clause 25A(1)](#DLM6242063) during the period—
-
-- (a) commencing on 12 February 2023; and
-- (b) ending on the close of 30 September 2024.
-
-(2) A member of a local authority, or of a committee of a local authority, has, unless lawfully excluded, the right to attend any meeting of the local authority or committee by means of audio link or audiovisual link.
-
-(3) To that end, a member may attend a meeting by means of audio link or audiovisual link despite—
-
-- (a) [clause 27(5)(a)](#DLM175695); and
-- (b) any limitation or condition on the use of an audio link or audiovisual link that is contained in the local authority’s standing orders; and
-- (c) anything else to the contrary in the local authority’s standing orders.
-
-(4) For a Civil Defence Emergency Management Group, the reference in subclause (3) to a local authority’s standing orders includes any standing orders that apply to the Group under [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002.
-
-(5) Subclause (6) applies instead of [clause 25A(4)](#DLM6242063).
-
-(6) A member of the local authority or committee who attends a meeting by means of audio link or audiovisual link, in accordance with this clause, is to be counted as present for the purposes of [clause 23](#DLM175683).
-
-(7) This clause is repealed on 1 October 2024.
 
 2024-10-01
 
@@ -16589,11 +16569,11 @@ Schedule 7 Clause 25B repealed on 1 October 2024
 
 <details><summary>Amendment history</summary>
 
-- Schedule 7 clause 25B: inserted, on 21 March 2023, by [section 15](../2023/4-severe-weather-emergency-legislation-act-2023.md#LMS822473) of the Severe Weather Emergency Legislation Act 2023 (2023 No 4).
-- Schedule 7 clause 25B heading: amended, on 31 August 2023, by [section 49(7)](../2023/57-local-government-electoral-legislation-act-2023.md#LMS721835) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
-- Schedule 7 clause 25B(7): amended, on 31 August 2023, by [section 49(8)](../2023/57-local-government-electoral-legislation-act-2023.md#LMS721835) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
+- Schedule 7 clause 25B: repealed, on 1 October 2024, by clause 25B(7).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS328875"></a>
 
@@ -23467,8 +23447,6 @@ Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://gi
 
 Water Services Entities Amendment Act 2023 (2023 No 44): Part 2 [subpart 4](../2023/44-water-services-entities-amendment-act-2023.md#LMS855446)
 
-Severe Weather Emergency Legislation Act 2023 (2023 No 4): [Part 3](../2023/4-severe-weather-emergency-legislation-act-2023.md#LMS822474)
-
 Water Services Entities Act 2022 (2022 No 77): [section 223](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/77-water-services-entities-act-2022.md)
 
 Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
@@ -23593,6 +23571,6 @@ Local Government (Auckland) Amendment Act 2004 (2004 No 57): [section 48(1)(b)](
 
 Local Government (Tauranga City Council) Order 2003 (SR 2003/275): [clause 5](../../../secondary-legislation/pco-drafted/2003/275-local-government-tauranga-city-council-order-2003.md#DLM216811)
 
-Local Government Act 2002 (2002 No 84): [sections 5A(4)](#LMS350203), [67(6)](#DLM171897), [67A(2)](#LMS400392), [83B(2)](#LMS834820), [83C(4)](#LMS834823), [83D](#LMS350228), [93DA(3)](#LMS834827), [93DA(3)](#LMS350249), [94A(5)](#LMS834832), [94A(5)](#LMS350253), [95AAA(3)](#LMS834841), [98(8)](#DLM172354), [98A(2)](#LMS402327), [160B(3)](#LMS350266), Schedule 1AA [clause 24](#LMS350281), Schedule 7 [clause 25B(7)](#LMS328875), Schedule 8 [clause 4A(3)](#LMS834845)
+Local Government Act 2002 (2002 No 84): [sections 5A(4)](#LMS350203), [67(6)](#DLM171897), [67A(2)](#LMS400392), [83B(2)](#LMS834820), [83C(4)](#LMS834823), [83D](#LMS350228), [93DA(3)](#LMS834827), [93DA(3)](#LMS350249), [94A(5)](#LMS834832), [94A(5)](#LMS350253), [95AAA(3)](#LMS834841), [98(8)](#DLM172354), [98A(2)](#LMS402327), [160B(3)](#LMS350266), Schedule 1AA [clause 24](#LMS350281), Schedule 7 [clauses 25B(7)](#LMS328875), [25B(7)](#LMS824472), Schedule 8 [clause 4A(3)](#LMS834845)
 
 Public Finance Act 1989 (1989 No 44): [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942)
