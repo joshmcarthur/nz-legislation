@@ -9,9 +9,9 @@ assent: "2011-10-17"
 
 # Criminal Procedure Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/81-criminal-procedure-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/81/en/2024-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/81-criminal-procedure-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/81/en/2024-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 September 2024
+**Version as at:** 1 October 2024
 
 **Assent:** 17 October 2011
 
@@ -3784,7 +3784,7 @@ The court may if it thinks fit, on its own motion or at the request of any party
 - (b) [section 76](../2004/50-corrections-act-2004.md#DLM296006) (prisoners may send and receive mail):
 - (c) [section 77](../2004/50-corrections-act-2004.md#DLM296008) (outgoing telephone calls)).
 
-(2) The manager of the prison in which the defendant is held in custody on remand, or any other person, may use relevant powers of that manager or person under [sections 103A to 110C](../2004/50-corrections-act-2004.md#DLM1955248) (about opening and reading of mail and withholding of correspondence) of the Corrections Act 2004, or under [sections 111 to 122](../2004/50-corrections-act-2004.md#DLM296055) (about monitoring of telephone calls) of that Act, to detect and prevent non-compliance by the defendant with conditions imposed by the direction.
+(2) The manager of the prison in which the defendant is held in custody on remand, or any other person, may use relevant powers of that manager or person under [sections 103A to 110C](../2004/50-corrections-act-2004.md#DLM1955248) (about opening and reading of mail and withholding of correspondence) of the Corrections Act 2004, or under [section 127I](../2004/50-corrections-act-2004.md#LMS996597) or [127J](../2004/50-corrections-act-2004.md#LMS996598) (about monitoring of telephone calls) of that Act, to detect and prevent non-compliance by the defendant with conditions imposed by the direction.
 
 (3) After becoming aware of a breach of those conditions, the manager of the prison in which the defendant is held in custody on remand, or the Police, must take all reasonable steps to notify it promptly to the Registrar.
 
@@ -3802,6 +3802,7 @@ The court may if it thinks fit, on its own motion or at the request of any party
 <details><summary>Amendment history</summary>
 
 - Section 168B: inserted, on 1 July 2019, by [section 44](../2018/47-family-violence-amendments-act-2018.md#LMS113533) of the Family Violence (Amendments) Act 2018 (2018 No 47).
+- Section 168B(2): amended, on 1 October 2024, by [section 52](../2024/41-corrections-amendment-act-2024.md#LMS955569) of the Corrections Amendment Act 2024 (2024 No 41).
 
 </details>
 
@@ -18104,6 +18105,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Corrections Amendment Act 2024 (2024 No 41): [section 52](../2024/41-corrections-amendment-act-2024.md#LMS955569)
 
 Courts (Remote Participation) Amendment Act 2024 (2024 No 33): [Part 2](../2024/33-courts-remote-participation-amendment-act-2024.md#LMS942229)
 
