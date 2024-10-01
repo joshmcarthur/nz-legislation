@@ -10,9 +10,9 @@ gazetted: "1999-04-01"
 
 # Land Transport (Offences and Penalties) Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/99/en/2024-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/99/en/2024-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2024
+**Version as at:** 1 October 2024
 
 Michael Hardie Boys, Governor-General
 
@@ -523,7 +523,7 @@ For the purpose of [section 167(1)(i)](../../../act/public/1998/110-land-transpo
 | [2.11(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303053) | Pass vehicle stopped at level crossing | 1,000 | — | 150 | — |
 | [2.11(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303053) | Unauthorised pass of vehicle at or within 60 m of level crossing | 1,000 | — | 150 | — |
 | [2.12(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303055) | Enter motorway at a speed or manner that creates danger | 1,000 | — | 150 | — |
-| [2.12(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303055) | Stop or park on motorway | 1,000 | — | 150 | — |
+| [2.12(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303055) | Stop, stand, or park on motorway | 1,000 | — | 255 | — |
 | [2.12(3)](../2004/427-land-transport-road-user-rule-2004.md#DLM303055) | Drive in emergency stopping lane | 1,000 | — | 150 | — |
 | [2.12(4)](../2004/427-land-transport-road-user-rule-2004.md#DLM303055) | Reverse or U-turn on motorway | 1,000 | — | 150 | — |
 | [2.13](../2004/427-land-transport-road-user-rule-2004.md#DLM303057) | Drive motor vehicle along footpath | 1,000 | — | 150 | — |
@@ -598,32 +598,33 @@ For the purpose of [section 167(1)(i)](../../../act/public/1998/110-land-transpo
 | [5.9(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303092) | Exceed speed for stopping distance on road not marked in lanes | 1,000 | — | 150 | — |
 | [5.9(3)](../2004/427-land-transport-road-user-rule-2004.md#DLM303092) | Drive too close to vehicle in front | 1,000 | — | 150 | — |
 | [5.9(4)](../2004/427-land-transport-road-user-rule-2004.md#DLM303092) | Drive at less than minimum stopping distance for speed | 1,000 | — | 150 | — |
-| [6.1](../2004/427-land-transport-road-user-rule-2004.md#DLM303097) | Park, etc, vehicle without due care | 1,000 | 1,000 | 60 | 60 |
-| [6.2](../2004/427-land-transport-road-user-rule-2004.md#DLM303098) | Park, etc, vehicle on roadway when practicable to park on road margin | 1,000 | 1,000 | 40 | 40 |
-| [6.3(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303099) | Park, etc, vehicle on bend, etc | 1,000 | 1,000 | 40 | 40 |
-| [6.3(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303099) | Unauthorised parking, etc, on or within 6 m of intersection | 1,000 | 1,000 | 60 | 60 |
+| [6.1](../2004/427-land-transport-road-user-rule-2004.md#DLM303097) | Park, etc, vehicle without due care | 1,000 | 1,000 | 100 | 100 |
+| [6.2](../2004/427-land-transport-road-user-rule-2004.md#DLM303098) | Park, etc, vehicle on roadway when practicable to park on road margin | 1,000 | 1,000 | 70 | 70 |
+| [6.3(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303099) | Park, etc, vehicle on bend, etc | 1,000 | 1,000 | 70 | 70 |
+| [6.3(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303099) | Unauthorised parking, etc, on or within 6 m of intersection | 1,000 | 1,000 | 100 | 100 |
 | [6.4(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303600) | Park contrary to traffic sign, etc | — | 1,000 | as per scale set out in [Schedule 1B](#DLM280197) | as per scale set out in [Schedule 1B](#DLM280197) |
-| [6.4(1A)](../2004/427-land-transport-road-user-rule-2004.md#DLM303600) | Park, etc, in parking area reserved for disabled persons | 1,000 | 1,000 | 150 | 150 |
-| [6.4(1B)](../2004/427-land-transport-road-user-rule-2004.md#DLM303600) | Park, etc, a non-electric vehicle in parking area reserved for charging electric vehicles | 1,000 | — | 60 | — |
-| [6.4(4)](../2004/427-land-transport-road-user-rule-2004.md#DLM303600) | Park, etc, on broken yellow lines | 1,000 | 1,000 | 60 | 60 |
-| [6.5(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303601) | Park, etc, vehicle on pedestrian crossing | 1,000 | 1,000 | 60 | 60 |
-| [6.5(2)(a)](../2004/427-land-transport-road-user-rule-2004.md#DLM303601) | Park, etc, vehicle within 6 m of driver’s approach to pedestrian crossing | 1,000 | 1,000 | 60 | 60 |
-| [6.5(2)(b)](../2004/427-land-transport-road-user-rule-2004.md#DLM303601) | Park, etc, vehicle in signed/marked area on driver’s approach to pedestrian crossing | 1,000 | 1,000 | 60 | 60 |
-| [6.6](../2004/427-land-transport-road-user-rule-2004.md#DLM303602) | Park, etc, vehicle in special vehicle lane | 1,000 | 1,000 | 60 | 60 |
-| [6.7](../2004/427-land-transport-road-user-rule-2004.md#DLM303603) | Park, etc, vehicle on traffic island or flush median | 1,000 | 1,000 | 40 | 40 |
-| [6.8(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303604) | Park, etc, vehicle within 6 m of bus stop sign | 1,000 | 1,000 | 40 | 40 |
-| [6.9(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303605) | Vehicle obstructs entrance or exit of driveway | 1,000 | 1,000 | 40 | 40 |
-| [6.10](../2004/427-land-transport-road-user-rule-2004.md#DLM303606) | Park, etc, vehicle near fire hydrant | 1,000 | 1,000 | 40 | 40 |
-| [6.11](../2004/427-land-transport-road-user-rule-2004.md#DLM303607) | Park, etc, vehicle alongside another stopped motor vehicle | 1,000 | 1,000 | 60 | 60 |
-| [6.12](../2004/427-land-transport-road-user-rule-2004.md#DLM303608) | Fail to park, etc, vehicle parallel to road | 1,000 | 1,000 | 40 | 40 |
-| [6.13](../2004/427-land-transport-road-user-rule-2004.md#DLM303609) | Fail to park, etc, vehicle at angle when required | 1,000 | 1,000 | 40 | 40 |
-| [6.14](../2004/427-land-transport-road-user-rule-2004.md#DLM303610) | Park, etc, vehicle on footpath/cycle path | 1,000 | 1,000 | 40 | 40 |
-| [6.15](../2004/427-land-transport-road-user-rule-2004.md#DLM303611) | Park, etc, vehicle of unauthorised class on reserved area | 1,000 | 1,000 | 60 | 60 |
-| [6.16](../2004/427-land-transport-road-user-rule-2004.md#DLM303613) | Park, etc, on loading zone | 1,000 | 1,000 | 40 | 40 |
-| [6.17(a)](../2004/427-land-transport-road-user-rule-2004.md#DLM303614) | Stop, etc, on level crossing | 1,000 | 1,000 | 150 | 150 |
-| [6.17(b)](../2004/427-land-transport-road-user-rule-2004.md#DLM303614) | Stop, etc, near level crossing so as to obscure view | 1,000 | 1,000 | 150 | 150 |
-| [6.18(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303615) | Park goods vehicle at angle during hours of darkness | 1,000 | 1,000 | 60 | 60 |
-| [6.19](../2004/427-land-transport-road-user-rule-2004.md#DLM303616) | Park trailer on roadway for more than 7 days | 1,000 | 1,000 | 60 | 60 |
+| [6.4(1A)](../2004/427-land-transport-road-user-rule-2004.md#DLM303600) | Park, etc, in parking area reserved for disabled persons | 1,000 | 1,000 | 750 | 750 |
+| [6.4(1B)](../2004/427-land-transport-road-user-rule-2004.md#DLM303600) | Park, etc, a non-electric vehicle or an electric vehicle that is not charging in parking area reserved for charging electric vehicles | 1,000 | — | 100 | — |
+| [6.4(1C)](../2004/427-land-transport-road-user-rule-2004.md#DLM303600) | Park, etc, in area designated as clearway or no stopping area | — | — | 100 | 100 |
+| [6.4(4)](../2004/427-land-transport-road-user-rule-2004.md#DLM303600) | Park, etc, on broken yellow lines | 1,000 | 1,000 | 100 | 100 |
+| [6.5(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303601) | Park, etc, vehicle on pedestrian crossing | 1,000 | 1,000 | 100 | 100 |
+| [6.5(2)(a)](../2004/427-land-transport-road-user-rule-2004.md#DLM303601) | Park, etc, vehicle within 6 m of driver’s approach to pedestrian crossing | 1,000 | 1,000 | 100 | 100 |
+| [6.5(2)(b)](../2004/427-land-transport-road-user-rule-2004.md#DLM303601) | Park, etc, vehicle in signed or marked area on driver’s approach to pedestrian crossing | 1,000 | 1,000 | 100 | 100 |
+| [6.6](../2004/427-land-transport-road-user-rule-2004.md#DLM303602) | Park, etc, vehicle in special vehicle lane | 1,000 | 1,000 | 100 | 100 |
+| [6.7](../2004/427-land-transport-road-user-rule-2004.md#DLM303603) | Park, etc, vehicle on traffic island or flush median | 1,000 | 1,000 | 70 | 70 |
+| [6.8(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303604) | Park, etc, vehicle within 6 m of bus stop sign | 1,000 | 1,000 | 70 | 70 |
+| [6.9(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303605) | Vehicle obstructs entrance or exit of driveway | 1,000 | 1,000 | 70 | 70 |
+| [6.10](../2004/427-land-transport-road-user-rule-2004.md#DLM303606) | Park, etc, vehicle near fire hydrant | 1,000 | 1,000 | 70 | 70 |
+| [6.11](../2004/427-land-transport-road-user-rule-2004.md#DLM303607) | Park, etc, vehicle alongside another stopped motor vehicle | 1,000 | 1,000 | 100 | 100 |
+| [6.12](../2004/427-land-transport-road-user-rule-2004.md#DLM303608) | Fail to park, etc, vehicle parallel to road | 1,000 | 1,000 | 70 | 70 |
+| [6.13](../2004/427-land-transport-road-user-rule-2004.md#DLM303609) | Fail to park, etc, vehicle at angle when required | 1,000 | 1,000 | 70 | 70 |
+| [6.14](../2004/427-land-transport-road-user-rule-2004.md#DLM303610) | Park, etc, vehicle on footpath or cycle path | 1,000 | 1,000 | 70 | 70 |
+| [6.15](../2004/427-land-transport-road-user-rule-2004.md#DLM303611) | Park, etc, vehicle of unauthorised class on reserved area | 1,000 | 1,000 | 100 | 100 |
+| [6.16](../2004/427-land-transport-road-user-rule-2004.md#DLM303613) | Park, etc, on loading zone | 1,000 | 1,000 | 70 | 70 |
+| [6.17(a)](../2004/427-land-transport-road-user-rule-2004.md#DLM303614) | Stop, etc, on level crossing | 1,000 | 1,000 | 255 | 255 |
+| [6.17(b)](../2004/427-land-transport-road-user-rule-2004.md#DLM303614) | Stop, etc, near level crossing so as to obscure view | 1,000 | 1,000 | 255 | 255 |
+| [6.18(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303615) | Park goods vehicle at angle during hours of darkness | 1,000 | 1,000 | 100 | 100 |
+| [6.19](../2004/427-land-transport-road-user-rule-2004.md#DLM303616) | Park trailer on roadway for more than 5 days | 1,000 | 1,000 | 100 | 100 |
 | [7.1(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303619) | Riding dangerously | 1,000 | — | 150 | — |
 | [7.1(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303619) | Driver permits riding dangerously | 1,000 | — | 150 | — |
 | [7.1(3)](../2004/427-land-transport-road-user-rule-2004.md#DLM303619) | Alight from/board a moving motor vehicle or light rail vehicle | 1,000 | — | 150 | — |
@@ -669,7 +670,7 @@ For the purpose of [section 167(1)(i)](../../../act/public/1998/110-land-transpo
 | [8.3(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303647) | Use lighting equipment that dazzles, etc | 1,000 | — | 150 | — |
 | [8.3(2)(a)](../2004/427-land-transport-road-user-rule-2004.md#DLM303647) | Fail to dip headlamps for other driver | 1,000 | — | 150 | — |
 | [8.3(2)(b)](../2004/427-land-transport-road-user-rule-2004.md#DLM303647) | Fail to dip headlamps at controlled intersection, etc | 1,000 | — | 150 | — |
-| [8.3(2)(c)](../2004/427-land-transport-road-user-rule-2004.md#DLM303647) | Fail to dip headlamps when vehicle parked | 1,000 | — | 150 | — |
+| [8.3(2)(c)](../2004/427-land-transport-road-user-rule-2004.md#DLM303647) | Fail to dip headlamps when vehicle parked | 1,000 | — | 255 | — |
 | [8.3(3)](../2004/427-land-transport-road-user-rule-2004.md#DLM303647) | Fail to use headlamps during hours of darkness | 1,000 | — | 150 | — |
 | [8.3(4)](../2004/427-land-transport-road-user-rule-2004.md#DLM303647) | Fail to use position lamps during hours of darkness | 1,000 | — | 150 | — |
 | [8.3(5)](../2004/427-land-transport-road-user-rule-2004.md#DLM303647) | Driver of a moped or motorcycle manufactured on or after 1 January 1980 fails to use headlamps or daytime running lamps at times other than hours of darkness | 1,000 | — | 100 | — |
@@ -682,9 +683,9 @@ For the purpose of [section 167(1)(i)](../../../act/public/1998/110-land-transpo
 | [8.5(1C)](../2004/427-land-transport-road-user-rule-2004.md#DLM303649) | Drive agricultural trailer without using 1 or more amber beacons on trailer or implement | 1,000 | — | 150 | — |
 | [8.5(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303649) | Unauthorised use of alternate flashing headlamps | 1,000 | — | 150 | — |
 | [8.6](../2004/427-land-transport-road-user-rule-2004.md#DLM303650) | Unauthorised use of hazard lamps | 1,000 | — | 150 | — |
-| [8.7(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303651) | Park, etc, unlit vehicle during hours of darkness | 1,000 | — | 150 | — |
-| [8.7(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303651) | Park, etc, goods vehicle during hours of darkness without rearward facing position lamp | 1,000 | — | 150 | — |
-| [8.7(3)](../2004/427-land-transport-road-user-rule-2004.md#DLM303651) | Fail to use position lamp(s) or dipped-beam headlamp(s) when stopped temporarily | 1,000 | — | 150 | — |
+| [8.7(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303651) | Park, etc, unlit vehicle during hours of darkness | 1,000 | — | 255 | — |
+| [8.7(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303651) | Park, etc, goods vehicle during hours of darkness without rearward facing position lamp | 1,000 | — | 255 | — |
+| [8.7(3)](../2004/427-land-transport-road-user-rule-2004.md#DLM303651) | Fail to use position lamp(s) or dipped-beam headlamp(s) when stopped temporarily | 1,000 | — | 255 | — |
 | [8.8](../2004/427-land-transport-road-user-rule-2004.md#DLM303652) | Fail to keep forward windscreen clear | 1,000 | — | 150 | — |
 | [8.9(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303653) | Fail to keep motor vehicle in appropriate condition | 500 | 500 | 150 | 150 |
 | [8.9(3)](../2004/427-land-transport-road-user-rule-2004.md#DLM303653) | Fail to comply with load height/weight limits and conditions on certificate of loading: |  |  |  |  |
@@ -913,6 +914,12 @@ For the purpose of [section 167(1)(i)](../../../act/public/1998/110-land-transpo
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 1 October 2024, by [regulation 4(1)](../2024/179-land-transport-offences-and-penalties-amendment-regulations-2024.md#LMS984135) of the Land Transport (Offences and Penalties) Amendment Regulations 2024 (SL 2024/179).
+- Schedule 1: amended, on 1 October 2024, by [regulation 4(2)](../2024/179-land-transport-offences-and-penalties-amendment-regulations-2024.md#LMS984135) of the Land Transport (Offences and Penalties) Amendment Regulations 2024 (SL 2024/179).
+- Schedule 1: amended, on 1 October 2024, by [regulation 4(3)(a)](../2024/179-land-transport-offences-and-penalties-amendment-regulations-2024.md#LMS984135) of the Land Transport (Offences and Penalties) Amendment Regulations 2024 (SL 2024/179).
+- Schedule 1: amended, on 1 October 2024, by [regulation 4(3)(b)](../2024/179-land-transport-offences-and-penalties-amendment-regulations-2024.md#LMS984135) of the Land Transport (Offences and Penalties) Amendment Regulations 2024 (SL 2024/179).
+- Schedule 1: amended, on 1 October 2024, by [regulation 4(3)(c)](../2024/179-land-transport-offences-and-penalties-amendment-regulations-2024.md#LMS984135) of the Land Transport (Offences and Penalties) Amendment Regulations 2024 (SL 2024/179).
+- Schedule 1: amended, on 1 October 2024, by [regulation 4(3)(d)](../2024/179-land-transport-offences-and-penalties-amendment-regulations-2024.md#LMS984135) of the Land Transport (Offences and Penalties) Amendment Regulations 2024 (SL 2024/179).
 - Schedule 1: amended, on 11 March 2023, by [section 44(2)](../../../act/public/2022/5-land-transport-drug-driving-amendment-act-2022.md#LMS378955) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
 - Schedule 1: amended, on 30 April 2021, by [regulation 4](../2021/57-land-transport-offences-and-penalties-amendment-regulations-2021.md#LMS458264) of the Land Transport (Offences and Penalties) Amendment Regulations 2021 (LI 2021/57).
 - Schedule 1: amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
@@ -956,7 +963,6 @@ For the purpose of [section 167(1)(i)](../../../act/public/1998/110-land-transpo
 - Schedule 1: amended, on 23 January 2009, by [regulation 5](../2008/455-land-transport-offences-and-penalties-amendment-regulations-no-2-2008.md#DLM1776109) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2008 (SR 2008/455).
 - Schedule 1: amended, on 1 October 2008, pursuant to [section 116(a)(iv)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Schedule 1: amended, on 26 June 2008, by [regulation 4(1)](../2008/132-land-transport-offences-and-penalties-amendment-regulations-2008.md#DLM1340807) of the Land Transport (Offences and Penalties) Amendment Regulations 2008 (SR 2008/132).
-- Schedule 1: amended, on 26 June 2008, by [regulation 4(2)](../2008/132-land-transport-offences-and-penalties-amendment-regulations-2008.md#DLM1340807) of the Land Transport (Offences and Penalties) Amendment Regulations 2008 (SR 2008/132).
 - Schedule 1: amended, on 26 June 2008, by [regulation 4(3)](../2008/132-land-transport-offences-and-penalties-amendment-regulations-2008.md#DLM1340807) of the Land Transport (Offences and Penalties) Amendment Regulations 2008 (SR 2008/132).
 - Schedule 1: amended, on 26 June 2008, by [regulation 4(4)](../2008/132-land-transport-offences-and-penalties-amendment-regulations-2008.md#DLM1340807) of the Land Transport (Offences and Penalties) Amendment Regulations 2008 (SR 2008/132).
 - Schedule 1: amended, on 26 June 2008, by [regulation 4(5)](../2008/132-land-transport-offences-and-penalties-amendment-regulations-2008.md#DLM1340807) of the Land Transport (Offences and Penalties) Amendment Regulations 2008 (SR 2008/132).
@@ -979,7 +985,6 @@ For the purpose of [section 167(1)(i)](../../../act/public/1998/110-land-transpo
 - Schedule 1: amended, on 27 June 2005, by [regulation 4(1)(j)](../2005/137-land-transport-offences-and-penalties-amendment-regulations-no-2-2005.md#DLM330058) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2005 (SR 2005/137).
 - Schedule 1: amended, on 27 June 2005, by [regulation 4(1)(k)](../2005/137-land-transport-offences-and-penalties-amendment-regulations-no-2-2005.md#DLM330058) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2005 (SR 2005/137).
 - Schedule 1: amended, on 27 June 2005, by [regulation 4(1)(l)](../2005/137-land-transport-offences-and-penalties-amendment-regulations-no-2-2005.md#DLM330058) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2005 (SR 2005/137).
-- Schedule 1: amended, on 27 June 2005, by [regulation 4(2)](../2005/137-land-transport-offences-and-penalties-amendment-regulations-no-2-2005.md#DLM330058) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2005 (SR 2005/137).
 
 </details>
 
@@ -1168,28 +1173,28 @@ The axle mass measured (or, in the case of an offence referred to in table 2, th
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1B Part 1: substituted, on 10 May 2011, by [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Schedule 1B Part 1: replaced, on 1 October 2024, by [regulation 5](../2024/179-land-transport-offences-and-penalties-amendment-regulations-2024.md#LMS984136) of the Land Transport (Offences and Penalties) Amendment Regulations 2024 (SL 2024/179).
 
 </details>
 
-| **Infringement offence** |  | **Infringement fee** |
+| **Infringement offence** |  | **Infringement fee ($)** |
 | --- | --- | --- |
 | 1 | Any parking offence involving parking on a road in breach of a local authority bylaw, in excess of a period fixed by a meter or otherwise, where the excess time is— |  |
-|  | not more than 30 minutes | $12 or such lesser amount as is fixed by the local authority |
-|  | more than 30 minutes but not more than 1 hour | $15 or such lesser amount as is fixed by the local authority |
-|  | more than 1 hour but not more than 2 hours | $21 or such lesser amount as is fixed by the local authority |
-|  | more than 2 hours but not more than 4 hours | $30 or such lesser amount as is fixed by the local authority |
-|  | more than 4 hours but not more than 6 hours | $42 or such lesser amount as is fixed by the local authority |
-|  | more than 6 hours | $57 or such lesser amount as is fixed by the local authority |
-| 2 | Parking on or within 6 metres of an intersection | $60 |
-| 3 | Parking on or near a pedestrian crossing | $60 |
-| 4 | Parking on broken yellow lines | $60 |
-| 5 | Double parking | $60 |
-| 6 | Inconsiderate parking | $60 |
-| 7 | Parking on a clearway | $60 |
-| 8 | Parking on a bus-only lane | $60 |
-| 9 | All other parking offences | $40 |
-| *Towage fee*: If expenses are incurred by an enforcement authority in respect of the movement or proposed movement under [section 113(2)(c)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435099) or 128E of the Act of the vehicle involved in the offence (whether or not the vehicle is in fact moved), the infringement fee is the total of the amount specified above in respect of the offence and the amount of the appropriate towage fee (including any goods and services tax payable in respect of the towage fee). |  |  |
+|  | not more than 30 minutes | 20 |
+|  | more than 30 minutes but not more than 1 hour | 25 |
+|  | more than 1 hour but not more than 2 hours | 36 |
+|  | more than 2 hours but not more than 4 hours | 51 |
+|  | more than 4 hours but not more than 6 hours | 71 |
+|  | more than 6 hours | 97 |
+| 2 | Parking on or within 6 metres of an intersection | 100 |
+| 3 | Parking on or near a pedestrian crossing | 100 |
+| 4 | Parking on broken yellow lines | 100 |
+| 5 | Double parking | 100 |
+| 6 | Inconsiderate parking | 100 |
+| 7 | Parking on a clearway | 100 |
+| 8 | Parking on a bus-only lane | 100 |
+| 9 | All other parking offences | 70 |
+| **Towage fee**: If expenses are incurred by an enforcement authority in respect of the movement or proposed movement under [section 113(2))c)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435099) or [128E](../../../act/public/1998/110-land-transport-act-1998.md#DLM3812421) of the Act of the vehicle involved in the offence (whether or not the vehicle is in fact moved), the infringement fee is the total of the amount specified above in respect of the offence and the amount of the appropriate towage fee (including any goods and services tax payable in respect of the towage fee). |  |  |
 
 <a id="DLM2093801"></a>
 
@@ -2564,6 +2569,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Land Transport (Offences and Penalties) Amendment Regulations 2024](../2024/179-land-transport-offences-and-penalties-amendment-regulations-2024.md#LMS984128) (SL 2024/179)
 
 Land Transport (Road Safety) Amendment Act 2023 (2023 No 62): Part 3 [subpart 1](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS832700)
 
