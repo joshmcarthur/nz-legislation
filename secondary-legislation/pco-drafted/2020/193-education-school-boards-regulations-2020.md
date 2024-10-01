@@ -10,9 +10,9 @@ gazetted: "2020-08-13"
 
 # Education (School Boards) Regulations 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/193-education-school-boards-regulations-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/193-education-school-boards-regulations-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/193-education-school-boards-regulations-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/193/en/2024-01-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/193-education-school-boards-regulations-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/193-education-school-boards-regulations-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/193-education-school-boards-regulations-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/193/en/2024-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 January 2024
+**Version as at:** 1 October 2024
 
 Patsy Reddy, Governor-General
 
@@ -68,7 +68,7 @@ These regulations come into force on 15 September 2020.
 
 **Act** means the [Education and Training Act 2020](../../../act/public/2020/38-education-and-training-act-2020.md#LMS170674)
 
-**presiding member**, in relation to a board, means the person for the time being appointed under [regulation 11](#LMS382687).
+**presiding member**, in relation to a board, means the person for the time being appointed under [regulation 11](#LMS935275).
 
 (2) Any term or expression that is defined in the Act and used, but not defined, in these regulations has the same meaning as in the Act.
 
@@ -130,15 +130,21 @@ The name of a board is “The \[*name of school or institution*\] Board”.
 
 <a id="LMS935266"></a>
 
-#### 6 Students enrolled at State school may be given tuition by another
+#### 6 Students enrolled at State school may be given tuition by another State school or charter school
 
 (1) Students enrolled at a State school may, by agreement between the boards concerned, receive tuition at or from another State school.
 
-(2) The tuition may be delivered through any medium, including digital technology.
+(2) Students enrolled at a State school may, by agreement between the board and the sponsor, receive tuition at or from a charter school.
 
-(3) The board of the State school at which the students are enrolled may pay the board of the State school giving the tuition for that tuition.
+(3) The board of the State school at which the students are enrolled may pay the board of the other State school or the charter school giving the tuition.
 
-1989 No 80 [s 158(1), (1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+(4) Tuition provided under this regulation may be delivered through any medium, including digital technology.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6: replaced, on 1 October 2024, by [section 77](../../../act/public/2024/40-education-and-training-amendment-act-2024.md#LMS965405) of the Education and Training Amendment Act 2024 (2024 No 40).
+
+</details>
 
 <a id="LMS935267"></a>
 
@@ -209,7 +215,7 @@ The name of a board is “The \[*name of school or institution*\] Board”.
 
 (2) A person must not be appointed as a member of a committee unless, before appointment, the person discloses to the board the details of any financial interest that would disqualify the person from being a board member under [clause 10](../../../act/public/2020/38-education-and-training-act-2020.md#LMS177823) of Schedule 23 of the Act.
 
-(3) [Regulation 8](#LMS382683) applies, with any necessary modifications, to each member of a committee who is not a board member.
+(3) [Regulation 8](#LMS935268) applies, with any necessary modifications, to each member of a committee who is not a board member.
 
 1989 No 80 Schedule 6 [cl 17(9)-(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
@@ -461,6 +467,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Education and Training Amendment Act 2024 (2024 No 40): [section 77](../../../act/public/2024/40-education-and-training-amendment-act-2024.md#LMS965405)
 
 [Education (School Boards) Amendment Regulations 2023](../2023/294-education-school-boards-amendment-regulations-2023.md#LMS927307) (SL 2023/294)
 
