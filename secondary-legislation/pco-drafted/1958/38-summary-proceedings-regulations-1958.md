@@ -10,9 +10,9 @@ gazetted: "1958-03-20"
 
 # Summary Proceedings Regulations 1958
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1958/38-summary-proceedings-regulations-1958.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1958/38-summary-proceedings-regulations-1958.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1958/38-summary-proceedings-regulations-1958.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1958/38/en/2024-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1958/38-summary-proceedings-regulations-1958.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1958/38-summary-proceedings-regulations-1958.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1958/38-summary-proceedings-regulations-1958.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1958/38/en/2024-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2024
+**Version as at:** 1 October 2024
 
 Cobham, Governor-General
 
@@ -365,15 +365,16 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS
 
 #### 15C Costs payable by defendant in respect of infringement offence
 
-(1) Where an order is deemed to have been made under [section 21(5) or (5A)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) of the Act against the defendant in respect of an infringement offence, the amount payable by the defendant as costs under the order is $30.
+(1) Where an order is deemed to have been made under [section 21(5) or (5A)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) of the Act against the defendant in respect of an infringement offence, the amount payable by the defendant as costs under the order is $55.
 
 (2) Where a defendant is found guilty of, or pleads guilty to, an infringement offence for which an infringement notice has been issued, the amount that the defendant must be ordered by the court to pay as costs under [section 21(9)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) of the Act is $33.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 15C: replaced, on 1 November 1998, by [regulation 3](../1998/329-summary-proceedings-amendment-regulations-no-5-1998.md#DLM263747) of the Summary Proceedings Amendment Regulations (No 5) 1998 (SR 1998/329).
+- Regulation 15C(1): amended on 1 October 2024, by [regulation 5(1)](../2024/118-summary-proceedings-costs-and-feesbudget-measures-amendment-regulations-2024.md#LMS960706) of the Summary Proceedings (Costs and Fees—Budget Measures) Amendment Regulations 2024 (SL 2024/118).
 - Regulation 15C(1): amended, on 1 March 2007, by [regulation 6](../2006/396-summary-proceedings-amendment-regulations-no-2-2006.md#DLM423958) of the Summary Proceedings Amendment Regulations (No 2) 2006 (SR 2006/396).
-- Regulation 15C(2): amended, on 1 July 2024, by [regulation 5(2)](../2024/118-summary-proceedings-costs-and-feesbudget-measures-amendment-regulations-2024.md#LMS960706) of the Summary Proceedings (Costs and Fees—Budget Measures) Amendment Regulations 2024 (2024/118).
+- Regulation 15C(2): amended, on 1 July 2024, by [regulation 5(2)](../2024/118-summary-proceedings-costs-and-feesbudget-measures-amendment-regulations-2024.md#LMS960706) of the Summary Proceedings (Costs and Fees—Budget Measures) Amendment Regulations 2024 (SL 2024/118).
 
 </details>
 
@@ -2156,11 +2157,12 @@ District Court Judge
 
 |  |  | **($)** |
 | --- | --- | --- |
-| (1) | Providing particulars of a reminder notice in respect of an infringement offence where the reminder notice is deemed to have been filed in a court under [section 21(4C)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) of the Act | 30 |
+| (1) | Providing particulars of a reminder notice in respect of an infringement offence where the reminder notice is deemed to have been filed in a court under [section 21(4C)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) of the Act | 55 |
 | (2) | For enforcement of a fine, in accordance with [regulation 15K](#DLM11602) | 133 |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 item 1: amended, on 1 October 2024, by [regulation 7(2)](../2024/118-summary-proceedings-costs-and-feesbudget-measures-amendment-regulations-2024.md#LMS960709) of the Summary Proceedings (Costs and Fees—Budget Measures) Amendment Regulations 2024 (SL 2024/118).
 - Schedule 2 item 2: amended, on 1 July 2024, by [regulation 7(3)](../2024/118-summary-proceedings-costs-and-feesbudget-measures-amendment-regulations-2024.md#LMS960709) of the Summary Proceedings (Costs and Fees—Budget Measures) Amendment Regulations 2024 (SL 2024/118).
 
 </details>
