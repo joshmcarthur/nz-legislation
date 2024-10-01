@@ -10,9 +10,9 @@ gazetted: "2005-03-10"
 
 # Corrections Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/53/en/2023-07-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/53/en/2024-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 July 2023
+**Version as at:** 1 October 2024
 
 Silvia Cartwright, Governor-General
 
@@ -53,11 +53,6 @@ These regulations come into force on 1 June 2005.
 #### 3 Interpretation
 
 In these regulations, unless the context otherwise requires,—
-
-**accused prisoner**—
-
-- (a) means a prisoner detained only by reason of the fact that he or she is awaiting trial or is on remand in custody during the trial:
-- (b) does not include a prisoner who is on remand awaiting sentence
 
 **Act** means the [Corrections Act 2004](../../../act/public/2004/50-corrections-act-2004.md#DLM294848)
 
@@ -141,7 +136,7 @@ In these regulations, unless the context otherwise requires,—
 **specified laboratory** means a facility that is—
 
 - (a) a laboratory accredited under [subpart 3](../../../act/public/2015/91-standards-and-accreditation-act-2015.md#DLM5946955) of Part 1 of the Standards and Accreditation Act 2015 for the purposes of analysing urine or hair for the detection and identification of drugs, alcohol, or both; or
-- (b) a laboratory of the Institute of Environmental Science and Research Limited
+- (b) a laboratory of the New Zealand Institute for Public Health and Forensic Science Limited
 
 **support person** means a person other than a legal adviser who attends a disciplinary hearing to be a support person for a prisoner as provided in [Schedule 7](#DLM317576)
 
@@ -155,6 +150,7 @@ In these regulations, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Regulation 3 **accused prisoner**: revoked, on 1 October 2024, by [section 54](../../../act/public/2024/41-corrections-amendment-act-2024.md#LMS948821) of the Corrections Amendment Act 2024 (2024 No 41).
 - Regulation 3 **at height**: inserted, on 6 July 2023, by [regulation 4](../2023/110-corrections-amendment-regulations-2023.md#LMS848864) of the Corrections Amendment Regulations 2023 (SL 2023/110).
 - Regulation 3 **at risk**: revoked, on 17 September 2017, by [regulation 4](../2017/242-corrections-amendment-regulations-no-2-2017.md#DLM7395260) of the Corrections Amendment Regulations (No 2) 2017 (LI 2017/242).
 - Regulation 3 **designated collection officer**: amended, on 22 September 2011, by [regulation 4(2)](../2011/284-corrections-amendment-regulations-2011.md#DLM3952107) of the Corrections Amendment Regulations 2011 (SR 2011/284).
@@ -164,6 +160,7 @@ In these regulations, unless the context otherwise requires,—
 - Regulation 3 **shared cell**: inserted, on 1 January 2010, by [regulation 4](../2009/374-corrections-amendment-regulations-2009.md#DLM2577707) of the Corrections Amendment Regulations 2009 (SR 2009/374).
 - Regulation 3 **specified laboratory** paragraph (a): amended, on 21 October 2015, by [section 45(2)](../../../act/public/2015/91-standards-and-accreditation-act-2015.md#DLM5947001) of the Standards and Accreditation Act 2015 (2015 No 91).
 - Regulation 3 **specified laboratory** paragraph (a): amended, on 22 September 2011, by [regulation 4(3)](../2011/284-corrections-amendment-regulations-2011.md#DLM3952107) of the Corrections Amendment Regulations 2011 (SR 2011/284).
+- Regulation 3 **specified laboratory** paragraph (b): editorial change made by the PCO, on 24 September 2025, under [sections 86(1)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298378) and [87(c)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 
 </details>
 
@@ -2118,6 +2115,7 @@ SR 2000/81 rr 98, 99
   - (i) whether there are sufficient grounds to withhold the correspondence under [section 108(1)](../../../act/public/2004/50-corrections-act-2004.md#DLM296051) of the Act; or
   - (ii) whether correspondence that is withheld under [section 108(1)](../../../act/public/2004/50-corrections-act-2004.md#DLM296051) of the Act should be forwarded to an enforcement officer; or
   - (iii) whether mail may be disclosed for any other applicable purpose set out in the Act (including any of the purposes set out in [section 110A(b)](../../../act/public/2004/50-corrections-act-2004.md#DLM1955267) of the Act); or
+- (da) it is copied for an intelligence purpose under [subpart 4A](../../../act/public/2004/50-corrections-act-2004.md#LMS996617) of Part 2 of the Act; or
 - (e) it is copied for the purpose of complying with any enactment or rule of law; or
 - (f) it is copied for the purpose of having it translated into English or te reo Māori; or
 - (g) the prisoner who sent or received the mail consents to a copy being made.
@@ -2131,6 +2129,7 @@ SR 2000/81 r 105
 - Regulation 84(1)(b): replaced, on 1 April 2022, by [regulation 4(1)](../2022/23-corrections-amendment-regulations-2022.md#LMS639509) of the Corrections Amendment Regulations 2022 (SL 2022/23).
 - Regulation 84(1)(c): replaced, on 1 April 2022, by [regulation 4(1)](../2022/23-corrections-amendment-regulations-2022.md#LMS639509) of the Corrections Amendment Regulations 2022 (SL 2022/23).
 - Regulation 84(1)(d): inserted, on 1 April 2022, by [regulation 4(1)](../2022/23-corrections-amendment-regulations-2022.md#LMS639509) of the Corrections Amendment Regulations 2022 (SL 2022/23).
+- Regulation 84(1)(da): inserted, on 1 October 2024, by [section 59](../../../act/public/2024/41-corrections-amendment-act-2024.md#LMS856510) of the Corrections Amendment Act 2024 (2024 No 41).
 - Regulation 84(1)(e): inserted, on 1 April 2022, by [regulation 4(1)](../2022/23-corrections-amendment-regulations-2022.md#LMS639509) of the Corrections Amendment Regulations 2022 (SL 2022/23).
 - Regulation 84(1)(f): inserted, on 1 April 2022, by [regulation 4(1)](../2022/23-corrections-amendment-regulations-2022.md#LMS639509) of the Corrections Amendment Regulations 2022 (SL 2022/23).
 - Regulation 84(1)(g): inserted, on 1 April 2022, by [regulation 4(1)](../2022/23-corrections-amendment-regulations-2022.md#LMS639509) of the Corrections Amendment Regulations 2022 (SL 2022/23).
@@ -2709,12 +2708,20 @@ SR 2000/81 r 91
 - (a) the approval of the manager, the prisoner, and the visitor; or
 - (b) the approval of the chief executive, and the prisoner under [regulation 109](#DLM316265).
 
-(2) Subclause (1) does not forbid the use of security surveillance cameras in a prison if—
+(2) Subclause (1) does not forbid the use of security surveillance cameras or other technology in a prison if—
 
-- (a) they record only visual images; and
+- (a) the cameras or other technology—
+  - (i) record only visual images; or
+  - (ii) record sound and visual images for an intelligence purpose under [subpart 4A](../../../act/public/2004/50-corrections-act-2004.md#LMS996617) of Part 2 of the Act; and
 - (b) notices are prominently displayed in visiting areas that inform visitors that they are in use in those areas.
 
 SR 2000/81 r 92
+
+<details><summary>Amendment history</summary>
+
+- Regulation 113(2): replaced, on 1 October 2024, by [section 60](../../../act/public/2024/41-corrections-amendment-act-2024.md#LMS856511) of the Corrections Amendment Act 2024 (2024 No 41).
+
+</details>
 
 ### Procedure if non-statutory visitor denied approval or conditions imposed
 
@@ -2847,7 +2854,13 @@ SR 2000/81 r 29
 
 <a id="DLM316277"></a>
 
-## Part 9 Use of force, non-lethal weapons, and mechanical restraints
+## Part 9 Use of force, less-lethal weapons, and mechanical restraints
+
+<details><summary>Amendment history</summary>
+
+- Part 9 heading: amended, on 1 October 2024, by [section 61](../../../act/public/2024/41-corrections-amendment-act-2024.md#LMS933285) of the Corrections Amendment Act 2024 (2024 No 41).
+
+</details>
 
 ### Use of force
 
@@ -2888,31 +2901,42 @@ A staff member or security officer may only use physical force against a prisone
 
 SR 2000/81 r 146
 
-### Non-lethal weapons
+### Less-lethal weapons
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 1 October 2024, by [section 62](../../../act/public/2024/41-corrections-amendment-act-2024.md#LMS933286) of the Corrections Amendment Act 2024 (2024 No 41).
+
+</details>
 
 <a id="LMS671928"></a>
 
-#### 119A When non-lethal weapons may be used
+#### 119A When less-lethal weapons may be used
 
-(1) An officer or staff member may draw or use a baton only against a prisoner and only if the officer or staff member has reasonable grounds for believing that the use of physical force is reasonably necessary for any of the purposes or any of the circumstances referred to in [section 83(1)](../../../act/public/2004/50-corrections-act-2004.md#DLM296018) of the Act.
+(1) An officer or staff member may draw or use a baton only against a prisoner and only if the officer or staff member has reasonable grounds for believing that the use of physical force is reasonably necessary for any of the purposes or any of the circumstances referred to in [section 83(1)](../../../act/public/2004/50-corrections-act-2004.md#DLM296018) or [85(1A)](../../../act/public/2004/50-corrections-act-2004.md#DLM296020) of the Act.
 
-(2) An officer may draw or use pepper spray only against a prisoner and only if the officer has reasonable grounds for believing that the use of physical force is reasonably necessary for any of the purposes or any of the circumstances referred to in [section 83(1)](../../../act/public/2004/50-corrections-act-2004.md#DLM296018) of the Act.
+(2) An officer may draw or use pepper spray only against a prisoner and only if the officer has reasonable grounds for believing that the use of physical force is reasonably necessary for any of the purposes or any of the circumstances referred to in [section 83(1)](../../../act/public/2004/50-corrections-act-2004.md#DLM296018) or [85(1A)](../../../act/public/2004/50-corrections-act-2004.md#DLM296020) of the Act.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 119A: inserted, on 1 April 2022, by [regulation 5](../2022/23-corrections-amendment-regulations-2022.md#LMS639511) of the Corrections Amendment Regulations 2022 (SL 2022/23).
+- Regulation 119A heading: amended, on 1 October 2024, by [section 63(1)](../../../act/public/2024/41-corrections-amendment-act-2024.md#LMS856512) of the Corrections Amendment Act 2024 (2024 No 41).
+- Regulation 119A(1): amended, on 1 October 2024, by [section 63(2)](../../../act/public/2024/41-corrections-amendment-act-2024.md#LMS856512)of the Corrections Amendment Act 2024 (2024 No 41).
+- Regulation 119A(2): amended, on 1 October 2024, by [section 63(2)](../../../act/public/2024/41-corrections-amendment-act-2024.md#LMS856512)of the Corrections Amendment Act 2024 (2024 No 41).
 
 </details>
 
 <a id="LMS867588"></a>
 
-#### 119B Warning before use of non-lethal weapon
+#### 119B Warning before use of less-lethal weapon
 
-Before using a non-lethal weapon against a prisoner, an officer or a staff member must, unless it is not reasonably practicable in the circumstances to do so, warn the prisoner of the proposed use and give the prisoner the opportunity to become compliant.
+Before using a less-lethal weapon against a prisoner, an officer or a staff member must, unless it is not reasonably practicable in the circumstances to do so, warn the prisoner of the proposed use and give the prisoner the opportunity to become compliant.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 119B: inserted, on 6 July 2023, by [regulation 10](../2023/110-corrections-amendment-regulations-2023.md#LMS848873) of the Corrections Amendment Regulations 2023 (SL 2023/110).
+- Regulation 119B heading: amended, on 1 October 2024, by [section 64(1)](../../../act/public/2024/41-corrections-amendment-act-2024.md#LMS933287) of the Corrections Amendment Act 2024 (2024 No 41).
+- Regulation 119B: amended, on 1 October 2024, by [section 64(2)](../../../act/public/2024/41-corrections-amendment-act-2024.md#LMS933287) of the Corrections Amendment Act 2024 (2024 No 41).
 
 </details>
 
@@ -3185,7 +3209,13 @@ SR 2000/81 r 145
 
 *\[Revoked\]*
 
-### Reporting use of force, non-lethal weapon, or mechanical restraint
+### Reporting use of force, less-lethal weapon, or mechanical restraint
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 1 October 2024, by [section 65](../../../act/public/2024/41-corrections-amendment-act-2024.md#LMS933288) of the Corrections Amendment Act 2024 (2024 No 41).
+
+</details>
 
 <a id="DLM316293"></a>
 
@@ -3207,29 +3237,48 @@ SR 2000/81 r 145
 
 <a id="DLM316295"></a>
 
-#### 128 Reporting use of force or non-lethal weapon
+#### 128 Reporting use of force or less-lethal weapon
 
-(1) A staff member or security officer who uses force or a non-lethal weapon on a prisoner in any circumstances must promptly report the use of the force or non-lethal weapon to,—
+(1) A staff member or security officer who uses force or a less-lethal weapon on a prisoner in any circumstances must promptly report the use of the force or less-lethal weapon to,—
 
 - (a) in the case of a staff member, the manager of the prison; or
 - (b) in the case of a security officer, his or her employer.
 
 (2) The person to whom the report is made must ensure that a written record of the report is made, signed, and kept, and a copy of the report is forwarded promptly to the chief executive.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 128 heading: amended, on 1 October 2024, by [section 66(1)](../../../act/public/2024/41-corrections-amendment-act-2024.md#LMS933289) of the Corrections Amendment Act 2024 (2024 No 41).
+- Regulation 128(1): amended, on 1 October 2024, by [section 66(2)](../../../act/public/2024/41-corrections-amendment-act-2024.md#LMS933289) of the Corrections Amendment Act 2024 (2024 No 41).
+
+</details>
+
 <a id="DLM316296"></a>
 
 #### 129 Minimum requirements
 
-All reports on the use of force, a non-lethal weapon, or a mechanical restraint on a prisoner, must include the following information:
+All reports on the use of force, a less-lethal weapon, or a mechanical restraint on a prisoner, must include the following information:
 
-- (a) the date, time, and location of the use of the force, non-lethal weapon, or restraint; and
-- (b) the name of the prisoner on whom the force, non-lethal weapon, or restraint was used; and
-- (c) the names of all persons involved in the use of the force, non-lethal weapon, or restraint; and
-- (d) the name of the person who approved the use of the force, non-lethal weapon, or restraint, or the reason why there was no prior approval; and
-- (e) the circumstances leading to the use of the force, non-lethal weapon, or restraint; and
-- (f) the type of force, non-lethal weapon, or restraint used; and
+- (a) the date, time, and location of the use of the force, less-lethal weapon, or restraint; and
+- (b) the name of the prisoner on whom the force, less-lethal weapon, or restraint was used; and
+- (c) the names of all persons involved in the use of the force, less-lethal weapon, or restraint; and
+- (d) the name of the person who approved the use of the force, less-lethal weapon, or restraint, or the reason why there was no prior approval; and
+- (e) the circumstances leading to the use of the force, less-lethal weapon, or restraint; and
+- (f) the type of force, less-lethal weapon, or restraint used; and
 - (g) the date and time of the prisoner's examination by a registered health professional; and
 - (h) the outcome of the incident, including the details of any injuries to any person.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 129: amended, on 1 October 2024, by [section 67(1)](../../../act/public/2024/41-corrections-amendment-act-2024.md#LMS933290) of the Corrections Amendment Act 2024 (2024 No 41).
+- Regulation 129(a): amended, on 1 October 2024, by [section 67(2)](../../../act/public/2024/41-corrections-amendment-act-2024.md#LMS933290) of the Corrections Amendment Act 2024 (2024 No 41).
+- Regulation 129(b): amended, on 1 October 2024, by [section 67(2)](../../../act/public/2024/41-corrections-amendment-act-2024.md#LMS933290) of the Corrections Amendment Act 2024 (2024 No 41).
+- Regulation 129(c): amended, on 1 October 2024, by [section 67(2)](../../../act/public/2024/41-corrections-amendment-act-2024.md#LMS933290) of the Corrections Amendment Act 2024 (2024 No 41).
+- Regulation 129(d): amended, on 1 October 2024, by [section 67(2)](../../../act/public/2024/41-corrections-amendment-act-2024.md#LMS933290) of the Corrections Amendment Act 2024 (2024 No 41).
+- Regulation 129(e): amended, on 1 October 2024, by [section 67(2)](../../../act/public/2024/41-corrections-amendment-act-2024.md#LMS933290) of the Corrections Amendment Act 2024 (2024 No 41).
+- Regulation 129(f): amended, on 1 October 2024, by [section 67(2)](../../../act/public/2024/41-corrections-amendment-act-2024.md#LMS933290) of the Corrections Amendment Act 2024 (2024 No 41).
+
+</details>
 
 <a id="DLM316297"></a>
 
@@ -5953,6 +6002,18 @@ A prisoner charged with a disciplinary offence must attend the disciplinary hear
 
 The person conducting the hearing must use his or her best endeavours to ensure that a prisoner charged with a disciplinary offence understands and participates in the disciplinary hearing in respect of the charge.
 
+<a id="LMS996493"></a>
+
+#### 24A
+
+[Clauses 23](#DLM317806) and [24](#DLM317807) are subject to [sections 133A](../../../act/public/2004/50-corrections-act-2004.md#LMS996891) and [138A](../../../act/public/2004/50-corrections-act-2004.md#LMS996927) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 24A: inserted, on 1 October 2024, by [section 69(1)](../../../act/public/2024/41-corrections-amendment-act-2024.md#LMS856516) of the Corrections Amendment Act 2024 (2024 No 41).
+
+</details>
+
 <a id="DLM317808"></a>
 
 ##### Staff members may conduct prosecutions
@@ -6009,6 +6070,21 @@ Any expenses incurred by a support person in attending a disciplinary hearing mu
 #### 31
 
 At the beginning of a disciplinary hearing in respect of a disciplinary offence, the charge must be read to the prisoner and the prisoner must be asked to plead.
+
+<a id="LMS996498"></a>
+
+#### 31A
+
+If the prisoner has refused to attend the disciplinary hearing and the hearing proceeds without the prisoner present,—
+
+- (a) a not-guilty plea must be entered on behalf of the prisoner; and
+- (b) the person who is holding the hearing may receive any information that the prisoner wishes to provide in support of the prisoner’s case.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 31A: inserted, on 1 October 2024, by [section 69(2)](../../../act/public/2024/41-corrections-amendment-act-2024.md#LMS856516) of the Corrections Amendment Act 2024 (2024 No 41).
+
+</details>
 
 <a id="DLM317818"></a>
 
@@ -6115,13 +6191,31 @@ A person who is holding a disciplinary hearing may adjourn the disciplinary hear
 
 #### 43
 
-A hearing to decide whether a disciplinary hearing should be adjourned may be held by way of telephone conference, electronic device, or video link if the prisoner charged with the disciplinary offence, the person prosecuting the disciplinary offence, and the person holding the disciplinary hearing agree in writing to its being held in that manner.
+A hearing to decide whether a disciplinary hearing should be adjourned may be held by a remote access facility if—
+
+- (a) the following people agree in writing to the holding of the hearing by way of the remote access facility:
+  - (i) the prisoner charged with the disciplinary offence; and
+  - (ii) the person prosecuting the disciplinary offence; and
+  - (iii) the person holding the disciplinary hearing; and
+- (b) for a hearing to be held by a remote access facility other than an audiovisual link, the requirements in [section 139(2) and (3)](../../../act/public/2004/50-corrections-act-2004.md#DLM296514) of the Act are met.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 43: replaced, on 1 October 2024, by [section 69(3)](../../../act/public/2024/41-corrections-amendment-act-2024.md#LMS856516) of the Corrections Amendment Act 2024 (2024 No 41).
+
+</details>
 
 <a id="DLM317830"></a>
 
 #### 44
 
-If a hearing is held by way of telephone conference, electronic device, or video link, the person holding the hearing must record, in writing, the outcome of the hearing and notify, in writing, the prisoner charged with the disciplinary offence and the person prosecuting the disciplinary offence of the outcome.
+If a hearing is held by way of a remote access facility, the person holding the hearing must record, in writing, the outcome of the hearing and notify, in writing, the prisoner charged with the disciplinary offence and the person prosecuting the disciplinary offence of the outcome.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 44: amended, on 1 October 2024, by [section 69(4)](../../../act/public/2024/41-corrections-amendment-act-2024.md#LMS856516) of the Corrections Amendment Act 2024 (2024 No 41).
+
+</details>
 
 <a id="DLM317831"></a>
 
@@ -6174,10 +6268,16 @@ No prisoner may be punished more than once for the same disciplinary offence.
 
 #### 50
 
-Despite [clause 34](#DLM317820), a person holding a hearing must not make a decision as to whether a disciplinary charge against a prisoner is proven if—
+Despite [clause 34](#DLM317820), a person holding a hearing must not make a decision as to whether a disciplinary charge against a prisoner is proven, or as to whether to impose any penalty further to an order made under [section 133(4A)](../../../act/public/2004/50-corrections-act-2004.md#DLM296508) or [137(4A)](../../../act/public/2004/50-corrections-act-2004.md#DLM296512) of the Act, if—
 
 - (a) the prisoner has been charged with a criminal offence relating to the same incident that gave rise to the alleged disciplinary offence; or
 - (b) the manager is awaiting advice from the Police as to whether the prisoner will be charged with a criminal offence relating to that incident.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 50: amended, on 1 October 2024, by [section 69(5)](../../../act/public/2024/41-corrections-amendment-act-2024.md#LMS856516) of the Corrections Amendment Act 2024 (2024 No 41).
+
+</details>
 
 <a id="DLM317839"></a>
 
@@ -6590,6 +6690,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Corrections Amendment Act 2024 (2024 No 41): [Part 2](../../../act/public/2024/41-corrections-amendment-act-2024.md#LMS856517)
 
 [Corrections Amendment Regulations 2023](../2023/110-corrections-amendment-regulations-2023.md#LMS848856) (SL 2023/110)
 
