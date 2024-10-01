@@ -9,9 +9,9 @@ assent: "2014-06-30"
 
 # Children’s Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/40-vulnerable-children-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/40-vulnerable-children-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/40-vulnerable-children-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/40/en/2024-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/40-vulnerable-children-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/40-vulnerable-children-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/40-vulnerable-children-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/40/en/2024-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2024
+**Version as at:** 1 October 2024
 
 **Former title:** Vulnerable Children Act 2014
 
@@ -701,7 +701,8 @@ The purpose of this Part is to require child protection policies (that must cont
 **school board** means a board or body that is, or 1 or more managers who are,—
 
 - (a) a board as defined in [section 10(1)](../2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020; or
-- (b) the manager or managers of a private school that is registered under [section 214](../2020/38-education-and-training-act-2020.md#LMS202073) of that Act.
+- (b) the manager or managers of a private school that is registered under [section 214](../2020/38-education-and-training-act-2020.md#LMS202073) of that Act; or
+- (c) a sponsor as defined in [section 10(1)](../2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020.
 
 (2) The Governor-General may, by Order in Council, prescribe, for the purposes of paragraph (c)(ii) of the definition of children's services in subsection (1), classes, descriptions, or kinds of services—
 
@@ -738,6 +739,7 @@ The purpose of this Part is to require child protection policies (that must cont
 - Section 15(1) **Māori Health Authority**: repealed, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 15(1) **prescribed State service** paragraph (aaa): inserted, on 1 July 2024, by [section 57](../2023/48-integrity-sport-and-recreation-act-2023.md#LMS861796) of the Integrity Sport and Recreation Act 2023 (2023 No 48).
 - Section 15(1) **school board**: replaced, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Section 15(1) **school board** paragraph (c): inserted, on 1 October 2024, by [section 77](../2024/40-education-and-training-amendment-act-2024.md#LMS965405) of the Education and Training Amendment Act 2024 (2024 No 40).
 - Section 15(4)(a): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 15(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
@@ -931,7 +933,8 @@ The purpose of this Part is to reduce the risk of harm to children by requiring 
 - (b) an individual or organisation that is funded (whether wholly or partly and whether directly or indirectly) by a State service to provide regulated services:
 - (c) on and after the date that is 2 years after the date on which this Part comes into force (or any earlier date specified in regulations made under [section 33(1)(b)](#DLM5501718)),—
   - (i) local authorities; and
-  - (ii) individuals and organisations that are funded (whether wholly or partly and whether directly or indirectly) by a local authority to provide regulated services.
+  - (ii) individuals and organisations that are funded (whether wholly or partly and whether directly or indirectly) by a local authority to provide regulated services:
+- (d) a sponsor as defined in [section 10(1)](../2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020.
 
 (2) Despite subsection (1), an individual or organisation is not a specified organisation if it is declared by regulations made under [section 33(1)(c)](#DLM5501718) not to be a specified organisation for the purposes of this Part.
 
@@ -943,6 +946,12 @@ The purpose of this Part is to reduce the risk of harm to children by requiring 
 - (b) an organisation that does not (except as provided in subparagraph (i) or (ii)) receive funding, directly or indirectly, from a specified organisation to provide specified regulated services, but—
   - (i) is paid by person A to provide some or all of the particular regulated services to child A; or
   - (ii) receives funding, pursuant to an entitlement of person A, to provide some or all of the particular regulated services to child A.
+
+<details><summary>Amendment history</summary>
+
+- Section 24(1)(d): inserted, on 1 October 2024, by [section 77](../2024/40-education-and-training-amendment-act-2024.md#LMS965405) of the Education and Training Amendment Act 2024 (2024 No 40).
+
+</details>
 
 ### Obligations of specified organisations
 
@@ -1519,6 +1528,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Education and Training Amendment Act 2024 (2024 No 40): [section 77](../2024/40-education-and-training-amendment-act-2024.md#LMS965405)
 
 Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5): [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877)
 
