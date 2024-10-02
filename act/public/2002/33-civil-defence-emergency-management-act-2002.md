@@ -9,9 +9,9 @@ assent: "2002-10-17"
 
 # Civil Defence Emergency Management Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/33/en/2024-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/33/en/2024-10-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2024
+**Version as at:** 2 October 2024
 
 **Assent:** 17 October 2002
 
@@ -816,17 +816,6 @@ Each member of a Civil Defence Emergency Management Group—
 
 #### 28A Application of temporary provision in Part 1 of Schedule 3
 
-(1) The temporary provision set out in [Part 1](#LMS824174) of Schedule 3 applies during the period—
-
-- (a) commencing on the day on which this section comes into force; and
-- (b) ending on the close of 30 September 2024.
-
-(2) While the temporary provision applies, [clause 1](#LMS824173) of Schedule 3 replaces [section 28](#DLM150723).
-
-(3) During the application of the temporary provision, a cross-reference in this Act or any other enactment to [section 28](#DLM150723), or including section 28, is to be treated as a cross-reference to, or including, [clause 1](#LMS824173) of Schedule 3.
-
-(4) This section and [Part 1](#LMS824174) of Schedule 3 are repealed on the close of 1 October 2024.
-
 2024-10-02
 
 [Civil Defence Emergency Management Act 2002](#DLM149788)
@@ -835,9 +824,11 @@ see section 28A(4). This section and Part 1 of Schedule 3 is repealed on the clo
 
 <details><summary>Amendment history</summary>
 
-- Section 28A: inserted, on 21 March 2023, by [section 4](../2023/4-severe-weather-emergency-legislation-act-2023.md#LMS822437) of the Severe Weather Emergency Legislation Act 2023 (2023 No 4).
+- Section 28A: repealed, on the close of 1 October 2024, by section 28A(4).
 
 </details>
+
+*\[Repealed\]*
 
 ### Group Recovery Managers and Local Recovery Managers
 
@@ -908,17 +899,6 @@ see section 28A(4). This section and Part 1 of Schedule 3 is repealed on the clo
 
 #### 30B Application of temporary provision in Part 2 of Schedule 3
 
-(1) The temporary provision set out in [Part 2](#LMS824176) of Schedule 3 applies during the period—
-
-- (a) commencing on the day on which this section comes into force; and
-- (b) ending on the close of 30 September 2024.
-
-(2) While the temporary provision applies, [clause 2](#LMS824175) of Schedule 3 replaces [section 30A](#DLM7053530).
-
-(3) During the application of this temporary provision, a cross-reference in this Act or any other enactment to [section 30A](#DLM7053530), or including section 30A, is to be treated as a cross-reference to, or including, [clause 2](#LMS824175) of Schedule 3.
-
-(4) This section and [Part 2](#LMS824176) of Schedule 3 are repealed on the close of 1 October 2024.
-
 2024-10-02
 
 [Civil Defence Emergency Management Act 2002](#DLM149788)
@@ -927,9 +907,11 @@ see section 30B(4): This section and Part 2 of Schedule 3 are repealed on the cl
 
 <details><summary>Amendment history</summary>
 
-- Section 30B: inserted, on 21 March 2023, by [section 5](../2023/4-severe-weather-emergency-legislation-act-2023.md#LMS822439) of the Severe Weather Emergency Legislation Act 2023 (2023 No 4).
+- Section 30B: repealed, on the close of 1 October 2024, by section 30B(4).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM150727"></a>
 
@@ -1738,20 +1720,6 @@ If a state of emergency came into force at 9.35 am on 1 January, it would expire
 
 #### 73A Application of temporary provisions in Part 3 of Schedule 3
 
-(1) The temporary provisions set out in [Part 3](#LMS824179) of Schedule 3 apply during the period—
-
-- (a) commencing on the day on which this section comes into force; and
-- (b) ending on the close of 30 September 2024.
-
-(2) The temporary provisions have the following effect while they apply:
-
-- (a) [clause 3](#LMS824177) of Schedule 3 replaces [section 66](#DLM150776):
-- (b) [clause 4](#LMS824178) of Schedule 3 replaces [section 68](#DLM150779).
-
-(3) During the application of the temporary provisions, a cross-reference in this Act or any other enactment to a replaced provision, or including a replaced provision, is to be treated as a cross-reference to, or including, the corresponding replacement provision.
-
-(4) This section and [Part 3](#LMS824179) of Schedule 3 are repealed on the close of 1 October 2024.
-
 2024-10-02
 
 [Civil Defence Emergency Management Act 2002](#DLM149788)
@@ -1760,9 +1728,11 @@ see section 73A(4); this section and Part 3 of Schedule 3 are repealed on close 
 
 <details><summary>Amendment history</summary>
 
-- Section 73A: inserted, on 21 March 2023, by [section 6](../2023/4-severe-weather-emergency-legislation-act-2023.md#LMS822441) of the Severe Weather Emergency Legislation Act 2023 (2023 No 4).
+- Section 73A: repealed, on the close of 1 October 2024, by section 73A(4).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM150786"></a>
 
@@ -2465,21 +2435,6 @@ A person exercising a power conferred on him or her by this Part must—
 
 #### 94FA Application of temporary provisions in Part 4 of Schedule 3
 
-(1) The temporary provisions set out in [Part 4](#LMS824184) of Schedule 3 apply during the period—
-
-- (a) commencing on the day on which this section comes into force; and
-- (b) ending on the close of 30 September 2024.
-
-(2) The temporary provisions have the following effect while they apply:
-
-- (a) [clause 5](#LMS824180) of Schedule 3 replaces [section 94A](#DLM7053569):
-- (b) [clause 6](#LMS824182) of Schedule 3 replaces [section 94B](#DLM7053570):
-- (c) [clause 7](#LMS824183) of Schedule 3 replaces [section 94E](#DLM7053574).
-
-(3) During the application of the temporary provisions, a cross-reference in this Act or any other enactment to a replaced provision, or including a replaced provision, is to be treated as a cross-reference to, or including, the corresponding replacement provision.
-
-(4) This section and [Part 4](#LMS824184) of Schedule 3 are repealed on the close of 1 October 2024.
-
 2024-10-02
 
 [Civil Defence Emergency Management Act 2002](#DLM149788)
@@ -2488,9 +2443,11 @@ see section 94FA(4): This section and Part 4 of Schedule 3 are repealed on the c
 
 <details><summary>Amendment history</summary>
 
-- Section 94FA: inserted, on 21 March 2023, by [section 7](../2023/4-severe-weather-emergency-legislation-act-2023.md#LMS822443) of the Severe Weather Emergency Legislation Act 2023 (2023 No 4).
+- Section 94FA: repealed, on the close of 1 October 2024, by section 94FA(4).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM7053583"></a>
 
@@ -3655,7 +3612,7 @@ An entity that provides a rail network or service.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3: inserted, on 21 March 2023, by [section 8](../2023/4-severe-weather-emergency-legislation-act-2023.md#LMS822444) of the Severe Weather Emergency Legislation Act 2023 (2023 No 4).
+- Schedule 3: repealed, on the close of 1 October 2024, pursuant to [section 94FA(4)](#LMS824172).
 
 </details>
 
@@ -3665,7 +3622,7 @@ An entity that provides a rail network or service.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3 Part 1: inserted, on 21 March 2023, by [section 8](../2023/4-severe-weather-emergency-legislation-act-2023.md#LMS822444) of the Severe Weather Emergency Legislation Act 2023 (2023 No 4).
+- Schedule 3 Part 1: repealed, on the close of 1 October 2024, by [section 28A(4)](#LMS824163).
 
 </details>
 
@@ -3673,21 +3630,13 @@ An entity that provides a rail network or service.
 
 #### 1 Functions of Group Controllers
 
-(1) A Group Controller must, during a state of local emergency for the area for which the Group Controller is appointed, direct and co-ordinate, for the purposes of this Act, the use of the personnel, material, information, services, and other resources made available by departments, Civil Defence Emergency Management Groups, and other persons.
-
-(2) The Group Controller must also perform any functions or duties delegated to the Group Controller by the Civil Defence Emergency Management Group or conferred on Controllers by this Act or any other enactment, and may exercise any power conferred on the Group Controller by delegation under this Act.
-
-(3) A Group Controller or person directed under [section 27](#DLM150722) may authorise any suitably qualified and experienced person to perform any function or duty or exercise any power of that Group Controller or directed person, including the power to authorise the exercise or performance of those powers, functions, and duties.
-
-(4) No Group Controller or person directed under [section 27](#DLM150722) may exercise any power conferred on Controllers by this Act during any state of national emergency (whether or not the state of national emergency is in force at the same time as a state of local emergency for another emergency in the same area) in any manner contrary to any priorities for the use of resources and services that have been determined by the Director or National Controller.
-
-(5) No Group Controller or person directed under [section 27](#DLM150722) may exercise any power conferred on Controllers by this Act during any state of local emergency that is in force at the same time as a national transition period for another emergency in the same area in any manner contrary to any priorities for the use of resources and services that have been determined by the Director or National Recovery Manager.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 3 clause 1: inserted, on 21 March 2023, by [section 8](../2023/4-severe-weather-emergency-legislation-act-2023.md#LMS822444) of the Severe Weather Emergency Legislation Act 2023 (2023 No 4).
+- Schedule 3 clause 1: repealed, on the close of 1 October 2024, by [section 28A(4)](#LMS824163).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS824176"></a>
 
@@ -3695,7 +3644,7 @@ An entity that provides a rail network or service.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3 Part 2: inserted, on 21 March 2023, by [section 8](../2023/4-severe-weather-emergency-legislation-act-2023.md#LMS822444) of the Severe Weather Emergency Legislation Act 2023 (2023 No 4).
+- Schedule 3 Part 2: repealed, on the close of 1 October 2024, by [section 30B(4)](#LMS824166).
 
 </details>
 
@@ -3703,23 +3652,13 @@ An entity that provides a rail network or service.
 
 #### 2 Functions of Recovery Managers
 
-(1) A Group Recovery Manager must, during a local transition period for the area for which the Group Recovery Manager is appointed, direct and co-ordinate the use of the personnel, material, information, services, and other resources made available by departments, Civil Defence Emergency Management Groups, and other persons for the purpose of carrying out recovery activities.
-
-(2) The Group Recovery Manager must also perform any functions or duties delegated to the Group Recovery Manager by the Civil Defence Emergency Management Group or conferred on Group Recovery Managers by this Act or any other enactment, and may exercise any power conferred on the Group Recovery Manager by delegation under this Act.
-
-(3) A Group Recovery Manager or a Local Recovery Manager may authorise any suitably qualified and experienced person to perform any function or duty or exercise any power of that Group Recovery Manager or Local Recovery Manager, except the power to authorise another person to perform those functions and duties or to exercise those powers.
-
-(4) A Group Recovery Manager or Local Recovery Manager who authorises a person under subclause (3) to perform a function or duty or to exercise a power remains responsible and accountable under this Act for the performance of the function or duty or the exercise of the power.
-
-(5) No Group Recovery Manager or Local Recovery Manager, and no person performing the functions or duties or exercising the powers of a Group Recovery Manager or Local Recovery Manager, may exercise any power conferred on Group Recovery Managers by this Act during any national transition period (whether or not the national transition period is in force at the same time as a local transition period for another emergency in the same area) in any manner contrary to any priorities for the use of resources and services that have been determined by the Director or National Recovery Manager.
-
-(6) No Group Recovery Manager or Local Recovery Manager, and no person performing the functions or duties or exercising the powers of a Group Recovery Manager or Local Recovery Manager, may exercise any power conferred on Group Recovery Managers by this Act during any state of national emergency that is in force at the same time as a local transition period for another emergency in the same area in any manner contrary to any priorities for the use of resources and services that have been determined by the Director or National Controller.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 3 clause 2: inserted, on 21 March 2023, by [section 8](../2023/4-severe-weather-emergency-legislation-act-2023.md#LMS822444) of the Severe Weather Emergency Legislation Act 2023 (2023 No 4).
+- Schedule 3 clause 2: repealed, on the close of 1 October 2024, by [section 30B(4)](#LMS824166).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS824179"></a>
 
@@ -3727,7 +3666,7 @@ An entity that provides a rail network or service.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3 Part 3: inserted, on 21 March 2023, by [section 8](../2023/4-severe-weather-emergency-legislation-act-2023.md#LMS822444) of the Severe Weather Emergency Legislation Act 2023 (2023 No 4).
+- Schedule 3 Part 3: repealed, on the close of 1 October 2024, by [section 73A(4)](#LMS824167).
 
 </details>
 
@@ -3735,53 +3674,25 @@ An entity that provides a rail network or service.
 
 #### 3 Minister may declare state of national emergency
 
-(1) The Minister may declare that a state of national emergency exists over the whole of New Zealand or any areas or districts if at any time it appears to the Minister that—
-
-- (a) an emergency has occurred or may occur; and
-- (b) the emergency is, or is likely to be, of such extent, magnitude, or severity that the civil defence emergency management necessary or desirable in respect of it is, or is likely to be, beyond the resources of the Civil Defence Emergency Management Groups whose areas may be affected by the emergency.
-
-(2) The Minister must advise the House of Representatives as soon as practicable where a state of national emergency has been declared or extended.
-
-(3) A state of national emergency may be declared for any area or district while there is in force in that area or district, in relation to another emergency,—
-
-- (a) any other state of emergency; or
-- (b) a national transition period.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 3 clause 3: inserted, on 21 March 2023, by [section 8](../2023/4-severe-weather-emergency-legislation-act-2023.md#LMS822444) of the Severe Weather Emergency Legislation Act 2023 (2023 No 4).
+- Schedule 3 clause 3: repealed, on the close of 1 October 2024, by [section 73A(4)](#LMS824167).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS824178"></a>
 
 #### 4 Declaration of state of local emergency
 
-(1) A person appointed for the purpose under [section 25](#DLM150719) may declare that a state of local emergency exists in the area for which the person is appointed if at any time it appears to the person that an emergency has occurred or may occur within the area.
-
-(2) A person who is authorised to declare a state of local emergency may declare that the state of local emergency exists in respect of the whole area of the Civil Defence Emergency Management Group concerned or 1 or more districts or wards within the area.
-
-(3) If an authorised person declares a state of local emergency for—
-
-- (a) the whole area of a Civil Defence Emergency Management Group, then any other state of local emergency already in force for 1 or more districts or wards within the area ceases to have effect:
-- (b) a district within the area of a Civil Defence Emergency Management Group, then any other state of local emergency already in force for 1 or more wards within the district ceases to have effect.
-
-(4) A state of local emergency may be declared in respect of an area that is not affected by an emergency if, in the opinion of any person authorised to declare a state of local emergency in respect of that area, the resources of that area are needed to assist any other area where a state of local emergency is in force.
-
-(5) The fact that a person purporting to be authorised by [section 25](#DLM150719) declares a state of local emergency is, in the absence of proof to the contrary, conclusive evidence that the person is authorised under that section to do so.
-
-(6) A state of local emergency may be declared under this section for any area while there is in force in that area, in relation to another emergency,—
-
-- (a) a state of national emergency; or
-- (b) a transition period.
-
-(7) Nothing in this clause authorises a state of local emergency to be declared for COVID-19 without the prior approval of the Minister, but this subclause does not prevent a state of local emergency being declared for any purpose that is not related to COVID-19.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 3 clause 4: inserted, on 21 March 2023, by [section 8](../2023/4-severe-weather-emergency-legislation-act-2023.md#LMS822444) of the Severe Weather Emergency Legislation Act 2023 (2023 No 4).
+- Schedule 3 clause 4: repealed, on the close of 1 October 2024, by [section 73A(4)](#LMS824167).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS824184"></a>
 
@@ -3789,7 +3700,7 @@ An entity that provides a rail network or service.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3 Part 4: inserted, on 21 March 2023, by [section 8](../2023/4-severe-weather-emergency-legislation-act-2023.md#LMS822444) of the Severe Weather Emergency Legislation Act 2023 (2023 No 4).
+- Schedule 3 Part 4: repealed, on the close of 1 October 2024, by [section 94FA(4)](#LMS824172).
 
 </details>
 
@@ -3797,116 +3708,37 @@ An entity that provides a rail network or service.
 
 #### 5 Minister may give notice of national transition period
 
-(1) After a state of emergency has been declared for any area, or after an emergency arises for which a state of emergency has not been declared, the Minister may give notice of a national transition period over the whole of New Zealand or any areas or districts if it appears to the Minister that a national transition period is required.
-
-(2) Without limiting subclause (1), the Minister must be satisfied that invoking the powers to manage, co-ordinate, or direct recovery activities is—
-
-- (a) in the public interest; and
-- (b) necessary or desirable to ensure a timely and effective recovery.
-
-(3) In deciding whether a national transition period is required, the Minister must have regard to—
-
-- (a) the areas or districts affected by the emergency; and
-- (b) whether the focus of activities in any area or district is moving from response to recovery, including whether a state of emergency is about to expire or be terminated; and
-- (c) the capacity of any Civil Defence Emergency Management Group and any local authority in any area or district affected by the emergency to carry out recovery activities.
-
-(4) If the Minister gives notice of a national transition period,—
-
-- (a) the Minister must advise the House of Representatives as soon as practicable; and
-- (b) any other transition period for the same emergency then in force in any area or district to which the national transition period applies ceases to have effect; and
-- (c) any state of emergency or local transition period for another emergency in the area or district to which the national transition period applies continues in force.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 3 clause 5: inserted, on 21 March 2023, by [section 8](../2023/4-severe-weather-emergency-legislation-act-2023.md#LMS822444) of the Severe Weather Emergency Legislation Act 2023 (2023 No 4).
+- Schedule 3 clause 5: repealed, on the close of 1 October 2024, by [section 94FA(4)](#LMS824172).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS824182"></a>
 
 #### 6 Notice of local transition period
 
-(1) A person who is authorised to give notice of a local transition period by being appointed for the purpose under [section 25(1)(b)](#DLM150719) or otherwise authorised by section 25(4) or (5) may, after a state of emergency has been declared for the area of the Civil Defence Emergency Management Group concerned, give notice of a local transition period for the area of the Civil Defence Emergency Management Group concerned, or for 1 or more districts or wards within the area, if it appears to the person that a local transition period is required.
-
-(2) After an emergency arises, for which a state of emergency has not been declared, a person who is appointed or otherwise authorised under [section 25](#DLM150719) to give notice of a local transition period may do so in accordance with subclause (1) with the approval of the Minister.
-
-(3) After a state of emergency has been declared for the area of a Civil Defence Emergency Management Group, or after an emergency arises for which a state of emergency has not been declared, the Minister may give notice of a local transition period for the area or for 1 or more districts or wards within the area if—
-
-- (a) it appears to the Minister that a local transition period is required for the whole or any part of the area; and
-- (b) notice of a local transition period has not been given under subclause (1).
-
-(4) Without limiting subclauses (1) to (3), the Minister or the appointed or otherwise authorised person must not give notice of a local transition period unless satisfied that invoking the powers to manage, co-ordinate, or direct recovery activities is—
-
-- (a) in the public interest; and
-- (b) necessary or desirable to ensure a timely and effective recovery.
-
-(5) In deciding whether a local transition period is required, the Minister or the appointed or otherwise authorised person must have regard to—
-
-- (a) the areas, districts, or wards affected by the emergency; and
-- (b) whether the focus of activities in any area, district, or ward is moving from response to recovery, including whether a state of emergency is about to expire or be terminated.
-
-(6) The Minister must also have regard to the capacity of any Civil Defence Emergency Management Group and any local authority in any area, district, or ward affected by the emergency to carry out recovery activities.
-
-(7) Before giving notice under subclause (3), the Minister must, in a manner the Minister considers appropriate, seek and consider comment from any affected Civil Defence Emergency Management Group and the mayor of any affected local authority, unless—
-
-- (a) it is impracticable in the circumstances to do so; or
-- (b) in the opinion of the Minister, the urgency of the situation requires the notice of transition to be given immediately.
-
-(8) If notice of a local transition period is given under this clause over—
-
-- (a) the whole area of a Civil Defence Emergency Management Group, any other local transition period already in force for 1 or more districts or wards within the area ceases to have effect:
-- (b) a district within the area of a Civil Defence Emergency Management Group, any other local transition period already in force for 1 or more wards within the district ceases to have effect.
-
-(9) After notice of a local transition period has been given for an area (the **first area**) in accordance with subclauses (1) to (3), a further notice of a local transition period may be given, in accordance with those subclauses, for another district or ward in the area of the relevant Civil Defence Emergency Management Group that is not affected by an emergency if it appears to the person giving notice that the resources of that other district or ward are needed to assist the first area.
-
-(10) The fact that a person purporting to be authorised under [section 25](#DLM150719) gives notice of a local transition period is, in the absence of proof to the contrary, conclusive evidence that the person is authorised to do so.
-
-(11) However, nothing in this clause authorises notice of a local transition period to be given for any part of New Zealand while a national transition period for the same emergency is in force for that part.
-
-(12) Notice of a local transition period may be given for any part of New Zealand while there is in force in respect of the part, in relation to another emergency in that part,—
-
-- (a) a state of national emergency; or
-- (b) a national transition period.
-
-(13) Nothing in this clause authorises notice of a local transition period to be given for any part of New Zealand for COVID-19 without the prior approval of the Minister, but this subclause does not prevent notice of a local transition period being given for any other purpose.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 3 clause 6: inserted, on 21 March 2023, by [section 8](../2023/4-severe-weather-emergency-legislation-act-2023.md#LMS822444) of the Severe Weather Emergency Legislation Act 2023 (2023 No 4).
+- Schedule 3 clause 6: repealed, on the close of 1 October 2024, by [section 94FA(4)](#LMS824172).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS824183"></a>
 
 #### 7 Termination of transition periods
 
-(1) The Minister may by notice terminate a national transition period.
-
-(2) The person who gave notice of a local transition period (or the Minister or another person appointed or otherwise authorised to give that notice) may by notice terminate the local transition period.
-
-(3) A notice terminating a transition period terminates the relevant transition period when given.
-
-(4) Before giving notice under subclause (2), the Minister must, in a manner the Minister considers appropriate, seek and consider comment from any affected Civil Defence Emergency Management Group and the mayor of any affected local authority, unless—
-
-- (a) it is impracticable in the circumstances to do so; or
-- (b) in the opinion of the Minister, the urgency of the situation requires the notice of termination to be given immediately.
-
-(5) A notice terminating a transition period must—
-
-- (a) specify the time and date on which it is given; and
-- (b) specify the areas, districts, or wards to which the transition period applies; and
-- (c) be in the form prescribed by regulations made under [section 115](#DLM151435) or a form of similar effect.
-
-(6) A person who terminates a transition period must—
-
-- (a) immediately notify the public by any means of communication that are reasonably practicable in the circumstances of the case; and
-- (b) ensure that the notice of termination is published in the *Gazette* as soon as practicable after it is given.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 3 clause 7: inserted, on 21 March 2023, by [section 8](../2023/4-severe-weather-emergency-legislation-act-2023.md#LMS822444) of the Severe Weather Emergency Legislation Act 2023 (2023 No 4).
+- Schedule 3 clause 7: repealed, on the close of 1 October 2024, by [section 94FA(4)](#LMS824172).
 
 </details>
+
+*\[Repealed\]*
 
 **Notes**
 
@@ -3927,8 +3759,6 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
-
-Severe Weather Emergency Legislation Act 2023 (2023 No 4): [Part 1](../2023/4-severe-weather-emergency-legislation-act-2023.md#LMS822445)
 
 Natural Hazards Insurance Act 2023 (2023 No 1): [section 163](../2023/1-natural-hazards-insurance-act-2023.md#LMS544756)
 
@@ -3972,6 +3802,6 @@ Building Act 2004 (2004 No 72): [section 414](../2004/72-building-act-2004.md#DL
 
 Local Government Act 2002 (2002 No 84): [section 262](84-local-government-act-2002.md#DLM174088)
 
-Civil Defence Emergency Management Act 2002 (2002 No 33): Schedule 1AA [clause 7](#DLM7054284)
+Civil Defence Emergency Management Act 2002 (2002 No 33): [sections 28A(4)](#LMS824163), [30B(4)](#LMS824166), [73A(4)](#LMS824167), [94FA(4)](#LMS824172), Schedule 1AA [clause 7](#DLM7054284)
 
 Public Finance Act 1989 (1989 No 44): [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942)
