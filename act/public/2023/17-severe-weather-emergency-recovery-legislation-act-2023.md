@@ -9,9 +9,9 @@ assent: "2023-04-12"
 
 # Severe Weather Emergency Recovery Legislation Act 2023
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/17-severe-weather-emergency-recovery-legislation-act-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2023/17-severe-weather-emergency-recovery-legislation-act-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2023/17-severe-weather-emergency-recovery-legislation-act-2023.md) · [Official version](https://www.legislation.govt.nz/act/public/2023/17/en/2024-04-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/17-severe-weather-emergency-recovery-legislation-act-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2023/17-severe-weather-emergency-recovery-legislation-act-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2023/17-severe-weather-emergency-recovery-legislation-act-2023.md) · [Official version](https://www.legislation.govt.nz/act/public/2023/17/en/2024-10-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 April 2024
+**Version as at:** 2 October 2024
 
 **Assent:** 12 April 2023
 
@@ -66,7 +66,7 @@ This Act comes into force on the day after the date of Royal assent.
 
 (3) This Act facilitates the achievement of its purposes by providing opportunities for local Māori and local community group participation in the development of orders that affect them, without impeding a focused, timely, and expeditious recovery.
 
-2011 No 12 s 3
+2011 No 12 [s 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md)
 
 <a id="LMS825637"></a>
 
@@ -506,6 +506,12 @@ If the Minister makes a recommendation under [section 19](#LMS825660), the Minis
 
 ## Part 3 Amendments to other legislation
 
+<details><summary>Amendment history</summary>
+
+- Part 3: repealed, on the close of 1 October 2024, pursuant to [section 34(3)](#LMS825702).
+
+</details>
+
 <a id="LMS825683"></a>
 
 ### Subpart 1 Amendments to Local Government Act 2002
@@ -650,23 +656,39 @@ If the Minister makes a recommendation under [section 19](#LMS825660), the Minis
 
 ### Subpart 3 Amendments to Resource Management Act 1991
 
+<details><summary>Amendment history</summary>
+
+- Subpart 3: repealed, on the close of 1 October 2024, by [section 34(3)](#LMS825702).
+
+</details>
+
 <a id="LMS825688"></a>
 
 #### 30 Principal Act
-
-This subpart amends the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
 
 2023-04-13
 
 [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)
 
+<details><summary>Amendment history</summary>
+
+- Section 30: repealed, on the close of 1 October 2024, by [section 34(3)](#LMS825702).
+
+</details>
+
+*\[Repealed\]*
+
 <a id="LMS825690"></a>
 
 #### 31 Section 329A amended (Interpretation)
 
-(1) In [section 329A(1)](../1991/69-resource-management-act-1991.md#LMS824357), definition of **area**, paragraph (b), after “Tararua”, insert “Manawatū, Rangitikei,”.
+<details><summary>Amendment history</summary>
 
-(2) This section is repealed on the close of 1 October 2024.
+- Section 31: repealed, on the close of 1 October 2024, by [section 34(3)](#LMS825702).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS825696"></a>
 
