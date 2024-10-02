@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Resource Management Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2024-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2024-10-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2024
+**Version as at:** 2 October 2024
 
 **Assent:** 22 July 1991
 
@@ -2917,7 +2917,7 @@ and take appropriate action (having regard to the methods available to it under 
 
 - (a) in the manner set out in [section 150](../2002/84-local-government-act-2002.md#DLM172990) of the Local Government Act 2002; and
 - (b) after using the special consultative procedure set out in [section 83](../2002/84-local-government-act-2002.md#DLM172328) of the Local Government Act 2002; and
-- (c) in accordance with section 36AAA.
+- (c) in accordance with [section 36AAA](#DLM7235341).
 
 (3A) *\[Repealed\]*
 
@@ -14506,7 +14506,7 @@ For the purposes of this subpart, a consent authority may refuse to receive an a
 
 (3) For the purposes of subsection (1), a provision in a regional coastal plan or proposed regional coastal plan may relate to an activity, 1 or more classes of activities, or all activities.
 
-1991 No 69 s 165D
+1991 No 69 [s 165D](#DLM236027)
 
 <details><summary>Amendment history</summary>
 
@@ -14520,7 +14520,7 @@ For the purposes of this subpart, a consent authority may refuse to receive an a
 
 A regional coastal plan or proposed regional coastal plan may provide for a rule in relation to a method of allocating space in the common marine and coastal area for the purposes of an activity, including a rule in relation to the public tender of authorisations or any other method of allocating authorisations.
 
-1991 No 69 s 165H
+1991 No 69 [s 165H](#DLM236036)
 
 <details><summary>Amendment history</summary>
 
@@ -14541,7 +14541,7 @@ A regional coastal plan or proposed regional coastal plan may provide for a rule
     - (B) how this may affect the preferential rights provided for in [section 165W](#DLM4118215); and
   - (iii) if the proposed rule provides for a method of allocating authorisations other than by public tender,—
     - (A) the reasons why allocation other than by public tender is justified; and
-    - (B) how this may affect the preferential rights provided for in section 165W; and
+    - (B) how this may affect the preferential rights provided for in [section 165W](#DLM4118215); and
 - (b) be satisfied that—
   - (i) a rule in relation to the allocation of space is necessary or desirable in the circumstances of the region; and
   - (ii) if the proposed method of allocating space is not allocation of authorisations, or the proposed allocation of authorisations is not by public tender, the proposed method is the most appropriate for allocation of space in the circumstances of the region, having regard to its efficiency and effectiveness compared to other methods of allocating space.
@@ -14559,7 +14559,7 @@ A regional coastal plan or proposed regional coastal plan may provide for a rule
 
 (5) Subsection (4) does not preclude a person who is hearing a submission or an appeal on a proposed regional coastal plan from taking into account the matters stated in subsection (1).
 
-1991 No 69 s 165I
+1991 No 69 [s 165I](#DLM236039)
 
 <details><summary>Amendment history</summary>
 
@@ -14585,7 +14585,7 @@ A regional coastal plan or proposed regional coastal plan may provide for a rule
 
 (4) If a regional coastal plan includes a rule that provides for public tendering or another method of allocating authorisations and the Minister of Aquaculture is identified as the decision maker as a result of an amendment to the regional coastal plan by regulations under [section 360A](#DLM4119186), the Minister of Aquaculture must, by public notice and in accordance with the rule, offer authorisations for coastal permits for the occupation of space in the common marine and coastal area.
 
-1991 No 69 s 165F
+1991 No 69 [s 165F](#DLM236032)
 
 <details><summary>Amendment history</summary>
 
@@ -14613,7 +14613,7 @@ A regional coastal plan or proposed regional coastal plan may provide for a rule
 - (a) after a rule in a proposed regional coastal plan has legal effect; but
 - (b) before the rule becomes operative.
 
-1991 No 69 s 165K
+1991 No 69 [s 165K](#DLM236043)
 
 <details><summary>Amendment history</summary>
 
@@ -14634,8 +14634,8 @@ A regional coastal plan or proposed regional coastal plan may provide for a rule
 
 - (a) to give effect to Government policy in the common marine and coastal area:
 - (b) to preserve the ability of the Crown to give effect to any of its obligations under any agreement in principle or deed of settlement between the Crown and any group of Māori claimants or representative of any group of Māori claimants in relation to a claim arising from, or relating to, any act or omission by or on behalf of the Crown or by or under any enactment before 21 September 1992:
-- (c) to facilitate compliance with section 165W:
-- (d) to assist the Crown to comply with its obligations under the Maori Commercial Aquaculture Claims Settlement Act 2004.
+- (c) to facilitate compliance with [section 165W](#DLM4118215):
+- (d) to assist the Crown to comply with its obligations under the [Maori Commercial Aquaculture Claims Settlement Act 2004](../2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md#DLM324348).
 
 (3) The matters referred to in subsection (1)(b) include—
 
@@ -14662,7 +14662,7 @@ A regional coastal plan or proposed regional coastal plan may provide for a rule
 
 (9) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
-1991 No 69 s 165O
+1991 No 69 [s 165O](#DLM236051)
 
 **Example**
 
@@ -14783,7 +14783,7 @@ A regional coastal plan or proposed regional coastal plan may provide for a rule
 
 - (a) Government policy in relation to the common marine and coastal area:
 - (b) the ability of the Crown to give effect to any of its obligations under any agreement in principle or deed of settlement between the Crown and any group of Māori claimants or representative of any group of Māori claimants in relation to a claim arising from, or relating to, any act or omission by or on behalf of the Crown or by or under any enactment before 21 September 1992:
-- (c) the need to facilitate compliance with section 165W:
+- (c) the need to facilitate compliance with [section 165W](#DLM4118215):
 - (d) the ability of the Crown to give effect to its obligations under the [Maori Commercial Aquaculture Claims Settlement Act 2004](../2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md#DLM324348).
 
 (6) As soon as practicable after deciding whether to approve a request, the Minister must notify the Environmental Protection Authority of his or her decision.
@@ -14900,7 +14900,7 @@ A regional coastal plan or proposed regional coastal plan may provide for a rule
 
 (2) However, if a coastal permit is granted to the holder of an authorisation, the permit must be within the terms of the authorisation, including not being granted for a period greater than the period specified in the authorisation.
 
-1991 No 69 s 165L
+1991 No 69 [s 165L](#DLM236045)
 
 <details><summary>Amendment history</summary>
 
@@ -14919,7 +14919,7 @@ A regional coastal plan or proposed regional coastal plan may provide for a rule
 - (a) the *Gazette* notice under [section 165N](#DLM236049) under which the authorisations were allocated; and
 - (b) the relevant regional coastal plan under which the authorisations were allocated.
 
-1991 No 69 s 165M
+1991 No 69 [s 165M](#DLM236047)
 
 <details><summary>Amendment history</summary>
 
@@ -14951,7 +14951,7 @@ A regional coastal plan or proposed regional coastal plan may provide for a rule
 - (a) the time for lodging an appeal in respect of the decision has expired and no appeal has been lodged; or
 - (b) an appeal has been lodged and the court has given its decision on the appeal.
 
-1991 No 69 s 165N
+1991 No 69 [s 165N](#DLM236049)
 
 <details><summary>Amendment history</summary>
 
@@ -14987,7 +14987,7 @@ A regional coastal plan or proposed regional coastal plan may provide for a rule
 
 (4) This section applies subject to an Order in Council made under [section 165K](#DLM236043).
 
-1991 No 69 s 165P
+1991 No 69 [s 165P](#DLM236054)
 
 <details><summary>Amendment history</summary>
 
@@ -15050,7 +15050,7 @@ A regional coastal plan or proposed regional coastal plan may provide for a rule
 
 (5) If a tender is accepted under [section 165X](#DLM4118218), the amount of any annual rental component of the remuneration payable under subsection (2) must be reduced by the amount of any coastal occupation charges payable under section 64A for the occupation of the area concerned.
 
-1991 No 69 s 165Q
+1991 No 69 [s 165Q](#DLM236056)
 
 <details><summary>Amendment history</summary>
 
@@ -15079,7 +15079,7 @@ A regional coastal plan or proposed regional coastal plan may provide for a rule
 
 (5) For the purposes of subsection (4), provisions in the Acts referred to in subsection (2) relating to a preferential right that refer to the Minister of Conservation or [Part 7](#DLM235456) of this Act apply as if the references were to the Minister of Aquaculture and relevant provisions of this Part.
 
-1991 No 69 s 165R
+1991 No 69 [s 165R](#DLM236058)
 
 <details><summary>Amendment history</summary>
 
@@ -15109,7 +15109,7 @@ A regional coastal plan or proposed regional coastal plan may provide for a rule
 
 (5) For the purposes of offers of authorisations where a public notice has been issued under [section 165I(4)](#DLM236039), this section applies as if the references to a regional council were references to the Minister of Aquaculture.
 
-1991 No 69 s 165S
+1991 No 69 [s 165S](#DLM236063)
 
 <details><summary>Amendment history</summary>
 
@@ -15124,7 +15124,7 @@ A regional coastal plan or proposed regional coastal plan may provide for a rule
 
 If the regional council accepts an offer or reaches an agreement with a person who made an offer under [section 165X](#DLM4118218), the regional council must grant an authorisation to the person concerned.
 
-1991 No 69 s 165T
+1991 No 69 [s 165T](#DLM236065)
 
 <details><summary>Amendment history</summary>
 
@@ -15156,7 +15156,7 @@ If the Minister of Aquaculture accepts an offer or reaches an agreement with a p
 
 (4) If a tenderer who has failed to obtain an authorisation forwarded a payment to the regional council under [section 165V(3)](#DLM236069), the regional council must, as soon as possible, refund the payment to the tenderer.
 
-1991 No 69 s 165U
+1991 No 69 [s 165U](#DLM236067)
 
 <details><summary>Amendment history</summary>
 
@@ -15170,7 +15170,7 @@ If the Minister of Aquaculture accepts an offer or reaches an agreement with a p
 
 The regional council must apply its share of the remuneration to achieving the purpose of this Act in the coastal marine area in its region.
 
-1991 No 69 s 165V
+1991 No 69 [s 165V](#DLM236069)
 
 <details><summary>Amendment history</summary>
 
@@ -16030,7 +16030,7 @@ There is a final right of appeal on a question of law to the High Court, subject
 (1) This section applies if—
 
 - (a) a person holds—
-  - (i) a deemed coastal permit under [section 10](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324760), [20](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324773), 20A, or [21](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324774) of the Aquaculture Reform (Repeals and Transitional Provisions) Act 2004; or
+  - (i) a deemed coastal permit under [section 10](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324760), [20](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324773), [20A](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM4121212), or [21](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324774) of the Aquaculture Reform (Repeals and Transitional Provisions) Act 2004; or
   - (ii) a coastal permit to occupy space in the common marine and coastal area for aquaculture activities, granted after the commencement of this Part; and
 - (b) the permit referred to in paragraph (a)(i) or (ii) (**existing coastal permit**)—
   - (i) is in force at the time of any application under paragraph (c); and
@@ -23267,23 +23267,6 @@ as far as they can be ascertained, as soon as practicable after its issue.
 
 #### 329A Interpretation
 
-(1) In [sections 330AAA](#LMS824360), [330AA](#LMS824365), and [330C](#LMS824372),—
-
-**affected area** means an area affected by 1 or more severe weather events
-
-**area** means any of the following regions or districts:
-
-- (a) the regions of Northland, Auckland, Waikato, Bay of Plenty, Gisborne, and Hawke’s Bay:
-- (b) the districts of Tararua, Manawatū, Rangitikei, Masterton, Carterton, and South Wairarapa
-
-**severe weather event** means any of the following weather events:
-
-- (a) Cyclone Hale, which crossed the North Island during the period commencing on 8 January 2023 and ending on 12 January 2023:
-- (b) heavy rainfall commencing on 26 January 2023 and ending on 3 February 2023 in the Northland, Auckland, Waikato, and Bay of Plenty regions:
-- (c) Cyclone Gabrielle, which crossed the North Island during the period commencing on 12 February 2023 and ending on 16 February 2023.
-
-(2) This section is repealed on the close of 1 October 2024.
-
 2024-10-02
 
 [Resource Management Act 1991](#DLM230264)
@@ -23292,10 +23275,11 @@ see section 329A(2): This section is repealed on the close of 1 October 2024.
 
 <details><summary>Amendment history</summary>
 
-- Section 329A: inserted, on 21 March 2023, by [section 17](../2023/4-severe-weather-emergency-legislation-act-2023.md#LMS822483) of the Severe Weather Emergency Legislation Act 2023 (2023 No 4).
-- Section 329A(1) **area** paragraph (b): amended, on 13 April 2023, by [section 31(1)](../2023/17-severe-weather-emergency-recovery-legislation-act-2023.md#LMS825690) of the Severe Weather Emergency Recovery Legislation Act 2023 (2023 No 17).
+- Section 329A: repealed, on the close of 1 October 2024, by section 329A(2).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM239003"></a>
 
@@ -23353,15 +23337,6 @@ which is, in the reasonable opinion of that local authority or consent authority
 
 #### 330AAA Modification of requirements in section 330(3) for authorities in affected areas
 
-(1) This section applies if, because of or in connection with the impacts of a severe weather event, a local authority or consent authority acting under [section 330(2)](#DLM239003) enters a place on land within an affected area when the occupier cannot be found there.
-
-(2) [Section 330(3)](#DLM239003) is satisfied, and the local authority or consent authority is not required to take further action to contact the occupier, if—
-
-- (a) there is displayed in a prominent place on the land a notice that gives the date of entry, the reasons for entry, and the contact details of a person who can provide further information; and
-- (b) as soon as practicable after entering the land, the local authority or consent authority serves written notice (containing the same information as in paragraph (a)) on the person who is the ratepayer for the land for the purposes of the [Local Government (Rating) Act 2002](../2002/6-local-government-rating-act-2002.md#DLM131393).
-
-(3) This section is repealed on the close of 1 October 2024.
-
 2024-10-02
 
 [Resource Management Act 1991](#DLM230264)
@@ -23370,9 +23345,11 @@ see section 330AAA(3): This section is repealed on the close of 1 October 2024.
 
 <details><summary>Amendment history</summary>
 
-- Section 330AAA: inserted, on 21 March 2023, by [section 18](../2023/4-severe-weather-emergency-legislation-act-2023.md#LMS822485) of the Severe Weather Emergency Legislation Act 2023 (2023 No 4).
+- Section 330AAA: repealed, on the close of 1 October 2024, by section 330AAA(3).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM239008"></a>
 
@@ -23400,18 +23377,6 @@ see section 330AAA(3): This section is repealed on the close of 1 October 2024.
 
 #### 330AA Modification of requirements in section 330A for activities undertaken in affected areas
 
-(1) This section applies if, because of or in connection with the impacts of a severe weather event, a person, local authority, consent authority, network utility operator, or lifeline utility (or a person acting on their behalf) undertakes an activity in an affected area under [section 330](#DLM239003).
-
-(2) The time within which advice of the activity must be given under [section 330A(1)](#DLM239008) is extended to 100 working days.
-
-(3) The time within which any application for a resource consent must be lodged under [section 330A(2)](#DLM239008) is extended to 160 working days.
-
-(4) [Section 330A(3)](#DLM239008) applies subject to the time periods as modified by subsections (2) and (3).
-
-(5) In this section, **lifeline utility** has the same meaning as in [section 330(5)](#DLM239003).
-
-(6) This section is repealed on the close of 1 October 2024.
-
 2024-10-02
 
 [Resource Management Act 1991](#DLM230264)
@@ -23420,9 +23385,11 @@ see section 330AA(6). This section is repealed on the close of 1 October 2024.
 
 <details><summary>Amendment history</summary>
 
-- Section 330AA: inserted, on 21 March 2023, by [section 19](../2023/4-severe-weather-emergency-legislation-act-2023.md#LMS822488) of the Severe Weather Emergency Legislation Act 2023 (2023 No 4).
+- Section 330AA: repealed, on the close of 1 October 2024, by section 330AA(6).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM239014"></a>
 
@@ -23450,16 +23417,6 @@ see section 330AA(6). This section is repealed on the close of 1 October 2024.
 
 #### 330C Modification of requirements in section 330B for activities undertaken in affected areas
 
-(1) This section applies if, because of or in connection with the impacts of a severe weather event, a person (or a person acting on their behalf) undertakes an activity to which [section 330B](#DLM239014) applies in a part of an affected area to which a state of emergency or transition period under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) is in force.
-
-(2) The time within which advice of the activity must be given under [section 330B(2)](#DLM239014) is extended to 100 working days.
-
-(3) The time within which any application for a resource consent must be lodged under [section 330B(3)](#DLM239014) is extended to 160 working days.
-
-(4) [Section 330B(4) and (5)](#DLM239014) applies subject to the time periods as modified by subsections (2) and (3).
-
-(5) This section is repealed on the close of 1 October 2024.
-
 2024-10-02
 
 [Resource Management Act 1991](#DLM230264)
@@ -23468,9 +23425,11 @@ see section 330C(5): this section is repealed on the close of 1 October 2024.
 
 <details><summary>Amendment history</summary>
 
-- Section 330C: inserted, on 21 March 2023, by [section 20](../2023/4-severe-weather-emergency-legislation-act-2023.md#LMS822490) of the Severe Weather Emergency Legislation Act 2023 (2023 No 4).
+- Section 330C: repealed, on the close of 1 October 2024, by section 330C(5).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM239016"></a>
 
@@ -34496,10 +34455,6 @@ Resource Management (Natural and Built Environment and Spatial Planning Repeal a
 
 Natural and Built Environment Act 2023 (2023 No 46): [section 805(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
 
-Severe Weather Emergency Recovery Legislation Act 2023 (2023 No 17): Part 3 [subpart 3](../2023/17-severe-weather-emergency-recovery-legislation-act-2023.md#LMS825697)
-
-Severe Weather Emergency Legislation Act 2023 (2023 No 4): [Part 4](../2023/4-severe-weather-emergency-legislation-act-2023.md#LMS822502)
-
 Ngāti Kahungunu ki Wairarapa Tāmaki nui-a-Rua Claims Settlement Act 2022 (2022 No 78): [section 39](../2022/78-ngati-kahungunu-ki-wairarapa-tamaki-nui-a-rua-claims-settlement-act-2022.md#LMS15158)
 
 Statutes Amendment Act 2022 (2022 No 75): [Part 35](../2022/75-statutes-amendment-act-2022.md#LMS600234)
@@ -34806,6 +34761,6 @@ Building Act 1991 (1991 No 150): section 92(1)
 
 Crown Minerals Amendment Act 1991 (1991 No 102): section 2(2)
 
-Resource Management Act 1991 (1991 No 69): [sections 79AA(5)](#LMS594563), [331F(1)](#LMS824415), [392(2)](#DLM240309)
+Resource Management Act 1991 (1991 No 69): [sections 79AA(5)](#LMS594563), [329A(2)](#LMS824357), [330AAA(3)](#LMS824360), [330AA(6)](#LMS824365), [330C(5)](#LMS824372), [331F(1)](#LMS824415), [392(2)](#DLM240309)
 
 Public Finance Act 1989 (1989 No 44): [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942)
