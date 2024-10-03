@@ -2,17 +2,17 @@
 title: "Protection of Personal and Property Rights Regulations 1988"
 work: "secondary-legislation/pco-drafted/1988/229"
 number: "SR 1988/229"
-made: "1988-10-03"
-gazetted: "1988-10-06"
+made: "1988-10-02"
+gazetted: "1988-10-05"
 ---
 
 <a id="DLM126901"></a>
 
 # Protection of Personal and Property Rights Regulations 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1988/229-protection-of-personal-and-property-rights-regulations-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1988/229-protection-of-personal-and-property-rights-regulations-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1988/229-protection-of-personal-and-property-rights-regulations-1988.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1988/229/en/2002-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1988/229-protection-of-personal-and-property-rights-regulations-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1988/229-protection-of-personal-and-property-rights-regulations-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1988/229-protection-of-personal-and-property-rights-regulations-1988.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1988/229/en/2024-10-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2002
+**Version as at:** 3 October 2024
 
 Ronald Davison <br>Administrator of the Government
 
@@ -22,13 +22,13 @@ At Wellington this 3rd day of October 1988
 
 Present:<br>His Excellency the Administrator of the Government in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry of Justice.
 
-Pursuant to [section 112](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM128101) of the Protection of Personal and Property Rights Act 1988, His Excellency the Administrator of the Government, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
+Pursuant to [section 112](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM128101) of the [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527), His Excellency the Administrator of the Government, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
 **Regulations**
 
@@ -46,11 +46,23 @@ Pursuant to [section 112](../../../act/public/1988/4-protection-of-personal-and-
 
 In these regulations, unless the context otherwise requires, **the Act** means the [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527).
 
+<a id="LMS998135"></a>
+
+#### 2A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1](#LMS998158) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 2A: inserted, on 3 October 2024, by [regulation 4](../2024/186-protection-of-personal-and-property-rights-amendment-regulations-2024.md#LMS984967) of the Protection of Personal and Property Rights Amendment Regulations 2024 (SL 2024/186).
+
+</details>
+
 <a id="DLM126908"></a>
 
 #### 3 Statement of property at commencement of managership
 
-(1) Every statement required by [section 45(2)(a)](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127046) of the Act to be filed by a manager within 3 months after the date of the commencement of his or her managership shall be in [form 1](#DLM126921) of the Schedule.
+(1) Every statement required by [section 45(2)(a)](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127046) of the Act to be filed by a manager within 3 months after the date of the commencement of his or her managership shall be in [form 1](#DLM126921) of Schedule 2.
 
 (2) Every such statement shall contain the following particulars:
 
@@ -61,11 +73,17 @@ In these regulations, unless the context otherwise requires, **the Act** means t
 - (e) the names of the persons by whom any such rent, interest, or other income is payable:
 - (f) particulars of the liabilities (whether present, future, or contingent) of the person for whom the manager is acting, being liabilities that the manager has power to meet.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 3(1): amended, on 3 October 2024, by [regulation 5](../2024/186-protection-of-personal-and-property-rights-amendment-regulations-2024.md#LMS984968) of the Protection of Personal and Property Rights Amendment Regulations 2024 (SL 2024/186).
+
+</details>
+
 <a id="DLM126909"></a>
 
 #### 4 Annual statement of management
 
-(1) Every statement required by [section 45(2)(b)](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127046) of the Act to be filed by a manager within 30 days after the expiry of each year during which his or her managership continues shall be in [form 2](#DLM126923) of the Schedule.
+(1) Every statement required by [section 45(2)(b)](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127046) of the Act to be filed by a manager within 30 days after the expiry of each year during which his or her managership continues shall be in [form 2](#DLM126923) of Schedule 2.
 
 (2) Every such statement shall contain the following particulars:
 
@@ -79,11 +97,17 @@ In these regulations, unless the context otherwise requires, **the Act** means t
 
 (3) For the purpose of such accounts, periodical receipts or payments of the same kind may be aggregated.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 4(1): amended, on 3 October 2024, by [regulation 6](../2024/186-protection-of-personal-and-property-rights-amendment-regulations-2024.md#LMS984969) of the Protection of Personal and Property Rights Amendment Regulations 2024 (SL 2024/186).
+
+</details>
+
 <a id="DLM126910"></a>
 
 #### 5 Final statement of management
 
-(1) Every statement required by [section 45(2)(c)](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127046) of the Act to be filed by a person within 30 days after the date on which the person ceases in accordance with [section 52](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127059) of the Act to hold office as manager shall be in [form 3](#DLM126926) of the Schedule.
+(1) Every statement required by [section 45(2)(c)](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127046) of the Act to be filed by a person within 30 days after the date on which the person ceases in accordance with [section 52](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127059) of the Act to hold office as manager shall be in [form 3](#DLM126926) of Schedule 2.
 
 (2) Every such statement shall contain the following particulars:
 
@@ -92,17 +116,24 @@ In these regulations, unless the context otherwise requires, **the Act** means t
 
 (3) For the purpose of such accounts, periodical receipts or payments of the same kind may be aggregated.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 5(1): amended, on 3 October 2024, by [regulation 7](../2024/186-protection-of-personal-and-property-rights-amendment-regulations-2024.md#LMS984970) of the Protection of Personal and Property Rights Amendment Regulations 2024 (SL 2024/186).
+
+</details>
+
 <a id="DLM126911"></a>
 
 #### 6 Remuneration of Public Trust or accountant for examining manager's statement
 
-(1) Where Public Trust, or a chartered accountant appointed by Public Trust, examines any statement and files a report on it in the court under [section 46](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127049) of the Act, remuneration shall be payable to Public Trust or the chartered accountant for those services at the rate of $132 per hour.
+(1) Where Public Trust, or a chartered accountant appointed by Public Trust, examines any statement and files a report on it in the court under [section 46](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127049) of the Act, remuneration shall be payable to Public Trust or the chartered accountant for those services at the rate of $247.27 per hour.
 
 (2) The fee fixed by subclause (1) is inclusive of goods and services tax under the [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md#DLM81034).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 6 heading: amended, on 1 March 2002, by [section 170(4)](../../../act/public/2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
+- Regulation 6(1): amended, on 3 October 2024, by [regulation 8](../2024/186-protection-of-personal-and-property-rights-amendment-regulations-2024.md#LMS984971) of the Protection of Personal and Property Rights Amendment Regulations 2024 (SL 2024/186).
 - Regulation 6(1): amended, on 1 March 2002, by [section 170(4)](../../../act/public/2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
 
 </details>
@@ -113,7 +144,13 @@ In these regulations, unless the context otherwise requires, **the Act** means t
 
 (1) The notice required by subsection (6) of section 117 of the Act to be given to a court by any person who is deemed by subsection (3) or subsection (4) of that section to be a manager appointed under the Act shall be given to the court in which, if an application were to be made for a property order in respect of the person for whom the manager is acting, such an application would be filed.
 
-(2) Every such notice shall be in [form 4](#DLM126929) of the Schedule.
+(2) Every such notice shall be in [form 4](#DLM126929) of Schedule 2.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7(2): amended, on 3 October 2024, by [regulation 9](../2024/186-protection-of-personal-and-property-rights-amendment-regulations-2024.md#LMS984972) of the Protection of Personal and Property Rights Amendment Regulations 2024 (SL 2024/186).
+
+</details>
 
 <a id="DLM126915"></a>
 
@@ -147,9 +184,56 @@ The following rules and order are hereby revoked:
 - (a) the Aged and Infirm Persons Protection Rules 1936 (*Gazette* 1936, Vol II, p 1223):
 - (b) the Mental Health (Specified Sum) Order 1986 (SR 1986/295).
 
+<a id="LMS998158"></a>
+
+## Schedule 1 Transitional, savings, and related provisions
+
+[r 2A](#LMS998135)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: inserted, on 3 October 2024, by [regulation 10](../2024/186-protection-of-personal-and-property-rights-amendment-regulations-2024.md#LMS984973) of the Protection of Personal and Property Rights Amendment Regulations 2024 (SL 2024/186).
+
+</details>
+
+<a id="LMS998157"></a>
+
+## Part 1 Provision relating to Protection of Personal and Property Rights Amendment Regulations 2024
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 part 1: inserted, on 3 October 2024, by [regulation 10](../2024/186-protection-of-personal-and-property-rights-amendment-regulations-2024.md#LMS984973) of the Protection of Personal and Property Rights Amendment Regulations 2024 (SL 2024/186).
+
+</details>
+
+<a id="LMS998166"></a>
+
+#### 1 Remuneration of Public Trust or chartered accountant for services provided under section 46 of Act before 3 October 2024
+
+(1) This clause applies if a report is filed in a court under [section 46](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127049) of the Act on or after 3 October 2024 in respect of which pre-commencement date services were performed by Public Trust or a chartered accountant appointed by Public Trust.
+
+(2) Remuneration is payable to Public Trust or the chartered accountant for the pre-commencement date services at the rate specified in [regulation 6](#DLM126911) as in force immediately before 3 October 2024.
+
+(3) In this clause, **pre-commencement date services** means services—
+
+- (a) described in [regulation 6(1)](#DLM126911); and
+- (b) performed before 3 October 2024.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 1: inserted, on 3 October 2024, by [regulation 10](../2024/186-protection-of-personal-and-property-rights-amendment-regulations-2024.md#LMS984973) of the Protection of Personal and Property Rights Amendment Regulations 2024 (SL 2024/186).
+
+</details>
+
 <a id="DLM126920"></a>
 
-## Schedule Forms
+## Schedule 2 Forms
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 schedule number: replaced, on 3 October 2024, by [regulation 11](../2024/186-protection-of-personal-and-property-rights-amendment-regulations-2024.md#LMS984974) of the Protection of Personal and Property Rights Amendment Regulations 2024 (SL 2024/186).
+
+</details>
 
 <a id="DLM126921"></a>
 
@@ -302,7 +386,7 @@ Date:
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 6 October 1988.
 
@@ -310,45 +394,20 @@ Date of notification in *Gazette*: 6 October 1988.
 
 ### 1 General
 
-This is a reprint of the Protection of Personal and Property Rights Regulations 1988. The reprint incorporates all the amendments to the regulations as at 1 March 2002, as specified in the list of amendments at the end of these notes.
+This is a consolidation of the Protection of Personal and Property Rights Regulations 1988 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+### 3 Editorial and format changes
 
-### 3 How reprints are prepared
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+### 4 Amendments incorporated in this consolidation
 
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+[Protection of Personal and Property Rights Amendment Regulations 2024](../2024/186-protection-of-personal-and-property-rights-amendment-regulations-2024.md#LMS984960) (SL 2024/186)
 
 Public Trust Act 2001 (2001 No 100): [section 170(4)](../../../act/public/2001/100-public-trust-act-2001.md#DLM124529)
