@@ -10,9 +10,9 @@ gazetted: "2002-09-19"
 
 # Family Court Rules 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/261/en/2024-05-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/261/en/2024-10-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 May 2024
+**Version as at:** 3 October 2024
 
 **Former title:** Family Courts Rules 2002
 
@@ -182,7 +182,7 @@ A rule in the [District Court Rules 2014](../2014/179-district-courts-rules-2014
 - (a) [rules 240 to 253](#DLM147522) ([Adoption Act 1955](../../../act/public/1955/93-adoption-act-1955.md#DLM292660)):
 - (b) [rules 254 to 273](#DLM147542) ([Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150)):
 - (c) [rules 274 to 303](#DLM147571) ([Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)):
-- (d) [rules 304 to 329](#DLM148211) (Family Violence Act 2018):
+- (d) [rules 304 to 329](#DLM148211) ([Family Violence Act 2018](../../../act/public/2018/46-family-violence-act-2018.md#DLM7159300)):
 - (e) [rules 333 to 376](#DLM148249) ([Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722) and [subpart 4](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317687) of Part 2 of the Care of Children Act 2004):
 - (f) [rules 377 to 387](#DLM149155) ([Family Protection Act 1955](../../../act/public/1955/88-family-protection-act-1955.md#DLM291745) and [Law Reform (Testamentary Promises) Act 1949](../../../act/public/1949/33-law-reform-testamentary-promises-act-1949.md#DLM258703)):
 - (g) [rules 388 to 404](#DLM149174) ([Property (Relationships) Act 1976](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM440944)):
@@ -2964,17 +2964,29 @@ SR 1992/109 [r 231](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 #### 109 Personal service if person to be served on ship
 
-If the person to be served is living or serving on board any vessel (including a vessel belonging to any of Her Majesty's Naval Forces), personal service must be effected by delivering the document to be served to the person on board who, at the time of service, is apparently in charge of the vessel.
+If the person to be served is living or serving on board any vessel (including a vessel belonging to any of His Majesty's Naval Forces), personal service must be effected by delivering the document to be served to the person on board who, at the time of service, is apparently in charge of the vessel.
 
 SR 1992/109 [r 220](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 109: editorial change made by the PCO, on 1 November 2024, under [sections 86(1)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298378) and [87(d)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="DLM145621"></a>
 
 #### 110 Personal service on serving member of armed forces
 
-If the person to be served is in any barracks, camp, or station while serving as a member of any of Her Majesty's Armed Forces, personal service must be effected by delivering the document to be served at the barracks, camp, or station to the Adjutant or to the officer for the time being in command of the unit or detachment to which the person belongs.
+If the person to be served is in any barracks, camp, or station while serving as a member of any of His Majesty's Armed Forces, personal service must be effected by delivering the document to be served at the barracks, camp, or station to the Adjutant or to the officer for the time being in command of the unit or detachment to which the person belongs.
 
 SR 1992/109 [r 221](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 110: editorial change made by the PCO, on 1 November 2024, under [sections 86(1)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298378) and [87(d)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="DLM145622"></a>
 
@@ -8877,7 +8889,7 @@ SR 1981/261 [r 58(3)](../1981/261-family-proceedings-rules-1981.md#DLM76386)
 (2) The Registrar must—
 
 - (a) enter the particulars in the same manner as if the order had been made by the Family Court; and
-- (b) write and sign, under that entry and on the copy of the order, the following minute “Registered in the District Court at \[*place*\] in New Zealand on \[*date of registration*\] under section 136 of the Family Proceedings Act 1980”.
+- (b) write and sign, under that entry and on the copy of the order, the following minute “Registered in the District Court at \[*place*\] in New Zealand on \[*date of registration*\] under [section 136](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41419) of the Family Proceedings Act 1980”.
 
 SR 1981/261 [r 60](../1981/261-family-proceedings-rules-1981.md#DLM76395)
 
@@ -9294,7 +9306,7 @@ SR 1992/109 [r 446](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (1) Claims under the Family Protection Act and the Testamentary Promises Act may be joined in 1 application, whether or not the claims are made in the alternative, and [rule 25(3)](#DLM144183) applies accordingly.
 
-(2) A surviving spouse or partner (the **survivor**) may, under [rule 391(1)](#DLM149190), include a claim under the Property (Relationships) Act 1976 against the estate of the deceased spouse or partner in any proceedings against that estate under either or both of the Acts.
+(2) A surviving spouse or partner (the **survivor**) may, under [rule 391(1)](#DLM149190), include a claim under the [Property (Relationships) Act 1976](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM440944) against the estate of the deceased spouse or partner in any proceedings against that estate under either or both of the Acts.
 
 (3) [Rules 135](#DLM145665) and [136](#DLM145666) (consolidation of proceedings) may be applied if separate proceedings are pending against the estate of a deceased person under any of the Acts and the [Property (Relationships) Act 1976](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM440944).
 
@@ -14246,7 +14258,7 @@ If you intend to employ a lawyer in New Zealand, you should ask about your eligi
 
 [r 269(a)](#DLM147565)
 
-[Section 125](../../../act/public/1991/142-child-support-act-1991.md#DLM256006), [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150)
+[Section 125](../../../act/public/1991/142-child-support-act-1991.md#DLM256006), Child Support Act 1991
 
 ###### (Front page—Form G 1)
 
@@ -15437,11 +15449,11 @@ I, \[*full name*\], apply—
 
 - (\*(a) under [section 371](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154339) of the Oranga Tamariki Act 1989 for an approval authorising the continued detention of \[*full name*\] in secure care.
 - (\*(b) without notice under [section 372(1)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154341) of the Oranga Tamariki Act 1989 for an order authorising the continued detention of \[*full name*\] in secure care.
-- (\*(c) under [section 377](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154352) of the Oranga Tamariki Act 1989 for the renewal of an approval granted under section 376(1) of that Act authorising the continued detention of \[*full name*\] in secure care.
+- (\*(c) under [section 377](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154352) of the Oranga Tamariki Act 1989 for the renewal of an approval granted under [section 376(1)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154347) of that Act authorising the continued detention of \[*full name*\] in secure care.
 - (\*(d) under [section 379](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154358) of the Oranga Tamariki Act 1989 for a review of the decision of the Family Court (*or* Youth Court *or* District Court)—
   - (\*(i) to grant an approval under [section 376](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154347) of that Act authorising the continued detention of \[*full name*\] in secure care.
-  - (\*(ii) to grant a renewal of an approval under section 376 of that Act authorising the continued detention of \[*full name*\] in secure care.
-  - (\*(iii) to impose conditions under section 376 (*or* section 377) of that Act relating to the continued detention of \[*full name*\] in secure care.
+  - (\*(ii) to grant a renewal of an approval under [section 376](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154347) of that Act authorising the continued detention of \[*full name*\] in secure care.
+  - (\*(iii) to impose conditions under [section 376](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154347) (*or* [section 377](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154352)) of that Act relating to the continued detention of \[*full name*\] in secure care.
 - (\*(e) on notice (*or* without notice) under [section 380](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154359) of the Oranga Tamariki Act 1989 for a review of the decision of the Director-General to place \[*full name*\] in secure care.
 
 |  |
@@ -21028,8 +21040,8 @@ I say:
 
 - (\*1) I am under the age of 18 years and I am (*or* have been) married or in a civil union.
 - (2) I am not subject to a property order.
-- (3) No item of property in respect of which an order is sought exceeds $5,000 in value.
-- (4) No income or benefit in respect of which an order is sought exceeds $20,000 in any 1 year.
+- (3) No item of property in respect of which an order is sought exceeds $25,000 in value.
+- (4) No income or benefit in respect of which an order is sought exceeds, in any 1 year, the amount prescribed for the purposes of [section 11(2)(b)](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126585) of the Protection of Personal and Property Rights Act 1988.
 - (†5) The proposed appointee is \[*full name*\], of \[*address*\], \[*occupation*\].
 - (†6) The proposed appointee is of or over the age of 20 years (*or* a trustee corporation).
 - (†7) The proposed appointee is not the superintendent, licensee, supervisor, or other person in charge of a hospital, home, or other institution in which I am a patient or resident.
@@ -21057,11 +21069,11 @@ A duly completed information sheet (in form PPPR 14) must accompany this applica
 
 <details><summary>Amendment history</summary>
 
+- Schedule 9 form PPPR 5: amended, on 3 October 2024, by [rule 4(1)](../2024/187-family-court-amendment-rules-no-2-2024.md#LMS984866) of the Family Court Amendment Rules (No 2) 2024 (SL 2024/187).
+- Schedule 9 form PPPR 5: amended, on 3 October 2024, by [rule 4(2)](../2024/187-family-court-amendment-rules-no-2-2024.md#LMS984866) of the Family Court Amendment Rules (No 2) 2024 (SL 2024/187).
 - Schedule 9 form PPPR 5: amended, on 7 August 2008, by [rule 26](../2008/207-family-courts-amendment-rules-2008.md#DLM1425837) of the Family Courts Amendment Rules 2008 (SR 2008/207).
 - Schedule 9 form PPPR 5: amended, on 1 August 2007, by [rule 4(2)(a)](../2007/197-family-courts-amendment-rules-2007.md#DLM442859) of the Family Courts Amendment Rules 2007 (SR 2007/197).
-- Schedule 9 form PPPR 5: amended, on 1 August 2007, by [rule 4(2)(b)](../2007/197-family-courts-amendment-rules-2007.md#DLM442859) of the Family Courts Amendment Rules 2007 (SR 2007/197).
 - Schedule 9 form PPPR 5: amended, on 26 April 2005, by [section 8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Schedule 9 form PPPR 5: amended, on 1 July 2004, by [rule 9(1)(b)](../2004/165-family-courts-amendment-rules-2004.md#DLM264708) of the Family Courts Amendment Rules 2004 (SR 2004/165).
 
 </details>
 
@@ -21107,8 +21119,8 @@ I say:
 
 - (\*1) \[*Name of the person in respect of whom the application is made*\] is under the age of 18 years and is (*or* has been) married or in a civil union.
 - (2) \[*Name of the person in respect of whom the application is made*\] is not subject to a property order.
-- (3) No item of property in respect of which an order is sought exceeds $5,000 in value.
-- (4) No income or benefit in respect of which an order is sought exceeds $20,000 in any 1 year.
+- (3) No item of property in respect of which an order is sought exceeds $25,000 in value.
+- (4) No income or benefit in respect of which an order is sought exceeds, in any 1 year, the amount prescribed for the purposes of [section 11(2)(b)](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126585) of the Protection of Personal and Property Rights Act 1988.
 - (†5) The proposed appointee is \[*full name*\], of \[*address*\], \[*occupation*\].
 - (†6) The proposed appointee is of or over the age of 20 years (*or* a trustee corporation).
 - (†7) The proposed appointee is not the superintendent, licensee, supervisor, or other person in charge of a hospital, home, or other institution in which \[*name of the person in respect of whom the application is made*\] is a patient (*or* resident).
@@ -21147,11 +21159,11 @@ The term **relative**, in relation to any person, means—
 
 <details><summary>Amendment history</summary>
 
+- Schedule 9 form PPPR 6: amended, on 3 October 2024, by [rule 4(3)](../2024/187-family-court-amendment-rules-no-2-2024.md#LMS984866) of the Family Court Amendment Rules (No 2) 2024 (SL 2024/187).
+- Schedule 9 form PPPR 6: amended, on 3 October 2024, by [rule 4(4)](../2024/187-family-court-amendment-rules-no-2-2024.md#LMS984866) of the Family Court Amendment Rules (No 2) 2024 (SL 2024/187).
 - Schedule 9 form PPPR 6: amended, on 1 August 2007, by [rule 4(3)(a)](../2007/197-family-courts-amendment-rules-2007.md#DLM442859) of the Family Courts Amendment Rules 2007 (SR 2007/197).
-- Schedule 9 form PPPR 6: amended, on 1 August 2007, by [rule 4(3)(b)](../2007/197-family-courts-amendment-rules-2007.md#DLM442859) of the Family Courts Amendment Rules 2007 (SR 2007/197).
 - Schedule 9 form PPPR 6: amended, on 1 July 2005, by [rule 38](../2005/101-family-courts-amendment-rules-2005.md#DLM326656) of the Family Courts Amendment Rules 2005 (SR 2005/101).
 - Schedule 9 form PPPR 6: amended, on 26 April 2005, by [section 8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Schedule 9 form PPPR 6: amended, on 1 July 2004, by [rule 9(2)(b)](../2004/165-family-courts-amendment-rules-2004.md#DLM264708) of the Family Courts Amendment Rules 2004 (SR 2004/165).
 
 </details>
 
@@ -23374,6 +23386,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Family Court Amendment Rules (No 2) 2024](../2024/187-family-court-amendment-rules-no-2-2024.md#LMS984860) (SL 2024/187)
 
 [Family Court Amendment Rules 2024](../2024/35-family-court-amendment-rules-2024.md#LMS946697) (SL 2024/35)
 
