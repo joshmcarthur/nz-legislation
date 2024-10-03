@@ -10,9 +10,9 @@ gazetted: "2022-11-01"
 
 # Land Transport (Clean Vehicle Standard) Regulations 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/285-land-transport-clean-vehicle-standard-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/285-land-transport-clean-vehicle-standard-regulations-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/285-land-transport-clean-vehicle-standard-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/285/en/2024-09-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/285-land-transport-clean-vehicle-standard-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/285-land-transport-clean-vehicle-standard-regulations-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/285-land-transport-clean-vehicle-standard-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/285/en/2024-10-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 September 2024
+**Version as at:** 3 October 2024
 
 Cindy Kiro, Governor-General
 
@@ -106,8 +106,8 @@ In these regulations, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Regulation 3 **disability vehicle**: replaced, on 5 September 2024, by [regulation 4(1)](../2024/184-land-transport-clean-vehicle-standard-amendment-regulations-2024.md#LMS984801) of the Land Transport (Clean Vehicle Standard) Amendment Regulations 2024 (2024/184).
-- Regulation 3 **Type B vehicle** paragraph (b): revoked, on 5 September 2024, by [regulation 4(2)](../2024/184-land-transport-clean-vehicle-standard-amendment-regulations-2024.md#LMS984801) of the Land Transport (Clean Vehicle Standard) Amendment Regulations 2024 (2024/184).
+- Regulation 3 **disability vehicle**: replaced, on 5 September 2024, by [regulation 4(1)](../2024/184-land-transport-clean-vehicle-standard-amendment-regulations-2024.md#LMS984801) of the Land Transport (Clean Vehicle Standard) Amendment Regulations 2024 (SL 2024/184).
+- Regulation 3 **Type B vehicle** paragraph (b): revoked, on 5 September 2024, by [regulation 4(2)](../2024/184-land-transport-clean-vehicle-standard-amendment-regulations-2024.md#LMS984801) of the Land Transport (Clean Vehicle Standard) Amendment Regulations 2024 (SL 2024/184).
 
 </details>
 
@@ -152,7 +152,7 @@ For the purpose of the definition of excluded vehicle in [section 172(1)](../../
 
 <details><summary>Amendment history</summary>
 
-- Regulation 5(f): inserted, on 5 September 2024, by [regulation 5](../2024/184-land-transport-clean-vehicle-standard-amendment-regulations-2024.md#LMS984802) of the Land Transport (Clean Vehicle Standard) Amendment Regulations 2024 (2024/184).
+- Regulation 5(f): inserted, on 5 September 2024, by [regulation 5](../2024/184-land-transport-clean-vehicle-standard-amendment-regulations-2024.md#LMS984802) of the Land Transport (Clean Vehicle Standard) Amendment Regulations 2024 (SL 2024/184).
 
 </details>
 
@@ -203,7 +203,7 @@ The transitional, savings, and related provisions (if any) set out in [Schedule 
 
 (1) Subclauses (2) to (6) apply for the purposes of the formulas in [regulation 10](#LMS773919).
 
-(2) The **reference period**  means,—
+(2) The **reference period** means,—
 
 - (a) for the 2023 and 2024 obligation years, the period from 1 January 2019 to 31 December 2020; and
 - (b) for the 2025 and 2026 obligation years, the period from 1 January to 31 December 2023; and
@@ -217,18 +217,25 @@ The transitional, savings, and related provisions (if any) set out in [Schedule 
   - (ii) 1,999 kg for Type B vehicles; and
 - (b) for the reference period in subclause (2)(b) to (d), must be—
   - (i) calculated for all Type A vehicles and for all Type B vehicles; and
-  - (ii) published in the *Gazette* by the Minister not later than 8 months before the commencement of the applicable reference period.
+  - (ii) published in the *Gazette* by the Minister not later than 8 months before the commencement of the applicable obligation year.
 
 (4) The **slope of the limit line**,—
 
 - (a) for the reference period in subclause (2)(a), is—
   - (i) 0.0841 for Type A vehicles; and
   - (ii) 0.0576 for Type B vehicles; and
-- (b) for the reference periods in subclause (2)(b) to (d), must be—
+- (aa) for the reference period in subclause (2)(b),—
+  - (i) in the case of Type A vehicles, is—
+    - (A) 0.0457 for the 2025 obligation year; and
+    - (B) 0.0343 for the 2026 obligation year; and
+  - (ii) in the case of Type B vehicles, must be—
+    - (A) determined in accordance with subclause (5); and
+    - (B) published in the *Gazette* by the Minister not later than 8 months before the commencement of the applicable obligation year; and
+- (b) for the reference periods in subclause (2)(c) and (d), must be—
   - (i) determined in accordance with subclause (5); and
-  - (ii) published in the *Gazette* by the Minister not later than 8 months before the commencement of the applicable reference period.
+  - (ii) published in the *Gazette* by the Minister not later than 8 months before the commencement of the applicable obligation year.
 
-(5) For the purposes of subclause (4)(b), the slope of the limit line must be determined by—
+(5) For the purposes of subclause (4)(aa)(ii) and (b), the slope of the limit line must be determined by—
 
 - (a) calculating the arithmetic mean emissions (in grams of carbon dioxide per kilometre) and arithmetic mean weight of all Type A and Type B vehicles imported in the reference period, for—
   - (i) each of the following weight bands for Type A vehicles: 500 to 1,200 kg, 1,201 to 1,300 kg, 1,301 to 1,400 kg, 1,401 to 1,500 kg, 1,501 to 1,600 kg, 1,601 to 1,700 kg, 1,701 to 1,800 kg, 1,801 to 1,900 kg, 1,901 to 2,000 kg, 2,001 to 2,100 kg, 2,101 to 2,200 kg, more than 2,200 kg; and
@@ -252,6 +259,15 @@ The transitional, savings, and related provisions (if any) set out in [Schedule 
 - (a) any vehicle that has a weight of less than 1,200 kilograms must be treated as having a weight of 1,200 kilograms; and
 - (b) any Type A vehicle that has a weight of more than 2,000 kilograms must be treated as having a weight of 2,000 kilograms; and
 - (c) any Type B vehicle that has a weight of more than 2,200 kilograms must be treated as having a weight of 2,200 kilograms.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9(3)(b)(ii): amended, on 3 October 2024, by [regulation 6(1)](../2024/184-land-transport-clean-vehicle-standard-amendment-regulations-2024.md#LMS984803) of the Land Transport (Clean Vehicle Standard) Amendment Regulations 2024 (SL 2024/184).
+- Regulation 9(4)(aa): inserted, on 3 October 2024, by [regulation 6(2)](../2024/184-land-transport-clean-vehicle-standard-amendment-regulations-2024.md#LMS984803) of the Land Transport (Clean Vehicle Standard) Amendment Regulations 2024 (SL 2024/184).
+- Regulation 9(4)(b): replaced, on 3 October 2024, by [regulation 6(3)](../2024/184-land-transport-clean-vehicle-standard-amendment-regulations-2024.md#LMS984803) of the Land Transport (Clean Vehicle Standard) Amendment Regulations 2024 (SL 2024/184).
+- Regulation 9(5): amended, on 3 October 2024, by [regulation 6(4)](../2024/184-land-transport-clean-vehicle-standard-amendment-regulations-2024.md#LMS984803) of the Land Transport (Clean Vehicle Standard) Amendment Regulations 2024 (SL 2024/184).
+
+</details>
 
 <a id="LMS773919"></a>
 
@@ -487,6 +503,42 @@ see 14(7) revoke 14(5),(6) and (7)
 
 - (a) will be transferred in the form of grams of carbon dioxide per kilometre; and
 - (b) will expire 3 years from the end of the year in which they were originally accrued, in accordance with [section 178(3)](../../../act/public/1998/110-land-transport-act-1998.md#LMS649426) of the Act, despite the date of any subsequent transfer.
+
+### Targets for reducing carbon dioxide emissions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 3 October 2024, by [regulation 7](../2024/184-land-transport-clean-vehicle-standard-amendment-regulations-2024.md#LMS984806) of the Land Transport (Clean Vehicle Standard) Amendment Regulations 2024 (SL 2024/184).
+
+</details>
+
+<a id="LMS998095"></a>
+
+#### 17A Targets for reducing carbon dioxide emissions
+
+The targets for the purposes of calculating the weight-adjusted target applicable to each vehicle importer in accordance with these regulations are,—
+
+- (a) for the calendar year beginning on 1 January 2025,—
+  - (i) for Type A vehicles, 112.6 grams; and
+  - (ii) for Type B vehicles, 223 grams; and
+- (b) for the calendar year beginning on 1 January 2026,—
+  - (i) for Type A vehicles, 108 grams; and
+  - (ii) for Type B vehicles, 207 grams; and
+- (c) for the calendar year beginning on 1 January 2027,—
+  - (i) for Type A vehicles, 103 grams; and
+  - (ii) for Type B vehicles, 175 grams; and
+- (d) for the calendar year beginning on 1 January 2028,—
+  - (i) for Type A vehicles, 76 grams; and
+  - (ii) for Type B vehicles, 144 grams; and
+- (e) for the calendar year beginning on 1 January 2029,—
+  - (i) for Type A vehicles, 65 grams; and
+  - (ii) for Type B vehicles, 131 grams.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17A: inserted, on 3 October 2024, by [regulation 7](../2024/184-land-transport-clean-vehicle-standard-amendment-regulations-2024.md#LMS984806) of the Land Transport (Clean Vehicle Standard) Amendment Regulations 2024 (SL 2024/184).
+
+</details>
 
 ### Deferring obligations to meet carbon dioxide emissions targets
 
