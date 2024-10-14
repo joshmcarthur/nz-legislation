@@ -9,9 +9,9 @@ assent: "2020-08-06"
 
 # Public Service Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/40-public-service-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/40-public-service-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/40-public-service-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/40/en/2024-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/40-public-service-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/40-public-service-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/40-public-service-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/40/en/2024-10-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2024
+**Version as at:** 14 October 2024
 
 **Assent:** 6 August 2020
 
@@ -2848,16 +2848,16 @@ The Treasury
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 Part 3: amended, on 30 June 2024, by [clause 4](../../../secondary-legislation/pco-drafted/2024/62-public-service-spatial-planning-board-disestablishment-order-2024.md#LMS951533) of the Public Service (Spatial Planning Board Disestablishment) Order 2024 (SL 2024/62).
-- Schedule 2 Part 3: amended, on 28 September 2023, by [clause 4(1)(a)](../../../secondary-legislation/pco-drafted/2023/211-public-service-digital-executive-board-order-2023.md#LMS880684) of the Public Service (Digital Executive Board) Order 2023 (SL 2023/211).
-- Schedule 2 Part 3: amended, on 28 September 2023, by [clause 4(1)(b)](../../../secondary-legislation/pco-drafted/2023/211-public-service-digital-executive-board-order-2023.md#LMS880684) of the Public Service (Digital Executive Board) Order 2023 (SL 2023/211).
-- Schedule 2 Part 3: amended, on 28 September 2023, by [clause 4(2)](../../../secondary-legislation/pco-drafted/2023/211-public-service-digital-executive-board-order-2023.md#LMS880684) of the Public Service (Digital Executive Board) Order 2023 (SL 2023/211).
-- Schedule 2 Part 3: amended, on 1 July 2023, by [clause 4](../../../secondary-legislation/pco-drafted/2023/72-public-service-spatial-planning-board-order-2023.md#LMS825887) of the Public Service (Spatial Planning Board) Order 2023 (SL 2023/72).
-- Schedule 2 Part 3: amended, on 12 May 2023, by [clause 4](../../../secondary-legislation/pco-drafted/2023/51-public-service-climate-change-chief-executives-board-order-2023.md#LMS819862) of the Public Service (Climate Change Chief Executives Board) Order 2023 (SL 2023/51).
-- Schedule 2 Part 3: amended, on 8 September 2022, by [clause 4](../../../secondary-legislation/pco-drafted/2022/227-public-service-digital-executive-board-order-2022.md#LMS726961) of the Public Service (Digital Executive Board) Order 2022 (SL 2022/227).
-- Schedule 2 Part 3: amended, on 29 July 2022, by [clause 4](../../../secondary-legislation/pco-drafted/2022/197-public-service-climate-change-chief-executives-board-order-2022.md#LMS706231) of the Public Service (Climate Change Chief Executives Board) Order 2022 (SL 2022/197).
-- Schedule 2 Part 3: amended, on 24 March 2022, by [clause 4](../../../secondary-legislation/pco-drafted/2022/25-public-service-executive-board-for-the-elimination-of-family-violence-and.md#LMS635892) of the Public Service (Executive Board for the Elimination of Family Violence and Sexual Violence) Order 2022 (SL 2022/25).
-- Schedule 2 Part 3: amended, on 11 January 2021, by [clause 3](../../../secondary-legislation/pco-drafted/2020/307-public-service-border-executive-board-order-2020.md#LMS436111) of the Public Service (Border Executive Board) Order 2020 (LI 2020/307).
+- Schedule 2 Part 3 Border Executive Board: inserted, on 11 January 2021, by [clause 3](../../../secondary-legislation/pco-drafted/2020/307-public-service-border-executive-board-order-2020.md#LMS436111) of the Public Service (Border Executive Board) Order 2020 (LI 2020/307).
+- Schedule 2 Part 3 Climate Change Chief Executives Board: inserted, on 29 July 2022, by [clause 4](../../../secondary-legislation/pco-drafted/2022/197-public-service-climate-change-chief-executives-board-order-2022.md#LMS706231) of the Public Service (Climate Change Chief Executives Board) Order 2022 (SL 2022/197).
+- Schedule 2 Part 3 Climate Change Chief Executives Board: amended, on 12 May 2023, by [clause 4](../../../secondary-legislation/pco-drafted/2023/51-public-service-climate-change-chief-executives-board-order-2023.md#LMS819862) of the Public Service (Climate Change Chief Executives Board) Order 2023 (SL 2023/51).
+- Schedule 2 Part 3 Digital Executive Board: inserted, on 8 September 2022, by [clause 4](../../../secondary-legislation/pco-drafted/2022/227-public-service-digital-executive-board-order-2022.md#LMS726961) of the Public Service (Digital Executive Board) Order 2022 (SL 2022/227).
+- Schedule 2 Part 3 Digital Executive Board: amended, on 28 September 2023, by [clause 4(1)(a)](../../../secondary-legislation/pco-drafted/2023/211-public-service-digital-executive-board-order-2023.md#LMS880684) of the Public Service (Digital Executive Board) Order 2023 (SL 2023/211).
+- Schedule 2 Part 3 Digital Executive Board: amended, on 28 September 2023, by [clause 4(1)(b)](../../../secondary-legislation/pco-drafted/2023/211-public-service-digital-executive-board-order-2023.md#LMS880684) of the Public Service (Digital Executive Board) Order 2023 (SL 2023/211).
+- Schedule 2 Part 3 Digital Executive Board: amended, on 28 September 2023, by [clause 4(2)](../../../secondary-legislation/pco-drafted/2023/211-public-service-digital-executive-board-order-2023.md#LMS880684) of the Public Service (Digital Executive Board) Order 2023 (SL 2023/211).
+- Schedule 2 Part 3 Executive Board for the Elimination of Family Violence and Sexual Violence: inserted, on 24 March 2022, by [clause 4](../../../secondary-legislation/pco-drafted/2022/25-public-service-executive-board-for-the-elimination-of-family-violence-and.md#LMS635892) of the Public Service (Executive Board for the Elimination of Family Violence and Sexual Violence) Order 2022 (SL 2022/25).
+- Schedule 2 Part 3 Spatial Planning Board: repealed, on 30 June 2024, by [clause 4](../../../secondary-legislation/pco-drafted/2024/62-public-service-spatial-planning-board-disestablishment-order-2024.md#LMS951533) of the Public Service (Spatial Planning Board Disestablishment) Order 2024 (SL 2024/62).
+- Schedule 2 Part 3 Strategic Planning Reform Board: repealed, on 1 July 2023, by [clause 4](../../../secondary-legislation/pco-drafted/2023/72-public-service-spatial-planning-board-order-2023.md#LMS825887) of the Public Service (Spatial Planning Board) Order 2023 (SL 2023/72).
 
 </details>
 
@@ -3346,11 +3346,13 @@ A request to the Commissioner under [clause 17](#LMS231164) must contain suffici
 | --- | --- |
 | **Functional chief executive** | **Host department** |
 | Chief Executive, Cyclone Recovery | Department of the Prime Minister and Cabinet |
+| Chief Executive for the Government’s Response to the Royal Commission’s Report into Historical Abuse in Care | Public Service Commission |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 5: amended, on 16 March 2023, by [clause 5(1)](../../../secondary-legislation/pco-drafted/2023/25-public-service-chief-executive-cyclone-recovery-order-2023.md#LMS821774) of the Public Service (Chief Executive, Cyclone Recovery) Order 2023 (SL 2023/25).
-- Schedule 5: amended, on 16 March 2023, by [clause 5(2)](../../../secondary-legislation/pco-drafted/2023/25-public-service-chief-executive-cyclone-recovery-order-2023.md#LMS821774) of the Public Service (Chief Executive, Cyclone Recovery) Order 2023 (SL 2023/25).
+- Schedule 5 Chief Executive, Cyclone Recovery: inserted, on 16 March 2023, by [clause 5(2)](../../../secondary-legislation/pco-drafted/2023/25-public-service-chief-executive-cyclone-recovery-order-2023.md#LMS821774) of the Public Service (Chief Executive, Cyclone Recovery) Order 2023 (SL 2023/25).
+- Schedule 5 Chief Executive for the Government’s Response to the Royal Commission’s Report into Historical Abuse in Care: inserted, on 14 October 2024, by [clause 5](../../../secondary-legislation/pco-drafted/2024/194-public-service-chief-executive-for-the-governments-response-to-the-royal.md#LMS988740) of the Public Service (Chief Executive for the Government’s Response to the Royal Commission’s Report into Historical Abuse in Care) Order 2024 (SL 2024/194).
+- Schedule 5 No functional chief executive roles have been established as at the date of enactment: repealed, on 16 March 2023, by [clause 5(1)](../../../secondary-legislation/pco-drafted/2023/25-public-service-chief-executive-cyclone-recovery-order-2023.md#LMS821774) of the Public Service (Chief Executive, Cyclone Recovery) Order 2023 (SL 2023/25).
 
 </details>
 
@@ -4132,6 +4134,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Public Service (Chief Executive for the Government’s Response to the Royal Commission’s Report into Historical Abuse in Care) Order 2024 (SL 2024/194): [clause 5](../../../secondary-legislation/pco-drafted/2024/194-public-service-chief-executive-for-the-governments-response-to-the-royal.md#LMS988740)
 
 [Public Service (Social Investment Agency) Order 2024](../../../secondary-legislation/pco-drafted/2024/73-public-service-social-investment-agency-order-2024.md#LMS958926) (SL 2024/73)
 
