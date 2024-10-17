@@ -10,9 +10,9 @@ gazetted: "2022-03-17"
 
 # Russia Sanctions Regulations 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/74/en/2024-09-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/74/en/2024-10-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 September 2024
+**Version as at:** 17 October 2024
 
 Cindy Kiro, Governor-General
 
@@ -744,6 +744,47 @@ Part 5 subpart 1
 <details><summary>Amendment history</summary>
 
 - Regulation 19: inserted, on 20 April 2022, by [regulation 13](114-russia-sanctions-amendment-regulations-no-2-2022.md#LMS679666) of the Russia Sanctions Amendment Regulations (No 2) 2022 (SL 2022/114).
+
+</details>
+
+<a id="LMS1000078"></a>
+
+#### 20 Information required in formal warnings
+
+A formal warning issued to a person under [section 20(2)(a)](../../../act/public/2022/6-russia-sanctions-act-2022.md#LMS652958) of the Act must include the following information:
+
+- (a) a statement that the Attorney-General considers either or both of the following:
+  - (i) that the person, without lawful justification or reasonable excuse, has breached a sanction:
+  - (ii) that the person is likely to breach a sanction:
+- (b) the sanction alleged to have been breached or likely to be breached (as the case may be):
+- (c) details of the events or actions that led to the Attorney-General’s view:
+- (d) the penalties available under the Act for breaching sanctions:
+- (e) the civil enforcement mechanisms available under the Act in relation to sanctions:
+- (f) where to find further information about the sanctions regime:
+- (g) an address for correspondence in relation to the warning.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 20: inserted, on 17 October 2024, by [regulation 4](../2024/190-russia-sanctions-amendment-regulations-no-4-2024.md#LMS987062) of the Russia Sanctions Amendment Regulations (No 4) 2024 (SL 2024/190).
+
+</details>
+
+<a id="LMS1000082"></a>
+
+#### 21 Manner of issuing formal warnings
+
+A formal warning issued under [section 20(2)(a)](../../../act/public/2022/6-russia-sanctions-act-2022.md#LMS652958) of the Act may be issued by—
+
+- (a) personal delivery to—
+  - (i) the person being warned; or
+  - (ii) if the person being warned is a company, a director of the company; or
+  - (iii) if the person being warned is a trust, a trustee of the trust; or
+- (b) posting it to the last known place of residence or business or work of the person being warned; or
+- (c) sending it to the electronic address of the person being warned.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 21: inserted, on 17 October 2024, by [regulation 4](../2024/190-russia-sanctions-amendment-regulations-no-4-2024.md#LMS987062) of the Russia Sanctions Amendment Regulations (No 4) 2024 (SL 2024/190).
 
 </details>
 
