@@ -10,9 +10,9 @@ gazetted: "2003-12-18"
 
 # Electricity (Hazards from Trees) Regulations 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/375-electricity-hazards-from-trees-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/375-electricity-hazards-from-trees-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/375-electricity-hazards-from-trees-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/375/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/375-electricity-hazards-from-trees-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/375-electricity-hazards-from-trees-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/375-electricity-hazards-from-trees-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/375/en/2024-10-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 17 October 2024
 
 Dame Sian Elias, Administrator of the Government
 
@@ -50,10 +50,16 @@ These regulations come into force on the 28th day after the date of their notifi
 
 The purpose of these regulations is to protect the security of the supply of electricity, and the safety of the public, by—
 
-- (a) prescribing distances from electrical conductors within which trees must not encroach; and
+- (a) prescribing spaces surrounding electrical conductors within which trees must not encroach; and
 - (b) setting rules about who has responsibility for cutting or trimming trees that encroach on electrical conductors; and
 - (c) assigning liability if those rules are breached; and
 - (d) providing an arbitration system to resolve disputes between works owners and tree owners about the operation of these regulations.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3(a): amended, on 17 October 2024, by [regulation 4](../2024/191-electricity-hazards-from-trees-amendment-regulations-2024.md#LMS987148) of the Electricity (Hazards from Trees) Amendment Regulations 2024 (SL 2024/191).
+
+</details>
 
 <a id="DLM233411"></a>
 
@@ -72,11 +78,13 @@ The purpose of these regulations is to protect the security of the supply of ele
 
 **conductor** means any wire or cable used or placed in position for the conveyance of electricity; but does not include the wire of any electric fence
 
+**cut-back zone**, in relation to the growth limit zone, means the space that extends no more than 1 metre beyond the growth limit zone
+
 **cut or trim notice** means a notice given under [regulation 9](#DLM233451)
 
 **dispensation zone**, in relation to the space surrounding a conductor, means the space within the growth limit zone into which a tree may encroach to the distance specified by a works owner or arbitrator in a dispensation
 
-**growth limit zone**, in relation to the space surrounding a conductor, means the space that extends no more than the distance from the conductor as specified for that conductor in the [Schedule](#DLM233499)
+**growth limit zone**, in relation to a conductor, has the meaning set out in [Schedule 2](#DLM233499) that applies to the conductor
 
 **hazard warning notice** means a notice given under [regulation 7](#DLM233448)
 
@@ -84,7 +92,9 @@ The purpose of these regulations is to protect the security of the supply of ele
 
 **no-interest tree notice** means a notice given under [regulation 15](#DLM233459)
 
-**notice zone**, in relation to the growth limit zone, means the space that extends no more than 1 metre beyond the growth limit zone
+**notice zone**, in relation to the growth limit zone, means the space that extends no more than 2 metres beyond the growth limit zone
+
+**protected tree** means a tree that is subject to clearance or pruning restrictions under a district plan (as defined in [section 2(1)](../../../act/public/1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991)
 
 **span** means the length of conductor between any 2 consecutive supports of that conductor
 
@@ -94,7 +104,29 @@ The purpose of these regulations is to protect the security of the supply of ele
 
 **works owner** means the owner of any works.
 
-(2) For the purposes of these regulations, any distance stated in respect of a notice zone, growth limit zone, or dispensation zone that is applicable to a conductor must be measured on a basis that takes into account maximum design sag.
+(2) For the purposes of these regulations, any distance stated in respect of a notice zone, cut-back zone, growth limit zone, or dispensation zone that is applicable to a conductor must be measured on a basis that takes into account maximum design sag.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4(1) **cut-back zone**: inserted, on 17 October 2024, by [regulation 5(1)](../2024/191-electricity-hazards-from-trees-amendment-regulations-2024.md#LMS987157) of the Electricity (Hazards from Trees) Amendment Regulations 2024 (SL 2024/191).
+- Regulation 4(1) **growth limit zone**: replaced, on 17 October 2024, by [regulation 5(2)](../2024/191-electricity-hazards-from-trees-amendment-regulations-2024.md#LMS987157) of the Electricity (Hazards from Trees) Amendment Regulations 2024 (SL 2024/191).
+- Regulation 4(1) **notice zone**: amended, on 17 October 2024, by [regulation 5(3)](../2024/191-electricity-hazards-from-trees-amendment-regulations-2024.md#LMS987157) of the Electricity (Hazards from Trees) Amendment Regulations 2024 (SL 2024/191).
+- Regulation 4(1) **protected tree**: inserted, on 17 October 2024, by [regulation 5(1)](../2024/191-electricity-hazards-from-trees-amendment-regulations-2024.md#LMS987157) of the Electricity (Hazards from Trees) Amendment Regulations 2024 (SL 2024/191).
+- Regulation 4(2): amended, on 17 October 2024, by [regulation 5(4)](../2024/191-electricity-hazards-from-trees-amendment-regulations-2024.md#LMS987157) of the Electricity (Hazards from Trees) Amendment Regulations 2024 (SL 2024/191).
+
+</details>
+
+<a id="LMS1000265"></a>
+
+#### 4A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1](#LMS1000308) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4A: inserted, on 17 October 2024, by [regulation 6](../2024/191-electricity-hazards-from-trees-amendment-regulations-2024.md#LMS987159) of the Electricity (Hazards from Trees) Amendment Regulations 2024 (SL 2024/191).
+
+</details>
 
 <a id="DLM233443"></a>
 
@@ -106,7 +138,7 @@ The purpose of these regulations is to protect the security of the supply of ele
 
 #### 5 Consumers to be notified of certain dangers, growth limit zones, etc
 
-(1) Not later than 1 July 2005, and following that date at intervals of not more than 12 months, every works owner must—
+(1) A works owner must, at intervals of not more than 12 months,—
 
 - (a) publicly disclose and publish on the Internet the information described in subclause (2) (the **required information**); and
 - (b) in addition, either—
@@ -116,9 +148,16 @@ The purpose of these regulations is to protect the security of the supply of ele
 (2) For the purposes of subclause (1), the following information is the required information:
 
 - (a) a general description of the dangers posed by contact between trees and live conductors; and
-- (b) an explanation of the notice zone and growth limit zone as defined in these regulations; and
+- (b) an explanation of the notice zone, cut-back zone, and growth limit zone as defined in these regulations; and
 - (c) a general description of the dangers of cutting and trimming trees in the vicinity of live conductors; and
 - (d) a list of the offences specified in [regulation 26(1)](#DLM233474) that may be committed by tree owners and the penalties that may be imposed for committing any of those offences.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5(1): amended, on 17 October 2024, by [regulation 7(1)](../2024/191-electricity-hazards-from-trees-amendment-regulations-2024.md#LMS987160) of the Electricity (Hazards from Trees) Amendment Regulations 2024 (SL 2024/191).
+- Regulation 5(2)(b): amended, on 17 October 2024, by [regulation 7(2)](../2024/191-electricity-hazards-from-trees-amendment-regulations-2024.md#LMS987160) of the Electricity (Hazards from Trees) Amendment Regulations 2024 (SL 2024/191).
+
+</details>
 
 ### Trees encroaching notice zones
 
@@ -141,7 +180,7 @@ The purpose of these regulations is to protect the security of the supply of ele
 (3) A hazard warning notice must contain,—
 
 - (a) if the notice is given after 1 July 2005, a copy of the notice given in accordance with [regulation 5](#DLM233445); and
-- (b) an explanation of the notice zone and growth limit zone in relation to the tree and the conductor to which the hazard warning notice relates; and
+- (b) an explanation of the notice zone, cut-back zone, and growth limit zone in relation to the tree and the conductor to which the hazard warning notice relates; and
 - (c) sufficient information to fairly inform the tree owner of the location and identity of the tree; and
 - (d) a statement that, if the tree encroaches the growth limit zone, a cut or trim notice may be given to the tree owner, unless [regulation 8(4)](#DLM233450) applies; and
 - (e) a statement that the tree owner may give a no-interest tree notice to the works owner under [regulation 15](#DLM233459); and
@@ -150,6 +189,12 @@ The purpose of these regulations is to protect the security of the supply of ele
 - (h) a list of the offences specified in [regulation 26(1)](#DLM233474) that may be committed by a tree owner and the penalties that may be imposed for committing any of those offences; and
 - (i) a summary of the tree owner's liabilities specified in [regulation 28](#DLM233476); and
 - (j) a list of the names, addresses, and other contact details of all arbitrators appointed under [regulation 29](#DLM233479).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7(3)(b): amended, on 17 October 2024, by [regulation 8](../2024/191-electricity-hazards-from-trees-amendment-regulations-2024.md#LMS987161) of the Electricity (Hazards from Trees) Amendment Regulations 2024 (SL 2024/191).
+
+</details>
 
 ### Trees encroaching growth limit zones
 
@@ -186,7 +231,7 @@ The purpose of these regulations is to protect the security of the supply of ele
 
 (3) A cut or trim notice must contain—
 
-- (a) an explanation of the notice zone and growth limit zone in relation to the conductor and the tree to which the cut or trim notice relates; and
+- (a) an explanation of the notice zone, cut-back zone, and growth limit zone in relation to the conductor and the tree to which the cut or trim notice relates; and
 - (b) sufficient information to fairly inform the tree owner of the location and identity of the tree; and
 - (c) the time limits within which the tree owner must cause the tree to be cut or trimmed as determined by [regulation 10(1)](#DLM233452) or, if the works owner wishes to exercise the power conferred by [regulation 11(3)](#DLM233453), a statement of the intention of the works owner to cut or trim the tree; and
 - (d) an explanation of the works owner's obligations; and
@@ -198,11 +243,17 @@ The purpose of these regulations is to protect the security of the supply of ele
 - (j) a list of the offences specified in [regulation 26(1)](#DLM233474) that may be committed by a tree owner and the penalties that may be imposed for committing any of those offences; and
 - (k) a summary of the tree owner's liabilities specified in [regulation 28](#DLM233476).
 
+<details><summary>Amendment history</summary>
+
+- Regulation 9(3)(a): amended, on 17 October 2024, by [regulation 9](../2024/191-electricity-hazards-from-trees-amendment-regulations-2024.md#LMS987162) of the Electricity (Hazards from Trees) Amendment Regulations 2024 (SL 2024/191).
+
+</details>
+
 <a id="DLM233452"></a>
 
 #### 10 Cutting of trees encroaching growth limit zone
 
-(1) A tree owner who is given a cut or trim notice must cause the tree to which the notice relates to be cut or trimmed so that it does not encroach the notice zone for the conductor to which the notice relates.
+(1) A tree owner who is given a cut or trim notice must cause the tree to which the notice relates to be cut or trimmed so that it does not encroach the cut-back zone for the conductor to which the notice relates.
 
 (2) A tree owner must cause the tree to which the notice relates to be cut or trimmed within the following time limits:
 
@@ -215,6 +266,12 @@ The purpose of these regulations is to protect the security of the supply of ele
 (3) A tree owner who is given a cut or trim notice by a works owner must, at least 3 working days before the tree is cut or trimmed, advise the works owner of the time and location of the cutting or trimming of the tree.
 
 (4) This regulation is subject to [regulation 11(3)](#DLM233453).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10(1): amended, on 17 October 2024, by [regulation 10](../2024/191-electricity-hazards-from-trees-amendment-regulations-2024.md#LMS987163) of the Electricity (Hazards from Trees) Amendment Regulations 2024 (SL 2024/191).
+
+</details>
 
 <a id="DLM233453"></a>
 
@@ -230,7 +287,7 @@ The purpose of these regulations is to protect the security of the supply of ele
 
 (2) The works owner must meet the reasonable costs of the cutting or trimming referred to in the cut or trim notice (whether undertaken by the tree owner or the works owner under subclause (3)), unless the tree owner has refused consent to the entry of the works owner on to the tree owner's property to exercise powers conferred by subclause (3).
 
-(3) The works owner may cut or trim the tree to the extent necessary to ensure that it does not encroach the notice zone, at the works owner's expense, if—
+(3) The works owner may cut or trim the tree to the extent necessary to ensure that it does not encroach the cut-back zone, at the works owner's expense, if—
 
 - (a) the works owner has indicated an intention to cut or trim the tree in the cut or trim notice; and
 - (b) the time allowed for the tree owner to apply for a dispensation or arbitration has expired; and
@@ -244,6 +301,12 @@ The purpose of these regulations is to protect the security of the supply of ele
 - (b) ensure that any resulting debris that falls on any adjoining land is tidied or dealt with in such a way that it does not affect the use or enjoyment of the land by its owner or occupier.
 
 (5) Subclause (4) does not apply if an arbitrator, in proceedings relating to that tree, determines otherwise.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11(3): amended, on 17 October 2024, by [regulation 11](../2024/191-electricity-hazards-from-trees-amendment-regulations-2024.md#LMS987164) of the Electricity (Hazards from Trees) Amendment Regulations 2024 (SL 2024/191).
+
+</details>
 
 ### Debris, underground works, etc
 
@@ -281,7 +344,7 @@ In order to permit the safe repair or operation of an underground conductor, a w
   - (iii) the giving of a notice under [regulation 9](#DLM233451) specifying a time for cutting or trimming a tree that has not expired; but
 - (b) does not override any Act.
 
-(3) For the purposes of subclause (1), a works owner may cut or trim the tree to the extent necessary to remove the danger but, if the works owner wishes to cut or trim the tree so that it no longer encroaches the notice zone, the works owner must obtain the consent of the tree owner.
+(3) For the purposes of subclause (1), a works owner may cut or trim the tree to the extent necessary to remove the danger but, if the works owner wishes to cut or trim the tree so that it no longer encroaches the cut-back zone, the works owner must obtain the consent of the tree owner.
 
 (4) The works owner is responsible for the removal of debris produced as a result of the cutting or trimming of the tree.
 
@@ -301,6 +364,12 @@ In order to permit the safe repair or operation of an underground conductor, a w
 (7) A works owner may recover any amount payable under subclause (5) as a debt due to the works owner.
 
 (8) Subclauses (5) to (7) do not apply to a tree owner if the tree is on land administered by any person under the [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md#DLM103609), or any of the Acts set out in [Schedule 1](../../../act/public/1987/65-conservation-act-1987.md#DLM107200) of that Act that regulate the use of land.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14(3): amended, on 17 October 2024, by [regulation 12](../2024/191-electricity-hazards-from-trees-amendment-regulations-2024.md#LMS987165) of the Electricity (Hazards from Trees) Amendment Regulations 2024 (SL 2024/191).
+
+</details>
 
 ### No-interest tree notices
 
@@ -361,13 +430,13 @@ the owner or occupier who gave the notice is not liable for the costs of remedyi
 
 (2) An owner or occupier who gives a no-interest tree notice to a works owner may rescind the notice at any time by informing the works owner in writing that the notice is rescinded.
 
-(3) If an owner or occupier who gives a no-interest tree notice to a works owner is a local authority and the tree that is the subject of the notice is subject to clearance or pruning restrictions under a district plan (as defined in [section 2(1)](../../../act/public/1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991), that notice is of no effect.
+(3) If an owner or occupier who gives a no-interest tree notice to a works owner is a local authority and the tree that is the subject of the notice is a protected tree, that notice is of no effect.
 
 (4) If a no-interest tree notice has been rescinded or is of no effect, these regulations apply as if that notice had not been given.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 17(3): amended, on 23 December 2023, by [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Regulation 17(3): amended, on 17 October 2024, by [regulation 13](../2024/191-electricity-hazards-from-trees-amendment-regulations-2024.md#LMS987166) of the Electricity (Hazards from Trees) Amendment Regulations 2024 (SL 2024/191).
 
 </details>
 
@@ -392,11 +461,11 @@ the owner or occupier who gave the notice is not liable for the costs of remedyi
 
 #### 19 Application for dispensation
 
-(1) Subject to subclause (3), a tree owner to whom a works owner gives a hazard warning notice or a cut or trim notice in respect of a tree may apply to the works owner for a dispensation from the cutting or trimming of that tree so that it does not encroach the notice zone.
+(1) Subject to subclause (3), a tree owner to whom a works owner gives a hazard warning notice or a cut or trim notice in respect of a tree may apply to the works owner for a dispensation from the cutting or trimming of that tree so that it does not encroach the cut-back zone.
 
 (2) If a dispensation is granted,—
 
-- (a) the tree owner is not required to cut or trim the tree so that it does not encroach the notice zone and the works owner may not exercise the power conferred by [regulation 11(2)](#DLM233453); but
+- (a) the tree owner is not required to cut or trim the tree so that it does not encroach the cut-back zone and the works owner may not exercise the power conferred by [regulation 11(3)](#DLM233453); but
 - (b) the tree owner must ensure that the tree to which the dispensation relates does not encroach into the growth limit zone beyond the dispensation zone.
 
 (3) An application for a dispensation,—
@@ -405,6 +474,14 @@ the owner or occupier who gave the notice is not liable for the costs of remedyi
 - (b) if the tree owner is given a cut or trim notice, must be made no later than 5 working days after the date on which the tree owner received that notice.
 
 (4) An application for a dispensation must be in writing and be given in the manner required by [regulation 24](#DLM233471).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 19(1): amended, on 17 October 2024, by [regulation 14(1)](../2024/191-electricity-hazards-from-trees-amendment-regulations-2024.md#LMS987167) of the Electricity (Hazards from Trees) Amendment Regulations 2024 (SL 2024/191).
+- Regulation 19(2)(a): amended, on 17 October 2024, by [regulation 14(1)](../2024/191-electricity-hazards-from-trees-amendment-regulations-2024.md#LMS987167) of the Electricity (Hazards from Trees) Amendment Regulations 2024 (SL 2024/191).
+- Regulation 19(2)(a): amended, on 17 October 2024, by [regulation 14(2)](../2024/191-electricity-hazards-from-trees-amendment-regulations-2024.md#LMS987167) of the Electricity (Hazards from Trees) Amendment Regulations 2024 (SL 2024/191).
+
+</details>
 
 <a id="DLM233465"></a>
 
@@ -808,7 +885,13 @@ These regulations do not affect any other claims that a works owner may have aga
 - (a) means—
   - (i) any agreement made before the commencement of these regulations; and
   - (ii) any agreement made after the commencement of these regulations that is in writing and specifies the area that is the subject of the agreement; but
-- (b) does not include any provision in an agreement that is inconsistent with the requirements of the [Schedule](#DLM233499) (which relates to growth limit zones).
+- (b) does not include any provision in an agreement that is inconsistent with the requirements of [Schedule 2](#DLM233499) (which relates to growth limit zones).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 41(3)(b): amended, on 17 October 2024, by [regulation 15](../2024/191-electricity-hazards-from-trees-amendment-regulations-2024.md#LMS987168) of the Electricity (Hazards from Trees) Amendment Regulations 2024 (SL 2024/191).
+
+</details>
 
 <a id="DLM233498"></a>
 
@@ -816,52 +899,268 @@ These regulations do not affect any other claims that a works owner may have aga
 
 The Trees (Electric Lines) Regulations 1986 (SR 1986/315) are revoked.
 
+<a id="LMS1000308"></a>
+
+## Schedule 1 Transitional, savings, and related provisions
+
+[r 4A](#LMS1000265)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: inserted, on 17 October 2024, by [regulation 16](../2024/191-electricity-hazards-from-trees-amendment-regulations-2024.md#LMS987169) of the Electricity (Hazards from Trees) Amendment Regulations 2024 (SL 2024/191).
+
+</details>
+
+<a id="LMS1000307"></a>
+
+## Part 1 Provisions relating to Electricity (Hazards from Trees) Amendment Regulations 2024
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1: inserted, on 17 October 2024, by [regulation 16](../2024/191-electricity-hazards-from-trees-amendment-regulations-2024.md#LMS987169) of the Electricity (Hazards from Trees) Amendment Regulations 2024 (SL 2024/191).
+
+</details>
+
+<a id="LMS1000299"></a>
+
+#### 1 Definitions
+
+In this Part,—
+
+**amended** means amended by the amendment regulations
+
+**amended growth limit zone** means the growth limit zone as amended
+
+**amendment regulations** means the [Electricity (Hazards from Trees) Amendment Regulations 2024](../2024/191-electricity-hazards-from-trees-amendment-regulations-2024.md#LMS987142)
+
+**former growth limit zone** means the growth limit zone as in force at the close of 16 October 2024
+
+**former notice zone** means the notice zone as in force at the close of 16 October 2024.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 1: inserted, on 17 October 2024, by [regulation 16](../2024/191-electricity-hazards-from-trees-amendment-regulations-2024.md#LMS987169) of the Electricity (Hazards from Trees) Amendment Regulations 2024 (SL 2024/191).
+
+</details>
+
+<a id="LMS1000300"></a>
+
+#### 2 Requirement to notify consumers
+
+(1) During the period starting on 17 October 2024 and ending at the close of 31 January 2025, every works owner must perform their obligations under [regulation 5(1)](#DLM233445).
+
+(2) This clause applies regardless of when the works owner last performed the obligations in [regulation 5(1)](#DLM233445).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 2: inserted, on 17 October 2024, by [regulation 16](../2024/191-electricity-hazards-from-trees-amendment-regulations-2024.md#LMS987169) of the Electricity (Hazards from Trees) Amendment Regulations 2024 (SL 2024/191).
+
+</details>
+
+<a id="LMS1000301"></a>
+
+#### 3 Transition period for amended growth limit zone
+
+(1) This clause applies until the close of 16 October 2026.
+
+(2) This clause applies in relation to a tree that—
+
+- (a) encroaches the amended growth limit zone; but
+- (b) does not encroach the former growth limit zone.
+
+(3) Despite [regulation 8(2)](#DLM233450), a works owner is not required to give a cut or trim notice in relation to the tree.
+
+(4) However, a works owner may give a cut or trim notice in relation to the tree.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 3: inserted, on 17 October 2024, by [regulation 16](../2024/191-electricity-hazards-from-trees-amendment-regulations-2024.md#LMS987169) of the Electricity (Hazards from Trees) Amendment Regulations 2024 (SL 2024/191).
+
+</details>
+
+<a id="LMS1000302"></a>
+
+#### 4 Transition period for conductors on land administered under Conservation Act 1987 or Acts listed in Schedule 1 of that Act
+
+(1) This clause applies until the close of 16 October 2026.
+
+(2) The references to the growth limit zone in [regulation 8(4)(c)](#DLM233450) must be treated as being references to the former growth limit zone.
+
+(3) However, a works owner may under [regulation 8(4)(c)](#DLM233450) cause a tree to be cut or trimmed to ensure that the tree ceases to encroach the amended growth limit zone.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 4: inserted, on 17 October 2024, by [regulation 16](../2024/191-electricity-hazards-from-trees-amendment-regulations-2024.md#LMS987169) of the Electricity (Hazards from Trees) Amendment Regulations 2024 (SL 2024/191).
+
+</details>
+
+<a id="LMS1000303"></a>
+
+#### 5 Existing cut or trim notices
+
+(1) This clause applies to any cut or trim notice given before 17 October 2024.
+
+(2) A tree owner complies with [regulation 10(1)](#DLM233452) if they cause the tree to which the notice relates to be cut or trimmed so that it does not encroach the former notice zone.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 5: inserted, on 17 October 2024, by [regulation 16](../2024/191-electricity-hazards-from-trees-amendment-regulations-2024.md#LMS987169) of the Electricity (Hazards from Trees) Amendment Regulations 2024 (SL 2024/191).
+
+</details>
+
+<a id="LMS1000304"></a>
+
+#### 6 Existing dispensations
+
+If a dispensation is granted in relation to a tree before 17 October 2024, the dispensation continues in force as if the amendment regulations had not been made.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 6: inserted, on 17 October 2024, by [regulation 16](../2024/191-electricity-hazards-from-trees-amendment-regulations-2024.md#LMS987169) of the Electricity (Hazards from Trees) Amendment Regulations 2024 (SL 2024/191).
+
+</details>
+
+<a id="LMS1000305"></a>
+
+#### 7 Existing applications for dispensations
+
+If an application for a dispensation is made, but not granted, before 17 October 2024,—
+
+- (a) the works owner must consider the application as if the amendment regulations had not been made; and
+- (b) the dispensation, if granted, continues in force as if the amendment regulations had not been made.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 7: inserted, on 17 October 2024, by [regulation 16](../2024/191-electricity-hazards-from-trees-amendment-regulations-2024.md#LMS987169) of the Electricity (Hazards from Trees) Amendment Regulations 2024 (SL 2024/191).
+
+</details>
+
+<a id="LMS1000306"></a>
+
+#### 8 Transition period for existing specified agreements
+
+(1) This clause applies until the close of 16 October 2026.
+
+(2) For specified agreements entered into before 17 October 2024, the reference to the requirements of [Schedule 2](#DLM233499) in amended [regulation 41(3)(b)](#DLM233496) must be treated as referring to the requirements of the Schedule as in force at the close of 16 October 2024.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 8: inserted, on 17 October 2024, by [regulation 16](../2024/191-electricity-hazards-from-trees-amendment-regulations-2024.md#LMS987169) of the Electricity (Hazards from Trees) Amendment Regulations 2024 (SL 2024/191).
+
+</details>
+
 <a id="DLM233499"></a>
 
-## Schedule Growth limit zones
+## Schedule 2 Growth limit zones
 
-[r 4(1)](#DLM233411)
+[r 4](#DLM233411)
 
-<a id="DLM2303101"></a>
+<details><summary>Amendment history</summary>
 
-##### Table 1
+- Schedule 2: replaced, on 17 October 2024, by [regulation 17](../2024/191-electricity-hazards-from-trees-amendment-regulations-2024.md#LMS987170) of the Electricity (Hazards from Trees) Amendment Regulations 2024 (SL 2024/191).
 
-<a id="DLM2303102"></a>
+</details>
 
-##### Distances for spans less than and equal to 150 metres in length
+<a id="LMS1000316"></a>
 
-|  |  |
+#### 1 Low voltage or insulated conductors with spans of less than or equal to 150 metres
+
+(1) This clause applies to a conductor with a span of less than or equal to 150 metres in length that meets 1 or more of the following:
+
+- (a) it has voltage of less than or equal to 11 kilovolts:
+- (b) it is an aerial bundled conductor or a conductor insulated by other means.
+
+(2) **Growth limit zone**, in relation to the space surrounding the conductor, means the space that extends no more than the specified distance from the conductor in any direction from any point on the conductor.
+
+(3) The **specified distance** is the distance specified for the conductor in the following table:
+
+| **Voltage of conductor other than aerial bundled conductor or conductor insulated by other means** | **Specified distance (metres)** |
 | --- | --- |
-| **Voltage of conductors other than aerial bundled conductors or conductors insulated by other means** | **Distance in any direction from any point on conductor**<br>**(metres)** |
-| 66 kV or greater | 4 |
-| 50 kV to 66 kV | 3 |
+| 11 kV | 1.6 |
+| 400/230 V | 0.5 |
+
+| **Voltage of aerial bundled conductor or conductor insulated by other means** | **Specified distance (metres)** |
+| --- | --- |
+| Any voltage if the conductor is an aerial bundled conductor or is otherwise insulated | 0.5 |
+
+|  |
+| --- |
+| **Key** |
+| kV = kilovolts |
+| V = volts |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 1: inserted, on 17 October 2024, by [regulation 17](../2024/191-electricity-hazards-from-trees-amendment-regulations-2024.md#LMS987170) of the Electricity (Hazards from Trees) Amendment Regulations 2024 (SL 2024/191).
+
+</details>
+
+<a id="LMS1000321"></a>
+
+#### 2 High voltage, uninsulated conductors with spans of less than or equal to 150 metres
+
+(1) This clause applies to a conductor with a span of less than or equal to 150 metres in length other than a conductor to which clause 1 applies.
+
+(2) **Growth limit zone**, in relation to the space surrounding the conductor, means—
+
+- (a) the space that extends no more than the specified distance from the conductor in any direction on or below a horizontal plane drawn from any point on the conductor; and
+- (b) either—
+  - (i) the space above the space described in paragraph (a), regardless of the vertical distance above the conductor; or
+  - (ii) in the case of a protected tree, the space that extends no more than the specified distance from the conductor in any direction above a horizontal plane drawn from any point on the conductor.
+
+(3) The **specified distance** is the distance specified for the conductor in the following table:
+
+| **Voltage of conductor** | **Specified distance (metres)** |
+| --- | --- |
+| 66 kV or greater | 4.0 |
+| 50 kV to 66 kV | 3.0 |
 | 33 kV | 2.5 |
-| 11 kV | l.6 |
-| 400/230 v | 0.5 |
-| **Voltage of aerial bundled conductors or conductors insulated by other means** | **Distance in any direction from any point on conductor** <br>**(metres)** |
-| Any voltage where the conductor is an aerial bundled conductor or is otherwise insulated | 0.5 |
-| Key: |  |
-| kV = kilovolts |  |
-| v = volts |  |
 
-<a id="DLM2303103"></a>
+|  |
+| --- |
+| **Key** |
+| kV = kilovolts |
 
-##### Table 2
+<details><summary>Amendment history</summary>
 
-<a id="DLM2303104"></a>
+- Schedule 2 clause 2: inserted, on 17 October 2024, by [regulation 17](../2024/191-electricity-hazards-from-trees-amendment-regulations-2024.md#LMS987170) of the Electricity (Hazards from Trees) Amendment Regulations 2024 (SL 2024/191).
 
-##### Distances for spans more than 150 metres in length
+</details>
 
-|  |  |  |
+<a id="LMS1000326"></a>
+
+#### 3 Conductors with spans of more than 150 metres
+
+(1) This clause applies to a conductor with a span of more than 150 metres in length.
+
+(2) **Growth limit zone**, in relation to the space surrounding the conductor, means—
+
+- (a) the space that extends vertically no more than the specified distance below a horizontal plane drawn from any point on the conductor; and
+- (b) the space that extends horizontally no more than the specified distance from a vertical plane drawn from any point on the conductor; and
+- (c) either—
+  - (i) the space above the space described in paragraphs (a) and (b), regardless of the vertical distance above the conductor; or
+  - (ii) in the case of a protected tree, the space that extends vertically no more than the specified distance above a horizontal plane drawn from any point on the conductor.
+
+(3) The **specified distance** is the distance specified for the conductor in the following table:
+
+| **Length of span (metres)** | **Specified vertical distance from a horizontal plane drawn from any point on the conductor (metres)** | **Specified horizontal distance from a vertical plane drawn from any point on the conductor (metres)** |
 | --- | --- | --- |
-| **Length of span**<br>**(metres)** | **Vertical distance from a horizontal plane drawn from any point on conductor**<br>**(metres)** | **Horizontal distance from a vertical plane drawn from any point on conductor**<br>**(metres)** |
-| 150 to 300 | 4 | D1 = 4<br>D2 = 8 |
-| 301 to 500 | 4 | D1 = 7.5<br>D2 = 15 |
-| 501 to 700 | 4 | D1 = 15<br>D2 = 30 |
-| Greater than or equal to 701 | 4 | D1 = 25<br>D2 = 50 |
-| Key: |  |  |
-| D1 = distance for the 15% of each span at either end of the span |  |  |
-| D2 = distance for the centre 70% of each span |  |  |
+| 150 to 300 | 4.0 | D1 = 4.0 <br>D2 = 8.0 |
+| 301 to 500 | 4.0 | D1 = 7.5 <br>D2 = 15.0 |
+| 501 to 700 | 4.0 | D1 = 15.0<br>D2 = 30.0 |
+| Greater than or equal to 701 | 4.0 | D1 = 25.0<br>D2 = 50.0 |
+
+|  |
+| --- |
+| **Key** |
+| D1 = distance for the 15% of each span at either end of the span |
+| D2 = distance for the centre 70% of each span |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 3: inserted, on 17 October 2024, by [regulation 17](../2024/191-electricity-hazards-from-trees-amendment-regulations-2024.md#LMS987170) of the Electricity (Hazards from Trees) Amendment Regulations 2024 (SL 2024/191).
+
+</details>
 
 Diane Morcom,<br>Clerk of the Executive Council.
 
@@ -887,7 +1186,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
+[Electricity (Hazards from Trees) Amendment Regulations 2024](../2024/191-electricity-hazards-from-trees-amendment-regulations-2024.md#LMS987142) (SL 2024/191)
 
 Public Service Act 2020 (2020 No 40): [section 135](../../../act/public/2020/40-public-service-act-2020.md#LMS176959)
 
