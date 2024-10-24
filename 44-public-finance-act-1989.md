@@ -9,9 +9,9 @@ assent: "1989-07-26"
 
 # Public Finance Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2024-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2024-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2024
+**Version as at:** 24 October 2024
 
 **Assent:** 26 July 1989
 
@@ -6614,38 +6614,38 @@ This Part is repealed 4 years after the commencement date.
 | New Zealand Government Property Corporation |  |  |  |  |  |  |  |  | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) |
 | New Zealand Lottery Grants Board |  |  |  |  |  |  |  |  |  |
 | Ngai Tahu Ancillary Claims Trust |  |  |  |  |  |  |  |  |  |
-| Pacific Co-operation Foundation |  | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) |  | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) |  |  |  |  |  |
 | Pacific Island Business Development Trust |  |  |  | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) |  |  |  |  |  |
 | Reserves Boards as defined in [section 2](../1977/66-reserves-act-1977.md#DLM444310) of the Reserves Act 1977 |  |  |  |  | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) |  |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4: amended, on 19 March 2022, by [section 119(2)](../2022/7-ngati-rangitihi-claims-settlement-act-2022.md#LMS466484) of the Ngāti Rangitihi Claims Settlement Act 2022 (2022 No 7).
 - Schedule 4: amended, on 24 October 2019, by [section 117(1)](../2019/56-statutes-amendment-act-2019.md#LMS59064) of the Statutes Amendment Act 2019 (2019 No 56).
-- Schedule 4: amended, on 24 October 2019, by [section 117(2)](../2019/56-statutes-amendment-act-2019.md#LMS59064) of the Statutes Amendment Act 2019 (2019 No 56).
-- Schedule 4: amended, on 24 October 2019, by [section 117(3)](../2019/56-statutes-amendment-act-2019.md#LMS59064) of the Statutes Amendment Act 2019 (2019 No 56).
-- Schedule 4: amended, on 24 October 2019, by [section 117(4)](../2019/56-statutes-amendment-act-2019.md#LMS59064) of the Statutes Amendment Act 2019 (2019 No 56).
-- Schedule 4: amended, on 28 September 2018, by [clause 3](../../../secondary-legislation/pco-drafted/2018/171-public-finance-leadership-development-centre-trust-order-2018.md#LMS87022) of the Public Finance (Leadership Development Centre Trust) Order 2018 (LI 2018/171).
-- Schedule 4: amended, on 30 June 2017, by [clause 3](../../../secondary-legislation/pco-drafted/2017/129-public-finance-national-pacific-radio-trust-order-2017.md#DLM7298056) of the Public Finance (National Pacific Radio Trust) Order 2017 (LI 2017/129).
-- Schedule 4: amended, on 3 June 2017, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
-- Schedule 4: amended, on 23 July 2015, by [clause 3](../../../secondary-legislation/pco-drafted/2015/147-public-finance-road-safety-trust-order-2015.md#DLM6503606) of the Public Finance (Road Safety Trust) Order 2015 (LI 2015/147).
 - Schedule 4: amended, on 1 July 2014, by [section 103](../2013/50-public-finance-amendment-act-2013.md#DLM5328664) of the Public Finance Amendment Act 2013 (2013 No 50).
-- Schedule 4: amended, on 28 November 2013, by [section 41(1)](../2013/98-game-animal-council-act-2013.md#DLM4105502) of the Game Animal Council Act 2013 (2013 No 98).
-- Schedule 4: amended, on 18 July 2013, by [section 55](../2013/50-public-finance-amendment-act-2013.md#DLM5326331) of the Public Finance Amendment Act 2013 (2013 No 50).
-- Schedule 4: amended, on 27 September 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/222-public-finance-the-network-for-learning-limited-order-2012.md#DLM4674103) of the Public Finance (The Network for Learning Limited) Order 2012 (SR 2012/222).
-- Schedule 4: amended, on 31 August 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/250-public-finance-tamaki-redevelopment-company-limited-order-2012.md#DLM4679005) of the Public Finance (Tāmaki Redevelopment Company Limited) Order 2012 (SR 2012/250).
-- Schedule 4: amended, on 18 April 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/70-public-finance-southern-response-earthquake-services-limited-order-2012.md#DLM4414006) of the Public Finance (Southern Response Earthquake Services Limited) Order 2012 (SR 2012/70).
-- Schedule 4: amended, on 29 February 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/15-public-finance-crown-asset-management-limited-order-2012.md#DLM4294104) of the Public Finance (Crown Asset Management Limited) Order 2012 (SR 2012/15).
-- Schedule 4: amended, on 1 July 2011, by [clause 3](../../../secondary-legislation/pco-drafted/2011/230-public-finance-dispute-resolution-services-limited-order-2011.md#DLM3823404) of the Public Finance (Dispute Resolution Services Limited) Order 2011 (SR 2011/230).
-- Schedule 4: amended, on 1 November 2010, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/13-local-government-tamaki-makaurau-reorganisation-act-2009.md) of the Local Government (Tamaki Makaurau Reorganisation) Act 2009 (2009 No 13).
-- Schedule 4: amended, on 30 July 2010, by [clause 3](../../../secondary-legislation/pco-drafted/2010/212-public-finance-health-benefits-limited-order-2010.md#DLM3109702) of the Public Finance (Health Benefits Limited) Order 2010 (SR 2010/212).
-- Schedule 4: amended, on 1 July 2010, by [clause 3](../../../secondary-legislation/pco-drafted/2010/133-public-finance-learning-state-limited-order-2010.md#DLM2967302) of the Public Finance (Learning State Limited) Order 2010 (SR 2010/133).
-- Schedule 4: amended, on 14 January 2010, by [clause 3](../../../secondary-legislation/pco-drafted/2009/400-public-finance-crown-fibre-holdings-limited-order-2009.md#DLM2615817) of the Public Finance (Crown Fibre Holdings Limited) Order 2009 (SR 2009/400).
-- Schedule 4: amended, on 24 December 2009, by [clause 3](../../../secondary-legislation/pco-drafted/2009/355-public-finance-new-zealand-fast-forward-limited-order-2009.md#DLM2539550) of the Public Finance (New Zealand Fast Forward Limited) Order 2009 (SR 2009/355).
-- Schedule 4: amended, on 1 July 2009, by [section 30(1)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
-- Schedule 4: amended, on 1 July 2008, by [clause 3](../../../secondary-legislation/pco-drafted/2008/167-public-finance-national-pacific-radio-trust-order-2008.md#DLM1374406) of the Public Finance (National Pacific Radio Trust) Order 2008 (SR 2008/167).
-- Schedule 4: amended, on 1 November 2007, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/25-sentencing-council-act-2007.md) of the Sentencing Council Act 2007 (2007 No 25).
-- Schedule 4: amended, on 11 May 2006, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/96-public-finance-research-and-education-advanced-network-new-zealand-limited.md) of the Public Finance (Research and Education Advanced Network New Zealand Limited) Order 2006 (SR 2006/96).
+- Schedule 4 Asia New Zealand Foundation: amended, on 24 October 2019, by [section 117(2)](../2019/56-statutes-amendment-act-2019.md#LMS59064) of the Statutes Amendment Act 2019 (2019 No 56).
+- Schedule 4 Auckland Transition Agency: repealed, on 1 November 2010, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/13-local-government-tamaki-makaurau-reorganisation-act-2009.md) of the Local Government (Tamaki Makaurau Reorganisation) Act 2009 (2009 No 13).
+- Schedule 4 Crown Asset Management Limited: repealed, on 18 July 2013, by [section 55(1)(a)](../2013/50-public-finance-amendment-act-2013.md#DLM5326331) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Schedule 4 Crown Fibre Holdings Limited: repealed, on 18 July 2013, by [section 55(1)(b)](../2013/50-public-finance-amendment-act-2013.md#DLM5326331) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Schedule 4 Dispute Resolution Services Limited: repealed, on 18 July 2013, by [section 55(1)(c)](../2013/50-public-finance-amendment-act-2013.md#DLM5326331) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Schedule 4 Game Animal Council: inserted, on 28 November 2013, by [section 41(1)](../2013/98-game-animal-council-act-2013.md#DLM4105502) of the Game Animal Council Act 2013 (2013 No 98).
+- Schedule 4 Game Animal Council: amended, on 24 October 2019, by [section 117(3)](../2019/56-statutes-amendment-act-2019.md#LMS59064) of the Statutes Amendment Act 2019 (2019 No 56).
+- Schedule 4 Health Benefits Limited: repealed, on 18 July 2013, by [section 55(1)(d)](../2013/50-public-finance-amendment-act-2013.md#DLM5326331) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Schedule 4 Leadership Development Centre Trust: repealed, on 28 September 2018, by [clause 3](../../../secondary-legislation/pco-drafted/2018/171-public-finance-leadership-development-centre-trust-order-2018.md#LMS87022) of the Public Finance (Leadership Development Centre Trust) Order 2018 (LI 2018/171).
+- Schedule 4 Learning State Limited: repealed, on 18 July 2013, by [section 55(1)(e)](../2013/50-public-finance-amendment-act-2013.md#DLM5326331) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Schedule 4 the Māori Trustee: inserted, on 1 July 2009, by [section 30(1)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Schedule 4 National Pacific Radio Trust: inserted, on 1 July 2008, by [clause 3](../../../secondary-legislation/pco-drafted/2008/167-public-finance-national-pacific-radio-trust-order-2008.md#DLM1374406) of the Public Finance (National Pacific Radio Trust) Order 2008 (SR 2008/167).
+- Schedule 4 National Pacific Radio Trust: amended, on 30 June 2017, by [clause 3](../../../secondary-legislation/pco-drafted/2017/129-public-finance-national-pacific-radio-trust-order-2017.md#DLM7298056) of the Public Finance (National Pacific Radio Trust) Order 2017 (LI 2017/129).
+- Schedule 4 New Zealand Fast Forward Limited: repealed, on 24 December 2009, by [clause 3](../../../secondary-legislation/pco-drafted/2009/355-public-finance-new-zealand-fast-forward-limited-order-2009.md#DLM2539550) of the Public Finance (New Zealand Fast Forward Limited) Order 2009 (SR 2009/355).
+- Schedule 4 New Zealand Game Bird Habitat Trust Board: amended, on 18 July 2013, by [section 55(2)](../2013/50-public-finance-amendment-act-2013.md#DLM5326331) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Schedule 4 Pacific Co-operation Foundation: repealed, on 24 October 2024, by [clause 4](../../../secondary-legislation/pco-drafted/2024/195-public-finance-pacific-co-operation-foundation-order-2024.md#LMS989823) of the Public Finance (Pacific Co-operation Foundation) Order 2024 (SL 2024/195).
+- Schedule 4 Research and Education Advanced Network New Zealand Limited: repealed, on 18 July 2013, by [section 55(1)(g)](../2013/50-public-finance-amendment-act-2013.md#DLM5326331) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Schedule 4 Reserves Boards as defined in section 2 of the Reserves Act 1977: amended, on 18 July 2013, by [section 55(3)](../2013/50-public-finance-amendment-act-2013.md#DLM5326331) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Schedule 4 Road Safety Trust: repealed, on 23 July 2015, by [clause 3](../../../secondary-legislation/pco-drafted/2015/147-public-finance-road-safety-trust-order-2015.md#DLM6503606) of the Public Finance (Road Safety Trust) Order 2015 (LI 2015/147).
+- Schedule 4 Sentencing Council: repealed, on 3 June 2017, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
+- Schedule 4 Southern Response Earthquake Services Limited: repealed, on 18 July 2013, by [section 55(1)(h)](../2013/50-public-finance-amendment-act-2013.md#DLM5326331) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Schedule 4 Tāmaki Redevelopment Company Limited: repealed, on 18 July 2013, by [section 55(1)(i)](../2013/50-public-finance-amendment-act-2013.md#DLM5326331) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Schedule 4 Te Ariki trust: repealed, on 19 March 2022, by [section 119(2)](../2022/7-ngati-rangitihi-claims-settlement-act-2022.md#LMS466484) of the Ngāti Rangitihi Claims Settlement Act 2022 (2022 No 7).
+- Schedule 4 The Network for Learning Limited: repealed, on 18 July 2013, by [section 55(1)(f)](../2013/50-public-finance-amendment-act-2013.md#DLM5326331) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Schedule 4 Transferee companies under the New Zealand Railways Corporation Restructuring Act 1990 in which the Crown holds 50% or more of the issued ordinary shares: repealed, on 18 July 2013, by [section 55(1)(j)](../2013/50-public-finance-amendment-act-2013.md#DLM5326331) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
 
@@ -6682,20 +6682,20 @@ This Part is repealed 4 years after the commencement date.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4A: amended, on 27 July 2023, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2023/153-public-finance-schedule-4a-amendment-order-2023.md#LMS848962) of the Public Finance (Schedule 4A) Amendment Order 2023 (SL 2023/153).
-- Schedule 4A: amended, on 27 July 2023, by [clause 4(2)](../../../secondary-legislation/pco-drafted/2023/153-public-finance-schedule-4a-amendment-order-2023.md#LMS848962) of the Public Finance (Schedule 4A) Amendment Order 2023 (SL 2023/153).
-- Schedule 4A: amended, on 27 July 2023, by [clause 4(3)](../../../secondary-legislation/pco-drafted/2023/153-public-finance-schedule-4a-amendment-order-2023.md#LMS848962) of the Public Finance (Schedule 4A) Amendment Order 2023 (SL 2023/153).
-- Schedule 4A: amended, on 16 December 2022, by [clause 4](../../../secondary-legislation/pco-drafted/2022/333-public-finance-kiwi-group-capital-limited-order-2022.md#LMS791460) of the Public Finance (Kiwi Group Capital Limited) Order 2022 (SL 2022/333).
-- Schedule 4A: amended, on 5 August 2021, by [clause 3(1)](../../../secondary-legislation/pco-drafted/2021/177-public-finance-crown-regional-holdings-limited-order-2021.md#LMS511928) of the Public Finance (Crown Regional Holdings Limited) Order 2021 (LI 2021/177).
-- Schedule 4A: amended, on 5 August 2021, by [clause 3(2)](../../../secondary-legislation/pco-drafted/2021/177-public-finance-crown-regional-holdings-limited-order-2021.md#LMS511928) of the Public Finance (Crown Regional Holdings Limited) Order 2021 (LI 2021/177).
-- Schedule 4A: amended, on 18 December 2020, by [clause 3](../../../secondary-legislation/pco-drafted/2020/304-public-finance-ngapuhi-investment-fund-limited-order-2020.md#LMS433776) of the Public Finance (Ngāpuhi Investment Fund Limited) Order 2020 (LI 2020/304).
-- Schedule 4A: amended, on 31 May 2019, by [clause 3](../../../secondary-legislation/pco-drafted/2019/106-public-finance-new-zealand-green-investment-finance-limited-order-2019.md#LMS200644) of the Public Finance (New Zealand Green Investment Finance Limited) Order 2019 (LI 2019/106).
-- Schedule 4A: amended, on 28 September 2018, by [clause 3](../../../secondary-legislation/pco-drafted/2018/170-public-finance-crown-infrastructure-partners-limited-order-2018.md#LMS87008) of the Public Finance (Crown Infrastructure Partners Limited) Order 2018 (LI 2018/170).
-- Schedule 4A: amended, on 11 August 2017, by [clause 3](../../../secondary-legislation/pco-drafted/2017/183-public-finance-fairway-resolution-limited-order-2017.md#DLM7355606) of the Public Finance (Fairway Resolution Limited) Order 2017 (LI 2017/183).
-- Schedule 4A: amended, on 1 June 2017, by [clause 3](../../../secondary-legislation/pco-drafted/2017/109-public-finance-city-rail-link-limited-order-2017.md#DLM7241721) of the Public Finance (City Rail Link Limited) Order 2017 (LI 2017/109).
-- Schedule 4A: amended, on 9 December 2016, by [clause 3](../../../secondary-legislation/pco-drafted/2016/291-public-finance-predator-free-2050-limited-order-2016.md#DLM7042217) of the Public Finance (Predator Free 2050 Limited) Order 2016 (LI 2016/291).
-- Schedule 4A: amended, on 4 March 2016, by [clause 3](../../../secondary-legislation/pco-drafted/2016/37-public-finance-otakaro-limited-order-2016.md#DLM6739473) of the Public Finance (Ōtākaro Limited) Order 2016 (LI 2016/37).
-- Schedule 4A: amended, on 5 September 2014, by [clause 3](../../../secondary-legislation/pco-drafted/2014/290-public-finance-education-payroll-limited-order-2014.md#DLM6217003) of the Public Finance (Education Payroll Limited) Order 2014 (LI 2014/290).
+- Schedule 4A City Rail Link Limited: inserted, on 1 June 2017, by [clause 3](../../../secondary-legislation/pco-drafted/2017/109-public-finance-city-rail-link-limited-order-2017.md#DLM7241721) of the Public Finance (City Rail Link Limited) Order 2017 (LI 2017/109).
+- Schedule 4A Crown Asset Management Limited: repealed, on 27 July 2023, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2023/153-public-finance-schedule-4a-amendment-order-2023.md#LMS848962) of the Public Finance (Schedule 4A) Amendment Order 2023 (SL 2023/153).
+- Schedule 4A Crown Fibre Holdings Limited: repealed, on 28 September 2018, by [clause 3](../../../secondary-legislation/pco-drafted/2018/170-public-finance-crown-infrastructure-partners-limited-order-2018.md#LMS87008) of the Public Finance (Crown Infrastructure Partners Limited) Order 2018 (LI 2018/170).
+- Schedule 4A Crown Infrastructure Partners Limited: inserted, on 28 September 2018, by [clause 3](../../../secondary-legislation/pco-drafted/2018/170-public-finance-crown-infrastructure-partners-limited-order-2018.md#LMS87008) of the Public Finance (Crown Infrastructure Partners Limited) Order 2018 (LI 2018/170).
+- Schedule 4A Crown Regional Holdings Limited: inserted, on 5 August 2021, by [clause 3(2)](../../../secondary-legislation/pco-drafted/2021/177-public-finance-crown-regional-holdings-limited-order-2021.md#LMS511928) of the Public Finance (Crown Regional Holdings Limited) Order 2021 (LI 2021/177).
+- Schedule 4A Education Payroll Limited: inserted, on 5 September 2014, by [clause 3](../../../secondary-legislation/pco-drafted/2014/290-public-finance-education-payroll-limited-order-2014.md#DLM6217003) of the Public Finance (Education Payroll Limited) Order 2014 (LI 2014/290).
+- Schedule 4A Fairway Resolution Limited: repealed, on 11 August 2017, by [clause 3](../../../secondary-legislation/pco-drafted/2017/183-public-finance-fairway-resolution-limited-order-2017.md#DLM7355606) of the Public Finance (Fairway Resolution Limited) Order 2017 (LI 2017/183).
+- Schedule 4A Kiwi Group Capital Limited: inserted, on 16 December 2022, by [clause 4](../../../secondary-legislation/pco-drafted/2022/333-public-finance-kiwi-group-capital-limited-order-2022.md#LMS791460) of the Public Finance (Kiwi Group Capital Limited) Order 2022 (SL 2022/333).
+- Schedule 4A New Zealand Green Investment Finance Limited: inserted, on 31 May 2019, by [clause 3](../../../secondary-legislation/pco-drafted/2019/106-public-finance-new-zealand-green-investment-finance-limited-order-2019.md#LMS200644) of the Public Finance (New Zealand Green Investment Finance Limited) Order 2019 (LI 2019/106).
+- Schedule 4A Ngāpuhi Investment Fund Limited: inserted, on 18 December 2020, by [clause 3](../../../secondary-legislation/pco-drafted/2020/304-public-finance-ngapuhi-investment-fund-limited-order-2020.md#LMS433776) of the Public Finance (Ngāpuhi Investment Fund Limited) Order 2020 (LI 2020/304).
+- Schedule 4A Ōtākaro Limited: repealed, on 27 July 2023, by [clause 4(2)](../../../secondary-legislation/pco-drafted/2023/153-public-finance-schedule-4a-amendment-order-2023.md#LMS848962) of the Public Finance (Schedule 4A) Amendment Order 2023 (SL 2023/153).
+- Schedule 4A Predator Free 2050 Limited: inserted, on 9 December 2016, by [clause 3](../../../secondary-legislation/pco-drafted/2016/291-public-finance-predator-free-2050-limited-order-2016.md#DLM7042217) of the Public Finance (Predator Free 2050 Limited) Order 2016 (LI 2016/291).
+- Schedule 4A Provincial Growth Fund Limited: repealed, on 5 August 2021, by [clause 3(1)](../../../secondary-legislation/pco-drafted/2021/177-public-finance-crown-regional-holdings-limited-order-2021.md#LMS511928) of the Public Finance (Crown Regional Holdings Limited) Order 2021 (LI 2021/177).
+- Schedule 4A Rau Paenga Limited: inserted, on 27 July 2023, by [clause 4(3)](../../../secondary-legislation/pco-drafted/2023/153-public-finance-schedule-4a-amendment-order-2023.md#LMS848962) of the Public Finance (Schedule 4A) Amendment Order 2023 (SL 2023/153).
 
 </details>
 
@@ -6719,10 +6719,10 @@ Meridian Energy Limited
 
 <details><summary>Amendment history</summary>
 
-- Schedule 5: amended, on 13 October 2016, by [clause 3(1)](../../../secondary-legislation/pco-drafted/2016/204-public-finance-mercury-nz-limited-order-2016.md#DLM6925697) of the Public Finance (Mercury NZ Limited) Order 2016 (LI 2016/204).
-- Schedule 5: amended, on 13 October 2016, by [clause 3(2)](../../../secondary-legislation/pco-drafted/2016/204-public-finance-mercury-nz-limited-order-2016.md#DLM6925697) of the Public Finance (Mercury NZ Limited) Order 2016 (LI 2016/204).
-- Schedule 5: amended, on 7 March 2014, by [section 8(2)](../2012/44-state-owned-enterprises-amendment-act-2012.md#DLM4326325) of the State-Owned Enterprises Amendment Act 2012 (2012 No 44).
-- Schedule 5: amended, on 30 August 2013, by [section 8(3)](../2012/44-state-owned-enterprises-amendment-act-2012.md#DLM4326325) of the State-Owned Enterprises Amendment Act 2012 (2012 No 44).
+- Schedule 5 Genesis Energy Limited: inserted, on 7 March 2014, by [section 8(2)](../2012/44-state-owned-enterprises-amendment-act-2012.md#DLM4326325) of the State-Owned Enterprises Amendment Act 2012 (2012 No 44).
+- Schedule 5 Mercury NZ Limited: inserted, on 13 October 2016, by [clause 3(1)](../../../secondary-legislation/pco-drafted/2016/204-public-finance-mercury-nz-limited-order-2016.md#DLM6925697) of the Public Finance (Mercury NZ Limited) Order 2016 (LI 2016/204).
+- Schedule 5 Meridian Energy Limited: inserted, on 30 August 2013, by [section 8(3)](../2012/44-state-owned-enterprises-amendment-act-2012.md#DLM4326325) of the State-Owned Enterprises Amendment Act 2012 (2012 No 44).
+- Schedule 5 Mighty River Power Limited: repealed, on 13 October 2016, by [clause 3(2)](../../../secondary-legislation/pco-drafted/2016/204-public-finance-mercury-nz-limited-order-2016.md#DLM6925697) of the Public Finance (Mercury NZ Limited) Order 2016 (LI 2016/204).
 
 </details>
 
@@ -6873,6 +6873,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+[Public Finance (Pacific Co-operation Foundation) Order 2024](../../../secondary-legislation/pco-drafted/2024/195-public-finance-pacific-co-operation-foundation-order-2024.md#LMS989817) (SL 2024/195)
+
 [Public Finance (Fines Collection Costs—Budget Measures) Amendment Act 2024](../2024/20-public-finance-fines-collection-costsbudget-measures-amendment-act-2024.md#LMS964266) (2024 No 20)
 
 [Public Finance (Schedule 4A) Amendment Order 2023](../../../secondary-legislation/pco-drafted/2023/153-public-finance-schedule-4a-amendment-order-2023.md#LMS848956) (SL 2023/153)
@@ -6929,8 +6931,6 @@ Civil Defence Emergency Management Amendment Act 2016 (2016 No 88): [section 42]
 
 [Public Finance (Mercury NZ Limited) Order 2016](../../../secondary-legislation/pco-drafted/2016/204-public-finance-mercury-nz-limited-order-2016.md#DLM6925691) (LI 2016/204)
 
-[Public Finance (Ōtākaro Limited) Order 2016](../../../secondary-legislation/pco-drafted/2016/37-public-finance-otakaro-limited-order-2016.md#DLM6739480) (LI 2016/37)
-
 [Public Finance (Road Safety Trust) Order 2015](../../../secondary-legislation/pco-drafted/2015/147-public-finance-road-safety-trust-order-2015.md#DLM6503600) (LI 2015/147)
 
 [Public Finance (Education Payroll Limited) Order 2014](../../../secondary-legislation/pco-drafted/2014/290-public-finance-education-payroll-limited-order-2014.md#DLM6245010) (LI 2014/290)
@@ -6951,29 +6951,13 @@ Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](
 
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
 
-[Public Finance (Tāmaki Redevelopment Company Limited) Order 2012](../../../secondary-legislation/pco-drafted/2012/250-public-finance-tamaki-redevelopment-company-limited-order-2012.md#DLM4679012) (SR 2012/250)
-
-[Public Finance (The Network for Learning Limited) Order 2012](../../../secondary-legislation/pco-drafted/2012/222-public-finance-the-network-for-learning-limited-order-2012.md#DLM4674110) (SR 2012/222)
-
 [Public Finance (Mixed Ownership Model) Amendment Act 2012](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538207) (2012 No 45)
 
 State-Owned Enterprises Amendment Act 2012 (2012 No 44): [section 8(1)–(3)](../2012/44-state-owned-enterprises-amendment-act-2012.md#DLM4326325)
 
-[Public Finance (Southern Response Earthquake Services Limited) Order 2012](../../../secondary-legislation/pco-drafted/2012/70-public-finance-southern-response-earthquake-services-limited-order-2012.md#DLM4414000) (SR 2012/70)
-
-[Public Finance (Crown Asset Management Limited) Order 2012](../../../secondary-legislation/pco-drafted/2012/15-public-finance-crown-asset-management-limited-order-2012.md#DLM4294111) (SR 2012/15)
-
 [Public Finance Amendment Act 2012](../2012/17-public-finance-amendment-act-2012.md#DLM4014902) (2012 No 17)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
-
-[Public Finance (Dispute Resolution Services Limited) Order 2011](../../../secondary-legislation/pco-drafted/2011/230-public-finance-dispute-resolution-services-limited-order-2011.md#DLM3823411) (SR 2011/230)
-
-[Public Finance (Health Benefits Limited) Order 2010](../../../secondary-legislation/pco-drafted/2010/212-public-finance-health-benefits-limited-order-2010.md#DLM3109710) (SR 2010/212)
-
-[Public Finance (Learning State Limited) Order 2010](../../../secondary-legislation/pco-drafted/2010/133-public-finance-learning-state-limited-order-2010.md#DLM2967309) (SR 2010/133)
-
-[Public Finance (Crown Fibre Holdings Limited) Order 2009](../../../secondary-legislation/pco-drafted/2009/400-public-finance-crown-fibre-holdings-limited-order-2009.md#DLM2615811) (SR 2009/400)
 
 [Public Finance (New Zealand Fast Forward Limited) Order 2009](../../../secondary-legislation/pco-drafted/2009/355-public-finance-new-zealand-fast-forward-limited-order-2009.md#DLM2539544) (SR 2009/355)
 
@@ -6984,10 +6968,6 @@ Local Government (Tamaki Makaurau Reorganisation) Act 2009 (2009 No 13): [sectio
 Māori Trustee Amendment Act 2009 (2009 No 12): [section 30(1)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888)
 
 [Public Finance (National Pacific Radio Trust) Order 2008](../../../secondary-legislation/pco-drafted/2008/167-public-finance-national-pacific-radio-trust-order-2008.md#DLM1374400) (SR 2008/167)
-
-Sentencing Council Act 2007 (2007 No 25): [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/25-sentencing-council-act-2007.md)
-
-[Public Finance (Research and Education Advanced Network New Zealand Limited) Order 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/96-public-finance-research-and-education-advanced-network-new-zealand-limited.md) (SR 2006/96)
 
 [Public Finance Amendment Act 2004](../2004/113-public-finance-amendment-act-2004.md#DLM327268) (2004 No 113)
 
