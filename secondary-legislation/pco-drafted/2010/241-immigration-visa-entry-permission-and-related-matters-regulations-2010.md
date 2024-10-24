@@ -10,9 +10,9 @@ gazetted: "2010-08-12"
 
 # Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/241/en/2024-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/241/en/2024-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2024
+**Version as at:** 24 October 2024
 
 Anand Satyanand, Governor-General
 
@@ -1330,7 +1330,7 @@ To avoid doubt, a person may hold 2 or more ETAs of the same type, or 2 or more 
   - (xv) any booking references related to the intended travel (if applicable):
   - (xvi) declarations about their criminal conviction history and any removals, exclusions, or deportations from any country:
   - (xvii) a declaration about whether the purpose of the travel is to seek medical consultation or treatment:
-  - (xviii) a photograph of their head:
+  - (xviii) a photograph of their head that complies with the standards specified for that purpose by the Department:
   - (xix) if the request is made by the person’s agent (which may include a carrier or a carrier’s representative), the full name, date of birth (if applicable), passport or United Nations laissez-passer details (if applicable), industry identifiers (if applicable), and contact details of that agent:
   - (xx) a declaration that the information provided in relation to the request is true and correct to the best of the person’s or their agent’s knowledge; and
 - (c) be accompanied by the prescribed fee (if applicable); and
@@ -1344,6 +1344,7 @@ To avoid doubt, a person may hold 2 or more ETAs of the same type, or 2 or more 
 <details><summary>Amendment history</summary>
 
 - Regulation 23I: inserted, on 1 October 2019, by [regulation 5](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210041) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
+- Regulation 23I(1)(b)(xviii): replaced, on 24 October 2024, by [regulation 6](../2024/196-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#LMS983494) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 4) 2024 (SL 2024/196).
 
 </details>
 
@@ -2910,6 +2911,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 4) 2024](../2024/196-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#LMS982248) (SL 2024/196)
 
 [Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2024](../2024/182-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#LMS985347) (SL 2024/182)
 
