@@ -9,7 +9,7 @@ assent: "2024-10-24"
 
 # Resource Management (Freshwater and Other Matters) Amendment Act 2024
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md) · [Official version](https://www.legislation.govt.nz/act/public/2024/43/en/2024-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md) · [Official version](https://www.legislation.govt.nz/act/public/2024/43/en/2024-10-24B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 24 October 2024
 
@@ -219,9 +219,15 @@ Repeal [section 58D(3)(b)](../1991/69-resource-management-act-1991.md#DLM7235899
 
 #### 18 Section 58E amended (Approval of national planning standard)
 
-Replace [regulation 58E(1)](../1991/69-resource-management-act-1991.md#DLM7236200) with:
+Replace [section 58E(1)](../1991/69-resource-management-act-1991.md#DLM7236200) with:
 
 > (1) Before approving a national planning standard, the Minister must consider the report and recommendations made under section 58D(3)(d)(ii).
+
+<details><summary>Amendment history</summary>
+
+- Section 18: editorial change made by the PCO, on 25 November 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(i)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="LMS962915"></a>
 
