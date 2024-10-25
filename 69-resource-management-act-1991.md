@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Resource Management Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2024-10-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2024-10-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 October 2024
+**Version as at:** 25 October 2024
 
 **Assent:** 22 July 1991
 
@@ -444,6 +444,10 @@ and once so agreed and set or declared shall not be changed in accordance with [
 
 **national policy statement** means a statement issued under [section 52](#DLM233367)
 
+**National Policy Statement for Freshwater Management 2020** or **NPSFM 2020** means the National Policy Statement for Freshwater Management 2020 that was approved by the Governor-General under [section 52(2)](#DLM233367) on 3 August 2020 and that came into effect on 3 September 2020
+
+**National Policy Statement for Indigenous Biodiversity 2023** or **NPSIB 2023** means the National Policy Statement for Indigenous Biodiversity 2023 that was approved by the Governor-General under [section 52(2)](#DLM233367) on 31 May 2023 and that came into effect on 4 August 2023
+
 **National Policy Statement on Urban Development** or **NPS-UD** means the National Policy Statement on Urban Development 2020—
 
 - (a) that was approved by the Governor-General under [section 52(2)](#DLM233367) on 20 July 2020 and that came into effect on 20 August 2020; and
@@ -870,6 +874,8 @@ and **production** has a corresponding meaning
 - Section 2(1) **mouth**: amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 2(1) **national environmental standard**: inserted, on 10 August 2005, by [section 4(1)](../2005/87-resource-management-amendment-act-2005.md#DLM359908) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 2(1) **national planning standard**: inserted, on 19 April 2017, by [section 4(3)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669141) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 2(1) **National Policy Statement for Freshwater Management 2020** or **NPSFM 2020**: inserted, on 25 October 2024, by [section 4](../2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962895) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
+- Section 2(1) **National Policy Statement for Indigenous Biodiversity 2023** or **NPSIB 2023**: inserted, on 25 October 2024, by [section 4](../2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962895) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
 - Section 2(1) **National Policy Statement on Urban Development** or **NPS-UD**: inserted, on 21 December 2021, by [section 4](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566093) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
 - Section 2(1) **new residential zone**: inserted, on 21 December 2021, by [section 4](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566093) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
 - Section 2(1) **non-complying activity**: replaced, on 1 August 2003, by [section 3(8)](../2003/23-resource-management-amendment-act-2003.md#DLM195904) of the Resource Management Amendment Act 2003 (2003 No 23).
@@ -2519,7 +2525,7 @@ The Minister may not give a direction under [section 103](../2004/115-crown-enti
 - (b) if practicable, quantify the benefits and costs referred to in paragraph (a); and
 - (c) assess the risk of acting or not acting if there is uncertain or insufficient information about the subject matter of the provisions.
 
-(3) If the proposal (an **amending proposal**) will amend a standard, statement, national planning standard, regulation, plan, or change that is already proposed or that already exists (an **existing proposal**), the examination under subsection (1)(b) must relate to—
+(3) If the proposal (an **amending proposal**) will amend a regional policy statement, plan, or change that is already proposed or that already exists (an **existing proposal**), the examination under subsection (1)(b) must relate to—
 
 - (a) the provisions and objectives of the amending proposal; and
 - (b) the objectives of the existing proposal to the extent that those objectives—
@@ -2533,10 +2539,7 @@ The Minister may not give a direction under [section 103](../2004/115-crown-enti
 - (a) summarise all advice concerning the proposal received from iwi authorities under the relevant provisions of [Schedule 1](#DLM240686); and
 - (b) summarise the response to the advice, including any provisions of the proposal that are intended to give effect to the advice.
 
-(5) The person who must have particular regard to the evaluation report must make the report available for public inspection—
-
-- (a) as soon as practicable after the proposal is made (in the case of a standard, regulation, national policy statement, or New Zealand coastal policy statement); or
-- (b) at the same time as the proposal is notified.
+(5) The person who must have particular regard to the evaluation report must make the report available for public inspection at the same time as the proposal is notified.
 
 (6) In this section,—
 
@@ -2545,7 +2548,7 @@ The Minister may not give a direction under [section 103](../2004/115-crown-enti
 - (a) for a proposal that contains or states objectives, those objectives:
 - (b) for all other proposals, the purpose of the proposal
 
-**proposal** means a proposed standard, statement, national planning standard, regulation, plan, or change for which an evaluation report must be prepared under this Act
+**proposal** means a proposed regional policy statement, plan, or change for which an evaluation report must be prepared under this Act
 
 **provisions** means,—
 
@@ -2555,12 +2558,11 @@ The Minister may not give a direction under [section 103](../2004/115-crown-enti
 <details><summary>Amendment history</summary>
 
 - Section 32: replaced, on 3 December 2013, for all purposes, by [section 70](../2013/63-resource-management-amendment-act-2013.md#DLM5463585) of the Resource Management Amendment Act 2013 (2013 No 63).
-- Section 32(3): amended, on 19 April 2017, by [section 14(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669171) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 32(3): amended, on 25 October 2024, by [section 5(1)](../2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962897) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
 - Section 32(4): amended, on 19 April 2017, by [section 14(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669171) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 32(4A): inserted, on 19 April 2017, by [section 14(3)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669171) of the Resource Legislation Amendment Act 2017 (2017 No 15).
-- Section 32(5)(a): amended, on 24 October 2019, by [section 125](../2019/56-statutes-amendment-act-2019.md#LMS59078) of the Statutes Amendment Act 2019 (2019 No 56).
-- Section 32(5)(b): amended, on 19 April 2017, by [section 14(4)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669171) of the Resource Legislation Amendment Act 2017 (2017 No 15).
-- Section 32(6) **proposal**: amended, on 19 April 2017, by [section 14(5)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669171) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 32(5): replaced, on 25 October 2024, by [section 5(2)](../2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962897) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
+- Section 32(6) **proposal**: amended, on 25 October 2024, by [section 5(3)](../2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962897) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
 
 </details>
 
@@ -2574,19 +2576,18 @@ The Minister may not give a direction under [section 103](../2004/115-crown-enti
 - (b) must be undertaken in accordance with [section 32(1) to (4)](#DLM232582); and
 - (c) must, despite paragraph (b) and [section 32(1)(c)](#DLM232582), be undertaken at a level of detail that corresponds to the scale and significance of the changes; and
 - (d) must—
-  - (i) be published in an evaluation report that is made available for public inspection at the same time as the approved proposal (in the case of a national policy statement or a New Zealand coastal policy statement or a national planning standard), or the decision on the proposal, is notified; or
+  - (i) be published in an evaluation report that is made available for public inspection at the same time as the decision on the proposal is notified; or
   - (ii) be referred to in the decision-making record in sufficient detail to demonstrate that the further evaluation was undertaken in accordance with this section.
 
 (2) To avoid doubt, an evaluation report does not have to be prepared if a further evaluation is undertaken in accordance with subsection (1)(d)(ii).
 
-(3) In this section, **proposal** means a proposed statement, national planning standard, plan, or change for which a further evaluation must be undertaken under this Act.
+(3) In this section, **proposal** means a proposed regional policy statement, plan, or change for which a further evaluation must be undertaken under this Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 32AA: inserted, on 3 December 2013, for all purposes, by [section 70](../2013/63-resource-management-amendment-act-2013.md#DLM5463585) of the Resource Management Amendment Act 2013 (2013 No 63).
-- Section 32AA(1)(d)(i): amended, on 19 April 2017, by [section 15(1)(a)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669173) of the Resource Legislation Amendment Act 2017 (2017 No 15).
-- Section 32AA(1)(d)(i): amended, on 19 April 2017, by [section 15(1)(b)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669173) of the Resource Legislation Amendment Act 2017 (2017 No 15).
-- Section 32AA(3): amended, on 19 April 2017, by [section 15(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669173) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 32AA(1)(d)(i): replaced, on 25 October 2024, by [section 6(1)](../2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962899) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
+- Section 32AA(3): amended, on 25 October 2024, by [section 6(2)](../2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962899) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
 
 </details>
 
@@ -2594,11 +2595,11 @@ The Minister may not give a direction under [section 103](../2004/115-crown-enti
 
 #### 32A Failure to carry out evaluation
 
-(1) A challenge to an objective, policy, rule, or other method on the ground that an evaluation report required under this Act has not been prepared or regarded, a further evaluation required under this Act has not been undertaken or regarded, or [section 32](#DLM232582) or [32AA](#DLM5602511) has not been complied with may be made only in a submission under [section 49](#DLM233360), [149E](#DLM2417771), [149F](#DLM2417772), or [149O](#DLM2417783) or under [Schedule 1](#DLM240686).
+(1) A challenge to an objective, policy, rule, or other method on the ground that an evaluation report required under this Act has not been prepared or regarded, a further evaluation required under this Act has not been undertaken or regarded, or [section 32](#DLM232582) or [32AA](#DLM5602511) has not been complied with may be made only in a submission under section [149E](#DLM2417771), [149F](#DLM2417772), or [149O](#DLM2417783) or under [Schedule 1](#DLM240686).
 
 (2) Subsection (1) does not prevent a person who is hearing a submission or an appeal on a proposal from having regard to the matters stated in [section 32](#DLM232582).
 
-(3) In this section, **proposal** means a proposed statement, national planning standard, plan, or change for which—
+(3) In this section, **proposal** means a proposed regional policy statement plan, or change for which—
 
 - (a) an evaluation report must be prepared under this Act; or
 - (b) a further evaluation must be undertaken under this Act.
@@ -2606,11 +2607,12 @@ The Minister may not give a direction under [section 103](../2004/115-crown-enti
 <details><summary>Amendment history</summary>
 
 - Section 32A: inserted, on 1 August 2003, by [section 11](../2003/23-resource-management-amendment-act-2003.md#DLM195942) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 32A(1): amended, on 25 October 2024, by [section 7(1)](../2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962902) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
 - Section 32A(1): amended, on 3 December 2013, for all purposes, by [section 71(1)](../2013/63-resource-management-amendment-act-2013.md#DLM5463598) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 32A(1): amended, on 4 September 2013, by [section 6](../2013/63-resource-management-amendment-act-2013.md#DLM5463505) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 32A(2): replaced, on 3 December 2013, for all purposes, by [section 71(2)](../2013/63-resource-management-amendment-act-2013.md#DLM5463598) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 32A(3): inserted, on 3 December 2013, for all purposes, by [section 71(2)](../2013/63-resource-management-amendment-act-2013.md#DLM5463598) of the Resource Management Amendment Act 2013 (2013 No 63).
-- Section 32A(3): amended, on 19 April 2017, by [section 16](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669174) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 32A(3): amended, on 25 October 2024, by [section 7(2)](../2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962902) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
 
 </details>
 
@@ -3697,7 +3699,7 @@ and upon the date that such order ceases to have effect, the provisions of the [
 
 - (a) **information** includes any document or evidence:
 - (b) **local authority** includes—
-  - (i) a board of inquiry appointed under [section 47](#DLM233353) or [149J](#DLM2417778):
+  - (i) a board of inquiry appointed under [section 149J](#DLM2417778):
   - (ia) a local board:
   - (ii) a community board:
   - (iii) a public body:
@@ -3709,6 +3711,7 @@ and upon the date that such order ceases to have effect, the provisions of the [
 - Section 42(4): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 42(5): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 42(6)(b): replaced, on 1 October 2009, by [section 39](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218528) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 42(6)(b)(i): amended, on 25 October 2024, by [section 8](../2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962903) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
 - Section 42(6)(b)(ia): inserted, on 8 August 2014, by [section 78](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707315) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 
 </details>
@@ -4337,34 +4340,62 @@ A national environmental standard for an activity that is a discharge may descri
 
 (1) Before recommending the making of a national environmental standard to the Governor-General, the Minister must—
 
-- (a) comply with [section 46A(3)](#DLM233349); and
-- (b) prepare an evaluation report for the standard in accordance with [section 32](#DLM232582); and
-- (c) have particular regard to that report when deciding whether to recommend the making of the standard; and
-- (d) publicly notify the report and recommendation made under [section 46A(4)(c)](#DLM233349) or [51(2)](#DLM233364), as the case requires.
+- (a) comply with [section 46A(1)](#DLM233349); and
+- (b) publicly notify the report and recommendations made under [section 46A(1)(c)](#DLM233349).
+- (c) *\[Repealed\]*
+- (d) *\[Repealed\]*
 
 (2) For the purposes of subsection (1)(a), the Minister—
 
-- (a) must consider a report and any recommendations made to the Minister under [section 46A(4)(c)](#DLM233349) or [51](#DLM233364), as the case requires; and
+- (a) must consider a report and any recommendations made to the Minister under [section 46A(1)(c)](#DLM233349); and
 - (b) may make any changes, or no changes, to the proposed national environmental standard as the Minister thinks fit.
 
 (2) *\[Repealed\]*
 
-(3) The Minister need not follow the steps in [section 46A](#DLM233349) if the Minister is recommending the making of an amendment—
+(3) The Minister need not follow the process referred to in [section 46A](#DLM233349) if the Minister is recommending the making of an amendment for 1 of the following reasons:
 
-- (a) that has no more than a minor effect; or
-- (b) that corrects errors or makes similar technical alterations.
+- (a) to align with a New Zealand Standard within the meaning of [section 4](../2015/91-standards-and-accreditation-act-2015.md#DLM5946909) of the Standards and Accreditation Act 2015:
+- (b) to implement New Zealand’s obligations under any international convention, protocol, or agreement to which New Zealand is a party:
+- (c) to give effect to provisions in an emissions reduction plan or national adaptation plan:
+- (d) to extend the time frame for implementation of any part of a national environmental standard:
+- (e) to remove provisions in a national environmental standard that are no longer required as a consequence of changes to legislation:
+- (f) to make changes that are no more than minor in effect, to correct errors, or to make similar technical alterations.
+
+(4) The Minister must,—
+
+- (a) before recommending an amendment for a reason specified in subsection (3), consider whether it is more appropriate to follow the process referred to in [section 46A](#DLM233349) to make the amendment; and
+- (b) as soon as practicable after making the amendment under subsection (3), publish their reasons for the amendment on an internet site to which the public have access.
 
 (4) *\[Repealed\]*
+
+(5) An amendment under subsection (3) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must:<br>- give public notice of it (see [section 2AB](#DLM7471351))<br>- publish it in whatever form the maker thinks appropriate<br>- publish the Order in Council made under [section 52(2)](#DLM233367) in the Gazette<br>- comply with [sections 52(3)](#DLM233367) and [54(1)](#DLM233371) | LA19 [s 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), [Schedule 1 cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), [Sch 1 cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 44: replaced, on 1 October 2009, by [section 45](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218568) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 44(1): replaced, on 19 April 2017, by [section 33(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669194) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 44(1)(a): amended, on 25 October 2024, by [section 9(1)](../2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962904) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
+- Section 44(1)(b): replaced, on 25 October 2024, by [section 9(2)](../2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962904) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
+- Section 44(1)(c): repealed, on 25 October 2024, by [section 9(2)](../2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962904) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
+- Section 44(1)(d): repealed, on 25 October 2024, by [section 9(2)](../2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962904) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
 - Section 44(2): inserted, on 1 July 2020, by [section 13](../2020/30-resource-management-amendment-act-2020.md#LMS259110) of the Resource Management Amendment Act 2020 (2020 No 30).
 - Section 44(2)(a): replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 44(2)(a): amended, on 25 October 2024, by [section 9(3)](../2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962904) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
 - Section 44(2): repealed, on 19 April 2017, by [section 33(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669194) of the Resource Legislation Amendment Act 2017 (2017 No 15).
-- Section 44(3): amended, on 19 April 2017, by [section 33(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669194) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 44(3): replaced, on 25 October 2024, by [section 9(4)](../2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962904) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
+- Section 44(4): inserted, on 25 October 2024, by [section 9(4)](../2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962904) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
 - Section 44(4): repealed, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 44(5): inserted, on 25 October 2024, by [section 9(4)](../2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962904) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
 
 </details>
 
@@ -4489,66 +4520,41 @@ A national environmental standard for an activity that is a discharge may descri
 
 <a id="DLM233349"></a>
 
-#### 46A Single process for preparing national directions
+#### 46A Process for preparing national environmental standards and national policy statements
 
-(1) This section and [sections 47 to 51](#DLM233353) set out the requirements for preparing a national direction.
-
-(2) In this section and [sections 46B to 51](#DLM233351), **national direction** means both or either of the following documents:
-
-- (a) a national environmental standard:
-- (b) a national policy statement.
-
-(3) If the Minister proposes to issue a national direction, the Minister must either—
-
-- (a) follow the requirements set out in [sections 47 to 51](#DLM233353); or
-- (b) establish and follow a process that includes the steps described in subsection (4).
-
-(4) The steps required in the process established under subsection (3)(b) must include the following:
+(1) If the Minister proposes to issue a national environmental standard or national policy statement, the Minister must establish and follow a process that includes the following steps:
 
 - (a) the public and iwi authorities must be given notice of—
-  - (i) the proposed national direction; and
-  - (ii) why the Minister considers that the proposed national direction is consistent with the purpose of the Act; and
-- (b) those notified must be given adequate time and opportunity to make a submission on the subject matter of the proposed national direction; and
-- (c) a report and recommendations must be made to the Minister on the submissions and the subject matter of the national direction; and
-- (d) the matters listed in [section 51(1)](#DLM233364) must be considered as if the references in that provision to a board of inquiry were references to the person who prepares the report and recommendations.
+  - (i) the proposed national environmental standard or national policy statement (the **proposal**); and
+  - (ii) why the Minister considers that the proposal is consistent with the purpose of this Act; and
+- (b) those notified must, subject to subsection (2), be given what the Minister considers to be adequate time and opportunity to make a submission on the subject matter of the proposal; and
+- (c) a report and recommendations must be made to the Minister on the submissions and the subject matter of the proposal.
 
-(5) In preparing a national direction, the Minister may, at any time, consult on a draft national direction.
+(2) The time given for submissions under subsection (1)(b) must not be less than 20 working days.
 
-(6) When choosing between subsection (3)(a) and (b), the Minister may consider—
+(3) A person preparing a report and recommendations required by subsection (1)(c) must consider the matters in [Part 2](#DLM231904).
 
-- (a) the advantages and disadvantages of preparing the proposed national direction quickly:
-- (b) the extent to which the proposed national direction differs from—
-  - (i) other national environmental standards:
-  - (ii) other national policy statements:
-  - (iii) regional policy statements:
-  - (iv) plans:
-- (c) the extent and timing of public debate and consultation that took place before the proposed national direction was prepared:
-- (d) any other relevant matter.
+(4) In preparing a national environmental standard or national policy statement, the Minister may, at any time, consult on a draft of that document.
 
-(7) If the Minister decides, after consulting as required by subsection (3), to recommend that regulations on the same subject matter as that consulted on be made under any of [sections 360 to 360C](#DLM239372), the consultation under subsection (3) satisfies the requirement to consult the public and iwi authorities in relation to those regulations.
-
-(8) *\[Repealed\]*
+(5) If the Minister decides, after consulting as required by subsection (1), to recommend that regulations on the same subject matter as that consulted on be made under any of [sections 360 to 360C](#DLM239372), the consultation under subsection (1) satisfies the requirement to consult the public and iwi authorities in relation to those regulations.
 
 <details><summary>Amendment history</summary>
 
-- Section 46A: replaced, on 19 April 2017, by [section 37](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132626) of the Resource Legislation Amendment Act 2017 (2017 No 15).
-- Section 46A(2): amended, on 30 November 2022, by [section 109](../2022/75-statutes-amendment-act-2022.md#LMS600232) of the Statutes Amendment Act 2022 (2022 No 75).
-- Section 46A(7): amended, on 1 July 2020, by [section 14](../2020/30-resource-management-amendment-act-2020.md#LMS259111) of the Resource Management Amendment Act 2020 (2020 No 30).
-- Section 46A(8): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 46A: replaced, on 25 October 2024, by [section 10](../2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS983869) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
 
 </details>
 
 <a id="DLM233351"></a>
 
-#### 46B Incorporation of material by reference in national direction
+#### 46B Incorporation of material by reference in national environmental standard or national policy statement
 
-A national direction may incorporate material by reference under [Schedule 1AA](#DLM241565).
+A national environmental standard or national policy statement may incorporate material by reference under [Schedule 1AA](#DLM241565).
 
 <details><summary>Amendment history</summary>
 
 - Section 46B: inserted, on 10 August 2005, by [section 33](../2005/87-resource-management-amendment-act-2005.md#DLM359980) of the Resource Management Amendment Act 2005 (2005 No 87).
-- Section 46B heading: amended, on 19 April 2017, by [section 38(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132629) of the Resource Legislation Amendment Act 2017 (2017 No 15).
-- Section 46B: amended, on 19 April 2017, by [section 38(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132629) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 46B heading: amended, on 25 October 2024, by [section 11(1)](../2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962907) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
+- Section 46B: amended, on 25 October 2024, by [section 11(2)](../2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962907) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
 
 </details>
 
@@ -4556,136 +4562,73 @@ A national direction may incorporate material by reference under [Schedule 1AA](
 
 #### 47 Board of inquiry
 
-(1) The Minister must appoint a board of inquiry to inquire into, and report on, the proposed national direction.
-
-(2) The Minister may, as the Minister sees fit,—
-
-- (a) set terms of reference for the board of inquiry; and
-- (b) set the rate of remuneration to be paid to members of the board of inquiry.
-
-(3) A member of the board of inquiry is not liable for anything the member does, or omits to do, in good faith in performing or exercising the functions, duties, and powers of the board.
-
 <details><summary>Amendment history</summary>
 
-- Section 47: replaced, on 20 May 2003, by [section 20](../2003/23-resource-management-amendment-act-2003.md#DLM195965) of the Resource Management Amendment Act 2003 (2003 No 23).
-- Section 47(1): amended, on 19 April 2017, by [section 39](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132630) of the Resource Legislation Amendment Act 2017 (2017 No 15).
-- Section 47(3): inserted, on 1 October 2009, by [section 47](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218573) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 47: repealed, on 25 October 2024, by [section 12](../2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962908) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM2413642"></a>
 
 #### 47A Board of inquiry to suspend consideration or consider additional material
 
-(1) The Minister may, at any time before a board of inquiry reports to the Minister under [section 51(2)](#DLM233364), do either or both of the following:
-
-- (a) direct the board to suspend its inquiry for a specified period or until a specified event occurs (for example, until the Minister provides the board with additional material):
-- (b) provide the board with additional material to consider.
-
-(2) The Minister must give public notice of a direction under subsection (1)(a), including the reasons for the direction.
-
-(3) A board of inquiry must suspend its inquiry in accordance with a direction under subsection (1)(a).
-
 <details><summary>Amendment history</summary>
 
-- Section 47A: inserted, on 1 October 2009, by [section 48](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218574) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 47A: repealed, on 25 October 2024, by [section 12](../2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962908) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM233355"></a>
 
 #### 48 Public notification of proposal for national direction and inquiry
 
-(1) As soon as practicable after its appointment, a board of inquiry must ensure that—
-
-- (a) public notice of the proposed national direction and inquiry is given; and
-- (b) a copy of the short summary of the notice referred to in [section 2AB(1)(b)](#DLM7471351), along with details of the Internet site where the notice can be accessed, is published in a daily newspaper in each of the cities of Auckland, Wellington, Christchurch, and Dunedin.
-
-(2) Every notice for the purposes of this section shall be in the prescribed form and shall state—
-
-- (a) a description of the proposed national direction; and
-- (ab) places at which the proposed national direction may be inspected or purchased; and
-- (b) that submissions on the proposed national direction may be made in writing by any person; and
-- (c) the closing date for submissions (which shall be not earlier than 20 working days after public notification).
-
 <details><summary>Amendment history</summary>
 
-- Section 48 heading: replaced, on 19 April 2017, by [section 40(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132631) of the Resource Legislation Amendment Act 2017 (2017 No 15).
-- Section 48(1): replaced, on 18 October 2017, by [section 133](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132698) of the Resource Legislation Amendment Act 2017 (2017 No 15).
-- Section 48(1)(a): amended, on 24 October 2019, by [section 126](../2019/56-statutes-amendment-act-2019.md#LMS59079) of the Statutes Amendment Act 2019 (2019 No 56).
-- Section 48(2)(a): amended, on 19 April 2017, by [section 40(3)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132631) of the Resource Legislation Amendment Act 2017 (2017 No 15).
-- Section 48(2)(ab): inserted, on 20 May 2003, by [section 21(3)](../2003/23-resource-management-amendment-act-2003.md#DLM195968) of the Resource Management Amendment Act 2003 (2003 No 23).
-- Section 48(2)(ab): amended, on 19 April 2017, by [section 40(3)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132631) of the Resource Legislation Amendment Act 2017 (2017 No 15).
-- Section 48(2)(b): amended, on 19 April 2017, by [section 40(3)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132631) of the Resource Legislation Amendment Act 2017 (2017 No 15).
-- Section 48(2)(b): amended, on 20 May 2003, by [section 21(4)](../2003/23-resource-management-amendment-act-2003.md#DLM195968) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 48: repealed, on 25 October 2024, by [section 12](../2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962908) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM233360"></a>
 
 #### 49 Submissions to board of inquiry
 
-(1) Any person may make a submission to the board of inquiry about a proposed national direction which is notified in accordance with [section 48](#DLM233355).
-
-(2) Every submission shall be in writing, shall be served on the board of inquiry, and shall state whether or not the person making the submission wishes to be heard in respect of the submission, and shall also state any other matter prescribed in regulations made under this Act.
-
 <details><summary>Amendment history</summary>
 
-- Section 49(1): amended, on 19 April 2017, by [section 41](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132632) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 49: repealed, on 25 October 2024, by [section 12](../2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962908) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM233361"></a>
 
 #### 50 Conduct of hearing
 
-(1) [Sections 39 to 42A](#DLM233065) apply, with all necessary modifications, in respect of an inquiry by a board of inquiry into a proposed national direction as if every reference in those sections to—
-
-- (a) a consent authority or local authority were a reference to a board of inquiry; and
-- (b) a proposed direction were a reference to a proposed national direction.
-
-(2) The board of inquiry must give at least 10 working days' notice of the dates, times, and place of the hearing of the inquiry.
-
-(3) The Minister has the right to be heard at the hearing, despite anything in [sections 39 to 42](#DLM233065).
-
-(4) To avoid doubt, subsection (3) does not limit the right of other persons to be heard under [section 40](#DLM233077).
-
 <details><summary>Amendment history</summary>
 
-- Section 50: replaced, on 20 May 2003, by [section 22](../2003/23-resource-management-amendment-act-2003.md#DLM195969) of the Resource Management Amendment Act 2003 (2003 No 23).
-- Section 50(1): amended, on 19 April 2017, by [section 42](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132633) of the Resource Legislation Amendment Act 2017 (2017 No 15).
-- Section 50(1)(b): amended, on 19 April 2017, by [section 42](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132633) of the Resource Legislation Amendment Act 2017 (2017 No 15).
-- Section 50(3): replaced, on 1 October 2009, by [section 49](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218576) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 50(4): inserted, on 1 October 2009, by [section 49](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218576) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 50: repealed, on 25 October 2024, by [section 12](../2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962908) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM233364"></a>
 
 #### 51 Matters to be considered and board of inquiry's report
 
-(1) The board of inquiry must consider the following matters:
-
-- (a) the matters in [Part 2](#DLM231904); and
-- (b) the proposed national direction; and
-- (c) any submissions received on the proposed national direction; and
-- (ca) if applicable, any additional material provided by the Minister under [section 47A(1)(b)](#DLM2413642); and
-- (d) any evidence received; and
-- (da) *\[Repealed\]*
-- (e) any other relevant matter.
-
-(2) After considering the matters, the board of inquiry must arrange for a report and recommendations to be made to the Minister within any terms of reference set by the Minister.
-
 <details><summary>Amendment history</summary>
 
-- Section 51: replaced, on 20 May 2003, by [section 22](../2003/23-resource-management-amendment-act-2003.md#DLM195969) of the Resource Management Amendment Act 2003 (2003 No 23).
-- Section 51(1)(b): amended, on 19 April 2017, by [section 43](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132634) of the Resource Legislation Amendment Act 2017 (2017 No 15).
-- Section 51(1)(c): amended, on 19 April 2017, by [section 43](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132634) of the Resource Legislation Amendment Act 2017 (2017 No 15).
-- Section 51(1)(ca): inserted, on 1 October 2009, by [section 50](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218577) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 51(1)(ca): amended, on 1 July 2020, by [section 15](../2020/30-resource-management-amendment-act-2020.md#LMS322244) of the Resource Management Amendment Act 2020 (2020 No 30).
-- Section 51(1)(da): repealed, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 51: repealed, on 25 October 2024, by [section 12](../2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962908) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM2413654"></a>
 
@@ -4695,14 +4638,12 @@ A national direction may incorporate material by reference under [Schedule 1AA](
 
 (2) The Minister must give public notice of the withdrawal, including the reasons for the withdrawal.
 
-(3) If a board of inquiry has not reported to the Minister under [section 51(2)](#DLM233364) before public notice is given—
-
-- (a) withdrawing all matters the board was appointed to inquire into, the board is discharged on and from the date of the notice; or
-- (b) withdrawing any, but not all, of the matters the board was appointed to inquire into, the board must inquire into and report on only the matters that have not been withdrawn, despite any other section of this Act.
+(3) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 51A: inserted, on 1 October 2009, by [section 51](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218578) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 51A(3): repealed, on 25 October 2024, by [section 13](../2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962909) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
 
 </details>
 
@@ -4710,20 +4651,20 @@ A national direction may incorporate material by reference under [Schedule 1AA](
 
 #### 52 Consideration of recommendations and approval or withdrawal of statement
 
-(1) In the case of a national policy statement, whether made in accordance with [section 46A(3)(a) or (b)](#DLM233349), the Minister—
+(1) In the case of a national policy statement,  the Minister—
 
-- (a) first, must consider a report and any recommendations made to them by a board of inquiry under [section 46A(4)(c)](#DLM233349) or [51](#DLM233364), as the case requires; and
+- (a) first, must consider a report and any recommendations made under [section 46A(1)(c)](#DLM233349); and
 - (b) secondly, may—
   - (i) make any changes, or no changes, to the proposed national policy statement as he or she thinks fit; or
-  - (ii) withdraw all or part of the proposed national policy statement and give public notice of the withdrawal, including the reasons for the withdrawal; and
-- (c) thirdly, must undertake an evaluation of the proposed national policy statement in accordance with [section 32](#DLM232582) and have particular regard to that evaluation when deciding whether to recommend the statement.
+  - (ii) withdraw all or part of the proposed national policy statement and give public notice of the withdrawal, including the reasons for the withdrawal.
+- (c) *\[Repealed\]*
 
 (2) The Governor-General in Council may, on the recommendation of the Minister, approve a national policy statement.
 
 (3) The Minister must, as soon as practicable after a national policy statement has been approved,—
 
 - (a) issue the statement by having it published under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104); and
-- (b) publicly notify the statement and the report in whatever form he or she thinks appropriate and send a copy to every local authority; and
+- (b) publicly notify the statement and the report made under [section 46A(1)(c)](#DLM233349) in whatever form he or she thinks appropriate and send a copy to every local authority; and
 - (c) provide every person who made a submission on the statement with a summary of the recommendations and a summary of the Minister’s decision on the recommendations (including reasons for not adopting any recommendations).
 - (d) *\[Repealed\]*
 
@@ -4753,11 +4694,12 @@ A national direction may incorporate material by reference under [Schedule 1AA](
 - Section 52: replaced, on 20 May 2003, by [section 22](../2003/23-resource-management-amendment-act-2003.md#DLM195969) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 52 heading: amended, on 1 October 2009, by [section 52(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218580) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 52(1): replaced, on 3 December 2013, for all purposes, by [section 75](../2013/63-resource-management-amendment-act-2013.md#DLM5463703) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 52(1): amended, on 25 October 2024, by [section 14(1)](../2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962910) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
 - Section 52(1): amended, on 19 April 2017, by [section 44(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132635) of the Resource Legislation Amendment Act 2017 (2017 No 15).
-- Section 52(1)(a): replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
-- Section 52(1)(c): amended, on 19 April 2017, by [section 44(3)(a)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132635) of the Resource Legislation Amendment Act 2017 (2017 No 15).
-- Section 52(1)(c): amended, on 19 April 2017, by [section 44(3)(b)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132635) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 52(1)(a): replaced, on 25 October 2024, by [section 14(2)](../2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962910) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
+- Section 52(1)(c): repealed, on 25 October 2024, by [section 14(3)](../2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962910) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
 - Section 52(3)(a): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 52(3)(b): amended, on 25 October 2024, by [section 14(4)](../2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962910) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
 - Section 52(3)(c): replaced, on 1 October 2009, by [section 52(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218580) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 52(3)(d): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 52(4): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
@@ -4769,11 +4711,13 @@ A national direction may incorporate material by reference under [Schedule 1AA](
 
 #### 53 Changes to or review or revocation of national policy statements
 
-(1) The Minister may review, change, or revoke a national policy statement after using one of the processes referred to in [section 46A(1)](#DLM233349) in relation to the preparation of a national policy statement.
+(1) The Minister may review, change, or revoke a national policy statement after following the process referred to in [section 46A](#DLM233349).
 
-(2) The Minister may, without using a process referred to in subsection (1),—
+(2) The Minister may, without following the process referred to in [section 46A](#DLM233349),—
 
-- (a) amend a national policy statement if the amendment is of minor effect or corrects a minor error:
+- (a) amend a national policy statement if the Minister is recommending the amendment for a reason specified in [section 44(3)](#DLM233335), in which case,—
+  - (i) [section 44(3)](#DLM233335) applies as if a reference to a national environmental standard were a reference to a national policy statement; and
+  - (ii) the Minister must comply with [section 44(4)](#DLM233335); or
 - (b) amend the NPS-UD in accordance with [section 77S(2)](#LMS633989).
 
 (2A) *\[Repealed\]*
@@ -4809,8 +4753,10 @@ A national direction may incorporate material by reference under [Schedule 1AA](
 
 <details><summary>Amendment history</summary>
 
-- Section 53(1): amended, on 10 August 2005, by [section 34](../2005/87-resource-management-amendment-act-2005.md#DLM359982) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 53(1): replaced, on 25 October 2024, by [section 15(1)](../2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962911) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
 - Section 53(2): replaced, on 21 December 2021, by [section 7](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS611764) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+- Section 53(2): amended, on 25 October 2024, by [section 15(2)](../2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962911) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
+- Section 53(2)(a): replaced, on 25 October 2024, by [section 15(3)](../2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962911) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
 - Section 53(2A): repealed, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 53(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
@@ -4905,7 +4851,7 @@ The purpose of a New Zealand coastal policy statement is to state objectives and
 
 #### 57 Preparation of New Zealand coastal policy statements
 
-(1) There shall at all times be at least 1 New Zealand coastal policy statement prepared, recommended, and issued by the Minister of Conservation using one of the processes referred to in [section 46A(3)](#DLM233349), as if references in [sections 46 to 52](#DLM233346) to the Minister were references to the Minister of Conservation and references to a national policy statement were references to a New Zealand coastal policy statement.
+(1) There shall at all times be at least 1 New Zealand coastal policy statement prepared, recommended, and issued by the Minister of Conservation after following the process referred to in [section 46A](#DLM233349) as if references in that section to the Minister were references to the Minister of Conservation and references to a national policy statement were references to a New Zealand coastal policy statement.
 
 (2) [Sections 53](#DLM233369), [54](#DLM233371), and [55](#DLM233372), with all necessary modifications, apply to a New Zealand coastal policy statement as if it were a national policy statement and as if references in those sections to the Minister were references to the Minister of Conservation.
 
@@ -4916,9 +4862,8 @@ The purpose of a New Zealand coastal policy statement is to state objectives and
 
 <details><summary>Amendment history</summary>
 
+- Section 57(1): amended, on 25 October 2024, by [section 16](../2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962912) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
 - Section 57(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
-- Section 57(1): amended, on 19 April 2017, by [section 47](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132636) of the Resource Legislation Amendment Act 2017 (2017 No 15).
-- Section 57(1): amended, on 10 August 2005, by [section 36](../2005/87-resource-management-amendment-act-2005.md#DLM359985) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 57(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -5062,7 +5007,7 @@ The purpose of a New Zealand coastal policy statement is to state objectives and
 (3) Before approving a national planning standard, the Minister must—
 
 - (a) prepare a draft national planning standard; and
-- (b) prepare an evaluation report in accordance with [section 32](#DLM232582) and have particular regard to that report before deciding whether to publicly notify the draft; and
+- (b) *\[Repealed\]*
 - (c) publicly notify the draft; and
 - (d) establish a process that—
   - (i) the Minister considers gives the public, local authorities, and iwi authorities adequate time and opportunity to make a submission on the draft; and
@@ -5071,6 +5016,7 @@ The purpose of a New Zealand coastal policy statement is to state objectives and
 <details><summary>Amendment history</summary>
 
 - Section 58D: inserted, on 19 April 2017, by [section 50](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669205) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 58D(3)(b): repealed, on 25 October 2024, by [section 17](../2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS1001013) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
 
 </details>
 
@@ -5078,11 +5024,7 @@ The purpose of a New Zealand coastal policy statement is to state objectives and
 
 #### 58E Approval of national planning standard
 
-(1) Before approving a national planning standard, the Minister must—
-
-- (a) consider the report and recommendations made under [section 58D(3)(d)(ii)](#DLM7235899); and
-- (aa) *\[Repealed\]*
-- (b) carry out a further evaluation of the draft national planning standard in accordance with [section 32AA](#DLM5602511) and have particular regard to that evaluation when deciding whether to approve the national planning standard.
+(1) Before approving a national planning standard, the Minister must consider the report and recommendations made under [section 58D(3)(d)(ii)](#DLM7235899).
 
 (2) The Minister may—
 
@@ -5109,7 +5051,7 @@ The purpose of a New Zealand coastal policy statement is to state objectives and
 <details><summary>Amendment history</summary>
 
 - Section 58E: inserted, on 19 April 2017, by [section 50](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669205) of the Resource Legislation Amendment Act 2017 (2017 No 15).
-- Section 58E(1)(aa): repealed, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 58E(1): replaced, on 25 October 2024, by [section 18](../2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962914) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
 - Section 58E(3): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 58E(4): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
@@ -5160,7 +5102,10 @@ The purpose of a New Zealand coastal policy statement is to state objectives and
 
 (1) The Minister may change or replace a national planning standard, following the process set out in [sections 58D](#DLM7235899) and [58E](#DLM7236200).
 
-(2) If a change to a national planning standard has not more than a minor effect or corrects errors or makes similar technical alterations, the Minister may make the change without following the process set out in [sections 58D](#DLM7235899) and [58E](#DLM7236200).
+(2) The Minister need not follow the process set out in [sections 58D](#DLM7235899) and [58E](#DLM7236200) if the Minister is recommending a change to a national planning standard for a reason specified in section 44(3), in which case,—
+
+- (a) [section 44(3)](#DLM233335) applies as if a reference to [section 46A](#DLM233349) were a reference to [sections 58D](#DLM7235899) and [58E](#DLM7236200) and a reference to a national environmental standard were a reference to a national planning standard; and
+- (b) the Minister must comply with [section 44(4)](#DLM233335) (which applies as if a reference to [section 46A](#DLM233349) were a reference to [sections 58D](#DLM7235899) and [58E](#DLM7236200) and a reference to an amendment were a reference to a change).
 
 (2A) The Minister may change the period for compliance specified in standards 17.2.a and 17.8.a of the National Planning Standards 2019 from 3 years to 5 years without following the process set out in [sections 58D](#DLM7235899) and [58E](#DLM7236200), other than to give notice of the change in the *Gazette* and on the Internet site referred to in [section 58F(2)](#DLM7236201).
 
@@ -5200,7 +5145,7 @@ The purpose of a New Zealand coastal policy statement is to state objectives and
 <details><summary>Amendment history</summary>
 
 - Section 58H: inserted, on 19 April 2017, by [section 50](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669205) of the Resource Legislation Amendment Act 2017 (2017 No 15).
-- Section 58H(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 58H(2): replaced, on 25 October 2024, by [section 19](../2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962915) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
 - Section 58H(2A): inserted, on 3 November 2021, by Schedule 3 [clause 9](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558119) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
 - Section 58H(2B): repealed, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 58H(3): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
@@ -6933,6 +6878,72 @@ Each specified territorial authority may, if it considers it appropriate to do s
 
 </details>
 
+### Certain provisions of NPSIB 2023 suspended for 3-year period
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 25 October 2024, by [section 20](../2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962922) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
+
+</details>
+
+<a id="LMS1002232"></a>
+
+#### 78 Time-limited modifications to NPSIB 2023
+
+(1) In this section,—
+
+**3-year period** means the period that—
+
+- (a) commences on the date on which the [Resource Management (Freshwater and Other Matters) Amendment Act 2024](../2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962871) comes into force; and
+- (b) expires on the date that is 3 years after that date
+
+**commencement** means the date on which the [Resource Management (Freshwater and Other Matters) Amendment Act 2024](../2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962871) comes into force
+
+**NPSIB SNA** means a significant natural area as defined in clause 1.6 of the NPSIB 2023.
+
+(2) The following provisions of the NPSIB 2023 do not apply during the 3-year period:
+
+- (a) clause 2.2, Policy 6 (which requires a consistent approach in identifying significant indigenous vegetation and significant habitats of indigenous fauna as NPSIB SNAs):
+- (b) clause 3.8(1), (6), and (8) (which requires a territorial authority to conduct assessments to identify areas of significant indigenous vegetation and significant habitats of indigenous fauna that qualify as NPSIB SNAs):
+- (c) clause 3.9(1) (which requires a territorial authority to notify a plan or plan change to include areas identified as qualifying as NPSIB SNAs):
+- (d) clause 3.9(3) (which requires that a local authority must, when doing its 10-yearly plan review, assess its district in accordance with clause 3.8(1) and (2) to determine whether changes are needed).
+
+(3) Clause 4.1(1) of the NPSIB 2023 (which requires a local authority to give effect to the NPSIB 2023 as soon as reasonably practicable)—
+
+- (a) does not apply during the 3-year period in relation to clause 3.8(5) of the NPSIB 2023 and the provisions of the NPSIB 2023 specified in subsection (2); but
+- (b) continues to apply in relation to the other provisions of the NPSIB 2023.
+
+(4) This section does not affect—
+
+- (a) any function or requirement under other provisions of this Act relating to indigenous biological diversity, areas of significant indigenous vegetation, or areas of significant habitats of indigenous fauna; or
+- (b) any obligations of local authorities and other decision makers under this Act to give effect to provisions in policy statements and plans relating to indigenous biological diversity.
+
+(5) However, if, during the 3-year period, a new area of significant indigenous vegetation or significant habitat of indigenous fauna is included in a proposed policy statement, proposed plan, or change,—
+
+- (a) the new area is not an NPSIB SNA regardless of how it is described in that document; and
+- (b) the NPSIB 2023 does not apply to the new area.
+
+(6) This section does not affect—
+
+- (a) any NPSIB SNA included in a policy statement, proposed policy statement, plan, proposed plan, or change before commencement (*see also* [clause 40](#LMS901989) of Schedule 12); or
+- (b) any of the following matters that commenced but were not completed before commencement (*see also* [clause 40](#LMS901989) of Schedule 12):
+  - (i) a proposed policy statement, proposed plan, or change (a **planning process**) that has been notified under [Schedule 1](#DLM240686); and
+  - (ii) the identification, modification, or removal of an area to give effect to decisions on that planning process.
+
+(7) This section is repealed on the close of the date of expiry of the 3-year period.
+
+2027-10-26
+
+[Resource Management Act 1991](#DLM230264)
+
+This section is repealed on the close of expiry of 3 year period (see section 78(1) and (7))
+
+<details><summary>Amendment history</summary>
+
+- Section 78: inserted, on 25 October 2024, by [section 20](../2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962922) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
+
+</details>
+
 ### Miscellaneous provisions
 
 <details><summary>Amendment history</summary>
@@ -7175,11 +7186,18 @@ Section 79AA repealed
 (4) A regional council must—
 
 - (a) publicly notify the freshwater planning instrument; and
-- (b) if the purpose of the freshwater planning instrument is to give effect to the National Policy Statement for Freshwater Management 2020, publicly notify the freshwater planning instrument by 31 December 2027; and
+- (b) if the purpose of the freshwater planning instrument is to give effect to the National Policy Statement for Freshwater Management 2020, publicly notify the freshwater planning instrument by 31 December 2027 and comply with subsection (4A); and
 - (c) no later than 6 months after it has publicly notified the freshwater planning instrument, submit the documents required by [clause 37(1)](#DLM7239170) of Schedule 1 (the **required documents**) to the Chief Freshwater Commissioner; and
 - (d) at least 20 working days before submitting the required documents, provide to the Chief Freshwater Commissioner in writing—
   - (i) its notice of intention to submit those documents; and
   - (ii) the regional council and local tangata whenua nominations for appointment to the freshwater hearings panel required by [clause 59(1)(b) and (c)](#DLM7239192) of Schedule 1.
+
+(4A) If the purpose of the freshwater planning instrument is to give effect to the National Policy Statement for Freshwater Management 2020, a regional council must not publicly notify the freshwater planning instrument earlier than the sooner of the following dates:
+
+- (a) the date on which a new national policy statement for freshwater management (replacing the National Policy Statement for Freshwater Management 2020) is published under [section 54](#DLM233371):
+- (b) 31 December 2025.
+
+(4B) However, *see* [clause 42](#LMS901991) of Schedule 12, which allows for an exemption from subsection (4A).
 
 (5) The following is an outline of the rest of the freshwater planning process set out in [Part 4](#DLM7240122) of Schedule 1:
 
@@ -7225,7 +7243,10 @@ Section 79AA repealed
 - Section 80A(2)(c): replaced, on 24 August 2023, by [section 805(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 80A(2)(d): inserted, on 24 August 2023, by [section 805(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 80A(3): replaced, on 24 August 2023, by [section 805(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 80A(4)(b): amended, on 25 October 2024, by [section 21(1)](../2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS1001017) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
 - Section 80A(4)(b): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 80A(4A): inserted, on 25 October 2024, by [section 21(2)](../2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS1001017) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
+- Section 80A(4B): inserted, on 25 October 2024, by [section 21(2)](../2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS1001017) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
 - Section 80A(6A): inserted, on 24 August 2023, by [section 805(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 80A(6B): inserted, on 24 August 2023, by [section 805(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
@@ -9259,6 +9280,8 @@ then the authority may hear and decide the application as if the application rel
 - (b) the applicant is notified before the authority commissions the report; and
 - (c) the applicant does not refuse, under [section 92B(1)](#DLM233897), to agree to the commissioning of the report.
 
+(2A) However, a consent authority must not request further information nor commission a report on clause 1.3(5) or 2.1 of the NPSFM 2020 (which relates to the hierarchy of obligations in the NPSFM 2020).
+
 (3) The consent authority must notify the applicant, in writing, of its reasons for—
 
 - (a) requesting further information under subsection (1); or
@@ -9281,6 +9304,7 @@ then the authority may hear and decide the application as if the application rel
 - Section 92 heading: replaced, on 10 August 2005, by [section 52(1)](../2005/87-resource-management-amendment-act-2005.md#DLM360107) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 92(1): amended, on 10 August 2005, by [section 52(2)](../2005/87-resource-management-amendment-act-2005.md#DLM360107) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 92(2): replaced, on 10 August 2005, by [section 52(3)](../2005/87-resource-management-amendment-act-2005.md#DLM360107) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 92(2A): inserted, on 25 October 2024, by [section 22](../2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962923) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
 - Section 92(3): replaced, on 10 August 2005, by [section 52(3)](../2005/87-resource-management-amendment-act-2005.md#DLM360107) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 92(3A): inserted, on 10 August 2005, by [section 52(3)](../2005/87-resource-management-amendment-act-2005.md#DLM360107) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 92(3B): inserted, on 1 October 2009, by [section 73(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2231300) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
@@ -10053,6 +10077,10 @@ and any consent shall be issued by the relevant consent authority accordingly.
 - (a) must not grant the consent contrary to a stormwater environmental performance standard made under [section 139A](../2021/36-water-services-act-2021.md#LMS914658) of that Act; and
 - (b) must include, as a condition of granting the consent, requirements that are no less restrictive than is necessary to give effect to the stormwater environmental performance standard.
 
+(2F) When considering an application and any submissions received, a consent authority must not have regard to clause 1.3(5) or 2.1 of the NPSFM 2020 (which relates to the hierarchy of obligations in the NPSFM 2020).
+
+(2G) Subsection (2F) applies despite subsection (1)(b)(iii) and any other provision of this Act.
+
 (3) A consent authority must not,—
 
 - (a) when considering an application, have regard to—
@@ -10091,6 +10119,8 @@ and any consent shall be issued by the relevant consent authority accordingly.
 - Section 104(2C): inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 104(2D): inserted, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 - Section 104(2E): inserted, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
+- Section 104(2F): inserted, on 25 October 2024, by [section 23](../2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962924) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
+- Section 104(2G): inserted, on 25 October 2024, by [section 23](../2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962924) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
 - Section 104(3): amended, on 1 October 2009, by [section 83(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218654) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 104(3)(a): replaced, on 1 October 2009, by [section 83(4)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218654) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 104(3)(b): repealed, on 1 October 2009, by [section 83(4)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218654) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
@@ -10286,7 +10316,7 @@ When considering an application for a resource consent, the consent authority mu
 
 #### 107 Restriction on grant of certain discharge permits
 
-(1) Except as provided in subsection (2), a consent authority shall not grant a discharge permit or a coastal permit to do something that would otherwise contravene [section 15](#DLM231978) or [section 15A](#DLM231983) allowing—
+(1) Except as provided in subsection (2) or (2A), a consent authority shall not grant a discharge permit or a coastal permit to do something that would otherwise contravene [section 15](#DLM231978) or [section 15A](#DLM231983) allowing—
 
 - (a) the discharge of a contaminant or water into water; or
 - (b) a discharge of a contaminant onto or into land in circumstances which may result in that contaminant (or any other contaminant emanating as a result of natural processes from that contaminant) entering water; or
@@ -10308,16 +10338,24 @@ if, after reasonable mixing, the contaminant or water discharged (either by itse
 
 and that it is consistent with the purpose of this Act to do so.
 
+(2A) A consent authority may grant a discharge permit or a coastal permit to do something that would otherwise contravene [section 15](#DLM231978) or [15A](#DLM231983) that may allow the effects described in subsection (1)(g) if the consent authority—
+
+- (a) is satisfied that, at the time of granting, there are already effects described in subsection (1)(g) in the receiving waters; and
+- (b) imposes conditions on the permit; and
+- (c) is satisfied that those conditions will contribute to a reduction of the effects described in subsection (1)(g) over the duration of the permit.
+
 (3) In addition to any other conditions imposed under this Act, a discharge permit or coastal permit may include conditions requiring the holder of the permit to undertake such works in such stages throughout the term of the permit as will ensure that upon the expiry of the permit the holder can meet the requirements of subsection (1) and of any relevant regional rules.
 
 <details><summary>Amendment history</summary>
 
+- Section 107(1): amended, on 25 October 2024, by [section 24(1)](../2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS983873) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
 - Section 107(1): amended, on 20 August 1998, by [section 14(2)](../1994/105-resource-management-amendment-act-1994.md#DLM341415) of the Resource Management Amendment Act 1994 (1994 No 105).
 - Section 107(1): amended, on 7 July 1993, by [section 57(1)](../1993/65-resource-management-amendment-act-1993.md#DLM303375) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 107(1)(b): replaced, on 20 August 1998, by [section 14(1)](../1994/105-resource-management-amendment-act-1994.md#DLM341415) of the Resource Management Amendment Act 1994 (1994 No 105).
 - Section 107(1)(ba): inserted, on 20 August 1998, by [section 14(1)](../1994/105-resource-management-amendment-act-1994.md#DLM341415) of the Resource Management Amendment Act 1994 (1994 No 105).
 - Section 107(2): replaced, on 17 December 1997, by [section 23(1)](../1997/104-resource-management-amendment-act-1997.md#DLM421729) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 107(2): amended, on 20 August 1998, by [section 14(2)](../1994/105-resource-management-amendment-act-1994.md#DLM341415) of the Resource Management Amendment Act 1994 (1994 No 105).
+- Section 107(2A): inserted, on 25 October 2024, by [section 24(2)](../2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS983873) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
 - Section 107(3): replaced, on 7 July 1993, by [section 57(4)](../1993/65-resource-management-amendment-act-1993.md#DLM303375) of the Resource Management Amendment Act 1993 (1993 No 65).
 
 </details>
@@ -18932,7 +18970,7 @@ In this Part, unless the context otherwise requires,—
 (1) This Part applies only—
 
 - (a) to a region, district, or part of New Zealand specified in an Order in Council under this section; and
-- (b) on and from the date specified in the Order in Council.
+- (b) on and from the date specified in the Order in Council (but *see* [section 217CA](#LMS1002225), which relates to when this Part ceases to apply).
 
 (2) The Governor-General may, by Order in Council, on the recommendation of the Minister, determine—
 
@@ -18964,9 +19002,42 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 217C: inserted, on 1 July 2020, by [section 64](../2020/30-resource-management-amendment-act-2020.md#LMS362301) of the Resource Management Amendment Act 2020 (2020 No 30).
+- Section 217C(1)(b): amended, on 25 October 2024, by [section 25](../2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS1001014) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
 - Section 217C(2A): inserted, on 24 August 2023, by [section 805(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 217C(3): amended, on 24 August 2023, by [section 805(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 217C(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
+<a id="LMS1002225"></a>
+
+#### 217CA When this Part ceases to apply
+
+(1) The Governor-General may, by Order in Council, on the recommendation of the Minister, amend an Order in Council under [section 217C](#LMS375847) to—
+
+- (a) cease the application of this Part to a district, region, or part of New Zealand specified in that Order in Council; and
+- (b) provide for the date on which this Part ceases to apply to the specified district, region, or part of New Zealand.
+
+(2) Before making a recommendation under subsection (1), the Minister must—
+
+- (a) be satisfied that regulations are no longer necessary to achieve the purpose of this Part in the specified district, region, or part of New Zealand; and
+- (b) consult the Minister of Agriculture.
+
+(3) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 217CA: inserted, on 25 October 2024, by [section 26](../2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS1001021) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
 
 </details>
 
@@ -25197,7 +25268,7 @@ All rents, royalties, and other sums of money which the holders of resource cons
     - (BA) a national planning standard; and
     - (C) any regional policy statement; and
   - (iv) the regional coastal plan as amended by the proposed regulations will not duplicate or conflict with any national environmental standard; and
-- (d) has prepared an evaluation report for the proposed regulations in accordance with [section 32](#DLM232582) and had particular regard to that report when deciding whether to recommend the making of the regulations; and
+- (d) *\[Repealed\]*
 - (e) has considered any content in a relevant planning document—
   - (i) that has been lodged under [section 91A](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#LMS903359) of the Marine and Coastal Area (Takutai Moana) Act 2011 or lodged with the regional council under [section 86](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213414) of that Act; and
   - (ii) that the Minister considers relevant to their decision whether to recommend the making of the regulations; and
@@ -25220,7 +25291,7 @@ All rents, royalties, and other sums of money which the holders of resource cons
 - Section 360B(2)(b)(vi): inserted, on 24 August 2023, by [section 805(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 360B(2)(c)(iii)(BA): inserted, on 19 April 2017, by [section 115](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669339) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 360B(2)(c)(iv): amended, on 3 December 2013, for all purposes, by [section 82(1)](../2013/63-resource-management-amendment-act-2013.md#DLM5463709) of the Resource Management Amendment Act 2013 (2013 No 63).
-- Section 360B(2)(d): inserted, on 3 December 2013, for all purposes, by [section 82(2)](../2013/63-resource-management-amendment-act-2013.md#DLM5463709) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 360B(2)(d): repealed, on 25 October 2024, by [section 27](../2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS1001022) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
 - Section 360B(2)(e): inserted, on 24 August 2023, by [section 805(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 360B(2)(f): inserted, on 24 August 2023, by [section 805(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
@@ -31803,6 +31874,10 @@ Any information required by this schedule, including an assessment under [clause
 - (b) any relevant requirements, conditions, or permissions in any rules in a document; and
 - (c) any other relevant requirements in a document (for example, in a national environmental standard or other regulations).
 
+(2A) An assessment required by subclauses (1)(g) and (2) must not include an assessment of the activity against clause 1.3(5) or 2.1 of the NPSFM 2020 (which relates to the hierarchy of obligations in the NPSFM 2020).
+
+(2B) Subclause (2A) applies despite subclauses (1)(g) and (2) and any other provision of this Act.
+
 (3) An application must also include an assessment of the activity's effects on the environment that—
 
 - (a) includes the information required by [clause 6](#DLM6399039); and
@@ -31812,6 +31887,8 @@ Any information required by this schedule, including an assessment under [clause
 <details><summary>Amendment history</summary>
 
 - Schedule 4 clause 2: replaced, on 3 March 2015, by [section 125](../2013/63-resource-management-amendment-act-2013.md#DLM5463770) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Schedule 4 clause 2(2A): inserted, on 25 October 2024, by [section 28](../2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962927) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
+- Schedule 4 clause 2(2B): inserted, on 25 October 2024, by [section 28](../2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962927) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
 
 </details>
 
@@ -33918,6 +33995,207 @@ In this Part,—
 
 *\[Repealed\]*
 
+<a id="LMS1003658"></a>
+
+## Part 7 Provisions relating to Resource Management (Freshwater and Other Matters) Amendment Act 2024
+
+<details><summary>Amendment history</summary>
+
+- Schedule 12 Part 7: inserted, on 25 October 2024, by [section 29(a)](../2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962928) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
+
+</details>
+
+<a id="LMS1003641"></a>
+
+#### 39 Interpretation
+
+In this Part, unless the context otherwise requires,—
+
+**amendment Act** means the [Resource Management (Freshwater and Other Matters) Amendment Act 2024](../2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962871)
+
+**commencement** means the date on which the amendment Act comes into force
+
+**specified provisions relating to the NPSFM 2020** means—
+
+- (a) [section 92(2A)](#DLM233884); and
+- (b) [section 104(2F) and (2G)](#DLM234355); and
+- (c) [clause 2(2A) and (2B)](#DLM242018) of Schedule 4.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 12 clause 39: inserted, on 25 October 2024, by [section 29(a)](../2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962928) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
+
+</details>
+
+<a id="LMS1003643"></a>
+
+#### 40 Effect of certain amendments on significant natural areas before commencement
+
+(1) The NPSIB 2023, as it was immediately before commencement but subject to the specified amendments, continues to apply in respect of an NPSIB SNA described in [section 78(6)(a)](#LMS1002232) or any matter described in section 78(6)(b).
+
+(2) In this clause, **specified amendments** means the amendments made by [section 30](../2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962930) and [Schedule 2](../2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962959) of the amendment Act to—
+
+- (a) clause 3.8(5) of the NPSIB 2023:
+- (b) clause 3.11(1)(a)(ii) and (iv) of the NPSIB 2023:
+- (c) clause 4.2 of the NPSIB 2023.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 12 clause 40: inserted, on 25 October 2024, by [section 29(a)](../2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962928) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
+
+</details>
+
+<a id="LMS1003644"></a>
+
+#### 41 Retrospective application of clause 42 and amendments to section 80A
+
+[Clause 42](#LMS1003651) of this schedule and the amendments to [section 80A](#DLM7236557) made by [section 21](../2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS1001017) of the amendment Act apply on and from 22 October 2024 as if they were in force on and from that date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 12 clause 41: inserted, on 25 October 2024, by [section 29(a)](../2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962928) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
+
+</details>
+
+<a id="LMS1003651"></a>
+
+#### 42 Exemption from requirement to notify freshwater planning instrument no earlier than specified date
+
+(1) The Minister may, on written application by a regional council, exempt the council from the requirement to comply with [section 80A(4A)](#DLM7236557) in relation to all or part of the council’s draft freshwater planning instrument if the Minister is satisfied that the instrument or any part of the instrument—
+
+- (a) is required to—
+  - (i) progress flood protection or flood remediation work; or
+  - (ii) prevent or mitigate risks from natural hazards; or
+  - (iii) progress housing development; or
+- (b) relates to the provision, operation, or maintenance of—
+  - (i) regionally or nationally significant infrastructure, including large hydroelectric power schemes; or
+  - (ii) municipal drinking water, stormwater, or wastewater; or
+- (c) is required to give effect to Treaty settlement obligations; or
+- (d) is required, during the relevant period, to address any provisions in a plan or policy statement that—
+  - (i) have unintended consequences; or
+  - (ii) are unworkable or lead to inefficient outcomes; or
+- (e) is required because of changes in a national direction or to this Act that occur during the relevant period; or
+- (f) is required for any other reason the Minister considers appropriate.
+
+(2) When applying for an exemption, a regional council must—
+
+- (a) include an up-to-date copy of the draft freshwater planning instrument that it intends to publicly notify; and
+- (b) if applicable, identify the parts of the draft freshwater planning instrument for which the exemption is sought.
+
+(3) If the Minister decides to grant an exemption, they must give written notice of the decision to the regional council and, if applicable, specify the relevant parts of the draft freshwater planning instrument that are exempted.
+
+(4) If the Minister decides not to grant an exemption, they must give written notice to the regional council of the decision and include reasons.
+
+(5) In this clause,—
+
+**national direction** has the meaning given in [section 80B(3)](#DLM7236567)
+
+**relevant period** means the period starting on 22 October 2024 and ending on the sooner of the following dates:
+
+- (a) the date on which a new national policy statement for freshwater management (replacing the National Policy Statement for Freshwater Management 2020) is published under [section 54](#DLM233371):
+- (b) 31 December 2025
+
+**Treaty settlement obligations** has the meaning given in [section 9](../2020/42-urban-development-act-2020.md#LMS291011) of the Urban Development Act 2020.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 12 clause 42: inserted, on 25 October 2024, by [section 29(a)](../2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962928) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
+
+</details>
+
+<a id="LMS1003652"></a>
+
+#### 43 Specified provisions relating to NPSFM 2020
+
+The specified provisions relating to the NPSFM 2020 apply to an application for a resource consent that is lodged with a consent authority—
+
+- (a) on or after commencement; or
+- (b) before commencement if the consent authority has not, before commencement, served notice of its decision on the application.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 12 clause 43: inserted, on 25 October 2024, by [section 29(a)](../2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962928) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
+
+</details>
+
+<a id="LMS1003653"></a>
+
+#### 44 Repeal of specified provisions relating to NPSFM 2020 by Order in Council
+
+(1) The Governor-General in Council may, on the recommendation of the Minister, repeal the specified provisions relating to the NPSFM 2020.
+
+(2) The Minister must make a recommendation under this clause when recommending the approval of a new national policy statement under [section 52](#DLM233367) to replace the NPSFM 2020.
+
+(3) An Order in Council under this clause is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this clause** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 12 clause 44: inserted, on 25 October 2024, by [section 29(a)](../2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962928) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
+
+</details>
+
+<a id="LMS1003655"></a>
+
+#### 45 Effect of certain amendments on applications for resource consents
+
+(1) The amendments affecting coal mining apply to an application for a resource consent that is lodged with a consent authority—
+
+- (a) on or after commencement; or
+- (b) before commencement if the consent authority has not, before commencement, served notice of its decision on the application.
+
+(2) In this clause, **amendments affecting coal mining** means the amendments made by [section 30](../2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962930) and [Schedule 2](../2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962959) of the amendment Act to—
+
+- (a) [regulation 45D(7) and (8)](../../../secondary-legislation/pco-drafted/2020/174-resource-management-national-environmental-standards-for-freshwater-regulations.md#LMS810646) of the Resource Management (National Environment Standards for Freshwater) Regulations 2020:
+- (b) clause 3.22(1)(e)(i) of the NPSFM 2020:
+- (c) clause 3.11(1)(a)(ii) and (iv) of the NPSIB 2023.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 12 clause 45: inserted, on 25 October 2024, by [section 29(a)](../2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962928) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
+
+</details>
+
+<a id="LMS1003656"></a>
+
+#### 46 Effect of amendments to section 107 on applications for discharge or coastal permits
+
+The amendments made to [section 107](#DLM234392) by [section 24](../2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS983873) of the amendment Act apply to an application for a discharge permit or coastal permit that is lodged with a consent authority—
+
+- (a) on or after commencement; or
+- (b) before commencement if—
+  - (i) the consent authority has not, before commencement, served notice of its decision on the application; or
+  - (ii) the consent authority’s decision on the application was the subject of judicial review proceedings and was referred back to the consent authority for reconsideration, as long as the consent authority has not, before commencement, served notice of that decision.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 12 clause 46: inserted, on 25 October 2024, by [section 29(a)](../2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962928) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
+
+</details>
+
+<a id="LMS1003657"></a>
+
+#### 47 Part 9A ceases to apply to specified districts, regions, and parts of New Zealand
+
+(1) [Part 9A](#LMS375840) ceases, on commencement, to apply to any district, region, or part of New Zealand specified in the [Resource Management (Application of Part 9A—Freshwater Farm Plans) Order 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/114-resource-management-application-of-part-9afreshwater-farm-plans-order-2023.md).
+
+(2) Any freshwater farm plans that, before commencement, have been certified or audited under [Part 9A](#LMS375840) cease to have effect.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 12 clause 47: inserted, on 25 October 2024, by [section 29(a)](../2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962928) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
+
+</details>
+
 **Resource Management Amendment Act 2003**
 
 2003-05-19
@@ -34444,6 +34722,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43): [Part 1](../2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962929)
 
 [Resource Management (Extended Duration of Coastal Permits for Marine Farms) Amendment Act 2024](../2024/32-resource-management-extended-duration-of-coastal-permits-for-marine-farms.md#LMS964950) (2024 No 32)
 
