@@ -10,9 +10,9 @@ gazetted: "2020-08-05"
 
 # Resource Management (Stock Exclusion) Regulations 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/175-resource-management-stock-exclusion-regulations-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/175-resource-management-stock-exclusion-regulations-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/175-resource-management-stock-exclusion-regulations-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/175/en/2023-10-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/175-resource-management-stock-exclusion-regulations-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/175-resource-management-stock-exclusion-regulations-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/175-resource-management-stock-exclusion-regulations-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/175/en/2024-10-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 October 2023
+**Version as at:** 25 October 2024
 
 Patsy Reddy, Governor-General
 
@@ -63,10 +63,7 @@ These regulations come into force on 3 September 2020.
 - (a) the commencement date in relation to beef cattle or deer in a new pastoral system; and
 - (b) 1 July 2023 in any other case.
 
-(4) [Regulations 14](#LMS379919) and [15](#LMS379920) (which relate to beef cattle and deer on low slope land) apply on and from—
-
-- (a) the commencement date in relation to beef cattle or deer in a new pastoral system; and
-- (b) 1 July 2025 in any other case.
+(4) *\[Revoked\]*
 
 (5) [Regulation 16](#LMS379922) (which requires the exclusion of stock from natural wetlands identified in a regional or a district plan that is operative on the commencement date) applies on and from—
 
@@ -78,20 +75,25 @@ These regulations come into force on 3 September 2020.
 - (a) the commencement date in relation to stock in a new pastoral system; and
 - (b) 1 July 2025 in any other case.
 
-(7) [Regulation 18](#LMS379924) (which requires the exclusion of stock from natural wetlands on low slope land) applies on and from—
+(7) *\[Revoked\]*
 
-- (a) the commencement date in relation to stock in a new pastoral system; and
-- (b) 1 July 2025 in any other case.
+<details><summary>Amendment history</summary>
+
+- Regulation 3(4): revoked, on 25 October 2024, by [section 30](../../../act/public/2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962930) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
+- Regulation 3(7): revoked, on 25 October 2024, by [section 30](../../../act/public/2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962930) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
+
+</details>
 
 <a id="LMS917363"></a>
 
 #### 3A Geographic application
 
-[Regulations 14 to 18](#LMS379919) do not apply in relation to the Upper Taieri Scroll Plain.
+[Regulations 16](#LMS379922) and [17](#LMS379923) do not apply in relation to the Upper Taieri Scroll Plain.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 3A: inserted, on 5 October 2023, by [regulation 4](../2023/235-resource-management-stock-exclusion-amendment-regulations-2023.md#LMS892693) of the Resource Management (Stock Exclusion) Amendment Regulations 2023 (SL 2023/235).
+- Regulation 3A: amended, on 25 October 2024, by [section 30](../../../act/public/2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962930) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
 
 </details>
 
@@ -142,15 +144,6 @@ In these regulations, unless the context otherwise requires,—
 - (b) grazing on annual forage crops; or
 - (c) grazing on pasture that has been irrigated with water in the previous 12 months
 
-**low slope land** means the land identified as low slope land in https://www.mfe.govt.nz/fresh-water/freshwater-acts-and-regulations/stock-exclusion, but does not include any land—
-
-- (a) where the slope of the land exceeds 10 degrees measured over any 20-metre distance of the land; or
-- (b) that is subject to 1 or more of the following arrangements (or a renewal of that arrangement), if that arrangement or those arrangements limit the number of stock that can be used for grazing that land:
-  - (i) a concession granted under [Part 3B](../../../act/public/1987/65-conservation-act-1987.md#DLM104633) of the Conservation Act 1987:
-  - (ii) a pastoral lease, occupation licence, or special lease as defined in [section 2](../../../act/public/1998/65-crown-pastoral-land-act-1998.md#DLM426899) of the Crown Pastoral Land Act 1998:
-  - (iii) a discretionary pastoral activity as defined in [section 2](../../../act/public/1998/65-crown-pastoral-land-act-1998.md#DLM426899) of the Crown Pastoral Land Act 1998:
-  - (iv) an exemption granted or varied by the Commissioner under the [Crown Pastoral Land Act 1998](../../../act/public/1998/65-crown-pastoral-land-act-1998.md#DLM426893) from any stock limitation
-
 **National Policy Statement for Freshwater Management** means the National Policy Statement for Freshwater Management whose approval under [section 52](../../../act/public/1991/69-resource-management-act-1991.md#DLM233367) of the Act was notified in August 2020 (as amended or replaced from time to time)
 
 **natural wetland** has the meaning given to **natural inland wetland** in the National Policy Statement for Freshwater Management, except that the exclusion of wetlands in the coastal marine area does not apply
@@ -175,7 +168,7 @@ In these regulations, unless the context otherwise requires,—
 - Regulation 4 **annual forage crop**: replaced, on 5 January 2023, by [regulation 4(3)](../2022/322-resource-management-stock-exclusion-amendment-regulations-2022.md#LMS786390) of the Resource Management (Stock Exclusion) Amendment Regulations 2022 (SL 2022/322).
 - Regulation 4 **Commissioner**: inserted, on 5 October 2023, by [regulation 5(2)](../2023/235-resource-management-stock-exclusion-amendment-regulations-2023.md#LMS892703) of the Resource Management (Stock Exclusion) Amendment Regulations 2023 (SL 2023/235).
 - Regulation 4 **improved pasture**: revoked, on 5 January 2023, by [regulation 4(1)](../2022/322-resource-management-stock-exclusion-amendment-regulations-2022.md#LMS786390) of the Resource Management (Stock Exclusion) Amendment Regulations 2022 (SL 2022/322).
-- Regulation 4 **low slope land**: replaced, on 5 October 2023, by [regulation 5(1)](../2023/235-resource-management-stock-exclusion-amendment-regulations-2023.md#LMS892703) of the Resource Management (Stock Exclusion) Amendment Regulations 2023 (SL 2023/235).
+- Regulation 4 **low slope land**: revoked, on 25 October 2024, by [section 30](../../../act/public/2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962930) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
 - Regulation 4 **National Policy Statement for Freshwater Management**: inserted, on 5 January 2023, by [regulation 4(2)](../2022/322-resource-management-stock-exclusion-amendment-regulations-2022.md#LMS786390) of the Resource Management (Stock Exclusion) Amendment Regulations 2022 (SL 2022/322).
 - Regulation 4 **natural wetland**: replaced, on 5 January 2023, by [regulation 4(4)](../2022/322-resource-management-stock-exclusion-amendment-regulations-2022.md#LMS786390) of the Resource Management (Stock Exclusion) Amendment Regulations 2022 (SL 2022/322).
 - Regulation 4 **stock limitation**: inserted, on 5 October 2023, by [regulation 5(2)](../2023/235-resource-management-stock-exclusion-amendment-regulations-2023.md#LMS892703) of the Resource Management (Stock Exclusion) Amendment Regulations 2023 (SL 2023/235).
@@ -203,10 +196,16 @@ A person who owns or controls stock must comply with these regulations.
 
 #### 7 When compliance with water crossing requirements not required
 
-A person does not have to comply with the requirements in [regulation 9(b)](#LMS379914), [10(b)](#LMS379915), [11(b)](#LMS379916), [12(b)](#LMS379917), or [14(b)](#LMS379919) in relation to a wide river if—
+A person does not have to comply with the requirements in [regulation 9(b)](#LMS379914), [10(b)](#LMS379915), [11(b)](#LMS379916), or [12(b)](#LMS379917) in relation to a wide river if—
 
 - (a) it is too difficult to install a dedicated bridge or culvert because the river has a highly mobile bed; and
 - (b) the person ensures that stock are supervised and actively driven across the river.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7: amended, on 25 October 2024, by [section 30](../../../act/public/2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962930) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
+
+</details>
 
 ### Exclusion of stock from lakes and wide rivers
 
@@ -278,18 +277,25 @@ Deer that are intensively grazing on any terrain must be excluded from lakes and
 
 #### 14 Beef cattle on low slope land
 
-Beef cattle on low slope land—
+<details><summary>Amendment history</summary>
 
-- (a) must be excluded from lakes and wide rivers (except when crossing); and
-- (b) must cross a lake or wide river by using a dedicated bridge or culvert unless they—
-  - (i) are supervised and actively driven across the lake or wide river; and
-  - (ii) do not cross the same lake or wide river more than twice in any month.
+- Regulation 14: revoked, on 25 October 2024, by [section 30](../../../act/public/2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962930) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="LMS379920"></a>
 
 #### 15 Deer on low slope land
 
-Deer on low slope land must be excluded from lakes and wide rivers (except when crossing).
+<details><summary>Amendment history</summary>
+
+- Regulation 15: revoked, on 25 October 2024, by [section 30](../../../act/public/2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962930) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
+
+</details>
+
+*\[Revoked\]*
 
 ### Exclusion of stock from natural wetlands
 
@@ -311,7 +317,13 @@ All stock must be excluded from any natural wetland that is identified in a regi
 
 #### 18 Exclusion of stock from natural wetlands on low slope land
 
-All stock on low slope land must be excluded from any natural wetland that is 0.05 hectares or more.
+<details><summary>Amendment history</summary>
+
+- Regulation 18: revoked, on 25 October 2024, by [section 30](../../../act/public/2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962930) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
+
+</details>
+
+*\[Revoked\]*
 
 ### Miscellaneous
 
@@ -446,6 +458,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43): [section 30](../../../act/public/2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962930)
 
 [Resource Management (Stock Exclusion) Amendment Regulations 2023](../2023/235-resource-management-stock-exclusion-amendment-regulations-2023.md#LMS892686) (SL 2023/235)
 
