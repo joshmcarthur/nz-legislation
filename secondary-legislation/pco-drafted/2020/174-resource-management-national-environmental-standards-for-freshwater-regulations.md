@@ -10,9 +10,9 @@ gazetted: "2020-08-05"
 
 # Resource Management (National Environmental Standards for Freshwater) Regulations 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/174-resource-management-national-environmental-standards-for-freshwater-regulations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/174-resource-management-national-environmental-standards-for-freshwater-regulations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/174-resource-management-national-environmental-standards-for-freshwater-regulations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/174/en/2023-09-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/174-resource-management-national-environmental-standards-for-freshwater-regulations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/174-resource-management-national-environmental-standards-for-freshwater-regulations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/174-resource-management-national-environmental-standards-for-freshwater-regulations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/174/en/2024-10-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 September 2023
+**Version as at:** 25 October 2024
 
 Patsy Reddy, Governor-General
 
@@ -330,7 +330,7 @@ These regulations—
 
 (1) A district rule, regional rule, or resource consent may be more stringent than these regulations.
 
-(2) A district rule, regional rule, or resource consent may be more lenient than any of [regulations 70](#LMS364308) to [74](#LMS364315) (culverts, weirs, and passive flap gates) if the rule is made, or the resource consent is granted, for the purpose of preventing the passage of fish in order to protect particular fish species, their life stages, or their habitats.
+(2) A district rule, regional rule, or resource consent may be more lenient than any of [regulations 70 to 74](#LMS364308) (culverts, weirs, and passive flap gates) if the rule is made, or the resource consent is granted, for the purpose of preventing the passage of fish in order to protect particular fish species, their life stages, or their habitats.
 
 <a id="LMS364212"></a>
 
@@ -353,7 +353,7 @@ These regulations are subject to the [Resource Management (National Environmenta
 - (c) 20 ha or more is in pastoral land use; or
 - (d) 20 ha or more is in a combination of any 2 or more of the land uses described above.
 
-(2) However, subclause (1) does not limit the application of [regulations 16](#LMS364234) to [19](#LMS364232) (conversions of plantation forestry to pastoral land use and conversions of land on farm to dairy farm land).
+(2) However, subclause (1) does not limit the application of [regulations 16 to 19](#LMS364234) (conversions of plantation forestry to pastoral land use and conversions of land on farm to dairy farm land).
 
 <a id="LMS364223"></a>
 
@@ -693,44 +693,17 @@ This subpart is revoked on 1 January 2025.
 
 ### Subpart 3 Intensive winter grazing
 
+<details><summary>Amendment history</summary>
+
+- Subpart 3: replaced, on 25 October 2024, by [section 30](../../../act/public/2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962930) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
+
+</details>
+
 <a id="LMS376711"></a>
 
-#### 26 Permitted activities
+#### 26 Minimum setback for land used for intensive winter grazing
 
-(1) The use of land on a farm for intensive winter grazing is a permitted activity if it complies with the applicable condition or conditions.
-
-(2) The following discharge of a contaminant is a permitted activity if it complies with the applicable condition or conditions:
-
-- (a) the discharge is associated with the use of land on a farm for intensive winter grazing; and
-- (b) the discharge is into or onto land, including in circumstances that may result in the contaminant (or any other contaminant emanating as a result of natural processes from the contaminant) entering water.
-
-**Conditions**
-
-(3) The condition is that the intensive winter grazing must be undertaken in accordance with the farm’s certified freshwater farm plan if—
-
-- (a) the farm has a certified freshwater farm plan that applies to the intensive winter grazing; and
-- (b) a certifier has certified that the adverse effects (if any) allowed for by the plan in relation to the intensive winter grazing are no greater than those allowed for by the conditions in subclause (4).
-
-(4) In any other case, the conditions are that,—
-
-- (a) at all times, the area of the farm that is used for intensive winter grazing must be no greater than 50 ha or 10% of the area of the farm, whichever is greater; and
-- (b) the slope of any land under an annual forage crop that is used for intensive winter grazing must be 10 degrees or less, determined by measuring the slope over any 20 m distance of the land; and
-- (c) *\[Revoked\]*
-- (d) livestock must be kept at least 5 m away from the bed of any river, lake, wetland, or drain (regardless of whether there is any water in it at the time); and
-- (e) on and from 1 May to 30 September of any year, in relation to any critical source area that is within, or adjacent to, any area of land that is used for intensive winter grazing on a farm,—
-  - (i) the critical source area must not be grazed; and
-  - (ii) vegetation must be maintained as ground cover over all of the critical source area; and
-  - (iii) maintaining that vegetation must not include any cultivation or harvesting of annual forage crops.
-
-(5) But *see* [regulation 29](#LMS378623) (permitted activities and restricted discretionary activities: temporary further conditions).
-
-**Enforcement officer may require information**
-
-(6) A person undertaking a permitted activity under this regulation must provide any information reasonably required by a regional council enforcement officer for the purpose of monitoring compliance with this regulation.
-
-(7) *\[Revoked\]*
-
-(8) *\[Revoked\]*
+An area of land that is used for intensive winter grazing on a farm must be located at least 5 m away from the bed of any river, lake, wetland, or drain (regardless of whether there is any water in it at the time).
 
 2024-05-01
 
@@ -740,13 +713,7 @@ Regulation 26(7) heading and 26(7) and (8) are revoked on 1 May 2024.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 26(4)(b): replaced, on 1 May 2022, by [regulation 6(1)](../2022/119-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS674177) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations 2022 (SL 2022/119).
-- Regulation 26(4)(c): revoked, on 1 May 2022, by [regulation 6(2)](../2022/119-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS674177) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations 2022 (SL 2022/119).
-- Regulation 26(4)(e): replaced, on 1 May 2022, by [regulation 6(3)](../2022/119-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS674177) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations 2022 (SL 2022/119).
-- Regulation 26(6): amended, on 1 May 2022, by [regulation 6(4)](../2022/119-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS674177) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations 2022 (SL 2022/119).
-- Regulation 26(7) heading: revoked, on 1 May 2022, by [regulation 6(5)](../2022/119-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS674177) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations 2022 (SL 2022/119).
-- Regulation 26(7): revoked, on 1 May 2022, by [regulation 6(5)](../2022/119-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS674177) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations 2022 (SL 2022/119).
-- Regulation 26(8): revoked, on 1 May 2022, by [regulation 6(5)](../2022/119-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS674177) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations 2022 (SL 2022/119).
+- Regulation 26: replaced, on 25 October 2024, by [section 30](../../../act/public/2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962930) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
 
 </details>
 
@@ -754,93 +721,65 @@ Regulation 26(7) heading and 26(7) and (8) are revoked on 1 May 2024.
 
 #### 26A Pugging standard
 
-(1) A person using land on a farm for intensive winter grazing in accordance with [regulation 26](#LMS376711) must take all reasonably practicable steps to minimise adverse effects on freshwater of any pugging that occurs on that land.
-
-(2) A person using land under this regulation must provide any information reasonably required by a regional council enforcement officer for the purpose of monitoring compliance with this regulation.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 26A: inserted, on 1 May 2022, by [regulation 7](../2022/119-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS674180) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations 2022 (SL 2022/119).
+- Regulation 26A: revoked, on 25 October 2024, by [section 30](../../../act/public/2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962930) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS686110"></a>
 
 #### 26B Ground cover standard
 
-(1) A person using land on a farm for intensive winter grazing in accordance with [regulation 26](#LMS376711) must ensure that vegetation is established as ground cover over the whole area of that land as soon as practicable after livestock have finished grazing the land.
-
-(2) A person using land under this regulation must provide any information reasonably required by a regional council enforcement officer for the purpose of monitoring compliance with this regulation.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 26B: inserted, on 1 May 2022, by [regulation 7](../2022/119-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS674180) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations 2022 (SL 2022/119).
+- Regulation 26B: revoked, on 25 October 2024, by [section 30](../../../act/public/2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962930) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
 
 </details>
 
+*\[Revoked\]*
+
 <a id="LMS376712"></a>
 
-#### 27 Restricted discretionary activities
+#### 27 Critical source area
 
-(1) The use of land on a farm for intensive winter grazing is a restricted discretionary activity if the use does not comply with the applicable condition, or any of the applicable conditions, in [regulation 26(3) or (4)](#LMS376711).
+The following requirements apply in relation to any critical source area that is within, or adjacent to, any area of land that is used for intensive winter grazing:
 
-(2) The following discharge of a contaminant is a restricted discretionary activity if it does not comply with the applicable condition, or any of the applicable conditions, in [regulation 26(3) or (4)](#LMS376711):
+- (a) the critical source area must not be grazed; and
+- (b) vegetation must be maintained as ground cover over all of the critical source area; and
+- (c) maintaining that vegetation must not include cultivation or harvesting of annual forage crops.
 
-- (a) the discharge is associated with the use of land on a farm for intensive winter grazing; and
-- (b) the discharge is into or onto land, including in circumstances that may result in the contaminant (or any other contaminant emanating as a result of natural processes from the contaminant) entering water.
+<details><summary>Amendment history</summary>
 
-(3) But *see* [regulation 29](#LMS378623) (permitted activities and restricted discretionary activities: temporary further conditions).
+- Regulation 27: replaced, on 25 October 2024, by [section 30](../../../act/public/2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962930) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
 
-**Matters to which discretion is restricted**
-
-(4) The discretion of a consent authority is restricted to the following matters:
-
-- (a) the adverse effects of the activity on ecosystems, freshwater, and water bodies:
-- (b) the adverse effects of the activity on the water that affect the ability of people to come into contact with the water safely:
-- (c) the adverse effects of the activity on Māori cultural values:
-- (d) the susceptibility of the land to erosion, and the extent to which the activity may exacerbate or accelerate losses of sediment and other contaminants to water:
-- (e) the timing and appropriateness of the methods (if any) proposed to avoid, remedy, or mitigate the loss of contaminants to water.
+</details>
 
 ### Intensification: temporary standards
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 25 October 2024, by [section 30](../../../act/public/2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962930) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
+
+</details>
 
 <a id="LMS378629"></a>
 
 #### 28 When regulations 29 and 30 do not apply
 
-(1) [Regulations 29](#LMS378623) and [30](#LMS378649) do not apply if the relevant regional council has publicly notified the amendments required by [section 55(2B)](../../../act/public/1991/69-resource-management-act-1991.md#DLM233372) of the Act to give effect to the National Policy Statement for Freshwater Management.
-
-(2) In subclause (1), **publicly notified the amendments** means that the proposed policy statement or plan containing the amendments has been publicly notified in accordance with [clause 5](../../../act/public/1991/69-resource-management-act-1991.md#DLM241213) of Schedule 1 of the Act.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 28: replaced, on 28 August 2020, by [regulation 7](228-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS395965) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations 2020 (LI 2020/228).
+- Regulation 28: revoked, on 25 October 2024, by [section 30](../../../act/public/2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962930) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS378623"></a>
 
 #### 29 Permitted activities and restricted discretionary activities: temporary further conditions
-
-(1) To be a permitted activity, an activity described in [regulation 26(1) or (2)](#LMS376711) must also comply with the conditions in subclause (3) of this regulation (in addition to the applicable condition, or applicable conditions, in [regulation 26(3) or (4)](#LMS376711)).
-
-(2) To be a restricted discretionary activity, an activity described in [regulation 27(1) or (2)](#LMS376712) must comply with the conditions in subclause (3) of this regulation.
-
-**Further conditions**
-
-(3) The conditions are that—
-
-- (a) land on the farm must have been used for intensive winter grazing in the reference period; and
-- (b) at all times, the area of the farm that is used for intensive winter grazing must be no greater than the maximum area of the farm that was used for intensive winter grazing in the reference period.
-
-(4) To avoid doubt, the activity must comply with the conditions in subclause (3) of this regulation even if the maximum area used in the reference period was less than the applicable area under [regulation 26(4)(a)](#LMS376711).
-
-**Enforcement officer may require information**
-
-(5) A person undertaking a permitted activity under [regulation 26](#LMS376711) must provide any information reasonably required by a regional council enforcement officer for the purpose of monitoring compliance with the conditions in subclause (3) of this regulation.
-
-(6) *\[Revoked\]*
-
-(7) *\[Revoked\]*
 
 2022-11-01
 
@@ -850,57 +789,41 @@ r 29(6) & (7) (and heading above r 29(6)) revoked on 1 May 2022 (see r 29(7)), a
 
 <details><summary>Amendment history</summary>
 
-- Regulation 29(6) heading: revoked, on 1 November 2022, by [regulation 29(7)](#LMS378623).
-- Regulation 29(6): revoked, on 1 November 2022, by [regulation 29(7)](#LMS378623).
-- Regulation 29(7): revoked, on 1 November 2022, by [regulation 29(7)](#LMS378623).
+- Regulation 29: revoked, on 25 October 2024, by [section 30](../../../act/public/2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962930) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS378649"></a>
 
 #### 30 Discretionary activities
 
-(1) The use of land on a farm for intensive winter grazing is a discretionary activity if it does not comply with either of the conditions in [regulation 29(3)](#LMS378623).
-
-(2) The following discharge of a contaminant is a discretionary activity if it does not comply with either of the conditions in [regulation 29(3)](#LMS378623):
-
-- (a) the discharge is associated with the use of land on a farm for intensive winter grazing; and
-- (b) the discharge is into or onto land, including in circumstances that may result in the contaminant (or any other contaminant emanating as a result of natural processes from the contaminant) entering water.
-
-**Conditions on granting resource consent**
-
-(3) A resource consent for the discretionary activity must not be granted unless the consent authority is satisfied that granting the consent will not result in an increase in either of the following:
-
-- (a) contaminant loads in the catchment, compared with the loads as at the close of 2 September 2020:
-- (b) concentrations of contaminants in freshwater or other receiving environments (including the coastal marine area and geothermal water), compared with the concentrations as at the close of 2 September 2020.
-
-**Term of resource consent**
-
-(4) A resource consent granted for the discretionary activity must be for a term that ends before 1 January 2031.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 30(3): replaced, on 5 January 2023, by [regulation 8](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786450) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 30: revoked, on 25 October 2024, by [section 30](../../../act/public/2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962930) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS378666"></a>
 
 #### 31 Revocations
-
-The following are revoked on 1 January 2025:
-
-- (a) [regulation 26(5)](#LMS376711):
-- (b) [regulation 27(3)](#LMS376712):
-- (c) the cross-heading above [regulation 28](#LMS378629):
-- (d) [regulations 28 to 30](#LMS378629):
-- (e) this regulation.
 
 2025-01-01
 
 [Resource Management (National Environmental Standards for Freshwater) Regulations 2020](#LMS364098)
 
 Regulations 26(5), 27(3), 28 cross heading, 28 to 30, 31 revoked on 1 January 2025.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 31: revoked, on 25 October 2024, by [section 30](../../../act/public/2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962930) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="LMS364253"></a>
 
@@ -1745,13 +1668,15 @@ Subclauses (8), (9), and (10) revoked on 8 December 2027; see r 45C(10).
 - (b) satisfied itself that there is a functional need for the extraction of minerals and ancillary activities in that location; and
 - (c) applied the effects management hierarchy.
 
-(7) In relation to the extraction of coal and ancillary activities, no person may apply for a consent to carry out any activity under subclauses (1) to (5) unless the activity is for the purpose of the extraction of coal or ancillary activities as part of operating or extending a coal mine that was lawfully established before 5 January 2023.
+(7) *\[Revoked\]*
 
-(8) At the close of 31 December 2030, the extraction of coal (other than coking coal) is excluded from the purposes for which consent may be obtained under this regulation.
+(8) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
 - Regulation 45D: inserted, on 5 January 2023, by [regulation 20](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786473) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 45D(7): revoked, on 25 October 2024, by [section 30](../../../act/public/2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962930) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
+- Regulation 45D(8): revoked, on 25 October 2024, by [section 30](../../../act/public/2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962930) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
 
 </details>
 
@@ -2987,6 +2912,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43): [section 30](../../../act/public/2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962930)
+
 [Resource Management (National Environmental Standards for Freshwater) Amendment Regulations 2023](../2023/204-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS875343) (SL 2023/204)
 
 [Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786419) (SL 2022/320)
@@ -2997,4 +2924,4 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 [Resource Management (National Environmental Standards for Freshwater) Amendment Regulations 2020](228-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS395954) (LI 2020/228)
 
-Resource Management (National Environmental Standards for Freshwater) Regulations 2020 (LI 2020/174): [regulations 29(7)](#LMS378623), [34(10)](#LMS364250)
+Resource Management (National Environmental Standards for Freshwater) Regulations 2020 (LI 2020/174): [regulation 34(10)](#LMS364250)
