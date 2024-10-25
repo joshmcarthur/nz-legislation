@@ -9,9 +9,9 @@ assent: "2022-06-14"
 
 # Pae Ora (Healthy Futures) Act 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/30-pae-ora-healthy-futures-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/30-pae-ora-healthy-futures-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/30-pae-ora-healthy-futures-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/30/en/2024-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/30-pae-ora-healthy-futures-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/30-pae-ora-healthy-futures-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/30-pae-ora-healthy-futures-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/30/en/2024-10-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 June 2024
+**Version as at:** 25 October 2024
 
 **Assent:** 14 June 2022
 
@@ -83,7 +83,8 @@ In this Act, unless the context otherwise requires,—
 - (c) the Pacific Health Strategy:
 - (d) the Health of Disabled People Strategy:
 - (e) the Women’s Health Strategy:
-- (f) the Rural Health Strategy
+- (f) the Rural Health Strategy:
+- (g) the Mental Health and Wellbeing Strategy
 
 **HQSC** means the Health Quality and Safety Commission continued under [section 78](#LMS575582)
 
@@ -150,6 +151,7 @@ In this Act, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 4 **health entity**: amended, on 30 June 2024, by [section 4(1)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939834) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 4 **health strategy** paragraph (g): inserted, on 25 October 2024, by [section 4](../2024/45-pae-ora-healthy-futures-improving-mental-health-outcomes-amendment-act-2024.md#LMS896045) of the Pae Ora (Healthy Futures) (Improving Mental Health Outcomes) Amendment Act 2024 (2024 No 45).
 - Section 4 **Māori Health Authority**: repealed, on 30 June 2024, by [section 4(2)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939834) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 
 </details>
@@ -281,7 +283,8 @@ This Act binds the Crown.
   - (iii) Pacific Health Strategy:
   - (iv) Health of Disabled People Strategy:
   - (v) Women’s Health Strategy:
-  - (vi) Rural Health Strategy; and
+  - (vi) Rural Health Strategy:
+  - (vii) Mental Health and Wellbeing Strategy; and
 - (c) approving the New Zealand Health Plan developed by Health New Zealand; and
 - (d) endorsing the New Zealand Health Charter; and
 - (e) approving a code of expectations for consumer and whānau engagement in the health sector; and
@@ -292,6 +295,7 @@ This Act binds the Crown.
 
 <details><summary>Amendment history</summary>
 
+- Section 10(1)(b)(vii): inserted, on 25 October 2024, by [section 5](../2024/45-pae-ora-healthy-futures-improving-mental-health-outcomes-amendment-act-2024.md#LMS896046) of the Pae Ora (Healthy Futures) (Improving Mental Health Outcomes) Amendment Act 2024 (2024 No 45).
 - Section 10(1)(c): amended, on 30 June 2024, by [section 7](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939837) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 
 </details>
@@ -758,6 +762,7 @@ The purpose of iwi-Māori partnership boards is to represent local Māori perspe
   - (iv) Health of Disabled People Strategy:
   - (v) Women’s Health Strategy:
   - (vi) Rural Health Strategy:
+  - (vii) Mental Health and Wellbeing Strategy:
 - (c) Health New Zealand to develop, for the Minister's approval, a New Zealand Health Plan based on population health needs:
 - (d) Health New Zealand to develop locality plans for localities:
 - (e) Health New Zealand to facilitate the making of a New Zealand Health Charter:
@@ -767,6 +772,7 @@ The purpose of iwi-Māori partnership boards is to represent local Māori perspe
 
 <details><summary>Amendment history</summary>
 
+- Section 33(1)(b)(vii): inserted, on 25 October 2024, by [section 6](../2024/45-pae-ora-healthy-futures-improving-mental-health-outcomes-amendment-act-2024.md#LMS964227) of the Pae Ora (Healthy Futures) (Improving Mental Health Outcomes) Amendment Act 2024 (2024 No 45).
 - Section 33(1)(c): amended, on 30 June 2024, by [section 18(1)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939850) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 33(1)(d): replaced, on 30 June 2024, by [section 18(2)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939850) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 33(1)(e): amended, on 30 June 2024, by [section 18(3)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939850) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
@@ -975,6 +981,30 @@ A health entity must give effect to the GPS to the extent it is relevant to its 
 - (c) set out priorities for services and health sector improvements relating to the health of rural communities, including workforce development.
 
 (4) Subsection (3) does not limit what may be included in the Rural Health Strategy.
+
+<a id="LMS1001701"></a>
+
+#### 46A Mental Health and Wellbeing Strategy
+
+(1) The Minister must prepare and determine a Mental Health and Wellbeing Strategy.
+
+(2) The Minister must have regard to any advice from the Mental Health and Wellbeing Commission when preparing the Mental Health and Wellbeing Strategy.
+
+(3) The purpose of the Mental Health and Wellbeing Strategy is to provide a framework to guide health entities for the long-term improvement of mental health and wellbeing outcomes, including minimising the harm from addiction.
+
+(4) The Mental Health and Wellbeing Strategy must—
+
+- (a) contain an assessment of the current state of, and the performance of the health sector in relation to, mental health and wellbeing outcomes; and
+- (b) contain an assessment of the medium- and long-term trends that will affect mental health and wellbeing outcomes; and
+- (c) set out priorities for mental health and addiction services and health sector improvements relating to mental health and wellbeing, including workforce development.
+
+(5) Subsection (4) does not limit what may be included in the Mental Health and Wellbeing Strategy.
+
+<details><summary>Amendment history</summary>
+
+- Section 46A: inserted, on 25 October 2024, by [section 7](../2024/45-pae-ora-healthy-futures-improving-mental-health-outcomes-amendment-act-2024.md#LMS896049) of the Pae Ora (Healthy Futures) (Improving Mental Health Outcomes) Amendment Act 2024 (2024 No 45).
+
+</details>
 
 <a id="LMS575530"></a>
 
@@ -1282,6 +1312,16 @@ The New Zealand Health Plan must—
 - (b) be made publicly available.
 
 (5) The code is secondary legislation for the purposes of the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md#LMS470228) | LA19 [s 74(1)(aa)](../2019/58-legislation-act-2019.md#LMS260122) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <a id="LMS575549"></a>
 
@@ -2908,6 +2948,28 @@ To avoid doubt, the transfer of a contract or an engagement of the Māori Health
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 43: inserted, on 30 June 2024, by [section 41(2)(a)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939895) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+
+</details>
+
+<a id="LMS1001704"></a>
+
+## Part 3 Provision relating to Pae Ora (Healthy Futures) (Improving Mental Health Outcomes) Amendment Act 2024
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 3: inserted, on 25 October 2024, by [section 8(a)](../2024/45-pae-ora-healthy-futures-improving-mental-health-outcomes-amendment-act-2024.md#LMS896050) of the Pae Ora (Healthy Futures) (Improving Mental Health Outcomes) Amendment Act 2024 (2024 No 45).
+
+</details>
+
+<a id="LMS1001703"></a>
+
+#### 44 Requirement for Mental Health and Wellbeing Strategy
+
+[Section 46A](#LMS1001701) (which relates to the making of the Mental Health and Wellbeing Strategy) does not take effect until 12 months after the date on which the [Pae Ora (Healthy Futures) (Improving Mental Health Outcomes) Amendment Act 2024](../2024/45-pae-ora-healthy-futures-improving-mental-health-outcomes-amendment-act-2024.md#LMS896032) comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 44: inserted, on 25 October 2024, by [section 8(a)](../2024/45-pae-ora-healthy-futures-improving-mental-health-outcomes-amendment-act-2024.md#LMS896050) of the Pae Ora (Healthy Futures) (Improving Mental Health Outcomes) Amendment Act 2024 (2024 No 45).
 
 </details>
 
@@ -5389,6 +5451,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Pae Ora (Healthy Futures) (Improving Mental Health Outcomes) Amendment Act 2024](../2024/45-pae-ora-healthy-futures-improving-mental-health-outcomes-amendment-act-2024.md#LMS896032) (2024 No 45)
 
 [Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939820) (2024 No 5)
 
