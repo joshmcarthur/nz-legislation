@@ -9,9 +9,9 @@ assent: "2019-05-29"
 
 # Ngā Rohe Moana o Ngā Hapū o Ngāti Porou Act 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/19-nga-rohe-moana-o-nga-hapu-o-ngati-porou-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/19-nga-rohe-moana-o-nga-hapu-o-ngati-porou-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/19-nga-rohe-moana-o-nga-hapu-o-ngati-porou-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/19/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/19-nga-rohe-moana-o-nga-hapu-o-ngati-porou-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/19-nga-rohe-moana-o-nga-hapu-o-ngati-porou-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/19-nga-rohe-moana-o-nga-hapu-o-ngati-porou-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/19/en/2024-10-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 25 October 2024
 
 **Assent:** 29 May 2019
 
@@ -67,7 +67,7 @@ This Act binds the Crown.
 
 (1) This section specifies the law that applies to different hapū or persons in respect of ngā rohe moana.
 
-(2) [Parts 3](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213345) and [4](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213426) of the [Marine and Coastal Area (Takutai Moana) Act 2011](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213102) cease to apply to ngā hapū o Ngāti Porou, but continue to apply to other hapū or persons, in respect of ngā rohe moana.
+(2) [Parts 3](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213345) and [4](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213426) of the Marine and Coastal Area (Takutai Moana) Act 2011 cease to apply to ngā hapū o Ngāti Porou, but continue to apply to other hapū or persons, in respect of ngā rohe moana.
 
 (3) This Act applies to ngā hapū o Ngāti Porou in respect of ngā rohe moana.
 
@@ -82,7 +82,7 @@ This Act binds the Crown.
 
 #### 7 Application of Part 2 of Marine and Coastal Area (Takutai Moana) Act 2011 in ngā rohe moana
 
-[Part 2](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213280) of the [Marine and Coastal Area (Takutai Moana) Act 2011](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213102) applies with the following modifications in respect of ngā rohe moana:
+[Part 2](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213280) of the Marine and Coastal Area (Takutai Moana) Act 2011 applies with the following modifications in respect of ngā rohe moana:
 
 - (a) [section 12(2)](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213283) applies as if the reference to a customary marine title area includes a customary marine title area under this Act:
 - (b) [section 32(1)](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213331) applies as if land declared to be Crown land under that section is also declared not to be subject to this Act:
@@ -104,13 +104,13 @@ In this Act, unless the context otherwise requires,—
 
 **accommodated matter** has the meaning given by [section 12](#LMS16777)
 
-**combined document** means a document prepared by Gisborne District Council under [section 80](../1991/69-resource-management-act-1991.md#DLM233820) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), being a document that meets the requirements of 2 or more of the following:
+**combined document** means a document prepared by Gisborne District Council under [section 80](../1991/69-resource-management-act-1991.md#DLM233820) of the Resource Management Act 1991, being a document that meets the requirements of 2 or more of the following:
 
 - (a) a regional policy statement:
 - (b) a regional plan (including a regional coastal plan):
 - (c) a district plan
 
-**common marine and coastal area** has the meaning given by [section 9](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213146) of the [Marine and Coastal Area (Takutai Moana) Act 2011](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213102)
+**common marine and coastal area** has the meaning given by [section 9](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213146) of the Marine and Coastal Area (Takutai Moana) Act 2011
 
 **complete**, in relation to the review of a key public document under [section 21](#LMS16794), means that—
 
@@ -120,16 +120,16 @@ In this Act, unless the context otherwise requires,—
   - (iii) given any notice required by [section 22](#LMS16795); and
 - (b) any reconsiderations or appeals relating to the review have been decided
 
-**concession** means a concession granted following the process required by [Part 3B](../1987/65-conservation-act-1987.md#DLM104633) of the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609)
+**concession** means a concession granted following the process required by [Part 3B](../1987/65-conservation-act-1987.md#DLM104633) of the Conservation Act 1987
 
 **consent authority**—
 
-- (a) has the meaning given by [section 2](../1991/69-resource-management-act-1991.md#DLM230272) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); and
+- (a) has the meaning given by [section 2](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991; and
 - (b) includes a board of inquiry or the Environment Court to which a resource consent application is referred for decision under that Act
 
-**conservation management plan** has the meaning given by [section 2](../1987/65-conservation-act-1987.md#DLM103616) of the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609)
+**conservation management plan** has the meaning given by [section 2](../1987/65-conservation-act-1987.md#DLM103616) of the Conservation Act 1987
 
-**conservation management strategy** has the meaning given by [section 2](../1987/65-conservation-act-1987.md#DLM103616) of the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609)
+**conservation management strategy** has the meaning given by [section 2](../1987/65-conservation-act-1987.md#DLM103616) of the Conservation Act 1987
 
 **conservation process** has the meaning given by [section 52](#LMS16848)
 
@@ -142,7 +142,7 @@ In this Act, unless the context otherwise requires,—
 
 **court** means the High Court
 
-**Crown** has the meaning given by [section 2](../1989/44-public-finance-act-1989.md#DLM160819) of the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808)
+**Crown** has the meaning given by [section 2](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989
 
 **customary marine title area** means an area in which 1 or more hapū of ngā hapū o Ngāti Porou are recognised as having customary marine title—
 
@@ -173,7 +173,7 @@ In this Act, unless the context otherwise requires,—
 
 **district plan**—
 
-- (a) has the meaning given by [section 2](../1991/69-resource-management-act-1991.md#DLM230272) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); but
+- (a) has the meaning given by [section 2](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991; but
 - (b) includes a proposed district plan that is a proposed plan (as defined by that section)
 
 **environmental covenant** or **covenant**—
@@ -181,9 +181,9 @@ In this Act, unless the context otherwise requires,—
 - (a) means the environmental covenant developed and signed under [section 19](#LMS16791); and
 - (b) includes any amendments to the environmental covenant made under [section 30](#LMS16805)
 
-**EPA** has the meaning given by [section 2](../1991/69-resource-management-act-1991.md#DLM230272) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)
+**EPA** has the meaning given by [section 2](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
 
-**fisheries plan** means a plan approved under [section 11A](../1996/88-fisheries-act-1996.md#DLM395502) of the [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191)
+**fisheries plan** means a plan approved under [section 11A](../1996/88-fisheries-act-1996.md#DLM395502) of the Fisheries Act 1996
 
 **key public document** means each of the following documents of Gisborne District Council:
 
@@ -194,42 +194,42 @@ In this Act, unless the context otherwise requires,—
 
 **management arrangement** means an entity, or the trustees of a trust, whose details are specified in a Part of [Schedule 2](#LMS17024) (and which represents, and exercises and performs rights and responsibilities of, each hapū of ngā hapū o Ngāti Porou named in that Part in respect of the area of ngā rohe moana o ngā hapū o Ngāti Porou described in that Part)
 
-**marine and coastal area register** means the register as defined by [section 9](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213146) of the [Marine and Coastal Area (Takutai Moana) Act 2011](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213102)
+**marine and coastal area register** means the register as defined by [section 9](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213146) of the Marine and Coastal Area (Takutai Moana) Act 2011
 
-**marine mammal** has the meaning given by [section 2](../1978/80-marine-mammals-protection-act-1978.md#DLM25116) of the [Marine Mammals Protection Act 1978](../1978/80-marine-mammals-protection-act-1978.md#DLM25110)
+**marine mammal** has the meaning given by [section 2](../1978/80-marine-mammals-protection-act-1978.md#DLM25116) of the Marine Mammals Protection Act 1978
 
 **marine mammal matter** means the bones, teeth, and baleen of a dead marine mammal
 
-**marine mammal sanctuary** means a marine mammal sanctuary declared under [section 22](../1978/80-marine-mammals-protection-act-1978.md#DLM25372) of the [Marine Mammals Protection Act 1978](../1978/80-marine-mammals-protection-act-1978.md#DLM25110)
+**marine mammal sanctuary** means a marine mammal sanctuary declared under [section 22](../1978/80-marine-mammals-protection-act-1978.md#DLM25372) of the Marine Mammals Protection Act 1978
 
-**marine reserve** has the meaning given by [section 2](../1971/15-marine-reserves-act-1971.md#DLM397843) of the [Marine Reserves Act 1971](../1971/15-marine-reserves-act-1971.md#DLM397837)
+**marine reserve** has the meaning given by [section 2](../1971/15-marine-reserves-act-1971.md#DLM397843) of the Marine Reserves Act 1971
 
-**marine reserve application** means an application under [section 5(1)(a)](../1971/15-marine-reserves-act-1971.md#DLM398113) of the [Marine Reserves Act 1971](../1971/15-marine-reserves-act-1971.md#DLM397837) for an Order in Council declaring an area to be a marine reserve
+**marine reserve application** means an application under [section 5(1)(a)](../1971/15-marine-reserves-act-1971.md#DLM398113) of the Marine Reserves Act 1971 for an Order in Council declaring an area to be a marine reserve
 
-**mineral** has the meaning given by [section 2](../1991/70-crown-minerals-act-1991.md#DLM242543) of the [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535)
+**mineral** has the meaning given by [section 2](../1991/70-crown-minerals-act-1991.md#DLM242543) of the Crown Minerals Act 1991
 
-**national park management plan** means a management plan as defined by [section 2](../1980/66-national-parks-act-1980.md#DLM36968) of the [National Parks Act 1980](../1980/66-national-parks-act-1980.md#DLM36962)
+**national park management plan** means a management plan as defined by [section 2](../1980/66-national-parks-act-1980.md#DLM36968) of the National Parks Act 1980
 
 **national policy statement**—
 
-- (a) has the meaning given by [section 2](../1991/69-resource-management-act-1991.md#DLM230272) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); but
+- (a) has the meaning given by [section 2](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991; but
 - (b) includes a New Zealand coastal policy statement
 
-**New Zealand coastal policy statement** has the meaning given by [section 2](../1991/69-resource-management-act-1991.md#DLM230272) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)
+**New Zealand coastal policy statement** has the meaning given by [section 2](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
 
-**New Zealand fisheries waters** has the meaning given by [section 2](../1996/88-fisheries-act-1996.md#DLM394199) of the [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191)
+**New Zealand fisheries waters** has the meaning given by [section 2](../1996/88-fisheries-act-1996.md#DLM394199) of the Fisheries Act 1996
 
 **ngā hapū o Ngāti Porou** has the meaning given by [section 10](#LMS16771)
 
 **ngā rohe moana** and **ngā rohe moana o ngā hapū o Ngāti Porou** have the meaning given by [section 11](#LMS16774)
 
-**petroleum** has the meaning given by [section 2](../1991/70-crown-minerals-act-1991.md#DLM242543) of the [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535)
+**petroleum** has the meaning given by [section 2](../1991/70-crown-minerals-act-1991.md#DLM242543) of the Crown Minerals Act 1991
 
-**plan** has the meaning given by [section 2](../1991/69-resource-management-act-1991.md#DLM230272) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)
+**plan** has the meaning given by [section 2](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
 
 **prohibition or restriction**, in relation to a wāhi tapu or wāhi tapu area, means a prohibition or restriction imposed by the notice, court order, or agreement by which the wāhi tapu or wāhi tapu area is recognised
 
-**proposed plan** has the meaning given by [section 2](../1991/69-resource-management-act-1991.md#DLM230272) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)
+**proposed plan** has the meaning given by [section 2](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
 
 **protected customary activity** means a protected customary activity of 1 or more hapū of ngā hapū o Ngāti Porou that is recognised—
 
@@ -247,29 +247,29 @@ In this Act, unless the context otherwise requires,—
 
 **protected customary activity order** means a court order made under [section 98](#LMS16935)
 
-**protected customary right** has the meaning given by [section 9](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213146) of the [Marine and Coastal Area (Takutai Moana) Act 2011](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213102)
+**protected customary right** has the meaning given by [section 9](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213146) of the Marine and Coastal Area (Takutai Moana) Act 2011
 
 **regional plan**—
 
-- (a) has the meaning given by [section 2](../1991/69-resource-management-act-1991.md#DLM230272) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); but
+- (a) has the meaning given by [section 2](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991; but
 - (b) includes a proposed regional plan that is a proposed plan (as defined by that section)
 
 **regional policy statement**—
 
-- (a) has the meaning given by [section 2](../1991/69-resource-management-act-1991.md#DLM230272) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); but
+- (a) has the meaning given by [section 2](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991; but
 - (b) includes a proposed regional policy statement that is a proposed policy statement (as defined by that section)
 
 **relevant hapū**, in relation to a thing or matter under this Act, means the 1 or more hapū of ngā hapū o Ngāti Porou that are affected by the thing or matter
 
-**resource consent** has the meaning given by [section 2](../1991/69-resource-management-act-1991.md#DLM230272) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)
+**resource consent** has the meaning given by [section 2](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
 
-**resource consent application** means an application under [section 88](../1991/69-resource-management-act-1991.md#DLM233858) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) for a resource consent
+**resource consent application** means an application under [section 88](../1991/69-resource-management-act-1991.md#DLM233858) of the Resource Management Act 1991 for a resource consent
 
-**responsible Minister** has the meaning given by [section 9](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213146) of the [Marine and Coastal Area (Takutai Moana) Act 2011](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213102)
+**responsible Minister** has the meaning given by [section 9](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213146) of the Marine and Coastal Area (Takutai Moana) Act 2011
 
-**rule** has the meaning given by [section 2](../1991/69-resource-management-act-1991.md#DLM230272) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)
+**rule** has the meaning given by [section 2](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
 
-**taonga tūturu** has the meaning given by [section 2](../1975/41-antiquities-act-1975.md#DLM432125) of the [Protected Objects Act 1975](../1975/41-antiquities-act-1975.md#DLM432115)
+**taonga tūturu** has the meaning given by [section 2](../1975/41-antiquities-act-1975.md#DLM432125) of the Protected Objects Act 1975
 
 **wāhi tapu** or **wāhi tapu area** means a wāhi tapu or wāhi tapu area recognised in relation to 1 or more hapū of ngā hapū o Ngāti Porou—
 
@@ -279,12 +279,12 @@ In this Act, unless the context otherwise requires,—
 
 **wildlife**—
 
-- (a) has the meaning given by [section 2](../1953/31-wildlife-act-1953.md#DLM276819) of the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813); but
+- (a) has the meaning given by [section 2](../1953/31-wildlife-act-1953.md#DLM276819) of the Wildlife Act 1953; but
 - (b) does not include the wildlife specified in [Schedules 1](../1953/31-wildlife-act-1953.md#DLM278547) and [5](../1953/31-wildlife-act-1953.md#DLM278571) of that Act
 
 **wildlife matter** means the body or a part of the body of dead wildlife
 
-**working day** has the meaning given by [section 2](../1991/69-resource-management-act-1991.md#DLM230272) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
+**working day** has the meaning given by [section 2](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991.
 
 <details><summary>Amendment history</summary>
 
@@ -319,7 +319,7 @@ In this Act, **ngā hapū o Ngāti Porou**—
 
 (1) In this Act, **accommodated matter** means the following matters within ngā rohe moana o ngā hapū o Ngāti Porou:
 
-- (a) the rights conferred or described in [sections 18](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213290), [21](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213294), [26](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213303), [27](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213305), and [28](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213307) of the [Marine and Coastal Area (Takutai Moana) Act 2011](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213102); and
+- (a) the rights conferred or described in [sections 18](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213290), [21](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213294), [26](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213303), [27](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213305), and [28](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213307) of the Marine and Coastal Area (Takutai Moana) Act 2011; and
 - (b) an activity that can be lawfully undertaken without a resource consent; and
 - (c) an activity that is lawfully undertaken in accordance with a resource consent that exists at the start of the date of the deed of amendment; and
 - (d) any existing infrastructure and its associated operations (as defined in subsection (2)); and
@@ -327,25 +327,25 @@ In this Act, **ngā hapū o Ngāti Porou**—
 - (f) a structure described in [Schedule 4](#LMS17027) that exists at the start of the date of the deed of amendment; and
 - (g) an emergency activity (as defined in subsection (3)); and
 - (h) scientific research by—
-  - (i) the Department of Conservation or a Crown Research Institute (within the meaning of [section 2](../1992/47-crown-research-institutes-act-1992.md#DLM264297) of the [Crown Research Institutes Act 1992](../1992/47-crown-research-institutes-act-1992.md#DLM264291)) or any person that takes over the scientific research functions of the department or the Crown Research Institute:
+  - (i) the Department of Conservation or a Crown Research Institute (within the meaning of [section 2](../1992/47-crown-research-institutes-act-1992.md#DLM264297) of the Crown Research Institutes Act 1992) or any person that takes over the scientific research functions of the department or the Crown Research Institute:
   - (ii) a person who has the permission of the relevant hapū and the Crown; and
 - (i) a marine reserve that exists at the start of the date of the deed of amendment; and
 - (j) a conservation protected area that exists at the start of the date of the deed of amendment; and
 - (k) a marine mammal sanctuary that exists at the start of the date of the deed of amendment; and
 - (l) a concession in a conservation protected area if the concession exists at the start of the date of the deed of amendment; and
 - (m) a permit for a commercial operation granted under the [Marine Mammals Protection Regulations 1992](../../../secondary-legislation/pco-drafted/1992/322-marine-mammals-protection-regulations-1992.md#DLM168285) that exists at the start of the date of the deed of amendment; and
-- (n) an authorisation or a permit to take or possess wildlife matter or marine mammal matter granted under [section 53](../1953/31-wildlife-act-1953.md#DLM277890) of the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813) or [section 6](../1978/80-marine-mammals-protection-act-1978.md#DLM25329) of the [Marine Mammals Protection Act 1978](../1978/80-marine-mammals-protection-act-1978.md#DLM25110) that exists at the start of the date of the deed of amendment.
+- (n) an authorisation or a permit to take or possess wildlife matter or marine mammal matter granted under [section 53](../1953/31-wildlife-act-1953.md#DLM277890) of the Wildlife Act 1953 or [section 6](../1978/80-marine-mammals-protection-act-1978.md#DLM25329) of the Marine Mammals Protection Act 1978 that exists at the start of the date of the deed of amendment.
 
 (2) In subsection (1)(d), **existing infrastructure and its associated operations**—
 
 - (a) means infrastructure (including structures and associated operations) within ngā rohe moana that was lawfully established before the date of the deed of amendment, where—
-  - (i) **infrastructure** means infrastructure (as defined by [section 2](../1991/69-resource-management-act-1991.md#DLM230272) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)) that is owned, operated, or carried out by 1 or more of the following:
+  - (i) **infrastructure** means infrastructure (as defined by [section 2](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991) that is owned, operated, or carried out by 1 or more of the following:
     - (A) the Crown, including a Crown entity:
     - (B) a local authority or a council-controlled organisation:
-    - (C) a network utility operator (as defined by [section 166](../1991/69-resource-management-act-1991.md#DLM236206) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)):
-    - (D) an electricity generator (as defined by [section 2(1)](../1992/122-electricity-act-1992.md#DLM281866) of the [Electricity Act 1992](../1992/122-electricity-act-1992.md#DLM281857)):
-    - (E) a port company (as defined by [section 2(1)](../1988/91-port-companies-act-1988.md#DLM131688) of the [Port Companies Act 1988](../1988/91-port-companies-act-1988.md#DLM131682)):
-    - (F) a port operator (as defined by [section 33B](../1994/104-maritime-transport-act-1994.md#DLM5691094) of the [Maritime Transport Act 1994](../1994/104-maritime-transport-act-1994.md#DLM334659)); and
+    - (C) a network utility operator (as defined by [section 166](../1991/69-resource-management-act-1991.md#DLM236206) of the Resource Management Act 1991):
+    - (D) an electricity generator (as defined by [section 2(1)](../1992/122-electricity-act-1992.md#DLM281866) of the Electricity Act 1992):
+    - (E) a port company (as defined by [section 2(1)](../1988/91-port-companies-act-1988.md#DLM131688) of the Port Companies Act 1988):
+    - (F) a port operator (as defined by [section 33B](../1994/104-maritime-transport-act-1994.md#DLM5691094) of the Maritime Transport Act 1994); and
   - (ii) **associated operations** means activities that are necessary for the functioning of the infrastructure; and
 - (b) includes any maintenance work on the infrastructure and its associated operations on or after the date of the deed of amendment, but only if any significant adverse effects of the maintenance work on the following will be, or are likely to be, temporary:
   - (i) a protected customary activity affected by the work; or
@@ -361,11 +361,11 @@ In this Act, **ngā hapū o Ngāti Porou**—
   - (ii) a danger to the environment or property so significant that immediate action is required to remove the danger; and
 - (b) includes any activity within ngā rohe moana authorised by legislation for the purpose of preventing any of the matters referred to in paragraph (a), including an activity in relation to—
   - (i) a state of emergency declared under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md); or
-  - (ii) a biosecurity emergency declared under [section 144](../1993/95-biosecurity-act-1993.md#DLM316395) of the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622); or
-  - (iii) a special emergency or an emergency declared under [section 49B](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384019) or [136](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384998) of the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221); or
+  - (ii) a biosecurity emergency declared under [section 144](../1993/95-biosecurity-act-1993.md#DLM316395) of the Biosecurity Act 1993; or
+  - (iii) a special emergency or an emergency declared under [section 49B](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384019) or [136](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384998) of the Hazardous Substances and New Organisms Act 1996; or
   - (iv) a marine oil spill response under the [Maritime Transport Act 1994](../1994/104-maritime-transport-act-1994.md#DLM334659); or
-  - (v) an emergency as defined by [section 6](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678613) of the [Fire and Emergency New Zealand Act 2017](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6712700); or
-  - (vi) emergency works described in [section 330](../1991/69-resource-management-act-1991.md#DLM239003) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
+  - (v) an emergency as defined by [section 6](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678613) of the Fire and Emergency New Zealand Act 2017; or
+  - (vi) emergency works described in [section 330](../1991/69-resource-management-act-1991.md#DLM239003) of the Resource Management Act 1991.
 
 (4) For the purposes of subsection (1)(h), neither the relevant hapū nor the Crown may unreasonably withhold their or its permission if—
 
@@ -376,7 +376,7 @@ In this Act, **ngā hapū o Ngāti Porou**—
 
 #### 13 Preservation of certain rights and accommodated matters
 
-(1) This Act does not affect the rights conferred or described in [sections 18](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213290), [21](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213294), [26](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213303), [27](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213305), and [28](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213307) of the [Marine and Coastal Area (Takutai Moana) Act 2011](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213102), but [section 28(1)](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213307) of that Act applies in respect of ngā rohe moana—
+(1) This Act does not affect the rights conferred or described in [sections 18](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213290), [21](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213294), [26](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213303), [27](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213305), and [28](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213307) of the Marine and Coastal Area (Takutai Moana) Act 2011, but [section 28(1)](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213307) of that Act applies in respect of ngā rohe moana—
 
 - (a) as if it also stated that nothing in this Act (not just in that Act) prevented the exercise of the relevant rights; but
 - (b) subject to [subpart 5](#LMS16845) of Part 2 of this Act (which relates to customary fishing practices) or to any provision of this Act that relates to a wāhi tapu or wāhi tapu area.
@@ -650,7 +650,13 @@ For the purposes of [sections 45(4)(b)](../2014/26-heritage-new-zealand-pouhere-
 
 (2) A board of inquiry appointed under [section 47](../1991/69-resource-management-act-1991.md#DLM233353) of the Resource Management Act 1991 to inquire into a proposed national policy statement that directly affects ngā rohe moana must treat the environmental covenant as a relevant matter for the purposes of [section 51(1)(e)](../1991/69-resource-management-act-1991.md#DLM233364) of that Act.
 
-(3) Any other person who, under a process established under [section 46A(3)(b)](../1991/69-resource-management-act-1991.md#DLM233349) of the Resource Management Act 1991, prepares a report and recommendations for a proposed national policy statement that directly affects ngā rohe moana must treat the environmental covenant as a relevant matter for the purposes of [section 51(1)(e)](../1991/69-resource-management-act-1991.md#DLM233364) of that Act.
+(3) A person who, under a process established under [section 46A](../1991/69-resource-management-act-1991.md#DLM233349) of the Resource Management Act 1991, prepares a report and recommendations for a proposed national policy statement that directly affects ngā rohe moana must consider the environmental covenant.
+
+<details><summary>Amendment history</summary>
+
+- Section 31(3): replaced, on 25 October 2024, by [section 32](../2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS994799) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
+
+</details>
 
 <a id="LMS16808"></a>
 
@@ -801,7 +807,7 @@ The Minister of Conservation must, as soon as practicable after an agreement und
 
 (1) The chief executive of Land Information New Zealand must enter an agreement under [section 38](#LMS16817) on the marine and coastal area register as if the agreement were a notice given under [section 57](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213369) of the Marine and Coastal Area (Takutai Moana) Act 2011.
 
-(2) The chief executive must enter the agreement on the register without delay after receiving the notice referred to in section 96 if the chief executive is satisfied that the agreement meets the requirements for registration referred to in [section 114(3)](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3597416) of the Marine and Coastal Area (Takutai Moana) Act 2011.
+(2) The chief executive must enter the agreement on the register without delay after receiving the notice referred to in [section 96](#LMS16933) if the chief executive is satisfied that the agreement meets the requirements for registration referred to in [section 114(3)](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3597416) of the Marine and Coastal Area (Takutai Moana) Act 2011.
 
 (3) Controls take effect when the agreement is registered.
 
@@ -1044,7 +1050,7 @@ In this subpart,—
 
 (6) In this section,—
 
-**Ngāti Porou customary fishing regulations** means regulations made under section 49
+**Ngāti Porou customary fishing regulations** means regulations made under [section 49](#LMS16840)
 
 **non-customary fishing regulations** means—
 
@@ -1868,7 +1874,7 @@ The following activities cannot be recognised as protected customary activities:
   - (ii) any non-commercial Māori fishing right or interest, being a right or an interest subject to the declarations in [section 10](../1992/121-treaty-of-waitangi-fisheries-claims-settlement-act-1992.md#DLM281461) of the Treaty of Waitangi (Fisheries Claims) Settlement Act 1992:
 - (d) an activity that relates to—
   - (i) wildlife within the meaning of the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813), or any animals specified in [Schedule 6](../1953/31-wildlife-act-1953.md#DLM278592) of that Act; or
-  - (ii) marine mammals within the meaning of the Marine Mammals Protection Act 1978.
+  - (ii) marine mammals within the meaning of the [Marine Mammals Protection Act 1978](../1978/80-marine-mammals-protection-act-1978.md#DLM25110).
 
 <a id="LMS16937"></a>
 
@@ -2214,7 +2220,7 @@ The responsible Minister must, as soon as practicable after a notice is publishe
 
 #### 114 Customary marine title recognised only for purposes of this Act
 
-To avoid doubt, customary marine title recognised by an Order in Council made under [section 112](#LMS16951) or a court order made under [section 113](#LMS16952) is recognised only for the purposes of this Act (not the Marine and Coastal Area (Takutai Moana) Act 2011).
+To avoid doubt, customary marine title recognised by an Order in Council made under [section 112](#LMS16951) or a court order made under [section 113](#LMS16952) is recognised only for the purposes of this Act (not the [Marine and Coastal Area (Takutai Moana) Act 2011](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213102)).
 
 <a id="LMS16954"></a>
 
@@ -2548,7 +2554,7 @@ The enactment specified in [Schedule 5](#LMS17029) is amended in the manner indi
 
 (1) This clause applies if,—
 
-- (a) before this Act commences, a group gives notice to the responsible Minister of its intention to seek an agreement under [section 95](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213431) of the [Marine and Coastal Area (Takutai Moana) Act 2011](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213102) to recognise a protected customary right or customary marine title; and
+- (a) before this Act commences, a group gives notice to the responsible Minister of its intention to seek an agreement under [section 95](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213431) of the Marine and Coastal Area (Takutai Moana) Act 2011 to recognise a protected customary right or customary marine title; and
 - (b) when this Act commences,—
   - (i) an agreement has not been entered into; and
   - (ii) the notice has not been withdrawn; and
@@ -2570,7 +2576,7 @@ The enactment specified in [Schedule 5](#LMS17029) is amended in the manner indi
 
 (1) This clause applies if,—
 
-- (a) before this Act commences, a group applies to the court under [section 100](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213439) of the [Marine and Coastal Area (Takutai Moana) Act 2011](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213102)—
+- (a) before this Act commences, a group applies to the court under [section 100](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213439) of the Marine and Coastal Area (Takutai Moana) Act 2011—
   - (i) for a recognition order to recognise a protected customary right or customary marine title; or
   - (ii) to vary or cancel a recognition order that recognises a protected customary right or customary marine title; and
 - (b) when this Act commences,—
@@ -2927,7 +2933,7 @@ All structures (including breakwaters, walls, culverts, wharfs, pontoons, moorin
 
 #### Fisheries (Kaimoana Customary Fishing) Regulations 1998 (SR 1998/434)
 
-After [regulation 4(1A)(b),](../../../secondary-legislation/pco-drafted/1998/434-fisheries-kaimoana-customary-fishing-regulations-1998.md#DLM268626) insert:
+After [regulation 4(1A)(b)](../../../secondary-legislation/pco-drafted/1998/434-fisheries-kaimoana-customary-fishing-regulations-1998.md#DLM268626), insert:
 
 > - (c) section 49 of the Ngā Rohe Moana o Ngā Hapū o Ngāti Porou Act 2019.
 
@@ -2948,6 +2954,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43): [section 32](../2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS994799)
 
 Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): [regulation 109](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS504330)
 
