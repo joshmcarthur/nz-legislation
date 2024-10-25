@@ -10,9 +10,9 @@ gazetted: "1999-10-14"
 
 # Resource Management (Infringement Offences) Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/359-resource-management-infringement-offences-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/359-resource-management-infringement-offences-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/359-resource-management-infringement-offences-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/359/en/2023-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/359-resource-management-infringement-offences-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/359-resource-management-infringement-offences-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/359-resource-management-infringement-offences-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/359/en/2024-10-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2023
+**Version as at:** 25 October 2024
 
 Michael Hardie Boys, Governor-General
 
@@ -146,16 +146,18 @@ Every infringement offence reminder notice issued under [section 343C(4)](../../
 | [Regulation 12(a)](../2020/175-resource-management-stock-exclusion-regulations-2020.md#LMS379917) | Non-compliance with regulation 12(a) (failure to exclude from lakes or wide rivers beef cattle that intensively graze) | 2,000 | 4,000 | 100 |
 | [Regulation 12(b)](../2020/175-resource-management-stock-exclusion-regulations-2020.md#LMS379917) | Non-compliance with regulation 12(b) (failure to comply with water crossing requirements for beef cattle that intensively graze) | 2,000 | 4,000 | 100 |
 | [Regulation 13](../2020/175-resource-management-stock-exclusion-regulations-2020.md#LMS379918) | Non-compliance with regulation 13 (failure to exclude from lakes or wide rivers deer that intensively graze) | 2,000 | 4,000 | 100 |
-| [Regulation 14(a)](../2020/175-resource-management-stock-exclusion-regulations-2020.md#LMS379919) | Non-compliance with regulation 14(a) (failure to exclude beef cattle on low slope land from lakes or wide rivers) | 2,000 | 4,000 | 100 |
-| [Regulation 14(b)](../2020/175-resource-management-stock-exclusion-regulations-2020.md#LMS379919) | Non-compliance with regulation 14(b) (failure to comply with water crossing requirements for beef cattle on low slope land) | 2,000 | 4,000 | 100 |
-| [Regulation 15](../2020/175-resource-management-stock-exclusion-regulations-2020.md#LMS379920) | Non-compliance with regulation 15 (failure to exclude deer on low slope land from lakes and wide rivers) | 2,000 | 4,000 | 100 |
 | [Regulation 16](../2020/175-resource-management-stock-exclusion-regulations-2020.md#LMS379922) | Non-compliance with regulation 16 (failure to exclude stock from natural wetland identified in regional or district plan operative on the commencement date) | 2,000 | 4,000 | 100 |
 | [Regulation 17](../2020/175-resource-management-stock-exclusion-regulations-2020.md#LMS379923) | Non-compliance with regulation 17 (failure to exclude stock from natural wetland supporting threatened species) | 2,000 | 4,000 | 100 |
-| [Regulation 18](../2020/175-resource-management-stock-exclusion-regulations-2020.md#LMS379924) | Non-compliance with regulation 18 (failure to exclude stock on low slope land from natural wetland of 0.05 hectares or more) | 2,000 | 4,000 | 100 |
 
 |  |
 | --- |
 | \*The infringement fee of $100 for each animal to which the non-compliance relates must not exceed $2,000 in any case. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A: amended, on 25 October 2024, by [section 30](../../../act/public/2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962930) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
+
+</details>
 
 <a id="LMS876171"></a>
 
@@ -560,6 +562,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43): [section 30](../../../act/public/2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962930)
 
 Resource Management (Freshwater Farm Plans) Regulations 2023 (SL 2023/113): [Part 6](../2023/113-resource-management-freshwater-farm-plans-regulations-2023.md#LMS849192)
 
