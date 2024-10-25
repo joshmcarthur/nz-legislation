@@ -10,9 +10,9 @@ gazetted: "2023-06-08"
 
 # Resource Management (Application of Part 9A—Freshwater Farm Plans) Order 2023
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/114-resource-management-application-of-part-9afreshwater-farm-plans-order-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/114-resource-management-application-of-part-9afreshwater-farm-plans-order-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2023/114-resource-management-application-of-part-9afreshwater-farm-plans-order-2023.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/114/en/2024-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/114-resource-management-application-of-part-9afreshwater-farm-plans-order-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/114-resource-management-application-of-part-9afreshwater-farm-plans-order-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2023/114-resource-management-application-of-part-9afreshwater-farm-plans-order-2023.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/114/en/2024-10-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 February 2024
+**Version as at:** 25 October 2024
 
 Cindy Kiro, Governor-General
 
@@ -27,6 +27,12 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 Note 4 at the end of this version provides a list of the amendments included in it.
 
 This order is administered by the Ministry for the Environment.
+
+<details><summary>Amendment history</summary>
+
+- Resource Management (Application of Part 9A—Freshwater Farm Plans) Order 2023: revoked, on 25 October 2024, by [section 30](../../../act/public/2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962930) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
+
+</details>
 
 This order is made under [section 217C](../../../act/public/1991/69-resource-management-act-1991.md#LMS375847) of the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264)—
 
@@ -270,5 +276,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43): [section 30](../../../act/public/2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962930)
 
 [Resource Management (Application of Part 9A—Freshwater Farm Plans) Amendment Order 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/203-resource-management-application-of-part-9afreshwater-farm-plans-amendment-order.md) (SL 2023/203)
