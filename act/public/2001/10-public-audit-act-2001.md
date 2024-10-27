@@ -9,9 +9,9 @@ assent: "2001-04-06"
 
 # Public Audit Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/10-public-audit-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/10-public-audit-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/10-public-audit-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/10/en/2024-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/10-public-audit-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/10-public-audit-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/10-public-audit-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/10/en/2024-10-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2024
+**Version as at:** 27 October 2024
 
 **Assent:** 6 April 2001
 
@@ -56,9 +56,13 @@ In this Act, unless the context otherwise requires,—
 
 **appointed auditor** means an auditor appointed under either of [section 32](#DLM88919) or [section 33](#DLM88920)
 
+**appointed CRD assurance practitioner** means a person appointed under [section 34A](#LMS1001810) to carry out 1 or more assurance engagements under [section 15B](#LMS1001805)
+
 **auditing and assurance standard** has the same meaning as in [section 5](../2013/101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013
 
-**Auditor-General** means the Controller and Auditor-General appointed under [section 7](#DLM88584) and, in [sections 21](#DLM88905) and [24 to 30](#DLM88909), includes every employee of the Controller and Auditor-General or every appointed auditor who has been authorised under this Act to act under the section concerned
+**Auditor-General** means the Controller and Auditor-General appointed under [section 7](#DLM88584) and, in [sections 21](#DLM88905) and [24 to 30](#DLM88909), includes every employee of the Controller and Auditor-General or every appointed auditor or appointed CRD assurance practitioner who has been authorised under this Act to act under the section concerned
+
+**climate reporting entity** has the same meaning as in [section 461O](../2013/69-financial-markets-conduct-act-2013.md#LMS775093) of the Financial Markets Conduct Act 2013
 
 **Crown**—
 
@@ -104,8 +108,11 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Section 4 **appointed CRD assurance practitioner**: inserted, on 27 October 2024, by [section 49(1)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479807) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 4 **approved financial reporting standard**: repealed, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
 - Section 4 **auditing and assurance standard**: replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 4 **Auditor-General**: amended, on 27 October 2024, by [section 49(2)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479807) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+- Section 4 **climate reporting entity**: inserted, on 27 October 2024, by [section 49(1)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479807) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 4 **Crown**: editorial change made by the PCO, on 15 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 4 **department**: inserted, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 4 **financial reporting standard**: replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
@@ -281,6 +288,20 @@ The provisions set out in [Schedule 3](#DLM89103) apply to the Auditor-General, 
 - Section 15A heading: amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 15A(1): amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 15A(2)(a): amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="LMS1001805"></a>
+
+#### 15B CRD assurance practitioner for public entities
+
+(1) The Auditor-General is, and must from time to time act as, the CRD assurance practitioner for an assurance engagement required for the purposes of [Part 7A](../2013/69-financial-markets-conduct-act-2013.md#LMS775089) of the Financial Markets Conduct Act 2013 by a climate reporting entity that is a public entity.
+
+(2) In carrying out an assurance engagement under subsection (1), the Auditor-General must (at a minimum) comply with the auditing and assurance standards that apply to the assurance engagement.
+
+<details><summary>Amendment history</summary>
+
+- Section 15B: inserted, on 27 October 2024, by [section 50](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479809) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 
 </details>
 
@@ -585,6 +606,25 @@ When appointing an auditor under [section 32](#DLM88919) or [section 33](#DLM889
 - (f) exercise the powers under [section 29](#DLM88914):
 - (g) disclose information under [section 30](#DLM88915).
 
+<a id="LMS1001810"></a>
+
+#### 34A Appointment of CRD assurance practitioners
+
+(1) The Auditor-General may from time to time appoint any of the following to act as a CRD assurance practitioner and to carry out, under [section 15B](#LMS1001805), 1 or more assurance engagements required for the purposes of [Part 7A](../2013/69-financial-markets-conduct-act-2013.md#LMS775089) of the Financial Markets Conduct Act 2013 by a climate reporting entity that is a public entity, on the Auditor-General’s behalf:
+
+- (a) an employee of the Auditor-General:
+- (b) a person who, under [section 461ZH(2)](../2013/69-financial-markets-conduct-act-2013.md#LMS775436) of the Financial Markets Conduct Act 2013, may carry out the assurance engagement.
+
+(2) An appointment must be in writing and may be made subject to any restrictions and conditions that the Auditor-General thinks fit.
+
+(3) The Auditor-General may authorise an appointed CRD assurance practitioner to exercise such of the powers listed in [section 34](#DLM88921) in relation to the public entity concerned as the Auditor-General specifies in the appointment.
+
+<details><summary>Amendment history</summary>
+
+- Section 34A: inserted, on 27 October 2024, by [section 51](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479811) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+
+</details>
+
 ### Delegations
 
 <a id="DLM88923"></a>
@@ -596,6 +636,7 @@ When appointing an auditor under [section 32](#DLM88919) or [section 33](#DLM889
 (2) However, the Auditor-General must not delegate—
 
 - (a) the power of appointment of auditors under [section 32](#DLM88919) or [section 33](#DLM88920); or
+- (aa) the power of appointment of CRD assurance practitioners under [section 34A](#LMS1001810); or
 - (b) the function of reporting to the House of Representatives; or
 - (c) the power to require the tabling of a public report by a local authority.
 
@@ -609,6 +650,12 @@ When appointing an auditor under [section 32](#DLM88919) or [section 33](#DLM889
 (4) A person to whom any functions, duties, or powers are delegated may perform and exercise them in the same manner and with the same effect as if they had been conferred directly by this Act and not by delegation.
 
 (5) A person purporting to act under a delegation is presumed to be acting in accordance with its terms in the absence of evidence to the contrary.
+
+<details><summary>Amendment history</summary>
+
+- Section 35(2)(aa): inserted, on 27 October 2024, by [section 52](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479812) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+
+</details>
 
 <a id="DLM88924"></a>
 
@@ -714,17 +761,23 @@ When appointing an auditor under [section 32](#DLM88919) or [section 33](#DLM889
 
 - (a) the Auditor-General in his or her personal capacity; and
 - (b) the Deputy Auditor-General in his or her personal capacity; and
-- (c) every person employed by the Auditor-General, whether acting as an appointed auditor or not, in connection with the performance or exercise of the Auditor-General’s functions, duties, or powers.
+- (c) every person employed by the Auditor-General, whether acting as an appointed auditor or an appointed CRD assurance practitioner or neither, in connection with the performance or exercise of the Auditor-General’s functions, duties, or powers.
 
 (2) No person to whom this section applies is personally liable for an act or omission in connection with performing or exercising a function, duty, or power under this Act, unless the act or omission was done in bad faith.
 
 (3) Subsection (2) does not limit any disciplinary functions, powers, or duties of any person or body that apply to any of the persons to whom this section applies by virtue of their membership of a professional body.
 
+<details><summary>Amendment history</summary>
+
+- Section 41(1)(c): amended, on 27 October 2024, by [section 53](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479813) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+
+</details>
+
 <a id="DLM88936"></a>
 
 #### 42 Audit fees
 
-(1) The Auditor-General may charge fees to a public entity for the provision of services under any of [sections 14](#DLM88595), [15](#DLM88596), [16](#DLM88598), and [17](#DLM88599).
+(1) The Auditor-General may charge fees to a public entity for the provision of services under any of [sections 14](#DLM88595), [15](#DLM88596), [15B](#LMS1001805), [16](#DLM88598), and [17](#DLM88599).
 
 (2) The fees must be reasonable, having regard to—
 
@@ -733,11 +786,19 @@ When appointing an auditor under [section 32](#DLM88919) or [section 33](#DLM889
 - (c) the qualifications and experience of the persons necessarily engaged in providing the services; and
 - (d) any other matters the Auditor-General thinks fit.
 
-(3) The Auditor-General may permit an appointed auditor to recover fees directly from the public entity.
+(3) The Auditor-General may permit an appointed auditor or an appointed CRD assurance practitioner to recover fees directly from the public entity.
 
-(4) The public entity must pay any fees to the Auditor-General or to the appointed auditor on the completion of the whole or any part of the audit when requested to do so in writing.
+(4) The public entity must pay any fees to the Auditor-General, or to the appointed auditor or the appointed CRD assurance practitioner, on the completion of the whole or any part of the audit or assurance engagement when requested in writing to do so.
 
 (5) If the Auditor-General and the public entity fail to agree as to the reasonableness of a fee, the matter must be submitted to arbitration and the provisions of the [Arbitration Act 1996](../1996/99-arbitration-act-1996.md#DLM403276) apply.
+
+<details><summary>Amendment history</summary>
+
+- Section 42(1): amended, on 27 October 2024, by [section 54(1)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479814) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+- Section 42(3): amended, on 27 October 2024, by [section 54(2)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479814) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+- Section 42(4): replaced, on 27 October 2024, by [section 54(3)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479814) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+
+</details>
 
 <a id="DLM88937"></a>
 
@@ -2020,6 +2081,8 @@ Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 N
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
 Education and Training Amendment Act 2023 (2023 No 45): [section 49](../2023/45-education-and-training-amendment-act-2023.md#LMS855753)
+
+Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39): Part 4 [subpart 1](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479815)
 
 Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
 
