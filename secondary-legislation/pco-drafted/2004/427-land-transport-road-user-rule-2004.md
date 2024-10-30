@@ -10,9 +10,9 @@ gazetted: "2004-12-16"
 
 # Land Transport (Road User) Rule 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/427/en/2024-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/427/en/2024-10-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2024
+**Version as at:** 30 October 2024
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -1459,7 +1459,7 @@ SR 1976/227 [r 5(3)](../1976/227-traffic-regulations-1976.md#DLM50832)
 
 (4) In this clause, **applicable speed limit** means—
 
-- (a) the applicable speed limit for the road according to clause 2.1 of the Land Transport Rule: Setting of Speed Limits 2022; or
+- (a) the applicable speed limit for the road according to clause 2.1 of the Land Transport Rule: Setting of Speed Limits 2024; or
 - (b) any other speed limit (for example, the limit applying because a load is being towed or the limit applying to the particular vehicle being driven).
 
 SR 1976/227 [r 21(11)](../1976/227-traffic-regulations-1976.md#DLM50898)
@@ -1468,6 +1468,7 @@ SR 1976/227 [r 21(11)](../1976/227-traffic-regulations-1976.md#DLM50898)
 
 - Clause 5.1(1): replaced, on 19 May 2022, by [clause 6(1)](../2022/123-land-transport-road-user-amendment-rule-2022.md#LMS675724) of the Land Transport (Road User) Amendment Rule 2022 (SL 2022/123).
 - Clause 5.1(3): inserted, on 19 May 2022, by [clause 6(2)](../2022/123-land-transport-road-user-amendment-rule-2022.md#LMS675724) of the Land Transport (Road User) Amendment Rule 2022 (SL 2022/123).
+- Clause 5.1(4)(a): amended, on 30 October 2024, by [clause 4](../2024/220-land-transport-road-user-amendment-rule-2024.md#LMS998383) of the Land Transport (Road User) Amendment Rule 2024 (SL 2024/220).
 
 </details>
 
@@ -3260,6 +3261,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Land Transport (Road User) Amendment Rule 2024](../2024/220-land-transport-road-user-amendment-rule-2024.md#LMS998377) (SL 2024/220)
 
 Road User Charges (Light Electric RUC Vehicles) Amendment Act 2024 (2024 No 12): Part 2 [subpart 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/12-road-user-charges-light-electric-ruc-vehicles-amendment-act-2024.md)
 
