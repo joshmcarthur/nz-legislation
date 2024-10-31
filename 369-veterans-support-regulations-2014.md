@@ -10,9 +10,9 @@ gazetted: "2014-12-04"
 
 # Veterans' Support Regulations 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/369/en/2024-06-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/369/en/2024-10-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 June 2024
+**Version as at:** 31 October 2024
 
 Jerry Mateparae, Governor-General
 
@@ -1625,12 +1625,12 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | bronchiolitis obliterans organising pneumonia | 79/2018 | 80/2018 |
 | bruxism | 91/2016 | 92/2016 |
 | cardiac myxoma | 32/2017 | 33/2017 |
-| cardiomyopathy | 85/2015 | 86/2015 |
+| cardiomyopathy | 57/2024 | 58/2024 |
 | carotid artery disease | 54/2020 | 55/2020 |
 | carpal tunnel syndrome | 93/2021 | 94/2021 |
 | central serous chorioretinopathy | 45/2018 | 46/2018 |
 | cerebral meningioma | 1/2018 | 2/2018 |
-| cerebrovascular accident | 65/2015 | 66/2015 |
+| cerebrovascular accident (stroke) | 45/2024 | 46/2024 |
 | cervical intervertebral disc prolapse | 66/2023 | 67/2023 |
 | cervical spondylosis | 11/2023 | 12/2023 |
 | Charcot-Marie-Tooth disease | 88/2023 | 89/2023 |
@@ -1679,6 +1679,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | discoid lupus erythematosus | 126/2015 | 127/2015 |
 | dislocation of a joint and subluxation of a joint | 55/2019 | 56/2019 |
 | diverticular disease of the colon | 15/2016 | 16/2016 |
+| duodenal ulcer and duodenal erosion | 49/2024 | 50/2024 |
 | Dupuytren disease | 9/2019 | 10/2019 |
 | eating disorder | 13/2016 | 14/2016 |
 | electrical injury | 41/2018 | 42/2018 |
@@ -1690,7 +1691,6 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | essential thrombocythaemia | 91/2021 | 92/2021 |
 | exertional heat illness | 31/2022 | 32/2022 |
 | explosive blast injury | 25/2020 | 26/2020 |
-| external bruise | 5/2016 | 6/2016 |
 | familial adenomatous polyposis | 77/2021 | 78/2021 |
 | female sexual dysfunction | 95/2016 | 96/2016 |
 | femoroacetabular impingement syndrome | 42/2017 | 43/2017 |
@@ -1700,7 +1700,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | fracture | 94/2015 | 95/2015 |
 | frostbite | 11/2018 | 12/2018 |
 | ganglion | 71/2016 | 72/2016 |
-| gastric ulcer and duodenal ulcer | 61/2015 | 62/2015 |
+| gastric ulcer and gastric erosion | 51/2024 | 52/2024 |
 | gastro-oesophageal reflux disease | 61/2021 | 62/2021 |
 | Gaucher disease | 37/2023 | 38/2023 |
 | gender dysphoria | 113/2021 | 114/2021 |
@@ -1722,7 +1722,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | hepatitis B | 13/2017 | 14/2017 |
 | hepatitis C | 13/2018 | 14/2018 |
 | hepatitis D | 11/2017 | 12/2017 |
-| hepatitis E | 112/2015 | 113/2015 |
+| hepatitis E infection | 39/2024 | 40/2024 |
 | hereditary haemochromatosis | 23/2021 | 24/2021 |
 | hereditary spherocytosis | 41/2023 | 42/2023 |
 | herpes simplex | 39/2018 | 40/2018 |
@@ -1763,10 +1763,10 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | Lyme disease | 25/2016 | 26/2016 |
 | macular degeneration | 59/2018 | 60/2018 |
 | malaria | 46/2017 | 47/2017 |
-| malignant melanoma of the skin | 102/2015 | 103/2015 |
+| malignant melanoma of the skin | 34/2024 | 35/2024 |
 | malignant neoplasm of bone and articular cartilage | 66/2020 | 67/2020 |
 | malignant neoplasm of the anus and anal canal | 82/2022 | 83/2022 |
-| malignant neoplasm of the bile duct | 69/2015 | 70/2015 |
+| malignant neoplasm of the bile duct | 53/2024 | 54/2024 |
 | malignant neoplasm of the bladder | 83/2019 | 84/2019 |
 | malignant neoplasm of the brain | 85/2016 | 86/2016 |
 | malignant neoplasm of the breast | 84/2023 | 85/2023 |
@@ -1775,7 +1775,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | malignant neoplasm of the colon and rectum | 19/2022 | 20/2022 |
 | malignant neoplasm of the endometrium | 11/2016 | 12/2016 |
 | malignant neoplasm of the eye | 27/2018 | 28/2018 |
-| malignant neoplasm of the gallbladder | 89/2015 | 90/2015 |
+| malignant neoplasm of the gallbladder | 36/2024 | 37/2024 |
 | malignant neoplasm of the kidney | 41/2021 | 42/2021 |
 | malignant neoplasm of the larynx | 41/2022 | 42/2022 |
 | malignant neoplasm of the liver | 31/2020 | 32/2020 |
@@ -1800,7 +1800,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | melioidosis | 55/2023 | 56/2023 |
 | Meniere’s disease | 108/2015 | 109/2015 |
 | mesenteric panniculitis | 49/2018 | 50/2018 |
-| mesothelioma | 104/2015 | 105/2015 |
+| mesothelioma | 41/2024 | 42/2024 |
 | methaemoglobinaemia | 17/2019 | 18/2019 |
 | microscopic polyangiitis | 90/2019 | 91/2019 |
 | migraine | 7/2018 | 8/2018 |
@@ -1811,7 +1811,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | motor neurone disease | 111/2021 | 112/2021 |
 | multiple osteochondromatosis | 43/2023 | 44/2023 |
 | multiple sclerosis | 11/2020 | 12/2020 |
-| myasthenia gravis | 75/2015 | 76/2015 |
+| myasthenia gravis | 32/2024 | 33/2024 |
 | myelodysplastic syndrome | 73/2015 | 74/2015 |
 | myeloma | 95/2021 | 96/2021 |
 | myocarditis | 17/2024 | 18/2024 |
@@ -1927,17 +1927,18 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | thoracolumbar intervertebral disc prolapse | 68/2023 | 69/2023 |
 | thoracolumbar spondylosis | 13/2023 | 14/2023 |
 | thromboangiitis obliterans | 28/2017 | 29/2017 |
-| tinea | 11/2015 | 12/2015 |
+| tinea | 55/2024 | 56/2024 |
 | tinnitus | 84/2020 | 85/2020 |
 | tooth wear | 52/2017 | 53/2017 |
 | toxic retinopathy | 19/2018 | 20/2018 |
 | toxic vestibulopathy | 88/2020 | 89/2020 |
 | transverse myelitis | 71/2021 | 72/2021 |
+| traumatic contusion or haematoma | 43/2024 | 44/2024 |
 | trigeminal neuralgia | 77/2015 | 78/2015 |
 | trigeminal neuropathy | 79/2015 | 80/2015 |
 | trigger finger | 39/2019 | 40/2019 |
 | trochanteric bursitis | 92/2023 | 93/2023 |
-| tuberculosis | 81/2015 | 82/2015 |
+| tuberculosis | 47/2024 | 48/2024 |
 | ulnar neuropathy at the elbow | 65/2017 | 66/2017 |
 | umbilical hernia | 93/2016 | 94/2016 |
 | vaccine-induced thrombotic thrombocytopaenia | 33/2022 | 34/2022 |
@@ -1950,6 +1951,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 31 October 2024, by [regulation 4](../2024/213-veterans-support-amendment-regulations-no-3-2024.md#LMS989845) of the Veterans' Support Amendment Regulations (No 3) 2024 (SL 2024/213).
 - Schedule 1: amended, on 27 June 2024, by [regulation 4](../2024/91-veterans-support-amendment-regulations-no-2-2024.md#LMS958557) of the Veterans’ Support Amendment Regulations (No 2) 2024 (SL 2024/91).
 - Schedule 1: amended, on 9 May 2024, by [regulation 4](../2024/38-veterans-support-amendment-regulations-2024.md#LMS944140) of the Veterans' Support Amendment Regulations 2024 (SL 2024/38).
 - Schedule 1: amended, on 24 August 2023, by [regulation 4](../2023/180-veterans-support-amendment-regulations-no-2-2023.md#LMS869853) of the Veterans’ Support Amendment Regulations (No 2) 2023 (SL 2023/180).
@@ -2044,7 +2046,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | cardiomyopathy |
 | carotid artery disease |
 | cerebral meningioma |
-| cerebrovascular accident |
+| cerebrovascular accident (stroke) |
 | Charcot-Marie-Tooth disease |
 | chicken pox |
 | cholelithiasis |
@@ -2091,7 +2093,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | hepatitis B |
 | hepatitis C |
 | hepatitis D |
-| hepatitis E |
+| hepatitis E infection |
 | hereditary haemochromatosis |
 | hereditary spherocytosis |
 | herpes simplex |
@@ -2221,6 +2223,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2A: amended, on 31 October 2024, by [regulation 5](../2024/213-veterans-support-amendment-regulations-no-3-2024.md#LMS989846) of the Veterans' Support Amendment Regulations (No 3) 2024 (SL 2024/213).
 - Schedule 2A: amended, on 27 June 2024, by [regulation 5](../2024/91-veterans-support-amendment-regulations-no-2-2024.md#LMS958558) of the Veterans’ Support Amendment Regulations (No 2) 2024 (SL 2024/91).
 - Schedule 2A: amended, on 9 May 2024, by [regulation 5](../2024/38-veterans-support-amendment-regulations-2024.md#LMS944141) of the Veterans' Support Amendment Regulations 2024 (SL 2024/38).
 - Schedule 2A: amended, on 24 August 2023, by [regulation 5](../2023/180-veterans-support-amendment-regulations-no-2-2023.md#LMS869854) of the Veterans’ Support Amendment Regulations (No 2) 2023 (SL 2023/180).
@@ -2370,6 +2373,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Veterans' Support Amendment Regulations (No 3) 2024](../2024/213-veterans-support-amendment-regulations-no-3-2024.md#LMS989839) (SL 2024/213)
 
 [Veterans’ Support Amendment Regulations (No 2) 2024](../2024/91-veterans-support-amendment-regulations-no-2-2024.md#LMS958551) (SL 2024/91)
 
