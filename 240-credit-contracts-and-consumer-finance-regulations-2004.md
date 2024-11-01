@@ -10,9 +10,9 @@ gazetted: "2004-08-12"
 
 # Credit Contracts and Consumer Finance Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/240/en/2024-09-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/240/en/2024-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 September 2024
+**Version as at:** 1 November 2024
 
 Silvia Cartwright, Governor-General
 
@@ -1872,6 +1872,30 @@ A lender is exempt from the application of [section 9C(3)(a)(i)](../../../act/pu
 
 </details>
 
+<a id="LMS1003254"></a>
+
+#### 18M Exemption from requirement for BNPL contracts to not provide for unreasonable credit fee or default fee
+
+A consumer credit contract is exempt from the application of [section 41](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM212789) of the Act in respect of a BNPL contract.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 18M: inserted, on 1 November 2024, by [regulation 4](../2024/225-credit-contracts-and-consumer-finance-buy-now-pay-later-exemptions-amendment.md#LMS1000458) of the Credit Contracts and Consumer Finance (Buy Now, Pay Later Exemptions) Amendment Regulations 2024 (SL 2024/225).
+
+</details>
+
+<a id="LMS1003265"></a>
+
+#### 18N Exemption from requirement for BNPL contracts for default fees to reasonably compensate the creditor for any cost or loss incurred
+
+A default fee provided for in a consumer credit contract is exempt from the application of [section 44A](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM6502067) of the Act in respect of a BNPL contract.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 18N: inserted, on 1 November 2024, by [regulation 4](../2024/225-credit-contracts-and-consumer-finance-buy-now-pay-later-exemptions-amendment.md#LMS1000458) of the Credit Contracts and Consumer Finance (Buy Now, Pay Later Exemptions) Amendment Regulations 2024 (SL 2024/225).
+
+</details>
+
 ### Other circumstances in which section 26A of Act (disclosure of transfer of rights of creditor) not to apply
 
 <details><summary>Amendment history</summary>
@@ -2510,6 +2534,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Credit Contracts and Consumer Finance (Buy Now, Pay Later Exemptions) Amendment Regulations 2024](../2024/225-credit-contracts-and-consumer-finance-buy-now-pay-later-exemptions-amendment.md#LMS1000450) (SL 2024/225)
 
 [Credit Contracts and Consumer Finance Amendment Regulations (No 2) 2024](../2024/120-credit-contracts-and-consumer-finance-amendment-regulations-no-2-2024.md#LMS964129) (SL 2024/120)
 
