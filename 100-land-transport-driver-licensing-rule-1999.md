@@ -10,9 +10,9 @@ gazetted: "1999-04-01"
 
 # Land Transport (Driver Licensing) Rule 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/100/en/2023-12-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/100/en/2024-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 December 2023
+**Version as at:** 1 November 2024
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -3126,7 +3126,9 @@ If a driver licence expires during the period while the licence is suspended, or
   - (ii) the person who holds the overseas driver licence or permit also carries an accurate English translation of the licence or permit:
 - (b) subclause (1)(b) does not apply unless the person who holds the international driving permit also carries the overseas driver licence on which the permit is based.
 
-(3) A person who is deemed by subclause (1) to hold a New Zealand driver licence may continue to drive under that driver licence until the first of the following situations occurs:
+(2A) Subclause (3) applies to a person who is deemed by subclause (1) to hold a New Zealand driver licence other than a Class 1 driver licence.
+
+(3) A person to whom this subclause applies may continue to drive under the New Zealand driver licence that they are deemed to hold until the first of the following situations occurs:
 
 - (a) the person has remained in New Zealand for a continuous period of 12 months; or
 - (b) the document that enabled that person to be deemed to hold a New Zealand driver licence under subclause (1) expires, is suspended, or is revoked; or
@@ -3154,11 +3156,32 @@ See clause 88(9): subclauses 88(5) to 88(9) are revoked.
 <details><summary>Amendment history</summary>
 
 - Clause 88: substituted, on 1 October 2011, by [clause 36](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956741) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
+- Clause 88(2A): inserted, on 1 November 2024, by [clause 5(1)](../2024/222-land-transport-driver-licensing-amendment-rule-2024.md#LMS1000138) of the Land Transport (Driver Licensing) Amendment Rule 2024 (SL 2024/222).
+- Clause 88(3): amended, on 1 November 2024, by [clause 5(3)](../2024/222-land-transport-driver-licensing-amendment-rule-2024.md#LMS1000138) of the Land Transport (Driver Licensing) Amendment Rule 2024 (SL 2024/222).
 - Clause 88(5): revoked, on 31 March 2022, by clause 88(9).
 - Clause 88(6): revoked, on 31 March 2022, by clause 88(9).
 - Clause 88(7): revoked, on 31 March 2022, by clause 88(9).
 - Clause 88(8): revoked, on 31 March 2022, by clause 88(9).
 - Clause 88(9): revoked, on 31 March 2022, by clause 88(9).
+
+</details>
+
+<a id="LMS1003368"></a>
+
+#### 88AA Recognition of overseas driver licence or permit (Class 1)
+
+A person who is deemed by [clause 88(1)](#DLM281967) to hold a New Zealand Class 1 driver licence may continue to drive under that driver licence until the first of the following situations occurs:
+
+- (a) the person has remained in New Zealand for a continuous period of 18 months; or
+- (b) the document that enabled that person to be deemed to hold a New Zealand Class 1 driver licence under—
+  - (i) [clause 88(1)(a)](#DLM281967) expires, is suspended, or is revoked; or
+  - (ii) [clause 88(1)(b)](#DLM281967) expired more than 6 months previously, is suspended, or is revoked; or
+- (c) an order is made disqualifying the person from holding or obtaining a driver licence, either in New Zealand or in the jurisdiction that granted the overseas driver licence or permit; or
+- (d) the person obtains or renews a New Zealand Class 1 driver licence.
+
+<details><summary>Amendment history</summary>
+
+- Clause 88AA: inserted, on 1 November 2024, by [clause 6](../2024/222-land-transport-driver-licensing-amendment-rule-2024.md#LMS1000140) of the Land Transport (Driver Licensing) Amendment Rule 2024 (SL 2024/222).
 
 </details>
 
@@ -4092,6 +4115,8 @@ Belgium
 
 Canada
 
+Croatia
+
 Denmark
 
 Finland
@@ -4134,6 +4159,7 @@ United States of America
 
 <details><summary>Amendment history</summary>
 
+- Schedule 7A: amended, on 1 November 2024, by [clause 10](../2024/222-land-transport-driver-licensing-amendment-rule-2024.md#LMS1000144) of the Land Transport (Driver Licensing) Amendment Rule 2024 (SL 2024/222).
 - Schedule 7A: amended, on 1 July 2013, by [clause 8](../2013/131-land-transport-driver-licensing-amendment-rule-no-2-2013.md#DLM5159813) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2013 (SR 2013/131).
 - Schedule 7A: amended, on 1 April 2009, by [clause 7](../2009/1-land-transport-driver-licensing-amendment-rule-no-2-2008.md#DLM1783613) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2008 (SR 2009/1).
 
@@ -4222,9 +4248,17 @@ United States of America
 
 </details>
 
+Croatia
+
 Hong Kong Special Administrative Region of the People's Republic of China
 
 Republic of Korea
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 Part 2: amended, on 1 November 2024, by [clause 11](../2024/222-land-transport-driver-licensing-amendment-rule-2024.md#LMS1000145) of the Land Transport (Driver Licensing) Amendment Rule 2024 (SL 2024/222).
+
+</details>
 
 <a id="DLM6358119"></a>
 
@@ -4246,14 +4280,21 @@ Republic of Korea
 | --- | --- |
 | **Evidence of identity type** | **Issuing agency** |
 | New Zealand passport | Department of Internal Affairs (identity services) |
-| Overseas passport (may include New Zealand immigration visa or permit issued by Department of Labour) | Overseas authority |
+| Overseas passport | Overseas authority |
 | New Zealand emergency travel document | Department of Internal Affairs (identity services) |
 | New Zealand refugee travel document | Department of Internal Affairs (identity services) |
 | New Zealand certificate of identity (issued under the [Passports Act 1992](../../../act/public/1992/92-passports-act-1992.md#DLM277432) to non-New Zealand citizens who cannot obtain a passport from their country of origin) | Department of Internal Affairs (identity services) |
-| New Zealand certificate of identity (issued under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) issued to people who have refugee status) | Department of Labour (Immigration) |
+| Certificate of identity form held by a person who is a refugee (issued under [section 381](../../../act/public/2009/51-immigration-act-2009.md#DLM1441200) of the Immigration Act 2009 and the immigration instructions (within the meaning of [section 4](../../../act/public/2009/51-immigration-act-2009.md#DLM1440311) of that Act)) | Ministry of Business, Innovation, and Employment (Immigration) |
 | New Zealand firearms licence | New Zealand Police |
 | New Zealand full birth certificate issued on or after 1 January 1998 carrying a unique identification number | Department of Internal Affairs (identity services) |
 | New Zealand citizenship certificate | Department of Internal Affairs (identity services) |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 9 Part 1: amended, on 1 November 2024, by [clause 12(1)](../2024/222-land-transport-driver-licensing-amendment-rule-2024.md#LMS1000148) of the Land Transport (Driver Licensing) Amendment Rule 2024 (SL 2024/222).
+- Schedule 9 Part 1: amended, on 1 November 2024, by [clause 12(2)](../2024/222-land-transport-driver-licensing-amendment-rule-2024.md#LMS1000148) of the Land Transport (Driver Licensing) Amendment Rule 2024 (SL 2024/222).
+
+</details>
 
 <a id="DLM6358122"></a>
 
@@ -4418,6 +4459,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Land Transport (Driver Licensing) Amendment Rule 2024](../2024/222-land-transport-driver-licensing-amendment-rule-2024.md#LMS1000131) (SL 2024/222)
 
 [Land Transport (Driver Licensing) Amendment Rule (No 2) 2021](../2021/381-land-transport-driver-licensing-amendment-rule-no-2-2021.md#LMS590835) (SL 2021/381)
 
