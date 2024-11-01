@@ -9,9 +9,9 @@ assent: "2003-09-18"
 
 # Gambling Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/51-gambling-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/51-gambling-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/51-gambling-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/51/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/51-gambling-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/51-gambling-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/51-gambling-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/51/en/2024-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 1 November 2024
 
 **Assent:** 18 September 2003
 
@@ -501,7 +501,8 @@ The purpose of this Act is to—
   - (i) gambling conducted by the Lotteries Commission; or
   - (ii) gambling authorised under the [Racing Industry Act 2020](../2020/28-racing-industry-act-2020.md#LMS291909); or
   - (iii) gambling by a person in New Zealand conducted by a gambling operator located outside New Zealand; or
-  - (iv) a sales promotion scheme that is in the form of a lottery and is conducted in New Zealand
+  - (iv) a sales promotion scheme that is in the form of a lottery and is conducted in New Zealand; or
+  - (v) class 3 gambling in the form of a lottery conducted by any gambling operator that holds a class 3 operator’s licence that allows the gambling operator to conduct a lottery
 
 **responsible gambling** means lawful participation in gambling—
 
@@ -604,6 +605,7 @@ The purpose of this Act is to—
 - Section 4(1) **remote interactive gambling** paragraph (a): replaced, on 3 March 2015, by [section 5(13)](../2015/3-gambling-amendment-act-2015.md#DLM1170609) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 4(1) **remote interactive gambling** paragraph (b)(i): amended, on 3 March 2015, by [section 5(14)](../2015/3-gambling-amendment-act-2015.md#DLM1170609) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 4(1) **remote interactive gambling** paragraph (b)(ii): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
+- Section 4(1) **remote interactive gambling** paragraph (b)(v): inserted, on 1 November 2024, by [section 4](../2024/44-gambling-definition-of-remote-interactive-gambling-amendment-act-2024.md#LMS986470) of the Gambling (Definition of Remote Interactive Gambling) Amendment Act 2024 (2024 No 44).
 - Section 4(1) **responsible gambling**: replaced, on 3 March 2015, by [section 5(15)](../2015/3-gambling-amendment-act-2015.md#DLM1170609) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 4(1) **sales promotion scheme**: amended, on 3 March 2015, by [section 5(16)](../2015/3-gambling-amendment-act-2015.md#DLM1170609) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 4(1) **sales promotion scheme** paragraph (c): replaced, on 3 March 2015, by [section 5(17)](../2015/3-gambling-amendment-act-2015.md#DLM1170609) of the Gambling Amendment Act 2015 (2015 No 3).
@@ -618,21 +620,6 @@ The purpose of this Act is to—
 
 #### 4A Modification of definition of remote interactive gambling during specified period due to effects of COVID-19
 
-(1) The purpose of this section is to enable any gambling operator that holds a class 3 operator’s licence that allows them to conduct a lottery to conduct that form of class 3 gambling by remote interactive gambling for a specified period due to the effects of COVID-19 on their ability to fund-raise.
-
-(2) This section applies during the period—
-
-- (a) beginning on the day on which this section comes into force; and
-- (b) ending on the close of 31 October 2024.
-
-(3) While this section applies, paragraph (b) of the definition of **remote interactive gambling** in [section 4(1)](#DLM207804) must be read as if “; or” and the following subparagraph were inserted after subparagraph (iv):
-
-- (“(v) class 3 gambling in the form of a lottery conducted by any gambling operator that holds a class 3 operator’s licence that allows them to conduct a lottery.”
-
-(4) This section is repealed on the close of 31 October 2024.
-
-(5) The repeal of this section does not otherwise affect the previous operation of the definition of remote interactive gambling (as amended by this section) or anything done under it.
-
 2024-11-01
 
 [Gambling Act 2003](#DLM207496)
@@ -641,9 +628,11 @@ See Section 4A(4): Section 4A is repealed on the close of 31 October 2024.
 
 <details><summary>Amendment history</summary>
 
-- Section 4A: inserted, on 21 December 2021, by [section 4](../2021/61-gambling-reinstating-covid-19-modification-amendment-act-2021.md#LMS614282) of the Gambling (Reinstating COVID-19 Modification) Amendment Act 2021 (2021 No 61).
+- Section 4A: repealed, on the close of 31 October 2024, by section 4A(4).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS350811"></a>
 
@@ -8138,6 +8127,12 @@ Every holder of a class 4 venue licence or casino operator’s licence must,—
 
 (5) *\[Repealed\]*
 
+2026-07-01
+
+[Gambling (Problem Gambling Levy) Regulations 2025](../../../secondary-legislation/pco-drafted/2025/123-gambling-problem-gambling-levy-regulations-2025.md#LMS1435560)
+
+revoked on close of 30 June 2026 unless confirmed by an Act
+
 **Example**
 
 |  |  |  |
@@ -10921,7 +10916,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-[Gambling (Reinstating COVID-19 Modification) Amendment Act 2021](../2021/61-gambling-reinstating-covid-19-modification-amendment-act-2021.md#LMS614273) (2021 No 61)
+[Gambling (Definition of Remote Interactive Gambling) Amendment Act 2024](../2024/44-gambling-definition-of-remote-interactive-gambling-amendment-act-2024.md#LMS986462) (2024 No 44)
 
 Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
 
