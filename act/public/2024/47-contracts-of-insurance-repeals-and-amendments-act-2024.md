@@ -9,7 +9,7 @@ assent: "2024-11-15"
 
 # Contracts of Insurance (Repeals and Amendments) Act 2024
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/47-contracts-of-insurance-repeals-and-amendments-act-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2024/47-contracts-of-insurance-repeals-and-amendments-act-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2024/47-contracts-of-insurance-repeals-and-amendments-act-2024.md) · [Official version](https://www.legislation.govt.nz/act/public/2024/47/en/2024-11-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/47-contracts-of-insurance-repeals-and-amendments-act-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2024/47-contracts-of-insurance-repeals-and-amendments-act-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2024/47-contracts-of-insurance-repeals-and-amendments-act-2024.md) · [Official version](https://www.legislation.govt.nz/act/public/2024/47/en/2024-11-15B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 15 November 2024
 
@@ -29,9 +29,18 @@ This Act is the Contracts of Insurance (Repeals and Amendments) Act 2024.
 
 (1) This Act comes into force on a date or dates set by Order in Council.
 
-(2) However, [section 12(1)](#LMS1000751) comes into force on the day after Royal assent.
+**Example**
 
-(3) Any part of the Act that has not come into force by the third anniversary of Royal assent comes into force then.
+|  |  |  |
+| --- | --- | --- |
+| **Provisions commenced by Order in Council** |  |  |
+| **Provisions** | **Commencement date** | **Order in Council** |
+| [Section 14(1) and (2)](#LMS1000764); [sections 17 to 19](#LMS1000771) | 7 April 2025 | [Clause 2](../../../secondary-legislation/pco-drafted/2025/60-contracts-of-insurance-repeals-and-amendments-act-commencement-order-2025.md#LMS1024237) of the Contracts of Insurance (Repeals and Amendments) Act Commencement Order 2025 |
+| *This note is not part of the Act.* |  |  |
+
+(2) However, [section 12(1)](#LMS1000751) comes into force on 16 November 2024.
+
+(3) Any part of the Act that has not come into force by 15 November 2027 comes into force then.
 
 (4) An Order in Council made under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
@@ -44,6 +53,13 @@ This Act is the Contracts of Insurance (Repeals and Amendments) Act 2024.
 | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 2(2): editorial change made by the PCO, on 14 May 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(m)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 2(3): editorial change made by the PCO, on 14 May 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(m)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 ### Repeals
 
@@ -192,7 +208,13 @@ Repeal [section 46L(4) and (5)](../1986/121-fair-trading-act-1986.md#DLM6410742)
 
 [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503)
 
-ss14–26. Can come into force via OIC earlier
+ss14–26, excluding ss 14(1) & (2), 17–19. Can come into force via OIC earlier
+
+OIC SL 2025/60 2025-04-07
+
+[Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503)
+
+Section 14(1) & (2), and 17 to 19. See SL 2025/60, cl 2.
 
 <a id="LMS1000764"></a>
 
