@@ -9,9 +9,9 @@ assent: "1986-12-17"
 
 # Fair Trading Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/121-fair-trading-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/121-fair-trading-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/121-fair-trading-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/121/en/2023-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/121-fair-trading-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/121-fair-trading-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/121-fair-trading-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/121/en/2024-11-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 July 2023
+**Version as at:** 16 November 2024
 
 **Assent:** 17 December 1986
 
@@ -4411,7 +4411,7 @@ Nothing in [sections 48B to 48L](#DLM4854605) or any co-operation arrangement pr
 
 (4) The FMA, when considering whether to give its consent, must have regard to the following matters to the extent that the FMA considers that those matters are relevant:
 
-- (a) the purposes of the Financial Markets Conduct Act 2013 specified in [sections 3](../2013/69-financial-markets-conduct-act-2013.md#DLM4090585) and [4](../2013/69-financial-markets-conduct-act-2013.md#DLM4090586) of that Act:
+- (a) the purposes of the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503) specified in [sections 3](../2013/69-financial-markets-conduct-act-2013.md#DLM4090585) and [4](../2013/69-financial-markets-conduct-act-2013.md#DLM4090586) of that Act:
 - (b) any warning, report, or guideline issued, or comment or statement made, under [section 9(1)(a)(ii) or (v)](../2011/5-financial-markets-authority-act-2011.md#DLM3231068) of the Financial Markets Authority Act 2011:
 - (c) any undertaking accepted under [section 46](../2011/5-financial-markets-authority-act-2011.md#DLM3231729) of the Financial Markets Authority Act 2011:
 - (d) any exemption granted under the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503):
@@ -4590,7 +4590,7 @@ Nothing in [sections 48B to 48L](#DLM4854605) or any co-operation arrangement pr
 
 **specified date** means—
 
-- (a) 1 April 2025; or
+- (a) the date that is the third anniversary of Royal assent of the [Contracts of Insurance (Repeals and Amendments) Act 2024](../2024/47-contracts-of-insurance-repeals-and-amendments-act-2024.md#LMS1000723); or
 - (b) if an earlier date is specified under subclause (4), that date.
 
 (4) The Governor-General may, by Order in Council, specify a date for the purposes of paragraph (b) of the definition of specified date in subclause (3).
@@ -4610,6 +4610,7 @@ Nothing in [sections 48B to 48L](#DLM4854605) or any co-operation arrangement pr
 <details><summary>Amendment history</summary>
 
 - Schedule 1AA clause 1: inserted, on 16 August 2022, by [section 21](../2021/32-fair-trading-amendment-act-2021.md#LMS297939) of the Fair Trading Amendment Act 2021 (2021 No 32).
+- Schedule 1AA clause 1(3) **specified date** paragraph (a): replaced, on 16 November 2024, by [section 12(1)](../2024/47-contracts-of-insurance-repeals-and-amendments-act-2024.md#LMS1000751) of the Contracts of Insurance (Repeals and Amendments) Act 2024 (2024 No 47).
 
 </details>
 
@@ -4828,6 +4829,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Contracts of Insurance (Repeals and Amendments) Act 2024 (2024 No 47): [section 12(1)](../2024/47-contracts-of-insurance-repeals-and-amendments-act-2024.md#LMS1000751)
 
 Grocery Industry Competition Act 2023 (2023 No 31): [sections 203–215](../2023/31-grocery-industry-competition-act-2023.md#LMS748240)
 
