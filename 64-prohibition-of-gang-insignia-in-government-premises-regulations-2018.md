@@ -10,9 +10,9 @@ gazetted: "2018-04-26"
 
 # Prohibition of Gang Insignia in Government Premises Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/64-prohibition-of-gang-insignia-in-government-premises-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/64-prohibition-of-gang-insignia-in-government-premises-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/64-prohibition-of-gang-insignia-in-government-premises-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/64/en/2023-06-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/64-prohibition-of-gang-insignia-in-government-premises-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/64-prohibition-of-gang-insignia-in-government-premises-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/64-prohibition-of-gang-insignia-in-government-premises-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/64/en/2024-11-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 June 2023
+**Version as at:** 21 November 2024
 
 Hon Sir William Young, Administrator of the Government
 
@@ -27,6 +27,12 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry of Justice.
+
+<details><summary>Amendment history</summary>
+
+- Prohibition of Gang Insignia in Government Premises Regulations 2018: revoked, on 21 November 2024, by [section 38(3)](../../../act/public/2024/36-gangs-act-2024.md#LMS939429) of the Gangs Act 2024 (2024 No 36).
+
+</details>
 
 These regulations are made under [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/56-prohibition-of-gang-insignia-in-government-premises-act-2013.md) of the [Prohibition of Gang Insignia in Government Premises Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/56-prohibition-of-gang-insignia-in-government-premises-act-2013.md)—
 
@@ -156,6 +162,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Gangs Act 2024 (2024 No 36): [section 38(3)](../../../act/public/2024/36-gangs-act-2024.md#LMS939429)
 
 [Prohibition of Gang Insignia in Government Premises Amendment Regulations 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/81-prohibition-of-gang-insignia-in-government-premises-amendment-regulations-2023.md) (SL 2023/81)
 
