@@ -9,9 +9,9 @@ assent: "2012-04-05"
 
 # Search and Surveillance Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2024-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2024-11-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2024
+**Version as at:** 21 November 2024
 
 **Assent:** 5 April 2012
 
@@ -558,21 +558,16 @@ A constable may, without a warrant, enter and search a vehicle that is in a publ
 
 In this subpart, unless the context otherwise requires,—
 
-**gang** has the same meaning as in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/56-prohibition-of-gang-insignia-in-government-premises-act-2013.md) of the Prohibition of Gang Insignia in Government Premises Act 2013
+**gang** has the same meaning as in [section 4](../2024/36-gangs-act-2024.md#LMS939379) of the Gangs Act 2024
 
 **gang conflict** means ongoing dissension between 2 or more gangs, or factions within a gang, that—
 
 - (a) has involved, or is likely to involve, the use of weapons; and
 - (b) has presented, or is likely to present, a risk of harm to persons or damage to property
 
-**gang insignia** has the same meaning as in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/56-prohibition-of-gang-insignia-in-government-premises-act-2013.md) of the Prohibition of Gang Insignia in Government Premises Act 2013
+**gang insignia** has the same meaning as in [section 4](../2024/36-gangs-act-2024.md#LMS939379) of the Gangs Act 2024
 
-**gang member**—
-
-- (a) means an individual who is a member of a gang (including an individual who is a prospective member or nominee); and
-- (b) includes—
-  - (i) an individual who demonstrates affiliation to a gang by displaying the gang’s insignia:
-  - (ii) an individual who is involved in the affairs of a gang for the likely purpose of participating in a criminal activity
+**gang member** has the same meaning as in [section 4](../2024/36-gangs-act-2024.md#LMS939379) of the Gangs Act 2024
 
 **weapon** means—
 
@@ -582,6 +577,9 @@ In this subpart, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 18A: inserted, on 5 April 2023, by [section 20](../2023/7-criminal-activity-intervention-legislation-act-2023.md#LMS754068) of the Criminal Activity Intervention Legislation Act 2023 (2023 No 7).
+- Section 18A **gang**: amended, on 21 November 2024, by [section 39](../2024/36-gangs-act-2024.md#LMS939430) of the Gangs Act 2024 (2024 No 36).
+- Section 18A **gang insignia**: amended, on 21 November 2024, by [section 39](../2024/36-gangs-act-2024.md#LMS939430) of the Gangs Act 2024 (2024 No 36).
+- Section 18A **gang member**: replaced, on 21 November 2024, by [section 39](../2024/36-gangs-act-2024.md#LMS939430) of the Gangs Act 2024 (2024 No 36).
 
 </details>
 
@@ -7332,8 +7330,8 @@ Until the commencement date (within the meaning of [section 394](../2011/81-crim
 | [Commerce Act 1986](../1986/5-commerce-act-1986.md#DLM87622) |  | [98A(2)](../1986/5-commerce-act-1986.md#DLM89919) |  | Authorised employee of Commerce Commission may obtain and execute warrant to search for evidence of offence against most provisions of [Commerce Act 1986](../1986/5-commerce-act-1986.md#DLM87622) |  | All (except [sections 118](#DLM2136813) and [119](#DLM2136815)) |
 | [Commodity Levies Act 1990](../1990/127-commodity-levies-act-1990.md#DLM226673) |  | [19(1)](../1990/127-commodity-levies-act-1990.md#DLM227348) |  | Constable or designated person may obtain and execute warrant to enter and search for evidence of offence against [Commodity Levies Act 1990](../1990/127-commodity-levies-act-1990.md#DLM226673) |  | All (except that [sections 118](#DLM2136813) and [119](#DLM2136815) apply to constables only) |
 | [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) |  | [40(1) and (5)](../1987/65-conservation-act-1987.md#DLM106658) |  | Warranted officer may seize various things held in contravention of [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) and exercise other powers; constable or warranted officer may seize thing in respect of which it is believed offence is being committed under Conservation Act 1987 |  | All (except [subpart 3](#DLM2136781)) |
-| [Coroners Act 2006](../2006/38-coroners-act-2006.md#DLM377056) |  | [122](../2006/38-coroners-act-2006.md#DLM377876) |  | Members of the Police may search specified place, craft, or vehicle if warrant issued |  | [Section 110](#DLM2136804) |
 | [Construction Contracts Act 2002](../2002/46-construction-contracts-act-2002.md#DLM163058) |  | [18P](../2002/46-construction-contracts-act-2002.md#LMS915766) |  | Power to enter premises to investigate offences |  | All (except [sections 118](#DLM2136813) and [119](#DLM2136815)) |
+| [Coroners Act 2006](../2006/38-coroners-act-2006.md#DLM377056) |  | [122](../2006/38-coroners-act-2006.md#DLM377876) |  | Members of the Police may search specified place, craft, or vehicle if warrant issued |  | [Section 110](#DLM2136804) |
 | [Credit Contracts and Consumer Finance Act 2003](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211511) |  | [113(d)](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213500) |  | Powers of Commerce Commission to search and seize under [sections 98A](../1986/5-commerce-act-1986.md#DLM89919) and [98G](../1986/5-commerce-act-1986.md#DLM89932) of Commerce Act 1986 are applied to [Credit Contracts and Consumer Finance Act 2003](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211511) (with any necessary modifications) |  | All (except [sections 118](#DLM2136813) and [119](#DLM2136815)) |
 | [Criminal Proceeds (Recovery) Act 2009](../2009/8-criminal-proceeds-recovery-act-2009.md#BILL-SCDRAFT-7242) |  | [59](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451196) |  | Court may declare nature, extent, and value of person's interest in property specified in civil forfeiture order, and give directions |  | All (except [subpart 6](#DLM2136860)) |
 |  |  | [71](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451211) |  | Court may declare nature, extent, and value of person's interest in property specified in instrument forfeiture order, and give directions |  | All (except [subpart 6](#DLM2136860)) |
@@ -7609,6 +7607,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Gangs Act 2024 (2024 No 36): [section 39](../2024/36-gangs-act-2024.md#LMS939430)
 
 European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10): [section 87](../2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS922759)
 
