@@ -9,17 +9,23 @@ assent: "2009-05-09"
 
 # Wanganui District Council (Prohibition of Gang Insignia) Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2009/1-wanganui-district-council-prohibition-of-gang-insignia-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/2009/1-wanganui-district-council-prohibition-of-gang-insignia-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/2009/1-wanganui-district-council-prohibition-of-gang-insignia-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/local/2009/1/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2009/1-wanganui-district-council-prohibition-of-gang-insignia-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/2009/1-wanganui-district-council-prohibition-of-gang-insignia-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/2009/1-wanganui-district-council-prohibition-of-gang-insignia-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/local/2009/1/en/2024-11-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 21 November 2024
 
 **Assent:** 9 May 2009
 
 **Commencement:** see section 2
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+<details><summary>Amendment history</summary>
+
+- Wanganui District Council (Prohibition of Gang Insignia) Act 2009: repealed, on 21 November 2024, by [section 38(2)](../../public/2024/36-gangs-act-2024.md#LMS939429) of the Gangs Act 2024 (2024 No 36).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -85,7 +91,7 @@ The purpose of this Act is to prohibit the display of gang insignia in specified
 
 (2) In making a bylaw under subsection (1), the Council must use the special consultative procedure set out in [section 83](../../public/2002/84-local-government-act-2002.md#DLM172328) of the Local Government Act 2002.
 
-(3) [Section 86(2)(a)](../../public/2002/84-local-government-act-2002.md#DLM172334) and (b) of the Local Government Act 2002 apply to the making of a bylaw under subsection (1) as if it were an activity described in [section 86(1)](../../public/2002/84-local-government-act-2002.md#DLM172334) of that Act.
+(3) [Section 86(2)(a) and (b)](../../public/2002/84-local-government-act-2002.md#DLM172334) of the Local Government Act 2002 apply to the making of a bylaw under subsection (1) as if it were an activity described in [section 86(1)](../../public/2002/84-local-government-act-2002.md#DLM172334) of that Act.
 
 (4) The Council must not make a bylaw identifying a gang under subsection (1)(b) unless it is satisfied that the organisation, association, or group proposed to be identified has the following characteristics:
 
@@ -126,13 +132,13 @@ The Council must review a bylaw made by it under [section 5](#DLM1152876) no lat
 
 #### 10 Procedure for and nature of review
 
-(1) The Council must review a bylaw to which [section 8](#DLM1634217) or [9](#DLM1634218) applies by making the determinations required by [section 5(4)](#DLM1152876) and (5).
+(1) The Council must review a bylaw to which [section 8](#DLM1634217) or [9](#DLM1634218) applies by making the determinations required by [section 5(4) and (5)](#DLM1152876).
 
-(2) For the purposes of subsection (1), [section 5(4)](#DLM1152876) and (5) apply with all necessary modifications.
+(2) For the purposes of subsection (1), [section 5(4) and (5)](#DLM1152876) apply with all necessary modifications.
 
 (3) If, after the review, the Council considers that the bylaw—
 
-- (a) should be amended, revoked, or revoked and replaced, it must act in accordance with [section 5(2)](#DLM1152876) and (3):
+- (a) should be amended, revoked, or revoked and replaced, it must act in accordance with [section 5(2) and (3)](#DLM1152876):
 - (b) should continue without amendment, it must use the special consultative procedure in [section 83](../../public/2002/84-local-government-act-2002.md#DLM172328) of the Local Government Act 2002, and [section 5(3)](#DLM1152876) does not apply.
 
 (4) For the purposes of subsection (3)(b), the statement of proposal referred to in [section 83(1)(a)](../../public/2002/84-local-government-act-2002.md#DLM172328) of the Local Government Act 2002 must include—
@@ -230,45 +236,20 @@ Only a constable may file a charging document for an offence against this Act.
 
 ### 1 General
 
-This is a reprint of the Wanganui District Council (Prohibition of Gang Insignia) Act 2009. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a consolidation of the Wanganui District Council (Prohibition of Gang Insignia) Act 2009 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+[Section 78](../../public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+### 3 Editorial and format changes
 
-### 3 How reprints are prepared
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+### 4 Amendments incorporated in this consolidation
 
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Gangs Act 2024 (2024 No 36): [section 38(2)](../../public/2024/36-gangs-act-2024.md#LMS939429)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
