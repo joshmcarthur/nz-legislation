@@ -9,9 +9,9 @@ assent: "2013-08-12"
 
 # Prohibition of Gang Insignia in Government Premises Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/56-prohibition-of-gang-insignia-in-government-premises-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/56-prohibition-of-gang-insignia-in-government-premises-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/56-prohibition-of-gang-insignia-in-government-premises-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/56/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/56-prohibition-of-gang-insignia-in-government-premises-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/56-prohibition-of-gang-insignia-in-government-premises-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/56-prohibition-of-gang-insignia-in-government-premises-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/56/en/2024-11-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 21 November 2024
 
 **Assent:** 12 August 2013
 
@@ -22,6 +22,12 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Justice.
+
+<details><summary>Amendment history</summary>
+
+- Prohibition of Gang Insignia in Government Premises Act 2013: repealed, on 21 November 2024, by [section 38(1)](../2024/36-gangs-act-2024.md#LMS939429) of the Gangs Act 2024 (2024 No 36).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -272,6 +278,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Gangs Act 2024 (2024 No 36): [section 38(1)](../2024/36-gangs-act-2024.md#LMS939429)
 
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
