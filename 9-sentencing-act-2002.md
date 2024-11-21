@@ -9,9 +9,9 @@ assent: "2002-05-05"
 
 # Sentencing Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/9-sentencing-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/9-sentencing-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/9-sentencing-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/9/en/2024-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/9-sentencing-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/9-sentencing-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/9-sentencing-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/9/en/2024-11-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2024
+**Version as at:** 21 November 2024
 
 **Assent:** 5 May 2002
 
@@ -412,9 +412,9 @@ In sentencing or otherwise dealing with an offender the court—
   - (i) the hostility is because of the common characteristic; and
   - (ii) the offender believed that the victim has that characteristic:
 - (ha) that the offence was committed as part of, or involves, a terrorist act (as defined in [section 5(1)](34-terrorism-suppression-act-2002.md#DLM152702) of the Terrorism Suppression Act 2002):
-- (hb) the nature and extent of any connection between the offending and the offender's—
-  - (i) participation in an organised criminal group (within the meaning of [section 98A](../1961/43-crimes-act-1961.md#DLM328596) of the Crimes Act 1961); or
-  - (ii) involvement in any other form of organised criminal association:
+- (hb) that the offender was, at the time of the offending,—
+  - (i) a participant in an organised criminal group (within the meaning of [section 98A](../1961/43-crimes-act-1961.md#DLM328596) of the Crimes Act 1961); or
+  - (ii) involved in any other form of organised criminal association:
 - (i) premeditation on the part of the offender and, if so, the level of premeditation involved:
 - (j) the number, seriousness, date, relevance, and nature of any previous convictions of the offender and of any convictions for which the offender is being sentenced or otherwise dealt with at the same time:
 - (k) any failure by the offender personally (or failure by the offender's lawyer arising out of the offender's instructions to, or failure or refusal to co-operate with, his or her lawyer) to comply with a procedural requirement that, in the court's opinion, has done either or both of the following:
@@ -467,7 +467,7 @@ In sentencing or otherwise dealing with an offender the court—
 - Section 9(1)(fa): inserted, on 18 September 2012, by [section 5(1)](../2012/74-sentencing-aggravating-factors-amendment-act-2012.md#DLM3251043) of the Sentencing (Aggravating Factors) Amendment Act 2012 (2012 No 74).
 - Section 9(1)(fb): inserted, on 18 September 2012, by [section 5(1)](../2012/74-sentencing-aggravating-factors-amendment-act-2012.md#DLM3251043) of the Sentencing (Aggravating Factors) Amendment Act 2012 (2012 No 74).
 - Section 9(1)(ha): inserted, on 31 October 2003, by [section 3](../2003/109-sentencing-amendment-act-2003.md#DLM220309) of the Sentencing Amendment Act 2003 (2003 No 109).
-- Section 9(1)(hb): inserted, on 1 December 2009, by [section 4](../2009/49-sentencing-amendment-act-no-3-2009.md#DLM2491605) of the Sentencing Amendment Act (No 3) 2009 (2009 No 49).
+- Section 9(1)(hb): replaced, on 21 November 2024, by [section 4](../2024/37-sentencing-amendment-act-2024.md#LMS982747) of the Sentencing Amendment Act 2024 (2024 No 37).
 - Section 9(1)(k): inserted, on 1 July 2013, by [section 4(1)](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058809) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
 - Section 9(2)(fa): inserted, on 1 July 2013, by [section 4(2)](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058809) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
 - Section 9(2)(fb): inserted, on 1 July 2013, by [section 4(2)](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058809) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
@@ -3059,7 +3059,7 @@ For the purposes of any appeal or application for leave to appeal, a sentence su
 
 (2) Subsection (1) applies—
 
-- (a) subject to this section and [sections 75A](#DLM136093) and [75B](#DLM136094) and to [sections 345](../2011/81-criminal-procedure-act-2011.md#DLM3360550) and[346](../2011/81-criminal-procedure-act-2011.md#DLM3360551) of the Criminal Procedure Act 2011; and
+- (a) subject to this section and [sections 75A](#DLM136093) and [75B](#DLM136094) and to [sections 345](../2011/81-criminal-procedure-act-2011.md#DLM3360550) and [346](../2011/81-criminal-procedure-act-2011.md#DLM3360551) of the Criminal Procedure Act 2011; and
 - (b) regardless of whether or not the sentence is imposed in substitution for another sentence.
 
 (2A) If the commencement date of a sentence of community work is deferred under [section 57A](#DLM136047), the sentence commences on the date specified in the order of the court.
@@ -5801,9 +5801,9 @@ The court must not convict and discharge an offender unless it is satisfied that
 
 #### 111A Firearms prohibition order
 
-(1) If an offender is convicted of a specified offence committed by the offender when aged 18 years or older, the court may make a firearms prohibition order against the offender under Part 7A of the Arms Act 1983.
+(1) If an offender is convicted of a specified offence committed by the offender when aged 18 years or older, the court may make a firearms prohibition order against the offender under [Part 7A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Arms Act 1983.
 
-(2) In this section, specified offence means any of the following offences committed after the commencement of Part 7A of the Arms Act 1983:
+(2) In this section, specified offence means any of the following offences committed after the commencement of [Part 7A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Arms Act 1983:
 
 - (a) a specified violent offence as defined in [section 4](../2014/45-victims-orders-against-violent-offenders-act-2014.md#DLM5228058) of the Victims’ Orders Against Violent Offenders Act 2014:
 - (b) an offence under [section 16(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [16A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [44A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [50A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [50D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [51A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [53A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [54A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [55A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [55D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [55E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), or [55F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Arms Act 1983:
@@ -7121,7 +7121,7 @@ If, under [section 129A](#DLM2602502) or [136(4)](#DLM136865), the court orders 
 
 (3) Subsection (1) applies regardless of whether the offender owned or had an interest in the motor vehicle.
 
-(4) Part 3 (except [section 84](../1957/87-summary-proceedings-act-1957.md#DLM312202)) of the Summary Proceedings Act 1957 (or, if applicable, [section 19](../1961/43-crimes-act-1961.md#DLM328088) of the Crimes Act 1961) applies with any necessary modifications to any amount the offender is liable to pay under subsection (1) as if it were a fine.
+(4) [Part 3](../1957/87-summary-proceedings-act-1957.md#DLM311863) (except [section 84](../1957/87-summary-proceedings-act-1957.md#DLM312202)) of the Summary Proceedings Act 1957 (or, if applicable, [section 19](../1961/43-crimes-act-1961.md#DLM328088) of the Crimes Act 1961) applies with any necessary modifications to any amount the offender is liable to pay under subsection (1) as if it were a fine.
 
 (5) A certificate issued by the Registrar that, following the sale or disposal of a motor vehicle, the offender is liable to pay a sum under subsection (1) is, in the absence of proof to the contrary, sufficient evidence of the facts certified.
 
@@ -8667,6 +8667,44 @@ In this Part,—
 
 </details>
 
+<a id="LMS1008703"></a>
+
+## Part 5 Provisions relating to Sentencing Amendment Act 2024
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 5: inserted, on 21 November 2024, by [section 5(a)](../2024/37-sentencing-amendment-act-2024.md#LMS982748) of the Sentencing Amendment Act 2024 (2024 No 37).
+
+</details>
+
+<a id="LMS1008701"></a>
+
+#### 16 Interpretation
+
+In this Part,—
+
+**amendment Act** means the [Sentencing Amendment Act 2024](../2024/37-sentencing-amendment-act-2024.md#LMS982741)
+
+**commencement date** means the date on which [section 4](../2024/37-sentencing-amendment-act-2024.md#LMS982747) of the amendment Act comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 16: inserted, on 21 November 2024, by [section 5(a)](../2024/37-sentencing-amendment-act-2024.md#LMS982748) of the Sentencing Amendment Act 2024 (2024 No 37).
+
+</details>
+
+<a id="LMS1008702"></a>
+
+#### 17 Application to proceedings on or after commencement date
+
+[Section 9(1)(hb)](#DLM135545) of this Act (as replaced by the amendment Act) applies only to proceedings commenced on or after the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 17: inserted, on 21 November 2024, by [section 5(a)](../2024/37-sentencing-amendment-act-2024.md#LMS982748) of the Sentencing Amendment Act 2024 (2024 No 37).
+
+</details>
+
 <a id="DLM137269"></a>
 
 ## Schedule 1 Amendments to other enactments
@@ -9186,6 +9224,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+[Sentencing Amendment Act 2024](../2024/37-sentencing-amendment-act-2024.md#LMS982741) (2024 No 37)
+
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
 Land Transport (Road Safety) Amendment Act 2023 (2023 No 62): Part 2 [subpart 1](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS834758)
@@ -9271,8 +9311,6 @@ Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): 
 Sentencing and Parole Reform Act 2010 (2010 No 33): [Part 1](../2010/33-sentencing-and-parole-reform-act-2010.md#DLM1845320)
 
 Accident Compensation Amendment Act 2010 (2010 No 1): [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701)
-
-[Sentencing Amendment Act (No 3) 2009](../2009/49-sentencing-amendment-act-no-3-2009.md#DLM2491600) (2009 No 49)
 
 [Sentencing Amendment Act (No 2) 2009](../2009/44-sentencing-amendment-act-no-2-2009.md#DLM2471509) (2009 No 44)
 
