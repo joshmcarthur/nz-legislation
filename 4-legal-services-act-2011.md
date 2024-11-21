@@ -9,9 +9,9 @@ assent: "2011-04-11"
 
 # Legal Services Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/4-legal-services-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/4-legal-services-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/4-legal-services-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/4/en/2024-03-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/4-legal-services-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/4-legal-services-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/4-legal-services-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/4/en/2024-11-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 March 2024
+**Version as at:** 21 November 2024
 
 **Assent:** 11 April 2011
 
@@ -194,6 +194,7 @@ The purpose of this Act is to promote access to justice by establishing a system
 - (c) by a care recipient or proposed care recipient in respect of proceedings under the [Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM224577); or
 - (ca) by a person who is a respondent to an application under the [Public Safety (Public Protection Orders) Act 2014](../2014/68-public-safety-public-protection-orders-act-2014.md#DLM4751001), or who is subject to an order under that Act, in respect of an application under that Act; or
 - (cb) by a person who is a respondent to an application under the [Terrorism Suppression (Control Orders) Act 2019](../2019/79-terrorism-suppression-control-orders-act-2019.md#LMS258599), or who is subject to an order under that Act, in respect of an application under that Act; or
+- (cc) by a person who is a respondent to an application under [subpart 2](../2024/36-gangs-act-2024.md#LMS939413) of Part 3 of the Gangs Act 2024, or who is subject to an order under that Act, in respect of an application under that Act; or
 - (d) in respect of proceedings under the [Protection of Personal and Property Rights Act 1988](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527); or
 - (e) by a victim in respect of—
   - (i) an inquest held by a coroner for the purposes of [Part 3](../2006/38-coroners-act-2006.md#DLM377591) of the Coroners Act 2006; or
@@ -248,6 +249,7 @@ The purpose of this Act is to promote access to justice by establishing a system
 - Section 4(1) **specified application**: inserted, on 2 September 2013, by [section 4(2)](../2013/43-legal-services-amendment-act-2013.md#DLM3935423) of the Legal Services Amendment Act 2013 (2013 No 43).
 - Section 4(1) **specified application** paragraph (ca): inserted, on 12 December 2014, by [section 142(2)](../2014/68-public-safety-public-protection-orders-act-2014.md#DLM6050234) of the Public Safety (Public Protection Orders) Act 2014 (2014 No 68).
 - Section 4(1) **specified application** paragraph (cb): inserted, on 20 December 2019, by [section 37(2)](../2019/79-terrorism-suppression-control-orders-act-2019.md#LMS294033) of the Terrorism Suppression (Control Orders) Act 2019 (2019 No 79).
+- Section 4(1) **specified application** paragraph (cc): inserted, on 21 November 2024, by [section 35](../2024/36-gangs-act-2024.md#LMS939427) of the Gangs Act 2024 (2024 No 36).
 - Section 4(1) **specified application** paragraph (f)(i): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 - Section 4(1) **specified application** paragraph (g): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 4(1) **user charge**: repealed, on 31 August 2023, by [section 4](../2023/61-legal-services-amendment-act-2023.md#LMS784877) of the Legal Services Amendment Act 2023 (2023 No 61).
@@ -508,7 +510,7 @@ Legal aid may be granted in respect of the following criminal matters:
 - (c) applications for legal aid by a person of a class specified in regulations as exempted from the application of [section 10(2) and (4)(a) and (b)](#DLM3142821); or
 - (d) applications for legal aid in respect of a proceeding of a class specified in regulations as exempted from the application of [section 10(2) and (4)(a) and (b)](#DLM3142821).
 
-(3) [Section 10(1), (2), and (4)(a)](#DLM3142821) do not apply to applications for legal aid under section 47 in respect of certain proceedings before the Waitangi Tribunal.
+(3) [Section 10(1), (2), and (4)(a)](#DLM3142821) do not apply to applications for legal aid under [section 47](#DLM3142871) in respect of certain proceedings before the Waitangi Tribunal.
 
 (4) [Section 10(4)(d)(i)](#DLM3142821) does not apply to original proceedings under an enactment specified in [Schedule 2](#DLM3143035).
 
@@ -844,7 +846,7 @@ If more than 1 provider provides services under a grant of legal aid, any obliga
 
 (3) When determining a maximum grant, the Commissioner may take into account any delay on the part of the applicant in applying for legal aid and the reason for the delay.
 
-(4) However, every grant of legal aid in respect of victims' claims proceedings (as defined in section 4(1)) must specify a maximum grant of the amount prescribed for the purposes of this subsection by regulations.
+(4) However, every grant of legal aid in respect of victims' claims proceedings (as defined in [section 4(1)](#DLM3142733)) must specify a maximum grant of the amount prescribed for the purposes of this subsection by regulations.
 
 2000 No 42 [s 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md)
 
@@ -893,7 +895,7 @@ If more than 1 provider provides services under a grant of legal aid, any obliga
 - (a) when the grant is first made; and
 - (b) when an amendment is made to the maximum grant of legal aid; and
 - (c) whenever any material change is made to the conditions; and
-- (d) when the repayment payable (as determined under section 21) is settled by the Commissioner; and
+- (d) when the repayment payable (as determined under [section 21](#DLM3142836)) is settled by the Commissioner; and
 - (e) whenever the aided person asks for such a notice.
 
 (2) Every notice under subsection (1) must include—
@@ -1193,7 +1195,7 @@ At any time, the total amount payable to the Commissioner by an aided person in 
 (1) In order to recover a debt due under a grant of legal aid, the Commissioner may enforce, in any manner that would be available if the charge had been given between the parties, a charge—
 
 - (a) registered in compliance with a condition of the grant imposed under [section 18(3)](#DLM3142832); or
-- (b) arising by operation of section 36, whether it is registered or not.
+- (b) arising by operation of [section 36](#DLM3142855), whether it is registered or not.
 
 (2) A transfer or act done with the intention, or having the effect, of defeating a charge referred to in subsection (1) is void as against the Commissioner, except where the transfer or act is to or in favour of a purchaser in good faith for value who, at the time of the transfer or act, had no notice of the charge.
 
@@ -1742,7 +1744,7 @@ The provisions of [section 115](#DLM3142963) apply to a deduction notice given t
 - (g) any changes to, or dealings with, a charge on property arising out of a grant of legal aid:
 - (h) an application under [section 46](#DLM3142868).
 
-(3) A party who has applied to the Commissioner for payment of costs under section 46 may apply to the Tribunal for a review of the Commissioner's decision under that section on the grounds that the decision is—
+(3) A party who has applied to the Commissioner for payment of costs under [section 46](#DLM3142868) may apply to the Tribunal for a review of the Commissioner's decision under that section on the grounds that the decision is—
 
 - (a) manifestly unreasonable; or
 - (b) wrong in law.
@@ -2685,7 +2687,7 @@ The Commissioner may examine a claim or part of a claim by a provider of legal a
 (3) A payment may be deferred and a claim, or part of a claim, examined if—
 
 - (a) the claim or part of the claim appears to the Commissioner to be excessive in light of the Secretary's standard rates for payment or the Commissioner's experience with comparable claims; or
-- (b) an aided person has requested an examination of the cost of services under section 90.
+- (b) an aided person has requested an examination of the cost of services under [section 90](#DLM3142928).
 
 (4) The Commissioner must decline—
 
@@ -3433,7 +3435,7 @@ Any funding arrangement in place on the day before the commencement of this Act 
 
 #### 138 Amendments to Lawyers and Conveyancers Act 2006
 
-[Sections 139 to 143](#DLM3143009) amend the Lawyers and Conveyancers Act 2006.
+[Sections 139 to 143](#DLM3143009) amend the [Lawyers and Conveyancers Act 2006](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938).
 
 OIC SR 2011/143 2011-07-01
 
@@ -4010,7 +4012,7 @@ Civil proceedings may not be brought against any person who supplies information
 
 #### 14 Members not in service of the Crown
 
-A person is not employed in the service of the Crown, for the purposes of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) or the Government Superannuation Fund Act 1956, merely as a result of being a member of a committee.
+A person is not employed in the service of the Crown, for the purposes of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), merely as a result of being a member of a committee.
 
 <details><summary>Amendment history</summary>
 
@@ -4258,7 +4260,7 @@ Item relating to the Legal Services Agency in [Part 2](../1975/9-ombudsmen-act-1
 
 **Legal Services Amendment Act 2013**
 
-2013-09-02
+2013-07-15
 
 see section 2
 
@@ -4326,11 +4328,13 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Gangs Act 2024 (2024 No 36): [section 35](../2024/36-gangs-act-2024.md#LMS939427)
+
 [Legal Services Amendment Act 2024](../2024/7-legal-services-amendment-act-2024.md#LMS936553) (2024 No 7)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
-Legal Services Amendment Act 2023 (2023 No 61): [Part 2](../2023/61-legal-services-amendment-act-2023.md#LMS784895)
+Legal Services Amendment Act 2023 (2023 No 61): [Part 1](../2023/61-legal-services-amendment-act-2023.md#LMS784891)
 
 Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
 
