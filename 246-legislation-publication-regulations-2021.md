@@ -10,9 +10,9 @@ gazetted: "2021-09-16"
 
 # Legislation (Publication) Regulations 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/246/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/246/en/2024-11-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 21 November 2024
 
 Patsy Reddy, Governor-General
 
@@ -188,7 +188,14 @@ The provisions listed in this table are empowering provisions to which [section 
 
 | **Empowering legislation** | **Empowering provisions** |
 | --- | --- |
+| [Chartered Professional Engineers of New Zealand Act 2002](../../../act/public/2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144380) | [s 40](../../../act/public/2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144872) |
 | [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104) | [ss 76](../../../act/public/2019/58-legislation-act-2019.md#LMS260414), [107](../../../act/public/2019/58-legislation-act-2019.md#DLM7298419) |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2: amended, on 21 November 2024, by [regulation 4](../2024/217-legislation-publication-rules-relating-to-chartered-professional-engineers.md#LMS999010) of the Legislation (Publication) (Rules Relating to Chartered Professional Engineers) Amendment Regulations 2024 (SL 2024/217).
+
+</details>
 
 <a id="LMS470254"></a>
 
@@ -329,6 +336,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Legislation (Publication) (Rules Relating to Chartered Professional Engineers) Amendment Regulations 2024](../2024/217-legislation-publication-rules-relating-to-chartered-professional-engineers.md#LMS999003) (SL 2024/217)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
