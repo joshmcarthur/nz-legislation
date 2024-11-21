@@ -9,9 +9,9 @@ assent: "1983-11-29"
 
 # Arms Act 1983
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/44-arms-act-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1983/44-arms-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/44/en/2023-06-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/44-arms-act-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1983/44-arms-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/44/en/2024-11-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 June 2023
+**Version as at:** 21 November 2024
 
 **Assent:** 29 November 1983
 
@@ -1972,7 +1972,7 @@ A person is disqualified from holding a firearms licence if—
 
 **family violence** has the meaning given in [section 9](../2018/46-family-violence-act-2018.md#LMS112966) of the Family Violence Act 2018
 
-**gang** has the meaning given in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/56-prohibition-of-gang-insignia-in-government-premises-act-2013.md) of the Prohibition of Gang Insignia in Government Premises Act 2013
+**gang** has the meaning given in [section 4](../2024/36-gangs-act-2024.md#LMS939379) of the Gangs Act 2024
 
 **organised criminal group** has the meaning given in [section 98A](../1961/43-crimes-act-1961.md#DLM328596) of the Crimes Act 1961.
 
@@ -1980,6 +1980,7 @@ A person is disqualified from holding a firearms licence if—
 
 - Section 24A: inserted, on 24 December 2020, by [section 42](../2020/23-arms-legislation-act-2020.md#LMS256684) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 24A(1)(ca): inserted, on 15 November 2022, by [section 7](../2022/41-firearms-prohibition-orders-legislation-act-2022.md#LMS618360) of the Firearms Prohibition Orders Legislation Act 2022 (2022 No 41).
+- Section 24A(6) **gang**: amended, on 21 November 2024, by [section 39](../2024/36-gangs-act-2024.md#LMS939430) of the Gangs Act 2024 (2024 No 36).
 
 </details>
 
@@ -6917,6 +6918,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Gangs Act 2024 (2024 No 36): [section 39](../2024/36-gangs-act-2024.md#LMS939430)
+
 Criminal Activity Intervention Legislation Act 2023 (2023 No 7): Part 1 [subpart 2](../2023/7-criminal-activity-intervention-legislation-act-2023.md#LMS754022)
 
 [Arms (Licence Holders' Applications for New Licences) Amendment Act 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/69-arms-licence-holders-applications-for-new-licences-amendment-act-2022.md) (2022 No 69)
@@ -6933,7 +6936,7 @@ Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): [reg
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
-[Arms Legislation Act 2020](../2020/23-arms-legislation-act-2020.md#LMS256569) (2020 No 23): [Part 1](../2020/23-arms-legislation-act-2020.md#LMS256865)
+Arms Legislation Act 2020 (2020 No 23): [Part 1](../2020/23-arms-legislation-act-2020.md#LMS256865)
 
 Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12): [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md)
 
