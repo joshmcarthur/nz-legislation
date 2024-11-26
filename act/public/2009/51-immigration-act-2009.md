@@ -9,9 +9,9 @@ assent: "2009-11-16"
 
 # Immigration Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/51-immigration-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/51-immigration-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/51-immigration-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/51/en/2024-06-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/51-immigration-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/51-immigration-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/51-immigration-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/51/en/2024-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 June 2024
+**Version as at:** 26 November 2024
 
 **Assent:** 16 November 2009
 
@@ -3782,7 +3782,7 @@ A matter under this Part must not be treated as finally determined until—
 (4) The refugee and protection officer must notify the claimant, in the prescribed manner, of—
 
 - (a) the officer’s decision on the claim; and
-- (b) the reasons for the decision, which must contain the information required under [section 23](#DLM1440614) of the Official Information Act 1982 as if the decision were a response to a request to which that section applies; and
+- (b) the reasons for the decision, which must contain the information required under [section 23](../1982/156-official-information-act-1982.md#DLM65628) of the Official Information Act 1982 as if the decision were a response to a request to which that section applies; and
 - (c) the officer’s determination in relation to [section 137(2)](#DLM1440815); and
 - (d) the claimant’s right of appeal to the Tribunal, where a claim for recognition on any ground has been declined.
 
@@ -4542,12 +4542,18 @@ A deportation liability notice must be signed by the Minister or an immigration 
 
 - (a) the person may not apply for a visa of a different class or type; and
 - (b) the processing of any application made by the person for a visa of a different class or type must be suspended; and
-- (c) subject to [sections 9](../1977/61-citizenship-act-1977.md#DLM443867) and [10](../1977/61-citizenship-act-1977.md#DLM443876) of the Citizenship Act 1977 and [section 7(1)(b)(i)](../1982/11-citizenship-western-samoa-act-1982.md#DLM59027) of the Citizenship (Western Samoa) Act 1982, the person may not be granted citizenship on the basis of meeting a requirement (or requirements) for the grant of New Zealand citizenship that requires the person to hold a residence class visa.
+- (c) subject to [sections 9](../1977/61-citizenship-act-1977.md#DLM443867) and [10](../1977/61-citizenship-act-1977.md#DLM443876) of the Citizenship Act 1977 and [sections 7(1)(b)(i)](../1982/11-citizenship-western-samoa-act-1982.md#DLM59027) and [7A](../1982/11-citizenship-western-samoa-act-1982.md#LMS1011477) of the Citizenship (Western Samoa) Act 1982, the person may not be granted citizenship on the basis of meeting a requirement (or requirements) for the grant of New Zealand citizenship that requires the person to hold a residence class visa.
 
 (2) If the Minister determines that a person has met the conditions stated by the Minister under [section 172(2)](#DLM1440865) for the period of the suspension, the Minister must—
 
 - (a) cancel the person's liability for deportation; and
 - (b) notify the person and the Tribunal of that fact.
+
+<details><summary>Amendment history</summary>
+
+- Section 174(1)(c): amended, on 26 November 2024, by [section 14](../2024/48-citizenship-western-samoa-restoration-amendment-act-2024.md#LMS983289) of the Citizenship (Western Samoa) (Restoration) Amendment Act 2024 (2024 No 48).
+
+</details>
 
 ### Deportation
 
@@ -5540,7 +5546,7 @@ If the Tribunal decides that an appeal against liability for deportation should 
 - (a) subsection (2), (3), or (4) applies, as the case may be; and
 - (b) the person may not apply for a visa of a different class or type; and
 - (c) the processing of any application made by the person for a visa of a different class or type must be suspended; and
-- (d) subject to [sections 9](../1977/61-citizenship-act-1977.md#DLM443867) and [10](../1977/61-citizenship-act-1977.md#DLM443876) of the Citizenship Act 1977 and [section 7(1)(b)(i)](../1982/11-citizenship-western-samoa-act-1982.md#DLM59027) of the Citizenship (Western Samoa) Act 1982, the person may not be granted citizenship on the basis of meeting a requirement (or requirements) for the grant of New Zealand citizenship that the person hold a residence class visa.
+- (d) subject to [sections 9](../1977/61-citizenship-act-1977.md#DLM443867) and [10](../1977/61-citizenship-act-1977.md#DLM443876) of the Citizenship Act 1977 and [sections 7(1)(b)(i)](../1982/11-citizenship-western-samoa-act-1982.md#DLM59027) and [7A](../1982/11-citizenship-western-samoa-act-1982.md#LMS1011477) of the Citizenship (Western Samoa) Act 1982, the person may not be granted citizenship on the basis of meeting a requirement (or requirements) for the grant of New Zealand citizenship that the person hold a residence class visa.
 
 (2) If the person is in custody under this Act, an immigration officer must immediately notify, in writing, the manager or other person in charge of the prison or other premises in which the person is detained that the person's liability for deportation is suspended, and the person must be immediately released.
 
@@ -5551,6 +5557,12 @@ If the Tribunal decides that an appeal against liability for deportation should 
 (5) If the Minister determines that a person has met any conditions imposed by the Tribunal under [section 212(1)](#DLM1440928) for the duration of the suspension, the Minister must cancel the person's liability for deportation and notify the Tribunal accordingly.
 
 (6) If the Tribunal did not impose conditions on the person under [section 212(1)](#DLM1440928) and the period of suspension has expired, the Minister must cancel the person's liability for deportation and notify the person and the Tribunal accordingly.
+
+<details><summary>Amendment history</summary>
+
+- Section 213(1)(d): amended, on 26 November 2024, by [section 15](../2024/48-citizenship-western-samoa-restoration-amendment-act-2024.md#LMS983316) of the Citizenship (Western Samoa) (Restoration) Amendment Act 2024 (2024 No 48).
+
+</details>
 
 <a id="DLM1440930"></a>
 
@@ -11089,7 +11101,7 @@ Section 380(1)(ca) to (cd) and paragraph (da) and subsection (1A) are repealed a
 
 (2) The Minister may by special direction provide for an exemption from or refund of any prescribed fee or charge in whole or in part.
 
-1987 No 74[s 149](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
+1987 No 74 [s 149](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
 
 <a id="DLM1441227"></a>
 
@@ -14924,6 +14936,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Citizenship (Western Samoa) (Restoration) Amendment Act 2024 (2024 No 48): Part 2 [subpart 3](../2024/48-citizenship-western-samoa-restoration-amendment-act-2024.md#LMS983305)
 
 [Immigration (Mass Arrivals) Amendment Act 2024](../2024/17-immigration-mass-arrivals-amendment-act-2024.md#LMS797381) (2024 No 17)
 
