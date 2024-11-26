@@ -10,9 +10,9 @@ gazetted: "2009-12-03"
 
 # Climate Change (General Exemptions) Order 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/370-climate-change-general-exemptions-order-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/370-climate-change-general-exemptions-order-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/370-climate-change-general-exemptions-order-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/370/en/2022-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/370-climate-change-general-exemptions-order-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/370-climate-change-general-exemptions-order-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/370-climate-change-general-exemptions-order-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/370/en/2024-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2022
+**Version as at:** 26 November 2024
 
 Anand Satyanand, Governor-General
 
@@ -61,22 +61,11 @@ In this order, unless the context otherwise requires,—
 
 **authority to carry out an activity** means an authority granted under [section 48](../../../act/public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005568) of the Heritage New Zealand Pouhere Taonga Act 2014
 
-**calf** means a male or female bovine that—
-
-- (a) is under 12 months of age; and
-- (b) weighs less than 40 kg at the slaughter point
-
 **company**, in relation to a New Zealand person, has the same meaning as in [section YA 1](../../../act/public/2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
-
-**cow** means a female bovine with more than 6 permanent teeth
 
 **emergency authority** means an emergency authority granted under [section 62](../../../act/public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005588) of the Heritage New Zealand Pouhere Taonga Act 2014
 
-**heifer** means a female bovine with no more than 6 permanent teeth
-
 **heritage covenant** means a covenant entered into under [section 39](../../../act/public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005548) of the Heritage New Zealand Pouhere Taonga Act 2014
-
-**milk solids** means milk-fat and protein components of raw milk (being untreated milk) from cows, heifers, or goats
 
 **New Zealand person** means—
 
@@ -84,22 +73,7 @@ In this order, unless the context otherwise requires,—
 - (b) a New Zealand resident within the meaning of [section YD 1](../../../act/public/2007/97-income-tax-act-2007.md#DLM1523134) of the Income Tax Act 2007; or
 - (c) a company that is resident in New Zealand within the meaning of [section YD 2](../../../act/public/2007/97-income-tax-act-2007.md#DLM1523137) of the Income Tax Act 2007
 
-**slaughter point** means the final point at which the carcass is weighed before it is—
-
-- (a) broken down into cuts or boneless products; or
-- (b) chilled or frozen
-
-**synthetic fertilisers containing nitrogen** means a nitrogen-containing substance or mix of substances, produced by chemical manufacture,—
-
-- (a) whose main function is to provide nutrients for plants; and
-- (b) which is described as, or held out to be for, or suitable for, sustaining or increasing the growth, productivity, or quality of plants or, indirectly, animals through its application to plants or soil
-
-**underground gas storage facility** has the meaning given in [section 2(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM242543) of the Crown Minerals Act 1991
-
-**vealer** means a male or female bovine that—
-
-- (a) is under 12 months of age; and
-- (b) weighs between 40 kg and 160 kg at the slaughter point.
+**underground gas storage facility** has the meaning given in [section 2(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM242543) of the Crown Minerals Act 1991.
 
 <details><summary>Amendment history</summary>
 
@@ -108,19 +82,20 @@ In this order, unless the context otherwise requires,—
 - Clause 3 **authority**: inserted, on 6 December 2018, by [clause 4](../2018/219-climate-change-general-exemptions-amendment-order-2018.md#LMS117525) of the Climate Change (General Exemptions) Amendment Order 2018 (LI 2018/219).
 - Clause 3 **authority to carry out an activity**: inserted, on 6 December 2018, by [clause 4](../2018/219-climate-change-general-exemptions-amendment-order-2018.md#LMS117525) of the Climate Change (General Exemptions) Amendment Order 2018 (LI 2018/219).
 - Clause 3 **bobby calf**: revoked, on 1 January 2013, by [clause 4(1)](../2012/316-climate-change-general-exemptions-amendment-order-2012.md#DLM4810108) of the Climate Change (General Exemptions) Amendment Order 2012 (SR 2012/316).
-- Clause 3 **calf**: inserted, on 1 January 2013, by [clause 4(2)](../2012/316-climate-change-general-exemptions-amendment-order-2012.md#DLM4810108) of the Climate Change (General Exemptions) Amendment Order 2012 (SR 2012/316).
-- Clause 3 **cow**: inserted, on 1 January 2013, by [clause 4(2)](../2012/316-climate-change-general-exemptions-amendment-order-2012.md#DLM4810108) of the Climate Change (General Exemptions) Amendment Order 2012 (SR 2012/316).
+- Clause 3 **calf**: revoked, on 26 November 2024, by [section 37](../../../act/public/2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967650) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
+- Clause 3 **cow**: revoked, on 26 November 2024, by [section 37](../../../act/public/2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967650) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 - Clause 3 **emergency authority**: inserted, on 6 December 2018, by [clause 4](../2018/219-climate-change-general-exemptions-amendment-order-2018.md#LMS117525) of the Climate Change (General Exemptions) Amendment Order 2018 (LI 2018/219).
-- Clause 3 **heifer**: inserted, on 1 January 2013, by [clause 4(2)](../2012/316-climate-change-general-exemptions-amendment-order-2012.md#DLM4810108) of the Climate Change (General Exemptions) Amendment Order 2012 (SR 2012/316).
+- Clause 3 **heifer**: revoked, on 26 November 2024, by [section 37](../../../act/public/2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967650) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 - Clause 3 **heritage covenant**: inserted, on 6 December 2018, by [clause 4](../2018/219-climate-change-general-exemptions-amendment-order-2018.md#LMS117525) of the Climate Change (General Exemptions) Amendment Order 2018 (LI 2018/219).
 - Clause 3 **in New Zealand temporarily**: revoked, on 1 January 2013, by [section 103](../../../act/public/2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677378) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Clause 3 **layer hen**: revoked, on 1 January 2013, by [section 103](../../../act/public/2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677378) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
-- Clause 3 **milk solids**: inserted, on 1 January 2013, by [clause 4(2)](../2012/316-climate-change-general-exemptions-amendment-order-2012.md#DLM4810108) of the Climate Change (General Exemptions) Amendment Order 2012 (SR 2012/316).
+- Clause 3 **milk solids**: revoked, on 26 November 2024, by [section 37](../../../act/public/2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967650) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 - Clause 3 **motor vehicle**: revoked, on 1 January 2013, by [section 103](../../../act/public/2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677378) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Clause 3 **passing through New Zealand**: revoked, on 1 January 2013, by [section 103](../../../act/public/2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677378) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
-- Clause 3 **slaughter point**: inserted, on 1 January 2013, by [clause 4(2)](../2012/316-climate-change-general-exemptions-amendment-order-2012.md#DLM4810108) of the Climate Change (General Exemptions) Amendment Order 2012 (SR 2012/316).
+- Clause 3 **slaughter point**: revoked, on 26 November 2024, by [section 37](../../../act/public/2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967650) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
+- Clause 3 **synthetic fertilisers containing nitrogen**: revoked, on 26 November 2024, by [section 37](../../../act/public/2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967650) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 - Clause 3 **underground gas storage facility**: inserted, on 24 May 2013, by [clause 4](../2013/198-climate-change-general-exemptions-amendment-order-2013.md#DLM5202015) of the Climate Change (General Exemptions) Amendment Order 2013 (SR 2013/198).
-- Clause 3 **vealer**: inserted, on 1 January 2013, by [clause 4(2)](../2012/316-climate-change-general-exemptions-amendment-order-2012.md#DLM4810108) of the Climate Change (General Exemptions) Amendment Order 2012 (SR 2012/316).
+- Clause 3 **vealer**: revoked, on 26 November 2024, by [section 37](../../../act/public/2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967650) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 
 </details>
 
@@ -204,58 +179,49 @@ A person who carries out the activity of producing gold listed in [Part 4](../..
 
 #### 8 Exemption for activity of importing or manufacturing synthetic fertilisers containing nitrogen
 
-A person who carries out the activity of importing or manufacturing synthetic fertilisers containing nitrogen listed in [subpart 1](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662854) of Part 5 of Schedule 3 of the Act is exempt as a participant in respect of the activity if the person imports or manufactures synthetic fertilisers containing nitrogen at a level that does not exceed the annual threshold set out in [Schedule 1](#DLM2534749).
-
 <details><summary>Amendment history</summary>
 
-- Clause 8: inserted, on 1 January 2011, by [clause 5](../2010/339-climate-change-general-exemptions-amendment-order-2010.md#DLM3252627) of the Climate Change (General Exemptions) Amendment Order 2010 (SR 2010/339).
-- Clause 8: amended, on 1 January 2013, by [clause 10](../2012/316-climate-change-general-exemptions-amendment-order-2012.md#DLM4810137) of the Climate Change (General Exemptions) Amendment Order 2012 (SR 2012/316).
+- Clause 8: revoked, on 26 November 2024, by [section 38](../../../act/public/2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967651) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM3513432"></a>
 
 #### 9 Exemption for activity of slaughtering ruminant animals, pigs, horses, or poultry
 
-A person who is the operator of a risk management programme registered under the [Animal Products Act 1999](../../../act/public/1999/93-animal-products-act-1999.md#DLM33501) for the slaughter of animals and who carries out the activity of slaughtering ruminant animals, pigs, horses, or poultry listed in [subpart 3](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662858) of Part 5 of Schedule 3 of the Act is exempt as a participant in respect of the activity except in relation to the slaughter for human consumption of cattle (other than calves and vealers), sheep, deer, goats, pigs, or poultry.
-
 <details><summary>Amendment history</summary>
 
-- Clause 9: inserted, on 1 January 2011, by [clause 5](../2010/339-climate-change-general-exemptions-amendment-order-2010.md#DLM3252627) of the Climate Change (General Exemptions) Amendment Order 2010 (SR 2010/339).
-- Clause 9: amended, on 1 January 2013, by [section 103](../../../act/public/2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677378) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
-- Clause 9: amended, on 1 January 2013, by [clause 5(1)](../2012/316-climate-change-general-exemptions-amendment-order-2012.md#DLM4810122) of the Climate Change (General Exemptions) Amendment Order 2012 (SR 2012/316).
-- Clause 9: amended, on 1 January 2013, by [clause 5(2)](../2012/316-climate-change-general-exemptions-amendment-order-2012.md#DLM4810122) of the Climate Change (General Exemptions) Amendment Order 2012 (SR 2012/316).
+- Clause 9: revoked, on 26 November 2024, by [section 38](../../../act/public/2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967651) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM3513433"></a>
 
 #### 10 Exemption for activity of dairy processing of milk or colostrum
 
-A person who carries out the activity (listed in [subpart 3](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662858) of Part 5 of Schedule 3 of the Act) of dairy processing of milk or colostrum is exempt as a participant in respect of any of the following that apply:
-
-- (a) dairy processing of milk or colostrum from goats or sheep:
-- (b) dairy processing for which the person is not required to have a risk management programme registered under the [Animal Products Act 1999](../../../act/public/1999/93-animal-products-act-1999.md#DLM33501):
-- (c) dairy processing of milk or colostrum to which paragraphs (a) and (b) do not apply if the person carries out the dairy processing at a level that does not exceed the threshold set out in [Schedule 1](#DLM2534749).
-
 <details><summary>Amendment history</summary>
 
-- Clause 10: replaced, on 1 January 2013, by [clause 6](../2012/316-climate-change-general-exemptions-amendment-order-2012.md#DLM4810123) of the Climate Change (General Exemptions) Amendment Order 2012 (SR 2012/316).
+- Clause 10: revoked, on 26 November 2024, by [section 38](../../../act/public/2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967651) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM3513434"></a>
 
 #### 11 Exemption for activity of exporting live cattle, sheep, or pigs
 
-A person who carries out the activity of exporting from New Zealand live cattle, sheep, or pigs in accordance with an animal welfare export certificate listed in [subpart 3](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662858) of Part 5 of Schedule 3 of the Act is exempt as a participant in respect of the activity if the person exports from New Zealand live cattle, sheep, or pigs at a level that does not exceed the annual threshold set out in [Schedule 1](#DLM2534749).
-
 <details><summary>Amendment history</summary>
 
-- Clause 11: inserted, on 1 January 2011, by [clause 5](../2010/339-climate-change-general-exemptions-amendment-order-2010.md#DLM3252627) of the Climate Change (General Exemptions) Amendment Order 2010 (SR 2010/339).
-- Clause 11: amended, on 1 January 2013, by [clause 10](../2012/316-climate-change-general-exemptions-amendment-order-2012.md#DLM4810137) of the Climate Change (General Exemptions) Amendment Order 2012 (SR 2012/316).
+- Clause 11: revoked, on 26 November 2024, by [section 38](../../../act/public/2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967651) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM3513435"></a>
 
@@ -446,7 +412,7 @@ A person who carries out the activity (listed in [subpart 2](../../../act/public
 
 #### 17A Exemption for activity of importing hydrofluorocarbons or perfluorocarbons
 
-A person who carries out the activity of importing hydrofluorocarbons or perfluorocarbons listed in [subpart 2](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM4974285) of Part 4 of Schedule 3 of the Act is exempt as a participant in respect of the activity if the hydrofluorocarbons or perfluorocarbons are sold to be used in servicing refrigeration systems of shipping containers that are intended to be exported.
+A person who carries out the activity of importing hydrofluorocarbons or perfluorocarbons listed in [subpart 2](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662851) of Part 4 of Schedule 3 of the Act is exempt as a participant in respect of the activity if the hydrofluorocarbons or perfluorocarbons are sold to be used in servicing refrigeration systems of shipping containers that are intended to be exported.
 
 <details><summary>Amendment history</summary>
 
@@ -494,23 +460,18 @@ A person who carries out the activity of importing hydrofluorocarbons or perfluo
 | [cl 6A](#DLM5882100) | Using specified liquid hydrocarbons | 1 500 tonnes of specified liquid hydrocarbons per annum |
 | [cl 6B](#DLM5672814) | Producing iron or steel | 100 tonnes of carbon per annum |
 | [cl 7](#DLM2534762) | Producing gold | 5 000 tonnes of emissions per annum, as calculated in accordance with the [Climate Change (Stationary Energy and Industrial Processes) Regulations 2009](285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md#DLM2394206) |
-| [cl 8](#DLM3513431) | Importing or manufacturing synthetic fertilisers containing nitrogen | 1 tonne of synthetic fertilisers per annum |
-| [cl 10](#DLM3513433) | Dairy processing of milk or colostrum | 500 tonnes of milk solids per annum |
-| [cl 11](#DLM3513434) | Exporting live cattle, sheep, or pigs | in the case of cattle, 20 cattle per annum |
-|  |  | in the case of sheep, 20 sheep per annum |
-|  |  | in the case of pigs, 20 pigs per annum |
 | [cl 13](#DLM2534764) | Mining coal in the form of peat | 10 000 tonnes of peat per annum |
 | [cl 17](#DLM4971201) | Operating electrical switchgear that uses sulphur hexafluoride | 1 tonne of sulphur hexafluoride contained in electrical switchgear |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 26 November 2024, by [section 39](../../../act/public/2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967652) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 - Schedule 1: amended, on 1 January 2014, by [clause 6(2)](../2013/379-climate-change-general-exemptions-amendment-order-no-2-2013.md#DLM5574912) of the Climate Change (General Exemptions) Amendment Order (No 2) 2013 (SR 2013/379).
 - Schedule 1: amended, on 10 October 2013, by [clause 6(3)](../2013/379-climate-change-general-exemptions-amendment-order-no-2-2013.md#DLM5574912) of the Climate Change (General Exemptions) Amendment Order (No 2) 2013 (SR 2013/379).
 - Schedule 1: amended, on 1 January 2013, by [clause 6(1)](../2012/399-climate-change-general-exemptions-amendment-order-no-2-2012.md#DLM4918610) of the Climate Change (General Exemptions) Amendment Order (No 2) 2012 (SR 2012/399).
 - Schedule 1: amended, on 1 January 2013, by [clause 6(2)](../2012/399-climate-change-general-exemptions-amendment-order-no-2-2012.md#DLM4918610) of the Climate Change (General Exemptions) Amendment Order (No 2) 2012 (SR 2012/399).
 - Schedule 1: amended, on 1 January 2013, by [section 103](../../../act/public/2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677378) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Schedule 1: amended, on 1 January 2013, by [clause 8(1)](../2012/316-climate-change-general-exemptions-amendment-order-2012.md#DLM4810134) of the Climate Change (General Exemptions) Amendment Order 2012 (SR 2012/316).
-- Schedule 1: amended, on 1 January 2013, by [clause 8(2)](../2012/316-climate-change-general-exemptions-amendment-order-2012.md#DLM4810134) of the Climate Change (General Exemptions) Amendment Order 2012 (SR 2012/316).
 - Schedule 1: amended, on 1 January 2011, by [clause 8(2)](../2010/339-climate-change-general-exemptions-amendment-order-2010.md#DLM3252639) of the Climate Change (General Exemptions) Amendment Order 2010 (SR 2010/339).
 - Schedule 1: amended, on 1 January 2011, by [clause 8(3)](../2010/339-climate-change-general-exemptions-amendment-order-2010.md#DLM3252639) of the Climate Change (General Exemptions) Amendment Order 2010 (SR 2010/339).
 
@@ -559,7 +520,7 @@ A person who carries out the activity of importing hydrofluorocarbons or perfluo
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 3 December 2009.
 
@@ -581,6 +542,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50): [sections 37–39](../../../act/public/2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967650)
+
 [Climate Change (General Exemptions) Amendment Order 2021](../2021/292-climate-change-general-exemptions-amendment-order-2021.md#LMS548224) (LI 2021/292)
 
 [Climate Change (General Exemptions) Amendment Order (No 2) 2019](../2019/278-climate-change-general-exemptions-amendment-order-no-2-2019.md#LMS278334) (LI 2019/278)
@@ -598,7 +561,5 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89): [section 103](../../../act/public/2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677378)
 
 [Climate Change (General Exemptions) Amendment Order 2012](../2012/316-climate-change-general-exemptions-amendment-order-2012.md#DLM4810100) (SR 2012/316)
-
-[Climate Change (General Exemptions) Amendment Order 2011](../2011/362-climate-change-general-exemptions-amendment-order-2011.md#DLM4077006) (SR 2011/362)
 
 [Climate Change (General Exemptions) Amendment Order 2010](../2010/339-climate-change-general-exemptions-amendment-order-2010.md#DLM3252600) (SR 2010/339)
