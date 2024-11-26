@@ -9,9 +9,9 @@ assent: "2002-11-18"
 
 # Climate Change Response Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/40-climate-change-response-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/40-climate-change-response-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/40-climate-change-response-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/40/en/2024-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/40-climate-change-response-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/40-climate-change-response-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/40-climate-change-response-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/40/en/2024-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2024
+**Version as at:** 26 November 2024
 
 **Assent:** 18 November 2002
 
@@ -65,10 +65,8 @@ This Act is the Climate Change Response Act 2002.
 
 (1) Any provision in this Act that imposes an obligation on, or provides an entitlement to, a person in respect of an activity listed in [Schedule 3](#DLM1662841) or [4](#DLM1662864)—
 
-- (a) does not apply to that person unless—
-  - (i) the Part or subpart in [Schedule 3](#DLM1662841) or [4](#DLM1662864) in which the activity is listed applies; and
-  - (ii) the person, if carrying out an activity listed in [subpart 2](#DLM1662856) or [4](#DLM1662860) of Part 5 of Schedule 3 (for fertiliser–farmer activities or animals–farmer activities), falls within a class of persons prescribed in an Order in Council that applies that subpart; and
-- (b) applies subject to [sections 2C(3)](#DLM2636624), [217 to 219](#DLM1662831), [178A](#DLM4973130), and [178B](#DLM4973136).
+- (a) does not apply to that person unless the Part or subpart in [Schedule 3](#DLM1662841) or [4](#DLM1662864) in which the activity is listed applies; and
+- (b) applies subject to [sections 178A](#DLM4973130) and [178B](#DLM4973136).
 
 (2) [Part 1](#DLM1662842) of Schedule 3 and [Part 1](#DLM1662865) of Schedule 4 apply on and after 1 January 2008.
 
@@ -80,29 +78,13 @@ This Act is the Climate Change Response Act 2002.
 
 (5) *\[Repealed\]*
 
-(5A) [Subpart 1](#DLM1662854) of Part 5 of Schedule 3 (for fertiliser–processor activities)—
+(5A) *\[Repealed\]*
 
-- (a) applies on and after 1 January 2011; but
-- (b) is affected by [section 219](#DLM1662833), which provides that emissions released during the following excluded period do not require units to be surrendered: the period—
-  - (i) starting on 1 January 2011; and
-  - (ii) ending on a date determined by that section (which may be 31 December 2024 or another date as early as 1 July 2022).
+(5B) *\[Repealed\]*
 
-(5B) [Subpart 2](#DLM1662856) of Part 5 of Schedule 3 (for fertiliser–farmer activities)—
+(5C) *\[Repealed\]*
 
-- (a) applies on and after a date appointed by the Governor-General by Order in Council (*see* [section 2B](#DLM2636623)); but
-- (b) is affected by [section 219](#DLM1662833), which provides that emissions released during the following excluded period do not require units to be surrendered: the first year in which that [subpart 2](#DLM1662856) applies to the persons, or class of persons, carrying out that activity.
-
-(5C) [Subpart 3](#DLM1662858) of Part 5 of Schedule 3 (for animals–processor activities)—
-
-- (a) applies on and after 1 January 2011; but
-- (b) is affected by [section 219](#DLM1662833), which provides that emissions released during the following excluded period do not require units to be surrendered: the period—
-  - (i) starting on 1 January 2011; and
-  - (ii) ending on a date determined by that section (which may be 31 December 2024 or another date as early as 1 July 2022).
-
-(5D) [Subpart 4](#DLM1662860) of Part 5 of Schedule 3 (for animals–farmer activities)—
-
-- (a) applies on and after 1 January 2024 or a later date appointed by the Governor-General by Order in Council (*see* [section 2B](#DLM2636623)); but
-- (b) is affected by [section 219](#DLM1662833), which provides that emissions released during the following excluded period do not require units to be surrendered: the first year in which that [subpart 4](#DLM1662860) applies to the persons, or class of persons, carrying out that activity.
+(5D) *\[Repealed\]*
 
 (6) *\[Repealed\]*
 
@@ -159,21 +141,17 @@ This Act is the Climate Change Response Act 2002.
 <details><summary>Amendment history</summary>
 
 - Section 2A: inserted, on 26 September 2008, by [section 4](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1130939) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 2A(1): substituted, on 8 December 2009, by [section 4(1)](../2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595400) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
-- Section 2A(1)(a)(ii): amended, on 23 June 2020, by [section 4(1)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS256924) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
-- Section 2A(1)(b): amended, on 23 June 2020, by [section 4(2)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS256924) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
-- Section 2A(1)(b): amended, on 1 January 2019, by [section 9](../2016/24-climate-change-response-removal-of-transitional-measure-amendment-act-2016.md#DLM6850621) of the Climate Change Response (Removal of Transitional Measure) Amendment Act 2016 (2016 No 24).
-- Section 2A(1)(b): amended, on 1 January 2013, by [section 4(1)](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4676524) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 2A(1): replaced, on 26 November 2024, by [section 4(1)](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967600) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 - Section 2A(2): amended, on 1 July 2013, by [section 4(2)](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4676524) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 2A(2A): inserted, on 1 July 2013, by [section 4(3)](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4676524) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 2A(3): amended, on 23 June 2020, by [section 4(3)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS256924) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 2A(3): amended, on 1 January 2013, by [section 4(4)](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4676524) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 2A(4): amended, on 23 June 2020, by [section 4(4)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS256924) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 2A(5): repealed, on 23 June 2020, by [section 4(5)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS256924) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
-- Section 2A(5A): inserted, on 23 June 2020, by [section 4(5)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS256924) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
-- Section 2A(5B): inserted, on 23 June 2020, by [section 4(5)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS256924) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
-- Section 2A(5C): inserted, on 23 June 2020, by [section 4(5)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS256924) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
-- Section 2A(5D): inserted, on 23 June 2020, by [section 4(5)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS256924) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 2A(5A): repealed, on 26 November 2024, by [section 4(2)](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967600) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
+- Section 2A(5B): repealed, on 26 November 2024, by [section 4(2)](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967600) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
+- Section 2A(5C): repealed, on 26 November 2024, by [section 4(2)](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967600) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
+- Section 2A(5D): repealed, on 26 November 2024, by [section 4(2)](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967600) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 - Section 2A(6): repealed, on 23 June 2020, by [section 4(5)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS256924) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 2A(7A): inserted, on 1 January 2013, by [section 4(5)](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4676524) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 2A(7B): inserted, on 1 January 2013, by [section 4(5)](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4676524) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
@@ -196,86 +174,25 @@ This Act is the Climate Change Response Act 2002.
 
 #### 2B Orders in Council in relation to subparts 2 and 4 of Part 5 of Schedule 3 (Agriculture)
 
-(1) This section relates to an Order in Council made under [section 2A(5B) or (5D)](#DLM1661309), which appoints a date on and after which [subpart 2](#DLM1662856) or [4](#DLM1662860) of Part 5 of Schedule 3 (the **subpart**) applies (for fertiliser–farmer activities or animals–farmer activities).
-
-(2) The order must—
-
-- (a) be made on the recommendation of the Minister; and
-- (b) appoint a date that is 1 January in a year; and
-- (c) be made at least 1 year before the date appointed by the order.
-
-(3) The order may provide that the subpart applies, on and after the date appointed by the order,—
-
-- (a) specifically to 1 or more classes of person who carry out an activity listed in the subpart; or
-- (b) generally, to all persons who carry out an activity listed in the subpart.
-
-(4) Before recommending the making of the order, the Minister must comply with subsections (5) and (6).
-
-(5) The Minister must have regard to—
-
-- (a) the need for the EPA to be able to verify information contained in emissions returns of the persons who will become participants in an activity listed in the subpart by operation of the order; and
-- (b) the likelihood that, as a result of becoming participants by operation of the order, persons carrying out an activity listed in the subpart will reduce their emissions; and
-- (c) the desirability of minimising—
-  - (i) the compliance and administration costs of persons who will become participants in an activity listed in the subpart by operation of the order; and
-  - (ii) the administration costs of the Crown in administering the emissions trading scheme.
-
-(6) The Minister must consult, or be satisfied that the chief executive has consulted, the persons (or representatives of those persons) that appear to the consulter likely to have an interest in the order.
-
 <details><summary>Amendment history</summary>
 
-- Section 2B: replaced, on 23 June 2020, by [section 5](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325662) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 2B: repealed, on 26 November 2024, by [section 31](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967635) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM2636624"></a>
 
 #### 2C Effect of overlapping application of subparts of Part 5 of Schedule 3 (Agriculture)
 
-(1) This section applies—
-
-- (a) to the fertiliser–processor and fertiliser–farmer subparts (of [Part 5](#DLM1662853) of Schedule 3) at any time that those subparts apply at the same time (because of an Order in Council made under [section 2A(5B)](#DLM1661309)); and
-- (b) to the animals–processor and animals–farmer subparts (of [Part 5](#DLM1662853) of Schedule 3) on and after—
-  - (i) 1 January 2024; or
-  - (ii) if an Order in Council is made under [section 2A(5D)](#DLM1661309), the date appointed in that order.
-
-(2) If this section applies, then regulations made under [section 163(1)](#DLM1662740) may require—
-
-- (a) a person carrying out a fertiliser–processor activity and a person carrying out a fertiliser–farmer activity to—
-  - (i) collect data or other information relating to the same synthetic fertiliser; and
-  - (ii) calculate emissions relating to the same synthetic fertiliser; or
-- (b) a person carrying out an animals–processor activity and a person carrying out an animals–farmer activity to—
-  - (i) collect data or other information relating to the same ruminant animals, pigs, horses, or poultry; and
-  - (ii) calculate emissions relating to the same ruminant animals, pigs, horses, or poultry.
-
-(3) However,—
-
-- (a) on and after the first day in respect of which the person carrying out a fertiliser–farmer activity is required to surrender units for emissions relating to the fertiliser, this Act no longer applies to the person carrying out the fertiliser–processor activity in relation to that fertiliser; and
-- (b) on and after the first day in respect of which the person carrying out an animals–farmer activity is required to surrender units for emissions relating to the ruminant animals, pigs, horses, or poultry, this Act no longer applies to the person carrying out the animals–processor activity in relation to those ruminant animals, pigs, horses, or poultry.
-
-(4) If an Order in Council is made under [section 2A(5B)](#DLM1661309) that has the effect of applying the fertiliser–farmer subpart to all persons who carry out a fertiliser–farmer activity, then section 2A(5A) and the fertiliser–processor subpart are repealed on the first day in respect of which emissions from all persons carrying out a fertiliser–farmer activity may result in liability to surrender units.
-
-(5) On the first day on which, under [section 2A(5D)](#DLM1661309), the animals–farmer subpart applies to all persons who carry out an animals–farmer activity, and emissions from all persons carrying out the activity may result in liability to surrender units, section 2A(5C) and the animals–processor subpart are repealed.
-
-(6) If, by operation of subsection (3), (4), or (5), this Act no longer applies to a person carrying out a fertiliser–processor activity or an animals–processor activity, then—
-
-- (a) [section 54(4)](#DLM1662483) applies, with any necessary modifications, to any person who has ceased, by operation of that subsection, to be a participant in respect of that activity; and
-- (b) the person is not required to comply with [section 59](#DLM1662489), but the EPA may, for the purposes of section 59(2), determine that the person has ceased to carry out the activity.
-
-(7) In this section and [sections 2A](#DLM1661309), [2B](#DLM2636623), [216](#LMS371301), and [219](#DLM1662833),—
-
-**animals–farmer subpart** means [subpart 4](#DLM1662860) of Part 5 of Schedule 3, and **animals–farmer activity** means an activity listed in that subpart
-
-**animals–processor subpart** means [subpart 3](#DLM1662858) of Part 5 of Schedule 3, and **animals–processor activity** means an activity listed in that subpart
-
-**fertiliser–farmer subpart** means [subpart 2](#DLM1662856) of Part 5 of Schedule 3, and **fertiliser–farmer activity** means an activity listed in that subpart
-
-**fertiliser–processor subpart** means [subpart 1](#DLM1662854) of Part 5 of Schedule 3, and **fertiliser–processor activity** means an activity listed in that subpart.
-
 <details><summary>Amendment history</summary>
 
-- Section 2C: replaced, on 23 June 2020, by [section 5](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325662) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 2C: repealed, on 26 November 2024, by [section 31](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967635) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM158590"></a>
 
@@ -332,7 +249,7 @@ In order to recognise and respect the Crown’s responsibility to give effect to
 - (ad) with respect to [sections 5ZG](#LMS282043) and [5ZI](#LMS282045) (which require the Minister to prepare and publish an emissions reduction plan), the Minister must include in a emissions reduction plan a strategy to recognise and mitigate the impacts on iwi and Māori of reducing emissions and must ensure that iwi and Māori have been adequately consulted on the plan:
 - (ae) with respect to [section 5ZS](#LMS282061) (which requires the Minister to prepare a national adaptation plan), the Minister must, in preparing a plan, take into account the economic, social, health, environmental, ecological, and cultural effects of climate change on iwi and Māori:
 - (b) with respect to the following provisions (which relate to powers to make secondary legislation), before recommending the making of secondary legislation, under those provisions, the Minister must consult, or be satisfied that the chief executive has consulted, representatives of iwi and Māori that appear to the Minister or chief executive likely to have an interest in the secondary legislation:
-  - (i) [section 2A(5B) or (5D)](#DLM1661309) ([Part 5](#DLM1662853) of Schedule 3):
+  - (i) *\[Repealed\]*
   - (ii) [section 30G(1)(b)(i), (c), (j), or (k)](#DLM1661794) (dealings with units under [Part 2](#DLM159521)):
   - (iii) [section 30GA](#DLM4970251) (auctions to sell New Zealand units):
   - (iv) [section 30GB](#DLM4970254) (limits and price controls for units):
@@ -344,7 +261,7 @@ In order to recognise and respect the Crown’s responsibility to give effect to
   - (ix) [section 84A](#LMS367525) or [84B](#LMS367527) (phase-out rates for eligible industrial activities):
   - (x) [section 161D(1)(a)](#DLM2643553) (notice specifying description of activity in relation to industrial allocations), unless the only purpose of the notice is to require persons to provide electricity-related contracts or any information related to those contracts:
   - (xa) [section 161FA(6)](#LMS935379) (assumptions for the model used to determine the electricity allocation factor):
-  - (xi) [section 161G](#DLM2643558) (eligible agricultural activities):
+  - (xi) *\[Repealed\]*
   - (xii) [section 162](#DLM1662739) (adding further activity to [Part 2](#DLM1662867) of Schedule 4):
   - (xiii) [section 163](#DLM1662740) (methodologies and verifiers):
   - (xiv) [section 164](#DLM1662741) (unique emissions factors):
@@ -382,9 +299,11 @@ In order to recognise and respect the Crown’s responsibility to give effect to
 - Section 3A(ae): inserted, on 14 November 2019, by [section 5](../2019/61-climate-change-response-zero-carbon-amendment-act-2019.md#LMS183743) of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).
 - Section 3A(b): replaced, on 23 June 2020, by [section 7(2)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS341205) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 3A(b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 3A(b)(i): repealed, on 26 November 2024, by [section 5](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967601) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 - Section 3A(b)(via): inserted, on 1 January 2021, by [section 209](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325852) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 3A(b)(viii): replaced, on 1 January 2023, by [section 233(1)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325923) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 3A(b)(xa): inserted, on 25 August 2023, by [section 10](../2023/49-climate-change-response-late-payment-penalties-and-industrial-allocation.md#LMS775240) of the Climate Change Response (Late Payment Penalties and Industrial Allocation) Amendment Act 2023 (2023 No 49).
+- Section 3A(b)(xi): repealed, on 26 November 2024, by [section 5](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967601) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 - Section 3A(b)(xva): inserted, on 1 January 2023, by [section 233(2)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325923) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 3A(b)(xvi): replaced, on 1 January 2023, by [section 233(2)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325923) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 3A(b)(xvia): inserted, on 1 January 2023, by [section 233(2)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325923) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
@@ -422,7 +341,7 @@ In order to recognise and respect the Crown’s responsibility to give effect to
   - (i) to require persons to provide electricity-related contracts or any information related to those contracts; or
   - (ii) to provide the Minister with the information necessary to determine whether any matter should be considered by a review under [section 160](#DLM1662737):
 - (ia) [section 161FA(6)](#LMS935379) (assumptions for the model used to determine the electricity allocation factor):
-- (j) [section 161G(1)(a)(ii)](#DLM2643558) (allocative baseline of eligible agricultural activity):
+- (j) *\[Repealed\]*
 - (k) [section 162](#DLM1662739) (adding further activity to [Part 2](#DLM1662867) of Schedule 4):
 - (l) [section 163](#DLM1662740) (methodologies and verifiers):
 - (m) [section 164](#DLM1662741) (unique emissions factors):
@@ -435,7 +354,7 @@ In order to recognise and respect the Crown’s responsibility to give effect to
 - (od) [section 193R](#LMS811742) (temporary adverse event suspensions):
 - (p) [section 194B](#LMS371219) (input returns):
 - (q) [section 196F](#LMS371237) (forestry classifications):
-- (r) [section 216](#LMS371301) (voluntary reporting or surrender for animals–farmer or fertiliser–farmer activity):
+- (r) *\[Repealed\]*
 - (s) *\[Repealed\]*
 - (t) [section 244](#DLM4974103) (exemptions from payment of synthetic greenhouse gas levy):
 - (u) [section 246(1)(a) to (e)](#DLM4974106) (synthetic greenhouse gas levy):
@@ -470,6 +389,7 @@ In order to recognise and respect the Crown’s responsibility to give effect to
 - Section 3B(1)(ea): inserted, on 1 January 2021, by [section 210(1)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325853) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 3B(1)(g): replaced, on 1 January 2023, by [section 234(1)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325924) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 3B(1)(ia): inserted, on 25 August 2023, by [section 11](../2023/49-climate-change-response-late-payment-penalties-and-industrial-allocation.md#LMS775241) of the Climate Change Response (Late Payment Penalties and Industrial Allocation) Amendment Act 2023 (2023 No 49).
+- Section 3B(1)(j): repealed, on 26 November 2024, by [section 6](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967602) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 - Section 3B(1)(na): inserted, on 1 January 2023, by [section 234(2)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325924) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 3B(1)(o): replaced, on 1 January 2023, by [section 234(2)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325924) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 3B(1)(oa): inserted, on 1 January 2023, by [section 234(2)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325924) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
@@ -477,6 +397,7 @@ In order to recognise and respect the Crown’s responsibility to give effect to
 - Section 3B(1)(oc): inserted, on 1 January 2023, by [section 234(2)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325924) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 3B(1)(od): inserted, on 1 January 2023, by [section 234(2)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325924) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 3B(1)(p): replaced, on 1 January 2023, by [section 234(2)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325924) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 3B(1)(r): repealed, on 26 November 2024, by [section 6](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967602) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 - Section 3B(1)(s): repealed, on 1 January 2021, by [section 210(2)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325853) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 
 </details>
@@ -500,12 +421,6 @@ In order to recognise and respect the Crown’s responsibility to give effect to
 
 - (a) means the allocation or provisional allocation of New Zealand units; but
 - (b) does not include the transfer of New Zealand units
-
-**animal material** has the same meaning as in [section 4(1)](../1999/93-animal-products-act-1999.md#DLM33515) of the Animal Products Act 1999
-
-**animal product** has the same meaning as in [section 4(1)](../1999/93-animal-products-act-1999.md#DLM33515) of the Animal Products Act 1999
-
-**animal welfare export certificate** means an animal welfare export certificate issued under [section 46](../1999/142-animal-welfare-act-1999.md#DLM50457) of the Animal Welfare Act 1999
 
 **annual financial statements of the Government** has the meaning given in [section 2(1)](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989
 
@@ -578,8 +493,6 @@ In order to recognise and respect the Crown’s responsibility to give effect to
 
 **Crown land** has the same meaning as in [section 2(1)](../1991/70-crown-minerals-act-1991.md#DLM242543) of the Crown Minerals Act 1991
 
-**dairy processing**, in relation to milk or colostrum, means the first occasion, other than at a farm dairy, on which the milk or colostrum is made subject to heat treatment, freezing, separation, concentration, filtering, blending, extraction of milk components, and the addition of other material, including (but not limited to) food, ingredients, additives, or processing aids as defined in the Food Standards Code
-
 **deforest**, in relation to forest land,—
 
 - (a) means to convert forest land to land that is not forest land (*see* [section 180A](#LMS807553), for example); and
@@ -612,13 +525,6 @@ In order to recognise and respect the Crown’s responsibility to give effect to
 - (a) controlling the distribution of electricity; or
 - (b) controlling or protecting electrical circuits and electrical equipment; or
 - (c) the transmission of electricity
-
-**eligible activity** means—
-
-- (a) an eligible agricultural activity; or
-- (b) an eligible industrial activity
-
-**eligible agricultural activity** means an activity or subclass of an activity listed in [Part 5](#DLM1662853) of Schedule 3 in respect of which a person is required to surrender units for emissions under this Act
 
 **eligible industrial activity** means an activity that is specified as an eligible industrial activity in regulations made under [section 161A](#DLM2643549)
 
@@ -673,8 +579,6 @@ In order to recognise and respect the Crown’s responsibility to give effect to
 **exotic forest species** means a forest species that is not an indigenous forest species
 
 **export** has a corresponding meaning to exportation in [section 5(1)](../2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018
-
-**farm dairy** has the same meaning as in [section 4(1)](../1999/93-animal-products-act-1999.md#DLM33515) of the Animal Products Act 1999
 
 **financial year** has the same meaning as in [section 2(1)](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989
 
@@ -1035,9 +939,9 @@ In order to recognise and respect the Crown’s responsibility to give effect to
 - Section 4(1) **agency**: inserted, on 1 January 2013, by [section 7(1)](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4676527) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 4(1) **allocate**: inserted, on 8 December 2009, by [section 8(2)](../2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2381647) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 4(1) **allocation plan**: repealed, on 23 June 2020, by [section 9(1)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS256991) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
-- Section 4(1) **animal material**: inserted, on 26 September 2008, by [section 6(2)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1130942) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 4(1) **animal product**: inserted, on 26 September 2008, by [section 6(2)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1130942) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 4(1) **animal welfare export certificate**: inserted, on 8 December 2009, by [section 8(2)](../2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2381647) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 4(1) **animal material**: repealed, on 26 November 2024, by [section 7](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967610) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
+- Section 4(1) **animal product**: repealed, on 26 November 2024, by [section 7](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967610) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
+- Section 4(1) **animal welfare export certificate**: repealed, on 26 November 2024, by [section 7](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967610) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 - Section 4(1) **annual financial statements of the Government**: inserted, on 1 January 2013, by [section 7(1)](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4676527) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 4(1) **approved overseas unit**: replaced, on 23 June 2020, by [section 9(1), (2)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS256991) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 4(1) **assigned amount unit**: repealed, on 23 June 2020, by [section 9(1)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS256991) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
@@ -1070,7 +974,7 @@ In order to recognise and respect the Crown’s responsibility to give effect to
 - Section 4(1) **Crown conservation contract**: inserted, on 26 September 2008, by [section 6(2)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1130942) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) **Crown holding account**: inserted, on 8 December 2009, by [section 8(2)](../2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2381647) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 4(1) **Crown land**: inserted, on 26 September 2008, by [section 6(2)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1130942) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 4(1) **dairy processing**: inserted, on 26 September 2008, by [section 6(2)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1130942) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) **dairy processing**: repealed, on 26 November 2024, by [section 7](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967610) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 - Section 4(1) **deforest**: replaced, on 1 January 2021, by [section 211](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325857) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 4(1) **deforest**: amended, on 1 January 2023, by [section 235(3)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325955) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 4(1) **designated operational entity**: repealed, on 23 June 2020, by [section 9(1)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS256991) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
@@ -1080,8 +984,8 @@ In order to recognise and respect the Crown’s responsibility to give effect to
 - Section 4(1) **draft allocation plan**: repealed, on 8 December 2009, by [section 8(6)](../2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2381647) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 4(1) **elect**: repealed, on 23 June 2020, by [section 9(1)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS256991) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 4(1) **electrical switchgear**: inserted, on 1 January 2013, by [section 7(1)](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4676527) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
-- Section 4(1) **eligible activity**: inserted, on 8 December 2009, by [section 8(2)](../2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2381647) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
-- Section 4(1) **eligible agricultural activity**: inserted, on 8 December 2009, by [section 8(2)](../2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2381647) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 4(1) **eligible activity**: repealed, on 26 November 2024, by [section 7](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967610) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
+- Section 4(1) **eligible agricultural activity**: repealed, on 26 November 2024, by [section 7](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967610) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 - Section 4(1) **eligible industrial activity**: inserted, on 8 December 2009, by [section 8(2)](../2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2381647) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 4(1) **eligible land**: repealed, on 23 June 2020, by [section 9(1)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS256991) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 4(1) **eligible person**: inserted, on 8 December 2009, by [section 8(2)](../2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2381647) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
@@ -1102,7 +1006,7 @@ In order to recognise and respect the Crown’s responsibility to give effect to
 - Section 4(1) **expire** or **expiry**: repealed, on 23 June 2020, by [section 9(1)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS256991) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 4(1) **export**: inserted, on 26 September 2008, by [section 6(2)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1130942) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) **export**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
-- Section 4(1) **farm dairy**: inserted, on 26 September 2008, by [section 6(2)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1130942) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) **farm dairy**: repealed, on 26 November 2024, by [section 7](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967610) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 - Section 4(1) **financial year**: inserted, on 8 December 2009, by [section 8(2)](../2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2381647) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 4(1) **first commitment period**: repealed, on 23 June 2020, by [section 9(1)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS256991) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 4(1) **first rotation forest**: inserted, on 1 January 2023, by [section 235(2)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325955) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
@@ -1492,9 +1396,7 @@ The functions of the Commission are—
 - (fb) to make recommendations to the Minister about decreased or increased phase-out rates (*see* [section 5ZOB](#LMS363545)):
 - (g) to prepare national climate change risk assessments (*see* [section 5ZQ](#LMS282058)):
 - (h) to prepare reports on the implementation of the national adaptation plan (*see* [section 5ZU](#LMS282064)):
-- (ha) to provide advice to the Minister (as required by [section 220](#DLM1662834)) on the progress that has been made towards—
-  - (i) meeting the primary sector climate change commitments set out in [Schedule 5](#LMS371743); and
-  - (ii) participants in the activities listed in [subpart 4](#DLM1662860) of Part 5 of Schedule 3 (for animals–farmer participants) being ready to start complying with reporting and surrender obligations under this Act:
+- (ha) *\[Repealed\]*
 - (i) to provide other reports requested by the Minister (*see* [section 5K](#LMS282004)).
 
 <details><summary>Amendment history</summary>
@@ -1502,7 +1404,7 @@ The functions of the Commission are—
 - Section 5J: inserted, on 14 November 2019, by [section 8](../2019/61-climate-change-response-zero-carbon-amendment-act-2019.md#LMS183848) of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).
 - Section 5J(fa): inserted, on 23 June 2020, by [section 12(1)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325822) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 5J(fb): inserted, on 23 June 2020, by [section 12(1)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325822) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
-- Section 5J(ha): inserted, on 23 June 2020, by [section 12(2)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325822) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 5J(ha): repealed, on 26 November 2024, by [section 8](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967611) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 
 </details>
 
@@ -3959,7 +3861,7 @@ No action may be brought against the Crown or the Registrar for any loss or dama
 
 **New Zealand units available by auction** means the number of New Zealand units sold by auction in a calendar year
 
-**New Zealand units available by other means** means the number of New Zealand units that are allocated for eligible activities, or provided to participants under negotiated greenhouse agreements, in a calendar year.
+**New Zealand units available by other means** means the number of New Zealand units that are allocated for eligible industrial activities, or provided to participants under negotiated greenhouse agreements, in a calendar year.
 
 (9) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
@@ -3987,6 +3889,7 @@ Regulations are first made under this section in December 2020. They must prescr
 
 - Section 30GB: replaced, on 23 June 2020, by [section 50](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257102) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 30GB(2)(e)(iii): replaced, on 15 March 2021, by [section 5](../2021/4-climate-change-response-auction-price-amendment-act-2021.md#LMS438641) of the Climate Change Response (Auction Price) Amendment Act 2021 (2021 No 4).
+- Section 30GB(8) **New Zealand units available by other means**: amended, on 26 November 2024, by [section 9](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967613) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 - Section 30GB(9): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -4215,7 +4118,7 @@ An auction monitor who knowingly acts in contravention of [section 30GF](#LMS364
 (1) This section applies to the following New Zealand units (if any) to the extent that they cause the emissions budget for an emissions budget period to be exceeded:
 
 - (a) the units sold by auction, after being released in a reserve amount, in that period:
-- (b) the units allocated for eligible activities, or provided to participants under negotiated greenhouse agreements, in that period.
+- (b) the units allocated for eligible industrial activities, or provided to participants under negotiated greenhouse agreements, in that period.
 
 (2) The Minister must ensure, or enter into agreements that require, that the emission of greenhouse gases is reduced, or the removal of greenhouse gases from the atmosphere is increased, by 1 tonne of carbon dioxide equivalent for each of the units, whether by domestic means or offshore mitigation.
 
@@ -4224,6 +4127,7 @@ An auction monitor who knowingly acts in contravention of [section 30GF](#LMS364
 <details><summary>Amendment history</summary>
 
 - Section 30IA: inserted, on 23 June 2020, by [section 52](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325688) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 30IA(1)(b): amended, on 26 November 2024, by [section 10](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967614) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 
 </details>
 
@@ -4644,7 +4548,7 @@ The inventory agency must publish New Zealand's annual inventory report, nationa
 
 - (a) employees of the inventory agency; or
 - (b) employees of the Ministry for Primary Industries and employees of any other department of the public service prescribed by regulation; or
-- (c) employees of New Zealand Forest Research Institute Limited, Landcare Research New Zealand Limited, AgResearch Limited, and employees of any other Crown Research Institute (within the meaning of the [Crown Research Institutes Act 1992](../1992/47-crown-research-institutes-act-1992.md#DLM264291)) prescribed by regulation; or
+- (c) employees of New Zealand Institute for Bioeconomy Science Limited, and employees of any other Crown Research Institute (within the meaning of the [Crown Research Institutes Act 1992](../1992/47-crown-research-institutes-act-1992.md#DLM264291)) prescribed by regulation; or
 - (d) employees of the EPA.
 
 (2) An authorisation is subject to the terms and conditions that are agreed to by the Minister and the chief executive of the agency that employs the person authorised to be an inspector.
@@ -4663,7 +4567,7 @@ The inventory agency must publish New Zealand's annual inventory report, nationa
 - Section 36(1): amended, on 26 September 2008, by [section 39(1)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131110) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 36(1): amended, on 26 September 2008, by [section 39(2)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131110) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 36(1)(b): amended, on 1 January 2013, by [section 21](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677202) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
-- Section 36(1)(c): amended, on 23 June 2020, by [section 58](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257145) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 36(1)(c): editorial change made by the PCO, on 11 September 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(c) and (d)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 36(1)(c): amended, on 5 December 2011, by [section 10](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718934) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 36(1)(d): added, on 5 December 2011, by [section 10](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718934) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 36(2): amended, on 26 September 2008, by [section 39(1)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131110) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
@@ -5111,13 +5015,13 @@ For the purpose of reporting to the Secretariat in accordance with international
 (1) A person is a **participant**,—
 
 - (a) in respect of an activity listed in [Schedule 3](#DLM1662841), if the person—
-  - (i) is required under [section 180](#DLM1662766), [181P](#LMS812742), [204](#DLM1662811), or [213](#DLM1662826) to be treated as the person carrying out the activity; or
+  - (i) is required under [section 180](#DLM1662766), [181P](#LMS812742), or [204](#DLM1662811) to be treated as the person carrying out the activity; or
   - (ii) if subparagraph (i) does not apply, carries out the activity; and
 - (b) in relation to an activity listed in [Schedule 4](#DLM1662864), if the person—
   - (i) carries out the activity, is registered as a participant under [section 57](#DLM1662487) in respect of the activity, and that registration has taken effect; or
   - (ii) becomes a participant under [Part 5](#DLM1662760) in respect of the activity and is not removed from the register in respect of that activity.
 
-(2) Any reference in the ETS participant provisions to a person or participant carrying out an activity must be read as referring to the person who is to be treated under [section 180](#DLM1662766), [181P](#LMS812742), [204](#DLM1662811), or [213](#DLM1662826) as carrying out the activity, or if those sections do not apply, to the person or participant carrying out the activity.
+(2) Any reference in the ETS participant provisions to a person or participant carrying out an activity must be read as referring to the person who is to be treated under [section 180](#DLM1662766), [181P](#LMS812742), or [204](#DLM1662811) as carrying out the activity, or if those sections do not apply, to the person or participant carrying out the activity.
 
 (3) Subsection (1)(a) is subject to any exemption under an Order in Council made under [section 60](#DLM1662490).
 
@@ -5128,11 +5032,13 @@ For the purpose of reporting to the Secretariat in accordance with international
 <details><summary>Amendment history</summary>
 
 - Section 54: added, on 26 September 2008, by [section 50](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131123) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 54(1)(a)(i): amended, on 26 November 2024, by [section 11(1)](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967615) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 - Section 54(1)(a)(i): amended, on 1 January 2023, by [section 236](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS336176) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 54(1)(a)(i): amended, on 23 June 2020, by [section 65(1)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257154) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 54(1)(a)(i): amended, on 8 December 2009, by [section 22(1)](../2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2381675) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 54(1)(b)(ii): amended, on 23 June 2020, by [section 65(2)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257154) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 54(1)(b)(ii): amended, on 8 December 2009, by [section 22(2)](../2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2381675) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 54(2): amended, on 26 November 2024, by [section 11(2)](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967615) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 - Section 54(2): amended, on 1 January 2023, by [section 236](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS336176) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 54(2): amended, on 23 June 2020, by [section 65(1)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257154) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 54(2): amended, on 23 June 2020, by [section 65(3)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257154) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
@@ -5330,7 +5236,7 @@ For the purpose of reporting to the Secretariat in accordance with international
   - (i) has been removed from the register in respect of the activity; or
   - (ii) if the person’s name will be removed from the register in respect of the activity on a future date, that the person’s name will be removed from the register in respect of the activity on that date.
 
-(3) This section is subject to [sections 200](#DLM1662806) and [211](#DLM1662823).
+(3) This section is subject to [sections 200](#DLM1662806) and [211](#DLM1662823) and [Part 4](#DLM1662481) of Schedule 1AA.
 
 <details><summary>Amendment history</summary>
 
@@ -5340,6 +5246,7 @@ For the purpose of reporting to the Secretariat in accordance with international
 - Section 59(2): amended, on 1 January 2013, by [section 25](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677207) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 59(2): amended, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 59(2)(b): amended, on 23 June 2020, by [section 70](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257159) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 59(3): amended, on 26 November 2024, by [section 12](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967616) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 - Section 59(3): amended, on 8 December 2009, by [section 26(2)](../2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2381679) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 
 </details>
@@ -5778,10 +5685,7 @@ Affects 4 sections: 63A, 64A, 84A, 235.
 
 (3) The participant must submit the annual emissions return under subsection (1) by submitting it in the prescribed manner and format.
 
-(4) Following the submission of an annual emissions return under subsection (1),—
-
-- (a) a participant (other than a participant carrying out an activity listed in [Part 5](#DLM1662853) of Schedule 3) must, by 31 May, surrender the number of units listed in the participant’s assessment under subsection (2)(c)(i); and
-- (b) a participant carrying out an activity listed in [Part 5](#DLM1662853) of Schedule 3 must, by 31 May, surrender the number of units listed in the participant’s assessment under subsection (2)(c)(i) less the number of units allocated to the participant for the year to which the assessment relates under [section 86BA](#LMS367636).
+(4) Following the submission of an annual emissions return under subsection (1), a participant must, by 31 May, surrender the number of units listed in the participant’s assessment under subsection (2)(c)(i).
 
 (5) Despite the rest of this section, a participant in an activity of standard forestry or permanent forestry (on post-1989 forest land) must instead submit emissions returns as required by [Part 5](#DLM1662760).
 
@@ -5795,8 +5699,7 @@ Affects 4 sections: 63A, 64A, 84A, 235.
 - Section 65(2)(b): amended, on 1 January 2023, by [section 245(2)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325965) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 65(2A): repealed, on 1 January 2023, by [section 245(3)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325965) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 65(2A)(a): amended, on 23 June 2020, by [section 78(1)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257170) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
-- Section 65(4): replaced, on 23 June 2020, by [section 78(2)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257170) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
-- Section 65(4)(a): amended, on 1 January 2023, by [section 245(4)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325965) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 65(4): replaced, on 26 November 2024, by [section 13](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967617) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 - Section 65(5): replaced, on 1 January 2023, by [section 245(5)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325965) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 65(6): inserted, on 1 January 2023, by [section 245(5)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325965) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 
@@ -6070,11 +5973,12 @@ Affects 4 sections: 63A, 64A, 84A, 235.
 
 *\[Repealed\]*
 
-### Allocation of New Zealand units in relation to industry and agriculture
+### Allocation of New Zealand units in relation to industry
 
 <details><summary>Amendment history</summary>
 
 - Heading: inserted, on 8 December 2009, by [section 32](../2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2381685) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Heading: amended, on 26 November 2024, by [section 14](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967618) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 
 </details>
 
@@ -6470,89 +6374,25 @@ where—
 
 #### 85 Allocation of New Zealand units in relation to agriculture
 
-(1) A person is eligible for an allocation of New Zealand units for an eligible agricultural activity in respect of a year if the person carries out the activity at any time in the year.
-
-(2) An eligible person is entitled to an allocation for the eligible agricultural activity in respect of the year calculated in accordance with the following formula:
-
-A = LA × ∑(PDCT × AB)
-
-where—
-
-*A* is the person's allocation entitlement for the eligible agricultural activity for the year
-
-*LA* is the level of assistance for the eligible agricultural activity for the year, being—<br>- (a) 0.95 for the first year in which surrender obligations are applicable for the activity; and<br>- (b) in each year after the first year in which surrender obligations are applicable for the activity, the level of assistance from the previous year less 0.01 (the phase-out rate for an eligible agricultural activity)
-
-*∑* is the symbol for summation (of each PDCT × AB calculation)
-
-*PDCT* is the total amount of each product from the eligible agricultural activity produced by the person in the year as determined, if relevant, in accordance with regulations made under this Act
-
-*AB* is the prescribed allocative baseline for the applicable product.
-
-(3) Despite [section 86(1)(c)](#DLM1662648), a person who ceases to carry out an eligible agricultural activity in a year may, within 20 working days of ceasing to carry out the activity, apply under section 86 for an allocation for that year calculated in accordance with the formula in subsection (2).
-
-(4) A person—
-
-- (a) is not to be treated as having ceased to carry out an eligible agricultural activity for the purposes of subsection (3) and [section 59](#DLM1662489), if the person does not continuously carry out the activity during a year; but
-- (b) must, if the person does not carry out the eligible agricultural activity for a period of 3 months in a year, be treated as having ceased to carry out the activity in the year.
-
-(5) Subject to subsection (6), an eligible person who has applied for an allocation for a year (the **closing year**) in accordance with subsection (3) may not apply under [section 86](#DLM1662648) for a further allocation in respect of the closing year.
-
-(6) An eligible person who has applied in accordance with subsection (3) for an allocation in respect of a closing year, but who then recommences carrying out the activity in the closing year may apply under [section 86](#DLM1662648) for an allocation in respect of the part of the year after the date the person recommenced carrying out the activity (and which was not covered by the application made in accordance with subsection (3)) and, for that purpose, subsection (2) applies as if the year were the part of the year from the date the person recommenced carrying out the activity.
-
 <details><summary>Amendment history</summary>
 
-- Section 85: substituted, on 8 December 2009, by [section 32](../2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2381685) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
-- Section 85(2) formula item LA paragraph (a): replaced, on 1 January 2013, by [section 35](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677219) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
-- Section 85(2) formula item LA paragraph (a): amended, on 23 June 2020, by [section 86](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257186) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
-- Section 85(2) formula item LA paragraph (b): replaced, on 1 January 2013, by [section 35](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677219) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 85: repealed, on 26 November 2024, by [section 31](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967635) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM4971725"></a>
 
 #### 85A Temporary suspension of phase-out rate for assistance under section 85(2)
 
-(1) The purpose of this section is to suspend temporarily the phase-out rate for assistance under [section 85(2)](#DLM1662647) until the relevant participants face full surrender obligations.
-
-(2) Despite anything in [section 85(2)](#DLM1662647),—
-
-- (a) the phase-out rate in that section may not reduce the level of assistance for an eligible activity from the level in the first year in which full surrender obligations are applicable for the activity during the period—
-  - (i) beginning on the date that this section comes into force; and
-  - (ii) ending, in respect of either or both of those activities, on the close of the date specified for the purpose of this section as the closure date in an Order in Council made by the Governor-General on the recommendation of the Minister; and
-- (b) the phase-out rate applies for each year after the year of the closure date specified in that order.
-
-(2A) Before recommending the making of an Order in Council under subsection (2)(a)(ii), the Minister must consider the advice of the Climate Change Commission about whether the phase-out rates should continue to be suspended.
-
-(3) The Minister must not make a recommendation under subsection (2)(a)(ii) before surrender obligations for the relevant participants start.
-
-(4) This section is repealed on the day after the closure date specified in the Order in Council made under subsection (2)(a)(ii) that specifies the end of all suspensions under this section.
-
-(5) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
-
-**Example**
-
-|  |  |  |
-| --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
-
 <details><summary>Amendment history</summary>
 
-- Section 85A: inserted, on 1 January 2013, by [section 36](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677220) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
-- Section 85A heading: replaced, on 23 June 2020, by [section 87(1)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS258508) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
-- Section 85A(1): amended, on 23 June 2020, by [section 87(2)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS258508) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
-- Section 85A(1): amended, on 23 June 2020, by [section 87(3)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS258508) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
-- Section 85A(2): amended, on 23 June 2020, by [section 87(3)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS258508) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
-- Section 85A(2)(a): amended, on 23 June 2020, by [section 87(4)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS258508) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
-- Section 85A(2)(b): amended, on 23 June 2020, by [section 87(5)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS258508) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
-- Section 85A(2A): inserted, on 23 June 2020, by [section 87(6)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS258508) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
-- Section 85A(3): replaced, on 23 June 2020, by [section 87(6)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS258508) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
-- Section 85A(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 85A: repealed, on 26 November 2024, by [section 31](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967635) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM4971730"></a>
 
@@ -6568,28 +6408,24 @@ where—
 
 <a id="DLM1662648"></a>
 
-#### 86 Applications for allocation of New Zealand units for industry and agriculture
+#### 86 Applications for allocation of New Zealand units for industry
 
-(1) An eligible person who wishes to be allocated New Zealand units for an eligible industrial activity or eligible agricultural activity under this subpart must apply to the EPA in the relevant period under subsection (1A), unless this subpart otherwise provides.
+(1) An eligible person who wishes to be allocated New Zealand units for an eligible industrial activity under this subpart must apply to the EPA in the relevant period under subsection (1A), unless this subpart otherwise provides.
 
 (1A) The application must be made,—
 
 - (a) for a provisional allocation for an eligible industrial activity, in the period starting on 1 January and ending on 30 April in the year in respect of which the allocation is sought:
-- (b) for an allocation for an eligible industrial activity (other than a provisional allocation), in the period starting on 1 January and ending on 30 April in the year after the year in respect of which the allocation is sought:
-- (c) for an allocation for an eligible agricultural activity, in the period starting on 1 January and ending on 31 March in the year after the year in respect of which the allocation is sought.
+- (b) for an allocation for an eligible industrial activity (other than a provisional allocation), in the period starting on 1 January and ending on 30 April in the year after the year in respect of which the allocation is sought.
+- (c) *\[Repealed\]*
 
 (2) An application under subsection (1) must—
 
 - (a) be in the prescribed form; and
-- (b) contain, as relevant, the applicant’s assessment of,—
-  - (i) in the case of an eligible industrial activity, the person’s—
-    - (A) provisional allocation entitlement in respect of the year calculated in accordance with [section 81](#DLM1662643):
-    - (B) final allocation entitlement in respect of the previous year calculated in accordance with [section 83(2)](#DLM1662645):
-    - (C) annual allocation adjustment relating to the previous year calculated in accordance with [section 83(3)](#DLM1662645) or [84(4)](#DLM1662646):
-    - (D) closing allocation adjustment for the year calculated as required under [section 84(1)(b)](#DLM1662646):
-  - (ii) in the case of an eligible agricultural activity, the person’s—
-    - (A) allocation entitlement in respect of the previous year calculated in accordance with [section 85(2)](#DLM1662647); or
-    - (B) if [section 85(3)](#DLM1662647) applies, allocation entitlement in respect of the year in which the person ceased to carry out the eligible agricultural activity; and
+- (b) contain, as relevant, the applicant’s assessment of their—
+  - (i) provisional allocation entitlement in respect of the year calculated in accordance with [section 81](#DLM1662643):
+  - (ii) final allocation entitlement in respect of the previous year calculated in accordance with [section 83(2)](#DLM1662645):
+  - (iii) annual allocation adjustment relating to the previous year calculated in accordance with [section 83(3)](#DLM1662645) or [84(4)](#DLM1662646):
+  - (iv) closing allocation adjustment for the year calculated as required under [section 84(1)(b)](#DLM1662646); and
 - (c) be accompanied by—
   - (i) any other information that the EPA may require; and
   - (ii) the prescribed fee (if any); and
@@ -6598,8 +6434,12 @@ where—
 <details><summary>Amendment history</summary>
 
 - Section 86: substituted, on 8 December 2009, by [section 32](../2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2381685) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 86 heading: amended, on 26 November 2024, by [section 15(1)](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967619) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 - Section 86(1): replaced, on 23 June 2020, by [section 88](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325702) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 86(1): amended, on 26 November 2024, by [section 15(2)](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967619) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 - Section 86(1A): inserted, on 23 June 2020, by [section 88](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325702) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 86(1A)(c): repealed, on 26 November 2024, by [section 15(3)](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967619) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
+- Section 86(2)(b): replaced, on 26 November 2024, by [section 15(4)](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967619) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 - Section 86(2)(c)(i): amended, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 
 </details>
@@ -6647,7 +6487,7 @@ Despite [section 86(1A)(a)](#DLM1662648), if an eligible industrial activity is 
 
 (4) If a person has failed to notify the EPA of an annual allocation adjustment or a closing allocation adjustment when required by [section 83(6)(b)](#DLM1662645) or [84(1)(c)(ii)](#DLM1662646), or if the EPA is satisfied that an annual allocation adjustment or closing allocation adjustment notified by a person to the EPA under section 83(6)(b) or 84(1)(c)(ii) is incorrect, then the EPA may make a decision as to the person’s annual allocation adjustment, or closing allocation adjustment or correct annual allocation adjustment or closing allocation adjustment.
 
-(5) The EPA must, as soon as practicable, after deciding an eligible person’s final allocation for an eligible activity in respect of a year,—
+(5) The EPA must, as soon as practicable, after deciding an eligible person’s final allocation for an eligible industrial activity in respect of a year,—
 
 - (a) publish the decision in the *Gazette*; and
 - (b) ensure it is accessible via the Internet site of the EPA.
@@ -6655,7 +6495,7 @@ Despite [section 86(1A)(a)](#DLM1662648), if an eligible industrial activity is 
 (6) For the purposes of subsection (5),—
 
 - (a) the final allocation of a person who received a provisional allocation for an eligible industrial activity is the person’s provisional allocation for the activity in respect of the year adjusted by the annual allocation adjustment for the activity for the year (or closing allocation adjustment, as the case may be); and
-- (b) the EPA is not required to publish the final allocation of an eligible person for an eligible activity in respect of a year, or ensure it is accessible via the Internet, if the EPA considers that publishing that information would be likely to prejudice unreasonably the commercial position of the eligible person who received the allocation.
+- (b) the EPA is not required to publish the final allocation of an eligible person for an eligible industrial activity in respect of a year, or ensure it is accessible via the Internet, if the EPA considers that publishing that information would be likely to prejudice unreasonably the commercial position of the eligible person who received the allocation.
 
 <details><summary>Amendment history</summary>
 
@@ -6671,8 +6511,10 @@ Despite [section 86(1A)(a)](#DLM1662648), if an eligible industrial activity is 
 - Section 86B(3): amended, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 86B(3)(a): amended, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 86B(4): amended, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 86B(5): amended, on 26 November 2024, by [section 16](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967620) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 - Section 86B(5): amended, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 86B(5)(b): amended, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 86B(6)(b): amended, on 26 November 2024, by [section 16](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967620) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 - Section 86B(6)(b): amended, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 
 </details>
@@ -6681,41 +6523,13 @@ Despite [section 86(1A)(a)](#DLM1662648), if an eligible industrial activity is 
 
 #### 86BA Decisions on applications for allocations of New Zealand units to agriculture
 
-(1) This section applies if—
-
-- (a) the EPA receives an application under [section 86](#DLM1662648) in respect of an eligible agricultural activity; and
-- (b) the applicant has submitted any emissions returns that are due.
-
-(2) The EPA must decide—
-
-- (a) whether the applicant is eligible to receive an allocation in respect of the application:
-- (b) if in the EPA's opinion the applicant is eligible for an allocation, the number of units the applicant is entitled to be allocated.
-
-(3) If the EPA decides that an applicant is entitled to receive an allocation, then the EPA must—
-
-- (a) notify the applicant of—
-  - (i) the number of units the applicant has been allocated; and
-  - (ii) the person's right under [section 144](#DLM1662716) to seek a review of the allocation decision; and
-- (b) comply with [section 86BC](#LMS367642).
-
-(4) If the EPA decides that an applicant is not eligible to receive an allocation, then the EPA must notify the applicant of—
-
-- (a) the EPA's decision; and
-- (b) the reasons for the decision; and
-- (c) the person's right under [section 144](#DLM1662716) to seek a review of the allocation decision.
-
-(5) The EPA must, as soon as practicable after deciding an eligible person’s allocation for an eligible agricultural activity in respect of a year,—
-
-- (a) publish the decision in the *Gazette*; and
-- (b) ensure that it is accessible via the Internet site of the EPA.
-
-(6) However, the EPA is not required to publish the allocation of an eligible person for an eligible agricultural activity in respect of a year, or ensure that it is accessible via the Internet, if the EPA considers that publishing that information would be likely to prejudice unreasonably the commercial position of the eligible person who received the allocation.
-
 <details><summary>Amendment history</summary>
 
-- Section 86BA: inserted, on 23 June 2020, by [section 91](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325711) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 86BA: repealed, on 26 November 2024, by [section 31](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967635) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS367639"></a>
 
@@ -6737,49 +6551,19 @@ The EPA must apply [section 64A](#LMS366359) as follows:
 
 #### 86BC Transfer of allocated units to agriculture, less any units that must be surrendered or repaid
 
-(1) This section applies to the units allocated to an applicant under [section 86BA](#LMS367636) (the **potential transfer units**).
-
-(2) The EPA must calculate the **specified units** by counting units in the following order, but stopping once they equal the number of potential transfer units (if they do):
-
-- (a) first, the units required for surrender as a result of the assessment for the year to which the allocation relates:
-- (b) second, the units (if any) that the applicant was required to, but did not, surrender, or repay to a Crown holding account, as a result of an assessment for an earlier year, starting from the units that were required to be surrendered or repaid by the earliest dates.
-
-(3) The EPA must notify the applicant of the following:
-
-- (a) the number of specified units calculated under subsection (2)(a) that are required for surrender:
-- (b) the number of specified units calculated under subsection (2)(b) that are required for surrender:
-- (c) the number of specified units calculated under subsection (2)(b) that are required for repayment:
-- (d) that the specified units will be deducted from the potential transfer units when they are transferred to the applicant, excluding any specified units that have already been surrendered or repaid by then.
-
-(4) The EPA must direct the Registrar to transfer—
-
-- (a) the specified units required for surrender to a surrender account designated by the EPA; and
-- (b) the specified units required for repayment to a Crown holding account designated by the EPA; and
-- (c) any potential transfer units left after the specified units are deducted to the applicant’s holding account.
-
-(5) However, the Registrar, in transferring—
-
-- (a) any units under subsection (4), must exclude any specified units that have already been surrendered or repaid by then:
-- (b) any specified units under subsection (4)(a) or (b), may first transfer them to the applicant’s holding account and then immediately transfer them from that holding account.
-
-(6) The transfer of any specified units for surrender or repayment satisfies—
-
-- (a) the applicant’s entitlement to be transferred those units; and
-- (b) the applicant’s obligation to surrender or repay the related units.
-
-(7) To avoid doubt, the applicant remains liable to surrender or repay any units that are not counted as specified units (because they exceed the number of potential transfer units).
-
 <details><summary>Amendment history</summary>
 
-- Section 86BC: inserted, on 23 June 2020, by [section 91](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325711) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 86BC: repealed, on 26 November 2024, by [section 31](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967635) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM2643108"></a>
 
 #### 86C Reconsideration of allocation decisions
 
-(1) Without limiting [section 144](#DLM1662716), the EPA may reconsider, vary, or revoke any decision made under [section 86B](#DLM2643107) or [86BA](#LMS367636) if in the EPA's opinion the decision has resulted, or would otherwise result, in a person receiving an incorrect allocation because—
+(1) Without limiting [section 144](#DLM1662716), the EPA may reconsider, vary, or revoke any decision made under [section 86B](#DLM2643107) if in the EPA's opinion the decision has resulted, or would otherwise result, in a person receiving an incorrect allocation because—
 
 - (a) of an error in the calculation of the person’s entitlement to an allocation or liability to repay units under this subpart; or
 - (b) the person has provided altered, false, incomplete, or misleading information in or with an application.
@@ -6806,7 +6590,7 @@ The EPA must apply [section 64A](#LMS366359) as follows:
 <details><summary>Amendment history</summary>
 
 - Section 86C: inserted, on 8 December 2009, by [section 32](../2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2381685) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
-- Section 86C(1): amended, on 23 June 2020, by [section 92(1)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257189) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 86C(1): amended, on 26 November 2024, by [section 17](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967621) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 - Section 86C(1): amended, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 86C(2): amended, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 86C(3): amended, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
@@ -6822,11 +6606,11 @@ The EPA must apply [section 64A](#LMS366359) as follows:
 
 #### 86D Retention of records and materials in relation to allocation
 
-(1) A person who has been allocated New Zealand units for an eligible activity must keep sufficient records to enable the EPA to verify, for any year in respect of which the person received an allocation,—
+(1) A person who has been allocated New Zealand units for an eligible industrial activity must keep sufficient records to enable the EPA to verify, for any year in respect of which the person received an allocation,—
 
 - (a) that the person was an eligible person; and
 - (b) the person’s calculations of the person’s entitlement to be allocated New Zealand units or liability to repay units under the relevant subsections in [sections 81 to 85](#DLM1662643); and
-- (c) the total amount of each product produced by the person from the eligible activity in the year, as determined, if relevant, in accordance with regulations made under this Act; and
+- (c) the total amount of each product produced by the person from the eligible industrial activity in the year, as determined, if relevant, in accordance with regulations made under this Act; and
 - (d) any other prescribed information.
 
 (2) The records specified in subsection (1)—
@@ -6839,7 +6623,9 @@ The EPA must apply [section 64A](#LMS366359) as follows:
 <details><summary>Amendment history</summary>
 
 - Section 86D: inserted, on 8 December 2009, by [section 32](../2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2381685) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 86D(1): amended, on 26 November 2024, by [section 18](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967622) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 - Section 86D(1): amended, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 86D(1)(c): amended, on 26 November 2024, by [section 18](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967622) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 - Section 86D(2)(a)(i): amended, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 
 </details>
@@ -6848,7 +6634,7 @@ The EPA must apply [section 64A](#LMS366359) as follows:
 
 #### 86E EPA may require further information for purpose of carrying out functions under subpart
 
-(1) For the purposes of making a decision under [section 86B](#DLM2643107) or [86BA](#LMS367636), the EPA may give to any of the following persons a notice requiring the person to supply information or further information to the EPA:
+(1) For the purposes of making a decision under [section 86B](#DLM2643107), the EPA may give to any of the following persons a notice requiring the person to supply information or further information to the EPA:
 
 - (a) a person who has made an application for an allocation of New Zealand units or notified an annual allocation adjustment or closing allocation adjustment:
 - (b) a person who has failed to notify an annual allocation adjustment or closing allocation adjustment as required by [section 83(6)(b)](#DLM1662645) or [84(1)(c)(ii)](#DLM1662646):
@@ -6861,7 +6647,7 @@ The EPA must apply [section 64A](#LMS366359) as follows:
 - (a) eligible for an allocation of New Zealand units; or
 - (b) entitled to the allocation that the person has applied for or received (in relation to an annual allocation adjustment or a closing allocation adjustment).
 
-(4) The EPA may, for the purpose of verifying whether a decision made under [section 86B](#DLM2643107) or [86BA](#LMS367636) was correct or whether it should be reconsidered, give a notice to a person who has been allocated New Zealand units under that section requiring the person to supply to the EPA any records, data, or other information that the person is required to keep in relation to the allocation.
+(4) The EPA may, for the purpose of verifying whether a decision made under [section 86B](#DLM2643107) was correct or whether it should be reconsidered, give a notice to a person who has been allocated New Zealand units under that section requiring the person to supply to the EPA any records, data, or other information that the person is required to keep in relation to the allocation.
 
 (5) A person who has received a notice under this section must supply the information requested within the period specified in the notice.
 
@@ -6871,11 +6657,13 @@ The EPA must apply [section 64A](#LMS366359) as follows:
 
 - Section 86E: inserted, on 8 December 2009, by [section 32](../2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2381685) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 86E heading: amended, on 23 June 2020, by [section 93(1)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257190) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 86E(1): amended, on 26 November 2024, by [section 19](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967623) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 - Section 86E(1): amended, on 23 June 2020, by [section 93(2)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257190) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 86E(1): amended, on 23 June 2020, by [section 93(3)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257190) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 86E(1)(c): amended, on 23 June 2020, by [section 93(4)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257190) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 86E(2): amended, on 23 June 2020, by [section 93(5)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257190) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 86E(4): replaced, on 23 June 2020, by [section 93(6)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257190) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 86E(4): amended, on 26 November 2024, by [section 19](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967623) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 - Section 86E(6): replaced, on 23 June 2020, by [section 93(7)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257190) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 
 </details>
@@ -6918,7 +6706,7 @@ The EPA must apply [section 64A](#LMS366359) as follows:
 
 - (a) keep a register under [section 56](#DLM1662486) of persons who carry out activities and a register of persons who register under [section 57](#DLM1662487) as participants; and
 - (b) receive and collate the data and other information provided by participants under the ETS participant provisions; and
-- (ba) administer allocations relating to industry and agriculture in accordance with [sections 80 to 86E](#DLM1662642); and
+- (ba) administer allocations relating to industry in accordance with [sections 80 to 86E](#DLM1662642); and
 - (c) approve the use of unique emissions factors by participants in accordance with [section 91](#DLM1662656); and
 - (d) direct the Registrar to transfer New Zealand units to which participants are entitled for removal activities to participants’ holding accounts; and
 - (e) ensure participants and eligible persons comply with the ETS participant provisions and to take any action that may be appropriate to enforce those provisions and any regulations made under those provisions; and
@@ -6936,6 +6724,7 @@ The EPA must apply [section 64A](#LMS366359) as follows:
 - Section 87(1): amended, on 5 December 2011, by [section 12(1)](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718937) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 87(1)(b): amended, on 23 June 2020, by [section 94(1)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257191) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 87(1)(ba): inserted, on 8 December 2009, by [section 33(1)](../2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595526) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 87(1)(ba): amended, on 26 November 2024, by [section 20](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967624) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 - Section 87(1)(d): substituted, on 8 December 2009, by [section 33(2)](../2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595526) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 87(1)(e): amended, on 23 June 2020, by [section 94(1)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257191) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 87(1)(e): amended, on 23 June 2020, by [section 94(2)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257191) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
@@ -7586,7 +7375,7 @@ No enforcement officer or person called upon to assist an enforcement officer wh
 - (b) whether the person—
   - (i) is a participant in respect of an activity listed in [Schedule 3](#DLM1662841) or is eligible to register as a participant in respect of an activity listed in [Schedule 4](#DLM1662864); or
   - (ii) would be either of those things if certain proposals were carried out or events happened:
-- (c) the correct application of any provision contained in regulations made under [section 161A](#DLM2643549), [161G](#DLM2643558), [163](#DLM1662740), [164](#DLM1662741), [167](#DLM1662744), [168](#DLM1662745), [180G](#LMS807748), [181W](#LMS808338), [190F](#LMS809578), [191I](#LMS809706), [192U](#LMS811396), [193R](#LMS811742), [194B](#LMS371219), [196F](#LMS371237), or [197A](#LMS371240) in respect of a particular matter specified in the person’s application:
+- (c) the correct application of any provision contained in regulations made under [section 161A](#DLM2643549), [163](#DLM1662740), [164](#DLM1662741), [167](#DLM1662744), [168](#DLM1662745), [180G](#LMS807748), [181W](#LMS808338), [190F](#LMS809578), [191I](#LMS809706), [192U](#LMS811396), [193R](#LMS811742), [194B](#LMS371219), [196F](#LMS371237), or [197A](#LMS371240) in respect of a particular matter specified in the person’s application:
 - (ca) whether any of this Act’s requirements that relate to a decision that the EPA can make about forest land on land that the person has, or will have, an interest in are satisfied, or would be satisfied if certain proposals were carried out or events happened—for example, the requirements that must be satisfied—
   - (i) for any forest land that is cleared to not be treated as deforested (for the purposes of this Act) under [section 179A](#DLM4973148):
   - (ii) for pre-1990 forest land to be eligible for a decision to be made under [section 180E(3)(a)](#LMS807739) (exemptions for deforestation of land with tree weeds):
@@ -7610,6 +7399,7 @@ No enforcement officer or person called upon to assist an enforcement officer wh
 - Section 107(1): amended, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 107(1)(b): replaced, on 23 June 2020, by [section 107(1)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257310) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 107(1)(c): replaced, on 23 June 2020, by [section 107(1)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257310) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 107(1)(c): amended, on 26 November 2024, by [section 21](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967625) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 - Section 107(1)(c): amended, on 1 January 2023, by [section 250(1)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325970) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 107(1)(ca): inserted, on 23 June 2020, by [section 107(1)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257310) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 107(1)(ca)(ii): amended, on 1 January 2023, by [section 250(2)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325970) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
@@ -9414,7 +9204,7 @@ If a party to any proceedings before the District Court under [section 145](#DLM
 (2) A consolidated group may consist of any of the following:
 
 - (a) 1 or more participants:
-- (b) 1 or more eligible persons for an eligible activity:
+- (b) 1 or more eligible persons for an eligible industrial activity:
 - (c) 1 other member that is not a participant or an eligible person, if that entity is to act as the nominated entity.
 
 (3) An election under subsection (1) must be made by giving notice to the EPA in the prescribed form.
@@ -9427,7 +9217,7 @@ If a party to any proceedings before the District Court under [section 145](#DLM
 - (b) nominate one of the entities listed in the notice (the **nominated entity**) as the agent of the consolidated group in respect of the activities specified in the notice and the ETS participant provisions; and
 - (c) contain an agreement by each entity listed in the notice as a member of the consolidated group—
   - (i) to be jointly and severally liable with the other members of the consolidated group for any obligations under the ETS participant provisions in respect of emissions and removals resulting from, or allocations, penalties, or interest relating to, the activities specified in the notice; and
-  - (ii) to the transfer to the consolidated group's holding account on behalf of the group of any units to which any member of the consolidated group may become entitled in respect of any removal activity, or by an allocation relating to an eligible activity, listed in the notice.
+  - (ii) to the transfer to the consolidated group's holding account on behalf of the group of any units to which any member of the consolidated group may become entitled in respect of any removal activity, or by an allocation relating to an eligible industrial activity, listed in the notice.
 
 (5) The EPA must acknowledge the formation of a consolidated group by notice to all members of the group given within 1 month after the EPA's receipt of a notice under subsection (3).
 
@@ -9440,9 +9230,9 @@ If a party to any proceedings before the District Court under [section 145](#DLM
 
 - (a) at the same time they all give notice to the EPA under [section 56](#DLM1662486) in respect of that activity; or
 - (b) at the same time they all submit an application under [section 57](#DLM1662487) in respect of that activity; or
-- (c) at the same time they all submit an application under [section 86](#DLM1662648) in respect of that eligible activity.
+- (c) at the same time they all submit an application under [section 86](#DLM1662648) in respect of that eligible industrial activity.
 
-(6B) Despite [sections 56(1)](#DLM1662486), [57(3)](#DLM1662487), and [61](#DLM1662491), an entity that gives notice to the EPA in accordance with subsection (6A) is not required to have its own holding account under section 61 to comply with its obligations as a participant or an eligible person in respect of an activity specified in the notice given under subsection (3) and is not required to open a holding account when giving notice under section 56 or making an application under section 57 in respect of an activity, or making an application under [section 86](#DLM1662648) in respect of an eligible activity, if—
+(6B) Despite [sections 56(1)](#DLM1662486), [57(3)](#DLM1662487), and [61](#DLM1662491), an entity that gives notice to the EPA in accordance with subsection (6A) is not required to have its own holding account under section 61 to comply with its obligations as a participant or an eligible person in respect of an activity specified in the notice given under subsection (3) and is not required to open a holding account when giving notice under section 56 or making an application under section 57 in respect of an activity, or making an application under [section 86](#DLM1662648) in respect of an eligible industrial activity, if—
 
 - (a) the notice given in accordance with subsection (6A) is received by the EPA by 30 September in the year in which that notice is given; and
 - (b) the nominated entity specified in the notice given in accordance with subsection (6A) has, or has applied for, a holding account in the name of the consolidated group.
@@ -9454,9 +9244,11 @@ If a party to any proceedings before the District Court under [section 145](#DLM
 - Section 150: added, on 26 September 2008, by [section 50](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131123) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 150(1): replaced, on 23 June 2020, by [section 122(1)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257346) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 150(2): replaced, on 23 June 2020, by [section 122(1)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257346) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 150(2)(b): amended, on 26 November 2024, by [section 22](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967626) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 - Section 150(3): amended, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 150(4)(b): amended, on 23 June 2020, by [section 122(2)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257346) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 150(4)(c)(i): amended, on 23 June 2020, by [section 122(3)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257346) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 150(4)(c)(ii): amended, on 26 November 2024, by [section 22](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967626) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 - Section 150(4)(c)(ii): amended, on 23 June 2020, by [section 122(4)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257346) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 150(5): amended, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 150(6): amended, on 23 June 2020, by [section 122(5)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257346) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
@@ -9471,7 +9263,9 @@ If a party to any proceedings before the District Court under [section 145](#DLM
 - Section 150(6A): amended, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 150(6A)(a): amended, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 150(6A)(c): inserted, on 23 June 2020, by [section 122(7)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257346) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 150(6A)(c): amended, on 26 November 2024, by [section 22](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967626) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 - Section 150(6B): inserted, on 8 December 2009, by [section 48(5)](../2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595539) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 150(6B): amended, on 26 November 2024, by [section 22](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967626) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 - Section 150(6B): amended, on 23 June 2020, by [section 122(8)(a)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257346) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 150(6B): amended, on 23 June 2020, by [section 122(8)(b)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257346) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 150(6B): amended, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
@@ -9493,10 +9287,10 @@ If a party to any proceedings before the District Court under [section 145](#DLM
   - (ii) the activity or activities in respect of which the entity elects to be treated as a member of that consolidated group; and
 - (b) contain the agreement of the entity—
   - (i) to be jointly and severally liable with the other members of the consolidated group for any obligations under the ETS participant provisions in respect of emissions and removals resulting from, or allocations, penalties, or interest relating to, the activities of the members of the group; and
-  - (ii) to the transfer to the consolidated group’s holding account on behalf of the group of any units to which the entity may become entitled in relation to any removal activities, or by an allocation relating to an eligible activity, specified in the notice; and
+  - (ii) to the transfer to the consolidated group’s holding account on behalf of the group of any units to which the entity may become entitled in relation to any removal activities, or by an allocation relating to an eligible industrial activity, specified in the notice; and
 - (c) contain the agreement of every existing member of the consolidated group—
   - (i) to be jointly and severally liable with the other members of the group for any obligations under the ETS participant provisions in respect of emissions and removals resulting from, or allocations relating to, the activities of the joining entity; and
-  - (ii) to the transfer to the consolidated group’s holding account, on behalf of the group, of any units to which the joining entity may become entitled in respect of the activity or activities of that entity, or by an allocation relating to an eligible activity of that entity, specified in the notice.
+  - (ii) to the transfer to the consolidated group’s holding account, on behalf of the group, of any units to which the joining entity may become entitled in respect of the activity or activities of that entity, or by an allocation relating to an eligible industrial activity of that entity, specified in the notice.
 
 (3) The EPA must acknowledge the joining of a member to a consolidated group by notice to all members of the group given within 1 month after the EPA's receipt of a notice under subsection (1).
 
@@ -9504,17 +9298,17 @@ If a party to any proceedings before the District Court under [section 145](#DLM
 
 (5) An entity other than a participant or eligible person that elects under subsection (1) to join a consolidated group must be treated for the purposes of this Part as being a member of that consolidated group from the date of receipt by the EPA of the notice under subsection (1), or from any later date that may be specified in the notice.
 
-(6) A participant in respect of an activity, or an eligible person in respect of an eligible activity, may give notice to the EPA under subsection (1)—
+(6) A participant in respect of an activity, or an eligible person in respect of an eligible industrial activity, may give notice to the EPA under subsection (1)—
 
 - (a) at the same time as giving notice to the EPA under [section 56](#DLM1662486) in respect of that activity; or
 - (b) when submitting an application under [section 57](#DLM1662487) in respect of that activity; or
-- (c) when submitting an application under [section 86](#DLM1662648) in respect of that eligible activity.
+- (c) when submitting an application under [section 86](#DLM1662648) in respect of that eligible industrial activity.
 
 (7) Despite [sections 56(1)](#DLM1662486), [57(3)](#DLM1662487), and [61](#DLM1662491), an entity that gives notice to the EPA in accordance with subsection (6) is not required to have its own holding account under section 61 to comply with its obligations as a participant or an eligible person in respect of an activity specified in the notice given under subsection (1) and is not required to apply for a holding account, when—
 
 - (a) giving notice to the EPA under [section 56](#DLM1662486) in respect of that activity; or
 - (b) submitting an application under [section 57](#DLM1662487) in respect of that activity; or
-- (c) submitting an application under [section 86](#DLM1662648) in respect of that eligible activity.
+- (c) submitting an application under [section 86](#DLM1662648) in respect of that eligible industrial activity.
 
 <details><summary>Amendment history</summary>
 
@@ -9523,23 +9317,28 @@ If a party to any proceedings before the District Court under [section 145](#DLM
 - Section 151(2)(a)(i): amended, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 151(2)(a)(ii): amended, on 23 June 2020, by [section 123(2)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257347) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 151(2)(b)(i): amended, on 23 June 2020, by [section 123(3)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257347) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 151(2)(b)(ii): amended, on 26 November 2024, by [section 23(1)](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967627) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 - Section 151(2)(b)(ii): amended, on 23 June 2020, by [section 123(4)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257347) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 151(2)(b)(ii): amended, on 23 June 2020, by [section 123(5)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257347) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 151(2)(c)(i): amended, on 23 June 2020, by [section 123(6)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257347) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 151(2)(c)(ii): amended, on 26 November 2024, by [section 23(1)](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967627) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 - Section 151(2)(c)(ii): amended, on 23 June 2020, by [section 123(7)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257347) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 151(3): amended, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 151(4): replaced, on 23 June 2020, by [section 123(8)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257347) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 151(5): replaced, on 23 June 2020, by [section 123(8)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257347) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 151(6): added, on 8 December 2009, by [section 49(2)](../2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595540) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 151(6): amended, on 26 November 2024, by [section 23(2)](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967627) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 - Section 151(6): amended, on 23 June 2020, by [section 123(9)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257347) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 151(6): amended, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 151(6)(a): amended, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 151(6)(c): inserted, on 23 June 2020, by [section 123(10)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257347) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 151(6)(c): amended, on 26 November 2024, by [section 23(1)](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967627) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 - Section 151(7): added, on 8 December 2009, by [section 49(2)](../2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595540) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 151(7): amended, on 23 June 2020, by [section 123(11)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257347) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 151(7): amended, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 151(7)(a): amended, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 151(7)(c): inserted, on 23 June 2020, by [section 123(12)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257347) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 151(7)(c): amended, on 26 November 2024, by [section 23(1)](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967627) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 
 </details>
 
@@ -9554,7 +9353,7 @@ If a party to any proceedings before the District Court under [section 145](#DLM
 - (a) include the name of the member and the activity or activities the member is electing to add to the activities in respect of which the member is treated as a member of the consolidated group; and
 - (b) contain the agreement of every existing member of the consolidated group—
   - (i) to be jointly and severally liable with the other members of the group for any obligations under the ETS participant provisions in respect of emissions and removals resulting from, or allocations, penalties, or interest relating to, the member's activity or activities specified in the notice; and
-  - (ii) to the transfer to the consolidated group’s holding account, on behalf of the group, of any units to which the adding member may become entitled in respect of the activity or activities, or by an allocation relating to an eligible activity, specified in the notice.
+  - (ii) to the transfer to the consolidated group’s holding account, on behalf of the group, of any units to which the adding member may become entitled in respect of the activity or activities, or by an allocation relating to an eligible industrial activity, specified in the notice.
 
 (3) The EPA must acknowledge that the member has added the activity or activities specified in the notice under subsection (1) to the activities in respect of which the member is treated as a member of the consolidated group by giving notice to all members of the group within 1 month of the EPA's receipt of the notice.
 
@@ -9568,6 +9367,7 @@ If a party to any proceedings before the District Court under [section 145](#DLM
 - Section 151A: inserted, on 8 December 2009, by [section 50](../2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595541) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 151A(1): amended, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 151A(2)(b)(i): amended, on 23 June 2020, by [section 124(1)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257348) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 151A(2)(b)(ii): amended, on 26 November 2024, by [section 24](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967628) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 - Section 151A(2)(b)(ii): amended, on 23 June 2020, by [section 124(2)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257348) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 151A(3): amended, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 151A(4)(a): amended, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
@@ -9613,7 +9413,7 @@ If a party to any proceedings before the District Court under [section 145](#DLM
 - (c) must submit a single annual emissions return for the consolidated group in respect of a year, which must—
   - (i) meet the requirements of [section 65(2)](#DLM1662495) in respect of the activities listed in the notice under [section 150(4)(a)(ii)](#DLM1662725) or [151(2)(a)(ii)](#DLM1662726) carried out by each member of the consolidated group:
   - (ii) be signed by the nominated entity in accordance with [section 65(2)(f)](#DLM1662495) on behalf of the consolidated group; and
-- (d) is responsible for applying for any allocation of units under [section 86](#DLM1662648) for an eligible activity, in place of the eligible person who is a member of the consolidated group.
+- (d) is responsible for applying for any allocation of units under [section 86](#DLM1662648) for an eligible industrial activity, in place of the eligible person who is a member of the consolidated group.
 
 (2) Each member of a consolidated group is jointly and severally liable to surrender or repay the amount of units assessed for the consolidated group or its members in any year.
 
@@ -9625,7 +9425,7 @@ If a party to any proceedings before the District Court under [section 145](#DLM
 - (b) replaces the member’s sole liability or entitlement; and
 - (c) must be met by transferring units from, or to, the consolidated group’s holding account.
 
-(5) Despite this section, in calculating an allocation or provisional allocation of New Zealand units (including a related adjustment or repayment) for an eligible activity, only the member’s liabilities and entitlements must be used.
+(5) Despite this section, in calculating an allocation or provisional allocation of New Zealand units (including a related adjustment or repayment) for an eligible industrial activity, only the member’s liabilities and entitlements must be used.
 
 (5A) However, subsection (5) does not apply to any calculation of offset units under [section 86BB](#LMS367639), which must be done in accordance with this section.
 
@@ -9644,10 +9444,12 @@ If a party to any proceedings before the District Court under [section 145](#DLM
 
 - Section 153: added, on 26 September 2008, by [section 50](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131123) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 153(1): replaced, on 23 June 2020, by [section 126](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257349) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 153(1)(d): amended, on 26 November 2024, by [section 25(1)](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967629) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 - Section 153(2): replaced, on 23 June 2020, by [section 126](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257349) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 153(3): replaced, on 23 June 2020, by [section 126](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257349) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 153(4): replaced, on 23 June 2020, by [section 126](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257349) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 153(5): replaced, on 23 June 2020, by [section 126](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257349) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 153(5): amended, on 26 November 2024, by [section 25(2)](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967629) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 - Section 153(5A): inserted, on 23 June 2020, by [section 126](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257349) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 153(5B): inserted, on 23 June 2020, by [section 126](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257349) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 153(6)(a)(ii): amended, on 1 January 2023, by [section 263](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS343852) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
@@ -9747,12 +9549,14 @@ If a party to any proceedings before the District Court under [section 145](#DLM
 
 If an entity ceases to be a member of a consolidated group, the entity—
 
-- (a) continues to be jointly and severally liable with other members of the consolidated group for any obligations under the ETS participant provisions in respect of emissions and removals resulting from, or allocations, penalties, or interest relating to, the activities of the members of the consolidated group, and jointly entitled to any units transferred for the removal activities, or for allocations relating to the eligible activities, of the consolidated group, during the period in which the entity was a member of the consolidated group; but
-- (b) is not liable for any obligations under the ETS participant provisions in respect of emissions and removals resulting from, or allocations, penalties, or interest relating to, the activities of other members of the group, or entitled to the benefit of any units transferred for the removal activities, or for allocations relating to the eligible activities, of other members of the group, for any period during which the entity is not a member of the consolidated group.
+- (a) continues to be jointly and severally liable with other members of the consolidated group for any obligations under the ETS participant provisions in respect of emissions and removals resulting from, or allocations, penalties, or interest relating to, the activities of the members of the consolidated group, and jointly entitled to any units transferred for the removal activities, or for allocations relating to the eligible industrial activities, of the consolidated group, during the period in which the entity was a member of the consolidated group; but
+- (b) is not liable for any obligations under the ETS participant provisions in respect of emissions and removals resulting from, or allocations, penalties, or interest relating to, the activities of other members of the group, or entitled to the benefit of any units transferred for the removal activities, or for allocations relating to the eligible industrial activities, of other members of the group, for any period during which the entity is not a member of the consolidated group.
 
 <details><summary>Amendment history</summary>
 
 - Section 156: replaced, on 23 June 2020, by [section 129](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257352) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 156(a): amended, on 26 November 2024, by [section 26](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967630) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
+- Section 156(b): amended, on 26 November 2024, by [section 26](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967630) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 
 </details>
 
@@ -9769,7 +9573,7 @@ If an entity ceases to be a member of a consolidated group, the entity—
 
 (3) The EPA must acknowledge that the activity or activities specified in the notice under subsection (1) are removed from the activities in respect of which the member is treated as a member of the consolidated group by giving notice to all members of the group within 1 month of the EPA's receipt of the notice.
 
-(4) If a member has removed an activity from the activities in respect of which the member is treated as a member of a consolidated group, that member continues to be jointly and severally liable with the other members of the consolidated group for any obligations under the ETS participant provisions in respect of emissions, removals, and allocations related to the activity, and jointly entitled to any units transferred for the activity (if it is a removal activity or an eligible activity), in respect of the period in which the activity was an activity in respect of which the member was treated as a member of the consolidated group.
+(4) If a member has removed an activity from the activities in respect of which the member is treated as a member of a consolidated group, that member continues to be jointly and severally liable with the other members of the consolidated group for any obligations under the ETS participant provisions in respect of emissions, removals, and allocations related to the activity, and jointly entitled to any units transferred for the activity (if it is a removal activity or an eligible industrial activity), in respect of the period in which the activity was an activity in respect of which the member was treated as a member of the consolidated group.
 
 (5) Subsection (6) applies to a member of a consolidated group that—
 
@@ -9789,6 +9593,7 @@ If an entity ceases to be a member of a consolidated group, the entity—
 - Section 156A(2)(a): amended, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 156A(2)(b): amended, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 156A(3): amended, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 156A(4): amended, on 26 November 2024, by [section 27](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967631) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 - Section 156A(4): amended, on 23 June 2020, by [section 130(1)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257353) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 156A(4): amended, on 23 June 2020, by [section 130(2)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257353) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 156A(6)(b): amended, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
@@ -9801,15 +9606,15 @@ If an entity ceases to be a member of a consolidated group, the entity—
 
 (1) This section applies if the members of an unincorporated body—
 
-- (a) jointly carry out an eligible activity; or
-- (b) are required under [section 180](#DLM1662766), [204](#DLM1662811), or [213](#DLM1662826) to be treated as jointly carrying out an activity listed in [Schedule 3](#DLM1662841); or
+- (a) jointly carry out an eligible industrial activity; or
+- (b) are required under [section 180](#DLM1662766) or [204](#DLM1662811) to be treated as jointly carrying out an activity listed in [Schedule 3](#DLM1662841); or
 - (c) if paragraph (b) does not apply, jointly carry out an activity listed in [Schedule 3 or 4](#DLM1662841).
 
 (2) If this section applies,—
 
 - (a) the members of the unincorporated body are not individually to be treated as persons carrying out the activity; and
-- (b) if the activity is an eligible activity,—
-  - (i) the members of the unincorporated body may not apply individually for an allocation of New Zealand units for the eligible activity under [section 86](#DLM1662648); but
+- (b) if the activity is an eligible industrial activity,—
+  - (i) the members of the unincorporated body may not apply individually for an allocation of New Zealand units for the eligible industrial activity under [section 86](#DLM1662648); but
   - (ii) the unincorporated body may, as the eligible person, make such an application under [section 86](#DLM1662648); and
 - (c) if the activity is an activity listed in [Schedule 3 or 4](#DLM1662841),—
   - (i) the members of the unincorporated body—
@@ -9837,20 +9642,26 @@ If an entity ceases to be a member of a consolidated group, the entity—
 
 (5) A notice that is addressed to an unincorporated body and given in accordance with this Act to the person nominated by the unincorporated body under subsection (2)(d)(ii) or (if relevant) notified under [section 157A(2)(a)](#DLM2643524) is to be treated as notice given to the unincorporated body and all members of the unincorporated body.
 
-(6) To avoid doubt, if this Act requires a landowner, registered leaseholder, holder of a registered forestry right, or party to a Crown conservation contract to be treated as the person carrying out an eligible activity or an activity listed in [Schedule 3 or 4](#DLM1662841), and the land, registered lease, registered forestry right, or Crown conservation contract is owned, held, or has been entered into, as the case may be, jointly by 2 persons, those persons—
+(6) To avoid doubt, if this Act requires a landowner, registered leaseholder, holder of a registered forestry right, or party to a Crown conservation contract to be treated as the person carrying out an eligible industrial activity or an activity listed in [Schedule 3 or 4](#DLM1662841), and the land, registered lease, registered forestry right, or Crown conservation contract is owned, held, or has been entered into, as the case may be, jointly by 2 persons, those persons—
 
 - (a) must together be treated as the person carrying out the activity for the purposes of this Act; and
-- (b) are, as relevant, together the eligible person in respect of the eligible activity, or the participant in respect of any activity listed in [Schedule 3](#DLM1662841), or may together be registered as the participant in respect of an activity listed in [Schedule 4](#DLM1662864); and
+- (b) are, as relevant, together the eligible person in respect of the eligible industrial activity, or the participant in respect of any activity listed in [Schedule 3](#DLM1662841), or may together be registered as the participant in respect of an activity listed in [Schedule 4](#DLM1662864); and
 - (c) are jointly and severally liable for the obligations, or entitled to the benefits, of an eligible person (or a person to whom units have been allocated) or a participant in respect of the activity.
 
 <details><summary>Amendment history</summary>
 
 - Section 157: substituted, on 8 December 2009, by [section 55](../2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595548) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 157(1)(a): amended, on 26 November 2024, by [section 28(1)](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967632) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
+- Section 157(1)(b): amended, on 26 November 2024, by [section 28(2)](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967632) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
+- Section 157(2)(b): amended, on 26 November 2024, by [section 28(1)](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967632) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
+- Section 157(2)(b)(i): amended, on 26 November 2024, by [section 28(1)](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967632) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 - Section 157(2)(c)(ii)(A): amended, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 157(2)(c)(ii)(C): amended, on 23 June 2020, by [section 131](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257354) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 157(2)(c)(ii)(C): amended, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 157(2)(c)(iii): amended, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 157(2)(d): amended, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 157(6): amended, on 26 November 2024, by [section 28(1)](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967632) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
+- Section 157(6)(b): amended, on 26 November 2024, by [section 28(3)](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967632) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 
 </details>
 
@@ -10502,111 +10313,25 @@ where—
 
 #### 161G Regulations in relation to eligible agricultural activities
 
-(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations for 1 or more of the following purposes:
-
-- (a) prescribing in respect of each eligible agricultural activity, as appropriate,—
-  - (i) the product or products of the activity:
-  - (ii) an allocative baseline for each product:
-- (b) prescribing, for the purpose of subsection (2),—
-  - (i) a methodology or methodologies for calculating—
-    - (A) the total number of tonnes of methane and nitrous oxide emissions that resulted from the eligible agricultural activity carried out to produce the prescribed product or products in the prescribed years; and
-    - (B) the total amount of each prescribed product produced from the eligible agricultural activity in the prescribed years; and
-  - (ii) the year or years for the purposes of subparagraph (i):
-- (c) prescribing a methodology or methodologies for calculating the amount of any prescribed product of an eligible agricultural activity for the purposes of [sections 85](#DLM1662647) and [161H](#DLM2643561):
-- (d) prescribing information that must be kept for the purposes of [section 86D](#DLM2643109).
-
-(2) For the purposes of subsection (1)(a)(ii), the allocative baseline for each prescribed product of an eligible agricultural activity must be calculated using the following formula:
-
-AB = ∑(E) / ∑(PDCT)
-
-where—
-
-*AB* is the allocative baseline for the product
-
-*E* is the total number of tonnes of methane and nitrous oxide emissions that resulted from the eligible agricultural activity carried out to produce the product in the prescribed year or years, calculated in accordance with methodologies prescribed in regulations made under this Act
-
-*PDCT* is the total amount of the product produced from the eligible agricultural activity in the prescribed year or years, calculated in accordance with methodologies prescribed in regulations made under this Act
-
-*∑* is the symbol for the summation of E for the year or years for which E must be calculated (as prescribed by regulations made under this Act) and of PDCT for the year or years for which PDCT must be calculated (as prescribed in regulations made under this Act).
-
-(3) Before recommending the making of regulations under subsection (1)(a)(ii) prescribing the allocative baseline or baselines of an eligible agricultural activity, the Minister must—
-
-- (a) have regard to the most recent New Zealand Greenhouse Gas Inventory; and
-- (b) comply with the consultation requirements in [sections 3A](#DLM2636665) and [3B](#LMS362413).
-
-(4) *See* [section 3A](#DLM2636665) for consultation requirements that apply to the making of other regulations under this section.
-
-(5) For each eligible agricultural activity, the Minister—
-
-- (a) must recommend the making of regulations under this section before surrender obligations for participants in that activity start; and
-- (b) must review those regulations at least once in every 5-year period; and
-- (c) must not recommend the making of regulations that would result in there being no regulations in force under this section for the activity while surrender obligations for the activity exist.
-
-(6) In conducting a review under subsection (5)(b), the Minister must comply with subsections (3) and (4).
-
-(7) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
-
-**Example**
-
-|  |  |  |
-| --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
-
 <details><summary>Amendment history</summary>
 
-- Section 161G: inserted, on 8 December 2009, by [section 56](../2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2381769) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
-- Section 161G(3): replaced, on 23 June 2020, by [section 141](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325713) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
-- Section 161G(4): replaced, on 23 June 2020, by [section 141](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325713) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
-- Section 161G(5): replaced, on 23 June 2020, by [section 141](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325713) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
-- Section 161G(6): replaced, on 23 June 2020, by [section 141](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325713) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
-- Section 161G(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 161G: repealed, on 26 November 2024, by [section 31](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967635) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM2643561"></a>
 
 #### 161H Power to request information showing output from eligible agricultural activities
 
-(1) The Minister may, after 1 January 2011, by notice,—
-
-- (a) specify an eligible agricultural activity in respect of which information must be provided under paragraph (d):
-- (b) specify, in respect of the eligible agricultural activity specified under paragraph (a), the product or products of the eligible agricultural activity in respect of which the information must be provided under paragraph (d):
-- (c) specify the year or years for which information must be provided under paragraph (d):
-- (d) require any person carrying out the eligible agricultural activity on the date of the notice to provide to the Minister information that shows the amount of each specified product from the activity specified by the person in the year or years specified in the notice, determined (if relevant) in accordance with any prescribed methodologies:
-- (e) specify the date by which the information specified in the notice must be provided to the Minister, which must be no earlier than 30 working days from the date of the notice.
-
-(2) If a person who is required to comply with a notice given under subsection (1) fails to provide the required information by the date specified in the notice, the Minister may give written notice to the person that requires the information to be provided within 10 working days and advises the person that a failure to provide the information within that time period will render the person ineligible for an allocation of New Zealand units in respect of the activity.
-
-(3) Despite anything in this Act, if notice is given under subsection (1) requiring a person to provide information with respect to an eligible agricultural activity, the following persons are not eligible to be allocated New Zealand units under [subpart 2](#DLM1662498) in respect of the eligible agricultural activity:
-
-- (a) any person who—
-  - (i) carried out the activity at the date of the notice given under subsection (1); and
-  - (ii) failed, without reasonable excuse, to supply the data and information required by the date specified in the notice given under subsection (2); and
-- (b) any associated person of a person referred to in paragraph (a).
-
-(4) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
-
-**Example**
-
-|  |  |  |
-| --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
-
 <details><summary>Amendment history</summary>
 
-- Section 161H: inserted, on 8 December 2009, by [section 56](../2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2381769) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
-- Section 161H(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
-- Section 161H(4): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 161H: repealed, on 26 November 2024, by [section 31](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967635) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1662739"></a>
 
@@ -11008,7 +10733,7 @@ where—
 
 (3) Material incorporated by reference in regulations has legal effect as part of the regulations.
 
-(4) In this section and [sections 170 to 174](#DLM1662747), **relevant empowering section** means [section 161A](#DLM2643549), [161G](#DLM2643558), [163](#DLM1662740), [164](#DLM1662741), [167](#DLM1662744), [168](#DLM1662745), [180G](#LMS807748), [181W](#LMS808338), [190F](#LMS809578), [191I](#LMS809706), [192U](#LMS811396), [193R](#LMS811742), [194B](#LMS371219), [196F](#LMS371237), or [197A](#LMS371240).
+(4) In this section and [sections 170 to 174](#DLM1662747), **relevant empowering section** means [section 161A](#DLM2643549),  [163](#DLM1662740), [164](#DLM1662741), [167](#DLM1662744), [168](#DLM1662745), [180G](#LMS807748), [181W](#LMS808338), [190F](#LMS809578), [191I](#LMS809706), [192U](#LMS811396), [193R](#LMS811742), [194B](#LMS371219), [196F](#LMS371237), or [197A](#LMS371240).
 
 <details><summary>Amendment history</summary>
 
@@ -11016,6 +10741,7 @@ where—
 - Section 169 heading: amended, on 23 June 2020, by [section 147(1)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257369) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 169(1): amended, on 23 June 2020, by [section 147(2)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257369) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 169(4): inserted, on 23 June 2020, by [section 147(3)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257369) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 169(4): amended, on 26 November 2024, by [section 29](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967633) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 - Section 169(4): amended, on 1 January 2023, by [section 269](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325988) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 
 </details>
@@ -17043,7 +16769,7 @@ A participant who mines coal or mines natural gas is not required to surrender u
 
 <details><summary>Amendment history</summary>
 
-- Part 5C heading: inserted, on 23 June 2020, by [section 156(8)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257386) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Part 5C: repealed, on 26 November 2024, by [section 30](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967634) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 
 </details>
 
@@ -17061,74 +16787,37 @@ A participant who mines coal or mines natural gas is not required to surrender u
 
 #### 213 Participant in respect of subpart 4 of Part 5 of Schedule 3
 
-(1) If an activity listed in [subpart 4](#DLM1662860) of Part 5 of Schedule 3 is carried out, the landowner of the land on which it is carried out is to be treated as the person carrying out the activity unless the EPA is satisfied that there is a written agreement in place between the landowner and a third party that—
-
-- (a) allows access by the third party to the land on which the activity listed in [subpart 4](#DLM1662860) of Part 5 of Schedule 3 is being carried out and the third party is carrying out the activity listed in subpart 4 of Part 5 of Schedule 3 on the land; and
-- (b) was entered into—
-  - (i) on or after the date appointed in the Order in Council under [section 2A(5D)](#DLM1661309) that applies the activity listed in [subpart 4](#DLM1662860) of Part 5 of Schedule 3 to the person carrying out the activity, and is for a term of at least 3 years; or
-  - (ii) before the date appointed in the Order in Council under [section 2A(5D)](#DLM1661309) that applies the activity listed in [subpart 4](#DLM1662860) of Part 5 of Schedule 3 to the person carrying out the activity, and had at least 3 years until expiry at the date appointed in the Order in Council.
-
-(2) If the EPA is satisfied that the criteria specified in subsection (1)(a) and (b) are met, the third party is to be treated as the person carrying out the activity.
-
-(3) To avoid doubt, for the purposes of this Act, no person, other than a landowner or, in the circumstances specified in subsection (2), a third party, is to be treated as carrying out an activity listed in [subpart 4](#DLM1662860) of Part 5 of Schedule 3.
-
 <details><summary>Amendment history</summary>
 
-- Section 213: substituted, on 8 December 2009, by [section 75](../2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2381811) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
-- Section 213(1): amended, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
-- Section 213(1)(b)(i): amended, on 23 June 2020, by [section 178](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325722) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
-- Section 213(1)(b)(ii): amended, on 23 June 2020, by [section 178](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325722) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
-- Section 213(2): amended, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 213: repealed, on 26 November 2024, by [section 30](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967634) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1662827"></a>
 
 #### 214 Units not required to be surrendered for fertilisers embedded in products
 
-A participant who carries out the activity listed in [subpart 1](#DLM1662854) of Part 5 of Schedule 3 of importing or manufacturing synthetic fertilisers containing nitrogen is not required to surrender units in respect of any synthetic fertiliser containing nitrogen that—
-
-- (a) is permanently embedded in a product as part of a manufacturing process; and
-- (b) does not result in any emissions.
-
 <details><summary>Amendment history</summary>
 
-- Section 214: substituted, on 8 December 2009, by [section 75](../2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2381811) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 214: repealed, on 26 November 2024, by [section 30](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967634) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS371297"></a>
 
 #### 215 Ministers to report on alternative pricing system for farm-level agriculture emissions
 
-(1) The Minister and the Minister of Agriculture must prepare a report that outlines a system to put a price on emissions from agricultural activities (including, but not limited to, the activities listed in [Part 5](#DLM1662853) of Schedule 3) as an alternative to the emissions trading scheme currently provided for in this Act.
-
-(2) The report must be prepared and made publicly available by 31 December 2022.
-
-(3) The report must discuss the following matters in relation to the emissions trading scheme and the alternative system outlined under subsection (1):
-
-- (a) how emissions from those activities would be priced and accounted for:
-- (b) whether other activities or participants would be included in the system:
-- (c) what methodologies would be used for calculating emissions and removals:
-- (d) what assistance, if any, would be given to participants:
-- (e) how emissions of methane would be treated relative to other greenhouse gases, including whether, how, and what types of removals would be recognised:
-- (f) what information participants would need to provide and how that information would be used, shared, or made publicly available:
-- (g) how participants and relevant industry groups would be engaged with in designing, implementing, and operating the system:
-- (h) who would be responsible for administering the system:
-- (i) what amendments would need to be made to legislation to enable the system to work.
-
-(4) Before preparing the report, the Ministers must—
-
-- (a) request a report from the Climate Change Commission under [section 5K](#LMS282004) about what assistance, if any, should be given to participants; and
-- (b) consider that advice.
-
-(5) In this section, **Minister of Agriculture** means the Minister of the Crown who, under the authority of a warrant or with the authority of the Prime Minister, is responsible for the administration of the [Commodity Levies Act 1990](../1990/127-commodity-levies-act-1990.md#DLM226673).
-
 <details><summary>Amendment history</summary>
 
-- Section 215: inserted, on 23 June 2020, by [section 179](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325847) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 215: repealed, on 26 November 2024, by [section 30](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967634) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1662828"></a>
 
@@ -17146,41 +16835,13 @@ A participant who carries out the activity listed in [subpart 1](#DLM1662854) of
 
 #### 216 Regulations for voluntary reporting or surrender for animals–farmer or fertiliser–farmer activity
 
-(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations for 1 or more of the following purposes:
-
-- (a) providing for a process by which a person carrying out an activity described by the fertiliser–farmer subpart or animals–farmer subpart (of [Part 5](#DLM1662853) of Schedule 3) may choose to be treated as a participant in the activity described:
-- (b) providing that the person may choose to be treated in that way in respect of 1 or both of—
-  - (i) obligations to report under this Act on the emissions from the activity:
-  - (ii) obligations to surrender units under this Act for the emissions from the activity:
-- (c) providing for the following participants in **corresponding processor activities** to be notified:
-  - (i) a participant in a fertiliser–processor activity that corresponds to a fertiliser–farmer activity for which a participant has become subject to obligations to surrender units under this Act:
-  - (ii) a participant in an animals–processor activity that corresponds to an animals–farmer activity for which a participant has become subject to obligations to surrender units under this Act:
-- (d) if regulations are made under paragraph (b)(ii), providing for a process by which a participant in a corresponding processor activity—
-  - (i) ceases to be subject to obligations to surrender units under this Act in respect of that activity, or becomes subject to such obligations as varied to ensure that only 1 person is liable to surrender units in respect of the corresponding processor activities or the activities to which they correspond; and
-  - (ii) ceases to be entitled to allocations of units in respect of the activities for which they are no longer liable to surrender units.
-
-(2) Before recommending the making of the regulations, the Minister must consult the Minister of Agriculture.
-
-(3) *See* [section 3B](#LMS362413) for consultation requirements that apply to the making of the regulations.
-
-(4) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
-
-**Example**
-
-|  |  |  |
-| --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
-
 <details><summary>Amendment history</summary>
 
-- Section 216: inserted, on 23 June 2020, by [section 179](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325847) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
-- Section 216(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 216: repealed, on 26 November 2024, by [section 30](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967634) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1662829"></a>
 
@@ -17218,38 +16879,13 @@ A participant who carries out the activity listed in [subpart 1](#DLM1662854) of
 
 #### 217 Transitional provision for penalties
 
-(1) This section applies in respect of the first year in which a participant is required to surrender units for emissions in respect of an activity listed in [subpart 2](#DLM1662856) or [4](#DLM1662860) of Part 5 of Schedule 3.
-
-(1A) Subsection (2) applies—
-
-- (a) to the participant if they submit an annual emissions return that relates to that first year; and
-- (b) in respect of the units that the participant is required to surrender in respect of the activity.
-
-(2) Despite anything in this Act,—
-
-- (a) *\[Repealed\]*
-- (b) if the emissions return of a participant to whom subsection (1) applies is amended by the EPA under [section 120](#DLM1662688), the participant—
-  - (i) is liable to surrender any units or additional units required to be surrendered under [section 123(3)](#DLM1662691); but
-  - (ii) is not liable to pay a penalty under [section 134](#DLM1662703), [134A](#DLM4971786), or [134C](#LMS441377) in relation to those units:
-- (c) if a participant to whom subsection (1) applies fails to surrender units or additional units as required under [section 123(3)](#DLM1662691), [section 159(1)(a)](#DLM1662735) applies as if the date of the notice given under section 123(3) were the date of the penalty notice given under [section 134](#DLM1662703).
-
-(3) The participant—
-
-- (a) is not liable to pay a penalty under [section 134B](#LMS441366) or [134D](#LMS441384) that relates to an allocation of units in respect of that first year; and
-- (b) is not liable for any infringement offence (as defined by [section 30L](#LMS365031)) in respect of an act or omission in that first year.
-
 <details><summary>Amendment history</summary>
 
-- Section 217: added, on 26 September 2008, by [section 50](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131123) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 217(1): replaced, on 23 June 2020, by [section 180(1)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325723) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
-- Section 217(1A): inserted, on 23 June 2020, by [section 180(1)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325723) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
-- Section 217(2)(a): repealed, on 23 June 2020, by [section 180(2)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325723) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
-- Section 217(2)(b): amended, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
-- Section 217(2)(b)(ii): amended, on 1 January 2021, by [section 229(1)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325914) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
-- Section 217(2)(c): amended, on 1 January 2021, by [section 229(2)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325914) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
-- Section 217(3): inserted, on 1 January 2021, by [section 229(3)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325914) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 217: repealed, on 26 November 2024, by [section 31](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967635) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1662832"></a>
 
@@ -17267,67 +16903,25 @@ A participant who carries out the activity listed in [subpart 1](#DLM1662854) of
 
 #### 219 Transitional provision for surrender obligations of certain participants
 
-(1) This section applies to a person who carries out the following in the specified period (the **excluded period**):
-
-- (a) a fertiliser–processor activity in the period starting on 1 January 2011 and ending on—
-  - (i) 31 December 2024, if by that date no earlier end date has been appointed for that activity; or
-  - (ii) an earlier end date appointed for that activity by an Order in Council made under subsection (3)(a); or
-- (b) a fertiliser–farmer activity in the first year in which the fertiliser–farmer subpart applies to persons, or the class of persons, carrying out that activity (starting on a date appointed by an Order in Council made under [section 2A(5B)](#DLM1661309)); or
-- (c) an animals–processor activity in the period starting on 1 January 2011 and ending on—
-  - (i) 31 December 2024, if by that date no earlier end date has been appointed for that activity; or
-  - (ii) an earlier end date appointed for that activity by an Order in Council made under subsection (3)(b); or
-- (d) an animals–farmer activity in the first year in which the animals–farmer subpart applies to persons, or the class of persons, carrying out that activity (starting on 1 January 2024 or a later date appointed by an Order in Council made under [section 2A(5D)](#DLM1661309)).
-
-(2) Even if the person’s emissions return reports emissions for the excluded period, the person is not liable under this Act to surrender units for those emissions.
-
-(3) The Governor-General may, by Order in Council made on the recommendation of the Minister, appoint 1 or both of the following (an **earlier end date**):
-
-- (a) a date for the purpose of subsection (1)(a)(ii):
-- (b) a date for the purpose of subsection (1)(c)(ii).
-
-(4) Before recommending the making of an order appointing an earlier end date, the Minister must—
-
-- (a) consult with the Minister of Agriculture (as defined in [section 215](#LMS371297)); and
-- (b) consider the report provided by the Climate Change Commission under [section 220](#DLM1662834); and
-- (c) be satisfied that progress of the kind referred to in [section 220(b)](#DLM1662834) has been insufficient.
-
-(5) In recommending the making of an order appointing an earlier end date, the Minister must not recommend a date that is before 1 July 2022.
-
-(6) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
-
-**Example**
-
-|  |  |  |
-| --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
-
 <details><summary>Amendment history</summary>
 
-- Section 219: replaced, on 23 June 2020, by [section 182](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325728) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
-- Section 219(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 219: repealed, on 26 November 2024, by [section 31](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967635) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1662834"></a>
 
 #### 220 Commission to report on progress towards meeting farm-level obligations
 
-The Commission must, not later than 30 June 2022, provide written advice to the Minister on—
-
-- (a) the progress that has been made towards meeting the primary sector climate change commitments set out in [Schedule 5](#LMS371743); and
-- (b) the progress that has been made towards participants in an activity listed in [subpart 4](#DLM1662860) of Part 5 of Schedule 3 being ready to start complying with reporting and surrender obligations under this Act in respect of that activity; and
-- (c) any barriers to those participants being ready to start complying with those obligations; and
-- (d) what further steps (if any) are required by the primary sector or the Government for those participants to be ready to start complying with those obligations.
-
 <details><summary>Amendment history</summary>
 
-- Section 220: replaced, on 23 June 2020, by [section 182](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325728) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 220: repealed, on 26 November 2024, by [section 31](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967635) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1662835"></a>
 
@@ -18887,11 +18481,12 @@ If [section 27](#DLM159556) applies to information immediately before its amendm
 
 (1) The joint and several liability to which each member of a consolidated group has agreed, immediately before the commencement of this clause, is treated as if it were joint and several liability for any obligations under the ETS participant provisions in respect of emissions and removals resulting from, or allocations, penalties, or interest relating to, the relevant activities.
 
-(2) The transfer of units to the consolidated group's holding account (on behalf of the group) to which each member of a consolidated group has agreed, immediately before the commencement of this clause, is treated as if it included the transfer of any units to which a member becomes entitled by an allocation relating to a relevant eligible activity.
+(2) The transfer of units to the consolidated group's holding account (on behalf of the group) to which each member of a consolidated group has agreed, immediately before the commencement of this clause, is treated as if it included the transfer of any units to which a member becomes entitled by an allocation relating to a relevant eligible industrial activity.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1AA clause 11: inserted, on 23 June 2020, by [section 198](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325756) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Schedule 1AA clause 11(2): amended, on 26 November 2024, by [section 32(1)](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967636) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 
 </details>
 
@@ -19689,11 +19284,12 @@ where—
 
 (5) A person who is required to comply with a notice providing information may specify 1 financial year, either 2019/20 or 2020/21, for the purposes of subclause (6).
 
-(6) The Minister must disregard the information from the financial year specified under subclause (5) when determining allocative baselines for an eligible activity.
+(6) The Minister must disregard the information from the financial year specified under subclause (5) when determining allocative baselines for an eligible industrial activity.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1AA clause 39: inserted, on 25 August 2023, by [section 22(3)(a)](../2023/49-climate-change-response-late-payment-penalties-and-industrial-allocation.md#LMS776790) of the Climate Change Response (Late Payment Penalties and Industrial Allocation) Amendment Act 2023 (2023 No 49).
+- Schedule 1AA clause 39(6): amended, on 26 November 2024, by [section 32(1)](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967636) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 
 </details>
 
@@ -19747,6 +19343,84 @@ where—
 <details><summary>Amendment history</summary>
 
 - Schedule 1AA clause 42: inserted, on 1 January 2024, by [section 22(3)(a)](../2023/49-climate-change-response-late-payment-penalties-and-industrial-allocation.md#LMS776790) of the Climate Change Response (Late Payment Penalties and Industrial Allocation) Amendment Act 2023 (2023 No 49).
+
+</details>
+
+<a id="LMS1011573"></a>
+
+## Part 4 Provisions relating to Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 4: inserted, on 26 November 2024, by [section 32(2)(a)](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967636) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
+
+</details>
+
+<a id="LMS1011570"></a>
+
+#### 43 Interpretation
+
+In this Part,—
+
+**commencement date** means the commencement date of the [Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967586)
+
+**deregistration date** means the date that the EPA enters in the register kept under [section 56(3)](#DLM1662486) to record when a participant has been removed from the register
+
+**effective removal date** means the date on which a participant ceases to be a participant under this Act (which is the commencement date for the purposes of this Part).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 43: inserted, on 26 November 2024, by [section 32(2)(a)](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967636) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
+
+</details>
+
+<a id="LMS1011571"></a>
+
+#### 44 Existing obligations on agriculture participants
+
+(1) On and from the commencement date, persons who were participants under [section 54(1)(a)](#DLM1662483) by virtue of an activity or activities listed in [Part 5](#DLM1662760) of Schedule 3 will cease to be participants under this Act, subject to subclause (2).
+
+(2) To avoid doubt,—
+
+- (a) [section 54(4)](#DLM1662483) continues to apply to those persons referred to in subclause (1), but only to the extent that it applies to activities carried out before the commencement date; and
+- (b) those persons referred to in subclause (1) are not required to submit any emissions returns (as defined in [section 4(1)](#DLM158592)) for activities listed in [Part 5](#DLM1662760) of Schedule 3 that were carried out in the 2024 calendar year or any period after the commencement date.
+
+(3) For the purposes of [section 67(2)(c)](#DLM1662497) if it applies under section 54(4) (as referred to in subclause (2)(a)), the 7-year period starts from 1 January 2025.
+
+(4) Subclauses (1) to (3) apply regardless of when those persons referred to in subclause (1) are removed from the register under [clause 45](#LMS1011572).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 44: inserted, on 26 November 2024, by [section 32(2)(a)](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967636) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
+
+</details>
+
+<a id="LMS1011572"></a>
+
+#### 45 Removal of agriculture participants from register
+
+(1) This clause applies to the EPA.
+
+(2) Within 6 months of the commencement date, the EPA must remove the names of participants who had been entered on the register in accordance with [section 56](#DLM1662486) for activities listed under [Part 5](#DLM1662760) of Schedule 3.
+
+(3) In order to avoid triggering automated 2024 returns notifications being sent to the participants referred to in subclause (2), the EPA may use 31 December 2023 as the deregistration date.
+
+(4) The use of 31 December 2023 as the deregistration date in subclause (3) is for administrative purposes only and does not affect the effective removal date.
+
+(5) As soon as is reasonably practicable after removing a participant’s name, the EPA must notify the person that the person’s name has been removed from the register in respect of the relevant activity under [Part 5](#DLM1662760) of Schedule 3.
+
+(6) The EPA must not register any new participants who, before the commencement date, had provided notice under [section 56](#DLM1662486) for activities in respect of [Part 5](#DLM1662760) of Schedule 3, and who have not yet been entered on the register.
+
+(7) To avoid doubt, this clause does not affect—
+
+- (a) the names of participants on the register for activities other than agriculture listed in [Schedule 3](#DLM1662841) or [4](#DLM1662864); or
+- (b) the option to request the closure of a holding account under section 18B.
+
+(8) This clause overrides sections 59 and 118.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 45: inserted, on 26 November 2024, by [section 32(2)(a)](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967636) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 
 </details>
 
@@ -21332,19 +21006,21 @@ Manufacturing hydrofluorocarbons or perfluorocarbons other than through producin
 
 ### Part 5 Agriculture
 
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 5: repealed, on 26 November 2024, by [section 33](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967637) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
+
+</details>
+
 <a id="DLM1662854"></a>
 
 ##### Subpart 1—Fertiliser (processor)
 
-<a id="DLM1662855"></a>
-
-##### (applies on and after 1 January 2011, but is subject to section 219)
-
-Importing or manufacturing synthetic fertilisers containing nitrogen.
+*\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3 Part 5 subpart 1: amended, on 23 June 2020, by [section 200(6)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257498) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Schedule 3 Part 5 subpart 1: repealed, on 26 November 2024, by [section 33](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967637) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 
 </details>
 
@@ -21352,16 +21028,11 @@ Importing or manufacturing synthetic fertilisers containing nitrogen.
 
 ##### Subpart 2—Fertiliser (farmer)
 
-<a id="DLM1662857"></a>
-
-##### (applies on and after a date appointed by Order in Council, but is subject to section 219)
-
-Purchasing, other than for on-selling, synthetic fertiliser containing nitrogen for application to land.
+*\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3 Part 5 subpart 2: amended, on 23 June 2020, by [section 200(7)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257498) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
-- Schedule 3 Part 5 subpart 2: amended, on 8 December 2009, by [section 85(3)](../2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595607) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Schedule 3 Part 5 subpart 2: repealed, on 26 November 2024, by [section 33](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967637) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 
 </details>
 
@@ -21369,22 +21040,11 @@ Purchasing, other than for on-selling, synthetic fertiliser containing nitrogen 
 
 ##### Subpart 3—Animals (processor)
 
-<a id="DLM1662859"></a>
-
-##### (applies on and after 1 January 2011, but is subject to section 219)
-
-Slaughtering ruminant animals, pigs, horses, or poultry by a person who is the operator of a risk management programme registered under the [Animal Products Act 1999](../1999/93-animal-products-act-1999.md#DLM33501) for the slaughter of animals.
-
-Dairy processing of milk or colostrum.
-
-Exporting from New Zealand live cattle, sheep, or pigs in accordance with an animal welfare export certificate.
+*\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3 Part 5 subpart 3: amended, on 23 June 2020, by [section 200(8)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257498) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
-- Schedule 3 Part 5 subpart 3: amended, on 1 January 2013, by [section 101(7)](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677369) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
-- Schedule 3 Part 5 subpart 3: amended, on 1 January 2013, by [section 101(8)](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677369) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
-- Schedule 3 Part 5 subpart 3: amended, on 8 December 2009, by [section 85(4)](../2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595607) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Schedule 3 Part 5 subpart 3: repealed, on 26 November 2024, by [section 33](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967637) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 
 </details>
 
@@ -21392,19 +21052,11 @@ Exporting from New Zealand live cattle, sheep, or pigs in accordance with an ani
 
 ##### Subpart 4—Animals (farmer)
 
-<a id="DLM1662861"></a>
-
-##### (applies on and after 1 January 2024 or a later date appointed by Order in Council, but is subject to section 219)
-
-Farming, raising, growing, or keeping ruminant animals, pigs, horses, or poultry for—
-
-- (a) reward; or
-- (b) the purpose of trade in those animals, or in animal material or animal products taken or derived from those animals.
+*\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3 Part 5 subpart 4: 1 January 2026 appointed as later date for the purposes of this subpart, on 2 November 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/282-climate-change-animalsfarmer-activities-order-2023.md) of the Climate Change (Animals–Farmer Activities) Order 2023 (SL 2023/282).
-- Schedule 3 Part 5 subpart 4: amended, on 23 June 2020, by [section 200(9)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257498) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Schedule 3 Part 5 subpart 4: repealed, on 26 November 2024, by [section 33](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967637) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 
 </details>
 
@@ -21601,7 +21253,7 @@ Purchasing natural gas from 1 or more participants who mine natural gas where th
 
 <details><summary>Amendment history</summary>
 
-- Schedule 5: inserted, on 23 June 2020, by [section 202](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325739) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Schedule 5: repealed, on 26 November 2024, by [section 34](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967638) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 
 </details>
 
@@ -21609,23 +21261,25 @@ Purchasing natural gas from 1 or more participants who mine natural gas where th
 
 #### Farm emissions reporting
 
-(1) For 25% of farms in New Zealand, a person responsible for farm management holds a documented annual total of on-farm greenhouse gas emissions, by methods and definitions accepted by the He Waka Eke Noa Steering group, by 31 December 2021.
+<details><summary>Amendment history</summary>
 
-(2) For all farms in New Zealand, a person responsible for farm management holds a documented annual total of on-farm greenhouse gas emissions, by methods and definitions accepted by the He Waka Eke Noa Steering group, by 31 December 2022.
+- Schedule 5 Farm emissions reporting: repealed, on 26 November 2024, by [section 34](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967638) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 
-(3) A pilot of a farm-level accounting and reporting system has been completed by 1 January 2024 across a range of farm types.
+</details>
 
-(4) A system for farm-level accounting and reporting of 2024 agricultural greenhouse gas emissions at farm level is in use by all farms by 1 January 2025.
+*\[Repealed\]*
 
 <a id="LMS371745"></a>
 
 #### Farm plans
 
-(5) Guidance is provided to farmers on how to measure and manage greenhouse gas emissions through farm planning by 1 January 2021.
+<details><summary>Amendment history</summary>
 
-(6) A quarter of farms have a written plan in place to measure and manage their greenhouse gas emissions by 1 January 2022.
+- Schedule 5 Farm plans: repealed, on 26 November 2024, by [section 34](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967638) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
 
-(7) All farms have a written plan in place to measure and manage their greenhouse gas emissions by 1 January 2025.
+</details>
+
+*\[Repealed\]*
 
 **Notes**
 
@@ -21645,9 +21299,9 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
+Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50): [Part 1](../2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967639)
 
-Climate Change (Animals–Farmer Activities) Order 2023 (SL 2023/282): [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/282-climate-change-animalsfarmer-activities-order-2023.md)
+Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
 [Climate Change Response (Late Payment Penalties and Industrial Allocation) Amendment Act 2023](../2023/49-climate-change-response-late-payment-penalties-and-industrial-allocation.md#LMS775230) (2023 No 49)
 
