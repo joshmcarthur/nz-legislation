@@ -10,9 +10,9 @@ gazetted: "2002-03-21"
 
 # Citizenship Regulations 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/73-citizenship-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/73-citizenship-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/73-citizenship-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/73/en/2017-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/73-citizenship-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/73-citizenship-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/73-citizenship-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/73/en/2024-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 September 2017
+**Version as at:** 26 November 2024
 
 Silvia Cartwright, Governor-General
 
@@ -22,13 +22,13 @@ At Wellington this 18th day of March 2002
 
 Present:<br>Her Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Department of Internal Affairs.
 
-Pursuant to [section 28](../../../act/public/1977/61-citizenship-act-1977.md#DLM444029) of the Citizenship Act 1977, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Pursuant to [section 28](../../../act/public/1977/61-citizenship-act-1977.md#DLM444029) of the [Citizenship Act 1977](../../../act/public/1977/61-citizenship-act-1977.md#DLM443683), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -72,11 +72,19 @@ These regulations come into force on the 28th day after the date of their notifi
 
 #### 4 Application for grant of citizenship
 
-An application for the grant of citizenship under [section 8](../../../act/public/1977/61-citizenship-act-1977.md#DLM443855) or [section 8A](../../../act/public/1977/61-citizenship-act-1977.md#DLM443861) or [section 9](../../../act/public/1977/61-citizenship-act-1977.md#DLM443867) or [section 10](../../../act/public/1977/61-citizenship-act-1977.md#DLM443876) of the Act must—
+(1) An application for the grant of citizenship under [section 8](../../../act/public/1977/61-citizenship-act-1977.md#DLM443855) or [section 8A](../../../act/public/1977/61-citizenship-act-1977.md#DLM443861) or [section 9](../../../act/public/1977/61-citizenship-act-1977.md#DLM443867) or [section 10](../../../act/public/1977/61-citizenship-act-1977.md#DLM443876) of the Act must—
 
 - (a) be in the form provided by the Secretary; and
 - (b) be accompanied by the prescribed fee; and
 - (c) be lodged with an office of the Department.
+
+(2) In subclause (1), a reference to an application under [section 10](../../../act/public/1977/61-citizenship-act-1977.md#DLM443876) of the Act includes a reference to an application under [section 7](../../../act/public/1982/11-citizenship-western-samoa-act-1982.md#DLM59027) or [7A](../../../act/public/1982/11-citizenship-western-samoa-act-1982.md#LMS1011477) of the Citizenship (Western Samoa) Act 1982 (*see* sections 7(2) and 7A(5) of that Act).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4(2): inserted, on 26 November 2024, by [section 10](../../../act/public/2024/48-citizenship-western-samoa-restoration-amendment-act-2024.md#LMS983919) of the Citizenship (Western Samoa) (Restoration) Amendment Act 2024 (2024 No 48).
+
+</details>
 
 <a id="DLM116654"></a>
 
@@ -348,6 +356,22 @@ A notice by the Minister under [section 19](../../../act/public/1977/61-citizens
 
 (2) The fees are inclusive of goods and services tax (where applicable).
 
+<a id="LMS1012149"></a>
+
+#### 17A Fee for application under section 7A of Citizenship (Western Samoa) Act 1982
+
+(1) The fee for an application for grant of citizenship under [section 7A](../../../act/public/1982/11-citizenship-western-samoa-act-1982.md#LMS1011477) of the Citizenship (Western Samoa) Act 1982 is $177.78.
+
+(2) The fee is exclusive of goods and services tax.
+
+(3) The fee must be refunded to the applicant if their application is approved.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17A: inserted, on 26 November 2024, by [section 11](../../../act/public/2024/48-citizenship-western-samoa-restoration-amendment-act-2024.md#LMS983299) of the Citizenship (Western Samoa) (Restoration) Amendment Act 2024 (2024 No 48).
+
+</details>
+
 <a id="DLM116678"></a>
 
 #### 18 Fee for grant of citizenship not payable by certain immigrant children
@@ -373,7 +397,8 @@ A notice by the Minister under [section 19](../../../act/public/1977/61-citizens
 (1) Where a person who has applied for a grant of citizenship withdraws that application before completion of its initial processing, the person is entitled to a refund of—
 
 - (a) $310, in the case of a person who has paid the fee set out in item 1 or item 3 of the [Schedule](#DLM116689):
-- (b) $155, in the case of a person who has paid the fee set out in item 2 or item 4 of the [Schedule](#DLM116689).
+- (b) $155, in the case of a person who has paid the fee set out in item 2 or item 4 of the [Schedule](#DLM116689):
+- (c) $136.30, in the case of a person who has paid the fee set out in [regulation 17A](#LMS1012149).
 
 (2) No refund is payable if the person withdraws the application after completion of its initial processing.
 
@@ -387,6 +412,7 @@ A notice by the Minister under [section 19](../../../act/public/1977/61-citizens
 - Regulation 18A: inserted, on 16 November 2006, by [regulation 9](../2006/324-citizenship-amendment-regulations-2006.md#DLM413821) of the Citizenship Amendment Regulations 2006 (SR 2006/324).
 - Regulation 18A(1)(a): amended, on 16 November 2006, by [regulation 4(a)](../2006/341-citizenship-amendment-regulations-no-2-2006.md#DLM415695) of the Citizenship Amendment Regulations (No 2) 2006 (SR 2006/341).
 - Regulation 18A(1)(b): amended, on 16 November 2006, by [regulation 4(b)](../2006/341-citizenship-amendment-regulations-no-2-2006.md#DLM415695) of the Citizenship Amendment Regulations (No 2) 2006 (SR 2006/341).
+- Regulation 18A(1)(c): inserted, on 26 November 2024, by [section 12](../../../act/public/2024/48-citizenship-western-samoa-restoration-amendment-act-2024.md#LMS985029) of the Citizenship (Western Samoa) (Restoration) Amendment Act 2024 (2024 No 48).
 
 </details>
 
@@ -447,25 +473,29 @@ The Citizenship Regulations 1978 (SR 1978/181) are revoked.
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 21 March 2002.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Citizenship Regulations 2002 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Citizenship Regulations 2002 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Citizenship (Western Samoa) (Restoration) Amendment Act 2024 (2024 No 48): Part 2 [subpart 2](../../../act/public/2024/48-citizenship-western-samoa-restoration-amendment-act-2024.md#LMS983297)
 
 Intelligence and Security Act 2017 (2017 No 10): [section 335](../../../act/public/2017/10-intelligence-and-security-act-2017.md#DLM6921475)
 
