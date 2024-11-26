@@ -9,9 +9,9 @@ assent: "1999-10-14"
 
 # Courts Security Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/115-courts-security-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/115-courts-security-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/115-courts-security-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/115/en/2022-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/115-courts-security-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/115-courts-security-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/115-courts-security-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/115/en/2024-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 November 2022
+**Version as at:** 26 November 2024
 
 **Assent:** 14 October 1999
 
@@ -1013,40 +1013,13 @@ Every Police officer has and may exercise all or any of the powers and duties gi
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 21 April 2022, by [section 3](../2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
+- Heading: repealed, on 26 November 2024, pursuant to section 37(6).
 
 </details>
 
 <a id="LMS692029"></a>
 
 #### 37 Application of temporary provisions in Schedule
-
-(1) The temporary provisions set out in the [Schedule](#LMS692333) apply during the period—
-
-- (a) beginning with the commencement of this section; and
-- (b) ending with the repeal of the [COVID-19 Public Health Response Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md).
-
-(2) The temporary provisions have the following effect while they apply:
-
-- (a) [clause 1](#LMS692327) replaces [section 11A](#LMS188809):
-- (b) [clause 2](#LMS692328) replaces [section 12](#DLM43421):
-- (c) [clause 3](#LMS692329) replaces [section 18A](#LMS188812):
-- (d) [clause 4](#LMS692330) replaces [section 21](#DLM43430):
-- (e) [clause 5](#LMS692331) replaces [section 22](#DLM43431):
-- (f) [clause 6](#LMS692332) replaces [section 23](#DLM43432).
-
-(3) If a temporary provision replaces a section of this Act,—
-
-- (a) the application of the section is suspended; and
-- (b) the section ceases to apply with respect to any relevant matter that arose before the commencement of this section.
-
-(4) If a temporary provision is inconsistent with a section of this Act, the temporary provision prevails.
-
-(5) To avoid doubt, a cross-reference in this Act or any other enactment or document to a section specified in subclause (2) is to be treated as a cross-reference to the corresponding replacement provision on or after the commencement of this section.
-
-(6) This section and the [Schedule](#LMS692333) of this Act are repealed on the date on which the [COVID-19 Public Health Response Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) is repealed.
-
-2014 No 71 [s 4](../2014/71-passports-amendment-act-2014.md#DLM6316025)
 
 2024-11-26
 
@@ -1056,9 +1029,11 @@ Section 37 and Schedule to be repealed; see s 37(6). note: Section 3 of COVID-19
 
 <details><summary>Amendment history</summary>
 
-- Section 37: inserted, on 21 April 2022, by [section 3](../2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
+- Section 37: repealed, on 26 November 2024, by section 37(6).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS692333"></a>
 
@@ -1068,7 +1043,7 @@ Section 37 and Schedule to be repealed; see s 37(6). note: Section 3 of COVID-19
 
 <details><summary>Amendment history</summary>
 
-- Schedule: inserted, on 21 April 2022, by [section 3](../2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (LI 2022/16).
+- Schedule: repealed, on 26 November 2024, by [section 37(6)](#LMS692029).
 
 </details>
 
@@ -1076,170 +1051,73 @@ Section 37 and Schedule to be repealed; see s 37(6). note: Section 3 of COVID-19
 
 #### 1 Right of public to enter and remain in areas of court
 
-(1) A person may enter and remain in an area of a court that is open to the public if the person complies with all directions given and requirements that apply to the person and that are imposed—
-
-- (a) by the presiding judicial officer in a courtroom where proceedings are being or will be heard; and
-- (b) by or on behalf of the chief executive, or by a court security officer, elsewhere in the court; and
-- (c) in respect of COVID-19 by the head of bench in relation to a courtroom where proceedings are being or will be heard.
-
-(2) Directions given or requirements imposed under subclause (1) may, without limitation, include directions or requirements allowing (with or without conditions), limiting, or prohibiting the use of cellphones, cameras, or recording equipment in a courtroom or elsewhere in the court.
-
-(3) A person who has not complied with a direction given or a requirement imposed under subclause (1) may enter and remain in an area of the court if the presiding judicial officer considers it is in the interests of justice to permit or require the person to do so.
-
-(4) Before giving a direction or imposing a requirement in respect of COVID-19 under subclause (1), a person giving the direction or imposing the requirement must be satisfied that the direction or requirement is reasonably necessary—
-
-- (a) in the interests of justice; and
-- (b) to protect health and safety in the courts.
-
-(5) Subclause (1) is subject to—
-
-- (a) [clauses 2(2)](#LMS692328) and [3](#LMS692329) and [sections 13(2)](#DLM43422), [14(1)(b)](#DLM43423), [15(4) and (5)](#DLM43424), [16(3)](#DLM43425), [17(4)](#DLM43426), [18(1)(b)](#DLM43427), [19](#DLM43428), [19A](#LMS188817), and [20(2)](#DLM43429) (which provide for the denial of entry to a person or their removal from a court, unless the person is allowed to enter or re-enter under [clause 5(1) or (2)](#LMS692331), and the detention of a person who a court security officer has reasonable grounds to believe may have committed or attempted to commit a specified offence, or in the circumstances set out in section 19A):
-- (b) any direction given by a presiding judicial officer that a person must not enter or remain in a courtroom or any other specified part of the court:
-- (c) any inherent or implied powers of a Judge or presiding judicial officer to regulate the procedure of a court or tribunal over which that person presides:
-- (d) any enactment regulating who may be present at proceedings.
-
-(6) In this clause, **head of bench** means, in relation to—
-
-- (1) the Supreme Court, the Chief Justice:
-- (2) the Court of Appeal, the President of the Court of Appeal:
-- (3) the High Court, the Chief High Court Judge:
-- (4) the District Court, the Chief District Court Judge:
-- (5) the Employment Court, the Chief Judge of the Employment Court:
-- (6) the Environment Court, the Chief Environment Court Judge:
-- (7) the Māori Appellate Court, the Chief Judge of the Māori Land Court:
-- (8) the Māori Land Court, the Chief Judge of the Māori Land Court:
-- (9) the Court Martial Appeal Court, the Chief High Court Judge:
-- (10) the Court Martial, the Chief Judge:
-- (11) the Disputes Tribunal, the Principal Disputes Referee:
-- (12) the Tenancy Tribunal, the Principal Tenancy Adjudicator:
-- (13) the Private Security Personnel Licensing Authority, the Authority:
-- (14) the Licensing Authority of Secondhand Dealers and Pawnbrokers, the Authority:
-- (15) the Alcohol Regulatory and Licensing Authority, the Chairperson:
-- (16) the Motor Vehicle Disputes Tribunal, an adjudicator:
-- (17) the Human Rights Review Tribunal, the Chairperson:
-- (18) the Real Estate Agents Disciplinary Tribunal, the Chairperson:
-- (19) the Canterbury Earthquakes Insurance Tribunal, the Chairperson:
-- (20) the Copyright Tribunal, the Chairperson:
-- (21) a coroner, the Chief Coroner:
-- (22) the Customs Appeal Authority, the Authority:
-- (23) the Immigration and Protection Tribunal, the Chair:
-- (24) the Immigration Advisers Complaints and Disciplinary Tribunal, the Chair:
-- (25) a Land Valuation Tribunal, the Chief Environment Court Judge:
-- (26) the Legal Complaints Review Officer, the Officer:
-- (27) the New Zealand Lawyers and Conveyancers Disciplinary Tribunal, the Chairperson:
-- (28) the Legal Aid Tribunal, the Chairperson:
-- (29) the (Legal Aid) Review Authority, the Authority:
-- (30) the Social Security Appeal Authority, the Chairperson:
-- (31) the Student Allowance Appeal Authority, the Authority:
-- (32) the Taxation Review Authority, the Authority:
-- (33) the Trans-Tasman Occupations Tribunal, the Chairperson:
-- (34) a Victims’ Special Claims Tribunal, the Chief District Court Judge:
-- (35) the Weathertight Homes Tribunal, the Chair:
-- (36) the Waitangi Tribunal, the Chairperson:
-- (37) any other court, tribunal, or constituted dispute resolution body that conducts proceedings in a building that also accommodates an entity specified in paragraphs (1) to (36), the senior member of that court, tribunal, or constituted dispute resolution body:
-- (38) any court, tribunal, or constituted dispute resolution body specified in paragraphs (1) to (37), a person authorised to act in the place of a person specified in paragraphs (1) to (37).
-
 <details><summary>Amendment history</summary>
 
-- Schedule clause 1: inserted, on 21 April 2022, by [section 3](../2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
+- Schedule clause 1: repealed, on 26 November 2024, by [section 37(6)](#LMS692029).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS692328"></a>
 
 #### 2 Power to ask for identification and information
 
-(1) A court security officer may ask any person who wants to enter, or is in, a court to provide the officer with—
-
-- (a) the person’s name and address; and
-- (b) evidence of the person’s name and address; and
-- (c) the person’s reason for either wanting to enter the court or being in it, if the officer has reasonable grounds for asking for the information; and
-- (d) evidence of the person’s compliance with a direction given or requirement imposed under [clause 1(1)](#LMS692327).
-
-(2) A court security officer may deny entry to, or remove, a person—
-
-- (a) who does not comply with a request under subclause (1); or
-- (b) who gives a reason under subclause (1)(c) that gives the officer reasonable grounds to believe that the person may threaten the security of the court.
-
-(3) [Sections 24 to 29](#DLM43434) set out limits on the powers in this clause.
-
 <details><summary>Amendment history</summary>
 
-- Schedule clause 2: inserted, on 21 April 2022, by [section 3](../2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
+- Schedule clause 2: repealed, on 26 November 2024, by [section 37(6)](#LMS692029).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS692329"></a>
 
 #### 3 General power to deny entry to, or remove person from, court
 
-(1) A court security officer may deny a person entry to, or remove a person from, a court if the court security officer believes on reasonable grounds that the person—
-
-- (a) is harassing or intimidating, or will harass or intimidate, another person; or
-- (b) is causing, or will cause, violence within, or damage to, the court; or
-- (c) is significantly disrupting, or will significantly disrupt, proceedings, the administration of a court, or the conduct of lawful activities in a court; or
-- (d) has not complied, or will not comply, with a direction given or requirement imposed under [clause 1(1)](#LMS692327).
-
-(2) To avoid doubt, a court security officer has reasonable grounds for the purposes of subclause (1)(d) if a person does not provide satisfactory evidence when asked under [clause 2(1)(d)](#LMS692328).
-
-(3) [Sections 24 to 29](#DLM43434) set out limits on the powers in this clause.
-
 <details><summary>Amendment history</summary>
 
-- Schedule clause 3: inserted, on 21 April 2022, by [section 3](../2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
+- Schedule clause 3: repealed, on 26 November 2024, by [section 37(6)](#LMS692029).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS692330"></a>
 
 #### 4 Power to use reasonable force
 
-(1) A court security officer may use the amount of force that is reasonable in the circumstances when exercising or performing any of the powers or duties in [clauses 2(2)](#LMS692328) and [3](#LMS692329) and in [sections 13(2)](#DLM43422), [14(1)(b)](#DLM43423), [15(4)](#DLM43424), [15A(1)(b)](#LMS134364), [17(4)](#DLM43426), [18(1)(b)](#DLM43427), [20](#DLM43429), and [20A(b)](#LMS188861).
-
-(2) [Sections 24 to 29](#DLM43434) set out limits on the powers in this clause.
-
 <details><summary>Amendment history</summary>
 
-- Schedule clause 4: inserted, on 21 April 2022, by [section 3](../2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
+- Schedule clause 4: repealed, on 26 November 2024, by [section 37(6)](#LMS692029).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS692331"></a>
 
 #### 5 Consequences of denial of entry to, or removal from, court
 
-(1) A person denied entry to, or removed from, a court under [clause 2(2)](#LMS692328) or [section 13(2)](#DLM43422), [14(1)(b)](#DLM43423), [15(4)](#DLM43424), [17(4)](#DLM43426), or [18(1)(b)](#DLM43427) is entitled to enter the court if—
-
-- (a) the person—
-  - (i) later complies with the relevant request; and
-  - (ii) complies with any further requests under [clause 2(1)](#LMS692328) or [section 13(1)](#DLM43422), [15(1)](#DLM43424), or [17(2)](#DLM43426); or
-- (b) the person is permitted or required to enter under [clause 1(3)](#LMS692327).
-
-(2) A person denied entry to or removed from a court under [clause 3](#LMS692329) is entitled to enter (or re-enter) the court if a court security officer who is aware of the reasons why the person was denied entry to, or removed from, the court is satisfied that the person will not behave in a way described in [clause 3(1)(a) to (d)](#LMS692329) if allowed to enter (or re-enter) the court.
-
-(3) The fact that a person was denied entry to, or was removed from, a court under [clause 2(2) or 3](#LMS692328) or [section 13(2)](#DLM43422), [14(1)(b)](#DLM43423), [15(4)](#DLM43424), [17(4)](#DLM43426), or [18(1)(b)](#DLM43427) does not, by itself, give the person a reasonable excuse for not doing anything that the person—
-
-- (a) was required to enter the court to do; or
-- (b) wanted to enter the court to do; or
-- (c) was at the court to do.
-
 <details><summary>Amendment history</summary>
 
-- Schedule clause 5: inserted, on 21 April 2022, by [section 3](../2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
+- Schedule clause 5: repealed, on 26 November 2024, by [section 37(6)](#LMS692029).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS692332"></a>
 
 #### 6 Duty of court security officer to inform of consequences when person denied entry or removed
 
-A court security officer who denies a person entry to, or removes a person from, a court under [clause 2(2)](#LMS692328) or [3](#LMS692329) or [section 13(2)](#DLM43422), [14(1)(b)](#DLM43423), [15(4)](#DLM43424), [17(4)](#DLM43426), or [18(1)(b)](#DLM43427) must at the same time tell the person the gist of [clause 5](#LMS692331).
-
 <details><summary>Amendment history</summary>
 
-- Schedule clause 6: inserted, on 21 April 2022, by [section 3](../2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
+- Schedule clause 6: repealed, on 26 November 2024, by [section 37(6)](#LMS692029).
 
 </details>
+
+*\[Repealed\]*
 
 **Notes**
 
@@ -1260,8 +1138,6 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 Statutes Amendment Act 2022 (2022 No 75): [Part 8](../2022/75-statutes-amendment-act-2022.md#LMS600073)
-
-COVID-19 Response (Courts Safety) Legislation Bill (2022 No 16): [section 3](../2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
@@ -1288,3 +1164,5 @@ Corrections Act 2004 (2004 No 50): [section 206](../2004/50-corrections-act-2004
 Supreme Court Act 2003 (2003 No 53): [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md)
 
 State Sector Amendment Act 2003 (2003 No 41): [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md)
+
+Courts Security Act 1999 (1999 No 115): [section 37(6)](#LMS692029)
