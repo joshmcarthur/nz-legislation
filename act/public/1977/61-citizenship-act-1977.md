@@ -9,9 +9,9 @@ assent: "1977-12-01"
 
 # Citizenship Act 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/61-citizenship-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/61-citizenship-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/61-citizenship-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/61/en/2023-06-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/61-citizenship-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/61-citizenship-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/61-citizenship-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/61/en/2024-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 June 2023
+**Version as at:** 26 November 2024
 
 **Assent:** 1 December 1977
 
@@ -280,7 +280,9 @@ This Act binds the Crown.
 
 (1) Every person born outside New Zealand on or after 1 January 1978 is a New Zealand citizen by descent if, at the time of the person's birth,—
 
-- (a) his or her mother or father was a New Zealand citizen otherwise than by descent; or
+- (a) his or her mother or father was a New Zealand citizen otherwise than by—
+  - (i) descent; or
+  - (ii) grant under [section 7A](../1982/11-citizenship-western-samoa-act-1982.md#LMS1011477) of the Citizenship (Western Samoa) Act 1982; or
 - (b) his or her mother or father was a New Zealand citizen by descent, and the person would otherwise be stateless.
 
 (2) A person who is a New Zealand citizen by virtue of subsection (1) may apply for his or her citizenship status to be registered in accordance with regulations made under this Act.
@@ -294,6 +296,7 @@ This Act binds the Crown.
 <details><summary>Amendment history</summary>
 
 - Section 7(1): replaced, on 21 April 2005, by [section 6](../2005/43-citizenship-amendment-act-2005.md#DLM346746) of the Citizenship Amendment Act 2005 (2005 No 43).
+- Section 7(1)(a): replaced, on 26 November 2024, by [section 8](../2024/48-citizenship-western-samoa-restoration-amendment-act-2024.md#LMS983284) of the Citizenship (Western Samoa) (Restoration) Amendment Act 2024 (2024 No 48).
 - Section 7(2): replaced, on 10 December 2001, by [section 5](../2001/95-citizenship-amendment-act-no-2-2001.md#DLM121275) of the Citizenship Amendment Act (No 2) 2001 (2001 No 95).
 - Section 7(3): inserted, on 18 November 1992, by [section 5](../1992/104-citizenship-amendment-act-1992.md#DLM280676) of the Citizenship Amendment Act 1992 (1992 No 104).
 - Section 7(3): amended, on 24 October 2019, by [section 21](../2019/56-statutes-amendment-act-2019.md#LMS58907) of the Statutes Amendment Act 2019 (2019 No 56).
@@ -424,7 +427,7 @@ This Act binds the Crown.
 - (a) the person was sentenced on conviction to—
   - (i) a term of imprisonment of 5 years or more; or
   - (ii) an indefinite term of imprisonment capable of running for 5 years or more; or
-- (b) within the preceding 7 years the person was subject to a sentence of imprisonment of less than 5 years or was subject to release under subpart 2 of [Part 1](../2002/10-parole-act-2002.md#DLM137638) of the Parole Act 2002; or
+- (b) within the preceding 7 years the person was subject to a sentence of imprisonment of less than 5 years or was subject to release under [subpart 2](../2002/10-parole-act-2002.md#DLM138435) of Part 1 of the Parole Act 2002; or
 - (c) within the preceding 3 years the person was convicted of an offence but did not receive a sentence of imprisonment.
 
 (2) The Minister may however authorise a grant of citizenship to a person to whom subsection (1) applies and who otherwise meets the requirements of [section 8](#DLM443855) or [section 9](#DLM443867) if satisfied that there are exceptional circumstances relating to the conviction such that a grant of citizenship should not be precluded.
@@ -1200,6 +1203,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Citizenship (Western Samoa) (Restoration) Amendment Act 2024 (2024 No 48): [section 8](../2024/48-citizenship-western-samoa-restoration-amendment-act-2024.md#LMS983284)
 
 Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
 
