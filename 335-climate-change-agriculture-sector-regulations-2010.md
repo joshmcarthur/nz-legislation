@@ -10,9 +10,9 @@ gazetted: "2010-09-24"
 
 # Climate Change (Agriculture Sector) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/335-climate-change-agriculture-sector-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/335-climate-change-agriculture-sector-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/335-climate-change-agriculture-sector-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/335/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/335-climate-change-agriculture-sector-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/335-climate-change-agriculture-sector-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/335-climate-change-agriculture-sector-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/335/en/2024-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 26 November 2024
 
 Anand Satyanand, Governor-General
 
@@ -27,6 +27,12 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry for Primary Industries.
+
+<details><summary>Amendment history</summary>
+
+- Climate Change (Agriculture Sector) Regulations 2010: revoked, on 26 November 2024, by [section 35(1)](../../../act/public/2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967640) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
+
+</details>
 
 Pursuant to [sections 163](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662740) and [168](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662745) of the [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM158583), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister for Climate Change Issues, makes the following regulations.
 
@@ -403,6 +409,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50): [section 35(1)](../../../act/public/2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967640)
 
 Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248): [regulation 70](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS473382)
 
