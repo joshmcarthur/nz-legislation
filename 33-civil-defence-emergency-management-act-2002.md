@@ -9,9 +9,9 @@ assent: "2002-10-17"
 
 # Civil Defence Emergency Management Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/33/en/2024-10-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/33/en/2024-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 October 2024
+**Version as at:** 26 November 2024
 
 **Assent:** 17 October 2002
 
@@ -1517,7 +1517,7 @@ Emergency services must—
 
 (3) If a declaration of a state of national emergency is made, any other state of emergency then in force in the area to which the state of national emergency applies ceases to have effect.
 
-(4) Despite subsection (3), if a state of national emergency for COVID-19 is declared after the commencement of this subsection, subsection (3) does not terminate any local state of emergency for other emergencies that are not related to COVID-19.
+(4) *\[Repealed\]*
 
 (5) Subsection (4) is repealed when the [COVID-19 Public Health Response Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) is repealed.
 
@@ -1525,7 +1525,7 @@ Emergency services must—
 
 <details><summary>Amendment history</summary>
 
-- Section 66(4): inserted, on 13 May 2020, by [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the COVID-19 Public Health Response Act 2020 (2020 No 12).
+- Section 66(4): repealed, on 26 November 2024, by [section 66(5)](#DLM150776).
 - Section 66(5): inserted, on 13 May 2020, by [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the COVID-19 Public Health Response Act 2020 (2020 No 12).
 
 </details>
@@ -1581,9 +1581,9 @@ Emergency services must—
 
 (5) Nothing in this section authorises a person to declare a state of local emergency for any part of New Zealand while a state of national emergency is in force in respect of that part.
 
-(6) Nothing in this section authorises a state of local emergency to be declared for COVID-19 without the prior approval of the Minister, but this subsection does not prevent a state of local emergency being declared for any purpose that is not related to COVID-19.
+(6) *\[Repealed\]*
 
-(7) Despite subsection (5), if a state of national emergency is in force for COVID-19, subsection (5) does not prevent a state of local emergency being declared for any other emergency that is not related to COVID-19.
+(7) *\[Repealed\]*
 
 (8) Subsections (6) and (7) are repealed when the [COVID-19 Public Health Response Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) is repealed.
 
@@ -1592,8 +1592,8 @@ Emergency services must—
 <details><summary>Amendment history</summary>
 
 - Section 68(2A): inserted, on 25 March 2012, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/6-civil-defence-emergency-management-amendment-act-2012.md) of the Civil Defence Emergency Management Amendment Act 2012 (2012 No 6).
-- Section 68(6): inserted, on 13 May 2020, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the COVID-19 Public Health Response Act 2020 (2020 No 12).
-- Section 68(7): inserted, on 13 May 2020, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the COVID-19 Public Health Response Act 2020 (2020 No 12).
+- Section 68(6): repealed, on 26 November 2024, by [section 68(8)](#DLM150779).
+- Section 68(7): repealed, on 26 November 2024, by [section 68(8)](#DLM150779).
 - Section 68(8): inserted, on 13 May 2020, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the COVID-19 Public Health Response Act 2020 (2020 No 12).
 
 </details>
@@ -2282,17 +2282,17 @@ A person exercising a power conferred on him or her by this Part must—
 
 (11) However, nothing in this section authorises notice of a local transition period to be given for any part of New Zealand while a national transition period is in force for that part.
 
-(12) Nothing in this section authorises notice of a local transition period to be given for any part of New Zealand for COVID-19 without the prior approval of the Minister, but this subsection does not prevent notice of a local transition period being given for any other purpose.
+(12) *\[Repealed\]*
 
-(13) Despite subsection (11), if a national transition period is in force for COVID-19, subsection (11) does not prevent a local transition period being given for any other emergency that is not related to COVID-19.
+(13) *\[Repealed\]*
 
 (14) Subsections (12) and (13) are repealed when the [COVID-19 Public Health Response Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) is repealed.
 
 <details><summary>Amendment history</summary>
 
 - Section 94B: inserted, at 9.59 pm on 29 November 2016, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
-- Section 94B(12): inserted, on 13 May 2020, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the COVID-19 Public Health Response Act 2020 (2020 No 12).
-- Section 94B(13): inserted, on 13 May 2020, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the COVID-19 Public Health Response Act 2020 (2020 No 12).
+- Section 94B(12): repealed, on 26 November 2024, by [section 94B(14)](#DLM7053570).
+- Section 94B(13): repealed, on 26 November 2024, by [section 94B(14)](#DLM7053570).
 - Section 94B(14): inserted, on 13 May 2020, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the COVID-19 Public Health Response Act 2020 (2020 No 12).
 
 </details>
@@ -2388,14 +2388,14 @@ A person exercising a power conferred on him or her by this Part must—
 
 (7) If a state of emergency is declared over an area (or any part of an area) to which a transition period applies, the transition period ends without a termination notice being given.
 
-(8) Subsection (7) does not terminate any national transition period that relates to COVID-19 if a state of local emergency is declared as a result of an emergency that is not related to COVID-19.
+(8) *\[Repealed\]*
 
 (9) Subsection (8) is repealed when the [COVID-19 Public Health Response Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) is repealed.
 
 <details><summary>Amendment history</summary>
 
 - Section 94E: inserted, at 9.59 pm on 29 November 2016, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
-- Section 94E(8): inserted, on 13 May 2020, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the COVID-19 Public Health Response Act 2020 (2020 No 12).
+- Section 94E(8): repealed, on 26 November 2024, by [section 94E(9)](#DLM7053574).
 - Section 94E(9): inserted, on 13 May 2020, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the COVID-19 Public Health Response Act 2020 (2020 No 12).
 
 </details>
@@ -3802,6 +3802,6 @@ Building Act 2004 (2004 No 72): [section 414](../2004/72-building-act-2004.md#DL
 
 Local Government Act 2002 (2002 No 84): [section 262](84-local-government-act-2002.md#DLM174088)
 
-Civil Defence Emergency Management Act 2002 (2002 No 33): [sections 28A(4)](#LMS824163), [30B(4)](#LMS824166), [73A(4)](#LMS824167), [94FA(4)](#LMS824172), Schedule 1AA [clause 7](#DLM7054284)
+Civil Defence Emergency Management Act 2002 (2002 No 33): [sections 28A(4)](#LMS824163), [30B(4)](#LMS824166), [66(5)](#DLM150776), [68(8)](#DLM150779), [73A(4)](#LMS824167), [94B(14)](#DLM7053570), [94E(9)](#DLM7053574), [94FA(4)](#LMS824172), Schedule 1AA [clause 7](#DLM7054284)
 
 Public Finance Act 1989 (1989 No 44): [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942)
