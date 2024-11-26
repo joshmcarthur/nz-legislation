@@ -9,11 +9,25 @@ assent: "2021-05-24"
 
 # COVID-19 Public Health Response (Validation of Managed Isolation and Quarantine Charges) Amendment Act 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/20-covid-19-public-health-response-validation-of-managed-isolation-and-quarantine.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2021/20-covid-19-public-health-response-validation-of-managed-isolation-and-quarantine.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2021/20-covid-19-public-health-response-validation-of-managed-isolation-and-quarantine.md) · [Official version](https://www.legislation.govt.nz/act/public/2021/20/en/2021-05-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/20-covid-19-public-health-response-validation-of-managed-isolation-and-quarantine.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2021/20-covid-19-public-health-response-validation-of-managed-isolation-and-quarantine.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2021/20-covid-19-public-health-response-validation-of-managed-isolation-and-quarantine.md) · [Official version](https://www.legislation.govt.nz/act/public/2021/20/en/2024-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 26 November 2024
 
 **Assent:** 24 May 2021
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Ministry of Business, Innovation, and Employment.
+
+<details><summary>Amendment history</summary>
+
+- COVID-19 Public Health Response (Validation of Managed Isolation and Quarantine Charges) Amendment Act 2021: repealed, on 26 November 2024, pursuant to [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the COVID-19 Public Health Response Act 2020 (2020 No 12).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -86,10 +100,22 @@ In [regulation 6(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guid
 
 In [regulation 6(2)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/186-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md), replace “entered” with “arrived in”.
 
-**Legislative history**
+**Notes**
 
-2021-05-20 Introduction (Bill 42–1), first reading, second reading, committee of the whole House, third reading
+### 1 General
 
-2021-05-24 Royal assent
+This is a consolidation of the COVID-19 Public Health Response (Validation of Managed Isolation and Quarantine Charges) Amendment Act 2021 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-This Act is administered by the Ministry of Business, Innovation, and Employment.
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+COVID-19 Public Health Response Act 2020 (2020 No 12): [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md)
