@@ -9,9 +9,9 @@ assent: "2022-11-25"
 
 # COVID-19 Public Health Response (Extension of Act and Reduction of Powers) Amendment Act 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/66-covid-19-public-health-response-extension-of-act-and-reduction-of-powers.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/66-covid-19-public-health-response-extension-of-act-and-reduction-of-powers.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/66-covid-19-public-health-response-extension-of-act-and-reduction-of-powers.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/66/en/2022-12-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/66-covid-19-public-health-response-extension-of-act-and-reduction-of-powers.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/66-covid-19-public-health-response-extension-of-act-and-reduction-of-powers.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/66-covid-19-public-health-response-extension-of-act-and-reduction-of-powers.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/66/en/2024-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 December 2022
+**Version as at:** 26 November 2024
 
 **Assent:** 25 November 2022
 
@@ -22,6 +22,12 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Health.
+
+<details><summary>Amendment history</summary>
+
+- COVID-19 Public Health Response (Extension of Act and Reduction of Powers) Amendment Act 2022: repealed, on 26 November 2024, pursuant to [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the COVID-19 Public Health Response Act 2020 (2020 No 12).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -583,3 +589,5 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 [COVID-19 Public Health Response (Extension of Act and Reduction of Powers) Amendment Act Commencement Order 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/330-covid-19-public-health-response-extension-of-act-and-reduction-of-powers.md) (SL 2022/330)
+
+COVID-19 Public Health Response Act 2020 (2020 No 12): [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md)
