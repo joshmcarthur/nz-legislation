@@ -9,9 +9,9 @@ assent: "2021-11-19"
 
 # COVID-19 Public Health Response Amendment Act 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) · [Official version](https://www.legislation.govt.nz/act/public/2021/48/en/2022-02-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) · [Official version](https://www.legislation.govt.nz/act/public/2021/48/en/2024-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 February 2022
+**Version as at:** 26 November 2024
 
 **Assent:** 19 November 2021
 
@@ -22,6 +22,12 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Health.
+
+<details><summary>Amendment history</summary>
+
+- COVID-19 Public Health Response Amendment Act 2021: repealed, on 26 November 2024, pursuant to [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the COVID-19 Public Health Response Act 2020 (2020 No 12).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -945,3 +951,5 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 [COVID-19 Public Health Response Amendment Act 2021 Commencement Order 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/18-covid-19-public-health-response-amendment-act-2021-commencement-order-2022.md) (SL 2022/18)
 
 [COVID-19 Public Health Response Amendment Act 2021 Commencement Order 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/392-covid-19-public-health-response-amendment-act-2021-commencement-order-2021.md) (SL 2021/392)
+
+COVID-19 Public Health Response Act 2020 (2020 No 12): [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md)
