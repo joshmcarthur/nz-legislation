@@ -10,9 +10,9 @@ gazetted: "2007-12-20"
 
 # Building (Infringement Offences, Fees, and Forms) Regulations 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/403-building-infringement-offences-fees-and-forms-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/403-building-infringement-offences-fees-and-forms-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/403-building-infringement-offences-fees-and-forms-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/403/en/2023-12-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/403-building-infringement-offences-fees-and-forms-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/403-building-infringement-offences-fees-and-forms-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/403-building-infringement-offences-fees-and-forms-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/403/en/2024-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 December 2023
+**Version as at:** 26 November 2024
 
 Anand Satyanand, Governor-General
 
@@ -85,8 +85,8 @@ The fees specified in the third column of [Schedule 1](#DLM6340509) are the infr
 | [s 85(2)(a)](../../../act/public/2004/72-building-act-2004.md#DLM306835) | Licensed building practitioner carrying out restricted building work without appropriate licence | 500 |
 | [s 85(2)(b)](../../../act/public/2004/72-building-act-2004.md#DLM306835) | Licensed building practitioner supervising restricted building work without appropriate licence | 500 |
 | [s 101](../../../act/public/2004/72-building-act-2004.md#DLM306862) | Failing to comply with the requirement to obtain a compliance schedule | 250 |
-| [s 108(5)(aa)](../../../act/public/2004/72-building-act-2004.md#DLM306870) | Failing to supply territorial authority with a building warrant of fitness | 250 |
-| [s 108(5)(a)](../../../act/public/2004/72-building-act-2004.md#DLM306870) | Failing to display a building warrant of fitness required to be displayed | 250 |
+| [s 108(5)(aa)](../../../act/public/2004/72-building-act-2004.md#DLM306870) | Failing to supply territorial authority with a building warrant of fitness | 1,000 |
+| [s 108(5)(a)](../../../act/public/2004/72-building-act-2004.md#DLM306870) | Failing to display a building warrant of fitness required to be displayed | 1,000 |
 | [s 108(5)(b)](../../../act/public/2004/72-building-act-2004.md#DLM306870) | Displaying a false or misleading building warrant of fitness | 1,000 |
 | [s 108(5)(c)](../../../act/public/2004/72-building-act-2004.md#DLM306870) | Displaying a building warrant of fitness other than in accordance with section 108 | 1,000 |
 | [s 116B(1)(a)](../../../act/public/2004/72-building-act-2004.md#DLM306886) | Using, or knowingly permitting the use of, a building for a use for which it is not safe or not sanitary | 1,500 |
@@ -123,10 +123,20 @@ The fees specified in the third column of [Schedule 1](#DLM6340509) are the infr
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1: amended, on 11 December 2023, by [regulation 4](../2022/173-building-infringement-offences-fees-and-forms-amendment-regulations-2022.md#LMS697640) of the Building (Infringement Offences, Fees, and Forms) Amendment Regulations 2022 (SL 2022/173).
-- Schedule 1: amended, on 1 July 2017, by [regulation 4(1)](../2017/137-building-infringement-offences-fees-and-forms-amendment-regulations-2017.md#DLM7296876) of the Building (Infringement Offences, Fees, and Forms) Amendment Regulations 2017 (LI 2017/137).
 - Schedule 1: amended, on 1 July 2017, by [regulation 4(2)](../2017/137-building-infringement-offences-fees-and-forms-amendment-regulations-2017.md#DLM7296876) of the Building (Infringement Offences, Fees, and Forms) Amendment Regulations 2017 (LI 2017/137).
-- Schedule 1: amended, on 1 January 2017, by [section 20](../../../act/public/2016/71-building-pools-amendment-act-2016.md#DLM6581370) of the Building (Pools) Amendment Act 2016 (2016 No 71).
+- Schedule 1 item relating to s 108(5)(aa): amended, on 26 November 2024, by [section 32(1)](../../../act/public/2024/49-building-earthquake-prone-building-deadlines-and-other-matters-amendment-act.md#LMS982131) of the Building (Earthquake-prone Building Deadlines and Other Matters) Amendment Act 2024 (2024 No 49).
+- Schedule 1 item relating to s 108(5)(a): amended, on 26 November 2024, by [section 32(2)](../../../act/public/2024/49-building-earthquake-prone-building-deadlines-and-other-matters-amendment-act.md#LMS982131) of the Building (Earthquake-prone Building Deadlines and Other Matters) Amendment Act 2024 (2024 No 49).
+- Schedule 1 item relating to s 124: amended, on 1 July 2017, by [regulation 4(1)](../2017/137-building-infringement-offences-fees-and-forms-amendment-regulations-2017.md#DLM7296876) of the Building (Infringement Offences, Fees, and Forms) Amendment Regulations 2017 (LI 2017/137).
+- Schedule 1 item relating to s 133AU(1): inserted, on 1 July 2017, by [regulation 4(2)](../2017/137-building-infringement-offences-fees-and-forms-amendment-regulations-2017.md#DLM7296876) of the Building (Infringement Offences, Fees, and Forms) Amendment Regulations 2017 (LI 2017/137).
+- Schedule 1 item relating to s 133AU(2): inserted, on 1 July 2017, by [regulation 4(2)](../2017/137-building-infringement-offences-fees-and-forms-amendment-regulations-2017.md#DLM7296876) of the Building (Infringement Offences, Fees, and Forms) Amendment Regulations 2017 (LI 2017/137).
+- Schedule 1 item relating to s 133AU(3): inserted, on 1 July 2017, by [regulation 4(2)](../2017/137-building-infringement-offences-fees-and-forms-amendment-regulations-2017.md#DLM7296876) of the Building (Infringement Offences, Fees, and Forms) Amendment Regulations 2017 (LI 2017/137).
+- Schedule 1 item relating to s 133AU(5): inserted, on 1 July 2017, by [regulation 4(2)](../2017/137-building-infringement-offences-fees-and-forms-amendment-regulations-2017.md#DLM7296876) of the Building (Infringement Offences, Fees, and Forms) Amendment Regulations 2017 (LI 2017/137).
+- Schedule 1 item relating to s 162E: inserted, on 1 January 2017, by [section 20](../../../act/public/2016/71-building-pools-amendment-act-2016.md#DLM6581370) of the Building (Pools) Amendment Act 2016 (2016 No 71).
+- Schedule 1 item relating to s 168: revoked, on 1 January 2017, by [section 20](../../../act/public/2016/71-building-pools-amendment-act-2016.md#DLM6581370) of the Building (Pools) Amendment Act 2016 (2016 No 71).
+- Schedule 1 item relating to s 168(1AA): inserted, on 1 January 2017, by [section 20](../../../act/public/2016/71-building-pools-amendment-act-2016.md#DLM6581370) of the Building (Pools) Amendment Act 2016 (2016 No 71).
+- Schedule 1 item relating to s 168(1): inserted, on 1 January 2017, by [section 20](../../../act/public/2016/71-building-pools-amendment-act-2016.md#DLM6581370) of the Building (Pools) Amendment Act 2016 (2016 No 71).
+- Schedule 1 item relating to s 362VB(2)(a) to (c): inserted, on 11 December 2023, by [regulation 4](../2022/173-building-infringement-offences-fees-and-forms-amendment-regulations-2022.md#LMS697640) of the Building (Infringement Offences, Fees, and Forms) Amendment Regulations 2022 (SL 2022/173).
+- Schedule 1 item relating to s 362VB(2)(d): inserted, on 11 December 2023, by [regulation 4](../2022/173-building-infringement-offences-fees-and-forms-amendment-regulations-2022.md#LMS697640) of the Building (Infringement Offences, Fees, and Forms) Amendment Regulations 2022 (SL 2022/173).
 
 </details>
 
@@ -453,6 +463,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Building (Earthquake-prone Building Deadlines and Other Matters) Amendment Act 2024 (2024 No 49): [Part 2](../../../act/public/2024/49-building-earthquake-prone-building-deadlines-and-other-matters-amendment-act.md#LMS982132)
 
 [Building (Infringement Offences, Fees, and Forms) Amendment Regulations 2022](../2022/173-building-infringement-offences-fees-and-forms-amendment-regulations-2022.md#LMS697633) (SL 2022/173)
 
