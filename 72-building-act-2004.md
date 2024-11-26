@@ -9,9 +9,9 @@ assent: "2004-08-24"
 
 # Building Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2024-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 26 November 2024
 
 **Assent:** 24 August 2004
 
@@ -653,7 +653,10 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 
 **scope of accreditation**, in relation to a building consent authority that is not a territorial authority, means the scope of technical competence for which the building consent authority is accredited by a building consent accreditation body in accordance with [section 252](#DLM308218)
 
-**seismic work**, in relation to a building or a part of a building that is subject to an EPB notice, means the building work required to ensure that the building or part is no longer earthquake prone
+**seismic work**, in relation to a building or part of a building that is subject to an EPB notice,—
+
+- (a) means the building work required to ensure that the building or part is no longer earthquake-prone; and
+- (b) may include the demolition of a building or part of a building
 
 **sitework** means work on a building site, including earthworks, preparatory to, or associated with, the construction, alteration, demolition, or removal of a building
 
@@ -673,6 +676,11 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
   - (ii) contributes to the proper functioning of the building (for example, an automatic sprinkler system); and
   - (iii) is declared by the Governor-General, by Order in Council, to be a specified system for the purposes of this Act (*see* subsection (2)); and
 - (b) includes a cable car
+
+**stand-alone building consent authority** means a building consent authority that is not—
+
+- (a) a territorial authority; or
+- (b) a regional authority
 
 **statutory authority** means an authority or organisation that has the statutory power to classify or register land or buildings for any purpose
 
@@ -703,6 +711,8 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 - (ab) if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
 - (b) the day observed in the appropriate area as the anniversary of the province of which the area forms a part; and
 - (c) a day in the period beginning on 20 December in any year and ending with the close of 10 January in the following year.
+
+(1A) A reference to a regional authority in paragraph (b) of the definition of stand-alone building consent authority is for the avoidance of doubt and does not limit the application of [section 14(3)](#DLM306330), which provides, among other matters, that references in certain sections to territorial authorities include regional authorities.
 
 (2) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
@@ -812,16 +822,18 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 - Section 7(1) **rules**: amended, on 7 September 2022, by [section 6(8)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS307751) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 - Section 7(1) **rules**: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 7(1) **scaffolding used in the course of the construction process**: amended, on 7 September 2022, by [section 6(9)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS307751) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
-- Section 7(1) **seismic work**: inserted, on 1 July 2017, by [section 6](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616110) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
+- Section 7(1) **seismic work**: replaced, on 26 November 2024, by [section 4(2)](../2024/49-building-earthquake-prone-building-deadlines-and-other-matters-amendment-act.md#LMS982077) of the Building (Earthquake-prone Building Deadlines and Other Matters) Amendment Act 2024 (2024 No 49).
 - Section 7(1) **small heated pool**: inserted, on 1 January 2017, by [section 5](../2016/71-building-pools-amendment-act-2016.md#DLM6581319) of the Building (Pools) Amendment Act 2016 (2016 No 71).
 - Section 7(1) **specialised accommodation**: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 7(1) **specified system** paragraph (a)(i): replaced, on 13 March 2012, by [section 6(11)](../2012/23-building-amendment-act-2012.md#DLM3387719) of the Building Amendment Act 2012 (2012 No 23).
 - Section 7(1) **specified system** paragraph (a)(iii): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 7(1) **stand-alone building consent authority**: inserted, on 26 November 2024, by [section 4(1)](../2024/49-building-earthquake-prone-building-deadlines-and-other-matters-amendment-act.md#LMS982077) of the Building (Earthquake-prone Building Deadlines and Other Matters) Amendment Act 2024 (2024 No 49).
 - Section 7(1) **territorial authority**: replaced, on 13 March 2012, by [section 6(6)](../2012/23-building-amendment-act-2012.md#DLM3387719) of the Building Amendment Act 2012 (2012 No 23).
 - Section 7(1) **territorial authority** paragraph (a)(ii): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 7(1) **verification method**: replaced, on 28 November 2013, by [section 4(5)](../2013/100-building-amendment-act-2013.md#DLM3957243) of the Building Amendment Act 2013 (2013 No 100).
 - Section 7(1) **working day** paragraph (a): replaced, on 12 April 2022, by [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 - Section 7(1) **working day** paragraph (ab): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
+- Section 7(1A): inserted, on 26 November 2024, by [section 4(3)](../2024/49-building-earthquake-prone-building-deadlines-and-other-matters-amendment-act.md#LMS982077) of the Building (Earthquake-prone Building Deadlines and Other Matters) Amendment Act 2024 (2024 No 49).
 - Section 7(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -2713,28 +2725,27 @@ If a levy has already been paid for building work for which a building consent i
 
 <a id="DLM306398"></a>
 
-#### 58 Liability to pay levy: building consent authority
+#### 58 Liability to pay levy: stand-alone building consent authority
 
-(1) A building consent authority, on the grant of a building consent, becomes liable to the territorial authority for the levy payable under [section 53](#DLM306390) in relation to the building work to which the building consent relates.
+(1) A stand-alone building consent authority, on the grant of a building consent, becomes liable to the chief executive for the levy payable under [section 53](#DLM306390) in relation to the building work to which the building consent relates. (However, *see* [section 61](#DLM306804), which provides for a transfer of liability in respect of shortfalls caused by the failure of an applicant to pay a levy.)
 
-(2) A building consent authority must pay the levy to the territorial authority at the same time that it provides, under [section 238(2)(d)](#DLM307892), copies of information about the collection of that levy.
+(2) A stand-alone building consent authority must pay the levy to the chief executive by the 20th day of the month following the month in which the relevant building consent was granted.
 
-(3) A person who fails to comply with subsection (2)—
+(3) Every payment of the levy must be accompanied by a certificate of the stand-alone building consent authority, or of an officer or agent of the authority, that states that the payment is correct—
+
+- (a) according to the financial records of the authority; and
+- (b) to the best of that person’s knowledge and belief.
+
+(4) A person who fails to comply with subsection (2)—
 
 - (a) commits an offence; and
 - (b) is liable on conviction,—
   - (i) in the case of an individual, to a fine not exceeding $5,000:
   - (ii) in the case of a body corporate, to a fine not exceeding $25,000.
 
-(4) *\[Repealed\]*
-
-1991 No 150 s 23C(1)
-
 <details><summary>Amendment history</summary>
 
-- Section 58(1): amended, on 14 April 2005, by [section 7(2)(b)](../2005/31-building-amendment-act-2005.md#DLM340854) of the Building Amendment Act 2005 (2005 No 31).
-- Section 58(3): replaced, on 8 June 2021, by [section 25](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS307896) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
-- Section 58(4): repealed, on 8 June 2021, by [section 25](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS307896) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
+- Section 58: replaced, on 26 November 2024, by [section 5](../2024/49-building-earthquake-prone-building-deadlines-and-other-matters-amendment-act.md#LMS982080) of the Building (Earthquake-prone Building Deadlines and Other Matters) Amendment Act 2024 (2024 No 49).
 
 </details>
 
@@ -2742,7 +2753,7 @@ If a levy has already been paid for building work for which a building consent i
 
 #### 59 Liability to pay levy: territorial authority
 
-(1) A territorial authority, on granting a building consent or on receiving all or any of the information specified in [section 238(1)(c)](#DLM307892), becomes liable to the chief executive for the levy payable under [section 53](#DLM306390) in relation to the building work to which the building consent relates.
+(1) A territorial authority, on granting a building consent, becomes liable to the chief executive for the levy payable under [section 53](#DLM306390) in relation to the building work to which the building consent relates.
 
 (2) The total amount of the levy for which a territorial authority becomes liable is due and payable to the chief executive by the 20th day of the month following the month in which the relevant building consent was granted.
 
@@ -2755,6 +2766,7 @@ If a levy has already been paid for building work for which a building consent i
 
 <details><summary>Amendment history</summary>
 
+- Section 59(1): amended, on 26 November 2024, by [section 6](../2024/49-building-earthquake-prone-building-deadlines-and-other-matters-amendment-act.md#LMS982081) of the Building (Earthquake-prone Building Deadlines and Other Matters) Amendment Act 2024 (2024 No 49).
 - Section 59(1): amended, on 14 April 2005, by [section 7(2)(c)](../2005/31-building-amendment-act-2005.md#DLM340854) of the Building Amendment Act 2005 (2005 No 31).
 - Section 59(2): amended, on 14 April 2005, by [section 7(2)(a)](../2005/31-building-amendment-act-2005.md#DLM340854) of the Building Amendment Act 2005 (2005 No 31).
 
@@ -2762,28 +2774,40 @@ If a levy has already been paid for building work for which a building consent i
 
 <a id="DLM306803"></a>
 
-#### 60 Territorial authority may retain part of levy
+#### 60 Building consent authority may retain part of levy
 
-(1) A territorial authority may retain 3% of the levies for which the territorial authority is liable, under [section 59](#DLM306800), in any month.
+(1) A building consent authority may retain 3% of the levies for which the authority is liable, under [section 58](#DLM306398) or [59](#DLM306800), in any month.
 
 (2) Subsection (1) is subject to [section 61](#DLM306804).
 
-1991 No 150 s 23C(4)
+<details><summary>Amendment history</summary>
+
+- Section 60: replaced, on 26 November 2024, by [section 7](../2024/49-building-earthquake-prone-building-deadlines-and-other-matters-amendment-act.md#LMS982085) of the Building (Earthquake-prone Building Deadlines and Other Matters) Amendment Act 2024 (2024 No 49).
+
+</details>
 
 <a id="DLM306804"></a>
 
-#### 61 Chief executive may recover unpaid levies from territorial authority
+#### 61 Chief executive may recover unpaid levies from territorial authority or stand-alone building consent authority
 
-(1) The consequences specified in subsection (2) apply if a territorial authority that is liable to pay levies to the chief executive under [section 59(1)](#DLM306800) fails to pay the levies by the date referred to in section 59(2).
+(1) The consequences specified in subsection (2) apply if a territorial authority or stand-alone building consent authority that is liable to pay levies to the chief executive under [section 58(1)](#DLM306398) or [59(1)](#DLM306800) fails to pay the levies by the date referred to in section 58(2) or 59(2), as applicable.
 
 (2) The consequences are that—
 
 - (a) [section 60(1)](#DLM306803) does not apply; and
-- (b) the chief executive may recover, as a debt due from the territorial authority, the amount of those levies and any interest on that amount calculated—
-  - (i) in monthly instalments at the monthly basic lending rate of the Ministry's bank; and
-  - (ii) for the period of each month, or part of a month, starting on the date payment is due and ending on the date payment is made.
+- (b) the chief executive may recover, as a debt due from the territorial authority, or, unless paragraph (c) applies, the stand-alone building consent authority, the amount of those levies and any interest on that amount calculated—
+  - (i) in monthly instalments at the monthly basic lending rate of the Ministry’s bank; and
+  - (ii) for the period of each month, or part of a month, starting on the date payment is due and ending on the date payment is made; but
+- (c) if a failure on the part of a stand-alone building consent authority to pay the levy arises from an applicant’s failure to pay the amount of levies and any interest on the amount calculated, the liability for the shortfall ceases to be the liability of that authority and—
+  - (i) becomes instead the liability of the territorial authority for the district in which the relevant building consent was granted; and
+  - (ii) may be recovered by that territorial authority under [section 62(2)](#DLM306805); and
+- (d) if a failure on the part of a stand-alone building consent authority to pay the levy arises for reasons other than an applicant’s failure to pay the levy, then the liability for the shortfall remains that of the stand-alone building consent authority.
 
-1991 No 150 s 23C(5), (6)
+<details><summary>Amendment history</summary>
+
+- Section 61: replaced, on 26 November 2024, by [section 7](../2024/49-building-earthquake-prone-building-deadlines-and-other-matters-amendment-act.md#LMS982085) of the Building (Earthquake-prone Building Deadlines and Other Matters) Amendment Act 2024 (2024 No 49).
+
+</details>
 
 <a id="DLM306805"></a>
 
@@ -2791,12 +2815,21 @@ If a levy has already been paid for building work for which a building consent i
 
 (1) The consequence specified in subsection (2) applies if an applicant for a building consent fails to pay a levy or part of a levy under [section 53](#DLM306390) by the time referred to in section 53(2)(b)(ii).
 
-(2) The consequence is that the territorial authority may recover, as a debt due from the applicant, the amount of those levies and any interest on that amount calculated—
+(2) The consequence is that the territorial authority, or, if the application was made to a stand-alone building consent authority, the territorial authority for the district in which the relevant building consent was granted, may recover, as a debt due from the applicant, the amount of those levies and any interest on that amount calculated—
 
-- (a) in monthly instalments at the monthly basic lending rate of the territorial authority's bank; and
+- (a) in monthly instalments at the monthly basic lending rate of the building consent authority’s bank; and
 - (b) for the period of each month, or part of a month, starting on the date payment is due and ending on the date payment is made.
 
-1991 No 150 s 23C(8)
+(3) Any amount recovered under subsection (2)—
+
+- (a) must, as soon as practicable after it is recovered, be paid to the chief executive; and
+- (b) may be recovered by the chief executive from the territorial authority after the 20th day of the month following the month in which it was recovered by the territorial authority under subsection (2).
+
+<details><summary>Amendment history</summary>
+
+- Section 62: replaced, on 26 November 2024, by [section 7](../2024/49-building-earthquake-prone-building-deadlines-and-other-matters-amendment-act.md#LMS982085) of the Building (Earthquake-prone Building Deadlines and Other Matters) Amendment Act 2024 (2024 No 49).
+
+</details>
 
 <a id="DLM306806"></a>
 
@@ -2807,7 +2840,7 @@ If a levy has already been paid for building work for which a building consent i
 (2) The persons are—
 
 - (a) an applicant for a building consent:
-- (b) the relevant building consent authority:
+- (b) the relevant building consent authority (including a stand-alone building consent authority, as applicable):
 - (c) if applicable, the relevant territorial authority.
 
 (3) An applicant who provides information to the chief executive under subsection (1) may request the chief executive to treat the information as confidential, and, except if compliance with the request would be contrary to any other law, the chief executive must comply with the request to the fullest extent possible.
@@ -2825,6 +2858,7 @@ If a levy has already been paid for building work for which a building consent i
 
 <details><summary>Amendment history</summary>
 
+- Section 63(2)(b): amended, on 26 November 2024, by [section 8](../2024/49-building-earthquake-prone-building-deadlines-and-other-matters-amendment-act.md#LMS982086) of the Building (Earthquake-prone Building Deadlines and Other Matters) Amendment Act 2024 (2024 No 49).
 - Section 63(4): replaced, on 8 June 2021, by [section 26](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS307898) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 - Section 63(5): repealed, on 8 June 2021, by [section 26](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS307898) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 
@@ -2834,21 +2868,21 @@ If a levy has already been paid for building work for which a building consent i
 
 #### 64 Audit of issue of building consents for purpose of ascertaining payment of levy
 
-(1) A territorial authority must, at all times, keep in safe custody all records of building consents granted within its district, including—
+(1) A building consent authority must keep in safe custody all records of building consents granted by the building consent authority, including—
 
 - (a) the estimated value of the building work to which each consent relates; and
 - (b) the amount of any levy payable under [section 53](#DLM306390); and
-- (c) the date of payment of the levy to the territorial authority.
+- (c) the date of payment of the levy to the chief executive.
 
-(2) The chief executive or the chief executive's authorised officers or agents may, for the purpose of ascertaining whether the levy for which a territorial authority is liable has been paid, and whether this section has been complied with,—
+(2) The chief executive or the chief executive's authorised officers or agents may, for the purpose of ascertaining whether the levy for which a building consent authority is liable has been paid, and whether this section has been complied with,—
 
-- (a) require a territorial authority to make available for examination the following records of the territorial authority:
+- (a) require a building consent authority to make available for examination the following records of the building consent authority:
   - (i) records of building consents; and
   - (ii) financial records; and
 - (b) examine those records; and
 - (c) make copies of those records.
 
-(3) A territorial authority must, on being advised of a requirement under subsection (2)(a), comply immediately with that requirement.
+(3) A building consent authority must, on being advised of a requirement under subsection (2)(a), comply immediately with that requirement.
 
 (4) The chief executive's authorised officers or agents must report to the chief executive the result of any examination that they have conducted under subsection (2).
 
@@ -2856,7 +2890,10 @@ If a levy has already been paid for building work for which a building consent i
 
 <details><summary>Amendment history</summary>
 
-- Section 64(1): amended, on 14 April 2005, by [section 7(2)(a)](../2005/31-building-amendment-act-2005.md#DLM340854) of the Building Amendment Act 2005 (2005 No 31).
+- Section 64(1): replaced, on 26 November 2024, by [section 9(1)](../2024/49-building-earthquake-prone-building-deadlines-and-other-matters-amendment-act.md#LMS982087) of the Building (Earthquake-prone Building Deadlines and Other Matters) Amendment Act 2024 (2024 No 49).
+- Section 64(2): amended, on 26 November 2024, by [section 9(2)](../2024/49-building-earthquake-prone-building-deadlines-and-other-matters-amendment-act.md#LMS982087) of the Building (Earthquake-prone Building Deadlines and Other Matters) Amendment Act 2024 (2024 No 49).
+- Section 64(2)(a): amended, on 26 November 2024, by [section 9(2)](../2024/49-building-earthquake-prone-building-deadlines-and-other-matters-amendment-act.md#LMS982087) of the Building (Earthquake-prone Building Deadlines and Other Matters) Amendment Act 2024 (2024 No 49).
+- Section 64(3): amended, on 26 November 2024, by [section 9(3)](../2024/49-building-earthquake-prone-building-deadlines-and-other-matters-amendment-act.md#LMS982087) of the Building (Earthquake-prone Building Deadlines and Other Matters) Amendment Act 2024 (2024 No 49).
 
 </details>
 
@@ -3244,7 +3281,7 @@ If an entry referred to in [section 78(1)](#DLM306826) is recorded on the record
 
 (1) This section applies if—
 
-- (a) the requirements of [sections 75 to 81](#DLM306823) or the requirements of [section 643(1)](../1974/66-local-government-act-1974.md#DLM423362) to (6) of the Local Government Act 1974 or any previous enactments were met to enable a building to be built on 2 or more allotments; and
+- (a) the requirements of [sections 75 to 81](#DLM306823) or the requirements of [section 643(1) to (6)](../1974/66-local-government-act-1974.md#DLM423362) of the Local Government Act 1974 or any previous enactments were met to enable a building to be built on 2 or more allotments; and
 - (b) any of the following applies:
   - (i) the building is removed, demolished, or destroyed; or
   - (ii) the boundaries of the allotments are adjusted in a manner that results in the building being contained entirely within the boundaries of 1 allotment; or
@@ -3268,7 +3305,7 @@ If an entry referred to in [section 78(1)](#DLM306826) is recorded on the record
 
 (6) *\[Repealed\]*
 
-(7) Subsections (2) and (3) apply, with any necessary modifications, to any request by an owner of land if the requirements of [section 643(1)](../1974/66-local-government-act-1974.md#DLM423362) to (6) of the Local Government Act 1974 or any previous enactment or [sections 75 to 81](#DLM306823) were applied in error.
+(7) Subsections (2) and (3) apply, with any necessary modifications, to any request by an owner of land if the requirements of [section 643(1) to (6)](../1974/66-local-government-act-1974.md#DLM423362) of the Local Government Act 1974 or any previous enactment or [sections 75 to 81](#DLM306823) were applied in error.
 
 1991 No 150 s 37(8), (9), (10)
 
@@ -3726,16 +3763,20 @@ If a building consent authority refuses to issue a code compliance certificate, 
 
 (2) A territorial authority may issue a certificate of acceptance only if it is satisfied, to the best of its knowledge and belief and on reasonable grounds, that, insofar as it could ascertain, the building work complies with the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576).
 
-(3) This section—
+(3) Subsection (1)—
 
 - (a) does not limit [section 40](#DLM306376) (which provides that a person must not carry out any building work except in accordance with a building consent); and
 - (b) accordingly, does not relieve a person from the requirement to obtain a building consent for building work.
+
+(4) However, if a certificate of acceptance for any work is issued under [section 99](#DLM306858), it is not necessary for any person to apply for a building consent in respect of that work.
 
 <details><summary>Amendment history</summary>
 
 - Section 96(1): replaced, on 14 April 2005, by [section 10](../2005/31-building-amendment-act-2005.md#DLM340857) of the Building Amendment Act 2005 (2005 No 31).
 - Section 96(1)(c): amended, on 30 May 2017, by [section 5(1)](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972116) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
 - Section 96(1)(d): repealed, on 30 May 2017, by [section 5(2)](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972116) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+- Section 96(3): amended, on 26 November 2024, by [section 10(1)](../2024/49-building-earthquake-prone-building-deadlines-and-other-matters-amendment-act.md#LMS982089) of the Building (Earthquake-prone Building Deadlines and Other Matters) Amendment Act 2024 (2024 No 49).
+- Section 96(4): inserted, on 26 November 2024, by [section 10(2)](../2024/49-building-earthquake-prone-building-deadlines-and-other-matters-amendment-act.md#LMS982089) of the Building (Earthquake-prone Building Deadlines and Other Matters) Amendment Act 2024 (2024 No 49).
 
 </details>
 
@@ -4084,7 +4125,7 @@ An owner of a building for which a compliance schedule has been issued must ensu
 - (a) in the case of an individual, to a fine not exceeding $50,000:
 - (b) in the case of a body corporate, to a fine not exceeding $150,000.
 
-(7) In subsection (3)(d), a reference to an independently qualified person is a reference to the independently qualified person or independently qualified persons who carried out or supervised the inspection, maintenance, and reporting procedures stated in the compliance schedule during the previous 12 months.
+(7) In subsection (3)(d) and [section 108A](#LMS1012887), a reference to an independently qualified person is a reference to the independently qualified person or independently qualified persons who carried out or supervised the inspection, maintenance, and reporting procedures stated in the compliance schedule during the previous 12 months.
 
 1991 No 150 s 45(1), (2)
 
@@ -4096,6 +4137,33 @@ An owner of a building for which a compliance schedule has been issued must ensu
 - Section 108(5)(aa): inserted, on 15 March 2008, by [section 24](../2008/4-building-amendment-act-2008.md#DLM1149787) of the Building Amendment Act 2008 (2008 No 4).
 - Section 108(6): replaced, on 8 June 2021, by [section 33](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS307922) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 - Section 108(7): replaced, on 13 March 2012, by [section 47(3)](../2012/23-building-amendment-act-2012.md#DLM3387878) of the Building Amendment Act 2012 (2012 No 23).
+- Section 108(7): amended, on 26 November 2024, by [section 11](../2024/49-building-earthquake-prone-building-deadlines-and-other-matters-amendment-act.md#LMS982091) of the Building (Earthquake-prone Building Deadlines and Other Matters) Amendment Act 2024 (2024 No 49).
+
+</details>
+
+<a id="LMS1012887"></a>
+
+#### 108A Duties of independently qualified person
+
+(1) An independently qualified person must not state (whether in a building warrant of fitness or any other document) that the inspection, maintenance, or reporting procedures in a compliance schedule relating to a specified system (for example, a lift or ventilation system) have been complied with during the previous 12 months if those inspection, maintenance, or reporting procedures for that system have not been fully complied with during that period.
+
+(2) Every person who acts in breach of subsection (1) commits an offence.
+
+(3) It is a defence to a prosecution for an offence against subsection (1) if the defendant proves that—
+
+- (a) the failure to comply with subsection (1) was due to—
+  - (i) a reasonable mistake; or
+  - (ii) reasonable reliance on information supplied to the defendant by another person; or
+- (b) the defendant took reasonable precautions and exercised due diligence to avoid the failure.
+
+(4) A person who commits an offence under subsection (1) is liable on conviction,—
+
+- (a) in the case of an individual, to a fine not exceeding $50,000:
+- (b) in the case of a body corporate, to a fine not exceeding $150,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 108A: inserted, on 26 November 2024, by [section 12](../2024/49-building-earthquake-prone-building-deadlines-and-other-matters-amendment-act.md#LMS982093) of the Building (Earthquake-prone Building Deadlines and Other Matters) Amendment Act 2024 (2024 No 49).
 
 </details>
 
@@ -4968,11 +5036,12 @@ If a territorial authority determines that a building meets between 0% and 10% o
 - (a) the time frame within which a territorial authority must—
   - (i) apply the EPB methodology to identify buildings or parts of buildings in the area that are potentially earthquake prone (*see* [section 133AG](#DLM7340939)); and
   - (ii) report to the chief executive on its progress towards that objective; and
-- (b) the deadline for completing seismic work on a building or a part of a building in the area, if it is subject to an EPB notice (*see* [section 133AM](#DLM7333546)).
+- (b) the deadline for completing seismic work on a building or a part of a building in the area, if it is subject to an EPB notice (*see* [sections 133AM](#DLM7333546), [133AMA](#LMS1012907), [133AMB](#LMS1012908), and [133AMC](#LMS1012909)).
 
 <details><summary>Amendment history</summary>
 
 - Section 133AD: inserted, on 1 July 2017, by [section 24](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616125) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
+- Section 133AD(3)(b): amended, on 26 November 2024, by [section 13](../2024/49-building-earthquake-prone-building-deadlines-and-other-matters-amendment-act.md#LMS982095) of the Building (Earthquake-prone Building Deadlines and Other Matters) Amendment Act 2024 (2024 No 49).
 
 </details>
 
@@ -5007,12 +5076,13 @@ If a territorial authority determines that a building meets between 0% and 10% o
 (4) Whether a building is a priority building affects—
 
 - (a) the deadline by which a territorial authority must identify whether the building or a part of the building is potentially earthquake prone (*see* [section 133AG](#DLM7340939)); and
-- (b) the deadline for completing seismic work on the building or a part of the building, if it is subject to an EPB notice (*see* [section 133AM](#DLM7333546)).
+- (b) the deadline for completing seismic work on the building or a part of the building, if it is subject to an EPB notice (*see* [sections 133AM](#DLM7333546), [133AMA](#LMS1012907), [133AMB](#LMS1012908), and [133AMC](#LMS1012909)).
 
 <details><summary>Amendment history</summary>
 
 - Section 133AE: inserted, on 1 July 2017, by [section 24](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616125) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
 - Section 133AE(1)(d): replaced, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Section 133AE(4)(b): amended, on 26 November 2024, by [section 14](../2024/49-building-earthquake-prone-building-deadlines-and-other-matters-amendment-act.md#LMS982096) of the Building (Earthquake-prone Building Deadlines and Other Matters) Amendment Act 2024 (2024 No 49).
 
 </details>
 
@@ -5196,12 +5266,15 @@ If a territorial authority determines that a building meets between 0% and 10% o
 
 #### 133AL Territorial authority must issue EPB notice for earthquake-prone buildings
 
-(1) This section applies if a territorial authority makes any of the following decisions:
+(1) This section applies if—
 
-- (a) determining under [section 133AK](#DLM7333554) or [133AY](#DLM7340965) or [clause 2](#DLM7337111) of Schedule 1AA that a building or a part of a building is earthquake prone; or
-- (b) revoking an exemption under [section 133AN](#DLM7333548); or
-- (c) revoking an extension under [section 133AO](#DLM7333551); or
-- (d) determining under [section 133AQ](#DLM7340970) or [133AY](#DLM7340965) that the earthquake rating of a building or a part of a building that is subject to an EPB notice is different from the earthquake rating (if any) of the building or part that is stated in the notice or the EPB register.
+- (a) a territorial authority makes any of the following decisions:
+  - (i) determining under [section 133AK](#DLM7333554) or [133AY](#DLM7340965) or [clause 2](#DLM7337111) of Schedule 1AA that a building or part of a building is earthquake-prone; or
+  - (ii) revoking an exemption under [section 133AN](#DLM7333548); or
+  - (iii) revoking an extension under [section 133AO](#DLM7333551); or
+  - (iv) determining under [section 133AQ](#DLM7340970) or [133AY](#DLM7340965) that the earthquake rating of a building or part of a building that is subject to an EPB notice is different from the earthquake rating (if any) for the whole or part of the building that is stated in the notice or the EPB register; or
+- (b) the deadline for completing seismic work on a building or part of a building is altered by [section 133AMA](#LMS1012907); or
+- (c) the deadline for completing seismic work on a building or part of a building is altered by an Order in Council referred to in [section 133AMC](#LMS1012909).
 
 (2) The territorial authority must promptly issue an EPB notice for the building or the part of the building, which must—
 
@@ -5211,7 +5284,7 @@ If a territorial authority determines that a building meets between 0% and 10% o
 - (d) specify whether the building or part is a priority building; and
 - (e) specify the earthquake rating of the building or part (unless this has not been determined: *see* [section 133AK(4)](#DLM7333554) and [clause 2](#DLM7337111) of Schedule 1AA); and
 - (f) state that the owner of the building or part is required to carry out building work to ensure that the building or part is no longer earthquake prone (**seismic work**); and
-- (g) state the deadline for completing seismic work (*see* [section 133AM](#DLM7333546)); and
+- (g) state the deadline for completing seismic work (*see* [sections 133AM](#DLM7333546), [133AMA](#LMS1012907), [133AMB](#LMS1012908), and [133AMC](#LMS1012909)); and
 - (h) state that the owner of the building or part may apply under [section 133AN](#DLM7333548) for an exemption from the requirement to carry out seismic work; and
 - (i) if the building is a heritage building to which [section 133AO](#DLM7333551) applies, state that the owner of the building or part may apply under that section for an extension of time to complete seismic work; and
 - (j) state that the owner is not required to complete seismic work if the territorial authority determines or is satisfied, in accordance with [section 133AQ](#DLM7340970), that the building or part is not earthquake prone.
@@ -5238,6 +5311,8 @@ If a territorial authority determines that a building meets between 0% and 10% o
 <details><summary>Amendment history</summary>
 
 - Section 133AL: inserted, on 1 July 2017, by [section 24](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616125) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
+- Section 133AL(1): replaced, on 26 November 2024, by [section 15(1)](../2024/49-building-earthquake-prone-building-deadlines-and-other-matters-amendment-act.md#LMS982097) of the Building (Earthquake-prone Building Deadlines and Other Matters) Amendment Act 2024 (2024 No 49).
+- Section 133AL(2)(g): amended, on 26 November 2024, by [section 15(2)](../2024/49-building-earthquake-prone-building-deadlines-and-other-matters-amendment-act.md#LMS982097) of the Building (Earthquake-prone Building Deadlines and Other Matters) Amendment Act 2024 (2024 No 49).
 - Section 133AL(5)(b): amended, on 12 November 2018, by [section 247(3)(a)](../2017/30-land-transfer-act-2017.md#DLM7049100) of the Land Transfer Act 2017 (2017 No 30).
 - Section 133AL(5)(c): amended, on 12 November 2018, by [section 247(3)(b)](../2017/30-land-transfer-act-2017.md#DLM7049100) of the Land Transfer Act 2017 (2017 No 30).
 
@@ -5245,9 +5320,9 @@ If a territorial authority determines that a building meets between 0% and 10% o
 
 <a id="DLM7333546"></a>
 
-#### 133AM Deadline for completing seismic work
+#### 133AM Deadline for completing seismic work on or before 1 April 2024
 
-(1) The owner of a building or a part of a building that is subject to an EPB notice must complete seismic work on the building or part on or before the deadline specified in this section.
+(1) The owner of a building or part of a building that is subject to an EPB notice must complete seismic work on the building or part on or before the deadline specified in this section if that deadline is on or before 1 April 2024.
 
 (2) The deadline is the expiry of whichever of the following periods, as measured from the date of the first EPB notice issued for the building or the part of the building (rather than any replacement EPB notice), is applicable:
 
@@ -5260,11 +5335,84 @@ If a territorial authority determines that a building meets between 0% and 10% o
 - (a) if [clause 2](#DLM7337111) of Schedule 1AA applies to the building or the part of the building, the deadline is the deadline determined in accordance with that clause; and
 - (b) if the building or the part of the building is a heritage building for which an extension is granted under [section 133AO](#DLM7333551), the deadline is the expiry of the period of the extension, as measured from the deadline that would apply under paragraph (a) or subsection (2) if no extension were granted.
 
-(4) To avoid doubt, seismic work may include the demolition of a building or part of a building.
+(4) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 133AM: inserted, on 1 July 2017, by [section 24](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616125) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
+- Section 133AM heading: replaced, on 26 November 2024, by [section 16(1)](../2024/49-building-earthquake-prone-building-deadlines-and-other-matters-amendment-act.md#LMS982098) of the Building (Earthquake-prone Building Deadlines and Other Matters) Amendment Act 2024 (2024 No 49).
+- Section 133AM(1): replaced, on 26 November 2024, by [section 16(2)](../2024/49-building-earthquake-prone-building-deadlines-and-other-matters-amendment-act.md#LMS982098) of the Building (Earthquake-prone Building Deadlines and Other Matters) Amendment Act 2024 (2024 No 49).
+- Section 133AM(4): repealed, on 26 November 2024, by [section 16(3)](../2024/49-building-earthquake-prone-building-deadlines-and-other-matters-amendment-act.md#LMS982098) of the Building (Earthquake-prone Building Deadlines and Other Matters) Amendment Act 2024 (2024 No 49).
+
+</details>
+
+<a id="LMS1012907"></a>
+
+#### 133AMA Deadline for completing seismic work on or after 2 April 2024
+
+(1) This section applies if the owner of a building or part of a building is required (as a result of a relevant EPB notice issued before the commencement of this section) to complete seismic work on the building or part on or after 2 April 2024.
+
+(2) The owner of a building or part of a building that is subject to a relevant EPB notice specified in subsection (1) must complete seismic work on the building or part on or before the deadline specified in this section.
+
+(3) The deadline is the latter of—
+
+- (a) 4 years after the deadline specified in the relevant EPB notice:
+- (b) the date to which that deadline is extended by Order in Council referred to in [section 133AMC](#LMS1012909).
+
+(4) In this section, **relevant EPB notice**—
+
+- (a) means the current or most recent EPB notice for the building or part of the building as at the commencement of this section; and
+- (b) includes a reissued EPB notice, for example, as a result of an extension granted under [section 133AO](#DLM7333551) or under [clause 2](#DLM7337111) of Schedule 1AA.
+
+<details><summary>Amendment history</summary>
+
+- Section 133AMA: inserted, on 26 November 2024, by [section 17](../2024/49-building-earthquake-prone-building-deadlines-and-other-matters-amendment-act.md#LMS982103) of the Building (Earthquake-prone Building Deadlines and Other Matters) Amendment Act 2024 (2024 No 49).
+
+</details>
+
+<a id="LMS1012908"></a>
+
+#### 133AMB Deadline for completing seismic work required on or after commencement of this section
+
+(1) This section applies if the owner of a building or part of a building is required (as a result of an EPB notice issued on or after the commencement of this section) to complete seismic work on or after the commencement of this section.
+
+(2) The owner of the building or part of the building must complete seismic work on the building or part on or before the deadline referred to in this section.
+
+(3) The deadline is the expiry of whichever of the following periods, as measured from the date of the first EPB notice issued for the building or the part of the building (rather than any replacement EPB notice), is applicable:
+
+- (a) in an area of low seismic risk, 35 years for any building; and
+- (b) in an area of medium seismic risk, 12 years and 6 months for a priority building and 25 years for any other building; and
+- (c) in an area of high seismic risk, 7 years and 6 months for a priority building and 15 years for any other building.
+
+(4) However, if the building or part of the building is a heritage building for which an extension is granted under [section 133AO](#DLM7333551), the deadline is the expiry of the period of the extension, as measured from the deadline that would apply under subsection (3) if no extension were granted.
+
+(5) The deadline referred to in subsection (3) may be extended by Order in Council made in accordance with [section 133AMC](#LMS1012909).
+
+<details><summary>Amendment history</summary>
+
+- Section 133AMB: inserted, on 26 November 2024, by [section 17](../2024/49-building-earthquake-prone-building-deadlines-and-other-matters-amendment-act.md#LMS982103) of the Building (Earthquake-prone Building Deadlines and Other Matters) Amendment Act 2024 (2024 No 49).
+
+</details>
+
+<a id="LMS1012909"></a>
+
+#### 133AMC Extension of qualifying deadlines by Order in Council
+
+(1) The Governor-General may, by Order in Council made under [section 402](#DLM309069) on the recommendation of the Minister, extend all of the deadlines under both [sections 133AMA](#LMS1012907) and [133AMB](#LMS1012908) before expiry of the deadline to be extended.
+
+(2) The deadlines under [sections 133AMA](#LMS1012907) and [133AMB](#LMS1012908) may be extended once only by a period not exceeding 2 years.
+
+(3) This section is repealed on 2 April 2028.
+
+2028-04-02
+
+[Building Act 2004](#DLM306035)
+
+Repealed by subsection (3)
+
+<details><summary>Amendment history</summary>
+
+- Section 133AMC: inserted, on 26 November 2024, by [section 17](../2024/49-building-earthquake-prone-building-deadlines-and-other-matters-amendment-act.md#LMS982103) of the Building (Earthquake-prone Building Deadlines and Other Matters) Amendment Act 2024 (2024 No 49).
 
 </details>
 
@@ -5319,7 +5467,7 @@ If a territorial authority determines that a building meets between 0% and 10% o
 
 (3) An application must be in writing and must be accompanied by any fee imposed by the territorial authority under [section 219](#DLM307862).
 
-(4) The territorial authority may, by notice in writing to the owner, extend by up to 10 years the deadline for completing seismic work that applies under [section 133AM(2) or (3)(a)](#DLM7333546).
+(4) The territorial authority may, by notice in writing to the owner, extend by up to 10 years the deadline for completing seismic work that applies under section [133AM](#DLM7333546), [133AMA](#LMS1012907), [133AMB](#LMS1012908), or [133AMC](#LMS1012909).
 
 (5) If the territorial authority grants an extension, the owner must—
 
@@ -5336,6 +5484,7 @@ If a territorial authority determines that a building meets between 0% and 10% o
 <details><summary>Amendment history</summary>
 
 - Section 133AO: inserted, on 1 July 2017, by [section 24](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616125) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
+- Section 133AO(4): amended, on 26 November 2024, by [section 18](../2024/49-building-earthquake-prone-building-deadlines-and-other-matters-amendment-act.md#LMS982104) of the Building (Earthquake-prone Building Deadlines and Other Matters) Amendment Act 2024 (2024 No 49).
 
 </details>
 
@@ -5441,7 +5590,7 @@ If a territorial authority determines that a building meets between 0% and 10% o
 
 #### 133AS Territorial authority may carry out seismic work
 
-(1) This section applies if seismic work on a building or a part of a building that is subject to an EPB notice is not completed by the deadline that applies under [section 133AM](#DLM7333546), or is not proceeding with reasonable speed in the light of that deadline.
+(1) This section applies if seismic work on a building or a part of a building that is subject to an EPB notice is not completed by the deadline that applies under [section 133AM](#DLM7333546), [133AMA](#LMS1012907), [133AMB](#LMS1012908), or [133AMC](#LMS1012909), or is not proceeding with reasonable speed in the light of that deadline.
 
 (2) The territorial authority may apply to the District Court for an order authorising the territorial authority to carry out seismic work on the building or the part of the building.
 
@@ -5460,6 +5609,7 @@ If a territorial authority determines that a building meets between 0% and 10% o
 <details><summary>Amendment history</summary>
 
 - Section 133AS: inserted, on 1 July 2017, by [section 24](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616125) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
+- Section 133AS(1): amended, on 26 November 2024, by [section 19](../2024/49-building-earthquake-prone-building-deadlines-and-other-matters-amendment-act.md#LMS982105) of the Building (Earthquake-prone Building Deadlines and Other Matters) Amendment Act 2024 (2024 No 49).
 
 </details>
 
@@ -5508,7 +5658,7 @@ If a territorial authority determines that a building meets between 0% and 10% o
 
 **Failure to complete seismic work**
 
-(1) The owner of a building or a part of a building that is subject to an EPB notice who fails to complete seismic work on the building or part by the deadline that applies under [section 133AM](#DLM7333546)—
+(1) The owner of a building or a part of a building that is subject to an EPB notice who fails to complete seismic work on the building or part by the deadline that applies under [section 133AM](#DLM7333546), [133AMA](#LMS1012907), [133AMB](#LMS1012908), or [133AMC](#LMS1012909)—
 
 - (a) commits an offence; and
 - (b) is liable on conviction,—
@@ -5544,6 +5694,7 @@ If a territorial authority determines that a building meets between 0% and 10% o
 <details><summary>Amendment history</summary>
 
 - Section 133AU: inserted, on 1 July 2017, by [section 24](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616125) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
+- Section 133AU(1): amended, on 26 November 2024, by [section 20](../2024/49-building-earthquake-prone-building-deadlines-and-other-matters-amendment-act.md#LMS982106) of the Building (Earthquake-prone Building Deadlines and Other Matters) Amendment Act 2024 (2024 No 49).
 - Section 133AU(1)(b): replaced, on 8 June 2021, by [section 37(1)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308172) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 - Section 133AU(4): replaced, on 8 June 2021, by [section 37(2)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308172) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 
@@ -6648,7 +6799,7 @@ Resource consent under the [Resource Management Act 1991](../1991/69-resource-ma
 (3) Despite subsection (2)(a), a responsible person may bring forward—
 
 - (a) a due date (including a due date that has been extended), for the provision of any assessment or information under [subpart 6A](#DLM7333519), if the responsible person believes that the imposition of the earlier due date is reasonably necessary to enable the person to determine the matters referred to in [section 133BU(1)](#LMS297720); or
-- (b) a deadline for completing seismic work under [section 133AM](#DLM7333546) (including a deadline that has been extended), if the responsible person believes that the imposition of the earlier deadline is reasonably necessary to remove or reduce risks of injury or death posed by the building.
+- (b) a deadline for completing seismic work under [section 133AM](#DLM7333546), [133AMA](#LMS1012907), [133AMB](#LMS1012908), or [133AMC](#LMS1012909) (including a deadline that has been extended), if the responsible person believes that the imposition of the earlier deadline is reasonably necessary to remove or reduce risks of injury or death posed by the building.
 
 (4) If a dangerous dam (within the meaning of [section 153](#DLM307337)) is in a designated area,—
 
@@ -6658,6 +6809,7 @@ Resource consent under the [Resource Management Act 1991](../1991/69-resource-ma
 <details><summary>Amendment history</summary>
 
 - Section 133BZA: inserted, on 17 December 2019, by [section 12](../2019/27-building-amendment-act-2019.md#LMS73728) of the Building Amendment Act 2019 (2019 No 27).
+- Section 133BZA(3)(b): amended, on 26 November 2024, by [section 21](../2024/49-building-earthquake-prone-building-deadlines-and-other-matters-amendment-act.md#LMS982107) of the Building (Earthquake-prone Building Deadlines and Other Matters) Amendment Act 2024 (2024 No 49).
 
 </details>
 
@@ -7182,23 +7334,22 @@ An owner of a dam for which a dam safety assurance programme has been approved, 
   - (ii) states that the engineer is a recognised engineer; and
   - (iii) has attached to it evidence that the engineer is a recognised engineer.
 
-(3) The owner must publicly display a copy of the dam compliance certificate in a prominent place on the dam.
+(3) A person commits an offence if the person—
 
-(4) A person commits an offence if the person knowingly—
+- (a) fails to supply to the regional authority a dam compliance certificate in accordance with subsection (2); or
+- (b) supplies such a certificate, knowing that it is false or misleading in any respect.
 
-- (a) fails to display a dam compliance certificate that is required to be displayed under this section; or
-- (b) displays a false or misleading dam compliance certificate; or
-- (c) displays a dam compliance certificate otherwise than in accordance with this section.
-
-(5) A person who commits an offence under subsection (4)(a) or (c) is liable on conviction,—
+(4) A person who commits an offence against subsection (3)(a) is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $20,000:
 - (b) in the case of a body corporate, to a fine not exceeding $60,000.
 
-(6) A person who commits an offence under subsection (4)(b) is liable on conviction,—
+(5) A person who commits an offence against subsection (3)(b) is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $50,000:
 - (b) in the case of a body corporate, to a fine not exceeding $150,000.
+
+(6) *\[Repealed\]*
 
 1991 No 150 s 45(1), (2)
 
@@ -7206,8 +7357,10 @@ An owner of a dam for which a dam safety assurance programme has been approved, 
 
 - Section 150(2)(b): replaced, on 28 November 2013, by [section 46(1)](../2013/100-building-amendment-act-2013.md#DLM3957610) of the Building Amendment Act 2013 (2013 No 100).
 - Section 150(2)(f)(i)(B): replaced, on 28 November 2013, by [section 46(2)](../2013/100-building-amendment-act-2013.md#DLM3957610) of the Building Amendment Act 2013 (2013 No 100).
-- Section 150(5): replaced, on 8 June 2021, by [section 43](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308184) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
-- Section 150(6): inserted, on 8 June 2021, by [section 43](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308184) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
+- Section 150(3): replaced, on 26 November 2024, by [section 22](../2024/49-building-earthquake-prone-building-deadlines-and-other-matters-amendment-act.md#LMS982109) of the Building (Earthquake-prone Building Deadlines and Other Matters) Amendment Act 2024 (2024 No 49).
+- Section 150(4): replaced, on 26 November 2024, by [section 22](../2024/49-building-earthquake-prone-building-deadlines-and-other-matters-amendment-act.md#LMS982109) of the Building (Earthquake-prone Building Deadlines and Other Matters) Amendment Act 2024 (2024 No 49).
+- Section 150(5): replaced, on 26 November 2024, by [section 22](../2024/49-building-earthquake-prone-building-deadlines-and-other-matters-amendment-act.md#LMS982109) of the Building (Earthquake-prone Building Deadlines and Other Matters) Amendment Act 2024 (2024 No 49).
+- Section 150(6): repealed, on 26 November 2024, by [section 22](../2024/49-building-earthquake-prone-building-deadlines-and-other-matters-amendment-act.md#LMS982109) of the Building (Earthquake-prone Building Deadlines and Other Matters) Amendment Act 2024 (2024 No 49).
 
 </details>
 
@@ -7548,7 +7701,9 @@ This subpart applies to pools with a maximum depth of water of 400 mm or more.
 (1) Every territorial authority must ensure that the following residential pools within its jurisdiction are inspected at least once every 3 years, within 6 months before or after the pool’s anniversary date, to determine whether the pool has barriers that comply with the requirements of [section 162C](#DLM7084102):
 
 - (a) residential pools other than small heated pools:
-- (b) small heated pools that have barriers that are not exempt, in terms of [Schedule 1](#DLM5770963), from the requirement to have a building consent.
+- (b) small heated pools, except for small heated pools with a safety cover that—
+  - (i) complied with the building code when the cover was installed; or
+  - (ii) complies with the building code, as it currently provides.
 
 (2) A territorial authority may accept a certificate of periodic inspection from an independently qualified pool inspector for the purpose of subsection (1) in lieu of carrying out an inspection under [section 222](#DLM307867).
 
@@ -7574,6 +7729,7 @@ This subpart applies to pools with a maximum depth of water of 400 mm or more.
 <details><summary>Amendment history</summary>
 
 - Section 162D: inserted, on 1 January 2017, by [section 10](../2016/71-building-pools-amendment-act-2016.md#DLM6581336) of the Building (Pools) Amendment Act 2016 (2016 No 71).
+- Section 162D(1)(b): replaced, on 26 November 2024, by [section 23](../2024/49-building-earthquake-prone-building-deadlines-and-other-matters-amendment-act.md#LMS982111) of the Building (Earthquake-prone Building Deadlines and Other Matters) Amendment Act 2024 (2024 No 49).
 
 </details>
 
@@ -9619,11 +9775,14 @@ A territorial authority must, for the purpose of ensuring that it complies with 
   - (ii) for the performance of any other function or service under this Act; and
 - (b) must collect the levy which an applicant is liable to pay to the chief executive under [section 53](#DLM306390).
 
+(1A) Despite subsection (1), a territorial authority may not impose a fee or charge for reissuing an EPB notice under [section 133AL(2)](#DLM7333564) following a change in a deadline for completing seismic work resulting from [section 133AMA](#LMS1012907) or an Order in Council referred to in [section 133AMC](#LMS1012909).
+
 (2) If a fee, charge, or levy is payable to a territorial authority for the performance of a function or service under this Act, the territorial authority may refuse to perform the function or service, unless the fee, charge, or levy is paid.
 
 <details><summary>Amendment history</summary>
 
 - Section 219(1)(a): amended, on 13 March 2012, by [section 59](../2012/23-building-amendment-act-2012.md#DLM4330809) of the Building Amendment Act 2012 (2012 No 23).
+- Section 219(1A): inserted, on 26 November 2024, by [section 24](../2024/49-building-earthquake-prone-building-deadlines-and-other-matters-amendment-act.md#LMS982113) of the Building (Earthquake-prone Building Deadlines and Other Matters) Amendment Act 2024 (2024 No 49).
 
 </details>
 
@@ -9961,65 +10120,89 @@ A territorial authority from whom functions, duties, or powers are to be transfe
 
 #### 237 Application of subpart
 
-This subpart applies to a building consent authority that—
-
-- (a) is registered under [section 273](#DLM308255); and
-- (b) provides services as a building consent authority in a district; but
-- (c) is not—
-  - (i) the territorial authority for the district, or another territorial authority to which a function, duty, or power is transferred under [section 233](#DLM307885); or
-  - (ii) the regional authority for the region, or another regional authority to which a function, duty, or power is transferred under [section 244](#DLM308204).
+This subpart applies to a stand-alone building consent authority.
 
 <details><summary>Amendment history</summary>
 
-- Section 237(c): replaced, on 14 April 2005, by [section 3(7)](../2005/31-building-amendment-act-2005.md#DLM340844) of the Building Amendment Act 2005 (2005 No 31).
+- Section 237: replaced, on 26 November 2024, by [section 25](../2024/49-building-earthquake-prone-building-deadlines-and-other-matters-amendment-act.md#LMS982117) of the Building (Earthquake-prone Building Deadlines and Other Matters) Amendment Act 2024 (2024 No 49).
 
 </details>
 
 <a id="DLM307892"></a>
 
-#### 238 Duties of building consent authority
+#### 238 Duties of stand-alone building consent authority
 
-(1) A building consent authority must, in performing its functions under [Part 2](#DLM306332),—
+(1) A stand-alone building consent authority must, in performing its functions under [Part 2](#DLM306332),—
 
 - (a) obtain a project information memorandum before granting a building consent; and
 - (b) provide to Fire and Emergency New Zealand a copy of every application for a building consent of a kind specified by notice under [section 46](#DLM306382); and
-- (c) provide to the territorial authority for the relevant district copies of the information referred to in subsection (2).
+- (c) provide to the territorial authority for the relevant district copies of,—
+  - (i) in a case where the building consent authority accepts a building consent application, the information set out in [section 238A(1)](#LMS1013046) within 5 working days after the date of acceptance; and
+  - (ii) in a case where the building consent authority decides whether or not to issue a building consent, the information set out in [section 238A(2)](#LMS1013046) within 5 working days after the date of the decision; and
+  - (iii) in a case where the building consent authority decides whether or not to issue a code compliance certificate, the information in [section 238A(3)](#LMS1013046) within 5 working days after the date of the decision; and
+  - (iv) the information listed in [section 238A(4)](#LMS1013046) within 5 working days after the date the information is issued or received by the stand-alone building consent authority.
 
-(2) The information is—
+(2) A stand-alone building consent authority commits an offence if it fails to comply with subsection (1).
 
-- (a) plans and specifications submitted to the building consent authority in relation to an application for a building consent; and
-- (b) the following information issued or received by the building consent authority in respect of a building:
-  - (i) project information memoranda:
-  - (ii) building consents:
-  - (iii) code compliance certificates:
-  - (iv) compliance schedules:
-  - (iva) if applicable, the intended life of the building:
-  - (ivb) statutory declarations provided by an owner-builder:
-  - (ivc) records of work and certificates of work provided by licensed building practitioners under [section 45(2)](#DLM306381) or [88(1)(a)](#DLM306841):
-  - (v) building warrants of fitness:
-  - (vi) energy work certificates:
-  - (vii) notices to fix:
-  - (viii) any other records that relate to the information referred to in subparagraphs (i) to (vii); and
-- (c) records of any information on any land or building received by the building consent authority from a statutory authority; and
-- (d) details about any levy collected under [section 53](#DLM306390); and
-- (e) the following information about the building consent authority:
-  - (i) the name and contact address of the building consent authority:
-  - (ii) the scope of accreditation of the building consent authority:
-  - (iii) whether the building consent authority has adequate means to cover any civil liabilities that may arise in the performance of its functions, and, if so, what those means are.
-
-(3) A building consent authority must provide the copies of the information to the territorial authority for the relevant district within 5 working days after the building consent authority issues or receives the information.
-
-(4) A building consent authority commits an offence if it fails to comply with subsection (3).
-
-(5) A building consent authority that commits an offence under this section is liable on conviction to a fine not exceeding $5,000 and, in the case of a continuing offence, to a further fine not exceeding $500 for every day or part of a day during which the offence has continued.
+(3) A stand-alone building consent authority that commits an offence under this section is liable on conviction to a fine not exceeding $5,000 and, in the case of a continuing offence, to a further fine not exceeding $500 for every day or part of a day during which the offence continues.
 
 <details><summary>Amendment history</summary>
 
-- Section 238(1)(b): amended, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
-- Section 238(2)(b)(iva): inserted, on 13 March 2012, by [section 62(2)](../2012/23-building-amendment-act-2012.md#DLM3387892) of the Building Amendment Act 2012 (2012 No 23).
-- Section 238(2)(b)(ivb): inserted, on 13 March 2012, by [section 62(2)](../2012/23-building-amendment-act-2012.md#DLM3387892) of the Building Amendment Act 2012 (2012 No 23).
-- Section 238(2)(b)(ivc): inserted, on 13 March 2012, by [section 62(2)](../2012/23-building-amendment-act-2012.md#DLM3387892) of the Building Amendment Act 2012 (2012 No 23).
-- Section 238(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 238: replaced, on 26 November 2024, by [section 26](../2024/49-building-earthquake-prone-building-deadlines-and-other-matters-amendment-act.md#LMS982120) of the Building (Earthquake-prone Building Deadlines and Other Matters) Amendment Act 2024 (2024 No 49).
+
+</details>
+
+<a id="LMS1013046"></a>
+
+#### 238A Information to be supplied by stand-alone building consent authority
+
+(1) The information required to be provided to the territorial authority for the relevant district under [section 238(1)(c)(i)](#DLM307892) within the time set out in that subparagraph is—
+
+- (a) project information memoranda:
+- (b) the following information relating to the building consent:
+  - (i) plans and specifications:
+  - (ii) details of any licensed building practitioners engaged to carry out restricted building work:
+  - (iii) relevant correspondence and any other information that the building consent authority has received at the time when the application for a building consent was accepted:
+  - (iv) any variation to plans and specifications that have national multiple use approval:
+- (c) if applicable, the intended life of the building:
+- (d) if applicable, statutory declarations provided by an owner-builder:
+- (e) any other information that is relevant to the application for a building consent and that was received when the application was accepted.
+
+(2) The information required to be provided to the territorial authority for the relevant district under [section 238(1)(c)(ii)](#DLM307892) within the time set out in that subparagraph is—
+
+- (a) any additional project information memoranda not received with an application for a building consent:
+- (b) the following information relating to the building consent or application for a building consent:
+  - (i) a copy of the final building consent:
+  - (ii) if the application was not granted, the fact it was not granted and the reasons for that decision:
+  - (iii) requests, and responses to requests, for further information:
+  - (iv) a copy of all correspondence between the building consent authority and the applicant during the consenting process, including any updated plans:
+- (c) details of any extension for considering an application for a building consent:
+- (d) any other relevant information not received at the time the application for a building consent was accepted that was subsequently received by the building consent authority for the purposes of processing the application.
+
+(3) The information required to be provided to the territorial authority for the relevant district under [section 238(1)(c)(iii)](#DLM307892) within the time set out in that subparagraph is—
+
+- (a) a copy of the code compliance certificate or the decision to refuse to issue that certificate:
+- (b) any minor variation to the building work agreed between the owner or builder and a building inspector:
+- (c) information relating to the outcome of the decision on whether to issue a code compliance certificate, including—
+  - (i) all inspection outcomes:
+  - (ii) records of work and certificates of work provided by licensed building practitioners under [section 45(2)](#DLM306381) or [88(1)(a)](#DLM306841):
+  - (iii) energy work certificates:
+  - (iv) the compliance schedules (where relevant):
+- (d) any additional relevant information received by the building consent authority between the decision to issue a building consent and the decision to issue a code compliance certificate.
+
+(4) The information required to be provided to the territorial authority for the relevant district under [section 238(1)(c)(iv)](#DLM307892) within the time set out in that subparagraph is—
+
+- (a) records of any information on any land or building received by the building consent authority from a statutory authority:
+- (b) details about any levy collected under [section 53](#DLM306390):
+- (c) the following information about the building consent authority:
+  - (i) the name and contact address of the building consent authority:
+  - (ii) the scope of accreditation of the building consent authority:
+  - (iii) whether the building consent authority has adequate means to cover any civil liabilities that may arise in the performance of its functions, and, if so, what those means are:
+- (d) any other information that is relevant to the building consent or building consent authority that has not already been provided.
+
+<details><summary>Amendment history</summary>
+
+- Section 238A: inserted, on 26 November 2024, by [section 26](../2024/49-building-earthquake-prone-building-deadlines-and-other-matters-amendment-act.md#LMS982120) of the Building (Earthquake-prone Building Deadlines and Other Matters) Amendment Act 2024 (2024 No 49).
 
 </details>
 
@@ -12250,7 +12433,7 @@ The register of building consent authorities referred to in [section 273(1)(a)](
 - (c) whether the building is a priority building:
 - (d) the date of the EPB notice issued for the building or part:
 - (e) the earthquake rating of the building or part, as determined by the territorial authority:
-- (f) the deadline for completing seismic work that applies under [section 133AM](#DLM7333546) (unless an exemption from the requirement to carry out seismic work is in force under [section 133AN](#DLM7333548)):
+- (f) the deadline for completing seismic work that applies under [section 133AM](#DLM7333546), [133AMA](#LMS1012907), [133AMB](#LMS1012908), or [133AMC](#LMS1012909) (unless an exemption from the requirement to carry out seismic work is in force under [section 133AN](#DLM7333548)):
 - (g) the details of any exemption from the requirement to carry out seismic work that is in force under [section 133AN](#DLM7333548):
 - (h) the details of any extension of time for completing seismic work that is in force under [section 133AO](#DLM7333551), including a summary of any conditions imposed by the territorial authority for the purpose of [section 133AO(5)(b)](#DLM7333551):
 - (i) any information prescribed under [section 401C(e)](#DLM7337121).
@@ -12266,6 +12449,7 @@ The register of building consent authorities referred to in [section 273(1)(a)](
 <details><summary>Amendment history</summary>
 
 - Section 275A: inserted, on 1 July 2017, by [section 36](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616159) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
+- Section 275A(1)(f): amended, on 26 November 2024, by [section 27](../2024/49-building-earthquake-prone-building-deadlines-and-other-matters-amendment-act.md#LMS982122) of the Building (Earthquake-prone Building Deadlines and Other Matters) Amendment Act 2024 (2024 No 49).
 
 </details>
 
@@ -16813,21 +16997,13 @@ A territorial authority or a regional authority must, by 31 May 2006, apply to b
 
 #### 450A Transitional and savings provision for residential pools
 
-(1) Fencing of a residential pool in accordance with [clauses 1 to 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/178-fencing-of-swimming-pools-act-1987.md) of the Schedule of the Fencing of Swimming Pools Act 1987 (as that schedule was in force immediately before 1 January 2017) is an acceptable solution for establishing compliance with the building code for the purpose of [section 162C](#DLM7084102).
-
-(2) [Sections 22(2) and (3)](#DLM306347), [23](#DLM306348), [24](#DLM306349), and [25A](#DLM306351) apply to the acceptable solution in subsection (1) as if it had been issued by the chief executive under section 22(1) of this Act.
-
-(3) In this section and the [Schedule](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/178-fencing-of-swimming-pools-act-1987.md) of the Fencing of Swimming Pools Act 1987,—
-
-**fence** includes any part of a building, and any gate or door, that forms part of a fence
-
-**fencing** means any barrier or barriers used to enclose a pool (or an immediate pool area) so as to restrict or prevent access to the pool.
-
 <details><summary>Amendment history</summary>
 
-- Section 450A: inserted, on 1 January 2017, by [section 17](../2016/71-building-pools-amendment-act-2016.md#DLM6581358) of the Building (Pools) Amendment Act 2016 (2016 No 71).
+- Section 450A: repealed, on 26 November 2024, by [section 28](../2024/49-building-earthquake-prone-building-deadlines-and-other-matters-amendment-act.md#LMS982124) of the Building (Earthquake-prone Building Deadlines and Other Matters) Amendment Act 2024 (2024 No 49).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM7084183"></a>
 
@@ -17181,6 +17357,75 @@ This Part applies until the main commencement date (as defined in [clause 2](../
 <details><summary>Amendment history</summary>
 
 - Schedule 1AA clause 13: inserted, on 7 September 2022, by [section 98(2)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308291) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
+
+</details>
+
+<a id="LMS1013056"></a>
+
+## Part 5 Provisions relating to Building (Earthquake-prone Building Deadlines and Other Matters) Amendment Act 2024
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 5: inserted, on 26 November 2024, by [section 29(a)](../2024/49-building-earthquake-prone-building-deadlines-and-other-matters-amendment-act.md#LMS982125) of the Building (Earthquake-prone Building Deadlines and Other Matters) Amendment Act 2024 (2024 No 49).
+
+</details>
+
+<a id="LMS1013052"></a>
+
+#### 14 Provisions of amendment Act to apply only to new levies
+
+(1) The provisions of this Act, as amended by the amendment Act, apply only in respect of levies imposed on or after the commencement of the amendment Act.
+
+(2) In this clause and [clauses 15 to 17](#LMS1013053), **amendment Act** means the [Building (Earthquake-prone Building Deadlines and Other Matters) Amendment Act 2024](../2024/49-building-earthquake-prone-building-deadlines-and-other-matters-amendment-act.md#LMS982059).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 14: inserted, on 26 November 2024, by [section 29(a)](../2024/49-building-earthquake-prone-building-deadlines-and-other-matters-amendment-act.md#LMS982125) of the Building (Earthquake-prone Building Deadlines and Other Matters) Amendment Act 2024 (2024 No 49).
+
+</details>
+
+<a id="LMS1013053"></a>
+
+#### 15 EPB notices for earthquake-prone buildings
+
+A territorial authority must not impose a fee for issuing any notice under [section 133AL(2)](#DLM7333564), or any other provision of this Act, notifying building owners of changes to deadlines for completing seismic work made by the amendment Act or an Order in Council made under that Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 15: inserted, on 26 November 2024, by [section 29(a)](../2024/49-building-earthquake-prone-building-deadlines-and-other-matters-amendment-act.md#LMS982125) of the Building (Earthquake-prone Building Deadlines and Other Matters) Amendment Act 2024 (2024 No 49).
+
+</details>
+
+<a id="LMS1013054"></a>
+
+#### 16 Clause 2 of this schedule
+
+(1) On the commencement of the amendment Act, [clause 2](#DLM7337111) of this schedule continues to apply and—
+
+- (a) applications may continue to be made under [clause 2(5)(a)](#DLM7337111); and
+- (b) a territorial authority may take further action under [clause 2(5) and (6)](#DLM7337111), irrespective of whether an application was made under clause 2(5)(a) before, on, or after the commencement of the amendment Act.
+
+(2) If an extension of a deadline granted under [clause 2](#DLM7337111) of this schedule is for a latter date than the extended deadline that would otherwise apply under any of [sections 133AM to 133AMC](#DLM7333546), the extension granted under clause 2 applies.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 16: inserted, on 26 November 2024, by [section 29(a)](../2024/49-building-earthquake-prone-building-deadlines-and-other-matters-amendment-act.md#LMS982125) of the Building (Earthquake-prone Building Deadlines and Other Matters) Amendment Act 2024 (2024 No 49).
+
+</details>
+
+<a id="LMS1013055"></a>
+
+#### 17 Offences
+
+(1) If, before the commencement of the amendment Act, a person has been charged under this Act with an offence relating to the failure to complete seismic work on or before 1 April 2024, the proceedings in respect of the charge continue as if the amendment Act had not been enacted.
+
+(2) If a person is at any time alleged to have failed to complete required seismic work on or before 1 April 2024, the person may be charged under this Act after the commencement of the amendment Act and the proceedings may be completed as if the amendment Act had not been enacted.
+
+(3) However, if an owner fails to comply with a deadline that expires on or after 2 April 2024 but before the commencement of the amendment Act, that person is deemed not to have committed an offence under [section 133AU(1)](#DLM7342305) of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 17: inserted, on 26 November 2024, by [section 29(a)](../2024/49-building-earthquake-prone-building-deadlines-and-other-matters-amendment-act.md#LMS982125) of the Building (Earthquake-prone Building Deadlines and Other Matters) Amendment Act 2024 (2024 No 49).
 
 </details>
 
@@ -17646,7 +17891,7 @@ Building work in connection with a dam that is not a large dam.
 
 #### 23 Tanks and pools
 
-Building work in connection with a tank or pool and any structure in support of the tank or pool, including any tank or pool that is part of any other building for which a building consent is required, that—
+(1) Building work in connection with a tank or pool and any structure in support of the tank or pool, including any tank or pool that is part of any other building for which a building consent is required, that—
 
 - (a) does not exceed 500 litres capacity and is supported not more than 4 metres above the supporting ground; or
 - (b) does not exceed 1 000 litres capacity and is supported not more than 3 metres above the supporting ground; or
@@ -17656,10 +17901,13 @@ Building work in connection with a tank or pool and any structure in support of 
 - (f) does not exceed 16 000 litres capacity and is supported not more than 0.25 metres above the supporting ground; or
 - (g) does not exceed 35 000 litres capacity and is supported directly by ground.
 
+(2) Subclause (1) does not include a fence or hoarding to restrict access to a tank or pool.
+
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 23 heading: amended, on 1 January 2017, by [section 18(4)](../2016/71-building-pools-amendment-act-2016.md#DLM6581366) of the Building (Pools) Amendment Act 2016 (2016 No 71).
-- Schedule 1 clause 23: amended, on 1 January 2017, by [section 18(5)](../2016/71-building-pools-amendment-act-2016.md#DLM6581366) of the Building (Pools) Amendment Act 2016 (2016 No 71).
+- Schedule 1 clause 23(1): amended, on 1 January 2017, by [section 18(5)](../2016/71-building-pools-amendment-act-2016.md#DLM6581366) of the Building (Pools) Amendment Act 2016 (2016 No 71).
+- Schedule 1 clause 23(2): inserted, on 26 November 2024, by [section 30](../2024/49-building-earthquake-prone-building-deadlines-and-other-matters-amendment-act.md#LMS982126) of the Building (Earthquake-prone Building Deadlines and Other Matters) Amendment Act 2024 (2024 No 49).
 
 </details>
 
@@ -18871,6 +19119,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Building (Earthquake-prone Building Deadlines and Other Matters) Amendment Act 2024 (2024 No 49): [Part 1](../2024/49-building-earthquake-prone-building-deadlines-and-other-matters-amendment-act.md#LMS982128)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
