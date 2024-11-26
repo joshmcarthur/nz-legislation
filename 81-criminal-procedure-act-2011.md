@@ -9,9 +9,9 @@ assent: "2011-10-17"
 
 # Criminal Procedure Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/81-criminal-procedure-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/81/en/2024-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/81-criminal-procedure-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/81/en/2024-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2024
+**Version as at:** 26 November 2024
 
 **Assent:** 17 October 2011
 
@@ -8310,7 +8310,7 @@ If, in any proceeding to which [section 397](#DLM3865814) applies, a person is c
 
 #### 404A Access to court documents
 
-[Part 6](../../../secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md#DLM4914133) of the Criminal Procedure Rules 2012 applies, with any necessary modifications, to a request for access to court documents relating to a proceeding that was commenced prior to the commencement date as if that proceeding were a proceeding under the [Criminal Procedure Act 2011](#DLM3359902).
+[Part 6](../../../secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md#DLM4914133) of the Criminal Procedure Rules 2012 applies, with any necessary modifications, to a request for access to court documents relating to a proceeding that was commenced prior to the commencement date as if that proceeding were a proceeding under the Criminal Procedure Act 2011.
 
 <details><summary>Amendment history</summary>
 
@@ -8401,26 +8401,13 @@ OIC SR 2013/162 2015-07-01
 
 <details><summary>Amendment history</summary>
 
-- Subpart 5: inserted, on 21 April 2022, by [section 3](../2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
+- Subpart 5: repealed, on 26 November 2024, pursuant to section 410A(4).
 
 </details>
 
 <a id="LMS690604"></a>
 
 #### 410A Application of temporary provisions in Schedule 1AB
-
-(1) The temporary provisions set out in [Schedule 1AB](#LMS690914) apply during the period—
-
-- (a) beginning on the commencement of this section; and
-- (b) ending with the repeal of the [COVID-19 Public Health Response Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md).
-
-(2) The temporary provisions supplement the sections of this Act while they apply.
-
-(3) If a temporary provision is inconsistent with a section of this Act, the temporary provision prevails.
-
-(4) This section and [Schedule 1AB](#LMS690914) are repealed on the date on which the [COVID-19 Public Health Response Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) is repealed.
-
-2014 No 71 [s 4](../2014/71-passports-amendment-act-2014.md#DLM6316025)
 
 2024-11-26
 
@@ -8430,9 +8417,11 @@ This section and Schedule 1AB repealed; see subsection (4). amends note updated 
 
 <details><summary>Amendment history</summary>
 
-- Section 410A: inserted, on 21 April 2022, by [section 3](../2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
+- Section 410A: repealed, on 26 November 2024, by section 410A(4).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM3360632"></a>
 
@@ -8655,7 +8644,7 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1AB: inserted, on 21 April 2022, by [section 3](../2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
+- Schedule 1AB: repealed, on 26 November 2024, by section 410A(4).
 
 </details>
 
@@ -8675,22 +8664,13 @@ In this Part, unless the context otherwise requires,—
 
 #### 2 Powers relating to right of public to enter and remain in areas of court
 
-(1) Nothing in [sections 196 to 198](#DLM3360338) limits or affects—
-
-- (a) any inherent or implied powers of a judicial officer to give directions or impose requirements that must be met by persons entering and remaining in a court:
-- (b) the powers of a presiding judicial officer, the chief executive (or a person acting on their behalf), a court security officer, or a head of bench to give directions or impose requirements under [clause 1(1)](../1999/115-courts-security-act-1999.md#LMS692327) of the Schedule of the Courts Security Act 1999 that must be met by persons entering and remaining in a court.
-
-(2) In subclause (1)(b),—
-
-**chief executive**, **court security officer**, and **presiding judicial officer** have the same meanings as in [section 2](../1999/115-courts-security-act-1999.md#DLM43069) of the Courts Security Act 1999
-
-**head of bench** means a head of bench as defined in paragraphs (1) to (4) of the definition of that term in [clause 1(6)](../1999/115-courts-security-act-1999.md#LMS692327) of the Schedule of the Courts Security Act 1999.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1AB clause 2: inserted, on 21 April 2022, by [section 3](../2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
+- Schedule 1AB clause 2: repealed, on 26 November 2024, by section 410A(4).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM3360716"></a>
 
@@ -8890,7 +8870,7 @@ In this Part, unless the context otherwise requires,—
 
 #### Armed Forces Discipline Act 1971 (1971 No 53)
 
-[Heading to section 145](../1971/53-armed-forces-discipline-act-1971.md#DLM403637): omit “**sections 139 to 141 of Criminal Justice Act 1985**” and substitute “**subpart 3 of Part 5 of the Criminal Procedure Act 2011**”.
+Heading to [section 145](../1971/53-armed-forces-discipline-act-1971.md#DLM403637): omit “**sections 139 to 141 of Criminal Justice Act 1985**” and substitute “**subpart 3 of Part 5 of the Criminal Procedure Act 2011**”.
 
 [Section 145](../1971/53-armed-forces-discipline-act-1971.md#DLM403637): omit “sections 139 to 141 of Criminal Justice Act 1985 apply to the extent that they are” and substitute “subpart 3 of Part 5 of the Criminal Procedure Act 2011 applies to the extent that it is”.
 
@@ -8958,7 +8938,7 @@ Section 28E(2B): omit “paragraph (a) or paragraph (b) of section 138(2) or sec
 
 #### Summary Proceedings Act 1957 (1957 No 87)
 
-[Heading to section 9E](../1957/87-summary-proceedings-act-1957.md#DLM311173): add “**, and Criminal Procedure Act 2011**”.
+Heading to [section 9E](../1957/87-summary-proceedings-act-1957.md#DLM311173): add “**, and Criminal Procedure Act 2011**”.
 
 [Section 9E(a)](../1957/87-summary-proceedings-act-1957.md#DLM311173): repeal and substitute:
 
@@ -9022,7 +9002,7 @@ Section 28E(2B): omit “paragraph (a) or paragraph (b) of section 138(2) or sec
 >
 > (4) Multiple charges must be heard together unless the court, either before or at any time during the trial, considers it just that any charge should be heard separately and makes an order to that effect.
 
-[Heading above section 314](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103463): repeal.
+Heading above [section 314](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103463): repeal.
 
 [Section 314](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103463): repeal.
 
@@ -9030,7 +9010,7 @@ Section 28E(2B): omit “paragraph (a) or paragraph (b) of section 138(2) or sec
 
 #### Adoption Act 1955 (1955 No 93)
 
-[Heading to section 27](../1955/93-adoption-act-1955.md#DLM293334): omit “**Summary offences**” and substitute “**Offences**”.
+Heading to [section 27](../1955/93-adoption-act-1955.md#DLM293334): omit “**Summary offences**” and substitute “**Offences**”.
 
 [Section 27(2)](../1955/93-adoption-act-1955.md#DLM293334): omit “summary”.
 
@@ -9204,13 +9184,13 @@ New section 168A: insert after [section 168](../1999/142-animal-welfare-act-1999
 
 #### Antarctica Act 1960 (1960 No 47)
 
-[Heading to section 3](../1960/47-antarctica-act-1960.md#DLM325216): omit “**Crimes**” and substitute “**Offences**”.
+Heading to [section 3](../1960/47-antarctica-act-1960.md#DLM325216): omit “**Crimes**” and substitute “**Offences**”.
 
 [Section 3](../1960/47-antarctica-act-1960.md#DLM325216): omit “a crime” in each place where it appears and substitute in each case “an offence”.
 
-[Proviso to section 3(3)](../1960/47-antarctica-act-1960.md#DLM325216): omit “the crime” and substitute “the offence”.
+Proviso to [section 3(3)](../1960/47-antarctica-act-1960.md#DLM325216): omit “the crime” and substitute “the offence”.
 
-[Heading to section 4](../1960/47-antarctica-act-1960.md#DLM325217): omit “**Crimes**” and substitute “**Offences**”.
+Heading to [section 4](../1960/47-antarctica-act-1960.md#DLM325217): omit “**Crimes**” and substitute “**Offences**”.
 
 [Section 4(2)](../1960/47-antarctica-act-1960.md#DLM325217) omit “a crime” in each place it appears and substitute in each case “an offence”.
 
@@ -9607,7 +9587,7 @@ Definition of **conviction on indictment** in [section 2(1)](../1972/137-aviatio
 
 [Section 376](../2004/72-building-act-2004.md#DLM309028): repeal.
 
-[Heading to section 377](../2004/72-building-act-2004.md#DLM309029): omit and substitute “**Filing charging document**”.
+Heading to [section 377](../2004/72-building-act-2004.md#DLM309029): omit and substitute “**Filing charging document**”.
 
 [Section 377](../2004/72-building-act-2004.md#DLM309029): omit “lay an information” and substitute “file a charging document”.
 
@@ -9701,7 +9681,7 @@ Definition of **conviction on indictment** in [section 2(1)](../1972/137-aviatio
 
 [Section 55](../1964/75-burial-and-cremation-act-1964.md#DLM355874): insert “on conviction” after “liable”.
 
-[Proviso to section 55](../1964/75-burial-and-cremation-act-1964.md#DLM355874): omit.
+Proviso to [section 55](../1964/75-burial-and-cremation-act-1964.md#DLM355874): omit.
 
 [Section 55](../1964/75-burial-and-cremation-act-1964.md#DLM355874): add as subsection (2):
 
@@ -9719,7 +9699,7 @@ Definition of **conviction on indictment** in [section 2(1)](../1972/137-aviatio
 
 #### Bylaws Act 1910 (1910 No 28)
 
-[Heading to section 19](../1910/28-by-laws-act-1910.md#DLM177631): omit and substitute “**Procedure for recovery of fines**”.
+Heading to [section 19](../1910/28-by-laws-act-1910.md#DLM177631): omit and substitute “**Procedure for recovery of fines**”.
 
 [Section 19](../1910/28-by-laws-act-1910.md#DLM177631): omit “summary”.
 
@@ -10653,7 +10633,7 @@ Definition of **offence** in [section 4](../2004/36-criminal-records-clean-slate
 
 [Section 220](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md): repeal.
 
-[Heading to section 221](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md): omit and substitute “**Filing of charging document**”.
+Heading to [section 221](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md): omit and substitute “**Filing of charging document**”.
 
 [Section 221(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md): omit “Every information under the Summary Proceedings Act 1957 for any offence against this Act (other than one for an offence against section 216 of this Act) must be laid by” and substitute “Proceedings for any offence against this Act (other than for an offence against section 216) must be commenced by”.
 
@@ -11736,7 +11716,7 @@ Section 238C(1): omit “summary”.
 
 [Section 237(1)](../1996/88-fisheries-act-1996.md#DLM398689): omit “specified in subsection (1) of that section” and substitute “permitted by those rules”.
 
-[Heading to section 238](../1996/88-fisheries-act-1996.md#DLM398690): omit “**Informations**” and substitute “**Charges**”.
+Heading to [section 238](../1996/88-fisheries-act-1996.md#DLM398690): omit “**Informations**” and substitute “**Charges**”.
 
 [Section 238(1)](../1996/88-fisheries-act-1996.md#DLM398690): repeal and substitute:
 
@@ -11753,7 +11733,7 @@ Section 238C(1): omit “summary”.
 
 [Section 238(3)](../1996/88-fisheries-act-1996.md#DLM398690): omit “information” in each place where it appears and substitute in each case “charge”.
 
-[Heading to section 239](../1996/88-fisheries-act-1996.md#DLM398691): omit “**Information**” and substitute “**Charging document**”.
+Heading to [section 239](../1996/88-fisheries-act-1996.md#DLM398691): omit “**Information**” and substitute “**Charging document**”.
 
 [Section 239(1)](../1996/88-fisheries-act-1996.md#DLM398691): omit “information may, notwithstanding section 16 of the Summary Proceedings Act 1957” and substitute “charging document may, notwithstanding section 17 of the Criminal Procedure Act 2011”.
 
@@ -12148,7 +12128,7 @@ Paragraph (b) of the definition of **serious crime** in [section 4](https://gith
 >
 > (3) Subsection (1) is subject to section 109B.
 
-[Heading to section 109B](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM2914536): omit “**laying information**” and substitute “**filing charging document**”.
+Heading to [section 109B](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM2914536): omit “**laying information**” and substitute “**filing charging document**”.
 
 [Section 109B(1)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM2914536): omit “lay an information” and substitute “file a charging document”.
 
@@ -12178,7 +12158,7 @@ Paragraph (b) of the definition of **serious crime** in [section 4](https://gith
 
 #### Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18)
 
-[Heading to section 38](../2010/18-hazardous-substances-and-new-organisms-amendment-act-2010.md#DLM2853438): omit “**laying information**” and substitute “**filing charging document**”.
+Heading to [section 38](../2010/18-hazardous-substances-and-new-organisms-amendment-act-2010.md#DLM2853438): omit “**laying information**” and substitute “**filing charging document**”.
 
 [Section 38(1)](../2010/18-hazardous-substances-and-new-organisms-amendment-act-2010.md#DLM2853438): omit “an information” and substitute “a charge”.
 
@@ -12268,7 +12248,7 @@ Definition of **enforcement action** in [section 2(1)](https://github.com/joshmc
 
 [Section 50(1) and (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md): omit “summary”.
 
-[Heading to section 54A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md): omit and substitute “**Filing charging document**”.
+Heading to [section 54A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md): omit and substitute “**Filing charging document**”.
 
 [Section 54A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md): omit “lay an information” and substitute “file a charging document”.
 
@@ -12289,7 +12269,7 @@ Definition of **enforcement action** in [section 2(1)](https://github.com/joshmc
 >
 > (2) This section is subject to sections 54C and 54D.
 
-[Heading to section 54C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md): omit “**lay information**” and substitute “**file charging document**”.
+Heading to [section 54C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md): omit “**lay information**” and substitute “**file charging document**”.
 
 [Section 54C(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md): omit “lay an information” and substitute “file a charging document”.
 
@@ -12297,7 +12277,7 @@ Definition of **enforcement action** in [section 2(1)](https://github.com/joshmc
 
 [Section 54C(5)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md): omit “an information should be laid” and substitute “a charging document should be filed”.
 
-[Heading to section 54D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md): omit “**lay information**” and substitute “**file charging document**”.
+Heading to [section 54D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md): omit “**lay information**” and substitute “**file charging document**”.
 
 [Section 54D(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md): omit “lay an information” and substitute “file a charging document”.
 
@@ -12700,9 +12680,9 @@ Insert after [section 10](../1908/81-industrial-and-provident-societies-act-1908
 
 [Section 371(4)](../2006/55-insolvency-act-2006.md#DLM387723): repeal.
 
-[Heading above section 419](../2006/55-insolvency-act-2006.md#DLM387797): omit.
+Heading above [section 419](../2006/55-insolvency-act-2006.md#DLM387797): omit.
 
-[Heading to section 428](../2006/55-insolvency-act-2006.md#DLM387820): omit “**indictable offences by bankrupt**” and substitute “**offences under sections 419 to 426 by bankrupt**”.
+Heading to [section 428](../2006/55-insolvency-act-2006.md#DLM387820): omit “**indictable offences by bankrupt**” and substitute “**offences under sections 419 to 426 by bankrupt**”.
 
 [Section 428](../2006/55-insolvency-act-2006.md#DLM387820): omit “on indictment”.
 
@@ -12722,11 +12702,11 @@ Insert after [section 10](../1908/81-industrial-and-provident-societies-act-1908
 
 [Section 431(2)](../2006/55-insolvency-act-2006.md#DLM387826): omit “on indictment”.
 
-[Heading above section 433](../2006/55-insolvency-act-2006.md#DLM387831): omit and substitute:
+Heading above [section 433](../2006/55-insolvency-act-2006.md#DLM387831): omit and substitute:
 
 > ### Offences in relation to Assignee
 
-[Heading to section 433](../2006/55-insolvency-act-2006.md#DLM387831): omit and substitute “**Offences in relation to Assignee**”.
+Heading to [section 433](../2006/55-insolvency-act-2006.md#DLM387831): omit and substitute “**Offences in relation to Assignee**”.
 
 [Section 433(1)(f)(ii)](../2006/55-insolvency-act-2006.md#DLM387831): omit “; or”.
 
@@ -12743,7 +12723,7 @@ Insert after [section 433](../2006/55-insolvency-act-2006.md#DLM387831):
 > - (a) alone, or jointly with another person, obtains credit of $1,000 or more; or
 > - (b) incurs liability to any person of $1,000 or more for the purpose of obtaining credit for another person.
 
-[Heading to section 434](../2006/55-insolvency-act-2006.md#DLM387833): omit “**summary offences**” and substitute “**offence**”.
+Heading to [section 434](../2006/55-insolvency-act-2006.md#DLM387833): omit “**summary offences**” and substitute “**offence**”.
 
 [Section 434(1)](../2006/55-insolvency-act-2006.md#DLM387833): omit “433(1)(g)(i)” and substitute “433A(a)”.
 
@@ -13109,7 +13089,7 @@ Definition of **summary conviction** in [section 29](https://github.com/joshmcar
 > - (a) the ratepayer may apply to a District Court for an order requiring the council to comply with the notice:
 > - (b) on the hearing of the application the District Court has jurisdiction to determine whether and to what extent the notice should be complied with by the local authority, and the decision of the District Court is final.
 
-[Proviso to section 63](../1908/96-land-drainage-act-1908.md#DLM167317): repeal and substitute as subsection (2):
+Proviso to [section 63](../1908/96-land-drainage-act-1908.md#DLM167317): repeal and substitute as subsection (2):
 
 > (2) Any order made by the local authority pursuant to the District Court's decision is subject to appeal as provided in section 62.
 
@@ -13232,7 +13212,7 @@ Definition of **proceedings** in [section 2(1)](../1998/110-land-transport-act-1
 
 [Section 133A(3)](../1998/110-land-transport-act-1998.md#DLM3820350): insert “the Criminal Procedure Act 2011 or” after “under”.
 
-[Heading to section 135](../1998/110-land-transport-act-1998.md#DLM435149): omit and substitute: “**Commencing proceedings, and jurisdiction, for offences**”.
+Heading to [section 135](../1998/110-land-transport-act-1998.md#DLM435149): omit and substitute: “**Commencing proceedings, and jurisdiction, for offences**”.
 
 [Section 135(1)](../1998/110-land-transport-act-1998.md#DLM435149): repeal.
 
@@ -13509,7 +13489,7 @@ Section 16: insert “on conviction” after “liable”.
 
 [Section 357(1)](../1974/66-local-government-act-1974.md#DLM420720): insert “on conviction” after “liable”.
 
-[Proviso to section 357(1)](../1974/66-local-government-act-1974.md#DLM420720): omit “Provided that no fine shall be imposed unless the information is laid by authority of the council or by an officer thereof.”
+Proviso to [section 357(1)](../1974/66-local-government-act-1974.md#DLM420720): omit “Provided that no fine shall be imposed unless the information is laid by authority of the council or by an officer thereof.”
 
 [Section 357](../1974/66-local-government-act-1974.md#DLM420720): insert after subsection (1):
 
@@ -13569,13 +13549,13 @@ Definition of **unauthorised weapon** in [section 212](../2002/84-local-governme
 
 [Section 238(1)](../2002/84-local-government-act-2002.md#DLM174038): omit “summary”.
 
-[Heading to section 239](../2002/84-local-government-act-2002.md#DLM174042): omit and substitute “**Breach of bylaw**”.
+Heading to [section 239](../2002/84-local-government-act-2002.md#DLM174042): omit and substitute “**Breach of bylaw**”.
 
 [Section 239(1) and (2)](../2002/84-local-government-act-2002.md#DLM174042): omit “summary”.
 
 Section 239A(2) (as inserted by [section 6](../2012/121-local-government-alcohol-reform-amendment-act-2012.md#DLM4925732) of the Local Government (Alcohol Reform) Amendment Act 2012): omit “the laying of an information under the Summary Proceedings Act 1957, or by the filing of a notice of prosecution under section 20A of that Act” and substitute “filing a charging document under section 14 of the Criminal Procedure Act 2011”.
 
-[Heading above section 241](../2002/84-local-government-act-2002.md#DLM174047): repeal and substitute:
+Heading above [section 241](../2002/84-local-government-act-2002.md#DLM174047): repeal and substitute:
 
 > ### Time for filing charging document
 
@@ -13693,7 +13673,7 @@ Section 239A(2) (as inserted by [section 6](../2012/121-local-government-alcohol
 
 [Section 36(1)](../1962/133-maori-welfare-act-1962.md#DLM341159): omit “in a summary manner under the Summary Proceedings Act 1957” and substitute “under the Criminal Procedure Act 2011”.
 
-[Proviso to section 36(1)](../1962/133-maori-welfare-act-1962.md#DLM341159): omit “summarily under the Summary Proceedings Act 1957” and substitute “under the Criminal Procedure Act 2011”.
+Proviso to [section 36(1)](../1962/133-maori-welfare-act-1962.md#DLM341159): omit “summarily under the Summary Proceedings Act 1957” and substitute “under the Criminal Procedure Act 2011”.
 
 [Section 36(2)](../1962/133-maori-welfare-act-1962.md#DLM341159): omit “summary proceedings have” and substitute “proceedings have” and omit “Summary Proceedings Act 1957” in both places where it appears and substitute in each case “Criminal Procedure Act 2011”.
 
@@ -15854,7 +15834,7 @@ Paragraph (d) of the definition of **fine** in [section 126A(1)](https://github.
 >
 > A proceeding for an offence against section 163 must be commenced by the filing of a charging document in the name of the Commissioner.
 
-[Heading to section 165](62-student-loan-scheme-act-2011.md#DLM3180352): omit “**Information**” and substitute “**Charge**”.
+Heading to [section 165](62-student-loan-scheme-act-2011.md#DLM3180352): omit “**Information**” and substitute “**Charge**”.
 
 [Section 165(1)](62-student-loan-scheme-act-2011.md#DLM3180352): omit “An information” and substitute “A charge”.
 
@@ -15944,7 +15924,7 @@ Definition of **is liable** in [section 2(1)](../1981/113-summary-offences-act-1
 
 [Section 40(3)](../1981/113-summary-offences-act-1981.md#DLM53732): repeal.
 
-[Heading to section 41](../1981/113-summary-offences-act-1981.md#DLM53734): omit “**Information**” and substitute “**Charge**”.
+Heading to [section 41](../1981/113-summary-offences-act-1981.md#DLM53734): omit “**Information**” and substitute “**Charge**”.
 
 [Section 41](../1981/113-summary-offences-act-1981.md#DLM53734): omit “information” and substitute “charge”.
 
@@ -16023,7 +16003,7 @@ Paragraph (d) of the definition of **fines defaulter** in [section 85A(6)](../19
 >
 > (2) Nothing in subsection (1) applies to offences against section 143G.
 
-[Heading to section 150](../1994/166-tax-administration-act-1994.md#DLM356940): omit “**Information**” and substitute “**Charging document**”.
+Heading to [section 150](../1994/166-tax-administration-act-1994.md#DLM356940): omit “**Information**” and substitute “**Charging document**”.
 
 [Section 150(1)](../1994/166-tax-administration-act-1994.md#DLM356940): omit “An information” and substitute “A charging document”.
 
@@ -16031,19 +16011,19 @@ Paragraph (d) of the definition of **fines defaulter** in [section 85A(6)](../19
 
 [Section 150(2)](../1994/166-tax-administration-act-1994.md#DLM356940): omit “the information” and substitute “the charging document”.
 
-[Heading to section 150A](../1994/166-tax-administration-act-1994.md#DLM356942): omit “**Information may be laid**” and substitute “**Charging document may be filed**”.
+Heading to [section 150A](../1994/166-tax-administration-act-1994.md#DLM356942): omit “**Information may be laid**” and substitute “**Charging document may be filed**”.
 
 [Section 150A(1)](../1994/166-tax-administration-act-1994.md#DLM356942): omit “An information” and substitute “A charging document”.
 
 [Section 150A(1)](../1994/166-tax-administration-act-1994.md#DLM356942): omit “laid” and substitute “filed”.
 
-[Heading to section 150B](../1994/166-tax-administration-act-1994.md#DLM356945): omit “**Information may be laid**” and substitute “**Charging document may be filed**”.
+Heading to [section 150B](../1994/166-tax-administration-act-1994.md#DLM356945): omit “**Information may be laid**” and substitute “**Charging document may be filed**”.
 
 [Section 150B(1)](../1994/166-tax-administration-act-1994.md#DLM356945): omit “An information” and substitute “A charging document”.
 
 [Section 150B(1)](../1994/166-tax-administration-act-1994.md#DLM356945): omit “laid” and substitute “filed”.
 
-[Heading to section 150C](../1994/166-tax-administration-act-1994.md#DLM356949): omit “**lay information**” and substitute “**file charging document**”.
+Heading to [section 150C](../1994/166-tax-administration-act-1994.md#DLM356949): omit “**lay information**” and substitute “**file charging document**”.
 
 [Section 150C](../1994/166-tax-administration-act-1994.md#DLM356949): omit “lays an information” and substitute “files a charging document”.
 
@@ -16175,7 +16155,7 @@ Paragraph (d) of the definition of **fines defaulter** in [section 85A(6)](../19
 
 [Section 29](../1908/196-trade-unions-act-1908.md#DLM175755): omit “he shall be liable on indictment” and substitute “he or she commits an offence and is liable on conviction”.
 
-[Heading to section 30](../1908/196-trade-unions-act-1908.md#DLM175758): omit “**Summary proceedings**” and substitute “**Proceedings**”.
+Heading to [section 30](../1908/196-trade-unions-act-1908.md#DLM175758): omit “**Summary proceedings**” and substitute “**Proceedings**”.
 
 [Section 30(a)](../1908/196-trade-unions-act-1908.md#DLM175758): repeal and substitute:
 
@@ -16329,7 +16309,7 @@ Paragraph (d) of the definition of **fines defaulter** in [section 85A(6)](../19
 
 #### Valuers Act 1948 (1948 No 63)
 
-[Heading to section 31](../1948/63-valuers-act-1948.md#DLM250528): omit “**indictable**”.
+Heading to [section 31](../1948/63-valuers-act-1948.md#DLM250528): omit “**indictable**”.
 
 [Section 31(1)(a)](../1948/63-valuers-act-1948.md#DLM250528): omit “indictable”.
 
@@ -16407,7 +16387,7 @@ Paragraph (d) of the definition of **fines defaulter** in [section 85A(6)](../19
 
 [Section 66](../2008/89-waste-minimisation-act-2008.md#DLM1154646): omit “summary”.
 
-[Heading above section 71](../2008/89-waste-minimisation-act-2008.md#DLM1154654), and section 71: repeal and substitute:
+Heading above [section 71](../2008/89-waste-minimisation-act-2008.md#DLM1154654), and section 71: repeal and substitute:
 
 > ### Time for filing charge
 >
@@ -16469,7 +16449,7 @@ Paragraph (d) of the definition of **fines defaulter** in [section 85A(6)](../19
 
 #### Wild Animal Control Act 1977 (1977 No 111)
 
-[Heading to section 37](../1977/111-wild-animal-control-act-1977.md#DLM17641): omit and substitute “**Proceedings for offences**”.
+Heading to [section 37](../1977/111-wild-animal-control-act-1977.md#DLM17641): omit and substitute “**Proceedings for offences**”.
 
 [Section 37(1) and (2)](../1977/111-wild-animal-control-act-1977.md#DLM17641): repeal.
 
@@ -16485,7 +16465,7 @@ Paragraph (d) of the definition of **fines defaulter** in [section 85A(6)](../19
 
 #### Wildlife Act 1953 (1953 No 31)
 
-[Heading to section 68](../1953/31-wildlife-act-1953.md#DLM278196): omit and substitute “**Conduct of proceedings and recovery of fines**”.
+Heading to [section 68](../1953/31-wildlife-act-1953.md#DLM278196): omit and substitute “**Conduct of proceedings and recovery of fines**”.
 
 [Section 68(1)](../1953/31-wildlife-act-1953.md#DLM278196): repeal.
 
@@ -16607,7 +16587,7 @@ Paragraph (d) of the definition of **fines defaulter** in [section 85A(6)](../19
 
 [Section 79](../../local/1967/3-hutt-valley-drainage-act-1967.md#DLM65268): omit “a summary manner under” and substitute “accordance with Part 3 of”.
 
-[Proviso to section 79](../../local/1967/3-hutt-valley-drainage-act-1967.md#DLM65268): repeal and substitute as subsection (2):
+Proviso to [section 79](../../local/1967/3-hutt-valley-drainage-act-1967.md#DLM65268): repeal and substitute as subsection (2):
 
 > (2) Despite anything to the contrary in section 25 of the Criminal Procedure Act 2011, the limitation period in respect of an offence against this Act or any bylaw made under it ends on the date that is 12 months after the date on which the offence was committed.
 
@@ -16799,7 +16779,7 @@ Section 34(3): omit “(whether or not an informant)”.
 
 [Section 34](../../local/1877/73-westland-and-nelson-coal-fields-administration-act-1877.md#DLM13747): omit “in a summary way” and substitute “in accordance with Part 3 of the Summary Proceedings Act 1957”.
 
-[Proviso to section 34](../../local/1877/73-westland-and-nelson-coal-fields-administration-act-1877.md#DLM13747): repeal and substitute as subsection (2):
+Proviso to [section 34](../../local/1877/73-westland-and-nelson-coal-fields-administration-act-1877.md#DLM13747): repeal and substitute as subsection (2):
 
 > (2) Only the Minister of Land Information, or a person appointed in writing by the Minister of Land Information, may file a charging document for any of the offences mentioned in this section.
 
@@ -16917,7 +16897,7 @@ Definition of **offence** in [section 12(4)](../../private/2009/1-eden-park-trus
 
 #### Civil Aviation (Offences) Regulations 2006 (SR 2006/168)
 
-[Heading to regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/168-civil-aviation-offences-regulations-2006.md): omit “**Summary offences**” and substitute “**Offences**”.
+Heading to [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/168-civil-aviation-offences-regulations-2006.md): omit “**Summary offences**” and substitute “**Offences**”.
 
 [Regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/168-civil-aviation-offences-regulations-2006.md): omit “summary”.
 
@@ -17873,7 +17853,7 @@ Definition of **controlling officer** in [regulation 3](../../../secondary-legis
 
 #### Rock Oyster Farming Regulations 1964 (SR 1964/207)
 
-[Heading to regulation 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1964/207-rock-oyster-farming-regulations-1964.md): omit “**summary**”.
+Heading to [regulation 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1964/207-rock-oyster-farming-regulations-1964.md): omit “**summary**”.
 
 [Regulation 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1964/207-rock-oyster-farming-regulations-1964.md): omit “summary”.
 
@@ -18114,8 +18094,6 @@ Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 7
 
 Three Strikes Legislation Repeal Act 2022 (2022 No 40): [section 14](../2022/40-three-strikes-legislation-repeal-act-2022.md#LMS560010)
 
-COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16): [section 3](../2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839)
-
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
 Sexual Violence Legislation Act 2021 (2021 No 60): [Part 3](../2021/60-sexual-violence-legislation-act-2021.md#LMS268355)
@@ -18180,4 +18158,4 @@ Search and Surveillance Act 2012 (2012 No 24): [section 327](../2012/24-search-a
 
 [Criminal Procedure Act Commencement Order 2011](../../../secondary-legislation/pco-drafted/2011/413-criminal-procedure-act-commencement-order-2011.md#DLM4153826) (SR 2011/413)
 
-Criminal Procedure Act 2011 (2011 No 81): [section 410](#DLM3865820)
+Criminal Procedure Act 2011 (2011 No 81): [sections 410](#DLM3865820), [410A(4)](#LMS690604)
