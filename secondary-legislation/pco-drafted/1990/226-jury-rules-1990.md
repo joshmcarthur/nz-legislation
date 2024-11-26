@@ -10,9 +10,9 @@ gazetted: "1990-09-06"
 
 # Jury Rules 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/226-jury-rules-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1990/226-jury-rules-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1990/226-jury-rules-1990.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1990/226/en/2022-04-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/226-jury-rules-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1990/226-jury-rules-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1990/226-jury-rules-1990.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1990/226/en/2024-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 April 2022
+**Version as at:** 26 November 2024
 
 Paul Reeves, Governor-General
 
@@ -755,30 +755,13 @@ Cross-heading above rule 31, rules 31 and 32, and remainder of Schedule 1AA (see
 
 #### 4 Appeal under clause 17 of Schedule 2 of Act
 
-(1) This rule applies if—
-
-- (a) the Registrar has deferred a person’s jury service under [clause 9(1)](../../../act/public/1981/23-juries-act-1981.md#LMS684228) of Schedule 2 of the Act; or
-- (b) the Registrar has specified a period under [clause 9(3)(b)](../../../act/public/1981/23-juries-act-1981.md#LMS684228) of that schedule with which a person disagrees and clause 9(6) applies; or
-- (c) the Registrar has excused a person from jury service under [clause 10](../../../act/public/1981/23-juries-act-1981.md#LMS684229) of that schedule.
-
-(2) The Registrar must inform the person promptly of their right of appeal against the Registrar’s decision under [clause 17](../../../act/public/1981/23-juries-act-1981.md#LMS684238) of that schedule.
-
-(3) The applicant may appeal against the Registrar’s decision by—
-
-- (a) making oral submissions on the matter to a Judge; or
-- (b) making a written submission to the court concerned and lodging it with the Registrar.
-
-(4) If the applicant lodges an application with the Registrar under subclause (3)(b), the Registrar must refer the application to a Judge as soon as practicable.
-
-(5) When an appeal is determined, the Judge must give their decision, or cause their decision to be given, to the appellant promptly in any manner the Judge thinks fit.
-
-(6) The Registrar’s decision to defer jury service or excuse a person from jury service is not suspended while it is under appeal under [clause 17](../../../act/public/1981/23-juries-act-1981.md#LMS684238) of that schedule.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1AA clause 4: inserted, on 21 April 2022, by [section 3](../../../act/public/2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
+- Schedule 1AA clause 4: revoked, on 26 November 2024, by [rule 32(1)](#LMS684086).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS684081"></a>
 
@@ -1022,3 +1005,5 @@ Electoral (Administration) Amendment Act 2011 (2011 No 57): [section 62](../../.
 Department of Justice (Restructuring) Act 1995 (1995 No 39): [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md)
 
 Jury Rules 1990, Amendment No 1 (SR 1991/184)
+
+Jury Rules 1990 (SR 1990/226): [rule 32(1)](#LMS684086)
