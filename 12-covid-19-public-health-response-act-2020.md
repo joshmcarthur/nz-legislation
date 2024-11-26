@@ -9,9 +9,9 @@ assent: "2020-05-13"
 
 # COVID-19 Public Health Response Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/12-covid-19-public-health-response-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/12-covid-19-public-health-response-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/12/en/2022-12-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/12-covid-19-public-health-response-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/12-covid-19-public-health-response-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/12/en/2024-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 December 2022
+**Version as at:** 26 November 2024
 
 **Assent:** 13 May 2020
 
@@ -22,6 +22,12 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Health.
+
+<details><summary>Amendment history</summary>
+
+- COVID-19 Public Health Response Act 2020: repealed, on 26 November 2024, by [section 3](#LMS344600).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -45,7 +51,7 @@ This Act comes into force on Royal assent.
 
 #### 3 Repeal of this Act
 
-This Act is repealed on the close of the date that is 2 years after Royal assent of the COVID-19 Public Health Response (Extension of Act and Reduction of Powers) Amendment Act 2022.
+This Act is repealed on the close of the date that is 2 years after Royal assent of the [COVID-19 Public Health Response (Extension of Act and Reduction of Powers) Amendment Act 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/66-covid-19-public-health-response-extension-of-act-and-reduction-of-powers.md).
 
 2024-11-26
 
@@ -3246,3 +3252,5 @@ Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legi
 [COVID-19 Public Health Response Amendment Act (No 2) 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/64-covid-19-public-health-response-amendment-act-no-2-2020.md) (2020 No 64)
 
 [COVID-19 Public Health Response Amendment Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) (2020 No 57)
+
+COVID-19 Public Health Response Act 2020 (2020 No 12): [section 3](#LMS344600)
