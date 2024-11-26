@@ -10,7 +10,9 @@ gazetted: "2012-10-24"
 
 # Climate Change (Agriculture Sector) Amendment Regulations 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/315-climate-change-agriculture-sector-amendment-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/315-climate-change-agriculture-sector-amendment-regulations-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/315-climate-change-agriculture-sector-amendment-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/315/en/2012-10-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/315-climate-change-agriculture-sector-amendment-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/315-climate-change-agriculture-sector-amendment-regulations-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/315-climate-change-agriculture-sector-amendment-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/315/en/2024-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 26 November 2024
 
 Jerry Mateparae, Governor-General
 
@@ -20,7 +22,19 @@ At Wellington this 23rd day of October 2012
 
 Present:<br>His Excellency the Governor-General in Council
 
-Pursuant to [section 163(1)(a)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662740) to (d) of the Climate Change Response Act 2002, His Excellency the Governor-General makes the following regulations, acting—
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Ministry for Primary Industries.
+
+<details><summary>Amendment history</summary>
+
+- Climate Change (Agriculture Sector) Amendment Regulations 2012: revoked, on 26 November 2024, pursuant to [section 35(1)](../../../act/public/2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967640) of the Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50).
+
+</details>
+
+Pursuant to [section 163(1)(a) to (d)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662740) of the [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM158583), His Excellency the Governor-General makes the following regulations, acting—
 
 - (a) on the advice and with the consent of the Executive Council; and
 - (b) on the recommendation of the Minister for Climate Change Issues made in accordance with the requirements of that Act.
@@ -66,8 +80,6 @@ These regulations amend the [Climate Change (Agriculture Sector) Regulations 201
 > - (a) is under 12 months of age; and
 > - (b) weighs less than 40 kg at the slaughter point
 
-.
-
 (2) In [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/335-climate-change-agriculture-sector-regulations-2010.md), replace the definitions of **bull**, **cattle**, and **cow** with:
 
 > **bull** means an uncastrated male bovine
@@ -76,25 +88,17 @@ These regulations amend the [Climate Change (Agriculture Sector) Regulations 201
 >
 > **cow** means a female bovine with more than 6 permanent teeth
 
-.
-
 (3) In [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/335-climate-change-agriculture-sector-regulations-2010.md), replace the definition of **heifer** with:
 
 > **heifer** means a female bovine with no more than 6 permanent teeth
-
-.
 
 (4) In [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/335-climate-change-agriculture-sector-regulations-2010.md), replace the definition of **milk solids** with:
 
 > **milk solids** means milk-fat and protein components of raw milk (being untreated milk) from cows, heifers, or goats
 
-.
-
 (5) In [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/335-climate-change-agriculture-sector-regulations-2010.md), replace the definition of **steer** with:
 
 > **steer** means a castrated male bovine
-
-.
 
 (6) In [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/335-climate-change-agriculture-sector-regulations-2010.md), revoke the definitions of **deer**, **hind**, **milk fat**, **raw milk**, and **stag**.
 
@@ -218,8 +222,26 @@ The amendments remove requirements for collecting and recording information, and
 
 The amendments also change the animal types and emissions factors that relate to the export of live cattle, pigs, or sheep.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 24 October 2012.
 
-These regulations are administered by the Ministry for Primary Industries.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Climate Change (Agriculture Sector) Amendment Regulations 2012 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Climate Change Response (Emissions Trading Scheme Agricultural Obligations) Amendment Act 2024 (2024 No 50): [section 35(1)](../../../act/public/2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md#LMS967640)
