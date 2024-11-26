@@ -9,9 +9,9 @@ assent: "2000-08-19"
 
 # Employment Relations Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2024-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2024-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 June 2024
+**Version as at:** 26 November 2024
 
 **Assent:** 19 August 2000
 
@@ -350,7 +350,7 @@ In this Act, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 5 **agreed hours of work**: inserted, on 1 April 2016, by [section 6(1)](../2016/9-employment-relations-amendment-act-2016.md#DLM6774114) of the Employment Relations Amendment Act 2016 (2016 No 9).
-- Section 5 **controlling third party**: inserted, on 27 June 2020, by [section 4](../2019/36-employment-relations-triangular-employment-amendment-act-2019.md#DLM4427108) of the Employment Relations (Triangular Employment) Amendment Act 2019 (LI 2019 No 36).
+- Section 5 **controlling third party**: inserted, on 27 June 2020, by [section 4](../2019/36-employment-relations-triangular-employment-amendment-act-2019.md#DLM4427108) of the Employment Relations (Triangular Employment) Amendment Act 2019 (2019 No 36).
 - Section 5 **coverage clause** paragraph (a): substituted, on 1 December 2004, by [section 7(1)](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM315920) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
 - Section 5 **dwellinghouse**: substituted, on 1 December 2004, by [section 7(2)](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM315920) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
 - Section 5 **employment standards**: inserted, on 1 April 2016, by [section 6(1)](../2016/9-employment-relations-amendment-act-2016.md#DLM6774114) of the Employment Relations Amendment Act 2016 (2016 No 9).
@@ -6244,7 +6244,7 @@ An employee who believes that he or she has a personal grievance may pursue that
 - Section 103(1)(i): amended, on 17 December 2016, by [section 44](../2016/104-statutes-amendment-act-2016.md#DLM6875704) of the Statutes Amendment Act 2016 (2016 No 104).
 - Section 103(1)(j): inserted, on 4 April 2016, by [section 5](../2015/73-employment-relations-amendment-act-2015.md#DLM6565309) of the Employment Relations Amendment Act 2015 (2015 No 73).
 - Section 103(1)(k): inserted, on 1 July 2022, by [section 40](../2022/20-protected-disclosures-protection-of-whistleblowers-act-2022.md#LMS310207) of the Protected Disclosures (Protection of Whistleblowers) Act 2022 (2022 No 20).
-- Section 103(4): inserted, on 27 June 2020, by [section 5](../2019/36-employment-relations-triangular-employment-amendment-act-2019.md#LMS133075) of the Employment Relations (Triangular Employment) Amendment Act 2019 (LI 2019 No 36).
+- Section 103(4): inserted, on 27 June 2020, by [section 5](../2019/36-employment-relations-triangular-employment-amendment-act-2019.md#LMS133075) of the Employment Relations (Triangular Employment) Amendment Act 2019 (2019 No 36).
 
 </details>
 
@@ -6302,7 +6302,7 @@ An employee who believes that he or she has a personal grievance may pursue that
 
 <details><summary>Amendment history</summary>
 
-- Section 103B: inserted, on 27 June 2020, by [section 6](../2019/36-employment-relations-triangular-employment-amendment-act-2019.md#LMS124497) of the Employment Relations (Triangular Employment) Amendment Act 2019 (LI 2019 No 36).
+- Section 103B: inserted, on 27 June 2020, by [section 6](../2019/36-employment-relations-triangular-employment-amendment-act-2019.md#LMS124497) of the Employment Relations (Triangular Employment) Amendment Act 2019 (2019 No 36).
 
 </details>
 
@@ -6698,7 +6698,7 @@ For the purposes of [section 114(4)(a)](#DLM60354), exceptional circumstances in
 
 <details><summary>Amendment history</summary>
 
-- Section 115A: inserted, on 27 June 2020, by [section 7](../2019/36-employment-relations-triangular-employment-amendment-act-2019.md#LMS124535) of the Employment Relations (Triangular Employment) Amendment Act 2019 (LI 2019 No 36).
+- Section 115A: inserted, on 27 June 2020, by [section 7](../2019/36-employment-relations-triangular-employment-amendment-act-2019.md#LMS124535) of the Employment Relations (Triangular Employment) Amendment Act 2019 (2019 No 36).
 - Section 115A(1)(a)(ii): amended, on 13 June 2023, by [section 8(1)](../2023/28-employment-relations-extended-time-for-personal-grievance-for-sexual-harassment.md#LMS577486) of the Employment Relations (Extended Time for Personal Grievance for Sexual Harassment) Amendment Act 2023 (2023 No 28).
 - Section 115A(2): amended, on 13 June 2023, by [section 8(2)](../2023/28-employment-relations-extended-time-for-personal-grievance-for-sexual-harassment.md#LMS577486) of the Employment Relations (Extended Time for Personal Grievance for Sexual Harassment) Amendment Act 2023 (2023 No 28).
 - Section 115A(3): amended, on 13 June 2023, by [section 8(3)](../2023/28-employment-relations-extended-time-for-personal-grievance-for-sexual-harassment.md#LMS577486) of the Employment Relations (Extended Time for Personal Grievance for Sexual Harassment) Amendment Act 2023 (2023 No 28).
@@ -6846,7 +6846,7 @@ Nothing in this Part or in any employment agreement prevents a finding that a pe
 
 <details><summary>Amendment history</summary>
 
-- Section 123A: inserted, on 27 June 2020, by [section 8](../2019/36-employment-relations-triangular-employment-amendment-act-2019.md#LMS124536) of the Employment Relations (Triangular Employment) Amendment Act 2019 (LI 2019 No 36).
+- Section 123A: inserted, on 27 June 2020, by [section 8](../2019/36-employment-relations-triangular-employment-amendment-act-2019.md#LMS124536) of the Employment Relations (Triangular Employment) Amendment Act 2019 (2019 No 36).
 
 </details>
 
@@ -8155,7 +8155,7 @@ The object of this Part is to establish procedures and institutions that—
 
 <details><summary>Amendment history</summary>
 
-- Section 144(1A): inserted, on 27 June 2020, by [section 9](../2019/36-employment-relations-triangular-employment-amendment-act-2019.md#LMS128977) of the Employment Relations (Triangular Employment) Amendment Act 2019 (LI 2019 No 36).
+- Section 144(1A): inserted, on 27 June 2020, by [section 9](../2019/36-employment-relations-triangular-employment-amendment-act-2019.md#LMS128977) of the Employment Relations (Triangular Employment) Amendment Act 2019 (2019 No 36).
 
 </details>
 
@@ -8708,7 +8708,7 @@ If a matter before the Authority relates principally to an alleged breach of emp
 - Section 161(1)(dab): inserted, on 1 April 2019, by [section 14(2)](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS50955) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
 - Section 161(1)(da): inserted, on 1 December 2004, by [section 55(2)](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM316454) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
 - Section 161(1)(da): amended, on 14 September 2006, by [section 10](../2006/41-employment-relations-amendment-act-2006.md#DLM380664) of the Employment Relations Amendment Act 2006 (2006 No 41).
-- Section 161(1)(ea): inserted, on 27 June 2020, by [section 10](../2019/36-employment-relations-triangular-employment-amendment-act-2019.md#LMS121832) of the Employment Relations (Triangular Employment) Amendment Act 2019 (LI 2019 No 36).
+- Section 161(1)(ea): inserted, on 27 June 2020, by [section 10](../2019/36-employment-relations-triangular-employment-amendment-act-2019.md#LMS121832) of the Employment Relations (Triangular Employment) Amendment Act 2019 (2019 No 36).
 - Section 161(1)(ga): inserted, on 6 March 2015, by [section 66(2)](../2014/61-employment-relations-amendment-act-2014.md#DLM5160335) of the Employment Relations Amendment Act 2014 (2014 No 61).
 - Section 161(1)(la): repealed, on 12 December 2018, by [section 35(1)](../2018/53-employment-relations-amendment-act-2018.md#LMS8163) of the Employment Relations Amendment Act 2018 (2018 No 53).
 - Section 161(1)(m)(iia): inserted, on 1 July 2017, by [section 20(3)](../2017/24-care-and-support-workers-pay-equity-settlement-act-2017.md#DLM7269172) of the Care and Support Workers (Pay Equity) Settlement Act 2017 (2017 No 24).
@@ -11398,7 +11398,7 @@ that employer may choose any other person to represent that employer for the pur
 
 (5) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
-1947 No 16 [s 123(1)(ba)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md), (bb), (2)
+1947 No 16 [s 123(1)(ba), (bb), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md)
 
 **Example**
 
@@ -11430,7 +11430,7 @@ that employer may choose any other person to represent that employer for the pur
 
 (3) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
-1947 No 16 [s 123(1)(bc)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md), (2)
+1947 No 16 [s 123(1)(bc), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md)
 
 **Example**
 
@@ -11491,13 +11491,13 @@ The provisions of this Act have effect despite any provision to the contrary in 
 
 #### 238A Provisions relating to COVID-19 vaccinations
 
-[Schedule 3A](#LMS606875) contains provisions relating to COVID-19 vaccinations.
-
 <details><summary>Amendment history</summary>
 
-- Section 238A: inserted, on 26 November 2021, by [section 20](../2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603442) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
+- Section 238A: repealed, on 26 November 2024, by Schedule 1AA [clause 18](#LMS606850).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM61486"></a>
 
@@ -12020,7 +12020,7 @@ A trial provision contained in an employment agreement entered into before the c
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1AA Part 3: inserted, on 27 June 2020, by [section 11](../2019/36-employment-relations-triangular-employment-amendment-act-2019.md#LMS135226) of the Employment Relations (Triangular Employment) Amendment Act 2019 (LI 2019 No 36).
+- Schedule 1AA Part 3: inserted, on 27 June 2020, by [section 11](../2019/36-employment-relations-triangular-employment-amendment-act-2019.md#LMS135226) of the Employment Relations (Triangular Employment) Amendment Act 2019 (2019 No 36).
 
 </details>
 
@@ -12032,7 +12032,7 @@ A trial provision contained in an employment agreement entered into before the c
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1AA clause 16: inserted, on 27 June 2020, by [section 11](../2019/36-employment-relations-triangular-employment-amendment-act-2019.md#LMS135226) of the Employment Relations (Triangular Employment) Amendment Act 2019 (LI 2019 No 36).
+- Schedule 1AA clause 16: inserted, on 27 June 2020, by [section 11](../2019/36-employment-relations-triangular-employment-amendment-act-2019.md#LMS135226) of the Employment Relations (Triangular Employment) Amendment Act 2019 (2019 No 36).
 
 </details>
 
@@ -13582,7 +13582,7 @@ Where any party to any proceedings applies to the court to accord urgency to the
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3A: inserted, on 26 November 2021, by [section 22](../2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603444) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
+- Schedule 3A: repealed, on 26 November 2024, by Schedule 1AA [clause 18](#LMS606850).
 
 </details>
 
@@ -13590,19 +13590,19 @@ Where any party to any proceedings applies to the court to accord urgency to the
 
 #### 1 Interpretation
 
-In this schedule, unless the context otherwise requires, **COVID-19 order** and **vaccinated** have the same meanings as in [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the COVID-19 Public Health Response Act 2020.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 3A clause 1: inserted, on 26 November 2021, by [section 22](../2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603444) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
+- Schedule 3A clause 1: repealed, on 26 November 2024, by Schedule 1AA [clause 18](#LMS606850).
 
 </details>
+
+*\[Repealed\]*
 
 ### Paid time off for COVID-19 vaccination
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 26 November 2021, by [section 22](../2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603444) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
+- Heading: repealed, on 26 November 2024, by Schedule 1AA [clause 18](#LMS606850).
 
 </details>
 
@@ -13610,31 +13610,19 @@ In this schedule, unless the context otherwise requires, **COVID-19 order** and 
 
 #### 2 Employee entitled to paid time off to be vaccinated
 
-(1) An employee is entitled to reasonable paid time off during their normal working hours to receive a dose of a COVID-19 vaccine if providing the time off would not unreasonably disrupt—
-
-- (a) their employer’s business; or
-- (b) the performance of the employee’s employment duties.
-
-(2) Before taking paid time off under subclause (1), the employee must notify their employer of—
-
-- (a) the date and time on 1 or more days on which the employee intends to receive a dose of a COVID-19 vaccine; and
-- (b) the amount of time that the employee expects to take as paid time off in order to receive that dose, including any time spent travelling to or from a location to receive the dose.
-
-(3) An employer may refuse to allow an employee to take paid time off under subclause (1) only if satisfied, on reasonable grounds, that providing the paid time off would unreasonably disrupt the employer’s business or the performance of the employee’s employment duties.
-
-(4) Paid time off must be paid at the rate of pay that the employee would otherwise have received if the employee were performing their ordinary employment duties during that time.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 3A clause 2: inserted, on 26 November 2021, by [section 22](../2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603444) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
+- Schedule 3A clause 2: repealed, on 26 November 2024, by Schedule 1AA [clause 18](#LMS606850).
 
 </details>
+
+*\[Repealed\]*
 
 ### Termination of employment agreement for failure to comply with relevant duties or determination
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 26 November 2021, by [section 22](../2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603444) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
+- Heading: repealed, on 26 November 2024, by Schedule 1AA [clause 18](#LMS606850).
 
 </details>
 
@@ -13642,42 +13630,13 @@ In this schedule, unless the context otherwise requires, **COVID-19 order** and 
 
 #### 3 Termination of employment agreement for failure to comply with relevant duties or determination
 
-(1) This clause applies to the following employees:
-
-- (a) an employee who has a duty imposed by or under the [COVID-19 Public Health Response Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) not to carry out work (however described) unless they are—
-  - (i) vaccinated; or
-  - (ii) required to undergo medical examination or testing for COVID-19; or
-  - (iii) otherwise permitted to perform the work under a COVID-19 order:
-- (b) an employee whose employer has determined the employee must be vaccinated to carry out the work of the employee.
-
-(2) For the purposes of subclause (1)(b), the employer must give the employee reasonable written notice specifying the date (the **specified date**) by which the employee must be vaccinated in order to carry out the work of the employee.
-
-(3) If the employee is unable to comply with a duty referred to in subclause (1)(a) or a determination referred to in subclause (1)(b) because they fail to comply with the relevant requirements of the [COVID-19 Public Health Response Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) or a COVID-19 order, or they are not vaccinated by the specified date, their employer may terminate the employee’s employment agreement by giving the employee the greater of—
-
-- (a) 4 weeks’ paid written notice of the termination:
-- (b) the paid notice period specified in the employee’s terms and conditions of employment relating to termination of the agreement.
-
-(4) Before giving a termination notice under subclause (3), the employer must ensure that all other reasonable alternatives that would not lead to termination of the employee’s employment agreement have been exhausted.
-
-(5) A termination notice given under subclause (3) is cancelled and is of no effect if, before the close of the period to which the notice relates, the employee becomes—
-
-- (a) vaccinated; or
-- (b) otherwise permitted to perform the work under a COVID-19 order.
-
-(6) Subclause (5) does not apply if cancelling the notice would unreasonably disrupt the employer’s business.
-
-(7) Nothing in this clause—
-
-- (a) prevents an employee whose employment agreement is terminated under subclause (3) from bringing a personal grievance or legal proceedings in respect of the dismissal:
-- (b) prevents the parties to the employment relationship from mutually agreeing—
-  - (i) to terminate the employee’s employment agreement; and
-  - (ii) that the employer will pay the employee in accordance with subclause (3).
-
 <details><summary>Amendment history</summary>
 
-- Schedule 3A clause 3: inserted, on 26 November 2021, by [section 22](../2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603444) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
+- Schedule 3A clause 3: repealed, on 26 November 2024, by Schedule 1AA [clause 18](#LMS606850).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM62220"></a>
 
@@ -14668,5 +14627,7 @@ Health and Disability Services (Safety) Act 2001 (2001 No 93): [section 58(1)](.
 Accident Compensation Act 2001 (2001 No 49): [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117)
 
 New Zealand Public Health and Disability Act 2000 (2000 No 91): [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md)
+
+Employment Relations Act 2000 (2000 No 24): Schedule 1AA [clause 18](#LMS606850)
 
 Public Finance Act 1989 (1989 No 44): [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942)
