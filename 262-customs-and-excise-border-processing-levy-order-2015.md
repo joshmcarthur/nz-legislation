@@ -10,9 +10,9 @@ gazetted: "2015-11-12"
 
 # Customs and Excise (Border Processing Levy) Order 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/262-customs-and-excise-border-processing-levy-order-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/262-customs-and-excise-border-processing-levy-order-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/262-customs-and-excise-border-processing-levy-order-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/262/en/2021-11-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/262-customs-and-excise-border-processing-levy-order-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/262-customs-and-excise-border-processing-levy-order-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/262-customs-and-excise-border-processing-levy-order-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/262/en/2024-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 November 2021
+**Version as at:** 29 November 2024
 
 Jerry Mateparae, Governor-General
 
@@ -84,7 +84,7 @@ In this order, unless the context otherwise requires,—
 
 **international cruise business** means a business that involves operating ships, boats, or other vessels for international cruises, if places on the cruises are purchased by or for members of the public on the basis of schedules or itineraries that are publicly available or are made available to members of the public upon request
 
-**levy**, except in [clauses 4 to 10](#DLM6642695), includes any goods and services tax payable on the levy
+**levy**, except in [clauses 4 to 10B](#DLM6642695), includes any goods and services tax payable on the levy
 
 **levy period** means—
 
@@ -94,6 +94,10 @@ In this order, unless the context otherwise requires,—
 - (d) a period (whether decided under [clause 5](#DLM6642714) or [10A](#LMS617974))—
   - (i) beginning with the start of the day that immediately follows the close of the third levy period or the close of a levy period under this paragraph; and
   - (ii) ending with a day, selected by the chief executive, that is not more than 36 months after the period begins
+- (e) in relation to [clause 10B](#LMS1012569),—
+  - (i) a period decided by the chief executive under [clause 5(2)](#DLM6642714) or [10A](#LMS617974); and
+  - (ii) the period set under [clause 10B(3)](#LMS1012569); and
+  - (iii) a period decided by the chief executive under [clause 10B(5)(b)](#LMS1012569)
 
 **non-levy funded exempt traveller** means a traveller who is exempt from the levy under any of paragraphs (f) to (m) of [clause 11(1)](#DLM6642702) (whether or not the traveller is also exempt under any of paragraphs (a) to (e) of clause 11(1))
 
@@ -115,8 +119,10 @@ In this order, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Clause 3 **Act**: amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Clause 3 **levy**: amended, on 29 November 2024, by [clause 4(1)](../2024/218-customs-and-excise-border-processing-levy-amendment-order-2024.md#LMS999258) of the Customs and Excise (Border Processing Levy) Amendment Order 2024 (SL 2024/218).
 - Clause 3 **levy period**: replaced, on 26 March 2021, by [clause 4](../2021/26-customs-and-excise-border-processing-levy-amendment-order-2021.md#LMS450433) of the Customs and Excise (Border Processing Levy) Amendment Order 2021 (LI 2021/26).
 - Clause 3 **levy period** paragraph (d): amended, on 25 November 2021, by [clause 4](../2021/337-customs-and-excise-border-processing-levy-amendment-order-no-2-2021.md#LMS570680) of the Customs and Excise (Border Processing Levy) Amendment Order (No 2) 2021 (LI 2021/337).
+- Clause 3 **levy period** paragraph (e): inserted, on 29 November 2024, by [clause 4(2)](../2024/218-customs-and-excise-border-processing-levy-amendment-order-2024.md#LMS999258) of the Customs and Excise (Border Processing Levy) Amendment Order 2024 (SL 2024/218).
 - Clause 3 **traveller**: amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
@@ -170,7 +176,11 @@ In this order, unless the context otherwise requires,—
 - (a) the duration of the levy period; and
 - (b) each rate of levy set under subclause (2) that is higher or lower than the corresponding rate for the previous levy period.
 
-(6) *See also* [clause 10](#DLM6642712), which provides that a rate of levy may be reset because of unanticipated circumstances, and [clause 10A](#LMS617974), which provides that new rates of levy may be set and a new levy period may be commenced before the current levy period has ended because of unanticipated circumstances.
+(6) *See also*—
+
+- (a) [clause 10](#DLM6642712), which provides that a rate of levy may be reset because of unanticipated circumstances; and
+- (b) [clause 10A](#LMS617974), which provides that new rates of levy may be set and a new levy period may be commenced before the current levy period has ended because of unanticipated circumstances; and
+- (c) [clause 10B](#LMS1012569), which provides for the setting of rates of levy and a new levy period if the chief executive has not set new rates of levy or decided the duration of a new levy period under subclause (2) before the close of a levy period.
 
 (7) Subclauses (2)(a) and (5)(a) do not apply to the second levy period.
 
@@ -180,7 +190,7 @@ In this order, unless the context otherwise requires,—
 - Clause 5(2A): inserted, on 26 March 2021, by [clause 5(1)](../2021/26-customs-and-excise-border-processing-levy-amendment-order-2021.md#LMS450434) of the Customs and Excise (Border Processing Levy) Amendment Order 2021 (LI 2021/26).
 - Clause 5(4): amended, on 26 March 2021, by [clause 5(2)](../2021/26-customs-and-excise-border-processing-levy-amendment-order-2021.md#LMS450434) of the Customs and Excise (Border Processing Levy) Amendment Order 2021 (LI 2021/26).
 - Clause 5(5): replaced, on 26 March 2021, by [clause 5(3)](../2021/26-customs-and-excise-border-processing-levy-amendment-order-2021.md#LMS450434) of the Customs and Excise (Border Processing Levy) Amendment Order 2021 (LI 2021/26).
-- Clause 5(6): amended, on 25 November 2021, by [clause 5](../2021/337-customs-and-excise-border-processing-levy-amendment-order-no-2-2021.md#LMS570681) of the Customs and Excise (Border Processing Levy) Amendment Order (No 2) 2021 (LI 2021/337).
+- Clause 5(6): replaced, on 29 November 2024, by [clause 5](../2024/218-customs-and-excise-border-processing-levy-amendment-order-2024.md#LMS999259) of the Customs and Excise (Border Processing Levy) Amendment Order 2024 (SL 2024/218).
 - Clause 5(7): inserted, on 26 March 2021, by [clause 5(4)](../2021/26-customs-and-excise-border-processing-levy-amendment-order-2021.md#LMS450434) of the Customs and Excise (Border Processing Levy) Amendment Order 2021 (LI 2021/26).
 
 </details>
@@ -204,7 +214,7 @@ where—
 - (a) any estimated shortfall in recovery, or any estimated over-recovery, of the border processing costs for the previous levy period; and
 - (b) any actual shortfall in recovery, or any actual over-recovery, of the border processing costs for the levy period before the previous levy period so far as the shortfall remains to be recovered, or the over-recovery remains to be allowed for.
 
-(3) The rate of levy must not exceed $17.42.
+(3) The rate of levy must not exceed $13.69.
 
 (4) In this clause, **border processing costs** means costs incurred by the Customs in, or for the purpose of, carrying out its functions, under the Act or any other enactment, in relation to relevant travellers and their accompanying baggage (or other goods in their possession or under their control), but excluding costs referred to in [section 413(5)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039895) of the Act.
 
@@ -212,7 +222,7 @@ where—
 
 <details><summary>Amendment history</summary>
 
-- Clause 6(3): amended, on 25 November 2021, by [clause 6](../2021/337-customs-and-excise-border-processing-levy-amendment-order-no-2-2021.md#LMS570682) of the Customs and Excise (Border Processing Levy) Amendment Order (No 2) 2021 (LI 2021/337).
+- Clause 6(3): amended, on 29 November 2024, by [clause 6](../2024/218-customs-and-excise-border-processing-levy-amendment-order-2024.md#LMS999260) of the Customs and Excise (Border Processing Levy) Amendment Order 2024 (SL 2024/218).
 - Clause 6(4): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
@@ -236,7 +246,7 @@ where—
 - (a) any estimated shortfall in recovery, or any estimated over-recovery, of the border processing costs for the previous levy period; and
 - (b) any actual shortfall in recovery, or any actual over-recovery, of the border processing costs for the levy period before the previous levy period so far as the shortfall remains to be recovered, or the over-recovery remains to be allowed for.
 
-(3) The rate of levy must not exceed $16.44.
+(3) The rate of levy must not exceed $28.50.
 
 (4) In this clause, **border processing costs** means costs incurred by the Customs in, or for the purpose of, carrying out its functions, under the Act or any other enactment, in relation to relevant travellers and their accompanying baggage (or other goods in their possession or under their control), but excluding costs referred to in [section 413(5)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039895) of the Act.
 
@@ -244,7 +254,7 @@ where—
 
 <details><summary>Amendment history</summary>
 
-- Clause 7(3): amended, on 25 November 2021, by [clause 7](../2021/337-customs-and-excise-border-processing-levy-amendment-order-no-2-2021.md#LMS570683) of the Customs and Excise (Border Processing Levy) Amendment Order (No 2) 2021 (LI 2021/337).
+- Clause 7(3): amended, on 29 November 2024, by [clause 7](../2024/218-customs-and-excise-border-processing-levy-amendment-order-2024.md#LMS999261) of the Customs and Excise (Border Processing Levy) Amendment Order 2024 (SL 2024/218).
 - Clause 7(4): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
@@ -268,7 +278,7 @@ where—
 - (a) any estimated shortfall in recovery, or any estimated over-recovery, of the border processing costs for the previous levy period; and
 - (b) any actual shortfall in recovery, or any actual over-recovery, of the border processing costs for the levy period before the previous levy period so far as the shortfall remains to be recovered, or the over-recovery remains to be allowed for.
 
-(3) The rate of levy must not exceed $4.75.
+(3) The rate of levy must not exceed $3.80.
 
 (4) In this clause, **border processing costs** means costs incurred by the Customs in, or for the purpose of, carrying out its functions, under the Act or any other enactment, in relation to relevant travellers and their accompanying baggage (or other goods in their possession or under their control), but excluding costs referred to in [section 413(5)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039895) of the Act.
 
@@ -276,7 +286,7 @@ where—
 
 <details><summary>Amendment history</summary>
 
-- Clause 8(3): amended, on 25 November 2021, by [clause 8](../2021/337-customs-and-excise-border-processing-levy-amendment-order-no-2-2021.md#LMS570684) of the Customs and Excise (Border Processing Levy) Amendment Order (No 2) 2021 (LI 2021/337).
+- Clause 8(3): amended, on 29 November 2024, by [clause 8](../2024/218-customs-and-excise-border-processing-levy-amendment-order-2024.md#LMS999262) of the Customs and Excise (Border Processing Levy) Amendment Order 2024 (SL 2024/218).
 - Clause 8(4): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
@@ -300,7 +310,7 @@ where—
 - (a) any estimated shortfall in recovery, or any estimated over-recovery, of the border processing costs for the previous levy period; and
 - (b) any actual shortfall in recovery, or any actual over-recovery, of the border processing costs for the levy period before the previous levy period so far as the shortfall remains to be recovered, or the over-recovery remains to be allowed for.
 
-(3) The rate of levy must not exceed $5.97.
+(3) The rate of levy must not exceed $0.71.
 
 (4) In this clause, **border processing costs** means costs incurred by the Customs in, or for the purpose of, carrying out its functions, under the Act or any other enactment, in relation to relevant travellers and their accompanying baggage (or other goods in their possession or under their control), but excluding costs referred to in [section 413(5)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039895) of the Act.
 
@@ -308,7 +318,7 @@ where—
 
 <details><summary>Amendment history</summary>
 
-- Clause 9(3): amended, on 25 November 2021, by [clause 9](../2021/337-customs-and-excise-border-processing-levy-amendment-order-no-2-2021.md#LMS570685) of the Customs and Excise (Border Processing Levy) Amendment Order (No 2) 2021 (LI 2021/337).
+- Clause 9(3): amended, on 29 November 2024, by [clause 9](../2024/218-customs-and-excise-border-processing-levy-amendment-order-2024.md#LMS999263) of the Customs and Excise (Border Processing Levy) Amendment Order 2024 (SL 2024/218).
 - Clause 9(4): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
@@ -376,6 +386,38 @@ where—
 <details><summary>Amendment history</summary>
 
 - Clause 10A: inserted, on 25 November 2021, by [clause 10](../2021/337-customs-and-excise-border-processing-levy-amendment-order-no-2-2021.md#LMS570687) of the Customs and Excise (Border Processing Levy) Amendment Order (No 2) 2021 (LI 2021/337).
+
+</details>
+
+<a id="LMS1012569"></a>
+
+#### 10B Applicable levy rates and new levy period if levy period ends
+
+(1) This clause applies if the chief executive has not, before the close of a levy period (**levy period A**), set the rates of levy or decided the duration of a new levy period (**levy period B**) under [clause 5(2)](#DLM6642714).
+
+(2) The rates of levy set for, and applying immediately before the close of, levy period A are the rates that are set for levy period B.
+
+(3) The duration of levy period B is a maximum of 36 months beginning with the start of the day that immediately follows the close of levy period A.
+
+(4) The chief executive must, as soon as is reasonably practicable, notify in the *Gazette* that rates of levy for levy period B have been set for a maximum period of 36 months under subclauses (2) and (3).
+
+(5) Despite subclauses (2) to (4), the chief executive must, as soon as is reasonably practicable after giving notice under subclause (4) and within levy period B,—
+
+- (a) decide the date on which levy period B will end; and
+- (b) decide the duration of the next levy period (**levy period C**); and
+- (c) set a new rate of levy for 1 or more rates of levy for levy period C in accordance with [clause 6](#DLM6642709), [7](#DLM6642729), [8](#DLM6642727), or [9](#DLM6642725) (as the case may be); and
+- (d) by notice in the *Gazette*, notify—
+  - (i) the end date for levy period B; and
+  - (ii) the duration of levy period C; and
+  - (iii) the rates of levy that will apply in levy period C.
+
+(6) A rate of levy set under this clause is exclusive of goods and services tax.
+
+(7) A levy period decided and a rate of levy set under this clause are to be treated as if they were decided or set under [clause 5](#DLM6642714).
+
+<details><summary>Amendment history</summary>
+
+- Clause 10B: inserted, on 29 November 2024, by [clause 10](../2024/218-customs-and-excise-border-processing-levy-amendment-order-2024.md#LMS999265) of the Customs and Excise (Border Processing Levy) Amendment Order 2024 (SL 2024/218).
 
 </details>
 
@@ -640,6 +682,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Customs and Excise (Border Processing Levy) Amendment Order 2024](../2024/218-customs-and-excise-border-processing-levy-amendment-order-2024.md#LMS999250) (SL 2024/218)
 
 [Customs and Excise (Border Processing Levy) Amendment Order (No 2) 2021](../2021/337-customs-and-excise-border-processing-levy-amendment-order-no-2-2021.md#LMS570674) (LI 2021/337)
 
