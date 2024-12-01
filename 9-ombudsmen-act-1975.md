@@ -9,9 +9,9 @@ assent: "1975-06-26"
 
 # Ombudsmen Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2024-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2024-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2024
+**Version as at:** 1 December 2024
 
 **Assent:** 26 June 1975
 
@@ -1115,6 +1115,8 @@ Ministry of Business, Innovation, and Employment
 
 Ministry of Defence
 
+Ministry of Disabled People
+
 Ministry of Education
 
 Ministry of Foreign Affairs and Trade
@@ -1203,6 +1205,7 @@ Treasury
 - Schedule 1 Part 1 Ministry of Civil Defence: repealed, on 1 December 2002, by [section 117](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002 (2002 No 33).
 - Schedule 1 Part 1 Ministry of Commerce: repealed, on 7 September 2000, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/28-ministry-of-economic-development-act-2000.md) of the Ministry of Economic Development Act 2000 (2000 No 28).
 - Schedule 1 Part 1 Ministry of Cultural Affairs: repealed, on 1 October 2000, by [section 12](../2000/32-archives-culture-and-heritage-reform-act-2000.md#DLM67196) of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
+- Schedule 1 Part 1 Ministry of Disabled People: inserted, on 1 December 2024, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2024/210-ombudsmen-ministry-of-disabled-people-order-2024.md#LMS990889) of the Ombudsmen (Ministry of Disabled People) Order 2024 (SL 2024/210).
 - Schedule 1 Part 1 Ministry of Economic Development: repealed, on 1 July 2012, by [clause 3(1)](../../../secondary-legislation/pco-drafted/2012/90-ombudsmen-act-schedule-1ministry-of-business-innovation-and-employment-order.md#DLM4441506) of the Ombudsmen Act (Schedule 1—Ministry of Business, Innovation, and Employment) Order 2012 (SR 2012/90).
 - Schedule 1 Part 1 Ministry of Education: inserted, on 1 October 1989, by [section 142(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 - Schedule 1 Part 1 Ministry of Energy: repealed, on 31 December 1990, by [section 3(3)](../1989/140-ministry-of-energy-abolition-act-1989.md#DLM194765) of the Energy (Fuels, Levies, and References) Act 1989 (1989 No 140).
@@ -1271,7 +1274,6 @@ Treasury
 | Aroturuki Tamariki—Independent Children’s Monitor | Education Review Office |
 | Cancer Control Agency | Ministry of Health |
 | Charter School Agency | Ministry of Education |
-| Ministry for Disabled People | Ministry of Social Development |
 | Ministry for Ethnic Communities | Department of Internal Affairs |
 | National Emergency Management Agency | Department of the Prime Minister and Cabinet |
 | Office for Māori Crown Relations—Te Arawhiti | Ministry of Justice |
@@ -1282,7 +1284,7 @@ Treasury
 - Schedule 1 Part 1A Charter School Agency: inserted, on 1 July 2024, by [clause 4](../../../secondary-legislation/pco-drafted/2024/72-ombudsmen-charter-school-agency-order-2024.md#LMS961258) of the Ombudsmen (Charter School Agency) Order 2024 (SL 2024/72).
 - Schedule 1 Part 1A Health New Zealand: repealed, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Schedule 1 Part 1A Māori Health Authority: repealed, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
-- Schedule 1 Part 1A Ministry for Disabled People: inserted, on 1 July 2022, by [clause 4](../../../secondary-legislation/pco-drafted/2022/140-ombudsmen-ministry-for-disabled-people-order-2022.md#LMS683260) of the Ombudsmen (Ministry for Disabled People) Order 2022 (SL 2022/140).
+- Schedule 1 Part 1A Ministry for Disabled People: repealed, on 1 December 2024, by [clause 4(2)](../../../secondary-legislation/pco-drafted/2024/210-ombudsmen-ministry-of-disabled-people-order-2024.md#LMS990889) of the Ombudsmen (Ministry of Disabled People) Order 2024 (SL 2024/210).
 - Schedule 1 Part 1A Ministry for Ethnic Communities: inserted, on 1 July 2021, by [clause 3](../../../secondary-legislation/pco-drafted/2021/79-ombudsmen-ministry-for-ethnic-communities-order-2021.md#LMS474737) of the Ombudsmen (Ministry for Ethnic Communities) Order 2021 (LI 2021/79).
 - Schedule 1 Part 1A Social Wellbeing Agency: repealed, on 1 July 2024, by [clause 4(2)](../../../secondary-legislation/pco-drafted/2024/74-ombudsmen-social-investment-agency-order-2024.md#LMS958437) of the Ombudsmen (Social Investment Agency) Order 2024 (SL 2024/74).
 
@@ -2280,6 +2282,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+[Ombudsmen (Ministry of Disabled People) Order 2024](../../../secondary-legislation/pco-drafted/2024/210-ombudsmen-ministry-of-disabled-people-order-2024.md#LMS990883) (SL 2024/210)
+
 Education and Training Amendment Act 2024 (2024 No 40): [section 72](../2024/40-education-and-training-amendment-act-2024.md#LMS965396)
 
 New Zealand Superannuation and Retirement Income (Controlling Interests) Amendment Act 2024 (2024 No 16): [section 11](../2024/16-new-zealand-superannuation-and-retirement-income-controlling-interests.md#LMS755350)
@@ -2327,8 +2331,6 @@ Education and Training Amendment Act 2022 (2022 No 38): [section 78](../2022/38-
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
 [Ombudsmen (Te Kāhui Whakamana Rua Tekau mā Iwa—Pike River Recovery Agency Disestablishment) Order 2022](../../../secondary-legislation/pco-drafted/2022/152-ombudsmen-te-kahui-whakamana-rua-tekau-ma-iwapike-river-recovery-agency.md#LMS691651) (SL 2022/152)
-
-[Ombudsmen (Ministry for Disabled People) Order 2022](../../../secondary-legislation/pco-drafted/2022/140-ombudsmen-ministry-for-disabled-people-order-2022.md#LMS683253) (SL 2022/140)
 
 Protected Disclosures (Protection of Whistleblowers) Act 2022 (2022 No 20): [section 40](../2022/20-protected-disclosures-protection-of-whistleblowers-act-2022.md#LMS310207)
 
