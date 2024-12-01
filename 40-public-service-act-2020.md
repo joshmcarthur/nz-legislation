@@ -9,9 +9,9 @@ assent: "2020-08-06"
 
 # Public Service Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/40-public-service-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/40-public-service-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/40-public-service-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/40/en/2024-10-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/40-public-service-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/40-public-service-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/40-public-service-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/40/en/2024-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 October 2024
+**Version as at:** 1 December 2024
 
 **Assent:** 6 August 2020
 
@@ -2739,6 +2739,8 @@ Ministry of Business, Innovation, and Employment
 
 Ministry of Defence
 
+Ministry of Disabled People
+
 Ministry of Education
 
 Ministry of Foreign Affairs and Trade
@@ -2774,6 +2776,7 @@ The Treasury
 <details><summary>Amendment history</summary>
 
 - Schedule 2 Part 1 Ministry for Regulation: inserted, on 1 March 2024, by [clause 4](../../../secondary-legislation/pco-drafted/2024/5-public-service-ministry-for-regulation-order-2024.md#LMS936799) of the Public Service (Ministry for Regulation) Order 2024 (SL 2024/5).
+- Schedule 2 Part 1 Ministry of Disabled People: inserted, on 1 December 2024, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2024/209-public-service-ministry-of-disabled-people-order-2024.md#LMS990909) of the Public Service (Ministry of Disabled People) Order 2024 (SL 2024/209).
 - Schedule 2 Part 1 Social Investment Agency: inserted, on 1 July 2024, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2024/73-public-service-social-investment-agency-order-2024.md#LMS958932) of the Public Service (Social Investment Agency) Order 2024 (SL 2024/73).
 - Schedule 2 Part 1 Te Kāhui Whakamana Rua Tekau mā Iwa—Pike River Recovery Agency: repealed, on 1 July 2022, by [clause 4](../../../secondary-legislation/pco-drafted/2022/147-public-service-te-kahui-whakamana-rua-tekau-ma-iwapike-river-recovery-agency.md#LMS691610) of the Public Service (Te Kāhui Whakamana Rua Tekau mā Iwa—Pike River Recovery Agency Disestablishment) Order 2022 (SL 2022/147).
 
@@ -2790,7 +2793,6 @@ The Treasury
 | Aroturuki Tamariki—Independent Children’s Monitor | Education Review Office | ✓ |  |
 | Cancer Control Agency | Ministry of Health |  |  |
 | Charter School Agency | Ministry of Education |  | ✓ |
-| Ministry for Disabled People | Ministry of Social Development |  |  |
 | Ministry for Ethnic Communities | Department of Internal Affairs |  |  |
 | National Emergency Management Agency | Department of the Prime Minister and Cabinet |  |  |
 | Office for Māori Crown Relations—Te Arawhiti | Ministry of Justice |  |  |
@@ -2801,7 +2803,7 @@ The Treasury
 - Schedule 2 Part 2 Charter School Agency: inserted, on 1 July 2024, by [clause 4](../../../secondary-legislation/pco-drafted/2024/71-public-service-charter-school-agency-order-2024.md#LMS961238) of the Public Service (Charter School Agency) Order 2024 (SL 2024/71).
 - Schedule 2 Part 2 Health New Zealand: repealed, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Schedule 2 Part 2 Māori Health Authority: repealed, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
-- Schedule 2 Part 2 Ministry for Disabled People: inserted, on 1 July 2022, by [clause 4](../../../secondary-legislation/pco-drafted/2022/139-public-service-ministry-for-disabled-people-order-2022.md#LMS683290) of the Public Service (Ministry for Disabled People) Order 2022 (SL 2022/139).
+- Schedule 2 Part 2 Ministry for Disabled People: repealed, on 1 December 2024, by [clause 4(2)](../../../secondary-legislation/pco-drafted/2024/209-public-service-ministry-of-disabled-people-order-2024.md#LMS990909) of the Public Service (Ministry of Disabled People) Order 2024 (SL 2024/209).
 - Schedule 2 Part 2 Ministry for Ethnic Communities: inserted, on 1 July 2021, by [clause 3](../../../secondary-legislation/pco-drafted/2021/75-public-service-ministry-for-ethnic-communities-order-2021.md#LMS474753) of the Public Service (Ministry for Ethnic Communities) Order 2021 (LI 2021/75).
 - Schedule 2 Part 2 Social Wellbeing Agency: repealed, on 1 July 2024, by [clause 4(2)](../../../secondary-legislation/pco-drafted/2024/73-public-service-social-investment-agency-order-2024.md#LMS958932) of the Public Service (Social Investment Agency) Order 2024 (SL 2024/73).
 
@@ -2811,9 +2813,8 @@ The Treasury
 
 ### Part 3 Interdepartmental executive boards and servicing departments
 
-|  |  |  |  |
-| --- | --- | --- | --- |
 | **Interdepartmental executive board** |  | **Departments in board’s remit (see [section 26(2)(b)](#LMS356887))** | **Servicing department** |
+| --- | --- | --- | --- |
 | Border Executive Board |  | Ministry of Business, Innovation, and Employment | New Zealand Customs Service |
 |  |  | Ministry of Foreign Affairs and Trade |  |
 |  |  | Ministry of Health |  |
@@ -4135,6 +4136,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+[Public Service (Ministry of Disabled People) Order 2024](../../../secondary-legislation/pco-drafted/2024/209-public-service-ministry-of-disabled-people-order-2024.md#LMS990903) (SL 2024/209)
+
 Public Service (Chief Executive for the Government’s Response to the Royal Commission’s Report into Historical Abuse in Care) Order 2024 (SL 2024/194): [clause 5](../../../secondary-legislation/pco-drafted/2024/194-public-service-chief-executive-for-the-governments-response-to-the-royal.md#LMS988740)
 
 [Public Service (Social Investment Agency) Order 2024](../../../secondary-legislation/pco-drafted/2024/73-public-service-social-investment-agency-order-2024.md#LMS958926) (SL 2024/73)
@@ -4162,8 +4165,6 @@ Public Service (Chief Executive for the Government’s Response to the Royal Com
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
 [Public Service (Te Kāhui Whakamana Rua Tekau mā Iwa—Pike River Recovery Agency Disestablishment) Order 2022](../../../secondary-legislation/pco-drafted/2022/147-public-service-te-kahui-whakamana-rua-tekau-ma-iwapike-river-recovery-agency.md#LMS691604) (SL 2022/147)
-
-[Public Service (Ministry for Disabled People) Order 2022](../../../secondary-legislation/pco-drafted/2022/139-public-service-ministry-for-disabled-people-order-2022.md#LMS683283) (SL 2022/139)
 
 [Public Service (Executive Board for the Elimination of Family Violence and Sexual Violence) Order 2022](../../../secondary-legislation/pco-drafted/2022/25-public-service-executive-board-for-the-elimination-of-family-violence-and.md#LMS635886) (SL 2022/25)
 
