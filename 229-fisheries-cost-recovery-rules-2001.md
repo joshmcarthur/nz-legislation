@@ -10,9 +10,9 @@ gazetted: "2001-09-12"
 
 # Fisheries (Cost Recovery) Rules 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/229-fisheries-cost-recovery-rules-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/229-fisheries-cost-recovery-rules-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/229-fisheries-cost-recovery-rules-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/229/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/229-fisheries-cost-recovery-rules-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/229-fisheries-cost-recovery-rules-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/229-fisheries-cost-recovery-rules-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/229/en/2024-12-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 2 December 2024
 
 Silvia Cartwright, Governor-General
 
@@ -360,11 +360,12 @@ The Fisheries (Crown Contribution) Order 1999 (SR 1999/381) is revoked.
 
 <a id="LMS861334"></a>
 
-## Part 1 Provisions relating to cost recovery for certain services in 2023/2024 and 2024/2025 fishing years
+## Part 1 Provisions relating to cost recovery for certain services in 2023/2024, 2024/2025, and 2025/2026 fishing years
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 Part 1: inserted, on 22 June 2023, by [rule 12](../2023/105-fisheries-cost-recovery-amendment-rules-2023.md#LMS823086) of the Fisheries (Cost Recovery) Amendment Rules 2023 (SL 2023/105).
+- Schedule 1 Part 1 heading: amended, on 2 December 2024, by [rule 4(1)](../2024/224-fisheries-cost-recovery-amendment-rules-2024.md#LMS998777) of the Fisheries (Cost Recovery) Amendment Rules 2024 (SL 2024/224).
 
 </details>
 
@@ -377,7 +378,8 @@ In this Part,—
 **fishing year** means each of the following:
 
 - (a) the 2023/2024 fishing year:
-- (b) the 2024/2025 fishing year
+- (b) the 2024/2025 fishing year:
+- (c) the 2025/2026 fishing year
 
 **hardware services** means installing and maintaining on-board cameras and other equipment on monitored vessels
 
@@ -389,12 +391,13 @@ In this Part,—
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 1: inserted, on 22 June 2023, by [rule 12](../2023/105-fisheries-cost-recovery-amendment-rules-2023.md#LMS823086) of the Fisheries (Cost Recovery) Amendment Rules 2023 (SL 2023/105).
+- Schedule 1 clause 1 **fishing year** paragraph (c): inserted, on 2 December 2024, by [rule 4(2)](../2024/224-fisheries-cost-recovery-amendment-rules-2024.md#LMS998777) of the Fisheries (Cost Recovery) Amendment Rules 2024 (SL 2024/224).
 
 </details>
 
 <a id="LMS861333"></a>
 
-#### 2 Allocation of costs for 2023/2024 and 2024/2025 fishing years
+#### 2 Allocation of costs for 2023/2024, 2024/2025, and 2025/2026 fishing years
 
 (1) The proportion of costs to be recovered from the commercial fishing industry for hardware services for each fishing year is 100%.
 
@@ -426,6 +429,7 @@ where—
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 2: inserted, on 22 June 2023, by [rule 12](../2023/105-fisheries-cost-recovery-amendment-rules-2023.md#LMS823086) of the Fisheries (Cost Recovery) Amendment Rules 2023 (SL 2023/105).
+- Schedule 1 clause 2 heading: amended, on 2 December 2024, by [rule 4(3)](../2024/224-fisheries-cost-recovery-amendment-rules-2024.md#LMS998777) of the Fisheries (Cost Recovery) Amendment Rules 2024 (SL 2024/224).
 
 </details>
 
@@ -492,6 +496,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Fisheries (Cost Recovery) Amendment Rules 2024](../2024/224-fisheries-cost-recovery-amendment-rules-2024.md#LMS998770) (SL 2024/224)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
