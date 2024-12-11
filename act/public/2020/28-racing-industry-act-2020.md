@@ -9,9 +9,9 @@ assent: "2020-06-30"
 
 # Racing Industry Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/28-racing-industry-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/28-racing-industry-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/28-racing-industry-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/28/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/28-racing-industry-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/28-racing-industry-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/28-racing-industry-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/28/en/2024-12-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 11 December 2024
 
 **Assent:** 30 June 2020
 
@@ -1197,6 +1197,53 @@ The objectives of the Board are to promote, and ensure compliance with, high sta
 (2) A person who commits an offence against subsection (1) is liable on conviction to a fine not exceeding $1,000.
 
 1971 No 155 s 61; 2003 No 3 [s 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md)
+
+<a id="LMS1016292"></a>
+
+### Subpart 5 Offence relating to greyhounds
+
+<details><summary>Amendment history</summary>
+
+- Subpart 5: inserted, on 11 December 2024, by [section 4](../2024/51-racing-industry-unlawful-destruction-of-specified-greyhounds-amendment-act-2024.md#LMS1015611) of the Racing Industry (Unlawful Destruction of Specified Greyhounds) Amendment Act 2024 (2024 No 51).
+
+</details>
+
+<a id="LMS1016303"></a>
+
+#### 53A Offence relating to unlawful destruction of specified greyhound
+
+(1) A person (other than a veterinarian or a veterinary student acting under the direct supervision of a veterinarian) commits an offence if the person—
+
+- (a) intentionally destroys a specified greyhound; or
+- (b) knowingly participates in, or procures, the destruction of a specified greyhound.
+
+(2) Subsection (1) does not apply to—
+
+- (a) the euthanasia of a specified greyhound procured by any person that is undertaken by a veterinarian for a reason specified in clause 2 or 3 of the greyhound euthanasia policy of GRNZ that was in force immediately before commencement of this section:
+- (b) the destruction of a specified greyhound by a person acting under the authority of any other legislation.
+
+(3) A person who commits an offence against this section is liable on conviction to a term of imprisonment not exceeding 12 months or a fine not exceeding $50,000, or both.
+
+(4) In this section,—
+
+**breeding female** means a female greyhound that is registered with GRNZ for breeding purposes
+
+**destroy**, in relation to a specified greyhound, means to destroy by any means
+
+**GRNZ** means New Zealand Greyhound Racing Association Incorporated
+
+**specified greyhound**—
+
+- (a) means a greyhound that is or was registered with GRNZ in accordance with racing rules made under [section 37](#LMS292080) before, on, or after the commencement of this section; and
+- (b) includes the offspring of a breeding female, whether born before, on, or after the commencement of this section
+
+**veterinarian** has the meaning given by [section 4](../2005/126-veterinarians-act-2005.md#DLM363866) of the Veterinarians Act 2005.
+
+<details><summary>Amendment history</summary>
+
+- Section 53A: inserted, on 11 December 2024, by [section 4](../2024/51-racing-industry-unlawful-destruction-of-specified-greyhounds-amendment-act-2024.md#LMS1015611) of the Racing Industry (Unlawful Destruction of Specified Greyhounds) Amendment Act 2024 (2024 No 51).
+
+</details>
 
 <a id="LMS292131"></a>
 
@@ -3959,6 +4006,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Racing Industry (Unlawful Destruction of Specified Greyhounds) Amendment Act 2024](../2024/51-racing-industry-unlawful-destruction-of-specified-greyhounds-amendment-act-2024.md#LMS1015592) (2024 No 51)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
