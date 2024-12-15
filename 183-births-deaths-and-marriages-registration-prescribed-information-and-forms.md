@@ -10,9 +10,9 @@ gazetted: "1995-09-07"
 
 # Births, Deaths, Marriages, and Relationships Registration (Prescribed Information) Regulations 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/183-births-deaths-and-marriages-registration-prescribed-information-and-forms.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/183-births-deaths-and-marriages-registration-prescribed-information-and-forms.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/183-births-deaths-and-marriages-registration-prescribed-information-and-forms.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/183/en/2023-06-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/183-births-deaths-and-marriages-registration-prescribed-information-and-forms.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/183-births-deaths-and-marriages-registration-prescribed-information-and-forms.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/183-births-deaths-and-marriages-registration-prescribed-information-and-forms.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/183/en/2024-12-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 June 2023
+**Version as at:** 15 December 2024
 
 **Former title:** Births, Deaths, and Marriages Registration (Prescribed Information and Forms) Regulations 1995
 
@@ -71,7 +71,9 @@ Pursuant to [section 88(1)(b)](https://github.com/joshmcarthur/nz-legislation/bl
 **full name** means—
 
 - (a) first or given name or names; and
-- (b) surname or family name (if any).
+- (b) surname or family name (if any)
+
+**health practitioner** has the same meaning as in [section 5](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203321) of the Health Practitioners Competence Assurance Act 2003.
 
 (2) *\[Revoked\]*
 
@@ -81,6 +83,7 @@ Pursuant to [section 88(1)(b)](https://github.com/joshmcarthur/nz-legislation/bl
 - Regulation 2(1) **the Act**: amended, on 24 January 2009, by [section 48(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Regulation 2(1) **contact details**: inserted, on 24 January 2009, by [section 48(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Regulation 2(1) **former Act**: inserted, on 15 June 2023, by [section 147](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
+- Regulation 2(1) **health practitioner**: inserted, on 15 December 2024, by [regulation 4](../2024/229-births-deaths-marriages-and-relationships-registration-prescribed-information.md#LMS993689) of the Births, Deaths, Marriages, and Relationships Registration (Prescribed Information) Amendment Regulations 2024 (SL 2024/229).
 - Regulation 2(2): revoked, on 24 January 2009, by [section 48(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 
 </details>
@@ -98,8 +101,8 @@ Pursuant to [section 88(1)(b)](https://github.com/joshmcarthur/nz-legislation/bl
 - (ba) if the birth was a multiple birth, the fact that it was such a birth and the child's birth order:
 - (c) whether the child was stillborn:
 - (d) the full name, usual residential address, and postal address of the birth mother:
-- (e) the birth mother’s full name at birth (if different from the current name provided under paragraph (d)) and her date of birth, but only if this information has been provided to the hospital, medical practitioner, midwife, or the occupier of the premises where the birth took place or where the birth mother was admitted immediately after the birth, as the case may be:
-- (f) the birth mother’s alternative postal address (if different from the usual residential address and postal address provided under paragraph (d)), her daytime telephone number, and her email address (if available), but only if—
+- (e) the birth mother’s full name at birth (if different from the current name provided under paragraph (d)) and  date of birth, but only if this information has been provided to the hospital, medical practitioner, midwife, or the occupier of the premises where the birth took place or where the birth mother was admitted immediately after the birth, as the case may be:
+- (f) the birth mother’s alternative postal address (if different from the usual residential address and postal address provided under paragraph (d)),  daytime telephone number, and  email address (if available), but only if—
   - (i) this information has been provided to the hospital, medical practitioner, midwife, or the occupier of the premises where the birth took place or where the birth mother was admitted immediately after the birth, as the case may be; and
   - (ii) the birth mother agrees that this information may be provided in the notice:
 - (g) the full name (if different from the full name of the person giving the notice), telephone number, and email address (if available) of the medical practitioner or midwife who—
@@ -113,7 +116,7 @@ Pursuant to [section 88(1)(b)](https://github.com/joshmcarthur/nz-legislation/bl
 
 (1B) For the purposes of subclause (1A)(a), the Registrar-General may require a hospital to allocate a separate unique identifier for each person in the hospital who is authorised to give a preliminary notice of birth on its behalf.
 
-(2) A preliminary notice of birth may also require the full name and occupation of the person giving the notice, his or her signature, and the date that the notice was signed.
+(2) A preliminary notice of birth may also require the full name and occupation of the person giving the notice, the person’s signature, and the date that the notice was signed.
 
 (3) *\[Revoked\]*
 
@@ -123,8 +126,10 @@ Pursuant to [section 88(1)(b)](https://github.com/joshmcarthur/nz-legislation/bl
 - Regulation 3(1)(ba): inserted, on 1 March 2009, by [regulation 4(1)](../2008/415-births-deaths-marriages-and-relationships-registration-prescribed-information.md#DLM1689144) of the Births, Deaths, Marriages, and Relationships Registration (Prescribed Information) Amendment Regulations 2008 (SR 2008/415).
 - Regulation 3(1)(d): amended, on 15 June 2023, by [section 147](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Regulation 3(1)(e): added, on 1 March 2009, by [regulation 4(2)](../2008/415-births-deaths-marriages-and-relationships-registration-prescribed-information.md#DLM1689144) of the Births, Deaths, Marriages, and Relationships Registration (Prescribed Information) Amendment Regulations 2008 (SR 2008/415).
+- Regulation 3(1)(e): amended, on 15 December 2024, by [regulation 5(1)](../2024/229-births-deaths-marriages-and-relationships-registration-prescribed-information.md#LMS993690) of the Births, Deaths, Marriages, and Relationships Registration (Prescribed Information) Amendment Regulations 2024 (SL 2024/229).
 - Regulation 3(1)(e): amended, on 15 June 2023, by [section 147](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Regulation 3(1)(f): added, on 1 March 2009, by [regulation 4(2)](../2008/415-births-deaths-marriages-and-relationships-registration-prescribed-information.md#DLM1689144) of the Births, Deaths, Marriages, and Relationships Registration (Prescribed Information) Amendment Regulations 2008 (SR 2008/415).
+- Regulation 3(1)(f): amended, on 15 December 2024, by [regulation 5(2)](../2024/229-births-deaths-marriages-and-relationships-registration-prescribed-information.md#LMS993690) of the Births, Deaths, Marriages, and Relationships Registration (Prescribed Information) Amendment Regulations 2024 (SL 2024/229).
 - Regulation 3(1)(f): amended, on 15 June 2023, by [section 147](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Regulation 3(1)(f)(i): amended, on 15 June 2023, by [section 147](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Regulation 3(1)(f)(ii): amended, on 15 June 2023, by [section 147](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
@@ -136,6 +141,7 @@ Pursuant to [section 88(1)(b)](https://github.com/joshmcarthur/nz-legislation/bl
 - Regulation 3(1A)(a): amended, on 15 June 2023, by [section 147](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Regulation 3(1B): inserted, on 1 March 2009, by [regulation 4(3)](../2008/415-births-deaths-marriages-and-relationships-registration-prescribed-information.md#DLM1689144) of the Births, Deaths, Marriages, and Relationships Registration (Prescribed Information) Amendment Regulations 2008 (SR 2008/415).
 - Regulation 3(2): added, on 24 January 2009, by [section 48(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Regulation 3(2): amended, on 15 December 2024, by [regulation 5(3)](../2024/229-births-deaths-marriages-and-relationships-registration-prescribed-information.md#LMS993690) of the Births, Deaths, Marriages, and Relationships Registration (Prescribed Information) Amendment Regulations 2024 (SL 2024/229).
 - Regulation 3(3): revoked, on 15 June 2023, by [section 147](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 
 </details>
@@ -144,28 +150,37 @@ Pursuant to [section 88(1)(b)](https://github.com/joshmcarthur/nz-legislation/bl
 
 #### 3A Notification of birth for registration
 
-A notification of birth under [section 12](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273622) or [15](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7369515) of the Act must contain—
+(1) A notification of birth under [section 12](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273622) or [15](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7369515) of the Act must contain—
 
 - (a) the information required for a birth certificate under [regulation 6](#DLM204049) (as applicable); and
 - (b) in relation to the child,—
   - (i) whether the child was stillborn:
-  - (ii) whether the child is a descendant of a New Zealand Maori (if known):
+  - (ii) whether the child is a descendant of a New Zealand Māori (if known):
   - (iii) the ethnic group or groups to which the child belongs; and
 - (c) in relation to the parents (subject to [section 12(2)](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273622) of the Act),—
   - (i) the usual occupation, profession, or job:
   - (ii) the home address and contact details:
-  - (iii) whether a descendant of a New Zealand Maori (if known):
+  - (iii) whether a descendant of a New Zealand Māori (if known):
   - (iv) the ethnic group or groups to which the parents belong:
   - (v) information to determine the parents' citizenship or residency status:
   - (vi) information about the type of relationship (if any) between the parents at the time of the child's birth, and the date and place that the relationship was solemnised (if relevant):
   - (vii) the number of children (if any) born to the same parents:
   - (viii) their signatures.
 
+(2) The parent titles that may be included in a notification of birth are as follows:
+
+- (a) mother:
+- (b) father:
+- (c) parent.
+
 <details><summary>Amendment history</summary>
 
 - Regulation 3A: inserted, on 24 January 2009, by [section 48(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Regulation 3A: amended, on 15 June 2023, by [section 147](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
-- Regulation 3A(c): amended, on 15 June 2023, by [section 147](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
+- Regulation 3A(1): amended, on 15 June 2023, by [section 147](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
+- Regulation 3A(1)(b)(ii): amended, on 15 December 2024, by [regulation 6(1)](../2024/229-births-deaths-marriages-and-relationships-registration-prescribed-information.md#LMS1000530) of the Births, Deaths, Marriages, and Relationships Registration (Prescribed Information) Amendment Regulations 2024 (SL 2024/229).
+- Regulation 3A(1)(c): amended, on 15 June 2023, by [section 147](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
+- Regulation 3A(1)(c)(iii): amended, on 15 December 2024, by [regulation 6(1)](../2024/229-births-deaths-marriages-and-relationships-registration-prescribed-information.md#LMS1000530) of the Births, Deaths, Marriages, and Relationships Registration (Prescribed Information) Amendment Regulations 2024 (SL 2024/229).
+- Regulation 3A(2): inserted, on 15 December 2024, by [regulation 6(2)](../2024/229-births-deaths-marriages-and-relationships-registration-prescribed-information.md#LMS1000530) of the Births, Deaths, Marriages, and Relationships Registration (Prescribed Information) Amendment Regulations 2024 (SL 2024/229).
 
 </details>
 
@@ -263,23 +278,28 @@ The notice required for the transfer of charge of a body under [section 46F](../
 - (b) in relation to the person who is transferring charge of the body,—
   - (i) the full name and occupation; and
   - (ii) contact details; and
-  - (iii) his or her signature and the date that the notice was signed; and
+  - (iii) the person’s signature and the date that the notice was signed; and
 - (c) in relation to the person who is taking charge of the body—
   - (i) the full name and occupation; and
   - (ii) contact details; and
-  - (iii) whether he or she is—
-    - (A) taking responsibility for disposal of the body and, if so, provide a full description of the place where he or she intends to dispose of the body; or
+  - (iii) whether the person is—
+    - (A) taking responsibility for disposal of the body and, if so, provide a full description of the place where the person intends to dispose of the body; or
     - (B) removing the body for anatomical examination under the [Human Tissue Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/19-human-tissue-act-1964.md); and
-  - (iv) confirmation that he or she has received the certificate of cause of death or coroner's authorisation and will include it with the notification of death for registration notice; and
-  - (v) his or her signature and the date that the notice was signed.
+  - (iv) confirmation that the person has received the certificate of cause of death or coroner's authorisation and will include it with the notification of death for registration notice; and
+  - (v) the person’s signature and the date that the notice was signed.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 5B: inserted, on 24 January 2009, by [section 48(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Regulation 5B: amended, on 15 June 2023, by [section 147](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
+- Regulation 5B(b)(iii): amended, on 15 December 2024, by [regulation 7(a)](../2024/229-births-deaths-marriages-and-relationships-registration-prescribed-information.md#LMS993693) of the Births, Deaths, Marriages, and Relationships Registration (Prescribed Information) Amendment Regulations 2024 (SL 2024/229).
 - Regulation 5B(b)(iii): amended, on 15 June 2023, by [section 147](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
+- Regulation 5B(c)(iii): amended, on 15 December 2024, by [regulation 7(b)](../2024/229-births-deaths-marriages-and-relationships-registration-prescribed-information.md#LMS993693) of the Births, Deaths, Marriages, and Relationships Registration (Prescribed Information) Amendment Regulations 2024 (SL 2024/229).
+- Regulation 5B(c)(iii)(A): amended, on 15 December 2024, by [regulation 7(b)](../2024/229-births-deaths-marriages-and-relationships-registration-prescribed-information.md#LMS993693) of the Births, Deaths, Marriages, and Relationships Registration (Prescribed Information) Amendment Regulations 2024 (SL 2024/229).
+- Regulation 5B(c)(iv): amended, on 15 December 2024, by [regulation 7(b)](../2024/229-births-deaths-marriages-and-relationships-registration-prescribed-information.md#LMS993693) of the Births, Deaths, Marriages, and Relationships Registration (Prescribed Information) Amendment Regulations 2024 (SL 2024/229).
 - Regulation 5B(c)(iv): amended, on 15 June 2023, by [section 147](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Regulation 5B(c)(iv): amended, on 31 January 2018, by [section 11](../../../act/public/2016/74-burial-and-cremation-amendment-act-2016.md#DLM6983832) of the Burial and Cremation Amendment Act 2016 (2016 No 74).
+- Regulation 5B(c)(v): amended, on 15 December 2024, by [regulation 7(a)](../2024/229-births-deaths-marriages-and-relationships-registration-prescribed-information.md#LMS993693) of the Births, Deaths, Marriages, and Relationships Registration (Prescribed Information) Amendment Regulations 2024 (SL 2024/229).
 - Regulation 5B(c)(v): amended, on 15 June 2023, by [section 147](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 
 </details>
@@ -291,22 +311,59 @@ The notice required for the transfer of charge of a body under [section 46F](../
 There is hereby prescribed to be contained in a birth certificate relating to any person's birth,—
 
 - (a) in all cases,—
-  - (i) the person's full name as registered on the initial registration of the birth:
-  - (ii) details of all changes of the person's name registered after the initial registration of the birth:
+  - (i) the person's full name as registered in the person’s original birth record:
+  - (ii) details of all name changes registered in respect of the person:
   - (iii) the person's sex:
   - (iv) the date of the birth:
   - (v) the place of the birth:
   - (vi) where the birth was a multiple birth, the fact that it was such a birth and the person's birth order:
-  - (vii) in relation to the person's parents, full name; date of birth; age at the time of the child's birth; and place of birth; and full name at birth (if not the full name on initial registration of the birth); as registered on the initial registration of the birth:
+  - (vii) in relation to the person’s parents, the following information (as registered in the person’s original birth record):
+    - (A) full name:
+    - (B) full name at birth (if different):
+    - (C) date of birth:
+    - (D) age at the time of the person’s birth:
+    - (E) place of birth:
+    - (F) parent title in respect of the person (for example, mother, father, or parent):
   - (viii) the person's citizenship by birth status, if the person was born on or after 1 January 2006:
 - (b) in the case of birth in respect of which the information was expressly recorded,—
-  - (i) the kainga (residence), iwi (tribe), and ahuatanga (description) of the person's mother:
-  - (ii) the kainga, iwi, and ahuatanga of the person's father.
+  - (i) the kāinga (residence), iwi (tribe), and āhuatanga (description) of the person's mother:
+  - (ii) the kāinga, iwi, and āhuatanga of the person's father.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 6(a)(vii): amended, on 26 April 2005, by [regulation 4](../2005/82-births-deaths-and-marriages-registration-prescribed-information-and-forms.md#DLM322443) of the Births, Deaths, and Marriages Registration (Prescribed Information and Forms) Amendment Regulations 2005 (SR 2005/82).
+- Regulation 6(a)(i): amended, on 15 December 2024, by [regulation 8(1)](../2024/229-births-deaths-marriages-and-relationships-registration-prescribed-information.md#LMS993692) of the Births, Deaths, Marriages, and Relationships Registration (Prescribed Information) Amendment Regulations 2024 (SL 2024/229).
+- Regulation 6(a)(ii): replaced, on 15 December 2024, by [regulation 8(2)](../2024/229-births-deaths-marriages-and-relationships-registration-prescribed-information.md#LMS993692) of the Births, Deaths, Marriages, and Relationships Registration (Prescribed Information) Amendment Regulations 2024 (SL 2024/229).
+- Regulation 6(a)(vii): replaced, on 15 December 2024, by [regulation 8(3)](../2024/229-births-deaths-marriages-and-relationships-registration-prescribed-information.md#LMS993692) of the Births, Deaths, Marriages, and Relationships Registration (Prescribed Information) Amendment Regulations 2024 (SL 2024/229).
 - Regulation 6(a)(viii): added, on 1 January 2006, by [regulation 3](../2005/298-births-deaths-and-marriages-registration-prescribed-information-and-forms.md#DLM359421) of the Births, Deaths, and Marriages Registration (Prescribed Information and Forms) Amendment Regulations (No 2) 2005 (SR 2005/298).
+- Regulation 6(b)(i): amended, on 15 December 2024, by [regulation 8(4)(a)](../2024/229-births-deaths-marriages-and-relationships-registration-prescribed-information.md#LMS993692) of the Births, Deaths, Marriages, and Relationships Registration (Prescribed Information) Amendment Regulations 2024 (SL 2024/229).
+- Regulation 6(b)(i): amended, on 15 December 2024, by [regulation 8(4)(b)](../2024/229-births-deaths-marriages-and-relationships-registration-prescribed-information.md#LMS993692) of the Births, Deaths, Marriages, and Relationships Registration (Prescribed Information) Amendment Regulations 2024 (SL 2024/229).
+- Regulation 6(b)(ii): amended, on 15 December 2024, by [regulation 8(4)(a)](../2024/229-births-deaths-marriages-and-relationships-registration-prescribed-information.md#LMS993692) of the Births, Deaths, Marriages, and Relationships Registration (Prescribed Information) Amendment Regulations 2024 (SL 2024/229).
+- Regulation 6(b)(ii): amended, on 15 December 2024, by [regulation 8(4)(b)](../2024/229-births-deaths-marriages-and-relationships-registration-prescribed-information.md#LMS993692) of the Births, Deaths, Marriages, and Relationships Registration (Prescribed Information) Amendment Regulations 2024 (SL 2024/229).
+
+</details>
+
+<a id="LMS1016232"></a>
+
+#### 6AA Preliminary notices of death
+
+(1) A preliminary notice of death provided under [section 39](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326339) of the Act must contain the following:
+
+- (a) the deceased’s full name:
+- (b) the deceased’s date of birth:
+- (c) the deceased’s date of death:
+- (d) the deceased’s cause of death:
+- (e) the full name and contact information of the health practitioner providing the notice.
+
+(2) In this regulation,—
+
+- (a) **contact information**, in respect of a health practitioner, means—
+  - (i) the health practitioner’s contact details; and
+  - (ii) details of a medical practice, facility, or other workplace where the health practitioner carries on their health profession (where the health practitioner can be contacted about the notice):
+- (b) **health profession** has the same meaning as in [section 5](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203321) of the Health Practitioners Competence Assurance Act 2003.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6AA: inserted, on 15 December 2024, by [regulation 9](../2024/229-births-deaths-marriages-and-relationships-registration-prescribed-information.md#LMS993696) of the Births, Deaths, Marriages, and Relationships Registration (Prescribed Information) Amendment Regulations 2024 (SL 2024/229).
 
 </details>
 
@@ -317,7 +374,7 @@ There is hereby prescribed to be contained in a birth certificate relating to an
 A notification of death under any of [sections 40 to 43](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273677) and [45](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273670) of the Act must contain—
 
 - (a) the information required for a death certificate under [regulation 7](#DLM204054):
-- (b) whether the deceased was a descendant of a New Zealand Maori (if known):
+- (b) whether the deceased was a descendant of a New Zealand Māori (if known):
 - (c) the ethnic group or groups to which the deceased belonged:
 - (d) whether the deceased was a marriage celebrant, civil union celebrant, Justice of the Peace, or holder of an honour or award, and the name of each honour or award held:
 - (e) the occupation, profession, or job of the parents of the deceased:
@@ -327,6 +384,7 @@ A notification of death under any of [sections 40 to 43](../../../act/public/202
 
 - Regulation 6A: substituted, on 24 January 2009, by [section 48(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Regulation 6A: amended, on 15 June 2023, by [section 147](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
+- Regulation 6A(b): amended, on 15 December 2024, by [regulation 10](../2024/229-births-deaths-marriages-and-relationships-registration-prescribed-information.md#LMS1000992) of the Births, Deaths, Marriages, and Relationships Registration (Prescribed Information) Amendment Regulations 2024 (SL 2024/229).
 - Regulation 6A(e): amended, on 16 August 2013, by [regulation 5](../2013/292-births-deaths-marriages-and-relationships-registration-prescribed-information.md#DLM5315009) of the Births, Deaths, Marriages, and Relationships Registration (Prescribed Information) Amendment Regulations 2013 (SR 2013/292).
 
 </details>
@@ -363,10 +421,10 @@ A notification of death under any of [sections 40 to 43](../../../act/public/202
   - (xiv) the name of the health practitioner who gave the certificate of cause of death and, if applicable, the date on which the person was last attended by that health practitioner:
   - (xv) the date on which and place where the person's body was buried, cremated, or otherwise disposed of; and
 - (b) in the case of death in respect of which the information was expressly recorded,—
-  - (i) the person's kainga (residence), iwi (tribe) or subtribe, and ahuatanga (description):
-  - (ii) the degree of Maori ancestry of the person:
-  - (iii) the kainga, iwi or subtribe, ahuatanga, and degree of Maori ancestry (if any) of the person's father:
-  - (iv) the kainga, iwi or subtribe, ahuatanga, and degree of Maori ancestry (if any) of the person's mother; and
+  - (i) the person's kāinga (residence), iwi (tribe) or subtribe, and āhuatanga (description):
+  - (ii) the degree of Māori ancestry of the person:
+  - (iii) the kāinga, iwi or subtribe, āhuatanga, and degree of Māori ancestry (if any) of the person's father:
+  - (iv) the kāinga, iwi or subtribe, āhuatanga, and degree of Māori ancestry (if any) of the person's mother; and
 - (c) in the case of a death in respect of which information has been recorded under [section 48](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7273685) of the Act, or a corresponding provision of any former Act,—
   - (i) the name of the force or unit in which the person concerned was serving at the time of death:
   - (ii) the person's official number (if any) and rank at the time of death:
@@ -393,6 +451,15 @@ A notification of death under any of [sections 40 to 43](../../../act/public/202
 - Regulation 7(1)(a)(xiiid): inserted, on 6 November 2021, by [section 41](../../../act/public/2019/67-end-of-life-choice-act-2019.md#LMS168876) of the End of Life Choice Act 2019 (2019 No 67).
 - Regulation 7(1)(a)(xiv): replaced, on 31 January 2018, by [section 11](../../../act/public/2016/74-burial-and-cremation-amendment-act-2016.md#DLM6983832) of the Burial and Cremation Amendment Act 2016 (2016 No 74).
 - Regulation 7(1)(a)(xv): amended, on 24 January 2009, by [section 48(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Regulation 7(1)(b)(i): amended, on 15 December 2024, by [regulation 11(a)](../2024/229-births-deaths-marriages-and-relationships-registration-prescribed-information.md#LMS993697) of the Births, Deaths, Marriages, and Relationships Registration (Prescribed Information) Amendment Regulations 2024 (SL 2024/229).
+- Regulation 7(1)(b)(i): amended, on 15 December 2024, by [regulation 11(b)](../2024/229-births-deaths-marriages-and-relationships-registration-prescribed-information.md#LMS993697) of the Births, Deaths, Marriages, and Relationships Registration (Prescribed Information) Amendment Regulations 2024 (SL 2024/229).
+- Regulation 7(1)(b)(ii): amended, on 15 December 2024, by [regulation 11(c)](../2024/229-births-deaths-marriages-and-relationships-registration-prescribed-information.md#LMS993697) of the Births, Deaths, Marriages, and Relationships Registration (Prescribed Information) Amendment Regulations 2024 (SL 2024/229).
+- Regulation 7(1)(b)(iii): amended, on 15 December 2024, by [regulation 11(a)](../2024/229-births-deaths-marriages-and-relationships-registration-prescribed-information.md#LMS993697) of the Births, Deaths, Marriages, and Relationships Registration (Prescribed Information) Amendment Regulations 2024 (SL 2024/229).
+- Regulation 7(1)(b)(iii): amended, on 15 December 2024, by [regulation 11(b)](../2024/229-births-deaths-marriages-and-relationships-registration-prescribed-information.md#LMS993697) of the Births, Deaths, Marriages, and Relationships Registration (Prescribed Information) Amendment Regulations 2024 (SL 2024/229).
+- Regulation 7(1)(b)(iii): amended, on 15 December 2024, by [regulation 11(c)](../2024/229-births-deaths-marriages-and-relationships-registration-prescribed-information.md#LMS993697) of the Births, Deaths, Marriages, and Relationships Registration (Prescribed Information) Amendment Regulations 2024 (SL 2024/229).
+- Regulation 7(1)(b)(iv): amended, on 15 December 2024, by [regulation 11(a)](../2024/229-births-deaths-marriages-and-relationships-registration-prescribed-information.md#LMS993697) of the Births, Deaths, Marriages, and Relationships Registration (Prescribed Information) Amendment Regulations 2024 (SL 2024/229).
+- Regulation 7(1)(b)(iv): amended, on 15 December 2024, by [regulation 11(b)](../2024/229-births-deaths-marriages-and-relationships-registration-prescribed-information.md#LMS993697) of the Births, Deaths, Marriages, and Relationships Registration (Prescribed Information) Amendment Regulations 2024 (SL 2024/229).
+- Regulation 7(1)(b)(iv): amended, on 15 December 2024, by [regulation 11(c)](../2024/229-births-deaths-marriages-and-relationships-registration-prescribed-information.md#LMS993697) of the Births, Deaths, Marriages, and Relationships Registration (Prescribed Information) Amendment Regulations 2024 (SL 2024/229).
 - Regulation 7(1)(c): amended, on 15 June 2023, by [section 147](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Regulation 7(1)(c)(iv): amended, on 24 January 2009, by [section 48(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Regulation 7(2): added, on 26 April 2005, by [regulation 6(4)](../2005/82-births-deaths-and-marriages-registration-prescribed-information-and-forms.md#DLM322446) of the Births, Deaths, and Marriages Registration (Prescribed Information and Forms) Amendment Regulations 2005 (SR 2005/82).
@@ -483,14 +550,15 @@ An application for a name change under [section 69](../../../act/public/2021/57-
   - (iii) date of birth:
   - (iv) place of birth:
   - (v) contact details:
-- (b) if the person whose name is to be changed is under 18 years old and is not, and has never been, in a marriage, a civil union, or a de facto relationship,—
-  - (i) full name and contact details of the guardian applying for the name change:
-  - (ii) if the person whose name is to be changed is 16 or 17 years old, whether the person has consented to the name change.
+- (b) if the person whose name is to be changed is a child, the full name and contact details of the guardian applying for the name change:
+- (c) if the person whose name is to be changed is a 16- or 17-year-old who has never been in a marriage, civil union, or de facto relationship, the full name of the guardian who has given written consent.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 8B: inserted, on 3 July 2015, by [regulation 4](../2015/167-births-deaths-marriages-and-relationships-registration-prescribed-information.md#DLM6513644) of the Births, Deaths, Marriages, and Relationships Registration (Prescribed Information) Amendment Regulations 2015 (LI 2015/167).
 - Regulation 8B: amended, on 15 June 2023, by [section 147](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
+- Regulation 8B(b): replaced, on 15 December 2024, by [regulation 12](../2024/229-births-deaths-marriages-and-relationships-registration-prescribed-information.md#LMS993698) of the Births, Deaths, Marriages, and Relationships Registration (Prescribed Information) Amendment Regulations 2024 (SL 2024/229).
+- Regulation 8B(c): inserted, on 15 December 2024, by [regulation 12](../2024/229-births-deaths-marriages-and-relationships-registration-prescribed-information.md#LMS993698) of the Births, Deaths, Marriages, and Relationships Registration (Prescribed Information) Amendment Regulations 2024 (SL 2024/229).
 
 </details>
 
@@ -557,6 +625,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Births, Deaths, Marriages, and Relationships Registration (Prescribed Information) Amendment Regulations 2024](../2024/229-births-deaths-marriages-and-relationships-registration-prescribed-information.md#LMS993681) (SL 2024/229)
 
 Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57): [section 147](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401)
 
