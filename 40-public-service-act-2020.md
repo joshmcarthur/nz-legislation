@@ -9,9 +9,9 @@ assent: "2020-08-06"
 
 # Public Service Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/40-public-service-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/40-public-service-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/40-public-service-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/40/en/2024-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/40-public-service-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/40-public-service-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/40-public-service-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/40/en/2024-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2024
+**Version as at:** 16 December 2024
 
 **Assent:** 6 August 2020
 
@@ -79,7 +79,7 @@ The purposes of this Act are—
 - (d) to extend some provisions of this Act that apply to the public service to other State services and other areas of government:
 - (e) to affirm that the fundamental characteristic of the public service is acting with a spirit of service to the community.
 
-1988 No 20 s 1A
+1988 No 20 [s 1A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
 
 <a id="LMS356773"></a>
 
@@ -1914,7 +1914,7 @@ Despite anything in this Part, a Government Workforce Policy Statement must not�
 
 #### 102 Request for information does not limit other enactments
 
-Nothing in a request for information by the Commissioner made under a Government Workforce Policy Statement limits any Act (including, without limitation, the Privacy Act 1993) that imposes a prohibition or restriction on the availability of any information.
+Nothing in a request for information by the Commissioner made under a Government Workforce Policy Statement limits any Act (including, without limitation, the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)) that imposes a prohibition or restriction on the availability of any information.
 
 <a id="LMS179449"></a>
 
@@ -3119,7 +3119,7 @@ The Commissioner has all the powers that are reasonably necessary or desirable t
 
 (3) Counsel appearing before an inquiry or investigation have the same immunities and privileges as they would have if appearing before a court.
 
-1989 No 20 [s 9D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
+1989 No 20 s 9D
 
 ### Remuneration set by Commissioner
 
@@ -3145,7 +3145,7 @@ The Commissioner has all the powers that are reasonably necessary or desirable t
 
 (3) A public service chief executive, a public service employee, or a chief executive or an employee in the wider State services who is appointed to an advisory committee as a representative of their department or organisation is not entitled to any payment under this clause.
 
-1988 No 20 [s 22](../2006/69-evidence-act-2006.md#DLM393596)
+1988 No 20 [s 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
 
 ### Reports
 
@@ -3348,11 +3348,13 @@ A request to the Commissioner under [clause 17](#LMS231164) must contain suffici
 | **Functional chief executive** | **Host department** |
 | Chief Executive, Cyclone Recovery | Department of the Prime Minister and Cabinet |
 | Chief Executive for the Government’s Response to the Royal Commission’s Report into Historical Abuse in Care | Public Service Commission |
+| Chief Executive for School Property | Ministry of Education |
 
 <details><summary>Amendment history</summary>
 
 - Schedule 5 Chief Executive, Cyclone Recovery: inserted, on 16 March 2023, by [clause 5(2)](../../../secondary-legislation/pco-drafted/2023/25-public-service-chief-executive-cyclone-recovery-order-2023.md#LMS821774) of the Public Service (Chief Executive, Cyclone Recovery) Order 2023 (SL 2023/25).
 - Schedule 5 Chief Executive for the Government’s Response to the Royal Commission’s Report into Historical Abuse in Care: inserted, on 14 October 2024, by [clause 5](../../../secondary-legislation/pco-drafted/2024/194-public-service-chief-executive-for-the-governments-response-to-the-royal.md#LMS988740) of the Public Service (Chief Executive for the Government’s Response to the Royal Commission’s Report into Historical Abuse in Care) Order 2024 (SL 2024/194).
+- Schedule 5 Chief Executive for School Property: inserted, on 16 December 2024, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/226-public-service-chief-executive-for-school-property-order-2024.md) of the Public Service (Chief Executive for School Property) Order 2024 (SL 2024/226).
 - Schedule 5 No functional chief executive roles have been established as at the date of enactment: repealed, on 16 March 2023, by [clause 5(1)](../../../secondary-legislation/pco-drafted/2023/25-public-service-chief-executive-cyclone-recovery-order-2023.md#LMS821774) of the Public Service (Chief Executive, Cyclone Recovery) Order 2023 (SL 2023/25).
 
 </details>
@@ -4135,6 +4137,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Public Service (Chief Executive for School Property) Order 2024 (SL 2024/226): [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/226-public-service-chief-executive-for-school-property-order-2024.md)
 
 [Public Service (Ministry of Disabled People) Order 2024](../../../secondary-legislation/pco-drafted/2024/209-public-service-ministry-of-disabled-people-order-2024.md#LMS990903) (SL 2024/209)
 
