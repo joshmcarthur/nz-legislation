@@ -1,0 +1,86 @@
+---
+title: "Fisheries (Cost Recovery Levies for Fisheries Services) Amendment Order 2024"
+work: "secondary-legislation/pco-drafted/2024/273"
+number: "SL 2024/273"
+made: "2024-12-16"
+gazetted: "2024-12-19"
+---
+
+<a id="LMS1013551"></a>
+
+# Fisheries (Cost Recovery Levies for Fisheries Services) Amendment Order 2024
+
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/273-fisheries-cost-recovery-levies-for-fisheries-services-amendment-order-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2024/273-fisheries-cost-recovery-levies-for-fisheries-services-amendment-order-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2024/273-fisheries-cost-recovery-levies-for-fisheries-services-amendment-order-2024.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2024/273/en/2024-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+Cindy Kiro, Governor-General
+
+**Order in Council**
+
+At Wellington this 16th day of December 2024
+
+Present:<br>Her Excellency the Governor-General in Council
+
+This order is made under [section 264](../../../act/public/1996/88-fisheries-act-1996.md#DLM399335) of the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191)—
+
+- (a) on the advice and with the consent of the Executive Council; and
+- (b) on the recommendation of the Minister for Oceans and Fisheries given in accordance with [sections 264](../../../act/public/1996/88-fisheries-act-1996.md#DLM399335), [265](../../../act/public/1996/88-fisheries-act-1996.md#DLM399338), [265A](../../../act/public/1996/88-fisheries-act-1996.md#DLM399341), and [266(3)](../../../act/public/1996/88-fisheries-act-1996.md#DLM399345) of that Act.
+
+**Order**
+
+<a id="LMS1013554"></a>
+
+#### 1 Title
+
+This order is the Fisheries (Cost Recovery Levies for Fisheries Services) Amendment Order 2024.
+
+<a id="LMS1013555"></a>
+
+#### 2 Commencement
+
+This order comes into force on 1 January 2025.
+
+<a id="LMS1013556"></a>
+
+#### 3 Principal order
+
+This order amends the [Fisheries (Cost Recovery Levies for Fisheries Services) Order 2024](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/174-fisheries-cost-recovery-levies-for-fisheries-services-order-2024.md).
+
+2025-01-01
+
+[Fisheries (Cost Recovery Levies for Fisheries Services) Order 2024](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/174-fisheries-cost-recovery-levies-for-fisheries-services-order-2024.md)
+
+<a id="LMS1013559"></a>
+
+#### 4 Schedule 2 amended
+
+(1) In [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/174-fisheries-cost-recovery-levies-for-fisheries-services-order-2024.md), Part 2, replace the item relating to ALB with:
+
+> |  |  |
+> | --- | --- |
+> | ALB | 146.06 |
+
+(2) In [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/174-fisheries-cost-recovery-levies-for-fisheries-services-order-2024.md), Part 2, replace the item relating to SKJ with:
+
+> |  |  |
+> | --- | --- |
+> | SKJ | 12.50 |
+
+Rachel Hayward,<br>Clerk of the Executive Council.
+
+<a id="LMS1013561"></a>
+
+## Explanatory note
+
+**This note is not part of the order but is intended to indicate its general effect.**
+
+This order, which comes into force on 1 January 2025, amends the [Fisheries (Cost Recovery Levies for Fisheries Services) Order 2024](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/174-fisheries-cost-recovery-levies-for-fisheries-services-order-2024.md) (the **principal order**).
+
+The levies set by the principal order recover the costs of fisheries services in accordance with the [Fisheries (Cost Recovery) Rules 2001](../2001/229-fisheries-cost-recovery-rules-2001.md#DLM68473). Part 2 of [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/174-fisheries-cost-recovery-levies-for-fisheries-services-order-2024.md) of the principal order sets the annual levies (excluding GST) on non-individual transferable quota species.
+
+This order amends Part 2 of [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/174-fisheries-cost-recovery-levies-for-fisheries-services-order-2024.md) of the principal order by decreasing the levy for albacore tuna (ALB) from $279.50 to $146.06 and the levy for skipjack tuna (SKJ) from $80.17 to $12.50.
+
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
+
+Date of notification in *Gazette*: 19 December 2024.
+
+This order is administered by the Ministry for Primary Industries.
