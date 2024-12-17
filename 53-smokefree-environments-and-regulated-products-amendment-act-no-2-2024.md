@@ -9,7 +9,7 @@ assent: "2024-12-17"
 
 # Smokefree Environments and Regulated Products Amendment Act (No 2) 2024
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/53-smokefree-environments-and-regulated-products-amendment-act-no-2-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2024/53-smokefree-environments-and-regulated-products-amendment-act-no-2-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2024/53-smokefree-environments-and-regulated-products-amendment-act-no-2-2024.md) · [Official version](https://www.legislation.govt.nz/act/public/2024/53/en/2024-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/53-smokefree-environments-and-regulated-products-amendment-act-no-2-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2024/53-smokefree-environments-and-regulated-products-amendment-act-no-2-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2024/53-smokefree-environments-and-regulated-products-amendment-act-no-2-2024.md) · [Official version](https://www.legislation.govt.nz/act/public/2024/53/en/2024-12-17B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 17 December 2024
 
@@ -29,7 +29,13 @@ This Act is the Smokefree Environments and Regulated Products Amendment Act (No 
 
 (1) This Act comes into force on the day after Royal assent.
 
-(2) However, [sections 4](#LMS986707), [6](#LMS986709), [7](#LMS986712), [11 to 15](#LMS986716), [17](#LMS986721), [23(1), (4), and (6)](#LMS986733), [24](#LMS986734), [25](#LMS999351), [27 to 29](#LMS986737), and [31](#LMS986743) come into force 6 months after Royal assent.
+(2) However, [sections 4](#LMS986707), [6](#LMS986709), [7](#LMS986712), [11 to 15](#LMS986716), [17](#LMS986721), [23(1), (4), and (6)](#LMS986733), [24](#LMS986734), [25](#LMS999351), [28](#LMS986740), [29](#LMS986741), and [31](#LMS986743) come into force 6 months after Royal assent.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(2): editorial change made by the PCO, on 17 January 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(i)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="LMS986704"></a>
 
