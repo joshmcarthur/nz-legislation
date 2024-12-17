@@ -9,7 +9,7 @@ assent: "2024-12-17"
 
 # Residential Tenancies Amendment Act 2024
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/52-residential-tenancies-amendment-act-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2024/52-residential-tenancies-amendment-act-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2024/52-residential-tenancies-amendment-act-2024.md) · [Official version](https://www.legislation.govt.nz/act/public/2024/52/en/2024-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/52-residential-tenancies-amendment-act-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2024/52-residential-tenancies-amendment-act-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2024/52-residential-tenancies-amendment-act-2024.md) · [Official version](https://www.legislation.govt.nz/act/public/2024/52/en/2024-12-17B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 17 December 2024
 
@@ -27,7 +27,7 @@ This Act is the Residential Tenancies Amendment Act 2024.
 
 #### 2 Commencement
 
-(1) [Sections 11(3)](#LMS960529), [13(1)](#LMS960531),[42](#LMS990519), and [44](#LMS960576) (which relate to bond lodgement, methods of payment to the chief executive, and transitional arrangements) come into force on the day after Royal assent.
+(1) [Sections 11(3)](#LMS960529), [13(1)](#LMS960531),[42](#LMS990519), and [44](#LMS960576) (which relate to bond lodgement, methods of payment to the chief executive, and transitional arrangements) come into force on 18 December 2024.
 
 (2) [Sections 4(2) and (3)](#LMS960517), [16](#LMS960535), [22](#LMS960553), [23](#LMS960554), [25](#LMS960558) to [29](#LMS960562), [31](#LMS960565) to [33](#LMS960567), [40](#LMS999079), [41](#LMS999080), and [45(4)](#LMS960579) (which relate to tenancy termination) come into force on 30 January 2025.
 
@@ -35,7 +35,16 @@ This Act is the Residential Tenancies Amendment Act 2024.
 
 (4) [Sections 4(1) and (5)](#LMS960517), [6](#LMS960519), [8](#LMS960524) to [10](#LMS960528), [11(2)](#LMS960529), [12](#LMS960530), [13(2)](#LMS960531), [14](#LMS960532), [15](#LMS994023), [18](#LMS960536) to [20](#LMS960542), [24](#LMS960556), [34](#LMS960569), [35](#LMS998421), [36(1)](#LMS960570), [45(1) to (3)](#LMS960579), and [46](#LMS960581) (which relate to pets) come into force on a single date set by Order in Council.
 
-(5) Any part of the Act that has not come into force by the second anniversary of Royal assent comes into force then.
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Provisions commenced by Order in Council** |  |  |
+| **Provisions** | **Commencement date** | **Order in Council** |
+| [Section 4(1) and (5)](#LMS960517); [section 6](#LMS960519); [sections 8 to 10](#LMS960524); [section 11(2)](#LMS960529); [section 12](#LMS960530); [section 13(2)](#LMS960531); [section 14](#LMS960532); [section 15](#LMS994023); [sections 18 to 20](#LMS960536); [section 24](#LMS960556); [section 34](#LMS960569); [section 35](#LMS998421); [section 36(1)](#LMS960570); [section 45(1) to (3)](#LMS960579); and [section 46](#LMS960581) | 1 December 2025 | [Clause 2](../../../secondary-legislation/pco-drafted/2025/237-residential-tenancies-amendment-act-2024-commencement-order-2025.md#LMS1528962) of the Residential Tenancies Amendment Act 2024 Commencement Order 2025 |
+| *This note is not part of the Act.* |  |  |
+
+(5) Any part of the Act that has not come into force by 17 December 2026 comes into force then.
 
 (6) An Order in Council made under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
@@ -48,6 +57,13 @@ This Act is the Residential Tenancies Amendment Act 2024.
 | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1): editorial change made by the PCO, on 3 February 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(m)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 2(5): editorial change made by the PCO, on 3 February 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(m)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="LMS960505"></a>
 
@@ -73,11 +89,11 @@ ss 4(2) and (3), 16, 22, 23, 25 to 29, 31 to 33, 40, 41, and 45(4)
 
 ss 4(4), 5, 7, 11(1), 17, 21, 30, 36(2) and (3), 37 to 39, and 43
 
-2026-12-17
+OIC SL 2025/237 2025-12-01
 
 [Residential Tenancies Act 1986](../1986/120-residential-tenancies-act-1986.md#DLM94277)
 
-ss 4(1) and (5), 6, 8 to 10, 11(2), 12, 13(2), 14, 15, 18 to 20, 24, 34, 35, 36(1), 45(1) to (3), and 46. Can be brought into force earlier (on a single date) by OiC
+ss 4(1) and (5), 6, 8 to 10, 11(2), 12, 13(2), 14, 15, 18 to 20, 24, 34, 35, 36(1), 45(1) to (3), and 46. Remaining provisions (these ones).
 
 <a id="LMS960557"></a>
 
