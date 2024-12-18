@@ -10,9 +10,9 @@ gazetted: "2021-08-10"
 
 # Smokefree Environments and Regulated Products Regulations 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/204-smokefree-environments-and-regulated-products-regulations-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/204-smokefree-environments-and-regulated-products-regulations-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/204-smokefree-environments-and-regulated-products-regulations-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/204/en/2024-03-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/204-smokefree-environments-and-regulated-products-regulations-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/204-smokefree-environments-and-regulated-products-regulations-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/204-smokefree-environments-and-regulated-products-regulations-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/204/en/2024-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 March 2024
+**Version as at:** 18 December 2024
 
 Patsy Reddy, Governor-General
 
@@ -1862,7 +1862,7 @@ It is a product safety requirement for a smokeless tobacco product that, if an a
 
 <details><summary>Amendment history</summary>
 
-- Part 6B: inserted, on 21 September 2023, by [regulation 13](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878888) of the Smokefree Environments and Regulated Products Amendment Regulations 2023 (SL 2023/201).
+- Part 6B: revoked, on 18 December 2024, by [section 30](../../../act/public/2024/53-smokefree-environments-and-regulated-products-amendment-act-no-2-2024.md#LMS986742) of the Smokefree Environments and Regulated Products Amendment Act (No 2) 2024 (2024 No 53).
 
 </details>
 
@@ -1870,20 +1870,13 @@ It is a product safety requirement for a smokeless tobacco product that, if an a
 
 #### 80E Requirements for approval as specialist vape retailer
 
-(1) In determining whether to grant an application for approval as a specialist vape retailer, the Director-General must be satisfied that—
-
-- (a) the applicant understands its obligations under the Act (including in regard to sales to minors); and
-- (b) the retail premises are—
-  - (i) at least 300 metres from the location point of a registered school listed on the Ministry of Education Internet site; and
-  - (ii) at least 300 metres from a marae listed on the Ministry of Māori Development—Te Puni Kōkiri Internet site.
-
-(2) Subclause (1) applies only to a registered school or marae that is listed on the relevant Internet site on the date on which an application for approval as a specialist vape retailer is received.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 80E: inserted, on 21 September 2023, by [regulation 13](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878888) of the Smokefree Environments and Regulated Products Amendment Regulations 2023 (SL 2023/201).
+- Regulation 80E: revoked, on 18 December 2024, by [section 30](../../../act/public/2024/53-smokefree-environments-and-regulated-products-amendment-act-no-2-2024.md#LMS986742) of the Smokefree Environments and Regulated Products Amendment Act (No 2) 2024 (2024 No 53).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS525177"></a>
 
@@ -3464,6 +3457,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Smokefree Environments and Regulated Products Amendment Act (No 2) 2024 (2024 No 53): [Part 2](../../../act/public/2024/53-smokefree-environments-and-regulated-products-amendment-act-no-2-2024.md#LMS986744)
 
 [Smokefree Environments and Regulated Products Amendment Regulations 2024](../2024/19-smokefree-environments-and-regulated-products-amendment-regulations-2024.md#LMS945672) (SL 2024/19)
 
