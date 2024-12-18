@@ -9,9 +9,9 @@ assent: "2023-07-26"
 
 # Therapeutic Products Act 2023
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/37-therapeutic-products-act-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2023/37-therapeutic-products-act-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2023/37-therapeutic-products-act-2023.md) · [Official version](https://www.legislation.govt.nz/act/public/2023/37/en/2024-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/37-therapeutic-products-act-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2023/37-therapeutic-products-act-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2023/37-therapeutic-products-act-2023.md) · [Official version](https://www.legislation.govt.nz/act/public/2023/37/en/2024-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 June 2024
+**Version as at:** 18 December 2024
 
 **Assent:** 26 July 2023
 
@@ -22,6 +22,12 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Health.
+
+<details><summary>Amendment history</summary>
+
+- Therapeutic Products Act 2023: repealed, on 18 December 2024, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/55-therapeutic-products-act-repeal-act-2024.md) of the Therapeutic Products Act Repeal Act 2024 (2024 No 55).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -10242,5 +10248,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Therapeutic Products Act Repeal Act 2024 (2024 No 55): [section 3](#DLM6914509)
 
 Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5): [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877)
