@@ -9,9 +9,9 @@ assent: "1990-08-28"
 
 # Smokefree Environments and Regulated Products Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/108-smoke-free-environments-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/108-smoke-free-environments-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/108-smoke-free-environments-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/108/en/2024-03-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/108-smoke-free-environments-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/108-smoke-free-environments-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/108-smoke-free-environments-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/108/en/2024-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 March 2024
+**Version as at:** 18 December 2024
 
 **Former title:** Smoke-free Environments Act 1990
 
@@ -562,6 +562,7 @@ The purposes of this Act are, in general, as follows:
 - (b) to prevent the normalisation of vaping; and
 - (c) to reduce the appeal of regulated products to children and young people; and
 - (d) to minimise harm from regulated products, in particular to children and young people; and
+- (da) to reduce access to regulated products by children and young people; and
 - (e) to regulate and control the marketing, advertising, and promotion of regulated products (whether directly, including through the appearance of regulated products and packages, or through the sponsoring of other products, services, or events) in order to improve public health by—
   - (i) discouraging people, especially children and young people, from taking up smoking; and
   - (ii) discouraging non-smokers, especially children and young people, from taking up vaping or using smokeless tobacco products; and
@@ -575,6 +576,7 @@ The purposes of this Act are, in general, as follows:
 <details><summary>Amendment history</summary>
 
 - Section 3A: replaced, on 6 March 2024, by [section 5](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939059) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
+- Section 3A(da): inserted, on 18 December 2024, by [section 5](../2024/53-smokefree-environments-and-regulated-products-amendment-act-no-2-2024.md#LMS986708) of the Smokefree Environments and Regulated Products Amendment Act (No 2) 2024 (2024 No 53).
 
 </details>
 
@@ -1529,10 +1531,15 @@ A person commits an offence, and is liable on conviction to a fine not exceeding
 - (a) the retail premises in which the vaping products are or will be sold are—
   - (i) a fixed permanent structure; and
   - (ii) appropriate premises from which to operate; and
+- (aa) the retail premises in which the vaping products are or will be sold are—
+  - (i) at least 300 metres from the boundary of a registered school listed, on the date on which the application for approval is received, on an Internet site provided by the Ministry of Education; and
+  - (ii) at least 300 metres from the boundary of a marae listed, on the date on which the application for approval is received, on an Internet site provided by the Ministry of Māori Development—Te Puni Kōkiri; and
+  - (iii) at least 100 metres from the boundary of a licensed early childhood service listed, on the date on which the application for approval is received, on an Internet site provided by the Ministry of Education; and
 - (b) at least—
   - (i) 70% of the total sales from the retail premises are or will be from the sale of vaping products; or
   - (ii) 60% of the total sales from the retail premises are or will be from the sale of vaping products and the Director-General is satisfied that the lower threshold is appropriate in the circumstances; and
-- (c) any requirements in regulations have been met.
+- (c) the applicant understands its obligations under this Act (including about sales to minors); and
+- (d) any requirements in regulations have been met.
 
 (3) In determining whether the lower threshold is appropriate in the circumstances, the Director-General must, in accordance with regulations (if any), have regard to—
 
@@ -1547,6 +1554,9 @@ A person commits an offence, and is liable on conviction to a fine not exceeding
 <details><summary>Amendment history</summary>
 
 - Section 20P: inserted, on 1 January 2023, by [section 14](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708221) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+- Section 20P(2)(aa): inserted, on 18 December 2024, by [section 8(1)](../2024/53-smokefree-environments-and-regulated-products-amendment-act-no-2-2024.md#LMS986713) of the Smokefree Environments and Regulated Products Amendment Act (No 2) 2024 (2024 No 53).
+- Section 20P(2)(c): replaced, on 18 December 2024, by [section 8(2)](../2024/53-smokefree-environments-and-regulated-products-amendment-act-no-2-2024.md#LMS986713) of the Smokefree Environments and Regulated Products Amendment Act (No 2) 2024 (2024 No 53).
+- Section 20P(2)(d): inserted, on 18 December 2024, by [section 8(2)](../2024/53-smokefree-environments-and-regulated-products-amendment-act-no-2-2024.md#LMS986713) of the Smokefree Environments and Regulated Products Amendment Act (No 2) 2024 (2024 No 53).
 
 </details>
 
@@ -1587,7 +1597,7 @@ A person commits an offence, and is liable on conviction to a fine not exceeding
 
 #### 20R Obligation of person selling notifiable products
 
-(1) A person who sells notifiable products in New Zealand must notify the Director-General that they are selling the products.
+(1) A person who sells notifiable products in New Zealand must notify the Director-General that they are selling the products and the name and address of each premises from which they are selling the products.
 
 (2) A person who sells notifiable products in New Zealand must renew their notification each year before the anniversary of their previous notification.
 
@@ -1598,6 +1608,7 @@ A person commits an offence, and is liable on conviction to a fine not exceeding
 <details><summary>Amendment history</summary>
 
 - Section 20R: inserted, on 1 January 2023, by [section 14](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708221) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+- Section 20R(1): amended, on 18 December 2024, by [section 9](../2024/53-smokefree-environments-and-regulated-products-amendment-act-no-2-2024.md#LMS986714) of the Smokefree Environments and Regulated Products Amendment Act (No 2) 2024 (2024 No 53).
 
 </details>
 
@@ -1691,13 +1702,12 @@ A person commits an offence, and is liable on conviction to a fine not exceeding
 - (b) in the case of a large retailer,—
   - (i) to a fine not exceeding $200,000; but
   - (ii) if the contravention relates to a vaping product or smokeless tobacco product, to a fine not exceeding $70,000; and
-- (c) in any other case,—
-  - (i) to a fine not exceeding $50,000; but
-  - (ii) if the contravention relates to a vaping product or smokeless tobacco product, to a fine not exceeding $15,000.
+- (c) in any other case, to a fine not exceeding $50,000.
 
 <details><summary>Amendment history</summary>
 
 - Section 23: inserted, on 11 November 2020, by [section 27](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS314075) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
+- Section 23(5)(c): replaced, on 18 December 2024, by [section 10](../2024/53-smokefree-environments-and-regulated-products-amendment-act-no-2-2024.md#LMS986715) of the Smokefree Environments and Regulated Products Amendment Act (No 2) 2024 (2024 No 53).
 
 </details>
 
@@ -2255,8 +2265,8 @@ even though that person would be, but for this Act, entitled to use that trade m
 
 (2) A person who contravenes subsection (1)(a) or (b) commits an offence and is liable,—
 
-- (a) in the case of a body corporate, to a fine not exceeding $10,000; and
-- (b) in any other case, to a fine not exceeding $5,000.
+- (a) in the case of a body corporate, to a fine not exceeding $100,000; and
+- (b) in any other case, to a fine not exceeding $10,000.
 
 (3) It is a defence to a charge under subsection (2) if the person charged proves that—
 
@@ -2281,6 +2291,8 @@ even though that person would be, but for this Act, entitled to use that trade m
 <details><summary>Amendment history</summary>
 
 - Section 40: inserted, on 11 November 2020, by [section 27](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS314075) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
+- Section 40(2)(a): amended, on 18 December 2024, by [section 16(1)](../2024/53-smokefree-environments-and-regulated-products-amendment-act-no-2-2024.md#LMS986720) of the Smokefree Environments and Regulated Products Amendment Act (No 2) 2024 (2024 No 53).
+- Section 40(2)(b): amended, on 18 December 2024, by [section 16(2)](../2024/53-smokefree-environments-and-regulated-products-amendment-act-no-2-2024.md#LMS986720) of the Smokefree Environments and Regulated Products Amendment Act (No 2) 2024 (2024 No 53).
 - Section 40(4A): inserted, on 1 January 2023, by [section 21(3)](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708228) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
 - Section 40(7): repealed, on 1 January 2023, by [section 21(4)](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708228) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
 - Section 40(8): repealed, on 1 January 2023, by [section 21(4)](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708228) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
@@ -3958,7 +3970,8 @@ In this Part, **manufacture** does not include the making of 1 or more smoked to
 (1) A notifier of a notifiable product must not sell the product in New Zealand unless it—
 
 - (a) has been notified in accordance with this Part; and
-- (b) complies with product safety requirements.
+- (b) complies with product safety requirements; and
+- (c) complies with any applicable requirements in this Act or regulations.
 
 (2) A notifier must not sell a notifiable product in New Zealand whose notification has expired.
 
@@ -3967,6 +3980,7 @@ In this Part, **manufacture** does not include the making of 1 or more smoked to
 <details><summary>Amendment history</summary>
 
 - Section 60: inserted, on 11 November 2020, by [section 27](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS314075) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
+- Section 60(1)(c): inserted, on 18 December 2024, by [section 18](../2024/53-smokefree-environments-and-regulated-products-amendment-act-no-2-2024.md#LMS986722) of the Smokefree Environments and Regulated Products Amendment Act (No 2) 2024 (2024 No 53).
 
 </details>
 
@@ -3986,15 +4000,11 @@ A notifier of a notifiable product must be a New Zealand resident or a company r
 
 #### 62 Pre-notification requirements
 
-Before notifying a notifiable product that is intended for sale in New Zealand, the notifier must ensure that the product complies with—
-
-- (a) product safety requirements; and
-- (b) [sections 68](#LMS428695) and [69](#LMS428696); and
-- (c) any applicable requirements in regulations.
+Before notifying a notifiable product that is intended for sale in New Zealand, the notifier must ensure that the product complies with any applicable requirements in this Act or regulations.
 
 <details><summary>Amendment history</summary>
 
-- Section 62: inserted, on 11 November 2020, by [section 27](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS314075) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
+- Section 62: replaced, on 18 December 2024, by [section 19](../2024/53-smokefree-environments-and-regulated-products-amendment-act-no-2-2024.md#LMS986724) of the Smokefree Environments and Regulated Products Amendment Act (No 2) 2024 (2024 No 53).
 
 </details>
 
@@ -4040,7 +4050,8 @@ Before notifying a notifiable product that is intended for sale in New Zealand, 
 - (b) that does not comply with product safety requirements; or
 - (c) for which notification has been cancelled or suspended; or
 - (d) whose notification has been expired for more than 3 months; or
-- (e) that has been recalled under [section 73](#LMS428700).
+- (e) that has been recalled under [section 73](#LMS428700); or
+- (f) unless it complies with any applicable requirements in this Act or regulations.
 
 (2) A retailer must not, unless subsection (3) applies, sell a vaping product or smokeless tobacco product that contains a flavour that is not listed in [Part 1](#LMS428938) of Schedule 2.
 
@@ -4059,6 +4070,7 @@ Before notifying a notifiable product that is intended for sale in New Zealand, 
 
 - Section 65: inserted, on 11 November 2020, by [section 27](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS314075) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
 - Section 65(1): amended, on 1 January 2023, by [section 36(1)](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708265) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+- Section 65(1)(f): inserted, on 18 December 2024, by [section 20](../2024/53-smokefree-environments-and-regulated-products-amendment-act-no-2-2024.md#LMS986725) of the Smokefree Environments and Regulated Products Amendment Act (No 2) 2024 (2024 No 53).
 - Section 65(2): amended, on 1 January 2023, by [section 36(2)](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708265) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
 - Section 65(4): amended, on 1 January 2023, by [section 36(3)](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708265) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
 
@@ -4306,7 +4318,8 @@ Before notifying a notifiable product that is intended for sale in New Zealand, 
 - (a) the Director-General has reasonable grounds to believe that the continued availability of a notifiable product poses an unacceptable risk of harm to people; or
 - (b) the Director-General has reasonable grounds to believe the notifier has provided false, misleading, or incomplete information in the product notification or in response to a requirement under [section 71](#LMS428698); or
 - (c) the Director-General has reasonable grounds for concern because of new information about the safety of the product; or
-- (d) the Director-General has reasonable grounds to believe that the product contains a prohibited substance, a prohibited flavour, or a colouring substance, or contains a substance that exceeds any maximum limit.
+- (d) the Director-General has reasonable grounds to believe that the product contains a prohibited substance, a prohibited flavour, or a colouring substance, or contains a substance that exceeds any maximum limit; or
+- (e) the Director-General has reasonable grounds to believe that the product does not comply with any applicable requirements in this Act or regulations.
 
 (2) Before suspending a product notification of a notifiable product, the Director-General must give the notifier a reasonable opportunity to be heard.
 
@@ -4329,6 +4342,7 @@ Before notifying a notifiable product that is intended for sale in New Zealand, 
 <details><summary>Amendment history</summary>
 
 - Section 74: inserted, on 11 November 2020, by [section 27](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS314075) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
+- Section 74(1)(e): inserted, on 18 December 2024, by [section 21](../2024/53-smokefree-environments-and-regulated-products-amendment-act-no-2-2024.md#LMS986726) of the Smokefree Environments and Regulated Products Amendment Act (No 2) 2024 (2024 No 53).
 
 </details>
 
@@ -4341,7 +4355,8 @@ Before notifying a notifiable product that is intended for sale in New Zealand, 
 - (a) the Director-General has reasonable grounds to believe that the continued availability of the product poses an unacceptable risk of harm to people; or
 - (b) the Director-General has reasonable grounds to believe the notifier has provided false, misleading, or incomplete information in the product notification or in response to a requirement under [section 71](#LMS428698); or
 - (c) the Director-General has reasonable grounds for concern because of new information about the safety of the product; or
-- (d) the Director-General has reasonable grounds to believe that the product contains a prohibited substance, a prohibited flavour, or a colouring substance, or contains a substance that exceeds any maximum limit.
+- (d) the Director-General has reasonable grounds to believe that the product contains a prohibited substance, a prohibited flavour, or a colouring substance, or contains a substance that exceeds any maximum limit; or
+- (e) the Director-General has reasonable grounds to believe that the product does not comply with any applicable requirements in this Act or regulations.
 
 (2) Before cancelling a product notification of a notifiable product, the Director-General must give the notifier a reasonable opportunity to be heard.
 
@@ -4361,6 +4376,7 @@ Before notifying a notifiable product that is intended for sale in New Zealand, 
 <details><summary>Amendment history</summary>
 
 - Section 75: inserted, on 11 November 2020, by [section 27](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS314075) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
+- Section 75(1)(e): inserted, on 18 December 2024, by [section 22](../2024/53-smokefree-environments-and-regulated-products-amendment-act-no-2-2024.md#LMS986727) of the Smokefree Environments and Regulated Products Amendment Act (No 2) 2024 (2024 No 53).
 
 </details>
 
@@ -4979,19 +4995,26 @@ In this subpart,—
 **infringement fee**,—
 
 - (a) in relation to an infringement offence against any of [sections 38(3)](#LMS428463), [39(3)](#LMS428464), [42(2)](#LMS428473), [43(4)](#LMS428474), [44(4)](#LMS428475), [47(4)](#LMS428480), and [53(4)](#LMS428636) or [section 41(2)](#LMS428472) (to the extent that it relates to regulated products other than tobacco products), means $200; and
-- (b) in relation to an infringement offence against any of [sections 34(4)](#LMS428456), [36(5)](#LMS428459), [37(4)](#LMS428461), [40(2)](#LMS428470), [46(3),](#LMS428479) and [54(4)](#LMS428638) or [section 41(2)](#LMS428472) (to the extent that it relates to tobacco products), means—
+- (b) in relation to an infringement offence against any of [sections 34(4)](#LMS428456), [36(5)](#LMS428459), [37(4)](#LMS428461),  [46(3),](#LMS428479) and [54(4)](#LMS428638) or [section 41(2)](#LMS428472) (to the extent that it relates to tobacco products), means—
   - (i) $1,000, in the case of a manufacturer, an importer, or a distributor; or
   - (ii) $500; and
-- (c) in relation to an infringement offence against [section 20R(4)](#LMS809022) or [20S(4)](#LMS809023), $500
+- (c) in relation to an infringement offence against [section 20R(4)](#LMS809022) or [20S(4)](#LMS809023), means $500; and
+- (d) in relation to an infringement offence against [section 40(2)](#LMS428470), means—
+  - (i) $2,000 in the case of a manufacturer, an importer, a distributor, or a retailer; or
+  - (ii) $1,000 in any other case
 
-**infringement offence** means an offence against any of [sections 20R(4)](#LMS809022), [20S(4)](#LMS809023), [34(4)](#LMS428456), [36(5)](#LMS428459), [37(4)](#LMS428461), [38(3)](#LMS428463), [39(3)](#LMS428464), [40(2)](#LMS428470), [41(2)](#LMS428472), [42(2)](#LMS428473), [43(4)](#LMS428474), [44(4)](#LMS428475), [46(3)](#LMS428479), [47(4)](#LMS428480), [53(4)](#LMS428636), and [54(4)](#LMS428638).
+**infringement offence** means an offence against any of [sections 20R(4)](#LMS809022), [20S(4)](#LMS809023), [34(4)](#LMS428456), [36(5)](#LMS428459), [37(4)](#LMS428461), [38(3)](#LMS428463), [39(3)](#LMS428464), [40(2)](#LMS428470), [41(2)](#LMS428472), [42(2)](#LMS428473), [43(3)](#LMS428474),, [44(4)](#LMS428475), [46(3)](#LMS428479), [47(4)](#LMS428480), [53(4)](#LMS428636), and [54(4)](#LMS428638).
 
 <details><summary>Amendment history</summary>
 
 - Section 87: inserted, on 11 November 2020, by [section 27](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS314075) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
 - Section 87 **infringement fee** paragraph (a): amended, on 1 January 2023, by [section 49(1)](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708288) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+- Section 87 **infringement fee** paragraph (b): amended, on 18 December 2024, by [section 23(2)](../2024/53-smokefree-environments-and-regulated-products-amendment-act-no-2-2024.md#LMS986733) of the Smokefree Environments and Regulated Products Amendment Act (No 2) 2024 (2024 No 53).
 - Section 87 **infringement fee** paragraph (b): amended, on 1 January 2023, by [section 49(2)](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708288) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
 - Section 87 **infringement fee** paragraph (c): inserted, on 1 January 2023, by [section 49(3)](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708288) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+- Section 87 **infringement fee** paragraph (c): amended, on 18 December 2024, by [section 23(3)](../2024/53-smokefree-environments-and-regulated-products-amendment-act-no-2-2024.md#LMS986733) of the Smokefree Environments and Regulated Products Amendment Act (No 2) 2024 (2024 No 53).
+- Section 87 **infringement fee** paragraph (d): inserted, on 18 December 2024, by [section 23(5)](../2024/53-smokefree-environments-and-regulated-products-amendment-act-no-2-2024.md#LMS986733) of the Smokefree Environments and Regulated Products Amendment Act (No 2) 2024 (2024 No 53).
+- Section 87 **infringement offence**: amended, on 18 December 2024, by [section 23(7)](../2024/53-smokefree-environments-and-regulated-products-amendment-act-no-2-2024.md#LMS986733) of the Smokefree Environments and Regulated Products Amendment Act (No 2) 2024 (2024 No 53).
 - Section 87 **infringement offence**: amended, on 1 January 2023, by [section 49(4)](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708288) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
 - Section 87 **infringement offence**: amended, on 1 January 2023, by [section 49(5)](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708288) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
 
@@ -5216,7 +5239,7 @@ No enforcement officer who does an act or omits to do an act when carrying out a
 
 - (a) require the person that the officer believes on reasonable grounds to have sold, delivered, or arranged for the delivery of the regulated product to, while the person is at the place where the regulated product was sold, give the officer their name and address; and
 - (b) require the person who appears to be in charge of that place, or part of that place, to give the officer—
-  - (i) the name and address of the person described in paragraph (a); or
+  - (i) the name, address, and, in the case of an individual, date of birth of the person described in paragraph (a); or
   - (ii) if that information is not within the person’s knowledge, the name or any other identifying information within the person’s knowledge relating to the person described in paragraph (a).
 
 (3) An enforcement officer who suspects that the person described in subsection (2)(a) is younger than 18 years must not require information under subsection (2)(a) unless—
@@ -5229,6 +5252,7 @@ No enforcement officer who does an act or omits to do an act when carrying out a
 <details><summary>Amendment history</summary>
 
 - Section 94: inserted, on 11 November 2020, by [section 27](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS314075) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
+- Section 94(2)(b)(i): amended, on 18 December 2024, by [section 26](../2024/53-smokefree-environments-and-regulated-products-amendment-act-no-2-2024.md#LMS986735) of the Smokefree Environments and Regulated Products Amendment Act (No 2) 2024 (2024 No 53).
 
 </details>
 
@@ -5930,6 +5954,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Smokefree Environments and Regulated Products Amendment Act (No 2) 2024 (2024 No 53): [Part 1](../2024/53-smokefree-environments-and-regulated-products-amendment-act-no-2-2024.md#LMS986736)
 
 Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6): [Part 1](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939079)
 
