@@ -9,9 +9,9 @@ assent: "1986-12-17"
 
 # Residential Tenancies Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/120-residential-tenancies-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/120/en/2023-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/120-residential-tenancies-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/120/en/2024-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 March 2023
+**Version as at:** 18 December 2024
 
 **Assent:** 17 December 1986
 
@@ -1132,7 +1132,7 @@ Notwithstanding anything to the contrary in any other enactment, no tenancy agre
   - (ii) the amount and nature of the payment; and
   - (iii) the date of the payment; and
   - (iv) the name of the payer (if known to the person who receives the payment):
-- (b) the landlord shall, within 23 working days after the payment is made, forward the amount received to the chief executive, together with a statement of particulars in the approved form signed by the landlord and the tenant.
+- (b) the landlord shall, within 23 working days after the payment is made, forward the amount received to the chief executive, together with a statement of particulars in the approved form.
 
 (1A) Subsection (1) does not apply if a bond of 1 week’s rent or less is paid in respect of a boarding house tenancy. In that case, [section 66D](#DLM3283904) applies instead.
 
@@ -1146,6 +1146,7 @@ Residential Tenancies Act 1978–1981 s 32(2) (SA)
 
 - Section 19(1): amended, on 1 October 2010, by [section 16(1)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991266) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 19(1)(b): replaced, on 1 May 1996, by [section 8(1)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373655) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
+- Section 19(1)(b): amended, on 18 December 2024, by [section 11(3)](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960529) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
 - Section 19(1)(b): amended, on 1 October 2010, by [section 16(2)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991266) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 19(1A): inserted, on 1 October 2010, by [section 16(3)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991266) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 19(3): inserted, on 11 February 2021, by [section 16](../2020/59-residential-tenancies-amendment-act-2020.md#LMS300020) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
@@ -1179,7 +1180,7 @@ Where a landlord forwards to the chief executive any amount paid by way of bond,
 
 (1) Notwithstanding anything in [section 19](#DLM95043) or [section 20](#DLM95046), but subject to subsection (2), any amount payable by way of bond may, with the consent of the landlord, be paid direct to the chief executive.
 
-(2) Every such payment shall be accompanied by a statement of particulars in the approved form signed by the landlord and the tenant.
+(2) Every such payment shall be accompanied by a statement of particulars in the approved form.
 
 (3) Where any amount payable by way of bond is paid direct to the chief executive, the chief executive shall—
 
@@ -1196,6 +1197,7 @@ Where a landlord forwards to the chief executive any amount paid by way of bond,
 
 - Section 21: replaced, on 18 August 1992, by [section 4](../1992/79-residential-tenancies-amendment-act-1992.md#DLM270374) of the Residential Tenancies Amendment Act 1992 (1992 No 79).
 - Section 21(2): replaced, on 1 May 1996, by [section 9](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373656) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
+- Section 21(2): amended, on 18 December 2024, by [section 13(1)](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960531) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
 - Section 21(2): amended, on 1 October 2010, by [section 17](../2010/95-residential-tenancies-amendment-act-2010.md#DLM2927643) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 
 </details>
@@ -7464,11 +7466,12 @@ but any such waiver or failure to enforce may be taken into consideration by the
 
 #### 134A Method of payment
 
-Any amount that is, by virtue of any provision of this Act or of any order of the Tribunal, to be paid to the chief executive shall be paid by such method as may be prescribed by regulations made under [section 140](#DLM96419).
+Any amount that is, by virtue of any provision of this Act or of any order of the Tribunal, to be paid to the chief executive must be paid using a payment method approved by the chief executive.
 
 <details><summary>Amendment history</summary>
 
 - Section 134A: inserted, on 1 May 1996, by [section 49(1)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373699) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
+- Section 134A: amended, on 18 December 2024, by [section 42](../2024/52-residential-tenancies-amendment-act-2024.md#LMS990519) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
 
 </details>
 
@@ -8679,6 +8682,213 @@ Any action taken before the enactment or commencement of the [COVID-19 Response 
 
 </details>
 
+<a id="LMS1017799"></a>
+
+## Part 8 Provisions relating to Residential Tenancies Amendment Act 2024
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 8: inserted, on 18 December 2024, by [section 44(a)](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960576) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
+
+</details>
+
+<a id="LMS1017785"></a>
+
+#### 41 Interpretation
+
+In this Part,—
+
+**2024 Act** means the [Residential Tenancies Amendment Act 2024](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960492)
+
+**amendment** means an amendment to this Act made by a provision of the 2024 Act
+
+**commencement date**, in relation to an amendment, means the date on which the provision of the 2024 Act that makes the amendment comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 41: inserted, on 18 December 2024, by [section 44(a)](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960576) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
+
+</details>
+
+<a id="LMS1017786"></a>
+
+#### 42 Existing tenancies, etc
+
+(1) An amendment applies to a tenancy whether the tenancy commences before, on, or after the commencement date.
+
+(2) This clause is subject to [clauses 43 to 54](#LMS1017787).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 42: inserted, on 18 December 2024, by [section 44(a)](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960576) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
+
+</details>
+
+<a id="LMS1017787"></a>
+
+#### 43 New unlawful acts and pecuniary penalties
+
+An amendment that creates a new unlawful act or confers a power to impose pecuniary penalties does not apply to acts or omissions before the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 43: inserted, on 18 December 2024, by [section 44(a)](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960576) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
+
+</details>
+
+<a id="LMS1017788"></a>
+
+#### 44 Proceedings that have commenced
+
+(1) An amendment does not apply to proceedings commenced before the Tribunal before the commencement date, except as provided in subclause (2).
+
+(2) An amendment made by any of [sections 37](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960571) and [38](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960573) of the 2024 Act applies to proceedings commenced before the Tribunal before the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 44: inserted, on 18 December 2024, by [section 44(a)](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960576) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
+
+</details>
+
+<a id="LMS1017789"></a>
+
+#### 45 Existing bonds
+
+(1) A bond that was paid in accordance with [section 18](#DLM95041) before the commencement date of the amendment made by [section 8](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960524) of the 2024 Act is to be treated as a general bond under this Act (as amended by the 2024 Act).
+
+(2) The amendment made by [section 18](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960536) of the 2024 Act does not apply to a bond that was paid in accordance with [section 18](#DLM95041) before the commencement date of the amendment made by [section 8](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960524) of the 2024 Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 45: inserted, on 18 December 2024, by [section 44(a)](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960576) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
+
+</details>
+
+<a id="LMS1017790"></a>
+
+#### 46 Existing pets
+
+(1) This clause applies to a tenancy that commenced before the date on which sections 18AA and 42C (as inserted by [sections 9](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960527) and [20](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960542) of the 2024 Act) came into force if, immediately before that date,—
+
+- (a) the tenant kept a pet on the premises; and
+- (b) 1 or more of the following apply:
+  - (i) the tenancy agreement provided that the tenant may keep the pet on the premises:
+  - (ii) the landlord had given express consent for the tenant to keep the pet on the premises:
+  - (iii) the tenancy agreement did not prohibit the tenant from keeping the pet on the premises.
+
+(2) If this clause applies, sections 18AA and 42C do not apply to the tenancy in respect of that pet.
+
+(3) For the purposes of subclause (1), to avoid doubt, a renewed tenancy is a continuation of the original tenancy.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 46: inserted, on 18 December 2024, by [section 44(a)](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960576) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
+
+</details>
+
+<a id="LMS1017791"></a>
+
+#### 47 Provisions in tenancy agreements relating to pets
+
+Section 42D(1) and (2) (as inserted by [section 20](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960542) of the 2024 Act) applies to a tenancy only if the tenancy agreement is made on or after the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 47: inserted, on 18 December 2024, by [section 44(a)](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960576) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
+
+</details>
+
+<a id="LMS1017792"></a>
+
+#### 48 Liability for pet damage
+
+The amendment made by [section 24](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960556) of the 2024 Act applies to any destruction or damage that the landlord becomes aware of on or after the commencement date, unless the tenant proves that the damage or destruction occurred before the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 48: inserted, on 18 December 2024, by [section 44(a)](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960576) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
+
+</details>
+
+<a id="LMS1017793"></a>
+
+#### 49 Notices to terminate periodic tenancies
+
+An amendment made by any of [sections 25 to 27](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960558) of the 2024 Act does not apply to the termination of a periodic tenancy by notice if the notice is given before the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 49: inserted, on 18 December 2024, by [section 44(a)](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960576) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
+
+</details>
+
+<a id="LMS1017794"></a>
+
+#### 50 Retaliatory notices
+
+(1) The amendments made by [section 28](../2024/52-residential-tenancies-amendment-act-2024.md#LMS999077) of the 2024 Act apply to a notice terminating a tenancy whether the notice is given before, on, or after the commencement date.
+
+(2) This clause is subject to [clause 43](#LMS1017787).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 50: inserted, on 18 December 2024, by [section 44(a)](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960576) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
+
+</details>
+
+<a id="LMS1017795"></a>
+
+#### 51 Withdrawal following family violence
+
+The amendments made by [section 30](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960563) of the 2024 Act apply whether the family violence occurred before, on, or after the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 51: inserted, on 18 December 2024, by [section 44(a)](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960576) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
+
+</details>
+
+<a id="LMS1017796"></a>
+
+#### 52 Continuation of existing fixed-term tenancies as periodic and notice to renew
+
+(1) An amendment made by any of [sections 25 to 27](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960558), [31](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960565), and [32](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960566) of the 2024 Act does not apply to a fixed-term tenancy if, on the commencement date, the tenancy is due to expire within 90 days or less.
+
+(2) Instead, an amendment made by any of [sections 25 to 27](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960558), [31](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960565), and [32](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960566) of the 2024 Act applies to a fixed-term tenancy referred to in subclause (1) once—
+
+- (a) the tenancy continues as a periodic tenancy under [section 60A(1)](#DLM3280851) of this Act; or
+- (b) the tenancy is renewed or extended as a fixed-term tenancy.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 52: inserted, on 18 December 2024, by [section 44(a)](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960576) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
+
+</details>
+
+<a id="LMS1017797"></a>
+
+#### 53 Abandonment of premises
+
+The amendment made by [section 33](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960567) of the 2024 Act does not apply to the abandonment of premises if the date determined by the Tribunal under [section 61(2)](#DLM95530) of this Act in relation to the abandonment is before the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 53: inserted, on 18 December 2024, by [section 44(a)](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960576) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
+
+</details>
+
+<a id="LMS1017798"></a>
+
+#### 54 Service on tenants following application
+
+The amendment made by [section 39](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960574) of the 2024 Act applies to an application whether or not the application was made before, on, or after the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 54: inserted, on 18 December 2024, by [section 44(a)](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960576) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
+
+</details>
+
 <a id="DLM96428"></a>
 
 ## Schedule 1 Clauses for rent increases in fixed-term tenancy agreements
@@ -9399,11 +9609,13 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+[Residential Tenancies Amendment Act 2024](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960492) (2024 No 52)
+
 Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5): [sections 225–227](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS807481)
 
 Statutes Amendment Act 2022 (2022 No 75): [Part 34](../2022/75-statutes-amendment-act-2022.md#LMS600230)
 
-Remuneration Authority Legislation Act 2022 (2022 No 74): [subpart 5](../2022/74-remuneration-authority-legislation-act-2022.md#LMS563757)
+Remuneration Authority Legislation Act 2022 (2022 No 74): Part 2 [subpart 5](../2022/74-remuneration-authority-legislation-act-2022.md#LMS563757)
 
 COVID-19 Public Health Response (Extension of Act and Reduction of Powers) Amendment Act 2022 (2022 No 66): [sections 31–33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/66-covid-19-public-health-response-extension-of-act-and-reduction-of-powers.md)
 
