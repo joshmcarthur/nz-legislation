@@ -9,9 +9,9 @@ assent: "2002-05-05"
 
 # Parole Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/10-parole-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/10-parole-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/10-parole-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/10/en/2023-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/10-parole-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/10-parole-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/10-parole-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/10/en/2024-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 August 2023
+**Version as at:** 18 December 2024
 
 **Assent:** 5 May 2002
 
@@ -1004,6 +1004,8 @@ For the purposes of [section 15](#DLM138471), a **programme** means any of the f
 
 (4) Despite anything in this section, an offender who is subject only to 1 or more short-term sentences does not have a parole eligibility date (unless the short-term sentences are cumulative and form a long-term notional single sentence, in which case subsection (1) applies to the notional single sentence and the offender will have a parole eligibility date under that subsection).
 
+(5) If an offender is required, by an order made under [section 103(2A)](9-sentencing-act-2002.md#DLM136499) of the Sentencing Act 2002, to serve a sentence of imprisonment for life without parole, the offender may not be released on parole.
+
 (5) *\[Repealed\]*
 
 (6) *\[Repealed\]*
@@ -1016,6 +1018,7 @@ For the purposes of [section 15](#DLM138471), a **programme** means any of the f
 
 <details><summary>Amendment history</summary>
 
+- Section 20(5): inserted, on 18 December 2024, by [section 21(2)](../2024/54-sentencing-reinstating-three-strikes-amendment-act-2024.md#LMS970194) of the Sentencing (Reinstating Three Strikes) Amendment Act 2024 (2024 No 54).
 - Section 20(5): repealed, on 16 August 2022, by [section 18](../2022/40-three-strikes-legislation-repeal-act-2022.md#LMS560016) of the Three Strikes Legislation Repeal Act 2022 (2022 No 40).
 - Section 20(6): repealed, on 16 August 2022, by [section 18](../2022/40-three-strikes-legislation-repeal-act-2022.md#LMS560016) of the Three Strikes Legislation Repeal Act 2022 (2022 No 40).
 - Section 20(7): repealed, on 16 August 2022, by [section 18](../2022/40-three-strikes-legislation-repeal-act-2022.md#LMS560016) of the Three Strikes Legislation Repeal Act 2022 (2022 No 40).
@@ -2986,7 +2989,16 @@ The sentence expiry date of a pre-cd sentence is the date, determined under [Par
 
 (2) The non-parole period of a sentence in respect of which the court has imposed a minimum term of imprisonment (whether under [section 86](9-sentencing-act-2002.md#DLM136450), [89](9-sentencing-act-2002.md#DLM136461), or [103](9-sentencing-act-2002.md#DLM136499) of the Sentencing Act 2002) is the minimum term imposed.
 
-(3) The non-parole period of a sentence of imprisonment for life (other than one in respect of which the court has imposed a minimum term of imprisonment) is 10 years.
+(3) The non-parole period of a sentence of imprisonment for life is 10 years, unless the court—
+
+- (a) has imposed a minimum term of imprisonment in respect of that sentence; or
+- (b) has made an order under [section 103(2A)](9-sentencing-act-2002.md#DLM136499) of the Sentencing Act 2002 in respect of that sentence.
+
+(3A) An offender who is subject to an order made under [section 103(2A)](9-sentencing-act-2002.md#DLM136499) of the Sentencing Act 2002 is not eligible for parole in respect of the following sentences:
+
+- (a) the sentence to which the order relates:
+- (b) any other sentence to which the offender is subject when the order is made:
+- (c) any sentence that is later imposed on the offender.
 
 (3A) *\[Repealed\]*
 
@@ -3002,7 +3014,8 @@ The sentence expiry date of a pre-cd sentence is the date, determined under [Par
 <details><summary>Amendment history</summary>
 
 - Section 84(2): amended, on 16 August 2022, by [section 19(1)](../2022/40-three-strikes-legislation-repeal-act-2022.md#LMS560017) of the Three Strikes Legislation Repeal Act 2022 (2022 No 40).
-- Section 84(3): replaced, on 16 August 2022, by [section 19(2)](../2022/40-three-strikes-legislation-repeal-act-2022.md#LMS560017) of the Three Strikes Legislation Repeal Act 2022 (2022 No 40).
+- Section 84(3): replaced, on 18 December 2024, by [section 23(2)](../2024/54-sentencing-reinstating-three-strikes-amendment-act-2024.md#LMS970196) of the Sentencing (Reinstating Three Strikes) Amendment Act 2024 (2024 No 54).
+- Section 84(3A): inserted, on 18 December 2024, by [section 23(2)](../2024/54-sentencing-reinstating-three-strikes-amendment-act-2024.md#LMS970196) of the Sentencing (Reinstating Three Strikes) Amendment Act 2024 (2024 No 54).
 - Section 84(3A): repealed, on 16 August 2022, by [section 19(3)](../2022/40-three-strikes-legislation-repeal-act-2022.md#LMS560017) of the Three Strikes Legislation Repeal Act 2022 (2022 No 40).
 - Section 84(5)(ab): repealed, on 16 August 2022, by [section 19(3)](../2022/40-three-strikes-legislation-repeal-act-2022.md#LMS560017) of the Three Strikes Legislation Repeal Act 2022 (2022 No 40).
 
@@ -5192,6 +5205,88 @@ In this Part,—
 
 </details>
 
+<a id="LMS1017808"></a>
+
+## Part 3 Provision relating to Three Strikes Legislation Repeal Act 2022
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 3: inserted, on 18 December 2024, by [section 24(a)](../2024/54-sentencing-reinstating-three-strikes-amendment-act-2024.md#LMS970197) of the Sentencing (Reinstating Three Strikes) Amendment Act 2024 (2024 No 54).
+
+</details>
+
+<a id="LMS1017807"></a>
+
+#### 7 Treatment of persons serving sentence of life imprisonment without parole for murder on commencement of Three Strikes Legislation Repeal Act 2022
+
+(1) This clause applies to a person who,—
+
+- (a) before the repeal Act came into force, was convicted of murder and sentenced to imprisonment for life; and
+- (b) immediately before the repeal Act came into force, was subject to an order made under [section 103(2A)](9-sentencing-act-2002.md#DLM136499) of the Sentencing Act 2002.
+
+(2) A person to whom this clause applies—
+
+- (a) is not, and has never been, affected by the amendments to [sections 20](#DLM138484) and [84](#DLM139336) made by [sections 18](../2022/40-three-strikes-legislation-repeal-act-2022.md#LMS560016) and [19](../2022/40-three-strikes-legislation-repeal-act-2022.md#LMS560017) of the repeal Act; and
+- (b) may not be released on parole so long as the order remains in force.
+
+(3) In this clause, **repeal Act** means the [Three Strikes Legislation Repeal Act 2022](../2022/40-three-strikes-legislation-repeal-act-2022.md#LMS559982).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 7: inserted, on 18 December 2024, by [section 24(a)](../2024/54-sentencing-reinstating-three-strikes-amendment-act-2024.md#LMS970197) of the Sentencing (Reinstating Three Strikes) Amendment Act 2024 (2024 No 54).
+
+</details>
+
+<a id="LMS1017837"></a>
+
+## Part 4 Provisions relating to Sentencing (Reinstating Three Strikes) Amendment Act 2024
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 4: inserted, on 18 December 2024, by [section 24(a)](../2024/54-sentencing-reinstating-three-strikes-amendment-act-2024.md#LMS970197) of the Sentencing (Reinstating Three Strikes) Amendment Act 2024 (2024 No 54).
+
+</details>
+
+<a id="LMS1017834"></a>
+
+#### 8 Interpretation
+
+In this Part,—
+
+**amendment Act** means the [Sentencing (Reinstating Three Strikes) Amendment Act 2024](../2024/54-sentencing-reinstating-three-strikes-amendment-act-2024.md#LMS970113)
+
+**commencement date** means the date on which [sections 21(2)](../2024/54-sentencing-reinstating-three-strikes-amendment-act-2024.md#LMS970194), [23(2)](../2024/54-sentencing-reinstating-three-strikes-amendment-act-2024.md#LMS970196), and [24](../2024/54-sentencing-reinstating-three-strikes-amendment-act-2024.md#LMS970197) of the amendment Act come into force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 8: inserted, on 18 December 2024, by [section 24(a)](../2024/54-sentencing-reinstating-three-strikes-amendment-act-2024.md#LMS970197) of the Sentencing (Reinstating Three Strikes) Amendment Act 2024 (2024 No 54).
+
+</details>
+
+<a id="LMS1017835"></a>
+
+#### 9 Retrospective application of section 20(5)
+
+[Section 20(5)](#DLM138484) (as inserted by [section 21(2)](../2024/54-sentencing-reinstating-three-strikes-amendment-act-2024.md#LMS970194) of the amendment Act) applies on and from 16 August 2022 as if it were in force on and from that date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 9: inserted, on 18 December 2024, by [section 24(a)](../2024/54-sentencing-reinstating-three-strikes-amendment-act-2024.md#LMS970197) of the Sentencing (Reinstating Three Strikes) Amendment Act 2024 (2024 No 54).
+
+</details>
+
+<a id="LMS1017836"></a>
+
+#### 10 Retrospective application of section 84(3) and (3A)
+
+[Section 84(3) and (3A)](#DLM139336) (as inserted by [section 23(2)](../2024/54-sentencing-reinstating-three-strikes-amendment-act-2024.md#LMS970196) of the amendment Act) apply on and from 16 August 2022 as if they were in force on and from that date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 10: inserted, on 18 December 2024, by [section 24(a)](../2024/54-sentencing-reinstating-three-strikes-amendment-act-2024.md#LMS970197) of the Sentencing (Reinstating Three Strikes) Amendment Act 2024 (2024 No 54).
+
+</details>
+
 <a id="DLM140119"></a>
 
 ## Schedule 2 Amendments to other enactments
@@ -5355,6 +5450,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Sentencing (Reinstating Three Strikes) Amendment Act 2024 (2024 No 54): Part 2 [subpart 4](../2024/54-sentencing-reinstating-three-strikes-amendment-act-2024.md#LMS970198)
 
 [Parole Amendment Act 2023](../2023/63-parole-amendment-act-2023.md#LMS894215) (2023 No 63)
 
