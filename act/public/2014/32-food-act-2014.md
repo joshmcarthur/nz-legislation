@@ -9,9 +9,9 @@ assent: "2014-06-06"
 
 # Food Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/32-food-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/32-food-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/32-food-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/32/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/32-food-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/32-food-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/32-food-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/32/en/2024-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 18 December 2024
 
 **Assent:** 6 June 2014
 
@@ -4584,10 +4584,6 @@ A territorial authority—
 
 - (a) are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
 - (b) must be confirmed by an Act (*see* subpart 3 of [Part 5](../2019/58-legislation-act-2019.md#DLM7298426) of the Legislation Act 2019).
-
-2025-07-01
-
-[Food (Fees, Charges, and Levies) Amendment Regulations 2024](../../../secondary-legislation/pco-drafted/2024/87-food-fees-charges-and-levies-amendment-regulations-2024.md#LMS963330)
 
 **Example**
 
@@ -9762,10 +9758,7 @@ The chief executive must consult under [section 380](#DLM2996519) before issuing
 
 (2) The [Food Act 1981](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md) is repealed by [section 420](#DLM2996583). *See* that section and [section 2](#DLM6087002) for the staggered commencement of the repeal of different provisions of that Act.
 
-(3) However, despite the repeal of the [Food Act 1981](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md),—
-
-- (a) the [Food Hygiene Regulations 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/169-food-hygiene-regulations-1974.md) and the [Food (Safety) Regulations 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/396-food-safety-regulations-2002.md) continue in force until the end of this Act’s introductory period unless revoked earlier by regulations made under this Act; and
-- (b) the [Dietary Supplements Regulations 1985](../../../secondary-legislation/pco-drafted/1985/208-dietary-supplements-regulations-1985.md#DLM102108) continue in force until [section 398](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/37-therapeutic-products-act-2023.md) of the Therapeutic Products Act 2023 commences unless revoked earlier by regulations made under this Act.
+(3) *\[Repealed\]*
 
 (4) Each food sector will have an authorised period to make the transition from the requirements of the [Food Act 1981](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md) and the [Food Hygiene Regulations 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/169-food-hygiene-regulations-1974.md) to the new requirements of this Act. That period will start on the relevant appointed date and end on a date that the Governor-General, by Order in Council, may specify by regulations made under this Act. The effect of allowing an authorised transition period for each food sector is intended to provide food businesses across the entire food industry with a staggered and orderly transition to the new requirements of this Act.
 
@@ -9796,8 +9789,7 @@ unless revoked earlier by regulations made under this Act, the regulations conti
 
 <details><summary>Amendment history</summary>
 
-- Section 413(3): replaced, on 2 March 2018, by [section 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
-- Section 413(3)(b): amended, on 27 July 2023, by [section 401](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/37-therapeutic-products-act-2023.md) of the Therapeutic Products Act 2023 (2023 No 37).
+- Section 413(3): repealed, on 18 December 2024, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/55-therapeutic-products-act-repeal-act-2024.md) of the Therapeutic Products Act Repeal Act 2024 (2024 No 55).
 
 </details>
 
@@ -9897,11 +9889,11 @@ In this subpart, **Act's introductory period** means the period that—
 
 (2) The other provisions of the [Food Act 1981](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md) are repealed on the date or dates appointed by Order in Council for the purpose of their repeal (*see* [section 2(1)](#DLM6087002)).
 
-(3) Despite subsection (2),—
+(3) The [Dietary Supplements Regulations 1985](../../../secondary-legislation/pco-drafted/1985/208-dietary-supplements-regulations-1985.md#DLM102108)—
 
-- (a) the [Food Hygiene Regulations 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/169-food-hygiene-regulations-1974.md) and the [Food (Safety) Regulations 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/396-food-safety-regulations-2002.md) continue in force until the end of this Act’s introductory period unless revoked earlier by regulations made under this Act; and
-- (b) the [Dietary Supplements Regulations 1985](../../../secondary-legislation/pco-drafted/1985/208-dietary-supplements-regulations-1985.md#DLM102108) continue in force until [section 398](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/37-therapeutic-products-act-2023.md) of the Therapeutic Products Act 2023 commences unless revoked earlier by regulations made under this Act; and
-- (c) the regulations continued by paragraph (a) or (b) may be amended as if the [Food Act 1981](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md) had not been repealed.
+- (a) continue in force as if made under this Act; and
+- (b) are to be treated as if made under [sections 343](#DLM2996481) and [383](#DLM2996525) of this Act; and
+- (c) may be amended or revoked as if made under this Act.
 
 (4) The following are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements):
 
@@ -9945,8 +9937,7 @@ unless revoked earlier by regulations made under this Act, the regulations conti
 <details><summary>Amendment history</summary>
 
 - Section 420(2): 1 March 2016 appointed as the date for the purpose of commencing the repeals effected by that section, on 1 March 2016, by [clause 7](../../../secondary-legislation/pco-drafted/2015/310-food-regulations-2015.md#DLM6684163) of Schedule 1 of the Food Regulations 2015 (LI 2015/310).
-- Section 420(3): replaced, on 2 March 2018, by [section 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
-- Section 420(3)(b): amended, on 27 July 2023, by [section 402](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/37-therapeutic-products-act-2023.md) of the Therapeutic Products Act 2023 (2023 No 37).
+- Section 420(3): replaced, on 18 December 2024, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/55-therapeutic-products-act-repeal-act-2024.md) of the Therapeutic Products Act Repeal Act 2024 (2024 No 55).
 - Section 420(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -13402,9 +13393,9 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
+Therapeutic Products Act Repeal Act 2024 (2024 No 55): [sections 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/55-therapeutic-products-act-repeal-act-2024.md), [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/55-therapeutic-products-act-repeal-act-2024.md)
 
-Therapeutic Products Act 2023 (2023 No 37): Part 11 [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/37-therapeutic-products-act-2023.md)
+Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
 Organic Products and Production Act 2023 (2023 No 14): [section 162](../2023/14-organic-products-and-production-act-2023.md#LMS522684)
 
