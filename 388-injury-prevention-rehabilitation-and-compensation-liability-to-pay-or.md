@@ -10,9 +10,9 @@ gazetted: "2003-12-18"
 
 # Accident Compensation (Liability to Pay or Contribute to Cost of Treatment) Regulations 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/388-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/388-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/388-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/388/en/2024-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/388-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/388-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/388-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/388/en/2024-12-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 June 2024
+**Version as at:** 19 December 2024
 
 **Former title:** Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Regulations 2003
 
@@ -318,7 +318,7 @@ In these regulations, unless the context otherwise requires,—
 - (a) a claimant visits or is visited by a medical practitioner who—
   - (i) is not a specialist; or
   - (ii) is a specialist but during the visit is not practising within a recognised branch of medicine included in his or her scope of practice; and
-- (b) any treatment received by the claimant during the visit is specified in the [Schedule](#DLM236570) under the heading “Medical practitioners', nurses', and nurse practitioners' costs”.
+- (b) any treatment received by the claimant during the visit is specified in the [Schedule](#DLM236570) under the heading “**Medical practitioners’, nurses’, nurse practitioners’, and paramedics’ costs**”.
 
 (2) For each visit the Corporation is liable to pay—
 
@@ -353,8 +353,7 @@ In these regulations, unless the context otherwise requires,—
 - Regulation 13(1)(a)(i): amended, on 19 September 2004, by [regulation 5(2)](../2004/318-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM287590) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2004 (SR 2004/318).
 - Regulation 13(1)(a)(ii): amended, on 19 September 2004, by [regulation 5(2)](../2004/318-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM287590) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2004 (SR 2004/318).
 - Regulation 13(1)(a)(ii): amended, on 19 September 2004, by [regulation 5(3)](../2004/318-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM287590) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2004 (SR 2004/318).
-- Regulation 13(1)(b): amended, on 1 April 2012, by [regulation 4(1)](../2012/11-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM4300660) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2012 (SR 2012/11).
-- Regulation 13(1)(b): amended, on 19 September 2004, by [regulation 5(4)](../2004/318-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM287590) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2004 (SR 2004/318).
+- Regulation 13(1)(b): amended, on 19 December 2024, by [regulation 4](../2024/231-accident-compensation-liability-to-pay-or-contribute-to-cost-of-treatment.md#LMS1002017) of the Accident Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations (No 3) 2024 (SL 2024/231).
 - Regulation 13(2)(a): replaced, on 1 December 2018, by [regulation 7(1)](../2018/215-accident-compensation-liability-to-pay-or-contribute-to-cost-of-treatment.md#LMS114436) of the Accident Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2018 (LI 2018/215).
 - Regulation 13(2)(a)(i): amended, on 1 June 2024, by [regulation 6(1)](../2024/36-accident-compensation-liability-to-pay-or-contribute-to-cost-of-treatment.md#LMS945952) of the Accident Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2024 (SL 2024/36).
 - Regulation 13(2)(a)(ii): amended, on 1 June 2024, by [regulation 6(2)](../2024/36-accident-compensation-liability-to-pay-or-contribute-to-cost-of-treatment.md#LMS945952) of the Accident Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2024 (SL 2024/36).
@@ -373,7 +372,7 @@ In these regulations, unless the context otherwise requires,—
 (1) This regulation applies if—
 
 - (a) a claimant visits or is visited by a nurse; and
-- (b) any treatment received by the claimant during the visit is specified in the [Schedule](#DLM236570) under the heading “Medical practitioners', nurses', and nurse practitioners' costs”.
+- (b) any treatment received by the claimant during the visit is specified in the [Schedule](#DLM236570) under the heading “**Medical practitioners’, nurses’, nurse practitioners’, and paramedics’ costs**”.
 
 (2) For each visit the Corporation is liable to pay—
 
@@ -397,8 +396,7 @@ In these regulations, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Regulation 14(1)(b): amended, on 1 April 2012, by [regulation 5(1)](../2012/11-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM4300661) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2012 (SR 2012/11).
-- Regulation 14(1)(b): amended, on 19 September 2004, by [regulation 6](../2004/318-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM287591) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2004 (SR 2004/318).
+- Regulation 14(1)(b): amended, on 19 December 2024, by [regulation 5](../2024/231-accident-compensation-liability-to-pay-or-contribute-to-cost-of-treatment.md#LMS1002018) of the Accident Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations (No 3) 2024 (SL 2024/231).
 - Regulation 14(2)(a): replaced, on 1 December 2018, by [regulation 8](../2018/215-accident-compensation-liability-to-pay-or-contribute-to-cost-of-treatment.md#LMS114437) of the Accident Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2018 (LI 2018/215).
 - Regulation 14(2)(a)(i): amended, on 1 June 2024, by [regulation 7(1)](../2024/36-accident-compensation-liability-to-pay-or-contribute-to-cost-of-treatment.md#LMS945953) of the Accident Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2024 (SL 2024/36).
 - Regulation 14(2)(a)(ii): amended, on 1 June 2024, by [regulation 7(2)](../2024/36-accident-compensation-liability-to-pay-or-contribute-to-cost-of-treatment.md#LMS945953) of the Accident Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2024 (SL 2024/36).
@@ -416,7 +414,7 @@ In these regulations, unless the context otherwise requires,—
 - (a) a claimant visits or is visited by—
   - (i) a nurse; and
   - (ii) a medical practitioner described in [regulation 13(1)(a)](#DLM236530); and
-- (b) any treatment received by the claimant during the visit is specified in the [Schedule](#DLM236570) under the heading “Medical practitioners', nurses', and nurse practitioners' costs”.
+- (b) any treatment received by the claimant during the visit is specified in the [Schedule](#DLM236570) under the heading “**Medical practitioners’, nurses’, nurse practitioners’, and paramedics’ costs**”.
 
 (2) For each combined visit the Corporation is liable to pay—
 
@@ -454,8 +452,7 @@ In these regulations, unless the context otherwise requires,—
 
 - Regulation 15 heading: amended, on 19 September 2004, by [regulation 7(1)](../2004/318-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM287592) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2004 (SR 2004/318).
 - Regulation 15(1)(a)(ii): amended, on 19 September 2004, by [regulation 7(2)](../2004/318-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM287592) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2004 (SR 2004/318).
-- Regulation 15(1)(b): amended, on 1 April 2012, by [regulation 6(1)](../2012/11-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM4300662) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2012 (SR 2012/11).
-- Regulation 15(1)(b): amended, on 19 September 2004, by [regulation 7(3)](../2004/318-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM287592) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2004 (SR 2004/318).
+- Regulation 15(1)(b): amended, on 19 December 2024, by [regulation 6](../2024/231-accident-compensation-liability-to-pay-or-contribute-to-cost-of-treatment.md#LMS1002019) of the Accident Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations (No 3) 2024 (SL 2024/231).
 - Regulation 15(2)(a): replaced, on 1 December 2018, by [regulation 9](../2018/215-accident-compensation-liability-to-pay-or-contribute-to-cost-of-treatment.md#LMS114438) of the Accident Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2018 (LI 2018/215).
 - Regulation 15(2)(a)(i): amended, on 1 June 2024, by [regulation 8(1)](../2024/36-accident-compensation-liability-to-pay-or-contribute-to-cost-of-treatment.md#LMS945954) of the Accident Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2024 (SL 2024/36).
 - Regulation 15(2)(a)(ii): amended, on 1 June 2024, by [regulation 8(2)](../2024/36-accident-compensation-liability-to-pay-or-contribute-to-cost-of-treatment.md#LMS945954) of the Accident Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2024 (SL 2024/36).
@@ -478,7 +475,7 @@ In these regulations, unless the context otherwise requires,—
 (1) This regulation applies if—
 
 - (a) a claimant visits or is visited by a nurse practitioner; and
-- (b) any treatment received by the claimant during the visit is specified in the Schedule under the heading “**Medical practitioners', nurses', and nurse practitioners' costs**”.
+- (b) any treatment received by the claimant during the visit is specified in the Schedule under the heading “**Medical practitioners', nurses', nurse practitioners’, and paramedics’ costs**”.
 
 (2) For each visit the Corporation is liable to pay—
 
@@ -501,6 +498,7 @@ In these regulations, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Regulation 15A: inserted, on 1 April 2012, by [regulation 7](../2012/11-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM4300663) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2012 (SR 2012/11).
+- Regulation 15A(1)(b): amended, on 19 December 2024, by [regulation 7](../2024/231-accident-compensation-liability-to-pay-or-contribute-to-cost-of-treatment.md#LMS1002020) of the Accident Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations (No 3) 2024 (SL 2024/231).
 - Regulation 15A(2)(a): replaced, on 1 December 2018, by [regulation 10](../2018/215-accident-compensation-liability-to-pay-or-contribute-to-cost-of-treatment.md#LMS114439) of the Accident Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2018 (LI 2018/215).
 - Regulation 15A(2)(a)(i): amended, on 1 June 2024, by [regulation 9(1)](../2024/36-accident-compensation-liability-to-pay-or-contribute-to-cost-of-treatment.md#LMS945955) of the Accident Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2024 (SL 2024/36).
 - Regulation 15A(2)(a)(ii): amended, on 1 June 2024, by [regulation 9(2)](../2024/36-accident-compensation-liability-to-pay-or-contribute-to-cost-of-treatment.md#LMS945955) of the Accident Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2024 (SL 2024/36).
@@ -518,7 +516,7 @@ In these regulations, unless the context otherwise requires,—
 - (a) a claimant visits or is visited by—
   - (i) a nurse; and
   - (ii) a nurse practitioner; and
-- (b) any treatment received by the claimant during the visit is specified in the [Schedule](#DLM236570) under the heading “**Medical practitioners’, nurses’, and nurse practitioners’ costs**”.
+- (b) any treatment received by the claimant during the visit is specified in the [Schedule](#DLM236570) under the heading “**Medical practitioners’, nurses’, nurse practitioners’, and paramedics’ costs**”.
 
 (2) For each combined visit the Corporation is liable to pay—
 
@@ -555,10 +553,44 @@ In these regulations, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Regulation 15B: inserted, on 1 April 2023, by [regulation 10](../2023/23-accident-compensation-liability-to-pay-or-contribute-to-cost-of-treatment.md#LMS816565) of the Accident Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2023 (SL 2023/23).
+- Regulation 15B(1)(b): amended, on 19 December 2024, by [regulation 8](../2024/231-accident-compensation-liability-to-pay-or-contribute-to-cost-of-treatment.md#LMS1002021) of the Accident Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations (No 3) 2024 (SL 2024/231).
 - Regulation 15B(2)(a)(i): amended, on 1 June 2024, by [regulation 10(1)](../2024/36-accident-compensation-liability-to-pay-or-contribute-to-cost-of-treatment.md#LMS945956) of the Accident Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2024 (SL 2024/36).
 - Regulation 15B(2)(a)(ii): amended, on 1 June 2024, by [regulation 10(2)](../2024/36-accident-compensation-liability-to-pay-or-contribute-to-cost-of-treatment.md#LMS945956) of the Accident Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2024 (SL 2024/36).
 - Regulation 15B(2)(a)(iii): amended, on 1 June 2024, by [regulation 10(3)](../2024/36-accident-compensation-liability-to-pay-or-contribute-to-cost-of-treatment.md#LMS945956) of the Accident Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2024 (SL 2024/36).
 - Regulation 15B(2)(a)(iv): amended, on 1 June 2024, by [regulation 10(4)](../2024/36-accident-compensation-liability-to-pay-or-contribute-to-cost-of-treatment.md#LMS945956) of the Accident Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2024 (SL 2024/36).
+
+</details>
+
+<a id="LMS1017959"></a>
+
+#### 15C Paramedics’ costs
+
+(1) This regulation applies if—
+
+- (a) a claimant visits or is visited by a paramedic; and
+- (b) any treatment received by the claimant during the visit is specified in the [Schedule](#DLM236570) under the heading “**Medical practitioners’, nurses’, nurse practitioners’, and paramedics’ costs**”.
+
+(2) For each visit, the Corporation is liable to pay the total of—
+
+- (a) whichever of the following applies:
+  - (i) $36.17, if the claimant is under 14 years old when the visit takes place:
+  - (ii) $16.99, if the claimant is 14 years old or over when the visit takes place and is not the holder of a community services card or the dependent child of a holder:
+  - (iii) $31.27, if the claimant is 14 years old or over when the visit takes place and is the holder of a community services card:
+  - (iv) $37.18, if the claimant is 14 years old or over but under 18 years old when the visit takes place and is the dependent child of a holder of a community services card; and
+- (b) the amount specified for any treatment the claimant receives.
+
+(3) If the claimant receives 2 or more treatments at the same visit, for different injuries, the Corporation is liable to pay the total of—
+
+- (a) the amount specified for the more or most expensive treatment the claimant receives; and
+- (b) 50% of the amount specified for each other treatment the claimant receives.
+
+(4) However, if at the same visit the claimant receives a treatment and a more comprehensive treatment for the same injury, the Corporation is liable to pay only the amount specified for the more comprehensive treatment.
+
+(5) The amount that the Corporation is liable to pay for treatment under this regulation includes a contribution to the cost of the paramedic using the most effective treatment materials available to the paramedic, having regard to the nature of the claimant’s personal injury.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15C: inserted, on 19 December 2024, by [regulation 9](../2024/231-accident-compensation-liability-to-pay-or-contribute-to-cost-of-treatment.md#LMS1002023) of the Accident Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations (No 3) 2024 (SL 2024/231).
 
 </details>
 
@@ -808,7 +840,7 @@ All amounts specified or referred to in these regulations are exclusive of goods
 | H2 | Neurological assay after recompression | 89.99 |
 | H3 | In-chamber treatment supervision (per hour) | 104.57 |
 | H4 | Out-of-chamber treatment supervision (per hour) | 51.25 |
-| **Medical practitioners’, nurses’, and nurse practitioners’ costs** |  |  |
+| **Medical practitioners’, nurses’, nurse practitioners’, and paramedics’ costs** |  |  |
 |  | **Burn or abrasion** |  |
 | MB1 | Treatment of burn not exceeding 4 cm² | 34.96 |
 | MB2 | Treatment of burn at single site exceeding 4 cm² | 68.85 |
@@ -1057,6 +1089,7 @@ All amounts specified or referred to in these regulations are exclusive of goods
 
 <details><summary>Amendment history</summary>
 
+- Schedule: amended, on 19 December 2024, by [regulation 10](../2024/231-accident-compensation-liability-to-pay-or-contribute-to-cost-of-treatment.md#LMS1002024) of the Accident Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations (No 3) 2024 (SL 2024/231).
 - Schedule: amended, on 1 June 2024, by [regulation 4](../2024/82-accident-compensation-liability-to-pay-or-contribute-to-cost-of-treatment.md#LMS960633) of the Accident Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations (No 2) 2024 (SL 2024/82).
 
 </details>
@@ -1084,6 +1117,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Accident Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations (No 3) 2024](../2024/231-accident-compensation-liability-to-pay-or-contribute-to-cost-of-treatment.md#LMS1002011) (SL 2024/231)
 
 [Accident Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations (No 2) 2024](../2024/82-accident-compensation-liability-to-pay-or-contribute-to-cost-of-treatment.md#LMS960626) (SL 2024/82)
 
