@@ -10,9 +10,9 @@ gazetted: "2019-08-15"
 
 # Accident Compensation (Definitions) Regulations 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/194-accident-compensation-definitions-regulations-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/194-accident-compensation-definitions-regulations-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/194-accident-compensation-definitions-regulations-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/194/en/2022-10-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/194-accident-compensation-definitions-regulations-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/194-accident-compensation-definitions-regulations-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/194-accident-compensation-definitions-regulations-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/194/en/2024-12-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 October 2022
+**Version as at:** 19 December 2024
 
 Rt Hon Dame Helen Winkelmann, Administrator of the Government
 
@@ -57,7 +57,7 @@ These regulations come into force on 1 October 2019.
 
 **acupuncturist** means a person who—
 
-- (a) is a full member of the New Zealand Register of Acupuncturists (Acupuncture NZ) Incorporated or a registered member of the New Zealand Acupuncture Standards Authority Incorporated; and
+- (a) is registered as a practitioner of acupuncture with the Chinese Medicine Council of New Zealand established by the [Health Practitioners Competence Assurance (Designation of Chinese Medicine Services as Health Profession) Order 2021](../2021/265-health-practitioners-competence-assurance-designation-of-chinese-medicine.md#LMS536920); and
 - (b) holds a current practising certificate
 
 **anaesthetic technician** means a person who—
@@ -65,13 +65,28 @@ These regulations come into force on 1 October 2019.
 - (a) is, or is deemed to be, registered with the Medical Sciences Council of New Zealand continued in existence by [section 114(1)(a)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of anaesthetic technology services; and
 - (b) holds a current practising certificate
 
-**audiologist** means a person who—
+**audiologist**
 
-- (a) is a full member of the New Zealand Audiological Society Incorporated; and
-- (b) holds a current practising certificate; but
-- (c) does not include a member who is acting—
+- (a) means a person who—
+  - (i) is a full audiologist member of the New Zealand Audiological Society Incorporated; and
+  - (ii) holds a current practising certificate; but
+- (b) does not include a member who is acting—
   - (i) as a supplier of hearing aids; or
   - (ii) in the course of employment by a supplier of hearing aids
+
+**audiometrist**—
+
+- (a) means a person who—
+  - (i) is a full audiometrist member of the New Zealand Audiological Society Incorporated; and
+  - (ii) holds a current practising certificate; but
+- (b) does not include a member who is acting—
+  - (i) as a supplier of hearing aids; or
+  - (ii) in the course of employment by a supplier of hearing aids
+
+**Chinese medicine practitioner** means a person who—
+
+- (a) is registered as a practitioner of Chinese medicine services with the Chinese Medicine Council of New Zealand established by the [Health Practitioners Competence Assurance (Designation of Chinese Medicine Services as Health Profession) Order 2021](../2021/265-health-practitioners-competence-assurance-designation-of-chinese-medicine.md#LMS536920); and
+- (b) holds a current practising certificate
 
 **chiropractor** means a person who—
 
@@ -102,12 +117,12 @@ These regulations come into force on 1 October 2019.
 
 **dentist** means a person who—
 
-- (a) is, or is deemed to be, registered with the Dental Council established by section 114(2) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of dentistry; and
+- (a) is, or is deemed to be, registered with the Dental Council established by [section 114(2)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of dentistry; and
 - (b) holds a current practising certificate
 
 **dietitian** means a person who—
 
-- (a) is, or is deemed to be, registered with the Dietitians Board continued in existence by section 114(1)(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of dietetics; and
+- (a) is, or is deemed to be, registered with the Dietitians Board continued in existence by [section 114(1)(a)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of dietetics; and
 - (b) holds a current practising certificate
 
 **dispensing optician** means a person who—
@@ -141,7 +156,7 @@ These regulations come into force on 1 October 2019.
 
 **nurse** means a person who—
 
-- (a) is, or is deemed to be, registered with the Nursing Council of New Zealand continued in existence by [section 114(1)(a)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of nursing whose scope of practice permits the practice of general nursing; and
+- (a) is, or is deemed to be, registered with the Nursing Council of New Zealand continued in existence by [section 114(1)(a)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of nursing whose scope of practice is the same as that of a registered nurse; and
 - (b) holds a current practising certificate
 
 **nurse practitioner** has the meaning set out in [regulation 6](#LMS89666)
@@ -164,6 +179,11 @@ These regulations come into force on 1 October 2019.
 **osteopath** means a person who—
 
 - (a) is, or is deemed to be, registered with the Osteopathic Council established by [section 114(4)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of osteopathy; and
+- (b) holds a current practising certificate
+
+**paramedic** means a person who—
+
+- (a) is registered as a paramedic with the Paramedic Council established by the [Health Practitioners Competence Assurance (Designation of Paramedic Services as Health Profession) Order 2019](249-health-practitioners-competence-assurance-designation-of-paramedic-services-as.md#LMS239209); and
 - (b) holds a current practising certificate
 
 **pharmacist** means a person who—
@@ -204,7 +224,13 @@ These regulations come into force on 1 October 2019.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 3(1) **acupuncturist** paragraph (a): replaced, on 19 December 2024, by [regulation 4(1)](../2024/230-accident-compensation-definitions-amendment-regulations-2024.md#LMS1002049) of the Accident Compensation (Definitions) Amendment Regulations 2024 (SL 2024/230).
+- Regulation 3(1) **audiologist**: replaced, on 19 December 2024, by [regulation 4(2)](../2024/230-accident-compensation-definitions-amendment-regulations-2024.md#LMS1002049) of the Accident Compensation (Definitions) Amendment Regulations 2024 (SL 2024/230).
+- Regulation 3(1) **audiometrist**: inserted, on 19 December 2024, by [regulation 4(4)](../2024/230-accident-compensation-definitions-amendment-regulations-2024.md#LMS1002049) of the Accident Compensation (Definitions) Amendment Regulations 2024 (SL 2024/230).
+- Regulation 3(1) **Chinese medicine practitioner**: inserted, on 19 December 2024, by [regulation 4(4)](../2024/230-accident-compensation-definitions-amendment-regulations-2024.md#LMS1002049) of the Accident Compensation (Definitions) Amendment Regulations 2024 (SL 2024/230).
 - Regulation 3(1) **medical practitioner**: inserted, on 30 October 2022, by [section 20](../../../act/public/2022/51-accident-compensation-maternal-birth-injury-and-other-matters-amendment-act-2022.md#LMS598586) of the Accident Compensation (Maternal Birth Injury and Other Matters) Amendment Act 2022 (2022 No 51).
+- Regulation 3(1) **nurse** paragraph (a): amended, on 19 December 2024, by [regulation 4(3)](../2024/230-accident-compensation-definitions-amendment-regulations-2024.md#LMS1002049) of the Accident Compensation (Definitions) Amendment Regulations 2024 (SL 2024/230).
+- Regulation 3(1) **paramedic**: inserted, on 19 December 2024, by [regulation 4(4)](../2024/230-accident-compensation-definitions-amendment-regulations-2024.md#LMS1002049) of the Accident Compensation (Definitions) Amendment Regulations 2024 (SL 2024/230).
 
 </details>
 
@@ -239,6 +265,7 @@ For the purposes of the Act, **registered health professional** means—
 
 - (a) a person who is—
   - (i) an anaesthetic technician; or
+  - (ia) a Chinese medicine practitioner; or
   - (ii) a chiropractor; or
   - (iii) a clinical dental technician; or
   - (iv) a dental hygienist; or
@@ -257,12 +284,20 @@ For the purposes of the Act, **registered health professional** means—
   - (xvii) an optometrist; or
   - (xviii) an oral health therapist; or
   - (xix) an osteopath; or
+  - (xixa) a paramedic; or
   - (xx) a pharmacist; or
   - (xxi) a physiotherapist; or
   - (xxii) a podiatrist; or
   - (xxiii) a psychologist; or
   - (xxiv) a psychotherapist; or
 - (b) a person who holds an interim practising certificate for, and practises in, a health profession in which a person referred to in paragraph (a) practises, but only if the person is acting in accordance with any conditions of the interim certificate.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7(a)(ia): inserted, on 19 December 2024, by [regulation 5(1)](../2024/230-accident-compensation-definitions-amendment-regulations-2024.md#LMS1002050) of the Accident Compensation (Definitions) Amendment Regulations 2024 (SL 2024/230).
+- Regulation 7(a)(xixa): inserted, on 19 December 2024, by [regulation 5(2)](../2024/230-accident-compensation-definitions-amendment-regulations-2024.md#LMS1002050) of the Accident Compensation (Definitions) Amendment Regulations 2024 (SL 2024/230).
+
+</details>
 
 <a id="LMS89678"></a>
 
@@ -272,6 +307,7 @@ For the purposes of the Act, **treatment provider** means any of the following:
 
 - (a) an acupuncturist:
 - (b) an audiologist:
+- (ba) an audiometrist:
 - (c) a chiropractor:
 - (d) a counsellor:
 - (e) a dentist:
@@ -282,9 +318,17 @@ For the purposes of the Act, **treatment provider** means any of the following:
 - (j) an occupational therapist:
 - (k) an optometrist:
 - (l) an osteopath:
+- (la) a paramedic:
 - (m) a physiotherapist:
 - (n) a podiatrist:
 - (o) a speech therapist.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8(ba): inserted, on 19 December 2024, by [regulation 6(1)](../2024/230-accident-compensation-definitions-amendment-regulations-2024.md#LMS1002051) of the Accident Compensation (Definitions) Amendment Regulations 2024 (SL 2024/230).
+- Regulation 8(la): inserted, on 19 December 2024, by [regulation 6(2)](../2024/230-accident-compensation-definitions-amendment-regulations-2024.md#LMS1002051) of the Accident Compensation (Definitions) Amendment Regulations 2024 (SL 2024/230).
+
+</details>
 
 <a id="LMS89681"></a>
 
@@ -321,5 +365,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Accident Compensation (Definitions) Amendment Regulations 2024](../2024/230-accident-compensation-definitions-amendment-regulations-2024.md#LMS1002032) (SL 2024/230)
 
 Accident Compensation (Maternal Birth Injury and Other Matters) Amendment Act 2022 (2022 No 51): [section 20](../../../act/public/2022/51-accident-compensation-maternal-birth-injury-and-other-matters-amendment-act-2022.md#LMS598586)
