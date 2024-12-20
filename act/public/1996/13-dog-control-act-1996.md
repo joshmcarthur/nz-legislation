@@ -9,9 +9,9 @@ assent: "1996-05-02"
 
 # Dog Control Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/13-dog-control-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/13-dog-control-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/13-dog-control-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/13/en/2022-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/13-dog-control-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/13-dog-control-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/13-dog-control-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/13/en/2024-12-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 November 2022
+**Version as at:** 20 December 2024
 
 **Assent:** 2 May 1996
 
@@ -2539,7 +2539,7 @@ Every territorial authority, either singly or jointly with any 1 or more other t
 <details><summary>Amendment history</summary>
 
 - Section 69A: inserted, on 1 July 2006, by [section 24](../2004/61-dog-control-amendment-act-2004.md#DLM303143) of the Dog Control Amendment Act 2004 (2004 No 61).
-- Section 69A(3): brought into force, on 7 July 2004, by[section 2(3)](../2004/61-dog-control-amendment-act-2004.md#DLM303119) of the Dog Control Amendment Act 2004 (2004 No 61).
+- Section 69A(3): brought into force, on 7 July 2004, by [section 2(3)](../2004/61-dog-control-amendment-act-2004.md#DLM303119) of the Dog Control Amendment Act 2004 (2004 No 61).
 - Section 69A(6): added (with effect on 1 July 2006), on 28 June 2006, by section 23 of the Dog Control Amendment Act 2006 (2006 No 23).
 
 </details>
@@ -3188,11 +3188,11 @@ Hearing Dogs for Deaf People New Zealand
 
 K9 Medical Detection New Zealand
 
-K9 Search Medical Detection
-
 Mobility Assistance Dogs Trust
 
 New Zealand Epilepsy Assist Dogs Trust
+
+Pawsible Service Dogs
 
 Perfect Partners Assistance Dogs Trust
 
@@ -3202,7 +3202,8 @@ Royal New Zealand Foundation of the Blind Incorporated
 
 - Schedule 5 **Assistance Dogs New Zealand**: inserted, on 28 June 2019, by [clause 3(2)](../../../secondary-legislation/pco-drafted/2019/145-dog-control-schedule-5-order-2019.md#LMS210414) of the Dog Control (Schedule 5) Order 2019 (LI 2019/145).
 - Schedule 5 **K9 Medical Detection New Zealand**: inserted, on 28 June 2019, by [clause 3(2)](../../../secondary-legislation/pco-drafted/2019/145-dog-control-schedule-5-order-2019.md#LMS210414) of the Dog Control (Schedule 5) Order 2019 (LI 2019/145).
-- Schedule 5 **K9 Search Medical Detection**: inserted, on 11 June 2021, by [clause 3](../../../secondary-legislation/pco-drafted/2021/140-dog-control-schedule-5k9-search-medical-detection-order-2021.md#LMS499054) of the Dog Control (Schedule 5—K9 Search Medical Detection) Order 2021 (LI 2021/140).
+- Schedule 5 **K9 Search Medical Detection**: repealed, on 20 December 2024, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2024/236-dog-control-schedule-5-order-2024.md#LMS1003480) of the Dog Control (Schedule 5) Order 2024 (SL 2024/236).
+- Schedule 5 **Pawsible Service Dogs**: inserted, on 20 December 2024, by [clause 4(2)](../../../secondary-legislation/pco-drafted/2024/236-dog-control-schedule-5-order-2024.md#LMS1003480) of the Dog Control (Schedule 5) Order 2024 (SL 2024/236).
 - Schedule 5 **Perfect Partners Assistance Dogs Trust**: inserted, on 28 June 2019, by [clause 3(2)](../../../secondary-legislation/pco-drafted/2019/145-dog-control-schedule-5-order-2019.md#LMS210414) of the Dog Control (Schedule 5) Order 2019 (LI 2019/145).
 - Schedule 5 **Top Dog Companion Trust**: repealed, on 28 June 2019, by [clause 3(1)](../../../secondary-legislation/pco-drafted/2019/145-dog-control-schedule-5-order-2019.md#LMS210414) of the Dog Control (Schedule 5) Order 2019 (LI 2019/145).
 
@@ -3299,9 +3300,9 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Statutes Amendment Act 2022 (2022 No 75): [Part 13](../2022/75-statutes-amendment-act-2022.md#LMS600090)
+[Dog Control (Schedule 5) Order 2024](../../../secondary-legislation/pco-drafted/2024/236-dog-control-schedule-5-order-2024.md#LMS1003474) (SL 2024/236)
 
-[Dog Control (Schedule 5—K9 Search Medical Detection) Order 2021](../../../secondary-legislation/pco-drafted/2021/140-dog-control-schedule-5k9-search-medical-detection-order-2021.md#LMS499049) (LI 2021/140)
+Statutes Amendment Act 2022 (2022 No 75): [Part 13](../2022/75-statutes-amendment-act-2022.md#LMS600090)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
@@ -3333,7 +3334,7 @@ Private Security Personnel and Private Investigators Act 2010 (2010 No 115): [se
 
 Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349)
 
-Dog Control Amendment Act 2006 (2006 No 23)
+[Dog Control Amendment Act 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) (2006 No 23)
 
 [Dog Control Amendment Act 2004](../2004/61-dog-control-amendment-act-2004.md#DLM303114) (2004 No 61)
 
