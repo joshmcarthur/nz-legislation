@@ -9,11 +9,25 @@ assent: "2023-12-22"
 
 # Secondary Legislation Confirmation Act 2023
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/67-secondary-legislation-confirmation-act-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2023/67-secondary-legislation-confirmation-act-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2023/67-secondary-legislation-confirmation-act-2023.md) · [Official version](https://www.legislation.govt.nz/act/public/2023/67/en/2023-12-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/67-secondary-legislation-confirmation-act-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2023/67-secondary-legislation-confirmation-act-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2023/67-secondary-legislation-confirmation-act-2023.md) · [Official version](https://www.legislation.govt.nz/act/public/2023/67/en/2024-12-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 24 December 2024
 
 **Assent:** 22 December 2023
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Department of the Prime Minister and Cabinet.
+
+<details><summary>Amendment history</summary>
+
+- Secondary Legislation Confirmation Act 2023: repealed, on 24 December 2024, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/58-secondary-legislation-confirmation-act-2024.md) of the Secondary Legislation Confirmation Act 2024 (2024 No 58).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -140,16 +154,22 @@ The following orders are confirmed:
 - (a) Tariff (Harmonised System Corrections) Amendment Order 2022:
 - (b) Tariff (RCEP) Amendment Order 2023.
 
-**Legislative history**
+**Notes**
 
-2023-07-12 Introduction (Bill 269–1)
+### 1 General
 
-2023-07-18 First reading and referral to Regulations Review Committee
+This is a consolidation of the Secondary Legislation Confirmation Act 2023 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2023-12-14 Reported from Regulations Review Committee (Bill 269–2)
+### 2 Legal status
 
-2023-12-19 Second reading, third reading
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-2023-12-22 Royal assent
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-This Act is administered by the Department of the Prime Minister and Cabinet.
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Confirmation Act 2024 (2024 No 58): [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/58-secondary-legislation-confirmation-act-2024.md)
