@@ -9,11 +9,19 @@ assent: "2023-12-22"
 
 # Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md) · [Official version](https://www.legislation.govt.nz/act/public/2023/68/en/2023-12-22B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md) · [Official version](https://www.legislation.govt.nz/act/public/2023/68/en/2024-12-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 24 December 2024
 
 **Assent:** 22 December 2023
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Ministry for the Environment.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -172,74 +180,59 @@ Despite the repeal of the [Natural and Built Environment Act 2023](https://githu
 
 ### Status of Treaty settlements under this Act
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 24 December 2024, by [section 120](../2024/56-fast-track-approvals-act-2024.md#LMS1003359) of the Fast-track Approvals Act 2024 (2024 No 56).
+
+</details>
+
 <a id="LMS927981"></a>
 
 #### 4 Obligation to uphold Treaty settlements, NHNP Act, and other arrangements
 
-(1) All persons exercising a power, or performing a function or duty, in relation to the fast-track consenting process provided for in this Part must give a Treaty settlement, NHNP Act, or other arrangement the same or equivalent effect as would be given to those matters under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
+<details><summary>Amendment history</summary>
 
-(2) Subclause (1) applies to the extent that the power, function, or duty being exercised or performed in relation to the fast-track consenting process provided for in this Part is generally the same or equivalent to a power, function, or duty under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) that is affected by the Treaty settlement, NHNP Act, or other arrangement.
+- Schedule 1 clause 4: repealed, on 24 December 2024, by [section 120](../2024/56-fast-track-approvals-act-2024.md#LMS1003359) of the Fast-track Approvals Act 2024 (2024 No 56).
 
-2023 No 46 Schedule 2 [cls 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS927982"></a>
 
 #### 5 Process for upholding Treaty settlements, NHNP Act, and other arrangements
 
-(1) The Crown must, unless otherwise agreed with the relevant party,—
+<details><summary>Amendment history</summary>
 
-- (a) discuss with each relevant party, for the purpose of agreeing how to uphold the integrity, intent, and effect of the Treaty settlement, the NHNP Act, and other arrangements in relation to the fast-track consenting process under this Act; and
-- (b) support the capacity of the relevant party to participate effectively in those discussions, including by providing appropriate resources; and
-- (c) enter into any agreements with the relevant party that are necessary to uphold the Treaty settlement, the NHNP Act, or other arrangement, including by entering into a deed to amend the entity’s Treaty settlement deed.
+- Schedule 1 clause 5: repealed, on 24 December 2024, by [section 120](../2024/56-fast-track-approvals-act-2024.md#LMS1003359) of the Fast-track Approvals Act 2024 (2024 No 56).
 
-(2) If necessary, to give effect to an agreement relating to a Treaty settlement or the NHNP Act, the Crown must—
+</details>
 
-- (a) take all necessary steps within the Crown’s authority to introduce a Bill to the House of Representatives that—
-  - (i) amends the relevant party’s Treaty settlement Act or the NHNP Act; and
-  - (ii) is in a form agreed by the relevant party; and
-- (b) use the Crown’s best endeavours to promote the enactment of the Bill not later than 18 months after the commencement of this clause.
-
-(3) The Crown must also—
-
-- (a) monitor the progress of the matters set out in subclauses (1) and (2); and
-- (b) make a report to the relevant party on progress every 3 months after this clause and [clause 7](#LMS927984) come into force.
-
-2023 No 46 Schedule 2 [cl 4(2)–(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+*\[Repealed\]*
 
 <a id="LMS927983"></a>
 
 #### 6 Duration of obligations relating to fast track consenting process
 
-[Clause 4](#LMS927981) ceases to apply in relation to a Treaty settlement, the NHNP Act, or other arrangement when,—
+<details><summary>Amendment history</summary>
 
-- (a) in the case of a Treaty settlement or the NHNP Act,—
-  - (i) the relevant Treaty settlement Act or Treaty settlement deed is amended in accordance with [clause 5(2)](#LMS927982); or
-  - (ii) the Crown and the relevant party agree that amendments are not necessary to uphold the Treaty settlement or NHNP Act in respect of this Part:
-- (b) in the case of any other arrangement, it has been transitioned to the arrangements under this Part.
+- Schedule 1 clause 6: repealed, on 24 December 2024, by [section 120](../2024/56-fast-track-approvals-act-2024.md#LMS1003359) of the Fast-track Approvals Act 2024 (2024 No 56).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS927984"></a>
 
 #### 7 Regulations to uphold other arrangements
 
-(1) The Governor-General may, by Order in Council made on the recommendation of the Minister for the Environment, make regulations to provide a process for giving effect to Mana Whakahono ā Rohe and joint management agreements in relation to this Act.
+<details><summary>Amendment history</summary>
 
-(2) The regulations may provide for the terms of Mana Whakahono ā Rohe and joint management agreements to be modified, but only with the agreement of every iwi authority or group that represents hapū that is party to the Mana Whakahono ā Rohe or joint management agreement.
+- Schedule 1 clause 7: repealed, on 24 December 2024, by [section 120](../2024/56-fast-track-approvals-act-2024.md#LMS1003359) of the Fast-track Approvals Act 2024 (2024 No 56).
 
-(3) The Minister for the Environment must not recommend the making of regulations under this clause unless that Minister is satisfied that the regulations are consistent with the objective of ensuring that the integrity, intent, and effect of Treaty settlements, the NHNP Act, and other arrangements, as they relate to the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), are upheld.
+</details>
 
-(4) Regulations made under this clause are secondary legislation *(see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
-
-2023 No 46 Schedule 2 [cl 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
-
-**Example**
-
-|  |  |  |
-| --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
+*\[Repealed\]*
 
 ### Fast-track consenting provisions
 
@@ -247,97 +240,25 @@ Despite the repeal of the [Natural and Built Environment Act 2023](https://githu
 
 #### 8 Fast-track consenting process
 
-(1) This clause applies despite the repeal of the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md).
+<details><summary>Amendment history</summary>
 
-(2) Subject to subclauses (3) and (4), the following provisions of the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) must be treated as continuing in force and also be treated as provisions of an environmental Act for the purposes of the [Environmental Protection Authority Act 2011](../2011/14-environmental-protection-authority-act-2011.md#DLM3366800):
+- Schedule 1 clause 8: repealed, on 24 December 2024, by [section 120](../2024/56-fast-track-approvals-act-2024.md#LMS1003359) of the Fast-track Approvals Act 2024 (2024 No 56).
 
-- (a) [section 44(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md):
-- (b) [section 46(1) and (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md):
-- (c) [section 104](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md):
-- (d) [section 798](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md):
-- (e) [clause 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of Schedule 1:
-- (f) [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of Schedule 10:
-- (g) [clauses 94 to 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of Schedule 10.
+</details>
 
-(3) The provisions specified in subclause (2) apply with the modifications set out in the following table:
-
-| **Part 3 provisions** | **Elements of Part 3 provisions to be modified** | **Modifications: to be read or disregarded as follows** |
-| --- | --- | --- |
-| [Section 44(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) | “Parts 2 to 5” | To be read as “Parts 2 and 5” |
-| [Section 46(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) | “section 35(c)” | To be disregarded |
-| [Section 46(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) | “Parts 2 to 5 of Schedule 10” | To be read as “Parts 2 and 5” |
-| [Section 46(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) | “sections 767 and 768” | To be read as “sections 357B and 357C of the Resource Management Act 1991” |
-| [Section 46(1)(b) to (f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) |  | To be disregarded |
-
-| **Part 4 provision** | **Elements of Part 4 provision to be modified** | **Modifications: to be read or disregarded as follows** |
-| --- | --- | --- |
-| [Section 104(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) | “the national planning framework” | To be read as “a national policy statement, New Zealand coastal policy statement, or national planning standard” |
-| [Section 104(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) | “any plan made under this Act that affects the Waikato River or the Waipā River or activities within their catchments, and the remainder of the plan” | To be read as “the Waikato regional policy statement and any relevant regional and district plan” |
-
-| **Schedule 1 provision** | **Elements to be modified** | **Modifications: to be read or disregarded as follows** |
-| --- | --- | --- |
-| [Clause 36(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) | ”this Act” | To be disregarded |
-
-| **Schedule 10 provisions** | **Elements of Schedule 10 provisions to be modified** | **Modifications: to be read or disregarded as follows** |
-| --- | --- | --- |
-| [Clause 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), definition of **panel**, paragraph (b) | “regulations made under section 798” | To be read as “regulations made under section 360 of the Resource Management Act 1991” |
-| [Clause 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), definition of **usual consenting pathway** | replace the definition | To be read as:<br>“**usual consenting pathway** means,—<br>- (a) for processing a resource consent application, the standard processes under the Resource Management Act 1991; and<br>- (b) for a notice of requirement, the process set out in Part 8 of the Resource Management Act 1991” |
-| [Clause 16(1)(c)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) | “this Act” | To be disregarded |
-| [Clause 16(1)(c)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) | “national planning framework” and “this Act” | To be read as “national environmental standards and national policy statements” and “the Resource Management Act 1991” |
-| [Clause 16(1)(c)(iii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) | “(including the Resource Management Act 1991)” | To be disregarded |
-| [Clause 16(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) | “support the well-functioning urban area outcomes set out in section 6(9)” | To be read as “support a well-functioning urban environment (as defined in the National Policy Statement: Urban Development 2020)” |
-| [Clause 16(3)(c)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) | “regional spatial strategy or a plan” | To be read as “regional policy statement, regional plan, or district plan” |
-| [Clause 17(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) | “regulations made under section 798” | To be read as “regulations made under section 360 of the Resource Management Act 1991” |
-| [Clause 17(3)(j)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) | “this Act or” | To be disregarded |
-| [Clause 18(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) | “portfolios:” | To be read as “portfolios; and” |
-| [Clause 18(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) | “regulations made under section 798” | To be read as “regulations made under section 360 of the Resource Management Act 1991” |
-| [Clause 18(7)(b)(i) to (iv)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) |  | Replace “:” with “; and” |
-| [Clause 18(7)(b)(iii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) | “this Act” | To be read as “the Resource Management Act 1991” |
-| [Clause 22(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) | “regulations made under section 798” | To be read as “regulations made under section 360 of the Resource Management Act 1991” |
-| [Clause 22(2)(c)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) | “section 239” | To be read as “section 88 of the Resource Management Act 1991” |
-| [Clause 22(2)(c)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) | “sections 517 to 520” | To be read as “sections 168 and 168A of the Resource Management Act 1991” |
-| [Clause 23(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) | “regulations made under section 798” | To be read as “regulations made under section 360 of the Resource Management Act 1991” |
-| [Clause 25(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) | “section 354” | To be read as “section 139 of the Resource Management Act 1991” |
-| [Clause 26(2)(a)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) | “regulations made under section 798” | To be read as “regulations made under section 360 of the Resource Management Act 1991” |
-| [Clause 26(2)(b)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) | replace clause 26(2)(b)(ii) | To be read as replaced by the following:<br>“(ii) for whom the panel considers the activity is relevant.” |
-| [Clause 27(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) | “Sections 272 to 276 ” | To be read as “Sections 96 to 99 of the Resource Management Act 1991” |
-| [Clause 27(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) | “section 522(4)” | To be read as “section 168A of the Resource Management Act 1991” |
-| [Clause 29(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) | “clauses 78 to 80, 83, and 86 to 93 of Schedule 6” | To be read as “sections 39, 39AA, 39B, and 41 to 42A of the Resource Management Act 1991” |
-| [Clause 31(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) | “regulations made under section 798” | To be read as “regulations made under section 360 of the Resource Management Act 1991” |
-| [Clauses 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) and [34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) | replace clauses 33 and 34 | To be read as replaced by the following:<br>“**33 Panel’s consideration of resource consent application or notice of requirement**<br>(1) If the panel is considering a resource consent application,—<br>- (a) section 149P(2) of the Resource Management Act 1991 applies as if the panel were a board of inquiry; and<br>- (b) section 220 of that Act applies with the necessary modifications.<br>(2) If the panel is considering a notice of requirement, section 149P(4) and (4A) of the Resource Management Act 1991 applies as if the panel were a board of inquiry.” |
-| [Clause 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) | “Sections 326, 335, and 336 apply” | To be read as “Section 123 of the Resource Management Act 1991 applies” |
-| [Clause 36(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) | “regulations made under section 798” | To be read as “regulations made under section 360 of the Resource Management Act 1991” |
-| [Clause 39(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) | “in its plan” | To be read as “in the district plan and any proposed district plan” |
-| [Clause 40(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) | replace clause 40(2) | Read clause 40(2) as being replaced with the following:<br>“(2) The territorial authority must, as soon as practicable and without using Schedule 1 of the Resource Management Act 1991,—<br>- (a) include the designation in its district plan and any proposed district plan as if it were a rule in the plan or proposed plan issued in accordance with the Resource Management Act 1991; and<br>- (b) state in its district plan and in any proposed district plan the name of the requiring authority that has the benefit of the designation.” |
-| [Clause 42(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) | “the regional planning committee” | To be disregarded |
-| [Clause 42(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) | “Clauses 80 to 87 of Schedule 13” | To be read as “Sections 300 to 307 of the Resource Management Act 1991” |
-| [Clause 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) | “under clause 75” | To be disregarded |
-|  |  |  |
-| [Clause 94(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) | “or regional planning committee” | To be disregarded |
-| [Clause 94(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) | “any of Parts 2 to 4 or” | To be read as “Part 2” |
-| [Clause 94(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) | “to 4” | To be disregarded |
-| [Clause 94(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) | replace clause 94(4) | To be read as replaced with the following:<br>“(4) The Minister must recover from an applicant the actual and reasonable costs incurred in relation to a panel.” |
-| [Clause 94(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) | “section 767” | To be read as “section 357B of the Resource Management Act 1991” |
-| [Clause 97(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) | “section 767” | To be read as “section 357B of the Resource Management Act 1991” |
-| [Clause 97(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) | “section 771” | To be read as “section 358 of the Resource Management Act 1991” |
-
-(4) [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of Schedule 10 of the Natural and Built Environment Act 2023 must be treated as if it were subject to [Part 2](../1991/69-resource-management-act-1991.md#DLM231904) of the Resource Management Act 1991, with any necessary modifications.
+*\[Repealed\]*
 
 <a id="LMS927992"></a>
 
 #### 9 Existing applications
 
-(1) This clause applies in the case of applications described in subclause (2), if the application—
+<details><summary>Amendment history</summary>
 
-- (a) was made or lodged under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) before the commencement date; but
-- (b) has not been determined.
+- Schedule 1 clause 9: repealed, on 24 December 2024, by [section 120](../2024/56-fast-track-approvals-act-2024.md#LMS1003359) of the Fast-track Approvals Act 2024 (2024 No 56).
 
-(2) The applications referred to in subclause (1) are a referral application or substantive fast-track application made under [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of Schedule 10 of the Natural and Built Environment Act 2023.
+</details>
 
-(3) If the application complied with the requirements for those instruments under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) and has not been withdrawn,—
-
-- (a) no further steps in the process may be taken; and
-- (b) the application may proceed under the process described in [clause 8](#LMS927991) of this Part.
+*\[Repealed\]*
 
 <a id="LMS927993"></a>
 
@@ -4559,10 +4480,22 @@ In [regulation 3](../../../secondary-legislation/pco-drafted/2021/180-whitebait-
 > - (a) by a regional plan or a regional coastal plan; or
 > - (b) by a resource consent
 
-**Legislative history**
+**Notes**
 
-2023-12-19 Introduction (Bill 8–1), first reading, second reading, committee of the whole House, third reading
+### 1 General
 
-2023-12-22 Royal assent
+This is a consolidation of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-This Act is administered by the Ministry for the Environment.
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Fast-track Approvals Act 2024 (2024 No 56): [section 120](../2024/56-fast-track-approvals-act-2024.md#LMS1003359)
