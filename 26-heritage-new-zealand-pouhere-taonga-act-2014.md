@@ -9,9 +9,9 @@ assent: "2014-05-19"
 
 # Heritage New Zealand Pouhere Taonga Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/26/en/2023-12-23B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/26/en/2024-12-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 24 December 2024
 
 **Assent:** 19 May 2014
 
@@ -449,7 +449,7 @@ This Act binds the Crown.
 - (a) by resolution adopt the statements as the general policy statements of Heritage New Zealand Pouhere Taonga and must comply with [section 17(4)](#DLM4005518); or
 - (b) propose any amendments that it considers necessary or desirable to any part of a statement, in compliance with the provisions of [section 17](#DLM4005518), unless Heritage New Zealand Pouhere Taonga resolves on reasonable grounds that those procedures need not be followed.
 
-(4) In the case of a statement of general policy required under subsection (2), Heritage New Zealand Pouhere Taonga must comply with section 17.
+(4) In the case of a statement of general policy required under subsection (2), Heritage New Zealand Pouhere Taonga must comply with [section 17](#DLM4005518).
 
 (5) In this section and [section 17](#DLM4005518), **historic place** includes any chattel or object or class of chattel or object entered in the New Zealand Heritage List/Rārangi Kōrero for that place.
 
@@ -562,11 +562,17 @@ Despite [section 73](../2004/115-crown-entities-act-2004.md#DLM330308) of the Cr
 
 #### 23 Rules
 
-The Board may, by resolution, make rules that are not incompatible with this Act or the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) for the following purposes:
+The Board may, by resolution, make rules that are not incompatible with this Act, the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630), or the [Fast-track Approvals Act 2024](../2024/56-fast-track-approvals-act-2024.md#LMS943184) for the following purposes:
 
 - (a) regulating the proceedings of the Board and the Council:
 - (b) providing for the custody of the property of Heritage New Zealand Pouhere Taonga and the use of its common seal:
 - (c) other purposes that Heritage New Zealand Pouhere Taonga considers necessary or expedient for properly carrying out its functions and exercising its powers, including in relation to the Council.
+
+<details><summary>Amendment history</summary>
+
+- Section 23: amended, on 24 December 2024, by [section 121](../2024/56-fast-track-approvals-act-2024.md#LMS943311) of the Fast-track Approvals Act 2024 (2024 No 56).
+
+</details>
 
 ### Names protected
 
@@ -3798,6 +3804,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Fast-track Approvals Act 2024 (2024 No 56): [section 121](../2024/56-fast-track-approvals-act-2024.md#LMS943311)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
