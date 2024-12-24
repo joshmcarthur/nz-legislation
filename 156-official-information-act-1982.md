@@ -9,9 +9,9 @@ assent: "1982-12-17"
 
 # Official Information Act 1982
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/156-official-information-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/156-official-information-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/156-official-information-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/156/en/2023-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/156-official-information-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/156-official-information-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/156-official-information-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/156/en/2024-12-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2023
+**Version as at:** 24 December 2024
 
 **Assent:** 17 December 1982
 
@@ -1746,6 +1746,8 @@ New Zealand Standards Approval Board
 
 New Zealand Symphony Orchestra and any subsidiary of the New Zealand Symphony Orchestra
 
+Panel convener and panels appointed under the [Fast-track Approvals Act 2024](../2024/56-fast-track-approvals-act-2024.md#LMS943184)
+
 Parliamentary Commissioner for the Environment
 
 Privacy Commissioner
@@ -1915,6 +1917,7 @@ Winston Churchill Memorial Trust Board
 - Schedule 1 Noxious Plants Council: repealed, on 1 January 2003, by [clause 3](../../../secondary-legislation/pco-drafted/2002/384-official-information-first-schedule-order-2002.md#DLM171038) of the Official Information (First Schedule) Order 2002 (SR 2002/384).
 - Schedule 1 Offshore Mining Company Limited: repealed, on 1 July 1987, by section 11(1) of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).
 - Schedule 1 Overseas Investment Commission: repealed, on 25 August 2005, by [section 75](../2005/82-overseas-investment-act-2005.md#DLM358540) of the Overseas Investment Act 2005 (2005 No 82).
+- Schedule 1 Panel convener and panels appointed under the Fast-track Approvals Act 2024: inserted, on 24 December 2024, by [section 121](../2024/56-fast-track-approvals-act-2024.md#LMS943311) of the Fast-track Approvals Act 2024 (2024 No 56).
 - Schedule 1 Petrochemical Corporation of New Zealand Limited: repealed, on 1 July 1987, by section 11(1) of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).
 - Schedule 1 Petroleum Corporation of New Zealand (Exploration) Limited: repealed, on 1 July 1987, by section 11(1) of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).
 - Schedule 1 Petroleum Corporation of New Zealand Limited: repealed, on 1 July 1987, by section 11(1) of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).
@@ -2056,6 +2059,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Fast-track Approvals Act 2024 (2024 No 56): [section 121](../2024/56-fast-track-approvals-act-2024.md#LMS943311)
 
 Oversight of Oranga Tamariki System Act 2022 (2022 No 43): [section 60](../2022/43-oversight-of-oranga-tamariki-system-act-2022.md#LMS591539)
 
