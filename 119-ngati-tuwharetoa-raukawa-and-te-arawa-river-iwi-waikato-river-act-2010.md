@@ -9,9 +9,9 @@ assent: "2010-10-26"
 
 # Ngati Tuwharetoa, Raukawa, and Te Arawa River Iwi Waikato River Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/119/en/2024-02-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/119/en/2024-12-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 February 2024
+**Version as at:** 24 December 2024
 
 **Assent:** 26 October 2010
 
@@ -485,6 +485,7 @@ The matters provided for in [sections 10 to 35](#DLM2922904) are also provided f
 (4) The enactments are the—
 
 - (a) [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609):
+- (aa) [Fast-track Approvals Act 2024](../2024/56-fast-track-approvals-act-2024.md#LMS943184):
 - (b) [National Parks Act 1980](../1980/66-national-parks-act-1980.md#DLM36962):
 - (c) [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304):
 - (d) [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264):
@@ -529,6 +530,8 @@ The matters provided for in [sections 10 to 35](#DLM2922904) are also provided f
 
 <details><summary>Amendment history</summary>
 
+- Section 18(4)(aa): inserted, as section 18(4)(ba), on 24 December 2024, by [section 121](../2024/56-fast-track-approvals-act-2024.md#LMS943311) of the Fast-track Approvals Act 2024 (2024 No 56).
+- Section 18(4)(aa): editorial change made by the PCO, on 4 June 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(iii)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 18(7)(e): replaced, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 18(8): inserted, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
 - Section 18(9): inserted, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
@@ -2329,6 +2332,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Fast-track Approvals Act 2024 (2024 No 56): [section 121](../2024/56-fast-track-approvals-act-2024.md#LMS943311)
 
 Water Services Acts Repeal Act 2024 (2024 No 2): [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md)
 
