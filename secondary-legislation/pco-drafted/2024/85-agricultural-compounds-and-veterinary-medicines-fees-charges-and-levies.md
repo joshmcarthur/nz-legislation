@@ -10,7 +10,9 @@ gazetted: "2024-05-30"
 
 # Agricultural Compounds and Veterinary Medicines (Fees, Charges, and Levies) Amendment Regulations 2024
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/85-agricultural-compounds-and-veterinary-medicines-fees-charges-and-levies.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2024/85-agricultural-compounds-and-veterinary-medicines-fees-charges-and-levies.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2024/85-agricultural-compounds-and-veterinary-medicines-fees-charges-and-levies.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2024/85/en/2024-05-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/85-agricultural-compounds-and-veterinary-medicines-fees-charges-and-levies.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2024/85-agricultural-compounds-and-veterinary-medicines-fees-charges-and-levies.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2024/85-agricultural-compounds-and-veterinary-medicines-fees-charges-and-levies.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2024/85/en/2024-12-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 24 December 2024
 
 Cindy Kiro, Governor-General
 
@@ -19,6 +21,12 @@ Cindy Kiro, Governor-General
 At Wellington this 27th day of May 2024
 
 Present:<br>Her Excellency the Governor-General in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Ministry for Primary Industries.
 
 These regulations are made under [sections 75](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415171), [81D](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM1102999), [81E](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM1103801), and [81H](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM1103807) of the [Agricultural Compounds and Veterinary Medicines Act 1997](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM414576)—
 
@@ -42,6 +50,12 @@ These regulations are the Agricultural Compounds and Veterinary Medicines (Fees,
 (1) These regulations come into force on 1 July 2024.
 
 (2) However, [regulation 8(4) to (6)](#LMS956170) comes into force on 1 July 2026.
+
+<details><summary>Amendment history</summary>
+
+- Regulations: confirmed, on 24 December 2024, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/58-secondary-legislation-confirmation-act-2024.md) of the Secondary Legislation Confirmation Act 2024 (2024 No 58).
+
+</details>
 
 <a id="LMS956165"></a>
 
@@ -191,4 +205,22 @@ Issued under the authority of the [Legislation Act 2019](../../../act/public/201
 
 Date of notification in *Gazette*: 30 May 2024.
 
-These regulations are administered by the Ministry for Primary Industries.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Agricultural Compounds and Veterinary Medicines (Fees, Charges, and Levies) Amendment Regulations 2024 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Confirmation Act 2024 (2024 No 58): [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/58-secondary-legislation-confirmation-act-2024.md)
