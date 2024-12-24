@@ -9,9 +9,9 @@ assent: "2019-07-31"
 
 # Ngāti Rangi Claims Settlement Act 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/40-ngati-rangi-claims-settlement-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/40-ngati-rangi-claims-settlement-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/40-ngati-rangi-claims-settlement-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/40/en/2022-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/40-ngati-rangi-claims-settlement-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/40-ngati-rangi-claims-settlement-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/40-ngati-rangi-claims-settlement-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/40/en/2024-12-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 April 2022
+**Version as at:** 24 December 2024
 
 **Assent:** 31 July 2019
 
@@ -644,7 +644,7 @@ In this Act, unless the context otherwise requires,—
 
 **statutory acknowledgement** has the meaning given in [section 26](#LMS48159)
 
-**Te Kotahitanga o Ngāti Tūwharetoa** has the meaning given in [section 12](#LMS48115) of the Ngāti Tūwharetoa Claims Settlement Act 2018
+**Te Kotahitanga o Ngāti Tūwharetoa** has the meaning given in [section 12](../2018/55-ngati-tuwharetoa-claims-settlement-act-2018.md#DLM7381746) of the Ngāti Tūwharetoa Claims Settlement Act 2018
 
 **Te Mana Tupua o Te Waiū-o-Te-Ika** and **Te Mana Tupua** mean the recognition statement set out in [section 107](#LMS48350)
 
@@ -1980,7 +1980,7 @@ In this subpart,—
 
 #### 90 Application and purpose of this subpart
 
-(1) [Section 91](#LMS48297) applies at any time after the settlement date when the CMS is reviewed under section 17H of the Conservation Act 1987.
+(1) [Section 91](#LMS48297) applies at any time after the settlement date when the CMS is reviewed under [section 17H](../1987/65-conservation-act-1987.md#DLM104613) of the Conservation Act 1987.
 
 (2) The Director-General must notify the trustees in writing of the date on which a review to which subsection (1) refers is to commence.
 
@@ -2868,7 +2868,7 @@ In [subparts 1 to 3](#LMS48426),—
 - (a) Conway Conservation Area:
 - (b) Foyle Street Conservation Area.
 
-(2) Each property ceases to be a conservation area under the Conservation Act 1987 immediately before it is transferred under [section 130](#LMS48413).
+(2) Each property ceases to be a conservation area under the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) immediately before it is transferred under [section 130](#LMS48413).
 
 <a id="LMS48416"></a>
 
@@ -3905,6 +3905,7 @@ The members of Te Pae Ao jointly must appoint 1 of their members to be the chair
 
 - (a) [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622) (in relation to functions performed by local authorities):
 - (b) [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) (in relation to functions performed by the Minister of Conservation and the Director-General of Conservation, and in relation to freshwater management and freshwater fisheries management functions performed by the New Zealand Fish and Game Council):
+- (ba) [Fast-track Approvals Act 2024](../2024/56-fast-track-approvals-act-2024.md#LMS943184):
 - (c) [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531):
 - (d) [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872):
 - (e) [Marine Mammals Protection Act 1978](../1978/80-marine-mammals-protection-act-1978.md#DLM25110) (in relation to the declaration of a marine mammal sanctuary, and in relation to the approval of a population management plan):
@@ -3914,6 +3915,12 @@ The members of Te Pae Ao jointly must appoint 1 of their members to be the chair
 - (i) [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304):
 - (j) [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) (in relation to preparing, varying, changing, or approving a regional policy statement, regional plan, or district plan):
 - (k) [Walking Access Act 2008](../2008/101-walking-access-act-2008.md#DLM1244000) (in relation to functions performed by the New Zealand Walking Access Commission).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 1(ba): inserted, on 24 December 2024, by [section 121](../2024/56-fast-track-approvals-act-2024.md#LMS943311) of the Fast-track Approvals Act 2024 (2024 No 56).
+
+</details>
 
 <a id="LMS48554"></a>
 
@@ -4022,7 +4029,7 @@ The members of Te Pae Ao jointly must appoint 1 of their members to be the chair
 - (a) disqualified from participating in any decision making by the local authority by virtue of being a member of Ngā Wai Tōtā or participating in the making of a decision of Ngā Wai Tōtā; or
 - (b) bound to consult or seek direction from the local authority.
 
-(6) A member of Ngā Wai Tōtā is not precluded by the Local Authorities (Members’ Interests) Act 1968 from discussing or voting on a matter merely because—
+(6) A member of Ngā Wai Tōtā is not precluded by the [Local Authorities (Members’ Interests) Act 1968](../1968/147-local-authorities-members-interests-act-1968.md#DLM390002) from discussing or voting on a matter merely because—
 
 - (a) the member is also a member of a local authority; or
 - (b) the member is a member of a relevant iwi or a hapū and the economic, social, cultural, and spiritual values of the iwi or hapū and their relationships with Ngā Wai Tōtā are advanced by or reflected in—
@@ -4282,6 +4289,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Fast-track Approvals Act 2024 (2024 No 56): [section 121](../2024/56-fast-track-approvals-act-2024.md#LMS943311)
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
