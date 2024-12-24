@@ -9,9 +9,9 @@ assent: "2017-03-20"
 
 # Te Awa Tupua (Whanganui River Claims Settlement) Act 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/7-te-awa-tupua-whanganui-river-claims-settlement-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/7-te-awa-tupua-whanganui-river-claims-settlement-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/7-te-awa-tupua-whanganui-river-claims-settlement-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/7/en/2024-02-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/7-te-awa-tupua-whanganui-river-claims-settlement-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/7-te-awa-tupua-whanganui-river-claims-settlement-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/7-te-awa-tupua-whanganui-river-claims-settlement-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/7/en/2024-12-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 February 2024
+**Version as at:** 24 December 2024
 
 **Assent:** 20 March 2017
 
@@ -769,7 +769,7 @@ The purpose of Te Heke Ngahuru is to provide for the collaboration of persons wi
 (1) Each time Te Heke Ngahuru, or an amendment to it, is approved, each relevant local authority—
 
 - (a) must consider its RMA planning documents in light of the Te Awa Tupua status, Tupua te Kawa, and Te Heke Ngahuru; and
-- (b) may, in its discretion, initiate a review of an RMA planning document under [section 79](../1991/69-resource-management-act-1991.md#DLM233814) of the Resource Management Act 1991 in order to meet its obligations under [sections 15(2)](#DLM6831462) and (3) and [37(1)](#DLM6831504).
+- (b) may, in its discretion, initiate a review of an RMA planning document under [section 79](../1991/69-resource-management-act-1991.md#DLM233814) of the Resource Management Act 1991 in order to meet its obligations under [sections 15(2) and (3)](#DLM6831462) and [37(1)](#DLM6831504).
 
 (2) If a relevant local authority initiates a review under subsection (1), on completion of that review,—
 
@@ -2513,6 +2513,7 @@ Whanganui Iwi do not include—
 
 - (a) [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622):
 - (b) [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609):
+- (ba) [Fast-track Approvals Act 2024](../2024/56-fast-track-approvals-act-2024.md#LMS943184):
 - (c) [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191):
 - (d) [Forests Act 1949](../1949/19-forests-act-1949.md#DLM255625):
 - (e) [Freedom Camping Act 2011](../2011/61-freedom-camping-act-2011.md#DLM3742803):
@@ -2541,6 +2542,7 @@ Whanganui Iwi do not include—
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 clause 1(ba): inserted, on 24 December 2024, by [section 121](../2024/56-fast-track-approvals-act-2024.md#LMS943311) of the Fast-track Approvals Act 2024 (2024 No 56).
 - Schedule 2 clause 1(ua): inserted, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
 - Schedule 2 clause 1(wa): inserted, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
 
@@ -3178,6 +3180,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Fast-track Approvals Act 2024 (2024 No 56): [section 121](../2024/56-fast-track-approvals-act-2024.md#LMS943311)
 
 Water Services Acts Repeal Act 2024 (2024 No 2): [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md)
 
