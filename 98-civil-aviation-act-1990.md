@@ -9,9 +9,9 @@ assent: "1990-08-08"
 
 # Civil Aviation Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/98-civil-aviation-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/98-civil-aviation-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/98/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/98-civil-aviation-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/98-civil-aviation-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/98/en/2024-12-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 28 December 2024
 
 **Assent:** 8 August 1990
 
@@ -2954,6 +2954,12 @@ and that the risk to safety will not be significantly increased by the granting 
 - (a) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
 - (b) must be confirmed by an Act (*see* [subpart 3](../2019/58-legislation-act-2019.md#DLM7298438) of Part 5 of the Legislation Act 2019).
 
+2026-07-01
+
+[Civil Aviation (Safety and Security) Levies Amendment Order 2025](../../../secondary-legislation/pco-drafted/2025/48-civil-aviation-safety-and-security-levies-amendment-order-2025.md#LMS1029102)
+
+Revoked at the close of 30 June 2026, unless earlier confirmed by an Act of Parliament.
+
 **Example**
 
 |  |  |  |
@@ -5573,8 +5579,8 @@ Without limiting the powers, functions, duties, or responsibilities of the Polic
 
 - (a) refuses to leave when required to leave (or attempts to enter when denied entry) and persists in his or her refusal (or attempt) after being warned that he or she commits an offence by not complying:
 - (b) refuses to be screened or searched if the aviation security officer has reasonable grounds to suspect that—
-  - (i) an offence against the Aviation Crimes Act 1972 has been, is being, or is likely to be committed, whether by that person or by any other person; or
-  - (ii) a search of the person refusing to consent is likely to disclose evidence that an offence against the Aviation Crimes Act 1972 has been, is being, or is likely to be, committed, whether by that person or any other person.
+  - (i) an offence against the [Aviation Crimes Act 1972](../1972/137-aviation-crimes-act-1972.md#DLM409116) has been, is being, or is likely to be committed, whether by that person or by any other person; or
+  - (ii) a search of the person refusing to consent is likely to disclose evidence that an offence against the [Aviation Crimes Act 1972](../1972/137-aviation-crimes-act-1972.md#DLM409116) has been, is being, or is likely to be, committed, whether by that person or any other person.
 
 (4) A person detained under subsection (3) must be delivered to a constable as soon as practicable.
 
@@ -5599,10 +5605,10 @@ Without limiting the powers, functions, duties, or responsibilities of the Polic
 
 (1) If a person refuses to consent to the screening or searching under [section 80C(1)](#DLM1136016), a constable may, without a warrant, search the person and any item, substance, or vehicle in the person's possession, and may detain the person for the purposes of the search, and may take possession of any item or substance found in the course of the search that is specified in [section 11(1)](../1972/137-aviation-crimes-act-1972.md#DLM409201) of the Aviation Crimes Act 1972, if the constable has reasonable grounds to suspect that—
 
-- (a) an offence against the Aviation Crimes Act 1972 has been, is being, or is likely to be committed, whether by that person or by any other person; and
-- (b) a search of the person refusing to consent, or any item, substance, or vehicle in the person's possession, is likely to disclose evidence that an offence against the Aviation Crimes Act 1972 has been, is being, or is likely to be, committed, whether by that person or any other person.
+- (a) an offence against the [Aviation Crimes Act 1972](../1972/137-aviation-crimes-act-1972.md#DLM409116) has been, is being, or is likely to be committed, whether by that person or by any other person; and
+- (b) a search of the person refusing to consent, or any item, substance, or vehicle in the person's possession, is likely to disclose evidence that an offence against the [Aviation Crimes Act 1972](../1972/137-aviation-crimes-act-1972.md#DLM409116) has been, is being, or is likely to be, committed, whether by that person or any other person.
 
-(2) The refusal of a person to consent to the searching of his or her person, or any item, substance, or vehicle in the person's possession, does not of itself constitute reasonable grounds for suspecting that an offence against the Aviation Crimes Act 1972 has been, is being, or is likely to be, committed.
+(2) The refusal of a person to consent to the searching of his or her person, or any item, substance, or vehicle in the person's possession, does not of itself constitute reasonable grounds for suspecting that an offence against the [Aviation Crimes Act 1972](../1972/137-aviation-crimes-act-1972.md#DLM409116) has been, is being, or is likely to be, committed.
 
 (3) A constable exercising the power of search under subsection (1) must, before the search is conducted, and on any subsequent request,—
 
@@ -5808,7 +5814,7 @@ Nothing done by an aviation security officer under [sections 80B(3) to (7)](#DLM
 - (b) search a person under subsection (1A):
 - (c) seize an item or substance under subsection (1A).
 
-(1C) To avoid doubt, an aviation security officer may search a person under this section whether or not an aviation security officer has previously searched the person under another section of this Act or under the Aviation Crimes Act 1972.
+(1C) To avoid doubt, an aviation security officer may search a person under this section whether or not an aviation security officer has previously searched the person under another section of this Act or under the [Aviation Crimes Act 1972](../1972/137-aviation-crimes-act-1972.md#DLM409116).
 
 (1D) An aviation security officer who undertakes a search under this section must, within 3 working days of the search, give the Director a written report of the search, the circumstances in which it was conducted, and the matters that gave rise to the reasonable grounds to believe required by subsection (1A)(b).
 
@@ -10335,15 +10341,15 @@ If the carrier proves that the damage was caused or contributed to by the neglig
 
 #### Article 21 Compensation in case of death or injury of passengers
 
-- (1.) For damages arising under paragraph 1 of Article 17 not exceeding 128 821 Special Drawing Rights for each passenger, the carrier shall not be able to exclude or limit its liability.
-- (2.) The carrier shall not be liable for damages arising under paragraph 1 of Article 17 to the extent that they exceed for each passenger 128 821 Special Drawing Rights if the carrier proves that:
+- (1.) For damages arising under paragraph 1 of Article 17 not exceeding 151 880 Special Drawing Rights for each passenger, the carrier shall not be able to exclude or limit its liability.
+- (2.) The carrier shall not be liable for damages arising under paragraph 1 of Article 17 to the extent that they exceed for each passenger 151 880 Special Drawing Rights if the carrier proves that:
   - (a) such damage was not due to the negligence or other wrongful act or omission of the carrier or its servants or agents; or
   - (b) such damage was solely due to the negligence or other wrongful act or omission of a third party.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 6 Article 21 paragraph 1: amended, on 28 August 2020, by [clause 3(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/163-civil-aviation-montreal-convention-order-2020.md) of the Civil Aviation (Montreal Convention) Order 2020 (LI 2020/163).
-- Schedule 6 Article 21 paragraph 2: amended, on 28 August 2020, by [clause 3(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/163-civil-aviation-montreal-convention-order-2020.md) of the Civil Aviation (Montreal Convention) Order 2020 (LI 2020/163).
+- Schedule 6 Article 21 paragraph 1: amended, on 28 December 2024, by [clause 4(a)](../../../secondary-legislation/pco-drafted/2024/269-civil-aviation-montreal-convention-order-2024.md#LMS1013734) of the Civil Aviation (Montreal Convention) Order 2024 (SL 2024/269).
+- Schedule 6 Article 21 paragraph 2: amended, on 28 December 2024, by [clause 4(b)](../../../secondary-legislation/pco-drafted/2024/269-civil-aviation-montreal-convention-order-2024.md#LMS1013734) of the Civil Aviation (Montreal Convention) Order 2024 (SL 2024/269).
 
 </details>
 
@@ -10351,18 +10357,18 @@ If the carrier proves that the damage was caused or contributed to by the neglig
 
 #### Article 22 Limits of liability in relation to delay, baggage and cargo
 
-- (1.) In the case of damage caused by delay as specified in Article 19 in the carriage of persons, the liability of the carrier for each passenger is limited to 5 346 Special Drawing Rights.
-- (2.) In the carriage of baggage, the liability of the carrier in the case of destruction, loss, damage or delay is limited to 1 288 Special Drawing Rights for each passenger unless the passenger has made, at the time when the checked baggage was handed over to the carrier, a special declaration of interest in delivery at destination and has paid a supplementary sum if the case so requires. In that case the carrier will be liable to pay a sum not exceeding the declared sum, unless it proves that the sum is greater than the passenger's actual interest in delivery at destination.
-- (3.) In the carriage of cargo, the liability of the carrier in the case of destruction, loss, damage or delay is limited to a sum of 22 Special Drawing Rights per kilogramme, unless the consignor has made, at the time when the package was handed over to the carrier, a special declaration of interest in delivery at destination and has paid a supplementary sum if the case so requires. In that case the carrier will be liable to pay a sum not exceeding the declared sum, unless it proves that the sum is greater than the consignor's actual interest in delivery at destination.
+- (1.) In the case of damage caused by delay as specified in Article 19 in the carriage of persons, the liability of the carrier for each passenger is limited to 6 303 Special Drawing Rights.
+- (2.) In the carriage of baggage, the liability of the carrier in the case of destruction, loss, damage or delay is limited to 1 519 Special Drawing Rights for each passenger unless the passenger has made, at the time when the checked baggage was handed over to the carrier, a special declaration of interest in delivery at destination and has paid a supplementary sum if the case so requires. In that case the carrier will be liable to pay a sum not exceeding the declared sum, unless it proves that the sum is greater than the passenger's actual interest in delivery at destination.
+- (3.) In the carriage of cargo, the liability of the carrier in the case of destruction, loss, damage or delay is limited to a sum of 26 Special Drawing Rights per kilogramme, unless the consignor has made, at the time when the package was handed over to the carrier, a special declaration of interest in delivery at destination and has paid a supplementary sum if the case so requires. In that case the carrier will be liable to pay a sum not exceeding the declared sum, unless it proves that the sum is greater than the consignor's actual interest in delivery at destination.
 - (4.) In the case of destruction, loss, damage or delay of part of the cargo, or of any object contained therein, the weight to be taken into consideration in determining the amount to which the carrier's liability is limited shall be only the total weight of the package or packages concerned. Nevertheless, when the destruction, loss, damage or delay of a part of the cargo, or of an object contained therein, affects the value of other packages covered by the same air waybill, or the same receipt or, if they were not issued, by the same record preserved by the other means referred to in paragraph 2 of Article 4, the total weight of such package or packages shall also be taken into consideration in determining the limit of liability.
 - (5.) The foregoing provisions of paragraphs 1 and 2 of this Article shall not apply if it is proved that the damage resulted from an act or omission of the carrier, its servants or agents, done with intent to cause damage or recklessly and with knowledge that damage would probably result; provided that, in the case of such act or omission of a servant or agent, it is also proved that such servant or agent was acting within the scope of its employment.
 - (6.) The limits prescribed in Article 21 and in this Article shall not prevent the court from awarding, in accordance with its own law, in addition, the whole or part of the court costs and of the other expenses of the litigation incurred by the plaintiff, including interest. The foregoing provision shall not apply if the amount of the damages awarded, excluding court costs and other expenses of the litigation, does not exceed the sum which the carrier has offered in writing to the plaintiff within a period of six months from the date of the occurrence causing the damage, or before the commencement of the action, if that is later.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 6 Article 22 paragraph 1: amended, on 28 August 2020, by [clause 3(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/163-civil-aviation-montreal-convention-order-2020.md) of the Civil Aviation (Montreal Convention) Order 2020 (LI 2020/163).
-- Schedule 6 Article 22 paragraph 2: amended, on 28 August 2020, by [clause 3(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/163-civil-aviation-montreal-convention-order-2020.md) of the Civil Aviation (Montreal Convention) Order 2020 (LI 2020/163).
-- Schedule 6 Article 22 paragraph 3: amended, on 28 August 2020, by [clause 3(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/163-civil-aviation-montreal-convention-order-2020.md) of the Civil Aviation (Montreal Convention) Order 2020 (LI 2020/163).
+- Schedule 6 Article 22 paragraph 1: amended, on 28 December 2024, by [clause 4(c)](../../../secondary-legislation/pco-drafted/2024/269-civil-aviation-montreal-convention-order-2024.md#LMS1013734) of the Civil Aviation (Montreal Convention) Order 2024 (SL 2024/269).
+- Schedule 6 Article 22 paragraph 2: amended, on 28 December 2024, by [clause 4(d)](../../../secondary-legislation/pco-drafted/2024/269-civil-aviation-montreal-convention-order-2024.md#LMS1013734) of the Civil Aviation (Montreal Convention) Order 2024 (SL 2024/269).
+- Schedule 6 Article 22 paragraph 3: amended, on 28 December 2024, by [clause 4(e)](../../../secondary-legislation/pco-drafted/2024/269-civil-aviation-montreal-convention-order-2024.md#LMS1013734) of the Civil Aviation (Montreal Convention) Order 2024 (SL 2024/269).
 
 </details>
 
@@ -13253,6 +13259,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Civil Aviation (Montreal Convention) Order 2024 (SL 2024/269): [clause 4](../../../secondary-legislation/pco-drafted/2024/269-civil-aviation-montreal-convention-order-2024.md#LMS1013734)
+
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9): [section 55](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290399)
@@ -13260,8 +13268,6 @@ Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9): [section 55](../2
 Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62): [section 30](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS314081)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
-
-[Civil Aviation (Montreal Convention) Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/163-civil-aviation-montreal-convention-order-2020.md) (LI 2020/163)
 
 Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
