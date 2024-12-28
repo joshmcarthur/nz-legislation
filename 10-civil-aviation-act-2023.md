@@ -9,11 +9,19 @@ assent: "2023-04-05"
 
 # Civil Aviation Act 2023
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/10-civil-aviation-act-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2023/10-civil-aviation-act-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2023/10-civil-aviation-act-2023.md) · [Official version](https://www.legislation.govt.nz/act/public/2023/10/en/2023-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/10-civil-aviation-act-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2023/10-civil-aviation-act-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2023/10-civil-aviation-act-2023.md) · [Official version](https://www.legislation.govt.nz/act/public/2023/10/en/2024-12-28B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 28 December 2024
 
 **Assent:** 5 April 2023
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Ministry of Transport.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -83,15 +91,15 @@ In this Act, unless the context otherwise requires,—
 
 **accredited medical conclusion**, in [Schedule 2](#LMS143411), has the meaning given to it in [clause 1(1) of Schedule 2](#LMS143428)
 
-**accredited verification body**, in [subpart 3](#LMS309662) of [Part 6](#LMS143679), has the meaning given to it in section 205
+**accredited verification body**, in [subpart 3](#LMS309662) of Part 6, has the meaning given to it in [section 205](#LMS309688)
 
-**actual carrier**, in [subpart 3](#LMS49979) of [Part 8](#LMS143690), has the meaning given to it in section 269(1)
+**actual carrier**, in [subpart 3](#LMS49979) of Part 8, has the meaning given to it in [section 269(1)](#LMS49958)
 
-**Additional Protocol**, in [subpart 2](#LMS49941) of [Part 8](#LMS143690), has the meaning given to it in section 254
+**Additional Protocol**, in [subpart 2](#LMS49941) of Part 8, has the meaning given to it in [section 254](#LMS49925)
 
-**Additional Protocol No 1**, in [subpart 2](#LMS49941) of [Part 8](#LMS143690), has the meaning given to it in section 254
+**Additional Protocol No 1**, in [subpart 2](#LMS49941) of Part 8, has the meaning given to it in [section 254](#LMS49925)
 
-**Additional Protocol No 2**, in [subpart 2](#LMS49941) of [Part 8](#LMS143690), has the meaning given to it in section 254
+**Additional Protocol No 2**, in [subpart 2](#LMS49941) of Part 8, has the meaning given to it in [section 254](#LMS49925)
 
 **aerodrome**—
 
@@ -137,23 +145,23 @@ In this Act, unless the context otherwise requires,—
 
 **aircraft flying in the vicinity of an aerodrome** means any aircraft that is in, entering, or leaving an aerodrome traffic circuit
 
-**Aircraft Protocol**, in [subpart 4](#LMS50002) of [Part 10](#LMS50165), has the meaning given to it in section 433(1)
+**Aircraft Protocol**, in [subpart 4](#LMS50002) of Part 10, has the meaning given to it in [section 433(1)](#LMS49992)
 
 **airport** means an aerodrome covered by a registration issued under [section 222](#LMS352482)
 
 **airport operator** means an aerodrome operator registered under [section 222](#LMS352482)
 
-**airside security area** means an area that the Director has declared to be an airside security area under section 121
+**airside security area** means an area that the Director has declared to be an airside security area under [section 121](#LMS49669)
 
 **Airways** means Airways Corporation of New Zealand Limited, or any subsidiary of, or successor to, that company
 
 **alerting service** means an air traffic service provided to notify appropriate organisations regarding aircraft in need of search and rescue aid, and to assist such organisations as required
 
-**amended Convention**, in [subpart 2](#LMS49941) of [Part 8](#LMS143690), has the meaning given to it in section 254
+**amended Convention**, in [subpart 2](#LMS49941) of Part 8, has the meaning given to it in [section 254](#LMS49925)
 
 **ANZA** means Australia New Zealand Aviation
 
-**ANZA mutual recognition agreements** means the agreements or arrangements specified in regulations made under section 407(1)(i)
+**ANZA mutual recognition agreements** means the agreements or arrangements specified in regulations made under [section 407(1)(i)](#LMS50045)
 
 **AOC** means air operator’s certificate
 
@@ -163,7 +171,7 @@ In this Act, unless the context otherwise requires,—
 
 **area control service** means an air traffic control service provided for controlled flights in controlled airspace
 
-**attributed flight**, in [subpart 3](#LMS309662) of [Part 6](#LMS143679), has the meaning given to it in section 205(1)
+**attributed flight**, in [subpart 3](#LMS309662) of Part 6, has the meaning given to it in [section 205(1)](#LMS309688)
 
 **Australia** means the Commonwealth of Australia and, when used in a geographical sense, includes any external territory of Australia
 
@@ -171,13 +179,13 @@ In this Act, unless the context otherwise requires,—
 
 **Australian temporary stop notice** has the same meaning as in section 3 of the Civil Aviation Act 1988 (Aust)
 
-**authorised aviation security service provider** means AvSec and any person referred to in section 134(b) or (c) who provides aviation security services in accordance with section 136
+**authorised aviation security service provider** means AvSec and any person referred to in [section 134(b) or (c)](#LMS49659) who provides aviation security services in accordance with [section 136](#LMS49662)
 
 **authorised security person**, in relation to a security designated aerodrome or security designated navigation installation, means an aviation security officer or a person authorised by the Director or the operator of the aerodrome or installation
 
-**aviation document** means any licence, permit, certificate, or other document issued under subpart 1 or 2 of [Part 4](#LMS142602) to or in respect of any person, aircraft, aerodrome, aeronautical product, or aviation-related service
+**aviation document** means any licence, permit, certificate, or other document issued under [subpart 1](#LMS142603) or [2](#LMS49641) of Part 4 to or in respect of any person, aircraft, aerodrome, aeronautical product, or aviation-related service
 
-**aviation examiner**, in [Schedule 2](#LMS143411), has the meaning given to it in [clause 1(1) of Schedule 2](#LMS143428)
+**aviation examiner**, in [Schedule 2](#LMS143411), has the meaning given to it in [clause 1(1)](#LMS143428) of Schedule 2
 
 **aviation participant**—
 
@@ -217,25 +225,25 @@ In this Act, unless the context otherwise requires,—
 **aviation security officer** means—
 
 - (a) a person for the time being employed as such by the CAA in AvSec:
-- (b) subject to section 140(2), a person designated as an aviation security officer under section 140(1):
-- (c) when section 164 applies, a member of the Armed Forces
+- (b) subject to [section 140(2)](#LMS49666), a person designated as an aviation security officer under [section 140(1)](#LMS49666):
+- (c) when [section 164](#LMS49715) applies, a member of the Armed Forces
 
 **aviation security services** means,—
 
-- (a) in relation to AvSec, the functions and duties referred to in section 138(1)(a) to (g); and
-- (b) in relation to any other person, the functions and duties given to them under section 136(2)
+- (a) in relation to AvSec, the functions and duties referred to in [section 138(1)(a) to (g)](#LMS49664); and
+- (b) in relation to any other person, the functions and duties given to them under [section 136(2)](#LMS49662)
 
 **AvSec** means the Aviation Security Service provided under [section 23(d)](#LMS50103)
 
-**bodily sample**, in [subpart 6](#LMS146072) of [Part 4](#LMS142602), has the meaning given to it in [section 113](#DLM7095202)
+**bodily sample**, in [subpart 6](#LMS146072) of Part 4, has the meaning given to it in [section 113](#DLM7095202)
 
 **CAA** means the Civil Aviation Authority of New Zealand continued by [section 20](#LMS50100)
 
-**capacity**, in [subparts 1](#LMS183420) and [2](#LMS183422) of [Part 6](#LMS143679), has the meaning given to it in section 174
+**capacity**, in [subparts 1](#LMS183420) and [2](#LMS183422) of Part 6, has the meaning given to it in [section 174](#LMS49840)
 
-**Cape Town Convention**, in [subpart 4](#LMS50002) of [Part 10](#LMS50165), has the meaning given to it in section 433(1)
+**Cape Town Convention**, in [subpart 4](#LMS50002) of Part 10, has the meaning given to it in [section 433(1)](#LMS49992)
 
-**carrier**, in [subpart 3](#LMS49979) of [Part 8](#LMS143690), has the meaning given to it in section 269(1)
+**carrier**, in [subpart 3](#LMS49979) of Part 8, has the meaning given to it in [section 269(1)](#LMS49958)
 
 **CASA** means—
 
@@ -250,28 +258,28 @@ In this Act, unless the context otherwise requires,—
 
 **Civil Aviation Records** means the records maintained under [section 38](#LMS50116)
 
-**class 1 non-scheduled commercial international flight**, in [subpart 1](#LMS183420) of [Part 6](#LMS143679), has the meaning given to it in section 174
+**class 1 non-scheduled commercial international flight**, in [subpart 1](#LMS183420) of Part 6, has the meaning given to it in [section 174](#LMS49840)
 
-**class 2 non-scheduled commercial international flight**, in [subpart 1](#LMS183420) of [Part 6](#LMS143679), has the meaning given to it in section 174
+**class 2 non-scheduled commercial international flight**, in [subpart 1](#LMS183420) of Part 6, has the meaning given to it in [section 174](#LMS49840)
 
-**contract**, in [subpart 3](#LMS49979) of [Part 8](#LMS143690), has the meaning given to it in section 269(1)
+**contract**, in [subpart 3](#LMS49979) of Part 8, has the meaning given to it in [section 269(1)](#LMS49958)
 
-**contracting carrier**, in [subpart 3](#LMS49979) of [Part 8](#LMS143690), has the meaning given to it in section 269(1)
+**contracting carrier**, in [subpart 3](#LMS49979) of Part 8, has the meaning given to it in [section 269(1)](#LMS49958)
 
-**Contracting State**, in [subpart 4](#LMS50002) of [Part 10](#LMS50165), has the meaning given to it in section 433(1)
+**Contracting State**, in [subpart 4](#LMS50002) of Part 10, has the meaning given to it in [section 433(1)](#LMS49992)
 
 **controlled airspace** means an airspace of defined dimensions within which an air traffic control service is provided in accordance with airspace classification
 
 **controlled flight** means any flight that is subject to an air traffic control clearance under the rules
 
-**convener**, in [Schedule 2](#LMS143411), has the meaning given to it in [clause 1(1) of Schedule 2](#LMS143428)
+**convener**, in [Schedule 2](#LMS143411), has the meaning given to it in [clause 1(1)](#LMS143428) of Schedule 2
 
 **Convention** means the Convention on International Civil Aviation done at Chicago on 7 December 1944, and includes the Annexes to the Convention, which contain the International Standards and Recommended Practices adopted or amended by the Council of the International Civil Aviation Organization in accordance with Articles 54, 37, and 90 of the Convention
 
 **court**,—
 
-- (a) in [subpart 2](#LMS49941) of [Part 8](#LMS143690), has the meaning given to it in section 254:
-- (b) in [subpart 3](#LMS49979) of [Part 8](#LMS143690), has the meaning given to it in section 269(1)
+- (a) in [subpart 2](#LMS49941) of Part 8, has the meaning given to it in [section 254](#LMS49925):
+- (b) in [subpart 3](#LMS49979) of Part 8, has the meaning given to it in [section 269(1)](#LMS49958)
 
 **DAMP** has the meaning given to it in [section 113](#DLM7095202)
 
@@ -282,47 +290,47 @@ In this Act, unless the context otherwise requires,—
 - (a) are listed in, or classified in accordance with, the ICAO’s Technical Instructions for the Safe Transport of Dangerous Goods by Air; or
 - (b) have properties that would result in the articles or substances being classified as dangerous goods under the ICAO’s Technical Instructions for the Safe Transport of Dangerous Goods by Air
 
-**declaration**, in [subpart 4](#LMS50002) of [Part 10](#LMS50165), has the meaning given to it in section 433(1)
+**declaration**, in [subpart 4](#LMS50002) of Part 10, has the meaning given to it in [section 433(1)](#LMS49992)
 
 **deputy convener**, in [Schedule 2](#LMS143411), has the meaning given to it in [clause 1(1) of Schedule 2](#LMS143428)
 
-**deregistration request**, in [subpart 4](#LMS50002) of [Part 10](#LMS50165), has the meaning given to it in section 433(1)
+**deregistration request**, in [subpart 4](#LMS50002) of Part 10, has the meaning given to it in [section 433(1)](#LMS49992)
 
-**details**, in [subpart 20](#LMS49816) of [Part 9](#LMS49821), has the meaning given to it in section 387
+**details**, in [subpart 20](#LMS49816) of Part 9, has the meaning given to it in [section 387](#LMS49775)
 
 **Director** means the person who is for the time being the Director of Civil Aviation under [section 31](#LMS351650)
 
-**Director testing**, in [subpart 6](#LMS146072) of [Part 4](#LMS142602), has the meaning given to it in [section 113](#DLM7095202)
+**Director testing**, in [subpart 6](#LMS146072) of Part 4, has the meaning given to it in [section 113](#DLM7095202)
 
-**drug or alcohol test**, in [subpart 6](#LMS146072) of [Part 4](#LMS142602), has the meaning given to it in [section 113](#DLM7095202)
+**drug or alcohol test**, in [subpart 6](#LMS146072) of Part 4, has the meaning given to it in [section 113](#DLM7095202)
 
-**eligible New Zealand operator**, in [subpart 3](#LMS309662) of [Part 6](#LMS143679) and section 409, has the meaning given to it in section 205(2)
+**eligible New Zealand operator**, in [subpart 3](#LMS309662) of Part 6 and [section 409](#LMS313666), has the meaning given to it in [section 205(2)](#LMS309688)
 
-**eligible unit**, in [subpart 3](#LMS309662) of [Part 6](#LMS143679), has the meaning given to it in section 205(1)
+**eligible unit**, in [subpart 3](#LMS309662) of Part 6, has the meaning given to it in [section 205(1)](#LMS309688)
 
 **engagement charter** means an engagement charter prepared and made available to the public under [section 28](#LMS50105)
 
-**excluded flight**, in [subpart 3](#LMS309662) of [Part 6](#LMS143679), has the meaning given to it in section 205(1)
+**excluded flight**, in [subpart 3](#LMS309662) of Part 6, has the meaning given to it in [section 205(1)](#LMS309688)
 
-**flight data recorder**, in [subpart 10](#LMS351136) of [Part 9](#LMS49821), has the meaning given to it in section 342
+**flight data recorder**, in [subpart 10](#LMS351136) of Part 9, has the meaning given to it in [section 342](#LMS351139)
 
 **flight information service** means an air traffic service provided for the purpose of giving advice and information intended for the safe and efficient conduct of flights
 
-**foreign international airline**, in [subpart 1](#LMS183420) of [Part 6](#LMS143679), has the meaning given to it in section 174
+**foreign international airline**, in [subpart 1](#LMS183420) of Part 6, has the meaning given to it in [section 174](#LMS49840)
 
-**Guadalajara Convention**, in [subpart 2](#LMS49941) of [Part 8](#LMS143690), has the meaning given to it in section 254
+**Guadalajara Convention**, in [subpart 2](#LMS49941) of Part 8, has the meaning given to it in [section 254](#LMS49925)
 
-**Hague Protocol**, in [subpart 2](#LMS49941) of [Part 8](#LMS143690), has the meaning given to it in section 254
+**Hague Protocol**, in [subpart 2](#LMS49941) of Part 8, has the meaning given to it in [section 254](#LMS49925)
 
-**health professional** means a person who is, or is deemed to be, registered with an authority established or continued by section 114 of the Health Practitioners Competence Assurance Act 2003 as a practitioner of a particular health profession
+**health professional** means a person who is, or is deemed to be, registered with an authority established or continued by [section 114](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of a particular health profession
 
-**High Contracting Party**, in [subpart 2](#LMS49941) of [Part 8](#LMS143690), has the meaning given to it in section 254
+**High Contracting Party**, in [subpart 2](#LMS49941) of Part 8, has the meaning given to it in [section 254](#LMS49925)
 
 **holder**, in relation to any aviation document, includes any person lawfully entitled to exercise privileges in respect of that document
 
 **ICAO** means the International Civil Aviation Organization established under the Convention, and includes any successor to the Organization
 
-**identified aerodrome activity**, in [Part 7](#LMS352512) and section 411, has the meaning given to it in [section 218](#LMS352478)
+**identified aerodrome activity**, in [Part 7](#LMS352512) and [section 411](#LMS187849), has the meaning given to it in [section 218](#LMS352478)
 
 **incident** means any occurrence, other than an accident, that is associated with the operation of an aircraft and affects, or could affect, the safety of operation
 
@@ -333,33 +341,33 @@ In this Act, unless the context otherwise requires,—
 - (a) an offence specified as an infringement offence in regulations; or
 - (b) an offence identified in this Act as an infringement offence
 
-**inspector** means a person appointed under section 331
+**inspector** means a person appointed under [section 331](#LMS348299)
 
-**Inspector-General of Intelligence and Security** means the person holding office under section 157 of the Intelligence and Security Act 2017
+**Inspector-General of Intelligence and Security** means the person holding office under [section 157](../2017/10-intelligence-and-security-act-2017.md#DLM6921170) of the Intelligence and Security Act 2017
 
 **international airport** means any airport designated as an airport of entry and departure for international air traffic where customs, immigration, public health, animal and plant quarantine, and similar procedures are carried out
 
-**international carriage by air**, in [subpart 2](#LMS183422) of [Part 6](#LMS143679), has the meaning given to it in section 194
+**international carriage by air**, in [subpart 2](#LMS183422) of Part 6, has the meaning given to it in [section 194](#LMS175877)
 
-**issuing officer** has the same meaning as in section 3(1) of the Search and Surveillance Act 2012
+**issuing officer** has the same meaning as in [section 3(1)](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012
 
 **joint venture aerodrome**, in [Part 7](#LMS352512) and [Schedule 3](#LMS438625), has the meaning given to it in [section 218](#LMS352478)
 
 **judicial officer** means a District Court Judge, a Justice, a Community Magistrate, or a court Registrar (other than a constable)
 
-**landside security area** means an area that the Minister has declared to be a landside security area under section 125
+**landside security area** means an area that the Minister has declared to be a landside security area under [section 125](#LMS517208)
 
-**law enforcement action**, in [subpart 9](#LMS159015) of [Part 9](#LMS49821), has the meaning given to it in section 339(1)
+**law enforcement action**, in [subpart 9](#LMS159015) of Part 9, has the meaning given to it in [section 339(1)](#LMS166152)
 
 **lease**, in [Part 7](#LMS352512), has the meaning given to it in [section 218](#LMS352478)
 
-**licence holder**, in [Schedule 2](#LMS143411), has the meaning given to it in [clause 1(1) of Schedule 2](#LMS143428)
+**licence holder**, in [Schedule 2](#LMS143411), has the meaning given to it in [clause 1(1)](#LMS143428) of Schedule 2
 
-**licensee**, in [subpart 1](#LMS183420) of [Part 6](#LMS143679), has the meaning given to it in section 174
+**licensee**, in [subpart 1](#LMS183420) of Part 6, has the meaning given to it in [section 174](#LMS49840)
 
-**licensing authority**, in [subpart 1](#LMS183420) of [Part 6](#LMS143679), has the meaning given to it in section 174
+**licensing authority**, in [subpart 1](#LMS183420) of Part 6, has the meaning given to it in [section 174](#LMS49840)
 
-**local authority** has the meaning given to it in section 5(1) of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)
+**local authority** has the meaning given to it in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002
 
 **manoeuvring area**—
 
@@ -375,27 +383,27 @@ In this Act, unless the context otherwise requires,—
 
 **medical practitioner** means—
 
-- (a) a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine; or
+- (a) a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine; or
 - (b) a person in a jurisdiction other than New Zealand who is entitled, licensed, or registered to practise medicine in that jurisdiction
 
 **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act or the relevant Part or provision of this Act
 
 **Ministry** means the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
-**Montreal Convention**, in [subpart 2](#LMS49941) of [Part 8](#LMS143690), has the meaning given to it in section 254
+**Montreal Convention**, in [subpart 2](#LMS49941) of Part 8, has the meaning given to it in [section 254](#LMS49925)
 
 **navigation installation**—
 
 - (a) means any building, facility, work, apparatus, equipment, or place (whether or not part of an aerodrome) that is intended to assist in the control of air traffic or as an aid to air navigation; and
 - (b) includes any land adjacent to, and used in connection with, that building, facility, work, apparatus, equipment, or place
 
-**negative result**, in [subpart 6](#LMS146072) of [Part 4](#LMS142602), has the meaning given to it in [section 113](#DLM7095202)
+**negative result**, in [subpart 6](#LMS146072) of Part 4, has the meaning given to it in [section 113](#DLM7095202)
 
-**new entrant** has the meaning given to it in section 205(3)
+**new entrant** has the meaning given to it in [section 205(3)](#LMS309688)
 
 **New Zealand AOC with ANZA privileges** means an authorisation granted under [section 91](#LMS49637)
 
-**New Zealand international airline**, in [subpart 1](#LMS183420) of [Part 6](#LMS143679), has the meaning given to it in section 174
+**New Zealand international airline**, in [subpart 1](#LMS183420) of Part 6, has the meaning given to it in [section 174](#LMS49840)
 
 **New Zealand Register of Aircraft** means the register of that name that is maintained under [section 36](#LMS50115)
 
@@ -403,9 +411,9 @@ In this Act, unless the context otherwise requires,—
 
 **New Zealand temporary stop notice** means a notice given under [section 87(1)](#LMS49631)
 
-**non-scheduled commercial international flight**, in [subpart 1](#LMS183420) of [Part 6](#LMS143679), has the meaning given to it in section 174
+**non-scheduled commercial international flight**, in [subpart 1](#LMS183420) of Part 6, has the meaning given to it in [section 174](#LMS49840)
 
-**notified incident**, in [subpart 9](#LMS159015) of [Part 9](#LMS49821), has the meaning given to it in section 339(1)
+**notified incident**, in [subpart 9](#LMS159015) of Part 9, has the meaning given to it in [section 339(1)](#LMS166152)
 
 **officer** has the meaning given to it in [section 8](#LMS183659)
 
@@ -418,14 +426,14 @@ In this Act, unless the context otherwise requires,—
 
 **owner**, in relation to any aircraft, includes any person lawfully entitled to the possession of the aircraft for 28 days or longer
 
-**passenger**, in [subpart 3](#LMS49979) of [Part 8](#LMS143690), has the meaning given to it in section 269(1)
+**passenger**, in [subpart 3](#LMS49979) of Part 8, has the meaning given to it in [section 269(1)](#LMS49958)
 
-**pat down search**, in [subpart 2](#LMS146069) of [Part 5](#LMS49716), has the meaning given to it in section 133
+**pat down search**, in [subpart 2](#LMS146069) of Part 5, has the meaning given to it in [section 133](#LMS49657)
 
 **person authorised by the Director**,—
 
-- (a) in [subpart 16](#LMS159027) of [Part 9](#LMS49821), has the meaning given to it in section 369; and
-- (b) in [subpart 20](#LMS49816) of [Part 9](#LMS49821), has the meaning given to it in section 387
+- (a) in [subpart 16](#LMS159027) of Part 9, has the meaning given to it in [section 369](#LMS176677); and
+- (b) in [subpart 20](#LMS49816) of Part 9, has the meaning given to it in [section 387](#LMS49775)
 
 **pilot-in-command**, in relation to an aircraft,—
 
@@ -439,74 +447,74 @@ In this Act, unless the context otherwise requires,—
 
 **privileges to which a medical certificate relates**, in [Schedule 2](#LMS143411), has the meaning given to it in [clause 1(3) of Schedule 2](#LMS143428)
 
-**Protocol No 4**, in [subpart 2](#LMS49941) of [Part 8](#LMS143690), has the meaning given to it in section 254
+**Protocol No 4**, in [subpart 2](#LMS49941) of Part 8, has the meaning given to it in [section 254](#LMS49925)
 
-**qualifying person**, in [subpart 9](#LMS159015) of [Part 9](#LMS49821), has the meaning given to it in section 339(2)
+**qualifying person**, in [subpart 9](#LMS159015) of Part 9, has the meaning given to it in [section 339(2)](#LMS166152)
 
-**random testing**, in [subpart 6](#LMS146072) of [Part 4](#LMS142602), has the meaning given to it in [section 113](#DLM7095202)
+**random testing**, in [subpart 6](#LMS146072) of Part 4, has the meaning given to it in [section 113](#DLM7095202)
 
 **regulations** means regulations made under this Act
 
 **relevant government agency**, in [Part 7](#LMS352512), has the meaning given to it in [section 218](#LMS352478)
 
-**relevant item or substance**, in [subpart 2](#LMS146069) of [Part 5](#LMS49716), has the meaning given to it in section 133
+**relevant item or substance**, in [subpart 2](#LMS146069) of Part 5, has the meaning given to it in [section 133](#LMS49657)
 
-**removal request**, in [subpart 4](#LMS50002) of [Part 10](#LMS50165), has the meaning given to it in section 433(1)
+**removal request**, in [subpart 4](#LMS50002) of Part 10, has the meaning given to it in [section 433(1)](#LMS49992)
 
-**reporting period**, in [subpart 3](#LMS309662) of [Part 6](#LMS143679), has the meaning given to it in section 205(1)
+**reporting period**, in [subpart 3](#LMS309662) of Part 6, has the meaning given to it in [section 205(1)](#LMS309688)
 
-**response officer** means a person appointed under section 332
+**response officer** means a person appointed under [section 332](#LMS436789)
 
-**response plan**, in [subpart 6](#LMS146072) of [Part 4](#LMS142602), has the meaning given to it in [section 113](#DLM7095202)
+**response plan**, in [subpart 6](#LMS146072) of Part 4, has the meaning given to it in [section 113](#DLM7095202)
 
-**restricted scheduled international air service**, in [subpart 1](#LMS183420) of [Part 6](#LMS143679), has the meaning given to it in section 174
+**restricted scheduled international air service**, in [subpart 1](#LMS183420) of Part 6, has the meaning given to it in [section 174](#LMS49840)
 
-**rules** means rules made by the Minister or Governor-General, and emergency rules made by the Director, under [Part 3](#LMS142599)
+**rules** means rules made by the Minister or Governor-General, and emergency rules made by the Director, under Part 3
 
-**safety-sensitive activity**, in [subpart 6](#LMS146072) of [Part 4](#LMS142602), has the meaning given to it in [section 113](#DLM7095202)
+**safety-sensitive activity**, in [subpart 6](#LMS146072) of Part 4, has the meaning given to it in [section 113](#DLM7095202)
 
-**safety-sensitive worker**, in [subpart 6](#LMS146072) of [Part 4](#LMS142602), has the meaning given to it in [section 113](#DLM7095202)
+**safety-sensitive worker**, in [subpart 6](#LMS146072) of Part 4, has the meaning given to it in [section 113](#DLM7095202)
 
-**scheduled international air service**, in [subpart 1](#LMS183420) of [Part 6](#LMS143679), has the meaning given to it in section 174
+**scheduled international air service**, in [subpart 1](#LMS183420) of Part 6, has the meaning given to it in [section 174](#LMS49840)
 
 **Secretary** means the chief executive of the Ministry
 
-**security area** has the meaning given to it in section 133
+**security area** has the meaning given to it in [section 133](#LMS49657)
 
-**security designated aerodrome** means an aerodrome for the time being designated under section 120(1)(a) or (b)
+**security designated aerodrome** means an aerodrome for the time being designated under [section 120(1)(a) or (b)](#LMS49668)
 
-**security designated navigation installation** means a navigation installation for the time being designated as a security designated navigation installation under section 120(1)(c)
+**security designated navigation installation** means a navigation installation for the time being designated as a security designated navigation installation under [section 120(1)(c)](#LMS49668)
 
-**security enhanced area** means an area that the Director has declared to be a security enhanced area under section 121(2)
+**security enhanced area** means an area that the Director has declared to be a security enhanced area under [section 121(2)](#LMS49669)
 
-**seventh freedom service**, in [subpart 1](#LMS183420) of [Part 6](#LMS143679), has the meaning given to it in section 174
+**seventh freedom service**, in [subpart 1](#LMS183420) of Part 6, has the meaning given to it in [section 174](#LMS49840)
 
 **space requirement**, in [Part 7](#LMS352512), has the meaning given to it in [section 218](#LMS352478)
 
 **specified examination**, in [Schedule 2](#LMS143411), has the meaning given to it in [clause 1(1) of Schedule 2](#LMS143428)
 
-**State services** has the same meaning as in section 5 of the Public Service Act 2020
+**State services** has the same meaning as in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020
 
-**sterile area**, in [subpart 2](#LMS146069) of [Part 5](#LMS49716), has the meaning given to it in section 133
+**sterile area**, in [subpart 2](#LMS146069) of Part 5, has the meaning given to it in [section 133](#LMS49657)
 
 **substantial customer**, in [Part 7](#LMS352512), has the meaning given to it in [section 219](#LMS352480)
 
-**successive carrier**, in [subpart 3](#LMS49979) of [Part 8](#LMS143690), has the meaning given to it in section 269(1)
+**successive carrier**, in [subpart 3](#LMS49979) of Part 8, has the meaning given to it in [section 269(1)](#LMS49958)
 
-**TAIC** means the Transport Accident Investigation Commission established under the Transport Accident Investigation Commission Act 1990
+**TAIC** means the Transport Accident Investigation Commission established under the [Transport Accident Investigation Commission Act 1990](../1990/99-transport-accident-investigation-commission-act-1990.md#DLM219710)
 
-**tariff**, in [subpart 2](#LMS183422) of [Part 6](#LMS143679), has the meaning given to it in section 194
+**tariff**, in [subpart 2](#LMS183422) of Part 6, has the meaning given to it in [section 194](#LMS175877)
 
-**testable drug**, in [subpart 6](#LMS146072) of [Part 4](#LMS142602), has the meaning given to it in [section 113](#DLM7095202)
+**testable drug**, in [subpart 6](#LMS146072) of Part 4, has the meaning given to it in [section 113](#DLM7095202)
 
-**thing**, in [subpart 2](#LMS146069) of [Part 5](#LMS49716), has the meaning given to it in section 133
+**thing**, in [subpart 2](#LMS146069) of Part 5, has the meaning given to it in [section 133](#LMS49657)
 
 **unruly passenger offence**—
 
-- (a) means an offence against [subpart 20](#LMS49816) of [Part 9](#LMS49821); and
-- (b) includes an offence to which section 391 applies
+- (a) means an offence against [subpart 20](#LMS49816) of Part 9; and
+- (b) includes an offence to which [section 391](#LMS49778) applies
 
-**Warsaw Convention**, in [subpart 2](#LMS49941) of [Part 8](#LMS143690), has the meaning given to it in section 254.
+**Warsaw Convention**, in [subpart 2](#LMS49941) of Part 8, has the meaning given to it in [section 254](#LMS49925).
 
 <a id="LMS49502"></a>
 
@@ -582,7 +590,7 @@ In this Act, unless the context otherwise requires, **officer**, in relation to 
 
 #### 9 Application of civil aviation legislation
 
-(1) Except as provided in section 367 and [subpart 20](#LMS49816) of [Part 9](#LMS49821), civil aviation legislation applies to the following:
+(1) Except as provided in [section 367](#LMS49744) and [subpart 20](#LMS49816) of Part 9, civil aviation legislation applies to the following:
 
 - (a) every person, aircraft, aerodrome, aeronautical product, and aviation-related service in New Zealand:
 - (b) every New Zealand registered aircraft whether within or outside New Zealand:
@@ -611,7 +619,7 @@ In this Act, unless the context otherwise requires, **officer**, in relation to 
 - (a) any foreign military aircraft; or
 - (b) the officers and crew of any foreign military aircraft.
 
-1990 No 98 s 4
+1990 No 98 [s 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 ### Transitional, savings, and related provisions
 
@@ -631,7 +639,7 @@ The transitional, savings, and related provisions set out in [Schedule 1](#LMS50
 
 (2) Except as otherwise expressly provided in civil aviation legislation or under any other Act, nothing in civil aviation legislation applies to the New Zealand Defence Force.
 
-1990 No 98 s 3
+1990 No 98 [s 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 ### Overview
 
@@ -753,7 +761,7 @@ The transitional, savings, and related provisions set out in [Schedule 1](#LMS50
 - (b) must provide training and supervision to all employees of the aviation participant who are doing anything to which the document relates, so as to maintain compliance with the relevant prescribed safety and security standards and the conditions attached to the aviation document and to promote safety and security; and
 - (c) must provide sufficient resources to ensure compliance with the relevant prescribed safety and security standards and the conditions attached to the aviation document.
 
-1990 No 98 s 12
+1990 No 98 [s 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 ### Provisions relating to pilots-in-command
 
@@ -773,7 +781,7 @@ The transitional, savings, and related provisions set out in [Schedule 1](#LMS50
 
 (4) Subsection (3) is subject to [sections 15](#LMS49513) and [16](#LMS49514).
 
-1990 No 98 s 13
+1990 No 98 [s 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS49513"></a>
 
@@ -792,7 +800,7 @@ The transitional, savings, and related provisions set out in [Schedule 1](#LMS50
 - (b) as soon as practicable, notify the Director of the breach and the circumstances that necessitated it; and
 - (c) if requested by the Director, provide to the Director a written report in respect of the breach.
 
-1990 No 98 s 13A(1), (2), (6)
+1990 No 98 [s 13A(1), (2), (6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS49514"></a>
 
@@ -817,7 +825,7 @@ The transitional, savings, and related provisions set out in [Schedule 1](#LMS50
 - (b) as soon as practicable, notify the Director of the breach and the circumstances that necessitated it; and
 - (c) if requested by the Director, provide to the Director a written report in respect of the breach.
 
-1990 No 98 s 13A(3)–(6)
+1990 No 98 [s 13A(3)–(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS49739"></a>
 
@@ -827,7 +835,7 @@ The transitional, savings, and related provisions set out in [Schedule 1](#LMS50
 
 (2) A person who commits an offence against subsection (1) is liable on conviction to a fine not exceeding $15,000.
 
-1990 No 98 s 52A
+1990 No 98 [s 52A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS49515"></a>
 
@@ -849,7 +857,7 @@ The transitional, savings, and related provisions set out in [Schedule 1](#LMS50
 
 (4) Subsection (1) does not apply if the operator or holder of the certificate of registration has been arrested or detained in relation to the suspected offence.
 
-1990 No 98 s 26A
+1990 No 98 [s 26A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS49741"></a>
 
@@ -862,7 +870,7 @@ The transitional, savings, and related provisions set out in [Schedule 1](#LMS50
 - (a) in the case of an individual, to a fine not exceeding $30,000:
 - (b) in the case of any other person, to a fine not exceeding $100,000.
 
-1990 No 98 s 52C
+1990 No 98 [s 52C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS49516"></a>
 
@@ -876,11 +884,11 @@ The transitional, savings, and related provisions set out in [Schedule 1](#LMS50
 
 (1) There continues to be an authority known as the Civil Aviation Authority of New Zealand.
 
-(2) The CAA is a Crown entity for the purposes of section 7 of the Crown Entities Act 2004.
+(2) The CAA is a Crown entity for the purposes of [section 7](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004.
 
-(3) The Crown Entities Act 2004 applies to the CAA except to the extent that this Act expressly provides otherwise.
+(3) The [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) applies to the CAA except to the extent that this Act expressly provides otherwise.
 
-1990 No 98 s 72A(1)–(1B), (10)
+1990 No 98 [s 72A(1)–(1B), (10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS50101"></a>
 
@@ -888,15 +896,15 @@ The transitional, savings, and related provisions set out in [Schedule 1](#LMS50
 
 (1) The Minister must appoint at least 5, but no more than 7, persons as members of the board.
 
-(2) Without limiting section 29 of the Crown Entities Act 2004, the Minister may appoint a person as a member if the Minister considers the person will represent the public interest in civil aviation.
+(2) Without limiting [section 29](../2004/115-crown-entities-act-2004.md#DLM329955) of the Crown Entities Act 2004, the Minister may appoint a person as a member if the Minister considers the person will represent the public interest in civil aviation.
 
 (3) Before appointing 2 of the members, the Minister must request, from the organisation or organisations that the Minister considers represent those who have a substantial interest in the civil aviation industry in New Zealand, the names of persons the organisation or organisations consider proper candidates for appointment to the board.
 
-(4) A person may hold office as a member of the board concurrently with any other office, except any office or appointment under the Transport Accident Investigation Commission Act 1990.
+(4) A person may hold office as a member of the board concurrently with any other office, except any office or appointment under the [Transport Accident Investigation Commission Act 1990](../1990/99-transport-accident-investigation-commission-act-1990.md#DLM219710).
 
 (5) Neither the Director nor any other employee of the CAA may be a member of the board.
 
-1990 No 98 s 72A(4)–(8)
+1990 No 98 [s 72A(4)–(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS104489"></a>
 
@@ -913,23 +921,23 @@ The CAA has the following functions:
 - (a) to promote civil aviation safety and security in New Zealand:
 - (b) to contribute to establishing, implementing, operating, delivering, monitoring, investigating, and enforcing the regulation of the civil aviation system:
 - (c) to promote civil aviation safety and security beyond New Zealand in accordance with New Zealand’s international obligations:
-- (d) to provide and oversee a service to be called the Aviation Security Service, which has the functions and duties specified in section 138:
-- (e) to investigate and review civil aviation accidents and incidents in its capacity as the responsible safety and security authority (subject to the limitations set out in section 14(3) of the Transport Accident Investigation Commission Act 1990):
+- (d) to provide and oversee a service to be called the Aviation Security Service, which has the functions and duties specified in [section 138](#LMS49664):
+- (e) to investigate and review civil aviation accidents and incidents in its capacity as the responsible safety and security authority (subject to the limitations set out in [section 14(3)](../1990/99-transport-accident-investigation-commission-act-1990.md#DLM221842) of the Transport Accident Investigation Commission Act 1990):
 - (f) to notify TAIC in accordance with [section 50](#LMS446834) of accidents and incidents notified to the CAA:
 - (g) to maintain and preserve records and documents relating to activities within the civil aviation system, and in particular to maintain the New Zealand Register of Aircraft and the Civil Aviation Records:
 - (h) to ensure the collection, publication, and provision of charts and aeronautical information, and to enter into arrangements with any other person or organisation to collect, publish, and distribute the charts and information:
 - (i) to appoint and oversee the performance of the Director, including by ensuring that the Director performs efficiently and effectively:
 - (j) to provide to the Minister the information and advice that the Minister may at any time require:
-- (k) to advise, assist, or co-operate with, or to provide advice and assistance to, any government agency or local government agency, including sharing information under section 466, if the CAA is satisfied that the performance of the functions and duties of the CAA will not be compromised:
+- (k) to advise, assist, or co-operate with, or to provide advice and assistance to, any government agency or local government agency, including sharing information under [section 466](#LMS185503), if the CAA is satisfied that the performance of the functions and duties of the CAA will not be compromised:
 - (l) to issue warnings, reports, and guidance, and to comment about any matter relating to the civil aviation system and its participants or any other persons engaged with the civil aviation system:
 - (m) to provide or support the provision of information and advice with respect to civil aviation, and to foster appropriate information education programmes or research with respect to civil aviation:
 - (n) to enter into technical or operational arrangements, or both, with civil aviation authorities of other countries:
 - (o) to publish its regulatory strategy in accordance with [section 27](#LMS402914):
-- (p) to perform any additional function that the Minister directs under section 112 of the Crown Entities Act 2004:
+- (p) to perform any additional function that the Minister directs under [section 112](../2004/115-crown-entities-act-2004.md#DLM330360) of the Crown Entities Act 2004:
 - (q) to carry out and exercise the functions, powers, or duties that are conferred or imposed on it under this Act or under any other Act:
 - (r) any functions that are incidental and related to, or consequential on, the CAA’s functions in paragraphs (a) to (q).
 
-1990 No 98 s 72B(1)
+1990 No 98 [s 72B(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS402915"></a>
 
@@ -942,7 +950,7 @@ The CAA must, if directed to do so by the Minister under section 199A of the Mar
 - (c) perform, or participate in the performance of, any search and rescue operation specified in section 199(1)(a) of the Maritime Transport Act 1994:
 - (d) exercise any or all of the powers of the Minister under section 199(1)(b) and (c) and (2) of the Maritime Transport Act 1994.
 
-1990 No 98 s 72B(2A)
+1990 No 98 [s 72B(2A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS402916"></a>
 
@@ -950,7 +958,7 @@ The CAA must, if directed to do so by the Minister under section 199A of the Mar
 
 The CAA must maintain separate accounts in respect of AvSec.
 
-1990 No 98 s 72B(3B)
+1990 No 98 [s 72B(3B)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS50104"></a>
 
@@ -958,7 +966,7 @@ The CAA must maintain separate accounts in respect of AvSec.
 
 Subject to this Act, the CAA must, in the course of performing its functions and exercising its powers, consider whether it could most efficiently and effectively perform those functions and exercise those powers by means of its own operations or by delegating or contracting out those operations to appropriate persons.
 
-1990 No 98 s 72E
+1990 No 98 [s 72E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS402914"></a>
 
@@ -995,7 +1003,7 @@ Subject to this Act, the CAA must, in the course of performing its functions and
 
 (4) Nothing in the engagement charter limits or restricts any right to make any complaint or to bring any proceedings under any Act or rule of law.
 
-1990 No 98 s 72G
+1990 No 98 [s 72G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS50106"></a>
 
@@ -1008,7 +1016,7 @@ Subject to this Act, the CAA must, in the course of performing its functions and
 
 (2) Subsection (1) does not apply to any person who is appropriately authorised by the CAA.
 
-1990 No 98 s 72H
+1990 No 98 [s 72H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS50113"></a>
 
@@ -1021,7 +1029,7 @@ Subject to this Act, the CAA must, in the course of performing its functions and
 
 (2) Subsection (1) does not apply to any person who is appropriately authorised by AvSec.
 
-1990 No 98 s 72N
+1990 No 98 [s 72N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 ### Director of Civil Aviation
 
@@ -1031,11 +1039,11 @@ Subject to this Act, the CAA must, in the course of performing its functions and
 
 (1) The board of the CAA, after consulting the Minister, must from time to time appoint a Director of Civil Aviation.
 
-(2) The board of the CAA must also appoint the Director as chief executive of the CAA in accordance with section 117 of the Crown Entities Act 2004.
+(2) The board of the CAA must also appoint the Director as chief executive of the CAA in accordance with [section 117](../2004/115-crown-entities-act-2004.md#DLM330367) of the Crown Entities Act 2004.
 
-(3) Section 117(1) of the Crown Entities Act 2004 applies to the term of office of the Director.
+(3) [Section 117(1)](../2004/115-crown-entities-act-2004.md#DLM330367) of the Crown Entities Act 2004 applies to the term of office of the Director.
 
-1990 No 98 s 72I(1)
+1990 No 98 [s 72I(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS50108"></a>
 
@@ -1072,7 +1080,7 @@ Subject to this Act, the CAA must, in the course of performing its functions and
 - (a) the Director must act independently; and
 - (b) the Minister, the board of the CAA, and the Secretary must not give directions to the Director in relation to performing that function.
 
-1990 No 98 s 72I(2), (3), (3D), (4)
+1990 No 98 [s 72I(2), (3), (3D), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS50110"></a>
 
@@ -1097,7 +1105,7 @@ Subject to this Act, the CAA must, in the course of performing its functions and
 
 (5) No person employed within AvSec may be given any direction or appointment by the CAA under this section without the prior written approval of the Minister.
 
-1990 No 98 s 72J
+1990 No 98 [s 72J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 ### Regulatory functions, duties, and powers of Secretary
 
@@ -1111,13 +1119,13 @@ The Secretary has the following regulatory functions, duties, and powers under t
   - (i) [Part 6](#LMS143679) (international air services and carbon offsetting and reduction scheme for international aviation (CORSIA)):
   - (ii) [Part 7](#LMS352512) (airports):
   - (iii) [Part 8](#LMS143690) (international and domestic carriage of passengers and goods by air):
-  - (iv) sections 409 to 412 (regulations relating to CORSIA and information disclosure); and
+  - (iv) [sections 409 to 412](#LMS313666) (regulations relating to CORSIA and information disclosure); and
 - (b) monitoring, investigating, and enforcement in relation to the matters in paragraph (a); and
 - (c) issuing reports or guidance, or making comment, about—
   - (i) any matter relating to civil aviation; or
   - (ii) 1 or more aviation participants; or
   - (iii) 1 or more persons who engage in conduct in relation to civil aviation; and
-- (d) collecting, analysing, and publishing statistics and other information relating to any of the main and additional purposes of this Act, including as provided in regulations made under subpart 1 of [Part 10](#LMS50165); and
+- (d) collecting, analysing, and publishing statistics and other information relating to any of the main and additional purposes of this Act, including as provided in regulations made under [subpart 1](#LMS50070) of Part 10; and
 - (e) co-operating with, or providing advice and assistance to, any government agency, local government agency, or aviation participant; and
 - (f) any functions or powers that are incidental and related to, or consequential on, the Secretary’s functions or powers in paragraphs (a) to (e).
 
@@ -1140,7 +1148,7 @@ The Secretary has the following regulatory functions, duties, and powers under t
 
 (3) This section does not apply to aerodrome control services or aerodrome flight information services.
 
-1990 No 98 s 99
+1990 No 98 [s 99](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS158994"></a>
 
@@ -1155,7 +1163,7 @@ The CAA must—
 - (a) maintain the New Zealand Register of Aircraft in accordance with prescribed requirements (if any); and
 - (b) enter in the register the details, as may be prescribed, of every aircraft for which a certificate of registration has been issued by the Director under [section 37(2)](#LMS49510).
 
-1990 No 98 s 73
+1990 No 98 [s 73](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS49510"></a>
 
@@ -1175,9 +1183,9 @@ The CAA must—
 
 (5) The Director may, in accordance with any requirements of the rules, decline an application to register any aircraft.
 
-(6) A person may appeal against a decision under this section to the District Court under section 453.
+(6) A person may appeal against a decision under this section to the District Court under [section 453](#LMS49643).
 
-1990 No 98 s 6
+1990 No 98 [s 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS50116"></a>
 
@@ -1191,24 +1199,24 @@ The CAA must—
 - (b) every Australian AOC with ANZA privileges:
 - (c) the New Zealand Register of Aircraft:
 - (d) all information provided under [section 73](#LMS49519) by an applicant for, or a holder of, an aviation document:
-- (e) any material incorporated into secondary legislation by reference under section 428:
+- (e) any material incorporated into secondary legislation by reference under [section 428](#LMS642869):
 - (f) every accident and incident notification given under [section 49](#LMS446825):
-- (g) every airworthiness directive issued by the Director under section 429:
+- (g) every airworthiness directive issued by the Director under [section 429](#LMS50109):
 - (h) every delegation, authorisation, and exemption granted in writing under this Act:
 - (i) the address for service of every current applicant for an aviation document and of every current aviation document holder:
 - (j) all information provided under [section 39](#LMS50117):
 - (k) the current engagement charter:
-- (l) a reviewer’s report under section 447(5):
-- (m) a final decision made by the Director under section 448.
+- (l) a reviewer’s report under [section 447(5)](#LMS681255):
+- (m) a final decision made by the Director under [section 448](#LMS700563).
 
-(3) Documents kept in the Civil Aviation Records must be made available by the CAA, in accordance with the Official Information Act 1982,—
+(3) Documents kept in the Civil Aviation Records must be made available by the CAA, in accordance with the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784),—
 
 - (a) for inspection by the public free of charge; and
 - (b) for copying in accordance with that Act.
 
-(4) Nothing in subsection (3) requires the CAA to make available information that may be withheld in accordance with the Official Information Act 1982 or the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193).
+(4) Nothing in subsection (3) requires the CAA to make available information that may be withheld in accordance with the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193).
 
-1990 No 98 s 74
+1990 No 98 [s 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS50117"></a>
 
@@ -1221,7 +1229,7 @@ The CAA must—
 
 (2) The CAA must ensure that the information and instructions are readily available to any person on payment of a reasonable charge fixed by the CAA.
 
-1990 No 98 s 75
+1990 No 98 [s 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS142492"></a>
 
@@ -1240,7 +1248,7 @@ The CAA must—
 
 (3) This section is in addition to and does not limit the regulations or rules.
 
-1990 No 98 s 43A
+1990 No 98 [s 43A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS49720"></a>
 
@@ -1269,7 +1277,7 @@ The CAA must—
 
 (6) This section is in addition to and does not limit the regulations or rules.
 
-1990 No 98 s 44
+1990 No 98 [s 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS349134"></a>
 
@@ -1303,7 +1311,7 @@ The CAA must—
 - (a) in the case of an individual, to imprisonment for a term not exceeding 12 months or to a fine not exceeding $120,000, or both:
 - (b) in the case of any other person, to a fine not exceeding $1,000,000.
 
-1990 No 98 s 56(1), (2)
+1990 No 98 [s 56(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS50153"></a>
 
@@ -1313,7 +1321,7 @@ The CAA must—
 
 (2) No action for nuisance may be brought in respect of the noise or vibration caused by aircraft or aircraft engines on an aerodrome if the noise or vibration is of a kind specified in the rules, as long as the provisions of the rules are complied with.
 
-1990 No 98 s 97(1), (2)
+1990 No 98 [s 97(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS50155"></a>
 
@@ -1330,13 +1338,13 @@ The CAA must—
 
 (4) Civil proceedings may be commenced in a court for recovery of damages under subsection (2).
 
-(5) If damage or loss is contributed to by the fault of the person who suffered the damage or loss, the provisions of the Contributory Negligence Act 1947 as to apportionment apply.
+(5) If damage or loss is contributed to by the fault of the person who suffered the damage or loss, the provisions of the [Contributory Negligence Act 1947](../1947/3-contributory-negligence-act-1947.md#DLM242491) as to apportionment apply.
 
 (6) If the owner of an aircraft has hired the aircraft out to any other person for a period greater than 28 days and no pilot, commander, navigator, or operative member of the crew of the aircraft is in the employment of the owner, this section and [sections 46](#LMS50156) and [47](#LMS50157) apply as though every reference to the owner were a reference to the person who hired the aircraft.
 
-(7) For the purposes of this section, **fault** means negligence, breach of statutory duty, or other act or omission that gives rise to a liability in tort or would, apart from the Contributory Negligence Act 1947, give rise to the defence of contributory negligence.
+(7) For the purposes of this section, **fault** means negligence, breach of statutory duty, or other act or omission that gives rise to a liability in tort or would, apart from the [Contributory Negligence Act 1947](../1947/3-contributory-negligence-act-1947.md#DLM242491), give rise to the defence of contributory negligence.
 
-1990 No 98 s 97(3), (5), (7), (8)
+1990 No 98 [s 97(3), (5), (7), (8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS50156"></a>
 
@@ -1349,7 +1357,7 @@ The CAA must—
 
 (2) The owner is entitled to be indemnified by the other person referred to in subsection (1)(b) against any claim under [section 45](#LMS50155) in respect of the damage or loss.
 
-1990 No 98 s 97(4)
+1990 No 98 [s 97(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS50157"></a>
 
@@ -1363,19 +1371,19 @@ The CAA must—
 
 (4) This section does not apply in respect of damage or loss caused by a person descending from an aircraft by parachute where the descent is required to avoid injury or death.
 
-1990 No 98 s 97(6)
+1990 No 98 [s 97(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS50147"></a>
 
 #### 48 Claim against Crown in respect of damage, loss, or injury due to service aircraft
 
-(1) This section applies if a claim is made against the Crown under the Crown Proceedings Act 1950 in respect of any damage, loss, or injury sustained or alleged to have been sustained by or through or in connection with the use of any service aircraft.
+(1) This section applies if a claim is made against the Crown under the [Crown Proceedings Act 1950](../1950/54-crown-proceedings-act-1950.md#DLM261466) in respect of any damage, loss, or injury sustained or alleged to have been sustained by or through or in connection with the use of any service aircraft.
 
-(2) Despite [section 11](#LMS49505), [sections 44](#LMS50153) to [47](#LMS50157) apply with respect to the aircraft as if the applicable provisions of this Act and the rules (if any) have been complied with.
+(2) Despite [section 11](#LMS49505), [sections 44 to 47](#LMS50153) apply with respect to the aircraft as if the applicable provisions of this Act and the rules (if any) have been complied with.
 
 (3) In this section, **service aircraft** means an aircraft that is being used exclusively for the purposes of the Armed Forces of New Zealand.
 
-1950 No 54 s 9(3)
+1950 No 54 [s 9(3)](../1950/54-crown-proceedings-act-1950.md#DLM261934)
 
 <a id="LMS446824"></a>
 
@@ -1401,10 +1409,10 @@ The CAA must—
 
 (8) *See*—
 
-- (a) [subpart 9](#LMS159015) of [Part 9](#LMS49821) (which provides protections in relation to accident and incident notifications under this subpart):
-- (b) section 465 (which relates to disclosure or publication of information).
+- (a) [subpart 9](#LMS159015) of Part 9 (which provides protections in relation to accident and incident notifications under this subpart):
+- (b) [section 465](#LMS156719) (which relates to disclosure or publication of information).
 
-1990 No 98 s 26
+1990 No 98 [s 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS446834"></a>
 
@@ -1417,7 +1425,7 @@ The CAA must—
 
 (2) If the CAA has been notified of a search and rescue operation under [section 49(5)](#LMS446825), the CAA must immediately notify TAIC.
 
-1990 No 98 s 27
+1990 No 98 [s 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS446835"></a>
 
@@ -1430,7 +1438,7 @@ The CAA must—
 - (a) in the case of an individual, to a fine not exceeding $30,000:
 - (b) in the case of any other person, to a fine not exceeding $100,000.
 
-1990 No 98 s 52B
+1990 No 98 [s 52B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS142599"></a>
 
@@ -1455,11 +1463,11 @@ The CAA must—
 - (e) providing for anything this Act says may or must be provided for by rules:
 - (f) providing for anything incidental that is necessary for carrying out, or giving full effect to, this Act.
 
-(2) Nothing in [sections 53](#LMS50074) to [60](#LMS50080) limits the power under this section.
+(2) Nothing in [sections 53 to 60](#LMS50074) limits the power under this section.
 
-(3) Rules made under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+(3) Rules made under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
-(4) If, under the Legislation Act 2019, a rule is not required to be published, the Minister must serve a copy of it on the persons (if any) whom the Minister considers appropriate.
+(4) If, under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104), a rule is not required to be published, the Minister must serve a copy of it on the persons (if any) whom the Minister considers appropriate.
 
 (5) A rule to which subsection (4) applies—
 
@@ -1468,7 +1476,7 @@ The CAA must—
 
 (6) Service under subsection (4) may be effected in any way the Minister considers appropriate.
 
-1990 No 98 s 28(1)
+1990 No 98 [s 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 **Example**
 
@@ -1499,7 +1507,7 @@ The CAA must—
 - (a) to provide for the privileges of an air operator certificate to include conducting air operations in Australia:
 - (b) to allow for the mutual recognition of safety certifications in accordance with the ANZA mutual recognition agreements.
 
-1990 No 98 ss 28(1)(ab), 30(1)(a), (ca)
+1990 No 98 [ss 28(1)(ab)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), [30(1)(a), (ca)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS50075"></a>
 
@@ -1520,14 +1528,14 @@ The CAA must—
 - (k) the requirements for the purposes of determining suitably qualified medical examiners and establishing the criteria for standard medical assessments under [clause 27](#LMS143619) of Schedule 2:
 - (l) the requirements and criteria for determining medical experts acceptable to the Director for the purposes of reaching an accredited medical conclusion.
 
-(2) The Minister may make rules under [section 52](#LMS50073) that are contemplated by or necessary for giving full effect to [subpart 2 of Part 4](#LMS49641).
+(2) The Minister may make rules under [section 52](#LMS50073) that are contemplated by or necessary for giving full effect to [subpart 2](#LMS49641) of Part 4.
 
 (3) The Minister may make rules under [section 52](#LMS50073)—
 
 - (a) prescribing the content or format, or both, of aviation documents, applications, and forms for other matters:
 - (b) requiring the use of forms of aviation documents, applications, or forms for other matters where the content or format, or both, of those forms is prescribed or approved by the CAA or the Director.
 
-1990 No 98 s 30(1)(b)
+1990 No 98 [s 30(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS158509"></a>
 
@@ -1544,7 +1552,7 @@ The CAA must—
 
 (3) The Minister may make rules under [section 52](#LMS50073) specifying a particular class or classes of aviation document to which the requirements of [section 75(1)(b)(ii)](#LMS49521) and [77](#LMS49523) do not apply.
 
-1990 No 98 s 7(1), (2)
+1990 No 98 [s 7(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS50076"></a>
 
@@ -1567,7 +1575,7 @@ The Minister may under [section 52](#LMS50073) make all or any of the following 
 - (e) rules providing for security tiers for navigation installations and for the requirements applicable to each tier:
 - (f) rules relating to security areas at aerodromes, including prescribing the persons or classes of persons who may enter, pass through, and remain in different types of security area.
 
-1990 No 98 s 29
+1990 No 98 [s 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS50077"></a>
 
@@ -1575,7 +1583,7 @@ The Minister may under [section 52](#LMS50073) make all or any of the following 
 
 The Minister may make rules under [section 52](#LMS50073) providing for the classification, designation, special use, prohibition, and restriction of airspace and things affecting navigable airspace, including airspace used by aircraft used by the New Zealand Defence Force or a visiting force.
 
-1990 No 98 s 29A
+1990 No 98 [s 29A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS50078"></a>
 
@@ -1583,7 +1591,7 @@ The Minister may make rules under [section 52](#LMS50073) providing for the clas
 
 The Minister may make rules under [section 52](#LMS50073) prescribing flight rules, flight paths, altitude restrictions, and operating procedures for the purposes of noise abatement, including in the vicinity of aerodromes.
 
-1990 No 98 s 29B
+1990 No 98 [s 29B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS50079"></a>
 
@@ -1606,7 +1614,7 @@ The Minister may make rules under [section 52](#LMS50073) for all or any of the 
 - (c) providing for aviation meteorological services, search and rescue services, and civil aviation security programmes and services:
 - (d) providing for the conditions of operation of foreign aircraft and international flights to, from, or within New Zealand.
 
-1990 No 98 ss 28(1)(b), 30(1)(c), (d), (e)
+1990 No 98 [ss 28(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), [30(1)(c), (d), (e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS50091"></a>
 
@@ -1623,7 +1631,7 @@ The Minister may make rules under [section 52](#LMS50073) for all or any of the 
 - (b) be satisfied that the rule is not inconsistent with New Zealand’s international obligations relating to aviation safety and security; and
 - (c) have regard to, and give the weight that the Minister considers appropriate in each case, to the criteria specified in [section 72](#LMS50090).
 
-1990 No 98 s 34
+1990 No 98 [s 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS50089"></a>
 
@@ -1634,7 +1642,7 @@ Every rule made by the Minister must—
 - (a) be signed or otherwise authenticated by the Minister; and
 - (b) contain a statement specifying the objective of the rule and the extent of any consultation under [section 61](#LMS50091).
 
-1990 No 98 s 32(1)
+1990 No 98 [s 32(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 ### Power of Governor-General to make rules
 
@@ -1659,10 +1667,10 @@ Every rule made by the Minister must—
 
 (5) An order made under this section—
 
-- (a) is not required to be drafted by the PCO under section 67(d)(i) of the Legislation Act 2019; but
-- (b) may be drafted by the PCO under an agreement under section 67(d)(iii) of that Act, and in that case, must be published as required by subsection (4)(b) despite section 69(1)(c) of the Legislation Act 2019.
+- (a) is not required to be drafted by the PCO under [section 67(d)(i)](../2019/58-legislation-act-2019.md#DLM7298346) of the Legislation Act 2019; but
+- (b) may be drafted by the PCO under an agreement under [section 67(d)(iii)](../2019/58-legislation-act-2019.md#DLM7298346) of that Act, and in that case, must be published as required by subsection (4)(b) despite [section 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) of the Legislation Act 2019.
 
-(6) If, under the Legislation Act 2019, the order is not required to be published, the Minister must serve a copy of it on the persons (if any) whom the Minister considers appropriate.
+(6) If, under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104), the order is not required to be published, the Minister must serve a copy of it on the persons (if any) whom the Minister considers appropriate.
 
 (7) An order to which subsection (6) applies—
 
@@ -1671,7 +1679,7 @@ Every rule made by the Minister must—
 
 (8) Service under subsection (6) may be effected in any way the Minister considers appropriate.
 
-1990 No 98 s 34A
+1990 No 98 [s 34A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 **Example**
 
@@ -1709,9 +1717,9 @@ Every rule made by the Minister must—
 - (b) public notice to be given of the exercise of any powers; or
 - (c) any other matter.
 
-(7) A notice made under subsection (4) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+(7) A notice made under subsection (4) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
-(8) If, under the Legislation Act 2019, a notice made under subsection (4) is not required to be published, the Minister must serve a copy of it on the persons (if any) whom the Minister considers appropriate.
+(8) If, under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104), a notice made under subsection (4) is not required to be published, the Minister must serve a copy of it on the persons (if any) whom the Minister considers appropriate.
 
 (9) A notice to which subsection (8) applies—
 
@@ -1720,7 +1728,7 @@ Every rule made by the Minister must—
 
 (10) Service under subsection (8) may be effected in any way the Minister considers appropriate.
 
-1990 No 98 s 28(2)–(5A)
+1990 No 98 [s 28(2)–(5A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 **Example**
 
@@ -1739,7 +1747,7 @@ Every rule made by the Minister must—
 
 If a bylaw of a local authority is inconsistent with or repugnant to any rule made under this subpart that is in force in the same locality, the rule prevails to the extent of the inconsistency.
 
-1990 No 98 s 28(7), (8)
+1990 No 98 [s 28(7), (8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS50084"></a>
 
@@ -1750,11 +1758,11 @@ If a bylaw of a local authority is inconsistent with or repugnant to any rule ma
 (2) This section is subject to the following sections:
 
 - (a) [section 51(2)](#LMS446835) (which provides for a fine payable on conviction for failing to notify the CAA regarding an accident or an incident involving an aircraft):
-- (b) section 398(2) (which provides for a fine payable on conviction for non-compliance with commands given by the pilot-in-command):
-- (c) section 400(2) (which provides for an infringement offence for operating a portable electronic device on board an aircraft in breach of the rules):
-- (d) section 403(2) (which provides for an infringement offence for carrying, or causing to be carried, dangerous goods on an aircraft in breach of the rules).
+- (b) [section 398(2)](#LMS49792) (which provides for a fine payable on conviction for non-compliance with commands given by the pilot-in-command):
+- (c) [section 400(2)](#LMS49794) (which provides for an infringement offence for operating a portable electronic device on board an aircraft in breach of the rules):
+- (d) [section 403(2)](#LMS49801) (which provides for an infringement offence for carrying, or causing to be carried, dangerous goods on an aircraft in breach of the rules).
 
-1990 No 98 s 28(6)
+1990 No 98 [s 28(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS182977"></a>
 
@@ -1772,12 +1780,12 @@ If a bylaw of a local authority is inconsistent with or repugnant to any rule ma
 
 (3) The Minister may revoke any emergency rule made under subsection (1), and the revocation must be notified as if it were an emergency rule.
 
-(4) The following are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements):
+(4) The following are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements):
 
 - (a) emergency rules under subsection (1):
 - (b) a revocation under subsection (3).
 
-(5) If, under the Legislation Act 2019, an emergency rule or a revocation is not required to be published, the Director must serve a copy of it on the persons (if any) whom the Director considers appropriate.
+(5) If, under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104), an emergency rule or a revocation is not required to be published, the Director must serve a copy of it on the persons (if any) whom the Director considers appropriate.
 
 (6) If subsection (5) applies to an emergency rule or revocation,—
 
@@ -1786,7 +1794,7 @@ If a bylaw of a local authority is inconsistent with or repugnant to any rule ma
 
 (7) Service under subsection (5) may be effected in any way the Director considers appropriate.
 
-1990 No 98 s 31(1)–(3)
+1990 No 98 [s 31(1)–(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 **Example**
 
@@ -1809,9 +1817,9 @@ Every emergency rule must—
 
 - (a) be signed or otherwise authenticated by the Director; and
 - (b) contain a statement specifying the objective of the rule and the extent of the consultation under [section 69](#LMS50093) that took place before the making of the rule; and
-- (c) set out fully the requirements of the rule, except where certain information is, under section 428, incorporated in the rule by reference.
+- (c) set out fully the requirements of the rule, except where certain information is, under [section 428](#LMS642869), incorporated in the rule by reference.
 
-1990 No 98 s 32(2)
+1990 No 98 [s 32(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS50093"></a>
 
@@ -1826,7 +1834,7 @@ Every emergency rule must—
   - (ii) is not inconsistent with New Zealand’s international obligations relating to aviation safety and security; and
 - (b) have regard to, and give the weight that the Director considers appropriate in each case to, the criteria specified in [section 72](#LMS50090).
 
-1990 No 98 s 35(1)
+1990 No 98 [s 35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS448137"></a>
 
@@ -1834,13 +1842,13 @@ Every emergency rule must—
 
 (1) An emergency rule may be in force for a period not exceeding 90 days, and may be renewed by the Director once only for a further period not exceeding 30 days.
 
-(2) The Minister may, by notice, at any time while an emergency rule is in force in accordance with subsection (1) extend the duration of the rule in accordance with subsection (3) for a further period not exceeding 180 days from the date of the publication of the rule under the Legislation Act 2019.
+(2) The Minister may, by notice, at any time while an emergency rule is in force in accordance with subsection (1) extend the duration of the rule in accordance with subsection (3) for a further period not exceeding 180 days from the date of the publication of the rule under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104).
 
 (3) Before extending the duration of an emergency rule under subsection (2), the Minister must consult with any persons, representative groups within the aviation industry or elsewhere, government departments, and Crown agencies that the Minister considers appropriate.
 
-(4) A notice made under subsection (2) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+(4) A notice made under subsection (2) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
-(5) If, under the Legislation Act 2019, a notice made under subsection (2) is not required to be published, the Director must serve a copy of it on the persons (if any) whom the Director considers appropriate.
+(5) If, under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104), a notice made under subsection (2) is not required to be published, the Director must serve a copy of it on the persons (if any) whom the Director considers appropriate.
 
 (6) A notice to which subsection (5) applies—
 
@@ -1849,7 +1857,7 @@ Every emergency rule must—
 
 (7) Service under subsection (5) may be effected in any way the Director considers appropriate.
 
-1990 No 98 s 35(5), (5A), (5B), (6)
+1990 No 98 [s 35(5), (5A), (5B), (6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 **Example**
 
@@ -1866,9 +1874,9 @@ Every emergency rule must—
 
 #### 71 Emergency rule prevails if inconsistent with rule made under subpart 1
 
-To the extent that an emergency rule is inconsistent with or repugnant to a rule made by the Minister or Governor-General under subpart 1, the emergency rule prevails.
+To the extent that an emergency rule is inconsistent with or repugnant to a rule made by the Minister or Governor-General under [subpart 1](#LMS182975), the emergency rule prevails.
 
-1990 No 98 s 35(6)
+1990 No 98 [s 35(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS182978"></a>
 
@@ -1878,7 +1886,7 @@ To the extent that an emergency rule is inconsistent with or repugnant to a rule
 
 #### 72 Criteria that Minister and Director must have regard to before making rules or emergency rules
 
-The criteria referred to in sections 61(2)(c), 63(2)(c), and 69(2)(b) are—
+The criteria referred to in [sections 61(2)(c)](#LMS50091), [63(2)(c)](#LMS50092), and [69(2)(b)](#LMS50093) are—
 
 - (a) the main and additional purposes of this Act:
 - (b) the recommended practices of ICAO relating to aviation safety and security:
@@ -1892,7 +1900,7 @@ The criteria referred to in sections 61(2)(c), 63(2)(c), and 69(2)(b) are—
   - (ii) mutual recognition of safety certifications in accordance with the ANZA mutual recognition agreements:
 - (i) any other matters that the Minister or, as the case may be, the Director considers appropriate in the circumstances.
 
-1990 No 98 s 33
+1990 No 98 [s 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS142602"></a>
 
@@ -1914,13 +1922,13 @@ The criteria referred to in sections 61(2)(c), 63(2)(c), and 69(2)(b) are—
 
 (4) Service of any notice under this Act on a holder of, or an applicant for, an aviation document is effective service if served on the address last provided by that holder or applicant under this section.
 
-1990 No 98 s 8
+1990 No 98 [s 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS49520"></a>
 
 #### 74 Application requiring national security assessment
 
-If an application for the grant or renewal of an aviation document falls within a category of applications specified in the rules as requiring a national security assessment, the Director must refer the application to the Minister for consideration in accordance with section 355 before granting the application.
+If an application for the grant or renewal of an aviation document falls within a category of applications specified in the rules as requiring a national security assessment, the Director must refer the application to the Minister for consideration in accordance with [section 355](#DLM7238400) before granting the application.
 
 <a id="LMS49521"></a>
 
@@ -1940,17 +1948,17 @@ If an application for the grant or renewal of an aviation document falls within 
 
 (2) Despite subsection (1), if the Director has referred the application to the Minister under [section 74](#LMS49520), the Director must not make a decision on the application until the earliest of the following to occur:
 
-- (a) the Minister issues a notice under section 355(2)(a) or (b) in relation to the application; or
-- (b) the Minister notifies the Director that the Minister will not issue a notice under section 355(2)(a) or (b) in relation to the application; or
+- (a) the Minister issues a notice under [section 355(2)(a) or (b)](#DLM7238400) in relation to the application; or
+- (b) the Minister notifies the Director that the Minister will not issue a notice under [section 355(2)(a) or (b)](#DLM7238400) in relation to the application; or
 - (c) 6 months has elapsed from the date on which the Director referred the application to the Minister under [section 74](#LMS49520).
 
-(3) If the Minister directs under section 355(2)(a) that the application not be granted, the Director must decline the application.
+(3) If the Minister directs under [section 355(2)(a)](#DLM7238400) that the application not be granted, the Director must decline the application.
 
-(4) If the Minister directs under section 355(2)(b) that conditions or restrictions be imposed on an aviation document, the Director must impose those conditions or restrictions on the aviation document if granted under subsection (1).
+(4) If the Minister directs under [section 355(2)(b)](#DLM7238400) that conditions or restrictions be imposed on an aviation document, the Director must impose those conditions or restrictions on the aviation document if granted under subsection (1).
 
 (5) Subsection (1)(b)(ii) does not apply in relation to an applicant for an aviation document if the aviation document is in a class specified in the rules as one to which that provision does not apply.
 
-1990 No 98 s 9(1)
+1990 No 98 [s 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS49522"></a>
 
@@ -1958,7 +1966,7 @@ If an application for the grant or renewal of an aviation document falls within 
 
 For the purpose of granting or renewing an aviation document, the Director may, subject to any relevant provisions in the rules, accept any foreign qualifications or recognise any foreign certifications that the Director considers appropriate in each case.
 
-1990 No 98 s 9(2)
+1990 No 98 [s 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS49523"></a>
 
@@ -1968,7 +1976,7 @@ For the purpose of granting or renewing an aviation document, the Director may, 
 
 (2) This section does not apply in relation to an aviation document if the aviation document is in a class specified in the rules as one to which [section 75(1)(b)(ii)](#LMS49521) does not apply.
 
-1990 No 98 s 9(3)
+1990 No 98 [s 9(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS49518"></a>
 
@@ -1976,19 +1984,19 @@ For the purpose of granting or renewing an aviation document, the Director may, 
 
 (1) Subject to the rules, an aviation document may be issued by the Director for such specified period and subject to the conditions that the Director considers appropriate in each case.
 
-(2) A person in respect of whom a decision is made under this section may appeal against the decision to the District Court under section 453.
+(2) A person in respect of whom a decision is made under this section may appeal against the decision to the District Court under [section 453](#LMS49643).
 
-1990 No 98 s 7(3), (4)
+1990 No 98 [s 7(3), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS49524"></a>
 
 #### 79 Right of appeal
 
-(1) If the Director declines to grant an application under [section 75](#LMS49521), the applicant may appeal against the decision to the District Court under section 453.
+(1) If the Director declines to grant an application under [section 75](#LMS49521), the applicant may appeal against the decision to the District Court under [section 453](#LMS49643).
 
 (2) This section is subject to [section 357](#DLM7238402).
 
-1990 No 98 s 9(4)
+1990 No 98 [s 9(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS49525"></a>
 
@@ -2001,7 +2009,7 @@ For the purpose of granting or renewing an aviation document, the Director may, 
 - (c) the person’s knowledge of the applicable civil aviation system regulatory requirements:
 - (d) any history of physical or mental health problems or serious behavioural problems of the person:
 - (e) the person’s use of drugs or alcohol:
-- (f) any conviction of the person for a transport safety offence or an offence under the Health and Safety at Work Act 2015, whether or not—
+- (f) any conviction of the person for a transport safety offence or an offence under the [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602), whether or not—
   - (i) the conviction was in a New Zealand court; or
   - (ii) the offence was committed before the commencement of this Act:
 - (g) any evidence that the person has committed a transport safety offence or has contravened or failed to comply with civil aviation legislation:
@@ -2021,7 +2029,7 @@ For the purpose of granting or renewing an aviation document, the Director may, 
 - (a) subsection (1)(a), (b), (c), (f), and (g) must be read as if those paragraphs refer to the body corporate and its officers:
 - (b) subsection (1)(d) and (e) must be read as if those paragraphs refer only to the officers of the body corporate.
 
-1990 No 98 s 10(1)–(4)
+1990 No 98 [s 10(1)–(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS49526"></a>
 
@@ -2031,8 +2039,8 @@ For the purpose of granting or renewing an aviation document, the Director may, 
 
 (2) The Director may determine not to disclose the information if,—
 
-- (a) in the case of non-disclosure to an individual of information about that individual, the Director could withhold the information under any of sections 49 to 53 of the Privacy Act 2020 had the information been requested by that individual under that Act; or
-- (b) in any other case, the Director could withhold the information under section 6, 7, or 9 of the Official Information Act 1982 had the information been requested under that Act.
+- (a) in the case of non-disclosure to an individual of information about that individual, the Director could withhold the information under any of [sections 49 to 53](../2020/31-privacy-act-2020.md#LMS23392) of the Privacy Act 2020 had the information been requested by that individual under that Act; or
+- (b) in any other case, the Director could withhold the information under [section 6](../1982/156-official-information-act-1982.md#DLM65366), [7](../1982/156-official-information-act-1982.md#DLM65368), or [9](../1982/156-official-information-act-1982.md#DLM65371) of the Official Information Act 1982 had the information been requested under that Act.
 
 (3) If, under subsection (2)(a), the Director determines not to disclose any information,—
 
@@ -2045,10 +2053,10 @@ For the purpose of granting or renewing an aviation document, the Director may, 
 
 - (a) the Director must—
   - (i) inform the person of the non-disclosure; and
-  - (ii) inform the person that the person may seek a review by an Ombudsman of that non-disclosure under the Official Information Act 1982; and
-- (b) the Official Information Act 1982 applies to that non-disclosure as if, following a request under that Act for the information that is withheld, the information had been withheld under that Act.
+  - (ii) inform the person that the person may seek a review by an Ombudsman of that non-disclosure under the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784); and
+- (b) the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) applies to that non-disclosure as if, following a request under that Act for the information that is withheld, the information had been withheld under that Act.
 
-1990 No 98 s 10(5)–(7)
+1990 No 98 [s 10(5)–(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS49535"></a>
 
@@ -2060,7 +2068,7 @@ For the purpose of granting or renewing an aviation document, the Director may, 
 
 **affected document holder**, in relation to a person directly affected by an adverse decision, means the holder of or the applicant for the aviation document
 
-**person directly affected**, in relation to any adverse decision, means the person who would be entitled under section 453 to appeal against that adverse decision
+**person directly affected**, in relation to any adverse decision, means the person who would be entitled under [section 453](#LMS49643) to appeal against that adverse decision
 
 **person on the basis of whose character the adverse decision arises**, in relation to any adverse decision made or proposed to be made on the basis of matters referred to in [section 80](#LMS49525), means the person whom the Director assesses as not being a fit and proper person.
 
@@ -2070,7 +2078,7 @@ For the purpose of granting or renewing an aviation document, the Director may, 
 - (b) subject to subsection (4), inform the person of the grounds for the proposed decision; and
 - (c) specify a date by which the person may make submissions to the Director in respect of the proposed decision, which must not be less than 21 days after the date on which the notice is given; and
 - (d) where appropriate, specify the date on which the proposed decision will, unless the Director otherwise determines, take effect, being a date not less than 28 days after the date on which the notice is given; and
-- (e) notify the person of the person’s right of appeal under section 453 if the Director proceeds with the proposed decision; and
+- (e) notify the person of the person’s right of appeal under [section 453](#LMS49643) if the Director proceeds with the proposed decision; and
 - (f) specify any other matters that in any particular case may be required by this or any other Act.
 
 (3) If the Director gives a notice under subsection (2), the Director—
@@ -2089,7 +2097,7 @@ For the purpose of granting or renewing an aviation document, the Director may, 
 
 (6) The Director may request any further information from the person to whom the notice is given under this section, and may specify a reasonable time within which the information may be supplied.
 
-1990 No 98 s 11(1)–(4), (5)(a)
+1990 No 98 [s 11(1)–(4), (5)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS448181"></a>
 
@@ -2109,7 +2117,7 @@ For the purpose of granting or renewing an aviation document, the Director may, 
   - (ii) the date on which the decision will take effect; and
   - (iii) in the case of an adverse decision, the consequences of that decision and any applicable right of appeal specified in [section 79(1)](#LMS49524), [97(5)](#LMS49539), or [98(6)](#LMS49540).
 
-1990 No 98 s 11(5)(b), (c), (6)
+1990 No 98 [s 11(5)(b), (c), (6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS50111"></a>
 
@@ -2117,7 +2125,7 @@ For the purpose of granting or renewing an aviation document, the Director may, 
 
 For the purposes of granting or renewing aviation documents under this Act, the Director may set, conduct, and administer examinations and tests, conduct flight testing, and carry out any other functions in relation to those examinations, tests, and flight testing that the Director considers may be necessary.
 
-1990 No 98 s 72K
+1990 No 98 [s 72K](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS49641"></a>
 
@@ -2131,7 +2139,7 @@ For the purposes of granting or renewing aviation documents under this Act, the 
 
 (2) This section does not limit [section 3](#LMS49350) or [4](#LMS100022).
 
-1990 No 98 s 11A
+1990 No 98 [s 11A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 ### Australian Air Operator’s Certificates with Australia New Zealand Aviation privileges
 
@@ -2151,7 +2159,7 @@ For the purposes of granting or renewing aviation documents under this Act, the 
 
 (2) A holder of an Australian AOC with ANZA privileges must ensure that the Director is advised of every alteration to the Australian AOC with ANZA privileges or to the information provided by the holder to the Director within 7 days of the date on which the alteration is made.
 
-1990 No 98 s 11B
+1990 No 98 [s 11B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS49631"></a>
 
@@ -2169,7 +2177,7 @@ For the purposes of granting or renewing aviation documents under this Act, the 
 
 (6) The Director must revoke a New Zealand temporary stop notice if the CAA receives notification from CASA of the Director of CASA’s response to the New Zealand temporary stop notice.
 
-1990 No 98 s 11C
+1990 No 98 [s 11C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS49632"></a>
 
@@ -2182,7 +2190,7 @@ For the purposes of granting or renewing aviation documents under this Act, the 
 
 (2) Failure to comply with subsection (1) does not invalidate the New Zealand temporary stop notice.
 
-1990 No 98 s 11D
+1990 No 98 [s 11D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS49633"></a>
 
@@ -2190,7 +2198,7 @@ For the purposes of granting or renewing aviation documents under this Act, the 
 
 As soon as practicable after giving a New Zealand temporary stop notice to the holder of an Australian AOC with ANZA privileges, the Director must give CASA a copy of the notice and any other information that CASA may require.
 
-1990 No 98 s 11E
+1990 No 98 [s 11E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 ### New Zealand Air Operator’s Certificates with Australia New Zealand Aviation privileges
 
@@ -2209,7 +2217,7 @@ As soon as practicable after giving a New Zealand temporary stop notice to the h
   - (iii) recommendations:
   - (iv) other relevant information.
 
-1990 No 98 s 11F
+1990 No 98 [s 11F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS49637"></a>
 
@@ -2238,9 +2246,9 @@ As soon as practicable after giving a New Zealand temporary stop notice to the h
 
 (5) A New Zealand AOC with ANZA privileges may be issued on any other conditions that the Director considers appropriate.
 
-(6) In subsection (2), **licensing authority** has the same meaning as in section 174.
+(6) In subsection (2), **licensing authority** has the same meaning as in [section 174](#LMS49840).
 
-1990 No 98 s 11G
+1990 No 98 [s 11G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS49638"></a>
 
@@ -2257,7 +2265,7 @@ As soon as practicable after giving a New Zealand temporary stop notice to the h
 
 (2) The Director must notify CASA of the Director’s decision and of any action taken.
 
-1990 No 98 s 11H
+1990 No 98 [s 11H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS49639"></a>
 
@@ -2281,9 +2289,9 @@ As soon as practicable after giving a New Zealand temporary stop notice to the h
 - (a) amend the New Zealand AOC with ANZA privileges:
 - (b) withdraw the privileges attaching to the AOC.
 
-(4) A person in respect of whom a decision is made under subsection (3) may appeal against the decision to the District Court under section 453.
+(4) A person in respect of whom a decision is made under subsection (3) may appeal against the decision to the District Court under [section 453](#LMS49643).
 
-1990 No 98 s 11I
+1990 No 98 [s 11I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS49640"></a>
 
@@ -2291,7 +2299,7 @@ As soon as practicable after giving a New Zealand temporary stop notice to the h
 
 An employee of the CAA may, subject to any directions from the Director of CASA, perform any function or exercise any power delegated to that employee under the Civil Aviation Act 1988 (Aust) for the purpose of enabling that employee to perform the function or exercise the power in New Zealand in respect of Australian AOCs with ANZA privileges.
 
-1990 No 98 s 11J
+1990 No 98 [s 11J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS49728"></a>
 
@@ -2304,7 +2312,7 @@ An employee of the CAA may, subject to any directions from the Director of CASA,
 - (a) in the case of an individual, to a fine not exceeding $60,000:
 - (b) in the case of any other person, to a fine not exceeding $200,000.
 
-1990 No 98 s 46E
+1990 No 98 [s 46E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS146059"></a>
 
@@ -2318,7 +2326,7 @@ An employee of the CAA may, subject to any directions from the Director of CASA,
 
 - (a) considers the action is necessary to ensure compliance with civil aviation legislation; or
 - (b) is satisfied that the holder has failed to comply with any conditions of an aviation document or with the requirements in [section 13](#LMS49509); or
-- (c) is satisfied that the holder has contravened [section 107(1)](#LMS187633) or 362(1); or
+- (c) is satisfied that the holder has contravened [section 107(1)](#LMS187633) or [362(1)](#LMS187646); or
 - (d) considers that the privileges conferred on or the duties imposed on the holder by the document have been, or are being, carried out by the holder in a careless or incompetent manner; or
 - (e) in the case of a holder of a New Zealand AOC with ANZA privileges, has received from the Director of CASA a copy of an Australian temporary stop notice given to the holder.
 
@@ -2331,7 +2339,7 @@ An employee of the CAA may, subject to any directions from the Director of CASA,
 
 (4) However, any suspension or conditions expire 10 working days after the date on which the suspension or conditions are imposed unless, before the expiry of that 10-working-day period, the Director extends the suspension or conditions for a further specified period.
 
-1990 No 98 s 17(1)–(3)
+1990 No 98 [s 17(1)–(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS49539"></a>
 
@@ -2342,7 +2350,7 @@ An employee of the CAA may, subject to any directions from the Director of CASA,
 (2) The Director may do 1 or more of the following:
 
 - (a) impose conditions for a specified period:
-- (b) withdraw any conditions (other than a condition imposed in response to a direction under section 355(2)(b)):
+- (b) withdraw any conditions (other than a condition imposed in response to a direction under [section 355(2)(b)](#DLM7238400)):
 - (c) suspend an aviation document for a specified period:
 - (d) revoke, in whole or in part, an aviation document under [section 98](#LMS49540):
 - (e) impose permanent conditions under [section 98](#LMS49540).
@@ -2351,9 +2359,9 @@ An employee of the CAA may, subject to any directions from the Director of CASA,
 
 (4) A person whose aviation document has been suspended or made subject to conditions must, if the document is capable of being surrendered (for example, if it is in paper form), immediately produce that document to the Director for appropriate endorsement.
 
-(5) A person in respect of whom a decision is made under this section may appeal against the decision to the District Court under section 453.
+(5) A person in respect of whom a decision is made under this section may appeal against the decision to the District Court under [section 453](#LMS49643).
 
-1990 No 98 s 17(4)–(7)
+1990 No 98 [s 17(4)–(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS49540"></a>
 
@@ -2375,9 +2383,9 @@ An employee of the CAA may, subject to any directions from the Director of CASA,
 - (a) where the document is made subject to permanent conditions or revoked in part, immediately produce the document to the Director for appropriate endorsement:
 - (b) where the whole document is revoked, immediately surrender the document to the Director.
 
-(6) A person in respect of whom a decision is made under this section may appeal against the decision to the District Court under section 453.
+(6) A person in respect of whom a decision is made under this section may appeal against the decision to the District Court under [section 453](#LMS49643).
 
-1990 No 98 s 18
+1990 No 98 [s 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS49541"></a>
 
@@ -2405,7 +2413,7 @@ An employee of the CAA may, subject to any directions from the Director of CASA,
 
 (5) Nothing in the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193) prevents a person or an agency from disclosing personal information (within the meaning of that Act) to the Director in response to a request made by the Director under subsection (4).
 
-1990 No 98 s 19(1)–(4)
+1990 No 98 [s 19(1)–(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS49542"></a>
 
@@ -2415,8 +2423,8 @@ An employee of the CAA may, subject to any directions from the Director of CASA,
 
 (2) The Director may determine not to disclose the information if,—
 
-- (a) in the case of non-disclosure to an individual of information about that individual, the Director could withhold the information under any of sections 49 to 53 of the Privacy Act 2020 had the information been requested by that individual under that Act; or
-- (b) in any other case, the Director could withhold the information under section 6, 7, or 9 of the Official Information Act 1982 had the information been requested under that Act.
+- (a) in the case of non-disclosure to an individual of information about that individual, the Director could withhold the information under any of [sections 49 to 53](../2020/31-privacy-act-2020.md#LMS23392) of the Privacy Act 2020 had the information been requested by that individual under that Act; or
+- (b) in any other case, the Director could withhold the information under [section 6](../1982/156-official-information-act-1982.md#DLM65366), [7](../1982/156-official-information-act-1982.md#DLM65368), or [9](../1982/156-official-information-act-1982.md#DLM65371) of the Official Information Act 1982 had the information been requested under that Act.
 
 (3) Nothing in subsection (1) requires the Director to disclose any information, or the fact of non-disclosure of that information, before suspending an aviation document or imposing conditions on an aviation document under [section 96](#LMS49538) or [97](#LMS49539).
 
@@ -2428,10 +2436,10 @@ An employee of the CAA may, subject to any directions from the Director of CASA,
   - (i) the individual may, under the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193), complain to the Privacy Commissioner about that non-disclosure; and
   - (ii) that Act applies to the non-disclosure as if, following a request under that Act for the information withheld, the information had been withheld under that Act; and
 - (b) in any other case, inform the person that—
-  - (i) the person may seek a review by an Ombudsman of the non-disclosure under the Official Information Act 1982; and
+  - (i) the person may seek a review by an Ombudsman of the non-disclosure under the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784); and
   - (ii) that Act applies to the non-disclosure as if, following a request under that Act for the information withheld, the information had been withheld under that Act.
 
-1990 No 98 s 19(5)–(7)
+1990 No 98 [s 19(5)–(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS49544"></a>
 
@@ -2457,7 +2465,7 @@ An employee of the CAA may, subject to any directions from the Director of CASA,
 
 (5) When the holder of an aviation document is notified that specified action is proposed under this section, the holder must, if the document is capable of being surrendered (for example, if it is in paper form), immediately produce the document to the Director.
 
-1990 No 98 s 20
+1990 No 98 [s 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 ### Suspension or revocation of aviation document if prescribed fees, charges, or levies unpaid
 
@@ -2472,11 +2480,11 @@ An employee of the CAA may, subject to any directions from the Director of CASA,
 (3) Before suspending an aviation document under subsection (1), or revoking an aviation document under subsection (2), the Director must notify the holder of the document—
 
 - (a) that the Director intends to suspend or revoke the document; and
-- (b) that the person has a right of appeal under section 453 if the Director suspends or revokes the document.
+- (b) that the person has a right of appeal under [section 453](#LMS49643) if the Director suspends or revokes the document.
 
-(4) The holder of an aviation document that is suspended under subsection (1) or revoked under subsection (2) may appeal against the decision to the District Court under section 453.
+(4) The holder of an aviation document that is suspended under subsection (1) or revoked under subsection (2) may appeal against the decision to the District Court under [section 453](#LMS49643).
 
-1990 No 98 ss 41(1)–(3), (5), 42D(3)
+1990 No 98 [ss 41(1)–(3), (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), [42D(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS146060"></a>
 
@@ -2504,7 +2512,7 @@ An employee of the CAA may, subject to any directions from the Director of CASA,
 
 (6) This section is in addition to and does not limit the regulations or rules.
 
-1990 No 98 s 43
+1990 No 98 [s 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS49723"></a>
 
@@ -2532,7 +2540,7 @@ An employee of the CAA may, subject to any directions from the Director of CASA,
 - (a) knew that they were required to hold the aviation document; or
 - (b) knew that they did not hold the aviation document.
 
-1990 No 98 s 46
+1990 No 98 [s 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS49722"></a>
 
@@ -2545,7 +2553,7 @@ An employee of the CAA may, subject to any directions from the Director of CASA,
 
 (2) Nothing in subsection (1) affects or prevents the exercise by the Director of the Director’s powers under [section 75](#LMS49521).
 
-1990 No 98 s 45
+1990 No 98 [s 45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS49731"></a>
 
@@ -2562,7 +2570,7 @@ An employee of the CAA may, subject to any directions from the Director of CASA,
 
 (4) If a person is convicted of an offence under subsection (1), the court may order the person to be disqualified from holding or obtaining an aviation document for any period not exceeding 12 months that the court thinks fit.
 
-1990 No 98 s 48
+1990 No 98 [s 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS187633"></a>
 
@@ -2578,7 +2586,7 @@ An employee of the CAA may, subject to any directions from the Director of CASA,
 - (a) in the case of an individual, to imprisonment for a term not exceeding 12 months or to a fine not exceeding $30,000, or both:
 - (b) in the case of any other person, to a fine not exceeding $100,000.
 
-1990 No 98 s 49(1)(b), (c), (2)
+1990 No 98 [s 49(1)(b), (c), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS49727"></a>
 
@@ -2591,7 +2599,7 @@ An employee of the CAA may, subject to any directions from the Director of CASA,
 - (a) in the case of an individual, to a fine not exceeding $30,000:
 - (b) in the case of any other person, to a fine not exceeding $100,000.
 
-1990 No 98 s 46D
+1990 No 98 [s 46D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS146002"></a>
 
@@ -2621,7 +2629,7 @@ The provisions of [Schedule 2](#LMS143411) apply to medical certification.
 
 (3) A person who commits an offence against subsection (1)(b) is liable on conviction to imprisonment for a term not exceeding 12 months or to a fine not exceeding $30,000, or both.
 
-1990 No 98 s 46A
+1990 No 98 [s 46A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS49725"></a>
 
@@ -2637,7 +2645,7 @@ The provisions of [Schedule 2](#LMS143411) apply to medical certification.
 
 (2) A person who commits an offence against subsection (1) is liable on conviction to imprisonment for a term not exceeding 12 months or to a fine not exceeding $30,000, or both.
 
-1990 No 98 s 46B
+1990 No 98 [s 46B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS49726"></a>
 
@@ -2657,7 +2665,7 @@ The provisions of [Schedule 2](#LMS143411) apply to medical certification.
 
 (4) A person who commits an offence against subsection (2) is liable on conviction to imprisonment for a term not exceeding 12 months or to a fine not exceeding $30,000, or both.
 
-1990 No 98 s 46C
+1990 No 98 [s 46C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS146072"></a>
 
@@ -2848,7 +2856,7 @@ In this subpart, unless the context otherwise requires,—
 Test results obtained by a DAMP operator from carrying out random testing or by the carrying out of Director testing under [section 116](#DLM7095230) are not admissible in any criminal proceedings other than the prosecution of an offence under—
 
 - (a) this Act; or
-- (b) the Health and Safety at Work Act 2015.
+- (b) the [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602).
 
 <a id="LMS49716"></a>
 
@@ -2870,10 +2878,10 @@ Test results obtained by a DAMP operator from carrying out random testing or by 
 
 (2) The New Zealand Police and the authorised aviation security service provider or providers at a security designated aerodrome or security designated navigation installation are jointly responsible for—
 
-- (a) the prevention of the commission of crimes against the Aviation Crimes Act 1972 at that aerodrome or installation; and
+- (a) the prevention of the commission of crimes against the [Aviation Crimes Act 1972](../1972/137-aviation-crimes-act-1972.md#DLM409116) at that aerodrome or installation; and
 - (b) the protection of persons and property from dangers arising from the commission or attempted commission of such crimes.
 
-1990 No 98 ss 76, 82
+1990 No 98 [ss 76](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), [82](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 ### Airside security areas
 
@@ -2885,7 +2893,7 @@ Test results obtained by a DAMP operator from carrying out random testing or by 
 
 (2) The Director may declare, by appropriate notification, that an area within an airside security area is a security enhanced area.
 
-1990 No 98 s 84(1), (1A)
+1990 No 98 [s 84(1), (1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS92778"></a>
 
@@ -2906,7 +2914,7 @@ Test results obtained by a DAMP operator from carrying out random testing or by 
 - (a) a passenger embarking or disembarking directly through a gateway or thoroughfare in an aerodrome approved for that purpose by the aerodrome manager may pass through an airside security area or part of an airside security area forming part of the gateway or thoroughfare without the evidence of identity referred to in subsection (1)(b)(ii):
 - (b) a person allowed under the rules may pass through an airside security area or part of an airside security area without the evidence of identity referred to in subsection (1)(b)(ii).
 
-1990 No 98 s 84(2), (7), (8)
+1990 No 98 [s 84(2), (7), (8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS49670"></a>
 
@@ -2921,17 +2929,17 @@ Test results obtained by a DAMP operator from carrying out random testing or by 
 
 (3) If a person fails or refuses without reasonable excuse to immediately comply with an order under subsection (2), an authorised security person, and any person whom the authorised security person calls to assist the authorised security person, may use such force that is reasonably necessary to remove the person.
 
-(4) Any person who without reasonable excuse refuses to comply with a request or order under subsection (1) or (2) and, after having been warned that the person is committing an offence under section 166, persists in its commission may be detained by an aviation security officer.
+(4) Any person who without reasonable excuse refuses to comply with a request or order under subsection (1) or (2) and, after having been warned that the person is committing an offence under [section 166](#LMS49746), persists in its commission may be detained by an aviation security officer.
 
 (5) A person detained under subsection (4) must as soon as practicable be delivered to a constable.
 
-1990 No 98 s 84(3)–(6)
+1990 No 98 [s 84(3)–(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS49671"></a>
 
 #### 124 Authorised security person may seize evidence of identity
 
-(1) This section applies if a person produces the evidence of identity referred to in section 122(1)(b)(ii) to an authorised security person, and an authorised security person has reasonable grounds to believe that—
+(1) This section applies if a person produces the evidence of identity referred to in [section 122(1)(b)(ii)](#LMS92778) to an authorised security person, and an authorised security person has reasonable grounds to believe that—
 
 - (a) the evidence of identity is being used in breach of civil aviation legislation; or
 - (b) the approval of the evidence of identity has been withdrawn or has expired.
@@ -2974,20 +2982,20 @@ Test results obtained by a DAMP operator from carrying out random testing or by 
 
 (4) For the purpose of determining whether a person poses a threat to aviation security, the Director may—
 
-- (a) seek and receive any information that the Director considers relevant, including (but not limited to) a recommendation made by the New Zealand Security Intelligence Service under section 11 of the Intelligence and Security Act 2017; and
+- (a) seek and receive any information that the Director considers relevant, including (but not limited to) a recommendation made by the New Zealand Security Intelligence Service under [section 11](../2017/10-intelligence-and-security-act-2017.md#DLM6920930) of the Intelligence and Security Act 2017; and
 - (b) give weight to any component of the information as the Director considers appropriate in the circumstances.
 
 (5) Nothing in the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193) prevents disclosure of personal information (within the meaning of that Act) by a person or an agency to the Director in response to a request made by the Director under subsection (4).
 
 (6) If the Director determines that a person does not pose a threat to aviation security, the Director must advise the person of the favourable security check determination.
 
-1990 No 98 s 77F(1)–(5)
+1990 No 98 [s 77F(1)–(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS49674"></a>
 
 #### 127 Reconsideration of security check determination
 
-(1) The Director may reconsider any previous security check determination that the Director has made under section 126 if—
+(1) The Director may reconsider any previous security check determination that the Director has made under [section 126](#LMS49673) if—
 
 - (a) new information is made available; or
 - (b) the Director has reason to suspect that the person may pose a threat to aviation security.
@@ -2996,25 +3004,25 @@ Test results obtained by a DAMP operator from carrying out random testing or by 
 
 - (a) advise the person to whom the security check determination relates that the Director is reconsidering that determination; and
 - (b) complete the reconsideration of that determination within 20 working days of advising the person under paragraph (a); and
-- (c) if the reconsideration results in an adverse security check determination or a proposed adverse security check determination, initiate the appropriate review procedure set out in section 128 or 129; and
+- (c) if the reconsideration results in an adverse security check determination or a proposed adverse security check determination, initiate the appropriate review procedure set out in [section 128](#LMS455489) or [129](#LMS49679); and
 - (d) if a favourable security check determination is required for any previous authorisation granted to the person under the rules, withdraw that authorisation for—
   - (i) the period of the reconsideration; and
-  - (ii) any subsequent review period under section 128 or 129; and
+  - (ii) any subsequent review period under [section 128](#LMS455489) or [129](#LMS49679); and
 - (e) if a favourable security check determination is required for any previous authorisation granted to the person by any other entity, require that entity to withdraw the authorisation for—
   - (i) the period of the reconsideration; and
-  - (ii) any subsequent review period under section 128 or 129.
+  - (ii) any subsequent review period under [section 128](#LMS455489) or [129](#LMS49679).
 
-(3) Section 126(4) and (5) applies to the reconsideration of a security check determination under this section.
+(3) [Section 126(4) and (5)](#LMS49673) applies to the reconsideration of a security check determination under this section.
 
-(4) Nothing in this section limits the power of the Director to grant an exemption under section 322.
+(4) Nothing in this section limits the power of the Director to grant an exemption under [section 322](#LMS334951).
 
-1990 No 98 s 77F(6)–(8)
+1990 No 98 [s 77F(6)–(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS455489"></a>
 
 #### 128 Review procedure for adverse security check determination
 
-If the Director proposes to make an adverse security check determination with respect to a person (other than a determination to which section 129 applies), the Director must—
+If the Director proposes to make an adverse security check determination with respect to a person (other than a determination to which [section 129](#LMS49679) applies), the Director must—
 
 - (a) advise the person in writing of the proposed determination and the reasons for the proposed determination; and
 - (b) give the person written notice that, within 20 working days of the date of the notice, the person may—
@@ -3027,26 +3035,26 @@ If the Director proposes to make an adverse security check determination with re
   - (i) the person of the final determination and the reasons for the final determination; and
   - (ii) any other affected party of the final determination, but not the reasons for the final determination.
 
-1990 No 98 s 77G(2)
+1990 No 98 [s 77G(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS49679"></a>
 
 #### 129 Review procedure for adverse security check determination made wholly or partly on recommendation under Intelligence and Security Act 2017
 
-(1) If the Director makes an adverse security check determination with respect to a New Zealand person based on a recommendation made by the New Zealand Security Intelligence Service under section 11 of the Intelligence and Security Act 2017, the Director must advise the New Zealand person that the person may, in accordance with section 171 of that Act, make a complaint regarding the recommendation to the Inspector-General of Intelligence and Security.
+(1) If the Director makes an adverse security check determination with respect to a New Zealand person based on a recommendation made by the New Zealand Security Intelligence Service under [section 11](../2017/10-intelligence-and-security-act-2017.md#DLM6920930) of the Intelligence and Security Act 2017, the Director must advise the New Zealand person that the person may, in accordance with [section 171](../2017/10-intelligence-and-security-act-2017.md#DLM6921190) of that Act, make a complaint regarding the recommendation to the Inspector-General of Intelligence and Security.
 
 (2) If the Director proposes to make an adverse security check determination based on a recommendation made by the New Zealand Security Intelligence Service and on information other than that recommendation, the Director must—
 
-- (a) follow the procedure set out in section 128 with respect to the information other than the recommendation and advise the person that the proposed determination is based on—
+- (a) follow the procedure set out in [section 128](#LMS455489) with respect to the information other than the recommendation and advise the person that the proposed determination is based on—
   - (i) a recommendation made by the New Zealand Security Intelligence Service; and
   - (ii) information other than the recommendation; and
 - (b) then follow the procedure set out in subsection (1) with respect to the recommendation if—
   - (i) the Director is satisfied that the information other than the recommendation is no longer sufficient to support an adverse security check determination; and
   - (ii) the person is a New Zealand person.
 
-(3) For the purposes of this section, **New Zealand person** has the meaning given to it in section 4 of the Intelligence and Security Act 2017.
+(3) For the purposes of this section, **New Zealand person** has the meaning given to it in [section 4](../2017/10-intelligence-and-security-act-2017.md#DLM6920830) of the Intelligence and Security Act 2017.
 
-1990 No 98 s 77G(1), (3), (5)
+1990 No 98 [s 77G(1), (3), (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS455490"></a>
 
@@ -3057,7 +3065,7 @@ If the Director makes a final adverse security check determination, the Director
 - (a) revoke any authorisation granted to the person by the Director under the rules, if a favourable security check determination is required under the rules for the authorisation; and
 - (b) require any other entity to revoke any authorisation granted to the person, if a favourable security check determination is required under the rules for the authorisation.
 
-1990 No 98 s 77G(4)
+1990 No 98 [s 77G(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS49680"></a>
 
@@ -3065,12 +3073,12 @@ If the Director makes a final adverse security check determination, the Director
 
 (1) A person commits an offence if the person carries out an activity that requires an authorisation—
 
-- (a) during a period when that authorisation has been withdrawn under section 127(2)(d) or (e); or
-- (b) if that authorisation has been revoked under section 130.
+- (a) during a period when that authorisation has been withdrawn under [section 127(2)(d) or (e)](#LMS49674); or
+- (b) if that authorisation has been revoked under [section 130](#LMS455490).
 
 (2) A person who commits an offence against subsection (1) is liable on conviction to a fine not exceeding $10,000.
 
-1990 No 98 s 77H
+1990 No 98 [s 77H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS49681"></a>
 
@@ -3078,12 +3086,12 @@ If the Director makes a final adverse security check determination, the Director
 
 (1) A person commits an offence if the person fails, without reasonable excuse, to comply with the Director’s requirement to—
 
-- (a) withdraw an authorisation under section 127(2)(e); or
-- (b) revoke an authorisation under section 130(b).
+- (a) withdraw an authorisation under [section 127(2)(e)](#LMS49674); or
+- (b) revoke an authorisation under [section 130(b)](#LMS455490).
 
 (2) A person who commits an offence against subsection (1) is liable on conviction to a fine not exceeding $35,000.
 
-1990 No 98 s 77I
+1990 No 98 [s 77I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS146069"></a>
 
@@ -3112,8 +3120,8 @@ In this subpart,—
 **relevant item or substance** means—
 
 - (a) dangerous goods:
-- (b) any item or substance specified in section 11(1) of the Aviation Crimes Act 1972:
-- (c) any item or substance not already included in paragraph (a) or (b) that is specified in a direction under section 152 or 154
+- (b) any item or substance specified in [section 11(1)](../1972/137-aviation-crimes-act-1972.md#DLM409201) of the Aviation Crimes Act 1972:
+- (c) any item or substance not already included in paragraph (a) or (b) that is specified in a direction under [section 152](#LMS49696) or [154](#LMS49698)
 
 **security area** means a landside security area or an airside security area
 
@@ -3133,7 +3141,7 @@ Aviation security services may be provided by—
 - (b) the operator of a security designated aerodrome or security designated navigation installation, at that aerodrome or navigation installation; or
 - (c) an airline, at a security designated aerodrome at which the airline is operating.
 
-1990 No 98 s 79(1)
+1990 No 98 [s 79(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS49661"></a>
 
@@ -3141,36 +3149,36 @@ Aviation security services may be provided by—
 
 The Minister must ensure that aviation security services are provided at all Tier 1 security designated aerodromes and at all security designated navigation installations.
 
-1990 No 98 s 77
+1990 No 98 [s 77](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS49662"></a>
 
 #### 136 Requirements for provider of aviation security services
 
-(1) No person referred to in section 134(b) or (c), and no person employed or engaged by the person, may provide aviation security services at an aerodrome or, as the case may be, a navigation installation, except in accordance with a current aviation document for the services issued under this Act.
+(1) No person referred to in [section 134(b) or (c)](#LMS49659), and no person employed or engaged by the person, may provide aviation security services at an aerodrome or, as the case may be, a navigation installation, except in accordance with a current aviation document for the services issued under this Act.
 
 (2) The holder of an aviation document referred to in subsection (1) has only those functions and duties (which may be all or any of the functions and duties of AvSec) that are prescribed under the regulations or rules.
 
 (3) To avoid doubt, neither AvSec nor any person employed to work in AvSec is required to have an aviation document for the provision of aviation security services.
 
-1990 No 98 ss 79(2), (3), 81(1)
+1990 No 98 [ss 79(2), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), [81(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS49663"></a>
 
 #### 137 Minister may specify only AvSec to provide security at aerodrome or installation
 
-(1) Despite section 134, but subject to subsection (3), the Minister may by notice in the *Gazette* specify that only AvSec may provide aviation security services at all or any security designated aerodromes or security designated navigation installations.
+(1) Despite [section 134](#LMS49659), but subject to subsection (3), the Minister may by notice in the *Gazette* specify that only AvSec may provide aviation security services at all or any security designated aerodromes or security designated navigation installations.
 
 (2) Before giving a notice under subsection (1), the Minister—
 
 - (a) must have regard to the main and additional purposes of this Act; and
 - (b) must consult with any person who already holds an aviation document entitling the person to provide aviation security services at a security designated aerodrome or security designated navigation installation to which the notice will apply.
 
-(3) Despite anything in section 134, the Minister may at any time, in the event of an emergency or other crisis, appoint AvSec to provide aviation security services at any security designated aerodrome or security designated navigation installation, even though another authorised aviation security service provider is providing aviation security services.
+(3) Despite anything in [section 134](#LMS49659), the Minister may at any time, in the event of an emergency or other crisis, appoint AvSec to provide aviation security services at any security designated aerodrome or security designated navigation installation, even though another authorised aviation security service provider is providing aviation security services.
 
 (4) Any appointment made under subsection (3) has effect for a period specified by the Minister, which must not be more than 10 days.
 
-1990 No 98 s 79A
+1990 No 98 [s 79A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS49664"></a>
 
@@ -3180,7 +3188,7 @@ The Minister must ensure that aviation security services are provided at all Tie
 
 - (a) to carry out—
   - (i) crew, passenger, and baggage searching for all international aircraft passenger services:
-  - (ii) the directions of the Minister or the Director under section 152 or 154:
+  - (ii) the directions of the Minister or the Director under [section 152](#LMS49696) or [154](#LMS49698):
   - (iii) aerodrome security patrols and patrols of security designated navigation installations:
 - (b) to review, inquire into, and keep itself informed on security techniques, systems, devices, practices, and procedures related to the protection of civil aviation and persons employed in or using it:
 - (c) to undertake, or encourage or supervise, any experimental or research work in respect of any aspect of aviation security that the Director specifies:
@@ -3191,11 +3199,11 @@ The Minister must ensure that aviation security services are provided at all Tie
 - (f) to co-operate with, or to provide advice and assistance to, any government agency or local government agency when requested to do so by the Minister, but only if the Minister and the CAA agree that the performance of the functions and duties of AvSec will not be compromised:
 - (g) to carry out or exercise any other functions, powers, or duties that are conferred or imposed on it under this Act or any other legislation.
 
-(2) AvSec is not required to perform the functions and duties in subsection (1) at an aerodrome or navigation installation to the extent that an authorised aviation security service provider is performing those functions and duties at that aerodrome or navigation installation under an aviation document in accordance with section 136.
+(2) AvSec is not required to perform the functions and duties in subsection (1) at an aerodrome or navigation installation to the extent that an authorised aviation security service provider is performing those functions and duties at that aerodrome or navigation installation under an aviation document in accordance with [section 136](#LMS49662).
 
-(3) Nothing in subsection (1) limits the powers, functions, duties, or responsibilities of the Police under this Act or any other legislation, or the generality of section 135.
+(3) Nothing in subsection (1) limits the powers, functions, duties, or responsibilities of the Police under this Act or any other legislation, or the generality of [section 135](#LMS49661).
 
-1990 No 98 s 80
+1990 No 98 [s 80](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS49665"></a>
 
@@ -3216,7 +3224,7 @@ The Minister must ensure that aviation security services are provided at all Tie
 
 (2) An officer designated under subsection (1) has, in relation to the aerodrome or navigation installation at which the person is employed, all the powers of an aviation security officer under this Part.
 
-1990 No 98 s 81
+1990 No 98 [s 81](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 ### Searching powers at aerodromes and navigation installations
 
@@ -3247,13 +3255,13 @@ The Minister must ensure that aviation security services are provided at all Tie
 
 (4) A search under this section may be done at the request of an aerodrome operator or the Police, or on the initiative of an aviation security officer.
 
-1990 No 98 ss 80(a)(ii), (ab), 80A(1), 80B(1), 80C(1)
+1990 No 98 [ss 80(a)(ii), (ab)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), [80A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), [80B(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), [80C(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS447038"></a>
 
 #### 142 Requirements and incidental powers relating to manner of searching persons
 
-(1) With respect to a search of a person under section 141, a person must, if directed to do so by an aviation security officer,—
+(1) With respect to a search of a person under [section 141](#LMS239585), a person must, if directed to do so by an aviation security officer,—
 
 - (a) remove, raise, lower, or open any outer clothing, including (but not limited to) any coat, jacket, jumper, cardigan, or similar article that the person is wearing, to enable the search to be carried out, except where the person has no other clothing, or only underclothing, under the outer clothing:
 - (b) remove any gloves, footwear (including socks or stockings), head coverings, belts, jewellery, or other accessories:
@@ -3269,13 +3277,13 @@ The Minister must ensure that aviation security services are provided at all Tie
 - (a) an aviation security officer who is of the same sex as the person being searched; or
 - (b) if the person being searched reasonably requests, a person of a different sex.
 
-1990 No 98 s 80G
+1990 No 98 [s 80G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS239592"></a>
 
 #### 143 Consent requirements for searching
 
-(1) The power of search in section 141 may be exercised only,—
+(1) The power of search in [section 141](#LMS239585) may be exercised only,—
 
 - (a) in the case of the search of a person, with the consent of the person:
 - (b) in the case of the search of a thing, with the consent of the person in possession of the thing.
@@ -3294,26 +3302,26 @@ The Minister must ensure that aviation security services are provided at all Tie
 - (a) an airline operator or other person at an aerodrome for the purpose of transporting it within the aerodrome or loading it or any other similar purpose; or
 - (b) a government agency for the purpose of inspecting it or exercising any other regulatory function.
 
-(6) This section is subject to section 144.
+(6) This section is subject to [section 144](#LMS98988).
 
 <a id="LMS98988"></a>
 
 #### 144 Circumstances where consent to searching not required
 
-(1) The power in section 141(1)(c)(iii) to search an unattended thing may be exercised without consent.
+(1) The power in [section 141(1)(c)(iii)](#LMS239585) to search an unattended thing may be exercised without consent.
 
-(2) The power in section 141 may be exercised without consent to search anything other than a person if an aviation security officer has reasonable grounds to suspect that—
+(2) The power in [section 141](#LMS239585) may be exercised without consent to search anything other than a person if an aviation security officer has reasonable grounds to suspect that—
 
 - (a) there is an imminent risk to aviation safety and security; and
 - (b) the risk requires an immediate response.
 
-(3) This section applies despite anything in section 12(1) of the Aviation Crimes Act 1972 relating to a requirement for consent.
+(3) This section applies despite anything in [section 12(1)](../1972/137-aviation-crimes-act-1972.md#DLM409204) of the Aviation Crimes Act 1972 relating to a requirement for consent.
 
 <a id="LMS49685"></a>
 
 #### 145 Power to require drivers to stop vehicles in security enhanced areas for searching
 
-(1) An aviation security officer who is in uniform may signal or request the driver of a vehicle in a security enhanced area to stop the vehicle as soon as is practicable for the purpose of searching the vehicle, and any thing or person in the vehicle, under section 141.
+(1) An aviation security officer who is in uniform may signal or request the driver of a vehicle in a security enhanced area to stop the vehicle as soon as is practicable for the purpose of searching the vehicle, and any thing or person in the vehicle, under [section 141](#LMS239585).
 
 (2) The driver of a vehicle that is stopped by an aviation security officer must remain stopped for as long as is reasonably necessary for the aviation security officer to search the vehicle, and any thing or person in the vehicle.
 
@@ -3327,7 +3335,7 @@ The Minister must ensure that aviation security services are provided at all Tie
 - (a) the prosecutor need not assert absence of lawful authority or reasonable excuse in the charging document; and
 - (b) the burden of proving that the defendant had lawful authority or a reasonable excuse lies on the defendant.
 
-1990 No 98 s 80H
+1990 No 98 [s 80H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS49689"></a>
 
@@ -3355,8 +3363,8 @@ The Minister must ensure that aviation security services are provided at all Tie
 
 - (a) attempts to enter when denied entry under subsection (2)(a), or refuses to leave when required to leave under subsection (2)(b), and persists in that refusal (or attempt) after being warned that the person commits an offence by not complying:
 - (b) refuses to be searched at a screening point immediately before entering into a landside security area, a sterile area, or a security enhanced area, if the aviation security officer has reasonable grounds to suspect that—
-  - (i) an offence against the Aviation Crimes Act 1972 has been, is being, or is likely to be committed, whether by the person or by any other person; or
-  - (ii) a search of the person refusing to consent is likely to disclose evidence that an offence against the Aviation Crimes Act 1972 has been, is being, or is likely to be, committed, whether by the person or any other person.
+  - (i) an offence against the [Aviation Crimes Act 1972](../1972/137-aviation-crimes-act-1972.md#DLM409116) has been, is being, or is likely to be committed, whether by the person or by any other person; or
+  - (ii) a search of the person refusing to consent is likely to disclose evidence that an offence against the [Aviation Crimes Act 1972](../1972/137-aviation-crimes-act-1972.md#DLM409116) has been, is being, or is likely to be, committed, whether by the person or any other person.
 
 (5) A person detained under subsection (4) must be delivered to a constable as soon as practicable.
 
@@ -3366,7 +3374,7 @@ The Minister must ensure that aviation security services are provided at all Tie
 - (b) remove a person from a landside security area, a sterile area, or a security enhanced area under subsection (3)(b):
 - (c) detain a person under subsection (4).
 
-1990 No 98 s 80E
+1990 No 98 [s 80E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS49690"></a>
 
@@ -3376,16 +3384,16 @@ The Minister must ensure that aviation security services are provided at all Tie
 
 - (a) a person is not searched, or refuses consent to searching, before entry into, or while being in, a landside security area, a sterile area, or a security enhanced area; and
 - (b) a constable has reasonable grounds to suspect that—
-  - (i) an offence against the Aviation Crimes Act 1972 has been, is being, or will be committed, whether by the person or by any other person; and
-  - (ii) a search of the person, or any thing in the person’s possession, is likely to disclose evidence that an offence against the Aviation Crimes Act 1972 has been, is being, or will be committed, whether by the person or by any other person.
+  - (i) an offence against the [Aviation Crimes Act 1972](../1972/137-aviation-crimes-act-1972.md#DLM409116) has been, is being, or will be committed, whether by the person or by any other person; and
+  - (ii) a search of the person, or any thing in the person’s possession, is likely to disclose evidence that an offence against the [Aviation Crimes Act 1972](../1972/137-aviation-crimes-act-1972.md#DLM409116) has been, is being, or will be committed, whether by the person or by any other person.
 
-(2) The refusal of a person to consent to the searching of the person, or any thing in the person’s possession, does not of itself constitute reasonable grounds for suspecting that an offence against the Aviation Crimes Act 1972 has been, is being, or will be, committed.
+(2) The refusal of a person to consent to the searching of the person, or any thing in the person’s possession, does not of itself constitute reasonable grounds for suspecting that an offence against the [Aviation Crimes Act 1972](../1972/137-aviation-crimes-act-1972.md#DLM409116) has been, is being, or will be, committed.
 
 (3) A constable may, without a warrant,—
 
 - (a) search the person, and any thing in the person’s possession; and
 - (b) detain the person for the purposes of the search; and
-- (c) take possession of any item or substance found in the course of the search that is specified in section 11(1) of the Aviation Crimes Act 1972.
+- (c) take possession of any item or substance found in the course of the search that is specified in [section 11(1)](../1972/137-aviation-crimes-act-1972.md#DLM409201) of the Aviation Crimes Act 1972.
 
 (4) In relation to an electronic device, the power in subsection (3) does not authorise a constable to access data in the device or to access data that is not in the device.
 
@@ -3397,13 +3405,13 @@ The Minister must ensure that aviation security services are provided at all Tie
 
 (6) If a constable exercises the power of search under subsection (3), the constable must, within 3 working days after the day on which the constable exercises the power, give to the Commissioner of Police a written report on the exercise of the power and the circumstances in which it came to be exercised.
 
-1990 No 98 s 80F
+1990 No 98 [s 80F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS528499"></a>
 
 #### 148 Consequences for passenger of refusal to consent to searching
 
-Section 12(2) and (3) of the Aviation Crimes Act 1972 applies in respect of searching under this subpart.
+[Section 12(2) and (3)](../1972/137-aviation-crimes-act-1972.md#DLM409204) of the Aviation Crimes Act 1972 applies in respect of searching under this subpart.
 
 ### Dealing with item or substance suspected when searching
 
@@ -3413,7 +3421,7 @@ Section 12(2) and (3) of the Aviation Crimes Act 1972 applies in respect of sear
 
 (1) This section applies if—
 
-- (a) the presence of a relevant item or substance is suspected by an aviation security officer when searching a person or thing under section 141 of this Act or section 12 of the Aviation Crimes Act 1972 immediately before entry into, or in, a sterile area; and
+- (a) the presence of a relevant item or substance is suspected by an aviation security officer when searching a person or thing under [section 141](#LMS239585) of this Act or [section 12](../1972/137-aviation-crimes-act-1972.md#DLM409204) of the Aviation Crimes Act 1972 immediately before entry into, or in, a sterile area; and
 - (b) an aviation security officer has reasonable grounds to believe that, if the item or substance is a relevant item or substance, there is no lawful authority or reasonable excuse for the item or substance to be carried on an aircraft or into a sterile area.
 
 (2) The aviation security officer may seize and detain the item or substance for the purpose of determining whether it is a relevant item or substance and whether there is lawful authority or reasonable excuse for the item or substance to be carried on an aircraft or into a sterile area.
@@ -3434,7 +3442,7 @@ Section 12(2) and (3) of the Aviation Crimes Act 1972 applies in respect of sear
 
 (6) If an aviation security officer delivers an item or a substance to a constable under subsection (4)(d), the aviation security officer must record the delivery and the relevant details of the seizure.
 
-1990 No 98 s 80B(3)–(7)
+1990 No 98 [s 80B(3)–(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS49693"></a>
 
@@ -3442,7 +3450,7 @@ Section 12(2) and (3) of the Aviation Crimes Act 1972 applies in respect of sear
 
 (1) This section applies if—
 
-- (a) a relevant item or substance is suspected by an aviation security officer when searching a person or thing under section 141 of this Act or section 12 of the Aviation Crimes Act 1972 immediately before entry into, or in, a landside security area or a security enhanced area; and
+- (a) a relevant item or substance is suspected by an aviation security officer when searching a person or thing under [section 141](#LMS239585) of this Act or [section 12](../1972/137-aviation-crimes-act-1972.md#DLM409204) of the Aviation Crimes Act 1972 immediately before entry into, or in, a landside security area or a security enhanced area; and
 - (b) an aviation security officer has reasonable grounds to believe that, if the item or substance is a relevant item or substance, there is no lawful authority or reasonable excuse for the item or substance to be carried on an aircraft or into a landside security area or security enhanced area.
 
 (2) The aviation security officer may seize and detain the item or substance for the purpose of determining whether it is a relevant item or substance and whether there is lawful authority or reasonable excuse for the item or substance to be carried on an aircraft or into a landside security area or a security enhanced area.
@@ -3461,7 +3469,7 @@ Section 12(2) and (3) of the Aviation Crimes Act 1972 applies in respect of sear
 
 (6) An aviation security officer must make a record of any item or substance seized under this section and the person from whom it was seized.
 
-1990 No 98 s 80C(3)–(6)
+1990 No 98 [s 80C(3)–(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS49694"></a>
 
@@ -3469,7 +3477,7 @@ Section 12(2) and (3) of the Aviation Crimes Act 1972 applies in respect of sear
 
 (1) This section applies if—
 
-- (a) an aviation security officer is searching a person or thing under section 141 at a place in the aerodrome or installation to which section 149 or 150 applies and suspects the presence of a relevant item or substance; and
+- (a) an aviation security officer is searching a person or thing under [section 141](#LMS239585) at a place in the aerodrome or installation to which [section 149](#LMS49692) or [150](#LMS49693) applies and suspects the presence of a relevant item or substance; and
 - (b) the aviation security officer has reasonable grounds to believe that, if the item or substance is a relevant item or substance, it may pose an imminent risk to aviation safety and security.
 
 (2) The aviation security officer may seize and detain the item or substance for the purpose of determining whether it is a relevant item or substance and whether it poses an imminent risk to aviation safety and security.
@@ -3506,10 +3514,10 @@ Section 12(2) and (3) of the Aviation Crimes Act 1972 applies in respect of sear
 (3) The direction may—
 
 - (a) direct that the powers be exercised in respect of any class of passenger service, aircraft, aerodrome, navigation installation, or thing, or on any other differential basis specified in the direction:
-- (b) direct that the powers be exercised at a particular place or particular places at an aerodrome or navigation installation (within any limits as to places in section 141):
+- (b) direct that the powers be exercised at a particular place or particular places at an aerodrome or navigation installation (within any limits as to places in [section 141](#LMS239585)):
 - (c) authorise the Director to direct that aviation security officers not carry out the direction in relation to a particular flight or in other particular circumstances if the Director considers that searching is not necessary in that case or in those circumstances.
 
-(4) If the direction specifies an item or a substance that is not within the meaning of paragraph (a) or (b) of the definition of relevant item or substance in section 133, the direction may—
+(4) If the direction specifies an item or a substance that is not within the meaning of paragraph (a) or (b) of the definition of relevant item or substance in [section 133](#LMS49657), the direction may—
 
 - (a) specify the item or substance with reference to—
   - (i) the item or substance being present in, above, or below a particular quantity; or
@@ -3517,13 +3525,13 @@ Section 12(2) and (3) of the Aviation Crimes Act 1972 applies in respect of sear
   - (iii) any other circumstance; or
 - (b) specify the item or substance and authorise the Director to determine the matters described in paragraph (a)(i) to (iii) in relation to the item or substance.
 
-(5) Sections 149 to 151 apply if any item or substance specified in the direction is suspected.
+(5) [Sections 149 to 151](#LMS49692) apply if any item or substance specified in the direction is suspected.
 
 (6) An authorised aviation security service provider directed under this section must ensure that the direction is complied with.
 
-(7) A notice made under subsection (2) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+(7) A notice made under subsection (2) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
-1990 No 98 s 77A(1), (1A)
+1990 No 98 [s 77A(1), (1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 **Example**
 
@@ -3539,20 +3547,20 @@ Section 12(2) and (3) of the Aviation Crimes Act 1972 applies in respect of sear
 
 #### 153 Further provisions in relation to direction by Minister
 
-(1) Before giving a direction under section 152, the Minister must consult—
+(1) Before giving a direction under [section 152](#LMS49696), the Minister must consult—
 
 - (a) the Director; and
 - (b) as the Minister in each case considers appropriate and practical, representative groups in the aviation industry.
 
-(2) A direction made under section 152 takes effect on the date specified in the notice, which may be a date before the notice is published under the Legislation Act 2019 if the Minister—
+(2) A direction made under [section 152](#LMS49696) takes effect on the date specified in the notice, which may be a date before the notice is published under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104) if the Minister—
 
 - (a) considers that urgent action is required; and
 - (b) has consulted the Director before that date; and
 - (c) has notified all affected parties (other than persons boarding an aircraft) before that date.
 
-(3) If a direction takes effect on a date before the notice is published under the Legislation Act 2019, the direction expires 28 days after that date.
+(3) If a direction takes effect on a date before the notice is published under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104), the direction expires 28 days after that date.
 
-1990 No 98 s 77A(2)–(8)
+1990 No 98 [s 77A(2)–(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS49698"></a>
 
@@ -3565,10 +3573,10 @@ Section 12(2) and (3) of the Aviation Crimes Act 1972 applies in respect of sear
 (3) The direction may—
 
 - (a) direct that the powers be exercised in respect of any class of passenger service, aircraft, aerodrome, navigation installation, or thing, or on any other differential basis specified in the direction:
-- (b) direct that the powers be exercised at a particular place or particular places at an aerodrome or navigation installation (within any limits as to places in section 141):
+- (b) direct that the powers be exercised at a particular place or particular places at an aerodrome or navigation installation (within any limits as to places in [section 141](#LMS239585)):
 - (c) provide that the Director may direct that aviation security officers not carry out the direction in relation to a particular flight or in other particular circumstances if the Director considers that searching is not necessary in that case or in those circumstances.
 
-(4) If the direction specifies an item or a substance that is not within the meaning of paragraph (a) or (b) of the definition of relevant item or substance in section 133, the direction may—
+(4) If the direction specifies an item or a substance that is not within the meaning of paragraph (a) or (b) of the definition of relevant item or substance in [section 133](#LMS49657), the direction may—
 
 - (a) specify the item or substance with reference to—
   - (i) the item or substance being present in, above, or below a particular quantity; or
@@ -3576,13 +3584,13 @@ Section 12(2) and (3) of the Aviation Crimes Act 1972 applies in respect of sear
   - (iii) any other circumstance; or
 - (b) specify the item or substance but provide that the Director may further determine the matters described in paragraph (a)(i) to (iii) in respect of the item or substance.
 
-(5) Sections 149 to 151 apply if any item or substance specified in the direction is suspected.
+(5) [Sections 149 to 151](#LMS49692) apply if any item or substance specified in the direction is suspected.
 
 (6) An authorised aviation security service provider directed under this section must ensure that the direction is complied with.
 
-(7) A notice made under subsection (2) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+(7) A notice made under subsection (2) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
-1990 No 98 s 77B(1), (1A)
+1990 No 98 [s 77B(1), (1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 **Example**
 
@@ -3598,16 +3606,16 @@ Section 12(2) and (3) of the Aviation Crimes Act 1972 applies in respect of sear
 
 #### 155 Further provisions in relation to direction by Director
 
-(1) Before giving a direction under section 154, the Director must, to determine whether the direction is necessary to meet the security risk, consult, as the Director in each case considers appropriate and practical, representative groups in the aviation industry, government departments, and relevant Crown agencies.
+(1) Before giving a direction under [section 154](#LMS49698), the Director must, to determine whether the direction is necessary to meet the security risk, consult, as the Director in each case considers appropriate and practical, representative groups in the aviation industry, government departments, and relevant Crown agencies.
 
-(2) A direction made under section 154 takes effect on the date specified in the notice, which may be a date before the notice is published under the Legislation Act 2019, if the Director—
+(2) A direction made under [section 154](#LMS49698) takes effect on the date specified in the notice, which may be a date before the notice is published under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104), if the Director—
 
 - (a) considers that urgent action is required; and
 - (b) has notified all affected parties (other than persons boarding an aircraft) before that date.
 
-(3) If a direction takes effect on a date before the notice is published under the Legislation Act 2019, the direction expires 28 days after that date.
+(3) If a direction takes effect on a date before the notice is published under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104), the direction expires 28 days after that date.
 
-1990 No 98 s 77B(2)–(7)
+1990 No 98 [s 77B(2)–(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 ### Other rights and powers of aviation security officers
 
@@ -3623,19 +3631,19 @@ Section 12(2) and (3) of the Aviation Crimes Act 1972 applies in respect of sear
 
 (4) Where an aircraft or a vehicle is not being used for commercial purposes, subsection (1) does not apply unless the aviation security officer has reasonable grounds to believe that there is in that vehicle or aircraft a person or thing likely to endanger the aerodrome or installation or any of its facilities or any person.
 
-1990 No 98 s 83
+1990 No 98 [s 83](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS49704"></a>
 
 #### 157 Use of aids and devices for searching
 
-Section 12(6) and (7) of the Aviation Crimes Act 1972 applies to searching carried out under section 141.
+[Section 12(6) and (7)](../1972/137-aviation-crimes-act-1972.md#DLM409204) of the Aviation Crimes Act 1972 applies to searching carried out under [section 141](#LMS239585).
 
 <a id="LMS49705"></a>
 
 #### 158 Use of dogs
 
-Without limiting section 157, an aviation security officer may use an aviation security dog to—
+Without limiting [section 157](#LMS49704), an aviation security officer may use an aviation security dog to—
 
 - (a) conduct searching under this Part:
 - (b) assist with any patrol of a security designated aerodrome or security designated navigation installation:
@@ -3678,8 +3686,8 @@ Without limiting section 157, an aviation security officer may use an aviation s
 
 Except as provided in this subpart,—
 
-- (a) nothing in this subpart limits or affects the Aviation Crimes Act 1972; and
-- (b) nothing in the Aviation Crimes Act 1972 limits or affects this subpart.
+- (a) nothing in this subpart limits or affects the [Aviation Crimes Act 1972](../1972/137-aviation-crimes-act-1972.md#DLM409116); and
+- (b) nothing in the [Aviation Crimes Act 1972](../1972/137-aviation-crimes-act-1972.md#DLM409116) limits or affects this subpart.
 
 ### Powers of arrest
 
@@ -3689,8 +3697,8 @@ Except as provided in this subpart,—
 
 (1) Every aviation security officer is justified in arresting without warrant any person on or in the vicinity of any security designated aerodrome or security designated navigation installation if the officer has reasonable grounds to believe that an offence has been or is being committed by the person against any of the following legislation:
 
-- (a) sections 3, 4, 5, 5A, and 11 of the Aviation Crimes Act 1972:
-- (b) section 45 of the Arms Act 1983 (which relates to unlawful carriage of firearms, ammunition, or explosives).
+- (a) [sections 3](../1972/137-aviation-crimes-act-1972.md#DLM409172), [4](../1972/137-aviation-crimes-act-1972.md#DLM409173), [5](../1972/137-aviation-crimes-act-1972.md#DLM409174), [5A](../1972/137-aviation-crimes-act-1972.md#DLM409176), and [11](../1972/137-aviation-crimes-act-1972.md#DLM409201) of the Aviation Crimes Act 1972:
+- (b) [section 45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Arms Act 1983 (which relates to unlawful carriage of firearms, ammunition, or explosives).
 
 (2) An aviation security officer may—
 
@@ -3706,7 +3714,7 @@ Except as provided in this subpart,—
 - (b) search a person under subsection (2):
 - (c) seize an item or a substance under subsection (2).
 
-(4) To avoid doubt, an aviation security officer may search a person under this section whether or not an aviation security officer has previously searched the person under another section of this Act or under the Aviation Crimes Act 1972.
+(4) To avoid doubt, an aviation security officer may search a person under this section whether or not an aviation security officer has previously searched the person under another section of this Act or under the [Aviation Crimes Act 1972](../1972/137-aviation-crimes-act-1972.md#DLM409116).
 
 (5) An aviation security officer who undertakes a search under this section must, within 3 working days of the search, give the Director a written report of the search, the circumstances in which it was conducted, and the matters that gave rise to the reasonable grounds to believe required by subsection (2)(b).
 
@@ -3716,19 +3724,19 @@ Except as provided in this subpart,—
 
 (8) An aviation security officer may seize an item or a substance in the possession of a person that the aviation security officer arrests if the aviation security officer has reasonable grounds to believe that the item or substance is evidence of an offence against legislation specified in subsection (1).
 
-1990 No 98 s 85
+1990 No 98 [s 85](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS49711"></a>
 
 #### 162 Arrest of persons delivered to Police
 
-(1) If an aviation security officer delivers a person to a constable under this Part, the constable must accept delivery of the person if the constable has reasonable grounds to suspect the person of an act or omission that is an offence against section 166 or any legislation specified in section 161(1).
+(1) If an aviation security officer delivers a person to a constable under this Part, the constable must accept delivery of the person if the constable has reasonable grounds to suspect the person of an act or omission that is an offence against [section 166](#LMS49746) or any legislation specified in [section 161(1)](#LMS49710).
 
 (2) A constable who accepts delivery of a person under subsection (1) may immediately arrest the person.
 
-(3) An aviation security officer who detains any person in accordance with section 123(4) and delivers the person to a constable, and any person who at the aviation security officer’s request and in good faith assists an aviation security officer in doing so, is justified in detaining and delivering the person and in using any force that may be reasonably necessary to do so.
+(3) An aviation security officer who detains any person in accordance with [section 123(4)](#LMS49670) and delivers the person to a constable, and any person who at the aviation security officer’s request and in good faith assists an aviation security officer in doing so, is justified in detaining and delivering the person and in using any force that may be reasonably necessary to do so.
 
-1990 No 98 s 86
+1990 No 98 [s 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 ### Powers of Police under this Act
 
@@ -3738,7 +3746,7 @@ Except as provided in this subpart,—
 
 Every constable has and may exercise all or any of the powers conferred on an aviation security officer under civil aviation legislation.
 
-1990 No 98 s 87
+1990 No 98 [s 87](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 ### Powers of members of Armed Forces when providing aviation security services
 
@@ -3746,7 +3754,7 @@ Every constable has and may exercise all or any of the powers conferred on an av
 
 #### 164 Powers of members of Armed Forces when providing aviation security services
 
-(1) This section applies to a member of the Armed Forces who has been authorised under section 9 of the Defence Act 1990 to provide aviation security services.
+(1) This section applies to a member of the Armed Forces who has been authorised under [section 9](../1990/28-defence-act-1990.md#DLM205887) of the Defence Act 1990 to provide aviation security services.
 
 (2) When providing aviation security services, the member of the Armed Forces has and may exercise all or any of the powers conferred on an aviation security officer under civil aviation legislation.
 
@@ -3756,9 +3764,9 @@ Every constable has and may exercise all or any of the powers conferred on an av
 
 #### 165 Protection of aviation security officers
 
-An aviation security officer is not subject to personal liability in respect of any act done under sections 149 to 151 in good faith and in the exercise of powers or the performance of duties under this Act.
+An aviation security officer is not subject to personal liability in respect of any act done under [sections 149 to 151](#LMS49692) in good faith and in the exercise of powers or the performance of duties under this Act.
 
-1990 No 98 s 80I
+1990 No 98 [s 80I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS146070"></a>
 
@@ -3780,7 +3788,7 @@ An aviation security officer is not subject to personal liability in respect of 
 - (a) an airside security area is liable on conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $2,500, or both:
 - (b) a security enhanced area is liable on conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $5,000, or both.
 
-1990 No 98 s 54
+1990 No 98 [s 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS99976"></a>
 
@@ -3792,7 +3800,7 @@ An aviation security officer is not subject to personal liability in respect of 
   - (i) is present in an airside security area; and
   - (ii) is required under [subpart 2](#LMS146069) to be searched before entering that area, or that part of the area where the person is present; and
   - (iii) has not been searched as required; or
-- (b) the person is present in an airside security area or security enhanced area in breach of section 122.
+- (b) the person is present in an airside security area or security enhanced area in breach of [section 122](#LMS92778).
 
 (2) A person commits an infringement offence if the person—
 
@@ -3813,7 +3821,7 @@ An aviation security officer is not subject to personal liability in respect of 
 
 (2) A person who commits an offence against subsection (1) is liable on conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $15,000, or both.
 
-1990 No 98 s 55(1)(a)
+1990 No 98 [s 55(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS409441"></a>
 
@@ -3823,7 +3831,7 @@ An aviation security officer is not subject to personal liability in respect of 
 
 (2) A person who commits an offence against subsection (1) is liable on conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $7,500, or both.
 
-1990 No 98 s 55(1)(b)
+1990 No 98 [s 55(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS101585"></a>
 
@@ -3856,14 +3864,14 @@ An aviation security officer is not subject to personal liability in respect of 
 
 #### 173 Security check offences
 
-(1) A person commits an offence if the person, in relation to a security check of the person under section 126,—
+(1) A person commits an offence if the person, in relation to a security check of the person under [section 126](#LMS49673),—
 
 - (a) provides information that the person knows is false or misleading in a material particular; or
 - (b) fails to disclose, without reasonable excuse, information that the person knows to be materially relevant.
 
 (2) A person who commits an offence against subsection (1) is liable on conviction to imprisonment for a term not exceeding 12 months or to a fine not exceeding $10,000, or both.
 
-1990 No 98 s 56A
+1990 No 98 [s 56A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS143679"></a>
 
@@ -3898,7 +3906,7 @@ In this Part, unless the context otherwise requires,—
 
 **licensee** means the holder for the time being of a licence issued under this Part
 
-**licensing authority**, in relation to scheduled international air service licences, means the Minister or the Secretary, as determined under section 178
+**licensing authority**, in relation to scheduled international air service licences, means the Minister or the Secretary, as determined under [section 178](#LMS172646)
 
 **New Zealand international airline** means an air transport enterprise that—
 
@@ -3914,7 +3922,7 @@ In this Part, unless the context otherwise requires,—
 
 **scheduled international air service**,—
 
-- (a) if a particular series of flights has been determined under section 175 to be a scheduled international air service, includes that series of flights; and
+- (a) if a particular series of flights has been determined under [section 175](#LMS447631) to be a scheduled international air service, includes that series of flights; and
 - (b) in relation to a New Zealand international airline, includes a seventh freedom service
 
 **seventh freedom service** means a series of flights between 1 or more points in 1 country or territory other than New Zealand and 1 or more points in another country or territory other than New Zealand, if—
@@ -3923,7 +3931,7 @@ In this Part, unless the context otherwise requires,—
 - (b) the service is performed according to the traffic rights allocated to the airline under those agreements (or arrangements); and
 - (c) the service is a scheduled service.
 
-1990 No 98 s 87A
+1990 No 98 [s 87A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 ### Licensing authority may determine that service is scheduled international air service
 
@@ -3942,7 +3950,7 @@ In this Part, unless the context otherwise requires,—
 (3) In this section, **licensing authority** means,—
 
 - (a) where the determination is made as part of considering an application for a licence under this subpart, the licensing authority that is considering the application; and
-- (b) in any other case, the person who would in accordance with section 178 be the licensing authority if an application were to be made in respect of the particular series of flights concerned.
+- (b) in any other case, the person who would in accordance with [section 178](#LMS172646) be the licensing authority if an application were to be made in respect of the particular series of flights concerned.
 
 ### Licence-related provisions
 
@@ -3957,7 +3965,7 @@ In this Part, unless the context otherwise requires,—
 - (a) in accordance with civil aviation legislation; and
 - (b) in conformity with the terms and conditions of the appropriate licence.
 
-1990 No 98 s 87B
+1990 No 98 [s 87B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS49845"></a>
 
@@ -3971,7 +3979,7 @@ An application for a licence under this Part must—
   - (i) as may be required by the regulations; or
   - (ii) that are specified by the Secretary.
 
-1990 No 98 s 87C
+1990 No 98 [s 87C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS172646"></a>
 
@@ -3986,21 +3994,21 @@ An application for a licence under this Part must—
 
 (2) The licensing authority is responsible for—
 
-- (a) determining applications for scheduled international air service licences, taking into account the matters specified in section 180; and
+- (a) determining applications for scheduled international air service licences, taking into account the matters specified in [section 180](#LMS172650); and
 - (b) exercising jurisdiction in respect of scheduled international air service licences in accordance with this Part.
 
-1990 No 98 ss 87D, 87L
+1990 No 98 [ss 87D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), [87L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS172648"></a>
 
 #### 179 Notice of application for restricted scheduled international air service
 
-If an application relating to a restricted scheduled international air service is made by a New Zealand international airline in accordance with section 177, the Secretary must—
+If an application relating to a restricted scheduled international air service is made by a New Zealand international airline in accordance with [section 177](#LMS49845), the Secretary must—
 
 - (a) give notice on the Ministry’s Internet site of the receipt of the application; and
 - (b) specify in the notice a time, not less than 21 days from the date of the notice, within which the Secretary will receive written representations from any person relating to the application.
 
-1990 No 98 s 87E
+1990 No 98 [s 87E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS172650"></a>
 
@@ -4011,18 +4019,18 @@ If an application relating to a restricted scheduled international air service i
 - (a) must take into account the following matters:
   - (i) the main and additional purposes of this Act:
   - (ii) any relevant international agreement, convention, or arrangement to which New Zealand is a party:
-  - (iii) in relation to an application for a restricted scheduled international air service licence made by a New Zealand international airline, any written representations received by the Secretary in relation to the application in accordance with section 179(b):
+  - (iii) in relation to an application for a restricted scheduled international air service licence made by a New Zealand international airline, any written representations received by the Secretary in relation to the application in accordance with [section 179(b)](#LMS172648):
 - (b) may take into account any other matter that the licensing authority thinks fit in the public interest.
 
 (2) If the granting of a licence would be contrary to any agreement, convention, or arrangement referred to in subsection (1)(a)(ii), the licensing authority must refuse to grant the licence.
 
-1990 No 98 ss 87F, 87M
+1990 No 98 [ss 87F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), [87M](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS172651"></a>
 
 #### 181 Grant of licence
 
-(1) The licensing authority, after considering the application in accordance with section 180, may—
+(1) The licensing authority, after considering the application in accordance with [section 180](#LMS172650), may—
 
 - (a) refuse it; or
 - (b) grant it (either in whole or in part)—
@@ -4039,13 +4047,13 @@ If an application relating to a restricted scheduled international air service i
 
 (4) If the licensing authority grants a licence, the Ministry must give notice in the *Gazette* that the licence has been granted.
 
-1990 No 98 ss 87G, 87N
+1990 No 98 [ss 87G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), [87N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS172652"></a>
 
 #### 182 Duration of licence
 
-(1) A licence granted under section 181—
+(1) A licence granted under [section 181](#LMS172651)—
 
 - (a) takes effect on the date stated in the licence; and
 - (b) may be granted—
@@ -4054,20 +4062,20 @@ If an application relating to a restricted scheduled international air service i
 
 (2) A licence, subject to subsection (3), continues in effect beyond the date of expiry of the licence if—
 
-- (a) an application is made under section 183 for the renewal of the licence; and
+- (a) an application is made under [section 183](#LMS172661) for the renewal of the licence; and
 - (b) the application is not disposed of before the date of expiry of the licence.
 
 (3) If subsection (2) applies, the scheduled international air service licence expires when the application is disposed of.
 
-1990 No 98 ss 87H, 87O
+1990 No 98 [ss 87H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), [87O](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS172661"></a>
 
 #### 183 Renewal of licence
 
-(1) The licensing authority may renew a licence granted under section 181.
+(1) The licensing authority may renew a licence granted under [section 181](#LMS172651).
 
-(2) An application for the renewal of a licence granted under section 181 must—
+(2) An application for the renewal of a licence granted under [section 181](#LMS172651) must—
 
 - (a) be lodged with the Ministry not less than 1 month before the date on which the licence expires; or
 - (b) be lodged with the Ministry not less than 3 months before the date on which the licence expires, if the licence includes a restricted scheduled international air service for a New Zealand international airline.
@@ -4077,7 +4085,7 @@ If an application relating to a restricted scheduled international air service i
 - (a) publish a notice of the application for renewal of a licence; and
 - (b) specify in the notice a time, not less than 21 days from the date of the notice, within which the Secretary will receive written representations from any person relating to the application.
 
-(4) The licensing authority must consider and determine an application for renewal of a licence in accordance with the requirements of section 180(1)(a) and (b), which applies with any necessary modifications.
+(4) The licensing authority must consider and determine an application for renewal of a licence in accordance with the requirements of [section 180(1)(a) and (b)](#LMS172650), which applies with any necessary modifications.
 
 (5) A licence renewed under this section—
 
@@ -4086,13 +4094,13 @@ If an application relating to a restricted scheduled international air service i
   - (i) for a term that the licensing authority considers appropriate in the particular case; and
   - (ii) for an indefinite term, if the licensing authority thinks fit.
 
-1990 No 98 ss 87I, 87P
+1990 No 98 [ss 87I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), [87P](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS172749"></a>
 
 #### 184 Variation of terms and conditions of licence
 
-(1) The licensing authority may do any of the things specified in subsection (2) in relation to a scheduled international air service licence granted under section 181—
+(1) The licensing authority may do any of the things specified in subsection (2) in relation to a scheduled international air service licence granted under [section 181](#LMS172651)—
 
 - (a) if the scheduled international air service licence is in force; and
 - (b) on—
@@ -4117,19 +4125,19 @@ If an application relating to a restricted scheduled international air service i
   - (ii) an increase in the capacity of the service to be provided; and
 - (b) specify in the notice a time, not less than 21 days from the date of the notice, within which the Secretary will receive written representations from any person regarding the proposed variation.
 
-(5) The licensing authority must consider and determine an application under this section in accordance with the requirements of section 180(1)(a) and (b), which applies with any necessary modifications.
+(5) The licensing authority must consider and determine an application under this section in accordance with the requirements of [section 180(1)(a) and (b)](#LMS172650), which applies with any necessary modifications.
 
 (6) If the licensing authority varies the terms or conditions of a licence that relates to, or includes, a restricted scheduled international air service, the licensing authority must give notice in the *Gazette* of the fact of, and the terms and conditions of, that variation.
 
-1990 No 98 ss 87J, 87Q
+1990 No 98 [ss 87J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), [87Q](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS172758"></a>
 
 #### 185 Holder of licence may operate non-scheduled international flights without authorisation under section 189
 
-If a person holds a licence under this subpart, the person is entitled to carry on specified non-scheduled commercial international flights, without authorisation under section 189, to or from the countries or territories that may be served under the licence, within the capacity limits, if any, of the licence.
+If a person holds a licence under this subpart, the person is entitled to carry on specified non-scheduled commercial international flights, without authorisation under [section 189](#LMS49880), to or from the countries or territories that may be served under the licence, within the capacity limits, if any, of the licence.
 
-1990 No 98 s 87Z
+1990 No 98 [s 87Z](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 ### Requirements on licensees
 
@@ -4150,7 +4158,7 @@ If a person holds a licence under this subpart, the person is entitled to carry 
 
 (3) If the licensing authority exercises the power under this section, the applicant or licensee must provide the proof of insurance to the licensing authority’s satisfaction within any reasonable time that is specified by the licensing authority.
 
-1990 No 98 s 87ZA
+1990 No 98 [s 87ZA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS172761"></a>
 
@@ -4168,7 +4176,7 @@ If a person holds a licence under this subpart, the person is entitled to carry 
 - (a) a scheduled international air service under a licence; or
 - (b) a class 1 non-scheduled commercial international flight.
 
-1990 No 98 s 87ZB
+1990 No 98 [s 87ZB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 ### Suspension and revocation of licences
 
@@ -4189,7 +4197,7 @@ The Minister may suspend a licence granted under this Part for a period that the
   - (i) has been granted under, or in accordance with, any convention, agreement, or arrangement referred to in paragraph (e)(i); and
   - (ii) circumstances have occurred, or any condition has been fulfilled, following which the Minister, or the Government of New Zealand, has become entitled under, or in accordance with, the convention, agreement, or arrangement to revoke the licence.
 
-1990 No 98 ss 87ZC, 87ZD
+1990 No 98 [ss 87ZC](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), [87ZD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 ### Class 1 non-scheduled commercial international flights
 
@@ -4211,9 +4219,9 @@ The Minister may suspend a licence granted under this Part for a period that the
 
 (4) Nothing in subsections (1) to (3) applies to any class 2 non-scheduled commercial international flight.
 
-(5) This section is subject to section 185.
+(5) This section is subject to [section 185](#LMS172758).
 
-1990 No 98 s 87ZE
+1990 No 98 [s 87ZE](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 ### Miscellaneous provisions
 
@@ -4226,7 +4234,7 @@ No aircraft is exempt from the operation of any regulation or rules made under t
 - (a) a scheduled international air service under a licence granted under this Part; or
 - (b) a non-scheduled commercial international flight.
 
-1990 No 98 s 87ZF
+1990 No 98 [s 87ZF](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS49883"></a>
 
@@ -4234,9 +4242,9 @@ No aircraft is exempt from the operation of any regulation or rules made under t
 
 (1) This subpart is not in force in Tokelau.
 
-(2) However, regulations may be made under section 4 of the Tokelau Act 1948 bringing this subpart, with or without modifications, into force in Tokelau.
+(2) However, regulations may be made under [section 4](../1948/24-tokelau-islands-act-1948.md#DLM248025) of the Tokelau Act 1948 bringing this subpart, with or without modifications, into force in Tokelau.
 
-1990 No 98 s 87ZG
+1990 No 98 [s 87ZG](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 ### Offences
 
@@ -4254,7 +4262,7 @@ No aircraft is exempt from the operation of any regulation or rules made under t
 - (a) in the case of an individual, to a fine not exceeding $30,000:
 - (b) in the case of any other person, to a fine not exceeding $200,000.
 
-1990 No 98 s 49A
+1990 No 98 [s 49A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS49734"></a>
 
@@ -4262,7 +4270,7 @@ No aircraft is exempt from the operation of any regulation or rules made under t
 
 (1) A person commits an offence if the person—
 
-- (a) operates a non-scheduled commercial international flight to which section 189 applies contrary to the provisions of that section; or
+- (a) operates a non-scheduled commercial international flight to which [section 189](#LMS49880) applies contrary to the provisions of that section; or
 - (b) is the holder of a licence under this subpart and carries on a non-scheduled commercial international flight in a manner contrary to the terms and conditions of the licence.
 
 (2) A person who commits an offence against subsection (1) is liable on conviction,—
@@ -4270,7 +4278,7 @@ No aircraft is exempt from the operation of any regulation or rules made under t
 - (a) in the case of an individual, to a fine not exceeding $30,000:
 - (b) in the case of any other person, to a fine not exceeding $200,000.
 
-1990 No 98 s 49B
+1990 No 98 [s 49B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS183422"></a>
 
@@ -4282,7 +4290,7 @@ No aircraft is exempt from the operation of any regulation or rules made under t
 
 In this subpart, unless the context otherwise requires,—
 
-**capacity** has the meaning given to it in section 174
+**capacity** has the meaning given to it in [section 174](#LMS49840)
 
 **international carriage by air** means the carriage by air of persons, baggage, or cargo—
 
@@ -4300,7 +4308,7 @@ In this subpart, unless the context otherwise requires,—
   - (ii) any conditions subject to which the fares, rates, and charges, or any of them, are to apply to international carriage by air between those points; and
   - (iii) any conditions subject to which international carriage by air between those points is to be provided on such fares, rates, and charges.
 
-1990 No 98 s 88(1)
+1990 No 98 [s 88(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS175878"></a>
 
@@ -4378,7 +4386,7 @@ In this subpart, unless the context otherwise requires,—
 - (a) in the case of an individual, to a fine not exceeding $7,500:
 - (b) in the case of any other person, to a fine not exceeding $25,000.
 
-1986 No 5 s 100
+1986 No 5 [s 100](../1986/5-commerce-act-1986.md#DLM89944)
 
 <a id="LMS175880"></a>
 
@@ -4410,7 +4418,7 @@ In this subpart, unless the context otherwise requires,—
 - (e) lounge access and other preferential services:
 - (f) revenue sharing or profit sharing, or both.
 
-1990 No 98 s 88(2), (4)
+1990 No 98 [s 88(2), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS175881"></a>
 
@@ -4459,22 +4467,22 @@ After the Minister makes a final decision to grant or decline an authorisation, 
 - (a) that the relevant places of departure and destination in relation to the international carriage by air are within the territories of 2 countries, one of which is New Zealand (irrespective of whether there is to be a break in the carriage or a transhipment); and
 - (b) that an agreement, an arrangement, or an understanding contains a provision that requires the tariff to be subject to an authorisation by the Minister.
 
-1990 No 98 s 90(1)
+1990 No 98 [s 90(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS175885"></a>
 
 #### 204 Application of Commerce Act 1986
 
-(1) Nothing in sections 27, 30, and 30C to 33 of the Commerce Act 1986 applies to, or in respect of,—
+(1) Nothing in [sections 27](../1986/5-commerce-act-1986.md#DLM88263), [30](#LMS50113), and [30C to 33](../1986/5-commerce-act-1986.md#DLM7416028) of the Commerce Act 1986 applies to, or in respect of,—
 
 - (a) the negotiation or conclusion of any contract, arrangement, or understanding—
   - (i) if, and to the extent that, it contains a provision relating to international carriage by air; and
-  - (ii) if, and only if, that provision is not given effect to before its authorisation under section 199; or
-- (b) any provision of a contract, an arrangement, or an understanding relating to international carriage by air if, and only if, it is not given effect to before its authorisation under section 199.
+  - (ii) if, and only if, that provision is not given effect to before its authorisation under [section 199](#LMS175880); or
+- (b) any provision of a contract, an arrangement, or an understanding relating to international carriage by air if, and only if, it is not given effect to before its authorisation under [section 199](#LMS175880).
 
-(2) Every authorisation by the Minister under section 199 is declared to be a specific authorisation by legislation for the purposes of section 43 of the Commerce Act 1986.
+(2) Every authorisation by the Minister under [section 199](#LMS175880) is declared to be a specific authorisation by legislation for the purposes of [section 43](../1986/5-commerce-act-1986.md#DLM88405) of the Commerce Act 1986.
 
-1990 No 98 s 91
+1990 No 98 [s 91](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS309662"></a>
 
@@ -4505,7 +4513,7 @@ After the Minister makes a final decision to grant or decline an authorisation, 
 - (a) has a registered place of business in New Zealand; and
 - (b) operates an air transport service offering air transport services to 1 or more places outside New Zealand as a New Zealand airline
 
-**regulations** means regulations made under section 409
+**regulations** means regulations made under [section 409](#LMS313666)
 
 **reporting period** means a reporting period prescribed by the regulations.
 
@@ -4553,13 +4561,13 @@ After the Minister makes a final decision to grant or decline an authorisation, 
 
 - (a) be submitted by the time specified in the regulations; and
 - (b) meet all other requirements of the regulations; and
-- (c) be verified in accordance with section 212.
+- (c) be verified in accordance with [section 212](#LMS314920).
 
 <a id="LMS315034"></a>
 
 #### 209 Secretary may determine emissions if eligible New Zealand operator fails to submit emissions report
 
-(1) This section applies if an eligible New Zealand operator fails to submit an emissions report to the Secretary under section 208 by the time referred to in section 208(2)(a).
+(1) This section applies if an eligible New Zealand operator fails to submit an emissions report to the Secretary under [section 208](#LMS314837) by the time referred to in section 208(2)(a).
 
 (2) The Secretary may estimate the operator’s emissions for the relevant reporting period—
 
@@ -4584,7 +4592,7 @@ The Secretary must calculate the offsetting requirements for each reporting peri
 
 - (a) be submitted by the time specified in the regulations; and
 - (b) meet all other requirements of the regulations; and
-- (c) be verified in accordance with section 212.
+- (c) be verified in accordance with [section 212](#LMS314920).
 
 <a id="LMS314920"></a>
 
@@ -4615,7 +4623,7 @@ Emissions reports and emissions unit cancellation reports must be verified by an
 
 #### 214 Application of sections 207 to 213 subject to regulations about new entrants
 
-Sections 207 to 213 are subject to any regulations that relate to a new entrant.
+[Sections 207 to 213](#LMS313738) are subject to any regulations that relate to a new entrant.
 
 <a id="LMS653474"></a>
 
@@ -4652,10 +4660,10 @@ Sections 207 to 213 are subject to any regulations that relate to a new entrant.
 
 (1) A person commits an offence if the person—
 
-- (a) operates an attributed flight without an emissions monitoring plan contrary to section 207:
-- (b) fails to provide an emissions report required under section 208:
-- (c) fails to complete the carbon offsetting requirements calculated by the Secretary under section 210:
-- (d) fails to provide an emissions unit cancellation report required under section 211.
+- (a) operates an attributed flight without an emissions monitoring plan contrary to [section 207](#LMS313738):
+- (b) fails to provide an emissions report required under [section 208](#LMS314837):
+- (c) fails to complete the carbon offsetting requirements calculated by the Secretary under [section 210](#LMS315035):
+- (d) fails to provide an emissions unit cancellation report required under [section 211](#LMS320597).
 
 (2) A person who commits an offence against subsection (1) is liable on conviction,—
 
@@ -4779,7 +4787,7 @@ In this Part and in [Schedule 3](#LMS438625), unless the context otherwise requi
 
 (5) The applicant must provide the Secretary with the information required by the Secretary to assist in determining the application.
 
-1966 No 51 s 3
+1966 No 51 [s 3](../1966/51-airport-authorities-act-1966.md#DLM379882)
 
 <a id="LMS352482"></a>
 
@@ -4985,7 +4993,7 @@ In this Part and in [Schedule 3](#LMS438625), unless the context otherwise requi
 | 1,000,000 or more but not more than 3,000,000 | 10,000,000 |
 | More than 3,000,000 | 30,000,000 |
 
-1966 No 51 ss 4C, 9B
+1966 No 51 [ss 4C](../1966/51-airport-authorities-act-1966.md#DLM380030), [9B](../1966/51-airport-authorities-act-1966.md#DLM380069)
 
 <a id="LMS438362"></a>
 
@@ -5082,7 +5090,7 @@ In this Part and in [Schedule 3](#LMS438625), unless the context otherwise requi
 - (a) give notice in writing to the persons and agencies specified in subsection (2) of the airport operator’s proposal to make, amend, or replace a bylaw; and
 - (b) give those persons and agencies a reasonable time, which must be specified in the notice, to make submissions on the proposal.
 
-1998 No 110 s 22AD
+1998 No 110 [s 22AD](../1998/110-land-transport-act-1998.md#DLM2609708)
 
 <a id="LMS457565"></a>
 
@@ -5380,7 +5388,7 @@ If the Secretary makes a direction order under [section 247](#LMS438878), the Se
 
 (5) Nothing in the [Sale and Supply of Alcohol Act 2012](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339302) applies to the sale of alcohol under the authority of this section or of any regulations made under [section 426](#LMS50067).
 
-1990 No 98 s 96(1), (2), (4)–(6)
+1990 No 98 [s 96(1), (2), (4)–(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS143690"></a>
 
@@ -5763,7 +5771,7 @@ The provisions of the [Contributory Negligence Act 1947](../1947/3-contributory-
 
 (2) If any question arises as to whether an actual carrier has authority from a contracting carrier to perform any carriage, that authority is, in the absence of proof to the contrary, to be presumed.
 
-1990 No 98 s [91U](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
+1990 No 98 [s 91U](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS49959"></a>
 
@@ -6749,7 +6757,7 @@ An enforceable undertaking takes effect and becomes enforceable when the Directo
 
 (4) This section does not prevent proceedings being brought for the contravention or alleged contravention of civil aviation legislation to which the enforceable undertaking relates.
 
-2015 No 70 s 127
+2015 No 70 [s 127](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977084)
 
 <a id="LMS336445"></a>
 
@@ -7061,7 +7069,7 @@ If an order is made disqualifying any person from holding or obtaining an aviati
 
 (4) If the person entitled to the document is a person to whom [section 345(3)](#LMS49755) applies, the document must not be returned to the person until the person has passed the tests and fulfilled the requirements referred to in that provision.
 
-1990 No 98 s 61
+1990 No 98 [s 61](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS49758"></a>
 
@@ -7080,7 +7088,7 @@ If an order is made disqualifying any person from holding or obtaining an aviati
 
 (5) Notice of every application under this section must be served on the Director, who has a right to appear and be heard in respect of the matter.
 
-1990 No 98 s 62
+1990 No 98 [s 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS49759"></a>
 
@@ -7091,7 +7099,7 @@ Particulars of the following orders made by a court must be sent by the Registra
 - (a) an order disqualifying a person from holding or obtaining an aviation document or imposing restrictions or conditions (or both) on any aviation document held by or issued to any person:
 - (b) an order under [section 348](#LMS49758) removing any disqualification.
 
-1990 No 98 s 63
+1990 No 98 [s 63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS49760"></a>
 
@@ -7599,7 +7607,7 @@ A reminder notice must be in the form prescribed in the regulations and must inc
 
 (3) Subsection (2)(b) is subject to [section 17(4)](../2011/81-criminal-procedure-act-2011.md#DLM3360059) of the Criminal Procedure Act 2011.
 
-1990 No 98 ss 65AA, 100A
+1990 No 98 [ss 65AA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), [100A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS159029"></a>
 
@@ -7647,7 +7655,7 @@ A reminder notice must be in the form prescribed in the regulations and must inc
 - (a) [Schedule 2](#LMS143411); or
 - (b) the rules before the commencement of the [Civil Aviation (Medical Certification) Amendment Act 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/87-civil-aviation-medical-certification-amendment-act-2001.md).
 
-1990 No 98 s 71(1)
+1990 No 98 [s 71(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="LMS455514"></a>
 
@@ -7679,7 +7687,7 @@ A reminder notice must be in the form prescribed in the regulations and must inc
 
 (2) The items for the purposes of subsection (1) are—
 
-- (a) a rule purporting to have been made by the Minister under [subpart 1](#LMS182975) of [Part 3](#LMS142599); or
+- (a) a rule purporting to have been made by the Minister under [subpart 1](#LMS182975) of Part 3; or
 - (b) any emergency rule purporting to have been made by the Director under [section 67](#LMS50086).
 
 1990 No 98 [s 71(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
@@ -8358,7 +8366,7 @@ A person who commits an act or omission on an aircraft in flight outside New Zea
 (9) If the regulations authorise the Minister to fix fees and charges as set out in subsection (2),—
 
 - (a) a notice given by the Minister is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
-- (b) the notice must contain a statement to that effect.
+- (b) the regulations must contain a statement to that effect.
 
 1990 No 98 [s 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
@@ -8381,6 +8389,12 @@ A person who commits an act or omission on an aircraft in flight outside New Zea
 | **Presentation** | The Minister must present it to the House of Representatives, unless it is excluded by [section 114(2)](../2019/58-legislation-act-2019.md#DLM7298429) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
 | **Disallowance** | It may be disallowed by the House of Representatives, unless it is excluded by [section 115](../2019/58-legislation-act-2019.md#DLM7298431) of the Legislation Act 2019 | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 415(9)(b): editorial change made by the PCO, on 3 June 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(i)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="LMS50054"></a>
 
@@ -9388,7 +9402,7 @@ Despite [sections 460 to 463](#LMS50141) of this Act and [section 73](../2004/11
 - (j) the EPA:
 - (k) a local authority:
 - (l) Fire and Emergency New Zealand:
-- (m) a designated agency under the Health and Safety at Work Act 2015:
+- (m) a designated agency under the [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602):
 - (n) a medical examiner appointed under this Act:
 - (o) a medical officer of health:
 - (p) WorkSafe New Zealand:
@@ -9827,7 +9841,7 @@ The Minister may exercise the power to give a notice under [section 35](#LMS5015
 
 (4) Nothing in [section 34(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the former Act or [section 61(1)](#LMS50091) of this Act applies to certification of the rules to which subclause (3) applies or to the making of those rules under [clause 9](#LMS448940).
 
-(5) The draft rules certified under this clause may include any provisions to which subclause (3) does not apply if the Minister is satisfied that the requirements of section 34(1) of the former Act have been complied with in respect of those provisions.
+(5) The draft rules certified under this clause may include any provisions to which subclause (3) does not apply if the Minister is satisfied that the requirements of [section 34(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the former Act have been complied with in respect of those provisions.
 
 (6) The Minister’s certificate is conclusive evidence that the draft of the rules complies with this clause.
 
@@ -9848,7 +9862,7 @@ The Minister may exercise the power to give a notice under [section 35](#LMS5015
 
 (1) This clause applies if the rules certified under [clause 8](#LMS448864) contain provision for transport instruments in accordance with [clause 8(3)(b)](#LMS448864).
 
-(2) A transport instrument referred to in subclause (1) may be made by the Minister under [subpart 3](#LMS146053) of [Part 10](#LMS50165) instead of the specified person referred to in the regulation or rule that provides for the transport instrument.
+(2) A transport instrument referred to in subclause (1) may be made by the Minister under [subpart 3](#LMS146053) of Part 10 instead of the specified person referred to in the regulation or rule that provides for the transport instrument.
 
 (3) [Subpart 3](#LMS146053) of Part 10 applies as if the Minister were the specified person referred to in the regulation or rule that provides for the transport instrument.
 
@@ -10156,7 +10170,13 @@ An authorisation of a tariff given under [section 90](https://github.com/joshmca
 - (a) a joint venture agreement made under [section 94](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the former Act, or any other agreement of a similar nature, between the Crown and any 1 or more local authorities, bodies, or persons that are an airport authority within the meaning of the [Airport Authorities Act 1966](../1966/51-airport-authorities-act-1966.md#DLM379823); and
 - (b) in effect immediately before the commencement date.
 
-(2) If the 1 or more local authorities, bodies, or persons cease to be an airport authority under [clause 37(2)](#LMS488333), any reference in the agreement to the 1 or more local authorities, bodies, or persons as an airport authority must be read as a reference to the 1 or more local authorities, bodies, or persons as an airport operator.
+(2) If the 1 or more local authorities, bodies, or persons cease to be an airport authority under [clause 39(1)](#LMS448989), any reference in the agreement to the 1 or more local authorities, bodies, or persons as an airport authority must be read as a reference to the 1 or more local authorities, bodies, or persons as an airport operator.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 40(2): editorial change made by the PCO, on 29 April 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(iii)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="LMS684758"></a>
 
@@ -12068,21 +12088,36 @@ If the carrier proves that the damage was caused or contributed to by the neglig
 
 #### Article 21 Compensation in case of death or injury of passengers
 
-- (1.) For damages arising under paragraph 1 of Article 17 not exceeding 128 821 Special Drawing Rights for each passenger, the carrier shall not be able to exclude or limit its liability.
-- (2.) The carrier shall not be liable for damages arising under paragraph 1 of Article 17 to the extent that they exceed for each passenger 128 821 Special Drawing Rights if the carrier proves that:
+- (1.) For damages arising under paragraph 1 of Article 17 not exceeding 151 880 Special Drawing Rights for each passenger, the carrier shall not be able to exclude or limit its liability.
+- (2.) The carrier shall not be liable for damages arising under paragraph 1 of Article 17 to the extent that they exceed for each passenger 151 880 Special Drawing Rights if the carrier proves that:
   - (a) such damage was not due to the negligence or other wrongful act or omission of the carrier or its servants or agents; or
   - (b) such damage was solely due to the negligence or other wrongful act or omission of a third party.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 Article 21 paragraph 1: amended, on 28 December 2024, by [clause 6(a)](../../../secondary-legislation/pco-drafted/2024/269-civil-aviation-montreal-convention-order-2024.md#LMS1013737) of the Civil Aviation (Montreal Convention) Order 2024 (SL 2024/269).
+- Schedule 6 Article 21 paragraph 2: amended, on 28 December 2024, by [clause 6(b)](../../../secondary-legislation/pco-drafted/2024/269-civil-aviation-montreal-convention-order-2024.md#LMS1013737) of the Civil Aviation (Montreal Convention) Order 2024 (SL 2024/269).
+
+</details>
 
 <a id="LMS50373"></a>
 
 #### Article 22 Limits of liability in relation to delay, baggage and cargo
 
-- (1.) In the case of damage caused by delay as specified in Article 19 in the carriage of persons, the liability of the carrier for each passenger is limited to 5 346 Special Drawing Rights.
-- (2.) In the carriage of baggage, the liability of the carrier in the case of destruction, loss, damage or delay is limited to 1 288 Special Drawing Rights for each passenger unless the passenger has made, at the time when the checked baggage was handed over to the carrier, a special declaration of interest in delivery at destination and has paid a supplementary sum if the case so requires. In that case the carrier will be liable to pay a sum not exceeding the declared sum, unless it proves that the sum is greater than the passenger's actual interest in delivery at destination.
-- (3.) In the carriage of cargo, the liability of the carrier in the case of destruction, loss, damage or delay is limited to a sum of 22 Special Drawing Rights per kilogramme, unless the consignor has made, at the time when the package was handed over to the carrier, a special declaration of interest in delivery at destination and has paid a supplementary sum if the case so requires. In that case the carrier will be liable to pay a sum not exceeding the declared sum, unless it proves that the sum is greater than the consignor's actual interest in delivery at destination.
+- (1.) In the case of damage caused by delay as specified in Article 19 in the carriage of persons, the liability of the carrier for each passenger is limited to 6 303 Special Drawing Rights.
+- (2.) In the carriage of baggage, the liability of the carrier in the case of destruction, loss, damage or delay is limited to 1 519 Special Drawing Rights for each passenger unless the passenger has made, at the time when the checked baggage was handed over to the carrier, a special declaration of interest in delivery at destination and has paid a supplementary sum if the case so requires. In that case the carrier will be liable to pay a sum not exceeding the declared sum, unless it proves that the sum is greater than the passenger's actual interest in delivery at destination.
+- (3.) In the carriage of cargo, the liability of the carrier in the case of destruction, loss, damage or delay is limited to a sum of 26 Special Drawing Rights per kilogramme, unless the consignor has made, at the time when the package was handed over to the carrier, a special declaration of interest in delivery at destination and has paid a supplementary sum if the case so requires. In that case the carrier will be liable to pay a sum not exceeding the declared sum, unless it proves that the sum is greater than the consignor's actual interest in delivery at destination.
 - (4.) In the case of destruction, loss, damage or delay of part of the cargo, or of any object contained therein, the weight to be taken into consideration in determining the amount to which the carrier's liability is limited shall be only the total weight of the package or packages concerned. Nevertheless, when the destruction, loss, damage or delay of a part of the cargo, or of an object contained therein, affects the value of other packages covered by the same air waybill, or the same receipt or, if they were not issued, by the same record preserved by the other means referred to in paragraph 2 of Article 4, the total weight of such package or packages shall also be taken into consideration in determining the limit of liability.
 - (5.) The foregoing provisions of paragraphs 1 and 2 of this Article shall not apply if it is proved that the damage resulted from an act or omission of the carrier, its servants or agents, done with intent to cause damage or recklessly and with knowledge that damage would probably result; provided that, in the case of such act or omission of a servant or agent, it is also proved that such servant or agent was acting within the scope of its employment.
 - (6.) The limits prescribed in Article 21 and in this Article shall not prevent the court from awarding, in accordance with its own law, in addition, the whole or part of the court costs and of the other expenses of the litigation incurred by the plaintiff, including interest. The foregoing provision shall not apply if the amount of the damages awarded, excluding court costs and other expenses of the litigation, does not exceed the sum which the carrier has offered in writing to the plaintiff within a period of six months from the date of the occurrence causing the damage, or before the commencement of the action, if that is later.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 Article 22 paragraph 1: amended, on 28 December 2024, by [clause 6(c)](../../../secondary-legislation/pco-drafted/2024/269-civil-aviation-montreal-convention-order-2024.md#LMS1013737) of the Civil Aviation (Montreal Convention) Order 2024 (SL 2024/269).
+- Schedule 6 Article 22 paragraph 2: amended, on 28 December 2024, by [clause 6(d)](../../../secondary-legislation/pco-drafted/2024/269-civil-aviation-montreal-convention-order-2024.md#LMS1013737) of the Civil Aviation (Montreal Convention) Order 2024 (SL 2024/269).
+- Schedule 6 Article 22 paragraph 3: amended, on 28 December 2024, by [clause 6(e)](../../../secondary-legislation/pco-drafted/2024/269-civil-aviation-montreal-convention-order-2024.md#LMS1013737) of the Civil Aviation (Montreal Convention) Order 2024 (SL 2024/269).
+
+</details>
 
 <a id="LMS50374"></a>
 
@@ -15931,20 +15966,22 @@ In [regulation 3(1)](../../../secondary-legislation/pco-drafted/2014/148-united-
 >
 > (2) The bylaw continues in force according to its tenor (and section 9(7) and (7A) of this Act applies to it) despite the amendment to section 9(1)(e) of this Act by section 470 of the Civil Aviation Act 2023.
 
-**Legislative history**
+**Notes**
 
-2021-09-08 Introduction (Bill 61–1)
+### 1 General
 
-2021-09-29 First reading and referral to Transport and Infrastructure Committee
+This is a consolidation of the Civil Aviation Act 2023 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2022-06-02 Reported from Transport and Infrastructure Committee
+### 2 Legal status
 
-(Bill 61–2)
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-2023-03-08 Second reading
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-2023-03-28 Committee of the whole House (Divided from Bill 61–2), third reading
+### 3 Editorial and format changes
 
-2023-04-05 Royal assent
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-This Act is administered by the Ministry of Transport.
+### 4 Amendments incorporated in this consolidation
+
+Civil Aviation (Montreal Convention) Order 2024 (SL 2024/269): [clause 6](../../../secondary-legislation/pco-drafted/2024/269-civil-aviation-montreal-convention-order-2024.md#LMS1013737)
