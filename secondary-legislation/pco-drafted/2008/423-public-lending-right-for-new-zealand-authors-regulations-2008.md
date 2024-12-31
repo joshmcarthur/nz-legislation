@@ -10,9 +10,9 @@ gazetted: "2008-11-06"
 
 # Public Lending Right for New Zealand Authors Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/423-public-lending-right-for-new-zealand-authors-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/423-public-lending-right-for-new-zealand-authors-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/423-public-lending-right-for-new-zealand-authors-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/423/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/423-public-lending-right-for-new-zealand-authors-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/423-public-lending-right-for-new-zealand-authors-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/423-public-lending-right-for-new-zealand-authors-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/423/en/2024-12-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2022
+**Version as at:** 31 December 2024
 
 Anand Satyanand, Governor-General
 
@@ -60,11 +60,17 @@ In these regulations, unless the context requires another meaning,—
 
 **illustration** includes a photograph
 
+**New Zealand registered author** means a New Zealand author who has entered their name in the register
+
+**payment year** means a year in which payments under the scheme are made
+
 **Statistician** has the meaning given to it by [section 6](../../../act/public/2022/39-data-and-statistics-act-2022.md#LMS418588) of the Data and Statistics Act 2022.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 3: replaced, on 1 January 2013, by [regulation 5](../2012/100-public-lending-right-for-new-zealand-authors-amendment-regulations-2012.md#DLM4481026) of the Public Lending Right for New Zealand Authors Amendment Regulations 2012 (SR 2012/100).
+- Regulation 3 **New Zealand registered author**: inserted, on 31 December 2024, by [regulation 4](../2024/237-public-lending-right-for-new-zealand-authors-amendment-regulations-2024.md#LMS1003840) of the Public Lending Right for New Zealand Authors Amendment Regulations 2024 (SL 2024/237).
+- Regulation 3 **payment year**: inserted, on 31 December 2024, by [regulation 4](../2024/237-public-lending-right-for-new-zealand-authors-amendment-regulations-2024.md#LMS1003840) of the Public Lending Right for New Zealand Authors Amendment Regulations 2024 (SL 2024/237).
 - Regulation 3 **Statistician**: amended, on 1 September 2022, by [section 107(2)](../../../act/public/2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 
 </details>
@@ -118,7 +124,27 @@ For the purposes of [section 8(b)](../../../act/public/2008/104-public-lending-r
 
 #### 6 Payments under scheme
 
-The chief executive must make payments under the scheme to the authors who are entitled to the payments before the end of the year in which the authors enter their names in the register.
+The chief executive must make payments under the scheme before the end of a payment year to the authors who are entitled to the payments.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6: replaced, on 31 December 2024, by [regulation 5](../2024/237-public-lending-right-for-new-zealand-authors-amendment-regulations-2024.md#LMS1003842) of the Public Lending Right for New Zealand Authors Amendment Regulations 2024 (SL 2024/237).
+
+</details>
+
+<a id="LMS1018222"></a>
+
+#### 6A Registration for payments under scheme
+
+(1) An author who wants to receive payments under the scheme must submit a completed registration form to the chief executive by 1 March in a payment year.
+
+(2) A New Zealand registered author who wants to receive a payment under the scheme in subsequent payment years must submit confirmation of registration to the chief executive by 1 March in a payment year.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6A: inserted, on 31 December 2024, by [regulation 6](../2024/237-public-lending-right-for-new-zealand-authors-amendment-regulations-2024.md#LMS1003844) of the Public Lending Right for New Zealand Authors Amendment Regulations 2024 (SL 2024/237).
+
+</details>
 
 <a id="DLM1702424"></a>
 
@@ -144,18 +170,26 @@ The chief executive must make payments under the scheme to the authors who are e
 - (j) any other information or statement necessary for the administration of the scheme:
 - (k) a declaration under the [Oaths and Declarations Act 1957](../../../act/public/1957/88-oaths-and-declarations-act-1957.md#DLM314552) about any information or statement provided by the author in the form.
 
-(4) An author who wants to receive a payment under the scheme in a year must submit a completed registration form to the chief executive between 1 January and 1 March in that year.
+(4) Confirmation of registration enables a New Zealand registered author to confirm to the chief executive that the author wants their name to be entered in the register for a payment year.
 
-(5) The author must submit the registration form in writing or electronically.
+(5) The author must submit the registration form and confirmation of registration in writing or electronically.
 
-(5A) The chief executive must notify the author when the chief executive accepts, or does not accept, the registration form.
+(5A) *\[Revoked\]*
 
-(6) The author has entered his or her name in the register when the chief executive accepts the author's registration form.
+(6) The chief executive must notify the author when the chief executive accepts, or does not accept, the registration form or confirmation of registration.
+
+(7) The author has entered their name in the register when the chief executive accepts the author’s registration form or confirmation of registration.
+
+(8) A New Zealand registered author who wants to amend information on the register must submit notification of the amendments, in writing or electronically, to the chief executive by 1 March in a payment year.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 7(4): amended, on 1 January 2016, by [regulation 4(1)](../2015/263-public-lending-right-for-new-zealand-authors-amendment-regulations-2015.md#DLM6616442) of the Public Lending Right for New Zealand Authors Amendment Regulations 2015 (LI 2015/263).
-- Regulation 7(5A): inserted, on 1 January 2016, by [regulation 4(2)](../2015/263-public-lending-right-for-new-zealand-authors-amendment-regulations-2015.md#DLM6616442) of the Public Lending Right for New Zealand Authors Amendment Regulations 2015 (LI 2015/263).
+- Regulation 7(4): replaced, on 31 December 2024, by [regulation 7](../2024/237-public-lending-right-for-new-zealand-authors-amendment-regulations-2024.md#LMS1003845) of the Public Lending Right for New Zealand Authors Amendment Regulations 2024 (SL 2024/237).
+- Regulation 7(5): replaced, on 31 December 2024, by [regulation 7](../2024/237-public-lending-right-for-new-zealand-authors-amendment-regulations-2024.md#LMS1003845) of the Public Lending Right for New Zealand Authors Amendment Regulations 2024 (SL 2024/237).
+- Regulation 7(5A): revoked, on 31 December 2024, by [regulation 7](../2024/237-public-lending-right-for-new-zealand-authors-amendment-regulations-2024.md#LMS1003845) of the Public Lending Right for New Zealand Authors Amendment Regulations 2024 (SL 2024/237).
+- Regulation 7(6): replaced, on 31 December 2024, by [regulation 7](../2024/237-public-lending-right-for-new-zealand-authors-amendment-regulations-2024.md#LMS1003845) of the Public Lending Right for New Zealand Authors Amendment Regulations 2024 (SL 2024/237).
+- Regulation 7(7): inserted, on 31 December 2024, by [regulation 7](../2024/237-public-lending-right-for-new-zealand-authors-amendment-regulations-2024.md#LMS1003845) of the Public Lending Right for New Zealand Authors Amendment Regulations 2024 (SL 2024/237).
+- Regulation 7(8): inserted, on 31 December 2024, by [regulation 7](../2024/237-public-lending-right-for-new-zealand-authors-amendment-regulations-2024.md#LMS1003845) of the Public Lending Right for New Zealand Authors Amendment Regulations 2024 (SL 2024/237).
 
 </details>
 
@@ -173,7 +207,7 @@ The chief executive must make payments under the scheme to the authors who are e
 - (a) the number of copies of the book in New Zealand libraries must be at least 50 as determined by a survey under [regulation 9](#DLM1702426) (as adjusted under [regulation 10(5)](#DLM1702427) if required):
 - (b) the book must have no more than 3 authors:
 - (c) the book must be published:
-- (d) the book must have been published before 1 January in the year in which its author enters his or her name in the register.
+- (d) the book must have been published before 1 January in the year in which its author first entered their name in the register.
 
 (3) The author—
 
@@ -199,6 +233,7 @@ The chief executive must make payments under the scheme to the authors who are e
 - Regulation 8(1)(b): amended, on 1 January 2013, by [regulation 7(1)](../2012/100-public-lending-right-for-new-zealand-authors-amendment-regulations-2012.md#DLM4481035) of the Public Lending Right for New Zealand Authors Amendment Regulations 2012 (SR 2012/100).
 - Regulation 8(2)(a): amended, on 1 January 2016, by [regulation 5(1)](../2015/263-public-lending-right-for-new-zealand-authors-amendment-regulations-2015.md#DLM6616443) of the Public Lending Right for New Zealand Authors Amendment Regulations 2015 (LI 2015/263).
 - Regulation 8(2)(a): amended, on 1 January 2013, by [regulation 7(2)](../2012/100-public-lending-right-for-new-zealand-authors-amendment-regulations-2012.md#DLM4481035) of the Public Lending Right for New Zealand Authors Amendment Regulations 2012 (SR 2012/100).
+- Regulation 8(2)(d): amended, on 31 December 2024, by [regulation 8](../2024/237-public-lending-right-for-new-zealand-authors-amendment-regulations-2024.md#LMS1003846) of the Public Lending Right for New Zealand Authors Amendment Regulations 2024 (SL 2024/237).
 - Regulation 8(2)(d): amended, on 1 January 2016, by [regulation 5(2)](../2015/263-public-lending-right-for-new-zealand-authors-amendment-regulations-2015.md#DLM6616443) of the Public Lending Right for New Zealand Authors Amendment Regulations 2015 (LI 2015/263).
 - Regulation 8(4): replaced, on 1 January 2013, by [regulation 7(3)](../2012/100-public-lending-right-for-new-zealand-authors-amendment-regulations-2012.md#DLM4481035) of the Public Lending Right for New Zealand Authors Amendment Regulations 2012 (SR 2012/100).
 - Regulation 8(5): inserted, on 1 January 2013, by [regulation 7(3)](../2012/100-public-lending-right-for-new-zealand-authors-amendment-regulations-2012.md#DLM4481035) of the Public Lending Right for New Zealand Authors Amendment Regulations 2012 (SR 2012/100).
@@ -209,7 +244,7 @@ The chief executive must make payments under the scheme to the authors who are e
 
 #### 9 How New Zealand libraries are to be surveyed or sampled
 
-(1) The number of copies of a book that is by a New Zealand author who has entered his or her name in the register and that is held by 1 or more New Zealand libraries must be determined by regular surveys of New Zealand libraries.
+(1) The number of copies of a book that is by a New Zealand registered author and that is held by 1 or more New Zealand libraries must be determined by regular surveys of New Zealand libraries.
 
 (2) The surveys may be of—
 
@@ -232,6 +267,7 @@ The chief executive must make payments under the scheme to the authors who are e
 <details><summary>Amendment history</summary>
 
 - Regulation 9: replaced, on 1 January 2013, by [regulation 8](../2012/100-public-lending-right-for-new-zealand-authors-amendment-regulations-2012.md#DLM4481036) of the Public Lending Right for New Zealand Authors Amendment Regulations 2012 (SR 2012/100).
+- Regulation 9(1): amended, on 31 December 2024, by [regulation 9](../2024/237-public-lending-right-for-new-zealand-authors-amendment-regulations-2024.md#LMS1003847) of the Public Lending Right for New Zealand Authors Amendment Regulations 2024 (SL 2024/237).
 - Regulation 9(7): amended, on 1 January 2016, by [regulation 6](../2015/263-public-lending-right-for-new-zealand-authors-amendment-regulations-2015.md#DLM6616444) of the Public Lending Right for New Zealand Authors Amendment Regulations 2015 (LI 2015/263).
 
 </details>
@@ -240,22 +276,25 @@ The chief executive must make payments under the scheme to the authors who are e
 
 #### 10 Number of copies
 
-(1) Before 1 November in a year, the chief executive must notify each author who has entered his or her name in the register for the year of the number of copies of the author’s book that has been determined by a survey under [regulation 9](#DLM1702426) to be held in New Zealand libraries for the year.
+(1) Before 18 October in a payment year, the chief executive must notify each New Zealand registered author of the number of copies of the author’s book that has been determined by a survey under [regulation 9](#DLM1702426) to be held in New Zealand libraries for the payment year.
 
 (2) A New Zealand author who believes that an error has been made in determining the number of copies of his or her book may have the apparent error investigated.
 
 (3) The author—
 
-- (a) must contact the chief executive, in writing or electronically, by 30 November in that year; and
+- (a) must contact the chief executive, in writing or electronically, by 15 November in that payment year; and
 - (b) must state his or her reasons for believing that there has been an error.
 
-(4) The chief executive must investigate the apparent error before calculating the amount payable to authors for that year under [regulation 11](#DLM1702428).
+(4) The chief executive must investigate the apparent error before calculating the amount payable to authors for that payment year under [regulation 11](#DLM1702428).
 
 (5) If satisfied that an error has been made, the chief executive must adjust the number of copies of the author’s book accordingly.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 10: replaced, on 1 January 2016, by [regulation 7](../2015/263-public-lending-right-for-new-zealand-authors-amendment-regulations-2015.md#DLM6616445) of the Public Lending Right for New Zealand Authors Amendment Regulations 2015 (LI 2015/263).
+- Regulation 10(1): replaced, on 31 December 2024, by [regulation 10(1)](../2024/237-public-lending-right-for-new-zealand-authors-amendment-regulations-2024.md#LMS1003848) of the Public Lending Right for New Zealand Authors Amendment Regulations 2024 (SL 2024/237).
+- Regulation 10(3)(a): amended, on 31 December 2024, by [regulation 10(2)](../2024/237-public-lending-right-for-new-zealand-authors-amendment-regulations-2024.md#LMS1003848) of the Public Lending Right for New Zealand Authors Amendment Regulations 2024 (SL 2024/237).
+- Regulation 10(4): amended, on 31 December 2024, by [regulation 10(3)](../2024/237-public-lending-right-for-new-zealand-authors-amendment-regulations-2024.md#LMS1003848) of the Public Lending Right for New Zealand Authors Amendment Regulations 2024 (SL 2024/237).
 
 </details>
 
@@ -263,21 +302,21 @@ The chief executive must make payments under the scheme to the authors who are e
 
 #### 11 Method by which payments under scheme are calculated
 
-(1) A payment under the scheme for a year is calculated by applying the following formula:
+(1) A payment under the scheme for a payment year is calculated by applying the following formula:
 
 number of copies × book rate.
 
 (2) In the formula in subclause (1),—
 
-- (a) **number of copies** means the number of copies of a book by a New Zealand author for the year as determined by a survey under [regulation 9](#DLM1702426) (as adjusted under [regulation 10(5)](#DLM1702427) if required):
-- (b) **book rate** means the rate determined for the year by applying the following formula:
+- (a) **number of copies** means the number of copies of a book by a New Zealand author for the payment year as determined by a survey under [regulation 9](#DLM1702426) (as adjusted under [regulation 10(5)](#DLM1702427) if required):
+- (b) **book rate** means the rate determined for the payment year by applying the following formula:
 
   funding available ÷ total number of copies
 
 (3) In the formula in subclause (2)(b),—
 
-- (a) **funding available** means the funding available for payments to New Zealand authors under the scheme in the year:
-- (b) **total number of copies** means the total number of copies of books for which New Zealand authors are entitled to payments in the year, determined by a survey under [regulation 9](#DLM1702426) (as adjusted under [regulation 10(5)](#DLM1702427) if required).
+- (a) **funding available** means the funding available for payments to New Zealand authors under the scheme in the payment year:
+- (b) **total number of copies** means the total number of copies of books for which New Zealand authors are entitled to payments in the payment year, determined by a survey under [regulation 9](#DLM1702426) (as adjusted under [regulation 10(5)](#DLM1702427) if required).
 
 (4) If a book has 2 or 3 authors,—
 
@@ -286,9 +325,14 @@ number of copies × book rate.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 11(1): amended, on 31 December 2024, by [regulation 11](../2024/237-public-lending-right-for-new-zealand-authors-amendment-regulations-2024.md#LMS1003849) of the Public Lending Right for New Zealand Authors Amendment Regulations 2024 (SL 2024/237).
+- Regulation 11(2)(a): amended, on 31 December 2024, by [regulation 11](../2024/237-public-lending-right-for-new-zealand-authors-amendment-regulations-2024.md#LMS1003849) of the Public Lending Right for New Zealand Authors Amendment Regulations 2024 (SL 2024/237).
 - Regulation 11(2)(a): amended, on 1 January 2016, by [regulation 8](../2015/263-public-lending-right-for-new-zealand-authors-amendment-regulations-2015.md#DLM6616447) of the Public Lending Right for New Zealand Authors Amendment Regulations 2015 (LI 2015/263).
 - Regulation 11(2)(a): amended, on 1 January 2013, by [regulation 10(1)](../2012/100-public-lending-right-for-new-zealand-authors-amendment-regulations-2012.md#DLM4481039) of the Public Lending Right for New Zealand Authors Amendment Regulations 2012 (SR 2012/100).
+- Regulation 11(2)(b): amended, on 31 December 2024, by [regulation 11](../2024/237-public-lending-right-for-new-zealand-authors-amendment-regulations-2024.md#LMS1003849) of the Public Lending Right for New Zealand Authors Amendment Regulations 2024 (SL 2024/237).
+- Regulation 11(3)(a): amended, on 31 December 2024, by [regulation 11](../2024/237-public-lending-right-for-new-zealand-authors-amendment-regulations-2024.md#LMS1003849) of the Public Lending Right for New Zealand Authors Amendment Regulations 2024 (SL 2024/237).
 - Regulation 11(3)(b): replaced, on 1 January 2013, by [regulation 10(2)](../2012/100-public-lending-right-for-new-zealand-authors-amendment-regulations-2012.md#DLM4481039) of the Public Lending Right for New Zealand Authors Amendment Regulations 2012 (SR 2012/100).
+- Regulation 11(3)(b): amended, on 31 December 2024, by [regulation 11](../2024/237-public-lending-right-for-new-zealand-authors-amendment-regulations-2024.md#LMS1003849) of the Public Lending Right for New Zealand Authors Amendment Regulations 2024 (SL 2024/237).
 - Regulation 11(3)(b): amended, on 1 January 2016, by [regulation 8](../2015/263-public-lending-right-for-new-zealand-authors-amendment-regulations-2015.md#DLM6616447) of the Public Lending Right for New Zealand Authors Amendment Regulations 2015 (LI 2015/263).
 
 </details>
@@ -297,20 +341,25 @@ number of copies × book rate.
 
 #### 12 Challenges to decisions
 
-(1) A New Zealand author who believes that a decision affecting him or her made in the course of the scheme's administration in a year should be investigated may have the decision investigated.
+(1) A New Zealand author who believes that a decision affecting him or her made in the course of the scheme's administration in a payment year should be investigated may have the decision investigated.
 
-(2) This regulation does not apply to a decision in relation to the number of copies of the author's book held in New Zealand libraries for the year.
+(2) This regulation does not apply to a decision in relation to the number of copies of the author's book held in New Zealand libraries for the payment year.
 
 (3) The author—
 
-- (a) must contact the chief executive, in writing or electronically, by 30 November in that year; and
+- (a) must contact the chief executive, in writing or electronically, by 15 November in that payment year; and
 - (b) must state his or her reasons for believing that the decision should be investigated.
 
-(4) The chief executive must investigate the decision before 31 December in that year.
+(4) The chief executive must investigate the decision before 31 December in that payment year.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 12: replaced, on 1 January 2016, by [regulation 9](../2015/263-public-lending-right-for-new-zealand-authors-amendment-regulations-2015.md#DLM6616448) of the Public Lending Right for New Zealand Authors Amendment Regulations 2015 (LI 2015/263).
+- Regulation 12(1): amended, on 31 December 2024, by [regulation 12(a)](../2024/237-public-lending-right-for-new-zealand-authors-amendment-regulations-2024.md#LMS1003850) of the Public Lending Right for New Zealand Authors Amendment Regulations 2024 (SL 2024/237).
+- Regulation 12(2): amended, on 31 December 2024, by [regulation 12(a)](../2024/237-public-lending-right-for-new-zealand-authors-amendment-regulations-2024.md#LMS1003850) of the Public Lending Right for New Zealand Authors Amendment Regulations 2024 (SL 2024/237).
+- Regulation 12(3)(a): amended, on 31 December 2024, by [regulation 12(a)](../2024/237-public-lending-right-for-new-zealand-authors-amendment-regulations-2024.md#LMS1003850) of the Public Lending Right for New Zealand Authors Amendment Regulations 2024 (SL 2024/237).
+- Regulation 12(3)(a): amended, on 31 December 2024, by [regulation 12(b)](../2024/237-public-lending-right-for-new-zealand-authors-amendment-regulations-2024.md#LMS1003850) of the Public Lending Right for New Zealand Authors Amendment Regulations 2024 (SL 2024/237).
+- Regulation 12(4): amended, on 31 December 2024, by [regulation 12(a)](../2024/237-public-lending-right-for-new-zealand-authors-amendment-regulations-2024.md#LMS1003850) of the Public Lending Right for New Zealand Authors Amendment Regulations 2024 (SL 2024/237).
 
 </details>
 
@@ -349,6 +398,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Public Lending Right for New Zealand Authors Amendment Regulations 2024](../2024/237-public-lending-right-for-new-zealand-authors-amendment-regulations-2024.md#LMS1003830) (SL 2024/237)
 
 Data and Statistics Act 2022 (2022 No 39): [section 107(2)](../../../act/public/2022/39-data-and-statistics-act-2022.md#LMS418634)
 
