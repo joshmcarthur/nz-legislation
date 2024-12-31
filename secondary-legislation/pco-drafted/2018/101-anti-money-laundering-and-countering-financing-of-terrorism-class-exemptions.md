@@ -10,9 +10,9 @@ gazetted: "2018-06-26"
 
 # Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Notice 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/101-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/101-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/101-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/101/en/2023-12-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/101-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/101-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/101-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/101/en/2024-12-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 December 2023
+**Version as at:** 31 December 2024
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -100,7 +100,7 @@ The following legislative instruments are revoked:
   - (i) individual unit owners have no control or ability to move money once it is received by the body corporate or body corporate manager:
   - (j) there is no automatic right of withdrawal or ability to use funds once levies are paid. Any surplus at the end of the financial year is usually minimal, and those amounts are not usually returned to unit owners, but retained in the manner set out above.
 - (6) This exemption comes into force on 30 June 2023.
-- (7) This exemption will expire on 31 December 2024.
+- (7) This exemption will expire on 31 December 2026.
 
 2023-06-30
 
@@ -108,11 +108,17 @@ The following legislative instruments are revoked:
 
 Part 1 expires and is revoked (see clause 3(2)) (PJ 26/6/18)
 
-2024-12-31
+2026-12-31
 
 [Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2018](#LMS52465)
 
-Part 1 expires and is revoked (see clause 3(2)) (TT 04/07/23)
+Part 1 expires and is revoked (see clause 3(2)) (CV 06/01/25)
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 1 clause 7: amended, on 31 December 2024, by [clause 4(1)](../2024/249-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS1008729) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2024 (SL 2024/249).
+
+</details>
 
 <a id="LMS52482"></a>
 
@@ -153,7 +159,7 @@ Part 1 expires and is revoked (see clause 3(2)) (TT 04/07/23)
     - (iii) the continued imposition of suspicious activity reporting obligations will adequately address the risk of money laundering and terrorism financing in the circumstances; and
   - (b) the obligations imposed on the statutory trustee corporations would be disproportionate given the low risk of money laundering or terrorism financing in the circumstances outlined in this exemption.
 - (6) This exemption comes into force on 30 June 2023.
-- (7) This exemption will expire on 31 December 2024.
+- (7) This exemption will expire on 31 December 2026.
 
 2023-06-30
 
@@ -161,11 +167,17 @@ Part 1 expires and is revoked (see clause 3(2)) (TT 04/07/23)
 
 Part 2 expires and is revoked (see clause 3(2)) (PJ 26/6/18)
 
-2024-12-31
+2026-12-31
 
 [Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2018](#LMS52465)
 
-Part 2 expires and is revoked (see clause 3(2)) (TT 04/07/23)
+Part 2 expires and is revoked (see clause 3(2)) (CV 06/01/25)
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 2 clause 7: amended, on 31 December 2024, by [clause 4(2)](../2024/249-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS1008729) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2024 (SL 2024/249).
+
+</details>
 
 <a id="LMS52500"></a>
 
@@ -252,7 +264,7 @@ Part 2 expires and is revoked (see clause 3(2)) (TT 04/07/23)
   - (c) due to the low money laundering and terrorism financing risks raised by the specified retirement schemes and the significant compliance costs that would arise from not granting this exemption, I consider that any benefits of requiring compliance with the Act are not justified by the associated costs; and
   - (d) this exemption is consistent with (and has no effect on the purpose or intent of) the Act, the [Financial Transactions Reporting Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md), and New Zealand's international obligations as a member of the Financial Action Task Force and the Asia/Pacific Group on Money Laundering.
 - (12) This exemption comes into force on 30 June 2023.
-- (13) This exemption will expire on 31 December 2024.
+- (13) This exemption will expire on 31 December 2026.
 
 2023-06-30
 
@@ -260,11 +272,17 @@ Part 2 expires and is revoked (see clause 3(2)) (TT 04/07/23)
 
 Part 3 expires and is revoked (see clause 3(2)) (PJ 26/6/18)
 
-2024-12-31
+2026-12-31
 
 [Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2018](#LMS52465)
 
-Part 3 expires and is revoked (see clause 3(2)) (TT 04/07/23)
+Part 3 expires and is revoked (see clause 3(2)) (CV 06/01/25)
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 3 clause 13: amended, on 31 December 2024, by [clause 4(3)](../2024/249-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS1008729) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2024 (SL 2024/249).
+
+</details>
 
 <a id="LMS52506"></a>
 
@@ -302,7 +320,7 @@ Part 3 expires and is revoked (see clause 3(2)) (TT 04/07/23)
     - (vii) any risks present within the authorised transactions conducted by PAYE intermediaries are dealt with by the conditions of the exemption:
   - (b) any benefits of requiring compliance with the Act are not justified given the associated costs owing to the low money laundering and terrorism financing risks raised by the authorised transactions conducted by PAYE intermediaries and the significant compliance costs that would arise in the absence of this exemption.
 - (5) This exemption comes into force on 30 June 2023.
-- (6) This exemption will expire on 31 December 2024.
+- (6) This exemption will expire on 31 December 2026.
 
 2023-06-30
 
@@ -310,11 +328,17 @@ Part 3 expires and is revoked (see clause 3(2)) (TT 04/07/23)
 
 Part 4 expires and is revoked (see clause 3(2)) (PJ 26/6/18)
 
-2024-12-31
+2026-12-31
 
 [Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2018](#LMS52465)
 
-Part 4 expires and is revoked (see clause 3(2)) (TT 04/07/23)
+Part 4 expires and is revoked (see clause 3(2)) (CV 06/01/25)
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 4 clause 6: amended, on 31 December 2024, by [clause 4(4)](../2024/249-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS1008729) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2024 (SL 2024/249).
+
+</details>
 
 <a id="LMS52512"></a>
 
@@ -376,7 +400,7 @@ Part 4 expires and is revoked (see clause 3(2)) (TT 04/07/23)
     - (ii) is out of proportion to the risk of money laundering and terrorism financing posed by licensed managing intermediaries.
 - (7) This exemption comes into force on 30 June 2023.
 - (8) *\[Revoked\]*
-- (9) This exemption will expire on 31 December 2024.
+- (9) This exemption will expire on 31 December 2026.
 
 2023-06-30
 
@@ -384,17 +408,18 @@ Part 4 expires and is revoked (see clause 3(2)) (TT 04/07/23)
 
 Part 5 expires and is revoked (see clause 3(2)) (PJ 26/6/18)
 
-2024-12-31
+2026-12-31
 
 [Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2018](#LMS52465)
 
-Part 5 expires and is revoked (see clause 3(2)) (TT 04/07/23)
+Part 5 expires and is revoked (see clause 3(2)) (CV 06/01/25)
 
 <details><summary>Amendment history</summary>
 
 - Schedule Part 5 clause 1(b): replaced, on 31 December 2023, by [clause 4(1)](../2023/293-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS926384) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice (No 2) 2023 (SL 2023/293).
 - Schedule Part 5 clause 4(b): revoked, on 31 December 2023, by [clause 4(2)](../2023/293-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS926384) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice (No 2) 2023 (SL 2023/293).
 - Schedule Part 5 clause 8: revoked, on 31 December 2023, by [clause 4(3)](../2023/293-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS926384) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice (No 2) 2023 (SL 2023/293).
+- Schedule Part 5 clause 9: amended, on 31 December 2024, by [clause 4(5)](../2024/249-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS1008729) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2024 (SL 2024/249).
 
 </details>
 
@@ -433,6 +458,8 @@ Part 5 expires and is revoked (see clause 3(2)) (TT 04/07/23)
   **managed investment scheme** has the same meaning as in [section 9](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090921) of the Financial Markets Conduct Act 2013
 
   **manager** has the same meaning as in [section 6(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013
+
+  **operator of a money or value transfer service** means a person to whom [section 5(1)(f)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109499) of the Financial Service Providers (Registration and Dispute Resolution) Act 2008 applies
 
   **senior manager** means,—
 
@@ -482,7 +509,8 @@ Part 5 expires and is revoked (see clause 3(2)) (TT 04/07/23)
 - (6) This exemption comes into force on 30 June 2023.
 - (7) *\[Revoked\]*
 - (8) The exemption from carrying out the requirements in clause 1(a) and (b) will cease to apply to reporting entities in respect of customers who are specified managing intermediaries on 31 December 2023.
-- (9) This exemption will expire on 31 December 2024.
+- (8A) This exemption will cease to apply to reporting entities who are operators of a money or value transfer service (other than registered banks) in respect of customers who are SMI customers on 31 December 2024.
+- (9) This exemption will expire on 31 December 2026.
 
 2023-06-30
 
@@ -490,15 +518,18 @@ Part 5 expires and is revoked (see clause 3(2)) (TT 04/07/23)
 
 Part 6 expires and is revoked (see clause 3(2)) (PJ 26/6/18)
 
-2024-12-31
+2026-12-31
 
 [Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2018](#LMS52465)
 
-Part 6 expires and is revoked (see clause 3(2)) (TT 04/07/23)
+Part 6 expires and is revoked (see clause 3(2)) (CV 06/01/25)
 
 <details><summary>Amendment history</summary>
 
+- Schedule Part 6 clause 2 **operator of a money or value transfer service**: inserted, on 31 December 2024, by [clause 4(6)](../2024/249-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS1008729) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2024 (SL 2024/249).
 - Schedule Part 6 clause 7: revoked, on 31 December 2023, by [clause 4(4)](../2023/293-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS926384) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice (No 2) 2023 (SL 2023/293).
+- Schedule Part 6 clause 8A: inserted, on 31 December 2024, by [clause 4(7)](../2024/249-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS1008729) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2024 (SL 2024/249).
+- Schedule Part 6 clause 9: amended, on 31 December 2024, by [clause 4(8)](../2024/249-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS1008729) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2024 (SL 2024/249).
 
 </details>
 
@@ -527,7 +558,7 @@ Part 6 expires and is revoked (see clause 3(2)) (TT 04/07/23)
   - (e) the shared compliance officer must report to a senior manager of each member of the designated business group that has appointed the shared compliance officer.
 - (6) The exemption has been granted for the following reason: allowing members of a designated business group to share a compliance officer is consistent with the policy principle of reducing regulatory burden (where possible and in the circumstances where it is appropriate to do so).
 - (7) This exemption comes into force on 30 June 2023.
-- (8) This exemption will expire on 31 December 2024.
+- (8) This exemption will expire on 31 December 2026.
 
 2023-06-30
 
@@ -535,11 +566,17 @@ Part 6 expires and is revoked (see clause 3(2)) (TT 04/07/23)
 
 Part 7 expires and is revoked (see clause 3(2)) (PJ 26/6/18)
 
-2024-12-31
+2026-12-31
 
 [Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2018](#LMS52465)
 
-Part 7 expires and is revoked (see clause 3(2)) (TT 04/07/23)
+Part 7 expires and is revoked (see clause 3(2)) (CV 06/01/25)
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 7 clause 8: amended, on 31 December 2024, by [clause 4(9)](../2024/249-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS1008729) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2024 (SL 2024/249).
+
+</details>
 
 <a id="LMS52550"></a>
 
@@ -581,7 +618,7 @@ Part 7 expires and is revoked (see clause 3(2)) (TT 04/07/23)
   - (b) there is a low risk of money laundering or financing of terrorism in relation to retirement schemes:
   - (c) the exemption reduces the compliance burden for financial advice providers that only provide advice on retirement schemes and removes any duplication of costs relating to customer due diligence and transaction reporting that must be carried out by retirement scheme managers in relation to the same customers.
 - (6) This exemption comes into force on 30 June 2023.
-- (7) This exemption will expire on 31 December 2024.
+- (7) This exemption will expire on 31 December 2026.
 
 2023-06-30
 
@@ -589,11 +626,17 @@ Part 7 expires and is revoked (see clause 3(2)) (TT 04/07/23)
 
 Part 8 expires and is revoked (see clause 3(2)) (PJ 26/6/18)
 
-2024-12-31
+2026-12-31
 
 [Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2018](#LMS52465)
 
-Part 8 expires and is revoked (see clause 3(2)) (TT 04/07/23)
+Part 8 expires and is revoked (see clause 3(2)) (CV 06/01/25)
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 8 clause 7: amended, on 31 December 2024, by [clause 4(10)](../2024/249-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS1008729) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2024 (SL 2024/249).
+
+</details>
 
 <a id="LMS52570"></a>
 
@@ -649,7 +692,7 @@ Part 8 expires and is revoked (see clause 3(2)) (TT 04/07/23)
   - (c) money laundering and financing of terrorism risks are further mitigated by the condition that offers of specified securities must be made as part of the remuneration arrangements of eligible persons:
   - (d) the exemption is consistent with the Act and New Zealand’s obligations as a member of the Financial Action Task Force, and there is a low risk of the exemption having an adverse impact on the integrity of, and compliance with, the Act.
 - (5) This exemption comes into force on 30 June 2023.
-- (6) This exemption will expire on 31 December 2024.
+- (6) This exemption will expire on 31 December 2026.
 
 2023-06-30
 
@@ -657,11 +700,17 @@ Part 8 expires and is revoked (see clause 3(2)) (TT 04/07/23)
 
 Part 9 expires and is revoked (see clause 3(2)) (PJ 26/6/18)
 
-2024-12-31
+2026-12-31
 
 [Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2018](#LMS52465)
 
-Part 9 expires and is revoked (see clause 3(2)) (TT 04/07/23)
+Part 9 expires and is revoked (see clause 3(2)) (CV 06/01/25)
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 9 clause 6: amended, on 31 December 2024, by [clause 4(11)](../2024/249-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS1008729) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2024 (SL 2024/249).
+
+</details>
 
 <a id="LMS52586"></a>
 
@@ -718,7 +767,7 @@ Part 9 expires and is revoked (see clause 3(2)) (TT 04/07/23)
   - (c) money laundering and financing of terrorism risks are further mitigated by the conditions of this exemption, which mean that the specified investor cannot pay cash for the acquisition of specified securities:
   - (d) the exemption is consistent with the Act and New Zealand’s obligations as a member of the Financial Action Task Force, and there is a low risk of the exemption having an adverse impact on the integrity of, and compliance with, the Act.
 - (5) This exemption comes into force on 30 June 2023.
-- (6) This exemption will expire on 31 December 2024.
+- (6) This exemption will expire on 31 December 2026.
 
 2023-06-30
 
@@ -726,11 +775,17 @@ Part 9 expires and is revoked (see clause 3(2)) (TT 04/07/23)
 
 Part 10 expires and is revoked (see clause 3(2)) (PJ 26/6/18)
 
-2024-12-31
+2026-12-31
 
 [Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2018](#LMS52465)
 
-Part 10 expires and is revoked (see clause 3(2)) (TT 04/07/23)
+Part 10 expires and is revoked (see clause 3(2)) (CV 06/01/25)
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 10 clause 6: amended, on 31 December 2024, by [clause 4(12)](../2024/249-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS1008729) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2024 (SL 2024/249).
+
+</details>
 
 <a id="LMS52589"></a>
 
@@ -777,7 +832,7 @@ Part 10 expires and is revoked (see clause 3(2)) (TT 04/07/23)
   - (b) the conditions set out in clause 6 sufficiently mitigate any negative impact on the prevention, detection, investigation, and prosecution of offences this exemption may have; and
   - (c) the compliance burden that casinos would be subject to, in the absence of this exemption, is disproportionate to the risk of money laundering associated with casino loyalty schemes.
 - (8) This exemption comes into force on 30 June 2023.
-- (9) This exemption will expire on 31 December 2024.
+- (9) This exemption will expire on 31 December 2026.
 
 2023-06-30
 
@@ -785,11 +840,17 @@ Part 10 expires and is revoked (see clause 3(2)) (TT 04/07/23)
 
 Part 11 expires and is revoked (see clause 3(2)) (PJ 26/6/18)
 
-2024-12-31
+2026-12-31
 
 [Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2018](#LMS52465)
 
-Part 11 expires and is revoked (see clause 3(2)) (TT 04/07/23)
+Part 11 expires and is revoked (see clause 3(2)) (CV 06/01/25)
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 11 clause 9: amended, on 31 December 2024, by [clause 4(13)](../2024/249-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS1008729) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2024 (SL 2024/249).
+
+</details>
 
 <a id="LMS52593"></a>
 
@@ -819,7 +880,7 @@ Part 11 expires and is revoked (see clause 3(2)) (TT 04/07/23)
   - (a) any money paid in respect of an occupation right agreement can be refunded during the 15-working-day cooling-off period as a matter of right; and
   - (b) although unusual, some operators receive a high proportion of the purchase price during the cooling-off period and progress payments are also often received during that period (any progress payments received must be held by the statutory supervisor until settlement or cancellation of the occupation right agreement).
 - (7) This exemption comes into force on 30 June 2023.
-- (8) This exemption will expire on 31 December 2024.
+- (8) This exemption will expire on 31 December 2026.
 
 2023-06-30
 
@@ -827,11 +888,17 @@ Part 11 expires and is revoked (see clause 3(2)) (TT 04/07/23)
 
 Part 12 expires and is revoked (see clause 3(2)) (PJ 26/6/18)
 
-2024-12-31
+2026-12-31
 
 [Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2018](#LMS52465)
 
-Part 12 expires and is revoked (see clause 3(2)) (TT 04/07/23)
+Part 12 expires and is revoked (see clause 3(2)) (CV 06/01/25)
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 12 clause 8: amended, on 31 December 2024, by [clause 4(14)](../2024/249-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS1008729) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2024 (SL 2024/249).
+
+</details>
 
 <a id="LMS52609"></a>
 
@@ -877,7 +944,7 @@ Part 12 expires and is revoked (see clause 3(2)) (TT 04/07/23)
   - (b) the regulatory burden of compliance would be disproportionate to the benefits in this context:
   - (c) each specified subscriber for debt securities must be a customer of an intermediary through which that customer applies for debt securities, and each intermediary must be a reporting entity for the purposes of the Act (requiring the designated issuer to conduct customer due diligence on specified subscribers may lead to duplication of customer due diligence obligations).
 - (5) This exemption comes into force on 30 June 2023.
-- (6) This exemption will expire on 31 December 2024.
+- (6) This exemption will expire on 31 December 2026.
 
 2023-06-30
 
@@ -885,11 +952,17 @@ Part 12 expires and is revoked (see clause 3(2)) (TT 04/07/23)
 
 Part 13 expires and is revoked (see clause 3(2)) (PJ 26/6/18)
 
-2024-12-31
+2026-12-31
 
 [Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2018](#LMS52465)
 
-Part 13 expires and is revoked (see clause 3(2)) (TT 04/07/23)
+Part 13 expires and is revoked (see clause 3(2)) (CV 06/01/25)
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 13 clause 6: amended, on 31 December 2024, by [clause 4(15)](../2024/249-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS1008729) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2024 (SL 2024/249).
+
+</details>
 
 <a id="LMS462855"></a>
 
@@ -897,7 +970,7 @@ Part 13 expires and is revoked (see clause 3(2)) (TT 04/07/23)
 
 <details><summary>Amendment history</summary>
 
-- Schedule Part 14: inserted, on 15 March 2021, by [clause 4](../2021/39-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS436714) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice (No 2) 2021 (LI 2021/39).
+- Schedule Part 14: replaced, on 31 December 2024, by [clause 4(16)](../2024/249-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS1008729) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2024 (SL 2024/249).
 
 </details>
 
@@ -911,7 +984,7 @@ Part 13 expires and is revoked (see clause 3(2)) (TT 04/07/23)
 
 <details><summary>Amendment history</summary>
 
-- Schedule Part 14 clause 1: inserted, on 15 March 2021, by [clause 4](../2021/39-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS436714) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice (No 2) 2021 (LI 2021/39).
+- Schedule Part 14 clause 1: replaced, on 31 December 2024, by [clause 4(16)](../2024/249-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS1008729) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2024 (SL 2024/249).
 
 </details>
 
@@ -934,7 +1007,7 @@ Part 13 expires and is revoked (see clause 3(2)) (TT 04/07/23)
 
 <details><summary>Amendment history</summary>
 
-- Schedule Part 14 clause 2: inserted, on 15 March 2021, by [clause 4](../2021/39-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS436714) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice (No 2) 2021 (LI 2021/39).
+- Schedule Part 14 clause 2: replaced, on 31 December 2024, by [clause 4(16)](../2024/249-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS1008729) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2024 (SL 2024/249).
 
 </details>
 
@@ -950,7 +1023,7 @@ Part 13 expires and is revoked (see clause 3(2)) (TT 04/07/23)
 
 <details><summary>Amendment history</summary>
 
-- Schedule Part 14 clause 3: inserted, on 15 March 2021, by [clause 4](../2021/39-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS436714) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice (No 2) 2021 (LI 2021/39).
+- Schedule Part 14 clause 3: replaced, on 31 December 2024, by [clause 4(16)](../2024/249-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS1008729) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2024 (SL 2024/249).
 
 </details>
 
@@ -961,29 +1034,29 @@ Part 13 expires and is revoked (see clause 3(2)) (TT 04/07/23)
 
 <details><summary>Amendment history</summary>
 
-- Schedule Part 14 clause 4: inserted, on 15 March 2021, by [clause 4](../2021/39-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS436714) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice (No 2) 2021 (LI 2021/39).
+- Schedule Part 14 clause 4: replaced, on 31 December 2024, by [clause 4(16)](../2024/249-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS1008729) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2024 (SL 2024/249).
 
 </details>
 
-- (5) This exemption comes into force on 15 March 2021.
+- (5) This exemption comes into force on 31 December 2024.
 
 <details><summary>Amendment history</summary>
 
-- Schedule Part 14 clause 5: inserted, on 15 March 2021, by [clause 4](../2021/39-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS436714) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice (No 2) 2021 (LI 2021/39).
+- Schedule Part 14 clause 5: replaced, on 31 December 2024, by [clause 4(16)](../2024/249-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS1008729) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2024 (SL 2024/249).
 
 </details>
 
-- (6) This exemption expires at the close of 1 July 2025.
+- (6) This exemption expires at the close of 31 December 2026.
 
-2025-07-02
+2026-12-31
 
 [Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Notice 2018](#LMS52465)
 
-Part 14 expires at the close of 1 July 2025 and is revoked (see clause 3(2)).
+Part 14 expires and is revoked (see clause 3(2)) (CV 06/01/25)
 
 <details><summary>Amendment history</summary>
 
-- Schedule Part 14 clause 6: inserted, on 15 March 2021, by [clause 4](../2021/39-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS436714) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice (No 2) 2021 (LI 2021/39).
+- Schedule Part 14 clause 6: replaced, on 31 December 2024, by [clause 4(16)](../2024/249-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS1008729) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2024 (SL 2024/249).
 
 </details>
 
@@ -993,7 +1066,7 @@ Part 14 expires at the close of 1 July 2025 and is revoked (see clause 3(2)).
 
 <details><summary>Amendment history</summary>
 
-- Schedule Part 15: inserted, on 15 March 2021, by [clause 4](../2021/39-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS436714) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice (No 2) 2021 (LI 2021/39).
+- Schedule Part 15: replaced, on 31 December 2024, by [clause 4(16)](../2024/249-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS1008729) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2024 (SL 2024/249).
 
 </details>
 
@@ -1001,7 +1074,7 @@ Part 14 expires at the close of 1 July 2025 and is revoked (see clause 3(2)).
 
 <details><summary>Amendment history</summary>
 
-- Schedule Part 15 clause 1: inserted, on 15 March 2021, by [clause 4](../2021/39-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS436714) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice (No 2) 2021 (LI 2021/39).
+- Schedule Part 15 clause 1: replaced, on 31 December 2024, by [clause 4(16)](../2024/249-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS1008729) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2024 (SL 2024/249).
 
 </details>
 
@@ -1021,7 +1094,7 @@ Part 14 expires at the close of 1 July 2025 and is revoked (see clause 3(2)).
 
 <details><summary>Amendment history</summary>
 
-- Schedule Part 15 clause 2: inserted, on 15 March 2021, by [clause 4](../2021/39-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS436714) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice (No 2) 2021 (LI 2021/39).
+- Schedule Part 15 clause 2: replaced, on 31 December 2024, by [clause 4(16)](../2024/249-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS1008729) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2024 (SL 2024/249).
 
 </details>
 
@@ -1039,7 +1112,7 @@ Part 14 expires at the close of 1 July 2025 and is revoked (see clause 3(2)).
 
 <details><summary>Amendment history</summary>
 
-- Schedule Part 15 clause 3: inserted, on 15 March 2021, by [clause 4](../2021/39-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS436714) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice (No 2) 2021 (LI 2021/39).
+- Schedule Part 15 clause 3: replaced, on 31 December 2024, by [clause 4(16)](../2024/249-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS1008729) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2024 (SL 2024/249).
 
 </details>
 
@@ -1049,7 +1122,7 @@ Part 14 expires at the close of 1 July 2025 and is revoked (see clause 3(2)).
 
 <details><summary>Amendment history</summary>
 
-- Schedule Part 15 clause 4: inserted, on 15 March 2021, by [clause 4](../2021/39-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS436714) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice (No 2) 2021 (LI 2021/39).
+- Schedule Part 15 clause 4: replaced, on 31 December 2024, by [clause 4(16)](../2024/249-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS1008729) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2024 (SL 2024/249).
 
 </details>
 
@@ -1057,7 +1130,7 @@ Part 14 expires at the close of 1 July 2025 and is revoked (see clause 3(2)).
 
   **Act** means the [Anti-Money Laundering and Countering Financing of Terrorism Act 2009](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700)
 
-  **barrister** means a person who holds a practising certificate as a barrister only, and not as a barrister and solicitor, in accordance with the Lawyers and Conveyancers Act 2006
+  **barrister** means a person who holds a practising certificate as a barrister only, and not as a barrister and solicitor, in accordance with the [Lawyers and Conveyancers Act 2006](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938)
 
   **Crown** means a customer described in [section 18(2)(b) to (f), (j), (l), or (m)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2333612) of the Act
 
@@ -1069,7 +1142,7 @@ Part 14 expires at the close of 1 July 2025 and is revoked (see clause 3(2)).
 
 <details><summary>Amendment history</summary>
 
-- Schedule Part 15 clause 5: inserted, on 15 March 2021, by [clause 4](../2021/39-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS436714) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice (No 2) 2021 (LI 2021/39).
+- Schedule Part 15 clause 5: replaced, on 31 December 2024, by [clause 4(16)](../2024/249-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS1008729) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2024 (SL 2024/249).
 
 </details>
 
@@ -1080,34 +1153,34 @@ Part 14 expires at the close of 1 July 2025 and is revoked (see clause 3(2)).
     - (iii) solicitors’ obligations to clients under the Act (as a second reporting entity, where the barrister receives instruction); and
     - (iv) the low ML/TF risk associated with instructions from Crown entities:
   - (b) barristers who are captured by the Act will still be required to file suspicious activity reports, complete simplified customer due diligence when taking instructions from the Crown, conduct enhanced due diligence in specific circumstances, keep the appropriate records, and make the records available to the Department of Internal Affairs when requested:
-  - (c) the instructing solicitor is subject to full AML/CFT obligations with respect to the same work and same client. This means that requiring barristers to comply with the full suite of obligations under [Part 2](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM365724) of the Act is unlikely to increase the overall effectiveness of the AML/CFT regime:
+  - (c) the instructing solicitor is subject to full AML/CFT obligations with respect to the same work and same client. This means that requiring barristers to comply with the full suite of obligations under [Part 2](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140838) of the Act is unlikely to increase the overall effectiveness of the AML/CFT regime:
   - (d) given how barristers operate their business (as sole practitioners with few, if any, dedicated support staff), full AML/CFT obligations would result in a disproportionate compliance burden for barristers.
 
 <details><summary>Amendment history</summary>
 
-- Schedule Part 15 clause 6: inserted, on 15 March 2021, by [clause 4](../2021/39-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS436714) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice (No 2) 2021 (LI 2021/39).
+- Schedule Part 15 clause 6: replaced, on 31 December 2024, by [clause 4(16)](../2024/249-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS1008729) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2024 (SL 2024/249).
 
 </details>
 
-- (7) This exemption comes into force on 15 March 2021.
+- (7) This exemption comes into force on 31 December 2024.
 
 <details><summary>Amendment history</summary>
 
-- Schedule Part 15 clause 7: inserted, on 15 March 2021, by [clause 4](../2021/39-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS436714) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice (No 2) 2021 (LI 2021/39).
+- Schedule Part 15 clause 7: replaced, on 31 December 2024, by [clause 4(16)](../2024/249-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS1008729) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2024 (SL 2024/249).
 
 </details>
 
-- (8) This exemption expires at the close of 15 March 2026.
+- (8) This exemption expires at the close of 31 December 2026.
 
-2026-03-16
+2026-12-31
 
-[Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Notice 2018](#LMS52465)
+[Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2018](#LMS52465)
 
-Part 15 expires at the close of 15 March 2021 and is revoked (see clause 3(2)).
+Part 15 expires and is revoked (see clause 3(2)) (CV 06/01/25)
 
 <details><summary>Amendment history</summary>
 
-- Schedule Part 15 clause 8: inserted, on 15 March 2021, by [clause 4](../2021/39-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS436714) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice (No 2) 2021 (LI 2021/39).
+- Schedule Part 15 clause 8: replaced, on 31 December 2024, by [clause 4(16)](../2024/249-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS1008729) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2024 (SL 2024/249).
 
 </details>
 
@@ -1482,6 +1555,12 @@ Part 17 expires at the close of 30 September 2027 and is revoked (see clause 12)
 
 - (5) This exemption expires at the close of 31 December 2028.
 
+2029-01-01
+
+[Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Notice 2018](#LMS52465)
+
+Part 18 expires at the close of 31 December 2028 and is revoked (see clause 3(2)).
+
 <details><summary>Amendment history</summary>
 
 - Schedule Part 18 clause 5: inserted, on 31 December 2023, by [clause 4(5)](../2023/293-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS926384) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice (No 2) 2023 (SL 2023/293).
@@ -1555,6 +1634,12 @@ Part 17 expires at the close of 30 September 2027 and is revoked (see clause 12)
 
 - (6) This exemption expires at the close of 31 December 2028.
 
+2029-01-01
+
+[Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Notice 2018](#LMS52465)
+
+Part 19 expires at the close of 31 December 2028 and is revoked (see clause 3(2)).
+
 <details><summary>Amendment history</summary>
 
 - Schedule Part 19 clause 6: inserted, on 31 December 2023, by [clause 4(5)](../2023/293-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS926384) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice (No 2) 2023 (SL 2023/293).
@@ -1587,6 +1672,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+[Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2024](../2024/249-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS1008721) (SL 2024/249)
+
 [Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice (No 2) 2023](../2023/293-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS926376) (SL 2023/293)
 
 [Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2023](../2023/109-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS843573) (SL 2023/109)
@@ -1594,7 +1681,5 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 [Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice (No 2) 2022](../2022/239-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS737384) (SL 2022/239)
 
 [Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2022](../2022/214-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS717976) (SL 2022/214)
-
-[Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice (No 2) 2021](../2021/39-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS436707) (LI 2021/39)
 
 Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Notice 2018 (LI 2018/101): [clause 3(2)](#LMS52470)
