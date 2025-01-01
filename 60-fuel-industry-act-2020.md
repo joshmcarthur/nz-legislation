@@ -9,9 +9,9 @@ assent: "2020-08-11"
 
 # Fuel Industry Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/60-fuel-industry-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/60-fuel-industry-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/60-fuel-industry-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/60/en/2024-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/60-fuel-industry-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/60-fuel-industry-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/60-fuel-industry-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/60/en/2025-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2024
+**Version as at:** 1 January 2025
 
 **Assent:** 11 August 2020
 
@@ -41,8 +41,8 @@ This Act is the Fuel Industry Act 2020.
 
 (3) To the extent that they are not previously brought into force under subsection (2),—
 
-- (a) [subparts 1](#LMS355624) (terminal gate pricing) and [2](#LMS355625) (fixed wholesale contractual terms) of [Part 2](#LMS321478) and [section 46](#LMS325545) (dispute arising from [subpart 1 or 2 of Part 2](#LMS355624) must be referred to mediation) come into force 1 year after the date on which this Act receives the Royal assent; and
-- (b) [subparts 3](#LMS355627) (consumer information standards) and [4](#LMS355628) (disclosure of information)  of [Part 2](#LMS321478) come into force 18 months after the date on which this Act receives the Royal assent.
+- (a) [subparts 1](#LMS355624) (terminal gate pricing) and [2](#LMS355625) (fixed wholesale contractual terms) of Part 2 and [section 46](#LMS325545) (dispute arising from [subpart 1](#LMS972289) or [2](#LMS1018742) of Part 2 must be referred to mediation) come into force 1 year after the date on which this Act receives the Royal assent; and
+- (b) [subparts 3](#LMS355627) (consumer information standards) and [4](#LMS355628) (disclosure of information) of Part 2 come into force 18 months after the date on which this Act receives the Royal assent.
 
 (4) In this section, **provision** includes any item, or any part of an item, in [Schedule 1](#LMS321539).
 
@@ -125,7 +125,7 @@ In this Act, unless the context otherwise requires,—
 - (a) means a wholesale contract that governs,—
   - (i) for a fixed period, the wholesale price and other conditions of sale and supply of engine fuel during the period; or
   - (ii) for a fixed amount of engine fuel, the wholesale price and other conditions of sale and supply for that engine fuel; but
-- (b) does not include a wholesale contract for the sale and supply of engine fuel under the terminal gate pricing regime in [subpart 1 of Part 2](#LMS355624)
+- (b) does not include a wholesale contract for the sale and supply of engine fuel under the terminal gate pricing regime in [subpart 1](#LMS355624) of Part 2
 
 **fuel industry participant** means a person that purchases, or sells and supplies, engine fuel other than as—
 
@@ -1264,7 +1264,7 @@ Proceedings brought under this Act are in addition to any proceedings brought un
 
 (4) Despite any enactment or rule of law, if a contract is entered into in contravention of this Act because the contract contains a particular provision, or the contract contains a provision that (under this Act) is of no effect, the enforceability of any other provision of the contract is not affected.
 
-(5) A person who has suffered, or is likely to suffer, loss or damage because of another person’s contravention of any of the provisions of [subpart 2](#LMS355625) of Part 2, or because they are party to a contract that contains a provision that (under [subpart 2](#LMS355625) of Part 2) is of no effect, may apply to the court for an order under this section (whether or not they are also party to any other proceedings under this subpart in relation to the contravention).
+(5) A person who has suffered, or is likely to suffer, loss or damage because of another person’s contravention of any of the provisions of [subpart 2](#LMS355625) of Part 2, or because they are party to a contract that contains a provision that (under subpart 2 of Part 2) is of no effect, may apply to the court for an order under this section (whether or not they are also party to any other proceedings under this subpart in relation to the contravention).
 
 1986 No 5 [s 89](../1986/5-commerce-act-1986.md#DLM89495)
 
@@ -1381,7 +1381,7 @@ The following provisions of the [Commerce Act 1986](../1986/5-commerce-act-1986.
 
 #### 46 Dispute arising from subpart 1 or 2 of Part 2 must be referred to mediation
 
-(1) This section applies to any dispute between a wholesale supplier and a reseller that arises from the performance or non-performance of a duty or the exercise of a right under [subpart 1](#LMS355624) or [2](#LMS355625) of [Part 2](#LMS321478).
+(1) This section applies to any dispute between a wholesale supplier and a reseller that arises from the performance or non-performance of a duty or the exercise of a right under [subpart 1](#LMS355624) or [2](#LMS355625) of Part 2.
 
 (2) If a dispute to which this section applies is unable to be resolved by agreement between the parties, the dispute must be referred to mediation.
 
@@ -1401,7 +1401,7 @@ The following provisions of the [Commerce Act 1986](../1986/5-commerce-act-1986.
 
 (1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations—
 
-- (a) prescribing procedures for the purpose of [section 46](#LMS325545) (dispute arising from [subpart 1](#LMS355624) or [2](#LMS355625) of [Part 2](#LMS321478) must be referred to mediation):
+- (a) prescribing procedures for the purpose of [section 46](#LMS325545) (dispute arising from [subpart 1](#LMS355624) or [2](#LMS355625) of Part 2 must be referred to mediation):
 - (b) specifying or setting out a method of calculation for how mediation costs incurred under [section 46](#LMS325545) must be split between the parties:
 - (c) prescribing 1 or more dispute resolution schemes for the purpose of [section 46](#LMS325545):
 - (d) providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
@@ -1494,27 +1494,323 @@ In this Part, unless the context otherwise requires,—
 
 **information disclosure requirement** means the obligation imposed by [subpart 3](#LMS972312) and any regulations referred to in [section 63](#LMS972310)
 
-**initial period**, in respect of an obligation fuel, means the period that starts with the commencement of subpart 2 and that ends on the earlier of the following:
+**initial period**, in respect of an obligation fuel, means the period that starts with the commencement of [subpart 2](#LMS1018742) and that ends on the earlier of the following:
 
 - (a) the date on which regulations provide that the initial period ends in respect of that type of fuel:
-- (b) the end of the 5-year period referred to in section 61 (review)
+- (b) the end of the 5-year period referred to in [section 61](#LMS1018741) (review)
 
 **minimum level of cover** means the level of engine fuel stock that represents the minimum number of days for which the fuel stock must last in order to meet the daily fuel demand or consumption, where—
 
-- (a) the minimum number of days for the initial period is set in section 57(3); and
+- (a) the minimum number of days for the initial period is set in [section 57(3)](#LMS1018735); and
 - (b) the minimum number of days after the initial period is set in the regulations
 
-**obligation fuel** has the meaning given in section 54
+**obligation fuel** has the meaning given in [section 54](#LMS1018730)
 
-**obliged person** has the meaning given in section 53
+**obliged person** has the meaning given in [section 53](#LMS1018728)
 
 **regulations** means regulations made under [subpart 6](#LMS972322)
 
-**stockholding obligation** or **obligation** means the obligation imposed by subpart 2 and any regulations made for the purpose of that obligation.
+**stockholding obligation** or **obligation** means the obligation imposed by [subpart 2](#LMS1018742) and any regulations made for the purpose of that obligation.
 
 <details><summary>Amendment history</summary>
 
 - Section 51: inserted, on 1 July 2024, by [section 14](../2023/58-fuel-industry-improving-fuel-resilience-amendment-act-2023.md#LMS846695) of the Fuel Industry (Improving Fuel Resilience) Amendment Act 2023 (2023 No 58).
+
+</details>
+
+<a id="LMS1018742"></a>
+
+### Subpart 2 Stockholding obligation
+
+<details><summary>Amendment history</summary>
+
+- Subpart 2: inserted, on 1 January 2025, by [section 14](../2023/58-fuel-industry-improving-fuel-resilience-amendment-act-2023.md#LMS846695) of the Fuel Industry (Improving Fuel Resilience) Amendment Act 2023 (2023 No 58).
+
+</details>
+
+### Application
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 January 2025, by [section 14](../2023/58-fuel-industry-improving-fuel-resilience-amendment-act-2023.md#LMS846695) of the Fuel Industry (Improving Fuel Resilience) Amendment Act 2023 (2023 No 58).
+
+</details>
+
+<a id="LMS1018725"></a>
+
+#### 52 Purpose of this subpart
+
+The purpose of this subpart is to promote the resilience of engine fuel supplies by requiring certain fuel industry participants to hold a certain level of engine fuel stocks in New Zealand to mitigate the risk of fuel supply disruptions.
+
+<details><summary>Amendment history</summary>
+
+- Section 52: inserted, on 1 January 2025, by [section 14](../2023/58-fuel-industry-improving-fuel-resilience-amendment-act-2023.md#LMS846695) of the Fuel Industry (Improving Fuel Resilience) Amendment Act 2023 (2023 No 58).
+
+</details>
+
+<a id="LMS1018728"></a>
+
+#### 53 Persons to which obligation applies
+
+(1) During the initial period, this subpart applies to every fuel industry participant (an **obliged person**) that, during a compliance period,—
+
+- (a) is a fuel importer of a type of obligation fuel; and
+- (b) owns or operates a bulk storage facility for that type of obligation fuel or has the right to draw that type of obligation fuel at a bulk storage facility.
+
+(2) After the initial period, this subpart applies to every fuel industry participant (an **obliged person**)—
+
+- (a) that is of a type described in subsection (1); or
+- (b) that is of an additional type or types specified in the regulations.
+
+(3) The Minister may recommend regulations for the purpose of subsection (2)(b) only if the Minister is satisfied that—
+
+- (a) fuel industry participants of that type or those types supply (in the form of production or import) a significant volume of fuels to the New Zealand fuel market (that is, their market share must be significant); and
+- (b) the fuel supplied by fuel industry participants of that type constitute a significant proportion of the energy used by the transport sector in New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Section 53: inserted, on 1 January 2025, by [section 14](../2023/58-fuel-industry-improving-fuel-resilience-amendment-act-2023.md#LMS846695) of the Fuel Industry (Improving Fuel Resilience) Amendment Act 2023 (2023 No 58).
+
+</details>
+
+<a id="LMS1018730"></a>
+
+#### 54 Fuel on which obligation is based
+
+This subpart applies to the following types of engine fuel (**obligation fuel**):
+
+- (a) during the initial period, the types referred to in [section 57(2)](#LMS1018735); and
+- (b) after the initial period, any type or types that are specified by the regulations to be obligation fuels.
+
+<details><summary>Amendment history</summary>
+
+- Section 54: inserted, on 1 January 2025, by [section 14](../2023/58-fuel-industry-improving-fuel-resilience-amendment-act-2023.md#LMS846695) of the Fuel Industry (Improving Fuel Resilience) Amendment Act 2023 (2023 No 58).
+
+</details>
+
+<a id="LMS1018731"></a>
+
+#### 55 Disregarded fuels
+
+The following are disregarded for the purpose of this Part and the regulations:
+
+- (a) fuel held under an agreement with the Crown for the purpose of compliance by the Crown with New Zealand’s obligation, under Article 2 of the International Energy Agreement (within the meaning given in [section 2](../1976/155-international-energy-agreement-act-1976.md#DLM440515) of the International Energy Agreement Act 1976), to maintain the emergency reserve commitment set out in that Article:
+- (b) fuel imported for consumption by the Crown (for example, by the New Zealand Defence Force).
+
+<details><summary>Amendment history</summary>
+
+- Section 55: inserted, on 1 January 2025, by [section 14](../2023/58-fuel-industry-improving-fuel-resilience-amendment-act-2023.md#LMS846695) of the Fuel Industry (Improving Fuel Resilience) Amendment Act 2023 (2023 No 58).
+
+</details>
+
+### Imposition of stockholding obligation
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 January 2025, by [section 14](../2023/58-fuel-industry-improving-fuel-resilience-amendment-act-2023.md#LMS846695) of the Fuel Industry (Improving Fuel Resilience) Amendment Act 2023 (2023 No 58).
+
+</details>
+
+<a id="LMS1018733"></a>
+
+#### 56 Imposition of obligation
+
+Each obliged person must hold minimum stock, of each type of obligation fuel in respect of which it is an obliged person, at a level that is sufficient to sustain the minimum level of cover required by this Part and the regulations.
+
+<details><summary>Amendment history</summary>
+
+- Section 56: inserted, on 1 January 2025, by [section 14](../2023/58-fuel-industry-improving-fuel-resilience-amendment-act-2023.md#LMS846695) of the Fuel Industry (Improving Fuel Resilience) Amendment Act 2023 (2023 No 58).
+
+</details>
+
+<a id="LMS1018735"></a>
+
+#### 57 Initial obligation
+
+(1) This section sets the stockholding obligation for the initial period.
+
+(2) The types of obligation fuel to which the initial stockholding obligation applies are—
+
+- (a) diesel (within the meaning of [regulation 5(1)](../../../secondary-legislation/pco-drafted/2011/352-engine-fuel-specifications-regulations-2011.md#DLM4044709) of the Engine Fuel Specifications Regulations 2011):
+- (b) petrol (within the meaning of [regulation 5(1)](../../../secondary-legislation/pco-drafted/2011/352-engine-fuel-specifications-regulations-2011.md#DLM4044709) of the Engine Fuel Specifications Regulations 2011):
+- (c) aviation kerosene (being kerosene-type fuel that is used in aviation turbine engines).
+
+(3) The required number of days of demand or consumption, for the purpose of the minimum level of cover, is—
+
+- (a) 21 for diesel:
+- (b) 28 for petrol:
+- (c) 24 for aviation kerosene.
+
+(4) The formula for translating minimum level of cover to the required minimum stockholding volume for each obliged person and each fuel type is—
+
+a = b × c
+
+where—
+
+*a* is the obliged person’s stockholding obligation (that is, the minimum stock of the fuel type (measured in thousands of litres) that the person must hold, on an average basis, during the compliance period to sustain the minimum level of cover required by this Part and the regulations), where **average** means an average of daily stock level (measured or estimated) over the compliance period
+
+*b* is the required number of days that is referred to in subsection (3) for the fuel type and for the purpose of the minimum level of cover
+
+*c* is the obliged person’s average daily demand or consumption (that is, the obliged person’s average daily drawings from bulk storage facilities in New Zealand at which the obliged person has the right to draw fuel, during the 12-month period that ends 4 months before the compliance period begins, of the fuel type (measured in thousands of litres per day)).
+
+(5) Engine fuel counts as minimum stock if—
+
+- (a) the stock is—
+  - (i) in a bulk storage facility in New Zealand; or
+  - (ii) fuel cargo in a vessel within New Zealand’s exclusive economic zone that is scheduled for delivery to a New Zealand port; and
+- (b) the fuel complies with any requirements of the regulations for counting fuel as minimum stock.
+
+<details><summary>Amendment history</summary>
+
+- Section 57: inserted, on 1 January 2025, by [section 14](../2023/58-fuel-industry-improving-fuel-resilience-amendment-act-2023.md#LMS846695) of the Fuel Industry (Improving Fuel Resilience) Amendment Act 2023 (2023 No 58).
+
+</details>
+
+<a id="LMS1018736"></a>
+
+#### 58 Regulations relating to stockholding obligation
+
+(1) The regulations may provide for matters relating to the stockholding obligation, including all or any of the following matters:
+
+- (a) for any period and any fuel,—
+  - (i) how each obliged person’s stockholding obligation must be calculated for each compliance period:
+  - (ii) requirements relating to circumstances, characteristics, location, and ownership or drawing rights for counting fuel as minimum stock:
+  - (iii) when the initial period ends:
+- (b) for each period after the initial period,—
+  - (i) the type or types of engine fuel that are obligation fuels (which may be prescribed by reference to either or all of the circumstances or characteristics of the fuel or other matters):
+  - (ii) the type or types of fuel industry participant that are obliged persons in respect of obligation fuel (in which case, [section 53(3)](#LMS1018728) applies):
+  - (iii) matters relating to the minimum level of cover required.
+
+(2) The regulations may provide—
+
+- (a) different obligations for different types of things (for example, different stockholding levels for different fuels at different locations or for different periods); and
+- (b) for recalculation of obligations (for example, if a person ceases to be an obliged person, for the recalculation of other persons’ obligations).
+
+(3) The Minister may recommend regulations for matters referred to in this section only if—
+
+- (a) the Minister has had regard to the resilience of supplies of each type of obligation fuel; and
+- (b) the Minister has had regard to the current or recent commercial stockholding levels for that type of fuel; and
+- (c) the Minister considers that the stockholding obligation balances the following objectives:
+  - (i) that there are sufficient engine fuel stocks available in New Zealand to meet demand and to adequately manage the impacts of plausible fuel supply disruption scenarios; and
+  - (ii) that the economic costs associated with complying with the stockholding obligation are not disproportionate.
+
+<details><summary>Amendment history</summary>
+
+- Section 58: inserted, on 1 January 2025, by [section 14](../2023/58-fuel-industry-improving-fuel-resilience-amendment-act-2023.md#LMS846695) of the Fuel Industry (Improving Fuel Resilience) Amendment Act 2023 (2023 No 58).
+
+</details>
+
+<a id="LMS1018737"></a>
+
+#### 59 Exemptions from stockholding obligation
+
+(1) The Minister may exempt by notice an obliged person, or a class of obliged persons, from all or any of their stockholding obligation.
+
+(2) The Minister may grant the exemption only if—
+
+- (a) the Minister is satisfied that exceptional circumstances beyond the reasonable control of the obliged person have prevented, or are likely to prevent, the obliged person from complying with the obligation, for example,—
+  - (i) a natural disaster that has affected fuel storage facilities, or a crisis that has affected international shipping routes; or
+  - (ii) other exceptional circumstances prescribed in the regulations; and
+- (b) the Minister has taken into account—
+  - (i) the impact of the circumstances on fuel imports and fuel storage capacity; and
+  - (ii) the duration of the circumstances; and
+  - (iii) the level of control of the fuel importer over the circumstances; and
+  - (iv) the time required to achieve compliance with the obligation; and
+  - (v) the impact on fuel resilience in regions; and
+- (c) the Minister is satisfied that—
+  - (i) there is good reason for granting the exemption that outweighs the interests of the public in having the obligation met; and
+  - (ii) the extent of the exemption is not broader than is reasonably necessary to address the matters that gave rise to the exemption.
+
+(3) The regulations may prescribe—
+
+- (a) circumstances in which exemptions may be granted:
+- (b) matters related to the process for exemptions:
+- (c) the maximum period during which an exemption may continue in force:
+- (d) when and how other obliged persons’ stockholding obligations may be recalculated as a result of an exemption.
+
+(4) The Minister may grant the exemption unconditionally or subject to any conditions that the Minister may prescribe in the notice.
+
+(5) The Minister’s reasons for granting the exemption (including why the exemption is appropriate) must be published together with the exemption.
+
+(6) An exemption granted under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md#LMS470228) | LA19 [s 74(1)(aa)](../2019/58-legislation-act-2019.md#LMS260122) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 59: inserted, on 1 January 2025, by [section 14](../2023/58-fuel-industry-improving-fuel-resilience-amendment-act-2023.md#LMS846695) of the Fuel Industry (Improving Fuel Resilience) Amendment Act 2023 (2023 No 58).
+
+</details>
+
+### Entitlement agreements
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 January 2025, by [section 14](../2023/58-fuel-industry-improving-fuel-resilience-amendment-act-2023.md#LMS846695) of the Fuel Industry (Improving Fuel Resilience) Amendment Act 2023 (2023 No 58).
+
+</details>
+
+<a id="LMS1018739"></a>
+
+#### 60 Entitlement agreements as mechanism for meeting obligations
+
+(1) This section applies if an obliged person enters into an agreement with another person that records a transfer of the right to count an amount of fuel stocks for the purpose of complying with a stockholding obligation.
+
+(2) Only the transferee of the right is treated as the holder of the stock (for the purpose of counting the amount towards compliance with the stockholding obligation after the transfer).
+
+**Example**
+
+**Example 1**
+
+A and B are both obliged persons and an agreement records a transfer from A to B of the right to count an amount of fuel stocks for the purpose of complying with a stockholding obligation. Only B holds the amount for the purpose of compliance with the stockholding obligation after the transfer.
+
+**Example**
+
+**Example 2**
+
+A fuel importer sells an amount of imported stock to a consignor who will maintain ownership of the stock in a bulk supply facility until it is drawn down by the fuel importer. The agreement records a transfer from the consignor to the fuel importer of the right to be considered the holder of the amount for the purpose of complying with a stockholding obligation. Only the fuel importer is treated as the holder of that amount for that purpose (despite the consignor being the owner of the stock).
+
+(3) The regulations may set requirements related to entitlement agreements and their use.
+
+<details><summary>Amendment history</summary>
+
+- Section 60: inserted, on 1 January 2025, by [section 14](../2023/58-fuel-industry-improving-fuel-resilience-amendment-act-2023.md#LMS846695) of the Fuel Industry (Improving Fuel Resilience) Amendment Act 2023 (2023 No 58).
+
+</details>
+
+### Review
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 January 2025, by [section 14](../2023/58-fuel-industry-improving-fuel-resilience-amendment-act-2023.md#LMS846695) of the Fuel Industry (Improving Fuel Resilience) Amendment Act 2023 (2023 No 58).
+
+</details>
+
+<a id="LMS1018741"></a>
+
+#### 61 Review
+
+(1) The Minister must review the stockholding obligation within 5 years after the commencement of this subpart.
+
+(2) The review of the stockholding obligation must take into account the following considerations:
+
+- (a) the Government's emissions budget and emissions reduction plan:
+- (b) fuel demand in New Zealand:
+- (c) the fuel mix for the transport fleet:
+- (d) any relevant data and findings on the resilience of supply chains, such as national and regional fuel stocks data and reports on resilience of international and domestic fuel supply chains:
+- (e) domestic fuel production capacity.
+
+<details><summary>Amendment history</summary>
+
+- Section 61: inserted, on 1 January 2025, by [section 14](../2023/58-fuel-industry-improving-fuel-resilience-amendment-act-2023.md#LMS846695) of the Fuel Industry (Improving Fuel Resilience) Amendment Act 2023 (2023 No 58).
 
 </details>
 
@@ -1743,7 +2039,7 @@ The chief executive may,—
 
 (4) Regulations made under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
-2002 No 40 s [168(1)(k), (l), (2)](../2002/40-climate-change-response-act-2002.md#DLM1662745)
+2002 No 40 [s 168(1)(k), (l), (2)](../2002/40-climate-change-response-act-2002.md#DLM1662745)
 
 **Example**
 
@@ -1880,7 +2176,7 @@ In this Part, **commencement**, in relation to a provision of this Act, means th
 
 (1) [Section 17](#LMS324624) (right to terminate certain fixed wholesale contracts) applies to contracts entered into before commencement in the same way in which it applies to contracts entered into on or after commencement.
 
-(2) The rest of [subpart 2 of Part 2](#LMS355625) does not apply to an existing contract until the earlier of—
+(2) The rest of [subpart 2](#LMS355625) of Part 2 does not apply to an existing contract until the earlier of—
 
 - (a) the date appointed by the Governor-General by Order in Council for the purpose of this clause:
 - (b) 2 years after the date on which this Act receives the Royal assent.
@@ -1969,15 +2265,15 @@ A supplier posts an equal number of terminal gate prices before and after commen
 
 #### 6 Transitional provision about compliance with stockholding obligation
 
-(1) This clause applies to an obliged person that is unable to comply with all or any of the provisions of subpart 2 of Part 4 (stockholding obligation) within the period of 2 years after the commencement of that subpart because of circumstances that are beyond the reasonable control of the obliged person despite their best endeavours.
+(1) This clause applies to an obliged person that is unable to comply with all or any of the provisions of [subpart 2](#LMS1018742) of Part 4 (stockholding obligation) within the period of 2 years after the commencement of that subpart because of circumstances that are beyond the reasonable control of the obliged person despite their best endeavours.
 
 (2) The obliged person may submit to the chief executive terms and conditions based on the obliged person’s circumstances (for example, a compliance plan).
 
 (3) The chief executive may accept those terms and conditions if—
 
 - (a) the chief executive considers that they are likely to lead to compliance within a time that is reasonable in the circumstances; and
-- (b) the chief executive has taken into account the matters referred to in section 59(2)(b); and
-- (c) the chief executive is satisfied of the matters referred to in section 59(2)(c); and
+- (b) the chief executive has taken into account the matters referred to in [section 59(2)(b)](#LMS1018737); and
+- (c) the chief executive is satisfied of the matters referred to in [section 59(2)(c)](#LMS1018737); and
 - (d) the chief executive makes a summary of those terms and conditions, and their reasons for accepting them, publicly available.
 
 (4) If accepted, the terms and conditions are treated as if they were an enforceable undertaking accepted under [section 66](#LMS972315).
