@@ -10,9 +10,9 @@ gazetted: "2011-03-31"
 
 # Land Transport (Motor Vehicle Registration and Licensing) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/79/en/2024-07-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/79/en/2025-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 July 2024
+**Version as at:** 1 January 2025
 
 Anand Satyanand, Governor-General
 
@@ -149,7 +149,7 @@ In these regulations, unless the context otherwise requires,—
 
 (2) For the purposes of subclause (1)(f), different requirements may be imposed for different cases or for different classes of motor vehicles.
 
-1986 No 6 s 7(1)
+1986 No 6 [s 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md)
 
 <a id="DLM2938323"></a>
 
@@ -466,7 +466,7 @@ SR 1994/244 [r 3C](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 An exemption under [regulation 20](#DLM2938344) in respect of a motor vehicle has no effect while the motor vehicle is being operated.
 
-SR 1994/244[r 3D](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/244-transport-vehicle-registration-and-licensing-regulations-1994.md)
+SR 1994/244 [r 3D](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/244-transport-vehicle-registration-and-licensing-regulations-1994.md)
 
 <a id="DLM2938346"></a>
 
@@ -600,7 +600,7 @@ As soon as practicable after receiving an application made under [section 262](.
 - (a) the applicant is eligible to apply for and receive trade plates; and
 - (b) the application is in order.
 
-1986 No 6 s 34
+1986 No 6 [s 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md)
 
 <a id="DLM2938352"></a>
 
@@ -811,7 +811,7 @@ SR 1995/136 [cl 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (2) The registration plates for any such motor vehicle are to be distinguished solely by the symbol or, as the case may be, the letters and numbers specified (for the person, government or organisation in question) in the second column of that table.
 
-SR 1995/136 cl 5
+SR 1995/136 [cl 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/136-transport-vehicle-registration-and-licensing-notice-1995.md)
 
 <a id="DLM2938367"></a>
 
@@ -1268,23 +1268,30 @@ The Registrar may require a person operating a motor vehicle that has affixed to
 
 #### 63 Registration and licensing fees
 
+**Fees for registration or cancellation of registration of motor vehicle**
+
 (1) The fees payable for the registration or cancellation of registration of a motor vehicle are specified in [Parts 1](#DLM2938473) and [1A](#LMS914924) of Schedule 5.
 
-(1A) The fees specified in [Part 1A](#LMS914924) of Schedule 5 are in addition to the fees specified in [Parts 1](#DLM2938473) and [5](#LMS915546) of Schedule 5.
+(2) The fees specified in [Part 1A](#LMS914924) of Schedule 5 are in addition to the fees specified in [Parts 1](#DLM2938473) and [5](#LMS915546) of Schedule 5.
 
-(2) The fees payable for the licensing of a motor vehicle are specified in [Parts 2](#DLM2938475) and [4](#LMS915536) of Schedule 5.
+**Fees for licensing of motor vehicle**
 
-(2A) The fees specified in [Part 4](#LMS915536) of Schedule 5 are in addition to the fees specified in [Part 2](#DLM2938475) of Schedule 5.
+(3) The fees payable for the licensing of a motor vehicle are specified in [Parts 2](#DLM2938475) and [4](#DLM2938348) of Schedule 5.
 
-(3) The fees specified in [Parts 1](#DLM2938473) and [2](#DLM2938475) of Schedule 5 that are payable under this regulation (excluding applicable refunds, and goods and services tax payable under the [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md#DLM81034)) are land transport revenue for the purposes of [section 6](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM227124) of the Land Transport Management Act 2003.
+(4) The fees specified in [Part 4](#LMS915536) of Schedule 5 are in addition to the fees specified in [Part 2](#DLM2938475) of Schedule 5.
+
+(5) The fee payable to license a motor vehicle,—
+
+- (a) for a period of 1 year, must be the annual fee that applies on the first day of the period for which the licence is issued; and
+- (b) for a period of less than 1 year, must be calculated as a proportion of the annual fee that applies on the first day of the period for which the licence is issued.
+
+**Certain fees are land transport revenue**
+
+(6) The fees specified in [Parts 1](#DLM2938473) and [2](#DLM2938475) of Schedule 5 that are payable under this regulation (excluding applicable refunds, and goods and services tax payable under the [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md#DLM81034)) are land transport revenue for the purposes of [section 6](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM227124) of the Land Transport Management Act 2003.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 63: replaced, on 1 October 2012, by [regulation 7](../2012/227-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM4687639) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (2012/227).
-- Regulation 63(1A): inserted, on 1 October 2023, by [regulation 10(1)](../2023/213-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#LMS881192) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2023 (SL 2023/213).
-- Regulation 63(2): amended, on 1 October 2023, by [regulation 10(2)](../2023/213-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#LMS881192) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2023 (SL 2023/213).
-- Regulation 63(2A): inserted, on 1 October 2023, by [regulation 10(3)](../2023/213-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#LMS881192) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2023 (SL 2023/213).
-- Regulation 63(3): amended, on 1 October 2023, by [regulation 10(4)](../2023/213-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#LMS881192) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2023 (SL 2023/213).
+- Regulation 63: replaced, on 1 January 2025, by [regulation 4](../2024/211-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#LMS991663) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations (No 2) 2024 (SL 2024/211).
 
 </details>
 
@@ -2137,26 +2144,26 @@ In this schedule, **total piston displacement**, in relation to the motor of a m
 
 <a id="DLM2938475"></a>
 
-### Part 2 Licence fees
+### Part 2 Annual licence fees
 
 |  | **Vehicle type** | **Fee**<br>**($)** |
 | --- | --- | --- |
-| 1 | For a motorcycle (not being a motorcycle to which [clause 3](#DLM2938306) applies) | 24.50 |
-| 2 | For a moped (not being a moped to which [clause 3(a)](#DLM2938306) applies) | 14.50 |
+| 1 | For a motorcycle (not being a motorcycle to which item 3 applies) | 38.50 |
+| 2 | For a moped (not being a moped to which item 3(a) applies) | 23.00 |
 | 3 | For a— |  |
-|  | - (a) veteran motor vehicle (including a motorcycle and a moped): | 10.50 |
-|  | - (b) vintage motor vehicle (including a motorcycle but not including a moped) | 19.50 |
-| 4 | For a trailer that, with the load it is for the time being carrying, does not weigh more than 2 000 kilograms | 24.50 |
-| 5 | For a tractor or self-propelled agricultural machine | 43.50 |
-| 6 | For a traction engine | 10.50 |
-| 7 | For an all-terrain vehicle | 24.50 |
-| 8 | For a motor vehicle not falling within any of the previous categories | 43.50 |
-| 9 | For any trade plate for use on a motorcycle or moped | 24.50 |
-| 10 | For any trade plate for use on any other motor vehicle | 43.50 |
+|  | - (a) veteran motor vehicle (including a motorcycle and a moped): | 16.50 |
+|  | - (b) vintage motor vehicle (including a motorcycle but not including a moped) | 30.50 |
+| 4 | For a trailer that, with the load it is for the time being carrying, does not weigh more than 2 000 kilograms | 38.50 |
+| 5 | For a tractor or self-propelled agricultural machine | 68.50 |
+| 6 | For a traction engine | 16.50 |
+| 7 | For an all-terrain vehicle | 38.50 |
+| 8 | For a motor vehicle not falling within any of the previous categories | 68.50 |
+| 9 | For any trade plate for use on a motorcycle or moped | 38.50 |
+| 10 | For any trade plate for use on any other motor vehicle | 68.50 |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 5 Part 2 item 5: amended, on 1 October 2012, by [regulation 19(2)](../2012/227-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM4687654) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (SR 2012/227).
+- Schedule 5 Part 2: replaced, on 1 January 2025, by [regulation 5](../2024/211-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#LMS991664) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations (No 2) 2024 (SL 2024/211).
 
 </details>
 
@@ -2469,6 +2476,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations (No 2) 2024](../2024/211-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#LMS991656) (SL 2024/211)
 
 [Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2024](../2024/128-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#LMS969958) (SL 2024/128)
 
