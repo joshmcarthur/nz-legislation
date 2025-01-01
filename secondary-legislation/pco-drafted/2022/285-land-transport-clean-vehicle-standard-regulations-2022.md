@@ -10,9 +10,9 @@ gazetted: "2022-11-01"
 
 # Land Transport (Clean Vehicle Standard) Regulations 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/285-land-transport-clean-vehicle-standard-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/285-land-transport-clean-vehicle-standard-regulations-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/285-land-transport-clean-vehicle-standard-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/285/en/2024-10-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/285-land-transport-clean-vehicle-standard-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/285-land-transport-clean-vehicle-standard-regulations-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/285-land-transport-clean-vehicle-standard-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/285/en/2025-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 October 2024
+**Version as at:** 1 January 2025
 
 Cindy Kiro, Governor-General
 
@@ -256,9 +256,10 @@ The transitional, savings, and related provisions (if any) set out in [Schedule 
 
 (6) In determining the **weight** of a vehicle to be used for the purposes of the formulas in [regulation 10](#LMS773919), the following rules concerning maximum and minimum weights apply:
 
-- (a) any vehicle that has a weight of less than 1,200 kilograms must be treated as having a weight of 1,200 kilograms; and
+- (a) any Type A vehicle that has a weight of less than 1,200 kilograms must be treated as having a weight of 1,200 kilograms; and
 - (b) any Type A vehicle that has a weight of more than 2,000 kilograms must be treated as having a weight of 2,000 kilograms; and
-- (c) any Type B vehicle that has a weight of more than 2,200 kilograms must be treated as having a weight of 2,200 kilograms.
+- (c) any Type B vehicle that has a weight of less than 1,600 kilograms must be treated as having a weight of 1,600 kilograms; and
+- (d) any Type B vehicle that has a weight of more than 2,300 kilograms must be treated as having a weight of 2,300 kilograms.
 
 <details><summary>Amendment history</summary>
 
@@ -266,6 +267,7 @@ The transitional, savings, and related provisions (if any) set out in [Schedule 
 - Regulation 9(4)(aa): inserted, on 3 October 2024, by [regulation 6(2)](../2024/184-land-transport-clean-vehicle-standard-amendment-regulations-2024.md#LMS984803) of the Land Transport (Clean Vehicle Standard) Amendment Regulations 2024 (SL 2024/184).
 - Regulation 9(4)(b): replaced, on 3 October 2024, by [regulation 6(3)](../2024/184-land-transport-clean-vehicle-standard-amendment-regulations-2024.md#LMS984803) of the Land Transport (Clean Vehicle Standard) Amendment Regulations 2024 (SL 2024/184).
 - Regulation 9(5): amended, on 3 October 2024, by [regulation 6(4)](../2024/184-land-transport-clean-vehicle-standard-amendment-regulations-2024.md#LMS984803) of the Land Transport (Clean Vehicle Standard) Amendment Regulations 2024 (SL 2024/184).
+- Regulation 9(6): replaced, on 1 January 2025, by [regulation 6(5)](../2024/184-land-transport-clean-vehicle-standard-amendment-regulations-2024.md#LMS984803) of the Land Transport (Clean Vehicle Standard) Amendment Regulations 2024 (SL 2024/184).
 
 </details>
 
