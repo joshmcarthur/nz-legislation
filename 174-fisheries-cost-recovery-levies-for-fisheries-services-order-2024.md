@@ -10,7 +10,9 @@ gazetted: "2024-08-29"
 
 # Fisheries (Cost Recovery Levies for Fisheries Services) Order 2024
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/174-fisheries-cost-recovery-levies-for-fisheries-services-order-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2024/174-fisheries-cost-recovery-levies-for-fisheries-services-order-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2024/174-fisheries-cost-recovery-levies-for-fisheries-services-order-2024.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2024/174/en/2024-08-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/174-fisheries-cost-recovery-levies-for-fisheries-services-order-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2024/174-fisheries-cost-recovery-levies-for-fisheries-services-order-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2024/174-fisheries-cost-recovery-levies-for-fisheries-services-order-2024.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2024/174/en/2025-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 January 2025
 
 Cindy Kiro, Governor-General
 
@@ -20,10 +22,16 @@ At Wellington this 26th day of August 2024
 
 Present:<br>Her Excellency the Governor-General in Council
 
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This order is administered by the Ministry for Primary Industries.
+
 This order is made under [section 264](../../../act/public/1996/88-fisheries-act-1996.md#DLM399335) of the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191)—
 
 - (a) on the advice and with the consent of the Executive Council; and
-- (b) on the recommendation of the Minister for Oceans and Fisheries made in accordance with sections 264, [265](../../../act/public/1996/88-fisheries-act-1996.md#DLM399338), [265A](../../../act/public/1996/88-fisheries-act-1996.md#DLM399341), and [266(3)](../../../act/public/1996/88-fisheries-act-1996.md#DLM399345) of that Act.
+- (b) on the recommendation of the Minister for Oceans and Fisheries made in accordance with [sections 264](../../../act/public/1996/88-fisheries-act-1996.md#DLM399335), [265](../../../act/public/1996/88-fisheries-act-1996.md#DLM399338), [265A](../../../act/public/1996/88-fisheries-act-1996.md#DLM399341), and [266(3)](../../../act/public/1996/88-fisheries-act-1996.md#DLM399345) of that Act.
 
 **Order**
 
@@ -69,7 +77,7 @@ The transitional, savings, and related provisions set out in [Schedule 1](#LMS98
 - (a) every individual transferable quota; and
 - (b) every provisional individual transferable quota.
 
-(2) The monthly levy is payable for each quota share at the appropriate rate (or at the equivalent rate expressed as dollars per tonne), according to the species or class of fish, aquatic life, or seaweed, specified in Part 1 of [Schedule 2](#LMS983767).
+(2) The monthly levy is payable for each quota share at the appropriate rate (or at the equivalent rate expressed as dollars per tonne), according to the species or class of fish, aquatic life, or seaweed, specified in [Part 1](#LMS983762) of Schedule 2.
 
 (3) The monthly levy is payable by quota owners irrespective of whether the fish, aquatic life, or seaweed to which the quota relates is taken.
 
@@ -77,7 +85,7 @@ The transitional, savings, and related provisions set out in [Schedule 1](#LMS98
 
 #### 7 Annual levies on non-individual transferable quota (non-ITQ)
 
-Every holder of a fishing permit issued under [section 91](../../../act/public/1996/88-fisheries-act-1996.md#DLM396924) of the Fisheries Act 1996 who takes for the purposes of sale any species of fish, aquatic life, or seaweed specified in Part 2 of [Schedule 2](#LMS983767) must pay an annual levy in respect of fisheries services for each tonne or part of a tonne of fish, aquatic life, or seaweed taken, at the appropriate rate of levy specified in that Part.
+Every holder of a fishing permit issued under [section 91](../../../act/public/1996/88-fisheries-act-1996.md#DLM396924) of the Fisheries Act 1996 who takes for the purposes of sale any species of fish, aquatic life, or seaweed specified in [Part 2](#LMS983764) of Schedule 2 must pay an annual levy in respect of fisheries services for each tonne or part of a tonne of fish, aquatic life, or seaweed taken, at the appropriate rate of levy specified in that Part.
 
 <a id="LMS983753"></a>
 
@@ -88,7 +96,7 @@ Every holder of a fishing permit issued under [section 91](../../../act/public/1
 - (a) registered as a fish farmer under [Part 9A](../../../act/public/1996/88-fisheries-act-1996.md#DLM397980) of the Fisheries Act 1996; or
 - (b) the holder of a fish-farm licence granted under the [Freshwater Fish Farming Regulations 1983](../1983/278-freshwater-fish-farming-regulations-1983.md#DLM93755).
 
-(2) A person to whom this clause applies must pay an annual levy for fisheries services, at the appropriate rate of levy specified in Part 3 of [Schedule 2](#LMS983767), in respect of each coastal permit, or each licence referred to in subclause (1), held at any time during the fishing year.
+(2) A person to whom this clause applies must pay an annual levy for fisheries services, at the appropriate rate of levy specified in [Part 3](#LMS983766) of Schedule 2, in respect of each coastal permit, or each licence referred to in subclause (1), held at any time during the fishing year.
 
 (3) Levies payable under subclause (2) are payable by the person liable for the levy whether or not any fish farming activity is undertaken.
 
@@ -796,10 +804,17 @@ The [Fisheries (Cost Recovery Levies for Fisheries Services) Order 2023](https:/
 
 | **Species** | **Annual levy ($) per tonne (excluding GST)** |
 | --- | --- |
-| ALB | 279.50 |
+| ALB | 146.06 |
 | BSH | 41.00 |
 | OCT | 117.89 |
-| SKJ | 80.17 |
+| SKJ | 12.50 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 2: amended, on 1 January 2025, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/273-fisheries-cost-recovery-levies-for-fisheries-services-amendment-order-2024.md) of the Fisheries (Cost Recovery Levies for Fisheries Services) Amendment Order 2024 (SL 2024/273).
+- Schedule 2 Part 2: amended, on 1 January 2025, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/273-fisheries-cost-recovery-levies-for-fisheries-services-amendment-order-2024.md) of the Fisheries (Cost Recovery Levies for Fisheries Services) Amendment Order 2024 (SL 2024/273).
+
+</details>
 
 <a id="LMS983766"></a>
 
@@ -811,16 +826,26 @@ The [Fisheries (Cost Recovery Levies for Fisheries Services) Order 2023](https:/
 
 Rachel Hayward,<br>Clerk of the Executive Council.
 
-<a id="LMS983768"></a>
-
-## Explanatory note
-
-**This note is not part of the order but is intended to indicate its general effect.**
-
-This order, which comes into force on 1 October 2024, sets levies in respect of quotas and permits held on or after 1 October 2024. The levies are to recover the costs of fisheries services (but not conservation services) in accordance with the [Fisheries (Cost Recovery) Rules 2001](../2001/229-fisheries-cost-recovery-rules-2001.md#DLM68473).
-
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 29 August 2024.
 
-This order is administered by the Ministry for Primary Industries.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Fisheries (Cost Recovery Levies for Fisheries Services) Order 2024 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+[Fisheries (Cost Recovery Levies for Fisheries Services) Amendment Order 2024](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/273-fisheries-cost-recovery-levies-for-fisheries-services-amendment-order-2024.md) (SL 2024/273)
