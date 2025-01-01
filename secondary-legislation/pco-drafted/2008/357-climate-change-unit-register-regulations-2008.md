@@ -10,9 +10,9 @@ gazetted: "2008-10-02"
 
 # Climate Change (Unit Register) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/357-climate-change-unit-register-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/357-climate-change-unit-register-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/357-climate-change-unit-register-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/357/en/2023-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/357-climate-change-unit-register-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/357-climate-change-unit-register-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/357-climate-change-unit-register-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/357/en/2025-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2023
+**Version as at:** 1 January 2025
 
 Anand Satyanand, Governor-General
 
@@ -83,8 +83,8 @@ In these regulations, unless the context otherwise requires,—
 
 **qualified person** means a person—
 
-- (a) who is a member of an unincorporated body whose name is entered on a register kept for the purposes of [section 56](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662486) or [57](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662487) of the Act; or
-- (ab) who is a person, other than a person referred to in paragraph (a), whose name is entered on a register; or
+- (a) who is a member of an unincorporated body whose name is entered on a unit register kept for the purposes of [section 56](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662486) or [57](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662487) of the Act; or
+- (ab) who is a person, other than a person referred to in paragraph (a), whose name is entered on a unit register; or
 - (b) who is entitled to receive, or who has received, an allocation of New Zealand units free of charge in accordance with [subpart 2](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662498) of Part 4 of the Act; or
 - (ba) who is required to open a holding account under [section 186H(2)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM4973705) of the Act; or
 - (c) who, if an individual,—
@@ -137,7 +137,9 @@ In these regulations, unless the context otherwise requires,—
 - Regulation 3 **New Zealand assigned amount unit**: inserted, on 23 June 2020, by [section 279](../../../act/public/2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS146262) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Regulation 3 **Party**: inserted, on 23 June 2020, by [section 279](../../../act/public/2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS146262) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Regulation 3 **qualified person** paragraph (a): substituted, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Regulation 3 **qualified person** paragraph (a): amended, on 1 January 2025, by [regulation 4](../2024/203-climate-change-unit-register-amendment-regulations-2024.md#LMS989796) of the Climate Change (Unit Register) Amendment Regulations 2024 (SL 2024/203).
 - Regulation 3 **qualified person** paragraph (ab): inserted, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Regulation 3 **qualified person** paragraph (ab): amended, on 1 January 2025, by [regulation 4](../2024/203-climate-change-unit-register-amendment-regulations-2024.md#LMS989796) of the Climate Change (Unit Register) Amendment Regulations 2024 (SL 2024/203).
 - Regulation 3 **qualified person** paragraph (b): amended, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Regulation 3 **qualified person** paragraph (ba): inserted, on 1 January 2013, by [section 103](../../../act/public/2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677378) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Regulation 3 **qualified person** paragraph (c)(ii)(F): amended, on 1 December 2014, by [section 150](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
@@ -207,6 +209,8 @@ The international transaction body, for the purposes of [section 4](../../../act
 - (a) be a qualified person; and
 - (b) apply to open a holding account via the Registry's Internet site.
 
+(1A) A proposed account holder who does not meet the criteria for an individual or a person that is not an individual (as the case may be) in either paragraph (c) or (d) of the definition of qualified person in [regulation 3](#DLM1313003) may open a holding account under subclause (1) only for the purposes for which the proposed account holder must open a holding account under [section 56](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662486) or [57](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662487) of the Act or to hold allocated New Zealand units under [subpart 2](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662498) of Part 4 of the Act.
+
 (2) The application procedure to open a holding account must require the proposed account holder to provide the following information:
 
 - (a) the proposed name for the holding account; and
@@ -232,6 +236,7 @@ The international transaction body, for the purposes of [section 4](../../../act
 
 <details><summary>Amendment history</summary>
 
+- Regulation 4(1A): inserted, on 1 January 2025, by [regulation 5](../2024/203-climate-change-unit-register-amendment-regulations-2024.md#LMS989797) of the Climate Change (Unit Register) Amendment Regulations 2024 (SL 2024/203).
 - Regulation 4(2)(b)(vii): amended, on 1 January 2015, by [regulation 5](../2014/364-climate-change-unit-register-amendment-regulations-2014.md#DLM6283203) of the Climate Change (Unit Register) Amendment Regulations 2014 (LI 2014/364).
 
 </details>
@@ -599,10 +604,18 @@ A holding account with units in it may be closed only if the EPA directs the Reg
 
 #### 14 Qualifications to be primary representative
 
-To be a primary representative, a person must be—
+(1) To be a primary representative, a person must be—
 
 - (a) a qualified person who is an individual; and
 - (b) authorised by the account holder to operate the holding account on the account holder's behalf.
+
+(2) However, a primary representative who does not meet the criteria for an individual in paragraph (c) of the definition of qualified person in [regulation 3](#DLM1313003) may be authorised by the account holder to operate the holding account only for the purposes for which that primary representative must open a holding account under [section 56](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662486) or [57](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662487) of the Act or to hold allocated New Zealand units under [subpart 2](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662498) of Part 4 of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14(2): inserted, on 1 January 2025, by [regulation 6](../2024/203-climate-change-unit-register-amendment-regulations-2024.md#LMS989798) of the Climate Change (Unit Register) Amendment Regulations 2024 (SL 2024/203).
+
+</details>
 
 <a id="DLM1634239"></a>
 
@@ -816,6 +829,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Climate Change (Unit Register) Amendment Regulations 2024](../2024/203-climate-change-unit-register-amendment-regulations-2024.md#LMS989789) (SL 2024/203)
 
 Climate Change (Emissions Trading Scheme and Synthetic Greenhouse Gas Levies) Amendment Regulations 2022 (SL 2022/267): [Part 1](../2022/267-climate-change-emissions-trading-scheme-and-synthetic-greenhouse-gas-levies.md#LMS759105)
 
