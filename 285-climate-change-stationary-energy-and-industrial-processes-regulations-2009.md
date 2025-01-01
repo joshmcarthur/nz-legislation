@@ -10,9 +10,9 @@ gazetted: "2009-10-01"
 
 # Climate Change (Stationary Energy and Industrial Processes) Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/285/en/2023-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/285/en/2025-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2023
+**Version as at:** 1 January 2025
 
 Rt Hon Sir Peter Blanchard, Administrator of the Government
 
@@ -1173,7 +1173,7 @@ where—
 
 #### 27 Application of regulations 28 and 29
 
-A person must comply with [regulations 28 and 29](#DLM2391643) if the person, in any year, is a participant under [section 54(1)(a)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662483) of the Act in respect of the activity in [Part 3](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662846) of Schedule 3 of the Act of refining petroleum where the refining involves the use of intermediate crude oil products for energy or feedstock purposes.
+A person must comply with [regulations 28](#DLM2391643) and [29](#DLM2393495) if the person, in any year, is a participant under [section 54(1)(a)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662483) of the Act in respect of the activity in [Part 3](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662846) of Schedule 3 of the Act of refining petroleum where the refining involves the use of intermediate crude oil products for energy or feedstock purposes.
 
 <a id="DLM2391643"></a>
 
@@ -1437,7 +1437,7 @@ where—
 
 #### 39 Application of regulations 40 and 41
 
-A person must comply with regulations 40 and 41 if the person, in any year, is a participant under [section 54(1)(a)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662483) of the Act in respect of the activity in subpart 1 of [Part 4](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662848) of Schedule 3 of the Act of producing glass using soda ash.
+A person must comply with [regulations 40](#DLM2393407) and [41](#DLM2393499) if the person, in any year, is a participant under [section 54(1)(a)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662483) of the Act in respect of the activity in subpart 1 of [Part 4](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662848) of Schedule 3 of the Act of producing glass using soda ash.
 
 <a id="DLM2393407"></a>
 
@@ -1526,7 +1526,7 @@ where—
 
 #### 44A Application of regulations 44B and 44C
 
-A person must comply with [regulations 44B](#DLM3513334) and [44C](#DLM3513335) if the person, in any year, is a participant under [section 54(1)(a)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662483) of the Act in respect of the activity in [subpart 2](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662498) of Part 4 of Schedule 3 of the Act of operating electrical switchgear that uses sulphur hexafluoride.
+A person must comply with [regulations 44B](#DLM3513334) and [44C](#DLM3513335) if the person, in any year, is a participant under [section 54(1)(a)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662483) of the Act in respect of the activity in [subpart 2](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662851) of Part 4 of Schedule 3 of the Act of operating electrical switchgear that uses sulphur hexafluoride.
 
 <details><summary>Amendment history</summary>
 
@@ -1633,7 +1633,7 @@ where—
 
 #### 44G Application of regulations 44H to 44J
 
-A person must comply with [regulations 44H to 44J](#DLM3513345) if the person, in any year, is a participant in respect of the activity in subpart 2 of Part 4 of Schedule 3 of the Act of importing hydrofluorocarbons or perfluorocarbons.
+A person must comply with [regulations 44H to 44J](#DLM3513345) if the person, in any year, is a participant in respect of the activity in [subpart 2](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662851) of Part 4 of Schedule 3 of the Act of importing hydrofluorocarbons or perfluorocarbons.
 
 <details><summary>Amendment history</summary>
 
@@ -2191,7 +2191,7 @@ where—
 
 *TC<sub>added</sub>* is the total number of tonnes of coal of the class added to the stockpile during the year, as recorded under [clause 3(1)(a)](#DLM2390368)
 
-*TC<sub>removed</sub>* is,—<br>- (a) if the stockpile is an amalgamated stockpile,—<br>- (i) zero, for every year until the aggregate number of tonnes of coal removed from the stockpile as recorded under [clause 3(3)(b)](#DLM2390368) is greater than the total number of tonnes of the base stockpile as recorded under clause 3(3)(a); and<br>- (ii) in the year that the aggregate number of tonnes of coal removed from the stockpile as collected under [clause 3(3)(b)](#DLM2390368) equals or exceeds the total number of tonnes of the base stockpile as recorded under clause 3(3)(a), the figure calculated in accordance with the following formula:<br>TC<sub>removed</sub> = TotCR − BS<br>where—<br>*BS* is the total number of tonnes of coal in the base stockpile, as recorded under [clause 3(3)(a)](#DLM2390368)<br>*TotCR* is the total number of tonnes of coal removed from the stockpile between the base date and 31 December in the year as recorded under clause 3(3)(b):<br>- (b) if the stockpile is not, or is no longer, an amalgamated stockpile, the total number of tonnes of coal of the class removed from the stockpile during the year, as recorded under [clause 3(1)(c)](#DLM2390368).
+*TC<sub>removed</sub>* is,—<br>- (a) if the stockpile is an amalgamated stockpile,—<br>- (i) zero, for every year until the aggregate number of tonnes of coal removed from the stockpile as recorded under [clause 3(3)(b)](#DLM2390368) is greater than the total number of tonnes of the base stockpile as recorded under clause 3(3)(a); and<br>- (ii) in the year that the aggregate number of tonnes of coal removed from the stockpile as collected under [clause 3(3)(b)](#DLM2390368) equals or exceeds the total number of tonnes of the base stockpile as recorded under clause 3(3)(a), the figure calculated in accordance with the following formula:<br>TC<sub>removed</sub> = TotCR − BS<br>where—<br>*BS* is the total number of tonnes of coal in the base stockpile, as recorded under [clause 3(3)(a)](#DLM2390368)<br>*TotCR* is the total number of tonnes of coal removed from the stockpile between the base date and 31 December in the year as recorded under [clause 3(3)(b)](#DLM2390368):<br>- (b) if the stockpile is not, or is no longer, an amalgamated stockpile, the total number of tonnes of coal of the class removed from the stockpile during the year, as recorded under [clause 3(1)(c)](#DLM2390368).
 
 **Example**
 
@@ -2259,7 +2259,7 @@ where—
 
 *TS* is the total tonnes of coal on or added to the stockpile during the year, as determined under subclause (4)
 
-*TS<sub>removed</sub>* is,—<br>- (a) if the stockpile is an amalgamated stockpile,—<br>- (i) zero, for every year until the aggregate number of tonnes of coal removed from the stockpile as collected under [clause 3(3)(b)](#DLM2390368) is greater than the total number of tonnes of the base stockpile as recorded under clause 3(3)(a); and<br>- (ii) in the year that the aggregate number of tonnes of coal removed from the stockpile as recorded under [clause 3(3)(b)](#DLM2390368) equals or exceeds the total number of tonnes of the base stockpile as recorded under clause 3(3)(a), the figure calculated in accordance with the following formula:<br>TS<sub>removed</sub> = TotCR − BS<br>where—<br>*BS* is the total number of tonnes of coal in the base stockpile, as recorded under [clause 3(3)(a)](#DLM2390368)<br>*TotCR* is the total number of tonnes of coal removed from the stockpile between the base date and 31 December in the year, as recorded under clause 3(3)(b):<br>- (b) if the stockpile is not, or is no longer, an amalgamated stockpile, the total number of tonnes of coal removed from the stockpile during the year, as collected under [clause 3(1)(c)](#DLM2390368).
+*TS<sub>removed</sub>* is,—<br>- (a) if the stockpile is an amalgamated stockpile,—<br>- (i) zero, for every year until the aggregate number of tonnes of coal removed from the stockpile as collected under [clause 3(3)(b)](#DLM2390368) is greater than the total number of tonnes of the base stockpile as recorded under clause 3(3)(a); and<br>- (ii) in the year that the aggregate number of tonnes of coal removed from the stockpile as recorded under [clause 3(3)(b)](#DLM2390368) equals or exceeds the total number of tonnes of the base stockpile as recorded under clause 3(3)(a), the figure calculated in accordance with the following formula:<br>TS<sub>removed</sub> = TotCR − BS<br>where—<br>*BS* is the total number of tonnes of coal in the base stockpile, as recorded under [clause 3(3)(a)](#DLM2390368)<br>*TotCR* is the total number of tonnes of coal removed from the stockpile between the base date and 31 December in the year, as recorded under [clause 3(3)(b)](#DLM2390368):<br>- (b) if the stockpile is not, or is no longer, an amalgamated stockpile, the total number of tonnes of coal removed from the stockpile during the year, as collected under [clause 3(1)(c)](#DLM2390368).
 
 (4) TS must be calculated in accordance with the following formula:
 
@@ -2430,7 +2430,7 @@ where—
 
 *CV<sub>opening</sub>* is—<br>- (a) in the first stockpile adjustment year, zero:<br>- (b) in every subsequent year, the figure of CV<sub>2</sub> from the previous year (as determined and recorded under this clause)
 
-*CVT<sub>added</sub>* is the weighted average calorific value of the tonnes of the class of coal added, calculated by reference to the information recorded under clause 3(1)(b)
+*CVT<sub>added</sub>* is the weighted average calorific value of the tonnes of the class of coal added, calculated by reference to the information recorded under [clause 3(1)(b)](#DLM2390368)
 
 *SC<sub>opening</sub>* is—<br>- (a) in the first stockpile adjustment year, zero:<br>- (b) in every subsequent year, the figure determined in accordance with the following formula:<br>∑(SY)<br>where—<br>*SY* is the figure for S used to claim a stockpile adjustment for the class of coal for each year since the base date
 
@@ -2602,33 +2602,40 @@ In this schedule—
 
 #### Part A
 
-| **Class**<br>**Geothermal fluid used by** | **Emissions**<br>**factor** | **Unit** |
+| **Class—Geothermal fluid used by** | **Emissions factor** | **Unit** |
 | --- | --- | --- |
-| Kawerau II | 0.0202 | tCO<sub>2</sub>e/t steam |
-| Kawerau Industrial | 0.0202 | tCO<sub>2</sub>e/t steam |
-| Kawerau KA24 | 0.0202 | tCO<sub>2</sub>e/t steam |
-| Mokai I and II | 0.0053 | tCO<sub>2</sub>e/t steam |
-| Nga Awa Purua | 0.0181 | tCO<sub>2</sub>e/t steam |
-| Nga Wha I and II | 0.0930 | tCO<sub>2</sub>e/t steam |
-| Ohaaki | 0.0604 | tCO<sub>2</sub>e/t steam |
-| Poihipi Road | 0.0049 | tCO<sub>2</sub>e/t steam |
-| Rotokawa I | 0.0228 | tCO<sub>2</sub>e/t steam |
-| Wairakei station site | 0.0051 | tCO<sub>2</sub>e/t steam |
-| Any other plant or process using geothermal steam to produce electricity or industrial heat | 0.0300 | tCO<sub>2</sub>e/t steam |
+| Kawerau II | 0.0125 | tCO<sub>e</sub>/t steam |
+| Kawerau Industrial | 0.0174 | tCO<sub>e</sub>/t steam |
+| Kawerau KA24 | 0.0131 | tCO<sub>e</sub>/t steam |
+| Miraka Milk | 0.0053 | tCO<sub>e</sub>/t steam |
+| Mokai I and II | 0.0046 | tCO<sub>e</sub>/t steam |
+| Nga Awa Purua | 0.0082 | tCO<sub>e</sub>/t steam |
+| Ngā Tamariki | 0.0091 | tCO<sub>e</sub>/t steam |
+| Ngāwhā I and II | 0.0555 | tCO<sub>e</sub>/t steam |
+| Ngāwhā III | 0.0655 | tCO<sub>e</sub>/t steam |
+| Ohaaki | 0.0320 | tCO<sub>e</sub>/t steam |
+| Poihipi Road | 0.0051 | tCO<sub>e</sub>/t steam |
+| Rotokawa I | 0.0128 | tCO<sub>e</sub>/t steam |
+| Te Ahi o Maui | 0.0101 | tCO<sub>e</sub>/t steam |
+| Te Huka | 0.0074 | tCO<sub>e</sub>/t steam |
+| Te Mihi | 0.0045 | tCO<sub>e</sub>/t steam |
+| TOPP1 | 0.0107 | tCO<sub>e</sub>/t steam |
+| Wairakei Station Site | 0.0021 | tCO<sub>e</sub>/t steam |
+| Any other plant or process using geothermal steam to produce electricity or industrial heat | 0.0300 | tCO<sub>e</sub>/t steam |
 
 <a id="DLM2390357"></a>
 
 #### Part B
 
-| **Class**<br>**Geothermal fluid used by** | **Emissions**<br>**factor** | **Unit** |
+| **Class—Geothermal fluid used by** | **Emissions factor** | **Unit** |
 | --- | --- | --- |
-| Mokai Greenhouse | 0.0000 | tCO<sub>2</sub>e/t2–phase fluid |
-| Tauhara Tenon | 0.0009 | tCO<sub>2</sub>e/t2–phase fluid |
-| Any other plant or process using geothermal fluid to produce electricity or industrial heat through a process other than production of geothermal steam | 0.0009 | tCO<sub>2</sub>e/t2–phase fluid |
+| Mokai Greenhouse | 0.0000 | tCO<sub>e</sub>/t2–phase fluid |
+| Tauhara Tenon | 0.0000 | tCO<sub>e</sub>/t2–phase fluid |
+| Any other plant or process using geothermal fluid to produce electricity or industrial heat through a process other than production of geothermal steam | 0.0009 | tCO<sub>e</sub>/t2–phase fluid |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 table 6: replaced, on 1 January 2023, by [regulation 16(1)](../2022/267-climate-change-emissions-trading-scheme-and-synthetic-greenhouse-gas-levies.md#LMS759139) of the Climate Change (Emissions Trading Scheme and Synthetic Greenhouse Gas Levies) Amendment Regulations 2022 (SL 2022/267).
+- Schedule 2 table 6: replaced, on 1 January 2025, by [regulation 4(1)](../2024/200-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#LMS989206) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2024 (SL 2024/200).
 
 </details>
 
@@ -2695,30 +2702,30 @@ In this schedule—
 
 | **Class** | **Emissions factor** | **Unit** |
 | --- | --- | --- |
-| Cheal | 53.03 | tCO<sub>2</sub>e/TJ |
-| Cheal and Cardiff | 54.47 | tCO<sub>2</sub>e/TJ |
+| Cheal | 51.60 | tCO<sub>2</sub>e/TJ |
+| Cheal and Cardiff | 51.37 | tCO<sub>2</sub>e/TJ |
 | Copper Moki | 55.81 | tCO<sub>2</sub>e/TJ |
 | Kapuni | 53.40 | tCO<sub>2</sub>e/TJ |
-| Kapuni LTS | 86.96 | tCO<sub>2</sub>e/TJ |
-| Kowhai | 54.15 | tCO<sub>2</sub>e/TJ |
-| Kupe | 53.18 | tCO<sub>2</sub>e/TJ |
+| Kapuni LTS | 83.80 | tCO<sub>2</sub>e/TJ |
+| Kowhai | 54.76 | tCO<sub>2</sub>e/TJ |
+| Kupe | 55.28 | tCO<sub>2</sub>e/TJ |
 | Maari | 53.48 | tCO<sub>2</sub>e/TJ |
-| McKee | 54.38 | tCO<sub>2</sub>e/TJ |
-| Mangahewa | 54.36 | tCO<sub>2</sub>e/TJ |
-| Maui | 52.84 | tCO<sub>2</sub>e/TJ |
-| Ngatoro-Kaimiro | 54.41 | tCO<sub>2</sub>e/TJ |
-| Pohokura | 55.20 | tCO<sub>2</sub>e/TJ |
+| McKee | 54.32 | tCO<sub>2</sub>e/TJ |
+| Mangahewa | 54.38 | tCO<sub>2</sub>e/TJ |
+| Maui | 54.05 | tCO<sub>2</sub>e/TJ |
+| Ngatoro-Kaimiro | 54.49 | tCO<sub>2</sub>e/TJ |
+| Pohokura | 55.47 | tCO<sub>2</sub>e/TJ |
 | Radnor | 61.46 | tCO<sub>2</sub>e/TJ |
 | Rimū/Kauri | 50.89 | tCO<sub>2</sub>e/TJ |
-| Sidewinder | 53.32 | tCO<sub>2</sub>e/TJ |
+| Sidewinder | 53.35 | tCO<sub>2</sub>e/TJ |
 | Supplejack | 49.46 | tCO<sub>2</sub>e/TJ |
-| Turangi | 55.47 | tCO<sub>2</sub>e/TJ |
+| Turangi | 55.28 | tCO<sub>2</sub>e/TJ |
 | Waihapa | 52.47 | tCO<sub>2</sub>e/TJ |
-| National average | 55.73 | tCO<sub>2</sub>e/TJ |
+| National average | 55.53 | tCO<sub>2</sub>e/TJ |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 table 10: replaced, on 1 January 2023, by [regulation 16(2)](../2022/267-climate-change-emissions-trading-scheme-and-synthetic-greenhouse-gas-levies.md#LMS759139) of the Climate Change (Emissions Trading Scheme and Synthetic Greenhouse Gas Levies) Amendment Regulations 2022 (SL 2022/267).
+- Schedule 2 table 10: replaced, on 1 January 2025, by [regulation 4(2)](../2024/200-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#LMS989206) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2024 (SL 2024/200).
 
 </details>
 
@@ -2903,6 +2910,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2024](../2024/200-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#LMS989193) (SL 2024/200)
 
 Climate Change (Emissions Trading Scheme and Synthetic Greenhouse Gas Levies) Amendment Regulations 2022 (SL 2022/267): [Part 3](../2022/267-climate-change-emissions-trading-scheme-and-synthetic-greenhouse-gas-levies.md#LMS759143)
 
