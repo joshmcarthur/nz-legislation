@@ -10,9 +10,9 @@ gazetted: "2020-08-05"
 
 # Resource Management (National Environmental Standards for Freshwater) Regulations 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/174-resource-management-national-environmental-standards-for-freshwater-regulations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/174-resource-management-national-environmental-standards-for-freshwater-regulations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/174-resource-management-national-environmental-standards-for-freshwater-regulations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/174/en/2024-10-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/174-resource-management-national-environmental-standards-for-freshwater-regulations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/174-resource-management-national-environmental-standards-for-freshwater-regulations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/174-resource-management-national-environmental-standards-for-freshwater-regulations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/174/en/2025-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 October 2024
+**Version as at:** 1 January 2025
 
 Patsy Reddy, Governor-General
 
@@ -496,198 +496,197 @@ These regulations are subject to the [Resource Management (National Environmenta
 
 ### Subpart 2 Agricultural intensification: temporary standards
 
+<details><summary>Amendment history</summary>
+
+- Subpart 2: revoked, on 1 January 2025, by [regulation 25](#LMS364247).
+
+</details>
+
 <a id="LMS364228"></a>
 
 #### 15 Application of this subpart
 
-(1) Except as provided in subclause (2), this subpart applies to—
-
-- (a) farms; and
-- (b) for the purposes of [regulations 16](#LMS364234) and [17](#LMS364235), other landholdings in which land used for plantation forestry is being converted to pastoral land use.
-
-(2) This subpart does not apply to a farm or other landholding if the relevant regional council has publicly notified the amendments required by [section 55(2B)](../../../act/public/1991/69-resource-management-act-1991.md#DLM233372) of the Act to give effect to the National Policy Statement for Freshwater Management.
-
-(3) In subclause (2), **publicly notified the amendments** means that the proposed policy statement or plan containing the amendments has been publicly notified in accordance with [clause 5](../../../act/public/1991/69-resource-management-act-1991.md#DLM241213) of Schedule 1 of the Act.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 15(2): replaced, on 28 August 2020, by [regulation 5](228-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS395962) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations 2020 (LI 2020/228).
-- Regulation 15(3): inserted, on 28 August 2020, by [regulation 5](228-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS395962) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations 2020 (LI 2020/228).
+- Regulation 15: revoked, on 1 January 2025, by [regulation 25](#LMS364247).
 
 </details>
 
+*\[Revoked\]*
+
 ### Conversions of plantation forestry to pastoral land use
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 1 January 2025, by [regulation 25](#LMS364247).
+
+</details>
 
 <a id="LMS364234"></a>
 
 #### 16 Permitted activities
 
-(1) The conversion of land used for plantation forestry to pastoral land use is a permitted activity if it complies with the applicable condition.
+<details><summary>Amendment history</summary>
 
-(2) The following discharge of a contaminant is a permitted activity if it complies with the applicable condition:
+- Regulation 16: revoked, on 1 January 2025, by [regulation 25](#LMS364247).
 
-- (a) the discharge is associated with the conversion of land used for plantation forestry to pastoral land use; and
-- (b) the discharge is into or onto land, including in circumstances that may result in the contaminant (or any other contaminant emanating as a result of natural processes from the contaminant) entering water.
+</details>
 
-**Condition**
-
-(3) If the land is part of a farm that included pastoral land use at the close of 2 September 2020, the condition is that, at all times, the area of the farm that is in pastoral land use must be no greater than—
-
-- (a) the area that was in pastoral land use at the close of 2 September 2020; plus
-- (b) 10 ha.
-
-(4) In any other case, the condition is that, at all times, the area of the farm that is in pastoral land use must be no greater than 10 ha.
+*\[Revoked\]*
 
 <a id="LMS364235"></a>
 
 #### 17 Discretionary activities
 
-(1) The conversion of land used for plantation forestry to pastoral land use is a discretionary activity if it does not comply with the applicable condition in [regulation 16(3) or (4)](#LMS364234).
+<details><summary>Amendment history</summary>
 
-(2) The following discharge of a contaminant is a discretionary activity if it does not comply with the applicable condition in [regulation 16(3) or (4)](#LMS364234):
+- Regulation 17: revoked, on 1 January 2025, by [regulation 25](#LMS364247).
 
-- (a) the discharge is associated with the conversion of land used for plantation forestry to pastoral land use; and
-- (b) the discharge is into or onto land, including in circumstances that may result in the contaminant (or any other contaminant emanating as a result of natural processes from the contaminant) entering water.
+</details>
 
-(3) *See* [regulation 24](#LMS364229) (discretionary activities: conditions on granting resource consents).
+*\[Revoked\]*
 
 ### Conversions of land on farm to dairy farm land
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 1 January 2025, by [regulation 25](#LMS364247).
+
+</details>
 
 <a id="LMS364231"></a>
 
 #### 18 Permitted activities
 
-(1) The conversion of land on a farm to dairy farm land is a permitted activity if it complies with the applicable condition.
+<details><summary>Amendment history</summary>
 
-(2) The following discharge of a contaminant is a permitted activity if it complies with the applicable condition:
+- Regulation 18: revoked, on 1 January 2025, by [regulation 25](#LMS364247).
 
-- (a) the discharge is associated with the conversion of land on a farm to dairy farm land; and
-- (b) the discharge is into or onto land, including in circumstances that may result in the contaminant (or any other contaminant emanating as a result of natural processes from the contaminant) entering water.
+</details>
 
-**Condition**
-
-(3) If the farm included dairy farm land at the close of 2 September 2020, the condition is that, at all times, the area of the farm that is dairy farm land must be no greater than—
-
-- (a) the area of dairy farm land at the close of 2 September 2020; plus
-- (b) 10 ha.
-
-(4) In any other case, the condition is that, at all times, the area of the farm that is dairy farm land must be no greater than 10 ha.
+*\[Revoked\]*
 
 <a id="LMS364232"></a>
 
 #### 19 Discretionary activities
 
-(1) The conversion of land on a farm to dairy farm land is a discretionary activity if it does not comply with the applicable condition in [regulation 18(3) or (4)](#LMS364231).
+<details><summary>Amendment history</summary>
 
-(2) The following discharge of a contaminant is a discretionary activity if it does not comply with the applicable condition in [regulation 18(3) or (4)](#LMS364231):
+- Regulation 19: revoked, on 1 January 2025, by [regulation 25](#LMS364247).
 
-- (a) the discharge is associated with the conversion of land on a farm to dairy farm land; and
-- (b) the discharge is into or onto land, including in circumstances that may result in the contaminant (or any other contaminant emanating as a result of natural processes from the contaminant) entering water.
+</details>
 
-(3) *See* [regulation 24](#LMS364229) (discretionary activities: conditions on granting resource consents).
+*\[Revoked\]*
 
 ### Irrigation of dairy farm land
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 1 January 2025, by [regulation 25](#LMS364247).
+
+</details>
 
 <a id="LMS364237"></a>
 
 #### 20 Permitted activities
 
-(1) The irrigation of a farm’s dairy farm land is a permitted activity if it complies with the applicable condition.
+<details><summary>Amendment history</summary>
 
-(2) The following discharge of a contaminant is a permitted activity if it complies with the applicable condition:
+- Regulation 20: revoked, on 1 January 2025, by [regulation 25](#LMS364247).
 
-- (a) the discharge is associated with the irrigation of a farm’s dairy farm land; and
-- (b) the discharge is into or onto land, including in circumstances that may result in the contaminant (or any other contaminant emanating as a result of natural processes from the contaminant) entering water.
+</details>
 
-**Condition**
-
-(3) If the farm included dairy farm land that was irrigated at any time in the 12 months before the close of 2 September 2020, the condition is that, at all times, the area of the farm’s dairy farm land that is irrigated must be no greater than—
-
-- (a) the maximum area of the farm’s dairy farm land that was irrigated in that 12-month period; plus
-- (b) 10 ha.
-
-(4) In any other case, the condition is that, at all times, the area of the farm’s dairy farm land that is irrigated must be no greater than 10 ha.
+*\[Revoked\]*
 
 <a id="LMS364238"></a>
 
 #### 21 Discretionary activities
 
-(1) The irrigation of a farm’s dairy farm land is a discretionary activity if it does not comply with the applicable condition in [regulation 20(3) or (4)](#LMS364237).
+<details><summary>Amendment history</summary>
 
-(2) The following discharge of a contaminant is a discretionary activity if it does not comply with the applicable condition in [regulation 20(3) or (4)](#LMS364237):
+- Regulation 21: revoked, on 1 January 2025, by [regulation 25](#LMS364247).
 
-- (a) the discharge is associated with the irrigation of a farm’s dairy farm land; and
-- (b) the discharge is into or onto land, including in circumstances that may result in the contaminant (or any other contaminant emanating as a result of natural processes from the contaminant) entering water.
+</details>
 
-(3) *See* [regulation 24](#LMS364229) (discretionary activities: conditions on granting resource consents).
+*\[Revoked\]*
 
 ### Use of land as dairy support land
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 1 January 2025, by [regulation 25](#LMS364247).
+
+</details>
 
 <a id="LMS364240"></a>
 
 #### 22 Permitted activities
 
-(1) The use of land on a farm as dairy support land is a permitted activity if it complies with the conditions.
+<details><summary>Amendment history</summary>
 
-(2) The following discharge of a contaminant is a permitted activity if it complies with the conditions:
+- Regulation 22: revoked, on 1 January 2025, by [regulation 25](#LMS364247).
 
-- (a) the discharge is associated with the use of land on a farm as dairy support land; and
-- (b) the discharge is into or onto land, including in circumstances that may result in the contaminant (or any other contaminant emanating as a result of natural processes from the contaminant) entering water.
+</details>
 
-**Conditions**
-
-(3) The conditions are that—
-
-- (a) land on the farm must have been used as dairy support land in the reference period; and
-- (b) at all times, the area of the farm that is used as dairy support land must be no greater than the maximum area of the farm that was used as dairy support land in the reference period.
+*\[Revoked\]*
 
 <a id="LMS364594"></a>
 
 #### 23 Discretionary activities
 
-(1) The use of land on a farm as dairy support land is a discretionary activity if it does not comply with either of the conditions in [regulation 22(3)](#LMS364240).
+<details><summary>Amendment history</summary>
 
-(2) The following discharge of a contaminant is a discretionary activity if it does not comply with either of the conditions in [regulation 22(3)](#LMS364240):
+- Regulation 23: revoked, on 1 January 2025, by [regulation 25](#LMS364247).
 
-- (a) the discharge is associated with the use of land on a farm as dairy support land; and
-- (b) the discharge is into or onto land, including in circumstances that may result in the contaminant (or any other contaminant emanating as a result of natural processes from the contaminant) entering water.
+</details>
 
-(3) *See* [regulation 24](#LMS364229) (discretionary activities: conditions on granting resource consents).
+*\[Revoked\]*
 
 ### Resource consents for discretionary activities
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 1 January 2025, by [regulation 25](#LMS364247).
+
+</details>
 
 <a id="LMS364229"></a>
 
 #### 24 Discretionary activities: conditions on granting resource consents
 
-(1) A resource consent for an activity that is a discretionary activity under this subpart must not be granted unless the consent authority is satisfied that granting the consent will not result in an increase in either of the following:
-
-- (a) contaminant loads in the catchment, compared with the loads as at the close of 2 September 2020:
-- (b) concentrations of contaminants in freshwater or other receiving environments (including the coastal marine area and geothermal water), compared with the concentrations as at the close of 2 September 2020.
-
-**Term of resource consent**
-
-(2) A resource consent granted for the discretionary activity must be for a term that ends before 1 January 2031.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 24(1): replaced, on 5 January 2023, by [regulation 7](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786449) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 24: revoked, on 1 January 2025, by [regulation 25](#LMS364247).
 
 </details>
 
+*\[Revoked\]*
+
 ### Revocation
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 1 January 2025, by [regulation 25](#LMS364247).
+
+</details>
 
 <a id="LMS364247"></a>
 
 #### 25 Revocation of this subpart
-
-This subpart is revoked on 1 January 2025.
 
 2025-01-01
 
 [Resource Management (National Environmental Standards for Freshwater) Regulations 2020](#LMS364098)
 
 This subpart is revoked on 1 January 2025.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 25: revoked, on 1 January 2025, by [regulation 25](#LMS364247).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="LMS376713"></a>
 
@@ -2924,4 +2923,4 @@ Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 4
 
 [Resource Management (National Environmental Standards for Freshwater) Amendment Regulations 2020](228-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS395954) (LI 2020/228)
 
-Resource Management (National Environmental Standards for Freshwater) Regulations 2020 (LI 2020/174): [regulation 34(10)](#LMS364250)
+Resource Management (National Environmental Standards for Freshwater) Regulations 2020 (LI 2020/174): [regulations 25](#LMS364247), [34(10)](#LMS364250)
