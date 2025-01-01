@@ -10,9 +10,9 @@ gazetted: "2020-09-24"
 
 # Climate Change (Auctions, Limits, and Price Controls for Units) Regulations 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/264-climate-change-auctions-limits-and-price-controls-for-units-regulations-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/264-climate-change-auctions-limits-and-price-controls-for-units-regulations-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/264-climate-change-auctions-limits-and-price-controls-for-units-regulations-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/264/en/2024-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/264-climate-change-auctions-limits-and-price-controls-for-units-regulations-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/264-climate-change-auctions-limits-and-price-controls-for-units-regulations-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/264-climate-change-auctions-limits-and-price-controls-for-units-regulations-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/264/en/2025-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2024
+**Version as at:** 1 January 2025
 
 Patsy Reddy, Governor-General
 
@@ -573,7 +573,7 @@ A bid at an auction must specify—
 
 (1) At least 5 working days before a person submits a bid at an auction, the person must provide to the auction operator—
 
-- (a) collateral for the bid that amounts to at least 25% of the bid’s maximum value; and
+- (a) collateral for the bid; and
 - (b) if the collateral is provided in the form of cash, details of the bank account to which the amount provided should be returned if necessary.
 
 (2) The collateral must be provided in the form of—
@@ -595,14 +595,31 @@ A bid at an auction must specify—
 
 (5) A single amount or form of collateral may be provided to cover—
 
-- (a) the combined maximum value of multiple bids at an auction; or
+- (a) multiple bids by a bidder at an auction; or
 - (b) bids at more than 1 auction.
 
 (6) In this regulation,—
 
-**maximum value**, in relation to a bid, means the amount calculated by multiplying the bid volume by the bid price
+**collateral** is equal to at least 25% of the maximum value
+
+**cumulative bid volume**, in relation to calculating the maximum value for more than 1 bid at more than 1 price by a bidder, means the sum of bid volumes at each bid price as calculated from highest to lowest bid price
+
+**maximum value**,—
+
+- (a) unless paragraph (b) applies, means, in relation to a bid, the amount calculated by multiplying the bid volume by the bid price; or
+- (b) in relation to calculating the collateral for more than 1 bid at more than 1 price by the bidder, means the amount calculated by multiplying the cumulative bid volume by the bid price and taking the cumulative bid with the highest result
 
 **negotiable instrument** has the meaning given in [section 16(1)](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM45928) of the Personal Property Securities Act 1999.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 25(1)(a): replaced, on 1 January 2025, by [regulation 4(1)](../2024/198-climate-change-auctions-limits-and-price-controls-for-units-amendment.md#LMS989341) of the Climate Change (Auctions, Limits, and Price Controls for Units) Amendment Regulations 2024 (SL 2024/198).
+- Regulation 25(5)(a): replaced, on 1 January 2025, by [regulation 4(2)](../2024/198-climate-change-auctions-limits-and-price-controls-for-units-amendment.md#LMS989341) of the Climate Change (Auctions, Limits, and Price Controls for Units) Amendment Regulations 2024 (SL 2024/198).
+- Regulation 25(6) **collateral**: inserted, on 1 January 2025, by [regulation 4(3)](../2024/198-climate-change-auctions-limits-and-price-controls-for-units-amendment.md#LMS989341) of the Climate Change (Auctions, Limits, and Price Controls for Units) Amendment Regulations 2024 (SL 2024/198).
+- Regulation 25(6) **cumulative bid volume**: inserted, on 1 January 2025, by [regulation 4(3)](../2024/198-climate-change-auctions-limits-and-price-controls-for-units-amendment.md#LMS989341) of the Climate Change (Auctions, Limits, and Price Controls for Units) Amendment Regulations 2024 (SL 2024/198).
+- Regulation 25(6) **maximum value**: replaced, on 1 January 2025, by [regulation 4(4)](../2024/198-climate-change-auctions-limits-and-price-controls-for-units-amendment.md#LMS989341) of the Climate Change (Auctions, Limits, and Price Controls for Units) Amendment Regulations 2024 (SL 2024/198).
+
+</details>
 
 <a id="LMS399957"></a>
 
@@ -994,11 +1011,11 @@ If an auction is held within 30 days after the amendments commence, the notice u
 
 | **Column 1**<br>**Calendar year** | **Column 2**<br>**New Zealand units available by auction**<br> **(millions)** | **Column 3**<br>**Approved overseas units used**<br> **(millions)** | **Column 4**<br>**Overall limit on units**<br> **(millions)** |
 | --- | --- | --- | --- |
-| 2024 | 21.8 | 0.0 | 27.9 |
-| 2025 | 19.7 | 0.0 | 25.8 |
-| 2026 | 17.2 | 0.0 | 23.2 |
-| 2027 | 15.0 | 0.0 | 20.9 |
-| 2028 | 12.3 | 0.0 | 18.1 |
+| 2025 | 13.1 | 0.0 | 19.1 |
+| 2026 | 11.7 | 0.0 | 17.4 |
+| 2027 | 10.2 | 0.0 | 15.9 |
+| 2028 | 8.6 | 0.0 | 14.2 |
+| 2029 | 7.1 | 0.0 | 12.6 |
 
 <a id="LMS921944"></a>
 
@@ -1006,15 +1023,15 @@ If an auction is held within 30 days after the amendments commence, the notice u
 
 | **Column 1**<br>**Calendar year** | **Column 2**<br>**Minimum price below which units must not be sold by auction**<br> **($)** | **Column 3**<br>**Trigger price for sale of reserve amount of New Zealand units**<br> **($)** | **Column 4**<br>**Reserve amount of New Zealand units**<br> **(millions)** |
 | --- | --- | --- | --- |
-| 2024 | 64 | 184<br>230 | 2.8<br> 4.9 |
-| 2025 | 68 | 194<br> 243 | 2.6<br> 4.5 |
-| 2026 | 72 | 205<br> 256 | 2.3<br> 4.2 |
-| 2027 | 75 | 215<br> 269 | 2.1<br> 3.8 |
-| 2028 | 79 | 226<br> 283 | 1.9<br> 3.4 |
+| 2025 | 68 | 193<br>242 | 2.6<br>4.5 |
+| 2026 | 71 | 203<br>254 | 2.3<br>4.2 |
+| 2027 | 75 | 213<br>267 | 2.1<br>3.8 |
+| 2028 | 78 | 224<br>280 | 1.9<br>3.4 |
+| 2029 | 82 | 235<br>294 | 1.7<br>3.0 |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3: amended, on 1 January 2024, by [regulation 6(2)](../2023/238-climate-change-auctions-limits-and-price-controls-for-units-amendment.md#LMS893584) of the Climate Change (Auctions, Limits, and Price Controls for Units) Amendment Regulations 2023 (SL 2023/238).
+- Schedule 3: amended, on 1 January 2025, by [regulation 5](../2024/198-climate-change-auctions-limits-and-price-controls-for-units-amendment.md#LMS989342) of the Climate Change (Auctions, Limits, and Price Controls for Units) Amendment Regulations 2024 (SL 2024/198).
 
 </details>
 
@@ -1041,6 +1058,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Climate Change (Auctions, Limits, and Price Controls for Units) Amendment Regulations 2024](../2024/198-climate-change-auctions-limits-and-price-controls-for-units-amendment.md#LMS989329) (SL 2024/198)
 
 [Climate Change (Auctions, Limits, and Price Controls for Units) Amendment Regulations 2023](../2023/238-climate-change-auctions-limits-and-price-controls-for-units-amendment.md#LMS893573) (SL 2023/238)
 
