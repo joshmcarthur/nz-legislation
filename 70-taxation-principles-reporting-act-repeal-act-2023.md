@@ -9,11 +9,25 @@ assent: "2023-12-22"
 
 # Taxation Principles Reporting Act Repeal Act 2023
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/70-taxation-principles-reporting-act-repeal-act-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2023/70-taxation-principles-reporting-act-repeal-act-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2023/70-taxation-principles-reporting-act-repeal-act-2023.md) · [Official version](https://www.legislation.govt.nz/act/public/2023/70/en/2023-12-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/70-taxation-principles-reporting-act-repeal-act-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2023/70-taxation-principles-reporting-act-repeal-act-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2023/70-taxation-principles-reporting-act-repeal-act-2023.md) · [Official version](https://www.legislation.govt.nz/act/public/2023/70/en/2025-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 January 2025
 
 **Assent:** 22 December 2023
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Inland Revenue Department.
+
+<details><summary>Amendment history</summary>
+
+- Taxation Principles Reporting Act Repeal Act 2023: repealed, on 1 January 2025, by [section 3](#LMS927036).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -67,10 +81,22 @@ In [schedule 1](../1994/166-tax-administration-act-1994.md#DLM359333) of the Tax
 
 [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342)
 
-**Legislative history**
+**Notes**
 
-2023-12-19 Introduction (Bill 4–1), first reading, second reading, committee of the whole House, third reading
+### 1 General
 
-2023-12-22 Royal assent
+This is a consolidation of the Taxation Principles Reporting Act Repeal Act 2023 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-This Act is administered by the Inland Revenue Department.
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Taxation Principles Reporting Act Repeal Act 2023 (2023 No 70): [section 3](#LMS927036)
