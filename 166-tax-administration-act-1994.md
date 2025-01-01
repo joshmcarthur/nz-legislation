@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2024-07-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2025-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 July 2024
+**Version as at:** 1 January 2025
 
 **Assent:** 20 December 1994
 
@@ -188,7 +188,7 @@ as the context requires
 - (b) a late payment penalty; or
 - (c) a shortfall penalty; or
 - (cb) a promoter penalty; or
-- (cbb) a penalty under [section 139AAB](#LMS952001), [139AB](#LMS57676), or [139AC](#LMS835665); or
+- (cbb) a penalty under [section 139AAB](#LMS952001), [139AB](#LMS57676), [139ABB](#LMS1019961), or [139AC](#LMS835665); or
 - (cc) a penalty under [section 142H](#DLM7328820), [142I](#DLM7328821), [142J](#LMS935422), or [142K](#LMS935443); or
 - (cd) a penalty under [section 141EE](#LMS676092); or
 - (d) a non-electronic filing penalty; or
@@ -543,6 +543,8 @@ before being liable to pay a penalty or (in the case of paragraph (a)) interest 
 
 - (a) developed by the Organisation for Economic Co-operation and Development and the Group of Twenty countries; and
 - (b) agreed by the Council for the Organisation for Economic Co-operation and Development
+
+**multinational top-up tax return** means a return required under [section 78J](#LMS1019971)
 
 **natural person**—
 
@@ -1069,7 +1071,7 @@ under the tax law
 - Section 3(1) **civil penalty**: replaced (with effect on 1 April 1997), on 23 September 1997, by [section 68(1)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412679) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 3(1) **civil penalty** paragraph (c): amended, on 7 October 1998 (applying to 1999–2000 and subsequent income years), by [section 3(1)(b)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431922) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 3(1) **civil penalty** paragraph (cb): inserted, on 26 March 2003, by [section 82(6)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186585) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 3(1) **civil penalty** paragraph (cbb): inserted, on 29 March 2024, by [section 129(2)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844385) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section 3(1) **civil penalty** paragraph (cbb): replaced, on 1 January 2025, by [section 129(3)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844385) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 3(1) **civil penalty** paragraph (cc): inserted, on 1 July 2017, by [section 9(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912431) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 3(1) **civil penalty** paragraph (cc): amended (with effect on 1 January 2024), on 28 March 2024, by [section 129(5)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844385) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 3(1) **civil penalty** paragraph (cc): amended (with effect on 1 April 2023), on 28 March 2024, by [section 129(4)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844385) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
@@ -1261,6 +1263,7 @@ under the tax law
 - Section 3(1) **Maori authority distribution penalty tax**: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **Ministry**: inserted, on 18 March 2019, by [section 5(34)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) **model reporting standard for digital platforms**: inserted, on 1 January 2024, by [section 162(7)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749896) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 3(1) **multinational top-up tax return**: inserted, on 1 January 2025, by [section 129(7)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844385) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 3(1) **natural person**: inserted, on 29 March 2018, by [section 261(11)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175611) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 3(1) **new provisional taxpayer**: replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **new return date**: repealed (with effect on 1 April 2005), on 18 December 2006, by [section 169(3)(a)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401583) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
@@ -3830,7 +3833,7 @@ The purposes of this subpart are—
 
 **Meaning of agency**
 
-(6) For the purposes of this section and section 18F, **agency** has the meaning given in [section 138](../2020/31-privacy-act-2020.md#LMS23568) of the Privacy Act 2020.
+(6) For the purposes of this section and [section 18F](#LMS181148), **agency** has the meaning given in [section 138](../2020/31-privacy-act-2020.md#LMS23568) of the Privacy Act 2020.
 
 <details><summary>Amendment history</summary>
 
@@ -10898,11 +10901,119 @@ A taxpayer who has not provided their investment income payer with their tax fil
 - (a) the information described in the OECD transfer pricing guidelines, Chapter V, Annex III; and
 - (b) other information that is required by the Commissioner.
 
-(2) The report for a period must be provided to the Commissioner by the date that is 12 months after the end of the period.
+(2) The report for a period must be provided to the Commissioner—
+
+- (a) in the prescribed electronic format; and
+- (b) by the date that is 12 months after the end of the period.
 
 <details><summary>Amendment history</summary>
 
 - Section 78G: inserted, on 27 June 2018, by [section 58](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7506031) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section 78G(2): replaced, on 1 January 2025, by [section 139(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844387) (and see [section 139(2)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844387) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+
+</details>
+
+<a id="LMS1019967"></a>
+
+#### 78H Registration for purposes of applied global anti-base erosion rules
+
+(1) The Commissioner may register an MNE group if it includes an entity—
+
+- (a) to which the global anti-base erosion model rules apply; and
+- (b) located in New Zealand under the applied global anti-base erosion rules.
+
+(2) The Commissioner must deregister an MNE group that has been registered under subsection (1) if the Commissioner is satisfied that the group no longer includes an entity that meets the requirements set out in paragraphs (a) and (b) of that subsection.
+
+(3) A constituent entity of an MNE group that is not registered under this section must apply to the Commissioner for registration of the MNE group by the date that is 6 months after the end of any fiscal year ending on or after 1 January 2025 in which the constituent entity meets the requirements set out in subsection (1)(a) and (b).
+
+(4) An application for registration of an MNE group under this section must be in the form prescribed by the Commissioner and contain—
+
+- (a) the name of the ultimate parent entity of the MNE group; and
+- (b) the ultimate parent entity’s tax file number, if any; and
+- (c) any taxpayer identification numbers of the ultimate parent entity; and
+- (d) any other information required by the Commissioner.
+
+(5) If an MNE group ceases to include an entity that meets the requirements set out in subsection (1)(a) and (b), a constituent entity of the group must notify the Commissioner of that fact by the date that is 6 months after the end of the fiscal year in which the group ceased to include an entity that meets those requirements.
+
+(6) An obligation of a constituent entity of an MNE group under this section may be met by another constituent entity of the MNE group that meets the requirements set out in subsection (1)(a) and (b).
+
+<details><summary>Amendment history</summary>
+
+- Section 78H: inserted, on 1 January 2025, by [section 140(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844391) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+
+</details>
+
+<a id="LMS1019969"></a>
+
+#### 78I Pre-assessment annual information reporting requirements for purposes of applied global anti-base erosion rules
+
+(1) A constituent entity of an MNE group must provide to the Commissioner, in the prescribed electronic format, the information set out in Article 8.1.4(a) to (e) of the global anti-base erosion model rules for the MNE group for each fiscal year in which the constituent entity is—
+
+- (a) an entity to which the global anti-base erosion model rules apply; and
+- (b) located in New Zealand under the applied global anti-base erosion rules.
+
+(2) The information required to be provided under subsection (1) for a fiscal year must be provided to the Commissioner by,—
+
+- (a) for the first fiscal year for which a member of the MNE group is required to provide a multinational top-up tax return, the date that is 18 months after the end of the fiscal year:
+- (b) otherwise, the date that is 15 months after the end of the fiscal year.
+
+(3) Subsection (1) does not apply to a constituent entity of an MNE group for a fiscal year for which the information set out in Article 8.1.4(a) to (e) of the global anti-base erosion model rules for the MNE group has been provided by the relevant date set out in subsection (4)—
+
+- (a) to a foreign competent authority that is obliged to exchange that information with the Commissioner; and
+- (b) by—
+  - (i) the ultimate parent entity of the MNE group; or
+  - (ii) another constituent entity of the MNE group that has been appointed by the MNE group to provide that information on behalf of the MNE group.
+
+(4) The relevant date referred to in subsection (3) is,—
+
+- (a) for the first fiscal year for which a member of the MNE group is required to provide a multinational top-up tax return, the date that is 18 months after the end of the fiscal year:
+- (b) otherwise, the date that is 15 months after the end of the fiscal year.
+
+(5) The exclusion in subsection (3) does not apply to a constituent entity of an MNE group for a fiscal year in which the ultimate parent entity of the MNE group is located in New Zealand under the applied global anti-base erosion rules.
+
+(6) A constituent entity to which the exclusion in subsection (3) applies must notify the Commissioner of—
+
+- (a) the identity of the entity that is providing the relevant information for the fiscal year; and
+- (b) the jurisdiction in which that entity is located under the global anti-base erosion model rules.
+
+(7) A notification under subsection (6) for a fiscal year must be given by,—
+
+- (a) for the first fiscal year for which a member of the MNE group is required to provide a multinational top-up tax return, the date that is 18 months after the end of the fiscal year:
+- (b) otherwise, the date that is 15 months after the end of the fiscal year.
+
+(8) An obligation of a constituent entity of an MNE group under this section may be met by another constituent entity of the MNE group that—
+
+- (a) is located in New Zealand under the applied global anti-base erosion rules; and
+- (b) has been appointed for that purpose by the members of the MNE group located in New Zealand under the applied global anti-base erosion rules.
+
+<details><summary>Amendment history</summary>
+
+- Section 78I: inserted, on 1 January 2025, by [section 140(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844391) (and see [section 140(2)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844391) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+
+</details>
+
+<a id="LMS1019971"></a>
+
+#### 78J Annual multinational top-up tax return
+
+(1) This section applies to a constituent entity located in New Zealand under the applied global anti-base erosion rules for a fiscal year in which the constituent entity is an entity to which the global anti-base erosion model rules apply.
+
+(2) The constituent entity must provide to the Commissioner a return for the fiscal year, in the form prescribed by the Commissioner, that shows—
+
+- (a) whether or not the constituent entity has a multinational top-up tax liability for the fiscal year; and
+- (b) the amount of multinational top-up tax payable by the constituent entity for the fiscal year, if any; and
+- (c) any other information required by the Commissioner.
+
+(3) The return for a fiscal year must be provided to the Commissioner by,—
+
+- (a) for the first fiscal year for which the constituent entity is required to provide a return under this section, the date that is 20 months after the end of the fiscal year:
+- (b) otherwise, the date that is 16 months after the end of the fiscal year.
+
+(4) A return must contain a notice of the assessment required to be made under [section 92BA](#LMS1019951).
+
+<details><summary>Amendment history</summary>
+
+- Section 78J: inserted, on 1 January 2025, by [section 140(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844391) (and see [section 140(2)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844391) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 
 </details>
 
@@ -10910,12 +11021,13 @@ A taxpayer who has not provided their investment income payer with their tax fil
 
 #### 79 Other annual returns
 
-In addition to the returns required by [sections 33](#DLM351027), [41 to 44](#DLM351186), and [59BA](#LMS437234), every person, whether a taxpayer or not, shall make to the Commissioner such annual returns as may be prescribed for the purposes of this Act or the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300).
+In addition to the returns required by [sections 33](#DLM351027), [41 to 44](#DLM351186), [59BA](#LMS437234), and [78J](#LMS1019971), every person, whether a taxpayer or not, shall make to the Commissioner such annual returns as may be prescribed for the purposes of this Act or the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300).
 
 1976 No 65 s 13
 
 <details><summary>Amendment history</summary>
 
+- Section 79: amended, on 1 January 2025, by [section 141(2)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844392) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 79: amended (with effect on 7 December 2020), on 28 March 2024, by [section 141(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844392) (and see [section 141(3)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844392) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 79: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
@@ -10925,12 +11037,13 @@ In addition to the returns required by [sections 33](#DLM351027), [41 to 44](#DL
 
 #### 80 Commissioner may require other returns to be made
 
-In addition to the returns mentioned in [sections 33](#DLM351027), [41 to 44](#DLM351186), [59BA](#LMS437234), [63](#DLM351816), and [79](#DLM352122), every person, whether a taxpayer or not, shall, as and when required by the Commissioner, make such further or other returns as the Commissioner requires for the purposes of this Act or the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300).
+In addition to the returns mentioned in [sections 33](#DLM351027), [41 to 44](#DLM351186), [59BA](#LMS437234), [63](#DLM351816), [78J](#LMS1019971), and [79](#DLM352122), every person, whether a taxpayer or not, shall, as and when required by the Commissioner, make such further or other returns as the Commissioner requires for the purposes of this Act or the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300).
 
 1976 No 65 s 14
 
 <details><summary>Amendment history</summary>
 
+- Section 80: amended, on 1 January 2025, by [section 142(2)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844393) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2025 No 11).
 - Section 80: amended (with effect on 7 December 2020), on 28 March 2024, by [section 142(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844393) (and see [section 142(3)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844393) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 80: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
@@ -12272,7 +12385,7 @@ The Commissioner must issue a notice of proposed adjustment before the Commissio
 - (ka) the assessment corrects a tax position taken by the taxpayer in relation to a tax position taken by a look-through company in a return of income under [section 42B](#DLM3632508), and the Commissioner and the company have completed the disputes process for that return of income and that tax position; or
 - (l) the assessment results from an amendment made under [section 22G(6)](#LMS191593); or
 - (lbaa) the Commissioner is making an amendment before finalising the account of a qualifying individual under [section 22H](#LMS191594); or
-- (lba) the assessment is of a penalty under [section 139AAB](#LMS952001), [139AB](#LMS57676), [139AC](#LMS835665), [142H](#DLM7328820), [142I](#DLM7328821), [142J](#LMS935422), or [142K](#LMS935443); or
+- (lba) the assessment is of a penalty under [section 139AAB](#LMS952001), [139AB](#LMS57676), [139ABB](#LMS1019961), [139AC](#LMS835665), [142H](#DLM7328820), [142I](#DLM7328821), [142J](#LMS935422), or [142K](#LMS935443); or
 - (lbab) *\[Repealed\]*
 - (lb) the assessment extinguishes all or part of a taxpayer's tax loss in accordance with [section 177C(5)](#DLM358357); or
 - (lbb) the assessment extinguishes all or part of a taxpayer’s excess amount under [section EL 4](../2007/97-income-tax-act-2007.md#LMS223669) of the Income Tax Act 2007 in accordance with [section 177C(5BA)](#DLM358357); or
@@ -12295,6 +12408,7 @@ The Commissioner must issue a notice of proposed adjustment before the Commissio
 - Section 89C(l): replaced, on 1 April 2019, by [section 51](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55371) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 89C(lbaa): inserted (with effect on 1 April 2019), on 23 March 2020, by [section 211](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS275146) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 89C(lba): replaced, on 29 March 2024, by [section 143(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS936444) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section 89C(lba): amended, on 1 January 2025, by [section 143(2)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS936444) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 89C(lbab): repealed, on 29 March 2024, by [section 143(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS936444) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 89C(lb): inserted, on 29 August 2011, by [section 166](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389017) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 89C(lbb): inserted, on 1 April 2023, by [section 188(2)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749925) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
@@ -12313,7 +12427,7 @@ The Commissioner must issue a notice of proposed adjustment before the Commissio
 - (a) issues a notice of assessment to a taxpayer; and
 - (b) has not previously issued a notice of proposed adjustment to the taxpayer in respect of the assessment, whether or not in breach of [section 89C](#DLM353145),—
 
-the taxpayer may, subject to subsections (1B) and (2), issue a notice of proposed adjustment in respect of the assessment except to the extent to which the assessment takes into account amounts arising under [subpart HB](../2007/97-income-tax-act-2007.md#DLM3683716)of the Income Tax Act 2007.
+the taxpayer may, subject to subsections (1B) and (2), issue a notice of proposed adjustment in respect of the assessment except to the extent to which the assessment takes into account amounts arising under [subpart HB](../2007/97-income-tax-act-2007.md#DLM3683716) of the Income Tax Act 2007.
 
 (1B) If the assessment by the Commissioner is an amended assessment, the taxpayer’s entitlement to dispute the assessment is limited to disputing—
 
@@ -14404,6 +14518,7 @@ In this Part—
   - (iv) [section 91AAD or 91AAE](#DLM353636) in relation to livestock; or
   - (v) any of [sections 91AAF to 91AAM](#DLM353642) in relation to depreciation; or
   - (vi) [section EA 3(8)](../2007/97-income-tax-act-2007.md#DLM1514272) of the Income Tax Act 2007 in relation to accrual expenditure; or
+- (ed) the applied global anti-base erosion rules, including commentary and guidance described in section HP 3(3)(b) of the Income Tax Act 2007; or
 - (f) any Order in Council or regulation made under [section 225](#DLM359308) of this Act or under any of the Acts listed in paragraphs (a) to (ec) of this subsection, except—
   - (i) any provision to the extent that it is or could be the subject of a determination referred to in paragraph (e), (eb), or (ec); or
   - (ii) [section RD 24](../2007/97-income-tax-act-2007.md#DLM1519993) of the Income Tax Act 2007.
@@ -14450,6 +14565,7 @@ In this Part—
 - Section 91C(1)(eb): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 91C(1)(ec): inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 91C(1)(ec)(i): amended, on 18 March 2019, by [section 54(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55376) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 91C(1)(ed): inserted, on 1 January 2025, by [section 145](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS930399) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 91C(1)(f): amended (with effect on 1 April 2008), on 17 July 2013, by [section 113(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256417) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 91C(1)(f): amended (with effect on 1 April 2005), on 19 December 2007 (applying for 2005–06 and later income years), by [section 230(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172204) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 91C(1)(f)(i): amended (with effect on 1 April 2008), on 17 July 2013, by [section 113(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256417) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
@@ -15985,6 +16101,22 @@ The fact that there has been an application for a private ruling or a product ru
 
 </details>
 
+<a id="LMS1019951"></a>
+
+#### 92BA Taxpayer assessment of multinational top-up tax
+
+(1) A taxpayer who is required to provide a multinational top-up tax return for a fiscal year must make an assessment of the amount of multinational top-up tax payable by the taxpayer for the fiscal year.
+
+(2) An assessment under this section is made on the date on which the taxpayer’s multinational top-up tax return is received at an office of the department.
+
+(3) This section does not apply to a taxpayer for a fiscal year if the Commissioner has made an assessment of the multinational top-up tax payable by the taxpayer for the fiscal year.
+
+<details><summary>Amendment history</summary>
+
+- Section 92BA: inserted, on 1 January 2025, by [section 146](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844395) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+
+</details>
+
 <a id="DLM354432"></a>
 
 #### 92B Taxpayer assessment of GST
@@ -16106,7 +16238,7 @@ The fact that there has been an application for a private ruling or a product ru
 
 #### 94A Assessment of shortfall penalties
 
-(1) The Commissioner may make or amend an assessment of a civil penalty other than under section [139AAB](#LMS952001), [139AB](#LMS57676), [139AC](#LMS835665), [142H](#DLM7328820), [142I](#DLM7328821), [142J](#LMS935422), or [142K](#LMS935443) in the same way as the Commissioner may make or amend an assessment of the tax in respect of which the penalty is imposed.
+(1) The Commissioner may make or amend an assessment of a civil penalty other than under section [139AAB](#LMS952001), [139AB](#LMS57676), [139ABB](#LMS1019961), [139AC](#LMS835665), [142H](#DLM7328820), [142I](#DLM7328821), [142J](#LMS935422), or [142K](#LMS935443) in the same way as the Commissioner may make or amend an assessment of the tax in respect of which the penalty is imposed.
 
 (2) The Commissioner must assess a shortfall penalty in the same way as the tax to which it relates, but separately from the tax. However, this subsection does not apply to a penalty under [section 141ED](#DLM1191236).
 
@@ -16119,6 +16251,7 @@ The fact that there has been an application for a private ruling or a product ru
 <details><summary>Amendment history</summary>
 
 - Section 94A: inserted, on 26 July 1996, by [section 17](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392969) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 94A(1): amended, on 1 January 2025, by [section 147(2)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS936445) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 94A(1): amended, on 29 March 2024, by [section 147(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS936445) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 94A(1): amended, on 1 July 2017, by [section 15](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM7034412) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 94A(2): amended (with effect on 1 April 2008), on 6 October 2009 (applying for a tax position taken on or after 1 April 2008), by [section 654(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178949) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -16178,6 +16311,20 @@ by the partnership or the other group of persons, as the case may be.
 <details><summary>Amendment history</summary>
 
 - Section 94BC: inserted, on 29 March 2024, by [section 148](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS936397) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+
+</details>
+
+<a id="LMS1019954"></a>
+
+#### 94BCB Assessment of penalty for failing to register or provide information for purposes of applied global anti-base erosion rules
+
+(1) The Commissioner may make an assessment for a taxpayer of the amount of a penalty under [section 139ABB](#LMS1019961) that, in the Commissioner’s opinion, ought to be imposed, and the taxpayer is liable to pay the penalty assessed.
+
+(2) Despite subsection (1), this section does not apply in so far as the taxpayer establishes in proceedings challenging the assessment that the assessment is excessive or that the taxpayer is not chargeable with the penalty.
+
+<details><summary>Amendment history</summary>
+
+- Section 94BCB: inserted, on 1 January 2025, by [section 149](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS936395) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 
 </details>
 
@@ -17325,7 +17472,7 @@ An assessment made by the Commissioner is not invalidated—
 
 - (a) a taxpayer has paid qualifying tax in dispute; and
 - (b) the taxpayer has objected, appealed, or stated a case relating to the qualifying tax in dispute paid; and
-- (c) the taxpayer has indicated to the Commissioner, before the date that the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 receives the Royal assent, that repealed [sections 120](#DLM354987) or [139](#DLM356112) of this Act or repealed sections 34A or 398 of the Income Tax Act 1976 apply; and
+- (c) the taxpayer has indicated to the Commissioner, before the date that the [Taxation (Accrual Rules and Other Remedial Matters) Act 1999](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28287) receives the Royal assent, that repealed [sections 120](#DLM354987) or [139](#DLM356112) of this Act or repealed sections 34A or 398 of the Income Tax Act 1976 apply; and
 - (d) the decision on the objection, appeal, or case stated requires the Commissioner to refund the qualifying tax in dispute paid or requires the taxpayer to pay deferrable tax, as that term was defined before its repeal by [section 3](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996.
 
 (2) If subsection (1) applies, the Commissioner must apply, as appropriate—
@@ -20424,12 +20571,13 @@ The purposes of this Part are—
 
 #### 139A Late filing penalty for certain returns
 
-(1) This section applies to tax returns required to be furnished under [sections 33](#DLM351027), [41 to 44](#DLM351186), and [79](#DLM352122) (in this Part, **annual tax returns**), the annual ICA return required to be furnished under [section 69(1)](#DLM351858) and (2)(a) by an Australian ICA company that is not required to furnish a return of income for a tax year, the statement required to be provided under [section 54B](#DLM6890193) of this Act, and the employment income information required to be provided under [sections 23E to 23J](#LMS191839).
+(1) This section applies to tax returns required to be furnished under [sections 33](#DLM351027), [41 to 44](#DLM351186), and [79](#DLM352122) (in this Part, **annual tax returns**), the return required to be provided under [section 78J](#LMS1019971), the annual ICA return required to be furnished under [section 69(1)](#DLM351858) and (2)(a) by an Australian ICA company that is not required to furnish a return of income for a tax year, the statement required to be provided under [section 54B](#DLM6890193), and the employment income information required to be provided under [sections 23E to 23J](#LMS191839).
 
 (2) A taxpayer is liable to pay a late filing penalty if—
 
 - (a) the taxpayer does not complete and provide on time—
   - (i) an annual tax return:
+  - (ib) a multinational top-up tax return:
   - (ii) an annual ICA return required to be furnished under [section 69(1) and (2)(a)](#DLM351858):
   - (iii) *\[Repealed\]*
   - (iiib) a return required to be furnished under [section 57B](#DLM351593):
@@ -20443,9 +20591,11 @@ The purposes of this Part are—
 - (b) between $100,000 and $1,000,000 (both figures inclusive), is $250;
 - (c) above $1,000,000, is $500.
 
+(3B) The late filing penalty for a multinational top-up tax return is $500.
+
 (4) The late filing penalty for an annual ICA return or reconciliation statement or employment income information or statement for RLWT is $250.
 
-(5) Except in the case of a late filing penalty resulting from employment income information or from a tax return required under [sections 16 to 18](../1985/141-goods-and-services-tax-act-1985.md#DLM83422) of the Goods and Services Tax Act 1985, the Commissioner must, not less than 30 days before imposing a late filing penalty,—
+(5) Except in the case of a late filing penalty resulting from employment income information, or from a multinational top-up tax return, or from a tax return required under [sections 16 to 18](../1985/141-goods-and-services-tax-act-1985.md#DLM83422) of the Goods and Services Tax Act 1985, the Commissioner must, not less than 30 days before imposing a late filing penalty,—
 
 - (a) send notice to a taxpayer that a late filing penalty may be imposed if a return specified in the notice is not filed; or
 - (b) publicly notify that a late filing penalty may be imposed on taxpayers who omit to file the required return.
@@ -20468,6 +20618,8 @@ The purposes of this Part are—
 - Section 139A: inserted, on 26 July 1996, by [section 43](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392996) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 139A heading: amended (with effect on 1 April 1999), on 19 December 2007 (applying for employer monthly schedules due on or after 1 April 1999), by [section 241(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172217) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 139A(1): replaced, on 7 October 1998 (applying to an employer monthly schedule and a reconciliation statement in relation to tax deductions from source deduction payments made on or after 1 April 1999 and annual tax returns for 1999–2000 and subsequent income years), by [section 32(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431981) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 139A(1): amended, on 1 January 2025, by [section 151(1)(a)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS937408) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section 139A(1): amended, on 1 January 2025, by [section 151(1)(b)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS937408) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 139A(1): amended, on 30 March 2021, by [section 171(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352717) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 139A(1): amended, on 1 April 2019, by [section 352(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175797) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 139A(1): amended, on 1 July 2016, by [section 82(1)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6786617) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
@@ -20476,16 +20628,19 @@ The purposes of this Part are—
 - Section 139A(1): amended (with effect on 1 April 2003), on 25 November 2003, by [section 128(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232906) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 139A(2)(a): replaced (with effect on 1 April 2003), on 25 November 2003, by [section 128(2)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232906) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 139A(2)(a)(ii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 139A(2)(a)(ib): inserted, on 1 January 2025, by [section 151(2)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS937408) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 139A(2)(a)(iii): repealed, on 30 March 2021, by [section 171(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352717) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 139A(2)(a)(iiib): inserted, on 1 October 2007, by [section 198](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401623) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 139A(2)(a)(iiic): inserted, on 1 July 2016, by [section 82(2)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6786617) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 139A(2)(a)(iv): amended, on 1 April 2019, by [section 352(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175797) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 139A(3B): inserted, on 1 January 2025, by [section 151(3)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS937408) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 139A(4): replaced, on 7 October 1998 (applying to an employer monthly schedule and a reconciliation statement in relation to tax deductions from source deduction payments made on or after 1 April 1999 and annual tax returns for 1999–2000 and subsequent income years), by [section 32(3)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431981) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 139A(4): amended, on 1 April 2019, by [section 352(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175797) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 139A(4): amended, on 1 July 2016, by [section 82(3)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6786617) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 139A(4): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 139A(4): amended (with effect on 1 April 2003), on 25 November 2003, by [section 128(3)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232906) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 139A(5): inserted, on 23 September 1997, by [section 89](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412921) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 139A(5): amended, on 1 January 2025, by [section 151(4)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS937408) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 139A(5): amended, on 1 April 2019, by [section 352(4)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175797) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 139A(5): amended, on 1 April 2008 (applying for a tax return required to be furnished under sections 16–18 of the Goods and Services Tax Act 1985 and due on or after 1 April 2008), by [section 241(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172217) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 139A(5)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
@@ -20611,6 +20766,28 @@ The purposes of this Part are—
 
 - Section 139AB: inserted, on 27 June 2018, by [section 59](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7506033) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section 139AB(1)(a): amended (with effect on 18 March 2019), on 30 March 2021, by [section 172](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352718) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+
+</details>
+
+<a id="LMS1019961"></a>
+
+#### 139ABB Penalty for failing to register or provide information for purposes of applied global anti-base erosion rules
+
+(1) A taxpayer is liable to pay a penalty under this section if—
+
+- (a) the taxpayer does not apply for registration as required under [section 78H](#LMS1019967); or
+- (b) the taxpayer does not comply with the requirements of [section 78I](#LMS1019969).
+
+(2) The penalty under this section is the amount specified by the Commissioner, which must not exceed $100,000.
+
+(3) The due date for payment of a penalty imposed under this section is the later of—
+
+- (a) 30 days after the date on which the Commissioner issues the notice of assessment for the penalty:
+- (b) the date specified by the Commissioner in the notice of assessment as being the due date for payment of the penalty.
+
+<details><summary>Amendment history</summary>
+
+- Section 139ABB: inserted, on 1 January 2025, by [section 153](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844400) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 
 </details>
 
@@ -21950,7 +22127,7 @@ is notified of the pending tax audit or investigation, or that the tax audit or 
 
 #### 142 Due date for payment of late filing penalty
 
-(1) Except in the case of employment income information or a return required by [sections 16 to 18](../1985/141-goods-and-services-tax-act-1985.md#DLM83422) of the Goods and Services Tax Act 1985, the due date for payment of a late filing penalty is the later of a date specified by the Commissioner (being a date not less than 30 days after the day on which the Commissioner notifies the taxpayer that the penalty is payable), and—
+(1) Except in the case of employment income information, or a multinational top-up tax return, or a return required by [sections 16 to 18](../1985/141-goods-and-services-tax-act-1985.md#DLM83422) of the Goods and Services Tax Act 1985, the due date for payment of a late filing penalty is the later of a date specified by the Commissioner (being a date not less than 30 days after the day on which the Commissioner notifies the taxpayer that the penalty is payable), and—
 
 - (a) the terminal tax date for the tax year to which the annual tax return relates; or
 - (b) *\[Repealed\]*
@@ -21959,6 +22136,8 @@ is notified of the pending tax audit or investigation, or that the tax audit or 
 - (e) *\[Repealed\]*
 
 (1A) The due date for the payment of a late filing penalty for failing to provide employment income information is 30 days after the end of the month in which the employer is required to deliver their employment income information to the Commissioner.
+
+(1AB) The due date for the payment of a late filing penalty for a multinational top-up tax return is the date specified by the Commissioner, which must not be less than 30 days after the day on which the Commissioner notifies the taxpayer that the penalty is payable.
 
 (1B) The due date for the payment of a late filing penalty for a return required by [sections 16 to 18](../1985/141-goods-and-services-tax-act-1985.md#DLM83422) of the Goods and Services Tax Act 1985 for a taxable period is—
 
@@ -21971,6 +22150,7 @@ is notified of the pending tax audit or investigation, or that the tax audit or 
 <details><summary>Amendment history</summary>
 
 - Section 142: replaced, on 26 July 1996, by [section 43](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392996) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 142(1): amended, on 1 January 2025, by [section 155(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS937519) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 142(1): amended, on 1 April 2019, by [section 357(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175801) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 142(1): amended, on 1 April 2008 (applying for a tax return required to be furnished under sections 16–18 of the Goods and Services Tax Act 1985 and due on or after 1 April 2008), by [section 260(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172251) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 142(1): amended, on 7 October 1998 (applying on and after 1 April 1999), by [section 34(1)(a)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431985) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
@@ -21986,6 +22166,7 @@ is notified of the pending tax audit or investigation, or that the tax audit or 
 - Section 142(1)(d): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 142(1)(e): repealed, on 7 October 1998 (applying to an annual tax return and reconciliation statements required to be furnished for 1999–2000 and subsequent income years), by [section 34(1)(c)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431985) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 142(1A): replaced, on 1 April 2019, by [section 357(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175801) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 142(1AB): inserted, on 1 January 2025, by [section 155(2)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS937519) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 142(1B): inserted, on 1 April 2008 (applying for a tax return required to be furnished under sections 16–18 of the Goods and Services Tax Act 1985 and due on or after 1 April 2008), by [section 260(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172251) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 142(2): amended, on 1 April 2019, by [section 357(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175801) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
@@ -24264,7 +24445,7 @@ In this Part—
 - Section 173L(2)(a): amended (with effect on 5 February 2017), on 21 February 2017, by [section 125(3)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912667) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 173L(2)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 173L(2)(bb): inserted (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by [section 691(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401687) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 173L(2)(bc): inserted, on 1 July 2024, by section [21](../2024/19-taxation-budget-measures-act-2024.md#LMS964785) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
+- Section 173L(2)(bc): inserted, on 1 July 2024, by [section 21](../2024/19-taxation-budget-measures-act-2024.md#LMS964785) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
 - Section 173L(2B): inserted (applying for taxable periods ending on or after 1 April 2018), on 29 March 2018, by [section 362(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175808) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - section 173L(2B)(a)(i): amended (with effect on 29 March 2018), on 23 March 2020, by [section 236(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217898) (and see [section 236(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217898) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - section 173L(2B)(c): amended (with effect on 29 March 2018), on 23 March 2020, by [section 236(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217898) (and see [section 236(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217898) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
@@ -27236,6 +27417,37 @@ The information in [section 185I(1)(a) and (b)](#DLM6191605) must be provided to
 <details><summary>Amendment history</summary>
 
 - Section 226F: inserted, on 1 January 2024, by [section 212](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749954) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+
+</details>
+
+<a id="LMS1019965"></a>
+
+#### 226G Application of changes to commentary or guidance relating to global anti-base erosion model rules
+
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister of Revenue, make regulations providing for—
+
+- (a) the non-application of a change to—
+  - (i) the commentary to the global anti-base erosion model rules developed by the OECD/G20 Inclusive Framework on Base Erosion and Profit Shifting (the **Inclusive Framework**) and published by the OECD; or
+  - (ii) guidance on the interpretation or administration of the global anti-base erosion model rules issued by the Inclusive Framework and published by the OECD:
+- (b) a period for which a change referred to in paragraph (a) does not apply.
+
+(2) A regulation may provide for the change, extension, limitation, suspension, or cancellation of an earlier regulation.
+
+(3) Regulations made under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 226G: inserted, on 1 January 2025, by [section 158](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844403) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 
 </details>
 
