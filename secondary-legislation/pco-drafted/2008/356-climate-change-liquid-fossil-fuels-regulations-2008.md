@@ -10,9 +10,9 @@ gazetted: "2008-10-02"
 
 # Climate Change (Liquid Fossil Fuels) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/356-climate-change-liquid-fossil-fuels-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/356-climate-change-liquid-fossil-fuels-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/356-climate-change-liquid-fossil-fuels-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/356/en/2023-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/356-climate-change-liquid-fossil-fuels-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/356-climate-change-liquid-fossil-fuels-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/356-climate-change-liquid-fossil-fuels-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/356/en/2025-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2023
+**Version as at:** 1 January 2025
 
 Anand Satyanand, Governor-General
 
@@ -26,7 +26,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-These regulations are administered by the Ministry for the Environment.
+These regulations are administered by the Ministry for Cities, Environment, Regions, and Transport.
 
 Pursuant to [section 163](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662740) of the [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM158583), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -52,7 +52,7 @@ These regulations come into force on 1 January 2009.
 
 **Act** means the [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM158583)
 
-**biofuel** has the same meaning as in section 1B of the Energy (Fuels, Levies, and References) Act 1989
+**biofuel** has the same meaning as in [section 1B](../../../act/public/1989/140-ministry-of-energy-abolition-act-1989.md#DLM1660100) of the Energy (Fuels, Levies, and References) Act 1989
 
 **blend**, in relation to a fuel specified in [regulation 4(1)](#DLM1635632), means a blend of that fuel that contains at least 1% of a biofuel
 
@@ -115,37 +115,36 @@ These regulations come into force on 1 January 2009.
 (1) The following fuels are obligation fuels for the purposes of an activity listed in [Part 2](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662844) of Schedule 3 of the Act:
 
 - (a) motor spirit with a research octane number of less than 95 referred to in—
-  - (i) excise item number 99.75.15C or 99.75.18H of Part A of the Excise and Excise-equivalent Duties Table; or
-  - (ii) item number 2710.19.11 or 2710.19.29 in chapter 27 of the Tariff (regular petrol):
+  - (i) excise item number 99.75.05F, 99.75.13G, or 99.75.23D of Part A of the Excise and Excise-equivalent Duties Table; or
+  - (ii) item number 2710.12.15.00D, 2710.12.19.10G, 2710.12.23.00G, 2710.12.29.10B, 2710.20.21.10F, or 2710.20.25.10A in chapter 27 of the Tariff (regular petrol):
 - (b) motor spirit with a research octane number of 95 or greater referred to in—
-  - (i) excise item number 99.75.18H of Part A of the Excise and Excise-equivalent Duties Table; or
-  - (ii) item number 2710.19.11 or 2710.19.29 in chapter 27 of the Tariff (premium petrol):
+  - (i) excise item number 99.75.29C, 99.75.33A, or 99.75.37D of Part A of the Excise and Excise-equivalent Duties Table; or
+  - (ii) item number 2710.12.17.00G, 2710.12.19.19L, 2710.12.25.00K, 2710.12.29.19F, 2710.20.21.19K, or 2710.20.25.19E in chapter 27 of the Tariff (premium petrol):
 - (c) automotive diesel referred to in—
-  - (i) excise item number 99.75.35H of Part A of the Excise and Excise-equivalent Duties Table; or
-  - (ii) item number 2710.19.63 00L in chapter 27 of the Tariff (automotive diesel):
-- (d) marine diesel referred to in item number 2710.19.65 00C in chapter 27 of the Tariff (marine diesel):
-- (e) aviation spirit referred to in item number 2710.19.09 00F in chapter 27 of the Tariff (aviation spirit):
-- (f) jet fuel, kerosene type, referred to in item number 2710.19.45 11H in chapter 27 of the Tariff (jet fuel):
-- (g) light residual fuel oil referred to in item number 2710.19.71 00C or 2710.19.73 00F in chapter 27 of the Tariff and that has a kinematic viscosity of less than 85 centistokes at 50ºC (light fuel oil):
-- (h) heavy residual fuel oil referred to in item number 2710.19.71 00C or 2710.19.73 00F in chapter 27 of the Tariff and that has a kinematic viscosity of 85 centistokes or greater at 50ºC (heavy fuel oil):
+  - (i) excise item number 99.75.49H, 99.75.51K, 99.75.53F, 99.75.55B, or 99.75.57J of Part A of the Excise and Excise-equivalent Duties Table; or
+  - (ii) item number 2710.19.32.00H, 2710.19.34.00L, 2710.19.36.10L, 2710.19.36.19D, or 2710.20.49.00L in chapter 27 of the Tariff (automotive diesel):
+- (d) marine diesel referred to in—
+  - (i) excise item number 99.75.58G, 99.75.59E, 99.75.61G, 99.75.62E, or 99.75.63C of Part A of the Excise and Excise-equivalent Duties Table; or
+  - (ii) item number 2710.19.38.00F, 2710.19.42.00C, 2710.19.44.10C, 2710.19.44.19G, or 2710.20.51.00E in chapter 27 of the Tariff (marine diesel):
+- (e) aviation spirit referred to in item number 2710.12.13.00A or 2710.20.19.00D in chapter 27 of the Tariff (aviation spirit):
+- (f) jet fuel, kerosene type, referred to in item number 2710.19.16.00B, 2710.19.24.00E, 2710.20.41.10G, or 2710.20.45.10B in chapter 27 of the Tariff (jet fuel):
+- (g) light residual fuel oil referred to in item number 2710.19.52.00J, 2710.19.54.00A, 2710.20.55.00L, or 2710.20.59.00F in chapter 27 of the Tariff and that has a kinematic viscosity of less than 85 centistokes at 50°C (light fuel oil):
+- (h) heavy residual fuel oil referred to in item number 2710.19.52.00J, 2710.19.54.00A, 2710.20.55.00L, or 2710.20.59.00F in chapter 27 of the Tariff and that has a kinematic viscosity of 85 centistokes or greater at 50°C (heavy fuel oil):
 - (i) any other liquid fossil fuel not listed in paragraphs (a) to (h) that is directly combusted when used.
 
 (2) To avoid doubt, the following substances are not obligation fuels:
 
 - (a) liquefied petroleum gas referred to in—
-  - (i) excise item number 99.75.60J of Part A of the Excise and Excise-equivalent Duties Table; or
-  - (ii) item number 2711.12.00, 2711.13.00, or 2711.14.01 in chapter 27 of the Tariff:
-- (b) lighting kerosene referred to in item number 2710.19.47 or 2710.19.55 in chapter 27 of the Tariff:
+  - (i) excise item number 99.75.69B of Part A of the Excise and Excise-equivalent Duties Table; or
+  - (ii) item number 2711.12.00.00E, 2711.13.00.01H, 2711.13.00.09C, or 2711.14.01.00L in chapter 27 of the Tariff:
+- (b) lighting kerosene referred to in item number 2710.19.18.00E, 2710.19.26.00H, 2710.20.41.19L, or 2710.20.45.19F in chapter 27 of the Tariff:
 - (c) solvents:
 - (d) chemicals:
-- (e) lubricants referred to in item number 2710.19.79 or 2710.19.81 in chapter 27 of the Tariff.
+- (e) lubricants referred to in item number 2710.19.56.10A, 2710.19.56.19E, 2710.19.58.00G, 2710.19.62.10A, 2710.19.64.10D, 2710.19.64.19H, or 2710.19.64.29E in chapter 27 of the Tariff.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 4(1)(a)(i): substituted, on 1 January 2010, by [section 11(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
-- Regulation 4(1)(b)(i): substituted, on 1 January 2010, by [section 11(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
-- Regulation 4(1)(c)(i): substituted, on 1 January 2010, by [section 11(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
-- Regulation 4(2)(a)(i): substituted, on 1 January 2010, by [section 11(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Regulation 4: replaced, on 1 January 2025, by [regulation 4](../2024/204-climate-change-liquid-fossil-fuels-amendment-regulations-2024.md#LMS989305) of the Climate Change (Liquid Fossil Fuels) Amendment Regulations 2024 (SL 2024/204).
 
 </details>
 
@@ -321,22 +320,22 @@ where—
 
 [rr 6(1)](#DLM1635634), [8(1)](#DLM1635638)
 
-| **Obligation fuel** | **Emissions factor in tCO<sub>2</sub>e/kl** |
-| --- | --- |
-| Regular petrol, as per [regulation 4(1)(a)](#DLM1635632) | 2.313 |
-| Premium petrol, as per [regulation 4(1)(b)](#DLM1635632) | 2.369 |
-| Automotive and marine diesel, as per [regulation 4(1)(c) and (d)](#DLM1635632) | 2.664 |
-| Aviation spirit, as per [regulation 4(1)(e)](#DLM1635632) | 2.198 |
-| Jet fuel, as per [regulation 4(1)(f)](#DLM1635632) | 2.522 |
-| Light fuel oil, as per [regulation 4(1)(g)](#DLM1635632) | 2.928 |
-| Heavy fuel oil, as per [regulation 4(1)(h)](#DLM1635632) | 3.013 |
-| Any other fuel, as per [regulation 4(1)(i)](#DLM1635632) | 3.299 |
-
 <details><summary>Amendment history</summary>
 
-- Schedule table: replaced, on 1 January 2023, by [regulation 33](../2022/267-climate-change-emissions-trading-scheme-and-synthetic-greenhouse-gas-levies.md#LMS759170) of the Climate Change (Emissions Trading Scheme and Synthetic Greenhouse Gas Levies) Amendment Regulations 2022 (SL 2022/267).
+- Schedule: replaced, on 1 January 2025, by [regulation 5](../2024/204-climate-change-liquid-fossil-fuels-amendment-regulations-2024.md#LMS989306) of the Climate Change (Liquid Fossil Fuels) Amendment Regulations 2024 (SL 2024/204).
 
 </details>
+
+| **Obligation fuel** | **Emissions factor in tCO<sub>2</sub>e/kl** |
+| --- | --- |
+| Regular petrol, as per [regulation 4(1)(a)](#DLM1635632) | 2.319 |
+| Premium petrol, as per [regulation 4(1)(b)](#DLM1635632) | 2.322 |
+| Automotive and marine diesel, as per [regulation 4(1)(c) and (d)](#DLM1635632) | 2.665 |
+| Aviation spirit, as per [regulation 4(1)(e)](#DLM1635632) | 2.252 |
+| Jet fuel, as per [regulation 4(1)(f)](#DLM1635632) | 2.519 |
+| Light fuel oil, as per [regulation 4(1)(g)](#DLM1635632) | 3.003 |
+| Heavy fuel oil, as per [regulation 4(1)(h)](#DLM1635632) | 3.119 |
+| Any other fuel, as per [regulation 4(1)(i)](#DLM1635632) | 3.299 |
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
@@ -361,6 +360,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Climate Change (Liquid Fossil Fuels) Amendment Regulations 2024](../2024/204-climate-change-liquid-fossil-fuels-amendment-regulations-2024.md#LMS989298) (SL 2024/204)
 
 Climate Change (Emissions Trading Scheme and Synthetic Greenhouse Gas Levies) Amendment Regulations 2022 (SL 2022/267): [Part 6](../2022/267-climate-change-emissions-trading-scheme-and-synthetic-greenhouse-gas-levies.md#LMS759171)
 
