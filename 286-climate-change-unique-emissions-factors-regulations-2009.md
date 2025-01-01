@@ -10,9 +10,9 @@ gazetted: "2009-10-01"
 
 # Climate Change (Unique Emissions Factors) Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/286-climate-change-unique-emissions-factors-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/286-climate-change-unique-emissions-factors-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/286-climate-change-unique-emissions-factors-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/286/en/2023-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/286-climate-change-unique-emissions-factors-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/286-climate-change-unique-emissions-factors-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/286-climate-change-unique-emissions-factors-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/286/en/2025-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 February 2023
+**Version as at:** 1 January 2025
 
 Rt Hon Sir Peter Blanchard, Administrator of the Government
 
@@ -91,7 +91,7 @@ These regulations come into force on 1 January 2010.
 
 **natural gas purchasing participant** means a person who is a participant under [section 54(1)(b)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662483) of the Act in respect of the activity listed in Part 4 of Schedule 4 of the Act of purchasing natural gas from 1 or more participants who mine natural gas, where the total natural gas purchased exceeds 2 petajoules per year
 
-**obligation fuel** has the same meaning as in regulation 3 of the Climate Change (Liquid Fossil Fuels) Regulations 2008
+**obligation fuel** has the same meaning as in [regulation 3](../2008/356-climate-change-liquid-fossil-fuels-regulations-2008.md#DLM1635606) of the Climate Change (Liquid Fossil Fuels) Regulations 2008
 
 **obligation fuel participant** means—
 
@@ -343,8 +343,8 @@ An obligation fuel participant who wishes to apply for approval to use a unique 
 
 (1) A coal participant may apply to the EPA for approval to use a unique emissions factor when calculating emissions in relation to—
 
-- (a) a class of coal in accordance with the Climate Change (Stationary Energy and Industrial Processes) Regulations 2009; and
-- (b) if the coal participant is a coal mining participant, fugitive coal seam gas from a category of coal mined from underground mining in accordance with the Climate Change (Stationary Energy and Industrial Processes) Regulations 2009.
+- (a) a class of coal in accordance with the [Climate Change (Stationary Energy and Industrial Processes) Regulations 2009](285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md#DLM2394206); and
+- (b) if the coal participant is a coal mining participant, fugitive coal seam gas from a category of coal mined from underground mining in accordance with the [Climate Change (Stationary Energy and Industrial Processes) Regulations 2009](285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md#DLM2394206).
 
 (2) A coal mining participant must calculate a unique emissions factor for a class of coal in accordance with [regulation 10](#DLM2378464).
 
@@ -443,7 +443,7 @@ UEF = DEF − EF<sub>M+N</sub> + UEF<sub>M+N</sub>
 
 where—
 
-*DEF* is the default emissions factor that would otherwise apply to the class of coal under the Climate Change (Stationary Energy and Industrial Processes) Regulations 2009
+*DEF* is the default emissions factor that would otherwise apply to the class of coal under the [Climate Change (Stationary Energy and Industrial Processes) Regulations 2009](285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md#DLM2394206)
 
 *EF<sub>M+N</sub>* is the aggregate emissions factor for N<sub>2</sub>O and CH<sub>4</sub> for coal specified in [Table 4](#DLM2378527) of the Schedule
 
@@ -531,12 +531,12 @@ where—
 
 #### 13 Natural gas purchasing participant may apply for approval to use unique emissions factor
 
-(1) A natural gas purchasing participant may apply to the EPA for approval to use a unique emissions factor for N<sub>2</sub>O and CH<sub>4</sub> or for all emissions when calculating emissions in relation to a class of natural gas in accordance with the Climate Change (Stationary Energy and Industrial Processes) Regulations 2009.
+(1) A natural gas purchasing participant may apply to the EPA for approval to use a unique emissions factor for N<sub>2</sub>O and CH<sub>4</sub> or for all emissions when calculating emissions in relation to a class of natural gas in accordance with the [Climate Change (Stationary Energy and Industrial Processes) Regulations 2009](285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md#DLM2394206).
 
 (2) A natural gas purchasing participant who wishes to apply for approval to use—
 
-- (a) a unique emissions factor for N<sub>2</sub>O and CH<sub>4</sub> in relation to a class of natural gas when calculating emissions in accordance with the standard formula in regulation 50(3) of the Climate Change (Stationary Energy and Industrial Processes) Regulations 2009, must calculate the unique emissions factor in accordance with the periodic source testing option:
-- (b) a unique emissions factor for all emissions in relation to a class of natural gas when calculating emissions in accordance with the field specific formula in regulation 50(4) of the Climate Change (Stationary Energy and Industrial Processes) Regulations 2009, must—
+- (a) a unique emissions factor for N<sub>2</sub>O and CH<sub>4</sub> in relation to a class of natural gas when calculating emissions in accordance with the standard formula in [regulation 50(3)](285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md#DLM2390339) of the Climate Change (Stationary Energy and Industrial Processes) Regulations 2009, must calculate the unique emissions factor in accordance with the periodic source testing option:
+- (b) a unique emissions factor for all emissions in relation to a class of natural gas when calculating emissions in accordance with the field specific formula in [regulation 50(4)](285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md#DLM2390339) of the Climate Change (Stationary Energy and Industrial Processes) Regulations 2009, must—
   - (i) first calculate a unique emissions factor for N<sub>2</sub>O and CH<sub>4</sub> in accordance with the periodic source testing option; and
   - (ii) then calculate the unique emissions factor for the class of natural gas in accordance with subclause (3).
 
@@ -546,7 +546,7 @@ UEF = DEF<sub>fieldn</sub> − EF<sub>M+N</sub> + UEF<sub>M+N</sub>
 
 where—
 
-*DEF<sub>fieldn</sub>* is the default emissions factor that would otherwise apply to the class of natural gas specified in Table 10 of Schedule 2 of the Climate Change (Stationary Energy and Industrial Processes) Regulations 2009
+*DEF<sub>fieldn</sub>* is the default emissions factor that would otherwise apply to the class of natural gas specified in [Table 10](285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md#LMS4241) of Schedule 2 of the Climate Change (Stationary Energy and Industrial Processes) Regulations 2009
 
 *EF<sub>M+N</sub>* is the aggregate emissions factor for N<sub>2</sub>O and CH<sub>4</sub> for natural gas from [Table 4](#DLM2378527) of the Schedule
 
@@ -573,7 +573,7 @@ where—
 
 #### 14 Geothermal participant may apply for approval to use unique emissions factor
 
-(1) A geothermal participant may apply to the EPA for approval to use a unique emissions factor when calculating emissions in relation to a class of geothermal fluid in accordance with the Climate Change (Stationary Energy and Industrial Processes) Regulations 2009.
+(1) A geothermal participant may apply to the EPA for approval to use a unique emissions factor when calculating emissions in relation to a class of geothermal fluid in accordance with the [Climate Change (Stationary Energy and Industrial Processes) Regulations 2009](285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md#DLM2394206).
 
 (2) However, a geothermal participant may apply for approval to use a unique emissions factor only if the difference between the unique emissions factor and the default emissions factor that would otherwise apply to the geothermal fluid is more than the estimated uncertainty.
 
@@ -596,7 +596,7 @@ A geothermal participant who wishes to apply for approval to use a unique emissi
 
 #### 16 Requirements for applications for unique emissions factor approval for geothermal fluid use calculated by reference to steam production
 
-(1) A geothermal participant who wishes to apply for approval to use a unique emissions factor in relation to a class of geothermal fluid defined by reference to a matter in [regulation 15(a)](#DLM2378481) must—
+(1) A geothermal participant who wishes to apply for approval to use a unique emissions factor in relation to a class of geothermal fluid defined by reference to a matter in [regulation 15(a)](#DLM2378481) must, unless relying on subclause 2A, 2B, or 2C,—
 
 - (a) obtain representative samples of the geothermal steam to which the application relates in accordance with either—
   - (i) the procedures and standards in—
@@ -621,11 +621,11 @@ A geothermal participant who wishes to apply for approval to use a unique emissi
 
 - (e) calculate the unique emissions factor for the class of geothermal fluid in accordance with the following formula:
 
-  UEF = \[∑(EF<sub>S</sub> × A) ÷ ∑A\] − EF<sub>R</sub>
+  UEF = \[∑(EF<sub>S</sub> × A<sub>S</sub>) ÷ ∑A<sub>S</sub>\] − EF<sub>R</sub>
 
   where—
 
-  *A* is the tonnes of steam produced by each separation or mix point per hour as measured in accordance with paragraph (c)
+  *A<sub>S</sub>* is the tonnes of steam produced by each separation or mix point per hour as measured in accordance with paragraph (c)
 
   *EF<sub>R</sub>* is,—<br>- (a) if an adjustment for reinjection of steam condensate is claimed, the emissions factor for steam condensate being reinjected as calculated under subclause (2); or<br>- (b) if no adjustment for reinjection of steam condensate is claimed, zero
 
@@ -657,19 +657,94 @@ A geothermal participant who wishes to apply for approval to use a unique emissi
 
   *m<sub>CO2</sub>* is the mean mass fraction of CO<sub>2</sub> in the condensate being reinjected as determined by reference to the results of the tests referred to in paragraph (b) and expressed in tCO<sub>2</sub>/t condensate.
 
+(2A) A geothermal participant who wishes to claim an alternative to the unique emissions factor calculated under subclause (1) to account for the vapour being discharged from the class of geothermal fluid into a geothermal field must—
+
+- (a) obtain representative samples of the vapour being discharged in accordance with the procedures and standards referred to in subclause (1)(a); and
+- (b) have the tests referred to in subclause (1)(b) carried out on each of the samples of the vapour being discharged by a person or laboratory that is accredited as complying with that subclause; and
+- (c) measure the vapour discharge flow rates and the pressure and temperature of the vapour flow at the discharge point or, if the system has multiple discharge points, at each discharge point; and
+- (d) calculate an emissions factor for the vapour being discharged in accordance with the following formula:
+
+  UEF = m<sub>CO2</sub> + (m<sub>CH4</sub> × 28)
+
+  where—
+
+  *UEF* is the unique emissions factor for the class of geothermal fluid expressed in tonnes of carbon dioxide equivalent gases per tonne of steam (tCO<sub>2</sub>e/t steam)
+
+  *m<sub>CH4</sub>* is the mean mass fraction of CH<sub>4</sub> in the vapour being discharged as determined by reference to the results of the tests referred to in paragraph (b) and expressed in tCH<sub>4</sub>/t vapour
+
+  *m<sub>CO2</sub>* is the mean mass fraction of CO<sub>2</sub> in the vapour being discharged as determined by reference to the results of the tests referred to in paragraph (b) and expressed in tCO<sub>2</sub>/t vapour.
+
+(2B) A geothermal participant who wishes to claim an alternative to the unique emissions factor calculated under subclause (1) to account for the brine input from the class of geothermal fluid into a geothermal field must—
+
+- (a) obtain representative samples of the brine input in accordance with the procedures and standards referred to in subclause (1)(a); and
+- (b) have the tests referred to in subclause (1)(b) carried out on each of the samples of the brine input by a person or laboratory that is accredited as complying with that subclause; and
+- (c) measure the tonnes of steam, brine, or vapour per hour at, or downstream of, each point at which representative samples are obtained; and
+- (d) calculate an emissions factor for the brine input in accordance with the following formula:
+
+  EF<sub>B</sub> = m<sub>CO2</sub> + (m<sub>CH4</sub> × 28)
+
+  where—
+
+  *EF<sub>B</sub>* is the emissions factor for the brine input expressed in tCO2e/t brine (tCO<sub>2</sub>e/t steam)
+
+  *m<sub>CH4</sub>* is the mean mass fraction of CH<sub>4</sub> in the brine input as determined by reference to the results of the tests referred to in paragraph (b) and expressed in tCH<sub>4</sub>/t brine
+
+  *m<sub>CO2</sub>* is the mean mass fraction of CO<sub>2</sub> in the brine input as determined by reference to the results of the tests referred to in paragraph (b) and expressed in tCO<sub>2</sub>/t brine; and
+
+- (e) calculate the unique emissions factor for brine input from the class of geothermal fluid into a geothermal field in accordance with the following formula:
+
+  UEF = \[∑(EF<sub>S</sub> × A<sub>S</sub>) ÷ ∑A<sub>S</sub>\] + \[∑(EF<sub>B</sub> × A<sub>B</sub>) ÷ ∑A<sub>B</sub>\] <br>− \[∑(EF<sub>R</sub> × A<sub>R</sub>) ÷ ∑A<sub>R</sub>\]
+
+  where—
+
+  *A<sub>B</sub>* is the tonnes of brine measured at the brine input per hour in accordance with paragraph (c)
+
+  *EF<sub>B</sub>* is the emissions factor for the brine input calculated in accordance with paragraph (d)
+
+  *A<sub>R</sub>* is the tonnes of reinjection fluid per hour measured in accordance with paragraph (c)
+
+  *EF<sub>R</sub>* is,—<br>- (a) if an adjustment for reinjection is claimed, the emissions factor for the reinjection fluid as calculated under subclause (2)(c); or<br>- (b) if no adjustment for reinjection is claimed, zero
+
+  *A<sub>S</sub>* is the tonnes of steam at each separation or mix point per hour measured in accordance with paragraph (c)
+
+  *EF<sub>S</sub>* is the emissions factor for the relevant steam separation or mix point calculated under subclause (1)(d)
+
+  *UEF* is the unique emissions factor for the class of geothermal fluid expressed in tonnes of carbon dioxide equivalent gases per tonne of steam (tCO<sub>2</sub>e/t steam).
+
+(2C) A geothermal participant who wishes to claim an alternative to the unique emissions factor calculated under subclause (1) to account for 100% reinjection of non-condensable gases into a geothermal field must—
+
+- (a) undergo inspection by a recognised verifier to verify that 100% reinjection of non-condensable gases is occurring; and
+- (b) submit the following material to the recognised verifier:
+  - (i) evidence of a permanent connection of the non-condensable gas offtake to a reinjection pipeline:
+  - (ii) a recorded indicator of non-condensable gas emissions, obtained with a non-condensable gas flowmeter, a temperature gauge on the emission line, or another indicator that positively records when emissions are occurring:
+  - (iii) evidence that any small discharges to the atmosphere, which may occur on start-up, station trips, or another similar occurrence, are less than 4,000 tonnes per year; and
+- (c) if small discharges to the atmosphere exceed 4,000 tonnes per year but a permanent connection of the non-condensable gas offtake to a reinjection pipeline remains in use, the geothermal participant may continue to use the emissions factor of zero obtained under that subclause, but they must—
+  - (i) collect and record a standard flow rate for each non-condensable gas emission; and
+  - (ii) calculate their non-condensable gas emissions in relation to each class of geothermal fluid in the year in accordance with the method set out in [regulation 20](285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md#DLM2391611) of the Climate Change (Stationary Energy and Industrial Processes) Regulations 2009; and
+  - (iii) use in that calculation the emissions factor for the class of geothermal fluid listed in Part A of table 6 in [Schedule 2](285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md#DLM2390302) of those regulations, instead of the participant’s unique emissions factor of zero.
+
 (3) The following rules apply to measurement of steam for the purposes of this regulation:
 
 - (a) measurement of the steam quantity produced must be undertaken with a venturi flow meter, vortex flow meter, or orifice plate (or other equipment with at least the same accuracy as one of those pieces of equipment):
 - (b) the sample port where the samples are collected for the purposes of subclauses (1)(a) and (2)(a) must be located—
   - (i) immediately after the separation points; or
   - (ii) if the system has multiple steam transmission lines, at a point where a good mixed sample of the steam can be obtained:
+  - (iii) if relating to vapour discharge, at the point at which the discharge occurs; or
+  - (iv) at the point of brine input:
 - (c) the calculation of steam quantities must be conducted on a continuous basis and in accordance with ISO 5167–1:2003.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 16(1): amended, on 1 January 2025, by [regulation 4(1)](../2024/202-climate-change-unique-emissions-factors-amendment-regulations-2024.md#LMS989361) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2024 (SL 2024/202).
 - Regulation 16(1)(d) formula: amended, on 1 February 2023, by [regulation 20(1)](../2022/267-climate-change-emissions-trading-scheme-and-synthetic-greenhouse-gas-levies.md#LMS759146) of the Climate Change (Emissions Trading Scheme and Synthetic Greenhouse Gas Levies) Amendment Regulations 2022 (SL 2022/267).
+- Regulation 16(1)(e) formula: amended, on 1 January 2025, by [regulation 4(2)](../2024/202-climate-change-unique-emissions-factors-amendment-regulations-2024.md#LMS989361) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2024 (SL 2024/202).
 - Regulation 16(2)(c) formula: amended, on 1 February 2023, by [regulation 20(2)](../2022/267-climate-change-emissions-trading-scheme-and-synthetic-greenhouse-gas-levies.md#LMS759146) of the Climate Change (Emissions Trading Scheme and Synthetic Greenhouse Gas Levies) Amendment Regulations 2022 (SL 2022/267).
+- Regulation 16(2A): inserted, on 1 January 2025, by [regulation 4(3)](../2024/202-climate-change-unique-emissions-factors-amendment-regulations-2024.md#LMS989361) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2024 (SL 2024/202).
+- Regulation 16(2B): inserted, on 1 January 2025, by [regulation 4(3)](../2024/202-climate-change-unique-emissions-factors-amendment-regulations-2024.md#LMS989361) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2024 (SL 2024/202).
+- Regulation 16(2C): inserted, on 1 January 2025, by [regulation 4(3)](../2024/202-climate-change-unique-emissions-factors-amendment-regulations-2024.md#LMS989361) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2024 (SL 2024/202).
 - Regulation 16(3)(a): amended, on 1 January 2018, by [regulation 4](../2017/249-climate-change-unique-emissions-factors-amendment-regulations-2017.md#DLM7400518) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2017 (LI 2017/249).
+- Regulation 16(3)(b)(iii): inserted, on 1 January 2025, by [regulation 4(4)](../2024/202-climate-change-unique-emissions-factors-amendment-regulations-2024.md#LMS989361) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2024 (SL 2024/202).
+- Regulation 16(3)(b)(iv): inserted, on 1 January 2025, by [regulation 4(4)](../2024/202-climate-change-unique-emissions-factors-amendment-regulations-2024.md#LMS989361) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2024 (SL 2024/202).
 
 </details>
 
@@ -687,11 +762,11 @@ A geothermal participant who wishes to apply for approval to use a unique emissi
   - (ii) standard chemistry titration analysis methods (to determine CO<sub>2</sub> content); and
 - (c) calculate the emissions factor for the 2-phase fluid in accordance with the following formula:
 
-  EF<sub>fluid</sub> = m<sub>CO2</sub> + (m<sub>CH4</sub> × 28)
+  EF<sub>B</sub> = m<sub>CO2</sub> + (m<sub>CH4</sub> × 28)
 
   where—
 
-  *EF<sub>fluid</sub>* is the emissions factor for the class of 2-phase fluid expressed in tonnes of carbon dioxide equivalent gases per tonne of 2-phase fluid (tCO<sub>2</sub>e/t fluid)
+  *EF<sub>B</sub>* is the emissions factor for the class of 2-phase fluid expressed in tonnes of carbon dioxide equivalent gases per tonne of 2-phase fluid (tCO<sub>2</sub>e/t fluid)
 
   *m<sub>CH4</sub>* is the mean mass fraction of CH<sub>4</sub> in the samples of the 2-phase geothermal fluid as determined by reference to the results of the tests referred to in paragraph (b)(i) and expressed in tonnes of methane per tonne of 2-phase fluid (tCH<sub>4</sub>/t fluid)
 
@@ -699,11 +774,11 @@ A geothermal participant who wishes to apply for approval to use a unique emissi
 
 - (d) calculate the unique emissions factor for the class of geothermal fluid in accordance with the following formula:
 
-  UEF = EF<sub>fluid</sub> − EF<sub>T</sub>
+  UEF = EF<sub>B</sub> − EF<sub>T</sub>
 
   where—
 
-  *EF<sub>fluid</sub>* is the emissions factor for the class of 2-phase fluid as calculated in accordance with paragraph (c) expressed in tonnes of carbon dioxide equivalent gases per tonne of geothermal fluid (tCO<sub>2</sub>e/t fluid)
+  *EF<sub>B</sub>* is the emissions factor for the class of 2-phase fluid as calculated in accordance with paragraph (c) expressed in tonnes of carbon dioxide equivalent gases per tonne of geothermal fluid (tCO<sub>2</sub>e/t fluid)
 
   *EF<sub>T</sub>* is,—<br>- (a) if an adjustment for reinjection of single-phase fluid is claimed, the emissions factor for reinjected single-phase fluid relating to the class, calculated under subclause (2); or<br>- (b) zero, if no adjustment is claimed
 
@@ -735,7 +810,9 @@ A geothermal participant who wishes to apply for approval to use a unique emissi
 
 <details><summary>Amendment history</summary>
 
+- Regulation 17(1)(c) formula: amended, on 1 January 2025, by [regulation 5(1)](../2024/202-climate-change-unique-emissions-factors-amendment-regulations-2024.md#LMS989362) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2024 (SL 2024/202).
 - Regulation 17(1)(c) formula: amended, on 1 February 2023, by [regulation 21(1)](../2022/267-climate-change-emissions-trading-scheme-and-synthetic-greenhouse-gas-levies.md#LMS759147) of the Climate Change (Emissions Trading Scheme and Synthetic Greenhouse Gas Levies) Amendment Regulations 2022 (SL 2022/267).
+- Regulation 17(1)(d) formula: amended, on 1 January 2025, by [regulation 5(2)](../2024/202-climate-change-unique-emissions-factors-amendment-regulations-2024.md#LMS989362) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2024 (SL 2024/202).
 - Regulation 17(2)(c) formula: amended, on 1 February 2023, by [regulation 21(2)](../2022/267-climate-change-emissions-trading-scheme-and-synthetic-greenhouse-gas-levies.md#LMS759147) of the Climate Change (Emissions Trading Scheme and Synthetic Greenhouse Gas Levies) Amendment Regulations 2022 (SL 2022/267).
 
 </details>
@@ -746,7 +823,7 @@ A geothermal participant who wishes to apply for approval to use a unique emissi
 
 #### 18 Waste combustion participant may apply for approval to use unique emissions factor
 
-(1) A waste combustion participant may apply to the EPA for approval to use a unique emissions factor when calculating emissions in relation to a class of used or waste oil, used tyres, or waste in accordance with the Climate Change (Stationary Energy and Industrial Processes) Regulations 2009.
+(1) A waste combustion participant may apply to the EPA for approval to use a unique emissions factor when calculating emissions in relation to a class of used or waste oil, used tyres, or waste in accordance with the [Climate Change (Stationary Energy and Industrial Processes) Regulations 2009](285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md#DLM2394206).
 
 (2) However, a waste combustion participant may apply for approval to use a unique emissions factor only if the difference between the unique emissions factor and the default emissions factor that would otherwise apply to the used or waste oil, used tyres, or waste is more than the estimated uncertainty.
 
@@ -762,7 +839,7 @@ A geothermal participant who wishes to apply for approval to use a unique emissi
 
 A waste combustion participant who wishes to apply for approval to use a unique emissions factor in relation to a class of used or waste oil, used tyres, or waste that—
 
-- (a) consists of or contains non-biomass, may calculate a unique emissions factor for the class in accordance with regulation 20 or the periodic source testing option:
+- (a) consists of or contains non-biomass, may calculate a unique emissions factor for the class in accordance with [regulation 20](#DLM2378494) or the periodic source testing option:
 - (b) consists of or contains only biomass, must calculate a unique emissions factor for that class in accordance with the periodic source testing option.
 
 <a id="DLM2378494"></a>
@@ -1566,6 +1643,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Climate Change (Unique Emissions Factors) Amendment Regulations 2024](../2024/202-climate-change-unique-emissions-factors-amendment-regulations-2024.md#LMS989352) (SL 2024/202)
 
 Climate Change (Emissions Trading Scheme and Synthetic Greenhouse Gas Levies) Amendment Regulations 2022 (SL 2022/267): [Part 4](../2022/267-climate-change-emissions-trading-scheme-and-synthetic-greenhouse-gas-levies.md#LMS759158)
 
