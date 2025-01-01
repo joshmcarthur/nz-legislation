@@ -10,9 +10,9 @@ gazetted: "2009-10-01"
 
 # Climate Change (Other Removal Activities) Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/284-climate-change-other-removal-activities-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/284-climate-change-other-removal-activities-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/284-climate-change-other-removal-activities-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/284/en/2023-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/284-climate-change-other-removal-activities-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/284-climate-change-other-removal-activities-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/284-climate-change-other-removal-activities-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/284/en/2025-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2023
+**Version as at:** 1 January 2025
 
 Rt Hon Sir Peter Blanchard, Administrator of the Government
 
@@ -26,7 +26,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-These regulations are administered by the Ministry for the Environment.
+These regulations are administered by the Ministry for Cities, Environment, Regions, and Transport.
 
 Pursuant to [sections 163](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662740) and [168](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662745) of the [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM158583), His Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister for Climate Change Issues, makes the following regulations.
 
@@ -531,9 +531,9 @@ If the person is required to collect and record information under [regulations 1
 (1) Information must be collected and recorded and removals must be calculated in relation to—
 
 - (a) each class of synthetic greenhouse gas—
-  - (i) exported in bulk by the person in the year in accordance with [regulations 11 and 12](#DLM3512509); and
-  - (ii) exported in pre-charged equipment by the person in the year in accordance with [regulations 13 and 14](#DLM3512513); and
-- (b) synthetic greenhouse gases contained in any refrigeration, air conditioning, or other system integrated into or powered by motor vehicles exported by the person in the year in accordance with [regulations 15 and 16](#DLM3512517); and
+  - (i) exported in bulk by the person in the year in accordance with [regulations 11](#DLM3512509) and [12](#DLM3512510); and
+  - (ii) exported in pre-charged equipment by the person in the year in accordance with [regulations 13](#DLM3512513) and [14](#DLM3512514); and
+- (b) synthetic greenhouse gases contained in any refrigeration, air conditioning, or other system integrated into or powered by motor vehicles exported by the person in the year in accordance with [regulations 15](#DLM3512517) and [16](#DLM3512518); and
 - (c) hydrofluorocarbons contained in polyol exported by the person in the year in accordance with [regulations 16A](#DLM7448927) and [16B](#DLM7448928).
 
 (2) An emissions return for the activity must record the person’s total removals in the period covered by the return, calculated by adding together the removals for—
@@ -802,11 +802,12 @@ where—
 
 #### 17 Threshold for destroying synthetic greenhouse gases
 
-The threshold for the destroying synthetic greenhouse gases activity is that the destruction of the synthetic greenhouse gases results in at least 1 tonne of removals in a year from synthetic greenhouse gases other than sulphur hexafluoride imported before 1 January 2013.
+The threshold for the destroying synthetic greenhouse gases activity is that the destruction of the synthetic greenhouse gases results in at least 1 tonne of removals in a year from synthetic greenhouse gases.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 17: added, on 1 January 2011, by [regulation 7](../2010/336-climate-change-other-removal-activities-amendment-regulations-2010.md#DLM3253360) of the Climate Change (Other Removal Activities) Amendment Regulations 2010 (SR 2010/336).
+- Regulation 17: amended, on 1 January 2025, by [regulation 4](../2024/199-climate-change-other-removal-activities-amendment-regulations-2024.md#LMS989398) of the Climate Change (Other Removal Activities) Amendment Regulations 2024 (SL 2024/199).
 
 </details>
 
@@ -1079,6 +1080,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Climate Change (Other Removal Activities) Amendment Regulations 2024](../2024/199-climate-change-other-removal-activities-amendment-regulations-2024.md#LMS989392) (SL 2024/199)
 
 Climate Change (Emissions Trading Scheme and Synthetic Greenhouse Gas Levies) Amendment Regulations 2022 (SL 2022/267): [Part 2](../2022/267-climate-change-emissions-trading-scheme-and-synthetic-greenhouse-gas-levies.md#LMS759111)
 
