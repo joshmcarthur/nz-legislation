@@ -10,9 +10,9 @@ gazetted: "1994-04-14"
 
 # Maori Reservations Regulations 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/57-maori-reservations-regulations-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1994/57-maori-reservations-regulations-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1994/57-maori-reservations-regulations-1994.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1994/57/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/57-maori-reservations-regulations-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1994/57-maori-reservations-regulations-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1994/57-maori-reservations-regulations-1994.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1994/57/en/2025-01-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 9 January 2025
 
 Catherine A Tizard, Governor-General
 
@@ -22,13 +22,13 @@ At Wellington this 11th day of April 1994
 
 Present:<br>The Right Hon D C McKinnon presiding in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
-These regulations are administered by Te Puni Kōkiri.
+This Act is administered by Te Puni Kōkiri.
 
-Pursuant to [section 338(15)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292881) of Te Ture Whenua Maori Act 1993, Her Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
+Pursuant to [section 338(15)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292881) of [Te Ture Whenua Maori Act 1993](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM289881), Her Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
 **Regulations**
 
@@ -201,12 +201,28 @@ The trustees shall not be obliged to give to any person any reasons in relation 
 
 (2) Such meetings shall, subject to any order of the court,—
 
-- (a) be held at the reservation or such other place as the trustees may think fit at such time, and for such duration, as the trustees may determine:
+- (a) be held at the time and in the manner decided by the trustees:
 - (b) be chaired by a trustee, or a person nominated by the trustees:
 - (c) be notified, if the trustees consider it desirable, by 14 days' notice being given by the trustees—
   - (i) in a notice published in a newspaper circulating in the district in which the reservation is situated; or
   - (ii) in a notice affixed at or near the notice referred to in [regulation 5](#DLM188290):
-- (d) be conducted in such manner as the chairperson of the meeting shall direct.
+- (d) be conducted in such manner as the chairperson of the meeting shall direct (subject to paragraph (a) and subclause (3)).
+
+(3) A meeting may be held—
+
+- (a) by the attendees being assembled together at the time and place appointed for the meeting; or
+- (b) by means of audio, audio and visual, or electronic communication, provided that—
+  - (i) an attendee who is participating in this manner has access to the technology needed to participate in the meeting; and
+  - (ii) as far as is reasonably practicable, the attendees can simultaneously communicate with each other throughout the meeting; or
+- (c) by a combination of the methods described in paragraphs (a) and (b).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14(2)(a): replaced, on 9 January 2025, by [regulation 4(1)](../2024/253-maori-reservations-amendment-regulations-2024.md#LMS1011607) of the Maori Reservations Amendment Regulations 2024 (SL 2024/253).
+- Regulation 14(2)(d): amended, on 9 January 2025, by [regulation 4(2)](../2024/253-maori-reservations-amendment-regulations-2024.md#LMS1011607) of the Maori Reservations Amendment Regulations 2024 (SL 2024/253).
+- Regulation 14(3): inserted, on 9 January 2025, by [regulation 4(3)](../2024/253-maori-reservations-amendment-regulations-2024.md#LMS1011607) of the Maori Reservations Amendment Regulations 2024 (SL 2024/253).
+
+</details>
 
 <a id="DLM189000"></a>
 
@@ -235,14 +251,27 @@ Where a body corporate is appointed trustee of a reservation, that trustee shall
 Where the trustees are other than a body corporate as sole trustee, then, subject to any order of the court,—
 
 - (a) the trustees shall convene and hold a first meeting of trustees within 30 days of their appointment:
-- (b) the trustees shall otherwise meet for the dispatch of business at such times and places as the trustees consider appropriate:
+- (b) the trustees shall otherwise meet for the dispatch of business at such times and in such manner as the trustees consider appropriate:
 - (c) no business shall be transacted at any meeting of the trustees unless a quorum is present:
 - (d) where the number of trustees is 2 or 3, 2 shall constitute a quorum and, where the number of trustees is more than 3, a quorum shall consist of at least one-half in number of the trustees:
+- (da) a meeting of trustees may be held—
+  - (i) by a quorum of the trustees, being assembled together at the time and place of the meeting; or
+  - (ii) by means of audio, audio and visual, or electronic communication provided that—
+    - (A) all of the trustees who wish to participate in the meeting have access to the technology needed to participate in the meeting; and
+    - (B) a quorum of trustees can simultaneously communicate with each other throughout the meeting; or
+  - (iii) by a quorum of the trustees participating by a combination of the methods described in subparagraphs (i) and (ii):
 - (e) the trustees shall at their first meeting appoint one of their number to act as chairperson and that person shall remain in office until such time as the trustees appoint a new chairperson:
 - (f) if the trustees are unable to agree as to the appointment of a chairperson, or for any other reason fail to appoint a chairperson, the court may appoint a chairperson to hold office for a specified term or until a new chairperson is appointed by the trustees or the court:
 - (g) all questions coming before the trustees at any meeting shall be decided by a majority of the votes of the trustees present at the meeting:
 - (h) at every meeting the chairperson, or, in his or her absence, some other trustee chosen by those present, shall preside; and the chairperson or presiding trustee shall have a deliberative vote and also, in the event of an equality of votes on any matter, a casting vote:
 - (i) all proceedings and resolutions of the trustees, and proceedings of a meeting convened under [regulation 14](#DLM188299) or [regulation 19](#DLM189004), shall be recorded in a minute book to be kept by the trustees for that purpose.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17(b): amended, on 9 January 2025, by [regulation 5(1)](../2024/253-maori-reservations-amendment-regulations-2024.md#LMS1011608) of the Maori Reservations Amendment Regulations 2024 (SL 2024/253).
+- Regulation 17(da): inserted, on 9 January 2025, by [regulation 5(2)](../2024/253-maori-reservations-amendment-regulations-2024.md#LMS1011608) of the Maori Reservations Amendment Regulations 2024 (SL 2024/253).
+
+</details>
 
 <a id="DLM189003"></a>
 
@@ -256,16 +285,22 @@ Where the trustees are other than a body corporate as sole trustee, then, subjec
 
 #### 19 Annual meeting
 
-(1) The trustee or trustees of a reservation shall, subject to any order of the court, call an annual meeting in each year, and give 21 days' prior notice of the time and place of the meeting—
+(1) The trustee or trustees of a reservation must, subject to any order of the court, call an annual meeting in each year, and give 21 days’ prior notice of the time of the meeting and the manner in which it will be held—
 
-- (a) by publishing, in a newspaper circulating in the district where the reservation is situated, a notice giving particulars of that time and place; and
-- (b) by giving such other, or additional, notice of the time and place of the meeting as the court may direct at any time.
+- (a) by publishing, in a newspaper circulating in the district where the reservation is situated, a notice giving particulars of that time and manner; and
+- (b) by giving such other, or additional, notice of that time and manner as the court may direct.
 
 (2) The annual general meeting—
 
 - (a) shall be open to the attendance of all beneficiaries or other persons for whose benefit the reservation is intended; and
+- (aa) may be held—
+  - (i) by the attendees being assembled together at the time and place appointed for the meeting; or
+  - (ii) by means of audio, audio and visual, or electronic communication, provided that—
+    - (A) an attendee who is participating in this manner has access to the technology needed to participate in the meeting; and
+    - (B) as far as is reasonably practicable, the attendees can simultaneously communicate with each other throughout the meeting; or
+  - (iii) by a combination of the methods described in subparagraphs (i) and (ii); and
 - (b) shall be chaired by a trustee, or a person nominated by the trustees; and
-- (c) shall be conducted in such manner as the chairperson of the meeting directs.
+- (c) shall be conducted in such other manner as the chairperson of the meeting directs.
 
 (3) The trustee or trustees shall at the annual general meeting—
 
@@ -274,6 +309,14 @@ Where the trustees are other than a body corporate as sole trustee, then, subjec
 - (c) give to persons attending the meeting a reasonable opportunity to express their views in relation to the reservation.
 
 (4) Nothing in subclause (3) limits the matters that the trustees may address at the annual meeting or obliges the trustees to prepare or distribute any particular written reports or material.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 19(1): replaced, on 9 January 2025, by [regulation 6(1)](../2024/253-maori-reservations-amendment-regulations-2024.md#LMS1011609) of the Maori Reservations Amendment Regulations 2024 (SL 2024/253).
+- Regulation 19(2)(aa): inserted, on 9 January 2025, by [regulation 6(2)](../2024/253-maori-reservations-amendment-regulations-2024.md#LMS1011609) of the Maori Reservations Amendment Regulations 2024 (SL 2024/253).
+- Regulation 19(2)(c): amended, on 9 January 2025, by [regulation 6(3)](../2024/253-maori-reservations-amendment-regulations-2024.md#LMS1011609) of the Maori Reservations Amendment Regulations 2024 (SL 2024/253).
+
+</details>
 
 <a id="DLM189005"></a>
 
@@ -332,7 +375,7 @@ The Maori Reservations Regulations 1963 (SR 1963/210) are hereby revoked.
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 14 April 1994.
 
@@ -382,47 +425,22 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 ### 1 General
 
-This is a reprint of the Maori Reservations Regulations 1994. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a consolidation of the Maori Reservations Regulations 1994 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+### 3 Editorial and format changes
 
-### 3 How reprints are prepared
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+### 4 Amendments incorporated in this consolidation
 
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+[Maori Reservations Amendment Regulations 2024](../2024/253-maori-reservations-amendment-regulations-2024.md#LMS1011601) (SL 2024/253)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
-Te Ture Whenua Maori Amendment Act 2001 Maori Land Amendment Act 2001 (2001 No 11): section 19
+Te Ture Whenua Maori Amendment Act 2001 Maori Land Amendment Act 2001 (2001 No 11): [section 19](../../../act/public/2001/11-te-ture-whenua-maori-amendment-act-2001.md#DLM90104)
