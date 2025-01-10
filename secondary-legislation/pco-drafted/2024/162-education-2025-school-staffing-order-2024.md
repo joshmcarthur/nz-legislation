@@ -10,7 +10,9 @@ gazetted: "2024-08-08"
 
 # Education (2025 School Staffing) Order 2024
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/162-education-2025-school-staffing-order-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2024/162-education-2025-school-staffing-order-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2024/162-education-2025-school-staffing-order-2024.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2024/162/en/2024-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/162-education-2025-school-staffing-order-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2024/162-education-2025-school-staffing-order-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2024/162-education-2025-school-staffing-order-2024.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2024/162/en/2025-01-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 10 January 2025
 
 Cindy Kiro, Governor-General
 
@@ -19,6 +21,12 @@ Cindy Kiro, Governor-General
 At Wellington this 5th day of August 2024
 
 Present:<br>Her Excellency the Governor-General in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This order is administered by the Ministry of Education.
 
 This order is made under [section 582](../../../act/public/2020/38-education-and-training-act-2020.md#LMS172525) of the [Education and Training Act 2020](../../../act/public/2020/38-education-and-training-act-2020.md#LMS170674) on the advice and with the consent of the Executive Council.
 
@@ -859,47 +867,46 @@ A school’s study support grant time allowance, if any, is 0.16 of an FTTE for 
 
 <a id="LMS980362"></a>
 
-#### 43 Classroom release time allowance for permanent unit holders
+#### 43 Classroom release time allowance for permanent salary unit holders
 
 (1) A primary school, an intermediate school, or a specialist school classroom release time allowance for permanent salary unit holders (in FTTEs), if any, is calculated in accordance with the following formula (with the result rounded to 2 decimal places):
 
-A = (B − C) × 0.215 × 0.04
+A = B × 0.04
 
 where—
 
 *A* is the release time allowance for permanent salary unit holders (in FTTEs)
 
-*B* is the sum of 1 or more of the following that apply to the school:<br>- (a) its entitlement staffing:<br>- (b) any special education staffing allowance:<br>- (c) any special education management allowance:<br>- (d) the number of FTTEs for the time being represented by any senior teacher appointed in accordance with [clause 90](#LMS980443) to carry out special duties at normal schools:<br>- (e) the number of FTTEs for the time being represented by any supernumerary teachers who have elected to be redeployed in the school or approved for redeployment from another school:<br>- (f) the sum of any additional entitlements arising from an entitlement transfer agreement
-
-*C* is the sum of—<br>- (a) any entitlements that must be deducted as a result of an entitlement transfer agreement; and<br>- (b) 1\.
+*B* is the number of regular teachers at the school who hold at least 1 permanent salary unit.
 
 (2) A restricted composite school’s classroom release time allowance for permanent salary unit holders (in FTTEs), if any, is calculated in accordance with the following formula (with the result rounded to 2 decimal places):
 
-A = (B + C + D) × 0.215 × 0.04
+A = B × 0.04
 
 where—
 
 *A* is the release time allowance for permanent salary unit holders (in FTTEs)
 
-*B* is the number that is obtained by making the calculation required by [clause 62](#LMS980403), adjusted in accordance with [clause 63](#LMS980404), that is made to determine the school’s curriculum delivery allowance but, for the part of the calculation that adds the items in [clause 62(2)](#LMS980403), including only the items specified in [clause 62(2)(a) and (e)](#LMS980403)
-
-*C* is the product (rounded down to 1 decimal place, if not exactly divisible by 0.1) of—<br>- (a) the quotient obtained by dividing the sum of the items in [clause 8(b) and (g)](#LMS980298) that apply to the school by its weighted roll; and<br>- (b) the sum of the items, in relation to the school, in [clause 64(2)(a) and (b)](#LMS980405)
-
-*D* is the product (rounded down to 1 decimal place, if not exactly divisible by 0.1) of—<br>- (a) the quotient obtained by dividing the school’s years 7 and 8 roll by its total roll; and<br>- (b) the number in [clause 64(3)](#LMS980405) that applies to the school.
+*B* is the number of regular teachers at the school who hold at least 1 permanent salary unit.
 
 (3) An area school’s classroom release time allowance for permanent salary unit holders (in FTTEs), if any, is calculated in accordance with the following formula (with the result rounded to 2 decimal places):
 
-A = (B + C + D) × 0.306 × 0.04
+A = B × 0.04 × 0.65
 
 where—
 
 *A* is the release time allowance for permanent salary unit holders (in FTTEs)
 
-*B* the number that is obtained by making the calculation required by [clause 62](#LMS980403), adjusted in accordance with [clause 63](#LMS980404), that is made to determine the school’s curriculum delivery allowance but, for the part of the calculation that adds the items in [clause 62(2)](#LMS980403), including only the items specified in [clause 62(2)(a)](#LMS980403) and only as they apply to students in years 1 to 6
+*B* is the number of regular teachers at the school who hold at least 1 permanent salary unit and are predominantly teaching years 1 to 6.
 
-*C* is the product (rounded down to 1 decimal place, if not exactly divisible by 0.1) of—<br>- (a) the quotient obtained by dividing the sum of the items in [clause 8(a) and (b)](#LMS980298), but only as they apply to the school’s year 1 to 6 students, by its weighted roll; and<br>- (b) the sum of the items, in relation to the school, in [clause 64(2)(a) and (b)](#LMS980405)
+<details><summary>Amendment history</summary>
 
-*D* is the product (rounded down to 1 decimal place, if not exactly divisible by 0.1) of—<br>- (a) the quotient obtained by dividing the school’s year 1 to 6 roll by its total roll; and<br>- (b) the number in [clause 64(3)](#LMS980405) that applies to the school.
+- Clause 43 heading: amended, on 10 January 2025, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/252-education-2025-school-staffing-amendment-order-2024.md) of the Education (2025 School Staffing) Amendment Order 2024 (SL 2024/252).
+- Clause 43(1) formula: replaced, on 10 January 2025, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/252-education-2025-school-staffing-amendment-order-2024.md) of the Education (2025 School Staffing) Amendment Order 2024 (SL 2024/252).
+- Clause 43(2) formula: replaced, on 10 January 2025, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/252-education-2025-school-staffing-amendment-order-2024.md) of the Education (2025 School Staffing) Amendment Order 2024 (SL 2024/252).
+- Clause 43(3) formula: replaced, on 10 January 2025, by [clause 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/252-education-2025-school-staffing-amendment-order-2024.md) of the Education (2025 School Staffing) Amendment Order 2024 (SL 2024/252).
+
+</details>
 
 <a id="LMS980363"></a>
 
@@ -1105,7 +1112,7 @@ where—
 
 (1) A high school’s part-time teacher allowance (in FTTEs) is calculated in accordance with the following formula:
 
-A = (B × 0.007) + 0.1
+A = (B × 0.01584) + 0.1
 
 where—
 
@@ -1115,7 +1122,7 @@ where—
 
 (2) A restricted composite school’s part-time teacher allowance (in FTTEs) is calculated in accordance with the following formula:
 
-A = \[(B ÷ C) × (D × 0.007)\] + 0.1
+A = \[(B ÷ C) × (D × 0.01584)\] + 0.1
 
 where—
 
@@ -1144,6 +1151,13 @@ where—
 (4) A part-time teacher allowance calculated in accordance with a formula specified in this clause must be rounded to 2 decimal places.
 
 (5) In this clause, **part-time teacher** includes an itinerant teacher of music.
+
+<details><summary>Amendment history</summary>
+
+- Clause 58(1) formula: amended, on 10 January 2025, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/252-education-2025-school-staffing-amendment-order-2024.md) of the Education (2025 School Staffing) Amendment Order 2024 (SL 2024/252).
+- Clause 58(2) formula: amended, on 10 January 2025, by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/252-education-2025-school-staffing-amendment-order-2024.md) of the Education (2025 School Staffing) Amendment Order 2024 (SL 2024/252).
+
+</details>
 
 ### Adjustments to schools’ total regular staffing entitlements through transfer of staffing entitlements between schools
 
@@ -1555,7 +1569,13 @@ The Secretary may exempt a board, in respect of a school it administers, from th
 - (b) because of the size or location of the school, the students of the school need to have a structured literacy support teacher based at the school:
 - (c) the school provides a base from which its structured literacy support teacher can serve both that school and other schools in the area.
 
-(2) The maximum number of FTTEs in respect of which an exemption under subclause (1) may be granted (on a national basis and across all primary schools and area schools) is 271.
+(2) The maximum number of FTTEs in respect of which an exemption under subclause (1) may be granted (on a national basis and across all primary schools and area schools) is 317.
+
+<details><summary>Amendment history</summary>
+
+- Clause 89(2): amended, on 10 January 2025, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/252-education-2025-school-staffing-amendment-order-2024.md) of the Education (2025 School Staffing) Amendment Order 2024 (SL 2024/252).
+
+</details>
 
 <a id="LMS980443"></a>
 
@@ -1746,30 +1766,26 @@ The [Education (2023 School Staffing) Order 2022](https://github.com/joshmcarthu
 
 Rachel Hayward,<br>Clerk of the Executive Council.
 
-<a id="LMS980469"></a>
-
-## Explanatory note
-
-**This note is not part of the order but is intended to indicate its general effect.**
-
-This order, which comes into force on 5 September 2024, sets limits on the numbers of teachers who may be employed at payrolled schools during the 2025 school year.
-
-Aside from the renumbering owing to the addition of several new provisions to the [Education (2024 School Staffing) Order 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/209-education-2024-school-staffing-order-2023.md) (the **previous order**), the main changes to the previous order are as follows:
-
-- *[clause 21](#LMS980325)*, which used to concern the employment of part-time teachers at high schools and area schools, now concerns the employment of part-time teachers at area schools that predominately teach years 1 to 6:
-- *[clause 42(1)(d)](#LMS980358)* changes the multiplier for calculating a primary school’s, an intermediate school’s, or a special school’s classroom release time allowance from 0.06 or 0.08 (depending on the case) to 0.1:
-- *[clause 42(2)(c)](#LMS980358)* changes the multiplier for calculating a restricted composite school’s classroom release time allowance from 0.06 or 0.08 (depending on the case) to 0.1:
-- *[clause 42(3)(c)(v)](#LMS980358)* changes the multiplier for calculating an area school’s classroom release time allowance from 0.02 or 0.04 (depending on the case) to 0.06:
-- *[clause 43](#LMS980362)*, which is new, provides for calculating a primary school’s, an intermediate school’s, a specialist school’s, a restricted composite school’s, or an area school’s classroom release time allowance for permanent salary unit holders:
-- *[clause 55](#LMS980376)*, which is new, provides for calculating a high school’s pastoral care allowance:
-- *[clause 56](#LMS980379)*, which is new, provides for calculating a restricted composite school’s pastoral care allowance:
-- *[clause 57](#LMS980384)*, which is new, provides for calculating an area school’s pastoral care allowance:
-- *[clause 58](#LMS980389)*, which is new, provides for calculating a high school’s, a restricted composite school’s, or an area school’s part-time teacher allowance:
-- *[clause 62(2)(a)(vi)](#LMS980403)* changes the divisor for calculating a school’s curriculum delivery allowance in respect of the number of students in years 4 to 8 on the non-Māori-medium roll from 29 to 28:
-- *[clause 89](#LMS980442)*, which replaces [clause 83](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/209-education-2024-school-staffing-order-2023.md) of the previous order, sets out the circumstances regarding structured literacy in which the Secretary for Education may exempt a primary school or an area school from the limitations imposed by this order.
-
-Issued under the authority of the Legislation Act 2019.
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 8 August 2024.
 
-This order is administered by the Ministry of Education.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Education (2025 School Staffing) Order 2024 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+[Education (2025 School Staffing) Amendment Order 2024](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/252-education-2025-school-staffing-amendment-order-2024.md) (SL 2024/252)
