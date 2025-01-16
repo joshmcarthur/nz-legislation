@@ -10,9 +10,9 @@ gazetted: "2022-09-29"
 
 # Climate Change (Forestry) Regulations 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/266-climate-change-forestry-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/266-climate-change-forestry-regulations-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/266-climate-change-forestry-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/266/en/2024-06-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/266-climate-change-forestry-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/266-climate-change-forestry-regulations-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/266-climate-change-forestry-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/266/en/2025-01-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 June 2024
+**Version as at:** 16 January 2025
 
 Cindy Kiro, Governor-General
 
@@ -541,7 +541,7 @@ SR 2008/355 [r 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (a) is payable for all of the relevant carbon accounting areas in respect of which the person is a participant; and
 - (b) excludes any carbon accounting areas that are exempted under [regulation 15C](#LMS919477).
 
-(3) The EPA must calculate the amount of the annual charge by multiplying the total number of hectares of the area in respect of which the charge is payable by $30.25. The amount must be rounded to the nearest cent.
+(3) The EPA must calculate the amount of the annual charge by multiplying the total number of hectares of the area in respect of which the charge is payable by $14.90. The amount must be rounded to the nearest cent.
 
 (4) The EPA must calculate the amount of the annual charge—
 
@@ -562,6 +562,7 @@ SR 2008/355 [r 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 <details><summary>Amendment history</summary>
 
 - Regulation 15A: inserted, on 19 October 2023, by [regulation 5](../2023/264-climate-change-forestry-amendment-regulations-2023.md#LMS905779) of the Climate Change (Forestry) Amendment Regulations 2023 (SL 2023/264).
+- Regulation 15A(3): amended, on 16 January 2025, by [regulation 4](../2024/271-climate-change-forestry-amendment-regulations-no-2-2024.md#LMS1014500) of the Climate Change (Forestry) Amendment Regulations (No 2) 2024 (SL 2024/271).
 
 </details>
 
@@ -591,7 +592,7 @@ where—
 
 *a* is the total number of hectares of the area in respect of which the charge is payable
 
-*b* is $30.25
+*b* is $14.90
 
 *c* is the amount arrived at by dividing the remaining number of days in the financial year by 365.
 
@@ -610,6 +611,7 @@ where—
 <details><summary>Amendment history</summary>
 
 - Regulation 15B: inserted, on 19 October 2023, by [regulation 5](../2023/264-climate-change-forestry-amendment-regulations-2023.md#LMS905779) of the Climate Change (Forestry) Amendment Regulations 2023 (SL 2023/264).
+- Regulation 15B(3) formula item b: amended, on 16 January 2025, by [regulation 5](../2024/271-climate-change-forestry-amendment-regulations-no-2-2024.md#LMS1014501) of the Climate Change (Forestry) Amendment Regulations (No 2) 2024 (SL 2024/271).
 
 </details>
 
@@ -624,18 +626,27 @@ where—
   - (ii) have the forest type *indigenous*; and
 - (b) the trees of that forest type are less than 6 years of age.
 
-(2) A person who is eligible for an exemption from a requirement to pay an annual charge may claim the exemption—
+(2) A person who is eligible for an exemption from a requirement to pay an annual charge may claim the exemption,—
 
-- (a) by notifying the EPA of their eligibility before 1 July of the financial year; or
-- (b) if the carbon accounting area is constituted within 20 working days before 1 July of that year, by notifying the EPA of their eligibility no later than 20 working days after the constitution date.
+- (a) for the financial year ending 30 June 2025, by notifying the EPA of their eligibility no later than 14 February 2025:
+- (b) for each subsequent financial year,—
+  - (i) by notifying the EPA of their eligibility before 1 July of the financial year; or
+  - (ii) if the carbon accounting area is constituted within 20 working days before 1 July of that year, by notifying the EPA of their eligibility no later than 20 working days after the constitution date.
 
-(3) A person who is eligible for an exemption from a requirement to pay a part-charge may claim the exemption by notifying the EPA of their eligibility within 20 working days after the EPA has given notice to the person of the matters referred to in [regulation 15B(1)(a)(i) or (ii) or (b)](#LMS919476).
+(3) A person who is eligible for an exemption from a requirement to pay a part-charge may claim the exemption by notifying the EPA of their eligibility after the EPA has given notice to the person of the matters referred to in [regulation 15B(1)(a)(i) or (ii) or (b)](#LMS919476) as follows:
+
+- (a) for the financial year ending 30 June 2025,—
+  - (i) in relation to a notice given by the EPA before 16 January 2025, by the eligible person notifying the EPA no later than 14 February 2025:
+  - (ii) in relation to a notice given by the EPA on or after 16 January 2025, by the eligible person notifying the EPA within 20 working days after the EPA has given notice:
+- (b) for each subsequent financial year, by the eligible person notifying the EPA within 20 working days after the EPA has given notice.
 
 (4) The EPA must grant an exemption under this regulation unless it is satisfied that the person is not eligible for the exemption, in which case the EPA must provide written reasons.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 15C: inserted, on 19 October 2023, by [regulation 5](../2023/264-climate-change-forestry-amendment-regulations-2023.md#LMS905779) of the Climate Change (Forestry) Amendment Regulations 2023 (SL 2023/264).
+- Regulation 15C(2): replaced, on 16 January 2025, by [regulation 6(1)](../2024/271-climate-change-forestry-amendment-regulations-no-2-2024.md#LMS1014502) of the Climate Change (Forestry) Amendment Regulations (No 2) 2024 (SL 2024/271).
+- Regulation 15C(3): replaced, on 16 January 2025, by [regulation 6(2)](../2024/271-climate-change-forestry-amendment-regulations-no-2-2024.md#LMS1014502) of the Climate Change (Forestry) Amendment Regulations (No 2) 2024 (SL 2024/271).
 
 </details>
 
@@ -4249,6 +4260,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Climate Change (Forestry) Amendment Regulations (No 2) 2024](../2024/271-climate-change-forestry-amendment-regulations-no-2-2024.md#LMS1014494) (SL 2024/271)
 
 [Climate Change (Forestry) Amendment Regulations 2024](../2024/126-climate-change-forestry-amendment-regulations-2024.md#LMS968712) (SL 2024/126)
 
