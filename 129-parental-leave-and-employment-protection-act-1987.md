@@ -9,9 +9,9 @@ assent: "1987-07-10"
 
 # Parental Leave and Employment Protection Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/129/en/2024-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/129/en/2025-01-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2024
+**Version as at:** 20 January 2025
 
 **Assent:** 10 July 1987
 
@@ -1336,15 +1336,13 @@ An employer must deal with a request for negotiated carer leave as soon as possi
 
 <details><summary>Amendment history</summary>
 
-- Part 3B: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Part 3B: repealed, on 20 January 2025, by [section 30JA](#LMS350821).
 
 </details>
 
 <a id="LMS350821"></a>
 
 #### 30JA Repeal of this Part
-
-This Part is repealed immediately after the expiry of the 2-year period that starts at the end of the COVID-19 response period.
 
 2025-01-20
 
@@ -1354,81 +1352,65 @@ Part 3B is repealed immediately after the expiry of the 2-year period that start
 
 <details><summary>Amendment history</summary>
 
-- Section 30JA: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 30JA: repealed, on 20 January 2025, by [section 30JA](#LMS350821).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS350822"></a>
 
 #### 30JB Retrospective application of this Part
 
-This Part applies on and from 25 March 2020 as if it were in force on and from that date.
-
 <details><summary>Amendment history</summary>
 
-- Section 30JB: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 30JB: repealed, on 20 January 2025, by [section 30JA](#LMS350821).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS350831"></a>
 
 #### 30JC Interpretation
 
-In this Part,—
-
-**COVID-19 response period** means the period starting on 25 March 2020 and ending 3 months after the date on which the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked
-
-**COVID-19 response work** means work that occurs (all or in part) during the COVID-19 response period
-
-**COVID-19 response worker** has the meaning given in [section 30JD](#LMS350833)
-
-**parental leave** does not include partner’s leave.
-
 <details><summary>Amendment history</summary>
 
-- Section 30JC: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 30JC: repealed, on 20 January 2025, by [section 30JA](#LMS350821).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS350833"></a>
 
 #### 30JD Meaning of COVID-19 response worker
 
-(1) This section applies to a person if—
-
-- (a) the person is entitled to parental leave; and
-- (b) the person is—
-  - (i) an employee who has agreed with their employer to temporarily return to work to respond to circumstances related to the outbreak of COVID-19; or
-  - (ii) a self-employed person who wants to temporarily return to work to respond to circumstances related to the outbreak of COVID-19.
-
-(2) A person to whom this section applies is a **COVID-19 response worker** if, in circumstances related to the outbreak of COVID-19,—
-
-- (a) their role cannot reasonably be filled by another person (because of the person’s skill, qualifications, or experience); or
-- (b) there is higher demand than usual for workers doing their role.
-
 <details><summary>Amendment history</summary>
 
-- Section 30JD: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 30JD: repealed, on 20 January 2025, by [section 30JA](#LMS350821).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS350834"></a>
 
 #### 30JE COVID-19 response work day is not keeping-in-touch day
 
-A day of COVID-19 response work is not a keeping-in-touch day.
-
 <details><summary>Amendment history</summary>
 
-- Section 30JE: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 30JE: repealed, on 20 January 2025, by [section 30JA](#LMS350821).
 
 </details>
+
+*\[Repealed\]*
 
 ### Parental leave payments
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Heading: repealed, on 20 January 2025, by [section 30JA](#LMS350821).
 
 </details>
 
@@ -1436,123 +1418,79 @@ A day of COVID-19 response work is not a keeping-in-touch day.
 
 #### 30JF Application for parental leave payments after period of COVID-19 response work
 
-(1) This section applies to a COVID-19 response worker who has not yet received all the parental leave payments to which the worker is entitled under—
-
-- (a) [section 71D](#DLM121550); and
-- (b) [section 71J](#DLM121593) (as that section applies to a COVID-19 response worker in accordance with [section 30JK](#LMS350841)); and
-- (c) [section 71L](#DLM121703) (as that section applies to a COVID-19 response worker in accordance with [section 30JI](#LMS350839)).
-
-(2) The worker is entitled to parental leave payments if—
-
-- (a) the worker has applied for parental leave payments under [section 71I](#DLM121584); and
-- (b) the worker temporarily returns to work for COVID-19 response work; and
-- (c) the worker applies for payment in accordance with subsection (5).
-
-(3) The temporary return—
-
-- (a) may not be for longer than 12 weeks (unless a Labour Inspector determines that a longer period is reasonable under [section 30JS](#LMS350858)); and
-- (b) must be in 1 continuous period (unless a Labour Inspector determines that more than 1 period is reasonable under [section 30JS](#LMS350858)).
-
-(4) The worker may apply to the department for parental leave payments to be paid for the period for which the worker resumes parental leave after finishing COVID-19 response work.
-
-(5) The application must include—
-
-- (a) the date on which the worker will resume (or has resumed) parental leave; and
-- (b) confirmation that the worker—
-  - (i) is a COVID-19 response worker; and
-  - (ii) is applying in relation to COVID-19 response work; and
-  - (iii) has not yet received all the parental leave payments referred to in subsection (1).
-
 <details><summary>Amendment history</summary>
 
-- Section 30JF: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 30JF: repealed, on 20 January 2025, by [section 30JA](#LMS350821).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS350837"></a>
 
 #### 30JG COVID-19 response worker must notify temporary return to work if receiving payment
 
-(1) A COVID-19 response worker must notify the department under this section and not under [section 71U(1)](#DLM121744) if, during the period for which the worker is receiving a parental leave payment or preterm baby payment, the worker temporarily returns to work for COVID-19 response work.
-
-(2) The worker may notify at the same time as the worker applies under [section 30JF](#LMS350836) for payments to resume after the temporary return to work.
-
-(3) This section overrides the obligation in [section 71U(1)](#DLM121744) for the worker to notify the department of the worker’s return to work.
-
 <details><summary>Amendment history</summary>
 
-- Section 30JG: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 30JG: repealed, on 20 January 2025, by [section 30JA](#LMS350821).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS350838"></a>
 
 #### 30JH No payments in relation to period of COVID-19 response work
 
-(1) The department must not pay parental leave payments or preterm baby payments to a COVID-19 response worker in relation to the period of COVID-19 response work.
-
-(2) Any payments received by the worker in respect of that period are recoverable under [section 71X](#DLM121753) as an overpayment.
-
 <details><summary>Amendment history</summary>
 
-- Section 30JH: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 30JH: repealed, on 20 January 2025, by [section 30JA](#LMS350821).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS350839"></a>
 
 #### 30JI End of parental leave payments
 
-(1) [Section 71L(1)](#DLM121703) does not apply to a COVID-19 response worker and this section applies instead.
-
-(2) A parental leave payment is payable to the worker in respect of a child for a period that ends on the earlier of—
-
-- (a) the date on which the worker has received all the parental leave payments to which the worker is entitled under [section 71D](#DLM121550) and [section 71J](#DLM121593) (as that section applies to a COVID-19 response worker in accordance with [section 30JK](#LMS350841)); and
-- (b) the date on which the worker permanently returns to work as an employee or a self-employed person (as notified under [section 71U](#DLM121744)).
-
 <details><summary>Amendment history</summary>
 
-- Section 30JI: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 30JI: repealed, on 20 January 2025, by [section 30JA](#LMS350821).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS350840"></a>
 
 #### 30JJ Primary carer leave need not be for 1 continuous period
 
-(1) The requirement in [section 9](#DLM120467) that primary carer leave be taken in 1 continuous period does not apply to a COVID-19 response worker and instead there may be more than 1 period of primary carer leave.
-
-(2) However, the periods must not together exceed the maximum period allowed under [section 9](#DLM120467).
-
-(3) This Act applies accordingly so that references to a period of leave must be read as references to periods.
-
 <details><summary>Amendment history</summary>
 
-- Section 30JJ: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 30JJ: repealed, on 20 January 2025, by [section 30JA](#LMS350821).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS350841"></a>
 
 #### 30JK Payment need not relate to 1 continuous period
 
-(1) The requirement in [sections 71DA(2)](#DLM121555) and [71J](#DLM121593) that payment be made for 1 continuous period does not apply to a COVID-19 response worker and instead there may be more than 1 period.
-
-(2) However, the periods must not together exceed the maximum period for which payments are payable under [section 71DA(2)](#DLM121555) or [71J](#DLM121593).
-
-(3) This Act applies accordingly so that references to a period during which payments are payable must be read as references to periods.
-
 <details><summary>Amendment history</summary>
 
-- Section 30JK: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 30JK: repealed, on 20 January 2025, by [section 30JA](#LMS350821).
 
 </details>
+
+*\[Repealed\]*
 
 ### Extended leave
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Heading: repealed, on 20 January 2025, by [section 30JA](#LMS350821).
 
 </details>
 
@@ -1560,22 +1498,19 @@ A day of COVID-19 response work is not a keeping-in-touch day.
 
 #### 30JL Applicable end date for extended leave
 
-For the purposes of [section 27](#DLM120655), the **applicable end date** for a COVID-19 response worker’s extended leave means,—
-
-- (a) in relation to employees who meet the 6-month employment test, the date on which the worker has had 6 months of parental leave; and
-- (b) in relation to employees who meet the 12-month employment test, the date on which the worker has had 12 months of parental leave.
-
 <details><summary>Amendment history</summary>
 
-- Section 30JL: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 30JL: repealed, on 20 January 2025, by [section 30JA](#LMS350821).
 
 </details>
+
+*\[Repealed\]*
 
 ### Preterm baby payments
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Heading: repealed, on 20 January 2025, by [section 30JA](#LMS350821).
 
 </details>
 
@@ -1583,28 +1518,19 @@ For the purposes of [section 27](#DLM120655), the **applicable end date** for a 
 
 #### 30JM Preterm baby payments
 
-(1) This section applies (and [section 71DA(5A)(a)(i)](#DLM121555) does not) to a COVID-19 response worker who is entitled to a preterm baby payment under section 71DA.
-
-(2) If the worker temporarily returns to work for COVID-19 response work, the department must not pay preterm baby payments to the worker in relation to the period of COVID-19 response work.
-
-(3) Any preterm baby payments received by the worker in respect of that period are recoverable under [section 71X](#DLM121753) as an overpayment.
-
-(4) However, if the return to work finishes before the end of the preterm baby payment period, the worker’s preterm baby payments—
-
-- (a) resume on the date on which the worker resumes parental leave; and
-- (b) continue until the end of what would have been the 36th week of pregnancy had the child not been born prematurely.
-
 <details><summary>Amendment history</summary>
 
-- Section 30JM: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 30JM: repealed, on 20 January 2025, by [section 30JA](#LMS350821).
 
 </details>
+
+*\[Repealed\]*
 
 ### Remuneration and holiday pay for COVID-19 response workers
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Heading: repealed, on 20 January 2025, by [section 30JA](#LMS350821).
 
 </details>
 
@@ -1612,21 +1538,19 @@ For the purposes of [section 27](#DLM120655), the **applicable end date** for a 
 
 #### 30JN Remuneration and holiday pay for COVID-19 response workers
 
-(1) A temporary return to work by a COVID-19 response worker for COVID-19 response work is not a return to work for the purposes of [section 42(2)(c)](#DLM120699).
-
-(2) [Section 21(2)](../2003/129-holidays-act-2003.md#DLM236884) of the Holidays Act 2003 must be used to calculate an employee’s holiday pay entitlements in respect of any portion of annual holidays that relates to a period of COVID-19 response work.
-
 <details><summary>Amendment history</summary>
 
-- Section 30JN: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 30JN: repealed, on 20 January 2025, by [section 30JA](#LMS350821).
 
 </details>
+
+*\[Repealed\]*
 
 ### Subsequent children
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Heading: repealed, on 20 January 2025, by [section 30JA](#LMS350821).
 
 </details>
 
@@ -1634,31 +1558,31 @@ For the purposes of [section 27](#DLM120655), the **applicable end date** for a 
 
 #### 30JO Parental leave within 6 months of end of previous period of parental leave in respect of another child
 
-[Section 6](#DLM120450) does not apply to a COVID-19 response worker (in respect of a subsequent child) if a period of 6 months has elapsed after the end of the period for which a COVID-19 response worker would have taken parental leave (but for the COVID-19 response work).
-
 <details><summary>Amendment history</summary>
 
-- Section 30JO: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 30JO: repealed, on 20 January 2025, by [section 30JA](#LMS350821).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS350851"></a>
 
 #### 30JP Subsequent parental leave payments
 
-[Section 71F(a)](#DLM121568) does not apply to a COVID-19 response worker if a period of 6 months has elapsed after the end of the period for which the worker would have received a parental leave payment (but for the COVID-19 response work).
-
 <details><summary>Amendment history</summary>
 
-- Section 30JP: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 30JP: repealed, on 20 January 2025, by [section 30JA](#LMS350821).
 
 </details>
+
+*\[Repealed\]*
 
 ### Regulations
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Heading: repealed, on 20 January 2025, by [section 30JA](#LMS350821).
 
 </details>
 
@@ -1666,22 +1590,19 @@ For the purposes of [section 27](#DLM120655), the **applicable end date** for a 
 
 #### 30JQ Regulations
 
-Regulations may be made under [section 73](#DLM121784) prescribing the information that must be given in, or the documents that must be attached to,—
-
-- (a) an application under [section 30JF](#LMS350836) by a COVID-19 response worker for parental leave payments:
-- (b) a notice relating to a return to work by a COVID-19 response worker.
-
 <details><summary>Amendment history</summary>
 
-- Section 30JQ: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 30JQ: repealed, on 20 January 2025, by [section 30JA](#LMS350821).
 
 </details>
+
+*\[Repealed\]*
 
 ### Department’s discretion in relation to this Part
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Heading: repealed, on 20 January 2025, by [section 30JA](#LMS350821).
 
 </details>
 
@@ -1689,25 +1610,19 @@ Regulations may be made under [section 73](#DLM121784) prescribing the informati
 
 #### 30JR Department’s discretion about irregular applications
 
-[Section 71IA](#DLM121589) applies to an application made under [section 30JF](#LMS350836) as if an **irregularity** includes—
-
-- (a) an application being made after the COVID-19 response worker has begun COVID-19 response work; and
-- (b) an application under [section 71I](#DLM121584) being made at the same time as an application under [section 30JF](#LMS350836); and
-- (c) an application being made after the COVID-19 response worker has begun parental leave again after completing COVID-19 response work; and
-- (d) an application being made after the commencement of this section and in respect of COVID-19 response work that occurred at any time during the COVID-19 response period (whether the work was performed before or after the commencement of this section); and
-- (e) an application being made after a notice was given in accordance with [section 71U](#DLM121744) (and the department may treat the notice as sufficient to comply with [section 30JG](#LMS350837)).
-
 <details><summary>Amendment history</summary>
 
-- Section 30JR: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 30JR: repealed, on 20 January 2025, by [section 30JA](#LMS350821).
 
 </details>
+
+*\[Repealed\]*
 
 ### Role of Labour Inspectors in relation to this Part
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Heading: repealed, on 20 January 2025, by [section 30JA](#LMS350821).
 
 </details>
 
@@ -1715,22 +1630,13 @@ Regulations may be made under [section 73](#DLM121784) prescribing the informati
 
 #### 30JS Labour Inspectors may make determinations
 
-(1) A Labour Inspector may determine, for the purposes of an application made under [section 30JF](#LMS350836),—
-
-- (a) that a temporary return to work for longer than 12 weeks is a temporary return to work and is a reasonable period in the circumstances; or
-- (b) that more than 1 temporary return to work is reasonable in the circumstances and is a temporary return to work, as long as the returns do not together exceed a period of 12 weeks (or any other period determined under paragraph (a)).
-
-(2) A Labour Inspector must, as soon as practicable after making a determination, serve a copy on the worker and any employer.
-
-(3) The consequences of a determination are that it is prima facie evidence of the matter determined.
-
-(4) [Sections 70C](#DLM121085) and [70E](#DLM121089) apply to a determination under this section in the same way as those sections apply to a determination under [section 70A](#DLM121078).
-
 <details><summary>Amendment history</summary>
 
-- Section 30JS: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 30JS: repealed, on 20 January 2025, by [section 30JA](#LMS350821).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM120668"></a>
 
@@ -4452,8 +4358,6 @@ Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-ac
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
-COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
-
 Regulatory Systems (Workforce) Amendment Act 2019 (2019 No 63): [Part 3](../2019/63-regulatory-systems-workforce-amendment-act-2019.md#LMS83704)
 
 [Parental Leave and Employment Protection Amendment Act 2017](../2017/45-parental-leave-and-employment-protection-amendment-act-2017.md#DLM7480802) (2017 No 45)
@@ -4499,3 +4403,5 @@ Employment Relations Act 2000 (2000 No 24): [section 240](../2000/24-employment-
 Parental Leave and Employment Protection Amendment Act 1991 (1991 No 28)
 
 Public Finance Act 1989 (1989 No 44): [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942)
+
+Parental Leave and Employment Protection Act 1987 (1987 No 129): [section 30JA](#LMS350821)
