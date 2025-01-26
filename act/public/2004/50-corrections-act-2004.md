@@ -9,9 +9,9 @@ assent: "2004-06-03"
 
 # Corrections Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/50-corrections-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/50-corrections-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/50-corrections-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/50/en/2024-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/50-corrections-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/50-corrections-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/50-corrections-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/50/en/2025-01-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2024
+**Version as at:** 26 January 2025
 
 **Assent:** 3 June 2004
 
@@ -274,7 +274,8 @@ This Act is the Corrections Act 2004.
 - (h) the Human Rights Commission; or
 - (i) the Independent Police Conduct Authority; or
 - (j) the Privacy Commissioner; or
-- (k) a national preventive mechanism (as defined in [section 16](../1989/106-crimes-of-torture-act-1989.md#DLM192871) of the Crimes of Torture Act 1989)
+- (k) a national preventive mechanism (as defined in [section 16](../1989/106-crimes-of-torture-act-1989.md#DLM192871) of the Crimes of Torture Act 1989); or
+- (l) the Inspector-General of Defence
 
 **Ombudsman** includes any employee of the Office of the Ombudsmen
 
@@ -477,6 +478,7 @@ This Act is the Corrections Act 2004.
 - Section 3(1) **official agency** paragraph (i): amended, on 29 November 2007, by [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
 - Section 3(1) **official agency** paragraph (j): amended, on 3 April 2009, by [section 4(4)](../2009/3-corrections-amendment-act-2009.md#DLM1098314) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 3(1) **official agency** paragraph (k): inserted, on 3 April 2009, by [section 4(4)](../2009/3-corrections-amendment-act-2009.md#DLM1098314) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 3(1) **official agency** paragraph (l): inserted, on 26 January 2025, by [section 56](../2023/42-inspector-general-of-defence-act-2023.md#LMS717728) of the Inspector-General of Defence Act 2023 (2023 No 42).
 - Section 3(1) **person under control or supervision**: replaced, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 3(1) **person under control or supervision** paragraph (d): repealed, on 17 December 2016, by [section 28(2)](../2016/104-statutes-amendment-act-2016.md#DLM6623782) of the Statutes Amendment Act 2016 (2016 No 104).
 - Section 3(1) **Police Complaints Authority**: repealed, on 29 November 2007, by [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
@@ -3056,8 +3058,8 @@ Subject to any restrictions set out in this Act or regulations made under this A
 - Section 85(1A): inserted, on 1 October 2024, by [section 20(3)](../2024/41-corrections-amendment-act-2024.md#LMS856380) of the Corrections Amendment Act 2024 (2024 No 41).
 - Section 85(2): amended, on 1 October 2024, by [section 20(2)](../2024/41-corrections-amendment-act-2024.md#LMS856380) of the Corrections Amendment Act 2024 (2024 No 41).
 - Section 85(3): amended, on 1 October 2024, by [section 20(2)](../2024/41-corrections-amendment-act-2024.md#LMS856380) of the Corrections Amendment Act 2024 (2024 No 41).
-- Section 85(3A): inserted, on 1 October 2024, by section 20(4) of the Corrections Amendment Act 2024 (2024 No 41).
-- Section 85(3B): inserted, on 1 October 2024, by section 20(4) of the Corrections Amendment Act 2024 (2024 No 41).
+- Section 85(3A): inserted, on 1 October 2024, by [section 20(4)](../2024/41-corrections-amendment-act-2024.md#LMS856380) of the Corrections Amendment Act 2024 (2024 No 41).
+- Section 85(3B): inserted, on 1 October 2024, by [section 20(4)](../2024/41-corrections-amendment-act-2024.md#LMS856380) of the Corrections Amendment Act 2024 (2024 No 41).
 - Section 85(4): amended, on 1 October 2024, by [section 20(5)](../2024/41-corrections-amendment-act-2024.md#LMS856380) of the Corrections Amendment Act 2024 (2024 No 41).
 - Section 85(5): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
@@ -7101,11 +7103,11 @@ If a prison manager believes on reasonable grounds that an unauthorised electron
 
 - Section 190(1): amended, on 25 January 2005, by [section 37(1)](113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 190(1)(b)(i): amended, on 15 December 2005, by [section 5](../2005/97-corrections-amendment-act-2005.md#DLM361180) of the Corrections Amendment Act 2005 (2005 No 97).
-- Section 190(1)(c): amended, on 1 October 2024, by [section 47(1)](../2024/41-corrections-amendment-act-2024.md#LMS856487) of the Corrections Amendment Act 2024 (2024 No 41).
-- Section 190(1)(d): amended, on 1 October 2024, by [section 47(2)](../2024/41-corrections-amendment-act-2024.md#LMS856487) of the Corrections Amendment Act 2024 (2024 No 41).
-- Section 190(1)(e)(i): amended, on 1 October 2024, by [section 47(3)](../2024/41-corrections-amendment-act-2024.md#LMS856487) of the Corrections Amendment Act 2024 (2024 No 41).
-- Section 190(1)(ea): inserted, on 1 October 2024, by [section 47(4)](../2024/41-corrections-amendment-act-2024.md#LMS856487) of the Corrections Amendment Act 2024 (2024 No 41).
-- Section 190(1)(eb): inserted, on 1 October 2024, by [section 47(4)](../2024/41-corrections-amendment-act-2024.md#LMS856487) of the Corrections Amendment Act 2024 (2024 No 41).
+- Section 190(1)(c): amended, on 1 October 2024, by [section 47(1)](../2024/41-corrections-amendment-act-2024.md#LMS856500) of the Corrections Amendment Act 2024 (2024 No 41).
+- Section 190(1)(d): amended, on 1 October 2024, by [section 47(2)](../2024/41-corrections-amendment-act-2024.md#LMS856500) of the Corrections Amendment Act 2024 (2024 No 41).
+- Section 190(1)(e)(i): amended, on 1 October 2024, by [section 47(3)](../2024/41-corrections-amendment-act-2024.md#LMS856500) of the Corrections Amendment Act 2024 (2024 No 41).
+- Section 190(1)(ea): inserted, on 1 October 2024, by [section 47(4)](../2024/41-corrections-amendment-act-2024.md#LMS856500) of the Corrections Amendment Act 2024 (2024 No 41).
+- Section 190(1)(eb): inserted, on 1 October 2024, by [section 47(4)](../2024/41-corrections-amendment-act-2024.md#LMS856500) of the Corrections Amendment Act 2024 (2024 No 41).
 - Section 190(3)(a)(i): amended, on 5 March 2013, by [section 41](../2013/5-corrections-amendment-act-2013.md#DLM4035982) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 190(3)(a)(i): amended, on 8 December 2009, by [section 8(1)](../2009/59-corrections-contract-management-of-prisons-amendment-act-2009.md#DLM1888329) of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).
 - Section 190(3)(a)(ii): amended, on 8 December 2009, by [section 8(1)](../2009/59-corrections-contract-management-of-prisons-amendment-act-2009.md#DLM1888329) of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).
@@ -8220,7 +8222,7 @@ Any drug and alcohol strategy issued under section 36B of the Penal Institutions
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1AA Part 1: inserted, on 1 October 2024, by section 51 of the Corrections Amendment Act 2024 (2024 No 41).
+- Schedule 1AA Part 1: inserted, on 1 October 2024, by [section 51](../2024/41-corrections-amendment-act-2024.md#LMS856503) of the Corrections Amendment Act 2024 (2024 No 41).
 
 </details>
 
@@ -8232,7 +8234,7 @@ In [clauses 3 to 5](#LMS997215), unless the context otherwise requires, **commen
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1AA clause 1: inserted, on 1 October 2024, by section 51 of the Corrections Amendment Act 2024 (2024 No 41).
+- Schedule 1AA clause 1: inserted, on 1 October 2024, by [section 51](../2024/41-corrections-amendment-act-2024.md#LMS856503) of the Corrections Amendment Act 2024 (2024 No 41).
 
 </details>
 
@@ -8250,7 +8252,7 @@ In [clauses 3 to 5](#LMS997215), unless the context otherwise requires, **commen
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1AA clause 2: inserted, on 1 October 2024, by section 51 of the Corrections Amendment Act 2024 (2024 No 41).
+- Schedule 1AA clause 2: inserted, on 1 October 2024, by [section 51](../2024/41-corrections-amendment-act-2024.md#LMS856503) of the Corrections Amendment Act 2024 (2024 No 41).
 
 </details>
 
@@ -8267,7 +8269,7 @@ In [clauses 3 to 5](#LMS997215), unless the context otherwise requires, **commen
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1AA clause 3: inserted, on 1 October 2024, by section 51 of the Corrections Amendment Act 2024 (2024 No 41).
+- Schedule 1AA clause 3: inserted, on 1 October 2024, by [section 51](../2024/41-corrections-amendment-act-2024.md#LMS856503) of the Corrections Amendment Act 2024 (2024 No 41).
 
 </details>
 
@@ -8281,7 +8283,7 @@ In [clauses 3 to 5](#LMS997215), unless the context otherwise requires, **commen
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1AA clause 4: inserted, on 1 October 2024, by section 51 of the Corrections Amendment Act 2024 (2024 No 41).
+- Schedule 1AA clause 4: inserted, on 1 October 2024, by [section 51](../2024/41-corrections-amendment-act-2024.md#LMS856503) of the Corrections Amendment Act 2024 (2024 No 41).
 
 </details>
 
@@ -8332,7 +8334,7 @@ In [clauses 3 to 5](#LMS997215), unless the context otherwise requires, **commen
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1AA clause 5: inserted, on 1 October 2024, by section 51 of the Corrections Amendment Act 2024 (2024 No 41).
+- Schedule 1AA clause 5: inserted, on 1 October 2024, by [section 51](../2024/41-corrections-amendment-act-2024.md#LMS856503) of the Corrections Amendment Act 2024 (2024 No 41).
 
 </details>
 
@@ -8921,6 +8923,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 Corrections Amendment Act 2024 (2024 No 41): [Part 1](../2024/41-corrections-amendment-act-2024.md#LMS856504)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
+
+Inspector-General of Defence Act 2023 (2023 No 42): [section 56](../2023/42-inspector-general-of-defence-act-2023.md#LMS717728)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
