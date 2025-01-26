@@ -9,9 +9,9 @@ assent: "1977-12-23"
 
 # Remuneration Authority Act 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/110-higher-salaries-commission-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/110/en/2024-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/110-higher-salaries-commission-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/110/en/2025-01-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2024
+**Version as at:** 26 January 2025
 
 **Former title:** Higher Salaries Commission Act 1977
 
@@ -1102,7 +1102,7 @@ The Civil List Amendment Act (No 2) 1970 is hereby repealed.
 - (a) are deemed to have continued to have effect on and from 1 July 2014; and
 - (b) continue to apply as if the expiry date specified in [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/462-parliamentary-salaries-and-allowances-determination-2013.md) of the determination were 30 June 2015.
 
-(2) For the purposes of [section 69(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Members of Parliament (Remuneration and Services) Act 2013, [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/462-parliamentary-salaries-and-allowances-determination-2013.md) and [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/462-parliamentary-salaries-and-allowances-determination-2013.md) of the determination are deemed not to have been superseded by the Parliamentary Salaries and Allowances Determination 2015.
+(2) For the purposes of [section 69(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Members of Parliament (Remuneration and Services) Act 2013, [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/462-parliamentary-salaries-and-allowances-determination-2013.md) and [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/462-parliamentary-salaries-and-allowances-determination-2013.md) of the determination are deemed not to have been superseded by the [Parliamentary Salaries and Allowances Determination 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/41-parliamentary-salaries-and-allowances-determination-2015.md).
 
 <details><summary>Amendment history</summary>
 
@@ -1323,6 +1323,8 @@ The Governor of the Reserve Bank of New Zealand
 
 The Health and Disability Commissioner
 
+The Inspector-General of Defence and the Deputy Inspector-General of Defence
+
 The Inspector-General of Intelligence and Security and the Deputy Inspector-General of Intelligence and Security
 
 Māori Trustee
@@ -1379,6 +1381,7 @@ The Solicitor-General
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4: amended, on 26 January 2025, by [section 56](../2023/42-inspector-general-of-defence-act-2023.md#LMS717728) of the Inspector-General of Defence Act 2023 (2023 No 42).
 - Schedule 4: amended, on 1 July 2024, by [section 71](../2023/48-integrity-sport-and-recreation-act-2023.md#LMS787154) of the Integrity Sport and Recreation Act 2023 (2023 No 48).
 - Schedule 4: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Schedule 4: amended, on 1 July 2023, by [section 41](../2022/44-children-and-young-peoples-commission-act-2022.md#LMS733241) of the Children and Young People's Commission Act 2022 (2022 No 44).
@@ -1573,6 +1576,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
 Integrity Sport and Recreation Act 2023 (2023 No 48): [section 71](../2023/48-integrity-sport-and-recreation-act-2023.md#LMS787154)
+
+Inspector-General of Defence Act 2023 (2023 No 42): [section 56](../2023/42-inspector-general-of-defence-act-2023.md#LMS717728)
 
 Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25): [section 94](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716140)
 
