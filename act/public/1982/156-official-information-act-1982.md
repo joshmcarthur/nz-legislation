@@ -9,9 +9,9 @@ assent: "1982-12-17"
 
 # Official Information Act 1982
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/156-official-information-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/156-official-information-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/156-official-information-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/156/en/2024-12-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/156-official-information-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/156-official-information-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/156-official-information-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/156/en/2025-01-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 December 2024
+**Version as at:** 26 January 2025
 
 **Assent:** 17 December 1982
 
@@ -106,7 +106,8 @@ An Act to make official information more freely available, to provide for proper
 - (l) does not include any evidence, submissions, or other information given or made to—
   - (i) the Judicial Conduct Commissioner, the Deputy Judicial Conduct Commissioner, or a Judicial Conduct Panel, in relation to any matter under the [Judicial Conduct Commissioner and Judicial Conduct Panel Act 2004](../2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md#DLM293552); or
   - (ii) the Judicial Complaints Lay Observer; and
-- (m) does not include information provided to the Government Statistician solely for research by or on behalf of an individual or an organisation (as defined in [section 6](../2022/39-data-and-statistics-act-2022.md#LMS418588) of the Data and Statistics Act 2022).
+- (m) does not include information provided to the Government Statistician solely for research by or on behalf of an individual or an organisation (as defined in [section 6](../2022/39-data-and-statistics-act-2022.md#LMS418588) of the Data and Statistics Act 2022); and
+- (n) does not include any working document or internal record, or any other information, document, or other thing, that is created by a person specified in [section 37(1)(a) to (f)](../2023/42-inspector-general-of-defence-act-2023.md#LMS723840) of the Inspector-General of Defence Act 2023 in the course of an investigation or assessment under that Act.
 
 **Ombudsmen** means the Ombudsmen holding office under the [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983)
 
@@ -219,6 +220,7 @@ that information shall, for the purposes of this Act, be deemed—
 - Section 2(1) **official information** paragraph (l): inserted, on 1 August 2005, by [section 35(1)](../2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md#DLM293718) of the Judicial Conduct Commissioner and Judicial Conduct Panel Act 2004 (2004 No 38).
 - Section 2(1) **official information** paragraph (l)(i): amended, on 23 March 2010, by [section 16(2)](../2010/5-judicial-conduct-commissioner-and-judicial-conduct-panel-deputy-commissioner.md#DLM1216636) of the Judicial Conduct Commissioner and Judicial Conduct Panel (Deputy Commissioner and Disposal of Complaints) Amendment Act 2010 (2010 No 5).
 - Section 2(1) **official information** paragraph (m): inserted, on 1 September 2022, by [section 104](../2022/39-data-and-statistics-act-2022.md#LMS454851) of the Data and Statistics Act 2022 (2022 No 39).
+- Section 2(1) **official information** paragraph (n): inserted, on 26 January 2025, by [section 56](../2023/42-inspector-general-of-defence-act-2023.md#LMS717728) of the Inspector-General of Defence Act 2023 (2023 No 42).
 - Section 2(1) **Oranga Tamariki system**: inserted, on 1 May 2023, by [section 60(3)](../2022/43-oversight-of-oranga-tamariki-system-act-2022.md#LMS591539) of the Oversight of Oranga Tamariki System Act 2022 (2022 No 43).
 - Section 2(1) **organisation** paragraph (a): replaced, on 24 October 2018, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md) of the Education Amendment Act 2018 (2018 No 40).
 - Section 2(1) **permanent resident of New Zealand**: replaced, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
@@ -2061,6 +2063,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 Fast-track Approvals Act 2024 (2024 No 56): [section 121](../2024/56-fast-track-approvals-act-2024.md#LMS943311)
+
+Inspector-General of Defence Act 2023 (2023 No 42): [section 56](../2023/42-inspector-general-of-defence-act-2023.md#LMS717728)
 
 Oversight of Oranga Tamariki System Act 2022 (2022 No 43): [section 60](../2022/43-oversight-of-oranga-tamariki-system-act-2022.md#LMS591539)
 
