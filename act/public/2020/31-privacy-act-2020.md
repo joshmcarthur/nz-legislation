@@ -9,9 +9,9 @@ assent: "2020-06-30"
 
 # Privacy Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/31-privacy-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/31-privacy-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/31-privacy-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/31/en/2024-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/31-privacy-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/31-privacy-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/31-privacy-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/31/en/2025-01-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2024
+**Version as at:** 26 January 2025
 
 **Assent:** 30 June 2020
 
@@ -845,7 +845,8 @@ IPPs 2, 3, and 4(b) do not apply to personal information collected by an intelli
   - (i) a government inquiry, until the final report of that inquiry is presented to the appointing Minister:
   - (ii) a public inquiry (including a Royal commission), until the final report of that inquiry is presented to the House of Representatives:
   - (iii) a person or body appointed under any Act to inquire into a specified matter; or
-- (e) personal information contained in a video record made under the [Evidence Regulations 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/204-evidence-regulations-2007.md) or any copy or transcript of the video record.
+- (e) personal information contained in a video record made under the [Evidence Regulations 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/204-evidence-regulations-2007.md) or any copy or transcript of the video record; or
+- (f) personal information held by the Inspector-General of Defence, the Deputy Inspector-General of Defence, or any employee of the Inspector-General of Defence in connection with the performance or exercise of the Inspector-General of Defence’s functions, duties, or powers that is not personal information about any employee or former employee of the Inspector-General of Defence in their capacity as an employee.
 
 (2) IPP 7 does not apply to personal information collected by the Government Statistician under the [Data and Statistics Act 2022](../2022/39-data-and-statistics-act-2022.md#LMS418572).
 
@@ -853,6 +854,7 @@ IPPs 2, 3, and 4(b) do not apply to personal information collected by an intelli
 
 <details><summary>Amendment history</summary>
 
+- Section 29(1)(f): inserted, on 26 January 2025, by [section 56](../2023/42-inspector-general-of-defence-act-2023.md#LMS717728) of the Inspector-General of Defence Act 2023 (2023 No 42).
 - Section 29(2): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 
 </details>
@@ -4447,8 +4449,9 @@ For the purpose of enabling the Commissioner to respond to inquiries from the pu
 
 - (a) an Ombudsman:
 - (b) the Health and Disability Commissioner:
-- (c) the Inspector-General of Intelligence and Security.
-- (d) the Independent Police Conduct Authority.
+- (c) the Inspector-General of Intelligence and Security:
+- (d) the Independent Police Conduct Authority:
+- (e) the Inspector-General of Defence.
 
 (2) For the purpose of consulting a person specified in subsection (1), the Commissioner may disclose to that person any information that the Commissioner considers necessary.
 
@@ -4459,6 +4462,7 @@ For the purpose of enabling the Commissioner to respond to inquiries from the pu
 <details><summary>Amendment history</summary>
 
 - Section 208(1)(d): inserted, on 30 November 2022, by [section 101](../2022/75-statutes-amendment-act-2022.md#LMS600220) of the Statutes Amendment Act 2022 (2022 No 75).
+- Section 208(1)(e): inserted, on 26 January 2025, by [section 56](../2023/42-inspector-general-of-defence-act-2023.md#LMS717728) of the Inspector-General of Defence Act 2023 (2023 No 42).
 
 </details>
 
@@ -5220,6 +5224,8 @@ Privacy (Information Sharing Agreement Facilitating Services for Veterans and Ot
 Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5): [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877)
 
 Land Transport (Road Safety) Amendment Act 2023 (2023 No 62): [section 55](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS865562)
+
+Inspector-General of Defence Act 2023 (2023 No 42): [section 56](../2023/42-inspector-general-of-defence-act-2023.md#LMS717728)
 
 Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24): [section 56](../2023/24-self-contained-motor-vehicles-legislation-act-2023.md#LMS737669)
 
