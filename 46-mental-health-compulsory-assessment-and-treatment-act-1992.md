@@ -9,9 +9,9 @@ assent: "1992-06-15"
 
 # Mental Health (Compulsory Assessment and Treatment) Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/46/en/2023-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/46/en/2025-01-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 October 2023
+**Version as at:** 26 January 2025
 
 **Assent:** 15 June 1992
 
@@ -4262,13 +4262,15 @@ Every person who commits an offence against this Act, or against any regulations
 - (e) a district inspector or an official visitor:
 - (f) the person in charge of the hospital:
 - (g) a barrister or solicitor:
-- (h) any psychiatrist from whom the patient has sought a second opinion about the patient's condition.
+- (h) any psychiatrist from whom the patient has sought a second opinion about the patient's condition:
+- (i) the Inspector-General of Defence.
 
 1969 No 16 s 62
 
 <details><summary>Amendment history</summary>
 
 - Section 123(3)(ba): inserted, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 123(3)(i): inserted, on 26 January 2025, by [section 56](../2023/42-inspector-general-of-defence-act-2023.md#LMS717728) of the Inspector-General of Defence Act 2023 (2023 No 42).
 
 </details>
 
@@ -5187,6 +5189,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Inspector-General of Defence Act 2023 (2023 No 42): [section 56](../2023/42-inspector-general-of-defence-act-2023.md#LMS717728)
 
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
