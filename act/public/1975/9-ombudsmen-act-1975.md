@@ -9,9 +9,9 @@ assent: "1975-06-26"
 
 # Ombudsmen Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2024-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2025-01-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2024
+**Version as at:** 26 January 2025
 
 **Assent:** 26 June 1975
 
@@ -662,6 +662,23 @@ and for the purposes of any such consultation, an Ombudsman may disclose to the 
 
 - Section 21C: inserted, on 2 July 1996, by [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md) of the Inspector-General of Intelligence and Security Act 1996 (1996 No 47).
 - Section 21C: amended, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
+
+</details>
+
+<a id="LMS1023015"></a>
+
+#### 21D Consultation with Inspector-General of Defence
+
+Notwithstanding anything in [section 21](#DLM431157), an Ombudsman may from time to time undertake consultation with the Inspector-General of Defence holding office under [section 7](../2023/42-inspector-general-of-defence-act-2023.md#LMS717622) of the Inspector-General of Defence Act 2023 in relation to any matter, including (without limitation) consultation—
+
+- (a) in relation to any matter arising out of or in the course of an investigation under this Act or any other enactment:
+- (b) in relation to any matter that is within the jurisdiction of the Inspector-General of Defence, whether or not the matter arises out of a particular complaint made under this Act,—
+
+and for the purposes of any such consultation, an Ombudsman may disclose to the Inspector-General of Defence such information as the Ombudsman considers necessary for that purpose.
+
+<details><summary>Amendment history</summary>
+
+- Section 21D: inserted, on 26 January 2025, by [section 56](../2023/42-inspector-general-of-defence-act-2023.md#LMS717728) of the Inspector-General of Defence Act 2023 (2023 No 42).
 
 </details>
 
@@ -1442,6 +1459,8 @@ Heritage New Zealand Pouhere Taonga
 
 Human Rights Commission
 
+Inspector-General of Defence
+
 Institutions established under [subpart 3](../2020/38-education-and-training-act-2020.md#LMS202419) of Part 4 of the Education and Training Act 2020
 
 Integrity Sport and Recreation Commission
@@ -1766,6 +1785,7 @@ WorkSafe New Zealand
 - Schedule 1 Part 2 Human Rights Commission: inserted, on 1 February 1994, by [section 145](../1993/82-human-rights-act-1993.md#DLM305710) of the Human Rights Act 1993 (1993 No 82).
 - Schedule 1 Part 2 Hydro Energy Limited: repealed, on 16 April 1999, by [clause 3](../../../secondary-legislation/pco-drafted/1999/101-state-owned-enterprises-meridian-energy-limited-order-1999.md#DLM282624) of the State-Owned Enterprises (Meridian Energy Limited) Order 1999 (SR 1999/101).
 - Schedule 1 Part 2 Industry New Zealand: repealed, on 1 July 2003, by [section 84](../2003/27-new-zealand-trade-and-enterprise-act-2003.md#DLM197801) of the New Zealand Trade and Enterprise Act 2003 (2003 No 27).
+- Schedule 1 Part 2 Inspector-General of Defence: inserted, on 26 January 2025, by [section 56](../2023/42-inspector-general-of-defence-act-2023.md#LMS717728) of the Inspector-General of Defence Act 2023 (2023 No 42).
 - Schedule 1 Part 2 Institutions established under Part 14 of the Education Act 1989: repealed, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Schedule 1 Part 2 Institutions established under subpart 3 of Part 4 of the Education and Training Act 2020: inserted, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Schedule 1 Part 2 Integrity Sport and Recreation Commission: inserted, on 1 July 2024, by [section 71](../2023/48-integrity-sport-and-recreation-act-2023.md#LMS787154) of the Integrity Sport and Recreation Act 2023 (2023 No 48).
@@ -2307,6 +2327,8 @@ Resource Management (Natural and Built Environment and Spatial Planning Repeal a
 Integrity Sport and Recreation Act 2023 (2023 No 48): [section 71](../2023/48-integrity-sport-and-recreation-act-2023.md#LMS787154)
 
 Education and Training Amendment Act 2023 (2023 No 45): [section 47](../2023/45-education-and-training-amendment-act-2023.md#LMS823983)
+
+Inspector-General of Defence Act 2023 (2023 No 42): [section 56](../2023/42-inspector-general-of-defence-act-2023.md#LMS717728)
 
 [Ombudsmen (Spatial Planning Board) Order 2023](../../../secondary-legislation/pco-drafted/2023/73-ombudsmen-spatial-planning-board-order-2023.md#LMS825948) (SL 2023/73)
 
