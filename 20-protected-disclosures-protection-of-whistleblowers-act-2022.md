@@ -9,9 +9,9 @@ assent: "2022-05-13"
 
 # Protected Disclosures (Protection of Whistleblowers) Act 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/20-protected-disclosures-protection-of-whistleblowers-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/20-protected-disclosures-protection-of-whistleblowers-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/20-protected-disclosures-protection-of-whistleblowers-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/20/en/2024-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/20-protected-disclosures-protection-of-whistleblowers-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/20-protected-disclosures-protection-of-whistleblowers-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/20-protected-disclosures-protection-of-whistleblowers-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/20/en/2025-01-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2024
+**Version as at:** 26 January 2025
 
 **Assent:** 13 May 2022
 
@@ -62,6 +62,8 @@ In this Act, unless the context otherwise requires,—
 
 **classified information** has the meaning given in [section 78AA](../1961/43-crimes-act-1961.md#DLM7453603) of the Crimes Act 1961
 
+**defence information** means information that relates to the activities of the New Zealand Defence Force other than activities of Veterans’ Affairs New Zealand
+
 **discloser** has the meaning given in [section 8](#LMS310311)
 
 **environment** has the meaning given in [section 2](../1986/127-environment-act-1986.md#DLM98980) of the Environment Act 1986
@@ -79,8 +81,8 @@ In this Act, unless the context otherwise requires,—
 
 - (a) the Department of the Prime Minister and Cabinet:
 - (b) the Ministry of Foreign Affairs and Trade:
-- (c) the Ministry of Defence:
-- (d) the New Zealand Defence Force
+- (c) the Ministry of Defence
+- (d) *\[Repealed\]*
 
 **international relations information** means information that—
 
@@ -124,6 +126,13 @@ In this Act, unless the context otherwise requires,—
 
 2000 No 7 [s 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/7-protected-disclosures-act-2000.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 4 **defence information**: inserted, on 26 January 2025, by [section 56](../2023/42-inspector-general-of-defence-act-2023.md#LMS717728) of the Inspector-General of Defence Act 2023 (2023 No 42).
+- Section 4 **international relations agency** paragraph (d): repealed, on 26 January 2025, by [section 56](../2023/42-inspector-general-of-defence-act-2023.md#LMS717728) of the Inspector-General of Defence Act 2023 (2023 No 42).
+
+</details>
+
 <a id="LMS301315"></a>
 
 #### 5 Transitional, savings, and related provisions
@@ -152,7 +161,7 @@ This Act binds the Crown.
 
 (1) The following flowchart gives an overview of how this Act applies to a discloser:
 
-![This graphic is a flow chart that is one-directional with arrows pointing to one or more options at each step. here is the flow chart described as a list. 1. Do you have a concern about behaviour in or by your organisation? Yes: 2. Are you a discloser as defined in section 8? If no 2A: This Act is not relevant to you if yes 3: Is your concern about serious wrongdoing as defined in section 10? if no 3A: This Act is not relevant to you if yes 3B: You have protections under this Act if you disclose the serious wrongdoing in accordance with sections 11 and 14 Note: a. Special rules apply to intelligence and security and international relations information b. You can seek information and guidance from an Ombudsman c. You do not have this Act's protections if you disclose in bad faith (section 9) or if you don't disclose in accordance with section 11 or 14 (for example, if you disclose straight to the media or on social media)](20-protected-disclosures-protection-of-whistleblowers-act-2022/whistleblowerflowchartg1v33.jpg)
+![This graphic is a flow chart that is one-directional with arrows pointing to one or more options at each step. here is the flow chart described as a list. 1. Do you have a concern about behaviour in or by your organisation? Yes: 2. Are you a discloser as defined in section 8? If no 2A: This Act is not relevant to you if yes 3: Is your concern about serious wrongdoing as defined in section 10? if no 3A: This Act is not relevant to you if yes 3B: You have protections under this Act if you disclose the serious wrongdoing in accordance with sections 11 and 14 Note: a. Special rules apply to intelligence and security and international relations information b. You can seek information and guidance from an Ombudsman c. You do not have this Act's protections if you disclose in bad faith (section 9) or if you don't disclose in accordance with section 11 or 14 (for example, if you disclose straight to the media or on social media)](20-protected-disclosures-protection-of-whistleblowers-act-2022/whistleblowerflowchartg1v35.jpg)
 
 **Protections under this Act**
 
@@ -170,6 +179,12 @@ This Act binds the Crown.
 (4) A person who discloses information in support of, or relating to, a protected disclosure is also entitled to protection under this Act (*see* [section 12](#LMS529622)).
 
 (5) This section is only a guide to the general scheme and effect of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 7(1) flowchart: replaced, on 26 January 2025, by [section 56](../2023/42-inspector-general-of-defence-act-2023.md#LMS717728) of the Inspector-General of Defence Act 2023 (2023 No 42).
+
+</details>
 
 <a id="LMS310311"></a>
 
@@ -247,9 +262,15 @@ In this Act, **serious wrongdoing** includes any act, omission, or course of con
   - (i) on a confidential basis; and
   - (ii) for the purposes of seeking advice about whether or how to make a protected disclosure in accordance with this Act.
 
-(5) If the disclosure is or includes intelligence and security information or international relations information, this section is subject to [sections 25(2)](#LMS305934), [27](#LMS306004), and [28](#LMS306005).
+(5) If the disclosure is or includes intelligence and security information, defence information, or international relations information, this section is subject to [sections 25(2)](#LMS305934), [27](#LMS306004), [27A](#LMS1023180), and [28](#LMS306005).
 
 2000 No 7 [ss 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/7-protected-disclosures-act-2000.md), [6A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/7-protected-disclosures-act-2000.md), [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/7-protected-disclosures-act-2000.md), [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/7-protected-disclosures-act-2000.md), [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/7-protected-disclosures-act-2000.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 11(5): replaced, on 26 January 2025, by [section 56](../2023/42-inspector-general-of-defence-act-2023.md#LMS717728) of the Inspector-General of Defence Act 2023 (2023 No 42).
+
+</details>
 
 <a id="LMS529622"></a>
 
@@ -338,9 +359,15 @@ In this Act, **serious wrongdoing** includes any act, omission, or course of con
 - (a) [section 11(3)](#LMS301320), which provides a discloser may disclose to an appropriate authority (including an Ombudsman) at any time; and
 - (b) [section 32](#LMS310635), which enables an Ombudsman to refer or investigate certain protected disclosures.
 
-(5) However, if the disclosure is or includes intelligence and security information or international relations information, this section is subject to [sections 27](#LMS306004) and [28](#LMS306005).
+(5) However, if the disclosure is or includes intelligence and security information, defence information, or international relations information, this section is subject to [sections 27](#LMS306004), [27A](#LMS1023180), and [28](#LMS306005).
 
 2000 No 7 [s 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/7-protected-disclosures-act-2000.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 14(5): replaced, on 26 January 2025, by [section 56](../2023/42-inspector-general-of-defence-act-2023.md#LMS717728) of the Inspector-General of Defence Act 2023 (2023 No 42).
+
+</details>
 
 <a id="LMS320936"></a>
 
@@ -375,7 +402,15 @@ In this Act, **serious wrongdoing** includes any act, omission, or course of con
 
 (7) The Inspector-General of Intelligence and Security may refer a disclosure under this section in a way that is consistent with [section 27(1)](#LMS306004).
 
+(8) The Inspector-General of Defence may refer a disclosure under this section in a way that is consistent with [section 27A(1)](#LMS1023180).
+
 2000 No 7 [s 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/7-protected-disclosures-act-2000.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 16(8): inserted, on 26 January 2025, by [section 56](../2023/42-inspector-general-of-defence-act-2023.md#LMS717728) of the Inspector-General of Defence Act 2023 (2023 No 42).
+
+</details>
 
 <a id="LMS301333"></a>
 
@@ -409,9 +444,15 @@ In this Act, **serious wrongdoing** includes any act, omission, or course of con
 
 (6) In this section, **law enforcement or regulatory agency** includes bodies within the meaning of **law enforcement agency** given in [section 3(1)](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012.
 
-(7) *See* [section 27](#LMS306004) for special rules relating to intelligence and security information.
+(7) *See* [section 27](#LMS306004) for special rules relating to intelligence and security information and [section 27A](#LMS1023180) for special rules relating to defence information.
 
 2000 No 7 [s 19(1), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/7-protected-disclosures-act-2000.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 17(7): amended, on 26 January 2025, by [section 56](../2023/42-inspector-general-of-defence-act-2023.md#LMS717728) of the Inspector-General of Defence Act 2023 (2023 No 42).
+
+</details>
 
 <a id="LMS459566"></a>
 
@@ -423,7 +464,13 @@ In this Act, **serious wrongdoing** includes any act, omission, or course of con
 
 - (a) a discloser may complain under [section 70](../2020/31-privacy-act-2020.md#LMS23443) of that Act, and [Part 5](../2020/31-privacy-act-2020.md#LMS23492) of that Act applies to their complaint (and the duties and powers of the Commissioner, Director, and Tribunal under that Act apply accordingly):
 - (b) the receiver has the onus of proving that [section 17(2)](#LMS306019) of this Act authorises the release (and [section 101](../2020/31-privacy-act-2020.md#LMS23476) of that Act does not apply):
-- (c) [Part 5](../2020/31-privacy-act-2020.md#LMS23492) of that Act applies subject to [section 27](#LMS306004) of this Act.
+- (c) [Part 5](../2020/31-privacy-act-2020.md#LMS23492) of that Act applies subject to [sections 27](#LMS306004) and [27A](#LMS1023180) of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 18(2)(c): amended, on 26 January 2025, by [section 56](../2023/42-inspector-general-of-defence-act-2023.md#LMS717728) of the Inspector-General of Defence Act 2023 (2023 No 42).
+
+</details>
 
 <a id="LMS312551"></a>
 
@@ -544,11 +591,23 @@ A receiver must refuse a request for information under the [Official Information
 
 - (a) the **appropriate authority** for a protected disclosure that is or includes international relations information is an Ombudsman only:
 - (b) the **appropriate authority** for a protected disclosure that is or includes intelligence and security information is the Inspector-General of Intelligence and Security only. *See*—
-  - (i) [section 27(3)](#LMS306004) for a disclosure relating to serious wrongdoing in or by the office of the Inspector-General:
-  - (ii) [section 16(7)](#LMS320973) for the Inspector-General’s ability to refer:
+  - (i) [section 27(3)](#LMS306004) for a disclosure relating to serious wrongdoing in or by the office of the Inspector-General of Intelligence and Security:
+  - (ii) [section 16(7)](#LMS320973) for the ability of the Inspector-General of Intelligence and Security to refer:
   - (iii) [sections 14](#LMS306029) and [27](#LMS306004) for the discloser’s entitlement to disclose further.
+- (c) the **appropriate authority** for a protected disclosure that is or includes defence information is the Inspector-General of Defence only. *See*—
+  - (i) [section 27A(3)](#LMS1023180) for a disclosure relating to serious wrongdoing in or by the office of the Inspector-General of Defence:
+  - (ii) [section 16(8)](#LMS320973) for the ability of the Inspector-General of Defence to refer:
+  - (iii) [sections 14](#LMS306029) and [27A](#LMS1023180) for the discloser’s entitlement to disclose further.
 
 2000 No 7 [ss 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/7-protected-disclosures-act-2000.md), [12(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/7-protected-disclosures-act-2000.md), [13(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/7-protected-disclosures-act-2000.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 25(2)(b)(i): replaced, on 26 January 2025, by [section 56](../2023/42-inspector-general-of-defence-act-2023.md#LMS717728) of the Inspector-General of Defence Act 2023 (2023 No 42).
+- Section 25(2)(b)(ii): replaced, on 26 January 2025, by [section 56](../2023/42-inspector-general-of-defence-act-2023.md#LMS717728) of the Inspector-General of Defence Act 2023 (2023 No 42).
+- Section 25(2)(c): inserted, on 26 January 2025, by [section 56](../2023/42-inspector-general-of-defence-act-2023.md#LMS717728) of the Inspector-General of Defence Act 2023 (2023 No 42).
+
+</details>
 
 <a id="LMS301334"></a>
 
@@ -604,6 +663,38 @@ and [sections 11(4)](#LMS301320) and [12](#LMS529622) apply accordingly.
 (7) For the purposes of [section 14(2)](#LMS306029), the only Minister a discloser may disclose intelligence and security information to is the Prime Minister or the Minister responsible for an intelligence and security agency.
 
 2000 No 7 [ss 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/7-protected-disclosures-act-2000.md), [14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/7-protected-disclosures-act-2000.md)
+
+<a id="LMS1023180"></a>
+
+#### 27A Special rules for defence information
+
+(1) A person may only disclose defence information to someone who holds an appropriate security clearance and is authorised to have access to the information.
+
+(2) A discloser who has made, or is considering making, a protected disclosure that is or includes defence information may seek information and guidance from the Inspector-General of Defence only (and not from an Ombudsman).
+
+(3) A discloser is entitled to protection under this Act for a protected disclosure made to the Minister responsible for defence if the disclosure—
+
+- (a) is or includes defence information; and
+- (b) relates to serious wrongdoing in or by the office of the Inspector-General of Defence—
+
+and [sections 11(4)](#LMS301320) and [12](#LMS529622) apply accordingly.
+
+(4) The New Zealand Defence Force, and any other public sector organisation that holds or has access to defence information, must—
+
+- (a) have internal procedures that reflect subsections (1) to (3); and
+- (b) apply [sections 13](#LMS306028), [17](#LMS306019), and [29](#LMS320346) in a way that is consistent with this section (in relation to defence information).
+
+(5) The Inspector-General of Defence may disclose defence information disclosed or referred under this Act only in accordance with the [Inspector-General of Defence Act 2023](../2023/42-inspector-general-of-defence-act-2023.md#LMS717591).
+
+(6) This section overrides [section 17(5)](#LMS306019).
+
+(7) For the purposes of [section 14(2)](#LMS306029), the only Minister a discloser may disclose defence information to is the Prime Minister or the Minister responsible for defence.
+
+<details><summary>Amendment history</summary>
+
+- Section 27A: inserted, on 26 January 2025, by [section 56](../2023/42-inspector-general-of-defence-act-2023.md#LMS717728) of the Inspector-General of Defence Act 2023 (2023 No 42).
+
+</details>
 
 <a id="LMS306005"></a>
 
@@ -675,7 +766,15 @@ and [sections 11(4)](#LMS301320) and [12](#LMS529622) apply accordingly.
 
 (4) This section does not apply to a disclosure that is or includes intelligence and security information (and [section 27](#LMS306004) applies instead).
 
+(5) This section does not apply to a disclosure that is or includes defence information (and [section 27A](#LMS1023180) applies instead).
+
 2000 No 7 [ss 6B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/7-protected-disclosures-act-2000.md), [19(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/7-protected-disclosures-act-2000.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 30(5): inserted, on 26 January 2025, by [section 56](../2023/42-inspector-general-of-defence-act-2023.md#LMS717728) of the Inspector-General of Defence Act 2023 (2023 No 42).
+
+</details>
 
 <a id="LMS310616"></a>
 
@@ -687,11 +786,20 @@ and [sections 11(4)](#LMS301320) and [12](#LMS529622) apply accordingly.
 - (b) a copy of those procedures; and
 - (c) information about how those procedures operate.
 
-(2) However, the Inspector-General of Intelligence and Security, and not an Ombudsman, has the power described in subsection (1) in relation to an intelligence and security agency.
+(2) However,—
+
+- (a) the Inspector-General of Intelligence and Security, and not an Ombudsman, has the power described in subsection (1) in relation to an intelligence and security agency; and
+- (b) the Inspector-General of Defence, and not an Ombudsman, has the power described in subsection (1) in relation to the New Zealand Defence Force.
 
 (3) An organisation is not required to comply with a request made under subsection (1) if it is not a public sector organisation.
 
 2000 No 7 [s 6C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/7-protected-disclosures-act-2000.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 31(2): replaced, on 26 January 2025, by [section 56](../2023/42-inspector-general-of-defence-act-2023.md#LMS717728) of the Inspector-General of Defence Act 2023 (2023 No 42).
+
+</details>
 
 <a id="LMS310635"></a>
 
@@ -717,9 +825,17 @@ and [sections 11(4)](#LMS301320) and [12](#LMS529622) apply accordingly.
 
 (5) This section does not apply if a disclosure is or includes intelligence and security information (and [section 27](#LMS306004) applies instead).
 
+(5A) This section does not apply if a disclosure is or includes defence information (and [section 27A](#LMS1023180) applies instead).
+
 (6) In relation to a disclosure that is or includes international relations information, an Ombudsman must comply with this section in a way that is consistent with [section 28](#LMS306005).
 
 2000 No 7 [s 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/7-protected-disclosures-act-2000.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 32(5A): inserted, on 26 January 2025, by [section 56](../2023/42-inspector-general-of-defence-act-2023.md#LMS717728) of the Inspector-General of Defence Act 2023 (2023 No 42).
+
+</details>
 
 <a id="LMS310656"></a>
 
@@ -735,9 +851,18 @@ and [sections 11(4)](#LMS301320) and [12](#LMS529622) apply accordingly.
 - (b) the discloser who made the disclosure consents; and
 - (c) in the case of an investigation together with a public sector organisation, the public sector organisation consents to the Ombudsman acting under this section.
 
-(3) However, this section does not apply to a disclosure that is or includes intelligence and security information (and [section 27](#LMS306004) applies instead).
+(3) However,—
+
+- (a) this section does not apply to a disclosure that is or includes intelligence and security information (and [section 27](#LMS306004) applies instead); and
+- (b) this section does not apply to a disclosure that is or includes defence information (and [section 27A](#LMS1023180) applies instead).
 
 2000 No 7 [s 15A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/7-protected-disclosures-act-2000.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 33(3): replaced, on 26 January 2025, by [section 56](../2023/42-inspector-general-of-defence-act-2023.md#LMS717728) of the Inspector-General of Defence Act 2023 (2023 No 42).
+
+</details>
 
 <a id="LMS310657"></a>
 
@@ -745,11 +870,20 @@ and [sections 11(4)](#LMS301320) and [12](#LMS529622) apply accordingly.
 
 (1) An Ombudsman may review and guide an investigation of a protected disclosure by a public sector organisation (either at the organisation’s request or at the Ombudsman’s discretion).
 
-(2) However, subsection (1) does not apply to a disclosure that is or includes intelligence and security information (and [section 27](#LMS306004) applies instead).
+(2) However,—
+
+- (a) subsection (1) does not apply to a disclosure that is or includes intelligence and security information (and [section 27](#LMS306004) applies instead); and
+- (b) subsection (1) does not apply to a disclosure that is or includes defence information (and [section 27A](#LMS1023180) applies instead).
 
 (3) Subsection (1) does not authorise an Ombudsman to issue a direction to a public sector organisation requiring it to act in a particular manner in relation to an investigation.
 
 2000 No 7 [s 15B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/7-protected-disclosures-act-2000.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 34(2): replaced, on 26 January 2025, by [section 56](../2023/42-inspector-general-of-defence-act-2023.md#LMS717728) of the Inspector-General of Defence Act 2023 (2023 No 42).
+
+</details>
 
 <a id="LMS310658"></a>
 
@@ -862,6 +996,34 @@ The [Protected Disclosures Act 2000](https://github.com/joshmcarthur/nz-legislat
 
 The [Protected Disclosures Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/7-protected-disclosures-act-2000.md) continues to apply to a protected disclosure made under that Act before the commencement of this Act.
 
+<a id="LMS1023247"></a>
+
+## Part 2 Provision relating to Inspector-General of Defence Act 2023
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2: inserted, on 26 January 2025, by [section 56](../2023/42-inspector-general-of-defence-act-2023.md#LMS717728) of the Inspector-General of Defence Act 2023 (2023 No 42).
+
+</details>
+
+<a id="LMS1023246"></a>
+
+#### 3 Disclosures made before appointment of Inspector-General of Defence
+
+(1) This clause applies to any protected disclosure made to the Inspector-General of Intelligence and Security before the amendments made to this Act by the [Inspector-General of Defence Act 2023](../2023/42-inspector-general-of-defence-act-2023.md#LMS717591) (the **relevant amendments**) come into force.
+
+(2) The Inspector-General of Intelligence and Security may refer the disclosure to the Inspector-General of Defence in accordance with [section 16](#LMS320973), in which case this Act as amended by the relevant amendments applies to the disclosure from the time of the referral.
+
+(3) If no referral is made as described in subclause (2), this Act continues to apply to the disclosure as if the relevant amendments had not been made.
+
+(4) The Inspector-General of Intelligence and Security may consult the Inspector-General of Defence before deciding whether or not to refer the disclosure to the Inspector-General of Defence.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 3: inserted, on 26 January 2025, by [section 56](../2023/42-inspector-general-of-defence-act-2023.md#LMS717728) of the Inspector-General of Defence Act 2023 (2023 No 42).
+
+</details>
+
 <a id="LMS305903"></a>
 
 ## Schedule 2 Examples of concerns and examples of appropriate authorities
@@ -877,6 +1039,7 @@ The [Protected Disclosures Act 2000](https://github.com/joshmcarthur/nz-legislat
 | Child welfare and child protection | Oranga Tamariki—Ministry for Children<br>Ombudsman |
 | Consumer protection | Commerce Commission |
 | Crime | Commissioner of Police<br>Director of the Serious Fraud Office |
+| Defence information | Inspector-General of Defence only (*see* [section 27A](#LMS1023180)) |
 | Discrimination | Human Rights Commission |
 | Education service | Ministry of Education<br>Education Review Office |
 | Energy safety | WorkSafe New Zealand (where work-related) |
@@ -907,6 +1070,7 @@ The [Protected Disclosures Act 2000](https://github.com/joshmcarthur/nz-legislat
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 Defence information: inserted, on 26 January 2025, by [section 56](../2023/42-inspector-general-of-defence-act-2023.md#LMS717728) of the Inspector-General of Defence Act 2023 (2023 No 42).
 - Schedule 2 Sport and recreation: inserted, on 1 July 2024, by [section 59](../2023/48-integrity-sport-and-recreation-act-2023.md#LMS816810) of the Integrity Sport and Recreation Act 2023 (2023 No 48).
 
 </details>
@@ -1000,3 +1164,5 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 Integrity Sport and Recreation Act 2023 (2023 No 48): [section 59](../2023/48-integrity-sport-and-recreation-act-2023.md#LMS816810)
+
+Inspector-General of Defence Act 2023 (2023 No 42): [section 56](../2023/42-inspector-general-of-defence-act-2023.md#LMS717728)
