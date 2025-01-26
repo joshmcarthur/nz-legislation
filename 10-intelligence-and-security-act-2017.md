@@ -9,9 +9,9 @@ assent: "2017-03-28"
 
 # Intelligence and Security Act 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/10-intelligence-and-security-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/10-intelligence-and-security-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/10-intelligence-and-security-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/10/en/2023-06-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/10-intelligence-and-security-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/10-intelligence-and-security-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/10-intelligence-and-security-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/10/en/2025-01-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 June 2023
+**Version as at:** 26 January 2025
 
 **Assent:** 28 March 2017
 
@@ -2910,16 +2910,18 @@ This subpart does not prevent or limit the disclosure of business records to an 
 - (c) the Privacy Commissioner:
 - (d) a Human Rights Commissioner:
 - (e) the Independent Police Conduct Authority:
-- (f) the Public Service Commissioner.
+- (f) the Public Service Commissioner:
+- (g) the Inspector-General of Defence.
 
-(4) Nothing in this section limits the functions, duties, or powers of the Auditor-General, an Ombudsman, the Privacy Commissioner, a Human Rights Commissioner, the Independent Police Conduct Authority, or the Public Service Commissioner under any enactment.
+(4) Nothing in this section limits the functions, duties, or powers of the Auditor-General, an Ombudsman, the Privacy Commissioner, a Human Rights Commissioner, the Independent Police Conduct Authority, the Public Service Commissioner, or the Inspector-General of Defence under any enactment.
 
 1996 No 47 [ss 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md), [15(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 161(3)(f): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
-- Section 161(4): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 161(3)(g): inserted, on 26 January 2025, by [section 56](../2023/42-inspector-general-of-defence-act-2023.md#LMS717728) of the Inspector-General of Defence Act 2023 (2023 No 42).
+- Section 161(4): amended, on 26 January 2025, by [section 56](../2023/42-inspector-general-of-defence-act-2023.md#LMS717728) of the Inspector-General of Defence Act 2023 (2023 No 42).
 
 </details>
 
@@ -6686,6 +6688,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Inspector-General of Defence Act 2023 (2023 No 42): [section 56](../2023/42-inspector-general-of-defence-act-2023.md#LMS717728)
 
 Protected Disclosures (Protection of Whistleblowers) Act 2022 (2022 No 20): [section 40](../2022/20-protected-disclosures-protection-of-whistleblowers-act-2022.md#LMS310207)
 
