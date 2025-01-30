@@ -9,9 +9,9 @@ assent: "1986-12-17"
 
 # Residential Tenancies Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/120-residential-tenancies-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/120/en/2024-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/120-residential-tenancies-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/120/en/2025-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 December 2024
+**Version as at:** 30 January 2025
 
 **Assent:** 17 December 1986
 
@@ -109,7 +109,7 @@ An Act to reform and restate the law relating to residential tenancies, to defin
 - (i) recreational areas:
 - (j) lawns, gardens, and outhouses
 
-**fixed-term tenancy** means a tenancy for a fixed term; but, except as provided in  [section 58(1)](#DLM95526) or [58A](#LMS832231), does not include such a tenancy that is terminable by notice
+**fixed-term tenancy** means a tenancy for a fixed term; but, except as provided in [section 50(1)(a) to (ac)](#DLM95513), does not include such a tenancy that is terminable by notice
 
 **the Fund** means the Residential Tenancies Fund established by [section 127](#DLM95986)
 
@@ -189,6 +189,8 @@ An Act to reform and restate the law relating to residential tenancies, to defin
 **rent** means any money, goods, services, or other valuable consideration in the nature of rent to be paid or supplied under a tenancy agreement by the tenant; but does not include any sum of money payable or paid by way of bond
 
 **residential premises** means any premises used or intended for occupation by any person as a place of residence, whether or not the occupation or intended occupation for residential purposes is or would be unlawful
+
+**school board** means a board of trustees (within the meaning of [section 10(1)](../2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020)
 
 **section 78A work order** means a work order made against the landlord in relation to a matter in which [section 78A](#LMS246412) applies
 
@@ -294,7 +296,7 @@ If A commits an infringement offence in relation to one of A’s tenancies, A is
 - Section 2(1) **dispute**: inserted, on 1 October 2010, by [section 4(1)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991201) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 2(1) **ethnic or national origins**: repealed, on 1 October 2010, by [section 4(4)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991201) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 2(1) **facilities**: amended, on 1 October 2010, by [section 4(6)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991201) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
-- Section 2(1) **fixed-term tenancy**: amended (with effect on 1 October 2021), on 31 March 2023, by [section 225](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS807481) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 2(1) **fixed-term tenancy**: amended, on 30 January 2025, by [section 4(3)](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960517) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
 - Section 2(1) **fixed-term tenancy**: amended, on 11 February 2021, by [section 4(2)](../2020/59-residential-tenancies-amendment-act-2020.md#LMS295618) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
 - Section 2(1) **guarantor**: inserted, on 1 October 2010, by [section 4(1)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991201) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 2(1) **healthy homes standards**: inserted, on 1 July 2019, by [section 8(1)](../2017/46-healthy-homes-guarantee-act-2017.md#DLM7483911) of the Healthy Homes Guarantee Act 2017 (2017 No 46).
@@ -317,6 +319,7 @@ If A commits an infringement offence in relation to one of A’s tenancies, A is
 - Section 2(1) **protected tenancy**: repealed, on 1 May 1996, by [section 2(5)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373642) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 - Section 2(1) **Registrar**: replaced, on 12 December 2012, by [section 4](../2012/113-residential-tenancies-amendment-act-2012.md#DLM4991307) of the Residential Tenancies Amendment Act 2012 (2012 No 113).
 - Section 2(1) **residential premises**: replaced, on 27 August 2019, by [section 4(2)](../2019/37-residential-tenancies-amendment-act-2019.md#DLM7247520) of the Residential Tenancies Amendment Act 2019 (2019 No 37).
+- Section 2(1) **school board**: inserted, on 30 January 2025, by [section 4(2)](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960517) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
 - Section 2(1) **section 78A work order**: inserted, on 27 August 2019, by [section 4(1)](../2019/37-residential-tenancies-amendment-act-2019.md#DLM7247520) of the Residential Tenancies Amendment Act 2019 (2019 No 37).
 - Section 2(1) **service tenancy**: replaced, on 1 October 2010, by [section 4(3)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991201) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 2(1) **Tenancy Mediator**: amended, on 1 May 1996, by [section 2(6)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373642) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
@@ -1359,16 +1362,22 @@ The chief executive must make any payments of a bond under [section 22](#DLM9505
 (2) Subsection (1) does not apply in relation to—
 
 - (a) a service tenancy; or
-- (b) a tenancy described in [section 53B(1)(a)](#LMS451910) (which relates to social housing tenancies).
+- (b) a tenancy that was granted before 14 April 2014 and is a tenancy of Kāinga Ora housing; or
+- (c) a tenancy that was granted as a tenancy of social housing to a tenant assessed under the [Public and Community Housing Management Act 1992](../1992/76-housing-restructuring-act-1992.md#DLM269427) as eligible to be allocated social housing.
 
 (3) A landlord who contravenes subsection (1)—
 
 - (a) commits an unlawful act; and
 - (b) commits an infringement offence and is liable to a fine or an infringement fee specified in [Schedule 1B](#LMS454331).
 
+(4) In this section, **Kāinga Ora housing** and **social housing** have the meanings given to them by [section 2(1)](../1992/76-housing-restructuring-act-1992.md#DLM269435) of the Public and Community Housing Management Act 1992.
+
 <details><summary>Amendment history</summary>
 
 - Section 22F: inserted, on 11 February 2021, by [section 17](../2020/59-residential-tenancies-amendment-act-2020.md#LMS298935) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
+- Section 22F(2)(b): replaced, on 30 January 2025, by [section 16(1)](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960535) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
+- Section 22F(2)(c): inserted, on 30 January 2025, by [section 16(1)](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960535) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
+- Section 22F(4): inserted, on 30 January 2025, by [section 16(2)](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960535) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
 
 </details>
 
@@ -1896,7 +1905,7 @@ Residential Tenancies Act 1978–1981 s 47 (SA)
 
 (2) Where any person (other than the landlord or any person acting on the landlord's behalf or with the landlord's authority) intentionally or carelessly damages the premises while the tenant is in the premises, it shall be presumed that the tenant permitted that person to be in the premises unless the tenant proves that he or she took all reasonable steps to prevent that person from entering the premises or (as the case may require) to eject that person from the premises.
 
-1952 No 51[s 116E(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md); 1975 No 36 s 10; Residential Tenancies Act 1978–1981 s 52 (SA)
+1952 No 51 [s 116E(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md); 1975 No 36 s 10; Residential Tenancies Act 1978–1981 s 52 (SA)
 
 <a id="DLM95092"></a>
 
@@ -2024,11 +2033,12 @@ Residential Tenancies Act 1978–1981 s 50 (SA)
 
 (1) A provision in a tenancy agreement that prohibits the tenant from assigning the tenancy is of no effect.
 
-(2) However, if the tenancy agreement relates to a tenancy described in [section 53B(1)(a)](#LMS451910) (which relates to social housing tenancies) and contains a provision that expressly and unconditionally prohibits the tenant from assigning the tenancy, the provision has effect.
+(2) However, if the tenancy agreement relates to a tenancy described in [section 22F(2)(b) or (c)](#LMS451171) (which relates to social housing tenancies) and contains a provision that expressly and unconditionally prohibits the tenant from assigning the tenancy, the provision has effect.
 
 <details><summary>Amendment history</summary>
 
 - Section 43A: inserted, on 11 February 2021, by [section 24](../2020/59-residential-tenancies-amendment-act-2020.md#LMS298981) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
+- Section 43A(2): amended, on 30 January 2025, by [section 22](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960553) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
 
 </details>
 
@@ -2046,7 +2056,7 @@ Residential Tenancies Act 1978–1981 s 50 (SA)
 (3) A tenant commits an unlawful act if the tenant assigns the tenancy—
 
 - (a) without the prior written consent of the landlord; or
-- (b) if the tenancy is a tenancy described in [section 53B(1)(a)](#LMS451910), in contravention of a provision described in [section 43A(2)](#LMS451315).
+- (b) if the tenancy is a tenancy described in [section 22F(2)(b) or (c)](#LMS451171), in contravention of a provision described in [section 43A(2)](#LMS451315).
 
 (4) If a tenant makes a written request for the landlord’s consent to an assignment and the request identifies, and includes contact details for, the proposed assignee, the landlord must respond in writing to the request within a reasonable period of time.
 
@@ -2064,6 +2074,7 @@ Residential Tenancies Act 1978–1981 s 50 (SA)
 <details><summary>Amendment history</summary>
 
 - Section 43B: inserted, on 11 February 2021, by [section 24](../2020/59-residential-tenancies-amendment-act-2020.md#LMS298981) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
+- Section 43B(3)(b): amended, on 30 January 2025, by [section 23](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960554) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
 
 </details>
 
@@ -2204,7 +2215,7 @@ Residential Tenancies Act 1978–1981 s 50 (SA)
 
 (5) In this section **premises** includes facilities.
 
-1952 No 51 s [116H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md); 1975 No 36 s 10; Residential Tenancies Act 1978–1981 s 46(1), (2), (4) (SA)
+1952 No 51 [s 116H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md); 1975 No 36 s 10; Residential Tenancies Act 1978–1981 s 46(1), (2), (4) (SA)
 
 <details><summary>Amendment history</summary>
 
@@ -2565,7 +2576,7 @@ In [sections 49A to 49D](#LMS245568), unless the context otherwise requires, **p
 - (a) in the case of a fixed-term tenancy, on the expiry of the term of the tenancy or, if any of [sections 55AA](#LMS533527), [56A(1)](#LMS245603), [58(1)(d), (da)](#DLM95526), [58A](#LMS832231), [59](#DLM95528), [59A](#DLM3292150), or [59B](#LMS447155) apply, by giving notice in accordance with the applicable section:
 - (ab) on the death of a sole tenant under a tenancy agreement or a sole tenant under a boarding house tenancy agreement, in accordance with [section 50A](#DLM3280824) or [66W](#DLM3283927), as the case requires:
 - (ac) by the sole tenant under a fixed-term tenancy or periodic tenancy giving notice of withdrawal under [section 56B](#LMS533544):
-- (b) in the case of a periodic tenancy to which a right of termination under any of [sections 51 to 53B](#DLM95514), [55AA](#LMS533527), [56A(1)](#LMS245603), [58(1)(c)](#DLM95526), and [59 to 59B](#DLM95528) applies, by giving notice in accordance with the applicable section:
+- (b) in the case of a periodic tenancy to which a right of termination under any of [sections 51 to 53A](#DLM95514), [55AA](#LMS533527), [56A(1)](#LMS245603), [58(1)(c)](#DLM95526), and [59 to 59B](#DLM95528) applies, by giving notice in accordance with the applicable section:
 - (ba) in the case of a boarding house tenancy to which a right of termination under any of [sections 52 to 53A](#DLM95515), [58(1)(c)](#DLM95526), [59 to 59B](#DLM95528), [66U](#DLM3283925), [66V](#DLM3283926), and [66X](#DLM3283929) applies, by giving notice in accordance with the applicable section:
 - (c) where the tenant acquires the landlord's interest in the premises:
 - (d) where the tenant surrenders the tenancy, or delivers up vacant possession of the premises, to the landlord with the landlord's written consent:
@@ -2586,6 +2597,7 @@ Residential Tenancies Act 1978–1981 s 61(1) (SA)
 - Section 50(1)(ab): inserted, on 1 October 2010, by [section 31](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991318) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 50(1)(ac): inserted, on 11 August 2021, by [section 31(3)](../2020/59-residential-tenancies-amendment-act-2020.md#LMS294937) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
 - Section 50(1)(b): replaced, on 11 February 2021, by [section 31(1)](../2020/59-residential-tenancies-amendment-act-2020.md#LMS294937) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
+- Section 50(1)(b): amended, on 30 January 2025, by [section 25](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960558) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
 - Section 50(1)(b): amended, on 11 August 2021, by [section 31(4)](../2020/59-residential-tenancies-amendment-act-2020.md#LMS294937) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
 - Section 50(1)(ba): inserted, on 11 February 2021, by [section 31(1)](../2020/59-residential-tenancies-amendment-act-2020.md#LMS294937) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
 - Section 50(2): inserted, on 11 February 2021, by [section 31(5)](../2020/59-residential-tenancies-amendment-act-2020.md#LMS294937) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
@@ -2617,41 +2629,30 @@ Residential Tenancies Act 1997 s 228 (Vic)
 
 #### 51 Termination by notice
 
-(1) A landlord may terminate a periodic tenancy by giving at least 63 days’ notice if—
+(1) A landlord may terminate a periodic tenancy in any case by giving at least 90 days’ notice.
+
+(2) A landlord may terminate a periodic tenancy by giving at least 42 days’ notice if—
 
 - (a) the owner of the premises requires the premises, within 90 days after the termination date, as the principal place of residence for at least 90 days for the owner or a member of the owner’s family; or
-- (b) the landlord customarily uses the premises, or has acquired the premises, for occupation by employees of the landlord or by contractors under contracts for services with the landlord, and—
+- (b) the owner is required, under an unconditional agreement for the sale of the premises, to give the purchaser vacant possession; or
+- (c) the landlord customarily uses the premises, or has acquired the premises, for occupation by employees of the landlord or by contractors under contracts for services with the landlord, and—
   - (i) that fact is clearly stated in the tenancy agreement; and
   - (ii) the premises are required for that use; or
-- (c) the landlord customarily uses the premises, or has acquired the premises, for occupation by employees of a school board of trustees or by contractors under contracts for services with a school board of trustees, and—
+- (d) the landlord customarily uses the premises, or has acquired the premises, for occupation by employees of a school board or by contractors under contracts for services with a school board, and—
   - (i) that fact is clearly stated in the tenancy agreement; and
   - (ii) the premises are required for that use; and
-  - (iii) the landlord is the Ministry of Education.
+  - (iii) the landlord is the Crown.
 
-(2) A landlord may terminate a periodic tenancy by giving at least 90 days’ notice if—
+(2A) A tenant may terminate a periodic tenancy in any case by giving at least 21 days’ notice.
 
-- (a) the premises are to be put on the market by the owner within 90 days after the termination date for the purposes of sale or other disposition; or
-- (b) the owner is required, under an unconditional agreement for the sale of the premises, to give the purchaser vacant possession; or
-- (c) the landlord is not the owner of the premises and the landlord’s interest in the premises is due to end; or
-- (d) the landlord or owner has acquired the premises to facilitate the use of nearby land for a business activity and—
-  - (i) that fact is clearly stated in the tenancy agreement; and
-  - (ii) the premises are required to be vacant of residential tenants to facilitate that use; or
-- (e) the premises are to be converted into commercial premises for at least 90 days by the landlord or owner; or
-- (f) extensive alterations, refurbishment, repairs, or redevelopment of the premises are to be carried out by the landlord or owner, and—
-  - (i) it would not be reasonably practicable for the tenant to remain in occupation while the work is undertaken; and
-  - (ii) the work is to begin, or material steps towards it are to be taken, within 90 days after the termination date; or
-- (g) the premises are to be demolished and the demolition is to begin, or material steps towards it are to be taken, within 90 days after the termination date.
-
-(2A) In subsection (2)(f) and (g), taking a **material step** means applying for regulatory consent, seeking engineering or other professional advice, or taking any other significant step.
-
-(2B) A tenant may terminate a periodic tenancy in any case by giving at least 28 days’ notice.
+(2B) *\[Repealed\]*
 
 (3) Every notice to terminate a tenancy shall—
 
 - (a) be in writing; and
 - (b) identify the premises to which it relates; and
 - (c) specify the date by which the tenant is to vacate the premises; and
-- (ca) if the notice is given by the landlord, set out the reasons for the termination; and
+- (ca) if the landlord gives less than 90 days’ notice, set out the reasons for the termination; and
 - (d) be signed by the party giving the notice, or by that party's agent.
 
 (4) In a notice to terminate a tenancy, no special form of words shall be required; and no such notice shall be held invalid for any failure to comply strictly with the requirements of subsection (3) so long as the notice is in writing, the intention to terminate the tenancy on a particular date or on the expiry of a particular period is stated clearly in the notice, and that any non-compliance is not such as to mislead or affect unjustly the interests of the recipient.
@@ -2668,7 +2669,7 @@ Residential Tenancies Act 1997 s 228 (Vic)
 - (a) some error in the way in which the period of the notice or the date of the expiry of that period is expressed in the notice; or
 - (b) some delay in serving the notice,—
 
-the period of notice given is less than the minimum prescribed by subsection (1) or (as the case may require) subsection (2) or (2B), that party may, with the agreement of the other party or (failing such agreement) with the consent of the Tribunal, give to the other party a further notice varying the first notice so as to bring the period of notice given up to or above that minimum so required.
+the period of notice given is less than the minimum prescribed by subsection (1) or (as the case may require) subsection (2) or (2A), that party may, with the agreement of the other party or (failing such agreement) with the consent of the Tribunal, give to the other party a further notice varying the first notice so as to bring the period of notice given up to or above that minimum so required.
 
 (8) Every notice given under subsection (7) shall comply with the requirements of subsection (3).
 
@@ -2678,21 +2679,22 @@ the period of notice given is less than the minimum prescribed by subsection (1)
 - (b) that the party who gave the notice has sought to correct the matter as soon as practicable after realising that the period of notice given is inadequate; and
 - (c) that it would not be unfair to the other party to allow the original notice to be varied in the manner proposed.
 
-(10) In subsections (1) and (2), **termination date** means the date of termination provided for by the notice of termination given by the landlord (regardless of when termination in fact occurs).
+(10) In subsection (2), **termination date** means the date of termination provided for by the notice of termination given by the landlord (regardless of when termination in fact occurs).
 
 Residential Tenancies Act 1978–1981 ss 62, 64(1)(ca), (2), 65, 69, 70 (SA)
 
 <details><summary>Amendment history</summary>
 
-- Section 51(1): replaced, on 11 February 2021, by [section 32(1)](../2020/59-residential-tenancies-amendment-act-2020.md#LMS294938) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
-- Section 51(2): replaced, on 11 February 2021, by [section 32(1)](../2020/59-residential-tenancies-amendment-act-2020.md#LMS294938) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
-- Section 51(2A): inserted, on 11 February 2021, by [section 32(1)](../2020/59-residential-tenancies-amendment-act-2020.md#LMS294938) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
-- Section 51(2B): inserted, on 11 February 2021, by [section 32(1)](../2020/59-residential-tenancies-amendment-act-2020.md#LMS294938) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
+- Section 51(1): replaced, on 30 January 2025, by [section 26(1)](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960559) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
+- Section 51(2): replaced, on 30 January 2025, by [section 26(1)](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960559) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
+- Section 51(2A): replaced, on 30 January 2025, by [section 26(1)](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960559) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
+- Section 51(2B): repealed, on 30 January 2025, by [section 26(2)](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960559) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
 - Section 51(3)(ca): inserted, on 1 October 2010, by [section 33(5)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991319) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 51(3)(ca): amended, on 30 January 2025, by [section 26(3)](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960559) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
 - Section 51(3)(ca): amended, on 11 February 2021, by [section 32(2)](../2020/59-residential-tenancies-amendment-act-2020.md#LMS294938) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
 - Section 51(6): replaced, on 1 October 2010, by [section 33(6)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991319) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
-- Section 51(7): amended, on 11 February 2021, by [section 32(3)](../2020/59-residential-tenancies-amendment-act-2020.md#LMS294938) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
-- Section 51(10): inserted, on 11 February 2021, by [section 32(4)](../2020/59-residential-tenancies-amendment-act-2020.md#LMS294938) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
+- Section 51(7): amended, on 30 January 2025, by [section 26(4)](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960559) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
+- Section 51(10): amended, on 30 January 2025, by [section 26(5)](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960559) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
 
 </details>
 
@@ -2767,52 +2769,36 @@ With the consent of the Tribunal, the parties to a tenancy agreement may provide
 
 #### 53B Special provisions for notice terminating social housing tenancies
 
-(1) The landlord under a periodic tenancy may terminate the tenancy by giving at least 90 days’ notice if—
-
-- (a) the tenancy—
-  - (i) was granted before 14 April 2014 and is a tenancy of Kāinga Ora housing; or
-  - (ii) was granted as a tenancy of social housing to a tenant assessed under the [Public and Community Housing Management Act 1992](../1992/76-housing-restructuring-act-1992.md#DLM269427) as eligible to be allocated social housing; but
-- (b) following the grant of the tenancy,—
-  - (i) the social housing provider is notified under [section 103](../1992/76-housing-restructuring-act-1992.md#DLM6090025) of that Act that the tenant is no longer eligible for social housing; or
-  - (ii) in the case of community housing, the community housing provider ceases to be a registered community housing provider; or
-  - (iii) the social housing provider requires the tenant to transfer to different social housing provided by that provider, and the provider considers that—
-    - (A) the transfer is necessary or desirable for any reason; and
-    - (B) the other housing is appropriate for the tenant’s housing needs as most recently assessed (regardless of when that assessment took place).
-
-(2) In this section,—
-
-**agency**, **community housing**, **community housing provider**, **Kāinga Ora housing**, **registered community housing provider**, **social housing**, and **social housing provider** have the meanings given to them by [section 2(1)](../1992/76-housing-restructuring-act-1992.md#DLM269435) of the Public and Community Housing Management Act 1992
-
-**as most recently assessed** means—
-
-- (a) as most recently assessed by the agency and notified to the provider under [section 103](../1992/76-housing-restructuring-act-1992.md#DLM6090025) of the Public and Community Housing Management Act 1992; or
-- (b) if there has been no such assessment and notification under that section in relation to the tenant, as most recently assessed by HNZ
-
-**HNZ** has the meaning that it had under [section 2(1)](../1992/76-housing-restructuring-act-1992.md#DLM269435) of the Public and Community Housing Management Act 1992 as in force on 13 April 2014.
-
 <details><summary>Amendment history</summary>
 
-- Section 53B: inserted, on 11 February 2021, by [section 35](../2020/59-residential-tenancies-amendment-act-2020.md#LMS294947) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
+- Section 53B: repealed, on 30 January 2025, by [section 27](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960560) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
 
 </details>
 
+*\[Repealed\]*
+
 <a id="DLM95517"></a>
 
-#### 54 Tribunal may declare retaliatory notice of no effect
+#### 54 Tribunal may declare notice retaliatory
 
-(1) Within 28 working days after receipt of a notice terminating the tenancy, being a notice that complies with the requirements of [section 51](#DLM95514) (or, in the case of a boarding house tenancy, [section 66U](#DLM3283925)), the tenant may apply to the Tribunal for an order declaring that the notice is of no effect on the ground that, in giving the notice, the landlord was motivated wholly or partly by the exercise or proposed exercise by the tenant of any right, power, authority, or remedy conferred on the tenant by the tenancy agreement or by this or any other Act or any complaint by the tenant against the landlord relating to the tenancy.
+(1) This section applies in relation to a notice given by a landlord terminating the tenancy, being a notice that complies with the requirements of [section 51](#DLM95514) (or, in the case of a boarding house tenancy, [section 66U](#DLM3283925)).
 
-(2) If, on any such application, the Tribunal is satisfied that the landlord was so motivated in giving the notice, it shall declare the notice to be of no effect unless the Tribunal is satisfied that the purported exercise by the tenant of any such right, power, authority, or remedy, or the making by the tenant of any such complaint, was or would be vexatious or frivolous to such an extent that the landlord was justified in giving the notice.
+(2) The tenant may apply to the Tribunal for an order declaring that the notice was retaliatory on either or both of the following grounds:
 
-(3) The giving of a notice terminating a tenancy is an unlawful act if the notice is declared under subsection (2) to be of no effect.
+- (a) that, in giving the notice, the landlord was motivated wholly or partly by the exercise or proposed exercise by the tenant of any right, power, authority, or remedy conferred on the tenant by the tenancy agreement or by this or any other Act or any complaint by the tenant against the landlord relating to the tenancy:
+- (b) that, in giving the notice, the landlord was motivated wholly or partly by the exercise or performance, or proposed exercise or performance, by the chief executive or any other person of any power or function conferred on the person under this or any other Act in respect of the tenancy or premises.
 
-Residential Tenancies Act 1978–1981 ss 66 (SA)
+(3) If the tenant makes the application within 28 working days after receiving the termination notice, the tenant may at the same time apply for an order declaring the notice to be of no effect.
+
+(4) If the Tribunal is satisfied that either or both of the grounds in subsection (2) apply, the Tribunal must declare the notice to be retaliatory and, if an order is applied for under subsection (3), of no effect.
+
+(5) However, the Tribunal need not declare the notice to be retaliatory and of no effect if the Tribunal is satisfied that, in the case of subsection (2)(a), the purported exercise by the tenant of any such right, power, authority, or remedy, or the making by the tenant of any such complaint, was or would be vexatious or frivolous to such an extent that the landlord was justified in giving the notice.
+
+(6) The giving of a notice terminating a tenancy is an unlawful act if the notice is declared under subsection (4) to be retaliatory.
 
 <details><summary>Amendment history</summary>
 
-- Section 54(1): amended, on 1 July 2016, by [section 16(1)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681434) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
-- Section 54(1): amended, on 1 October 2010, by [section 36](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991324) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
-- Section 54(3): inserted, on 1 July 2016, by [section 16(2)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681434) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
+- Section 54: replaced, on 30 January 2025, by [section 28](../2024/52-residential-tenancies-amendment-act-2024.md#LMS999077) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
 
 </details>
 
@@ -2824,8 +2810,8 @@ Residential Tenancies Act 1978–1981 ss 66 (SA)
 
 - (a) the rent was, at the date on which the application was filed under [section 86](#DLM95591), at least 21 days in arrear; or
 - (aa) the tenancy is a periodic tenancy and—
-  - (i) on 3 separate occasions within a 90-day period the rent has been at least 5 working days in arrear; and
-  - (ii) on each occasion the landlord gave the tenant written notice advising the tenant of the arrear, the dates for which rent was overdue, the amount or amounts of overdue rent, and the tenant’s right to make an application to the Tribunal challenging the notice (*see* [sections 77(1)](#DLM95578) and [78(1)(a](#DLM95580)) regarding the Tribunal); and
+  - (i) on 3 separate occasions within a 90-day period an amount of rent has been owing for at least 5 working days after the date on which it was due under the tenancy agreement; and
+  - (ii) on each occasion the landlord gave the tenant written notice advising the tenant of the overdue rent, the dates for which rent was overdue, the amount of overdue rent, and the tenant’s right to make an application to the Tribunal challenging the notice (*see* [sections 77(1)](#DLM95578) and [78(1)(a](#DLM95580)) regarding the Tribunal); and
   - (iii) each notice stated how many other notices (if any) the landlord had given the tenant under this paragraph in relation to the same tenancy and 90-day period; and
   - (iv) the landlord’s application to the Tribunal was made within 28 days after the landlord gave the third notice; or
 - (b) the tenant has caused, or has permitted any other person to cause, or has threatened to cause, substantial damage to the premises; or
@@ -2856,6 +2842,9 @@ Residential Tenancies Act 1978–1981 ss 66 (SA)
 <details><summary>Amendment history</summary>
 
 - Section 55(1)(aa): inserted, on 11 February 2021, by [section 36(1)](../2020/59-residential-tenancies-amendment-act-2020.md#LMS294948) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
+- Section 55(1)(aa)(i): replaced, on 30 January 2025, by [section 29(1)](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960562) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
+- Section 55(1)(aa)(ii): amended, on 30 January 2025, by [section 29(2)](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960562) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
+- Section 55(1)(aa)(ii): amended, on 30 January 2025, by [section 29(3)](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960562) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
 - Section 55(1)(c): replaced, on 1 October 2010, by [section 37](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991325) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 55(1A): inserted, on 1 May 1996, by [section 22(1)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373672) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 - Section 55(1A): amended, on 11 February 2021, by [section 36(2)](../2020/59-residential-tenancies-amendment-act-2020.md#LMS294948) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
@@ -3330,15 +3319,14 @@ A landlord commits an unlawful act if they give or purport to give a notice to t
 
 - (a) before the expiry, the parties renew or extend the existing tenancy agreement; or
 - (b) before the expiry, the parties agree not to continue with the tenancy; or
-- (c) at least 28 days before the expiry, the tenant gives the landlord written notice of the tenant’s intention not to continue with the tenancy; or
-- (d) before the expiry, a party gives notice as mentioned in any of [section 50(1)(a) to (b)](#DLM95513) that terminates the tenancy on or before the expiry or that would do if the tenancy were already periodic.
+- (c) within the effective period, either party gives to the other party written notice of their intention not to continue with the tenancy; or
+- (d) before the expiry, a party gives notice as specified in any of [section 50(1)(a) to (ac)](#DLM95513) that terminates the tenancy on or before the expiry.
 
-(3) Subsection (4) applies if—
+(2A) The **effective period** is the period that starts on the 90th day before the date on which the tenancy expires and ends on the 21st day before that date.
 
-- (a) a tenancy continues as a periodic tenancy under subsection (1); but
-- (b) before the continuation, a party gave notice as mentioned in any of [section 50(1)(a) to (b)](#DLM95513) that would, if the tenancy had been fixed-term throughout or periodic throughout, terminate the tenancy from a time after the continuation.
+(3) *\[Repealed\]*
 
-(4) The tenancy is terminated with effect from that time (and the termination is to be treated as falling within the relevant paragraph of [section 50(1)](#DLM95513)).
+(4) *\[Repealed\]*
 
 (5) *\[Repealed\]*
 
@@ -3348,8 +3336,11 @@ A landlord commits an unlawful act if they give or purport to give a notice to t
 
 - Section 60A: inserted, on 1 October 2010, by [section 42](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991331) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 60A(2): replaced, on 11 February 2021, by [section 41](../2020/59-residential-tenancies-amendment-act-2020.md#LMS294952) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
-- Section 60A(3): replaced, on 11 February 2021, by [section 41](../2020/59-residential-tenancies-amendment-act-2020.md#LMS294952) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
-- Section 60A(4): replaced, on 11 February 2021, by [section 41](../2020/59-residential-tenancies-amendment-act-2020.md#LMS294952) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
+- Section 60A(2)(c): replaced, on 30 January 2025, by [section 31(1)](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960565) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
+- Section 60A(2)(d): replaced, on 30 January 2025, by [section 31(2)](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960565) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
+- Section 60A(2A): inserted, on 30 January 2025, by [section 31(3)](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960565) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
+- Section 60A(3): repealed, on 30 January 2025, by [section 31(4)](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960565) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
+- Section 60A(4): repealed, on 30 January 2025, by [section 31(4)](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960565) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
 - Section 60A(5): repealed, on 11 February 2021, by [section 41](../2020/59-residential-tenancies-amendment-act-2020.md#LMS294952) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
 - Section 60A(6): repealed, on 11 February 2021, by [section 41](../2020/59-residential-tenancies-amendment-act-2020.md#LMS294952) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
 
@@ -3357,11 +3348,11 @@ A landlord commits an unlawful act if they give or purport to give a notice to t
 
 <a id="DLM3280853"></a>
 
-#### 60B Tenant must exercise right to renew or extend tenancy not later than 28 days before expiry
+#### 60B Tenant must exercise right to renew or extend tenancy not later than 21 days before expiry
 
 (1) A tenant who wishes to exercise a right under the tenancy agreement to require the landlord to grant the tenant a renewal or an extension of the tenancy must exercise that right by giving the landlord written notice, in accordance with this section, of the tenant’s intention to exercise the right.
 
-(2) The tenant must give notice of the tenant’s intention not later than the 28th day before the date on which the tenancy would otherwise expire.
+(2) The tenant must give notice of the tenant’s intention not later than the 21st day before the date on which the tenancy would otherwise expire.
 
 (3) On an application, made before or after the expiry of the tenancy, by a tenant who has failed to comply with subsection (1) or (2) but who wishes to renew or extend the tenancy, the Tribunal may order the renewal or extension of the tenancy.
 
@@ -3372,8 +3363,8 @@ A landlord commits an unlawful act if they give or purport to give a notice to t
 <details><summary>Amendment history</summary>
 
 - Section 60B: inserted, on 1 October 2010, by [section 42](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991331) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
-- Section 60B heading: amended, on 11 February 2021, by [section 42(1)](../2020/59-residential-tenancies-amendment-act-2020.md#LMS298613) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
-- Section 60B(2): amended, on 11 February 2021, by [section 42(2)](../2020/59-residential-tenancies-amendment-act-2020.md#LMS298613) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
+- Section 60B heading: amended, on 30 January 2025, by [section 32(1)](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960566) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
+- Section 60B(2): amended, on 30 January 2025, by [section 32(2)](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960566) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
 
 </details>
 
@@ -3406,7 +3397,7 @@ A landlord commits an unlawful act if they give or purport to give a notice to t
 (3) A tenant who abandons the premises shall, notwithstanding any rule of law to the contrary, be liable to pay the rent for any period up to and including, but not after, the following date:
 
 - (a) in the case of a periodic tenancy,—
-  - (i) the date of the expiry of the period of 28 days after the date specified by the Tribunal under subsection (2); or
+  - (i) the date of the expiry of the period of 21 days after the date specified by the Tribunal under subsection (2); or
   - (ii) the date of commencement of a new tenancy of the premises,—
 
   whichever is the earlier:
@@ -3427,7 +3418,7 @@ A landlord commits an unlawful act if they give or purport to give a notice to t
 
 <details><summary>Amendment history</summary>
 
-- Section 61(3)(a)(i): amended, on 11 February 2021, by [section 43](../2020/59-residential-tenancies-amendment-act-2020.md#LMS298614) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
+- Section 61(3)(a)(i): amended, on 30 January 2025, by [section 33](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960567) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
 - Section 61(3A): inserted, on 27 August 2019, by [section 13](../2019/37-residential-tenancies-amendment-act-2019.md#DLM7247545) of the Residential Tenancies Amendment Act 2019 (2019 No 37).
 - Section 61(5): inserted, on 1 October 2010, by [section 43](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991338) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 61(6): inserted, on 1 July 2016, by [section 17](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681435) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
@@ -5047,7 +5038,7 @@ at the same time make an order under subsection (1)(d) to be complied with as an
 
 - (a) any order under subsection (4)(a); and
 - (b) any [section 78A](#LMS246412) work order; and
-- (c) any other order, authorised by this Act, that is in favour of the tenant (including, without limitation, an order under section 109 for an amount in the nature of exemplary damages for failure to comply with [section 45(1)(c)](#DLM95099) or [66I(1)(c)](#DLM3283910)).
+- (c) any other order, authorised by this Act, that is in favour of the tenant (including, without limitation, an order under [section 109](#DLM95936) for an amount in the nature of exemplary damages for failure to comply with [section 45(1)(c)](#DLM95099) or [66I(1)(c)](#DLM3283910)).
 
 <details><summary>Amendment history</summary>
 
@@ -5978,7 +5969,7 @@ the party in whose favour the work order was made may, instead of applying to th
 
 it would be just to require the person against whom the order is sought to pay a sum in the nature of exemplary damages, the Tribunal may make an order accordingly.
 
-(3A) In the case of an application in respect of an unlawful act under [section 54(3)](#DLM95517), the Tribunal may order the landlord to pay a sum in the nature of exemplary damages if the Tribunal is satisfied that it is just to do so having regard to the matters referred to in subsection (3)(b) to (d).
+(3A) In the case of an application in respect of an unlawful act under [section 54(6)](#DLM95517), the Tribunal may order the landlord to pay a sum in the nature of exemplary damages if the Tribunal is satisfied that it is just to do so having regard to the matters referred to in subsection (3)(b) to (d).
 
 (4) The maximum amount that a person may be ordered to pay under this section for any unlawful act referred to in any section shown in column 1 of [Schedule 1A](#DLM3285790) is the amount shown opposite that section in column 3 of that schedule.
 
@@ -5999,6 +5990,7 @@ it would be just to require the person against whom the order is sought to pay a
 - Section 109(3): amended, on 11 February 2021, by [section 57(4)](../2020/59-residential-tenancies-amendment-act-2020.md#LMS300031) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
 - Section 109(3): amended, on 1 July 2016, by [section 36(1)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681452) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
 - Section 109(3A): inserted, on 1 July 2016, by [section 36(2)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681452) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
+- Section 109(3A): amended, on 30 January 2025, by [section 40](../2024/52-residential-tenancies-amendment-act-2024.md#LMS999079) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
 - Section 109(4): replaced, on 1 October 2010, by [section 71](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991422) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 109(4): amended, on 11 February 2021, by [section 57(5)(a)](../2020/59-residential-tenancies-amendment-act-2020.md#LMS300031) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
 - Section 109(4): amended, on 11 February 2021, by [section 57(5)(b)](../2020/59-residential-tenancies-amendment-act-2020.md#LMS300031) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
@@ -6045,7 +6037,7 @@ it would be just to require the person against whom the order is sought to pay a
 - (b) the landlord intentionally committed an unlawful act under any of the following provisions:
   - (i) [section 45(1A)](#DLM95099) or [66I(4)](#DLM3283910) (landlord’s responsibilities: cleanliness, maintenance, smoke alarms, healthy homes standards, and buildings, health, and safety requirements):
   - (ii) [section 45(1AB)](#DLM95099) or [66I(5)](#DLM3283910) (landlord’s responsibilities: contaminated premises):
-  - (iii) [section 54(3)](#DLM95517) (retaliatory notice of termination):
+  - (iii) [section 54(6)](#DLM95517) (retaliatory notice of termination):
   - (iv) [section 60AA](#LMS451926) (acting to terminate without grounds):
   - (v) [section 137(2)](#DLM96415) (contracting to contravene or evade the provisions of this Act).
 
@@ -6054,6 +6046,7 @@ it would be just to require the person against whom the order is sought to pay a
 <details><summary>Amendment history</summary>
 
 - Section 109B: inserted, on 11 February 2021, by [section 59](../2020/59-residential-tenancies-amendment-act-2020.md#LMS302700) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
+- Section 109B(1)(b)(iii): amended, on 30 January 2025, by [section 41](../2024/52-residential-tenancies-amendment-act-2024.md#LMS999080) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
 
 </details>
 
@@ -8594,7 +8587,7 @@ The amendment made by [section 43](../2020/59-residential-tenancies-amendment-ac
 
 #### 36 Enforceable undertakings
 
-Sections 126N to 126R of this Act (as inserted by [section 70](../2020/59-residential-tenancies-amendment-act-2020.md#LMS298973) of the 2020 Act) relate to any enforceable undertaking given on or after the commencement date, whether the contravention or alleged contravention to which the undertaking relates occurred or is alleged to have occurred on, before, or after that date.
+[Sections 126N to 126R](#LMS453523) of this Act (as inserted by [section 70](../2020/59-residential-tenancies-amendment-act-2020.md#LMS298973) of the 2020 Act) relate to any enforceable undertaking given on or after the commencement date, whether the contravention or alleged contravention to which the undertaking relates occurred or is alleged to have occurred on, before, or after that date.
 
 <details><summary>Amendment history</summary>
 
@@ -8986,7 +8979,7 @@ The rent will increase by $\[*amount*\] on \[*date*\], being a date that is at l
 | [48(4)(b)](#DLM95504) | Tenant failing to allow landlord to enter upon premises in circumstances where landlord entitled to enter | 1,500 |
 | [48(4)(c)](#DLM95504) | Landlord failing to notify tenant of results of contamination test | 1,000 |
 | [49D](#LMS245571) | Unlawful acts of landlord related to tenant’s liability under [section 49B](#LMS245569) | 1,800 |
-| [54(3)](#DLM95517) | Landlord giving retaliatory notice of termination | 6,500 |
+| [54(6)](#DLM95517) | Landlord giving retaliatory notice of termination | 6,500 |
 | [56E(3)](#LMS533569) | Disclosing notice of withdrawal or accompanying qualifying evidence of family violence | 3,000 |
 | [60AA](#LMS451926) | Landlord acting to terminate tenancy without grounds | 6,500 |
 | [61(5)](#DLM95530) | Tenant abandoning premises without reasonable excuse | 1,500 |
@@ -9013,6 +9006,7 @@ The rent will increase by $\[*amount*\] on \[*date*\], being a date that is at l
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1A: amended, on 30 January 2025, by [section 45(4)](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960579) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
 - Schedule 1A: amended, on 11 August 2021, by [section 79(2)](../2020/59-residential-tenancies-amendment-act-2020.md#LMS385788) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
 
 </details>
@@ -9611,7 +9605,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 [Residential Tenancies Amendment Act 2024](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960492) (2024 No 52)
 
-Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5): [sections 225–227](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS807481)
+Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5): [sections 226](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS807482), [227](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS807483)
 
 Statutes Amendment Act 2022 (2022 No 75): [Part 34](../2022/75-statutes-amendment-act-2022.md#LMS600230)
 
@@ -9623,7 +9617,7 @@ Residential Tenancies (Healthy Homes Standards) Amendment Act 2022 (2022 No 63):
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
-COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42): Schedule 5 [clauses 2–4](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558190)
+COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42): Schedule 5 [clause 3](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558197)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
