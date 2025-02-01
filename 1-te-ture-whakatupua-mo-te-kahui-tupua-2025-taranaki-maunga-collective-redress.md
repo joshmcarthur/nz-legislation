@@ -9,7 +9,7 @@ assent: "2025-02-01"
 
 # Te Ture Whakatupua mō Te Kāhui Tupua 2025/Taranaki Maunga Collective Redress Act 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/1-te-ture-whakatupua-mo-te-kahui-tupua-2025-taranaki-maunga-collective-redress.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/1-te-ture-whakatupua-mo-te-kahui-tupua-2025-taranaki-maunga-collective-redress.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/1-te-ture-whakatupua-mo-te-kahui-tupua-2025-taranaki-maunga-collective-redress.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/1/en/2025-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/1-te-ture-whakatupua-mo-te-kahui-tupua-2025-taranaki-maunga-collective-redress.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/1-te-ture-whakatupua-mo-te-kahui-tupua-2025-taranaki-maunga-collective-redress.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/1-te-ture-whakatupua-mo-te-kahui-tupua-2025-taranaki-maunga-collective-redress.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/1/en/2025-02-01B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 1 February 2025
 
@@ -32,9 +32,15 @@ The Parliament of New Zealand enacts as follows:
 
 #### 2 Commencement
 
-(1) This Act, except [section 126](#LMS899836), comes into force on the day after the date on which it receives the Royal assent.
+(1) This Act, except [section 126](#LMS899836), comes into force on 2 February 2025.
 
 (2) [Section 126](#LMS899836) comes into force on the day after the date on which the Taranaki Māori Trust Board is dissolved in accordance with [section 121(1)](#LMS899830).
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1): editorial change made by the PCO, on 10 April 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(m)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="LMS899640"></a>
 
@@ -109,7 +115,7 @@ What will this generation’s legacy be?
 
 (1) E whakaae ana te Karauna ki te hiranga me te motuhaketanga o ngā maunga o Taranaki ki ngā tāngata whenua o Taranaki. E whia rautau ngā tihi me ngā pae maunga o Taranaki e tū nei hei poutoko, hei pouwhakarewa i ngā āhuatanga katoa o te ao. E tū nei hei puna wai, hei pātaka kai, hei kete rokiroki i ngā maharatanga me ngā mātauranga, ā, ko rātou kei te tūhono i te rangi ki te whenua, otirā, he tūpuna tapu hoki rātou. E whakaae ana te Karauna ki te wāhi nui tonu o te oranga o ngā maunga o Taranaki ki te oranga o ngā iwi o Taranaki.
 
-(2) E whakaae ana te Karauna, nā te matapōkere noa o tāna muru i ngā tihi me ngā pae maunga tapu o Taranaki i kore ai ngā Māori o Taranaki i whai toronga atu ki ngā wāhi e whakahirahira ana ā-ahurea, ā-wairua, ā-hītori hoki, ka mutu, nā reira anō i motu ai ngā hononga kaitiaki i purutia e ngā whānau, e ngā hapū, e ngā iwi o Taranaki mō ngā rautau e whia nei. Nā tana pērā, ka takahia e te Karauna tana kupu taurangi i whakapūmautia ai mā Te Tiriti o Waitangi, e kī nei ka mau tonu i te Māori te tino rangatiratanga o ō rātou whenua katoa e pīrangi nei rātou ki te pupuru. He hē, he hara hoki tā te Karauna murunga o Panitahi, o Patuhā, o Kaitake, o Pouākai, o Taranaki maunga i rongo ai ngā tāngata o Taranaki i te mutunga mai o te pāmamae, ka mutu, he takahanga tērā i [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) me ōna mātāpono.
+(2) E whakaae ana te Karauna, nā te matapōkere noa o tāna muru i ngā tihi me ngā pae maunga tapu o Taranaki i kore ai ngā Māori o Taranaki i whai toronga atu ki ngā wāhi e whakahirahira ana ā-ahurea, ā-wairua, ā-hītori hoki, ka mutu, nā reira anō i motu ai ngā hononga kaitiaki i purutia e ngā whānau, e ngā hapū, e ngā iwi o Taranaki mō ngā rautau e whia nei. Nā tana pērā, ka takahia e te Karauna tana kupu taurangi i whakapūmautia ai mā [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013), e kī nei ka mau tonu i te Māori te tino rangatiratanga o ō rātou whenua katoa e pīrangi nei rātou ki te pupuru. He hē, he hara hoki tā te Karauna murunga o Panitahi, o Patuhā, o Kaitake, o Pouākai, o Taranaki maunga i rongo ai ngā tāngata o Taranaki i te mutunga mai o te pāmamae, ka mutu, he takahanga tērā i te Tiriti o Waitangi me ōna mātāpono.
 
 (3) E whakaae ana te Karauna, kīhei a ia i whakatinana i ngā kupu taurangi ake a te Kāwana i kī rā e kore ētehi whenua whāiti, tae atu rā ki ētehi wāhanga rahi o Taranaki maunga, e murua, ka mutu, kīhei hoki a ia i whakatinana i ngā whakaritenga kia whakahokia aua whenua rā.
 
@@ -270,7 +276,7 @@ In this Act, unless the context otherwise requires,—
 
 **Minister of Conservation**—
 
-- (a) has the meaning given to Minister in section 2(1) of the Conservation Act 1997; and
+- (a) has the meaning given to Minister in [section 2(1)](../1987/65-conservation-act-1987.md#DLM103616) of the Conservation Act 1987; and
 - (b) includes, if relevant, a delegate appointed by the Minister, including on the terms provided by [section 57](../1987/65-conservation-act-1987.md#DLM106934) of the Conservation Act 1987
 
 **national park** has the meaning given in [section 2](../1980/66-national-parks-act-1980.md#DLM36968) of the National Parks Act 1980
@@ -378,7 +384,7 @@ In this Act, unless the context otherwise requires,—
 
 **Te Tōpuni Ngārahu** means the trust of that name established by the Te Tōpuni Ngārahu Trust Deed dated 1 September 2023 to be the collective governance entity for Ngā Iwi o Taranaki for the purposes of He Kawa Tupua
 
-**Te Whenua Taketake** means the land described in Schedule 1
+**Te Whenua Taketake** means the land described in [Schedule 1](#LMS899842)
 
 **Te Whenua Taurikura** means the land held from time to time in the name of Te Kāhui Tupua that forms part of Te Papa-Kura-o-Taranaki
 
@@ -398,6 +404,12 @@ In this Act, unless the context otherwise requires,—
 - (b) if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday:
 - (c) a day in the period commencing with 25 December in any year and ending with the close of 15 January in the following year:
 - (d) the day observed as anniversary day in Wellington or Taranaki.
+
+<details><summary>Amendment history</summary>
+
+- Section 9 **Minister of Conservation** paragraph (a): editorial change made by the PCO, on 4 June 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(i)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="LMS899632"></a>
 
@@ -647,7 +659,7 @@ In this subpart, **Board** and **Gazetteer** have the meanings given in [section
 
 #### 26 Subsequent alteration of official geographic names
 
-(1) In making a determination to alter the official geographic name of a feature named under section 24, the Board—
+(1) In making a determination to alter the official geographic name of a feature named under [section 24](#LMS899653), the Board—
 
 - (a) need not comply with [section 16](../2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md#DLM1065492), [17](../2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md#DLM1065493), [18](../2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md#DLM1065494), [19(1)](../2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md#DLM1065495), or [20](../2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md#DLM1065496) of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008; but
 - (b) must have the written consent of the trustees.
@@ -947,13 +959,13 @@ Further provisions relevant to Te Tōpuni Kōkōrangi are set out in [Schedule 2
 
 (1) Te Kāhui Tupua may own assets.
 
-(2) Any assets that Te Kāhui Tupua owns (other than Te Whenua Taurikura) must be managed on behalf of Te Kāhui Tupua by an asset management company established under section 43.
+(2) Any assets that Te Kāhui Tupua owns (other than Te Whenua Taurikura) must be managed on behalf of Te Kāhui Tupua by an asset management company established under [section 43](#LMS965827).
 
 <a id="LMS899680"></a>
 
 #### 42 Purpose of asset management company
 
-The purpose of an asset management company established under section 43 is to manage the assets owned by Te Kāhui Tupua (other than Te Whenua Taurikura) in a manner that—
+The purpose of an asset management company established under [section 43](#LMS965827) is to manage the assets owned by Te Kāhui Tupua (other than Te Whenua Taurikura) in a manner that—
 
 - (a) supports the health and well-being of Te Kāhui Tupua; and
 - (b) is consistent with Te Kāhui Tupua status and Ngā Pou Whakatupua.
@@ -968,8 +980,8 @@ The purpose of an asset management company established under section 43 is to ma
 
 - (a) Te Kāhui Tupua is the sole shareholder of the asset management company; and
 - (b) Te Tōpuni Kōkōrangi must, on behalf of Te Kāhui Tupua,—
-  - (i) exercise and perform all of the shareholder’s powers, functions, and duties under the Companies Act 1993; and
-  - (ii) appoint the directors of the asset management company consistently with section 153 of the Companies Act 1993.
+  - (i) exercise and perform all of the shareholder’s powers, functions, and duties under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569); and
+  - (ii) appoint the directors of the asset management company consistently with [section 153](../1993/105-companies-act-1993.md#DLM320696) of the Companies Act 1993.
 
 (3) In appointing the directors of the asset management company, Te Tōpuni Kōkōrangi must be satisfied that the directors, collectively, have—
 
@@ -979,19 +991,19 @@ The purpose of an asset management company established under section 43 is to ma
 (4) Te Tōpuni Kōkōrangi must also—
 
 - (a) draft and approve the constitution of the asset management company; and
-- (b) apply to register the asset management company in accordance with section 12 of the Companies Act 1993.
+- (b) apply to register the asset management company in accordance with [section 12](../1993/105-companies-act-1993.md#DLM320111) of the Companies Act 1993.
 
 <a id="LMS970259"></a>
 
 #### 44 Powers and responsibilities of asset management company
 
-(1) An asset management company established under section 43 has full capacity and all the powers reasonably necessary to achieve its purpose and undertake its management responsibilities on behalf of Te Kāhui Tupua, including the following:
+(1) An asset management company established under [section 43](#LMS965827) has full capacity and all the powers reasonably necessary to achieve its purpose and undertake its management responsibilities on behalf of Te Kāhui Tupua, including the following:
 
 - (a) it may acquire assets for, or dispose of assets owned by, Te Kāhui Tupua as if the asset management company were the absolute owner of those assets; and
-- (b) it may make financial contributions to any person, but only for the purpose set out in section 42; and
+- (b) it may make financial contributions to any person, but only for the purpose set out in [section 42](#LMS899680); and
 - (c) it must ensure that all liabilities that arise from its management of assets owned by Te Kāhui Tupua are satisfied.
 
-(2) In subsection (1)(b) and section 45(d), **financial contribution** means payments made to support the health and well-being of Te Kāhui Tupua, including payments for goods and services, contractual arrangements, and grants.
+(2) In subsection (1)(b) and [section 45(d)](#LMS899682), **financial contribution** means payments made to support the health and well-being of Te Kāhui Tupua, including payments for goods and services, contractual arrangements, and grants.
 
 <a id="LMS899682"></a>
 
@@ -999,15 +1011,15 @@ The purpose of an asset management company established under section 43 is to ma
 
 The asset management company’s constitution must—
 
-- (a) reflect the purpose of the company (*see* section 42); and
+- (a) reflect the purpose of the company (*see* [section 42](#LMS899680)); and
 - (b) provide that Te Kāhui Tupua is the sole shareholder and that shares must not be transferred or made subject to any security interest; and
-- (c) require the asset management company to act consistently with the asset management policy adopted under section 47; and
-- (d) prevent the asset management company from making any distributions (within the meaning of section 2(1) of the Companies Act 1993), but without limiting the power of the asset management company to make financial contributions under section 44(1)(b); and
+- (c) require the asset management company to act consistently with the asset management policy adopted under [section 47](#LMS899684); and
+- (d) prevent the asset management company from making any distributions (within the meaning of [section 2(1)](../1993/105-companies-act-1993.md#DLM319576) of the Companies Act 1993), but without limiting the power of the asset management company to make financial contributions under [section 44(1)(b)](#LMS970259); and
 - (e) provide that—
   - (i) the activities of the asset management company are not carried on for the private pecuniary profit of any individual; and
-  - (ii) all profit is retained by the asset management company or applied for the purpose set out in section 42; and
-- (f) ensure that the matters referred to in section 43(2) and (3) are not disregarded or those specified in paragraphs (a) to (e) are not changed; and
-- (g) provide for any other matters required by the Companies Act 1993, as modified by this Act.
+  - (ii) all profit is retained by the asset management company or applied for the purpose set out in [section 42](#LMS899680); and
+- (f) ensure that the matters referred to in [section 43(2) and (3)](#LMS965827) are not disregarded or those specified in paragraphs (a) to (e) are not changed; and
+- (g) provide for any other matters required by the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), as modified by this Act.
 
 <a id="LMS899683"></a>
 
@@ -1018,13 +1030,13 @@ Despite any legislation or rule of law, Te Tōpuni Kōkōrangi—
 - (a) is not required to—
   - (i) provide initial or future capital (or similar funding) to the asset management company; or
   - (ii) underwrite the operational costs or liabilities of the asset management company; and
-- (b) must not propose or consider changes to those parts of the constitution of the asset management company referred to in section 45(f).
+- (b) must not propose or consider changes to those parts of the constitution of the asset management company referred to in [section 45(f)](#LMS899682).
 
 <a id="LMS899684"></a>
 
 #### 47 Asset management policy
 
-(1) Unless the Minister of Conservation and the trustees of Te Tōpuni Ngārahu agree otherwise, not later than 6 months after an asset management company is established under section 43, Te Tōpuni Kōkōrangi must prepare and adopt an asset management policy that—
+(1) Unless the Minister of Conservation and the trustees of Te Tōpuni Ngārahu agree otherwise, not later than 6 months after an asset management company is established under [section 43](#LMS965827), Te Tōpuni Kōkōrangi must prepare and adopt an asset management policy that—
 
 - (a) focuses on supporting the health and well-being of Te Kāhui Tupua; and
 - (b) identifies the types of assets, including land, that may be acquired and managed by the asset management company on behalf of Te Kāhui Tupua; and
@@ -1045,48 +1057,48 @@ Despite any legislation or rule of law, Te Tōpuni Kōkōrangi—
 
 (1) Te Tōpuni Kōkōrangi may review and amend the asset management policy, including in response to issues raised by the asset management company.
 
-(2) When reviewing and amending the asset management policy, Te Tōpuni Kōkōrangi must do so in a manner that is consistent with the requirements of section 47.
+(2) When reviewing and amending the asset management policy, Te Tōpuni Kōkōrangi must do so in a manner that is consistent with the requirements of [section 47](#LMS899684).
 
 <a id="LMS899686"></a>
 
 #### 49 Application of funding by asset management company
 
-Before the asset management company applies funding to operational activities within Te Papa-Kura-o-Taranaki (*see* subpart 2 of Part 7), it must work with the Director-General, and, if relevant, with Te Tōpuni Kōkōrangi, to plan for how that funding is to be used or applied, including by using the processes described in section 99.
+Before the asset management company applies funding to operational activities within Te Papa-Kura-o-Taranaki (*see* [subpart 2](#LMS899795) of Part 7), it must work with the Director-General, and, if relevant, with Te Tōpuni Kōkōrangi, to plan for how that funding is to be used or applied, including by using the processes described in [section 99](#LMS899780).
 
 <a id="LMS899687"></a>
 
 #### 50 Reporting and accountability
 
-(1) The asset management company must report annually on the assets it manages on behalf of Te Kāhui Tupua, including preparing the annual report in accordance with sections 208 and 211 of the Companies Act 1993.
+(1) The asset management company must report annually on the assets it manages on behalf of Te Kāhui Tupua, including preparing the annual report in accordance with [sections 208](../1993/105-companies-act-1993.md#DLM321105) and [211](../1993/105-companies-act-1993.md#DLM321118) of the Companies Act 1993.
 
 (2) The annual report of the asset management company must contain the following:
 
 - (a) a summary of the activities of the company for the previous accounting period; and
 - (b) the financial statements required to be prepared—
-  - (i) under subpart 2 of Part 11 of the Companies Act 1993 or any other legislation; and
+  - (i) under [subpart 2](../1993/105-companies-act-1993.md#DLM6042912) of Part 11 of the Companies Act 1993 or any other legislation; and
   - (ii) in accordance with generally accepted accounting practice; and
 - (c) an audit report.
 
-(3) The annual report must be presented to the House of Representatives by the Minister of Conservation as an appendix to the annual report of Te Tōpuni Kōkōrangi (*see* clause 21(4) of Schedule 2).
+(3) The annual report must be presented to the House of Representatives by the Minister of Conservation as an appendix to the annual report of Te Tōpuni Kōkōrangi (*see* [clause 21(4)](#LMS899872) of Schedule 2).
 
-(4) Te Tōpuni Kōkōrangi, the trustees of Te Tōpuni Ngārahu, and the Crown are not responsible or accountable for the use or management of the assets managed by the asset management company on behalf of Te Kāhui Tupua, except in relation to any functions they perform under sections 43, 47, and 48.
+(4) Te Tōpuni Kōkōrangi, the trustees of Te Tōpuni Ngārahu, and the Crown are not responsible or accountable for the use or management of the assets managed by the asset management company on behalf of Te Kāhui Tupua, except in relation to any functions they perform under [sections 43](#LMS965827), [47](#LMS899684), and [48](#LMS899685).
 
 <a id="LMS899688"></a>
 
 #### 51 Application of other Acts to asset management company
 
-The asset management company is a public entity for the purposes of the Public Audit Act 2001 and, for the purposes of that Act, the Auditor-General is to appoint an auditor, if required, for the asset management company.
+The asset management company is a public entity for the purposes of the [Public Audit Act 2001](../2001/10-public-audit-act-2001.md#DLM88540) and, for the purposes of that Act, the Auditor-General is to appoint an auditor, if required, for the asset management company.
 
 <a id="LMS899689"></a>
 
 #### 52 Removal of asset management company from New Zealand register
 
-(1) If the asset management company is removed from the New Zealand register in accordance with the Companies Act 1993, Te Tōpuni Kōkōrangi must decide, as soon as practicable, whether to—
+(1) If the asset management company is removed from the New Zealand register in accordance with the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), Te Tōpuni Kōkōrangi must decide, as soon as practicable, whether to—
 
 - (a) apply to restore the asset management company to the New Zealand register (if that is an option); or
 - (b) incorporate a successor company.
 
-(2) If a successor company is incorporated, it must be incorporated on the same terms as applied to the asset management company established under section 43, including with respect to the purpose and constitutional requirements (*see* sections 42 and 45).
+(2) If a successor company is incorporated, it must be incorporated on the same terms as applied to the asset management company established under [section 43](#LMS965827), including with respect to the purpose and constitutional requirements (*see* [sections 42](#LMS899680) and [45](#LMS899682)).
 
 (3) Te Tōpuni Kōkōrangi must decide whether to seek tax-exempt status for the successor company and whether any other government decisions are required for the successor company to be established.
 
@@ -1096,7 +1108,7 @@ The asset management company is a public entity for the purposes of the Public A
 
 (6) However, if the asset management company is restored to the New Zealand register or a successor management company is incorporated at a later date, the restored or successor management company must take over the management of any remaining assets from the trustees on and from the date of its restoration or incorporation.
 
-(7) Subsection (5) is subject to any processes or requirements under the Companies Act 1993 being satisfied.
+(7) Subsection (5) is subject to any processes or requirements under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) being satisfied.
 
 (8) Whether a successor company is incorporated or the trustees carry out the management role of the asset management company (*see* subsections (5) and (6)), the successor company or the trustees may exercise the powers and responsibilities of the asset management company provided for under this Act.
 
@@ -1238,7 +1250,7 @@ The asset management company is a public entity for the purposes of the Public A
 - (c) [subpart 3](#LMS899737) sets out the provisions relevant to holding land acquired as Te Whenua Tupu; and
 - (d) [subpart 4](#LMS899744) deals with the process by which land may be excluded from Te Papa-Kura-o-Taranaki and the registration of that land; and
 - (e) [subpart 5](#LMS899755) sets out miscellaneous provisions applying to certain land and improvements within Te Papa-Kura-o-Taranaki; and
-- (f) [subpart 6](#LMS899768) outlines certain protections applying to Te Whenua Taurikura under the Crown Minerals Act 1991; and
+- (f) [subpart 6](#LMS899768) outlines certain protections applying to Te Whenua Taurikura under the [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535); and
 - (g) [subpart 7](#LMS899772) deals with the application of certain legislation applying to Te Papa-Kura-o-Taranaki and Te Whenua Taketake.
 
 (2) In this Part,—
@@ -1335,7 +1347,7 @@ Despite [section 11](../1991/70-crown-minerals-act-1991.md#DLM246311) of the Cro
 
 #### 64 Land or interests in land acquired for, or added to, Te Papa-Kura-o-Taranaki
 
-(1) Te Tōpuni Kōkōrangi and the New Zealand Conservation Authority must jointly advise the Minister of Conservation of their intention to jointly request the Director-General under section 8(1) of the National Parks Act 1980 to investigate and report on either of the following proposals:
+(1) Te Tōpuni Kōkōrangi and the New Zealand Conservation Authority must jointly advise the Minister of Conservation of their intention to jointly request the Director-General under [section 8(1)](../1980/66-national-parks-act-1980.md#DLM37909) of the National Parks Act 1980 to investigate and report on either of the following proposals:
 
 - (a) to add Crown-owned land or Te Whenua Tupu to Te Papa-Kura-o-Taranaki:
 - (b) to acquire private land for Te Papa-Kura-o-Taranaki.
@@ -1852,7 +1864,7 @@ In this subpart,—
 
 #### 91 Application of other enactments to Te Papa-Kura-o-Taranaki
 
-(1) Except as provided in [sections 61](#LMS899715) and 68 (which refer to the vesting of certain minerals), the vesting of the fee simple estate of Te Whenua Taurikura in Te Kāhui Tupua does not—
+(1) Except as provided in [sections 61](#LMS899715) and [68](#LMS899728) (which refer to the vesting of certain minerals), the vesting of the fee simple estate of Te Whenua Taurikura in Te Kāhui Tupua does not—
 
 - (a) limit [section 10](../1991/70-crown-minerals-act-1991.md#DLM246310) or [11](../1991/70-crown-minerals-act-1991.md#DLM246311) of the Crown Minerals Act 1991; or
 - (b) affect other rights to subsurface minerals within Te Whenua Taurikura.
@@ -1873,10 +1885,10 @@ In this subpart,—
 (1) The following enactments cease to apply to Te Whenua Taketake:
 
 - (a) [Part 3](../1989/99-crown-forest-assets-act-1989.md#DLM192356) of the Crown Forest Assets Act 1989:
-- (b) [sections 568](../2020/38-education-and-training-act-2020.md#LMS172546) to [570](../2020/38-education-and-training-act-2020.md#LMS172548) of the Education and Training Act 2020:
+- (b) [sections 568 to 570](../2020/38-education-and-training-act-2020.md#LMS172546) of the Education and Training Act 2020:
 - (c) [Part 3](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223144) of the New Zealand Railways Corporation Restructuring Act 1990:
-- (d) [sections 27A](../1986/124-state-owned-enterprises-act-1986.md#DLM98097) to [27C](../1986/124-state-owned-enterprises-act-1986.md#DLM98403) of the State-Owned Enterprises Act 1986:
-- (e) [sections 8A](../1975/114-treaty-of-waitangi-act-1975.md#DLM435544) to [8HJ](../1975/114-treaty-of-waitangi-act-1975.md#DLM435827) of the Treaty of Waitangi Act 1975.
+- (d) [sections 27A to 27C](../1986/124-state-owned-enterprises-act-1986.md#DLM98097) of the State-Owned Enterprises Act 1986:
+- (e) [sections 8A to 8HJ](../1975/114-treaty-of-waitangi-act-1975.md#DLM435544) of the Treaty of Waitangi Act 1975.
 
 (2) The Registrar-General must ensure that no resumptive memorial recorded under an enactment listed in subsection (1) is entered on the record of title for Te Whenua Taketake.
 
@@ -1999,7 +2011,7 @@ Further provision is made in [Schedule 3](#LMS899887) for the appointment of a p
 - (c) the total amount of concession revenue and other rents, fees, and royalties and how those have been applied for the benefit of Te Papa-Kura-o-Taranaki; and
 - (d) any part of the statement of priorities that has not been reflected in the operational activities for the year, and the reasons for that.
 
-(2) The concession revenue and other rents, fees, and royalties referred to in subsection (1)(c) are those paid under an authorisation for an activity within Te Papa-Kura-o-Taranaki in accordance with section 103.
+(2) The concession revenue and other rents, fees, and royalties referred to in subsection (1)(c) are those paid under an authorisation for an activity within Te Papa-Kura-o-Taranaki in accordance with [section 103](#LMS899786).
 
 (3) Te Tōpuni Kōkōrangi must consider the Director-General’s report and report to the Director-General and other parties as appropriate on—
 
@@ -2046,9 +2058,9 @@ Further provision is made in [Schedule 3](#LMS899887) for the appointment of a p
 (1) Subject to the process set out in [Schedule 4](#LMS899915), as applicable, the following provisions, as they relate to decision making under the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) and the [National Parks Act 1980](../1980/66-national-parks-act-1980.md#DLM36962), continue to apply to applications to undertake activities in Te Papa-Kura-o-Taranaki:
 
 - (a) [Part 3B](../1987/65-conservation-act-1987.md#DLM104633) of the Conservation Act 1987; and
-- (b) [sections 49](../1980/66-national-parks-act-1980.md#DLM38217) and 50 of the National Parks Act 1980.
+- (b) [sections 49](../1980/66-national-parks-act-1980.md#DLM38217) and [50](../1980/66-national-parks-act-1980.md#DLM38223) of the National Parks Act 1980.
 
-(2) The process set out in [Schedule 4](#LMS899915) applies to an application for an interest in Te Whenua Taurikura made after the effective date, but [clauses 4](#LMS899903) to [9](#LMS899909) of Schedule 4 do not apply to an application to renew an interest in Te Whenua Taurikura if the application—
+(2) The process set out in [Schedule 4](#LMS899915) applies to an application for an interest in Te Whenua Taurikura made after the effective date, but [clauses 4 to 9](#LMS899903) of Schedule 4 do not apply to an application to renew an interest in Te Whenua Taurikura if the application—
 
 - (a) is on the same terms and conditions as the interest in Te Whenua Taurikura being renewed; and
 - (b) is consistent with He Kawa Ora; and
@@ -2120,7 +2132,7 @@ Despite the provisions in this Act and provisions in Te Ruruku Putākerongo that
 - (b) to publicly notify an application for a lease or licence under [section 17SC(1)](../1987/65-conservation-act-1987.md#DLM7475509) of the Conservation Act 1987:
 - (c) to give an applicant reasonable time to comment on information given to the applicant under [section 17SE(2)](../1987/65-conservation-act-1987.md#DLM7475511) of the Conservation Act 1987:
 - (d) to require a concessionaire to provide a complete statement of their audited financial accounts and other relevant information under [section 17ZB(1)](../1987/65-conservation-act-1987.md#DLM104662) of the Conservation Act 1987:
-- (e) to vary the terms of a concession, as long as the variation (or amendment) under [section 17ZC(3)(a)](../1987/65-conservation-act-1987.md#DLM104664) of the Conservation Act 1987 complies with [section 17ZC(1)](../1987/65-conservation-act-1987.md#DLM104664) of that Act:
+- (e) to vary the terms of a concession, as long as the variation (or amendment) under [section 17ZC(3)(a)](../1987/65-conservation-act-1987.md#DLM104664) of the Conservation Act 1987 complies with section 17ZC(1) of that Act:
 - (f) executing an instrument in accordance with [section 17ZC(4)](../1987/65-conservation-act-1987.md#DLM104664) of the Conservation Act 1987 to provide for a variation or an extension to a concession:
 - (g) to cancel the grant of a concession under [section 17ZD(1)](../1987/65-conservation-act-1987.md#DLM104666) of the Conservation Act 1987 if an applicant fails to sign a concession document within 1 month of being required to do so:
 - (h) to direct, in accordance with [section 17ZD(3)](../1987/65-conservation-act-1987.md#DLM104666) of the Conservation Act 1987, that money paid by an applicant or a concessionaire is not to be forfeited to the Minister if a concession is cancelled or lapses under that section:
@@ -2150,26 +2162,26 @@ Despite the provisions in this Act and provisions in Te Ruruku Putākerongo that
 
 **taonga tūturu**—
 
-- (a) has the meaning given in section 2(1) of the Protected Objects Act 1975; and
+- (a) has the meaning given in [section 2(1)](../1975/41-antiquities-act-1975.md#DLM432125) of the Protected Objects Act 1975; and
 - (b) includes ngā taonga tūturu as defined in that section of that Act.
 
 <a id="LMS899799"></a>
 
 #### 112 Newly found taonga tūturu
 
-(1) Te Kāhui Tupua must be treated as a registered collector of newly found taonga tūturu for the purposes of section 14 of the Protected Objects Act 1975.
+(1) Te Kāhui Tupua must be treated as a registered collector of newly found taonga tūturu for the purposes of [section 14](../1975/41-antiquities-act-1975.md#DLM432467) of the Protected Objects Act 1975.
 
 (2) Te Tōpuni Kōkōrangi must act for and on behalf of Te Kāhui Tupua under this subpart.
 
-(3) Taonga tūturu must be held in the interim custodianship of Te Kāhui Tupua until the ownership of the newly found taonga tūturu is determined under the Protected Objects Act 1975, subject to any conditions that the chief executive considers appropriate.
+(3) Taonga tūturu must be held in the interim custodianship of Te Kāhui Tupua until the ownership of the newly found taonga tūturu is determined under the [Protected Objects Act 1975](../1975/41-antiquities-act-1975.md#DLM432115), subject to any conditions that the chief executive considers appropriate.
 
 (4) Subsection (3) does not apply if, at any time, the chief executive considers that an alternative to the interim custody would be appropriate in the circumstances, such as, for example, if conservation treatment is required.
 
-(5) Te Tōpuni Kōkōrangi must, in accordance with section 11(3) of the Protected Objects Act 1975, notify the chief executive when taonga tūturu are newly found within Te Papa-Kura-o-Taranaki and are being held in the interim custody of Te Kāhui Tupua.
+(5) Te Tōpuni Kōkōrangi must, in accordance with [section 11(3)](../1975/41-antiquities-act-1975.md#DLM432422) of the Protected Objects Act 1975, notify the chief executive when taonga tūturu are newly found within Te Papa-Kura-o-Taranaki and are being held in the interim custody of Te Kāhui Tupua.
 
 (6) The chief executive must notify Te Tōpuni Kōkōrangi of newly found taonga tūturu that is in the custody of the chief executive or that has been notified to the chief executive.
 
-(7) At the time when notice is given under subsection (5) or (6), Te Kāhui Tupua must be treated as having lodged a claim under section 11 of the Protected Objects Act 1975 for ownership of the newly found taonga tūturu.
+(7) At the time when notice is given under subsection (5) or (6), Te Kāhui Tupua must be treated as having lodged a claim under [section 11](../1975/41-antiquities-act-1975.md#DLM432422) of the Protected Objects Act 1975 for ownership of the newly found taonga tūturu.
 
 <a id="LMS899800"></a>
 
@@ -2178,7 +2190,7 @@ Despite the provisions in this Act and provisions in Te Ruruku Putākerongo that
 (1) The chief executive must meet the costs, as agreed with Te Tōpuni Kōkōrangi,—
 
 - (a) associated with the remedial conservation or preservation of taonga tūturu to which this subpart applies; but
-- (b) excluding costs associated with the storage and security of those taonga tūturu, unless otherwise provided for under section 11(4) of the Protected Objects Act 1975.
+- (b) excluding costs associated with the storage and security of those taonga tūturu, unless otherwise provided for under [section 11(4)](../1975/41-antiquities-act-1975.md#DLM432422) of the Protected Objects Act 1975.
 
 (2) The Director-General may be asked to meet the costs of security or storage for taonga tūturu newly found in Te Papa-Kura-o-Taranaki if—
 
@@ -2470,7 +2482,7 @@ The trustees must determine their own process for appointing members to Te Tōpu
 
 #### 3 When appointments take effect
 
-(1) Appointments made under [clause 2](#LMS899846) take effect on and from the date of the public notice given under [clause 2(2)](#LMS899846) or a later date specified in the *Gazette*.
+(1) Appointments made under [clause 2](#LMS899846) take effect on and from the date of the public notice given under clause 2(2) or a later date specified in the *Gazette*.
 
 (2) In the case of the first appointments made under this Act, appointments take effect from the effective date for a term of 3 years.
 
@@ -2935,7 +2947,7 @@ When the steps described in [clause 3](#LMS899878) are completed,—
 
 (4) The trustees and the Minister of Conservation may jointly agree to refer the draft He Kawa Ora back to Te Tōpuni Kōkōrangi under [clause 7(3)](#LMS899882) to deal with any matters raised by the New Zealand Conservation Authority.
 
-(5) The steps set out in [clause 7](#LMS899882) must be followed if the draft He Kawa Ora is referred back to Te Tōpuni Kōkōrangi under subclause (4), except that the draft He Kawa Ora may only need to be referred once to the New Zealand Conservation Authority, as provided for in [clause 7(1)(a)](#LMS899882).
+(5) The steps set out in [clause 7](#LMS899882) must be followed if the draft He Kawa Ora is referred back to Te Tōpuni Kōkōrangi under subclause (4), except that the draft He Kawa Ora may only need to be referred once to the New Zealand Conservation Authority, as provided for in clause 7(1)(a).
 
 <a id="LMS899884"></a>
 
@@ -2961,7 +2973,7 @@ When the steps described in [clause 3](#LMS899878) are completed,—
 - (a) the approval of the first He Kawa Ora under [clause 9](#LMS899884); or
 - (b) any subsequent approval of He Kawa Ora following a full review.
 
-(2) At any time that Te Tōpuni Kōkōrangi considers it necessary or desirable, it may undertake a review of He Kawa Ora, in whole or in part, and, in accordance with the processes described in [clauses 2](#LMS899877) to [9](#LMS899884), may—
+(2) At any time that Te Tōpuni Kōkōrangi considers it necessary or desirable, it may undertake a review of He Kawa Ora, in whole or in part, and, in accordance with the processes described in [clauses 2 to 9](#LMS899877), may—
 
 - (a) amend He Kawa Ora; or
 - (b) prepare a new He Kawa Ora.
@@ -3030,9 +3042,9 @@ In this schedule,—
 
 (1) Before the effective date (or a later date that the parties agree), the trustees and the Director-General must discuss—
 
-- (a) whether any categories of application do not require the process set out in [clauses 11](#LMS899911) to [13](#LMS899913) to be applied; and
+- (a) whether any categories of application do not require the process set out in [clauses 11 to 13](#LMS899911) to be applied; and
 - (b) the kinds of applications for which the process may be modified, including in accordance with [section 17ZG](../1987/65-conservation-act-1987.md#DLM104673) of the Conservation Act 1987; and
-- (c) how the process set out in [clauses 11](#LMS899911) to [13](#LMS899913) will respect and support the role of individual iwi and hapū of Ngā Iwi o Taranaki; and
+- (c) how the process set out in [clauses 11 to 13](#LMS899911) will respect and support the role of individual iwi and hapū of Ngā Iwi o Taranaki; and
 - (d) reasonable time frames for responses to be given in the course of the process.
 
 (2) After those discussions, the trustees and the Director-General—
@@ -3050,7 +3062,7 @@ In this schedule,—
 
 (2) Those requirements are in addition to—
 
-- (a) the process set out in [clauses 11](#LMS899911) to [13](#LMS899913); and
+- (a) the process set out in [clauses 11 to 13](#LMS899911); and
 - (b) the processes and criteria that apply under—
   - (i) the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609); and
   - (ii) the [National Parks Act 1980](../1980/66-national-parks-act-1980.md#DLM36962).
@@ -3125,7 +3137,7 @@ Within 5 years after the effective date, Te Tōpuni Kōkōrangi and the Minister
 
 #### 10 Applications to be considered by Minister
 
-(1) The Minister must consider all applications that relate to Te Papa-Kura-o-Taranaki in accordance with the process set out in [clauses 11](#LMS899911) to [13](#LMS899913).
+(1) The Minister must consider all applications that relate to Te Papa-Kura-o-Taranaki in accordance with the process set out in [clauses 11 to 13](#LMS899911).
 
 (2) However, that process—
 
@@ -3155,7 +3167,7 @@ Within 5 years after the effective date, Te Tōpuni Kōkōrangi and the Minister
 
 - (a) how the Director-General—
   - (i) understands the views of the trustees on the application; and
-  - (ii) expects those views to be dealt with in the process set out in [clauses 11](#LMS899911) to [13](#LMS899913); and
+  - (ii) expects those views to be dealt with in the process set out in [clauses 11 to 13](#LMS899911); and
 - (b) any issues that the Director-General identifies as arising from those views.
 
 <a id="LMS899913"></a>
@@ -3166,7 +3178,7 @@ Within 5 years after the effective date, Te Tōpuni Kōkōrangi and the Minister
 
 - (a) any views provided by the trustees; and
 - (b) how the decision provides for those views; and
-- (c) how the decision reflects [section 4](#LMS899903) of the Conservation Act 1987, Te Ruruku Pūtakerongo, and this Act.
+- (c) how the decision reflects [section 4](../1987/65-conservation-act-1987.md#DLM104078) of the Conservation Act 1987, Te Ruruku Pūtakerongo, and this Act.
 
 (2) The decision maker must provide a copy of the decision document to the trustees, subject to the need to withhold commercial or other sensitive information that the Director-General would otherwise withhold under the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784).
 
@@ -3176,7 +3188,7 @@ Within 5 years after the effective date, Te Tōpuni Kōkōrangi and the Minister
 
 The trustees and the Director-General must—
 
-- (a) communicate with each other openly as to the effectiveness of the process set out in [clauses 11](#LMS899911) to [13](#LMS899913) for determining applications; and
+- (a) communicate with each other openly as to the effectiveness of the process set out in [clauses 11 to 13](#LMS899911) for determining applications; and
 - (b) not later than 2 years after the effective date (or a later date that they agree), jointly commence a review of the effectiveness of that process.
 
 <a id="LMS899931"></a>
@@ -3309,4 +3321,4 @@ In Schedule 3, [Part 3](../../../secondary-legislation/pco-drafted/2019/327-nati
 
 2025-02-01 Royal assent
 
-This Act is administered by the Ministry of Justice.
+This Act is administered by the Ministry of Māori Development—Te Puni Kōkiri.
