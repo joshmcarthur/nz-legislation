@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2025-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2025-02-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2025
+**Version as at:** 2 February 2025
 
 **Assent:** 1 November 2007
 
@@ -7437,6 +7437,42 @@ amount, income, income year
 
 </details>
 
+<a id="LMS1024945"></a>
+
+#### CH 11B Te Kāhui Tupua and Te Tōpuni Kōkōrangi
+
+**When this section applies**
+
+(1) This section applies when Te Tōpuni Kōkōrangi (as defined in [Te Ture Whakatupua mō Te Kāhui Tupua 2025/Taranaki Maunga Collective Redress Act 2025](../2025/1-te-ture-whakatupua-mo-te-kahui-tupua-2025-taranaki-maunga-collective-redress.md#LMS899445)) incurs an amount of expenditure in an income year for a purpose outside the scope and effect of [Part 3](../2025/1-te-ture-whakatupua-mo-te-kahui-tupua-2025-taranaki-maunga-collective-redress.md#LMS899678) of that Act.
+
+**Income: amount of expenditure**
+
+(2) Te Tōpuni Kōkōrangi is treated as deriving income for the income year of an amount equal to the amount of the expenditure.
+
+<details><summary>Amendment history</summary>
+
+- Section CH 11B: inserted, on 2 February 2025, by [section 57(2)](../2025/1-te-ture-whakatupua-mo-te-kahui-tupua-2025-taranaki-maunga-collective-redress.md#LMS899704) of the Te Ture Whakatupua mō Te Kāhui Tupua 2025/Taranaki Maunga Collective Redress Act 2025 (2025 No 1).
+
+</details>
+
+<a id="LMS1024967"></a>
+
+#### CH 11C Te Ture Whakatupua mō Te Kāhui Tupua 2025/Taranaki Maunga Collective Redress Act 2025 asset management company
+
+**When this section applies**
+
+(1) This section applies when the asset management company (as defined in [Te Ture Whakatupua mō Te Kāhui Tupua 2025/Taranaki Maunga Collective Redress Act 2025](../2025/1-te-ture-whakatupua-mo-te-kahui-tupua-2025-taranaki-maunga-collective-redress.md#LMS899445)) incurs an amount of expenditure in an income year for a purpose outside the purpose of the company set out in [Part 4](../2025/1-te-ture-whakatupua-mo-te-kahui-tupua-2025-taranaki-maunga-collective-redress.md#LMS899690) of that Act.
+
+**Income: amount of expenditure**
+
+(2) The asset management company is treated as deriving income for the income year of an amount equal to the amount of the expenditure.
+
+<details><summary>Amendment history</summary>
+
+- Section CH 11C: inserted, on 2 February 2025, by [section 57(2)](../2025/1-te-ture-whakatupua-mo-te-kahui-tupua-2025-taranaki-maunga-collective-redress.md#LMS899704) of the Te Ture Whakatupua mō Te Kāhui Tupua 2025/Taranaki Maunga Collective Redress Act 2025 (2025 No 1).
+
+</details>
+
 ### Financial instruments and hybrid mismatches
 
 <details><summary>Amendment history</summary>
@@ -11768,6 +11804,42 @@ amount, exempt income, income
 - Section CW 40C list of defined terms **amount**: inserted, on 29 March 2018 (with effect on 21 March 2017), by [section 36(c)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12285) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CW 40C list of defined terms **exempt income**: inserted, on 29 March 2018 (with effect on 21 March 2017), by [section 36(c)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12285) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CW 40C list of defined terms **income**: inserted, on 29 March 2018 (with effect on 21 March 2017), by [section 36(c)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12285) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
+
+<a id="LMS1024952"></a>
+
+#### CW 40D Te Tōpuni Kōkōrangi
+
+**Exempt income**
+
+(1) An amount of income derived by Te Tōpuni Kōkōrangi (as defined in [Te Ture Whakatupua mō Te Kāhui Tupua 2025/Taranaki Maunga Collective Redress Act 2025](../2025/1-te-ture-whakatupua-mo-te-kahui-tupua-2025-taranaki-maunga-collective-redress.md#LMS899445)) is exempt income.
+
+**Exclusion**
+
+(2) However, subsection (1) does not apply for an amount of income under [section CH 11B](#LMS1024945) (Te Kāhui Tupua and Te Tōpuni Kōkōrangi).
+
+<details><summary>Amendment history</summary>
+
+- Section CW 40D: inserted, on 2 February 2025, by [section 57(3)](../2025/1-te-ture-whakatupua-mo-te-kahui-tupua-2025-taranaki-maunga-collective-redress.md#LMS899704) of the Te Ture Whakatupua mō Te Kāhui Tupua 2025/Taranaki Maunga Collective Redress Act 2025 (2025 No 1).
+
+</details>
+
+<a id="LMS1024968"></a>
+
+#### CW 40E Te Ture Whakatupua mō Te Kāhui Tupua 2025/Taranaki Maunga Collective Redress Act 2025 asset management company
+
+**Exempt income**
+
+(1) An amount of income derived by the asset management company (as defined in [Te Ture Whakatupua mō Te Kāhui Tupua 2025/Taranaki Maunga Collective Redress Act 2025](../2025/1-te-ture-whakatupua-mo-te-kahui-tupua-2025-taranaki-maunga-collective-redress.md#LMS899445)) is exempt income.
+
+**Exclusion**
+
+(2) However, subsection (1) does not apply for an amount of income under [section CH 11C](#LMS1024967) ([Te Ture Whakatupua mō Te Kāhui Tupua 2025/Taranaki Maunga Collective Redress Act 2025](../2025/1-te-ture-whakatupua-mo-te-kahui-tupua-2025-taranaki-maunga-collective-redress.md#LMS899445) asset management company).
+
+<details><summary>Amendment history</summary>
+
+- Section CW 40E: inserted, on 2 February 2025, by [section 57(3)](../2025/1-te-ture-whakatupua-mo-te-kahui-tupua-2025-taranaki-maunga-collective-redress.md#LMS899704) of the Te Ture Whakatupua mō Te Kāhui Tupua 2025/Taranaki Maunga Collective Redress Act 2025 (2025 No 1).
 
 </details>
 
@@ -142565,6 +142637,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Te Ture Whakatupua mō Te Kāhui Tupua 2025/Taranaki Maunga Collective Redress Act 2025 (2025 No 1): [section 57](../2025/1-te-ture-whakatupua-mo-te-kahui-tupua-2025-taranaki-maunga-collective-redress.md#LMS899704)
 
 Taxation (Budget Measures) Act 2024 (2024 No 19): [Part 1](../2024/19-taxation-budget-measures-act-2024.md#LMS964728), [sections 9–16](../2024/19-taxation-budget-measures-act-2024.md#LMS964734), [26–29](../2024/19-taxation-budget-measures-act-2024.md#LMS964793)
 
