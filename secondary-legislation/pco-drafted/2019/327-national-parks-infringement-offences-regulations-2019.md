@@ -10,7 +10,9 @@ gazetted: "2019-12-19"
 
 # National Parks (Infringement Offences) Regulations 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/327-national-parks-infringement-offences-regulations-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/327-national-parks-infringement-offences-regulations-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/327-national-parks-infringement-offences-regulations-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/327/en/2019-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/327-national-parks-infringement-offences-regulations-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/327-national-parks-infringement-offences-regulations-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/327-national-parks-infringement-offences-regulations-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/327/en/2025-02-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 2 February 2025
 
 Patsy Reddy, Governor-General
 
@@ -19,6 +21,12 @@ Patsy Reddy, Governor-General
 At Wellington this 16th day of December 2019
 
 Present:<br>Her Excellency the Governor-General in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Department of Conservation.
 
 These regulations are made under [section 71O](../../../act/public/1980/66-national-parks-act-1980.md#LMS149044) of the [National Parks Act 1980](../../../act/public/1980/66-national-parks-act-1980.md#DLM36962)—
 
@@ -155,7 +163,13 @@ There are no transitional, savings, or related provisions relating to these regu
 
 <a id="LMS292911"></a>
 
-## Part 3 Egmont National Park Bylaws 1981
+## Part 3 Te Papa-Kura-o-Taranaki Bylaws 1981
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 3 heading: replaced, on 2 February 2025, by [section 127](../../../act/public/2025/1-te-ture-whakatupua-mo-te-kahui-tupua-2025-taranaki-maunga-collective-redress.md#LMS899837) of Te Ture Whakatupua mō Te Kāhui Tupua 2025/Taranaki Maunga Collective Redress Act 2025 (2025 No 1).
+
+</details>
 
 | **Bylaw** | **Description of offence** | **Infringement fee ($)** | **Maximum fine ($)** |
 | --- | --- | --- | --- |
@@ -611,44 +625,26 @@ If there is anything in these notes you do not understand, you should consult a 
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="LMS188538"></a>
-
-## Explanatory note
-
-**This note is not part of the regulations, but is intended to indicate their general effect.**
-
-These regulations, which come into force on 3 February 2020, prescribe penalties for infringement offences in the [National Parks Act 1980](../../../act/public/1980/66-national-parks-act-1980.md#DLM36962) and prescribe the forms to be used for infringement notices and reminder notices issued under that Act.
-
-These regulations also create infringement offences for contravention of the following bylaws made under the [National Parks Act 1980](../../../act/public/1980/66-national-parks-act-1980.md#DLM36962):
-
-- [Abel Tasman National Park Bylaws 2009](../2009/46-abel-tasman-national-park-bylaws-2009.md#DLM1890634):
-- [Arthur’s Pass National Park Bylaws 1981](../1981/63-arthurs-pass-national-park-bylaws-1981.md#DLM73083):
-- [Egmont National Park Bylaws 1981](../1981/64-egmont-national-park-bylaws-1981.md#DLM73428):
-- [Fiordland National Park Bylaws 1981](../1981/65-fiordland-national-park-bylaws-1981.md#DLM73471):
-- [Kahurangi National Park Bylaws 2009](../2009/14-kahurangi-national-park-bylaws-2009.md#DLM1679855):
-- [Mount Aspiring National Park Bylaws 1981](../1981/66-mount-aspiring-national-park-bylaws-1981.md#DLM73721):
-- [Mount Cook National Park Bylaws 1981](../1981/67-mount-cook-national-park-bylaws-1981.md#DLM73768):
-- [Nelson Lakes National Park Bylaws 2006](../2006/175-nelson-lakes-national-park-bylaws-2006.md#DLM394495):
-- [Tongariro National Park Bylaws 1981](../1981/69-tongariro-national-park-bylaws-1981.md#DLM74115):
-- [Westland National Park Bylaws 1981](../1981/71-westland-national-park-bylaws-1981.md#DLM74188):
-- [Whanganui National Park Bylaws 1993](../1993/342-whanganui-national-park-bylaws-1993.md#DLM183202).
-
-Provisions addressing procedural matters related to infringement offences can be found in—
-
-- [sections 71I to 71N](../../../act/public/1980/66-national-parks-act-1980.md#LMS149037) of the National Parks Act 1980:
-- [section 21](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957.
-
-**Regulatory impact assessment**
-
-The Department of Conservation produced a regulatory impact assessment in February 2017 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of this regulatory impact assessment can be found at—
-
-- https://www.doc.govt.nz/about-us/our-role/legislation/regulatory-impact-statements/proposal-to-introduce-an-infringement-notice-system-for-less-serious-offending-against-conservation-legislation/
-- http://www.treasury.govt.nz/publications/informationreleases/ria
-
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 19 December 2019.
 
-These regulations are administered by the Department of Conservation.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the National Parks (Infringement Offences) Regulations 2019 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Te Ture Whakatupua mō Te Kāhui Tupua 2025/Taranaki Maunga Collective Redress Act 2025 (2025 No 1): [section 127](../../../act/public/2025/1-te-ture-whakatupua-mo-te-kahui-tupua-2025-taranaki-maunga-collective-redress.md#LMS899837)
