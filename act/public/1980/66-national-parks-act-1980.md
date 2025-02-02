@@ -9,9 +9,9 @@ assent: "1980-12-17"
 
 # National Parks Act 1980
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/66-national-parks-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/66-national-parks-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/66-national-parks-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/66/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/66-national-parks-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/66-national-parks-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/66-national-parks-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/66/en/2025-02-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 2 February 2025
 
 **Assent:** 17 December 1980
 
@@ -41,7 +41,7 @@ In this Act, unless the context otherwise requires,—
 
 **activity** includes a trade, business, or occupation
 
-**aircraft** has the same meaning as in the Civil Aviation Act 1990
+**aircraft** has the same meaning as in the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 **animal** means any mammal, bird, reptile, amphibian, fish (including shellfish) or related organism, insect, crustacean, or organism of every kind; but does not include a human being
 
@@ -322,6 +322,8 @@ This Act shall bind the Crown.
 
 (3) By virtue of [section 162](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM429954) of the Ngāi Tahu Claims Settlement Act 1998, the Mount Cook National Park is now called the Aoraki/Mount Cook National Park.
 
+(4) By virtue of [section 23(1) and (3)](../2025/1-te-ture-whakatupua-mo-te-kahui-tupua-2025-taranaki-maunga-collective-redress.md#LMS899652) of Te Ture Whakatupua mō Te Kāhui Tupua 2025/the Taranaki Maunga Collective Redress Act 2025, the Egmont National Park is now named Te Papa-Kura-o-Taranaki.
+
 (4) *\[Repealed\]*
 
 1952 No 54 s 9; 1974 No 69 s 4
@@ -330,6 +332,7 @@ This Act shall bind the Crown.
 
 - Section 6(1)(g): repealed, on 28 July 2014, by [section 14](../2014/51-te-urewera-act-2014.md#DLM6183710) of the Te Urewera Act 2014 (2014 No 51).
 - Section 6(3): inserted, on 1 October 1998, by [section 162(3)](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM429954) of the Ngāi Tahu Claims Settlement Act 1998 (1998 No 97).
+- Section 6(4): inserted, on 2 February 2025, by [section 127](../2025/1-te-ture-whakatupua-mo-te-kahui-tupua-2025-taranaki-maunga-collective-redress.md#LMS899837) of Te Ture Whakatupua mō Te Kāhui Tupua 2025/Taranaki Maunga Collective Redress Act 2025 (2025 No 1).
 - Section 6(4): repealed, on 28 July 2014, by [section 14](../2014/51-te-urewera-act-2014.md#DLM6183710) of the Te Urewera Act 2014 (2014 No 51).
 
 </details>
@@ -434,6 +437,8 @@ This Act shall bind the Crown.
 - (a) making any decision or taking any action under this Act that affects the administration of the [Tourist and Health Resorts Control Act 1908](../1908/194-tourist-and-health-resorts-control-act-1908.md#DLM175060); or
 - (b) making any bylaw under [section 56](#DLM38246) that affects the administration of the [Tourist and Health Resorts Control Act 1908](../1908/194-tourist-and-health-resorts-control-act-1908.md#DLM175060).
 
+(5) Nothing in subsection (2) applies to Te Papa-Kura-o-Taranaki.
+
 1952 No 54 s 10(4)–(7); 1955 No 75 s 3(b)
 
 <details><summary>Amendment history</summary>
@@ -443,6 +448,7 @@ This Act shall bind the Crown.
 - Section 10(3): amended, on 23 March 1990, by [section 21(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/130-tourist-hotel-corporation-of-new-zealand-act-1989.md) of the Tourist Hotel Corporation of New Zealand Act 1989 (1989 No 130).
 - Section 10(4)(a): amended, on 23 March 1990, by [section 21(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/130-tourist-hotel-corporation-of-new-zealand-act-1989.md) of the Tourist Hotel Corporation of New Zealand Act 1989 (1989 No 130).
 - Section 10(4)(b): amended, on 23 March 1990, by [section 21(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/130-tourist-hotel-corporation-of-new-zealand-act-1989.md) of the Tourist Hotel Corporation of New Zealand Act 1989 (1989 No 130).
+- Section 10(5): inserted, on 2 February 2025, by [section 127](../2025/1-te-ture-whakatupua-mo-te-kahui-tupua-2025-taranaki-maunga-collective-redress.md#LMS899837) of Te Ture Whakatupua mō Te Kāhui Tupua 2025/Taranaki Maunga Collective Redress Act 2025 (2025 No 1).
 
 </details>
 
@@ -612,7 +618,7 @@ the Minister may authorise it.
 
 #### 18 Functions of Authority
 
-In addition to the functions specified elsewhere in this Act or in any other Act, the functions of the Authority shall be—
+(1) In addition to the functions specified elsewhere in this Act or in any other Act, the functions of the Authority shall be—
 
 - (a) to prepare and approve statements of general policy for national parks in accordance with [section 44](#DLM37993):
 - (b) to approve management plans and amendments to and reviews of management plans for national parks in accordance with [section 48](#DLM38214):
@@ -622,12 +628,15 @@ In addition to the functions specified elsewhere in this Act or in any other Act
 - (f) *\[Repealed\]*
 - (g) to give advice to the Minister or the Director-General on any other matter relating to any national park.
 
+(2) Subsection (1)(b) does not apply to Te Papa-Kura-o-Taranaki.
+
 1952 No 54 s 6
 
 <details><summary>Amendment history</summary>
 
-- Section 18(b): amended, on 10 April 1990, by [section 111(a)](../1990/31-conservation-law-reform-act-1990.md#DLM209198) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 18(f): repealed, on 10 April 1990, by [section 111(b)](../1990/31-conservation-law-reform-act-1990.md#DLM209198) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 18(1)(b): amended, on 10 April 1990, by [section 111(a)](../1990/31-conservation-law-reform-act-1990.md#DLM209198) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 18(1)(f): repealed, on 10 April 1990, by [section 111(b)](../1990/31-conservation-law-reform-act-1990.md#DLM209198) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 18(2): inserted, on 2 February 2025, by [section 127](../2025/1-te-ture-whakatupua-mo-te-kahui-tupua-2025-taranaki-maunga-collective-redress.md#LMS899837) of Te Ture Whakatupua mō Te Kāhui Tupua 2025/Taranaki Maunga Collective Redress Act 2025 (2025 No 1).
 
 </details>
 
@@ -803,6 +812,8 @@ The Minister shall consult the Authority in respect of any notice requesting an 
 
   within the jurisdiction of the Board.
 
+(1A) Nothing in subsection (1) applies to Te Papa-Kura-o-Taranaki.
+
 (2) The Board having jurisdiction in respect of the Whanganui National Park shall, in carrying out its functions,—
 
 - (a) have regard to the spiritual, historical, and cultural significance of the Wanganui River to the Whanganui iwi; and
@@ -816,8 +827,9 @@ The Minister shall consult the Authority in respect of any notice requesting an 
 - Section 30(1)(d): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987(1987 No 65).
 - Section 30(1)(e): repealed, on 10 April 1990, by [section 113(2)](../1990/31-conservation-law-reform-act-1990.md#DLM209400) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 30(1)(f): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
+- Section 30(1A): inserted, on 2 February 2025, by [section 127](../2025/1-te-ture-whakatupua-mo-te-kahui-tupua-2025-taranaki-maunga-collective-redress.md#LMS899837) of Te Ture Whakatupua mō Te Kāhui Tupua 2025/Taranaki Maunga Collective Redress Act 2025 (2025 No 1).
 - Section 30(2): inserted, on 10 April 1990, by [section 113(3)](../1990/31-conservation-law-reform-act-1990.md#DLM209400) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 30(2)(b): amended, on 21 March 2017, by [section 123(2)](../2017/7-te-awa-tupua-whanganui-river-claims-settlement-act-2017.md#DLM6831742) of the Te Awa Tupua (Whanganui River Claims Settlement) Act 2017 (2017 No 7).
+- Section 30(2)(b): amended, on 21 March 2017, by [section 123(2)](../2017/7-te-awa-tupua-whanganui-river-claims-settlement-act-2017.md#DLM6831742) of Te Awa Tupua (Whanganui River Claims Settlement) Act 2017 (2017 No 7).
 
 </details>
 
@@ -1014,7 +1026,7 @@ The Minister shall consult the Authority in respect of any notice requesting an 
 
 #### 43 Parks to be administered by Department
 
-The Department shall, subject to this Act, and in accordance with—
+(1) The Department shall, subject to this Act, and in accordance with—
 
 - (a) any statements of general policy adopted under [section 44](#DLM37993); and
 - (aa) any conservation management strategy for the time being in force in respect of a park; and
@@ -1022,11 +1034,14 @@ The Department shall, subject to this Act, and in accordance with—
 
 administer and manage all national parks in such a manner as to secure to the public the fullest proper use and enjoyment of the parks consistent with the preservation of their natural and historic features and the protection and well-being of their native plants and animals.
 
+(2) Nothing in this section applies to Te Papa-Kura-o-Taranaki (*see* [section 81](../2025/1-te-ture-whakatupua-mo-te-kahui-tupua-2025-taranaki-maunga-collective-redress.md#LMS899750) of Te Ture Whakatupua mō Te Kāhui Tupua 2025/the Taranaki Maunga Collective Redress Act 2025).
+
 1952 No 54 ss 15, 26; 1974 No 69 s 8
 
 <details><summary>Amendment history</summary>
 
-- Section 43(aa): inserted, on 10 April 1990, by [section 116](../1990/31-conservation-law-reform-act-1990.md#DLM209403) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 43(1)(aa): inserted, on 10 April 1990, by [section 116](../1990/31-conservation-law-reform-act-1990.md#DLM209403) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 43(2): inserted, on 2 February 2025, by [section 127](../2025/1-te-ture-whakatupua-mo-te-kahui-tupua-2025-taranaki-maunga-collective-redress.md#LMS899837) of Te Ture Whakatupua mō Te Kāhui Tupua 2025/Taranaki Maunga Collective Redress Act 2025 (2025 No 1).
 
 </details>
 
@@ -2631,7 +2646,13 @@ Nothing in any authorisation by the Minister to do any act that would otherwise 
 
 #### 79 Certain other Acts unaffected
 
-Nothing in this Act shall affect the [Manapouri - Te Anau Development Act 1963](../1963/23-manapouri-te-anau-development-act-1963.md#DLM348211) or the [Mount Egmont Vesting Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/38-mount-egmont-vesting-act-1978.md).
+Nothing in this Act shall affect the [Manapouri - Te Anau Development Act 1963](../1963/23-manapouri-te-anau-development-act-1963.md#DLM348211).
+
+<details><summary>Amendment history</summary>
+
+- Section 79: amended, on 2 February 2025, by [section 127](../2025/1-te-ture-whakatupua-mo-te-kahui-tupua-2025-taranaki-maunga-collective-redress.md#LMS899837) of Te Ture Whakatupua mō Te Kāhui Tupua 2025/Taranaki Maunga Collective Redress Act 2025 (2025 No 1).
+
+</details>
 
 <a id="DLM38526"></a>
 
@@ -2887,6 +2908,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Te Ture Whakatupua mō Te Kāhui Tupua 2025/Taranaki Maunga Collective Redress Act 2025 (2025 No 1): [section 127](../2025/1-te-ture-whakatupua-mo-te-kahui-tupua-2025-taranaki-maunga-collective-redress.md#LMS899837)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
