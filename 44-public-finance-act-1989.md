@@ -9,9 +9,9 @@ assent: "1989-07-26"
 
 # Public Finance Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2024-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2025-02-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 October 2024
+**Version as at:** 2 February 2025
 
 **Assent:** 26 July 1989
 
@@ -3956,7 +3956,7 @@ Section 45DA is repealed at the close of 30 June 2021
 - (ea) if [section 149C](../2004/115-crown-entities-act-2004.md#DLM6176675) of the Crown Entities Act 2004 (which is the obligation to prepare a statement of performance expectations) applies to the organisation under paragraph (d), [sections 149E to 149M](../2004/115-crown-entities-act-2004.md#DLM6176677) of that Act (which also relate to statements of performance expectations):
 - (f) if [section 150](../2004/115-crown-entities-act-2004.md#DLM330552) of the Crown Entities Act 2004 (which is the obligation to prepare, present, and publish an annual report) applies to the organisation under paragraph (d), [sections 151](../2004/115-crown-entities-act-2004.md#DLM330553) (other than subsection (1)(b)), [152](../2004/115-crown-entities-act-2004.md#DLM330554), and [154 to 157A](../2004/115-crown-entities-act-2004.md#DLM330556) of that Act (which also relate to annual reports).
 
-(1A) If [section 150](../2004/115-crown-entities-act-2004.md#DLM330552) of the Crown Entities Act 2004 does not apply to a Schedule 4 organisation under subsection (1)(d), the organisation and the responsible Minister for that organisation must, in relation to the annual financial statements, statement of responsibility, and audit report required under subsection (1)(b), comply with the provision, presentation, and publication obligations set out in [section 150(1)(b)](../2004/115-crown-entities-act-2004.md#DLM330552) and (3) to (6) of the Crown Entities Act 2004—
+(1A) If [section 150](../2004/115-crown-entities-act-2004.md#DLM330552) of the Crown Entities Act 2004 does not apply to a Schedule 4 organisation under subsection (1)(d), the organisation and the responsible Minister for that organisation must, in relation to the annual financial statements, statement of responsibility, and audit report required under subsection (1)(b), comply with the provision, presentation, and publication obligations set out in [section 150(1)(b) and (3) to (6)](../2004/115-crown-entities-act-2004.md#DLM330552) of the Crown Entities Act 2004—
 
 - (a) as if, in those provisions,—
   - (i) every reference to a Crown entity were a reference to a Schedule 4 organisation; and
@@ -6740,7 +6740,14 @@ Meridian Energy Limited
 
 |  |  |
 | --- | --- |
+| Te Kāhui Tupua | [Te Ture Whakatupua mō Te Kāhui Tupua 2025/Taranaki Maunga Collective Redress Act 2025](../2025/1-te-ture-whakatupua-mo-te-kahui-tupua-2025-taranaki-maunga-collective-redress.md#LMS899445) |
 | Te Urewera | [Te Urewera Act 2014](../2014/51-te-urewera-act-2014.md#DLM6183600) |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 Te Kāhui Tupua: inserted, on 2 February 2025, by [section 127](../2025/1-te-ture-whakatupua-mo-te-kahui-tupua-2025-taranaki-maunga-collective-redress.md#LMS899837) of the Te Ture Whakatupua mō Te Kāhui Tupua 2025/Taranaki Maunga Collective Redress Act 2025 (2025 No 1).
+
+</details>
 
 <a id="DLM163806"></a>
 
@@ -6872,6 +6879,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Te Ture Whakatupua mō Te Kāhui Tupua 2025/Taranaki Maunga Collective Redress Act 2025 (2025 No 1): [section 127](../2025/1-te-ture-whakatupua-mo-te-kahui-tupua-2025-taranaki-maunga-collective-redress.md#LMS899837)
 
 [Public Finance (Pacific Co-operation Foundation) Order 2024](../../../secondary-legislation/pco-drafted/2024/195-public-finance-pacific-co-operation-foundation-order-2024.md#LMS989817) (SL 2024/195)
 
