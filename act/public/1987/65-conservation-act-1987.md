@@ -9,9 +9,9 @@ assent: "1987-03-31"
 
 # Conservation Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/65-conservation-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/65-conservation-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/65-conservation-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/65/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/65-conservation-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/65-conservation-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/65-conservation-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/65/en/2025-02-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 2 February 2025
 
 **Assent:** 31 March 1987
 
@@ -916,10 +916,10 @@ As soon as practicable after 30 June in every year, every Board shall furnish th
 
 (5A) The Minister must, before making an appointment under subsection (2) to the Board whose area of jurisdiction includes Tongariro National Park, also have regard to any endorsement by the trustees of Te Kotahitanga o Ngāti Tūwharetoa of a person to be a member of the Board.
 
-(6) The Board whose area of jurisdiction includes the Egmont National Park shall consist of—
+(6) The Board whose area of jurisdiction includes Te Papa-Kura-o-Taranaki shall consist of—
 
 - (a) not more than 11 persons appointed under subsection (2); and
-- (b) 1 person to be appointed by the Minister on the recommendation of the Taranaki Maori Trust Board.
+- (b) 1 person to be appointed by the Minister on the recommendation of Te Tōpuni Ngārahu.
 
 (7) The Board whose area of jurisdiction includes the Whanganui National Park shall consist of—
 
@@ -961,6 +961,8 @@ As soon as practicable after 30 June in every year, every Board shall furnish th
 - Section 6P(5)(b): amended, on 19 December 2018, by [section 196(3)](../2018/55-ngati-tuwharetoa-claims-settlement-act-2018.md#DLM7382260) of the Ngāti Tūwharetoa Claims Settlement Act 2018 (2018 No 55).
 - Section 6P(5)(c): inserted, on 19 December 2018, by [section 196(4)](../2018/55-ngati-tuwharetoa-claims-settlement-act-2018.md#DLM7382260) of the Ngāti Tūwharetoa Claims Settlement Act 2018 (2018 No 55).
 - Section 6P(5A): inserted, on 19 December 2018, by [section 196(5)](../2018/55-ngati-tuwharetoa-claims-settlement-act-2018.md#DLM7382260) of the Ngāti Tūwharetoa Claims Settlement Act 2018 (2018 No 55).
+- Section 6P(6): amended, on 2 February 2025, by [section 127](../2025/1-te-ture-whakatupua-mo-te-kahui-tupua-2025-taranaki-maunga-collective-redress.md#LMS899837) of the Te Ture Whakatupua mō Te Kāhui Tupua 2025/Taranaki Maunga Collective Redress Act 2025 (2025 No 1).
+- Section 6P(6)(b): amended, on 2 February 2025, by [section 127](../2025/1-te-ture-whakatupua-mo-te-kahui-tupua-2025-taranaki-maunga-collective-redress.md#LMS899837) of the Te Ture Whakatupua mō Te Kāhui Tupua 2025/Taranaki Maunga Collective Redress Act 2025 (2025 No 1).
 - Section 6P(7)(b): amended, on 21 March 2017, by [section 122(2)](../2017/7-te-awa-tupua-whanganui-river-claims-settlement-act-2017.md#DLM6831741) of the Te Awa Tupua (Whanganui River Claims Settlement) Act 2017 (2017 No 7).
 - Section 6P(7A): inserted, on 1 September 1996, by [section 25(2)](../1995/58-waikato-raupatu-claims-settlement-act-1995.md#DLM370581) of the Waikato Raupatu Claims Settlement Act 1995 (1995 No 58).
 - Section 6P(7B): inserted, on 22 October 1998, by [section 273(1)](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM430143) of the Ngāi Tahu Claims Settlement Act 1998 (1998 No 97).
@@ -7944,8 +7946,6 @@ Regulations made under [section 48A(1)(na)](#DLM106694) do not apply to any hydr
 
 [Marine Reserves Act 1971](../1971/15-marine-reserves-act-1971.md#DLM397837)
 
-[Mount Egmont Vesting Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/38-mount-egmont-vesting-act-1978.md)
-
 [National Parks Act 1980](../1980/66-national-parks-act-1980.md#DLM36962)
 
 [Native Plants Protection Act 1934](../1934/15-native-plants-protection-act-1934.md#DLM216730)
@@ -7961,6 +7961,8 @@ Regulations made under [section 48A(1)(na)](#DLM106694) do not apply to any hydr
 [Stewart Island Reserves Empowering Act 1976](../1976/66-stewart-island-reserves-empowering-act-1976.md#DLM439124)
 
 [Sugar Loaf Islands Marine Protected Area Act 1991](../1991/8-sugar-loaf-islands-marine-protected-area-act-1991.md#DLM228384)
+
+[Te Ture Whakatupua mō Te Kāhui Tupua 2025](../2025/1-te-ture-whakatupua-mo-te-kahui-tupua-2025-taranaki-maunga-collective-redress.md#LMS899445)/the [Taranaki Maunga Collective Redress Act 2025](../2025/1-te-ture-whakatupua-mo-te-kahui-tupua-2025-taranaki-maunga-collective-redress.md#LMS899445)
 
 [Trade in Endangered Species Act 1989](../1989/18-trade-in-endangered-species-act-1989.md#DLM145965)
 
@@ -7980,6 +7982,7 @@ Regulations made under [section 48A(1)(na)](#DLM106694) do not apply to any hydr
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 2 February 2025, by [section 127](../2025/1-te-ture-whakatupua-mo-te-kahui-tupua-2025-taranaki-maunga-collective-redress.md#LMS899837) of the Te Ture Whakatupua mō Te Kāhui Tupua 2025/Taranaki Maunga Collective Redress Act 2025 (2025 No 1).
 - Schedule 1: amended, on 3 July 2014, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/48-west-coast-wind-blown-timber-conservation-lands-act-2014.md) of the West Coast Wind-blown Timber (Conservation Lands) Act 2014 (2014 No 48).
 - Schedule 1: amended, on 28 November 2013, by [section 41(2)](../2013/98-game-animal-council-act-2013.md#DLM4105502) of the Game Animal Council Act 2013 (2013 No 98).
 - Schedule 1: amended, on 7 July 2010, by [section 7](../2010/54-conservation-amendment-act-no-2-2010.md#DLM3040709) of the Conservation Amendment Act (No 2) 2010 (2010 No 54).
@@ -8666,6 +8669,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Te Ture Whakatupua mō Te Kāhui Tupua 2025/Taranaki Maunga Collective Redress Act 2025 (2025 No 1): [section 127](../2025/1-te-ture-whakatupua-mo-te-kahui-tupua-2025-taranaki-maunga-collective-redress.md#LMS899837)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
