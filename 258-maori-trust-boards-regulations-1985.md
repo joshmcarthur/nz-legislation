@@ -10,9 +10,9 @@ gazetted: "1985-10-03"
 
 # Maori Trust Boards Regulations 1985
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1985/258-maori-trust-boards-regulations-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1985/258-maori-trust-boards-regulations-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1985/258-maori-trust-boards-regulations-1985.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1985/258/en/2024-06-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1985/258-maori-trust-boards-regulations-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1985/258-maori-trust-boards-regulations-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1985/258-maori-trust-boards-regulations-1985.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1985/258/en/2025-02-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 June 2024
+**Version as at:** 2 February 2025
 
 David Beattie, Governor-General
 
@@ -437,7 +437,6 @@ The regulations specified in [Schedule 11](#DLM103327) are hereby revoked.
 | Hauraki Maori Trust Board | 12 |
 | Ngati Whatua o Orakei Maori Trust Board | 11 |
 | Taitokerau Maori Trust Board | 8 |
-| Taranaki Maori Trust Board | 8 |
 | Tauranga Moana Maori Trust Board | 15 |
 | Te Runanga o Ngati Whatua | 11 |
 | Tuwharetoa Maori Trust Board | 10 |
@@ -446,18 +445,20 @@ The regulations specified in [Schedule 11](#DLM103327) are hereby revoked.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1: amended, on 5 June 2024, by [section 208(2)](../../../act/public/2024/15-whakatohea-claims-settlement-act-2024.md#LMS496321) of the Whakatōhea Claims Settlement Act 2024 (2024 No 15).
-- Schedule 1: amended, on 23 September 2015, by [regulation 207(3)](../../../act/public/2015/77-te-aupouri-claims-settlement-act-2015.md#DLM6576991) of the Te Aupouri Claims Settlement Act 2015 (2015 No 77).
-- Schedule 1: amended, on 28 July 2014, by [section 108(2)](../../../act/public/2014/50-tuhoe-claims-settlement-act-2014.md#DLM5481542) of the Tūhoe Claims Settlement Act 2014 (2014 No 50).
-- Schedule 1: amended, on 6 April 2012, by [section 156(2)](../../../act/public/2012/31-ngati-porou-claims-settlement-act-2012.md#DLM3549167) of the Ngati Porou Claims Settlement Act 2012 (2012 No 31).
-- Schedule 1: amended, on 26 September 2006, by [section 100(1)](../../../act/public/2006/43-te-arawa-lakes-settlement-act-2006.md#DLM382170) of the Te Arawa Lakes Settlement Act 2006 (2006 No 43).
-- Schedule 1: amended, on 25 March 2005, by [section 13(2)](../../../act/private/2005/1-te-runanga-o-ngati-awa-act-2005.md#DLM122742) of the Te Runanga o Ngati Awa Act 2005 (2005 No 1 (P)).
-- Schedule 1: amended, on 30 April 1999, pursuant to [clause 3](../1999/110-waikato-raupatu-claims-settlement-act-commencement-order-1999.md#DLM284259)of the Waikato Raupatu Claims Settlement Act Commencement Order 1999 (SR 1999/110).
-- Schedule 1: amended, on 24 April 1996, by [section 36(1)](../../../act/private/1996/1-te-runanga-o-ngai-tahu-act-1996.md#DLM117271) of Te Runanga o Ngai Tahu Act 1996 (1996 No 1 (P)).
-- Schedule 1: amended, on 27 August 1993, by regulation 2 of the Maori Trust Boards Regulations 1985, Amendment No 6 (SR 1993/249).
-- Schedule 1: amended, on 9 December 1991, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/122-orakei-act-1991.md) of the Orakei Act 1991 (1991 No 122).
-- Schedule 1: amended, on 28 September 1990, by regulation 2 of the Maori Trust Boards Regulations 1985, Amendment No 4 (SR 1990/257).
-- Schedule 1: amended, on 16 August 1990, by regulation 2 of the Maori Trust Boards Regulations 1985, Amendment No 3 (SR 1990/167).
+- Schedule 1 Arawa Maori Trust Board: revoked, on 26 September 2006, by [section 100(1)](../../../act/public/2006/43-te-arawa-lakes-settlement-act-2006.md#DLM382170) of the Te Arawa Lakes Settlement Act 2006 (2006 No 43).
+- Schedule 1 Aupouri Maori Trust Board: revoked, on 23 September 2015, by [regulation 207(3)](../../../act/public/2015/77-te-aupouri-claims-settlement-act-2015.md#DLM6576991) of the Te Aupouri Claims Settlement Act 2015 (2015 No 77).
+- Schedule 1 Hauraki Maori Trust Board: inserted, on 28 September 1990, by regulation 2 of the Maori Trust Boards Regulations 1985, Amendment No 4 (SR 1990/257).
+- Schedule 1 Ngaitahu Maori Trust Board: revoked, on 24 April 1996, by [section 36(1)](../../../act/private/1996/1-te-runanga-o-ngai-tahu-act-1996.md#DLM117271) of Te Runanga o Ngai Tahu Act 1996 (1996 No 1 (P)).
+- Schedule 1 Ngati Whatua o Orakei Maori Trust Board (previously Ngati Whatua of Orakei Maori Trust Board): amended, on 9 December 1991, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/122-orakei-act-1991.md) of the Orakei Act 1991 (1991 No 122).
+- Schedule 1 Tainui Maori Trust Board: revoked, on 30 April 1999, pursuant to [clause 3](../1999/110-waikato-raupatu-claims-settlement-act-commencement-order-1999.md#DLM284259)of the Waikato Raupatu Claims Settlement Act Commencement Order 1999 (SR 1999/110).
+- Schedule 1 Taranaki Maori Trust Board: revoked, on 2 February 2025, by [section 127](../../../act/public/2025/1-te-ture-whakatupua-mo-te-kahui-tupua-2025-taranaki-maunga-collective-redress.md#LMS899837) of Te Ture Whakatupua mō Te Kāhui Tupua 2025/Taranaki Maunga Collective Redress Act 2025 (2025 No 1).
+- Schedule 1 Tauranga Moana Maori Trust Board: amended, on 16 August 1990, by regulation 2 of the Maori Trust Boards Regulations 1985, Amendment No 3 (SR 1990/167).
+- Schedule 1 Te Runanga o Ngati Awa: revoked, on 25 March 2005, by [section 13(2)](../../../act/private/2005/1-te-runanga-o-ngati-awa-act-2005.md#DLM122742) of the Te Runanga o Ngati Awa Act 2005 (2005 No 1 (P)).
+- Schedule 1 Te Runanga o Ngati Porou: revoked, on 6 April 2012, by [section 156(2)](../../../act/public/2012/31-ngati-porou-claims-settlement-act-2012.md#DLM3549167) of the Ngati Porou Claims Settlement Act 2012 (2012 No 31).
+- Schedule 1 Te Runanga o Ngati Whatua: inserted, on 27 August 1993, by regulation 2 of the Maori Trust Boards Regulations 1985, Amendment No 6 (SR 1993/249).
+- Schedule 1 Tuhoe-Waikaremoana Maori Trust Board: revoked, on 28 July 2014, by [section 108(2)](../../../act/public/2014/50-tuhoe-claims-settlement-act-2014.md#DLM5481542) of the Tūhoe Claims Settlement Act 2014 (2014 No 50).
+- Schedule 1 Waikato Raupatu Trustee Company Limited: inserted, on 30 April 1999, pursuant to [clause 3](../1999/110-waikato-raupatu-claims-settlement-act-commencement-order-1999.md#DLM284259)of the Waikato Raupatu Claims Settlement Act Commencement Order 1999 (SR 1999/110).
+- Schedule 1 Whakatohea Maori Trust Board: revoked, on 5 June 2024, by [section 208(2)](../../../act/public/2024/15-whakatohea-claims-settlement-act-2024.md#LMS496321) of the Whakatōhea Claims Settlement Act 2024 (2024 No 15).
 
 </details>
 
@@ -489,14 +490,6 @@ The regulations specified in [Schedule 11](#DLM103327) are hereby revoked.
 |  | 1 | The Ngapuhi ki Waimate division, comprising all Ngapuhi beneficiaries who reside within the boundaries of the Kerikeri, Okaihau, or Waimate Ridings of the County of Bay of Islands or within any borough or independent town district within or adjoining the said boundaries and all Ngapuhi beneficiaries not residing within the area of any other Ngapuhi division who claim association with the Ngapuhi ki Waimate division |
 |  | 1 | The Ngapuhi Taumarere ki Hokianga Tonga division, comprising all Ngapuhi beneficiaries who reside within the boundaries of the Horeke, Taheke, Rawene, or Omapere Ridings of the County of Hokianga or the Pakaraka, Mataraua, Tautoro, Kawakawa, Russell, or Towai Ridings of the County of Bay of Islands or within any borough or independent town district within or adjoining the said boundaries and all Ngapuhi beneficiaries not residing within the area of any other Ngapuhi division who claim association with the Ngapuhi Taumarere ki Hokianga Tonga division |
 |  | 1 | The Ngapuhi ki Whangarei division, comprising all Ngapuhi beneficiaries who reside within the boundaries of the County of Whangarei or the Tangiteroria, Maungaru, or Omana Ridings of the County of Hobson or within any city, borough, or independent town district within or adjoining the said boundaries and all Ngapuhi beneficiaries not residing within the area of any other Ngapuhi division who claim association with the Ngapuhi ki Whangarei division |
-| Taranaki Maori Trust Board | 1 | Atiawa tribe |
-|  | 1 | Ngati Mutunga tribe |
-|  | 1 | Ngati Maru tribe |
-|  | 1 | Ngati Tama tribe |
-|  | 1 | Ngati Ruanui tribe |
-|  | 1 | Ngaruahine tribe |
-|  | 1 | Ngati Taranaki tribe |
-|  | 1 | Ngarauru tribe |
 | Tauranga Moana Maori Trust Board | 1 | Ngati Tapu hapu |
 |  | 1 | Ngai Tukairangi hapu |
 |  | 1 | Ngai Tamawhariua hapu |
@@ -541,19 +534,21 @@ The regulations specified in [Schedule 11](#DLM103327) are hereby revoked.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2: amended, on 5 June 2024, by [section 208(2)](../../../act/public/2024/15-whakatohea-claims-settlement-act-2024.md#LMS496321) of the Whakatōhea Claims Settlement Act 2024 (2024 No 15).
-- Schedule 2: amended, on 28 September 2022, by [section 235(2)](../../../act/public/2022/50-maniapoto-claims-settlement-act-2022.md#LMS437188) of the Maniapoto Claims Settlement Act 2022 (2022 No 50).
-- Schedule 2: amended, on 21 March 2017, by [section 126(2)](../../../act/public/2017/7-te-awa-tupua-whanganui-river-claims-settlement-act-2017.md#DLM6831745) of the Te Awa Tupua (Whanganui River Claims Settlement) Act 2017 (2017 No 7).
-- Schedule 2: amended, on 23 September 2015, by [regulation 207(4)](../../../act/public/2015/77-te-aupouri-claims-settlement-act-2015.md#DLM6576991) of the Te Aupouri Claims Settlement Act 2015 (2015 No 77).
-- Schedule 2: amended, on 28 July 2014, by [section 108(3)](../../../act/public/2014/50-tuhoe-claims-settlement-act-2014.md#DLM5481542) of the Tūhoe Claims Settlement Act 2014 (2014 No 50).
-- Schedule 2: amended, on 6 April 2012, by [section 156(3)](../../../act/public/2012/31-ngati-porou-claims-settlement-act-2012.md#DLM3549167) of the Ngati Porou Claims Settlement Act 2012 (2012 No 31).
-- Schedule 2: amended, on 26 September 2006, by [section 100(1)](../../../act/public/2006/43-te-arawa-lakes-settlement-act-2006.md#DLM382170) of the Te Arawa Lakes Settlement Act 2006 (2006 No 43).
-- Schedule 2: amended, on 25 March 2005, by [section 13(2)](../../../act/private/2005/1-te-runanga-o-ngati-awa-act-2005.md#DLM122742) of the Te Runanga o Ngati Awa Act 2005 (2005 No 1 (P)).
-- Schedule 2: amended, on 30 April 1999, pursuant to [clause 3](../1999/110-waikato-raupatu-claims-settlement-act-commencement-order-1999.md#DLM284259) of the Waikato Raupatu Claims Settlement Act Commencement Order 1999 (SR 1999/110).
-- Schedule 2: amended, on 24 April 1996, by [section 36(1)](../../../act/private/1996/1-te-runanga-o-ngai-tahu-act-1996.md#DLM117271) of Te Runanga o Ngai Tahu Act 1996 (1996 No 1 (P)).
-- Schedule 2: amended, on 27 August 1993, by regulation 3 of the Maori Trust Boards Regulations 1985, Amendment No 6 (SR 1993/249).
-- Schedule 2: amended, on 28 September 1990, by regulation 3 of the Maori Trust Boards Regulations 1985, Amendment No 4 (SR 1990/257).
-- Schedule 2: amended, on 16 August 1990, by regulation 3 of the Maori Trust Boards Regulations 1985, Amendment No 3 (SR 1990/167).
+- Schedule 2 Arawa Maori Trust Board: revoked, on 26 September 2006, by [section 100(1)](../../../act/public/2006/43-te-arawa-lakes-settlement-act-2006.md#DLM382170) of the Te Arawa Lakes Settlement Act 2006 (2006 No 43).
+- Schedule 2 Aupouri Maori Trust Board: revoked, on 23 September 2015, by [regulation 207(4)](../../../act/public/2015/77-te-aupouri-claims-settlement-act-2015.md#DLM6576991) of the Te Aupouri Claims Settlement Act 2015 (2015 No 77).
+- Schedule 2 Hauraki Maori Trust Board: inserted, on 28 September 1990, by regulation 3 of the Maori Trust Boards Regulations 1985, Amendment No 4 (SR 1990/257).
+- Schedule 2 Maniapoto Maori Trust Board: revoked, on 28 September 2022, by [section 235(2)](../../../act/public/2022/50-maniapoto-claims-settlement-act-2022.md#LMS437188) of the Maniapoto Claims Settlement Act 2022 (2022 No 50).
+- Schedule 2 Ngaitahu Maori Trust Board: revoked, on 24 April 1996, by [section 36(1)](../../../act/private/1996/1-te-runanga-o-ngai-tahu-act-1996.md#DLM117271) of Te Runanga o Ngai Tahu Act 1996 (1996 No 1 (P)).
+- Schedule 2 Tainui Maori Trust Board: revoked, on 30 April 1999, pursuant to [clause 3](../1999/110-waikato-raupatu-claims-settlement-act-commencement-order-1999.md#DLM284259) of the Waikato Raupatu Claims Settlement Act Commencement Order 1999 (SR 1999/110).
+- Schedule 2 Taranaki Maori Trust Board: revoked, on 2 February 2025, by [section 127](../../../act/public/2025/1-te-ture-whakatupua-mo-te-kahui-tupua-2025-taranaki-maunga-collective-redress.md#LMS899837) of Te Ture Whakatupua mō Te Kāhui Tupua 2025/Taranaki Maunga Collective Redress Act 2025 (2025 No 1).
+- Schedule 2 Tauranga Moana Maori Trust Board: inserted, on 16 August 1990, by regulation 3 of the Maori Trust Boards Regulations 1985, Amendment No 3 (SR 1990/167).
+- Schedule 2 Te Runanga o Ngati Awa: revoked, on 25 March 2005, by [section 13(2)](../../../act/private/2005/1-te-runanga-o-ngati-awa-act-2005.md#DLM122742) of the Te Runanga o Ngati Awa Act 2005 (2005 No 1 (P)).
+- Schedule 2 Te Runanga o Ngati Porou: revoked, on 6 April 2012, by [section 156(3)](../../../act/public/2012/31-ngati-porou-claims-settlement-act-2012.md#DLM3549167) of the Ngati Porou Claims Settlement Act 2012 (2012 No 31).
+- Schedule 2 Te Runanga o Ngati Whatua: inserted, on 27 August 1993, by regulation 3 of the Maori Trust Boards Regulations 1985, Amendment No 6 (SR 1993/249).
+- Schedule 2 Tuhoe-Waikaremoana Maori Trust Board: revoked, on 28 July 2014, by [section 108(3)](../../../act/public/2014/50-tuhoe-claims-settlement-act-2014.md#DLM5481542) of the Tūhoe Claims Settlement Act 2014 (2014 No 50).
+- Schedule 2 Waikato Raupatu Trustee Company Limited: inserted, on 30 April 1999, pursuant to [clause 3](../1999/110-waikato-raupatu-claims-settlement-act-commencement-order-1999.md#DLM284259) of the Waikato Raupatu Claims Settlement Act Commencement Order 1999 (SR 1999/110).
+- Schedule 2 Whakatohea Maori Trust Board: revoked, on 5 June 2024, by [section 208(2)](../../../act/public/2024/15-whakatohea-claims-settlement-act-2024.md#LMS496321) of the Whakatōhea Claims Settlement Act 2024 (2024 No 15).
+- Schedule 2 Whanganui River Maori Trust Board: revoked, on 21 March 2017, by [section 126(2)](../../../act/public/2017/7-te-awa-tupua-whanganui-river-claims-settlement-act-2017.md#DLM6831745) of the Te Awa Tupua (Whanganui River Claims Settlement) Act 2017 (2017 No 7).
 
 </details>
 
@@ -866,6 +861,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Te Ture Whakatupua mō Te Kāhui Tupua 2025/Taranaki Maunga Collective Redress Act 2025 (2025 No 1): [section 127](../../../act/public/2025/1-te-ture-whakatupua-mo-te-kahui-tupua-2025-taranaki-maunga-collective-redress.md#LMS899837)
 
 Whakatōhea Claims Settlement Act 2024 (2024 No 15): [section 208(2)](../../../act/public/2024/15-whakatohea-claims-settlement-act-2024.md#LMS496321)
 
