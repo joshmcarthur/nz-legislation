@@ -10,9 +10,9 @@ gazetted: "2018-10-11"
 
 # Land Transfer Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/193-land-transfer-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/193-land-transfer-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/193-land-transfer-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/193/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/193-land-transfer-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/193-land-transfer-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/193-land-transfer-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/193/en/2025-02-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 3 February 2025
 
 Patsy Reddy, Governor-General
 
@@ -1003,7 +1003,7 @@ If a dispute in relation to an easement arises between parties who have a regist
 
 <details><summary>Amendment history</summary>
 
-- Schedule 7: replaced, on 1 February 2022, by [regulation 5](../2021/275-land-transfer-amendment-regulations-2021.md#LMS547779) of the Land Transfer Amendment Regulations 2021 (LI 2021/275).
+- Schedule 7: replaced, on 3 February 2025, by [regulation 4](../2024/275-land-transfer-amendment-regulations-2024.md#LMS1013606) of the Land Transfer Amendment Regulations 2024 (SL 2024/275).
 
 </details>
 
@@ -1013,15 +1013,15 @@ If a dispute in relation to an easement arises between parties who have a regist
 
 <details><summary>Amendment history</summary>
 
-- Schedule 7 Part 1: replaced, on 1 February 2022, by [regulation 5](../2021/275-land-transfer-amendment-regulations-2021.md#LMS547779) of the Land Transfer Amendment Regulations 2021 (LI 2021/275).
+- Schedule 7 Part 1: replaced, on 3 February 2025, by [regulation 4](../2024/275-land-transfer-amendment-regulations-2024.md#LMS1013606) of the Land Transfer Amendment Regulations 2024 (SL 2024/275).
 
 </details>
 
 | **Matter for which fee is payable** | **Relevant provision of Act** | **Fee if using approved electronic facility or other means determined under section 40(3) of Act ($)** | **Fee in other cases ($)** |
 | --- | --- | --- | --- |
-| For providing a copy of—<br>- a grant, certificate of title, or computer register; or<br>- a lease or licence registered or recorded in the register in accordance with the [Land Act 1948](../../../act/public/1948/64-land-act-1948.md#DLM250585); or<br>- a record of title showing only current information (other than the relevant plan or diagram); or<br>- a record of title showing only current information (including the relevant plan or diagram); or<br>- a record of title showing current and historical information (other than the relevant plan or diagram); or<br>- a record of title for the purposes of [section 60](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731192) of the Act; or<br>- any other instrument (whether as detailed structured text or image, or both) | [s 40(1)](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731158) | 6 | 25 |
-| For providing a copy of structured text of an instrument | [s 40(1)](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731158) | No fee | 25 |
-| For certifying a copy of a record of title or an instrument | [s 40(2)](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731158) | Not applicable | 25 |
+| For providing a copy of—<br>- a grant, certificate of title, or computer register; or<br>- a lease or licence registered or recorded in the register in accordance with the [Land Act 1948](../../../act/public/1948/64-land-act-1948.md#DLM250585); or<br>- a record of title showing only current information (other than the relevant plan or diagram); or<br>- a record of title showing only current information (including the relevant plan or diagram); or<br>- a record of title showing current and historical information (other than the relevant plan or diagram); or<br>- a record of title for the purposes of [section 60](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731192) of the Act; or<br>- any other instrument (whether as detailed structured text or image, or both) | [s 40(1)](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731158) | 8 | 52 |
+| For providing a copy of structured text of an instrument | [s 40(1)](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731158) | No fee | 52 |
+| For certifying a copy of a record of title or an instrument | [s 40(2)](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731158) | Not applicable | 52 |
 
 <a id="LMS64875"></a>
 
@@ -1029,19 +1029,19 @@ If a dispute in relation to an easement arises between parties who have a regist
 
 <details><summary>Amendment history</summary>
 
-- Schedule 7 Part 2: replaced, on 1 February 2022, by [regulation 5](../2021/275-land-transfer-amendment-regulations-2021.md#LMS547779) of the Land Transfer Amendment Regulations 2021 (LI 2021/275).
+- Schedule 7 Part 2: replaced, on 3 February 2025, by [regulation 4](../2024/275-land-transfer-amendment-regulations-2024.md#LMS1013606) of the Land Transfer Amendment Regulations 2024 (SL 2024/275).
 
 </details>
 
 | **Matter for which fee is payable** | **Relevant provision** | **Fee if done by electronic workspace facility, or if notice is for application or matter done by such facility ($)** | **Fee in other cases ($)** |
 | --- | --- | --- | --- |
-| For receiving, registering, noting, or depositing an instrument | [s 22](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731135), [32(1)](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731148), [34(3)](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731150), or [212](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731415) of the Act | 90 | 180 |
-| For depositing a plan | [s 224](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731441) of the Act | 150 | 150 |
-| For creating a record of title | [s 12](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731121) of the Act | 145 | 145 |
-| For approving a format or memorandum | [r 6](#LMS48721) | 80 | 80 |
-| For giving public notice if required for an application | [s 220](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731428) of the Act | 450 | 450 |
-| For each notice sent to a person if required for an application or other matter, other than to the applicant or person initiating the matter (including for sending a notice of the lodging of a caveat under the Act or a notice of the lodging of a claim under [section 42](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM441723) of the Property (Relationships) Act 1976) | [s 221](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731430) of the Act | 6 | 6 |
-| For alterations to a record of title, including cancellations | [s 21](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731133) of the Act | 161/hour + any reasonable expenses | 161/hour + any reasonable expenses |
+| For receiving, registering, noting, or depositing an instrument | [s 22](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731135), [32(1)](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731148), [34(3)](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731150), or [212](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731415) of the Act | 122 | 243 |
+| For depositing a plan | [s 224](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731441) of the Act | 182 | 182 |
+| For creating a record of title | [s 12](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731121) of the Act | 165 | 165 |
+| For approving a format or memorandum | [r 6](#LMS48721) | 97 | 97 |
+| For giving public notice if required for an application | [s 220](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731428) of the Act | 545 | 545 |
+| For each notice sent to a person if required for an application or other matter, other than to the applicant or person initiating the matter (including for sending a notice of the lodging of a caveat under the Act or a notice of the lodging of a claim under [section 42](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM441723) of the Property (Relationships) Act 1976) | [s 221](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731430) of the Act | 8 | 8 |
+| For alterations to a record of title, including cancellations | [s 21](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731133) of the Act | 254/hour + any reasonable expenses | 254/hour + any reasonable expenses |
 
 <a id="LMS64878"></a>
 
@@ -1049,16 +1049,16 @@ If a dispute in relation to an easement arises between parties who have a regist
 
 <details><summary>Amendment history</summary>
 
-- Schedule 7 Part 3: replaced, on 1 February 2022, by [regulation 5](../2021/275-land-transfer-amendment-regulations-2021.md#LMS547779) of the Land Transfer Amendment Regulations 2021 (LI 2021/275).
+- Schedule 7 Part 3: replaced, on 3 February 2025, by [regulation 4](../2024/275-land-transfer-amendment-regulations-2024.md#LMS1013606) of the Land Transfer Amendment Regulations 2024 (SL 2024/275).
 
 </details>
 
 | **Matter for which fee is payable** | **Relevant provision of Act** | **Fee ($)** |
 | --- | --- | --- |
 | Examining evidence provided to the Registrar under [section 30(3)(a)](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731146) of the Act if—<br>- the evidence satisfies the requirement in [section 30(1)](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731146) of the Act; and<br>- the Registrar does not revoke the person's authority under [section 29(1)](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731145) of the Act or require a statutory declaration under [section 30(3)(b)](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731146) of the Act | [s 30](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731146) | No fee |
-| Examining evidence provided to the Registrar under [section 30(3)(a)](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731146) of the Act if—<br>- the evidence does not satisfy the requirement in [section 30(1)](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731146) of the Act; and<br>- the Registrar does not revoke the person's authority under [section 29(1)](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731145) of the Act or require a statutory declaration under [section 30(3)(b)](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731146) of the Act | [s 30](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731146) | 161/hour + any reasonable expenses |
-| Requiring a statutory declaration under [section 30(3)(b)](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731146) of the Act | [s 30](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731146) | 161/hour |
-| Any other action relating to the audit of a certification for the purpose of exercising, or deciding whether to exercise, a power under [section 29](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731145) of the Act | [s 29](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731145) | 161/hour + any reasonable expenses |
+| Examining evidence provided to the Registrar under [section 30(3)(a)](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731146) of the Act if—<br>- the evidence does not satisfy the requirement in [section 30(1)](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731146) of the Act; and<br>- the Registrar does not revoke the person's authority under [section 29(1)](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731145) of the Act or require a statutory declaration under [section 30(3)(b)](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731146) of the Act | [s 30](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731146) | 254/hour + any reasonable expenses |
+| Requiring a statutory declaration under [section 30(3)(b)](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731146) of the Act | [s 30](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731146) | 254/hour |
+| Any other action relating to the audit of a certification for the purpose of exercising, or deciding whether to exercise, a power under [section 29](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731145) of the Act | [s 29](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731145) | 254/hour + any reasonable expenses |
 
 Michael Webster,<br>Clerk of the Executive Council.
 
@@ -1083,6 +1083,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Land Transfer Amendment Regulations 2024](../2024/275-land-transfer-amendment-regulations-2024.md#LMS1013600) (SL 2024/275)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
