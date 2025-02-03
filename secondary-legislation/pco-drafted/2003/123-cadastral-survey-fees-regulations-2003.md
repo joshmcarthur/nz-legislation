@@ -10,9 +10,9 @@ gazetted: "2003-05-29"
 
 # Cadastral Survey (Fees) Regulations 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/123-cadastral-survey-fees-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/123-cadastral-survey-fees-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/123-cadastral-survey-fees-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/123/en/2022-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/123-cadastral-survey-fees-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/123-cadastral-survey-fees-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/123-cadastral-survey-fees-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/123/en/2025-02-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 February 2022
+**Version as at:** 3 February 2025
 
 Silvia Cartwright, Governor-General
 
@@ -177,36 +177,47 @@ The fee payable under these regulations immediately before 1 February 2022 for a
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2: replaced, on 1 February 2022, by [regulation 7](../2021/276-cadastral-survey-fees-amendment-regulations-2021.md#LMS548076) of the Cadastral Survey (Fees) Amendment Regulations 2021 (LI 2021/276).
-- Schedule 2 schedule number: inserted, on 1 February 2022, by [regulation 7](../2021/276-cadastral-survey-fees-amendment-regulations-2021.md#LMS548076) of the Cadastral Survey (Fees) Amendment Regulations 2021 (LI 2021/276).
+- Schedule 2: replaced, on 3 February 2025, by [regulation 4](../2024/276-cadastral-survey-fees-amendment-regulations-2024.md#LMS1013510) of the Cadastral Survey (Fees) Amendment Regulations 2024 (SL 2024/276).
 
 </details>
 
-<a id="DLM3075214"></a>
+<a id="LMS1024468"></a>
 
 ### Part 1 Determining compliance with standards and integrating new cadastral surveys into cadastre
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 1: replaced, on 3 February 2025, by [regulation 4](../2024/276-cadastral-survey-fees-amendment-regulations-2024.md#LMS1013510) of the Cadastral Survey (Fees) Amendment Regulations 2024 (SL 2024/276).
+
+</details>
+
 | **For determining compliance with standards and for integration into cadastre under section 9(a) and (d) of Act** |  | **Fee ($)** |
 | --- | --- | --- |
-| 1 | Cadastral survey dataset with survey information (including for a unit title development) that creates 1 or more parcels | 850 |
-| 2 | Cadastral survey dataset without survey information (other than for a unit title development) that creates 1 or more parcels | 550 |
-| 3 | Cadastral survey dataset without survey information for a unit title development | 310 |
-| 4 | Cadastral survey dataset for a cross-lease | 230 |
-| 5 | Cadastral survey dataset for a simple boundary reinstatement survey | 105 |
-| 6 | Cadastral survey dataset for a complex boundary reinstatement survey | 850 |
+| 1 | Cadastral survey dataset with survey information (including for a unit title development) that creates 1 or more parcels | 1,130 |
+| 2 | Cadastral survey dataset without survey information (other than for a unit title development) that creates 1 or more parcels | 643 |
+| 3 | Cadastral survey dataset without survey information for a unit title development | 422 |
+| 4 | Cadastral survey dataset for a cross-lease | 313 |
+| 5 | Cadastral survey dataset for a simple boundary reinstatement survey | 143 |
+| 6 | Cadastral survey dataset for a complex boundary reinstatement survey | 1,130 |
 | 7 | Cadastral survey dataset of survey information that does not place a boundary mark or create a parcel | No fee |
-| 8 | Each parcel that is—<br>- (a) a primary parcel (other than a balance or residue parcel); or<br>- (b) a parcel for a lease that is not defined by permanent structure boundaries | 100 |
-| 9 | Each non-primary parcel (other than a parcel for a lease) not defined by permanent structure boundaries | 60 |
-| 10 | Each non-primary parcel (other than a parcel for a cross-lease) defined by permanent structure boundaries | 75 |
+| 8 | Each parcel that is—<br>- (a) a primary parcel (other than a balance or residue parcel); or<br>- (b) a parcel for a lease that is not defined by permanent structure boundaries | 138 |
+| 9 | Each non-primary parcel (other than a parcel for a lease) not defined by permanent structure boundaries | 80 |
+| 10 | Each non-primary parcel (other than a parcel for a cross-lease) defined by permanent structure boundaries | 112 |
 
-<a id="DLM3075216"></a>
+<a id="LMS1024470"></a>
 
 ### Part 2 Auditing compliance with standards
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 2: replaced, on 3 February 2025, by [regulation 4](../2024/276-cadastral-survey-fees-amendment-regulations-2024.md#LMS1013510) of the Cadastral Survey (Fees) Amendment Regulations 2024 (SL 2024/276).
+
+</details>
 
 |  |  |
 | --- | --- |
 |  | **Fee ($)** |
-| For subsequent auditing (under section 7(1)(j) of the Act) of compliance with standards set under section 49 of the Act after an initial audit has found non-compliance | 161 per hour or part of an hour |
+| For subsequent auditing (under [section 7(1)(j)](../../../act/public/2002/12-cadastral-survey-act-2002.md#DLM142449) of the Act) of compliance with standards set under [section 49](../../../act/public/2002/12-cadastral-survey-act-2002.md#DLM142600) of the Act after an initial audit has found non-compliance | 254 per hour or part of an hour |
 
 Martin Bell,<br>Acting for Clerk of the Executive Council.
 
@@ -231,6 +242,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Cadastral Survey (Fees) Amendment Regulations 2024](../2024/276-cadastral-survey-fees-amendment-regulations-2024.md#LMS1013504) (SL 2024/276)
 
 [Cadastral Survey (Fees) Amendment Regulations 2021](../2021/276-cadastral-survey-fees-amendment-regulations-2021.md#LMS548066) (LI 2021/276)
 
