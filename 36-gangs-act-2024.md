@@ -9,11 +9,19 @@ assent: "2024-09-23"
 
 # Gangs Act 2024
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/36-gangs-act-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2024/36-gangs-act-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2024/36-gangs-act-2024.md) · [Official version](https://www.legislation.govt.nz/act/public/2024/36/en/2024-09-23C/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/36-gangs-act-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2024/36-gangs-act-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2024/36-gangs-act-2024.md) · [Official version](https://www.legislation.govt.nz/act/public/2024/36/en/2025-02-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 3 February 2025
 
 **Assent:** 23 September 2024
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Ministry of Justice.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -744,6 +752,7 @@ There are no transitional, savings, or related provisions in this Act as enacted
 - (2) Bandidos MC
 - (3) Barbarian Stormtrooper
 - (4) Black Power
+- (4A) Bloods
 - (5) Comanchero MC
 - (6) Crips
 - (7) Damned Pirates
@@ -773,8 +782,16 @@ There are no transitional, savings, or related provisions in this Act as enacted
 - (31) Taupiri MC
 - (32) Tribal Huk
 - (33) Tribesmen MC
+- (33A) TwoEight Brotherhood
 - (34) Uru Taha
 - (35) West Side
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 item 4A: inserted, on 3 February 2025, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2024/270-gangs-identified-gangs-order-2024.md#LMS1016815) of the Gangs (Identified Gangs) Order 2024 (SL 2024/270).
+- Schedule 2 item 33A: inserted, on 3 February 2025, by [clause 4(2)](../../../secondary-legislation/pco-drafted/2024/270-gangs-identified-gangs-order-2024.md#LMS1016815) of the Gangs (Identified Gangs) Order 2024 (SL 2024/270).
+
+</details>
 
 2013 No 56 [s 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/56-prohibition-of-gang-insignia-in-government-premises-act-2013.md); LI 2018/64 [rr 3–9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/64-prohibition-of-gang-insignia-in-government-premises-regulations-2018.md)
 
@@ -802,14 +819,22 @@ In section 18A, replace the definition of **gang member** with:
 
 > **gang member** has the same meaning as in section 4 of the Gangs Act 2024
 
-**Legislative history**
+**Notes**
 
-2024-08-08 Divided from Gangs Legislation Amendment Bill (Bill 23–2) as Bill 23–3A
+### 1 General
 
-2024-09-18 Recommittal to committee of the whole House, committee of the whole House (Bill 23–4A)
+This is a consolidation of the Gangs Act 2024 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2024-09-19 Third reading
+### 2 Legal status
 
-2024-09-23 Royal assent
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-This Act is administered by the Ministry of Justice.
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+[Gangs (Identified Gangs) Order 2024](../../../secondary-legislation/pco-drafted/2024/270-gangs-identified-gangs-order-2024.md#LMS1016807) (SL 2024/270)
