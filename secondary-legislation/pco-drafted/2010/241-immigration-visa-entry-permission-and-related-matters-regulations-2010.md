@@ -10,9 +10,9 @@ gazetted: "2010-08-12"
 
 # Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/241/en/2024-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/241/en/2025-02-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 October 2024
+**Version as at:** 3 February 2025
 
 Anand Satyanand, Governor-General
 
@@ -2205,6 +2205,33 @@ A person applying for employer accreditation under Accredited Employer immigrati
 <details><summary>Amendment history</summary>
 
 - Schedule 1AA clause 5: inserted, on 23 May 2022, by [regulation 6(a)](../2022/100-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2022.md#LMS666633) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2022 (SL 2022/100).
+
+</details>
+
+<a id="LMS1024456"></a>
+
+## Part 4 Provision relating to Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 4) 2024
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 4: inserted, on 3 February 2025, by [regulation 7(a)](../2024/196-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#LMS982254) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 4) 2024 (SL 2024/196).
+
+</details>
+
+<a id="LMS1024455"></a>
+
+#### 6 Persons who will be required to hold ETA on or after 1 April 2025 may request ETA
+
+(1) This clause applies to a person who is required to hold an ETA on or after 1 April 2025 under the [Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 4) 2024](../2024/196-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#LMS982248).
+
+(2) The person may, from 3 February 2025, request an ETA and, in that case,—
+
+- (a) these regulations apply in relation to the request and the issued ETA; and
+- (b) the period of validity of the ETA begins on the date on which it is issued.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 6: inserted, on 3 February 2025, by [regulation 7(a)](../2024/196-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#LMS982254) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 4) 2024 (SL 2024/196).
 
 </details>
 
