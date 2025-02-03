@@ -10,9 +10,9 @@ gazetted: "2003-05-29"
 
 # Land Information New Zealand (Fees and Charges) Regulations 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/124-land-information-new-zealand-fees-and-charges-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/124-land-information-new-zealand-fees-and-charges-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/124-land-information-new-zealand-fees-and-charges-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/124/en/2022-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/124-land-information-new-zealand-fees-and-charges-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/124-land-information-new-zealand-fees-and-charges-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/124-land-information-new-zealand-fees-and-charges-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/124/en/2025-02-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 February 2022
+**Version as at:** 3 February 2025
 
 Silvia Cartwright, Governor-General
 
@@ -207,16 +207,16 @@ The Land Information New Zealand (Fees and Charges) Regulations 2002 (SR 2002/21
 
 <details><summary>Amendment history</summary>
 
-- Schedule Part 3: replaced, on 1 February 2022, by [regulation 5(3)](../2021/274-land-information-new-zealand-fees-and-charges-amendment-regulations-2021.md#LMS547834) of the Land Information New Zealand (Fees and Charges) Amendment Regulations 2021 (LI 2021/274).
+- Schedule Part 3: replaced, on 3 February 2025, by [regulation 4](../2024/274-land-information-new-zealand-fees-and-charges-amendment-regulations-2024.md#LMS1013537) of the Land Information New Zealand (Fees and Charges) Amendment Regulations 2024 (SL 2024/274).
 
 </details>
 
 | **Service** | **Charge ($)** |
 | --- | --- |
-| For providing a copy of a survey plan via an approved electronic facility or other means determined under [section 40(3)](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731158) of the Land Transfer Act 2017 | 6 |
-| For manually providing a copy of a survey plan | 25 |
+| For providing a copy of a survey plan via an approved electronic facility or other means determined under [section 40(3)](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731158) of the Land Transfer Act 2017 | 8 |
+| For manually providing a copy of a survey plan | 52 |
 | For manually providing a copy of survey records— |  |
-| - (a) for the first page | 25 |
+| - (a) for the first page | 52 |
 | - (b) for each subsequent page | 1 |
 
 <a id="DLM191892"></a>
@@ -396,6 +396,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Land Information New Zealand (Fees and Charges) Amendment Regulations 2024](../2024/274-land-information-new-zealand-fees-and-charges-amendment-regulations-2024.md#LMS1013531) (SL 2024/274)
 
 [Land Information New Zealand (Fees and Charges) Amendment Regulations 2021](../2021/274-land-information-new-zealand-fees-and-charges-amendment-regulations-2021.md#LMS547827) (LI 2021/274)
 
