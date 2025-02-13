@@ -10,9 +10,9 @@ gazetted: "2020-09-21"
 
 # COVID-19 Recovery (Fast-track Consenting) Referred Projects Order 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/255/en/2023-07-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/255/en/2025-02-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 July 2023
+**Version as at:** 13 February 2025
 
 Patsy Reddy, Governor-General
 
@@ -16522,14 +16522,22 @@ The project may involve the following activities:
 
 #### 5 Approximate geographical location
 
-The project will occur on land at 171–193 Fairy Springs Road, Fairy Springs, Rotorua that is comprised in the following:
+(1) The project will occur—
 
-- (a) Kawaha 3K Block in the record of title SA273/201:
-- (b) Kawaha 3L1 Block in the record of title SA382/103.
+- (a) on land at 171–193 Fairy Springs Road, Fairy Springs, Rotorua that is comprised in the following:
+  - (i) Kawaha 3K Block in the record of title SA273/201:
+  - (ii) Kawaha 3L1 Block in the record of title SA382/103; and
+- (b) under the railway line that runs between the land described in paragraph (a) and Parawai Road, Rotorua; and
+- (c) on the roads that are unformed and comprised in the following:
+  - (i) the land shown coloured blue-grey on the specified plan that, as shown on that plan, is in Kawaha No 3 block, situated in block XVI, Rotorua SD:
+  - (ii) the land shown coloured red on the specified plan that, as shown on that plan, is in Kawaha No 4 block, situated in block XVI, Rotorua SD:
+  - (iii) the land shown coloured yellow on the specified plan that, as shown on that plan, is in Waikuta No 1B block, situated in block XVI, Rotorua SD.
+
+(2) In this clause, **specified plan** means the plan marked “Plan of road to be taken through Kawaha Nos 1, 3–5, & Waikuta No 1B Blocks” that is held by Archives New Zealand (ID: R22420480).
 
 <details><summary>Amendment history</summary>
 
-- Schedule 87 clause 5: inserted, on 17 June 2023, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/132-covid-19-recovery-fast-track-consenting-referred-projects-summerset-rotorua-and.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Summerset Rotorua and Foundation Village) Amendment Order 2023 (SL 2023/132).
+- Schedule 87 clause 5: replaced, on 13 February 2025, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/5-covid-19-recovery-fast-track-consenting-referred-projects-summerset-rotorua.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects (Summerset Rotorua) Amendment Order 2025 (SL 2025/5).
 
 </details>
 
@@ -20676,6 +20684,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[COVID-19 Recovery (Fast-track Consenting) Referred Projects (Summerset Rotorua) Amendment Order 2025](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/5-covid-19-recovery-fast-track-consenting-referred-projects-summerset-rotorua.md) (SL 2025/5)
 
 [COVID-19 Recovery (Fast-track Consenting) Referred Projects (Waiuku and Southland Wind Farms) Amendment Order 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/169-covid-19-recovery-fast-track-consenting-referred-projects-waiuku-and-southland.md) (SL 2023/169)
 
