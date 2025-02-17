@@ -9,11 +9,25 @@ assent: "2024-02-16"
 
 # Water Services Acts Repeal Act 2024
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2024/2-water-services-acts-repeal-act-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2024/2-water-services-acts-repeal-act-2024.md) · [Official version](https://www.legislation.govt.nz/act/public/2024/2/en/2024-02-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2024/2-water-services-acts-repeal-act-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2024/2-water-services-acts-repeal-act-2024.md) · [Official version](https://www.legislation.govt.nz/act/public/2024/2/en/2025-02-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 17 February 2025
 
 **Assent:** 16 February 2024
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Department of Internal Affairs.
+
+<details><summary>Amendment history</summary>
+
+- Water Services Acts Repeal Act 2024: repealed, on 17 February 2025, by [section 6](3-social-security-benefits-adjustment-and-income-tax-minimum-family-tax-credit.md#LMS937099).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -905,10 +919,22 @@ In [Schedule 6](../../../secondary-legislation/pco-drafted/2014/76-local-governm
 
 [Thames Water Supply Transfer Act 1880](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1880/7-thames-water-supply-transfer-act-1880.md) (1880 No 7 (L))
 
-**Legislative history**
+**Notes**
 
-2024-02-13 Introduction (Bill 13–1), first reading, second reading, committee of the whole House, third reading
+### 1 General
 
-2024-02-16 Royal assent
+This is a consolidation of the Water Services Acts Repeal Act 2024 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-This Act is administered by the Department of Internal Affairs.
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Water Services Acts Repeal Act 2024 (2024 No 2): [section 6](#LMS936638)
