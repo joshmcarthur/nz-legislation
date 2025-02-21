@@ -9,9 +9,9 @@ assent: "1989-07-26"
 
 # Public Finance Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2025-02-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2025-02-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 February 2025
+**Version as at:** 21 February 2025
 
 **Assent:** 26 July 1989
 
@@ -4302,7 +4302,7 @@ Section 45DA is repealed at the close of 30 June 2021
 
 (2) The provisions are—
 
-- (a) the definition of State forest land in [section 2(1)](../1987/65-conservation-act-1987.md#DLM103616) and [sections 24(1)](../1987/65-conservation-act-1987.md#DLM104699) and (6), [24B(4) to (6)](../1987/65-conservation-act-1987.md#DLM104917), and [61(2)](../1987/65-conservation-act-1987.md#DLM106966) of the Conservation Act 1987:
+- (a) the definition of State forest land in [section 2(1)](../1987/65-conservation-act-1987.md#DLM103616) and [sections 24(1) and (6)](../1987/65-conservation-act-1987.md#DLM104699), [24B(4) to (6)](../1987/65-conservation-act-1987.md#DLM104917), and [61(2)](../1987/65-conservation-act-1987.md#DLM106966) of the Conservation Act 1987:
 - (b) [section 11](../1998/65-crown-pastoral-land-act-1998.md#DLM426996) of the Crown Pastoral Land Act 1998:
 - (c) [sections 8A to 8H](../1975/114-treaty-of-waitangi-act-1975.md#DLM435544) of the Treaty of Waitangi Act 1975.
 
@@ -6451,12 +6451,12 @@ see (3) above
 
 (1) Despite new [section 45OA(1)(n)](#DLM5471101),—
 
-- (a) [sections 138 to 144](../2004/115-crown-entities-act-2004.md#DLM330539), [145(a)](../2004/115-crown-entities-act-2004.md#DLM330546) and (b), and [146](../2004/115-crown-entities-act-2004.md#DLM330547) of the Crown Entities Act 2004 do not apply to TRCL's first statement of intent; and
+- (a) [sections 138 to 144](../2004/115-crown-entities-act-2004.md#DLM330539), [145(a) and (b)](../2004/115-crown-entities-act-2004.md#DLM330546), and [146](../2004/115-crown-entities-act-2004.md#DLM330547) of the Crown Entities Act 2004 do not apply to TRCL's first statement of intent; and
 - (b) [sections 145(c)](../2004/115-crown-entities-act-2004.md#DLM330546) and [149](../2004/115-crown-entities-act-2004.md#DLM330550)—
   - (i) do not apply to TRCL's first statement of intent; but
   - (ii) apply to an amendment to TRCL's first statement of intent.
 
-(2) If TRCL's first statement of intent includes information described in [section 141(1)(b)](../2004/115-crown-entities-act-2004.md#DLM330542), (c), (d), (f), (g), or (h) or [section 142(1)(b)](../2004/115-crown-entities-act-2004.md#DLM330543) (a **specified provision**) of the Crown Entities Act 2004, [section 147](../2004/115-crown-entities-act-2004.md#DLM330548) of that Act applies as if the information were included in TRCL's first statement of intent under the specified provision.
+(2) If TRCL's first statement of intent includes information described in [section 141(1)(b), (c), (d), (f), (g), or (h)](../2004/115-crown-entities-act-2004.md#DLM330542) or [section 142(1)(b)](../2004/115-crown-entities-act-2004.md#DLM330543) (a **specified provision**) of the Crown Entities Act 2004, [section 147](../2004/115-crown-entities-act-2004.md#DLM330548) of that Act applies as if the information were included in TRCL's first statement of intent under the specified provision.
 
 (3) In this clause, **TRCL's first statement of intent** means Tāmaki Redevelopment Company Limited's statement of intent for the 2013/14 financial year.
 
@@ -6666,15 +6666,15 @@ This Part is repealed 4 years after the commencement date.
 | **Company** | **Sections of Crown Entities Act 2004 (relating to financial powers)**<br>**161** | **162** | **163** | **164** | **165** |
 | --- | --- | --- | --- | --- | --- |
 | City Rail Link Limited | ✓ | ✓ | ✓ | ✓ |  |
-| Crown Infrastructure Partners Limited |  |  |  |  |  |
+| Crown Infrastructure Delivery Limited | ✓ | ✓ | ✓ | ✓ |  |
 | Crown Regional Holdings Limited |  | ✓ |  | ✓ |  |
 | Education Payroll Limited | ✓ | ✓ | ✓ | ✓ |  |
 | Health Benefits Limited | ✓ | ✓ | ✓ | ✓ |  |
 | Kiwi Group Capital Limited |  |  |  |  |  |
+| National Infrastructure Funding and Financing Limited | ✓ | ✓ | ✓ | ✓ |  |
 | New Zealand Green Investment Finance Limited | ✓ | ✓ | ✓ | ✓ |  |
 | Ngāpuhi Investment Fund Limited |  | ✓ | ✓ | ✓ |  |
 | Predator Free 2050 Limited | ✓ | ✓ | ✓ | ✓ |  |
-| Rau Paenga Limited | ✓ | ✓ | ✓ | ✓ |  |
 | Research and Education Advanced Network New Zealand Limited | ✓ | ✓ | ✓ | ✓ |  |
 | Southern Response Earthquake Services Limited | ✓ | ✓ |  | ✓ |  |
 | Tāmaki Redevelopment Company Limited | ✓ | ✓ | ✓ | ✓ |  |
@@ -6685,17 +6685,19 @@ This Part is repealed 4 years after the commencement date.
 - Schedule 4A City Rail Link Limited: inserted, on 1 June 2017, by [clause 3](../../../secondary-legislation/pco-drafted/2017/109-public-finance-city-rail-link-limited-order-2017.md#DLM7241721) of the Public Finance (City Rail Link Limited) Order 2017 (LI 2017/109).
 - Schedule 4A Crown Asset Management Limited: repealed, on 27 July 2023, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2023/153-public-finance-schedule-4a-amendment-order-2023.md#LMS848962) of the Public Finance (Schedule 4A) Amendment Order 2023 (SL 2023/153).
 - Schedule 4A Crown Fibre Holdings Limited: repealed, on 28 September 2018, by [clause 3](../../../secondary-legislation/pco-drafted/2018/170-public-finance-crown-infrastructure-partners-limited-order-2018.md#LMS87008) of the Public Finance (Crown Infrastructure Partners Limited) Order 2018 (LI 2018/170).
-- Schedule 4A Crown Infrastructure Partners Limited: inserted, on 28 September 2018, by [clause 3](../../../secondary-legislation/pco-drafted/2018/170-public-finance-crown-infrastructure-partners-limited-order-2018.md#LMS87008) of the Public Finance (Crown Infrastructure Partners Limited) Order 2018 (LI 2018/170).
+- Schedule 4A Crown Infrastructure Delivery Limited: inserted, on 21 February 2025, by [clause 4(3)](../../../secondary-legislation/pco-drafted/2025/7-public-finance-schedule-4a-amendment-order-2025.md#LMS1025066) of the Public Finance (Schedule 4A) Amendment Order 2025 (SL 2025/7).
+- Schedule 4A Crown Infrastructure Partners Limited: repealed, on 21 February 2025, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2025/7-public-finance-schedule-4a-amendment-order-2025.md#LMS1025066) of the Public Finance (Schedule 4A) Amendment Order 2025 (SL 2025/7).
 - Schedule 4A Crown Regional Holdings Limited: inserted, on 5 August 2021, by [clause 3(2)](../../../secondary-legislation/pco-drafted/2021/177-public-finance-crown-regional-holdings-limited-order-2021.md#LMS511928) of the Public Finance (Crown Regional Holdings Limited) Order 2021 (LI 2021/177).
 - Schedule 4A Education Payroll Limited: inserted, on 5 September 2014, by [clause 3](../../../secondary-legislation/pco-drafted/2014/290-public-finance-education-payroll-limited-order-2014.md#DLM6217003) of the Public Finance (Education Payroll Limited) Order 2014 (LI 2014/290).
 - Schedule 4A Fairway Resolution Limited: repealed, on 11 August 2017, by [clause 3](../../../secondary-legislation/pco-drafted/2017/183-public-finance-fairway-resolution-limited-order-2017.md#DLM7355606) of the Public Finance (Fairway Resolution Limited) Order 2017 (LI 2017/183).
 - Schedule 4A Kiwi Group Capital Limited: inserted, on 16 December 2022, by [clause 4](../../../secondary-legislation/pco-drafted/2022/333-public-finance-kiwi-group-capital-limited-order-2022.md#LMS791460) of the Public Finance (Kiwi Group Capital Limited) Order 2022 (SL 2022/333).
+- Schedule 4A National Infrastructure Funding and Financing Limited: inserted, on 21 February 2025, by [clause 4(3)](../../../secondary-legislation/pco-drafted/2025/7-public-finance-schedule-4a-amendment-order-2025.md#LMS1025066) of the Public Finance (Schedule 4A) Amendment Order 2025 (SL 2025/7).
 - Schedule 4A New Zealand Green Investment Finance Limited: inserted, on 31 May 2019, by [clause 3](../../../secondary-legislation/pco-drafted/2019/106-public-finance-new-zealand-green-investment-finance-limited-order-2019.md#LMS200644) of the Public Finance (New Zealand Green Investment Finance Limited) Order 2019 (LI 2019/106).
 - Schedule 4A Ngāpuhi Investment Fund Limited: inserted, on 18 December 2020, by [clause 3](../../../secondary-legislation/pco-drafted/2020/304-public-finance-ngapuhi-investment-fund-limited-order-2020.md#LMS433776) of the Public Finance (Ngāpuhi Investment Fund Limited) Order 2020 (LI 2020/304).
 - Schedule 4A Ōtākaro Limited: repealed, on 27 July 2023, by [clause 4(2)](../../../secondary-legislation/pco-drafted/2023/153-public-finance-schedule-4a-amendment-order-2023.md#LMS848962) of the Public Finance (Schedule 4A) Amendment Order 2023 (SL 2023/153).
 - Schedule 4A Predator Free 2050 Limited: inserted, on 9 December 2016, by [clause 3](../../../secondary-legislation/pco-drafted/2016/291-public-finance-predator-free-2050-limited-order-2016.md#DLM7042217) of the Public Finance (Predator Free 2050 Limited) Order 2016 (LI 2016/291).
 - Schedule 4A Provincial Growth Fund Limited: repealed, on 5 August 2021, by [clause 3(1)](../../../secondary-legislation/pco-drafted/2021/177-public-finance-crown-regional-holdings-limited-order-2021.md#LMS511928) of the Public Finance (Crown Regional Holdings Limited) Order 2021 (LI 2021/177).
-- Schedule 4A Rau Paenga Limited: inserted, on 27 July 2023, by [clause 4(3)](../../../secondary-legislation/pco-drafted/2023/153-public-finance-schedule-4a-amendment-order-2023.md#LMS848962) of the Public Finance (Schedule 4A) Amendment Order 2023 (SL 2023/153).
+- Schedule 4A Rau Paenga Limited: repealed, on 21 February 2025, by [clause 4(2)](../../../secondary-legislation/pco-drafted/2025/7-public-finance-schedule-4a-amendment-order-2025.md#LMS1025066) of the Public Finance (Schedule 4A) Amendment Order 2025 (SL 2025/7).
 
 </details>
 
@@ -6879,6 +6881,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Public Finance (Schedule 4A) Amendment Order 2025](../../../secondary-legislation/pco-drafted/2025/7-public-finance-schedule-4a-amendment-order-2025.md#LMS1025060) (SL 2025/7)
 
 Te Ture Whakatupua mō Te Kāhui Tupua 2025/Taranaki Maunga Collective Redress Act 2025 (2025 No 1): [section 127](../2025/1-te-ture-whakatupua-mo-te-kahui-tupua-2025-taranaki-maunga-collective-redress.md#LMS899837)
 
