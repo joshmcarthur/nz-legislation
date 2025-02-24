@@ -9,7 +9,7 @@ assent: "2025-02-24"
 
 # Te Ture mō Ō-Rākau, Te Pae o Maumahara 2025/Ō-Rākau Remembrance Act 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/3-te-ture-mo-o-rakau-te-pae-o-maumahara-2025-o-rakau-remembrance-act-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/3-te-ture-mo-o-rakau-te-pae-o-maumahara-2025-o-rakau-remembrance-act-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/3-te-ture-mo-o-rakau-te-pae-o-maumahara-2025-o-rakau-remembrance-act-2025.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/3/en/2025-02-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/3-te-ture-mo-o-rakau-te-pae-o-maumahara-2025-o-rakau-remembrance-act-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/3-te-ture-mo-o-rakau-te-pae-o-maumahara-2025-o-rakau-remembrance-act-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/3-te-ture-mo-o-rakau-te-pae-o-maumahara-2025-o-rakau-remembrance-act-2025.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/3/en/2025-02-24B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 24 February 2025
 
@@ -32,7 +32,13 @@ The Parliament of New Zealand enacts as follows:
 
 #### 2 Commencement
 
-This Act comes into force on the day after Royal assent.
+This Act comes into force on 25 February 2025.
+
+<details><summary>Amendment history</summary>
+
+- Section 2: editorial change made by the PCO, on 10 April 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(m)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="LMS837276"></a>
 
@@ -164,7 +170,7 @@ This Act binds the Crown.
 
 (4) Tōna 300 o ngā Māori nō Tainui waka me ētahi anō iwi, he hautoru o rātou he wāhine he tamariki, i tū ki Ō-Rākau nōna i tāwhawhe ai e tōna 1,400 hōia Piritene i te 31 o Māehe 1864. E toru rā te roa o te pakanga, me te whakatau tata i mate tata ki te haurua o rātou e noho ana i roto i te pā. I whakanau ērā e toe ana i te pā i te tono kia whakahauraro, ka pahiko ohorere atu, ā, i taua pahikotanga i hinga, i taotū rānei ētehi atu. E noho ana te māia i kitea i Ō-Rākau hei tohu mō te ātete Māori ki ngā mahi tika kore a te Karauna ko te hekenga ā-toto me te whakamōtī rawa te mutunga iho.
 
-(5) Kua whakaae te Karauna, i roto i te Whakaaetanga Whakataunga a Maniapoto, i te Whakaaetanga Whakataunga a Raukawa me te Whakaaetanga Whakataunga mō te Raupatu i Waikato, ko te raupatu—tae atu ki tana urutomo ki Waikato, ko te pakanga, te hekenga ā-toto me te raupatu whenua te mutunga iho—he tika kore, he takahi i te mana o te Tiriti o Waitangi/the Treaty of Waitangi me ana mātāpono.
+(5) Kua whakaae te Karauna, i roto i te Whakaaetanga Whakataunga a Maniapoto, i te Whakaaetanga Whakataunga a Raukawa me te Whakaaetanga Whakataunga mō te Raupatu i Waikato, ko te raupatu—tae atu ki tana urutomo ki Waikato, ko te pakanga, te hekenga ā-toto me te raupatu whenua te mutunga iho—he tika kore, he takahi i te mana o [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) me ana mātāpono.
 
 (6) Kāore anō ngā mahi hautoa me te whakawhere a ngā Māori i whawhai i Ō-Rākau kia whakamana tikahia i te pae o Ō-Rākau.
 
@@ -190,7 +196,7 @@ This Act binds the Crown.
 
 (4) About 300 Māori from Tainui waka and other tribal groups, one-third of whom may have been women and children, were present at Ō-Rākau when it was encircled by some 1,400 British troops on 31 March 1864. The battle lasted for 3 days, and it has been estimated that about half the pā’s occupants were killed. Those remaining refused an offer to surrender and made a surprise escape, in the course of which they suffered additional casualties. The bravery shown at Ō-Rākau has become a symbol of Māori resistance in the face of the Crown’s unjust actions that caused loss of life and devastation of property.
 
-(5) The Crown has acknowledged, in the Maniapoto deed of settlement, the Raukawa deed of settlement, and the Waikato Raupatu deed of settlement, that raupatu—including its invasion of the Waikato, which led to war, loss of life, and confiscation of land—was unjust and a grievous breach of te Tiriti o Waitangi/the Treaty of Waitangi and its principles.
+(5) The Crown has acknowledged, in the Maniapoto deed of settlement, the Raukawa deed of settlement, and the Waikato Raupatu deed of settlement, that raupatu—including its invasion of the Waikato, which led to war, loss of life, and confiscation of land—was unjust and a grievous breach of [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 (6) The courage and sacrifice of the Māori who fought at Ō-Rākau have never been sufficiently recognised at the Ō-Rākau site.
 
@@ -622,4 +628,4 @@ Wiremu Te Puke Huirama
 
 2025-02-24 Royal assent
 
-This Act is administered by Te Puni Kōkiri.
+This Act is administered by the Ministry of Māori Development—Te Puni Kōkiri.
