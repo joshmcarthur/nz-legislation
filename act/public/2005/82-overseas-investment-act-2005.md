@@ -9,9 +9,9 @@ assent: "2005-06-21"
 
 # Overseas Investment Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/82-overseas-investment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/82-overseas-investment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/82-overseas-investment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/82/en/2024-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/82-overseas-investment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/82-overseas-investment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/82-overseas-investment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/82/en/2025-02-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2024
+**Version as at:** 25 February 2025
 
 **Assent:** 21 June 2005
 
@@ -270,6 +270,8 @@ This Act is the Overseas Investment Act 2005.
 **lake** means a lake (as defined in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991) that has a bed that exceeds 8 hectares in area
 
 **land decision** means a decision under this Act on whether or not to consent to an overseas investment in sensitive land
+
+**large rental development test** means the test set out in [clause 11A](#LMS1028880) of Schedule 2
 
 **LINZ** means Land Information New Zealand
 
@@ -606,6 +608,7 @@ and references to other ownership or control interests (for example, of 10% or m
 - Section 6(1) **kaitiakitanga**: inserted, on 5 July 2021, by [section 4(1)](../2021/17-overseas-investment-amendment-act-2021.md#LMS342686) of the Overseas Investment Amendment Act 2021 (2021 No 17).
 - Section 6(1) **kaitiakitanga**: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 6(1) **lake**: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 6(1) **large rental development test**: inserted, on 25 February 2025, by [section 4](../2025/4-overseas-investment-build-to-rent-and-similar-rental-developments-amendment-act.md#LMS967542) of the Overseas Investment (Build-to-rent and Similar Rental Developments) Amendment Act 2025 (2025 No 4).
 - Section 6(1) **listed issuer**: inserted, on 16 June 2020, by [section 6(3)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342381) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 6(1) **long-term accommodation facility**: inserted, on 22 October 2018, by [section 8(1)](../2018/25-overseas-investment-amendment-act-2018.md#DLM7512926) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 6(1) **long-term accommodation facility** paragraph (a)(ii): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
@@ -972,6 +975,7 @@ This Act binds the Crown.
   - (i) 1 or more of the following tests in [Schedule 2](#LMS112371) are met:
     - (A) the commitment to reside in New Zealand test:
     - (B) the increased housing test:
+    - (BA) the large rental development test:
     - (C) the non-residential use test:
     - (D) the incidental residential use test; or
   - (ii) the benefit to New Zealand test is met:
@@ -1023,6 +1027,7 @@ This Act binds the Crown.
 - Section 16(1)(a): replaced, on 22 October 2018, by [section 12(1)](../2018/25-overseas-investment-amendment-act-2018.md#LMS39730) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 16(1)(b) heading: inserted, on 16 June 2020, by [section 12(2)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342392) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 16(1)(b): replaced, on 22 October 2018, by [section 12(1)](../2018/25-overseas-investment-amendment-act-2018.md#LMS39730) of the Overseas Investment Amendment Act 2018 (2018 No 25).
+- Section 16(1)(b)(i)(BA): inserted, on 25 February 2025, by [section 5](../2025/4-overseas-investment-build-to-rent-and-similar-rental-developments-amendment-act.md#LMS967543) of the Overseas Investment (Build-to-rent and Similar Rental Developments) Amendment Act 2025 (2025 No 4).
 - Section 16(1)(c) heading: inserted, on 16 June 2020, by [section 12(3)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342392) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 16(1)(c): replaced, on 22 October 2018, by [section 12(1)](../2018/25-overseas-investment-amendment-act-2018.md#LMS39730) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 16(1)(d) heading: inserted, on 16 June 2020, by [section 12(4)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342392) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
@@ -6431,11 +6436,17 @@ The new lease is the acquisition of an interest in land. The total term of the i
 (1) In this schedule,—
 
 - (a) [Part 2](#LMS112329) sets out the commitment to reside in New Zealand test, which is a test that is only available for residential land:
-- (b) [Part 3](#LMS112345) sets out the increased housing test, the non-residential use test, and the incidental residential use test, which are tests that are only available for overseas investments in sensitive land where the relevant land is residential (but not otherwise sensitive) land:
+- (b) [Part 3](#LMS112345) sets out the increased housing test, the large rental development test, the non-residential use test, and the incidental residential use test, which are tests that are only available for overseas investments in sensitive land where the relevant land is residential (but not otherwise sensitive) land:
 - (c) [Part 4](#LMS112347) explains how more than 1 test can be met for the purpose of [section 16(1)(b)(i)](#DLM358027):
 - (d) [Parts 2](#LMS112329) and [5](#LMS112370) set out conditions that this Act requires be imposed on consents that are granted for certain overseas investments in sensitive land where the relevant land is or includes residential land.
 
 (2) This clause is only a guide to the general scheme and effect of this schedule.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 1(1)(b): amended, on 25 February 2025, by [section 6(1)](../2025/4-overseas-investment-build-to-rent-and-similar-rental-developments-amendment-act.md#LMS967549) of the Overseas Investment (Build-to-rent and Similar Rental Developments) Amendment Act 2025 (2025 No 4).
+
+</details>
 
 <a id="LMS112296"></a>
 
@@ -6637,7 +6648,13 @@ If, for an overseas investment in sensitive land being considered under the comm
 
 <a id="LMS112345"></a>
 
-## Part 3 Increased housing, non-residential use, and incidental residential use tests
+## Part 3 Increased housing, large rental development, non-residential use, and incidental residential use tests
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 3 heading: amended, on 25 February 2025, by [section 6(2)](../2025/4-overseas-investment-build-to-rent-and-similar-rental-developments-amendment-act.md#LMS967549) of the Overseas Investment (Build-to-rent and Similar Rental Developments) Amendment Act 2025 (2025 No 4).
+
+</details>
 
 ### Availability of tests
 
@@ -6645,7 +6662,13 @@ If, for an overseas investment in sensitive land being considered under the comm
 
 #### 10 For what land are tests in this Part available
 
-The 3 tests in this Part are only available if the relevant land is residential (but not otherwise sensitive) land.
+The 4 tests in this Part are only available if the relevant land is residential (but not otherwise sensitive) land.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 10: amended, on 25 February 2025, by [section 6(3)](../2025/4-overseas-investment-build-to-rent-and-similar-rental-developments-amendment-act.md#LMS967549) of the Overseas Investment (Build-to-rent and Similar Rental Developments) Amendment Act 2025 (2025 No 4).
+
+</details>
 
 ### Increased housing test
 
@@ -6677,6 +6700,32 @@ The 3 tests in this Part are only available if the relevant land is residential 
 - (c) does not include subdivision of land without other development works.
 
 (5) *See also* [clause 18](#LMS112358) (which sets out certain conditions to be imposed on consents that rely on meeting this test).
+
+### Large rental development test
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 25 February 2025, by [section 6(4)](../2025/4-overseas-investment-build-to-rent-and-similar-rental-developments-amendment-act.md#LMS967549) of the Overseas Investment (Build-to-rent and Similar Rental Developments) Amendment Act 2025 (2025 No 4).
+
+</details>
+
+<a id="LMS1028880"></a>
+
+#### 11A How large rental development test is met
+
+(1) The large rental development test is met if the relevant Ministers are satisfied that—
+
+- (a) the residential land is a single site, or adjacent sites separated by infrastructure (such as roads), with 1 or more buildings that, taken together, consist of 20 or more dwellings suitable for use as, or conversion to, residential dwellings; and
+- (b) at least 20 of the residential dwellings will be, or are likely to be, available for use, within a time frame that is satisfactory to the relevant Ministers, as a residential dwelling occupied under a residential tenancy to which the [Residential Tenancies Act 1986](../1986/120-residential-tenancies-act-1986.md#DLM94277) applies or would apply (the **large rental development outcome**); and
+- (c) the non-occupation outcome (as defined in [clause 17](#LMS112356)) will, or is likely to, occur.
+
+(2) *See also* [clause 18](#LMS112358) (which sets out certain conditions to be imposed on consents that rely on meeting this test).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 11A: inserted, on 25 February 2025, by [section 6(4)](../2025/4-overseas-investment-build-to-rent-and-similar-rental-developments-amendment-act.md#LMS967549) of the Overseas Investment (Build-to-rent and Similar Rental Developments) Amendment Act 2025 (2025 No 4).
+
+</details>
 
 ### Non-residential use test and incidental residential use test
 
@@ -6832,17 +6881,24 @@ A applies for consent on the basis of the commitment to reside in New Zealand te
 |  |  | The on-sale outcome (as defined in [clause 17](#LMS112356)) |  | [Clause 11(2)(a)](#LMS112335) applies (which relates to the operation of a long-term accommodation facility) to the extent that that clause applies |  |
 |  |  |  | Or an exemption under [clause 20](#LMS112365) applies (which relates to large developments with shared equity, rent-to-buy, and rental arrangements) (but *see* clause 20(3)) |  |  |
 |  |  | The non-occupation outcome (as defined in [clause 17](#LMS112356)) |  |  |  |
+| 1A | Large rental development test |  | The large rental development outcome (as defined in [clause 11A(1)(b)](#LMS1028880))<br>The on-sale outcome (as defined in [clause 17](#LMS112356)), if [clause 11A(1)(b)](#LMS1028880) ceases to be met<br>The non-occupation outcome (as defined in [clause 17](#LMS112356)) |  |  |
 | 2 | Non-residential use test |  | The non-residential use outcome (as defined in [clause 13](#LMS112342)) |  |  |
 |  | If [clause 13(2)](#LMS112342) applies, the non-occupation outcome (as defined in [clause 17](#LMS112356)) |  | The incidental residential use test is applied for and met |  |  |
 |  | If [clause 13(4)](#LMS112342) applies, the on-sale outcome (as defined in [clause 17](#LMS112356)) (but only in relation to the remaining part of the residential land) |  |  |  |  |
 | 3 | Incidental residential use test |  | The incidental residential use outcome (as defined in [clause 14](#LMS112344)) |  |  |
 | If [clause 14(4)](#LMS112344) applies, the on-sale outcome (as defined in [clause 17](#LMS112356)) (but only in relation to the remaining part of the residential land) |  |  |  |  |  |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 18(2)(b) item 1A: inserted, on 25 February 2025, by [section 6(5)](../2025/4-overseas-investment-build-to-rent-and-similar-rental-developments-amendment-act.md#LMS967549) of the Overseas Investment (Build-to-rent and Similar Rental Developments) Amendment Act 2025 (2025 No 4).
+
+</details>
+
 <a id="LMS112362"></a>
 
 #### 19 Conditions for consent if benefit to New Zealand test is met and residential land is involved
 
-(1) This clause applies for the purposes of [sections 16A(1)(c)](#LMS110592) and [16B](#LMS111995) and the grant of a consent for an overseas investment on the basis that the benefit to New Zealand test is met and the relevant land is or includes residential land.
+(1) This clause applies for the purposes of [section 16B](#LMS111995) and the grant of a consent for an overseas investment on the basis that the benefit to New Zealand test is met and the relevant land is or includes residential land.
 
 (2) In the following table,—
 
@@ -6863,11 +6919,19 @@ A applies for consent on the basis of the commitment to reside in New Zealand te
 | 5 | Residential purposes incidental to a relevant business |  | The incidental residential use outcome (as defined in [clause 14](#LMS112344)) |  |  |
 | 6 | Occupation as main home or residence (but this outcome is only available to the extent that the commitment to reside in New Zealand test is met) |  | The occupation requirement (as defined in [clause 6](#LMS112316)) |  | No key individuals are overseas persons |
 |  |  | The disposal requirement (as defined in [clause 6](#LMS112316)) |  | No key individuals are overseas persons |  |
-| 7 | Operation of existing shared equity, rent-to-buy, or rental arrangements (as defined in subclause (3)) in a development of 20 or more residential dwellings (but this outcome is only available if the consent holder (**OP**) is in the business of providing residential dwellings by 1 or more of those arrangements) |  | All of the residential dwellings in the development are dealt with by OP under 1 or more of the arrangements referred to in [clause 20(2)(a)](#LMS112365) |  |  |
+| 7 | Operation of existing shared equity, rent-to-buy, or rental arrangements (as referred to in the next column) in a development of 20 or more residential dwellings |  | All of the residential dwellings in the development are dealt with under 1 or more of the following arrangements that are satisfactory to the relevant Ministers:<br>- (a) joint ownership of the residential dwelling with an occupier (for example, an arrangement commonly referred to as a shared equity arrangement):<br>- (b) divestment of ownership of the residential dwelling to the occupier over a period of time (for example, an arrangement commonly referred to as a rent-to-buy arrangement):<br>- (c) lease of the residential dwelling to an occupier:<br>- (d) divestment of ownership of the residential dwelling |  |  |
 | The non-occupation outcome (as defined in [clause 17](#LMS112356)) |  |  |  |  |  |
 | 8 | Any other case |  | The non-occupation outcome (as defined in [clause 17](#LMS112356)) |  |  |
 
-(3) In item 7 of the table in subclause (2), **shared equity, rent-to-buy, or rental arrangements**, in relation to an existing development, means arrangements corresponding to those referred to in [clause 20(2)(a)](#LMS112365).
+(3) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 19(1): amended, on 25 February 2025, by [section 6(6)](../2025/4-overseas-investment-build-to-rent-and-similar-rental-developments-amendment-act.md#LMS967549) of the Overseas Investment (Build-to-rent and Similar Rental Developments) Amendment Act 2025 (2025 No 4).
+- Schedule 2 clause 19(2)(c) item 7: replaced, on 25 February 2025, by [section 6(7)](../2025/4-overseas-investment-build-to-rent-and-similar-rental-developments-amendment-act.md#LMS967549) of the Overseas Investment (Build-to-rent and Similar Rental Developments) Amendment Act 2025 (2025 No 4).
+- Schedule 2 clause 19(3): repealed, on 25 February 2025, by [section 6(8)](../2025/4-overseas-investment-build-to-rent-and-similar-rental-developments-amendment-act.md#LMS967549) of the Overseas Investment (Build-to-rent and Similar Rental Developments) Amendment Act 2025 (2025 No 4).
+
+</details>
 
 ### Exemptions from on-sale outcome and condition
 
@@ -6887,15 +6951,22 @@ A applies for consent on the basis of the commitment to reside in New Zealand te
 - (a) all of the new residential dwellings in the large development will be dealt with under 1 or more of the following arrangements that are satisfactory to the relevant Ministers:
   - (i) OP will jointly own the new residential dwelling with an occupier (for example, an arrangement commonly referred to as a shared equity arrangement):
   - (ii) OP will divest ownership of the new residential dwelling to the occupier over a period of time (for example, an arrangement commonly referred to as a rent-to-buy arrangement):
-  - (iii) OP will lease the new residential dwelling to an occupier:
+  - (iii) lease of the new residential dwelling to an occupier:
   - (iv) OP will divest ownership of the new residential dwelling; and
-- (b) there is no reason to believe that the large development will not be dealt with according to those arrangements; and
-- (c) OP is in the business of providing new residential dwellings by 1 or more of those arrangements.
+- (b) there is no reason to believe that the large development will not be dealt with according to those arrangements.
+- (c) *\[Repealed\]*
 
 (3) The exemption is subject to the following conditions:
 
 - (a) all of the new residential dwellings in the large development are dealt with under 1 or more of the arrangements referred to in subclause (2)(a); and
 - (b) OP meets the non-occupation outcome.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 20(2)(a)(iii): amended, on 25 February 2025, by [section 6(9)](../2025/4-overseas-investment-build-to-rent-and-similar-rental-developments-amendment-act.md#LMS967549) of the Overseas Investment (Build-to-rent and Similar Rental Developments) Amendment Act 2025 (2025 No 4).
+- Schedule 2 clause 20(2)(c): repealed, on 25 February 2025, by [section 6(10)](../2025/4-overseas-investment-build-to-rent-and-similar-rental-developments-amendment-act.md#LMS967549) of the Overseas Investment (Build-to-rent and Similar Rental Developments) Amendment Act 2025 (2025 No 4).
+
+</details>
 
 <a id="LMS112369"></a>
 
@@ -7272,6 +7343,7 @@ OP2 later buys a different apartment to which the exemption certificate does not
 (1) A person may apply for a standing consent in respect of residential (but not otherwise sensitive) land if the person applies under the following tests:
 
 - (a) the increased housing test; or
+- (aa) the large rental development test; or
 - (b) the non-residential use test; or
 - (c) the incidental residential use test.
 
@@ -7302,6 +7374,12 @@ OP2 later buys a different apartment to which the exemption certificate does not
 **Use-by date**
 
 (5) The standing consent may specify a use-by date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 2(1)(aa): inserted, on 25 February 2025, by [section 7](../2025/4-overseas-investment-build-to-rent-and-similar-rental-developments-amendment-act.md#LMS967550) of the Overseas Investment (Build-to-rent and Similar Rental Developments) Amendment Act 2025 (2025 No 4).
+
+</details>
 
 <a id="LMS111258"></a>
 
@@ -7941,6 +8019,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Overseas Investment (Build-to-rent and Similar Rental Developments) Amendment Act 2025 (2025 No 4): [Part 1](../2025/4-overseas-investment-build-to-rent-and-similar-rental-developments-amendment-act.md#LMS967551)
 
 European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10): [section 89](../2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS912479)
 
