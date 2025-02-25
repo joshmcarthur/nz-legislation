@@ -10,9 +10,9 @@ gazetted: "2005-08-04"
 
 # Overseas Investment Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/220/en/2024-12-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/220/en/2025-02-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 December 2024
+**Version as at:** 25 February 2025
 
 Silvia Cartwright, Governor-General
 
@@ -5017,11 +5017,11 @@ The fees and charges in this Part apply to applications relating to transactions
 | 3 | For consent for a transaction involving a land decision only, on the basis of [section 16(1)(b)(i)(B)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358027) of the Act (the increased housing test), if the investor test does not apply to the overseas investment because circumstance 2 in section 16(3)(b) of the Act applies, payable on making application | 2,040 |
 | 4 | For a waiver relating to a trigger event under [clause 8](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS112326) of Schedule 2 of the Act, payable on making application | 3,400 |
 | 5 | For an exemption certificate under [clause 4(2)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS111210) of Schedule 3 (dwellings in large apartment developments that are purchased off plans), payable on making application | 14,200 |
-| 6 | For consent for a transaction involving a land decision only, on the basis of 1 or more of the tests in [section 16(1)(b)(i)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358027) of the Act (the commitment to reside in New Zealand test, the increased housing test, the non-residential use test, and the incidental residential use test), other than where any of items 1 or 3 of this Schedule apply,— |  |
+| 6 | For consent for a transaction involving a land decision only, on the basis of 1 or more of the tests in [section 16(1)(b)(i)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358027) of the Act (the commitment to reside in New Zealand test, the increased housing test, the large rental development test, the non-residential use test, and the incidental residential use test), other than where any of items 1 or 3 of this Schedule apply,— |  |
 |  | - (a) payable on making application | 13,300 |
 |  | - (b) payable after acceptance of application | 16,800 |
 |  | - (c) payable for monitoring compliance | 4,900 |
-| 7 | For a standing consent under [clause 2](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS111255) of Schedule 4 of the Act (the increased housing test, the non-residential use test, or the incidental residential use test),— |  |
+| 7 | For a standing consent under [clause 2](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS111255) of Schedule 4 of the Act (the increased housing test, the large rental development test, the non-residential use test, or the incidental residential use test),— |  |
 |  | - (a) payable on making application | 13,300 |
 |  | - (b) payable after acceptance of application | 40,700 |
 |  | - (c) payable for monitoring compliance | 3,500 |
@@ -5029,7 +5029,9 @@ The fees and charges in this Part apply to applications relating to transactions
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 Part 1 item 6: amended, on 25 February 2025, by [section 9(1)](../../../act/public/2025/4-overseas-investment-build-to-rent-and-similar-rental-developments-amendment-act.md#LMS967553) of the Overseas Investment (Build-to-rent and Similar Rental Developments) Amendment Act 2025 (2025 No 4).
 - Schedule 2 Part 1 item 6: amended, on 28 October 2021, by [regulation 10](../2021/330-overseas-investment-fresh-or-seawater-areas-and-time-frames-amendment.md#LMS572203) of the Overseas Investment (Fresh or Seawater Areas and Time Frames) Amendment Regulations 2021 (LI 2021/330).
+- Schedule 2 Part 1 item 7: amended, on 25 February 2025, by [section 9(2)](../../../act/public/2025/4-overseas-investment-build-to-rent-and-similar-rental-developments-amendment-act.md#LMS967553) of the Overseas Investment (Build-to-rent and Similar Rental Developments) Amendment Act 2025 (2025 No 4).
 
 </details>
 
@@ -5311,7 +5313,7 @@ Infratil Limited
 | 200 working days | Application for consent relating to an overseas investment in fishing quota ([section 57D](../../../act/public/1996/88-fisheries-act-1996.md#DLM396304) of the Fisheries Act 1996) |
 | 100 working days | Application for consent where the modified benefit test for farm land applies ([section 16A(1C)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS110592) of the Act)<br>Application for a standing consent ([section 23A](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS111133) of the Act) |
 | 70 working days | Application for consent where the benefit to New Zealand test applies (other than where [section 16A(1C) or (4)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS110592) of the Act applies)<br>Application for a variation of consent or a condition of consent, other than a variation for which the total time frame is 30 working days (*see below*) |
-| 55 working days | Application for consent where a test in [section 16(1)(b)(i)(B) to (D)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623494) of the Act applies (the increased housing test, the non-residential use test, and the incidental residential use test)<br>Application for consent relating to a transaction of national interest ([section 20A](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS357515) or [20B](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS357519) of the Act)<br>Application for consent where the special test relating to forestry activities in [section 16A(4)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS110592) of the Act applies<br>Application for exemption, exemption certificate, or waiver, other than under [section 20](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623499) of the Act<br>Application for consent where [section 16(1)(c)(i)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623494) of the Act applies |
+| 55 working days | Application for consent where a test in [section 16(1)(b)(i)(B) to (D)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623494) of the Act applies (the increased housing test, the large rental development test, the non-residential use test, and the incidental residential use test)<br>Application for consent relating to a transaction of national interest ([section 20A](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS357515) or [20B](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS357519) of the Act)<br>Application for consent where the special test relating to forestry activities in [section 16A(4)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS110592) of the Act applies<br>Application for exemption, exemption certificate, or waiver, other than under [section 20](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623499) of the Act<br>Application for consent where [section 16(1)(c)(i)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623494) of the Act applies |
 | 35 working days | Application for consent relating to an overseas investment in significant business assets ([section 13](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623489) of the Act) |
 | 30 working days | Application for consent where [section 16(1)(d)(i)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623494) of the Act applies (the commitment to reside in New Zealand test)<br>Application for exemption under [section 20](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623499) of the Act (exemptions from farm land offer criterion)<br>Application for a variation of consent or a condition of consent, where the only variation is to extend the specified period within which a matter must occur or to extend the use-by date of the consent<br>Application for an assessment of whether a person meets the investor test ([section 29A(1)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS518920) of the Act) |
 | 10 working days | Application for consent where [section 16(1)(b)(i)(A)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623494) of the Act applies (the commitment to reside in New Zealand test) |
@@ -5321,6 +5323,7 @@ Infratil Limited
 <details><summary>Amendment history</summary>
 
 - Schedule 5 clause 2: inserted, on 24 November 2021, by [regulation 11](../2021/330-overseas-investment-fresh-or-seawater-areas-and-time-frames-amendment.md#LMS572204) of the Overseas Investment (Fresh or Seawater Areas and Time Frames) Amendment Regulations 2021 (LI 2021/330).
+- Schedule 5 clause 2(1): amended, on 25 February 2025, by [section 10](../../../act/public/2025/4-overseas-investment-build-to-rent-and-similar-rental-developments-amendment-act.md#LMS967554) of the Overseas Investment (Build-to-rent and Similar Rental Developments) Amendment Act 2025 (2025 No 4).
 - Schedule 5 clause 2(1): amended, on 27 July 2023, by [regulation 11(1)](../2023/154-overseas-investment-amendment-regulations-2023.md#LMS857162) of the Overseas Investment Amendment Regulations 2023 (SL 2023/154).
 - Schedule 5 clause 2(1): amended, on 27 July 2023, by [regulation 11(2)](../2023/154-overseas-investment-amendment-regulations-2023.md#LMS857162) of the Overseas Investment Amendment Regulations 2023 (SL 2023/154).
 
@@ -5782,6 +5785,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Overseas Investment (Build-to-rent and Similar Rental Developments) Amendment Act 2025 (2025 No 4): [Part 2](../../../act/public/2025/4-overseas-investment-build-to-rent-and-similar-rental-developments-amendment-act.md#LMS967555)
 
 [Overseas Investment (CPTPP—United Kingdom) Amendment Regulations 2024](../2024/227-overseas-investment-cptppunited-kingdom-amendment-regulations-2024.md#LMS998442) (SL 2024/227)
 
