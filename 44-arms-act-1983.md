@@ -9,9 +9,9 @@ assent: "1983-11-29"
 
 # Arms Act 1983
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/44-arms-act-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1983/44-arms-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/44/en/2024-11-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/44-arms-act-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1983/44-arms-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/44/en/2025-03-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 November 2024
+**Version as at:** 2 March 2025
 
 **Assent:** 29 November 1983
 
@@ -153,6 +153,8 @@ Title
 
 **firearms prohibition order** or **FPO** means an order made against a person by a court under [section 39A](#LMS784850)
 
+**gang** has the meaning given to it by [section 4](../2024/36-gangs-act-2024.md#LMS939379) of the Gangs Act 2024
+
 **health practitioner** means a health practitioner registered with the Medical Council of New Zealand, a nurse practitioner registered with the Nursing Council of New Zealand, a psychologist registered with the New Zealand Psychologists Board, or a duly authorised officer under the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175)
 
 **imitation firearm** means anything that has the appearance of being a firearm capable of discharging any shot, bullet, missile, or other projectile, whether or not it is capable of discharging any shot, bullet, missile, or other projectile
@@ -178,6 +180,8 @@ Title
 **non-prohibited magazine** means a magazine that is not a prohibited magazine
 
 **non-prohibited part** means a part that is not a prohibited part
+
+**organised criminal group** has the meaning given to it by [section 98A](../1961/43-crimes-act-1961.md#DLM328596) of the Crimes Act 1961
 
 **part**, in relation to any firearm or restricted weapon,—
 
@@ -293,6 +297,7 @@ Title
 - Section 2(1) **exempt person**: amended, on 25 June 2020, by [section 6(4)](../2020/23-arms-legislation-act-2020.md#LMS256614) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 2(1) **explosive** paragraph (d): substituted, on 2 July 2001, by [section 149](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385160) of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
 - Section 2(1) **firearms prohibition order** or **FPO**: inserted, on 15 November 2022, by [section 4](../2022/41-firearms-prohibition-orders-legislation-act-2022.md#LMS618357) of the Firearms Prohibition Orders Legislation Act 2022 (2022 No 41).
+- Section 2(1) **gang**: inserted, on 2 March 2025, by [section 4](../2024/34-firearms-prohibition-orders-legislation-amendment-act-2024.md#LMS939500) of the Firearms Prohibition Orders Legislation Amendment Act 2024 (2024 No 34).
 - Section 2(1) **health practitioner**: inserted, on 25 June 2020, by [section 6(1)](../2020/23-arms-legislation-act-2020.md#LMS256614) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 2(1) **improvement notice**: inserted, on 25 June 2020, by [section 6(1)](../2020/23-arms-legislation-act-2020.md#LMS256614) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 2(1) **manufacture**: inserted, on 25 June 2020, by [section 6(1)](../2020/23-arms-legislation-act-2020.md#LMS256614) of the Arms Legislation Act 2020 (2020 No 23).
@@ -302,6 +307,7 @@ Title
 - Section 2(1) **non-prohibited firearm**: inserted, on 25 June 2020, by [section 6(1)](../2020/23-arms-legislation-act-2020.md#LMS256614) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 2(1) **non-prohibited magazine**: inserted, on 25 June 2020, by [section 6(1)](../2020/23-arms-legislation-act-2020.md#LMS256614) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 2(1) **non-prohibited part**: inserted, on 25 June 2020, by [section 6(1)](../2020/23-arms-legislation-act-2020.md#LMS256614) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 2(1) **organised criminal group**: inserted, on 2 March 2025, by [section 4](../2024/34-firearms-prohibition-orders-legislation-amendment-act-2024.md#LMS939500) of the Firearms Prohibition Orders Legislation Amendment Act 2024 (2024 No 34).
 - Section 2(1) **part**: replaced, on 25 June 2020, by [section 6(5)](../2020/23-arms-legislation-act-2020.md#LMS256614) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 2(1) **pistol**: replaced, on 25 June 2020, by [section 6(6)](../2020/23-arms-legislation-act-2020.md#LMS256614) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 2(1) **pistol carbine conversion kit**: inserted, on 25 June 2020, by [section 6(1)](../2020/23-arms-legislation-act-2020.md#LMS256614) of the Arms Legislation Act 2020 (2020 No 23).
@@ -1970,17 +1976,14 @@ A person is disqualified from holding a firearms licence if—
 
 (6) In this section,—
 
-**family violence** has the meaning given in [section 9](../2018/46-family-violence-act-2018.md#LMS112966) of the Family Violence Act 2018
-
-**gang** has the meaning given in [section 4](../2024/36-gangs-act-2024.md#LMS939379) of the Gangs Act 2024
-
-**organised criminal group** has the meaning given in [section 98A](../1961/43-crimes-act-1961.md#DLM328596) of the Crimes Act 1961.
+**family violence** has the meaning given in [section 9](../2018/46-family-violence-act-2018.md#LMS112966) of the Family Violence Act 2018.
 
 <details><summary>Amendment history</summary>
 
 - Section 24A: inserted, on 24 December 2020, by [section 42](../2020/23-arms-legislation-act-2020.md#LMS256684) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 24A(1)(ca): inserted, on 15 November 2022, by [section 7](../2022/41-firearms-prohibition-orders-legislation-act-2022.md#LMS618360) of the Firearms Prohibition Orders Legislation Act 2022 (2022 No 41).
-- Section 24A(6) **gang**: amended, on 21 November 2024, by [section 39](../2024/36-gangs-act-2024.md#LMS939430) of the Gangs Act 2024 (2024 No 36).
+- Section 24A(6) **gang**: repealed, on 2 March 2025, by [section 5(a)](../2024/34-firearms-prohibition-orders-legislation-amendment-act-2024.md#LMS939503) of the Firearms Prohibition Orders Legislation Amendment Act 2024 (2024 No 34).
+- Section 24A(6) **organised criminal group**: repealed, on 2 March 2025, by [section 5(b)](../2024/34-firearms-prohibition-orders-legislation-amendment-act-2024.md#LMS939503) of the Firearms Prohibition Orders Legislation Amendment Act 2024 (2024 No 34).
 
 </details>
 
@@ -3476,11 +3479,30 @@ A direct access agreement must specify—
 
 #### 39 Interpretation
 
-For the purposes of this Part, **firearm or related item** means any firearm, pistol, pistol carbine conversion kit, restricted weapon, airgun, imitation firearm, magazine, part of a firearm or restricted weapon, prohibited item, or ammunition.
+In this Part,—
+
+**associate of a gang or an organised criminal group** means an individual who associates with a gang or an organised criminal group
+
+**criminal activity** means an activity that constitutes the commission of an offence
+
+**firearm or related item** means any firearm, pistol, pistol carbine conversion kit, restricted weapon, airgun, imitation firearm, magazine, part of a firearm or restricted weapon, prohibited item, or ammunition
+
+**insignia**, in relation to a gang or an organised criminal group,—
+
+- (a) means a sign, symbol, or representation commonly displayed to denote membership of, or an affiliation with, a gang or an organised criminal group, not being a tattoo; and
+- (b) includes any item or thing to which a sign, symbol, or representation referred to in paragraph (a) is attached or affixed (for example, clothing or a vehicle)
+
+**member of a gang or an organised criminal group** includes the following:
+
+- (a) an individual who is a prospective member or nominee:
+- (b) an individual who demonstrates affiliation to a gang or an organised criminal group by displaying the gang’s or group’s insignia:
+- (c) an individual who is involved in the affairs of a gang or an organised criminal group for the likely purpose of participating in a criminal activity
+
+**prospective member or nominee**, in relation to a gang or an organised criminal group, means a person who is a member of the gang or the organised criminal group but who does not have full membership status.
 
 <details><summary>Amendment history</summary>
 
-- Section 39: inserted, on 15 November 2022, by [section 8](../2022/41-firearms-prohibition-orders-legislation-act-2022.md#LMS618374) of the Firearms Prohibition Orders Legislation Act 2022 (2022 No 41).
+- Section 39: replaced, on 2 March 2025, by [section 6](../2024/34-firearms-prohibition-orders-legislation-amendment-act-2024.md#LMS939515) of the Firearms Prohibition Orders Legislation Amendment Act 2024 (2024 No 34).
 
 </details>
 
@@ -3497,7 +3519,25 @@ For the purposes of this Part, **firearm or related item** means any firearm, pi
   - (iv) an offence under any of [sections 6A to 10](../2002/34-terrorism-suppression-act-2002.md#DLM1106564) or [sections 12 to 13E](../2002/34-terrorism-suppression-act-2002.md#DLM152721) of the Terrorism Suppression Act 2002; and
 - (b) committed the offence—
   - (i) when aged 18 years or over; and
-  - (ii) after the commencement of this section.
+  - (ii) after 15 November 2022.
+
+(1A) This section also applies when a court is sentencing an offender who—
+
+- (a) has been convicted of—
+  - (i) an offence under any of the following Acts that is punishable by a term of imprisonment of 1 year or more:
+    - (A) this Act:
+    - (B) the [Misuse of Drugs Act 1975](../1975/116-misuse-of-drugs-act-1975.md#DLM436100):
+    - (C) the [Psychoactive Substances Act 2013](../2013/53-psychoactive-substances-act-2013.md#DLM5042900); or
+  - (ii) an offence against any of the following provisions of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381):
+    - (A) the provisions of [Part 8](../1961/43-crimes-act-1961.md#DLM329288) (crimes against the person):
+    - (B) the provisions of [Part 10](../1961/43-crimes-act-1961.md#DLM329883) (crimes against rights of property):
+    - (C) the provisions of [Part 11](../1961/43-crimes-act-1961.md#DLM330784) (threatening, conspiring, and attempting to commit offences); and
+- (b) committed the offence—
+  - (i) when aged 18 years or over; and
+  - (ii) after the commencement of this subsection; and
+- (c) at the time of committing the offence was—
+  - (i) a member of a gang or an organised criminal group; or
+  - (ii) an associate of a gang or an organised criminal group.
 
 (2) The court may make an FPO against the offender if the court is satisfied, on the balance of probabilities, that the imposition of an FPO is necessary, reasonable, and appropriate to assist in managing the risk that the offender poses to public safety.
 
@@ -3505,6 +3545,8 @@ For the purposes of this Part, **firearm or related item** means any firearm, pi
 
 - Section 39A: inserted, on 15 November 2022, by [section 8](../2022/41-firearms-prohibition-orders-legislation-act-2022.md#LMS618374) of the Firearms Prohibition Orders Legislation Act 2022 (2022 No 41).
 - Section 39A(1)(a)(iii): replaced, on 5 April 2023, by [section 8](../2023/7-criminal-activity-intervention-legislation-act-2023.md#LMS754021) of the Criminal Activity Intervention Legislation Act 2023 (2023 No 7).
+- Section 39A(1)(b)(ii): replaced, on 2 March 2025, by [section 7(1)](../2024/34-firearms-prohibition-orders-legislation-amendment-act-2024.md#LMS939516) of the Firearms Prohibition Orders Legislation Amendment Act 2024 (2024 No 34).
+- Section 39A(1A): inserted, on 2 March 2025, by [section 7(2)](../2024/34-firearms-prohibition-orders-legislation-amendment-act-2024.md#LMS939516) of the Firearms Prohibition Orders Legislation Amendment Act 2024 (2024 No 34).
 
 </details>
 
@@ -3597,11 +3639,37 @@ When making an FPO against an offender, the court may impose any 1 or more condi
 
 </details>
 
+<a id="LMS1029525"></a>
+
+#### 39FA Varying, modifying, or revoking FPOs
+
+(1) A person who is subject to an FPO may, at any time after the FPO has been in force for 5 years, apply to the court that made the FPO for an order—
+
+- (a) varying or modifying any of the conditions of the FPO; or
+- (b) revoking the FPO.
+
+(2) An application under subsection (1)(a) or (b) may not be made in respect of an FPO if an application has previously been made under subsection (1)(a) or (b) in respect of the FPO within the previous 2 years.
+
+(3) On an application made under subsection (1)(a), the court may vary or modify any standard or special condition of the FPO if it is satisfied, on the balance of probabilities, that the condition is no longer reasonably necessary to prevent the applicant from accessing, possessing, or using any firearms or related items.
+
+(4) On an application made under subsection (1)(b), the court may revoke the FPO if it is satisfied, on the balance of probabilities, that the FPO is no longer necessary, reasonable, and appropriate to assist in managing the risk that the applicant poses to public safety.
+
+<details><summary>Amendment history</summary>
+
+- Section 39FA: inserted, on 2 March 2025, by [section 8](../2024/34-firearms-prohibition-orders-legislation-amendment-act-2024.md#LMS939518) of the Firearms Prohibition Orders Legislation Amendment Act 2024 (2024 No 34).
+
+</details>
+
 <a id="LMS784969"></a>
 
-#### 39G Modifying or replacing FPO on subsequent conviction
+#### 39G Varying, modifying, or replacing FPO on subsequent conviction
 
-If a person who is subject to an FPO is subsequently convicted of an offence of the kind specified in [section 39A(1)(a)](#LMS784850), the court may, when sentencing the person in respect of that offence,—
+(1) This section applies if—
+
+- (a) a court is sentencing an offender in the circumstances described in [section 39A(1) or (1A)](#LMS784850); and
+- (b) the offender is already subject to an FPO in respect of previous offending.
+
+(2) The court may—
 
 - (a) vary or modify any of the existing conditions of the FPO; or
 - (b) impose any special conditions, or additional special conditions; or
@@ -3609,7 +3677,7 @@ If a person who is subject to an FPO is subsequently convicted of an offence of 
 
 <details><summary>Amendment history</summary>
 
-- Section 39G: inserted, on 15 November 2022, by [section 8](../2022/41-firearms-prohibition-orders-legislation-act-2022.md#LMS618374) of the Firearms Prohibition Orders Legislation Act 2022 (2022 No 41).
+- Section 39G: replaced, on 2 March 2025, by [section 9](../2024/34-firearms-prohibition-orders-legislation-amendment-act-2024.md#LMS939520) of the Firearms Prohibition Orders Legislation Amendment Act 2024 (2024 No 34).
 
 </details>
 
@@ -6918,7 +6986,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Gangs Act 2024 (2024 No 36): [section 39](../2024/36-gangs-act-2024.md#LMS939430)
+Firearms Prohibition Orders Legislation Amendment Act 2024 (2024 No 34): [Part 1](../2024/34-firearms-prohibition-orders-legislation-amendment-act-2024.md#LMS939521)
 
 Criminal Activity Intervention Legislation Act 2023 (2023 No 7): Part 1 [subpart 2](../2023/7-criminal-activity-intervention-legislation-act-2023.md#LMS754022)
 
