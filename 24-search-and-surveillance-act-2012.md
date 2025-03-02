@@ -9,9 +9,9 @@ assent: "2012-04-05"
 
 # Search and Surveillance Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2024-11-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2025-03-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 November 2024
+**Version as at:** 2 March 2025
 
 **Assent:** 5 April 2012
 
@@ -507,7 +507,13 @@ A constable may, without a warrant, enter and search a vehicle that is in a publ
 
 <a id="DLM2136652"></a>
 
-### Subpart 6 Warrantless powers in relation to arms offences
+### Subpart 6 Warrantless powers in relation to arms
+
+<details><summary>Amendment history</summary>
+
+- Subpart 6 heading: amended, on 2 March 2025, by [section 13](../2024/34-firearms-prohibition-orders-legislation-amendment-act-2024.md#LMS939528) of the Firearms Prohibition Orders Legislation Amendment Act 2024 (2024 No 34).
+
+</details>
 
 <a id="DLM2136653"></a>
 
@@ -539,6 +545,31 @@ A constable may, without a warrant, enter and search a vehicle that is in a publ
 <details><summary>Amendment history</summary>
 
 - Section 18(2)(c): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+
+</details>
+
+<a id="LMS1029327"></a>
+
+#### 18AA Warrantless searches associated with FPOs
+
+(1) A constable, who has reasonable grounds to believe that a person is subject to an FPO made before, on, or after the commencement of this section, may, without a warrant, do any or all of the following for the purpose of checking whether the person is complying with the conditions of the FPO:
+
+- (a) search the person:
+- (b) search any thing in the person’s possession or under the person’s control (including a vehicle):
+- (c) search any premises—
+  - (i) in which the person is present; or
+  - (ii) that the person occupies or controls:
+- (d) search any vehicle in which the person is present and any other persons present in the vehicle who the constable has reasonable grounds to believe are in possession of arms:
+- (e) enter a place or vehicle to carry out any activity under paragraphs (a) to (d):
+- (f) seize and detain any arms found.
+
+(2) A constable may exercise the power in subsection (1) without having reasonable grounds to suspect that any offence has been, is being, or will be committed by the person.
+
+(3) In this section, **FPO** means a firearms prohibition order made, varied, or modified under [Part 7A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Arms Act 1983.
+
+<details><summary>Amendment history</summary>
+
+- Section 18AA: inserted, on 2 March 2025, by [section 14](../2024/34-firearms-prohibition-orders-legislation-amendment-act-2024.md#LMS939530) of the Firearms Prohibition Orders Legislation Amendment Act 2024 (2024 No 34).
 
 </details>
 
@@ -3485,7 +3516,7 @@ If there is any inconsistency between any of [sections 164 to 167](#DLM2136878) 
 (4) This section does not require the provision of any report in respect of—
 
 - (a) a rub-down search of a person under [section 85](#DLM2136765) or [88](#DLM2136769) that is undertaken in conjunction with that person's arrest or detention under any enactment:
-- (b) any search of a person in lawful custody carried out under [section 11](../2004/50-corrections-act-2004.md#DLM295408) or under the Corrections Act 2004:
+- (b) any search of a person in lawful custody carried out under [section 11](../2004/50-corrections-act-2004.md#DLM295408) or under the [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848):
 - (c) the exercise of any power of entry that does not also confer a power of search:
 - (d) a search undertaken by consent.
 
@@ -3508,7 +3539,7 @@ If there is any inconsistency between any of [sections 164 to 167](#DLM2136878) 
 (2) This section does not require the Commissioner to include in any annual report information about—
 
 - (a) a rub-down search of a person under [section 85](#DLM2136765) or [88](#DLM2136769) that is undertaken in conjunction with that person's arrest or detention under any enactment:
-- (b) any search of a person in lawful custody undertaken under [section 11](../2004/50-corrections-act-2004.md#DLM295408) or under the Corrections Act 2004:
+- (b) any search of a person in lawful custody undertaken under [section 11](../2004/50-corrections-act-2004.md#DLM295408) or under the [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848):
 - (c) the exercise of any power of entry that does not also confer a power of search:
 - (d) a search undertaken by consent:
 - (e) any prescribed search or surveillance, or search or surveillance of a prescribed kind, in any prescribed area or an area of a prescribed kind.
@@ -3543,7 +3574,7 @@ If there is any inconsistency between any of [sections 164 to 167](#DLM2136878) 
 (2) This section does not require a chief executive to include in any annual report information about—
 
 - (a) a rub-down search of a person that is undertaken in conjunction with that person's arrest or detention under any enactment:
-- (b) any search of a person in lawful custody undertaken under [section 11](../2004/50-corrections-act-2004.md#DLM295408) or under the Corrections Act 2004:
+- (b) any search of a person in lawful custody undertaken under [section 11](../2004/50-corrections-act-2004.md#DLM295408) or under the [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848):
 - (c) the exercise of any power of entry that does not also confer a power of search:
 - (d) a search undertaken by consent:
 - (e) any prescribed search or surveillance, or search or surveillance of a prescribed kind, in any prescribed area or an area of a prescribed kind.
@@ -7609,6 +7640,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 Gangs Act 2024 (2024 No 36): [section 39](../2024/36-gangs-act-2024.md#LMS939430)
+
+Firearms Prohibition Orders Legislation Amendment Act 2024 (2024 No 34): Part 2 [subpart 2](../2024/34-firearms-prohibition-orders-legislation-amendment-act-2024.md#LMS939531)
 
 European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10): [section 87](../2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS922759)
 
