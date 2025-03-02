@@ -9,9 +9,9 @@ assent: "2010-07-06"
 
 # Courts (Remote Participation) Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/94-courts-remote-participation-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/94-courts-remote-participation-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/94-courts-remote-participation-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/94/en/2024-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/94-courts-remote-participation-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/94-courts-remote-participation-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/94-courts-remote-participation-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/94/en/2025-03-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 September 2024
+**Version as at:** 2 March 2025
 
 **Assent:** 6 July 2010
 
@@ -47,9 +47,9 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 In this Act, unless the context otherwise requires,—
 
-**audio link**, or **AL**, in relation to a proceeding, means facilities that enable audio communication to take place between participants or (as the case may be) to be received by a victim or support person under section 9A when some or all of them are not physically present at the place of hearing for all or part of the proceeding
+**audio link**, or **AL**, in relation to a proceeding, means facilities that enable audio communication to take place between participants or (as the case may be) to be received by a victim or support person under [section 9A](#LMS1029334) when some or all of them are not physically present at the place of hearing for all or part of the proceeding
 
-**audio-visual link**, or **AVL**, in relation to a proceeding, means facilities that enable both audio and visual communication to take place between participants or (as the case may be) to be received by a victim or support person under section 9A when some or all of them are not physically present at the place of hearing for all or part of the proceeding
+**audio-visual link**, or **AVL**, in relation to a proceeding, means facilities that enable both audio and visual communication to take place between participants or (as the case may be) to be received by a victim or support person under [section 9A](#LMS1029334) when some or all of them are not physically present at the place of hearing for all or part of the proceeding
 
 **civil proceedings** means any proceedings in a court, other than criminal proceedings
 
@@ -335,6 +335,28 @@ Section 8A: is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 ex
 <details><summary>Amendment history</summary>
 
 - Section 9(2): amended, on 3 September 2024, by [section 8](../2024/33-courts-remote-participation-amendment-act-2024.md#LMS942215) of the Courts (Remote Participation) Amendment Act 2024 (2024 No 33).
+
+</details>
+
+<a id="LMS1029334"></a>
+
+#### 9A Use of audio-visual links and audio links by victims and support persons to observe trial and sentencing
+
+(1) Despite [section 9](#DLM2600761), a victim of an offence and any support person of the victim are entitled to observe all or part of the trial and sentencing for the offence by the use of AVL or AL (the **relevant technology**) if—
+
+- (a) the relevant technology is available; and
+- (b) the victim gives the court notice that they wish to use the relevant technology; and
+- (c) there is reasonable time, after the victim gives notice, for the court to make the necessary arrangements for the use of the relevant technology; and
+- (d) the trial or sentencing that is to be observed is open to the public; and
+- (e) the victim and any support person are otherwise entitled to be physically present.
+
+(2) However, subsection (1) does not apply if a judicial officer or a Registrar determines that the use of the relevant technology is contrary to the interests of justice.
+
+(3) Before making a determination under subsection (2), the judicial officer or Registrar (as the case may be) must take into account the criteria specified in [sections 5](#DLM2600757) and [6](#DLM2600758).
+
+<details><summary>Amendment history</summary>
+
+- Section 9A: inserted, on 2 March 2025, by [section 7](../2024/33-courts-remote-participation-amendment-act-2024.md#LMS942214) of the Courts (Remote Participation) Amendment Act 2024 (2024 No 33).
 
 </details>
 
