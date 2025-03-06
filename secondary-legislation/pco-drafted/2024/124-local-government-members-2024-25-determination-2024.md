@@ -10,9 +10,9 @@ gazetted: "2024-06-20"
 
 # Local Government Members (2024/25) Determination 2024
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/124-local-government-members-2024-25-determination-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2024/124-local-government-members-2024-25-determination-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2024/124-local-government-members-2024-25-determination-2024.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2024/124/en/2024-11-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/124-local-government-members-2024-25-determination-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2024/124-local-government-members-2024-25-determination-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2024/124-local-government-members-2024-25-determination-2024.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2024/124/en/2025-03-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 November 2024
+**Version as at:** 6 March 2025
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -443,13 +443,12 @@ The [Local Government Members (2023/24) Determination 2023](https://github.com/j
 | **Office** | **Annual remuneration ($)** |
 | --- | --- |
 | Regional Council Chairperson | 138,846 |
-| Regional Council Deputy Chairperson | 87,206 |
-| Chair of Regional Transport Committee | 74,506 |
-| Chair of Whangarei Public Transport Working Party | 73,906 |
-| Chair of Audit, Risk, and Finance Committee | 73,906 |
-| Chair of Biosecurity and Biodiversity Working Party | 73,906 |
-| Chair of Infrastructure Committee | 73,906 |
-| Councillor with no additional responsibilities | 72,706 |
+| Regional Council Deputy Chairperson | 87,243 |
+| Chair of Regional Transport Committee | 74,543 |
+| Chair of Whangarei Public Transport Working Party | 74,543 |
+| Chair of Biosecurity and Biodiversity Working Party | 73,943 |
+| Chair of Infrastructure Committee | 73,943 |
+| Councillor with no additional responsibilities | 72,743 |
 | Councillor (minimum allowable remuneration) | 55,697 |
 
 <a id="LMS968185"></a>
@@ -459,8 +458,12 @@ The [Local Government Members (2023/24) Determination 2023](https://github.com/j
 | **Office** | **Annual remuneration ($)** |
 | --- | --- |
 | Regional Council Chairperson | 158,538 |
-| Regional Council Deputy Chairperson | 88,009 |
-| Councillor with no additional responsibilities | 67,405 |
+| Regional Council Deputy Chairperson | 94,754 |
+| Co-Chair Regional Leadership Committee (2) | 74,145 |
+| Co-Chair Safety and Resilience Committee (2) | 74,145 |
+| Co-Chair Environmental Implementation Committee | 74,145 |
+| Co-Chair Public and Active Transport Committee (2) | 74,145 |
+| Co-Chair Finance Committee (2) | 74,145 |
 | Councillor (minimum allowable remuneration) | 52,714 |
 
 <a id="LMS968187"></a>
@@ -543,15 +546,11 @@ The [Local Government Members (2023/24) Determination 2023](https://github.com/j
 
 <details><summary>Amendment history</summary>
 
-- Schedule Part 1: amended (with effect on 24 July 2024), on 19 September 2024, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/193-local-government-members-2024-25-amendment-determination-no-2-2024.md) of the Local Government Members (2024/25) Amendment Determination (No 2) 2024 (SL 2024/193).
-- Schedule Part 1: amended (with effect on 24 July 2024), on 19 September 2024, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/193-local-government-members-2024-25-amendment-determination-no-2-2024.md) of the Local Government Members (2024/25) Amendment Determination (No 2) 2024 (SL 2024/193).
-- Schedule Part 1: amended (with effect on 24 July 2024), on 19 September 2024, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/193-local-government-members-2024-25-amendment-determination-no-2-2024.md) of the Local Government Members (2024/25) Amendment Determination (No 2) 2024 (SL 2024/193).
-- Schedule Part 1: amended (with effect on 24 July 2024), on 19 September 2024, by [clause 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/193-local-government-members-2024-25-amendment-determination-no-2-2024.md) of the Local Government Members (2024/25) Amendment Determination (No 2) 2024 (SL 2024/193).
-- Schedule Part 1: amended (with effect on 24 July 2024), on 19 September 2024, by [clause 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/193-local-government-members-2024-25-amendment-determination-no-2-2024.md) of the Local Government Members (2024/25) Amendment Determination (No 2) 2024 (SL 2024/193).
-- Schedule Part 1: amended (with effect on 24 July 2024), on 19 September 2024, by [clause 4(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/193-local-government-members-2024-25-amendment-determination-no-2-2024.md) of the Local Government Members (2024/25) Amendment Determination (No 2) 2024 (SL 2024/193).
-- Schedule Part 1: amended (with effect on 30 August 2024), on 19 September 2024, by [clause 4(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/193-local-government-members-2024-25-amendment-determination-no-2-2024.md) of the Local Government Members (2024/25) Amendment Determination (No 2) 2024 (SL 2024/193).
-- Schedule Part 1: amended (with effect on 30 August 2024), on 19 September 2024, by [clause 4(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/193-local-government-members-2024-25-amendment-determination-no-2-2024.md) of the Local Government Members (2024/25) Amendment Determination (No 2) 2024 (SL 2024/193).
-- Schedule Part 1: amended (with effect on 30 August 2024), on 19 September 2024, by [clause 4(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/193-local-government-members-2024-25-amendment-determination-no-2-2024.md) of the Local Government Members (2024/25) Amendment Determination (No 2) 2024 (SL 2024/193).
+- Schedule Part 1 Northland Regional Council: replaced (with effect on 11 December 2024), on 6 March 2025, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/23-local-government-members-2024-2025-amendment-determination-2025.md) of the Local Government Members (2024/2025) Amendment Determination 2025 (SL 2025/23).
+- Schedule Part 1 Otago Regional Council: replaced (with effect on 21 November 2024), on 6 March 2025, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/23-local-government-members-2024-2025-amendment-determination-2025.md) of the Local Government Members (2024/2025) Amendment Determination 2025 (SL 2025/23).
+- Schedule Part 1 Waikato Regional Council: amended (with effect on 30 August 2024), on 19 September 2024, by [clause 4(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/193-local-government-members-2024-25-amendment-determination-no-2-2024.md) of the Local Government Members (2024/25) Amendment Determination (No 2) 2024 (SL 2024/193).
+- Schedule Part 1 Waikato Regional Council: amended (with effect on 30 August 2024), on 19 September 2024, by [clause 4(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/193-local-government-members-2024-25-amendment-determination-no-2-2024.md) of the Local Government Members (2024/25) Amendment Determination (No 2) 2024 (SL 2024/193).
+- Schedule Part 1 Waikato Regional Council: amended (with effect on 30 August 2024), on 19 September 2024, by [clause 4(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/193-local-government-members-2024-25-amendment-determination-no-2-2024.md) of the Local Government Members (2024/25) Amendment Determination (No 2) 2024 (SL 2024/193).
 
 </details>
 
@@ -2122,10 +2121,10 @@ The [Local Government Members (2023/24) Determination 2023](https://github.com/j
 | **Office** | **Annual remuneration ($)** |
 | --- | --- |
 | Mayor | 179,316 |
-| Deputy Mayor and Chairperson Accountability, Performance, and Finance Committee | 155,381 |
+| Deputy Mayor and Chairperson City Delivery Standing Committee | 155,381 |
+| Chairperson City Future Standing Committee | 135,900 |
+| Deputy Chairperson Standing Committee (3) | 135,900 |
 | Councillor with no additional responsibilities | 135,900 |
-| Chairperson Standing Committee (3) | 135,900 |
-| Deputy Chairperson Standing Committee (5) | 135,900 |
 | Councillor (minimum allowable remuneration) | 87,695 |
 
 <a id="LMS968506"></a>
@@ -2690,9 +2689,7 @@ The [Local Government Members (2023/24) Determination 2023](https://github.com/j
 - Schedule Part 2 South Waikato District Council: amended (with effect on 26 September 2024), on 28 November 2024, by [clause 4(28)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/250-local-government-members-2024-2025-amendment-determination-no-3-2024.md) of the Local Government Members (2024/2025) Amendment Determination (No 3) 2024 (SL 2024/250).
 - Schedule Part 2 South Waikato District Council: amended (with effect on 26 September 2024), on 28 November 2024, by [clause 4(29)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/250-local-government-members-2024-2025-amendment-determination-no-3-2024.md) of the Local Government Members (2024/2025) Amendment Determination (No 3) 2024 (SL 2024/250).
 - Schedule Part 2 South Waikato District Council: amended (with effect on 26 September 2024), on 28 November 2024, by [clause 4(30)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/250-local-government-members-2024-2025-amendment-determination-no-3-2024.md) of the Local Government Members (2024/2025) Amendment Determination (No 3) 2024 (SL 2024/250).
-- Schedule Part 2 Tauranga City Council: amended (with effect on 24 July 2024), on 19 September 2024, by [clause 4(12)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/193-local-government-members-2024-25-amendment-determination-no-2-2024.md) of the Local Government Members (2024/25) Amendment Determination (No 2) 2024 (SL 2024/193).
-- Schedule Part 2 Tauranga City Council: amended (with effect on 3 August 2024), on 19 September 2024, by [clause 4(13)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/193-local-government-members-2024-25-amendment-determination-no-2-2024.md) of the Local Government Members (2024/25) Amendment Determination (No 2) 2024 (SL 2024/193).
-- Schedule Part 2 Tauranga City Council: amended (with effect on 16 August 2024), on 19 September 2024, by [clause 4(14)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/193-local-government-members-2024-25-amendment-determination-no-2-2024.md) of the Local Government Members (2024/25) Amendment Determination (No 2) 2024 (SL 2024/193).
+- Schedule Part 2 Tauranga City Council: replaced (with effect on 11 February 2025), on 6 March 2025, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/23-local-government-members-2024-2025-amendment-determination-2025.md) of the Local Government Members (2024/2025) Amendment Determination 2025 (SL 2025/23).
 
 </details>
 
@@ -2710,6 +2707,7 @@ Vern Walsh,<br>Member.
 
 **Note: The following explanatory memorandum should be read in conjunction with the explanatory memorandum(s) appended to the:**
 
+- **Local Government Members (2024/2025) Amendment Determination 2025**
 - **Local Government Members (2024/2025) Amendment Determination (No 3) 2024**
 - **Local Government Members (2024/25) Amendment Determination (No 2) 2024**
 - **Local Government Members (2024/25) Amendment Determination 2024**
@@ -2831,6 +2829,7 @@ The outcomes of the full review will inform the determination that will take eff
 
 **Note: The preceding statement of reasons should be read in conjunction with the statement(s) of reasons appended to the:**
 
+- **Local Government Members (2024/2025) Amendment Determination 2025**
 - **Local Government Members (2024/2025) Amendment Determination (No 3) 2024**
 - **Local Government Members (2024/25) Amendment Determination (No 2) 2024**
 - **Local Government Members (2024/25) Amendment Determination 2024**
@@ -2856,6 +2855,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Local Government Members (2024/2025) Amendment Determination 2025](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/23-local-government-members-2024-2025-amendment-determination-2025.md) (SL 2025/23)
 
 [Local Government Members (2024/2025) Amendment Determination (No 3) 2024](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/250-local-government-members-2024-2025-amendment-determination-no-3-2024.md) (SL 2024/250)
 
