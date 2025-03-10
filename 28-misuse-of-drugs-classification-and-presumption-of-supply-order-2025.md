@@ -10,7 +10,7 @@ gazetted: "2025-03-13"
 
 # Misuse of Drugs (Classification and Presumption of Supply) Order 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/28-misuse-of-drugs-classification-and-presumption-of-supply-order-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2025/28-misuse-of-drugs-classification-and-presumption-of-supply-order-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2025/28-misuse-of-drugs-classification-and-presumption-of-supply-order-2025.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2025/28/en/2025-03-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/28-misuse-of-drugs-classification-and-presumption-of-supply-order-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2025/28-misuse-of-drugs-classification-and-presumption-of-supply-order-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2025/28-misuse-of-drugs-classification-and-presumption-of-supply-order-2025.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2025/28/en/2025-03-10B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 Cindy Kiro, Governor-General
 
@@ -38,6 +38,15 @@ This order is the Misuse of Drugs (Classification and Presumption of Supply) Ord
 #### 2 Commencement
 
 This order comes into force on a date appointed by the Governor-General by Order in Council made under [section 4A(1)](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436201) of the Misuse of Drugs Act 1975.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Provisions commenced by Order in Council** |  |  |
+| **Provisions** | **Commencement date** | **Order in Council** |
+| This order | 27 November 2025 | [Clause 2](236-misuse-of-drugs-classification-and-presumption-of-supply-commencement-order-2025.md#LMS1531705) of the Misuse of Drugs (Classification and Presumption of Supply) Commencement Order 2025 |
+| *This note is not part of the Act.* |  |  |
 
 <a id="LMS1028776"></a>
 
