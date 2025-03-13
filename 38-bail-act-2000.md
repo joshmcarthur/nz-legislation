@@ -9,9 +9,9 @@ assent: "2000-10-10"
 
 # Bail Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/38-bail-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/38-bail-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/38-bail-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/38/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/38-bail-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/38-bail-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/38-bail-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/38/en/2025-03-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 13 March 2025
 
 **Assent:** 10 October 2000
 
@@ -337,7 +337,7 @@ No defendant who is charged with a crime against [section 73](../1961/43-crimes-
 
 (1A) This section also applies to a defendant aged 17 years who is charged in the District Court or the High Court with a specified offence and who has 1 or more previous convictions for a specified offence (whether those convictions were for the same specified offence or for different specified offences).
 
-(2) In this section, **specified offence** means any offence against any of the following provisions of the Crimes Act 1961:
+(2) In this section, **specified offence** means any offence against any of the following provisions of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381):
 
 - (a) [section 128B](../1961/43-crimes-act-1961.md#DLM329064) (sexual violation):
 - (b) [section 132](../1961/43-crimes-act-1961.md#DLM329203) (sexual conduct with child under 12):
@@ -1265,18 +1265,90 @@ In granting bail with an EM condition, a court must specify the EM address.
 
 #### 30M Authorised absence from EM address
 
+**Court may authorise absence from EM address**
+
 (1) A court may, when granting bail with an EM condition, authorise the defendant to be absent from the EM address.
 
-(2) However, a Registrar may authorise a defendant to be absent from the EM address only if the prosecution agrees to that authorisation.
+**Registrar’s authorisation if prosecution agrees**
 
-(3) In authorising a defendant to be absent from the EM address, the court must specify—
+(2) However, a Registrar may exercise the power conferred on a court by subsection (1) to authorise a defendant to be absent from the EM address only if the prosecution agrees to that authorisation.
 
-- (a) the time or times during which the defendant may be absent; and
-- (b) the purpose or purposes for which the defendant may be absent.
+**Authorisations under section are subject to related sections**
+
+(3) An authorisation under this section is subject to [sections 30MA to 30MC](#LMS1031503).
 
 <details><summary>Amendment history</summary>
 
 - Section 30M: inserted, on 4 September 2013, by [section 19](../2013/66-bail-amendment-act-2013.md#DLM4454168) of the Bail Amendment Act 2013 (2013 No 66).
+- Section 30M(1) heading: inserted, on 13 March 2025, by [section 4](../2025/7-bail-electronic-monitoring-amendment-act-2025.md#LMS1030557) of the Bail (Electronic Monitoring) Amendment Act 2025 (2025 No 7).
+- Section 30M(1): replaced, on 13 March 2025, by [section 4](../2025/7-bail-electronic-monitoring-amendment-act-2025.md#LMS1030557) of the Bail (Electronic Monitoring) Amendment Act 2025 (2025 No 7).
+- Section 30M(2) heading: inserted, on 13 March 2025, by [section 4](../2025/7-bail-electronic-monitoring-amendment-act-2025.md#LMS1030557) of the Bail (Electronic Monitoring) Amendment Act 2025 (2025 No 7).
+- Section 30M(2): replaced, on 13 March 2025, by [section 4](../2025/7-bail-electronic-monitoring-amendment-act-2025.md#LMS1030557) of the Bail (Electronic Monitoring) Amendment Act 2025 (2025 No 7).
+- Section 30M(3) heading: inserted, on 13 March 2025, by [section 4](../2025/7-bail-electronic-monitoring-amendment-act-2025.md#LMS1030557) of the Bail (Electronic Monitoring) Amendment Act 2025 (2025 No 7).
+- Section 30M(3): replaced, on 13 March 2025, by [section 4](../2025/7-bail-electronic-monitoring-amendment-act-2025.md#LMS1030557) of the Bail (Electronic Monitoring) Amendment Act 2025 (2025 No 7).
+
+</details>
+
+<a id="LMS1031503"></a>
+
+#### 30MA Court must specify authorisation’s purpose or purposes
+
+In authorising a defendant to be absent from the EM address under [section 30M](#DLM5598997), the court must specify the purpose or purposes for which the defendant may be absent.
+
+<details><summary>Amendment history</summary>
+
+- Section 30MA: inserted, on 13 March 2025, by [section 5](../2025/7-bail-electronic-monitoring-amendment-act-2025.md#LMS1030562) of the Bail (Electronic Monitoring) Amendment Act 2025 (2025 No 7).
+
+</details>
+
+<a id="LMS1031510"></a>
+
+#### 30MB Court must specify all details of authorisation or enable EM assessor to approve authorised absence
+
+(1) In authorising a defendant to be absent from the EM address under [section 30M](#DLM5598997), the court must—
+
+- (a) specify all details of an authorisation; or
+- (b) enable an EM assessor to approve, in their discretion, the defendant to be absent from the EM address in line with an authorisation’s—
+  - (i) specified purpose or purposes; and
+  - (ii) details specified under subsection (2).
+
+(2) In enabling an EM assessor to approve an authorised absence under subsection (1)(b), the court must—
+
+- (a) specify all details of an authorisation; or
+- (b) specify some details of an authorisation, and enable or require an EM assessor, in approving the authorised absence, to specify other details of the authorisation that—
+  - (i) are not inconsistent with the details specified by the court; and
+  - (ii) are or include the time or times of any day during which the defendant may be absent, if not specified by the court; or
+- (c) enable or require an EM assessor, in approving the authorised absence, to specify all details of an authorisation (other than the place or places that the defendant may go to while absent, because the EM assessor must decide, in their discretion, whether to specify that detail under this paragraph).
+
+<details><summary>Amendment history</summary>
+
+- Section 30MB: inserted, on 13 March 2025, by [section 5](../2025/7-bail-electronic-monitoring-amendment-act-2025.md#LMS1030562) of the Bail (Electronic Monitoring) Amendment Act 2025 (2025 No 7).
+
+</details>
+
+<a id="LMS1031512"></a>
+
+#### 30MC Meaning of details of authorisation
+
+In [section 30MB](#LMS1031510), **details** of an authorisation means the following specified under [section 30MB(1) or (2)](#LMS1031510) in line with the authorisation’s specified purpose or purposes:
+
+- (a) the time or times of any day during which the defendant may be absent:
+- (b) the place or places that the defendant may go to while absent:
+- (c) any other requirements that the defendant must meet that the court, or an EM assessor, decides to specify under [section 30MB(1) or (2)](#LMS1031510).
+
+  **Example**
+
+  **Examples**
+
+  *Other requirements*
+
+  Authorised routes to or from an authorised place.
+
+  Authorised modes of transport to or from an authorised place.
+
+<details><summary>Amendment history</summary>
+
+- Section 30MC: inserted, on 13 March 2025, by [section 5](../2025/7-bail-electronic-monitoring-amendment-act-2025.md#LMS1030562) of the Bail (Electronic Monitoring) Amendment Act 2025 (2025 No 7).
 
 </details>
 
@@ -2728,6 +2800,141 @@ In this Part,—
 
 </details>
 
+<a id="LMS1031540"></a>
+
+## Part 3 Provisions relating to Bail (Electronic Monitoring) Amendment Act 2025
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 3: inserted, on 13 March 2025, by [section 6(a)](../2025/7-bail-electronic-monitoring-amendment-act-2025.md#LMS1030564) of the Bail (Electronic Monitoring) Amendment Act 2025 (2025 No 7).
+
+</details>
+
+### Definitions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 13 March 2025, by [section 6(a)](../2025/7-bail-electronic-monitoring-amendment-act-2025.md#LMS1030564) of the Bail (Electronic Monitoring) Amendment Act 2025 (2025 No 7).
+
+</details>
+
+<a id="LMS1031534"></a>
+
+#### 8 Interpretation
+
+In this Part,—
+
+**amendment Act** means the [Bail (Electronic Monitoring) Amendment Act 2025](../2025/7-bail-electronic-monitoring-amendment-act-2025.md#LMS1030542)
+
+**amendments** means the amendments made by the amendment Act
+
+**authorisation** means an authorisation under [section 30M](#DLM5598997)
+
+**commencement** means the amendment Act’s commencement
+
+**court** includes a Registrar authorising under the old law a defendant to be absent from the EM address if the prosecution agrees to that authorisation
+
+**old law** means [section 30M](#DLM5598997) as in force—
+
+- (a) after 3 September 2013; and
+- (b) before commencement.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 8: inserted, on 13 March 2025, by [section 6(a)](../2025/7-bail-electronic-monitoring-amendment-act-2025.md#LMS1030564) of the Bail (Electronic Monitoring) Amendment Act 2025 (2025 No 7).
+
+</details>
+
+### Application of amendments
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 13 March 2025, by [section 6(a)](../2025/7-bail-electronic-monitoring-amendment-act-2025.md#LMS1030564) of the Bail (Electronic Monitoring) Amendment Act 2025 (2025 No 7).
+
+</details>
+
+<a id="LMS1031536"></a>
+
+#### 9 Amendments generally apply only to post-commencement authorisations
+
+**General rule**
+
+(1) The amendments apply only to authorisations that occur after commencement, even if they occur in any of the following:
+
+- (a) proceedings that commenced before commencement:
+- (b) an order varying an EM condition imposed before commencement:
+- (c) an order substituting or imposing any other EM condition for an EM condition imposed before commencement:
+- (d) an order imposing an EM condition after commencement as a condition of bail granted before commencement.
+
+**Exceptions**
+
+(2) However, [clauses 10 and 11](#LMS1031538) apply to certain pre-commencement authorisations.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 9: inserted, on 13 March 2025, by [section 6(a)](../2025/7-bail-electronic-monitoring-amendment-act-2025.md#LMS1030564) of the Bail (Electronic Monitoring) Amendment Act 2025 (2025 No 7).
+
+</details>
+
+### Validation of certain pre-commencement authorisations
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 13 March 2025, by [section 6(a)](../2025/7-bail-electronic-monitoring-amendment-act-2025.md#LMS1030564) of the Bail (Electronic Monitoring) Amendment Act 2025 (2025 No 7).
+
+</details>
+
+<a id="LMS1031538"></a>
+
+#### 10 Certain pre-commencement authorisations validated
+
+(1) The following must be taken to have been valid from when they occurred:
+
+- (a) an authorisation to which this clause applies:
+- (b) the related court enablement of an approver.
+
+(2) This clause applies to an authorisation—
+
+- (a) that occurred under the old law; and
+- (b) that is or may be invalid solely because it involved a court enablement of an approver to approve, in their discretion, the defendant to be absent from the EM address.
+
+(3) This clause does not prevent the related EM condition (including the authorisation, and the related court enablement of an approver) from being varied, revoked, or replaced by an order made by the court under [section 33](#DLM68953).
+
+(4) This clause is subject to [clause 11](#LMS1031539).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 10: inserted, on 13 March 2025, by [section 6(a)](../2025/7-bail-electronic-monitoring-amendment-act-2025.md#LMS1030564) of the Bail (Electronic Monitoring) Amendment Act 2025 (2025 No 7).
+
+</details>
+
+<a id="LMS1031539"></a>
+
+#### 11 Certain validated authorisations ended
+
+(1) This clause applies to an authorisation to which [clause 10](#LMS1031538) applies, but only if the court enablement is of only 1 or more approvers none of whom is—
+
+- (a) an EM assessor; or
+- (b) an employee—
+  - (i) of the chief executive of the Department of Corrections; and
+  - (ii) not authorised under [section 30E(2)](#DLM5598935).
+
+(2) For the purposes of subclause (1), the authorisation need not specify precisely, and may refer only generally to, the EM assessor or employee, for example, by referring to them—
+
+- (a) as “Department of Corrections EM bail team”; or
+- (b) as “Department of Corrections EM operations”; or
+- (c) using any other similar general expression.
+
+(3) The authorisation is ended at the start of the 61st working day after commencement, but the related EM condition is not otherwise affected.
+
+(4) This clause does not prevent the related EM condition from being varied, revoked, or replaced by an order made by the court under [section 33](#DLM68953).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 11: inserted, on 13 March 2025, by [section 6(a)](../2025/7-bail-electronic-monitoring-amendment-act-2025.md#LMS1030564) of the Bail (Electronic Monitoring) Amendment Act 2025 (2025 No 7).
+
+</details>
+
 <a id="DLM69645"></a>
 
 ## Schedule 1 Modifications of Part 3 where appeal is from District Court presided over by Community Magistrate or Community Magistrates to District Court presided over by District Court Judge
@@ -3023,6 +3230,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Bail (Electronic Monitoring) Amendment Act 2025](../2025/7-bail-electronic-monitoring-amendment-act-2025.md#LMS1030542) (2025 No 7)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
