@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Resource Management Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2024-10-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2025-03-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 October 2024
+**Version as at:** 13 March 2025
 
 **Assent:** 22 July 1991
 
@@ -33116,6 +33116,8 @@ Where an esplanade strip is created for public recreational use, the instrument 
 
 [Te Kawerau ā Maki Claims Settlement Act 2015](../2015/75-te-kawerau-a-maki-claims-settlement-act-2015.md#DLM6055201)
 
+[Te Korowai o Wainuiārua Claims Settlement Act 2025](../2025/5-te-korowai-o-wainuiarua-claims-settlement-act-2025.md#LMS890624)
+
 [Te Rarawa Claims Settlement Act 2015](../2015/79-te-rarawa-claims-settlement-act-2015.md#DLM6577202)
 
 [Te Roroa Claims Settlement Act 2008](../2008/100-te-roroa-claims-settlement-act-2008.md#DLM1132300)
@@ -33185,6 +33187,7 @@ Where an esplanade strip is created for public recreational use, the instrument 
 - Schedule 11 Te Atiawa Claims Settlement Act 2016: inserted, on 6 December 2016, by [section 42(2)](../2016/94-te-atiawa-claims-settlement-act-2016.md#DLM6460190) of the Te Atiawa Claims Settlement Act 2016 (2016 No 94).
 - Schedule 11 Te Aupouri Claims Settlement Act 2015: inserted, on 23 September 2015, by [section 123(2)](../2015/77-te-aupouri-claims-settlement-act-2015.md#DLM6576725) of the Te Aupouri Claims Settlement Act 2015 (2015 No 77).
 - Schedule 11 Te Kawerau ā Maki Claims Settlement Act 2015: inserted, on 15 September 2015, by [section 40(2)](../2015/75-te-kawerau-a-maki-claims-settlement-act-2015.md#DLM6055390) of the Te Kawerau ā Maki Claims Settlement Act 2015 (2015 No 75).
+- Schedule 11 Te Korowai o Wainuiārua Claims Settlement Act 2025: inserted, on 13 March 2025, by [section 42(2)](../2025/5-te-korowai-o-wainuiarua-claims-settlement-act-2025.md#LMS890849) of the Te Korowai o Wainuiārua Claims Settlement Act 2025 (2025 No 5).
 - Schedule 11 Te Rarawa Claims Settlement Act 2015: inserted, on 23 September 2015, by [section 135(2)](../2015/79-te-rarawa-claims-settlement-act-2015.md#DLM6577847) of the Te Rarawa Claims Settlement Act 2015 (2015 No 79).
 - Schedule 11 Te Roroa Claims Settlement Act 2008: inserted, on 30 September 2008, by [section 81](../2008/100-te-roroa-claims-settlement-act-2008.md#DLM1132566) of the Te Roroa Claims Settlement Act 2008 (2008 No 100).
 - Schedule 11 Te Uri o Hau Claims Settlement Act 2002: inserted, on 18 October 2002, by [section 74](../2002/36-te-uri-o-hau-claims-settlement-act-2002.md#DLM155854) of Te Uri o Hau Claims Settlement Act 2002 (2002 No 36).
@@ -34722,6 +34725,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Te Korowai o Wainuiārua Claims Settlement Act 2025 (2025 No 5): [section 42](../2025/5-te-korowai-o-wainuiarua-claims-settlement-act-2025.md#LMS890849)
 
 Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43): [Part 1](../2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962929)
 
