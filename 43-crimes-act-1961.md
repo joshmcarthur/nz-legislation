@@ -9,9 +9,9 @@ assent: "1961-11-01"
 
 # Crimes Act 1961
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2024-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2025-03-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2024
+**Version as at:** 14 March 2025
 
 **Assent:** 1 November 1961
 
@@ -103,7 +103,7 @@ An Act to consolidate and amend the Crimes Act 1908 and certain other enactments
 **crime involving dishonesty** means any of the crimes or offences described in—
 
 - (a) [sections 100 to 105F](#DLM328743):
-- (b) [Part 10](#DLM329883), except [sections 267 to 272](#DLM330497), [298A](#DLM330766), and [298B](#DLM330768):
+- (b) [Part 10](#DLM329883), except sections [220AA](#LMS1031984), [267 to 272](#DLM330497), [298A](#DLM330766), and [298B](#DLM330768):
 - (c) the [Secret Commissions Act 1910](../1910/40-secret-commissions-act-1910.md#DLM177642)
 
 **criminally responsible** means liable to punishment for an offence
@@ -214,6 +214,7 @@ An Act to consolidate and amend the Crimes Act 1908 and certain other enactments
 - Section 2(1) **constable**: replaced, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 - Section 2(1) **crime**: repealed, on 1 July 2013, by [section 6](../2011/85-crimes-amendment-act-no-4-2011.md#DLM4057909) of the Crimes Amendment Act (No 4) 2011 (2011 No 85).
 - Section 2(1) **crime involving dishonesty**: replaced, on 7 November 2015, by [section 4](../2015/95-crimes-amendment-act-2015.md#DLM6602004) of the Crimes Amendment Act 2015 (2015 No 95).
+- Section 2(1) **crime involving dishonesty** paragraph (b): amended, on 14 March 2025, by [section 4](../2025/8-crimes-theft-by-employer-amendment-act-2025.md#LMS969146) of the Crimes (Theft by Employer) Amendment Act 2025 (2025 No 8).
 - Section 2(1) **depositions**: repealed, on 1 July 2013, by [section 6](../2011/85-crimes-amendment-act-no-4-2011.md#DLM4057909) of the Crimes Amendment Act (No 4) 2011 (2011 No 85).
 - Section 2(1) **firearm**: inserted, on 28 October 1986, by section 2 of the Crimes Amendment Act (No 2) 1986 (1986 No 71).
 - Section 2(1) **for a material benefit**: inserted, on 20 May 2005, by [section 3(1)](../2005/41-crimes-amendment-act-2005.md#DLM346161) of the Crimes Amendment Act 2005 (2005 No 41).
@@ -5743,6 +5744,33 @@ In this Part, unless the context otherwise requires,—
 
 </details>
 
+<a id="LMS1031984"></a>
+
+#### 220AA Theft by employer
+
+(1) This section applies to a person (**A**) who—
+
+- (a) employs another person (**B**); and
+- (b) is required to pay any money owed to B in relation to the employment under—
+  - (i) an employment agreement (whether or not the agreement is in writing); or
+  - (ii) an Act (for example, the [Holidays Act 2003](../2003/129-holidays-act-2003.md#DLM236386), the [Minimum Wage Act 1983](../1983/115-minimum-wage-act-1983.md#DLM74092), or the [Wages Protection Act 1983](../1983/143-wages-protection-act-1983.md#DLM74807)).
+
+(2) A commits theft if A intentionally fails, without reasonable excuse, to pay the money to B.
+
+(3) In this section,—
+
+**employ**, in relation to a homeworker, includes engage, and **employment** has a corresponding meaning
+
+**employment agreement** has the same meaning as in [section 5](../2000/24-employment-relations-act-2000.md#DLM58337) of the Employment Relations Act 2000
+
+**homeworker** has the same meaning as in [section 5](../2000/24-employment-relations-act-2000.md#DLM58337) of the Employment Relations Act 2000.
+
+<details><summary>Amendment history</summary>
+
+- Section 220AA: inserted, on 14 March 2025, by [section 5](../2025/8-crimes-theft-by-employer-amendment-act-2025.md#LMS830262) of the Crimes (Theft by Employer) Amendment Act 2025 (2025 No 8).
+
+</details>
+
 <a id="LMS170466"></a>
 
 #### 220A Theft of livestock and other animals
@@ -10648,6 +10676,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Crimes (Theft by Employer) Amendment Act 2025](../2025/8-crimes-theft-by-employer-amendment-act-2025.md#LMS830251) (2025 No 8)
 
 Corrections Amendment Act 2024 (2024 No 41): [section 52](../2025/14-customer-and-product-data-act-2025.md#LMS851529)
 
