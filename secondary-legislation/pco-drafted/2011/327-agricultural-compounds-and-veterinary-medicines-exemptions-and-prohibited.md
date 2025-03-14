@@ -10,9 +10,9 @@ gazetted: "2011-09-22"
 
 # Agricultural Compounds and Veterinary Medicines (Exemptions and Prohibited Substances) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/327-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/327-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/327-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/327/en/2022-07-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/327-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/327-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/327-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/327/en/2025-03-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 July 2022
+**Version as at:** 14 March 2025
 
 Jerry Mateparae, Governor-General
 
@@ -409,6 +409,8 @@ Heptachlor
 
 Lindane
 
+Methoxychlor, including any isomer of dimethoxydiphenyltrichloroethane or combination of isomers
+
 Mirex
 
 Pentachlorobenzene
@@ -419,6 +421,7 @@ Toxaphene
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 14 March 2025, by [regulation 4](../2025/46-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md#LMS1028385) of the Agricultural Compounds and Veterinary Medicines (Exemptions and Prohibited Substances) Amendment Regulations 2025 (SL 2025/46).
 - Schedule 1: amended, on 3 December 2020, by [regulation 4](../2020/290-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md#LMS426341) of the Agricultural Compounds and Veterinary Medicines (Exemptions and Prohibited Substances) Amendment Regulations (No 2) 2020 (LI 2020/290).
 - Schedule 1: amended, on 15 December 2016, by [regulation 4](../2016/301-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md#DLM7048614) of the Agricultural Compounds and Veterinary Medicines (Exemptions and Prohibited Substances) Amendment Regulations 2016 (LI 2016/301).
 
@@ -528,6 +531,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Agricultural Compounds and Veterinary Medicines (Exemptions and Prohibited Substances) Amendment Regulations 2025](../2025/46-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md#LMS1028379) (SL 2025/46)
 
 [Agricultural Compounds and Veterinary Medicines (Exemptions and Prohibited Substances) Amendment Regulations 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/192-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md) (SL 2022/192)
 
