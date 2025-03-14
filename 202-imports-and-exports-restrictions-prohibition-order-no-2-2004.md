@@ -10,9 +10,9 @@ gazetted: "2004-07-01"
 
 # Imports and Exports (Restrictions) Prohibition Order (No 2) 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/202/en/2024-08-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/202/en/2025-03-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 August 2024
+**Version as at:** 14 March 2025
 
 Dame Sian Elias, Administrator of the Government
 
@@ -377,7 +377,7 @@ The importation of hazardous waste, plastic waste, and household waste is prohib
 
 ## Schedule 1 Stockholm chemicals
 
-[cl 4](#DLM271770)
+[cl 4](#DLM271707)
 
 Aldrin
 
@@ -392,6 +392,8 @@ Chlordecone
 DDT
 
 Decabromodiphenyl ether
+
+Dechlorane Plus (CAS No: 13560-89-9), including its *syn*-isomer (CAS No: 135821-03-3) and its *anti*-isomer (CAS No: 135821-74-8)
 
 Dicofol
 
@@ -412,6 +414,8 @@ Hexachlorobenzene
 Hexachlorobutadiene CAS No: 87-68-3
 
 Lindane
+
+Methoxychlor, including any isomer of dimethoxydiphenyltrichloroethane or combination of isomers
 
 Mirex
 
@@ -441,8 +445,11 @@ Tetrabromodiphenyl ether and pentabromodiphenyl ether
 
 Toxaphene
 
+UV-328 (CAS No: 25973-55-1; Phenol, 2-(*2H*-benzotriazol-2-yl)-4,6-*bis*(1,1- dimethylpropyl)-)
+
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 14 March 2025, by Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2025 (SL 2025/45).
 - Schedule 1: amended, on 5 October 2023, by [clause 4](../2023/234-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md#LMS880026) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2023 (SL 2023/234).
 - Schedule 1: amended, on 3 December 2020, by [clause 4](../2020/289-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md#LMS426285) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2020 (LI 2020/289).
 - Schedule 1: amended, on 18 December 2018, by [clause 6(1)](../2018/257-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md#LMS133875) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2018 (LI 2018/257).
@@ -1015,6 +1022,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this reprint
+
+[Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2025](../2025/45-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md#LMS1028293) (SL 2025/45)
 
 [Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2024](../2024/155-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md#LMS970879) (SL 2024/155)
 
