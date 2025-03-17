@@ -10,9 +10,9 @@ gazetted: "2022-03-17"
 
 # Russia Sanctions Regulations 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/74/en/2025-02-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/74/en/2025-03-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 February 2025
+**Version as at:** 17 March 2025
 
 Cindy Kiro, Governor-General
 
@@ -195,11 +195,17 @@ The transitional, savings, and related provisions set out in [Schedule 1](#LMS68
 
 #### 6 Revocation
 
-These regulations are revoked at the close of 17 March 2025.
+These regulations are revoked at the close of 17 March 2028.
 
-2025-03-18
+2028-03-18
 
 [Russia Sanctions Regulations 2022](#LMS659580)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6: amended, on 17 March 2025, by [regulation 4](../2025/6-russia-sanctions-amendment-regulations-2025.md#LMS1024558) of the Russia Sanctions Amendment Regulations 2025 (SL 2025/6).
+
+</details>
 
 <a id="LMS659632"></a>
 
