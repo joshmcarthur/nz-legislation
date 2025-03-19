@@ -10,9 +10,9 @@ gazetted: "2022-09-29"
 
 # Climate Change (Forestry) Regulations 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/266-climate-change-forestry-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/266-climate-change-forestry-regulations-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/266-climate-change-forestry-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/266/en/2025-01-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/266-climate-change-forestry-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/266-climate-change-forestry-regulations-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/266-climate-change-forestry-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/266/en/2025-03-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 January 2025
+**Version as at:** 19 March 2025
 
 Cindy Kiro, Governor-General
 
@@ -366,11 +366,11 @@ Any emissions calculated under [regulation 23](#LMS709683) (for deforestation of
 
 A baseline carbon stock calculated under [regulation 42](#LMS709692) and [section 181F(2)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS807896) of the Act (for P90 offsetting).
 
-An expected carbon stock calculated under [regulation 43](#LMS709695) and section 181F(4) of the Act (for P90 offsetting).
+An expected carbon stock calculated under [regulation 43](#LMS709695) and [section 181F(4)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS807896) of the Act (for P90 offsetting).
 
 A reference carbon stock calculated under [regulation 99](#LMS709836) and [section 192A(2)(e)(i)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS809818) of the Act (for P89 offsetting).
 
-An expected carbon stock calculated under [regulation 100](#LMS709837) and section 192I(2) of the Act (for P89 offsetting).
+An expected carbon stock calculated under [regulation 100](#LMS709837) and [section 192I(2)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS809901) of the Act (for P89 offsetting).
 
 (2) If the calculation of the carbon stock or emissions for a sub-area uses the area of the sub-area as a variable, the area must be rounded before the calculation is done (for example, before calculating carbon stock under [regulation 51(2)](#LMS709712) when determining the NACS under [regulation 79(4)](#LMS709805) for only a single date).
 
@@ -1203,9 +1203,8 @@ This satisfies the P90 offset release criterion in [section 181F(1)(b)](../../..
 
 (4) The table is as follows:
 
-|  |  |
-| --- | --- |
 | **Forest type** | **Period (years)** |
+| --- | --- |
 | *Pinus radiata* | 28 |
 | Douglas fir | 47 |
 | Exotic softwoods | 40 |
@@ -3355,7 +3354,7 @@ In this Part,—
 
 #### 2 Emissions returns submitted before or after commencement
 
-(1) *See* clause 22 of Schedule 1AA of the Act, which requires an emissions return submitted or assessed before the commencement date to be dealt with in accordance with the Act as it was immediately before that date.
+(1) *See* [clause 22](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS812151) of Schedule 1AA of the Act, which requires an emissions return submitted or assessed before the commencement date to be dealt with in accordance with the Act as it was immediately before that date.
 
 (2) To avoid doubt, an emissions return submitted or assessed on or after the commencement date must comply with the Act, as amended on that date, and these regulations.
 
@@ -3363,12 +3362,12 @@ In this Part,—
 
 #### 3 Emissions returns for 2018–2022 MERP for carbon accounting areas becoming subject to averaging
 
-(1) This clause applies, in respect of an emissions return to which clause 32 or 34 of Schedule 1AA of the Act applies, to—
+(1) This clause applies, in respect of an emissions return to which [clause 32](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS812301) or [34](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS812307) of Schedule 1AA of the Act applies, to—
 
-- (a) the calculations and assessments described in clause 32(2) of that schedule; and
-- (b) the determination described by clause 35(2) of that schedule.
+- (a) the calculations and assessments described in [clause 32(2)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS812301) of that schedule; and
+- (b) the determination described by [clause 35(2)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS812361) of that schedule.
 
-(2) These regulations apply to those matters as if the regulations had come into force before the start of the emissions return period (in accordance with the requirement by clause 32(2)(b) or 35(2)(c) of that schedule for the matters to be dealt with as if the amendment Act had come into force before then).
+(2) These regulations apply to those matters as if the regulations had come into force before the start of the emissions return period (in accordance with the requirement by [clause 32(2)(b)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS812301) or [35(2)(c)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS812361) of that schedule for the matters to be dealt with as if the amendment Act had come into force before then).
 
 <a id="LMS709901"></a>
 
@@ -3406,14 +3405,21 @@ In this Part,—
 
 **Choice to use certain tables (new plots and new information not required)**
 
-(4) If there is removed land or added land in the 2023–2025 MERP since a base date before the start of that MERP, the participant may choose, in respect of that MERP,—
+(4) The participant may choose, in respect of the 2023–2025 MERP,—
 
-- (a) not to comply with [regulation 58(2)](#LMS709743) (and so not have plots allocated by the end of the MERP because of the land changes); and
+- (a) not to comply with [regulation 58(2)](#LMS709743) (and so not have plots allocated by the end of the MERP); and
 - (b) instead of complying with [regulation 70](#LMS709782), to comply with [regulation 71](#LMS709783) as if it applied to the MERP-end emissions return (and so calculate carbon stock using tables that need not be definitive at the end of the MERP).
 
 (5) However, if the participant has participant-specific tables produced and the tables are definitive at the end of the MERP, the participant must comply with [regulation 70](#LMS709782) for any MERP-end emissions return.
 
-(6) In this clause, **added land**, **base date**, and **removed land** have the meanings given in [regulation 54](#LMS709737).
+(6) *\[Revoked\]*
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 5(4): replaced, on 19 March 2025, by [regulation 7(1)](../2024/271-climate-change-forestry-amendment-regulations-no-2-2024.md#LMS1014503) of the Climate Change (Forestry) Amendment Regulations (No 2) 2024 (SL 2024/271).
+- Schedule 1 clause 5(6): revoked, on 19 March 2025, by [regulation 7(2)](../2024/271-climate-change-forestry-amendment-regulations-no-2-2024.md#LMS1014503) of the Climate Change (Forestry) Amendment Regulations (No 2) 2024 (SL 2024/271).
+
+</details>
 
 <a id="LMS747446"></a>
 
