@@ -9,9 +9,9 @@ assent: "1986-12-17"
 
 # Residential Tenancies Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/120-residential-tenancies-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/120/en/2025-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/120-residential-tenancies-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/120/en/2025-03-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 January 2025
+**Version as at:** 20 March 2025
 
 **Assent:** 17 December 1986
 
@@ -198,7 +198,8 @@ An Act to reform and restate the law relating to residential tenancies, to defin
 
 - (a) any tenancy of that kind granted under or in accordance with any enactment; and
 - (b) any tenancy of that kind granted by a company to an employee or contractor of an associated company (within the meaning of subsection (2)); and
-- (c) any tenancy granted by the Armed Forces to any person subject to the [Armed Forces Discipline Act 1971](../1971/53-armed-forces-discipline-act-1971.md#DLM401062)
+- (c) any tenancy granted by the Armed Forces to any person subject to the [Armed Forces Discipline Act 1971](../1971/53-armed-forces-discipline-act-1971.md#DLM401062); and
+- (d) any tenancy granted by the Crown as an incident of a contract of service or a contract for services between a school board and an employee or contractor of the school board (in which case, a reference to “landlord” in relation to a service tenancy includes the school board where the context requires)
 
 **tenancy**, in relation to any residential premises, means the right to occupy the premises (whether exclusively or otherwise) in consideration for rent; and includes any tenancy of residential premises implied or created by any enactment; and, where appropriate, also includes a former tenancy
 
@@ -322,6 +323,7 @@ If A commits an infringement offence in relation to one of A’s tenancies, A is
 - Section 2(1) **school board**: inserted, on 30 January 2025, by [section 4(2)](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960517) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
 - Section 2(1) **section 78A work order**: inserted, on 27 August 2019, by [section 4(1)](../2019/37-residential-tenancies-amendment-act-2019.md#DLM7247520) of the Residential Tenancies Amendment Act 2019 (2019 No 37).
 - Section 2(1) **service tenancy**: replaced, on 1 October 2010, by [section 4(3)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991201) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 2(1) **service tenancy** paragraph (d): inserted, on 20 March 2025, by [section 4(4)](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960517) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
 - Section 2(1) **Tenancy Mediator**: amended, on 1 May 1996, by [section 2(6)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373642) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 - Section 2(1) **Tenancy Officer**: repealed, on 1 October 2010, by [section 4(4)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991201) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 2(1) **unlawful residential premises**: inserted, on 27 August 2019, by [section 4(1)](../2019/37-residential-tenancies-amendment-act-2019.md#DLM7247520) of the Residential Tenancies Amendment Act 2019 (2019 No 37).
@@ -424,7 +426,7 @@ This Act applies to every tenancy for residential purposes except as specificall
 - (x) if the lease is of land on which a dwellinghouse is erected and the lessee is entitled (whether beneficially or as trustee), on or before the termination of the tenancy, to remove the dwellinghouse or to receive compensation in respect of it:
 - (y) if the premises are used to provide emergency or transitional accommodation and—
   - (i) the provision of the accommodation is funded wholly or partly by—
-    - (A) emergency housing assistance paid to or for the credit of a person under the Special Needs Grants Programme; or
+    - (A) emergency housing assistance paid to or for the credit of a person under a welfare programme approved and established under [section 101](../2018/32-social-security-act-2018.md#DLM6783311) of the Social Security Act 2018; or
     - (B) any other payment made by a government department for the provision of emergency or transitional accommodation to people in need of housing; or
   - (ii) the provider of the accommodation is a person, or class of person, prescribed by regulations for the purposes of this paragraph.
 
@@ -436,7 +438,7 @@ This Act applies to every tenancy for residential purposes except as specificall
 - (b) is designed to be relocatable; and
 - (c) comprises a group of rooms occupied or intended to be occupied either permanently or temporarily as the living quarters of a single housekeeping unit (whether consisting of 1 or more persons), which is completely self-contained in respect of domestic equipment and facilities.
 
-(4) In subsection (1)(y), **Special Needs Grants Programme** means the Special Needs Grants Programme approved and established under [section 124(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 (and continued under [clause 21](../2018/32-social-security-act-2018.md#DLM6784321) of Schedule 1 of the Social Security Act 2018).
+(4) *\[Repealed\]*
 
 Residential Tenancies Act 1978–1981 s 7 (SA)
 
@@ -464,9 +466,10 @@ Residential Tenancies Act 1978–1981 s 7 (SA)
 - Section 5(1)(w): inserted, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
 - Section 5(1)(x): inserted, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
 - Section 5(1)(y): inserted, on 12 August 2020, by [section 5(2)](../2020/59-residential-tenancies-amendment-act-2020.md#LMS294936) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
+- Section 5(1)(y)(i)(A): amended, on 20 March 2025, by [section 5(1)](../2024/52-residential-tenancies-amendment-act-2024.md#LMS990525) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
 - Section 5(2): repealed, on 11 February 2021, by [section 5(3)](../2020/59-residential-tenancies-amendment-act-2020.md#LMS294936) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
 - Section 5(3): inserted, on 1 October 2010, by [section 6(6)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991244) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
-- Section 5(4): inserted, on 12 August 2020, by [section 5(4)](../2020/59-residential-tenancies-amendment-act-2020.md#LMS294936) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
+- Section 5(4): repealed, on 20 March 2025, by [section 5(2)](../2024/52-residential-tenancies-amendment-act-2024.md#LMS990525) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
 
 </details>
 
@@ -824,11 +827,15 @@ Where, in any proceedings before the Tribunal, any party contends that this Act 
 (2) Whenever a party is required to give an address for service, the party—
 
 - (a) must give an address of a physical place in New Zealand; and
-- (b) may, in addition, specify a Post Office box number, email address, or facsimile number as one of the party’s addresses for service.
+- (b) may, in addition, specify a Post Office box number or electronic address as one of the party’s addresses for service.
+
+(3) In this section, **electronic address** means an email address, facsimile number, mobile telephone number, or instant messaging account through which information transmitted is readily accessible for subsequent reference.
 
 <details><summary>Amendment history</summary>
 
 - Section 13AB: inserted, on 1 October 2010, by [section 10(1)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991250) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 13AB(2)(b): amended, on 20 March 2025, by [section 7(1)](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960521) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
+- Section 13AB(3): inserted, on 20 March 2025, by [section 7(2)](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960521) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
 
 </details>
 
@@ -1130,7 +1137,7 @@ Notwithstanding anything to the contrary in any other enactment, no tenancy agre
 
 (1) Where any person pays to the landlord, or to any other person on behalf of the landlord, any amount by way of bond (whether the amount is for the whole or part of the bond), the following provisions shall apply:
 
-- (a) the person who receives the payment shall forthwith give to the payer a written receipt, signed by that person, showing—
+- (a) as soon as practicable after receiving the payment, the person who receives it must give to the payer a written receipt, signed by that person, showing—
   - (i) the address of the premises to which the payment relates; and
   - (ii) the amount and nature of the payment; and
   - (iii) the date of the payment; and
@@ -1148,6 +1155,7 @@ Residential Tenancies Act 1978–1981 s 32(2) (SA)
 <details><summary>Amendment history</summary>
 
 - Section 19(1): amended, on 1 October 2010, by [section 16(1)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991266) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 19(1)(a): amended, on 20 March 2025, by [section 11(1)](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960529) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
 - Section 19(1)(b): replaced, on 1 May 1996, by [section 8(1)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373655) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 - Section 19(1)(b): amended, on 18 December 2024, by [section 11(3)](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960529) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
 - Section 19(1)(b): amended, on 1 October 2010, by [section 16(2)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991266) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
@@ -1532,7 +1540,7 @@ whichever is the later.
 
 (1) Subject to the succeeding provisions of this section, every order made by the Tribunal under [section 25](#DLM95059) shall continue in force—
 
-- (a) in the case of a periodic tenancy, for a period of 6 months or such shorter period as the Tribunal may specify in the order; or
+- (a) in the case of a periodic tenancy, for a period of 1 year or such shorter period as the Tribunal may specify in the order; or
 - (b) in the case of a fixed-term tenancy, for such period as the Tribunal may specify in the order.
 
 (2) The Tribunal may at any time, on the application of the landlord or the tenant, rehear any application made under [section 25](#DLM95059) if, in respect of any order made on that application, the Tribunal is satisfied that—
@@ -1543,6 +1551,12 @@ whichever is the later.
 - (d) by any error or omission, an injustice has been occasioned by the order.
 
 1955 No 50 s 22; 1973 No 26 s 9; Residential Tenancies Act 1978–1981 s 36(4), (5) (SA)
+
+<details><summary>Amendment history</summary>
+
+- Section 26(1)(a): amended, on 20 March 2025, by [section 17](../2024/52-residential-tenancies-amendment-act-2024.md#LMS990524) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
+
+</details>
 
 <a id="DLM95063"></a>
 
@@ -2024,6 +2038,28 @@ Residential Tenancies Act 1978–1981 s 50 (SA)
 - Section 43(1A): inserted, on 1 July 2016, by [section 13(1)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681431) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
 - Section 43(2): amended, on 1 July 2016, by [section 13(2)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681431) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
 - Section 43(2): amended, on 1 May 1996, by [section 19(3)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373669) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
+
+</details>
+
+<a id="LMS1032836"></a>
+
+#### 43AA Tenancy agreement may prohibit smoking
+
+(1) A tenancy agreement may prohibit a tenant from smoking a smoked tobacco product in any part of the premises that is indoors.
+
+(2) A tenancy agreement may prohibit a tenant from smoking a smoked tobacco product in any other part of the premises only if the prohibition is consistent with the parties’ rights and obligations under this Act.
+
+(3) In this section,—
+
+**indoors** does not include outbuildings
+
+**premises** includes facilities
+
+**smoked tobacco product** has the meaning given in [section 2(1)](../1990/108-smoke-free-environments-act-1990.md#DLM223196) of the Smokefree Environments and Regulated Products Act 1990.
+
+<details><summary>Amendment history</summary>
+
+- Section 43AA: inserted, on 20 March 2025, by [section 21](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960551) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
 
 </details>
 
@@ -2998,7 +3034,9 @@ With the consent of the Tribunal, the parties to a tenancy agreement may provide
 
 (1) A tenant under a fixed-term or periodic tenancy may withdraw from the tenancy by giving at least 2 days’ notice to the landlord if—
 
-- (a) the notice is accompanied by qualifying evidence that the tenant has been a victim of family violence while a tenant of the premises; and
+- (a) the notice is accompanied by qualifying evidence that either or both of the following apply:
+  - (i) the tenant has been a victim of family violence while a tenant of the premises:
+  - (ii) the tenant’s dependant has been a victim of family violence while residing at the premises with the tenant; and
 - (b) the notice is in the approved form and includes the prescribed information.
 
 (2) If there are no other tenants under the tenancy at the time of the withdrawal, the tenancy terminates.
@@ -3053,6 +3091,7 @@ where—
 <details><summary>Amendment history</summary>
 
 - Section 56B: inserted, on 11 August 2021, by [section 39](../2020/59-residential-tenancies-amendment-act-2020.md#LMS385764) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
+- Section 56B(1)(a): replaced, on 20 March 2025, by [section 30](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960563) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
 
 </details>
 
@@ -4847,9 +4886,14 @@ Every Tenancy Adjudicator, in the performance of the Tenancy Adjudicator's dutie
 
 (7) Subsection (5) does not affect a claim relating to a tenancy that is for a balance of not more than $100,000 that results from a set-off or any counterclaim in respect of the same tenancy, if the set-off or counterclaim is admitted by the claimant in the notice of claim.
 
+(7AA) If the chief executive files an application under [section 86(1A)](#DLM95591) that relates to 2 or more tenancies or proceedings are consolidated under [section 124B(4)](#DLM6896084), subsection (5) does not prevent the Tribunal from requiring a party to pay any sum, or to do any work to a value, or otherwise to incur any expenditure, in excess of $100,000 so long as the amount required in respect of each tenancy does not exceed $100,000.
+
 (7A) The Tribunal does not have jurisdiction to consent to a person charging a tenant a letting fee.
 
-(7B) The Tribunal does not have jurisdiction to determine a dispute so far as it raises a question as to whether a tenant of premises who gave notice accompanied by qualifying evidence under [section 56B](#LMS533544) was in fact a victim of family violence while a tenant of the premises.
+(7B) The Tribunal does not have jurisdiction to determine a dispute so far as it raises a question as to whether, in respect of a tenant who gives notice accompanied by qualifying evidence under [section 56B](#LMS533544),—
+
+- (a) the tenant has been a victim of family violence while a tenant of the premises; or
+- (b) the tenant’s dependant has been a victim of family violence while residing at the premises with the tenant.
 
 (8) A cause of action shall not be divided into 2 or more claims for the purpose of bringing it within the jurisdiction of the Tribunal.
 
@@ -4884,8 +4928,9 @@ Every Tenancy Adjudicator, in the performance of the Tenancy Adjudicator's dutie
 - Section 77(6): amended, on 1 October 2010, by [section 57(8)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991402) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 77(7): replaced, on 1 October 2010, by [section 57(9)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991402) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 77(7): amended, on 11 February 2021, by [section 50(6)](../2020/59-residential-tenancies-amendment-act-2020.md#LMS298921) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
+- Section 77(7AA): inserted, on 20 March 2025, by [section 36(2)](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960570) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
 - Section 77(7A): inserted, on 12 December 2018, by [section 8](../2018/44-residential-tenancies-prohibiting-letting-fees-amendment-act-2018.md#LMS24566) of the Residential Tenancies (Prohibiting Letting Fees) Amendment Act 2018 (2018 No 44).
-- Section 77(7B): inserted, on 11 August 2021, by [section 50(7)](../2020/59-residential-tenancies-amendment-act-2020.md#LMS298921) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
+- Section 77(7B): replaced, on 20 March 2025, by [section 36(3)](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960570) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
 
 </details>
 
@@ -5345,12 +5390,13 @@ The chief executive may file a single application to commence a proceeding that 
 - (c) a statement of where information on the procedure of the Tribunal may be obtained:
 - (d) a statement warning each party to whom the notice is given that if that party does not attend the hearing, the Tribunal may proceed to determine, dismiss, or adjourn the matter in that party's absence.
 
-(3) This section is subject to [section 91AA](#DLM6895226).
+(3) This section is subject to [section 91AA](#DLM6895226) and [91AB](#LMS1032847).
 
 <details><summary>Amendment history</summary>
 
 - Section 91(2)(d): amended, on 1 May 1996, by [section 36(2)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373686) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 - Section 91(3): inserted, on 1 July 2016, by [section 29](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681443) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
+- Section 91(3): amended, on 20 March 2025, by [section 37](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960571) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
 
 </details>
 
@@ -5391,6 +5437,27 @@ The chief executive may file a single application to commence a proceeding that 
 
 </details>
 
+<a id="LMS1032847"></a>
+
+#### 91AB Decision on papers
+
+(1) Despite anything to the contrary elsewhere in this Act, the Tribunal may decide a proceeding on the papers if the Tribunal considers it appropriate, except in the circumstances set out in subsection (2).
+
+(2) The Tribunal must not decide a proceeding on the papers if the proceeding involves—
+
+- (a) the termination of a tenancy; or
+- (b) a landlord’s entry to the premises under [section 48](#DLM95504) or entry to a boarding room under [section 66R](#DLM3283921).
+
+(3) Before deciding a proceeding on the papers, the Tribunal must have regard to any views that may be provided by the parties on whether the proceeding should be dealt with on the papers.
+
+(4) This section does not apply if [section 91AA](#DLM6895226) applies.
+
+<details><summary>Amendment history</summary>
+
+- Section 91AB: inserted, on 20 March 2025, by [section 38](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960573) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
+
+</details>
+
 <a id="DLM3285708"></a>
 
 #### 91A Service on tenants following application
@@ -5408,13 +5475,17 @@ The chief executive may file a single application to commence a proceeding that 
 - (a) personally; or
 - (b) by posting it to a contact address that the tenant has supplied to the landlord in writing within the 2 months before the application; or
 - (c) by delivering it to the place where the tenant now lives and giving it to any person appearing to be aged 16 years or older who appears to be residing at that place and who confirms that the tenant resides there; or
-- (d) by giving it to any solicitor or other agent of the tenant duly authorised by the tenant to receive service on his or her behalf.
+- (d) by giving it to any solicitor or other agent of the tenant duly authorised by the tenant to receive service on his or her behalf; or
+- (e) if the landlord files the application no later than 2 years after the termination of the tenancy to which it relates, by transmission to an email address given by the tenant as an address for service; or
+- (f) if the landlord files the application more than 2 years after the termination of the tenancy to which it relates, by transmission to an email address that the tenant has used to communicate with the landlord, or otherwise supplied to the landlord in writing, within the 2 years before the application.
 
 (3) This section overrides [section 136(1) and (2)](#DLM96407).
 
 <details><summary>Amendment history</summary>
 
 - Section 91A: inserted, on 1 October 2010, by [section 63](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991411) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 91A(2)(e): inserted, on 20 March 2025, by [section 39](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960574) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
+- Section 91A(2)(f): inserted, on 20 March 2025, by [section 39](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960574) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
 
 </details>
 
@@ -6669,7 +6740,6 @@ Residential Tenancies Act 1978–1981 s 11(1) (SA)
 
 - Section 123A: inserted, on 1 July 2016, by [section 39](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681455) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
 - Section 123A(1): replaced, on 11 February 2021, by [section 65(1)](../2020/59-residential-tenancies-amendment-act-2020.md#LMS300037) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
-- Section 123A(1)(ca): inserted, on 1 July 2019, by [section 8(1)](../2017/46-healthy-homes-guarantee-act-2017.md#DLM7483911) of the Healthy Homes Guarantee Act 2017 (2017 No 46).
 - Section 123A(2): amended, on 11 February 2021, by [section 65(2)](../2020/59-residential-tenancies-amendment-act-2020.md#LMS300037) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
 - Section 123A(4): replaced, on 11 February 2021, by [section 65(3)](../2020/59-residential-tenancies-amendment-act-2020.md#LMS300037) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
 - Section 123A(5): inserted, on 11 February 2021, by [section 65(3)](../2020/59-residential-tenancies-amendment-act-2020.md#LMS300037) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
@@ -7489,7 +7559,7 @@ Residential Tenancies Act 1978–1981 s 90 (SA)
 - (ba) if the landlord is a company, it may be sent by post addressed to the landlord at the address of the landlord’s registered office:
 - (c) it may be delivered to the premises to which any address for service relates, and either placed in the mailbox or attached to the door in a prominent position:
 - (ca) if the landlord is a company, it may be delivered to the landlord’s registered office, and either placed in the mailbox or attached to the door in a prominent position:
-- (d) it may be transmitted to the email address or facsimile number given by the landlord or the tenant as an address for service.
+- (d) it may be transmitted to the electronic address given by the landlord or the tenant as an address for service.
 
 (2) Without limiting the provisions of subsection (1), any notice or other document required or authorised by this Act to be given to or served upon any tenant may be served on a tenant:
 
@@ -7523,14 +7593,11 @@ Residential Tenancies Act 1978–1981 s 90 (SA)
 
 (7A) [Section 56C](#LMS533563) overrides subsections (6) and (7) in relation to the giving of a notice of withdrawal under [section 56B(1) and (3)(c)](#LMS533544) and accompanying qualifying evidence under section 56B(1)(a).
 
-(8) Where any document is transmitted by facsimile in accordance with this section after 5 pm on any day, it shall be deemed, in the absence of evidence to the contrary, to have been given or served on the next working day after the date on which it was transmitted; and, in proving service, it shall be sufficient to prove that the document was properly transmitted by facsimile machine to the person concerned.
+(8) If any document is transmitted to an electronic address in accordance with this section after 5 pm on any day, it is to be treated, in the absence of evidence to the contrary, as having been given or served on the next working day after the date on which it was transmitted.
 
-(9) Where any document is transmitted by email in accordance with this section after 5 pm on any day, it is to be treated, in the absence of evidence to the contrary, to have been given or served on the next working day after the date on which it was transmitted.
+(9) *\[Repealed\]*
 
-(10) In proving service of a document transmitted by email, it is sufficient to prove that the email was—
-
-- (a) properly addressed to the email address in question; and
-- (b) properly transmitted with the document to that email address.
+(10) In proving service of a document transmitted to an electronic address, it is sufficient to prove that the document was properly transmitted to that address.
 
 (11) Nothing in this section applies to the service of infringement notices (*see* [section 126F](#LMS453497)).
 
@@ -7543,6 +7610,7 @@ Residential Tenancies Act 1978–1981 s 93 (SA)
 - Section 136(1)(c): replaced, on 1 October 2010, by [section 84(1)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991453) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 136(1)(ca): inserted, on 1 July 2016, by [section 42(2)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681467) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
 - Section 136(1)(d): replaced, on 1 October 2010, by [section 84(1)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991453) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 136(1)(d): amended, on 20 March 2025, by [section 43(1)](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960575) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
 - Section 136(2): replaced, on 1 May 1996, by [section 50(3)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373800) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 - Section 136(2)(c): replaced, on 1 October 2010, by [section 84(2)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991453) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 136(2A): inserted, on 1 October 2010, by [section 84(3)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991453) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
@@ -7550,9 +7618,9 @@ Residential Tenancies Act 1978–1981 s 93 (SA)
 - Section 136(4): amended, on 1 May 1996, by [section 50(5)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373800) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 - Section 136(7): amended, on 1 May 1996, by [section 50(6)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373800) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 - Section 136(7A): inserted, on 11 August 2021, by [section 72(1)](../2020/59-residential-tenancies-amendment-act-2020.md#LMS385778) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
-- Section 136(8): inserted, on 1 May 1996, by [section 50(7)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373800) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
-- Section 136(9): inserted, on 1 July 2016, by [section 42(3)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681467) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
-- Section 136(10): inserted, on 1 July 2016, by [section 42(3)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681467) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
+- Section 136(8): replaced, on 20 March 2025, by [section 43(2)](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960575) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
+- Section 136(9): repealed, on 20 March 2025, by [section 43(3)](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960575) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
+- Section 136(10): replaced, on 20 March 2025, by [section 43(4)](../2024/52-residential-tenancies-amendment-act-2024.md#LMS960575) of the Residential Tenancies Amendment Act 2024 (2024 No 52).
 - Section 136(11): inserted, on 11 February 2021, by [section 72(2)](../2020/59-residential-tenancies-amendment-act-2020.md#LMS385778) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
 
 </details>
@@ -7693,7 +7761,7 @@ Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-a
 (5) The Governor-General may, by Order in Council, make regulations—
 
 - (a) prescribing information relating to the healthy homes standards that must be included in a landlord’s statement for the purposes of [section 13A(1CA)(b) or (1CB)(b)](#DLM95024):
-- (b) prescribing the records or other documents that must be retained by a landlord for the purposes of [section 123A(1)(ca)](#DLM6895256) (which may include records or other documents relating to work or other things done before the commencement of the tenancy).
+- (b) prescribing the records or other documents that must be retained by a landlord for the purposes of [section 123A(1)(e)](#DLM6895256) (which may include records or other documents relating to work or other things done before the commencement of the tenancy).
 
 (6) Regulations under this section may—
 
@@ -7717,6 +7785,7 @@ Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-a
 <details><summary>Amendment history</summary>
 
 - Section 138B: replaced, on 1 July 2019, by [section 6](../2017/46-healthy-homes-guarantee-act-2017.md#DLM6512909) of the Healthy Homes Guarantee Act 2017 (2017 No 46).
+- Section 138B(5)(b): editorial change made by the PCO, on 29 July 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(iii)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 138B(8): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
