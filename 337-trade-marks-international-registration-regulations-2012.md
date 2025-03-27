@@ -10,9 +10,9 @@ gazetted: "2012-11-08"
 
 # Trade Marks (International Registration) Regulations 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/337-trade-marks-international-registration-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/337-trade-marks-international-registration-regulations-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/337-trade-marks-international-registration-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/337/en/2020-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/337-trade-marks-international-registration-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/337-trade-marks-international-registration-regulations-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/337-trade-marks-international-registration-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/337/en/2025-03-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 February 2020
+**Version as at:** 27 March 2025
 
 Jerry Mateparae, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 5th day of November 2012
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
@@ -884,14 +884,20 @@ Trade Marks (International Registration) Rules 2000 r 25 (Singapore)
 
 - (a) a registered trade mark is also a protected international trade mark (New Zealand), or an international registration designating New Zealand (**international registration**); and
 - (b) the owner of the registered trade mark is the holder of the protected trade mark or the international registration; and
-- (c) all the goods or services in respect of which the registered trade mark is registered are protected under the protected trade mark or specified in the international registration; and
+- (c) all or some of the goods or services in respect of which the registered trade mark is registered are protected under the protected trade mark or specified in the international registration; and
 - (d) the date of registration of the registered trade mark is earlier than—
   - (i) the date specified in [regulation 20(2)](#DLM4859373) in relation to the protected trade mark; or
   - (ii) the date the international registration is registered in the International Register.
 
-(2) The protected trade mark or international registration must, despite [regulation 20(2)](#DLM4859373), be treated as being registered under the [Act](../../../act/public/2002/49-trade-marks-act-2002.md#DLM164239) as of the date of registration of the registered trade mark in relation to all the goods or services in respect of which the registered trade mark was registered.
+(2) The protected trade mark or international registration must, despite [regulation 20(2)](#DLM4859373), be treated as being registered under the Act as of the date of registration of the registered trade mark in relation to,—
 
-(3) For the purposes of determining whether the protected trade mark or international registration has priority, it must be treated as having the date of application of the registered trade mark in relation to all the goods or services in respect of which the registered trade mark was registered, taking account (where appropriate) of the priorities claimed in respect of the registered trade mark.
+- (a) if all the goods or services in respect of which the registered trade mark is registered are protected under the protected trade mark or specified in the international registration, all those goods or services; or
+- (b) if only some of the goods or services in respect of which the registered trade mark is registered are protected under the protected trade mark or specified in the international registration, only those goods or services.
+
+(3) For the purposes of determining whether the protected trade mark or international registration has priority, it must be treated as having the date of application of the registered trade mark (taking account, where appropriate, of the priorities claimed in respect of the registered trade mark) in relation to,—
+
+- (a) if all the goods or services in respect of which the registered trade mark is registered are protected under the protected trade mark or specified in the international registration, all those goods or services; or
+- (b) if only some of the goods or services in respect of which the registered trade mark is registered are protected under the protected trade mark or specified in the international registration, only those goods or services.
 
 (4) Where the conditions specified in subclause (1) are satisfied in relation to a trade mark, subclauses (2) and (3) must—
 
@@ -900,7 +906,7 @@ Trade Marks (International Registration) Rules 2000 r 25 (Singapore)
 
 (5) The Commissioner must,—
 
-- (a) on the application of the holder of the protected trade mark or international registration, note in the register that the international registration replaces the registered trade mark in relation to the goods or services in respect of which the registered trade mark was registered; and
+- (a) on the application of the holder of the protected trade mark or international registration, note in the register that the international registration replaces the registered trade mark in relation to all or some of the goods or services in respect of which the registered trade mark was registered; and
 - (b) notify the International Bureau in accordance with rule 21 of the Madrid Protocol Regulations.
 
 (6) An application under subclause (5) must include the following information:
@@ -908,14 +914,20 @@ Trade Marks (International Registration) Rules 2000 r 25 (Singapore)
 - (a) the number of the protected trade mark or international registration:
 - (b) the New Zealand trade mark registration number:
 - (c) the full name of the holder:
-- (d) the name and address of the agent (if any).
+- (d) the name and address of the agent (if any):
+- (e) the goods or services in relation to which the protected trade mark or international registration is to replace the registered trade mark.
 
 (7) The provisions of this regulation are without prejudice to any right or remedy conferred on any person in respect of the registered trade mark.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 30(1)(c): amended, on 27 March 2025, by [regulation 4(1)](../2025/21-trade-marks-international-registration-amendment-regulations-2025.md#LMS1025400) of the Trade Marks (International Registration) Amendment Regulations 2025 (SL 2025/21).
+- Regulation 30(2): replaced, on 27 March 2025, by [regulation 4(2)](../2025/21-trade-marks-international-registration-amendment-regulations-2025.md#LMS1025400) of the Trade Marks (International Registration) Amendment Regulations 2025 (SL 2025/21).
+- Regulation 30(3): replaced, on 27 March 2025, by [regulation 4(2)](../2025/21-trade-marks-international-registration-amendment-regulations-2025.md#LMS1025400) of the Trade Marks (International Registration) Amendment Regulations 2025 (SL 2025/21).
+- Regulation 30(5)(a): amended, on 27 March 2025, by [regulation 4(3)](../2025/21-trade-marks-international-registration-amendment-regulations-2025.md#LMS1025400) of the Trade Marks (International Registration) Amendment Regulations 2025 (SL 2025/21).
 - Regulation 30(5)(b): amended, on 1 February 2020, by [regulation 13](../2019/23-trade-marks-international-registration-amendment-regulations-2019.md#LMS154925) of the Trade Marks (International Registration) Amendment Regulations 2019 (LI 2019/23).
 - Regulation 30(5)(b): amended, on 21 March 2019, by [regulation 12](../2019/23-trade-marks-international-registration-amendment-regulations-2019.md#LMS154924) of the Trade Marks (International Registration) Amendment Regulations 2019 (LI 2019/23).
+- Regulation 30(6)(e): inserted, on 27 March 2025, by [regulation 4(4)](../2025/21-trade-marks-international-registration-amendment-regulations-2025.md#LMS1025400) of the Trade Marks (International Registration) Amendment Regulations 2025 (SL 2025/21).
 
 </details>
 
@@ -1039,25 +1051,29 @@ Despite any enactment or rule of law, the Commissioner may communicate to the In
 
 Michael Webster,<br>for Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 8 November 2012.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Trade Marks (International Registration) Regulations 2012 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Trade Marks (International Registration) Regulations 2012 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+[Trade Marks (International Registration) Amendment Regulations 2025](../2025/21-trade-marks-international-registration-amendment-regulations-2025.md#LMS1025394) (SL 2025/21)
 
 [Trade Marks (International Registration) Amendment Regulations 2019](../2019/23-trade-marks-international-registration-amendment-regulations-2019.md#LMS154875) (LI 2019/23)
 
