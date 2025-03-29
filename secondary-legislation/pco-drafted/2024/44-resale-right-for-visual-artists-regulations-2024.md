@@ -10,7 +10,9 @@ gazetted: "2024-04-18"
 
 # Resale Right for Visual Artists Regulations 2024
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/44-resale-right-for-visual-artists-regulations-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2024/44-resale-right-for-visual-artists-regulations-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2024/44-resale-right-for-visual-artists-regulations-2024.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2024/44/en/2024-04-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/44-resale-right-for-visual-artists-regulations-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2024/44-resale-right-for-visual-artists-regulations-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2024/44-resale-right-for-visual-artists-regulations-2024.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2024/44/en/2025-03-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 29 March 2025
 
 Cindy Kiro, Governor-General
 
@@ -19,6 +21,12 @@ Cindy Kiro, Governor-General
 At Wellington this 15th day of April 2024
 
 Present:<br>Her Excellency the Governor-General in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Ministry for Culture and Heritage.
 
 These regulations are made under [section 28](../../../act/public/2023/59-resale-right-for-visual-artists-act-2023.md#LMS793744) of the [Resale Right for Visual Artists Act 2023](../../../act/public/2023/59-resale-right-for-visual-artists-act-2023.md#LMS742053) on the advice and with the consent of the Executive Council.
 
@@ -79,7 +87,16 @@ For the purposes of [section 9(1)(b)](../../../act/public/2023/59-resale-right-f
 For the purposes of [section 21(2)(f)](../../../act/public/2023/59-resale-right-for-visual-artists-act-2023.md#LMS802881) of the Act, each person must ensure that the following information is provided to the collection agency:
 
 - (a) the date on which the qualifying resale is completed:
-- (b) the earliest date on which a person liable under [section 17](../../../act/public/2023/59-resale-right-for-visual-artists-act-2023.md#LMS742691) of the Act to pay the resale royalty becomes aware that they are liable to pay the resale royalty, if known.
+- (b) the earliest date on which a person liable under [section 17](../../../act/public/2023/59-resale-right-for-visual-artists-act-2023.md#LMS742691) of the Act to pay the resale royalty becomes aware that they are liable to pay the resale royalty, if known:
+- (c) whether or not the qualifying resale was a taxable supply:
+- (d) the rate of tax of the supply, if applicable.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6(c): inserted (with effect on 1 December 2024), on 29 March 2025, by [section 270](../../../act/public/2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1030157) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Regulation 6(d): inserted (with effect on 1 December 2024), on 29 March 2025, by [section 270](../../../act/public/2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1030157) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+
+</details>
 
 <a id="LMS919921"></a>
 
@@ -117,6 +134,17 @@ For the purposes of [section 20(2)](../../../act/public/2023/59-resale-right-for
 
 (3) However, subclause (2) does not apply if, despite the collection agency’s best endeavours, the collection agency cannot find the right holder.
 
+(4) The collection agency must, at the time it pays the royalty, notify the right holder of—
+
+- (a) whether or not the qualifying resale was a taxable supply; and
+- (b) the rate of tax of the supply, if applicable.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10(4): inserted (with effect on 1 December 2024), on 29 March 2025, by [section 271](../../../act/public/2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1030158) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+
+</details>
+
 <a id="LMS919926"></a>
 
 #### 11 Period after which liability of collection agency to pay resale royalty is discharged
@@ -127,13 +155,13 @@ For the purposes of [section 18(3)(b)](../../../act/public/2023/59-resale-right-
 
 #### 12 Process for declining resale royalty payment
 
-For the purposes of [section 19(1)](../../../act/public/2023/59-resale-right-for-visual-artists-act-2023.md#LMS802581) of the Act, a right holder may decline to receive a payment under [section 19(1)(a) or (b)](../../../act/public/2023/59-resale-right-for-visual-artists-act-2023.md#LMS802581) of the Act by giving written notice to the collection agency.
+For the purposes of [section 19(1)](../../../act/public/2023/59-resale-right-for-visual-artists-act-2023.md#LMS802581) of the Act, a right holder may decline to receive a payment under section 19(1)(a) or (b) of the Act by giving written notice to the collection agency.
 
 <a id="LMS919928"></a>
 
 #### 13 Process for opting to receive payment of resale royalty on future resales of artworks previously declined
 
-For the purposes of [section 19(3)](../../../act/public/2023/59-resale-right-for-visual-artists-act-2023.md#LMS802581) of the Act, a right holder may opt to receive payment of a resale royalty on future resales of any or all of the artworks previously declined under [section 19(1)(b)](../../../act/public/2023/59-resale-right-for-visual-artists-act-2023.md#LMS802581) of the Act by giving written notice to the collection agency.
+For the purposes of [section 19(3)](../../../act/public/2023/59-resale-right-for-visual-artists-act-2023.md#LMS802581) of the Act, a right holder may opt to receive payment of a resale royalty on future resales of any or all of the artworks previously declined under section 19(1)(b) of the Act by giving written notice to the collection agency.
 
 <a id="LMS919929"></a>
 
@@ -401,84 +429,26 @@ There are no transitional, savings, or related provisions in these regulations a
 
 Rachel Hayward,<br>Clerk of the Executive Council.
 
-<a id="LMS919945"></a>
-
-## Explanatory note
-
-**This note is not part of the regulations but is intended to indicate their general effect.**
-
-These regulations, which come into force on 1 December 2024, are made under [section 28](../../../act/public/2023/59-resale-right-for-visual-artists-act-2023.md#LMS793744) of the Resale Right for Visual Artists Act 2023 (the **Act**).
-
-These regulations specify matters that are necessary for the administration of resale royalty payments and the appointment and operation of the collection agency.
-
-### Administration of resale royalty payments
-
-*[Regulation 5](#LMS919920)* sets the minimum value of a qualifying resale at $2,000.
-
-*[Regulation 6](#LMS921804)* specifies additional information about a qualifying resale that must be provided to the collection agency. The information is as follows:
-
-- the date on which the qualifying resale is completed:
-- the earliest date on which a person liable under [section 17](../../../act/public/2023/59-resale-right-for-visual-artists-act-2023.md#LMS742691) of the Act to pay the resale royalty becomes aware that the resale is a qualifying resale, if known.
-
-*[Regulation 7](#LMS919921)* specifies how and when information about a qualifying resale must be provided to the collection agency. Information about a qualifying resale must be provided to the collection agency in writing and within 60 working days after the date on which the qualifying resale is completed.
-
-*[Regulation 8](#LMS919923)* specifies the time frame within which a resale royalty must be paid to the collection agency. Payment must be made within 60 working days after either the date on which the qualifying resale is completed or the earliest date on which a person liable under [section 17](../../../act/public/2023/59-resale-right-for-visual-artists-act-2023.md#LMS742691) of the Act to pay the resale royalty becomes aware that the resale is a qualifying resale, whichever is later.
-
-*[Regulation 9](#LMS919924)* sets the percentage of resale royalties that the collection agency is entitled to retain at 20%.
-
-*[Regulation 10](#LMS923080)* specifies how a resale royalty payment must be made to the right holder. The total amount of resale royalty, less the percentage that the collection agency is entitled to retain, must be paid to the right holder in a timely manner. However, that does not apply if the right holder cannot be found.
-
-*[Regulation 11](#LMS919926)* specifies when the liability of the collection agency to pay a resale royalty to the right holder is discharged in circumstances where, despite the collection agency’s best endeavours, it is unable to pay the resale royalty to the right holder. The liability of the collection agency is discharged on the date that is 6 years from the date on which the total amount of the resale royalty is paid to the collection agency.
-
-*[Regulation 12](#LMS919927)* specifies the process for a right holder to decline to receive payment of—
-
-- all or part of a resale royalty:
-- a resale royalty on the future resale of any or all of their visual artworks.
-
-*[Regulation 13](#LMS919928)* specifies the process for a right holder to opt to receive payment of a resale royalty on future resales of any or all artworks that were previously declined.
-
-The process specified in *[regulations 12](#LMS919927) and [13](#LMS919928)* is the same. The process is that the right holder must give written notice to the collection agency.
-
-*[Regulation 14](#LMS919929)* specifies what the collection agency must do with an amount of resale royalty that is declined under [section 19(1)](../../../act/public/2023/59-resale-right-for-visual-artists-act-2023.md#LMS802581) of the Act or not paid to the right holder despite the collection agency’s best endeavours. If a cultural fund has been established under *[regulation 15](#LMS919962)* (**cultural fund**), the collection agency must transfer the amount to the cultural fund. If there is no cultural fund, the collection agency must return the amount to the person who paid it. If there is no cultural fund and that person cannot be found, the collection agency must use the amount to fund its activities under the Act.
-
-*[Regulation 16](#LMS919930)* specifies the process for a right holder to notify the collection agency that they have a right to be paid a resale royalty that has not yet been paid to them. The process is as follows:
-
-- the right holder may, within 6 years after the date on which the resale is completed, give written notice to the collection agency that they have a right to be paid a resale royalty that has not been paid to them:
-- when giving notice, the right holder must provide the collection agency with the information listed in *[regulation 16(3)](#LMS919930)*.
-
-### Appointment of collection agency
-
-*[Regulation 17](#LMS919932)* specifies an additional matter for the purposes of [section 22(3)(b)](../../../act/public/2023/59-resale-right-for-visual-artists-act-2023.md#LMS803774) of the Act that the Minister for Arts, Culture and Heritage must be satisfied of before appointing a person as the collection agency. The Minister must be satisfied that the appointee has the appropriate knowledge, skills, and experience to carry out the functions and duties of the collection agency in a way that—
-
-- acknowledges and respects the role of Māori as tangata whenua and provides culturally appropriate support to Māori artists; and
-- is inclusive of, and recognises the different needs of, all peoples in New Zealand.
-
-### Operation of collection agency
-
-*[Regulations 19 to 28](#LMS919935)* specify the rules of operation of the collection agency. The rules of operation include the following:
-
-- the collection agency must establish certain policies and procedures, including a policy for collecting and distributing resale royalties and a complaints process (*see [regulation 19](#LMS919935)*):
-- the collection agency must engage with Māori in relation to certain matters, including in relation to how the cultural fund, if established, must be used to support the career sustainability of visual artists (*see [regulation 20](#LMS949758)*) (to avoid doubt, the collection agency is not required to engage with Māori in relation to each payment made out of the cultural fund):
-- if the collection agency collects an amount of money that is not a resale royalty, the collection agency must return the amount to the person who paid it (*see [regulation 22](#LMS919958)*):
-- if a cultural fund is established, the collection agency must periodically review how the fund is used to support the career sustainability of visual artists and the structure of the cultural fund (*see [regulation 23](#LMS921939)*):
-- the collection agency must keep certain records relating to resale royalties for each financial year, such as the amount of each resale royalty that it collects (*see [regulation 26](#LMS919937)*):
-- the collection agency must keep other records for each financial year, such as the total number of complaints received by the collection agency and whether and how those complaints have been resolved (*see [regulation 28](#LMS919939)*).
-
-*[Regulation 29](#LMS920446)* enables the collection agency to establish and maintain a register of right holders.
-
-*[Regulation 30](#LMS919941)* specifies the information that the collection agency must provide to the chief executive of the Ministry for Culture and Heritage for the purpose of monitoring under [section 25](../../../act/public/2023/59-resale-right-for-visual-artists-act-2023.md#LMS817172) of the Act. The collection agency must provide the chief executive with the records that it is required to keep under *[regulations 24 to 28](#LMS919936)*.
-
-**Regulatory impact statement**
-
-The Ministry for Culture and Heritage produced a regulatory impact statement on 10 August 2023 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of this regulatory impact statement can be found at—
-
-- https://mch.govt.nz/sites/default/files/2023-11/Final-policy-decisions-resale-right-visual-artists-supporting-regulations.pdf
-- https://treasury.govt.nz/publications/informationreleases/ris
-
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 18 April 2024.
 
-These regulations are administered by the Ministry for Culture and Heritage.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Resale Right for Visual Artists Regulations 2024 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9): [sections 270](../../../act/public/2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1030157), [271](../../../act/public/2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1030158)
