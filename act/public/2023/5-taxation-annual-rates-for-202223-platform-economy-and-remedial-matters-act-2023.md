@@ -9,9 +9,9 @@ assent: "2023-03-31"
 
 # Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md) · [Official version](https://www.legislation.govt.nz/act/public/2023/5/en/2024-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md) · [Official version](https://www.legislation.govt.nz/act/public/2023/5/en/2025-03-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2024
+**Version as at:** 29 March 2025
 
 **Assent:** 31 March 2023
 
@@ -2866,7 +2866,13 @@ In [section 21D(3)](../1985/141-goods-and-services-tax-act-1985.md#DLM83936), de
 > - (a) if the amount is positive, the person is entitled to an additional input tax deduction under section 20(3)(e); or
 > - (b) if the amount is negative, the person must treat the amount as a positive amount of output tax and attribute it to a taxable period under section 20(4).
 
-(3) Subsection (2) applies from a registered person’s adjustment period starting on or after 1 April 2023.
+(3) Subsection (2) applies to a registered person’s adjustments made in returns for taxable periods starting on or after 1 April 2023.
+
+<details><summary>Amendment history</summary>
+
+- Section 143(3): replaced (with effect on 1 April 2023), on 29 March 2025, by [section 263(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS975158) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+
+</details>
 
 <a id="LMS749859"></a>
 
@@ -4565,6 +4571,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9): [section 263](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS975158)
 
 Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11): [sections 184–201](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844424)
 
