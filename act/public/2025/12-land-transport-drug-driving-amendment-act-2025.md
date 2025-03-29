@@ -9,7 +9,7 @@ assent: "2025-03-29"
 
 # Land Transport (Drug Driving) Amendment Act 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/12-land-transport-drug-driving-amendment-act-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/12-land-transport-drug-driving-amendment-act-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/12-land-transport-drug-driving-amendment-act-2025.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/12/en/2025-03-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/12-land-transport-drug-driving-amendment-act-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/12-land-transport-drug-driving-amendment-act-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/12-land-transport-drug-driving-amendment-act-2025.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/12/en/2025-03-29B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 29 March 2025
 
@@ -28,6 +28,15 @@ This Act is the Land Transport (Drug Driving) Amendment Act 2025.
 #### 2 Commencement
 
 (1) This Act comes into force on a single date set by Order in Council.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Provisions commenced by Order in Council** |  |  |
+| **Provisions** | **Commencement date** | **Order in Council** |
+| This Act | 15 December 2025 | [Clause 2](../../../secondary-legislation/pco-drafted/2025/249-land-transport-drug-driving-amendment-act-2025-commencement-order-2025.md#LMS1539305) of the Land Transport (Drug Driving) Amendment Act 2025 Commencement Order 2025 |
+| *This note is not part of the Act.* |  |  |
 
 (2) If this Act has not come into force by 1 April 2026, it comes into force then.
 
@@ -49,7 +58,7 @@ This Act is the Land Transport (Drug Driving) Amendment Act 2025.
 
 This Act amends the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612).
 
-2026-04-01
+OIC SL 2025/249 2025-12-15
 
 [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612)
 
@@ -927,7 +936,7 @@ In [section 209A(1)(a)](../1998/110-land-transport-act-1998.md#DLM2507888), repl
 
 [Section 41](#LMS966571) amends the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902).
 
-2026-04-01
+OIC SL 2025/249 2025-12-15
 
 [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902)
 
@@ -945,7 +954,7 @@ In [section 358(1)(f)](../2011/81-criminal-procedure-act-2011.md#DLM3360564), re
 
 [Sections 43](#LMS965651) and [44](#LMS965657) amend the [Land Transport (Offences and Penalties) Regulations 1999](../../../secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md#DLM280109).
 
-2026-04-01
+OIC SL 2025/249 2025-12-15
 
 [Land Transport (Offences and Penalties) Regulations 1999](../../../secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md#DLM280109)
 
