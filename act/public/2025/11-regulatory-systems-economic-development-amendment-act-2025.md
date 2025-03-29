@@ -9,7 +9,7 @@ assent: "2025-03-29"
 
 # Regulatory Systems (Economic Development) Amendment Act 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/11-regulatory-systems-economic-development-amendment-act-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/11-regulatory-systems-economic-development-amendment-act-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/11-regulatory-systems-economic-development-amendment-act-2025.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/11/en/2025-03-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/11-regulatory-systems-economic-development-amendment-act-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/11-regulatory-systems-economic-development-amendment-act-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/11-regulatory-systems-economic-development-amendment-act-2025.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/11/en/2025-03-29B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 29 March 2025
 
@@ -27,7 +27,7 @@ This Act is the Regulatory Systems (Economic Development) Amendment Act 2025.
 
 #### 2 Commencement
 
-(1) This Act comes into force on the day after Royal assent.
+(1) This Act comes into force on 30 March 2025.
 
 (2) However,—
 
@@ -37,11 +37,20 @@ This Act is the Regulatory Systems (Economic Development) Amendment Act 2025.
   - (iii) [section 103(5)](#LMS571002):
   - (iv) [sections 104](#LMS943073) and [105](#LMS943074):
   - (v) [Part 15](#LMS563348); and
-- (b) [Part 10](#LMS563310) comes into force 6 months after Royal assent; and
-- (c) [section 132](#LMS563326) comes into force 3 months after Royal assent; and
-- (d) [Part 19](#LMS936295) comes into force 4 months after Royal assent.
+- (b) [Part 10](#LMS563310) comes into force on 29 September 2025; and
+- (c) [section 132](#LMS563326) comes into force on 29 June 2025; and
+- (d) [Part 19](#LMS936295) comes into force on 29 July 2025.
 
-(3) Any part of this Act that has not come into force on the third anniversary of Royal assent comes into force then.
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Provisions commenced by Order in Council** |  |  |
+| **Provisions** | **Commencement date** | **Order in Council** |
+| [Part 15](#LMS563348) | 22 October 2025 | [Clause 2](../../../secondary-legislation/pco-drafted/2025/201-regulatory-systems-economic-development-amendment-act-2025-amendments-to-motor.md#LMS1508813) of the Regulatory Systems (Economic Development) Amendment Act 2025 (Amendments to Motor Vehicle Sales Act 2003) Commencement Order 2025 |
+| *This note is not part of the Act.* |  |  |
+
+(3) Any part of this Act that has not come into force on 29 March 2028 comes into force then.
 
 (4) Orders made under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
@@ -54,6 +63,16 @@ This Act is the Regulatory Systems (Economic Development) Amendment Act 2025.
 | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1): editorial change made by the PCO, on 10 April 2025, by [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(m)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 2(2)(b): editorial change made by the PCO, on 10 April 2025, by [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(m) and (q)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 2(2)(c): editorial change made by the PCO, on 10 April 2025, by [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(m) and (q)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 2(2)(d): editorial change made by the PCO, on 10 April 2025, by [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(m) and (q)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 2(3): editorial change made by the PCO, on 10 April 2025, by [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(m)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="LMS563268"></a>
 
@@ -933,7 +952,7 @@ This Part amends the [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.m
 
 [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438)
 
-Sections 85 and 86 come into force either by OIC , or on the third anniversary of Royal assent if not already in force. See sections 2(2)(a)(i) and (3)
+Sections 85 and 86 come into force either by OIC, or on the third anniversary of Royal assent if not already in force. See sections 2(2)(a)(i) and (3)
 
 <a id="LMS942803"></a>
 
@@ -1186,9 +1205,9 @@ In [section 461D](../2013/69-financial-markets-conduct-act-2013.md#DLM6027073), 
 - (a) insert the Part set out in [Schedule 4](#LMS563415) of this Act as the last Part; and
 - (b) make all necessary consequential amendments.
 
-(5) In Schedule 4, after [clause 100](../2013/69-financial-markets-conduct-act-2013.md#LMS1001916) (as inserted by subsection (4)), insert:
+(5) In Schedule 4, after [clause 102](../2013/69-financial-markets-conduct-act-2013.md#LMS1366245) (as inserted by subsection (4)), insert:
 
-> #### 101 Unfair contract terms in existing standard form contracts
+> #### 102A Unfair contract terms in existing standard form contracts
 >
 > (1) The prohibitions in section 32A do not apply to the following contracts:
 >
@@ -1205,6 +1224,12 @@ In [section 461D](../2013/69-financial-markets-conduct-act-2013.md#DLM6027073), 
 >
 > - (a) a contract of insurance (as defined in section 7 of the Insurance (Prudential Supervision) Act 2010) entered into before the commencement date, including as varied or renewed at any time; or
 > - (b) a new contract that has the effect of operating as a renewal of a contract described in paragraph (a) or this paragraph, including as varied or renewed at any time.
+
+<details><summary>Amendment history</summary>
+
+- Section 103(5): editorial changes made by the PCO, on 11 July 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(iii)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="LMS943073"></a>
 
@@ -1254,7 +1279,7 @@ section 106(2)
 
 This Part amends the [Financial Reporting Act 2013](../2013/101-financial-reporting-act-2013.md#DLM4632802).
 
-2025-09-30
+2025-09-29
 
 [Financial Reporting Act 2013](../2013/101-financial-reporting-act-2013.md#DLM4632802)
 
@@ -1397,7 +1422,7 @@ This Part amends the [Heavy Engineering Research Levy Act 1978](../1978/81-heavy
 
 This Part except for section 132
 
-2025-06-30
+2025-06-29
 
 [Heavy Engineering Research Levy Act 1978](../1978/81-heavy-engineering-research-levy-act-1978.md#DLM25390)
 
@@ -1586,11 +1611,11 @@ After [section 7](../1908/81-industrial-and-provident-societies-act-1908.md#DLM1
 
 This Part amends the [Motor Vehicle Sales Act 2003](../2003/12-motor-vehicle-sales-act-2003.md#DLM188103).
 
-2028-03-29
+OIC SL 2025/201 2025-10-22
 
 [Motor Vehicle Sales Act 2003](../2003/12-motor-vehicle-sales-act-2003.md#DLM188103)
 
-This Part comes into force either by OIC or on the third anniversary of Royal assent if not already in force see section 2(2)(a)(v)
+This Part commenced by OIC note updated 18/09
 
 <a id="LMS945275"></a>
 
@@ -1851,7 +1876,7 @@ After [section 170A](../1999/126-personal-property-securities-act-1999.md#DLM476
 
 This Part amends the [Plant Variety Rights Act 2022](../2022/61-plant-variety-rights-act-2022.md#LMS352237).
 
-2025-07-30
+2025-07-29
 
 [Plant Variety Rights Act 2022](../2022/61-plant-variety-rights-act-2022.md#LMS352237)
 
