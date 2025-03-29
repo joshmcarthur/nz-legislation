@@ -9,9 +9,9 @@ assent: "2011-08-29"
 
 # Student Loan Scheme Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/62-student-loan-scheme-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/62/en/2022-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/62-student-loan-scheme-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/62/en/2025-03-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 March 2022
+**Version as at:** 29 March 2025
 
 **Assent:** 29 August 2011
 
@@ -132,6 +132,8 @@ where—
 **excess repayment** has the meaning given to it in [section 119](#DLM3885557)
 
 **extra pay** has the same meaning as in [section RD 7](../2007/97-income-tax-act-2007.md#DLM1519952) of the Income Tax Act 2007
+
+**final-year fees-free scheme** has the same meaning as in [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994
 
 **formally notify** has the meaning given to it in [section 213](#DLM3180433)
 
@@ -313,6 +315,7 @@ where—
 - Section 4(1) **declaration of adjusted net income**: repealed, on 14 May 2016, by [section 4(4)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656120) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 4(1) **end-of-year repayment obligation**: inserted (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 6(2)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682917) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 4(1) **entity**: inserted, on 14 May 2016, by [section 4(1)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656120) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 4(1) **final-year fees-free scheme**: inserted (with effect on 1 January 2025), on 29 March 2025, by [section 258(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1030150) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 4(1) **interim payment**: replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 6(4)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682917) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 4(1) **late filing penalty**: repealed, on 14 May 2016, by [section 4(3)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656120) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 4(1) **late notification penalty**: inserted, on 14 May 2016, by [section 4(3)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656120) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
@@ -3108,11 +3111,13 @@ A borrower may be liable to pay late payment interest if the borrower does not m
 - (a) disregard any standard deduction (other than a significant over-deduction) or Commissioner deductions for the purposes set out in [section 49(1)(a)](#DLM2494100); and
 - (b) disregard a salary or wage deduction or a payment made to the Commissioner that is subsequently refunded; and
 - (c) treat a borrower's repayment obligation as if any relief granted under [section 147](#DLM2543900) had not been granted; and
-- (d) disregard any fee refunded by an education provider to the loan manager or the Commissioner.
+- (d) disregard any fee refunded by an education provider to the loan manager or the Commissioner; and
+- (e) disregard an entitlement under the final-year fees-free scheme.
 
 <details><summary>Amendment history</summary>
 
 - Section 119: replaced, on 1 April 2013 (applying for 2013–14 and later tax years), by [section 57](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM5004228) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 119(2)(e): inserted (with effect on 1 January 2025), on 29 March 2025, by [section 259](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1030151) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 
 </details>
 
@@ -4661,7 +4666,8 @@ If this Act does not specify a date by which an amount payable under this Act is
 (2) The following must not be used to satisfy other repayment obligations, unpaid amounts, or penalties (unless the borrower’s consolidated loan balance consists only of 1 or more of those things):
 
 - (a) a standard deduction that is not a significant over-deduction:
-- (b) a Commissioner deduction for the purposes of [section 49(1)(a)](#DLM2494100) that does not exceed the total amount specified under section 49(2)(b).
+- (b) a Commissioner deduction for the purposes of [section 49(1)(a)](#DLM2494100) that does not exceed the total amount specified under section 49(2)(b):
+- (c) an entitlement under the final-year fees-free scheme.
 
 1992 No 141 [s 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
 
@@ -4671,6 +4677,7 @@ If this Act does not specify a date by which an amount payable under this Act is
 - Section 194(1): replaced, on 1 April 2020, by [section 75(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296214) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 194(2): inserted, on 1 April 2013 (applying for 2013–14 and later tax years), by [section 66](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM5004239) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 194(2): amended, on 1 April 2020, by [section 75(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296214) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 194(2)(c): inserted (with effect on 1 January 2025), on 29 March 2025, by [section 260](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1030152) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 
 </details>
 
@@ -4702,6 +4709,18 @@ If this Act does not specify a date by which an amount payable under this Act is
 - Section 195(3): replaced, on 1 April 2020, by [section 76](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS321739) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 195(3A): repealed, on 1 April 2020, by [section 76](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS321739) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 195(4)(b): amended (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 44](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683016) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+
+</details>
+
+<a id="LMS1182195"></a>
+
+#### 195B Date on which final-year fees-free entitlement treated as being credited
+
+An entitlement under the final-year fees-free scheme is treated as being credited against a borrower’s consolidated loan balance on the date the borrower is awarded their qualification.
+
+<details><summary>Amendment history</summary>
+
+- Section 195B: inserted (with effect on 1 January 2025), on 29 March 2025, by [section 261](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1030154) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 
 </details>
 
@@ -7109,6 +7128,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9): [sections 258–261](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1030150)
 
 Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10): [sections 265](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544293), [266](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544294)
 
