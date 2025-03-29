@@ -9,9 +9,9 @@ assent: "2004-05-07"
 
 # Income Tax Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/35-income-tax-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/35-income-tax-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/35/en/2024-03-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/35-income-tax-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/35-income-tax-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/35/en/2025-03-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 March 2024
+**Version as at:** 29 March 2025
 
 **Assent:** 7 May 2004
 
@@ -15210,7 +15210,7 @@ business, capital limitation, deduction, diminished value, general limitation, g
 - (b) interest on money borrowed for the purposes of the business and employed as capital in the business:
 - (c) planting or maintaining trees on the land:
 - (d) applying fertiliser after the planting of the trees:
-- (e) disease control, pest control, or weed control (excluding releasing):
+- (e) disease control, pest control, or weed control:
 - (f) repair or maintenance of plant, machinery, or equipment used by the person mainly in—
   - (i) planting or maintaining trees on the land; or
   - (ii) preparing or otherwise developing the land for the person's forestry operations:
@@ -15235,6 +15235,7 @@ business, capital limitation, deduction, forestry business, general limitation, 
 <details><summary>Amendment history</summary>
 
 - Subsection (1)(a) to (e), (f)(ii), (g) and (h)(ii) was amended, as from 21 December 2004, by [section 270](111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM327263) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the expression “:” for the expression “; or”.
+- Section DP 1(1)(e): amended (with effect on 1 April 2005), on 29 March 2025, by [section 255(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1016731) (and see [section 255(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1016731) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section DP 1 list of defined terms **forestry business**: inserted (with effect on 1 April 2005), on 7 December 2009, by [section 163](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226711) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
 </details>
@@ -61835,7 +61836,7 @@ where—
 
 </details>
 
-**business use**, for a motor vehicle and for a person, means travel undertaken by the vehicle wholly in deriving the person's income
+**business use**, for a motor vehicle and for a person, means travel undertaken by the vehicle wholly and exclusively in deriving the person's income
 
 **calculation method**, for the calculation of FIF income or FIF loss, means any of the accounting profits method, the branch equivalent method, the comparative value method, the deemed rate of return method, the fair dividend rate method, and the cost method
 
@@ -67571,6 +67572,7 @@ short-term agreement for the sale and purchase of property or services means an 
 - Section OB 1 **attribution company**: inserted (with effect from 1 October 2007), on 19 December 2007, by [section 182(4)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 **base amount**: inserted, on 1 October 2007, by [section 191(4)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section OB 1 **bonus issue**: amended (with effect on 1 April 2005, applying for the 2005–06 and later tax years), on 17 July 2013, by [section 160(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166172) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section OB 1 **business use**: amended (with effect on 1 April 2005), on 29 March 2025, by [section 256(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1016730) (and see [section 256(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1016730) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section OB 1 **cancellation**: amended (with effect on 25 February 2008), on 6 October 2009, by [section 844(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401845) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 1 **child** paragraph (b): amended (with effect from 1 April 2007), on 19 December 2007, by [section 182(5)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - child: paragraph (b) of this definition was amended, as from 1 April 2007, by [section 3(2)](../2005/11-income-tax-amendment-act-2005.md#DLM335553) Income Tax Amendment Act 2005 (2005 No 11) by omitting “between a man and a woman”.
@@ -83392,6 +83394,8 @@ This is a consolidation of the Income Tax Act 2004 that incorporates all the ame
 This consolidation is not an official version of the legislation under [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
 
 ### 3 Amendments incorporated in this consolidation
+
+Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9): [sections 255](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1016731), [256](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1016730)
 
 Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11): [sections 176](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS927529), [177](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS928787)
 
