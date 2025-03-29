@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2025-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2025-03-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2025
+**Version as at:** 29 March 2025
 
 **Assent:** 20 December 1994
 
@@ -316,6 +316,7 @@ as the context requires
   - (iii) that cannot be challenged under [Part 8A](#DLM355922); or
   - (iv) to issue a Commissioner's notice of proposed adjustment under [section 89B](#DLM353143), a Commissioner's disclosure notice or statement of position under [section 89M](#DLM353308), or a challenge notice; or
   - (v) to issue, or to decline to issue, a Commissioner’s COVID-19 response variation under [section 6I](#LMS345516); or
+  - (vba) to make, or to decline to make, an entitlement under the final-year fees-free scheme under [section 7AAAA](#LMS1366864); or
   - (vb) to make, or to decline to make, a grant under the cost of living payments scheme under [section 7AAA](#LMS697923); or
   - (vi) to grant, or to decline to grant, a loan under the small business cashflow scheme under [section 7AA](#LMS345772); or
   - (vii) to make, or to decline to make, a grant under the COVID-19 resurgence support payments scheme, or another COVID-19 support payments scheme, under [section 7AAB](#LMS455011)
@@ -401,9 +402,13 @@ before being liable to pay a penalty or (in the case of paragraph (a)) interest 
 
 **family trust** is defined in [section 173M(5)](#DLM357961) for the purpose of that section
 
+**FamilyBoost tax credit** has the same meaning as in [section MH 2](../2007/97-income-tax-act-2007.md#LMS976039) of the Income Tax Act 2007
+
 **FATCA agreement** means the *Agreement between the Government of New Zealand and the Government of the United States of America to Improve International Tax Compliance and to Implement FATCA*, commonly known as the intergovernmental agreement, which was brought into force for New Zealand by the [Double Tax Agreements (United States of America—FATCA) Order 2014](../../../secondary-legislation/pco-drafted/2014/209-double-tax-agreements-united-states-of-americafatca-order-2014.md#DLM6161652) (LI 2014/209), as amended from time to time
 
 **final account**, for an individual and a tax year, is defined in [section 22D(6)](#LMS191588) for the purposes of [Part 3](#DLM350180), [subpart 3B](#LMS191574), [sections 4A](#DLM350116), [33](#DLM351027), [37](#DLM351161), [38](#DLM351171), [42C](#DLM7212423), [89D](#DLM353160), [106](#DLM354673), [110](#DLM354929), and [143](#DLM356684), and the definitions of **tax return** and **taxpayer’s tax position**
+
+**final-year fees-free scheme** means the scheme established and administered by the Crown to provide financial support to persons who have completed their first qualification or programme
 
 **fines defaulter** is defined in schedule 7, part C, subpart 2, [clause 43(8)](#LMS185685) for the purposes of that clause
 
@@ -524,6 +529,8 @@ before being liable to pay a penalty or (in the case of paragraph (a)) interest 
 
 **legal practitioner** is defined in [section 20](#DLM350415) for the purposes of that section
 
+**licensed early childhood service** has the same meaning as in [section MH 2](../2007/97-income-tax-act-2007.md#LMS976039) of the Income Tax Act 2007
+
 **life insurer**, in [section 112](#DLM354945), has the same meaning as in paragraph (a) of the definition of that term in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
 **maintain**, for a financial institution to which the CRS applied standard or the FATCA agreement applies in relation to a financial account, includes,—
@@ -555,6 +562,10 @@ before being liable to pay a penalty or (in the case of paragraph (a)) interest 
 
 **New Zealand superannuation qualification age** means the age at which a person becomes entitled to receive New Zealand superannuation under the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923)
 
+**nil value distribution** is defined in [section 59BA(7)](#LMS437234) for the purposes of that section
+
+**nil value settlement** is defined in [section 59BA(7)](#LMS437234) for the purposes of that section
+
 **nominated person** means a person who—
 
 - (a) is nominated under [section 124F](#LMS184699) by another person to act on their behalf in relation to—
@@ -562,6 +573,10 @@ before being liable to pay a penalty or (in the case of paragraph (a)) interest 
   - (ii) their social policy entitlements and obligations; and
 - (b) is treated by the Commissioner as a nominated person; and
 - (c) does not later have their status as a nominated person disallowed by the Commissioner
+
+**non-cash distribution** is defined in [section 59BA(7)](#LMS437234) for the purposes of that section
+
+**non-cash settlement** is defined in [section 59BA(7)](#LMS437234) for the purposes of that section
 
 **non-filing taxpayer**, for a person and a tax year, means—
 
@@ -860,6 +875,7 @@ for the purposes of 1 or more return periods; and, where the context permits, an
 - (cc) for the purposes of [Part 10B](#DLM357953), and [sections 6](#DLM350134), [6A](#DLM350137), [6B](#DLM350139), [156 to 165](#DLM356978), [174AA](#DLM358323), [176](#DLM358332), [177](#DLM358340), and [177A to 177CA](#DLM358350), includes an amount payable in relation to a loan made under the small business cashflow scheme:
 - (cd) for the purposes of [sections 6 to 6B](#DLM350134), [156 to 165](#DLM356978), [173L](#DLM357958), [173M](#DLM357961), [173S](#DLM358311), [173T](#DLM358313), [174AA](#DLM358323), and [176 to 177CA](#DLM358332), includes an amount payable in relation to a grant made under the COVID-19 resurgence support payments scheme or another COVID-19 support payments scheme:
 - (ce) for the purposes of [sections 6 to 6B](#DLM350134), [156 to 165](#DLM356978), [174AA](#DLM358323), and [176 to 177CA](#DLM358332), includes an amount payable in relation to a grant made under the cost of living payments scheme:
+- (cf) for the purposes of [sections 6 to 6B](#DLM350134), [120C](#DLM354996), [156 to 165](#DLM356978), [174AA](#DLM358323), [177B](#DLM358355), [177CA](#DLM358361), and [183C](#DLM358753), includes an amount payable in relation to an entitlement under the final-year fees-free scheme:
 - (d) for the purpose of [sections 176](#DLM358332), [177](#DLM358340), and [177A to 177D](#DLM358350), means—
   - (i) a tax, levy or duty of any type imposed by a tax law, regardless of how the tax, levy or duty is described:
   - (ii) an amount deemed by a tax law to be a tax, levy or duty:
@@ -894,6 +910,8 @@ for the purposes of 1 or more return periods; and, where the context permits, an
 **tax code** is defined in [section 24B(1)](#DLM1252632)
 
 **tax contextual information** is defined in [section 20F(3)](#DLM350431)
+
+**tax credit quarter** has the same meaning as in [section MH 2](../2007/97-income-tax-act-2007.md#LMS976039) of the Income Tax Act 2007
 
 **tax file number** means an identification number that the Commissioner allocates to a person
 
@@ -1131,7 +1149,6 @@ under the tax law
 - Section 3(1) **disclosure notice**: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(15)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **discovery obligation**: inserted, on 6 October 2009, by [section 596(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401564) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 3(1) **discretion**: inserted (with effect on 1 April 1995), on 10 April 1995, by section 3(4) of the Tax Administration Amendment Act 1995 (1995 No 24).
-- Section 3(1) **District Commissioner of Inland Revenue**: repealed, on 10 April 1995, by section 3(3) of the Tax Administration Amendment Act 1995 (1995 No 24).
 - Section 3(1) **disposition**: replaced, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 3(1) **disposition**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **disputable decision**: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A), by [section 3(16)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
@@ -1140,6 +1157,7 @@ under the tax law
 - Section 3(1) **disputable decision** paragraph (b)(iv): replaced, on 29 August 2011 (applying for a dispute initiated by a taxpayer issuing a notice of proposed adjustment after 29 August 2011), by [section 142(7)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388880) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 3(1) **disputable decision** paragraph (b)(iv): amended (with effect on 17 March 2020), on 30 April 2020, by [section 17](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340940) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 - Section 3(1) **disputable decision** paragraph (b)(v): inserted (with effect on 17 March 2020), on 30 April 2020, by [section 17](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340940) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+- Section 3(1) **disputable decision** paragraph (b)(vba): inserted (with effect on 1 January 2025), on 29 March 2025, by [section 150(12)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS965530) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 3(1) **disputable decision** paragraph (b)(vb): inserted, on 25 May 2022, by [section 4(3)](../2022/25-taxation-cost-of-living-payments-act-2022.md#LMS695012) of the Taxation (Cost of Living Payments) Act 2022 (2022 No 25).
 - Section 3(1) **disputable decision** paragraph (b)(vi): inserted (with effect on 17 March 2020), on 30 April 2020, by [section 17](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340940) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 - Section 3(1) **disputable decision** paragraph (b)(vi): amended, on 18 February 2021, by [section 4(3)(a)](../2021/1-taxation-covid-19-resurgence-support-payments-and-other-matters-act-2021.md#LMS452942) of the Taxation (COVID-19 Resurgence Support Payments and Other Matters) Act 2021 (2021 No 1).
@@ -1149,6 +1167,7 @@ under the tax law
 - Section 3(1) **disputant's statement of position**: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(16)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **disqualifying offence**: inserted, on 21 December 2004, by [section 88(4)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326245) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 3(1) **disqualifying penalty**: inserted, on 21 December 2004, by [section 88(4)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326245) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 3(1) **District Commissioner of Inland Revenue**: repealed, on 10 April 1995, by section 3(3) of the Tax Administration Amendment Act 1995 (1995 No 24).
 - Section 3(1) **dividend**: repealed, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(17)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **dividend treated as interest**: repealed, on 1 April 2020, by [section 261(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175611) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 3(1) **document**: inserted, on 29 August 2011, by [section 142(5)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388880) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -1181,8 +1200,10 @@ under the tax law
 - Section 3(1) **family support credit of tax**: repealed, on 1 July 1996, by section 2 of the Tax Administration Amendment Act 1996 (1996 No 19).
 - Section 3(1) **family tax credit**: repealed, on 24 May 1999 (applying on and after 1 October 1999), by [section 15](../1999/62-taxation-parental-tax-credit-act-1999.md#DLM30017) of the Taxation (Parental Tax Credit) Act 1999 (1999 No 62).
 - Section 3(1) **family trust**: inserted, on 17 October 2002 (applying to 2002–03 and subsequent income years), by [section 73(3)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149586) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 3(1) **FamilyBoost tax credit**: inserted (with effect on 1 July 2024), on 29 March 2025, by [section 150(15)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS965530) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 3(1) **FATCA agreement**: inserted, on 1 July 2017, by [section 9(4)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912431) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 3(1) **final account**: inserted, on 1 April 2019, by [section 5(21)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 3(1) **final-year fees-free scheme**: inserted (with effect on 1 January 2025), on 29 March 2025, by [section 150(16)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS965530) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 3(1) **fines defaulter**: inserted, on 18 March 2019, by [section 5(22)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) **fines defaulter information**: inserted, on 18 March 2019, by [section 5(22)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) **first instalment date**: repealed, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(22)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
@@ -1257,6 +1278,7 @@ under the tax law
 - Section 3(1) **late payment penalty** paragraph (b)(v): repealed, on 21 September 2021, by [section 32](../2019/32-racing-reform-act-2019.md#LMS201294) of the Racing Reform Act 2019 (2019 No 32).
 - Section 3(1) **late payment penalty** paragraph (b)(viii): amended, on 21 December 2004, by[section 88(6)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326245) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 3(1) **legal personal representative**: replaced, on 18 March 2019, by [section 5(33)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 3(1) **licensed early childhood service**: inserted (with effect on 1 July 2024), on 29 March 2025, by [section 150(17)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS965530) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 3(1) **life insurer**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **maintain**: inserted, on 1 July 2017, by [section 9(6)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912431) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 3(1) **Maori**: repealed, on 26 March 2003 (applying for 2004–05 and subsequent income years), by [section 82(8)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186585) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
@@ -1269,7 +1291,11 @@ under the tax law
 - Section 3(1) **new return date**: repealed (with effect on 1 April 2005), on 18 December 2006, by [section 169(3)(a)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401583) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 3(1) **New Zealand superannuation qualification age**: inserted (with effect on 1 April 2020), on 30 March 2021, by [section 144(3)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352703) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 3(1) **New Zealand tax**: repealed, on 24 October 2001 (applying on first day of 2002–03 income year), by[section 189(2)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116772) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 3(1) **nil value distribution**: inserted (with effect on 1 April 2024), on 29 March 2025, by [section 150(18)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS965530) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section 3(1) **nil value settlement**: inserted (with effect on 1 April 2024), on 29 March 2025, by [section 150(18)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS965530) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 3(1) **nominated person**: inserted, on 18 March 2019, by [section 5(35)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 3(1) **non-cash distribution**: inserted (with effect on 1 April 2024), on 29 March 2025, by [section 150(18)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS965530) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section 3(1) **non-cash settlement**: inserted (with effect on 1 April 2024), on 29 March 2025, by [section 150(18)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS965530) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 3(1) **non-exempt person**: repealed, on 1 April 2020, by [section 261(12)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175611) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 3(1) **non-filing taxpayer**: inserted, on 1 April 2019, by [section 5(36)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) **non-qualifying objection**: amended, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(35)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
@@ -1440,6 +1466,7 @@ under the tax law
 - Section 3(1) **tax** paragraph (cd): inserted, on 18 February 2021, by [section 4(4)](../2021/1-taxation-covid-19-resurgence-support-payments-and-other-matters-act-2021.md#LMS452942) of the Taxation (COVID-19 Resurgence Support Payments and Other Matters) Act 2021 (2021 No 1).
 - Section 3(1) **tax** paragraph (cd): amended, on 25 November 2021, by [section 4(5)](../2021/52-taxation-covid-19-support-payments-and-working-for-families-tax-credits-act-2021.md#LMS602684) of the Taxation (COVID-19 Support Payments and Working for Families Tax Credits) Act 2021 (2021 No 52).
 - Section 3(1) **tax** paragraph (ce): inserted, on 25 May 2022, by [section 4(4)](../2022/25-taxation-cost-of-living-payments-act-2022.md#LMS695012) of the Taxation (Cost of Living Payments) Act 2022 (2022 No 25).
+- Section 3(1) **tax** paragraph (cf): inserted (with effect on 1 January 2025), on 29 March 2025, by [section 150(23)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS965530) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 3(1) **tax** paragraph (d): inserted, on 10 October 2000 (applying to 2001–2002 and subsequent income years), by [section 60(4)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70818) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 3(1) **tax** paragraph (d): amended, on 17 October 2002 (applying on or after 1 December 2002), by [section 73(7)(b)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149586) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 3(1) **tax** paragraph (d)(iii)(A): repealed (with effect on 30 June 2009 and applying for all income years beginning on or after 1 July 2009), on 6 October 2009, by [section 596(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401564) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -1459,6 +1486,7 @@ under the tax law
 - Section 3(1) **tax code certificate**: repealed, on 1 April 2019, by [section 261(26)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175611) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 3(1) **tax code notification**: repealed, on 1 April 2019, by [section 261(26)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175611) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 3(1) **tax contextual information**: inserted, on 21 June 2005, by [section 120(6)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356020) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 3(1) **tax credit quarter**: inserted (with effect on 1 July 2024), on 29 March 2025, by [section 150(24)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS965530) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 3(1) **tax deduction**: repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **tax file number**: inserted, on 1 October 2015, by [section 4(3)](../2015/83-tax-administration-amendment-act-2015.md#DLM6581608) of the Tax Administration Amendment Act 2015 (2015 No 83).
 - Section 3(1) **tax form**: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(61)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
@@ -2197,6 +2225,22 @@ For the purposes of this subpart, **obvious error** means an error of a type tha
 - Section 7(2): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 7(2)(a): amended, on 18 March 2019, by [section 113](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55456) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 7(3): replaced, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
+
+<a id="LMS1366864"></a>
+
+#### 7AAAA Administration of final-year fees-free scheme
+
+(1) It is a function of the Commissioner to administer the final-year fees-free scheme (the **scheme**) on behalf of the Crown.
+
+(2) If a person who receives an entitlement under the scheme from the Commissioner does not qualify for the entitlement under the eligibility requirements of the scheme, the person must immediately repay to the Commissioner the total amount of the entitlement.
+
+(3) The Commissioner must publish, on an internet site administered by the Commissioner, the eligibility requirements referred to in subsection (2).
+
+<details><summary>Amendment history</summary>
+
+- Section 7AAAA: inserted (with effect on 1 January 2025), on 29 March 2025, by [section 152](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1030109) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 
 </details>
 
@@ -7511,16 +7555,19 @@ A life insurer (the **transferor**) that transfers a life insurance policy to an
 
 #### 32F Calculation of annual gross income when threshold met
 
-For the purposes of [section 32E(2)(i)](#DLM1258114), when the person is part of a group of companies, the person’s annual gross income is determined by—
+(1) For the purposes of [section 32E(2)(i)](#DLM1258114), when the person is part of a group of companies, the person’s annual gross income is determined by—
 
 - (a) including the total annual gross income in the tax year of other group companies; and
 - (b) excluding an amount of assessable income derived by the company or another company in the same group from a transaction or series of related or connected transactions with another company in the group.
+
+(2) For the purposes of this section, a group of companies includes a limited partnership that would be a member of the group of companies if the partnership were treated as being a company and each partner were treated as holding a proportion of the total shares in the company equal to the proportion of the partnership share the partner has in a right, obligation, or other property, status, or thing of the partnership.
 
 2004 No 35 [s NF 9(8), (10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 32F: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 32F(2): inserted (with effect on 1 April 2008), on 29 March 2025, by [section 161(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1022781) (and see [section 161(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1022781) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 
 </details>
 
@@ -7616,6 +7663,25 @@ For the purposes of [section 32E(2)(i)](#DLM1258114), when the person is part of
 
 </details>
 
+<a id="LMS1366886"></a>
+
+#### 32IB Calculation of amounts for partnerships
+
+For the purposes of [sections 32E(2)(f), (i), and (j)](#DLM1258114) and [32I](#DLM1261607), when the person is a partnership, the following amounts are determined ignoring [section HG 2](../2007/97-income-tax-act-2007.md#DLM1185059) of the Income Tax Act 2007:
+
+- (a) the person’s annual gross income:
+- (b) the person’s—
+  - (i) total amount of assessable income:
+  - (ii) total deductions:
+  - (iii) tax credits for resident passive income:
+  - (iv) income tax liability.
+
+<details><summary>Amendment history</summary>
+
+- Section 32IB: inserted (with effect on 1 April 2008), on 29 March 2025, by [section 162(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS974409) (and see [section 162(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS974409) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+
+</details>
+
 <a id="DLM1264417"></a>
 
 #### 32J RWT-exempt status for unincorporated bodies
@@ -7630,6 +7696,23 @@ For the purposes of [section 32E(2)(i)](#DLM1258114), when the person is part of
 <details><summary>Amendment history</summary>
 
 - Section 32J: replaced, on 1 April 2020, by [section 297](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175743) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
+
+<a id="LMS1366888"></a>
+
+#### 32JB RWT-exempt status for limited partnerships
+
+(1) When the Commissioner provides RWT-exempt status to a limited partnership described in [section RE 31](../2007/97-income-tax-act-2007.md#LMS1427089) of the Income Tax Act 2007,—
+
+- (a) the limited partnership has the RWT-exempt status; and
+- (b) no limited partner of the limited partnership may have RWT-exempt status in their capacity as a limited partner of the limited partnership.
+
+(2) For the purposes of the RWT rules and RWT-exempt status, a notice to the limited partnership is treated as served on the limited partnership and on each of its partners.
+
+<details><summary>Amendment history</summary>
+
+- Section 32JB: inserted (with effect on 1 April 2008), on 29 March 2025, by [section 163(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1022117) (and see [section 163(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1022117) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 
 </details>
 
@@ -7700,6 +7783,11 @@ For the purposes of [section 32E(2)(i)](#DLM1258114), when the person is part of
 - (a) the NRWT rules:
 - (b) an exemption under a double tax agreement.
 
+(1B) A limited partnership that borrows or lends money, ignoring [section HG 2](../2007/97-income-tax-act-2007.md#DLM1185059) of the Income Tax Act 2007, is also a person who is eligible to elect to pay approved issuer levy in relation to a security for the purposes of—
+
+- (a) the NRWT rules:
+- (b) an exemption under a double tax agreement.
+
 (2) For the purposes of subsection (1), the person elects to pay approved issuer levy in relation to a security by—
 
 - (a) either being an approved issuer or becoming an approved issuer under subsection (2B); and
@@ -7730,7 +7818,9 @@ For the purposes of [section 32E(2)(i)](#DLM1258114), when the person is part of
 
 - Section 32M: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 32M(1): replaced (with effect on 1 August 2010), on 21 December 2010, by [section 145(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123566) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 32M(1B): inserted (with effect on 1 April 2008), on 29 March 2025, by [section 164(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979570) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 32M(2): replaced (with effect on 1 August 2010), on 21 December 2010, by [section 145(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123566) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 32M(2): amended (with effect on 1 April 2008, until the replacement of section 32M(2) with effect on 1 August 2010), on 29 March 2025, by [section 164(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979570) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 32M(2B): replaced, on 30 March 2017, by [section 311(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832868) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 32M(3)(b): replaced, on 30 March 2017, by [section 311(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832868) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 32M(4B): inserted (with effect on 1 August 2010), on 21 December 2010, by [section 145(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123566) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
@@ -7898,22 +7988,36 @@ The time for a person to file a supplementary return under [section 33E](#LMS200
 
 </details>
 
-<a id="LMS967081"></a>
+<a id="LMS1368352"></a>
 
 #### 33G Research and development tax credits: extension of time if approval corrected
 
-(1) An extension of time is available for a person to file a supplementary return under [section 33E](#LMS200698) if the person—
+(1) An extension of time is available for a person to file a supplementary return under [section 33E](#LMS200698) if—
 
-- (a) applies to the Commissioner under [section 68CB(3C)](#LMS200910) or [68CC(4C)](#LMS200911); and
+- (a) the person applies to the Commissioner under [section 68CB(3C)](#LMS200910) or [68CC(4C)](#LMS200911); and
 - (b) the Commissioner approves the person’s application.
 
 (2) The time for a person to file a supplementary return under subsection (1) is extended to the day that is 30 days after the Commissioner amends the approval.
 
 <details><summary>Amendment history</summary>
 
+- Section 33G: replaced (with effect on 1 April 2020), on 29 March 2025, by [section 166(3)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1009268) (and see [section 166(5)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1009268) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section 33G: inserted (with effect on 1 April 2019), on 29 March 2025, by [section 166(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1009268) (and see [section 166(4)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1009268) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+
+</details>
+
+<a id="LMS967081"></a>
+
+#### 33G Research and development tax credits: extension of time if approval corrected
+
+<details><summary>Amendment history</summary>
+
+- Section 33G: repealed (with effect on 1 April 2021), on 29 March 2025, by [section 166(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1009268) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 33G: inserted (with effect on 1 April 2021), on 4 June 2024, by [section 41](../2024/19-taxation-budget-measures-act-2024.md#LMS964816) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM351124"></a>
 
@@ -8572,9 +8676,9 @@ unadjusted business net × year days ÷ income year days.
 
 #### 41C Application for refund of FamilyBoost tax credit
 
-(1) This section applies to a person who is entitled to apply for a refund of a FamilyBoost tax credit for a quarter under [subpart MH](../2007/97-income-tax-act-2007.md#LMS976046) of the Income Tax Act 2007.
+(1) This section applies to a person who is entitled to apply for a refund of a FamilyBoost tax credit for a tax credit quarter under [subpart MH](../2007/97-income-tax-act-2007.md#LMS976046) of the Income Tax Act 2007.
 
-(2) The person may apply for a refund of the amount of the FamilyBoost tax credit for the quarter calculated under [subpart MH](../2007/97-income-tax-act-2007.md#LMS976046).
+(2) The person may apply for a refund of the amount of the FamilyBoost tax credit for the tax credit quarter calculated under [subpart MH](../2007/97-income-tax-act-2007.md#LMS976046).
 
 (3) A person applying for a refund must complete an application—
 
@@ -8591,21 +8695,25 @@ unadjusted business net × year days ÷ income year days.
 (6) For the purposes of subsection (5),—
 
 - (a) the Commissioner may determine the thresholds for what is a significant overpayment or a significant underpayment of an amount of a refund; and
-- (b) any exercise of the Commissioner’s discretion under paragraph (a) must be—
-  - (i) carried out having regard to the resources available to the Commissioner; and
-  - (ii) published by the Commissioner on an internet site administered by the Commissioner.
+- (b) any exercise of the Commissioner’s discretion under paragraph (a) must be carried out having regard to the resources available to the Commissioner.
 
-(7) If the Commissioner considers the amount of a FamilyBoost tax credit refunded to a person is a significant overpayment, the Commissioner may recover the overpayment as if it were income tax payable by the person.
+(7) If the Commissioner considers the amount of a FamilyBoost tax credit refunded to a person is a significant overpayment, the Commissioner may recover the overpayment, to the extent to which it is more than the correct amount of refund, as an excess tax credit under [section 142D](#DLM356673).
 
 (8) If a person notifies the Commissioner of a change in their circumstances, the Commissioner may reconsider their refund if the Commissioner considers the person’s change in circumstances has resulted in an unduly harsh outcome with regard to the person’s refund.
 
-(9) A person who is entitled to a refund of a FamilyBoost tax credit must apply for the refund within the 4-year period that begins on the day immediately following the end of the quarter for which the person was entitled to the tax credit under [subpart MH](../2007/97-income-tax-act-2007.md#LMS976046).
+(9) A person who is entitled to a refund of a FamilyBoost tax credit must apply for the refund within the 4-year period that begins on the day immediately following the end of the tax credit quarter for which the person was entitled to the tax credit under [subpart MH](../2007/97-income-tax-act-2007.md#LMS976046).
 
-(10) The Commissioner must not issue a refund if more than 4 years have passed since the end of the quarter for which a person was entitled to the FamilyBoost tax credit under [subpart MH](../2007/97-income-tax-act-2007.md#LMS976046).
+(10) The Commissioner must not issue a refund if more than 4 years have passed since the end of the tax credit quarter for which a person was entitled to the FamilyBoost tax credit under [subpart MH](../2007/97-income-tax-act-2007.md#LMS976046).
 
 <details><summary>Amendment history</summary>
 
 - Section 41C: inserted, on 1 July 2024, by [section 18](../2024/19-taxation-budget-measures-act-2024.md#LMS964782) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
+- Section 41C(1): amended (with effect on 1 July 2024), on 29 March 2025, by [section 168(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1024206) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section 41C(2): amended (with effect on 1 July 2024), on 29 March 2025, by [section 168(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1024206) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section 41C(6)(b): replaced (with effect on 1 July 2024), on 29 March 2025, by [section 168(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1024206) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section 41C(7): replaced (with effect on 1 July 2024), on 29 March 2025, by [section 168(3)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1024206) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section 41C(9): amended (with effect on 1 July 2024), on 29 March 2025, by [section 168(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1024206) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section 41C(10): amended (with effect on 1 July 2024), on 29 March 2025, by [section 168(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1024206) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 
 </details>
 
@@ -8623,13 +8731,20 @@ unadjusted business net × year days ÷ income year days.
   - (i) the total amount of income derived by the partners as members of the partnership; and
   - (ii) the partners’ partnership shares in the income; and
   - (iii) a summary of the deductions of each partner:
-- (b) there is no joint assessment, but each partner must make a separate return of income under [section 33](#DLM351027), including the income derived by the partner as a member of the partnership, and the partner’s deductions. Each partner is separately assessed.
+- (b) there is no joint assessment, but each partner must make a separate return of income under [section 33](#DLM351027), including the income derived by the partner as a member of the partnership, and the partner’s deductions. Each partner is separately assessed:
+- (c) for the purposes of paragraph (b), if the partnership has a non-standard balance date, each partner may choose to make a return of, or include in a return, the income derived by the partner as a member of the partnership and the partner’s deductions as if they also had that non-standard balance date and any such election is irrevocable while the partner remains a member of the partnership unless the partnership changes its balance date:
+- (d) despite paragraph (b), a non-resident partner in a partnership does not have to make a separate return of income under [section 33](#DLM351027) when the partner—
+  - (i) does not derive income from any source in New Zealand; or
+  - (ii) derives only non-resident passive income to which [section RF 2(3) and (4)](../2007/97-income-tax-act-2007.md#DLM1520312) of the Income Tax Act 2007 applies; or
+  - (iii) derives only income from a source in New Zealand that is fully relieved from tax under a double tax agreement.
 
 (4) In any other case, each person shall make a separate return taking into account that person’s share of the joint income and deductions. Each person is separately assessed.
 
 <details><summary>Amendment history</summary>
 
 - Section 42: replaced, on 1 April 2008 (for a person who is not a limited partner of a limited partnership registered under the Limited Partnerships Act 2008, applying for income years starting on and after 1 April 2008), by [section 29(1)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185184) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section 42(3)(c): inserted (with effect on 1 April 2008), on 29 March 2025, by [section 169(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS974412) (and see [section 169(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS974412) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section 42(3)(d): inserted (with effect on 1 April 2008), on 29 March 2025, by [section 169(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS974412) (and see [section 169(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS974412) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 
 </details>
 
@@ -9658,16 +9773,16 @@ that person shall disclose to the Commissioner in the prescribed form and within
 (2) A trustee who is required to file a return for a tax year under subsection (1) and does not meet the requirements of subsection (3) must make the return in the form prescribed by the Commissioner and include, unless otherwise required by the Commissioner,—
 
 - (a) a statement of profit or loss and a statement of financial position:
-- (b) the amount, and nature, of each settlement that—
-  - (i) is not the provision to the trustee, at less than market value, of minor services incidental to the activities of the trust; and
-  - (ii) is made on the trust in the income year:
+- (b) the amount, and nature, of each settlement, other than a nil value settlement, that is made on the trust in the income year:
 - (c) the name, date of birth, jurisdiction of tax residence, and tax file number and taxpayer identification number, of each settlor who makes a settlement on the trust in the income year or whose details have not previously been supplied to the Commissioner:
-- (d) the amount, and nature, of each distribution that—
-  - (i) is not a distribution, other than of money, that is minor and incidental to the activities of the trust; and
-  - (ii) is made by the trustee in the income year:
+- (d) the amount, and nature, of each distribution, other than a nil value distribution, that is made by the trustee in the income year:
 - (db) the name, date of birth, jurisdiction of tax residence, and tax file number or taxpayer identification number, of the beneficiary who receives a distribution referred to in paragraph (d):
 - (e) the name, date of birth, jurisdiction of tax residence, and tax file number and taxpayer identification number, of each person having a power under the trust to appoint or dismiss a trustee, to add or remove a beneficiary, or to amend the trust deed:
 - (f) the other information required by the Commissioner.
+
+(2B) Subsection (2)(b) does not apply to a non-cash settlement made by a settlor on the trust in the income year if the total market value of all non-cash settlements made by that settlor on the trust in that year is less than $100,000.
+
+(2C) Subsection (2)(d) does not apply to a non-cash distribution made to a beneficiary by the trustee in the income year if the total market value of all non-cash distributions made to that beneficiary by the trustee in that year is less than $100,000.
 
 (3) A trustee of a trust who is required to file a return for a tax year under subsection (1) is not required to file a return in the form required by subsection (2) if—
 
@@ -9688,6 +9803,19 @@ that person shall disclose to the Commissioner in the prescribed form and within
 
 (6) A variation under subsection (5) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
+(7) In this section,—
+
+**nil value distribution** is a non-cash distribution that is—
+
+- (a) the provision of minor services to the beneficiary that are incidental to the activities of the trust:
+- (b) the making available of trust property for a beneficiary if the trust incurs no costs in making that property available to the beneficiary
+
+**nil value settlement** is a non-cash settlement made on a trust by a settlor that is incapable of being distributed by the trustee as a distribution to a beneficiary (for example, a person may provide services to a trust that are consumed by the trust and cannot be distributed to a beneficiary, or a person may choose not to charge interest on a loan to the trust, which is a transfer of value to the trust but is incapable of being distributed by the trustee)
+
+**non-cash distribution** is a distribution to the extent to which it is not a distribution of money
+
+**non-cash settlement** is a settlement to the extent to which it is not a settlement of money.
+
 **Example**
 
 |  |  |  |
@@ -9703,8 +9831,11 @@ that person shall disclose to the Commissioner in the prescribed form and within
 - Section 59BA: inserted, on 7 December 2020, by [section 35(1)](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430795) (and see [section 35(2)](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430795) for application) of the Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65).
 - Section 59BA(1): replaced, on 30 March 2021, by [section 162(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468347) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 59BA(2): amended, on 30 March 2021, by [section 162(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468347) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
-- Section 59BA(2)(d): replaced, on 31 March 2022, by [section 194(1)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS643552) (and see [section 194(3)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS643552) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 59BA(2)(b): replaced (with effect on 1 April 2024), on 29 March 2025, by [section 172(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1030119) (and see [section 172(5)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1030119) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section 59BA(2)(d): replaced (with effect on 1 April 2024), on 29 March 2025, by [section 172(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1030119) (and see [section 172(5)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1030119) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 59BA(2)(db): inserted, on 31 March 2022, by [section 194(1)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS643552) (and see [section 194(3)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS643552) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 59BA(2B): inserted (with effect on 1 April 2024), on 29 March 2025, by [section 172(3)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1030119) (and see [section 172(5)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1030119) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section 59BA(2C): inserted (with effect on 1 April 2024), on 29 March 2025, by [section 172(3)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1030119) (and see [section 172(5)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1030119) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 59BA(3): replaced, on 30 March 2021, by [section 162(3)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468347) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 59BA(3)(a): amended (with effect on 1 April 2021), on 31 March 2023, by [section 175(1)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749910) (and see [section 175(3)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749910) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 59BA(3)(b): replaced (with effect on 1 April 2023), on 28 March 2024, by [section 137(2)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS935169) (and see [section 137(4)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS935169) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
@@ -9712,6 +9843,7 @@ that person shall disclose to the Commissioner in the prescribed form and within
 - Section 59BA(3)(bb): inserted (with effect on 1 April 2023), on 28 March 2024, by [section 137(2)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS935169) (and see [section 137(4)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS935169) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 59BA(5): inserted, on 30 March 2021, by [section 162(4)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468347) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 59BA(6): inserted, on 30 March 2021, by [section 162(4)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468347) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section 59BA(7): inserted (with effect on 1 April 2024), on 29 March 2025, by [section 172(4)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1030119) (and see [section 172(5)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1030119) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 
 </details>
 
@@ -10298,6 +10430,8 @@ A company or person apportioning its interest expenditure under [section FE 6B](
 - (a) the amendment is only to correct the name of the person named in the approval; and
 - (b) both the person named in the original approval and the person applying for the amendment are members of the same wholly-owned group.
 
+(3C) *\[Repealed\]*
+
 (4) The Commissioner may only approve a person’s activities to the extent to which, in the opinion of the Commissioner, the relevant activity is a core research and development activity or a supporting research and development activity.
 
 (5) If the Commissioner approves a person’s activities for an income year, the Commissioner must notify the person what activities of the person the Commissioner approves of as core research and development activities or supporting research and development activities, for which income years, and any conditions upon which the approval is made.
@@ -10321,7 +10455,8 @@ A company or person apportioning its interest expenditure under [section FE 6B](
 - Section 68CB(2): amended (with effect on 1 April 2020), on 30 March 2022, by [section 195(1)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544221) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 68CB(2): amended (with effect on 1 April 2020), on 30 March 2022, by [section 195(2)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544221) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 68CB(3B): inserted (with effect on 1 April 2020), on 31 March 2023, by [section 183(3)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749922) (and see [section 183(4)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749922) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
-- Section 68CB(3C): inserted (with effect on 1 April 2021), on 4 June 2024, by [section 42(1)](../2024/19-taxation-budget-measures-act-2024.md#LMS964817) (and see [section 42(2)](../2024/19-taxation-budget-measures-act-2024.md#LMS964817) for application) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
+- Section 68CB(3C): inserted (with effect on 1 April 2020), on 29 March 2025, by [section 173(3)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979840) (and see [section 173(6)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979840) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section 68CB(3C) (as inserted by 2024 No 19 [s 42](../2024/19-taxation-budget-measures-act-2024.md#LMS964817)): repealed (with effect on 1 April 2021), on 29 March 2025, by [section 173(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979840) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 68CB(7B): inserted (with effect on 1 April 2020), on 30 March 2022, by [section 195(3)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544221) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 68CB(7C): inserted (with effect on 1 April 2020), on 30 March 2022, by [section 195(3)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544221) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 68CB(8): inserted, on 1 April 2020, by [section 206(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS254814) (and see [section 206(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS254814) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
@@ -10361,6 +10496,8 @@ A company or person apportioning its interest expenditure under [section FE 6B](
 - (a) the amendment is only to correct the name of the person named in the approval; and
 - (b) both the person named in the original approval and the person applying for the amendment are members of the same wholly-owned group.
 
+(4C) *\[Repealed\]*
+
 (5) The Commissioner may approve—
 
 - (a) appropriate criteria and methodologies for determining whether an activity is a core research and development activity, a supporting research and development activity, or not a research and development activity at all:
@@ -10384,7 +10521,8 @@ A company or person apportioning its interest expenditure under [section FE 6B](
 - Section 68CC(3): amended (with effect on 1 April 2020), on 30 March 2022, by [section 196(2)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS627597) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 68CC(3): amended, on 1 April 2021, by [section 164(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352712) (and see [section 164(4)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352712) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 68CC(4B): inserted (with effect on 1 April 2020), on 31 March 2023, by [section 184(1)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749923) (and see [section 184(2)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749923) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
-- Section 68CC(4C): inserted (with effect on 1 April 2021), on 4 June 2024, by [section 43(1)](../2024/19-taxation-budget-measures-act-2024.md#LMS964818) (and see [section 43(2)](../2024/19-taxation-budget-measures-act-2024.md#LMS964818) for application) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
+- Section 68CC(4C): inserted (with effect on 1 April 2020), on 29 March 2025, by [section 174(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1009348) (and see [section 174(3)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1009348) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section 68CC(4C) (as inserted by 2024 No 19 [s 43](../2024/19-taxation-budget-measures-act-2024.md#LMS964818)): repealed (with effect on 1 April 2021), on 29 March 2025, by [section 174(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1009348) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 
 </details>
 
@@ -10998,6 +11136,11 @@ A taxpayer who has not provided their investment income payer with their tax fil
 
 (1) This section applies to a constituent entity located in New Zealand under the applied global anti-base erosion rules for a fiscal year in which the constituent entity is an entity to which the global anti-base erosion model rules apply.
 
+(1B) This section does not apply to a constituent entity that is a securitisation entity if—
+
+- (a) another constituent entity is located in New Zealand in the fiscal year; and
+- (b) that other constituent entity is not a securitisation entity.
+
 (2) The constituent entity must provide to the Commissioner a return for the fiscal year, in the form prescribed by the Commissioner, that shows—
 
 - (a) whether or not the constituent entity has a multinational top-up tax liability for the fiscal year; and
@@ -11014,6 +11157,7 @@ A taxpayer who has not provided their investment income payer with their tax fil
 <details><summary>Amendment history</summary>
 
 - Section 78J: inserted, on 1 January 2025, by [section 140(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844391) (and see [section 140(2)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844391) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section 78J(1B): inserted (with effect on 1 January 2025), on 29 March 2025, by [section 175](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1014125) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 
 </details>
 
@@ -14518,7 +14662,7 @@ In this Part—
   - (iv) [section 91AAD or 91AAE](#DLM353636) in relation to livestock; or
   - (v) any of [sections 91AAF to 91AAM](#DLM353642) in relation to depreciation; or
   - (vi) [section EA 3(8)](../2007/97-income-tax-act-2007.md#DLM1514272) of the Income Tax Act 2007 in relation to accrual expenditure; or
-- (ed) the applied global anti-base erosion rules, including commentary and guidance described in section HP 3(3)(b) of the Income Tax Act 2007; or
+- (ed) the applied global anti-base erosion rules, including commentary and guidance described in [section HP 3(3)(b)](../2007/97-income-tax-act-2007.md#LMS1022075) of the Income Tax Act 2007; or
 - (f) any Order in Council or regulation made under [section 225](#DLM359308) of this Act or under any of the Acts listed in paragraphs (a) to (ec) of this subsection, except—
   - (i) any provision to the extent that it is or could be the subject of a determination referred to in paragraph (e), (eb), or (ec); or
   - (ii) [section RD 24](../2007/97-income-tax-act-2007.md#DLM1519993) of the Income Tax Act 2007.
@@ -16847,6 +16991,7 @@ the Commissioner may not amend the assessment so as to increase the amount asses
 
 (1E) Despite subsection (1), the Commissioner may not amend an assessment so as to increase an amount of research and development tax credit if 1 year has passed from the latest date to provide a return of income for the relevant tax year, except if the increase is to take into account—
 
+- (aa) a supplementary return filed using an extension of time under [section 33G](#LMS1368352):
 - (a) a notice of proposed adjustment initiated by a taxpayer in accordance with [section 113E](#LMS200829):
 - (b) a request under [section 113](#DLM354948) initiated by a taxpayer in accordance with [section 113E](#LMS200829).
 
@@ -16888,6 +17033,7 @@ the Commissioner may amend the assessment at any time so as to increase its amou
 - Section 108(1C)(b): amended, on 1 April 2019, by [section 72(2)(e)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55406) (and see [section 72(3)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55406) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 108(1D): inserted (with effect on 3 May 2016), on 30 March 2017, by [section 335](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832888) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 108(1E): replaced (with effect on 1 April 2019), on 30 March 2021, by [section 168](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352715) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section 108(1E)(aa): inserted (with effect on 1 April 2020), on 29 March 2025, by [section 181(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS982193) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 108(2): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 236(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116827) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 108(2)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 108(2)(b): amended, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 483(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
@@ -17537,6 +17683,7 @@ Nothing in this Part applies to—
   - (ii) if the Commissioner refunds or applies tax that should be kept and taken into account in satisfying a taxpayer’s tax liability at a due date, the day after the day on which the Commissioner refunds or applies the tax, unless subparagraph (iib) applies to the taxpayer; and
   - (iib) for a qualifying individual or an individual who is treated as a qualifying individual, if the Commissioner refunds, amends the amount of a refund, or applies tax that should be kept and taken into account in satisfying the individual’s tax liability at a due date, the day after the due date for payment of the tax; and
   - (iii) for a provisional taxpayer to whom [section 120KE(7)](#DLM355315) applies, the day after whichever dates of instalments B, D, and F for their corresponding income year occur 30 days after their last ratio instalment date; and
+  - (iv) for a person who receives an entitlement under the final-year fees-free scheme that exceeds the amount the person is entitled to, the day after the date on which the entitlement was paid to the person; and
 - (b) for overpaid tax, other than a GST refund provided by [section 19C(8)](../1985/141-goods-and-services-tax-act-1985.md#DLM83461) or [20(5)](../1985/141-goods-and-services-tax-act-1985.md#DLM83479) of the Goods and Services Tax Act 1985, or FBT for the final quarter of a tax year, means the later of the following days—
   - (i) if a taxpayer pays too much tax by or after a due date and subparagraph (iv) does not apply—
     - (A) the day after the later of the due date for payment of the tax and the date the payment is made; or
@@ -17582,10 +17729,11 @@ Nothing in this Part applies to—
 
 **taxpayer's paying rate** means the rate of interest established and notified as the taxpayer's paying rate by an Order in Council made under [section 120H](#DLM355158).
 
-(2) For the purposes of this Part, where, at any time,—
+(2) For the purposes of this Part, when, at any time,—
 
 - (a) the tax paid by a taxpayer exceeds the tax payable, the excess is **overpaid tax**; and
-- (b) the tax payable by a taxpayer exceeds the tax paid, the excess is **unpaid tax**.
+- (b) the tax payable by a taxpayer exceeds the tax paid, the excess is **unpaid tax**; and
+- (c) an entitlement paid to a person under the final-year fees-free scheme exceeds the amount the person is entitled to, the excess is **unpaid tax**.
 
 (3) In the definition of **tax paid**, paragraph (a)(i) includes tax paid in excess that is applied under either [section MZ 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) or [section MZ 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004.
 
@@ -17596,6 +17744,7 @@ Nothing in this Part applies to—
 - Section 120C(1) **date interest starts** paragraph (a)(iib): inserted, on 1 April 2019, by [section 77(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55412) (and see [section 77(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55412) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 120C(1) **date interest starts** paragraph (a)(iib): amended (with effect on 1 April 2019), on 23 March 2020, by [section 220(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS264825) (and see [section 220(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS264825) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 120C(1) **date interest starts** paragraph (a)(iii): inserted, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by [section 242(1)(a)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370417) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 120C(1) **date interest starts** paragraph (a)(iv): inserted (with effect on 1 January 2025), on 29 March 2025, by [section 182(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1030120) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 120C(1) **date interest starts** paragraph (b): amended (with effect on 5 February 2017), on 21 February 2017, by [section 113(a)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912651) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 120C(1) **date interest starts** paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 120C(1) **date interest starts** paragraph (b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
@@ -17623,6 +17772,8 @@ Nothing in this Part applies to—
 - Section 120C(1) **interest period** paragraph (b)(iii): repealed, on 21 June 2005 (applying for 2004–05 and later tax years), by [section 145(2)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356080) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 120C(1) **tax paid**: replaced, on 6 October 2009, by [section 662](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401667) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 120C(1) **tax payable**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 120C(2): amended (with effect on 1 January 2025), on 29 March 2025, by [section 182(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1030120) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section 120C(2)(c): inserted (with effect on 1 January 2025), on 29 March 2025, by [section 182(3)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1030120) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 120C(3): inserted, on 24 October 2001 (applying to income years from 1997–98 to 2001–02 (both income years inclusive)), by [section 220(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116809) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 120C(3): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 120C(3): amended, on 26 March 2003 (applying for income years beginning with 1997–98 income year and ending with 2001–02 income year), by [section 109(4)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186728) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
@@ -18504,6 +18655,18 @@ No interest shall be payable by the Commissioner under [section 120D(3)](#DLM355
 <details><summary>Amendment history</summary>
 
 - Section 120VD: inserted, on 1 April 2019, by [section 82](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55416) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS1405738"></a>
+
+#### 120VE Interest on FamilyBoost tax credits
+
+No interest shall be payable by the Commissioner under [section 120D(3)](#DLM355139) on an amount of FamilyBoost tax credit calculated under [subpart MH](../2007/97-income-tax-act-2007.md#LMS976046) of the Income Tax Act 2007.
+
+<details><summary>Amendment history</summary>
+
+- Section 120VE: inserted (with effect on 1 July 2024), on 29 March 2025, by [section 183](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1024383) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 
 </details>
 
@@ -20757,7 +20920,7 @@ The purposes of this Part are—
 
 (1) A member of a large multinational group is liable to pay a penalty under this section if—
 
-- (a) the Commissioner requires the member under [section 17](#DLM350197) to provide information or a document that is treated under [section 17E(2)](#LMS181081) as being in the knowledge, possession, or control of the company; and
+- (a) the Commissioner requires the member under [section 17B](#LMS181063) to provide information or a document that is treated under [section 17E(2)](#LMS181081) as being in the knowledge, possession, or control of the company; and
 - (b) the member fails to provide the information or document within the time allowed by the Commissioner.
 
 (2) The penalty under this section is the amount specified by the Commissioner, which must not exceed $100,000.
@@ -20765,6 +20928,7 @@ The purposes of this Part are—
 <details><summary>Amendment history</summary>
 
 - Section 139AB: inserted, on 27 June 2018, by [section 59](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7506033) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section 139AB(1)(a): amended (with effect on 18 March 2019), on 29 March 2025, by [section 186](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS982334) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 139AB(1)(a): amended (with effect on 18 March 2019), on 30 March 2021, by [section 172](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352718) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
 </details>
@@ -20850,6 +21014,8 @@ The purposes of this Part are—
 - (e) civil penalties for tax and periods described in paragraphs (a) to (d):
 - (f) an electronic sales suppression penalty under [section 141EE](#LMS676092).
 
+(2C) Despite subsection (2), a taxpayer is not liable to pay a late payment penalty or an incremental late payment penalty to the extent to which the relevant tax to pay is the repayment of an overpaid FamilyBoost tax credit calculated under [subpart MH](../2007/97-income-tax-act-2007.md#LMS976046) of the Income Tax Act 2007.
+
 (3) An initial late payment penalty is added to the unpaid tax to which it relates—
 
 - (a) on the day after the default date for the unpaid tax, if it is imposed under subsection (2)(a)(i):
@@ -20905,6 +21071,7 @@ The purposes of this Part are—
 - Section 139B(2B)(bb): inserted (with effect on 1 April 2018), on 18 March 2019, by [section 95](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145069) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 139B(2B)(bc): inserted (with effect on 1 April 2018), on 18 March 2019, by [section 95](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145069) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 139B(2B)(f): inserted, on 30 March 2022, by [section 213(2)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544238) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 139B(2C): inserted (with effect on 1 July 2024), on 29 March 2025, by [section 187](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1024385) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 139B(3): replaced, on 1 April 2008 (applying for unpaid tax that on or after 1 April 2008 becomes due for payment), by [section 243(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172221) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 139B(3A): repealed, on 1 April 2008 (applying for unpaid tax that on or after 1 April 2008 becomes due for payment), by [section 243(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172221) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 139B(3B): replaced, on 17 October 2002 (applying on and after 1 December 2002), by [section 88(4)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149711) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
@@ -26321,7 +26488,7 @@ The information in [section 185I(1)(a) and (b)](#DLM6191605) must be provided to
 
 (2) The person who is the platform operator must comply with all the requirements for reporting platform operators set out in the model reporting standard for digital platforms.
 
-(3) The seller operating on the digital platform must comply with all the requirements to provide information under the model reporting standard for digital platforms to the platform operator.
+(3) The seller operating on the digital platform must comply with all the requirements to provide information to the platform operator to enable the platform operator to comply with its requirements under the model reporting standard for digital platforms.
 
 (4) For the purposes of [Part 11B](#DLM6191600), in the application of the model reporting standard for digital platforms,—
 
@@ -26336,6 +26503,7 @@ The information in [section 185I(1)(a) and (b)](#DLM6191605) must be provided to
 <details><summary>Amendment history</summary>
 
 - Section 185S: inserted, on 1 January 2024, by [section 211](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749952) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 185S(3): replaced (with effect on 1 January 2024), on 29 March 2025, by [section 195](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1018165) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 
 </details>
 
@@ -29236,6 +29404,18 @@ Despite [section 18](#DLM350412), the Commissioner may supply information to an 
 
 </details>
 
+<a id="LMS1366883"></a>
+
+#### 39D Tertiary Education Commission for final-year fees-free scheme
+
+[Section 18](#DLM350412) does not prevent the Commissioner communicating to an officer, employee, or agent of the Tertiary Education Commission any information necessary for the purpose of administering the final-year fees-free scheme.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 39D: inserted (with effect on 1 January 2025), on 29 March 2025, by [section 201(6)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS967463) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+
+</details>
+
 <a id="LMS185713"></a>
 
 ### Subpart 2 Disclosures in provisions related to exchanges of information
@@ -30775,6 +30955,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9): [Part 3](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS963814)
 
 Taxation (Budget Measures) Act 2024 (2024 No 19): [sections 18–24](../2024/19-taxation-budget-measures-act-2024.md#LMS964782), [31](../2024/19-taxation-budget-measures-act-2024.md#LMS964799), [32](../2024/19-taxation-budget-measures-act-2024.md#LMS964800), [41–43](../2024/19-taxation-budget-measures-act-2024.md#LMS964816)
 
