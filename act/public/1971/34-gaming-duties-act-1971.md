@@ -9,9 +9,9 @@ assent: "1971-10-28"
 
 # Gaming Duties Act 1971
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/34-gaming-duties-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/34-gaming-duties-act-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1971/34-gaming-duties-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/34/en/2024-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/34-gaming-duties-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/34-gaming-duties-act-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1971/34-gaming-duties-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/34/en/2025-03-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2024
+**Version as at:** 29 March 2025
 
 **Assent:** 29 October 1971
 
@@ -698,6 +698,7 @@ Every casino operator shall, not later than the last day allowed under [section 
 
 - (a) every reference in those provisions to gaming machine duty were a reference to casino duty; and
 - (b) every reference in those provisions to a gaming machine operator were a reference to a casino operator; and
+- (bb) every reference in those provisions to gaming machine profits were a reference to casino wins; and
 - (c) every reference in those provisions to [section 12D](#DLM399059) were a reference to [section 12O](#DLM399242); and
 - (d) every reference in those provisions to [section 12E](#DLM399062) were a reference to [section 12P](#DLM399249); and
 - (e) every reference in those provisions to [section 12F](#DLM399064) were a reference to [section 12Q](#DLM399251).
@@ -707,6 +708,7 @@ Every casino operator shall, not later than the last day allowed under [section 
 - Section 12R: inserted, on 20 December 1991 (applying to all casino wins arising on or after that date), by section 3 of the Gaming Duties Amendment Act 1991 (1991 No 148).
 - Section 12R: amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 267(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116884) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 12R: amended, on 26 July 1996 (applying with respect to tax obligations, liabilities, and rights that are to be performed under or arise in respect of all races run, all lotteries drawn, all dutiable games played by means of a gaming machine, and all casino wins arising, on or after 1 April 1997), by [section 13](../1996/61-gaming-duties-amendment-act-1996.md#DLM393702) of the Gaming Duties Amendment Act 1996 (1996 No 61).
+- Section 12R(bb): inserted (with effect on 20 December 1991), on 29 March 2025, by [section 250(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979130) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 
 </details>
 
@@ -1129,6 +1131,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9): [section 250(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979130)
 
 Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11): sections [179](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945323), [180](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945348)
 
