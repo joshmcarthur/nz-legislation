@@ -9,7 +9,7 @@ assent: "2025-03-29"
 
 # Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/9/en/2025-03-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/9/en/2025-03-29B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 29 March 2025
 
@@ -27,7 +27,7 @@ This Act is the Taxation (Annual Rates for 2024–25, Emergency Response, and Re
 
 #### 2 Commencement
 
-(1) This Act comes into force on the day after the date on which it receives the Royal assent, except as provided in this section.
+(1) This Act comes into force on 30 March 2025, except as provided in this section.
 
 (2) [Section 250(2)](#LMS979130) comes into force on 20 December 1991.
 
@@ -102,6 +102,12 @@ This Act is the Taxation (Annual Rates for 2024–25, Emergency Response, and Re
 (37) [Section 148(5)](#LMS969103) comes into force on 1 April 2029.
 
 (38) [Sections 86(2)](#LMS963802) and [87(3) and (4)(b)](#LMS963805) come into force on the date on which [section 10](../2023/35-deposit-takers-act-2023.md#LMS490395) of the Deposit Takers Act 2023 comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1): editorial change made by the PCO, on 10 April 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(m)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="LMS963786"></a>
 
