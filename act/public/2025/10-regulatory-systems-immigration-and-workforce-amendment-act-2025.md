@@ -9,7 +9,7 @@ assent: "2025-03-29"
 
 # Regulatory Systems (Immigration and Workforce) Amendment Act 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/10/en/2025-03-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/10/en/2025-03-29B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 29 March 2025
 
@@ -27,11 +27,18 @@ This Act is the Regulatory Systems (Immigration and Workforce) Amendment Act 202
 
 #### 2 Commencement
 
-(1) This Act comes into force on the day after Royal assent, with some exceptions.
+(1) This Act comes into force on 30 March 2025, with some exceptions.
 
-(2) [Sections 19](#LMS963958) and [64](#LMS964013) come into force on 1 April 2025.
+(2) [Sections 19](#LMS963958), [64](#LMS964013), and [65](#LMS1002514) come into force on 1 April 2025.
 
 (3) [Sections 47 to 53](#LMS963994) come into force on 1 July 2025.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1): editorial change made by the PCO, on 9 May 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(m)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 2(2): editorial change made by the PCO, on 1 April 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(iii)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="LMS963932"></a>
 
