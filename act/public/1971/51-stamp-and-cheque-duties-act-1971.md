@@ -9,17 +9,17 @@ assent: "1971-11-18"
 
 # Stamp and Cheque Duties Act 1971
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/51-stamp-and-cheque-duties-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/51-stamp-and-cheque-duties-act-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1971/51-stamp-and-cheque-duties-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/51/en/2017-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/51-stamp-and-cheque-duties-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/51-stamp-and-cheque-duties-act-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1971/51-stamp-and-cheque-duties-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/51/en/2025-03-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2017
+**Version as at:** 29 March 2025
 
 **Assent:** 19 November 1971
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Inland Revenue Department.
 
@@ -1321,7 +1321,7 @@ In this Part, unless the context otherwise requires,—
 
 **leviable value** means, in respect of any registered security at the time of any payment of interest in respect of that registered security, the amount of that payment of interest
 
-**money lent** has the meaning assigned to that term by section YA 1 of the Income Tax Act 2007; and **money lending** has a corresponding meaning
+**money lent** has the meaning assigned to that term by [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007; and **money lending** has a corresponding meaning
 
 **paid** and **payment** each has the meaning corresponding to paragraph (a) of the definition of pay in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
@@ -1352,16 +1352,19 @@ In this Part, unless the context otherwise requires,—
 
 #### 86G Application to register securities
 
-Any approved issuer may apply to the Commissioner, in writing and in such form as the Commissioner may approve, for registration of—
+(1) Any approved issuer may apply to the Commissioner, in writing and in such form as the Commissioner may approve, for registration of—
 
 - (a) any transaction involving money lent to that approved issuer; or
 - (b) any class of transactions involving money lent to that approved issuer—
 
 as a registered security or registered securities for the purposes of this Part.
 
+(2) For the purposes of subsection (1), an approved issuer that is a limited partnership eligible to elect to pay approved issuer levy in relation to a security under [section 32M(1B)](../1994/166-tax-administration-act-1994.md#DLM1264423) of the Tax Administration Act 1994 may also apply for registration of any transaction or class of transactions involving money lent by that approved issuer.
+
 <details><summary>Amendment history</summary>
 
 - Section 86G: inserted, on 1 August 1991, by section 2 of the Stamp and Cheque Duties Amendment Act (No 2) 1991 (1991 No 76).
+- Section 86G(2): inserted (with effect on 1 April 2008 and applying for 2008–09 and later tax years), on 29 March 2025, by [section 252(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979573) (and see [section 252(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979573) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 
 </details>
 
@@ -1371,7 +1374,7 @@ as a registered security or registered securities for the purposes of this Part.
 
 (1) A person may apply to the Commissioner for a refund of an amount of approved issuer levy if and to the extent to which—
 
-- (a) the levy is, or has been, paid by a person in relation to an amount that is treated as paid under section RZ 13(2) of the Income Tax Act 2007:
+- (a) the levy is, or has been, paid by a person in relation to an amount that is treated as paid under [section RZ 13(2)](../2007/97-income-tax-act-2007.md#DLM7228612) of the Income Tax Act 2007:
 - (b) a reduction in the interest payable, or an amount treated as interest under [section FG 3](../2007/97-income-tax-act-2007.md#DLM7219805) of that Act, arises through the application of a transfer pricing adjustment under [section GC 7](../2007/97-income-tax-act-2007.md#DLM1517093) of that Act.
 
 (2) The person may ask the Commissioner to apply some or all of the amount of a refund under this section to satisfy, or partly satisfy, a liability under the Inland Revenue Acts.
@@ -1460,7 +1463,7 @@ the Commissioner shall, within 20 working days after receipt of the application 
 
 - Section 86IB: inserted, on 7 May 2012, by [section 149](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324226) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section 86IB(1)(b)(i): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 86IB(1)(b)(i): amended (with effect on 1 December 2014), on 30 March 2017, by [section 376](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030640) of the  Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 86IB(1)(b)(i): amended (with effect on 1 December 2014), on 30 March 2017, by [section 376](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030640) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 86IB(1)(e)(i): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
@@ -2354,21 +2357,25 @@ Section 13.
 
 *Amendment(s) incorporated in the Act(s).*
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Stamp and Cheque Duties Act 1971 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Stamp and Cheque Duties Act 1971 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9): [section 252](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979573)
 
 Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14): [sections 373–377](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832931)
 
