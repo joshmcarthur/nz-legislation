@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2025-02-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2025-03-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 February 2025
+**Version as at:** 29 March 2025
 
 **Assent:** 1 November 2007
 
@@ -943,6 +943,7 @@ amount, business, income, personal property
 | 3 | An instrument to transfer the land to the person was not registered before the person’s bright-line end date | The date the person acquired an estate or interest in the land under [section CB 15B](#DLM6187205) |
 | 4 | The land was acquired from another person on completion of a land development or subdivision | The date the sale and purchase agreement for the developed or subdivided land was entered into |
 | 5 | The land results from the person subdividing their land (the **undivided land**) | The person’s bright-line start date for the undivided land |
+| 5B | The land results from the person subdividing land they co-own | The date given by [section CW 3C](#LMS837846) (Certain partitions or subdivisions of land) |
 | 6 | The land is a freehold estate converted from a lease with perpetual right of renewal | The date of the grant of the leasehold estate |
 | 7 | A joint tenancy is converted to a tenancy in common or a tenancy in common is converted to a joint tenancy | To the extent the person’s share or notional share in the land is unchanged, the person’s bright-line start date for the land before the conversion |
 | 8 | A change of trustees | Where land is transferred from a trustee of a trust (**trustee A**) to another trustee of the trust **(trustee B**) as a result of a change in trustees, trustee B’s bright-line start date is the bright-line start date trustee A had for the land |
@@ -965,11 +966,15 @@ amount, business, income, personal property
 
 **When this section does not apply**
 
-(5) This section does not apply to a person’s disposal of residential land if—
+(5) This section does not apply—
 
-- (a) any of [sections CB 6 to CB 12](#DLM1512414) apply:
-- (b) [section CB 16A](#DLM6663109) applies:
-- (c) [section FC 9](#DLM6663140) (Residential land transferred to executor, administrator, or beneficiary on death of person) applies.
+- (a) to a disposal of land by—
+  - (i) an executor or administrator who acquired the land in the circumstances described in [section FC 1(1)(a)](#DLM1516374) (Disposals to which this subpart applies):
+  - (ii) a beneficiary who acquired the land in the circumstances described in [section FC 1(1)(b)](#DLM1516374):
+- (b) if—
+  - (i) any of [sections CB 6 to CB 12](#DLM1512414) apply:
+  - (ii) [section CB 16A](#DLM6663109) applies:
+  - (iii) [section FC 9](#DLM6663140) (Residential land transferred to executor, administrator, or beneficiary on death of person) applies.
 
 **Relationship with subject matter**
 
@@ -980,6 +985,8 @@ amount, bright-line end date, bright-line start date, dispose, income, land, lea
 <details><summary>Amendment history</summary>
 
 - Section CB 6A: replaced, on 1 July 2024, by [section 8(3)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844229) (and see [section 8(4)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844229) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section CB 6A table row 5B: inserted (with effect on 1 July 2024), on 29 March 2025, by [section 5(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS963788) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section CB 6A(5): replaced (with effect on 1 July 2024), on 29 March 2025, by [section 5(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS963788) (and see [section 5(3)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS963788) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 
 </details>
 
@@ -1475,16 +1482,16 @@ amount, company, consolidated group, income, Kāinga Ora–Homes and Communities
 
 (1) This section applies to a person for a disposal of land acquired from a co-owner on a partition or subdivision if—
 
-- (a) the person derives income from the disposal under [section CB 10(2)](#DLM1512425) or [CB 15(1)](#DLM1512439); and
-- (b) at the time the person originally acquired their interest in the land that was partitioned or subdivided, the person was not associated with a person that carried on a business of developing land or dividing land into lots.
+- (a) the person derives income from the disposal under [section CB 15(1)](#DLM1512439); and
+- (b) had the person disposed of their interest in the land that was partitioned or subdivided immediately before the partition or subdivision, [section CB 15(1)](#DLM1512439) would not have applied to the disposal.
 
-**Exclusion from some land provisions where no or minor acquisition of land while associated**
+**Exempt income when no or minor acquisition of land on partition or subdivision**
 
-(2) The amount of income the person derives under [section CB 10(2)](#DLM1512425) or [CB 15(1)](#DLM1512439) from disposing of the land is exempt income if the person’s end value proportion under [section CW 3C](#LMS837846) (Certain partitions or subdivisions of land) is no more than 105% of their acquisition proportion under section CW 3C.
+(2) The amount of income the person derives under section [CB 15(1)](#DLM1512439) from disposing of the land is exempt income if the person’s end value proportion under [section CW 3C](#LMS837846) (Certain partitions or subdivisions of land) is no more than 105% of their acquisition proportion under section CW 3C.
 
-**Partial exclusion from some land provisions where more than minor acquisition of land while associated**
+**Partially exempt income when more than minor acquisition of land on partition or subdivision**
 
-(3) If subsection (2) does not apply, the amount of income the person derives under [section CB 10(2)](#DLM1512425) or [CB 15(1)](#DLM1512439) from disposing of the land is reduced by the amount calculated by the formula—
+(3) If subsection (2) does not apply, the amount of income the person derives under section [CB 15(1)](#DLM1512439) from disposing of the land is exempt income to the extent given by the formula—
 
 amount derived x (acquisition proportion ÷ end value proportion).
 
@@ -1508,11 +1515,20 @@ amount derived x (acquisition proportion ÷ end value proportion).
 
 (8) If subsection (2) or (3) applies to prevent an amount from being income of a person who is a member of a wholly-owned group of companies or a consolidated group, the amount is not income of the person under [section CV 1](#DLM1513087) or [CV 2](#DLM1513089) (which apply to group companies and consolidated groups).
 
-amount, associated, consolidated group, co-owner, dispose, exempt income, income, land, wholly-owned group of companies
+acquisition proportion, amount, associated, consolidated group, co-owner, dispose, end value proportionexempt income, income, land, wholly-owned group of companies
 
 <details><summary>Amendment history</summary>
 
 - Section CB 15E: inserted (with effect on 27 March 2021), on 28 March 2024, by [section 11](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS917552) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section CB 15E(1)(a): replaced (with effect on 27 March 2021), on 29 March 2025, by [section 6(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS963789) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section CB 15E(1)(b): replaced (with effect on 27 March 2021), on 29 March 2025, by [section 6(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS963789) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section CB 15E(2) heading: replaced (with effect on 27 March 2021), on 29 March 2025, by [section 6(3)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS963789) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section CB 15E(2): amended (with effect on 27 March 2021), on 29 March 2025, by [section 6(4)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS963789) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section CB 15E(3) heading: replaced (with effect on 27 March 2021), on 29 March 2025, by [section 6(5)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS963789) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section CB 15E(3): amended (with effect on 27 March 2021), on 29 March 2025, by [section 6(6)(a)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS963789) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section CB 15E(3): amended (with effect on 27 March 2021), on 29 March 2025, by [section 6(6)(b)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS963789) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section CB 15E list of defined terms **acquisition proportion**: inserted (with effect on 27 March 2021), on 29 March 2025, by [section 6(7)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS963789) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section CB 15E list of defined terms **end value proportion**: inserted (with effect on 27 March 2021), on 29 March 2025, by [section 6(7)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS963789) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 
 </details>
 
@@ -2409,7 +2425,7 @@ amount, income, partner, partnership
 
 **Surrender of unit: emissions relating to post-1989 forest land**
 
-(4) The person is treated as selling the unit for an amount of zero if the person surrenders the emissions unit in relation to post-1989 forest land.
+(4) The person is treated as selling the unit for an amount of zero if the person surrenders the emissions unit in relation to post-1989 forest land, including for ceasing an activity in relation to post-1989 forest land.
 
 **Surrender of unit: under forest sink covenant**
 
@@ -2427,7 +2443,8 @@ amount, income, partner, partnership
 (6) The person is treated as selling a post-1989 forest land emissions unit or forest sink emissions unit for an amount equal to the unit's market value if the person surrenders the emissions unit other than—
 
 - (a) for emissions in relation to post-1989 forest land:
-- (b) by a transfer to the Crown required by a permanent forestry scheme.
+- (b) by a transfer to the Crown required by a permanent forestry scheme:
+- (c) for ceasing an activity in relation to post-1989 forest land.
 
 **Surrender of unit: free unit other than forest land unit**
 
@@ -2474,12 +2491,14 @@ amount, convert, emissions unit, fishing quota emissions unit, forest land emiss
 <details><summary>Amendment history</summary>
 
 - Section CB 36: substituted (with effect on 1 January 2009), on 6 October 2009, by [section 10](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178406) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CB 36(4): amended (with effect on 1 January 2009), on 29 March 2025, by [section 8(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1016733) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section CB 36(4): amended (with effect on 1 July 2010), on 17 July 2013, by [section 5](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256202) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section CB 36(4B) heading: inserted (with effect on 1 January 2009), on 7 September 2010, by [section 6(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546311) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section CB 36(4B): inserted (with effect on 1 January 2009), on 7 September 2010, by [section 6(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546311) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section CB 36(6) heading: substituted (with effect on 1 January 2009), on 7 September 2010, by [section 6(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546311) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section CB 36(6): substituted (with effect on 1 January 2009), on 7 September 2010, by [section 6(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546311) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section CB 36(6)(b): replaced, on 23 June 2020, by [section 279](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS146262) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section CB 36(6)(c): inserted (with effect on 1 January 2009), on 29 March 2025, by [section 8(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1016733) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section CB 36(7): substituted (with effect on 1 July 2010), on 21 December 2010, by [section 27](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123482) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section CB 36(8): amended, on 23 June 2020, by [section 279](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS146262) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section CB 36(8B) heading: inserted, on 23 June 2020, by [section 279](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS146262) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
@@ -2871,6 +2890,49 @@ income, natural resource, pay, royalty, standing timber
 <details><summary>Amendment history</summary>
 
 - Section CC 9 list of defined terms **natural resource**: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+
+</details>
+
+<a id="LMS1426155"></a>
+
+#### CC 9B Resale royalties
+
+**When this section applies**
+
+(1) This section applies when—
+
+- (a) a person receives a resale royalty in respect of the resale of an original visual artwork under [section 18](../2023/59-resale-right-for-visual-artists-act-2023.md#LMS813927) of the Resale Right for Visual Artists Act 2023; and
+- (b) the resale royalty is income of the person under [section CB 1](#DLM1512399) (Amounts derived from business).
+
+**Income**
+
+(2) The amount of the resale royalty retained by the collection agency under [section 20](../2023/59-resale-right-for-visual-artists-act-2023.md#LMS817093) of the Resale Right for Visual Artists Act 2023 is treated as income of the person.
+
+collection agency, income, resale royalty
+
+<details><summary>Amendment history</summary>
+
+- Section CC 9B: inserted (with effect on 1 December 2024), on 29 March 2025, by [section 10](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1030076) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+
+</details>
+
+<a id="LMS1427409"></a>
+
+#### CC 9C Amount of resale royalty retained by collection agency
+
+**When this section applies**
+
+(1) This section applies when the collection agency receives an amount of a resale royalty under [section 17](../2023/59-resale-right-for-visual-artists-act-2023.md#LMS742691) of the Resale Right for Visual Artists Act 2023.
+
+**Income**
+
+(2) The amount is not income of the collection agency except to the extent of the amount that the collection agency is entitled to retain under [section 20](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1008420) of that Act.
+
+collection agency, income, resale royalty
+
+<details><summary>Amendment history</summary>
+
+- Section CC 9C: inserted (with effect on 1 December 2024), on 29 March 2025, by [section 10](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1030076) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 
 </details>
 
@@ -4692,7 +4754,7 @@ amount, company, dividend, pay
   - (i) if the company existed before 1 July 1994, the amount calculated under subsection (3); and
   - (ii) in any other case, zero:
 - (b) **subscriptions**, subject to subsections (6) to (21), is the total amount of consideration that the company received, after 30 June 1994 and before the calculation time, for the issue of shares of the same class (the **class**) as the share, ignoring [section HB 1](#DLM3676672) (Look-through companies are transparent), and including consideration for the issue of shares by the company as a result of the application of [section CE 6](#DLM1512795) (Trusts are nominees):
-- (c) **returns**, subject to subsections (22) and (23), is the total amount of consideration that the company paid, after 30 June 1994 and before the calculation time, on the cancellation of shares in the relevant class and that was not a dividend because of [section CD 22](#DLM1512596), [CD 23B](#DLM4880803), or [CD 24](#DLM1512626) or a corresponding provision of an earlier Act:
+- (c) **returns**, subject to subsections (22) to (25), is the total amount of consideration that the company paid, after 30 June 1994 and before the calculation time, on the cancellation of shares in the relevant class and that was not a dividend because of [section CD 22](#DLM1512596), [CD 23B](#DLM4880803), or [CD 24](#DLM1512626) or a corresponding provision of an earlier Act:
 - (d) **look-through company returns** is the total amount of consideration that the company paid, before the calculation time, on the cancellation or buyback of shares in the relevant class while the company was a look-through company, ignoring [section HB 1](#DLM3676672).
 
 **1 July 1994 balance**
@@ -4957,6 +5019,7 @@ amalgamated company, amalgamating company, amalgamation, amount, associated pers
 - Section CD 43(1) formula: amended, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 29(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425511) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section CD 43(2)(b): amended, on 30 March 2021, by [section 16](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS438716) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section CD 43(2)(b): amended, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 29(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425511) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section CD 43(2)(c): amended (with effect on 1 April 2008), on 29 March 2025, by [section 11(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS963790) (and see [section 11(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS963790) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section CD 43(2)(c): amended (with effect on 1 October 2012), on 2 November 2012, by [section 10(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985827) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section CD 43(2)(c): amended, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 29(3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425511) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section CD 43(2)(d): added, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 29(3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425511) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
@@ -5075,7 +5138,7 @@ This subsection is overridden by subsection (6).
 - (c) an amount is derived by the company from another company on liquidation of the other company that is excluded from being a dividend as a result of [section CD 26(2)(b)](#DLM1512630) and this section; or
 - (d) an amount is derived by the company that is attributable to a revaluation of livestock in the 1992–93 tax year or a later tax year under section 86D of the Income Tax Act 1976 or [section EC 16](#DLM1514379) (Valuation under herd scheme) or [EC 20](#DLM1514392) (Herd livestock disposed of before values determined); or
 - (db) an amount is derived by the company that is attributable to the difference between the consideration for disposal or acquisition of livestock and the value of that livestock under [section EC 4C](#DLM5498096) (Value and timing of transfers); or
-- (dc) an amount is derived by the company that is subject to [section HC 38(3)](#LMS960436) (Beneficiary income of certain close companies); or
+- (dc) an amount is derived by the company that is subject to [section HC 38(3)](#LMS960436) (Beneficiary income of certain close companies), in which case the capital gain amount is this amount less the tax paid by the trustee in respect of the amount under [section HC 24](#DLM1517320) (Trustees’ obligations); or
 - (e) the amount is described in [section CZ 9(1)](#DLM1513521) (Available capital distribution amount: 1965 and 1985–1992).
 
 **Disposal of shares received in a share-for-share exchange**
@@ -5203,7 +5266,7 @@ adjusted tax value, amalgamated company, amalgamating company, amalgamation, amo
 
 - Section CD 44(7)(b): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 4(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819601) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section CD 44(7)(db): inserted (with effect on 28 March 2012), on 24 February 2016, by [section 75(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391618) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
-- Section CD 44(7)(dc): inserted, on 1 April 2024, by [section 15(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844231) (and see [section 15(2)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844231) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section CD 44(7)(dc): replaced (with effect on 1 April 2024), on 29 March 2025, by [section 12(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS963791) (and see [section 12(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS963791) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section CD 44(7B) heading: inserted, on 30 March 2022, by [section 54(1)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544059) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section CD 44(7B): inserted, on 30 March 2022, by [section 54(1)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544059) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section CD 44(8B) heading: inserted (with effect on 1 April 2008), on 30 March 2017, by [section 23(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832346) (and see [section 23(8)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832346)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
@@ -7283,6 +7346,29 @@ amount, income, income year
 
 </details>
 
+<a id="LMS1426222"></a>
+
+#### CH 5B Adjustments for certain flat-rate credits under platform economy rules
+
+**Who this section applies to**
+
+(1) This section applies to a person who, under the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034),—
+
+- (a) is an underlying supplier of goods and services; and
+- (b) has an amount of a flat-rate credit, as defined in [section 2(1)](../1985/141-goods-and-services-tax-act-1985.md#DLM81045) of that Act, that they include in their assessable income for an income year.
+
+**Income**
+
+(2) The amount of the credit received by the person is income of the person for the income year.
+
+amount, assessable income, income, income year
+
+<details><summary>Amendment history</summary>
+
+- Section CH 5B: inserted (with effect on 1 April 2024), on 29 March 2025, by [section 17(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979198) (and see [section 17(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979198) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+
+</details>
+
 ### Finance leases
 
 <a id="DLM1512859"></a>
@@ -7719,12 +7805,14 @@ FIF income, income
   - (v) the exemption in [section EX 35](#DLM1515530) (Exemption for interest in FIF resident in Australia):
   - (vi) the 10-year exemption for a venture capital company emigrating to a grey list country in [section EX 36](#DLM1515532) (Venture capital company emigrating to grey list country: 10-year exemption):
   - (vii) the 10-year exemption for a grey list company owning a New Zealand venture capital company in [section EX 37](#DLM1515534) (Grey list company owning New Zealand venture capital company: 10-year exemption):
+  - (viib) the exemption for shares in a grey list company acquired under a venture investment agreement in [section EX 37B](#DLM1699205) (Share in grey list company acquired under venture investment agreement):
   - (viii) the exemption for an employee share scheme of a grey list company in [section EX 38](#DLM1515537) (Exemptions for employee share schemes):
   - (ix) the terminating exemption for a grey list company with numerous New Zealand shareholders in [section EX 39](#DLM1515539) (Terminating exemption for grey list company with numerous New Zealand shareholders):
   - (x) the terminating exemption for a grey list company investing in Australasian equities in [section EZ 32](#DLM1516104) (Terminating exemption for grey list FIF investing in Australasian listed equities):
   - (xi) the foreign exchange control exemption in [section EX 40](#DLM1515542) (Foreign exchange control exemption):
   - (xii) the exemption for a non-resident or transitional resident in [section EX 41](#DLM1515544) (Income interest of non-resident or transitional resident):
   - (xiii) *\[Repealed\]*
+  - (xiva) the exemption for an interest in a foreign superannuation scheme that is not a FIF superannuation interest in [section EX 42B](#DLM6036663) (Interests in foreign superannuation scheme other than FIF superannuation interests):
   - (xiv) the annuity or pension exemption in [section EX 43](#DLM1515551) (Non-resident’s pension or annuity exception):
   - (xv) an exemption for a non-attributing active FIF given by [sections EX 50](#DLM1515572), [EX 18A(2)(b)(i)](#DLM2543371), and [EX 21B](#DLM2550747) (which relate to the attributable FIF income method and FIFs corresponding to non-attributing active CFCs); and
 - (d) if the person is a natural person,—
@@ -7770,7 +7858,7 @@ FIF income, income
   - (ii) is required by a court order to settle on the trust the proceeds of damages or compensation for the beneficiaries of the trust:
 - (d) the settlor of the trust is the Accident Compensation Corporation.
 
-accounting period, amount, associated person, attributable FIF income method, attributing interest, calculation method, CFC, employee share scheme, FIF, FIF income, foreign company, foreign superannuation scheme, grey list, grey list company, income, income interest, income year, life insurance policy, loss, New Zealand resident, non-attributing Australian CFC, non-resident, relative, settlor, shareholder, transitional resident, trustee, unit trust
+accounting period, amount, associated person, attributable FIF income method, attributing interest, calculation method, CFC, employee share scheme, FIF, FIF income, FIF superannuation interest, foreign company, foreign superannuation scheme, grey list, grey list company, income, income interest, income year, life insurance policy, loss, New Zealand resident, non-attributing Australian CFC, non-resident, relative, settlor, shareholder, transitional resident, trustee, unit trust, venture investment agreement
 
 2004 No 35 s [CQ 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -7778,9 +7866,11 @@ accounting period, amount, associated person, attributable FIF income method, at
 
 - Section CQ 5(1)(c)(iii): replaced (with effect on 1 April 2014), on 24 February 2016, by [section 82(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391626) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section CQ 5(1)(c)(v): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 8(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324015) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section CQ 5(1)(c)(viib): inserted (with effect on 1 April 2008), on 29 March 2025, by [section 18(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS969926) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section CQ 5(1)(c)(viii): amended (with effect on 29 September 2018), on 31 March 2023, by [section 19(1)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749673) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section CQ 5(1)(c)(viii): amended, on 29 September 2018, by [section 24(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175244) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CQ 5(1)(c)(xiii): repealed, on 1 April 2014, by [section 9](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198132) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section CQ 5(1)(c)(xiva): inserted (with effect on 1 April 2014), on 29 March 2025, by [section 18(3)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS969926) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section CQ 5(1)(c)(xiv): amended, on 24 February 2016, by [section 82(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391626) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section CQ 5(1)(c)(xiv): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 8(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324015) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section CQ 5(1)(c)(xv): inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 8(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324015) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
@@ -7798,10 +7888,12 @@ accounting period, amount, associated person, attributable FIF income method, at
 - Section CQ 5 list of defined terms **attributable FIF income method**: inserted (with effect on 1 July 2011), on 7 May 2012, by [section 8(5)(b)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324015) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section CQ 5 list of defined terms **branch equivalent method**: repealed (with effect on 1 July 2011), on 7 May 2012, by [section 8(5)(a)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324015) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section CQ 5 list of defined terms **employee share scheme**: inserted (with effect on 29 September 2018), on 31 March 2023, by [section 19(2)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749673) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section CQ 5 list of defined terms **FIF superannuation interest**: inserted (with effect on 1 April 2014), on 29 March 2025, by [section 18(5)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS969926) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section CQ 5 list of defined terms **loss**: inserted (with effect on 1 July 2011), on 7 May 2012, by [section 8(5)(b)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324015) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section CQ 5 list of defined terms **non-attributing active FIF**: repealed, on 29 September 2018, by [section 24(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175244) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CQ 5 list of defined terms **non-attributing Australian CFC**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 30(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400151) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CQ 5 list of defined terms **settlor**: inserted, on 24 February 2016, by [section 243](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391966) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section CQ 5 list of defined terms **venture investment agreement**: inserted (with effect on 1 April 2008), on 29 March 2025, by [section 18(4)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS969926) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 
 </details>
 
@@ -9127,9 +9219,9 @@ associated mining operations, exploration permit, land, lease, listed industrial
 - (a) the company is for that income year part of a wholly-owned group of companies; and
 - (b) had the group of companies been a single company, the amount would have been income of that single company.
 
-**Relationship with section CB 15D**
+**Relationship with sections CB 15D and CB 15E**
 
-(2) Subsection (1) is overridden by [section CB 15D](#LMS177309) (Kāinga Ora–Homes and Communities and wholly-owned group).
+(2) Subsection (1) is overridden by [sections CB 15D](#LMS177309) (Kāinga Ora–Homes and Communities and wholly-owned group) and [CB 15E](#LMS952988) (Disposals of land subject to [section CW 3C](#LMS837846)).
 
 amount, company, income, income year, wholly-owned group of companies
 
@@ -9138,8 +9230,9 @@ amount, company, income, income year, wholly-owned group of companies
 <details><summary>Amendment history</summary>
 
 - Section CV 1(1) heading: inserted (with effect on 1 July 2017), on 18 March 2019, by [section 134(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55477) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section CV 1(2) heading: amended (with effect on 27 March 2021), on 29 March 2025, by [section 19(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1008408) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section CV 1(2): inserted (with effect on 1 July 2017), on 18 March 2019, by [section 134(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55477) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
-- Section CV 1(2): amended (with effect on 1 October 2019), on 23 March 2020, by [section 190](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS261472) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section CV 1(2): amended (with effect on 27 March 2021), on 29 March 2025, by [section 19(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1008408) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 
 </details>
 
@@ -9155,9 +9248,9 @@ amount, company, income, income year, wholly-owned group of companies
 
 (2) The amount is treated as income of the company.
 
-**Relationship with sections CB 15C and CB 15D**
+**Relationship with sections CB 15C to CB 15E**
 
-(3) Subsection (2) is overridden by [sections CB 15C](#DLM7209274) and [CB 15D](#LMS177309) (which apply to bodies linked or associated with a local authority or companies in the same wholly-owned group as Kāinga Ora–Homes and Communities).
+(3) Subsection (2) is overridden by [sections CB 15C](#DLM7209274) and [CB 15D](#LMS177309) (which apply to bodies linked or associated with a local authority or companies in the same wholly-owned group as Kāinga Ora–Homes and Communities), and [CB 15E](#LMS952988) (Disposals of land subject to section CW 3C).
 
 amount, company, consolidated group, income
 
@@ -9167,7 +9260,9 @@ amount, company, consolidated group, income
 
 - Section CV 2(1): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 27 February 2014, by [section 15(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198164) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section CV 2(3) heading: replaced (with effect on 1 July 2017), on 18 March 2019, by [section 135](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55478) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section CV 2(3) heading: amended (with effect on 27 March 2021), on 29 March 2025, by [section 20(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1008420) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section CV 2(3): replaced (with effect on 1 July 2017), on 18 March 2019, by [section 135](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55478) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section CV 2(3): amended (with effect on 27 March 2021), on 29 March 2025, by [section 20(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1008420) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section CV 2(3): amended (with effect on 1 October 2019), on 23 March 2020, by [section 190](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS261472) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
@@ -9633,45 +9728,85 @@ exempt income, forestry company, interest, Maori investment company, pay, qualif
 
 #### CW 3C Certain partitions or subdivisions of land
 
-**Exempt income where no more than minor economic disposal of land**
+**Exempt income when no more than minor economic disposal of land**
 
-(1) An amount that a person who is a co-owner of land derives from disposing of land to another co-owner on a partition or subdivision is exempt income if the person’s proportion of the value of the land they receive on the partition or subdivision out of the total value of the land still held by persons who were co-owners, whether alone or jointly or in common with another person, is no less than 95% of their contribution to the cost of the land, including costs to subdivide, develop, and build on the land, as a proportion of the total cost.
+(1) An amount that a person who is a co-owner of land derives from disposing of land to another co-owner on a partition or subdivision is exempt income if the person’s end value proportion is no less than 95% of their acquisition proportion.
 
-**Partially exempt income where more than minor economic disposal of land**
+**Partially exempt income when more than minor economic disposal of land**
 
 (2) If subsection (1) does not apply, an amount that a person who is a co-owner of land derives from disposing of land to another co-owner on a partition or subdivision is exempt income to the extent given by the following formula:
 
-amount derived – (total land value x (acquisition proportion – end value proportion)).
+amount derived − (total land value × (acquisition proportion − end value proportion)).
 
-**Definition of items in formula**
+**Acquisition date for land provisions when no more than minor acquisition of land**
 
-(3) The items in the formula are defined in subsections (4) to (7).
+(3) For the purposes of the land provisions and [sections CB 12 to CB 14](#DLM1512433) (which relate to income from disposals of land), if the person’s end value proportion is no more than 105% of their acquisition proportion, they are treated as acquiring the land they receive on the partition or subdivision on the date they acquired their interest in the undivided land or the date they are treated by [section CB 15(2)](#DLM1512439) (Transactions between associated persons) as acquiring their interest in the undivided land, whichever is earlier.
 
-**Amount derived**
+**Acquisition date for land provisions when more than minor acquisition of land**
 
-(4) **Amount derived** is the amount a co-owner receives from the disposal of their interest in the land to another co-owner on a partition or subdivision.
+(4) For the purposes of the land provisions and [sections CB 12 to CB 14](#DLM1512433), if the person’s end value proportion is more than 105% of their acquisition proportion, they are treated as acquiring the land they receive on the partition or subdivision as follows:
 
-**Total land value**
+- (a) for the original land, being the proportion of land remaining after the calculation in paragraph (b), on the date they acquired their interest in the undivided land or the date they are treated by [section CB 15(2)](#DLM1512439) as acquiring their interest in the undivided land, whichever is earlier:
+- (b) for the additional land, being the proportion of the land calculated using the following formula, on the date the person became entitled to the additional land or, to the extent the additional land is acquired from an associated person, the date they are treated by [section CB 15(2)](#DLM1512439) as acquiring the additional land:
 
-(5) **Total land value** is the total value of the land held by all persons who were co-owners, whether alone or jointly or in common with another person, at the end of the partition or subdivision.
+  (end value proportion − acquisition proportion) ÷ end value proportion.
 
-**Acquisition proportion**
+**Bright-line start date when no more than minor acquisition of land**
 
-(6) **Acquisition proportion** is the person’s contribution to the cost of the land, including costs to subdivide, develop, and build on the land, as a proportion of the total cost.
+(5) If the person’s end value proportion is no more than 105% of their acquisition proportion, their bright-line start date for the land they receive on the partition or subdivision is their bright-line start date for the undivided land.
 
-**End value proportion**
+**Bright-line start date when more than minor acquisition of land**
+
+(6) If the person’s end value proportion is more than 105% of their acquisition proportion, their bright-line start date for the land they receive on the partition or subdivision is as follows:
+
+- (a) for the **original land**, being the amount of land remaining after the calculation in paragraph (b), their bright-line start date for the undivided land:
+- (b) for the **additional land**, being the proportion of the land calculated using the following formula, the date the person became entitled to the additional land:
+
+  (end value proportion − acquisition proportion) ÷ end value proportion.
+
+**Transitional rule for change in terminology**
+
+(6B) For the purposes of subsections (5) and (6), if the undivided land was acquired before 1 July 2024, the bright-line acquisition date for the land is treated as the bright-line start date.
+
+**Meaning of end value proportion**
 
 (7) **End value proportion** is the person’s proportion of the value of the land they receive, whether alone or jointly or in common with another person, on the partition or subdivision out of the total value of the land still held by persons who were co-owners.
 
+**Meaning of acquisition proportion**
+
+(8) **Acquisition proportion** is the person’s contribution to the cost of the land, including costs to subdivide, develop, and build on the land, as a proportion of total cost.
+
 **Meaning of co-owner**
 
-(8) **Co-owner**, in relation to land, includes a company in which the person is a shareholder, a person acting in their personal capacity, or their capacity as a trustee of a trust, partner in a partnership, or owner of a look-through company, even if they became a co-owner of the land in a different one of those capacities.
+(9) **Co-owner**, in relation to land, includes a company in which the person is a shareholder, a person acting in their personal capacity, or a person acting in their capacity as a trustee of a trust, a partner in a partnership, or an owner of a look-through company, even if they became a co-owner of the land in a different one of those capacities.
 
-amount, co-owner, company, dispose, exempt income, land, look-through company, partner, partnership, shareholder, trustee
+**Definition of items in formulas**
+
+(10) In the formulas in subsections (2), (4), and (6),—
+
+- (a) **amount derived** is the amount a co-owner receives from the disposal of their interest in the land to another co-owner on a partition or subdivision:
+- (b) **total land value** is the total value of the land held by all persons who were co-owners, whether alone or jointly or in common with another person, at the end of the partition or subdivision:
+- (c) **acquisition proportion** has the same meaning as in subsection (8):
+- (d) **end value proportion** has the same meaning as in subsection (7).
+
+**Example**
+
+**Example**
+
+Everly acquires land on 1 October 2024. Her friend Daniel comes on as a co-owner (50:50 shares) of the land on 5 February 2025. Everly and Daniel subdivide the land and construct a house each. The subdivision is complete and new titles are issued on 15 June 2026. Daniel’s title ends up being 60% of the value of both titles. As Everly and Daniel go from owning a half share in the undivided land to being the sole owner of their parcel of land, they are disposing of their share in the parcel of land they did not keep to the other. Everly has disposed of some of her share in the land by more than a minor amount (more than the 5% safe-harbour) so only some of her income will be exempt, and she must calculate this under [section CW 3C(2)](#LMS837846). All of Daniel’s income will be exempt. However, because he has made a more than minor acquisition of land (more than the 5% safe-harbour), his acquisition date for the land will be as follows – 5/6ths of Daniel’s property will be treated as being acquired on 5 February 2025 under section CW 3C(4)(a) (as it relates to what he held originally), and the remaining 1/6th will be treated as being acquired on 15 June 2026 under section CW 3C(4)(b).
+
+acquisition proportionamount, bright-line acquisition date, bright-line start date, co-owner, company, dispose, end value proportionexempt income, land, land provisions, look-through company, partner, partnership, shareholder, trustee
 
 <details><summary>Amendment history</summary>
 
-- Section CW 3C: replaced (with effect on 27 March 2021), on 28 March 2024, by [section 18](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS917475) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section CW 3C: replaced (with effect on 27 March 2021), on 29 March 2025, by [section 21(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1008063) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section CW 3C(5) heading: replaced (with effect on 1 July 2024), on 29 March 2025, by [section 21(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1008063) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section CW 3C(5): replaced (with effect on 1 July 2024), on 29 March 2025, by [section 21(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1008063) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section CW 3C(6) heading: replaced (with effect on 1 July 2024), on 29 March 2025, by [section 21(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1008063) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section CW 3C(6): replaced (with effect on 1 July 2024), on 29 March 2025, by [section 21(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1008063) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section CW 3C(6B) heading: inserted (with effect on 1 July 2024), on 29 March 2025, by [section 21(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1008063) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section CW 3C(6B): inserted (with effect on 1 July 2024), on 29 March 2025, by [section 21(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1008063) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section CW 3C list of defined terms **bright-line start date**: inserted (with effect on 1 July 2024), on 29 March 2025, by [section 21(3)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1008063) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 
 </details>
 
@@ -11730,6 +11865,46 @@ amount, council-controlled organisation, exempt income, income, local authority,
 
 </details>
 
+<a id="LMS1426509"></a>
+
+#### CW 39B Auckland Future Fund
+
+**Exempt income**
+
+(1) An amount of income derived by a trustee of the Auckland Future Fund is exempt income.
+
+**Exclusion: certain amounts from commercial undertakings**
+
+(2) Subsection (1) does not apply to an amount of income that—
+
+- (a) is derived by a trustee of the Auckland Future Fund from—
+  - (i) a council-controlled organisation of Auckland Council; or
+  - (ii) an organisation linked by ownership or control to Auckland Council that is a port company, a subsidiary of a port company, or an energy company, and that would be a council-controlled organisation of Auckland Council in the absence of [section 6(4)](../2002/84-local-government-act-2002.md#DLM171482) of the Local Government Act 2002; and
+- (b) is not—
+  - (i) rates; or
+  - (ii) a dividend.
+
+**Meaning of Auckland Future Fund**
+
+(3) In this section, **Auckland Future Fund**—
+
+- (a) means the fund established by Auckland Council as part of its Long-term plan 2024–2034; and
+- (b) includes—
+  - (i) any funds, assets, or both that the Council adds to the fund; and
+  - (ii) capital and income retained in the fund.
+
+**Meaning of Auckland Council**
+
+(4) In this section, **Auckland Council** means the territorial authority established by [section 6(1)](../2009/32-local-government-auckland-council-act-2009.md#DLM2044934) of the Local Government (Auckland Council) Act 2009 as the Auckland Council.
+
+amount, Auckland Council, Auckland Future Fund, council-controlled organisation, dividend, exempt income, income, trustee
+
+<details><summary>Amendment history</summary>
+
+- Section CW 39B: inserted (with effect on 1 April 2024), on 29 March 2025, by [section 28(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1030081) (and see [section 28(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1030081) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+
+</details>
+
 <a id="DLM1513267"></a>
 
 #### CW 40 Local and regional promotion bodies
@@ -12295,7 +12470,7 @@ amount, community trust, exempt income, income, trustee
 
 **Exempt income**
 
-(1) An amount of income derived by or on behalf of a person or their carer is exempt income of the relevant person if the amount is paid by Health New Zealand, the Ministry for Disabled People, or the Ministry of Health for the purpose of the purchase of disability support services in relation to the person.
+(1) An amount of income derived by or on behalf of a person or their carer is exempt income of the relevant person if the amount is paid by Health New Zealand, the Ministry of Disabled People, or the Ministry of Health for the purpose of the purchase of disability support services in relation to the person.
 
 **Meaning**
 
@@ -12306,6 +12481,7 @@ exempt income, income, pay, person
 <details><summary>Amendment history</summary>
 
 - Section CW 52B: inserted (with effect on 1 April 2015), on 18 March 2019, by [section 142(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS158997) (and see [section 142(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS158997) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section CW 52B(1): amended (with effect on 1 December 2024), on 29 March 2025, by [section 29](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1014273) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section CW 52B(1): amended, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section CW 52B(1): amended (with effect on 1 July 2022), on 28 March 2024, by [section 23](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS933546) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section CW 52B(1): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
@@ -12892,13 +13068,28 @@ Commissioner, excluded income, goods, GST, GST payable, output tax, pay, registe
 
 #### CX 1B Treatment of flat-rate credits under platform economy rules
 
-For the purposes of the flat-rate credit, as defined in [section 2(1)](../1985/141-goods-and-services-tax-act-1985.md#DLM81045) of the Goods and Services Tax Act 1985, the amount of the credit is excluded income of the person receiving the credit, whether or not the person is a registered person.
+**Excluded income**
 
-amount, excluded income, registered person
+(1) For the purposes of the flat-rate credit, as defined in [section 2(1)](../1985/141-goods-and-services-tax-act-1985.md#DLM81045) of the Goods and Services Tax Act 1985, the amount of the credit is excluded income of the person receiving the credit, whether or not the person is a registered person.
+
+**When credits not excluded income**
+
+(2) Subsection (1) does not apply to a person who, for an income year,—
+
+- (a) is an underlying supplier; and
+- (b) receives a flat-rate credit for which they are not required to make an adjustment under [section 20(4E)](../1985/141-goods-and-services-tax-act-1985.md#DLM83479) of the Goods and Services Tax Act 1985; and
+- (c) includes the amount of the credit in their income as described in [section CH 5B](#LMS1426222) (Adjustments for certain flat-rate credits under platform economy rules) for the income year.
+
+amount, excluded income, income, income year, registered person
 
 <details><summary>Amendment history</summary>
 
 - Section CX 1B: inserted, on 1 April 2024, by [section 24B](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS951223) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section CX 1B(1) heading: inserted (with effect on 1 April 2024), on 29 March 2025, by [section 31(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979200) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section CX 1B(2) heading: inserted (with effect on 1 April 2024), on 29 March 2025, by [section 31(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979200) (and see [section 31(4)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979200) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section CX 1B(2): inserted (with effect on 1 April 2024), on 29 March 2025, by [section 31(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979200) (and see [section 31(4)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979200) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section CX 1B list of defined terms **income**: inserted (with effect on 1 April 2024), on 29 March 2025, by [section 31(3)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979200) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section CX 1B list of defined terms **income year**: inserted (with effect on 1 April 2024), on 29 March 2025, by [section 31(3)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979200) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 
 </details>
 
@@ -14882,6 +15073,20 @@ amount, company, dispose, dividend, excluded income, imputation credit, income t
 
 </details>
 
+<a id="LMS1426518"></a>
+
+#### CX 63B Amounts of excluded income for owners
+
+A person who has an effective look-through interest for a look-through company has an amount of excluded income to the extent to which an amount of excluded income results from the application of [subpart HB](#DLM3683716) (Look-through companies).
+
+amount, effective look-through interest, excluded income, look-through company
+
+<details><summary>Amendment history</summary>
+
+- Section CX 63B: inserted (with effect on 1 April 2011), on 29 March 2025, by [section 33(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS972574) (and see [section 33(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS972574) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+
+</details>
+
 ### Financial instruments and hybrid mismatches
 
 <details><summary>Amendment history</summary>
@@ -14901,6 +15106,28 @@ amount, excluded income
 <details><summary>Amendment history</summary>
 
 - Section CX 64: inserted, on 1 July 2018, by [section 8(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505821) (and see [section 8(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505821) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+
+</details>
+
+### Tax credits paid in cash
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted (with effect on 1 April 2008), on 29 March 2025, by [section 34(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS972576) (and see [section 34(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS972576) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+
+</details>
+
+<a id="LMS1427414"></a>
+
+#### CX 65 Tax credits paid in cash
+
+An amount paid as a tax credit under [Part M](#DLM1518405) (Tax credits paid in cash) is excluded income of the person deriving the amount.
+
+amount, excluded income, tax credit
+
+<details><summary>Amendment history</summary>
+
+- Section CX 65: inserted (with effect on 1 April 2008), on 29 March 2025, by [section 34(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS972576) (and see [section 34(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS972576) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025
 
 </details>
 
@@ -15857,7 +16084,7 @@ amount, Commissioner, deduction, income, income year, land, liquidation, New Zea
 - (c) has claimed deductions for the affected property under 1 or more of [section DO 4](#DLM1513921), [DO 5](#DLM1513926), or [DO 11](#DLM1513965) (which relate to improvements to land); and
 - (d) plans, in the current year, to acquire property (the **replacement property**)—
   - (i) replacing the affected property; and
-  - (ii) meeting the requirements of subsection (4); and
+  - (ii) meeting the requirements of subsection (5); and
 - (e) notifies the Commissioner under subsection (7) in relation to the affected property.
 
 **Insurance or compensation not income**
@@ -15924,6 +16151,7 @@ amount, Commissioner, deduction, income, income year, land, liquidation, New Zea
 <details><summary>Amendment history</summary>
 
 - Section CZ 25D: inserted (with effect on 1 April 2022), on 28 March 2024, by [section 29(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS930353) (and see [section 29(2)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS930353) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section CZ 25D(1)(d)(ii): amended (with effect on 1 April 2022), on 29 March 2025, by [section 35](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979096) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 
 </details>
 
@@ -16111,6 +16339,20 @@ accommodation, amount, Canterbury earthquakes, distant workplace, employee, empl
 
 (6) [Section CZ 30](#DLM6193227) does not apply to modify the application of this section.
 
+**Secondary legislation**
+
+(7) An Order in Council under subsection (4) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 accommodation, distant workplace, employee, employer, exempt income, land, North Island flooding events, period of continuous work, project of limited duration
 
 <details><summary>Amendment history</summary>
@@ -16121,6 +16363,8 @@ accommodation, distant workplace, employee, employer, exempt income, land, North
 - Section CZ 29B(3B): inserted (with effect on 8 January 2023), on 28 March 2024, by [section 31(2)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844245) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section CZ 29B(4): amended (with effect on 8 January 2023), on 28 March 2024, by [section 31(3)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844245) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section CZ 29B(4)(b): amended (with effect on 8 January 2023), on 28 March 2024, by [section 31(4)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844245) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section CZ 29B(7) heading: inserted (with effect on 8 January 2023), on 29 March 2025, by [section 36(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS966367) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section CZ 29B(7): inserted (with effect on 8 January 2023), on 29 March 2025, by [section 36(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS966367) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section CZ 29B list of defined terms **North Island flooding event**: repealed (with effect on 8 January 2023), on 28 March 2024, by [section 31(6)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844245) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section CZ 29B list of defined terms **North Island flooding events**: inserted (with effect on 8 January 2023), on 28 March 2024, by [section 31(6)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844245) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section CZ 29B list of defined terms **period of continuous work**: inserted (with effect on 8 January 2023), on 28 March 2024, by [section 31(5)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844245) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
@@ -16664,6 +16908,7 @@ ancillary tax, deduction, ESCT, FBT, general permission, global anti-base erosio
 (1) A registered person is denied a deduction for the following:
 
 - (a) input tax on a supply of goods or services to them:
+- (ab) a flat-rate credit, as defined in [section 2(1)](../1985/141-goods-and-services-tax-act-1985.md#DLM81045) of the Goods and Services Tax Act 1985:
 - (b) goods and services tax (GST) payable by them to the Commissioner.
 
 **Deduction**
@@ -16675,7 +16920,7 @@ ancillary tax, deduction, ESCT, FBT, general permission, global anti-base erosio
 
 **Treatment of flat-rate credit**
 
-(2B) For the purposes of subsections (1) and (2), an underlying supplier referred to in [section 8C](../1985/141-goods-and-services-tax-act-1985.md#LMS952241) of the Goods and Services Tax Act 1985 who is not a registered person is treated as if they were a registered person for the purposes of this section in relation to a deduction for expenditure to the extent to which the expenditure is attributable to a supply of listed services.
+(2B) For the purposes of subsections (1) and (2), an underlying supplier referred to in [section 8C](../1985/141-goods-and-services-tax-act-1985.md#LMS952241) of the Goods and Services Tax Act 1985 who is not a registered person is treated as if they were a registered person for the purposes of this section in relation to a deduction for expenditure to the extent to which the expenditure is attributable to a supply of listed services. However, this subsection does not apply if the underlying supplier has received a flat-rate credit, as defined in [section 2(1)](../1985/141-goods-and-services-tax-act-1985.md#DLM81045) of that Act, in an income year and has chosen as described in [section CH 5B](#LMS1426222) (Adjustments for certain flat-rate credits under platform economy rules) to include the amount of the credit in their income for the income year.
 
 **Exclusion**
 
@@ -16692,19 +16937,22 @@ ancillary tax, deduction, ESCT, FBT, general permission, global anti-base erosio
 - (a) subsection (1) overrides the general permission:
 - (b) subsection (2) supplements the general permission; the general limitations still apply.
 
-amount, Commissioner, deductible output tax, deduction, depreciable property, depreciation loss, general limitation, general permission, goods, GST, GST payable, income, input tax, output tax, pay, registered person, services, supplement
+amount, Commissioner, deductible output tax, deduction, depreciable property, depreciation loss, general limitation, general permission, goods, GST, GST payable, income, income year, input tax, output tax, pay, registered person, services, supplement
 
 2004 No 35 s [DB 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
+- Section DB 2(1)(ab): inserted (with effect on 1 April 2024), on 29 March 2025, by [section 38(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979201) (and see [section 38(4)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979201) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section DB 2(2): amended, on 1 April 2011 (applying to taxable supplies made on or after 1 April 2011), by [section 37(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123489) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section DB 2(2): amended (with effect on 1 April 2008), on 21 December 2010 (applying for the 2008–09 and later income years), by [section 37(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123489) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section DB 2(2): amended (with effect on 1 April 2008), on 7 December 2009, by [section 10](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226517) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section DB (2B) heading: inserted, on 1 April 2024, by [section 36](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS804802) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section DB (2B): inserted, on 1 April 2024, by [section 36](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS804802) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section DB 2(2B): amended (with effect on 1 April 2024), on 29 March 2025, by [section 38(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979201) (and see [section 38(4)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979201) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section DB 2(3): substituted, on 1 April 2011 (applying to taxable supplies made on or after 1 April 2011), by [section 37(3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123489) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section DB 2 list of defined terms **deductible output tax**: inserted, on 21 December 2010, by [section 37(4)(a)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123489) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section DB 2 list of defined terms **income year**: inserted (with effect on 1 April 2024), on 29 March 2025, by [section 38(3)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979201) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section DB 2 list of defined terms **taxable supply**: repealed, on 21 December 2010, by [section 37(4)(b)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123489) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
 </details>
@@ -19783,6 +20031,41 @@ utilities distribution asset, utilities distribution network
 
 </details>
 
+### Deemed payments for services
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted (with effect on 1 December 2024), on 29 March 2025, by [section 39](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1030085) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+
+</details>
+
+<a id="LMS1427416"></a>
+
+#### DB 69 Amount of resale royalty retained by collection agency
+
+**When this section applies**
+
+(1) This section applies to a person—
+
+- (a) who receives a resale royalty under [section 18](../2023/59-resale-right-for-visual-artists-act-2023.md#LMS813927) of the Resale Right for Visual Artists Act 2023; and
+- (b) to whom [section CC 9B](#LMS1426155) (Resale royalties) applies.
+
+**Deduction**
+
+(2) The person is allowed a deduction for the amount of the resale royalty retained by the collection agency under [section 20](../2023/59-resale-right-for-visual-artists-act-2023.md#LMS817093) of the Resale Right for Visual Artists Act 2023.
+
+**Link with subpart DA**
+
+(3) This section supplements the general permission.
+
+amount, collection agency, deduction, general permission, resale royalty, supplement
+
+<details><summary>Amendment history</summary>
+
+- Section DB 69: inserted (with effect on 1 December 2024), on 29 March 2025, by [section 39](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1030085) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+
+</details>
+
 <a id="DLM1513757"></a>
 
 ### Subpart DC Employee or contractor expenditure
@@ -19894,6 +20177,10 @@ amount, business, capital limitation, close company, deduction, employee, genera
 - (c) the former partner or their spouse, civil union partner, or de facto partner has a right to receive the pension under a deed for a fixed period or for life or, in the case of the spouse, civil union partner, or de facto partner, until the spouse, civil union partner, or de facto partner enters a new marriage, civil union, or de facto relationship; and
 - (d) the pension is paid for the former partner’s services in the old partnership.
 
+**Relationship with section HG 2**
+
+(3B) [Section HG 2](#DLM1185059) (Partnerships are transparent) does not apply for the purposes of this section.
+
 **Link with subpart DA**
 
 (4) This section supplements the general permission and overrides the capital limitation. The other general limitations still apply.
@@ -19901,6 +20188,13 @@ amount, business, capital limitation, close company, deduction, employee, genera
 amount, business, capital limitation, deduction, estate, general limitation, general permission, interest, land, pay, share, supplement
 
 2004 No 35 s [DC 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section DC 3(3B) heading: inserted (with effect on 1 April 2008), on 29 March 2025, by [section 41(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS974391) (and see [section 41(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS974391) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section DC 3(3B): inserted (with effect on 1 April 2008), on 29 March 2025, by [section 41(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS974391) (and see [section 41(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS974391) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+
+</details>
 
 <a id="DLM3683703"></a>
 
@@ -19957,6 +20251,10 @@ amount, contract of employment, deduction, effective look-through interest, gene
 
 (4) This section is overridden by [section GB 23](#DLM1516959) (Excessive remuneration to relatives).
 
+**Relationship with section HG 2**
+
+(4B) [Section HG 2](#DLM1185059) (Partnerships are transparent) does not apply for the purposes of this section.
+
 **Meaning of contract of service**
 
 (5) In this section, **contract of service**, for a partner and a partnership, means an agreement that—
@@ -19973,6 +20271,13 @@ amount, contract of employment, deduction, effective look-through interest, gene
 amount, business, contract of service, deduction, estate, general limitation, general permission, interest, land, pay, share, supplement
 
 2004 No 35 s [DC 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section DC 4(4B) heading: inserted (with effect on 1 April 2008), on 29 March 2025, by [section 42(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS974392) (and see [section 42(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS974392) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section DC 4(4B): inserted (with effect on 1 April 2008), on 29 March 2025, by [section 42(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS974392) (and see [section 42(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS974392) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+
+</details>
 
 <a id="DLM1513768"></a>
 
@@ -23130,12 +23435,14 @@ attributable FIF income method, calculation method, capital limitation, deductio
   - (v) the exemption in [section EX 35](#DLM1515530) (Exemption for interest in FIF resident in Australia):
   - (vi) the 10-year exemption for a venture capital company emigrating to a grey list country in [section EX 36](#DLM1515532) (Venture capital company emigrating to grey list country: 10-year exemption):
   - (vii) the 10-year exemption for a grey list company owning a New Zealand venture capital company in [section EX 37](#DLM1515534) (Grey list company owning New Zealand venture capital company: 10-year exemption):
+  - (viib) the exemption for shares in a grey list company acquired under a venture investment agreement in [section EX 37B](#DLM1699205) (Share in grey list company acquired under venture investment agreement):
   - (viii) the exemption for an employee share scheme of a grey list company in [section EX 38](#DLM1515537) (Exemptions for employee share schemes):
   - (ix) the terminating exemption for a grey list company with numerous New Zealand shareholders in [section EX 39](#DLM1515539) (Terminating exemption for grey list company with numerous New Zealand shareholders):
   - (x) the terminating exemption for a grey list company investing in Australasian equities in [section EZ 32](#DLM1516104) (Terminating exemption for grey list FIF investing in Australasian listed equities):
   - (xi) the foreign exchange control exemption in [section EX 40](#DLM1515542) (Foreign exchange control exemption):
   - (xii) the exemption for a non-resident or transitional resident, in [section EX 41](#DLM1515544) (Income interest of non-resident or transitional resident):
   - (xiii) *\[Repealed\]*
+  - (xiva) the exemption for an interest in a foreign superannuation scheme that is not a FIF superannuation interest in [section EX 42B](#DLM6036663) (Interests in foreign superannuation scheme other than FIF superannuation interests):
   - (xiv) the annuity or pension exemption in [section EX 43](#DLM1515551) (Non-resident’s pension or annuity exception):
   - (xv) an exemption given by [sections EX 50](#DLM1515572), [EX 18A(2)(b)(i)](#DLM2543371), and [EX 21B](#DLM2550747) (which relate to the attributable FIF income method and FIFs corresponding to non-attributing active CFCs); and
 - (d) if the person is a natural person,—
@@ -23177,7 +23484,7 @@ attributable FIF income method, calculation method, capital limitation, deductio
   - (ii) is required by a court order to settle on the trust the proceeds of damages or compensation for the beneficiaries of the trust:
 - (d) the settlor of the trust is the Accident Compensation Corporation.
 
-accounting period, amount, attributable FIF income method, attributing interest, calculation method, CFC, employee share scheme, FIF, FIF income, FIF loss, foreign company, foreign superannuation scheme, grey list, grey list company, income interest, income year, life insurance policy, loss, New Zealand resident, non-attributing Australian CFC, non-resident, relative, settlor, share, shareholder, transitional resident, trustee, unit trust
+accounting period, amount, attributable FIF income method, attributing interest, calculation method, CFC, employee share scheme, FIF, FIF income, FIF loss, FIF superannuation interest, foreign company, foreign superannuation scheme, grey list, grey list company, income interest, income year, life insurance policy, loss, New Zealand resident, non-attributing Australian CFC, non-resident, relative, settlor, share, shareholder, transitional resident, trustee, unit trust, venture investment agreement
 
 2004 No 35 s [DN 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -23186,9 +23493,11 @@ accounting period, amount, attributable FIF income method, attributing interest,
 - Section DN 6(1)(c)(iii): replaced (with effect on 1 April 2014), on 24 February 2016, by [section 108(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391668) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section DN 6(1)(c)(iv): amended, on 24 February 2016, by [section 108(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391668) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section DN 6(1)(c)(v): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 15(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324022) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section DN 6(1)(c)(viib): inserted (with effect on 1 April 2008), on 29 March 2025, by [section 43(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS969927) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section DN 6(1)(c)(viii): amended (with effect on 29 September 2018), on 31 March 2023, by [section 48(1)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749702) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section DN 6(1)(c)(viii): amended, on 29 September 2018, by [section 50](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175291) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section DN 6(1)(c)(xiii): repealed, on 1 April 2014, by [section 36](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198197) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section DN 6(1)(c)(xiva): inserted (with effect on 1 April 2014), on 29 March 2025, by [section 43(3)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS969927) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section DN 6(1)(c)(xiv): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 15(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324022) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section DN 6(1)(c)(xv): inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 15(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324022) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section DN 6(1)(d): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 15(3)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324022) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
@@ -23205,9 +23514,11 @@ accounting period, amount, attributable FIF income method, attributing interest,
 - Section DN 6 list of defined terms **branch equivalent method**: repealed (with effect on 1 July 2011), on 7 May 2012, by [section 15(5)(a)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324022) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section DN 6 list of defined terms **employee share scheme**: inserted (with effect on 29 September 2018), on 31 March 2023, by [section 48(2)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749702) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section DN 6 list of defined terms **FIF income**: inserted (with effect on 1 July 2011), on 7 May 2012, by [section 15(5)(b)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324022) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section DN 6 list of defined terms **FIF superannuation interest**: inserted (with effect on 1 April 2014), on 29 March 2025, by [section 43(5)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS969927) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section DN 6 list of defined terms **loss**: inserted (with effect on 1 July 2011), on 7 May 2012, by [section 15(5)(b)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324022) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section DN 6 list of defined terms **non-attributing Australian CFC**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 91(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400257) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DN 6 list of defined terms **settlor**: inserted, on 24 February 2016, by [section 243](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391966) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section DN 6 list of defined terms **venture investment agreement**: inserted (with effect on 1 April 2008), on 29 March 2025, by [section 43(4)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS969927) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 
 </details>
 
@@ -23892,7 +24203,7 @@ business, capital limitation, deduction, diminished value, general limitation, g
 - (b) interest on money borrowed for the purposes of the business and employed as capital in the business:
 - (c) planting or maintaining trees on the land:
 - (d) applying fertiliser after the planting of the trees:
-- (e) disease control, pest control, or weed control (excluding releasing):
+- (e) disease control, pest control, or weed control:
 - (f) repair or maintenance of plant, machinery, or equipment used by the person mainly in—
   - (i) planting or maintaining trees on the land; or
   - (ii) preparing or otherwise developing the land for the person’s forestry operations:
@@ -23916,6 +24227,7 @@ business, capital limitation, deduction, forestry business, general limitation, 
 
 <details><summary>Amendment history</summary>
 
+- Section DP 1(1)(e): amended (with effect on 1 April 2008), on 29 March 2025, by [section 44(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1016712) (and see [section 44(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1016712) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section DP 1 list of defined terms **forestry business**: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
 </details>
@@ -29093,7 +29405,10 @@ closing stock, income year, low-turnover trader, trading stock, turnover
 
 **When this subpart applies**
 
-(1) This subpart applies to the valuation of property when a person who owns or carries on a business, other than of selling livestock, holds livestock for the purposes of sale or exchange in the ordinary course of carrying on the business.
+(1) This subpart applies to the valuation of livestock when—
+
+- (a) a person who owns or carries on a farming business, other than a livestock dealing business, holds livestock for the purposes of farming that livestock in the ordinary course of carrying on the farming business:
+- (b) a person who owns livestock bails that livestock to another person under a bailment, lease, or other agreement.
 
 **Groups of livestock**
 
@@ -29111,7 +29426,7 @@ bloodstock, business, high-priced livestock, non-specified livestock, specified 
 <details><summary>Amendment history</summary>
 
 - Section EC 1(1) heading: replaced (with effect on 1 April 2008), on 2 November 2012, by [section 30(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985844) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section EC 1(1): replaced (with effect on 1 April 2008), on 2 November 2012, by [section 30(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985844) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section EC 1(1): replaced (with effect on 1 April 2008), on 29 March 2025, by [section 47(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS963794) (and see [section 47(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS963794) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 
 </details>
 
@@ -30970,6 +31285,7 @@ amount, apply, bloodstock, business, Commissioner, income, income year, pay
 (7B) Despite subsection (1),—
 
 - (a) an emissions unit transferred under [Part 4, subpart 2](../2002/40-climate-change-response-act-2002.md#DLM1662498), of the Climate Change Response Act 2002 in an income year for no payment of a price, and to which [section ED 1B](#DLM2537951) does not apply, has a value of zero for the period beginning with the transfer and ending before the end of the income year:
+- (ab) a forest land emissions unit transferred under [section 64](../2002/40-climate-change-response-act-2002.md#DLM1662494) of the Climate Change Response Act 2002 in an income year for no payment of a price, and to which [section ED 1B](#DLM2537951) does not apply, has a value of zero for the period beginning with the transfer and ending before the end of the income year:
 - (b) a forest land emissions unit has a value of zero at the end of each income year:
 - (c) a replacement forest land emissions unit has a value of zero at the end of each income year:
 - (cb) a fishing quota emissions unit has a value at the end of each income year of—
@@ -31012,6 +31328,7 @@ emissions unit, excepted financial arrangement, excluded income, exempt income, 
 - Section ED 1(7B): inserted (with effect on 1 January 2009), on 6 October 2009, by [section 115(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1911611) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section ED 1(7B)(a): substituted (with effect on 1 July 2010), on 21 December 2010, by [section 47(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123493) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section ED 1(7B)(a): amended (with effect on 1 July 2010), on 2 November 2012, by [section 31](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505106) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section ED 1(7B)(ab): inserted (with effect on 1 July 2010), on 29 March 2025, by [section 48](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1016700) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section ED 1(7B)(cb): inserted (with effect on 1 July 2010), on 21 December 2010, by [section 47(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123493) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section ED 1(8B) heading: repealed (with effect on 1 January 2009), on 6 October 2009, pursuant to [section 115(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1911611) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section ED 1(8B): repealed (with effect on 1 January 2009), on 6 October 2009, by [section 115(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1911611) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -36808,58 +37125,13 @@ amount, Commissioner, income, income year, lease, notice, pay, tax year
 
 #### EI 8 Disposal of land to the Crown
 
-**When this section applies**
-
-(1) This section applies when a person derives income from disposing of any of their land to the Crown.
-
-**Timing of income**
-
-(2) The person may choose to—
-
-- (a) divide the income into 4 equal portions; and
-- (b) allocate a portion to the income year in which they derive the amount; and
-- (c) similarly allocate a portion to each of the next 3 income years.
-
-**Timing of deduction**
-
-(3) If the person allocates income to 2 or more income years, they must allocate part of any deduction allowed for the cost of the land to the same income years. The part must bear the same proportion to the total deduction as the allocated income bears to the total amount of income.
-
-**Application**
-
-(4) The following provisions apply to an allocation for the purposes of subsection (2):
-
-- (a) the person, or another person for them, must apply to the Commissioner:
-- (b) the application must be made within 1 year after the end of the tax year in which the person derives the income or within a longer time if the Commissioner agrees:
-- (c) the person must arrange to meet all income tax liabilities relating to the income:
-- (d) the Commissioner may cancel the allocation at any time.
-
-**Cancellation of allocation**
-
-(5) If the Commissioner cancels the allocation,—
-
-- (a) the whole of the income or deduction, as applicable, is allocated to the income year before the income year in which the cancellation occurs:
-- (b) the cancellation does not affect income or a deduction that has been allocated to an earlier income year.
-
-**Transitional provision: 2015–16 and later income years**
-
-(6) Despite subsection (2), when a person has derived an amount of income to which this section applies before the 2015–16 income year, and all or part of that amount remains unallocated at the start of that income year, the person must—
-
-- (a) if the period of 3 income years after the income year of derivation has expired before the start of the 2015–16 income year, allocate the remaining amount to the 2015–16 income year; or
-- (b) if the period of 3 income years after the income year of derivation has not expired before the start of the 2015–16 income year, divide the remaining amount into equal portions based on the number of income years left in the period, and allocate a portion to each of those income years falling after the end of the 2014–15 income year.
-
-amount, apply, Commissioner, deduction, income, income tax liability, income year, tax year, year
-
-2004 No 35 s [EI 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
 <details><summary>Amendment history</summary>
 
-- Section EI 8(2): replaced, on 1 April 2015 (applying for the 2015–16 and later income years), by [section 72(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736059) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section EI 8(4)(a): replaced, on 2 June 2016, by [section 28(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516037) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
-- Section EI 8(6) heading: inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by [section 72(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736059) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section EI 8(6): inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by [section 72(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736059) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section EI 8 list of defined terms **apply**: inserted, on 2 June 2016, by [section 28(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516037) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section EI 8: repealed (with effect on 26 August 2024), on 29 March 2025, by [section 49](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS980109) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 
 </details>
+
+*\[Repealed\]*
 
 ### Shareholder-employees
 
@@ -44994,7 +45266,7 @@ accounting period, attributable FIF income method, CFC, deductible foreign equit
 
 **Crown acquisition of land**
 
-(20) The reference in [section EI 8(1)](#DLM1515079) (Disposal of land to the Crown) to the Crown includes any relevant government outside New Zealand.
+(20) *\[Repealed\]*
 
 **Amount of depreciation loss recovered**
 
@@ -45102,6 +45374,8 @@ absolute value, accounting period, adjusted tax value, amount, annual gross inco
 - Section EX 21(16): substituted (with effect on 30 June 2009), on 6 October 2009, by [section 161(9)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400359) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 21(17) heading: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 161(9)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400359) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 21(17): repealed (with effect on 30 June 2009), on 6 October 2009, by [section 161(9)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400359) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 21(20) heading: repealed (with effect on 26 August 2024), on 29 March 2025, pursuant to [section 51](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS983849) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section EX 21(20): repealed (with effect on 26 August 2024), on 29 March 2025, by [section 51](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS983849) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section EX 21(24)(b): substituted (with effect on 30 June 2009), on 6 October 2009, by [section 161(10)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400359) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 21(26): amended (with effect on 2 November 2012), on 30 March 2021, by [section 51(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352631) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section EX 21(26): amended (with effect on 1 April 2008), on 7 December 2009, by [section 26(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226532) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
@@ -46590,10 +46864,10 @@ amount, FIF income, life insurance policy, New Zealand resident, year
 
 **Cost method for shares in foreign companies**
 
-(9) A person may use the cost method to calculate FIF income or loss from an attributing interest in a FIF that is a share in a foreign company only if—
+(9) A person may use the cost method to calculate FIF income or loss from an attributing interest in a FIF if—
 
-- (a) *\[Repealed\]*
-- (b) use of the fair dividend rate method is allowed but is not practical because the person cannot determine the market value of the attributing interest at the start of the income year except by an independent valuation.
+- (a) the attributing interest is a share in a foreign company for which the fair dividend rate method is allowed; and
+- (b) the market value of the attributing interest at the start of the income year is not readily available.
 
 **Certain non-ordinary shares**
 
@@ -46657,7 +46931,7 @@ accounting period, accounting profits method, amount, attributable FIF income me
 - Section EX 46(7): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 32(6)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324037) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 46(8): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 32(7)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324037) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 46(8)(a): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 173(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400386) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EX 46(9)(a): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 32(8)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324037) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 46(9): replaced (with effect on 1 July 2011), on 29 March 2025, by [section 52](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS970432) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section EX 46(10) heading: substituted (with effect on 1 April 2008), on 6 October 2009, by [section 173(6)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400386) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 46(10): amended (with effect on 1 April 2008), on 6 October 2009, by [section 173(7)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400386) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 46(10)(a): substituted (with effect on 30 June 2009), on 29 August 2011, by [section 39(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819625) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -46743,7 +47017,7 @@ attributing interest, comparative value method, FIF income, FIF loss, income yea
 (1) This section applies when—
 
 - (a) a person does not choose a calculation method to calculate FIF income or loss from an attributing interest for a period; and
-- (b) [sections EX 46](#DLM1515559), [EX 47](#DLM1515561), and [EX 62](#DLM1515703) do not have the effect of requiring a particular calculation method to be used.
+- (b) [sections EX 46](#DLM1515559), [EX 47](#DLM1515561), [EX 47B](#LMS65342), and [EX 62](#DLM1515703) do not have the effect of requiring a particular calculation method to be used.
 
 **Default choice**
 
@@ -46758,6 +47032,7 @@ attributing interest, calculation method, cost method, direct income interest, f
 
 <details><summary>Amendment history</summary>
 
+- Section EX 48(1)(b): amended (with effect on 1 July 2018), on 29 March 2025, by [section 53(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS969938) (and see [section 53(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS969938) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section EX 48(2) heading: replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 33(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324038) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 48(2): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 33(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324038) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 48 list of defined terms **accounting profits method**: repealed (with effect on 1 July 2011), on 7 May 2012, by [section 33(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324038) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
@@ -48735,7 +49010,7 @@ attributing interest, comparative value method, cost method, deemed rate of retu
 (1) This section applies when—
 
 - (a) a person has failed to disclose their control interest or income interest in a CFC or attributing interest in a FIF, under [section 61](../1994/166-tax-administration-act-1994.md#DLM351807) of the Tax Administration Act 1994:
-- (b) a person has failed to disclose information regarding their control interest or income interest in a CFC or attributing interest in a FIF, requested under section 17 of that Act:
+- (b) a person has failed to disclose information regarding their control interest or income interest in a CFC or attributing interest in a FIF, requested under [section 17B](../1994/166-tax-administration-act-1994.md#LMS181063) of that Act:
 - (c) a person cannot obtain enough information to calculate their attributed CFC income or loss or FIF income or loss for a period.
 
 **Commissioner’s power**
@@ -48759,6 +49034,7 @@ amount, assessment, attributable FIF income method, attributed CFC income, attri
 
 <details><summary>Amendment history</summary>
 
+- Section EX 72(1)(b): amended (with effect on 18 March 2019), on 29 March 2025, by [section 55](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS969940) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section EX 72(1)(c): replaced (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by [section 49(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324056) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 72(2): amended, on 24 February 2016, by [section 155](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391733) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EX 72(3)(b): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 49(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324056) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
@@ -51345,6 +51621,31 @@ amount, deduction, income year, patent rights
 amount, deduction, income year, lease, pay, premium, tax year, term of the lease
 
 2004 No 35 s [EZ 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+### Transitional rule: treatment of income from disposal of land to the Crown
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted (with effect on 26 August 2024), on 29 March 2025, by [section 56](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1024600) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+
+</details>
+
+<a id="LMS1427418"></a>
+
+#### EZ 8B Disposal of land to the Crown
+
+Despite the repeal of [section EI 8](#DLM1515079) (Disposal of land to the Crown) by the [Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS963779), section EI 8 continues to have effect on or after 26 August 2024 for a person who derives income from disposing of any of their land to the Crown if—
+
+- (a) the disposal occurs before 26 August 2024:
+- (b) the person has relied on a binding ruling made by the Commissioner before 26 August 2024 involving allocation of income under [section EI 8](#DLM1515079) as it was before its repeal by [section 49](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS980109) of that Act.
+
+binding ruling, Commissioner, dispose, income, land
+
+<details><summary>Amendment history</summary>
+
+- Section EZ 8B: inserted (with effect on 26 August 2024), on 29 March 2025, by [section 56](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1024600) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+
+</details>
 
 ### Depreciation
 
@@ -57004,7 +57305,7 @@ cash basis person, financial arrangement, property, trustee
 
 **Residential land**
 
-(2) [Section CB 6A](#DLM6662300) (Disposal within 2 years: bright-line test for residential land) does not apply to the transfer of residential land, including any intervening transfer to an executor or administrator (*see also*: [section CB 6A(5)(b)](#DLM6662300)).
+(2) [Section CB 6A](#DLM6662300) (Disposal within 2 years: bright-line test for residential land) does not apply to the transfer of residential land (*see also*: [section CB 6A(5)(c)](#DLM6662300)).
 
 **Cost of residential land**
 
@@ -57023,6 +57324,8 @@ deduction, dispose, income, land, person, residential land
 
 - Section FC 9: inserted (with effect on 1 October 2015 and applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), on 16 November 2015, by [section 15(1)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567235) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
 - Section FC 9(2): replaced, on 1 July 2024, by [section 127](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945321) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section FC 9(2): amended (with effect on 1 July 2024), on 29 March 2025, by [section 60(a)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1024929) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section FC 9(2): amended (with effect on 1 July 2024), on 29 March 2025, by [section 60(b)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1024929) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section FC 9(4) heading: inserted (with effect on 27 March 2021), on 31 March 2023, by [section 66(2)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749724) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section FC 9(4): inserted (with effect on 27 March 2021), on 31 March 2023, by [section 66(2)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749724) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section FC 9(4): amended, on 1 July 2024, by [section 127](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945321) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
@@ -57139,7 +57442,7 @@ adjusted tax value, amount, deduction, depreciable property, revenue account pro
 
 <details><summary>Amendment history</summary>
 
-- Subpart FD: inserted, on 1 July 2024, by [section 77(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945159) (and see [section 77(2)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945159) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Subpart FD: replaced (with effect on 1 July 2024), on 29 March 2025, by [section 61(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1010347) (and see [section 61(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1010347) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 
 </details>
 
@@ -57149,34 +57452,45 @@ adjusted tax value, amount, deduction, depreciable property, revenue account pro
 
 **When this section applies**
 
-(1) This section applies for the purposes of [sections CB 6A](#DLM6662300) and [CB 16A](#DLM6663109) (which relate to the bright-line test for residential land) and [Part D](#DLM1513553) (Deductions) when residential land is transferred within the bright-line period—
+(1) This section applies for the purposes of [sections CB 6A](#DLM6662300) and [CB 16A](#DLM6663109) (which relate to the bright-line test for residential land) and [Part D](#DLM1513553) (Deductions) when residential land is disposed of by a person (**person A**) to another person (**person B**) who is—
 
-- (a) between persons associated under any of [sections YB 2 to YB 13](#DLM1523001) at the date of transfer and for at least 2 years before that date; or
-- (b) to a trustee of a trust in which all beneficiaries, other than the transferor in their capacity as a beneficiary, are—
-  - (i) associated with the transferor at the date of transfer and for at least 2 years before that date, except for beneficiaries aged less than 2 years and persons who have become associated due to marriage or adoption who must be associated with the transferor since birth, marriage, or adoption, as applicable; or
+- (a) a person associated with person A under any of [sections YB 2 to YB 13](#DLM1523001) (which relate to associated persons) at the date of the disposal and for at least 2 years before that date; or
+- (b) a trustee of a trust in which all beneficiaries, other than person A in their capacity as a beneficiary, are—
+  - (i) associated with person A at the date of disposal and for at least 2 years before that date, except for beneficiaries aged less than 2 years and persons who have become associated with person A due to adoption, marriage, civil union, or de facto relationship who must be associated with person A since birth, adoption, marriage, civil union, or the start of the de facto relationship, as applicable; or
   - (ii) an association, club, institution, society, organisation, or trust not carried on for the private profit of any person whose funds are applied wholly or principally to any civic, community, charitable, philanthropic, religious, benevolent, or cultural purpose, whether in New Zealand or elsewhere.
 
-**Transfer at cost**
+**Disposal at cost**
 
-(2) The transfer is treated as a disposal and acquisition, at the date of transfer, for an amount that equals the cost of the residential land to the transferor.
+(2) The disposal is treated as a disposal and acquisition, at the date of disposal, for an amount that equals the cost of the residential land to person A.
 
 **Bright-line start date**
 
-(3) The transferee’s bright-line start date for the land is the transferor’s bright-line start date.
+(3) Person B’s bright-line start date for the land is person A’s bright-line start date.
+
+**Transitional rule for change in terminology**
+
+(4) For the purposes of subsection (3), person B’s bright-line start date is—
+
+- (a) the date of person A’s bright-line acquisition date, if person A acquired the land before 1 July 2024 and on or after 27 March 2021:
+- (b) 27 March 2021, if person A acquired the land before 27 March 2021.
 
 **Use of property**
 
-(4) For the purposes of determining whether [section CB 16A](#DLM6663109) (Main home exclusion for disposal within 2 years) applies, the transferor’s use of the property is attributed to the transferee (for example, if the transferor used the property as a main home for 1 year, this is attributed to the transferee).
+(5) For the purposes of determining whether [section CB 16A](#DLM6663109) (Main home exclusion for disposal within 2 years) applies, person A’s use of the property is attributed to person B (for example, if person A used the property as a main home for 1 year, this is attributed to person B).
+
+**Relationship with sections HB 1 and HG 2**
+
+(6) For the purposes of determining association under subsection (1)(a) and a disposal between a person who has an effective look-through interest for a look-through company and the look-through company or a person and a partnership, [sections HB 1](#DLM3676672) (Look-through companies are transparent) and [HG 2](#DLM1185059) (Partnerships are transparent) are ignored and association is determined under [section YB 12](#DLM1523022) or [YB 13](#DLM1523024).
 
 **When this section does not apply**
 
-(5) This section does not apply to a transfer of residential land if the section has already been applied to a transfer (the **first transfer**) of the residential land and 2 years have not passed from the date of the first transfer.
+(7) This section does not apply to a disposal of residential land if the section has already been applied to a disposal (the **first disposal**) of the residential land and 2 years have not passed from the date of the first disposal.
 
-amount, associated, bright-line end date, bright-line period, bright-line start date, charitable purpose, main home, New Zealand, residential land, year
+amount, associated, bright-line end date, bright-line period, bright-line start date, charitable purpose, dispose, effective look-through interest, look-through company, main home, New Zealand, partnership, residential land, year
 
 <details><summary>Amendment history</summary>
 
-- Section FD 1: inserted, on 1 July 2024, by [section 77(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945159) (and see [section 77(2)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945159) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section FD 1: replaced (with effect on 1 July 2024), on 29 March 2025, by [section 61(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1010347) (and see [section 61(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1010347) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 
 </details>
 
@@ -57186,23 +57500,23 @@ amount, associated, bright-line end date, bright-line period, bright-line start 
 
 **When this section applies**
 
-(1) This section applies for the purposes of [sections CB 6A](#DLM6662300) and [CB 16A](#DLM6663109) (which relate to the bright-line test for residential land) and Part D (Deductions) when residential land is transferred within the bright-line period as described in the following table:
+(1) This section applies for the purposes of [sections CB 6A](#DLM6662300) and [CB 16A](#DLM6663109) (which relate to the bright-line test for residential land) and [Part D](#DLM1513553) (Deductions) when residential land is disposed of as described in the following table:
 
 |  |  |  |
 | --- | --- | --- |
-| **Row** | **Transfer** | **Conditions to be satisfied** |
-| 1 | Transfers into a Māori rollover trust | The transferor is a settlor and beneficiary of a Māori rollover trust; and |
-|  |  | The transferee is a trustee of the Māori rollover trust. |
-| 2 | Transfers between Māori rollover trusts | The transferor is a trustee of a Māori rollover trust; and |
-|  |  | The transferee is a trustee of another Māori rollover trust; and |
-|  |  | The beneficiaries for both trusts are the same. |
-| 3 | Transfers out of a Māori rollover trust | The transferor is the trustee of a Māori rollover trust; and |
-|  |  | The transferee is a settlor of the Māori rollover trust; and |
-|  |  | The settlors— |
+| **Row** | **Disposal** | **Conditions to be satisfied** |
+| 1 | Disposal to a Māori rollover trust | The transferor is a settlor and beneficiary of a Māori rollover trust; and |
+|  |  | the transferee is a trustee of the Māori rollover trust. |
+| 2 | Disposal from one Māori rollover trust to another | The transferor is a trustee of a Māori rollover trust; and |
+|  |  | the transferee is a trustee of another Māori rollover trust; and |
+|  |  | the beneficiaries for both trusts are the same. |
+| 3 | Disposal by a Māori rollover trust | The transferor is the trustee of a Māori rollover trust; and |
+|  |  | the transferee is a settlor of the Māori rollover trust; and |
+|  |  | the settlors— |
 |  | a) originally transferred the land to the trustee; and |  |
-|  | b) acquired proportionally the same amount of land back from the trustee as they had originally transferred or, where one of the settlors has died, the settlors receive at least the same proportion of the land back from the trustee as they had originally transferred; and |  |
+|  | b) acquired proportionally the same amount of land back from the trustee as they had originally transferred or, when one of the settlors has died, the settlors receive at least the same proportion of the land back from the trustee as they had originally transferred; and |  |
 |  | c) are beneficiaries of the trust. |  |
-| **How to use this table**: Read the columns from left to right according to the row that fits the situation. If the parties to the transfer meet the relevant conditions, then this section applies to them. |  |  |
+| **How to use this table**: Read the columns from left to right according to the row that fits the situation. If the parties to the disposal meet the relevant conditions, then this section applies to them. |  |  |
 
 **Other capacities**
 
@@ -57210,27 +57524,31 @@ amount, associated, bright-line end date, bright-line period, bright-line start 
 
 **Transfer at greater of cost or consideration derived**
 
-(3) The transfer is treated as a disposal and acquisition, at the date of transfer, for an amount that equals the greater of the cost of the residential land to the transferor or the consideration paid by the transferee.
+(3) The disposal is treated as a disposal and acquisition, at the date of disposal, for an amount that equals the greater of the cost of the residential land to the transferor or the consideration paid by the transferee.
 
 **Bright-line start date**
 
 (4) The transferee’s bright-line start date for the land is the transferor’s bright-line start date.
 
+**Transitional rule for change in terminology**
+
+(5) For the purposes of subsection (4), if the transferor acquired the land before 1 July 2024, the transferor’s bright-line acquisition date is treated as a bright-line start date.
+
 **Meaning of Māori rollover trust**
 
-(5) **Māori rollover trust** means, at the time of a relevant transfer to or from a relevant trust, a trust in which—
+(6) **Māori rollover trust** means, at the time of a relevant transfer to or from a relevant trust, a trust in which—
 
 - (a) a trustee of the trust is a Maori authority or eligible to elect to be a Maori authority; and
 - (b) all beneficiaries are—
-  - (i) members of the same iwi or hapu:
+  - (i) members of the same iwi or hapū:
   - (ii) descendants of the same tipuna; and
 - (c) the land is subject to [Te Ture Whenua Maori Act 1993](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289881).
 
-bright-line period, bright-line start date, look-through company, Maori authority, Māori rollover trust, residential land, settlor, trustee
+bright-line period, bright-line start date, dispose, look-through company, Maori authority, Māori rollover trust, residential land, settlor, trustee
 
 <details><summary>Amendment history</summary>
 
-- Section FD 2: inserted, on 1 July 2024, by [section 77(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945159) (and see [section 77(2)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945159) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section FD 2: replaced (with effect on 1 July 2024), on 29 March 2025, by [section 61(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1010347) (and see [section 61(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1010347) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 
 </details>
 
@@ -57240,11 +57558,11 @@ bright-line period, bright-line start date, look-through company, Maori authorit
 
 **When this section applies**
 
-(1) This section applies for the purposes of [sections CB 6A](#DLM6662300) and [CB 16A](#DLM6663109) (which relate to the bright-line test for residential land) and [Part D](#DLM1513553) (Deductions) to a transfer of residential land within the bright-line period that is—
+(1) This section applies for the purposes of [sections CB 6A](#DLM6662300) and [CB 16A](#DLM6663109) (which relate to the bright-line test for residential land) and [Part D](#DLM1513553) (Deductions) to a disposal of residential land that is—
 
 - (a) subject to [Te Ture Whenua Maori Act 1993](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289881); and
 - (b) made as part of the settlement of a claim under the Treaty of Waitangi; and
-- (c) transferred to a trustee of a trust that is a Maori authority or is eligible to be a Maori authority under [section HF 2(3)(e)(i)](#DLM1517475) (Who is eligible to be a Maori authority?).
+- (c) disposed of to a trustee of a trust that is a Maori authority or is eligible to be a Maori authority under [section HF 2(3)(e)(i)](#DLM1517475) (Who is eligible to be a Maori authority?).
 
 **Transfer by transferor**
 
@@ -57258,11 +57576,15 @@ bright-line period, bright-line start date, look-through company, Maori authorit
 
 (4) The transferee’s bright-line start date for the land is the transferor’s bright-line start date.
 
-bright-line period, bright-line start date, Maori authority, residential land, trust, trustee
+**Transitional rule for change in terminology**
+
+(5) For the purposes of subsection (4), if the transferor acquired the land before 1 July 2024, the transferor’s bright-line acquisition date is treated as a bright-line start date.
+
+bright-line period, bright-line start date, dispose, Maori authority, residential land, trust, trustee
 
 <details><summary>Amendment history</summary>
 
-- Section FD 3: inserted, on 1 July 2024, by [section 77(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945159) (and see [section 77(2)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945159) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section FD 3: replaced (with effect on 1 July 2024), on 29 March 2025, by [section 61(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1010347) (and see [section 61(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1010347) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 
 </details>
 
@@ -57753,7 +58075,7 @@ attributable FIF income method, CFC, company, excess debt entity, excess debt ou
 
 **Who this section applies to**
 
-(1) This section applies to an excess debt entity or a natural person if [section FE 5](#DLM1516413) requires the entity or person to apportion their interest expenditure for an income year under this section. A natural person is treated as an excess debt entity for the purposes of this section other than in the item **threshold amount**.
+(1) This section applies to an excess debt entity or a natural person if [section FE 5](#DLM1516413) requires the entity or person to apportion their interest expenditure for an income year under this section or the entity or person has a debt percentage equal to zero under [section FE 12(3)](#DLM1516444) because the relevant New Zealand group’s non-debt liabilities equal or exceed its assets. A natural person is treated as an excess debt entity for the purposes of this section other than in the item **threshold amount**.
 
 **General formula**
 
@@ -57843,6 +58165,7 @@ amount, company, deduction, dividend, excess debt entity, excess debt outbound c
 
 - Section FE 6(1) heading: substituted (with effect on 30 June 2009), on 6 October 2009, by [section 211(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400542) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 6(1): substituted (with effect on 30 June 2009), on 6 October 2009, by [section 211(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400542) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 6(1): amended (with effect on 1 July 2018), on 29 March 2025, by [section 62](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1018164) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section FE 6(2) heading: replaced, on 30 March 2021, by [section 64(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352643) (and see [section 64(11)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352643) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section FE 6(2): amended, on 30 March 2021, by [section 64(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352643) (and see [section 64(11)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352643) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section FE 6(2) formula: amended (with effect on 1 July 2018), on 30 March 2021, by [section 64(3)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352643) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
@@ -60965,7 +61288,7 @@ available subscribed capital, company, hybrid entity, hybrid mismatch legislatio
 - (a) the members are—
   - (i) consolidated, or required to be consolidated, for accounting purposes:
   - (ii) members of a group of companies for which an applicable financial reporting standard requires the preparation of group financial statements for an accounting period:
-- (b) the members are companies that are associated under [section YB 2](#DLM1523001) (Two companies):
+- (b) the members are companies, or limited partnerships that are treated as companies under [section YB 16B](#LMS1427333) (Limited partnerships treated as companies), or a combination of them that are associated under [section YB 2](#DLM1523001) (Two companies):
 - (c) 1 of the members is a company and the other person has, or is a member of a group of persons acting together that has,—
   - (i) a voting interest in the company of 50% or more, applying the general aggregation rule in [section YB 3(3)](#DLM1523003):
   - (ii) if a market value circumstance exists for the company, a market value interest in the company of 50% or more, applying the general aggregation rule in [section YB 3(3)](#DLM1523003):
@@ -61010,7 +61333,7 @@ available subscribed capital, company, hybrid entity, hybrid mismatch legislatio
 
 **related**, for 2 persons, means a relationship under which—
 
-- (a) the 2 persons are companies—
+- (a) the 2 persons are companies, or limited partnerships that are treated as companies under [section YB 16B](#LMS1427333), or a combination of them—
   - (i) that are associated under [section YB 2](#DLM1523001) (Two companies):
   - (ii) for which a group of persons exists whose total voting interests in each company, determined under [section YB 2](#DLM1523001), are 25% or more:
   - (iii) if a market value circumstance exists for either company, for which a group of persons exists whose total market value interests in each company, determined under [section YB 2](#DLM1523001), are 25% or more:
@@ -61046,10 +61369,12 @@ accounting period, act together, arrangement, associated, branch mismatch report
 <details><summary>Amendment history</summary>
 
 - Section FH 15: inserted, on 1 July 2018, by [section 35(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505867) (and see [section 35(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505867) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section FH 15(1) **control group** paragraph (b): amended (with effect on 26 August 2024), on 29 March 2025, by [section 64(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS968025) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section FH 15(1) **hybrid mismatch**: replaced (with effect on 1 July 2018), on 30 March 2022, by [section 106(1)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544110) (and see [section 106(3)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544110) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section FH 15(1) **hybrid mismatch legislation** paragraph (b): amended (with effect on 1 July 2018), on 30 March 2022, by [section 106(2)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544110) (and see [section 106(3)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544110) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section FH 15(1) **mismatch amount**: amended (with effect on 1 July 2018), on 18 March 2019, by [section 200(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145150) (and see [section 200(3)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145150) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section FH 15(1) **mismatch situation**: amended (with effect on 1 July 2018), on 18 March 2019, by [section 200(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145150) (and see [section 200(3)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145150) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section FH 15(1) **related** paragraph (a): amended (with effect on 26 August 2024), on 29 March 2025, by [section 64(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS968025) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 
 </details>
 
@@ -66439,7 +66764,7 @@ attributing interest, comparative value method, cost method, deemed rate of retu
 - (a) a lease by a company:
 - (b) a lease by a person to a relative or a related company:
 - (c) a lease by 2 or more persons to a relative or a related company of any of those persons:
-- (d) a lease by a partnership to a relative of a partner or a related company of the partnership.
+- (d) a lease by a partnership, ignoring [section HG 2](#DLM1185059) (Partnerships are transparent), to a relative of a partner or a related company of the partnership.
 
 **Lease treated as having adequate rent**
 
@@ -66476,6 +66801,7 @@ asset, Commissioner, company, income, lease, related company, relative, rent
 - Section GC 5(1): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 48(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819633) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section GC 5(1B) heading: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by [section 59(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166021) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section GC 5(1B): inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by [section 59(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166021) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section GC 5(2)(d): amended (with effect on 1 April 2008), on 29 March 2025, by [section 66(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS974393) (and see [section 66(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS974393) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section GC 5(5) **related company**: amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 245(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400584) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section GC 5 list of defined terms **asset**: inserted (with effect on 1 April 2013), on 17 July 2013, by [section 59(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166021) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 
@@ -69652,7 +69978,7 @@ amount, income, income year, reportable income, trustee
 
 <a id="LMS960422"></a>
 
-#### HC 8B Trustee income in income year of person’s death and following 3 income years
+#### HC 8B Income in income year of person’s death and following 3 income years
 
 **When this section applies**
 
@@ -69660,13 +69986,17 @@ amount, income, income year, reportable income, trustee
 
 **Basic rate of tax for trustee**
 
-(2) For an income year in which the trustee derives trustee income, the basic rate of income tax for the trustee on each dollar of the trustee’s taxable income is set out in schedule 1, part A, [clause 6B](#LMS960761) (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits).
+(2) For an income year in which the trustee derives income, the basic rate of income tax for the trustee on each dollar of the trustee’s taxable income is set out in schedule 1, part A, [clause 6B](#LMS960761) (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits).
 
-income tax, income year, taxable income, trustee, trustee income
+income, income tax, income year, taxable income, trustee
 
 <details><summary>Amendment history</summary>
 
 - Section HC 8B: inserted, on 1 April 2024, by [section 89(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844281) (and see [section 89(2)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844281) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section HC 8B heading: amended (with effect on 1 April 2024), on 29 March 2025, by [section 70(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1014880) (and see [section 70(4)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1014880) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section HC 8B(2): amended (with effect on 1 April 2024), on 29 March 2025, by [section 70(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1014880) (and see [section 70(4)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1014880) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section HC 8B list of defined terms **income**: inserted (with effect on 1 April 2024), on 29 March 2025, by [section 70(3)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1014880) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section HC 8B list of defined terms **trustee income**: repealed (with effect on 1 April 2024), on 29 March 2025, by [section 70(3)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1014880) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 
 </details>
 
@@ -70805,7 +71135,7 @@ agent, amount, beneficiary income, community trust, income tax liability, income
 - (b) the trust ceases to meet the requirement in [section HC 10(1)(a)(i)](#DLM1517274) in an income year (the **non-complying year**); and
 - (c) the trustee meets the tax obligations relating to the income tax liability referred to in subsection (2), for the non-complying year and notifies the Commissioner that the trust is a complying trust for the non-complying year,—
   - (i) for a trustee that is required to file a return of income for the non-complying year, in the return of income and by the due date for the return of income:
-  - (ii) for a trustee that is not required to file a return of income for the non-complying year, by the due date for a return, by a resident foreign trustee, required by [section 59D](../1994/166-tax-administration-act-1994.md#DLM7127021) of the Tax Administration Act 1994 for the non-complying year.
+  - (ii) for a trustee that is not required to file a return of income for the non-complying year, by the due date for a return, by a trustee of a foreign exemption trust, required by [section 59D](../1994/166-tax-administration-act-1994.md#DLM7127021) of the Tax Administration Act 1994 for the non-complying year.
 
 **Status of person making election and settlor**
 
@@ -70877,6 +71207,7 @@ agent, Commissioner, complying trust, distribution, election expiry date, foreig
 - Section HC 33(1B): amended, on 23 March 2020, by [section 144(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217841) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section HC 33(1B)(b): replaced, on 23 March 2020, by [section 144(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217841) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section HC 33(1B)(c): replaced, on 23 March 2020, by [section 144(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217841) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 33(1B)(c)(ii): amended (with effect on 1 April 2023), on 29 March 2025, by [section 73](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS969334) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section HC 33(1C) heading: inserted, on 23 March 2020, by [section 144(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217841) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section HC 33(1C): inserted, on 23 March 2020, by [section 144(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217841) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section HC 33(2): replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by [section 188(3)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391778) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
@@ -70942,7 +71273,7 @@ income tax, income year, non-complying trust, pay, taxable distribution, termina
 
 - (a) excluded income of the minor under [section CX 58](#DLM1513482) (Amounts derived by minors from trusts); and
 - (b) treated as trustee income for the purposes of who pays the relevant tax and who provides the return of income; and
-- (c) subject to the basic rate of income tax set out in schedule 1, part A, [clause 3](#DLM1523202).
+- (c) subject to the basic rate of income tax set out in schedule 1, part A, [clause 15](#LMS1427346).
 
 **Meaning of minor**
 
@@ -70950,15 +71281,18 @@ income tax, income year, non-complying trust, pay, taxable distribution, termina
 
 **Exclusions**
 
-(4) This section does not apply—
+(4) This section does not apply to—
 
-- (a) if the total amount of beneficiary income that the minor derives from the trust in the income year is $1,000 or less; or
-- (b) to beneficiary income derived—
-  - (i) from a trust settled in the way described in [section HC 36](#DLM1517363):
-  - (ii) from a testamentary trust described in [section HC 37](#DLM1517375):
-  - (iii) from a Maori authority:
-  - (iv) directly from a group investment fund:
-  - (v) by a person for whom a child disability allowance is paid under the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102).
+- (a) a minor who, for the income year, derives 1 or more of the following:
+  - (i) beneficiary income from the trust of $1,000 or less:
+  - (ii) a child disability allowance paid under the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102):
+  - (iii) a disability allowance paid under the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102):
+- (b) beneficiary income derived from the trust if the trust is—
+  - (i) settled in a way described in [section HC 36](#DLM1517363):
+  - (ii) a testamentary trust described in [section HC 37](#DLM1517375):
+  - (iii) a disabled beneficiary trust described in [section HC 39](#LMS960440):
+  - (iv) a Maori authority:
+  - (v) a group investment fund.
 
 **Relationship with other provisions**
 
@@ -70973,8 +71307,8 @@ amount, beneficiary income, excluded income, group investment fund, income year,
 - Section HC 35(2)(a): amended, on 29 March 2024, by [section 96(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS938459) (and see [section 96(3)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS938459) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section HC 35(2)(b): replaced, on 29 March 2024, by [section 96(2)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS938459) (and see [section 96(3)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS938459) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section HC 35(2)(c): inserted, on 29 March 2024, by [section 96(2)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS938459) (and see [section 96(3)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS938459) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
-- Section HC 35(4)(a): amended (with effect on 1 April 2008), on 6 October 2009, by [section 266(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178568) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section HC 35(4)(b)(v): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section HC 35(2)(c): amended (with effect on 1 April 2024), on 29 March 2025, by [section 74(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS963796) (and see [section 74(3)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS963796) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section HC 35(4): replaced (with effect on 1 April 2024), on 29 March 2025, by [section 74(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS963796) (and see [section 74(3)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS963796) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 
 </details>
 
@@ -71078,11 +71412,13 @@ amount, beneficiary income, minor, settlement, settlor
 
 **When this section does not apply**
 
-(2) This section does not apply to a close company that is a—
+(2) This section does not apply to—
 
-- (a) Maori authority:
-- (b) tax charity:
-- (c) securitisation trust beneficiary.
+- (a) a close company that is a—
+  - (i) Maori authority:
+  - (ii) tax charity:
+  - (iii) securitisation trust beneficiary:
+- (b) non-residents’ foreign-sourced income derived by a close company of which all shareholders are non-resident.
 
 **Treatment of amount derived**
 
@@ -71090,7 +71426,7 @@ amount, beneficiary income, minor, settlement, settlor
 
 - (a) excluded income of the close company under [section CX 58B](#LMS960782) (Amounts derived by certain close companies from trusts); and
 - (b) treated as trustee income for the purposes of who pays the relevant tax and who provides the return of income; and
-- (c) subject to the basic rate of income tax set out in schedule 1, part A, [clause 3](#DLM1523202).
+- (c) subject to the basic rate of income tax set out in schedule 1, part A, [clause 16](#LMS1427419).
 
 **Relationship with other provisions**
 
@@ -71099,11 +71435,16 @@ amount, beneficiary income, minor, settlement, settlor
 - (a) overrides [sections HC 5](#DLM1517261), [HC 22](#DLM1517310), [HC 23](#DLM1517317), and [HC 32](#DLM1517354); and
 - (b) is overridden by [section CW 10](#DLM1513148) (Dividend within New Zealand wholly-owned group).
 
-amount, beneficiary income, close company, excluded income, income year, Maori authority, market value interest, pay, return of income, securitisation trust beneficiary, settlor, tax, tax charity, trustee, trustee income, voting interest
+amount, beneficiary income, close company, excluded income, income year, Maori authority, market value interest, non-resident, non-residents’ foreign-sourced income, pay, return of income, securitisation trust beneficiary, settlor, shareholder, tax, tax charity, trustee, trustee income, voting interest
 
 <details><summary>Amendment history</summary>
 
 - Section HC 38: inserted, on 1 April 2024, by [section 97(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844294) (and see [section 97(2)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844294) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section HC 38(2): replaced (with effect on 1 April 2024), on 29 March 2025, by [section 75(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS978717) (and see [section 75(4)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS978717) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section HC 38(3)(c): amended (with effect on 1 April 2024), on 29 March 2025, by [section 75(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS978717) (and see [section 75(4)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS978717) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section HC 38 list of defined terms **non-resident**: inserted (with effect on 1 April 2024), on 29 March 2025, by [section 75(3)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS978717) (and see [section 75(4)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS978717) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section HC 38 list of defined terms **non-residents’ foreign-sourced income**: inserted (with effect on 1 April 2024), on 29 March 2025, by [section 75(3)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS978717) (and see [section 75(4)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS978717) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section HC 38 list of defined terms **shareholder**: inserted (with effect on 1 April 2024), on 29 March 2025, by [section 75(3)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS978717) (and see [section 75(4)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS978717) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 
 </details>
 
@@ -72457,9 +72798,9 @@ arrangement, imputation credit, income, partner, partnership, partnership share,
 
 #### HG 3 General provisions relating to disposals
 
-**Relationship between disposal upon dissolution and disposal safe harbours**
+**No disposal safe harbours when disposal upon dissolution**
 
-(1) [Section HG 4](#DLM1185062) overrides [sections HG 5 to HG 10](#DLM1185064).
+(1) [Sections HG 5 to HG 10](#DLM1185064) do not apply for the partners of a partnership when the partnership is finally dissolved by agreement of the partners, court order, or otherwise and the partnership’s business, ignoring [section HG 2](#DLM1185059), will not continue to be carried on in partnership.
 
 **Election out of disposal safe harbours for small partnerships**
 
@@ -72469,15 +72810,18 @@ arrangement, imputation credit, income, partner, partnership, partnership share,
 
 (3) [Section HG 10](#DLM1185089) applies for an entering partner if the entering partner furnishes a return of income that applies the section.
 
-entering partner, partner, partnership, return of income, small partnership
+entering partner, exiting partner, partner, partnership, return of income, small partnership
 
 <details><summary>Amendment history</summary>
 
 - Section HG 3: inserted, on 1 April 2008, by [section 19(1)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185053) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section HG 3(1) heading: replaced (with effect on 1 April 2008), on 29 March 2025, by [section 76(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS974394) (and see [section 76(3)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS974394) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section HG 3(1): replaced (with effect on 1 April 2008), on 29 March 2025, by [section 76(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS974394) (and see section 76(3) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section HG 3(2): amended (with effect on 1 April 2008), on 6 October 2009, by [section 269(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178570) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HG 3(3) heading: substituted (with effect on 1 April 2008), on 6 October 2009, by [section 269(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178570) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HG 3(3): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 269(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178570) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HG 3 list of defined terms **entering partner**: inserted (with effect on 1 April 2008), on 17 July 2013, by [section 62](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256366) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section HG 3 list of defined terms **exiting partner**: inserted (with effect on 1 April 2008), on 29 March 2025, by [section 76(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS974394) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section HG 3 list of defined terms **exiting partner**: repealed, on 24 February 2016, by [section 243](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391966) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section HG 3 list of defined terms **partner**: inserted (with effect on 1 April 2008), on 17 July 2013, by [section 62](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256366) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section HG 3 list of defined terms **partnership**: inserted (with effect on 1 April 2008), on 17 July 2013, by [section 62](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256366) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
@@ -72517,7 +72861,7 @@ entering partner, partner, partnership, return of income, small partnership
 
 **Relationship with subject matter**
 
-(6) This section overrides [sections HG 5 to HG 10](#DLM1185064).
+(6) *\[Repealed\]*
 
 **Market value of debt owed**
 
@@ -72529,6 +72873,8 @@ amount, associated person, dispose, financial arrangement, partner, partner’s 
 
 - Section HG 4: substituted (with effect on 1 April 2008), on 6 October 2009, by [section 270(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178571) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HG 4(4): amended (with effect on 1 April 2008), on 28 March 2024, by [section 100(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844297) (and see [section 100(2)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844297) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section HG 4(6) heading: repealed (with effect on 1 April 2008), on 29 March 2025, pursuant to [section 77(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS974395) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section HG 4(6): repealed (with effect on 1 April 2008), on 29 March 2025, by [section 77(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS974395) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section HG 4(7) heading: inserted, on 29 March 2018 (with effect on 1 April 2011 and applying for income years beginning on or after that date), by [section 122(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12319) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section HG 4(7): inserted, on 29 March 2018 (with effect on 1 April 2011 and applying for income years beginning on or after that date), by [section 122(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12319) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section HG 4 list of defined terms **financial arrangement**: inserted, on 29 March 2018 (with effect on 1 April 2011), by [section 122(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12319) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
@@ -72576,9 +72922,9 @@ disposal payment + previous payments<br>− (gross tax value − liabilities) �
 
 (7) This section does not apply for the partners of a small partnership if [section HG 3(2)](#DLM1185061) applies.
 
-**Relationship with section HG 4**
+**Exclusion: final dissolution**
 
-(8) [Section HG 4](#DLM1185062) overrides this section.
+(8) This section does not apply for the partners of a partnership if [section HG 3(1)](#DLM1185061) applies.
 
 deduction, depreciable property, dispose, entering partner, excluded income, exiting partner, financial arrangement, income tax liability, partner, partner’s interests, partnership, partnership share, return of income, revenue account property, year
 
@@ -72588,6 +72934,8 @@ deduction, depreciable property, dispose, entering partner, excluded income, exi
 - Section HG 5(1): amended, on 30 March 2017, by [section 134(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832489) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section HG 5(2)(c): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 271(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178574) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HG 5(7): amended (with effect on 1 April 2008), on 6 October 2009, by [section 271(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178574) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HG 5(8) heading: replaced (with effect on 1 April 2008), on 29 March 2025, by [section 78(3)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS974396) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section HG 5(8): replaced (with effect on 1 April 2008), on 29 March 2025, by [section 78(3)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS974396) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section HG 5 list of defined terms **depreciable property**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 271(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178574) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HG 5 list of defined terms **exiting partner**: inserted, on 30 March 2017, by [section 134(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832489) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section HG 5 list of defined terms **financial arrangement**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 271(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178574) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -72623,9 +72971,9 @@ deduction, depreciable property, dispose, entering partner, excluded income, exi
 
 (6) This section does not apply for the partners of a small partnership if [section HG 3(2)](#DLM1185061) applies.
 
-**Relationship with section HG 4**
+**Exclusion: final dissolution**
 
-(7) [Section HG 4](#DLM1185062) overrides this section.
+(7) This section does not apply for the partners of a partnership if [section HG 3(1)](#DLM1185061) applies.
 
 deduction, dispose, entering partner, excluded income, exiting partner, income tax liability, partner, partner’s interests, partnership, small partnership, trading stock, turnover
 
@@ -72634,6 +72982,8 @@ deduction, dispose, entering partner, excluded income, exiting partner, income t
 - Section HG 6: inserted, on 1 April 2008, by [section 19(1)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185053) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section HG 6(1): amended, on 30 March 2017, by [section 135(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832490) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section HG 6(6): amended (with effect on 1 April 2008), on 6 October 2009, by [section 272(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178576) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HG 6(7) heading: replaced (with effect on 1 April 2008), on 29 March 2025, by [section 79(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS974397) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section HG 6(7): replaced (with effect on 1 April 2008), on 29 March 2025, by [section 79(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS974397) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section HG 6 list of defined terms **exiting partner**: inserted, on 30 March 2017, by [section 135(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832490) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
@@ -72666,9 +73016,9 @@ deduction, dispose, entering partner, excluded income, exiting partner, income t
 
 (6) This section does not apply for the partners of a small partnership if [section HG 3(2)](#DLM1185061) applies.
 
-**Relationship with section HG 4**
+**Exclusion: final dissolution**
 
-(7) [Section HG 4](#DLM1185062) overrides this section.
+(7) This section does not apply for the partners of a partnership if [section HG 3(1)](#DLM1185061) applies.
 
 deduction, depreciable intangible property, depreciable property, dispose, entering partner, excluded income, exiting partner, income tax liability, partner, partner’s interests, partnership, small partnership
 
@@ -72677,6 +73027,8 @@ deduction, depreciable intangible property, depreciable property, dispose, enter
 - Section HG 7: inserted, on 1 April 2008, by [section 19(1)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185053) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section HG 7(1): amended, on 30 March 2017, by [section 136(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832491) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section HG 7(6): amended (with effect on 1 April 2008), on 6 October 2009, by [section 273(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178577) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HG 7(7) heading: replaced (with effect on 1 April 2008), on 29 March 2025, by [section 80(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS974398) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section HG 7(7): replaced (with effect on 1 April 2008), on 29 March 2025, by [section 80(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS974398) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section HG 7 list of defined terms **exiting partner**: inserted, on 30 March 2017, by [section 136(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832491) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
@@ -72712,9 +73064,9 @@ deduction, depreciable intangible property, depreciable property, dispose, enter
 
 (6) This section does not apply for the partners of a small partnership if [section HG 3(2)](#DLM1185061) applies.
 
-**Relationship with section HG 4**
+**Exclusion: final dissolution**
 
-(7) [Section HG 4](#DLM1185062) overrides this section.
+(7) This section does not apply for the partners of a partnership if [section HG 3(1)](#DLM1185061) applies.
 
 deduction, disposalentering partner, excepted financial arrangement, excluded income, exiting partner, financial arrangement, income tax liability, partner, partner’s interests, partnership, small partnership
 
@@ -72723,6 +73075,8 @@ deduction, disposalentering partner, excepted financial arrangement, excluded in
 - Section HG 8: inserted, on 1 April 2008, by [section 19(1)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185053) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section HG 8(1): amended, on 30 March 2017, by [section 137(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832492) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section HG 8(6): amended (with effect on 1 April 2008), on 6 October 2009, by [section 274(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178578) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HG 8(7) heading: replaced (with effect on 1 April 2008), on 29 March 2025, by [section 81(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS974399) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section HG 8(7): replaced (with effect on 1 April 2008), on 29 March 2025, by [section 81(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS974399) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section HG 8 list of defined terms **exiting partner**: inserted, on 30 March 2017, by [section 137(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832492) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
@@ -72755,9 +73109,9 @@ deduction, disposalentering partner, excepted financial arrangement, excluded in
 
 (6) This section does not apply for the partners of a small partnership if [section HG 3(2)](#DLM1185061) applies.
 
-**Relationship with section HG 4**
+**Exclusion: final dissolution**
 
-(7) [Section HG 4](#DLM1185062) overrides this section.
+(7) This section does not apply for the partners of a partnership if [section HG 3(1)](#DLM1185061) applies.
 
 deduction, dispose, entering partner, excluded income, exiting partner, income tax liability, partner, partner’s interests, partnership, short-term agreement for sale and purchase, small partnership
 
@@ -72772,6 +73126,8 @@ deduction, dispose, entering partner, excluded income, exiting partner, income t
 - Section HG 9(4): amended (with effect on 1 April 2008), on 6 October 2009, by [section 275(1)(e)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178579) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HG 9(5): amended (with effect on 1 April 2008), on 6 October 2009, by [section 275(1)(f)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178579) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HG 9(6): amended (with effect on 1 April 2008), on 6 October 2009, by [section 275(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178579) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HG 9(7) heading: replaced (with effect on 1 April 2008), on 29 March 2025, by [section 82(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS974400) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section HG 9(7): replaced (with effect on 1 April 2008), on 29 March 2025, by [section 82(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS974400) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section HG 9 list of defined terms **disposal**: repealed, on 30 March 2017, by [section 138(2)(a)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832493) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section HG 9 list of defined terms **dispose**: inserted, on 30 March 2017, by [section 138(2)(b)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832493) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section HG 9 list of defined terms **exiting partner**: inserted, on 30 March 2017, by [section 138(2)(b)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832493) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
@@ -72795,12 +73151,18 @@ deduction, dispose, entering partner, excluded income, exiting partner, income t
 
 (2) [Section EC 26B](#DLM2537909) (Entering partners' cost base) may apply to the entering partner for the purposes of determining the value of the specified livestock at the end of an income year for the purposes of [section EC 2](#DLM1514344) (Valuation of livestock).
 
+**Exclusion: final dissolution**
+
+(3) This section does not apply for the partners of a partnership if [section HG 3(1)](#DLM1185061) applies.
+
 amount, cost price, dispose, entering partner, income year, national standard cost scheme, partner, partner’s interest, specified livestock
 
 <details><summary>Amendment history</summary>
 
 - Section HG 10: substituted (with effect on 1 April 2009), on 6 October 2009, by [section 276(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178580) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HG 10(1): amended (with effect on 1 April 2009), on 24 February 2016, by [section 189(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391779) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section HG 10(3) heading: inserted (with effect on 1 April 2008), on 29 March 2025, by [section 83(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS974401) (and see [section 83(4)](../2025/5-te-korowai-o-wainuiarua-claims-settlement-act-2025.md#LMS890930) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section HG 10(3): inserted (with effect on 1 April 2008), on 29 March 2025, by [section 83(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS974401) (and see [section 83(4)](../2025/5-te-korowai-o-wainuiarua-claims-settlement-act-2025.md#LMS890930) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section HG 10 list of defined terms **entering partner**: inserted (with effect on 1 April 2009), on 24 February 2016, by [section 189(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391779) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
 </details>
@@ -77090,11 +77452,11 @@ amount, company, exempt income, market value, PIE, returning share transfer, sha
 
 **Payment of tax**
 
-(1) A constituent entity (**entity A**) that is required to pay an amount of tax for a fiscal year under the applied global anti-base erosion rules must pay the amount to the Commissioner.
+(1) A constituent entity, other than a securitisation entity, (**entity A**) that is required to pay an amount of tax for a fiscal year under the applied global anti-base erosion rules must pay the amount to the Commissioner.
 
 **Joint and several liability**
 
-(2) Each constituent entity that is located in New Zealand under the applied global anti-base erosion rules and that is a member of the same MNE group as entity A is jointly and severally liable with entity A for the amount of tax for the fiscal year payable by entity A under the applied global anti-base erosion rules.
+(2) Each constituent entity, other than a securitisation entity, that is located in New Zealand under the applied global anti-base erosion rules and that is a member of the same MNE group as entity A is jointly and severally liable with entity A for the amount of tax for the fiscal year payable by entity A under the applied global anti-base erosion rules.
 
 **Member leaving MNE group**
 
@@ -77105,11 +77467,14 @@ amount, company, exempt income, market value, PIE, returning share transfer, sha
 - (c) the Commissioner considers that the removal of the liability will not significantly prejudice the recovery, or likely recovery, of the amount of multinational top-up tax assessed for the fiscal year; and
 - (d) the Commissioner notifies entity A and entity B that the requirements of paragraph (c) are met.
 
-amount, amount of tax, applied global anti-base erosion rules, assessment, Commissioner, multinational top-up tax, New Zealand, notify, pay
+amount, amount of tax, applied global anti-base erosion rules, assessment, Commissioner, multinational top-up tax, New Zealand, notify, pay, securitisation entity
 
 <details><summary>Amendment history</summary>
 
 - Section HP 1: inserted, on 1 January 2025, by [section 102(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844310) (and see [section 102(2)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844310) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section HP 1(1): amended (with effect on 1 January 2025), on 29 March 2025, by [section 89(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1013630) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section HP 1(2): amended (with effect on 1 January 2025), on 29 March 2025, by [section 89(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1013630) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section HP 1 list of defined terms **securitisation entity**: inserted (with effect on 1 January 2025), on 29 March 2025, by [section 89(3)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1013630) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 
 </details>
 
@@ -77794,7 +78159,7 @@ charitable purposes, consideration, financial arrangement, financial arrangement
 
 - (a) assets that are disposed of or transferred for charitable purposes within 1 year of the end date, together with any rights and obligations, to—
   - (i) a tax charity, other than a tax charity as defined in paragraph (c) of the definition of tax charity:
-  - (ii) a New Zealand resident person, other than a natural person, that derives exempt income under any of [sections CW 38 to CW 52](#DLM1513260), [CW 55BA](#DLM1777033), or [CW 64](#DLM1513324) (which relate to exempt income of certain entities):
+  - (ii) a New Zealand resident person, other than a natural person, that derives exempt income under any of [sections CW 38 to CW 52](#DLM1513260), [CW 55BA](#DLM1777033), and [CW 64](#DLM1513324) (which relate to exempt income of certain entities):
 - (b) assets received from the Crown—
   - (i) to settle a Treaty of Waitangi claim:
   - (ii) in accordance with the [Maori Fisheries Act 2004](../2004/78-maori-fisheries-act-2004.md#DLM311463):
@@ -77843,6 +78208,7 @@ amount, asset, charitable purpose, current market value, day of final decision, 
 - Section HR 12(2): replaced, on 1 April 2019, by [section 226(3)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55560) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section HR 12(3): amended, on 1 April 2019, by [section 226(4)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55560) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section HR 12(3)(a): replaced, on 1 April 2024, by [section 103(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844312) (and see [section 103(2)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844312) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section HR 12(3)(a)(ii): amended (with effect on 1 April 2024), on 29 March 2025, by [section 95(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS969335) (and see [section 95(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS969335)  for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section HR 12(3)(c): amended, on 1 April 2019, by [section 226(6)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55560) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section HR 12(3)(d): inserted (with effect on 14 April 2014), on 18 March 2019, by [section 226(7)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55560) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section HR 12(3)(d): amended, on 1 April 2023, by [section 82](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749745) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
@@ -85916,7 +86282,7 @@ company, continuity period, corresponding income year, exempt income, group of p
 
 **Order in Council**
 
-(2) The Governor-General may, by Order in Council made on the joint recommendation of the Minister of Revenue and the Minister of Research, Science, and Innovation,—
+(2) The Governor-General may, by Order in Council made on the joint recommendation of the Minister of Revenue and the Minister of Science, Innovation, and Technology,—
 
 - (a) add the description of an activity or of an expenditure or loss, as applicable, to—
   - (i) [schedule 21](#LMS199577):
@@ -85962,6 +86328,7 @@ eligible research and development expenditure, income year, loss, research and d
 <details><summary>Amendment history</summary>
 
 - Section LY 9: inserted, on 1 April 2019, by [section 10](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110287) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
+- Section LY 9(2): amended (with effect on 27 November 2023), on 29 March 2025, by [section 108](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS972872) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section LY 9(4B) heading: inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section LY 9(4B): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section LY 9 list of defined terms **research and development tax credit**: inserted (with effect on 1 April 2019), on 30 March 2022, by [section 132](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544124) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
@@ -85973,20 +86340,22 @@ eligible research and development expenditure, income year, loss, research and d
 
 #### LY 10 Evaluation
 
-The Minister of Research, Science and Innovation will lay a report before the House of Representatives as soon as practicable after the end of the 2023–24 tax year, and every 5 years subsequent, objectively and independently evaluating the research and development tax credit regime in terms of all of the following:
+The Minister of Science, Innovation, and Technology will lay a report before the House of Representatives as soon as practicable after the end of the 2023–24 tax year, and every 5 years subsequent, objectively and independently evaluating the research and development tax credit regime in terms of all of the following:
 
 - (a) the delivery of the policy intent of the regime:
 - (b) the stimulation of spending on research and development activities:
 - (c) the compliance costs of the regime:
 - (d) the administration of the regime:
 - (e) the compliance with the legal requirements of the regime by taxpayers:
-- (f) any other criteria specified by the Minister of Research, Science and Innovation.
+- (f) any other criteria specified by the Minister of Science, Innovation, and Technology.
 
 research and development activity, research and development tax credit
 
 <details><summary>Amendment history</summary>
 
 - Section LY 10: inserted, on 1 April 2019, by [section 10](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110287) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
+- Section LY 10: amended (with effect on 27 November 2023), on 29 March 2025, by [section 109](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS972875) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section LY 10(f): amended (with effect on 27 November 2023), on 29 March 2025, by [section 109](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS972875) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section LY 10 list of defined terms **research and development activities**: repealed (with effect on 1 April 2019), on 30 March 2022, by [section 133(a)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544125) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section LY 10 list of defined terms **research and development activity**: inserted (with effect on 1 April 2019), on 30 March 2022, by [section 133(a)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544125) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section LY 10 list of defined terms **research and development tax credit**: inserted (with effect on 1 April 2019), on 30 March 2022, by [section 133(b)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544125) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
@@ -89410,13 +89779,28 @@ In this subpart,—
 
 **licensed early childhood service fees** includes optional charges but excludes any portion that is a donation
 
-**tax credit income** means the amount determined under [section MH 4](#LMS976043).
+**other income** means a person’s income that is not reportable income but also includes a PAYE income payment that is a schedular payment under [section RD 8](#DLM1519955) (Schedular payments)
 
-abatement amount, amount, caregiver, Commissioner, FamilyBoost tax credit, licensed early childhood service, licensed early childhood service fees, tax credit, tax credit income
+**reportable income** has the meaning set out in [section 22D(3)](../1994/166-tax-administration-act-1994.md#LMS191588) of the Tax Administration Act 1994, but does not include a PAYE income payment that is a schedular payment under [section RD 8](#DLM1519955)
+
+**tax credit income** means the amount determined under [section MH 4](#LMS976043)
+
+**tax credit quarter** means the quarter for which a person is entitled to a FamilyBoost tax credit under [section MH 4](#LMS976043).
+
+abatement amount, amount, caregiver, Commissioner, FamilyBoost tax credit, licensed early childhood service, licensed early childhood service fees, other income, PAYE income payment, quarter, reportable income, schedular payment, tax credit, tax credit income, tax credit quarter
 
 <details><summary>Amendment history</summary>
 
 - Section MH 2: inserted, on 1 July 2024, by [section 14](../2024/19-taxation-budget-measures-act-2024.md#LMS964764) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
+- Section MH 2 **other income**: inserted (with effect on 1 July 2024), on 29 March 2025, by [section 110(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1022940) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section MH 2 **reportable income**: inserted (with effect on 1 July 2024), on 29 March 2025, by [section 110(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1022940) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section MH 2 **tax credit quarter**: inserted (with effect on 1 July 2024), on 29 March 2025, by [section 110(3)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1022940) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section MH 2 list of defined terms **other income**: inserted (with effect on 1 July 2024), on 29 March 2025, by [section 110(4)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1022940) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section MH 2 list of defined terms **PAYE income payment**: inserted (with effect on 1 July 2024), on 29 March 2025, by [section 110(4)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1022940) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section MH 2 list of defined terms **quarter**: inserted (with effect on 1 July 2024), on 29 March 2025, by [section 110(4)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1022940) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section MH 2 list of defined terms **reportable income**: inserted (with effect on 1 July 2024), on 29 March 2025, by [section 110(4)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1022940) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section MH 2 list of defined terms **schedular payment**: inserted (with effect on 1 July 2024), on 29 March 2025, by [section 110(4)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1022940) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section MH 2 list of defined terms **tax credit quarter**: inserted (with effect on 1 July 2024), on 29 March 2025, by [section 110(4)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1022940) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 
 </details>
 
@@ -89426,47 +89810,51 @@ abatement amount, amount, caregiver, Commissioner, FamilyBoost tax credit, licen
 
 **Entitlement to FamilyBoost tax credit**
 
-(1) A natural person is entitled to a tax credit, the **FamilyBoost tax credit**, for a quarter for the amount calculated under subsections (2) and (3) if, during that quarter, the person—
+(1) A natural person is entitled to a FamilyBoost tax credit for a tax credit quarter for the amount calculated under subsections (2) and (3) if, during that quarter, the person—
 
-- (a) is a caregiver of one or more children enrolled with a licensed early childhood service; and
+- (a) is a caregiver of 1 or more children enrolled with a licensed early childhood service; and
 - (b) incurs licensed early childhood service fees for that child or children; and
 - (c) is resident in New Zealand.
 
 **Amount of credit**
 
-(2) Subject to subsection (3), the FamilyBoost tax credit for the quarter is equal to 25% of the licensed early childhood service fees payable by the person for the quarter up to a maximum credit amount of $975.
+(2) Subject to subsection (3), the FamilyBoost tax credit for a tax credit quarter is equal to 25% of the licensed early childhood service fees payable by the person for that quarter up to a maximum credit amount of $975.
 
 **Abatement of credit**
 
-(3) If the person’s tax credit income for the quarter is greater than $35,000, the FamilyBoost tax credit for the quarter is the lesser of—
+(3) If the person’s tax credit income calculated under [section MH 4](#LMS976043) is greater than $35,000 for the tax credit quarter, the FamilyBoost tax credit for the tax credit quarter is the lesser of—
 
 - (a) the amount of the FamilyBoost tax credit determined under subsection (2); and
 - (b) $975 less the abatement amount.
 
 **Person may apply for refund**
 
-(4) A person entitled to a FamilyBoost tax credit for a quarter may apply for a refund of that credit under [section 41C](../1994/166-tax-administration-act-1994.md#LMS976676) of the Tax Administration Act 1994 if—
+(4) A person entitled to a FamilyBoost tax credit for a tax credit quarter may apply for a refund of that credit under [section 41C](../1994/166-tax-administration-act-1994.md#LMS976676) of the Tax Administration Act 1994 if, subject to subsection (5),—
 
-- (a) the person has met their obligation to file a return of income by the dates set out in [section 37](../1994/166-tax-administration-act-1994.md#DLM351161) of the Tax Administration Act 1994; and
-- (b) the person’s spouse, civil union partner, or de facto partner (**partner**), if applicable, has also met their obligation to file a return of income by the dates set out in [section 37](../1994/166-tax-administration-act-1994.md#DLM351161) of the Tax Administration Act 1994.
+- (a) the person has met their obligation to file a return of income by the due dates set out in [section 37](../1994/166-tax-administration-act-1994.md#DLM351161) of that Act; and
+- (b) the person’s spouse, civil union partner, or de facto partner (**relationship partner**), if applicable, has also met their obligation to file a return of income by the due dates set out in [section 37](../1994/166-tax-administration-act-1994.md#DLM351161) of that Act.
+
+**Late filing of income tax return**
+
+(5) If a person or their relationship partner has failed to meet their obligation to file a return of income by the due dates set out in [section 37](../1994/166-tax-administration-act-1994.md#DLM351161) of the Tax Administration Act 1994, the person may be treated as complying with that section for the purposes of subsection (4) once they have filed the outstanding return or returns that would enable the Commissioner to assess their tax credit income under [section MH 4](#LMS976043).
 
 **One tax credit per couple**
 
-(5) If a person entitled to a FamilyBoost tax credit under subsection (1) has a partner, that partner is not also entitled to a FamilyBoost tax credit for the quarter, regardless of whether the licensed early childhood service fees are incurred by both the person and their partner.
-
-**Deceased estate**
-
-(6) Despite subsection (4), where a person entitled to a FamilyBoost tax credit dies before applying for a refund of that credit, the trustee of that person’s estate may apply for a refund of the FamilyBoost tax credit to which the deceased person was entitled under subsection (1) as if they were that person.
+(6) If a person entitled to a FamilyBoost tax credit under subsection (1) has a relationship partner, the relationship partner is not also entitled to a FamilyBoost tax credit for the tax credit quarter, regardless of whether the licensed early childhood service fees are incurred by both the person and their relationship partner.
 
 **Separated persons**
 
-(7) Subsection (5) does not apply for a quarter if the person is separated from their partner and does not have a new partner at the end of the quarter.
+(7) Subsection (6) does not apply for a tax credit quarter if the person is separated from their relationship partner and does not have a relationship partner at the end of that quarter.
 
-abatement amount, caregiver, de facto partner, FamilyBoost tax credit, licensed early childhood service, licensed early childhood service fees, natural person, pay, quarter, resident in New Zealand, return of income, tax credit income, trustee
+**Deceased estate**
+
+(8) Despite subsection (4), when a person entitled to a FamilyBoost tax credit dies before applying for a refund of that credit, the trustee of that person’s estate may apply for a refund of the FamilyBoost tax credit to which the deceased person was entitled under subsection (1) as if they were that person.
+
+abatement amount, amount, caregiver, Commissioner, de facto partner, FamilyBoost tax credit, licensed early childhood service, licensed early childhood service fees, natural person, pay, resident in New Zealand, return of income, tax credit income, tax credit quarter, trustee
 
 <details><summary>Amendment history</summary>
 
-- Section MH 3: inserted, on 1 July 2024, by [section 14](../2024/19-taxation-budget-measures-act-2024.md#LMS964764) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
+- Section MH 3: replaced (with effect on 1 July 2024), on 29 March 2025, by [section 111](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1022952) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 
 </details>
 
@@ -89476,39 +89864,51 @@ abatement amount, caregiver, de facto partner, FamilyBoost tax credit, licensed 
 
 **Meaning of tax credit income**
 
-(1) The tax credit income of a person entitled to a FamilyBoost tax credit for a quarter under [section MH 3](#LMS976041) is the amount determined under subsections (2) to (6).
+(1) The tax credit income of a person entitled to a FamilyBoost tax credit under [section MH 3](#LMS976041) is the amount determined under subsections (2) to (8).
 
-**Reportable income**
+**Person has only reportable income**
 
-(2) Subject to subsection (4), if the person derives reportable income in the quarter, the person’s tax credit income for the quarter is the amount of that reportable income.
+(2) When the person has only reportable income in a tax credit quarter, the person’s tax credit income for the tax credit quarter is the same amount as their reportable income for that quarter.
 
-**Other income**
+**Person has only other income for income year including tax credit quarter**
 
-(3) Subject to subsection (4), if the person derives taxable income other than reportable income in the quarter, the amount treated as the person’s tax credit income for the quarter is,—
+(3) Subject to subsection (5), the person’s tax credit income for a tax credit quarter is 25% of the person’s taxable income for an income year when—
 
-- (a) if a return of income has been filed by the person for the income year that includes the quarter, 25% of the amount of the person’s taxable income for that income year; or
-- (b) in any other case, 25% of the amount of the person’s taxable income for the income year for which the most recent return of income has been filed by the person before the commencement of the quarter.
+- (a) the person has filed a return of income for that income year; and
+- (b) that income year includes the tax credit quarter; and
+- (c) the person has only other income for that income year.
 
-**Reportable and other income**
+**Person has only other income for income year not including tax credit quarter**
 
-(4) If the person derives both reportable income and taxable income other than reportable income in the quarter, the person’s tax credit income for the quarter is the greater of—
+(4) If the person has not yet filed a return of income for an income year that includes a tax credit quarter, the Commissioner may determine the person’s tax credit income based on the person’s most recent return. Subject to subsection (5), the person’s tax credit income for that quarter is 25% of the person’s taxable income for an income year when—
 
-- (a) the person’s reportable income in the quarter; and
-- (b) the amount treated as the person’s tax credit income for the quarter under subsection (3).
+- (a) the most recent return has been filed in either of the 2 income years preceding the tax credit quarter; and
+- (b) the person has complied with the due dates for filing under [section 37](../1994/166-tax-administration-act-1994.md#DLM351161) of the Tax Administration Act 1994 or is treated as doing so under [section MH 3(5)](#LMS976041).
+
+**Person has both reportable income and other income**
+
+(5) If the person has both reportable income and other income during an income year, the Commissioner may determine the person’s tax credit income based on the person’s most recent return of income. The person’s tax credit income for the tax credit quarter is the greater of—
+
+- (a) the amount under subsection (2), calculated as if the person has only reportable income for that income year; and
+- (b) the amount under subsection (3) or (4), calculated as if the person has only other income for that income year.
+
+**Neither reportable nor other income**
+
+(6) Despite subsections (2), (3), (4), and (5), a person’s tax credit income is zero if, throughout the 2-year period preceding the income year that includes the person’s tax credit quarter, the person has not had an obligation to file a return of income by the dates required under [section 37](../1994/166-tax-administration-act-1994.md#DLM351161) of the Tax Administration Act 1994 and has not derived reportable income for the tax credit quarter.
 
 **Combined tax credit incomes**
 
-(5) If the person has a spouse, civil union partner, or de facto partner (**partner**) for the quarter, the person’s tax credit income for the quarter is the combined total of the person’s tax credit income and the tax credit income of their partner for the quarter. For these purposes, their partner’s tax credit income is determined under subsections (2) to (4) as if their partner were the person referred to in those subsections.
+(7) If the person has a spouse, civil union partner, or de facto partner (**relationship partner**) for the tax credit quarter, the person’s tax credit income for the tax credit quarter is the combined total of the person’s tax credit income and the tax credit income of their relationship partner for that quarter. For these purposes, their relationship partner’s tax credit income is determined under subsections (2) to (6) as if their relationship partner were the person referred to in those subsections.
 
 **Separated persons**
 
-(6) Subsection (5) does not apply for a quarter if the person is separated from their partner and does not have a new partner at the end of that quarter.
+(8) Subsection (7) does not apply for a tax credit quarter if the person is separated from their relationship partner and does not have a relationship partner at the end of that quarter.
 
-de facto partner, FamilyBoost tax credit, income year, quarter, reportable income, return of income, tax credit income, taxable income
+amount, de facto partner, FamilyBoost tax credit, other income, income year, quarter, reportable income, return, return of income, tax credit income, tax credit quarter, taxable income
 
 <details><summary>Amendment history</summary>
 
-- Section MH 4: inserted, on 1 July 2024, by [section 14](../2024/19-taxation-budget-measures-act-2024.md#LMS964764) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
+- Section MH 4: replaced (with effect on 1 July 2024), on 29 March 2025, by [section 112](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1023048) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 
 </details>
 
@@ -89518,21 +89918,26 @@ de facto partner, FamilyBoost tax credit, income year, quarter, reportable incom
 
 **What this section does**
 
-(1) When a person is entitled to a FamilyBoost tax credit for a quarter under [section MH 3](#LMS976041) and the person’s tax credit income for the quarter is greater than $35,000, this section calculates the abatement amount for the purposes of section MH 3(3)(b).
+(1) When a person is entitled to a FamilyBoost tax credit for a tax credit quarter under [section MH 3](#LMS976041) and the person’s tax credit income for that quarter is greater than $35,000, this section calculates the abatement amount for the purposes of section MH 3(3)(b).
 
 **Rate of abatement**
 
-(2) Subject to subsection (3), the abatement amount is calculated at the rate of 9.75 cents for each complete dollar of the person’s tax credit income for the quarter that is greater than $35,000.
+(2) Subject to subsection (3), the abatement amount is calculated at the rate of 9.75 cents for each complete dollar of the person’s tax credit income for the tax credit quarter that is greater than $35,000.
 
 **Zero credit**
 
-(3) If the person’s tax credit income for the quarter is $45,000 or more, the abatement amount is $975 and the FamilyBoost tax credit amount under [section MH 3(2) and (3)](#LMS976041) is zero.
+(3) If the person’s tax credit income for the tax credit quarter is $45,000 or more, the abatement amount is $975 and the FamilyBoost tax credit amount under [section MH 3(2) and (3)](#LMS976041) is zero.
 
-abatement amount, amount, FamilyBoost tax credit, quarter, tax credit income
+abatement amount, amount, FamilyBoost tax credit, tax credit income, tax credit quarter
 
 <details><summary>Amendment history</summary>
 
 - Section MH 5: inserted, on 1 July 2024, by [section 14](../2024/19-taxation-budget-measures-act-2024.md#LMS964764) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
+- Section MH 5(1): amended (with effect on 1 July 2024), on 29 March 2025, by [section 113(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1023062) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section MH 5(2): amended (with effect on 1 July 2024), on 29 March 2025, by [section 113(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1023062) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section MH 5(3): amended (with effect on 1 July 2024), on 29 March 2025, by [section 113(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1023062) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section MH 5 list of defined terms **quarter**: repealed (with effect on 1 July 2024), on 29 March 2025, by [section 113(3)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1023062) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section MH 5 list of defined terms **tax credit quarter**: inserted (with effect on 1 July 2024), on 29 March 2025, by [section 113(3)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1023062) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 
 </details>
 
@@ -92330,10 +92735,10 @@ ICA company, imputation credit, imputation debit, life insurer, schedular income
 
 **Exclusion: refund after debit under section OB 41**
 
-(1C) Despite subsection (1), an ICA company has an imputation debit for a refundable tax credit arising in a tax year after a debit arises under [section OB 41](#DLM1518791), reduced by the lesser of—
+(1C) Despite subsection (1), an ICA company has an imputation debit for a refundable tax credit or a research and development tax credit arising in a tax year after a debit arises under [section OB 41](#DLM1518791), reduced by the lesser of—
 
 - (a) the debit under [section OB 41](#DLM1518791):
-- (b) the amount by which the refundable tax credit exceeds the total credits to the company’s imputation credit account, for amounts satisfying the company’s income tax liability, during the period from the date of the debit to the date on which the credit balance is to be determined under [sections RM 13](#DLM1520441) and [RM 14](#DLM1520443) (which relate to limits on refunds for ICA companies).
+- (b) the amount by which the tax credit exceeds the total credits to the company’s imputation credit account, for amounts satisfying the company’s income tax liability, during the period from the date of the debit to the date on which the credit balance is to be determined under [sections RM 13](#DLM1520441) and [RM 14](#DLM1520443) (which relate to limits on refunds for ICA companies).
 
 **Table reference**
 
@@ -92347,7 +92752,7 @@ ICA company, imputation credit, imputation debit, life insurer, schedular income
 - (b) for a debit referred to in subsection (1)(b), the day the amount is refunded.
 - (c) *\[Repealed\]*
 
-amount, ICA company, imputation debit, pay
+amount, ICA company, imputation debit, pay, research and development tax credit
 
 2004 No 35 s [ME 5(1)(h), (2)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -92360,9 +92765,12 @@ amount, ICA company, imputation debit, pay
 - Section OB 37(1B): repealed, on 1 April 2017, by [section 198(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832568) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OB 37(1C) heading: inserted, on 1 April 2018, by [section 169(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12332) (and see [section 169(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12332) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section OB 37(1C): inserted, on 1 April 2018, by [section 169(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12332) (and see [section 169(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12332) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section OB 37(1C): amended (with effect on 1 April 2019), on 29 March 2025, by [section 116(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS974479) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section OB 37(1C)(b): amended (with effect on 1 April 2019), on 29 March 2025, by [section 116(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS974479) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section OB 37(3): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 393(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400949) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 37(3)(c): repealed (with effect on 1 April 2009), on 30 March 2017, by [section 198(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832568) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OB 37 list of defined terms **FDPA company**: repealed, on 1 April 2017, by [section 198(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832568) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OB 37 list of defined terms **research and development tax credit**: inserted (with effect on 1 April 2019), on 29 March 2025, by [section 116(3)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS974479) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 
 </details>
 
@@ -101108,7 +101516,7 @@ pay, provisional tax, tax year
 - (a) for PAYE and ESCT payable for 2 payment periods in a month under [section RD 4(1)(b)](#DLM1519944) or [RD 65(3)](#DLM1520142) (which set out the basis for payment of PAYE and ESCT),—
   - (i) for the first payment period, the 15th day of the month; and
   - (ii) for the second payment period, the last day of the month:
-- (b) for PAYE, RWT, NRWT, RSCT, and RLWT payable monthly under [section RD 4(1)(a)](#DLM1519944), [RE 21(2) and (7)](#DLM1520279), [RF 3](#DLM1520316), [RF 13(3)](#DLM1520371), [RH 2(2)](#DLM1690711), or [RL 5](#DLM6890122) (which set out the basis for payment of PAYE, RWT, NRWT, RSCT, and RLWT), as applicable, the last day of a month:
+- (b) for PAYE, RWT, NRWT, RSCT, and RLWT payable monthly under [section RD 4(1)(a)](#DLM1519944), [RE 21(2) and (7)](#DLM1520279), [RF 3](#DLM1520316), [RF 13(3)](#DLM1520371), [RH 2(4)](#DLM1690711), or [RL 5](#DLM6890122) (which set out the basis for payment of PAYE, RWT, NRWT, RSCT, and RLWT), as applicable, the last day of a month:
 - (c) for FBT payable quarterly under [sections RD 58](#DLM1520125), [RD 59](#DLM1520127), and [RD 62](#DLM1520133) (which set out the basis for payment of FBT), the last day of a quarter:
 - (d) for RWT and NRWT payable by instalment under [section RE 21(3)](#DLM1520279) or [RF 13(2)](#DLM1520371) (which set out the basis for payment of RWT and NRWT)—
   - (i) for the first instalment, the last day of September; and
@@ -101149,6 +101557,7 @@ amount of tax, assessment, close company, Commissioner, cross-border employees, 
 - Section RA 15(2)(cb): inserted (with effect on 1 April 2009), on 6 October 2009, by [section 492(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401079) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RA 15(2)(d): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 492(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401079) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RA 15(3)(b): substituted, on 1 April 2008, by [section 524(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172901) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RA 15(3)(b): amended (with effect on 1 April 2008), on 29 March 2025, by [section 121(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS982342) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section RA 15(3)(b): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 March 2017, by [section 256(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832638) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section RA 15(3)(b): amended, on 1 July 2016, by [section 48(2)(a)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656235) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section RA 15(3)(b): amended, on 1 July 2016, by [section 48(2)(b)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656235) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
@@ -104577,18 +104986,21 @@ Income Tax (Withholding Payments) Regulations 1979, regulation 12
 
 <a id="LMS960469"></a>
 
-#### RD 20B Payments of accident compensation for period of more than 1 year
+#### RD 20B Treatment of certain support payments made for period of more than 1 year
 
 **What this section applies to**
 
-(1) This section applies to a person for a payment (the **multi-year compensation payment**) that is made in a lump sum and relates to a period of more than 1 income year for the person and is—
+(1) This section applies to a person for a payment (the **multi-year support payment**) that is made in a lump sum and relates to a period of more than 1 income year for the person and is—
 
 - (a) an accident compensation earnings-related payment, except to the extent to which the payment is the conversion of weekly compensation to an aggregated payment under schedule 1, part 4, [clause 67](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM105436) of the Accident Compensation Act 2001; or
-- (b) a personal service rehabilitation payment, except to the extent to which the payment is a reimbursement payment to which [section CW 35](#DLM1513252) (Personal service rehabilitation payments) applies.
+- (b) a personal service rehabilitation payment, except to the extent to which the payment is a reimbursement payment to which [section CW 35](#DLM1513252) (Personal service rehabilitation payments) applies; or
+- (c) a lump sum support payment made under the [Veterans’ Support Act 2014](../2014/56-veterans-support-act-2014.md#DLM5537772), except to the extent to which the payment is—
+  - (i) a pension referred to in [section CW 28](#DLM1513229) (Pensions):
+  - (ii) an impairment payment relating to incapacity to work referred to in [section CW 34](#DLM1513243) (Compensation payments).
 
 **Tax rate for payment and income year**
 
-(2) The tax rate given by subsection (3) applies to the multi-year compensation payment for the income year in which the person derives the payment.
+(2) The tax rate given by subsection (3) applies to the multi-year support payment for the income year in which the person derives the payment.
 
 **Tax rate**
 
@@ -104596,11 +105008,11 @@ Income Tax (Withholding Payments) Regulations 1979, regulation 12
 
 - (a) 10.5%, if the rate given by the formula in subsection (4) (the **average basic tax rate**) is less than 10.5% and paragraph (c) does not apply; or
 - (b) the person’s average basic tax rate, if neither of paragraphs (a) and (c) apply; or
-- (c) the person’s basic tax rate for the income year in which the person derives the multi-year compensation payment, if that basic tax rate is less than the average basic tax rate.
+- (c) the person’s basic tax rate for the income year in which the person derives the multi-year support payment, if that basic tax rate is less than the average basic tax rate.
 
 **Formula for average basic tax rate**
 
-(4) The person’s average basic tax rate for this section is calculated over the period of the 4 income years (the **rate averaging period**) ending before the income year in which the person derives the multi-year compensation payment using the formula—
+(4) The person’s average basic tax rate for this section is calculated over the period of the 4 income years (the **rate averaging period**) ending before the income year in which the person derives the multi-year support payment using the formula—
 
 total basic rates ÷ number of income years.
 
@@ -104613,7 +105025,7 @@ total basic rates ÷ number of income years.
 
 **Withholding from payment**
 
-(6) For the purposes of [section RA 5](#DLM1519735) (Tax obligations for employment-related taxes), if the multi-year compensation payment is an accident compensation earnings-related payment, the person making the payment must withhold an amount of tax from the payment at the rate given by subsection (7).
+(6) For the purposes of [section RA 5](#DLM1519735) (Tax obligations for employment-related taxes), if the multi-year support payment is an accident compensation earnings-related payment, the person making the payment must withhold an amount of tax from the payment at the rate given by subsection (7).
 
 **Rate of withholding**
 
@@ -104627,6 +105039,14 @@ accident compensation earnings-related payment, amount, amount of tax, basic tax
 <details><summary>Amendment history</summary>
 
 - Section RD 20B: inserted, on 1 April 2024, by [section 116(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844341) (and see [section 116(2)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844341) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section RD 20B heading: replaced (with effect on 1 April 2024), on 29 March 2025, by [section 123(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979217) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section RD 20B(1): amended (with effect on 1 April 2024), on 29 March 2025, by [section 123(2)(a)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979217) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section RD 20B(1)(b): amended (with effect on 1 April 2024), on 29 March 2025, by [section 123(2)(b)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979217) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section RD 20B(1)(c): inserted (with effect on 1 April 2024), on 29 March 2025, by [section 123(2)(c)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979217) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section RD 20B(2): amended (with effect on 1 April 2024), on 29 March 2025, by [section 123(3)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979217) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section RD 20B(3)(c): amended (with effect on 1 April 2024), on 29 March 2025, by [section 123(3)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979217) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section RD 20B(4): amended (with effect on 1 April 2024), on 29 March 2025, by [section 123(3)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979217) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section RD 20B(6): amended (with effect on 1 April 2024), on 29 March 2025, by [section 123(3)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979217) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 
 </details>
 
@@ -108011,6 +108431,10 @@ Commissioner, notify, RWT-exempt status, tax file number
 - (a) an unincorporated body that is carrying on a taxable activity has RWT-exempt status; and
 - (b) the exemption relates to the carrying on of the taxable activity.
 
+**When this section does not apply**
+
+(1B) This section does not apply to a limited partnership.
+
 **Treatment of payments made by unincorporated bodies**
 
 (2) For the purposes of the RWT rules, a payment that the body makes in the course of carrying on the taxable activity is treated as a payment made by the body and not by a member of the body. This subsection overrides subsection (7).
@@ -108052,7 +108476,7 @@ Commissioner, notify, RWT-exempt status, tax file number
 
 **member** means a partner, joint venturer, a trustee, or a member of a body.
 
-amount, member, notify, partner, partnership, pay, RWT, RWT-exempt status, RWT rules, taxable activity, trustee
+amount, limited partnership, member, notify, partner, partnership, pay, RWT, RWT-exempt status, RWT rules, taxable activity, trustee
 
 2004 No 35 s [NF 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -108060,10 +108484,45 @@ amount, member, notify, partner, partnership, pay, RWT, RWT-exempt status, RWT r
 
 - Section RE 30 heading: amended, on 1 April 2020, by [section 229(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175486) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RE 30(1)(a): amended, on 1 April 2020, by [section 229(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175486) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RE 30(1B) heading: inserted (with effect on 1 April 2008), on 29 March 2025, by [section 124(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS974405) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section RE 30(1B): inserted (with effect on 1 April 2008), on 29 March 2025, by [section 124(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS974405) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section RE 30(10) **partnership** and **partner**: repealed, on 1 April 2008, by [section 22(1)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185122) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section RE 30 list of defined terms **limited partnership**: inserted (with effect on 1 April 2008), on 29 March 2025, by [section 124(3)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS974405) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section RE 30 list of defined terms **notify**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section RE 30 list of defined terms **RWT-exempt status**: inserted, on 1 April 2020, by [section 229(3)(a)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175486) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RE 30 list of defined terms **RWT exemption certificate**: repealed, on 1 April 2020, by [section 229(3)(b)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175486) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
+
+<a id="LMS1427089"></a>
+
+#### RE 31 When limited partnerships have RWT-exempt status
+
+**When this section applies**
+
+(1) This section applies when a limited partnership has RWT-exempt status.
+
+**Treatment of payments made by limited partnerships**
+
+(2) For the purposes of the RWT rules, a payment that the limited partnership makes is treated as a payment made by the partnership and not by a limited partner of the partnership.
+
+**Treatment of payments to partners of limited partnerships**
+
+(3) For the purposes of the RWT rules, a payment made to a limited partner of the limited partnership in their capacity as a partner is treated as a payment made to the partnership and not to the partner.
+
+**Joint and several liability for amounts of tax**
+
+(4) A general partner is jointly and severally liable for the RWT that the limited partnership is required to pay if the general partner was a partner in the partnership when the partnership incurred the RWT liability.
+
+**General partner**
+
+(5) For the purposes of subsection (4), a general partner continues as a partner until the date the Commissioner is notified that they are no longer a partner.
+
+Commissioner, general partner, limited partner, limited partnership, notify, pay, RWT, RWT-exempt status, RWT rules
+
+<details><summary>Amendment history</summary>
+
+- Section RE 31: inserted (with effect on 1 April 2008), on 29 March 2025, by [section 125(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1021844) (and see [section 125(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1021844) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 
 </details>
 
@@ -108397,21 +108856,50 @@ amount, amount of tax, arrangement, associated person, company, financial arrang
 
 (1) A person who makes a payment of non-resident passive income must withhold the amount of tax for the payment and pay it to the Commissioner. The obligation to withhold arises under [section RA 6(2)](#DLM1519737) (Withholding and payment obligations for passive income) at the time of payment.
 
+**Payments derived by non-resident partners**
+
+(1B) For the purposes of subsection (1), when a payment of non-resident passive income, being interest that has a New Zealand source, is derived by a non-resident as a limited partner in a limited partnership, the limited partnership may choose to be treated as the person who makes the payment of that non-resident passive income to the extent of that payment.
+
+**Payments made by limited partners**
+
+(1C) For the purposes of subsection (1), when a person makes a payment of non-resident passive income that consists of interest as a limited partner in a limited partnership, the limited partnership may choose to be treated as the person who makes the payment of that non-resident passive income to the extent of that payment.
+
+**Election by limited partnerships**
+
+(1D) A limited partnership is treated as having made an election under subsection (1B) or (1C) if the limited partnership withholds and pays the tax to the Commissioner under subsection (1) in relation to that payment.
+
+**Election before payment made**
+
+(1E) Despite subsection (1D), a limited partnership is also treated as having made an election under subsection (1B) if the limited partnership notifies the Commissioner before a payment of non-resident passive income referred to in that subsection is made that the limited partnership chooses to be treated as the person who makes that payment.
+
 **Exclusion**
 
 (2) Despite subsection (1), no obligation to withhold NRWT arises in relation to an amount treated as a dividend under [section GB 1(3)](#DLM1516871) (Arrangements involving dividend stripping).
 
-amount, amount of tax, Commissioner, dividend, non-resident passive income, NRWT, pay
+amount, amount of tax, Commissioner, dividend, interest, limited partner, limited partnership, New Zealand, non-resident, non-resident passive income, NRWT, pay
 
 2004 No 35 s [NG 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
 - Section RF 3(1) heading: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 112(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516282) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section RF 3(1B) heading: inserted (with effect on 1 April 2008), on 29 March 2025, by [section 126(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979555) (and see [section 126(3)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979555) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section RF 3(1B): inserted (with effect on 1 April 2008), on 29 March 2025, by [section 126(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979555) (and see [section 126(3)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979555) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section RF 3(1C) heading: inserted (with effect on 1 April 2008), on 29 March 2025, by [section 126(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979555) (and see [section 126(3)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979555) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section RF 3(1C): inserted (with effect on 1 April 2008), on 29 March 2025, by [section 126(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979555) (and see [section 126(3)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979555) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section RF 3(1D) heading: inserted (with effect on 1 April 2008), on 29 March 2025, by [section 126(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979555) (and see [section 126(3)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979555) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section RF 3(1D): inserted (with effect on 1 April 2008), on 29 March 2025, by [section 126(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979555) (and see [section 126(3)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979555) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section RF 3(1E) heading: inserted (with effect on 1 April 2008), on 29 March 2025, by [section 126(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979555) (and see [section 126(3)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979555) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section RF 3(1E): inserted (with effect on 1 April 2008), on 29 March 2025, by [section 126(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979555) (and see [section 126(3)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979555) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section RF 3(2) heading: added (with effect on 1 April 2008), on 7 December 2009, by [section 112(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516282) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RF 3(2): added (with effect on 1 April 2008), on 7 December 2009, by [section 112(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516282) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RF 3 list of defined terms **amount**: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RF 3 list of defined terms **dividend**: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section RF 3 list of defined terms **interest**: inserted (with effect on 1 April 2008), on 29 March 2025, by [section 126(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979555) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section RF 3 list of defined terms **limited partner**: inserted (with effect on 1 April 2008), on 29 March 2025, by [section 126(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979555) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section RF 3 list of defined terms **limited partnership**: inserted (with effect on 1 April 2008), on 29 March 2025, by [section 126(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979555) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section RF 3 list of defined terms **New Zealand**: inserted (with effect on 1 April 2008), on 29 March 2025, by [section 126(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979555) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section RF 3 list of defined terms **non-resident**: inserted (with effect on 1 April 2008), on 29 March 2025, by [section 126(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979555) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section RF 3 list of defined terms **NRWT**: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
 </details>
@@ -108481,7 +108969,7 @@ amount of tax, non-resident passive income, NRWT, pay, resident passive income
 
 **Person as filing taxpayer**
 
-(1) When a person is required under [section RA 6(2)](#DLM1519737) (Withholding and payment obligations for passive income) to withhold NRWT and does not withhold the full amount required under this Part, the person deriving the non-resident passive income is treated for this purpose as a filing taxpayer.
+(1) When a person (**person A**) is required under [section RA 6(2)](#DLM1519737) (Withholding and payment obligations for passive income) to withhold NRWT and does not withhold the full amount required under this Part, the person (**person B**) deriving the non-resident passive income is treated for this purpose as a filing taxpayer.
 
 **When amount treated as dividend**
 
@@ -108489,7 +108977,7 @@ amount of tax, non-resident passive income, NRWT, pay, resident passive income
 
 **Debt payable**
 
-(2) The amount of tax referred to in subsection (1) as not withheld is a debt payable by the person to the Commissioner, and is treated as having become due under [section RA 10](#DLM1519745) (When obligations not met).
+(2) The amount of tax referred to in subsection (1) as not withheld is a debt payable by person A to the Commissioner, and is treated as having become due under [section RA 10](#DLM1519745) (When obligations not met).
 
 **Non-cash dividends**
 
@@ -108497,7 +108985,11 @@ amount of tax, non-resident passive income, NRWT, pay, resident passive income
 
 **Commissioner’s powers to recover**
 
-(4) In recovering the amount, the Commissioner may take the steps the Commissioner thinks fit in relation to the person in default or liable to pay, whether or not they are the same person.
+(4) In recovering the amount, the Commissioner may take the steps the Commissioner thinks fit in relation to person A or person B, whether or not they are the same person.
+
+**Recovery of NRWT payable by person but paid by another person**
+
+(5) [Section 165](../1994/166-tax-administration-act-1994.md#DLM357432) of the Tax Administration Act 1994 applies if NRWT payable by person B is, in fact, paid by another person.
 
 amount, amount of tax, Commissioner, filing taxpayer, non-cash dividend, non-resident passive income, NRWT, pay
 
@@ -108505,8 +108997,14 @@ amount, amount of tax, Commissioner, filing taxpayer, non-cash dividend, non-res
 
 <details><summary>Amendment history</summary>
 
+- Section RF 6(1): amended (with effect on 1 April 2008), on 29 March 2025, by [section 127(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS975812) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section RF 6(1): amended (with effect on 1 April 2008), on 29 March 2025, by [section 127(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS975812) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section RF 6(1B) heading: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 113(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516283) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RF 6(1B): inserted (with effect on 1 April 2008), on 7 December 2009, by [section 113(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516283) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section RF 6(2): amended (with effect on 1 April 2008), on 29 March 2025, by [section 127(3)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS975812) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section RF 6(4): amended (with effect on 1 April 2008), on 29 March 2025, by [section 127(4)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS975812) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section RF 6(5) heading: inserted (with effect on 1 April 2008), on 29 March 2025, by [section 127(5)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS975812) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section RF 6(5): inserted (with effect on 1 April 2008), on 29 March 2025, by [section 127(5)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS975812) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 
 </details>
 
@@ -108832,9 +109330,11 @@ amount, company, dividend, double tax agreement, interest, New Zealand, non-resi
 
 - (a) interest that—
   - (i) is paid by an approved issuer under a registered security; and
-  - (ii) unless the approved issuer is a member of a New Zealand banking group as described in [section FE 33](#DLM1516533) (New Zealand banking group), is derived by a person not associated with the approved issuer except by being a beneficiary of a trust (a **security trust**) established for the main purpose of protecting and enforcing beneficiaries’ rights under the registered security; and
+  - (ii) unless the approved issuer is a member of a New Zealand banking group as described in [section FE 33](#DLM1516533) (New Zealand banking group) or a limited partnership, is derived by a person not associated with the approved issuer except by being a beneficiary of a trust (a **security trust**) established for the main purpose of protecting and enforcing beneficiaries’ rights under the registered security; and
+  - (iib) if the approved issuer is a limited partnership that has chosen to be treated as the person making the payment under [section RF 3(1B)](#DLM1520316), is derived by a non-resident as a limited partner in the limited partnership and the limited partner is not associated with the borrower other than as a beneficiary of a security trust; and
+  - (iic) if the approved issuer is a limited partnership that has chosen to be treated as the person making the payment under [section RF 3(1C)](#DLM1520316), is derived by a person not associated with the limited partner referred to in that section other than as a beneficiary of a security trust; and
   - (iii) is not a payment to which [section RF 12B](#DLM2627286) applies; and
-  - (iv) if the interest relates to related-party debt, is derived at a time when the person is not associated with the approved issuer other than as a beneficiary of a security trust, and the funding provided by the lender under the related-party debt does not meet the requirements in [section RF 12H(1)(a)(ii)](#DLM7227950), and the lender does not meet the requirements in section RF 12H(1)(a)(iii):
+  - (iv) if the interest relates to related-party debt, is derived at a time when the person is not associated with the approved issuer other than as a beneficiary of a security trust or as a partner of a partnership that is a beneficiary of a security trust, and the funding provided by the lender under the related-party debt does not meet the requirements in [section RF 12H(1)(a)(ii)](#DLM7227950), and the lender does not meet the requirements in section RF 12H(1)(a)(iii):
 - (b) interest that—
   - (i) is paid by a transitional resident in relation to money borrowed by them while non-resident; and
   - (ii) is not paid in relation to a business carried on through a fixed establishment in New Zealand; and
@@ -108849,7 +109349,7 @@ amount, company, dividend, double tax agreement, interest, New Zealand, non-resi
 
 (3) For the purposes of the NRWT rules, an amount of interest is paid by an approved issuer under a registered security only if it is treated as paid in relation to a registered security under [section 86I](../1971/51-stamp-and-cheque-duties-act-1971.md#DLM400872) of the Stamp and Cheque Duties Act 1971.
 
-amount, approved issuer, associated person, business, company, fixed establishment, income, interest, life insurer, New Zealand, New Zealand banking group, non-resident, non-resident passive income, NRWT, NRWT rules, pay, registered security, related-party debt, resident in New Zealand, transitional resident
+amount, approved issuer, associated person, business, company, fixed establishment, income, interest, life insurer, limited partner, limited partnership, New Zealand, New Zealand banking group, non-resident, non-resident passive income, NRWT, NRWT rules, partner, partnership, pay, registered security, related-party debt, resident in New Zealand, transitional resident
 
 2004 No 35 [s NG 2(1)(b)(i), (ib)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -108857,11 +109357,19 @@ amount, approved issuer, associated person, business, company, fixed establishme
 
 - Section RF 12: substituted (with effect on 1 April 2008), on 6 October 2009, by [section 536(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178719) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RF 12(1)(a)(ii): replaced, on 30 March 2017, by [section 278(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832676) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section RF 12(1)(a)(ii): amended (with effect on 1 April 2008), on 29 March 2025, by [section 128(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979558) (and see [section 128(5)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979558) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section RF 12(1)(a)(ii): amended (with effect on 30 March 2017), on 30 March 2022, by [section 163(1)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544161) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section RF 12(1)(a)(iib): inserted (with effect on 1 April 2008), on 29 March 2025, by [section 128(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979558) (and see [section 128(5)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979558) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section RF 12(1)(a)(iic): inserted (with effect on 1 April 2008), on 29 March 2025, by [section 128(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979558) (and see [section 128(5)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979558) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section RF 12(1)(a)(iii): amended, on 30 March 2017, by [section 278(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832676) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section RF 12(1)(a)(iv): replaced (with effect on 30 March 2017), on 30 March 2022, by [section 163(2)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544161) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section RF 12(1)(a)(iv): amended (with effect on 1 April 2008), on 29 March 2025, by [section 128(3)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979558) (and see [section 128(5)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979558) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section RF 12(3): amended (with effect on 1 April 2008), on 7 December 2009, by [section 116](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516284) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section RF 12 list of defined terms **limited partner**: inserted (with effect on 1 April 2008), on 29 March 2025, by [section 128(4)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979558) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section RF 12 list of defined terms **limited partnership**: inserted (with effect on 1 April 2008), on 29 March 2025, by [section 128(4)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979558) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section RF 12 list of defined terms **New Zealand banking group**: inserted, on 30 March 2017, by [section 278(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832676) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section RF 12 list of defined terms **partner**: inserted (with effect on 1 April 2008), on 29 March 2025, by [section 128(4)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979558) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section RF 12 list of defined terms **partnership**: inserted (with effect on 1 April 2008), on 29 March 2025, by [section 128(4)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979558) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section RF 12 list of defined terms **related-party debt**: inserted, on 30 March 2017, by [section 278(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832676) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
@@ -108888,13 +109396,30 @@ amount, approved issuer, associated person, business, company, fixed establishme
 
 (3) For the purposes of this section, the New Zealand resident referred to in subsection (1) is treated as a filing taxpayer.
 
-amount, amount of tax, filing taxpayer, foreign withholding tax, interest, New Zealand resident, non-resident passive income, pay
+**Interest derived by partners of partnerships**
+
+(4) Interest derived by 2 or more persons jointly includes interest derived by partners in a partnership.
+
+**Exclusion**
+
+(5) Despite subsection (1), this section does not apply to a payment of non-resident passive income that consists of interest derived by a non-resident as a limited partner in a limited partnership when 1 or more of the partners in that partnership is a New Zealand resident.
+
+amount, amount of tax, filing taxpayer, foreign withholding tax, interest, limited partner, limited partnership, New Zealand resident, non-resident, non-resident passive income, partner, partnership, pay
 
 2004 No 35 [s NG 2(1)(ab)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
 - Section RF 12B: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 536(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178719) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RF 12B(4) heading: inserted (with effect on 1 April 2008), on 29 March 2025, by [section 129(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS974406) (and see [section 129(3)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS974406) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section RF 12B(4): inserted (with effect on 1 April 2008), on 29 March 2025, by [section 129(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS974406) (and see [section 129(3)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS974406) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section RF 12B(5) heading: inserted (with effect on 1 April 2008), on 29 March 2025, by [section 129(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS974406) (and see [section 129(3)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS974406) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section RF 12B(5): inserted (with effect on 1 April 2008), on 29 March 2025, by [section 129(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS974406) (and see [section 129(3)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS974406) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section RF 12B list of defined terms **limited partner**: inserted (with effect on 1 April 2008), on 29 March 2025, by [section 129(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS974406) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section RF 12B list of defined terms **limited partnership**: inserted (with effect on 1 April 2008), on 29 March 2025, by [section 129(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS974406) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section RF 12B list of defined terms **non-resident**: inserted (with effect on 1 April 2008), on 29 March 2025, by [section 129(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS974406) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section RF 12B list of defined terms **partner**: inserted (with effect on 1 April 2008), on 29 March 2025, by [section 129(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS974406) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section RF 12B list of defined terms **partnership**: inserted (with effect on 1 April 2008), on 29 March 2025, by [section 129(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS974406) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 
 </details>
 
@@ -109240,7 +109765,7 @@ amount of tax, Commissioner, NRWT, NRWT rules, pay, tax withheld, tax year
 
 **Exclusion for certain payments of interest**
 
-(2) This section does not apply to an amount of tax for a payment of interest derived jointly with a person resident in New Zealand as described in [section RF 12(1)](#DLM1520364).
+(2) This section does not apply to an amount of tax for a payment of interest derived jointly with a person resident in New Zealand as described in [section RF 12B(1)](#DLM2627286).
 
 **NRWT rules apply as if amended**
 
@@ -109249,6 +109774,12 @@ amount of tax, Commissioner, NRWT, NRWT rules, pay, tax withheld, tax year
 amount of tax, Commissioner, interest, NRWT, NRWT rules, pay, resident in New Zealand
 
 2004 No 35 s [NG 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section RF 15(2): amended (with effect on 1 April 2008), on 29 March 2025, by [section 130(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979569) (and see [section 130(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979569) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+
+</details>
 
 <a id="DLM1631071"></a>
 
@@ -112297,7 +112828,7 @@ In this Act, unless the context requires otherwise,—
 - (a) provisional tax:
 - (b) further income tax:
 - (c) imputation penalty tax:
-- (d) penalty tax for a Maori authority payable under [section 140DB](../1994/166-tax-administration-act-1994.md#DLM356402) of the Tax Administration Act 1994:
+- (d) distribution penalty tax for a Maori authority payable under [section 140CB](../1994/166-tax-administration-act-1994.md#DLM356191) of the Tax Administration Act 1994:
 - (e) *\[Repealed\]*
 - (f) *\[Repealed\]*
 - (g) *\[Repealed\]*
@@ -112419,6 +112950,10 @@ In this Act, unless the context requires otherwise,—
 **attributing interest** means an attributing interest in a foreign investment fund as defined in [sections EX 29 to EX 43](#DLM1515509) (which relate to attributing interests in FIFs)
 
 **attribution period**, for a multi-rate PIE, means a period described in [section HM 34](#DLM2888781) (Attribution periods)
+
+**Auckland Council** is defined in [section CW 39B(4)](#LMS1426509) (Auckland Future Fund) for the purposes of that section
+
+**Auckland Future Fund** is defined in [section CW 39B(3)](#LMS1426509) (Auckland Future Fund) for the purposes of that section
 
 **Australian approved deposit fund** means an approved deposit fund as defined in section 10 of the Superannuation Industry (Supervision) Act 1993 (Aust)
 
@@ -112614,7 +113149,7 @@ In this Act, unless the context requires otherwise,—
 
 **business tool** means an item that is used by an employee in the performance of their work duties and in the absence of [section CX 21](#DLM1513376) (Business tools) would give rise to an unclassified benefit
 
-**business use**, for a motor vehicle and for a person, means travel undertaken by the vehicle wholly in deriving the person’s income
+**business use**, for a motor vehicle and for a person, means travel undertaken by the vehicle wholly and exclusively in deriving the person’s income
 
 **calculation method**, for the calculation of FIF income or FIF loss, means any of the attributable FIF income method, the comparative value method, the deemed rate of return method, the fair dividend rate method, and the cost method
 
@@ -112770,6 +113305,8 @@ In this Act, unless the context requires otherwise,—
 
 **code compliance certificate** is defined in [section DH 5](#LMS675456) (Key terms)
 
+**collection agency** has the same meaning as in [section 4](../2023/59-resale-right-for-visual-artists-act-2023.md#LMS742074) of the Resale Right for Visual Artists Act 2023
+
 **combined imputation and CTR ratio**
 
 **combined imputation and FDP ratio**
@@ -112841,7 +113378,9 @@ In this Act, unless the context requires otherwise,—
 **company**—
 
 - (a) means a body corporate or other entity that has a legal existence separate from that of its members, whether it is incorporated or created in New Zealand or elsewhere:
-- (ab) does not include a limited partnership, other than a listed limited partnership or foreign corporate limited partnership:
+- (ab) does not include a limited partnership, other than—
+  - (i) a listed limited partnership or foreign corporate limited partnership:
+  - (ii) a limited partnership treated as a company under [section YB 14(4)](#DLM1523028) (Tripartite relationship) for the purposes of section YB 14 or under [section YB 16B](#LMS1427333) (Limited partnerships treated as companies) for the purposes of [sections YB 2](#DLM1523001), [YB 3](#DLM1523003), [YB 12(2), (3), and (4)](#DLM1523022) (which relate to associated persons), and [YC 4](#DLM1523065) (Look-through rule for corporate shareholders):
 - (abb) does not include a look-through company, except in the PAYE rules, the FBT rules, the NRWT rules, the RWT rules, the ESCT rules, the RSCT rules, and for the purposes of [subpart FO](#DLM1516775) (Amalgamation of companies):
 - (abc) does not include a company that is acting in the capacity of trustee:
 - (ac) *\[Repealed\]*
@@ -113384,7 +113923,7 @@ In this Act, unless the context requires otherwise,—
 - (g) in [subpart FC](#DLM1516372) (Distribution, transmission, and gifts of property) means a disposal of property in the manner provided for in that subpart:
 - (h) for a partner,—
   - (i) includes surrendering or extinguishing some or all of their partner’s interests:
-  - (ii) does not include when their partner’s interests may be treated as disposed of by operation of law because another partner disposes of that partner’s interests, unless [section HG 4](#DLM1185062) (Disposal upon final dissolution) applies
+  - (ii) does not include when their partner’s interests may be treated as disposed of by operation of law because another partner disposes of that partner’s interests, unless the partnership is finally dissolved by agreement of the partners, court order, or otherwise, and the partnership’s business, ignoring [section HG 2](#DLM1185059) (Partnerships are transparent), will not continue to be carried on in partnership:
 - (i) in [sections GC 20](#LMS519816) and [GC 21](#LMS519623) (which relate to purchase price allocation) includes all events in paragraphs (a) to (h) of this definition and the grant, amendment, or transfer of a property right or interest
 
 **disposition of property** in the trust rules, and in the definition of **superannuation contribution**, but not for a unit trust,—
@@ -113546,7 +114085,8 @@ In this Act, unless the context requires otherwise,—
   - (i) a payment referred to in [section RD 5(1)(b)(iii), (3), (3B), (6)(b), (bb), (bc), and (c), and (7)](#DLM1519947) (Salary or wages):
   - (ii) a schedular payment referred to in [schedule 4](#DLM1523257), parts A, I, and W (Standard rates of tax for schedular payments):
 - (d) *\[Repealed\]*
-- (db) is defined in [section CE 1(3)(a)](#DLM1512779) (Amounts derived in connection with employment) for the purposes of that section and [sections CE 1B](#DLM6439711), and [CW 16B to CW 16F](#DLM6439779) (which relate to accommodation provided in connection with employment):
+- (db) is defined in [section CE 1(3)(a)](#DLM1512779) (Amounts derived in connection with employment) for the purposes of that section and [sections CE 1B](#DLM6439711), [CW 16B to CW 16F](#DLM6439779), and [CZ 29 to CZ 30](#DLM6193211) (which relate to accommodation provided in connection with employment):
+- (dc) is defined in [section CE 1(3)(b)](#DLM1512779) for the purposes of [sections CW 16B to CW 16F](#DLM6439779), and [CZ 29 to CZ 30](#DLM6193211):
 - (e) for an employee, means the employer of the employee
 
 **employer contribution** has the same meaning as in the [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371)
@@ -115086,7 +115626,7 @@ In this Act, unless the context requires otherwise,—
   - (i) an energy company as defined in [section 2(1)](../1992/56-energy-companies-act-1992.md#DLM267128) of the Energy Companies Act 1992 under an approved establishment plan under that Act:
   - (ii) a company under [section 76](../1992/56-energy-companies-act-1992.md#DLM268359) of the Energy Companies Act 1992:
   - (iii) a company to which have been transferred assets and liabilities of the Crown under [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/147-southland-electricity-act-1993.md) of the Southland Electricity Act 1993; and
-- (b) continues to hold shares described in paragraph (a)
+- (b) continues to hold shares described in paragraph (a) or continues to have the same class of beneficiaries for which the trust was established
 
 **liquidation**, for a company,—
 
@@ -115350,6 +115890,7 @@ In this Act, unless the context requires otherwise,—
 **market value interest**—
 
 - (a) means, for a person and a company and a time, the percentage market value interest that the person is treated as holding in the company at the time under [sections YC 2 to YC 20](#DLM1523060) (which relate to the measurement of company ownership):
+- (ab) means, for a person and a limited partnership that is treated as a company under [section YB 14(4)](#DLM1523028) (Tripartite relationship) or [YB 16B](#LMS1427333) (Limited partnerships treated as companies) and a time, and for the purposes of determining whether the limited partnership is associated under [section YB 2(2)](#DLM1523001) (Two companies) with a company for which a market value circumstance exists, the partnership share the person has in a right, obligation, or other property, status, or thing of the limited partnership:
 - (b) is further defined in [section HA 44](#DLM1517247) (Measuring effective interests) for the purposes of [subpart HA](#DLM1517126) (Qualifying companies (QC)) and the definition of **effective interest**
 
 **master fund** means—
@@ -115721,7 +116262,7 @@ In this Act, unless the context requires otherwise,—
 
 **non-Kyoto greenhouse gas unit**
 
-**non-listed horticultural plant**, in [section DO 4](#DLM1513921) (Improvements to farm land) and [schedule 20](#DLM1523373), part A, item 8 (Expenditure on farming, horticultural, aquacultural, and forestry improvements)—
+**non-listed horticultural plant**, in [section DO 4](#DLM1513921) (Improvements to farm land) and [schedule 20](#DLM1523373), part A, item 9 (Expenditure on farming, horticultural, aquacultural, and forestry improvements)—
 
 - (a) means—
   - (i) a horticultural plant, tree, vine, bush, cane, or similar plant that is cultivated on land, that is not a listed horticultural plant:
@@ -115973,6 +116514,8 @@ In this Act, unless the context requires otherwise,—
 
 **other amortisation provision** means a provision of this Act that has similar intent and application to [sections EE 1](#DLM1514491) (What this subpart does), [EZ 7](#DLM1516008) (Acquiring patent rights before 1 April 1993), and [EZ 8](#DLM1516011) (Premium paid on land leased before 1 April 1993)
 
+**other income** is defined in [section MH 2](#LMS976039) (Some definitions) for the purposes of [subpart MH](#LMS976046) (FamilyBoost tax credits)
+
 **out-of-town secondment** is defined in [section CW 16B(5)](#DLM6439779) (Accommodation expenditure: out-of-town secondments and projects)
 
 **output tax** is defined in [section 2](../1985/141-goods-and-services-tax-act-1985.md#DLM81045) of the Goods and Services Tax Act 1985
@@ -116045,7 +116588,7 @@ In this Act, unless the context requires otherwise,—
 - (c) co-owners of property, other than persons who are co-owners only because they are shareholders of the same company, or settlors, trustees, or beneficiaries of the same trust, if the co-owners all choose to be treated as a partnership for the purposes of this Act and the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342):
 - (d) a limited partnership
 
-**partnership share** means, for a particular right, obligation, or other property, status, or thing, the share that a partner has in the partnership
+**partnership share** means, for a particular right, obligation, or other property, status, or thing, the share that a person has in the partnership
 
 **patent right** means the right to do or authorise anything that would, but for the right, be an infringement of a patent
 
@@ -116840,7 +117383,7 @@ In this Act, unless the context requires otherwise,—
 
 **replacement plant**, in [sections DO 6](#DLM1513931), [DO 7](#DLM1513948), and [DO 9](#DLM1513956) (which relate to horticultural plants) means a listed horticultural plant that replaces a listed horticultural plant, whether or not it is of the same type of listed horticultural plant
 
-**reportable income** is defined in [section 22D(3)](../1994/166-tax-administration-act-1994.md#LMS191588) of the Tax Administration Act 1994
+**reportable income** is defined in [section 22D(3)](../1994/166-tax-administration-act-1994.md#LMS191588) of the Tax Administration Act 1994, except as provided for in [section MH 2](#LMS976039) (Some definitions) for the purposes of [subpart MH](#LMS976046) (FamilyBoost tax credits)
 
 **reporting bank** is defined in [section FE 4](#DLM1516404) (Some definitions) for the purposes of [subpart FE](#DLM1516396) (Interest apportionment on thin capitalisation)
 
@@ -116851,6 +117394,8 @@ In this Act, unless the context requires otherwise,—
 **request**, for a mode of communication, has the meaning set out in [section 14B](../1994/166-tax-administration-act-1994.md#DLM350162) of the Tax Administration Act 1994
 
 **required interest**
+
+**resale royalty** has the same meaning as in [section 4](../2023/59-resale-right-for-visual-artists-act-2023.md#LMS742074) of the Resale Right for Visual Artists Act 2023
 
 **research** is defined in [section DB 35](#DLM1513662) (Some definitions) for the purposes of that section, [section DB 34](#DLM1513660), and [subpart MX](#DLM6767131) (which relate to research and development)
 
@@ -117071,8 +117616,10 @@ In this Act, unless the context requires otherwise,—
 - (i) income to which [section YD 8](#DLM1523152) (Apportionment of premiums derived by non-resident general insurers) applies:
 - (j) income under [section CR 3B](#LMS32303) (Lloyd’s of London: income from life insurance premiums):
 - (k) income to which [section GB 3BAB](#LMS482913) (Arrangements to inject income into companies carrying forward loss balances) applies:
-- (l) income to which [section RD 20B](#LMS960469) (Payments of accident compensation for period of more than 1 year) applies:
-- (m) income to which [section RD 20C](#LMS960476) (Payments of recalculated main benefit) applies
+- (l) income to which [section RD 20B](#LMS960469) (Treatment of certain support payments made for period of more than 1 year) applies:
+- (m) income to which [section RD 20C](#LMS960476) (Payments of recalculated main benefit) applies:
+- (n) income to which [section HC 35](#DLM1517360) (Beneficiary income of minors) applies:
+- (o) income to which [section HC 38](#LMS960436) (Beneficiary income of certain close companies) applies
 
 **schedular income tax liability** means the amount determined under [section BC 7](#DLM1512351) (Income tax liability of person with schedular income)
 
@@ -117101,6 +117648,12 @@ In this Act, unless the context requires otherwise,—
 
 - (a) in the financial arrangements rules, and in the definitions of **security arrangement** and **security payment**, means an arrangement whose non-performance is secured against by a financial arrangement:
 - (b) is defined in [section EZ 48](#DLM1516137) (Definitions) for the purposes of the old financial arrangements rules
+
+**securitisation entity** means—
+
+- (a) a securitisation entity as defined for or in the OECD’s publication *Tax Challenges Arising from the Digitalisation of the Economy – Consolidated Commentary to the Global Anti-Base Erosion Model Rules* or any replacement:
+- (b) a securitisation trust:
+- (c) a debt funding special purpose vehicle
 
 **securitisation trust**, for an income year, means a trust that, from the establishment of the trust to the end of the relevant income year, only has one beneficiary and that beneficiary is a company, and at all times during the income year—
 
@@ -117607,6 +118160,8 @@ In this Act, unless the context requires otherwise,—
 
 **tax credit income** is defined in [section MH 2](#LMS976039) (Some definitions) for the purposes of [subpart MH](#LMS976046) (FamilyBoost tax credits)
 
+**tax credit quarter** is defined in [section MH 2](#LMS976039) (Some definitions) for the purposes of [subpart MH](#LMS976046) (FamilyBoost tax credits)
+
 **tax file number** means an identification number that the Commissioner has allocated to a person—
 
 - (a) generally for the purposes of this Act; or
@@ -118008,6 +118563,8 @@ and **trustee** has a corresponding meaning and includes—
 
 - (a) means, for a person and a company and a time, the percentage voting interest that the person is treated as holding in the company at the time under [sections YC 2 to YC 20](#DLM1523060) (which relate to the measurement of company ownership):
 - (b) in [subpart HA](#DLM1517126) (Qualifying companies (QC)), and in the definition of **effective interest**, is described in [section HA 44](#DLM1517247) (Measuring effective interests):
+- (bb) means, for a person and a limited partnership that is treated as a company under [section YB 14(4)](#DLM1523028) (Tripartite relationship) and a time, and for the purposes of [section YB 14](#DLM1523028), the partnership share the person has in a right, obligation, or other property, status, or thing of that limited partnership:
+- (bc) means, for a person and a limited partnership that is treated as a company under [section YB 16B](#LMS1427333) (Limited partnerships treated as companies) and a time, and for the purposes of [sections YB 2](#DLM1523001) and [YB 3](#DLM1523003) (which relate to associated persons) and [YC 4](#DLM1523065) (Look-through rule for corporate shareholders), the partnership share the person has in a right, obligation, or other property, status, or thing of that limited partnership:
 - (c) in [section YC 13(4) and (5)](#DLM1523097) (Corporate spin-outs), means, for a person and a company and a time, the percentage voting interest that the person is treated as holding in the company under [section YC 2](#DLM1523060) (Voting interests), as modified by section YC 13(7)
 
 **WFF tax credit** means Working for Families tax credit and is defined in section MA 8 (Some definitions for family scheme)
@@ -118148,6 +118705,7 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **amount of tax**: amended, on 1 July 2016, by [section 50(2)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656252) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section YA 1 **amount of tax**: amended (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 117(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **amount of tax**: amended, on 1 April 2008, by [section 550(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 **ancillary tax** paragraph (d): amended (with effect on 1 April 2008), on 29 March 2025, by [section 134(11)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS963810) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section YA 1 **ancillary tax** paragraph (e): repealed, on 1 April 2017, by [section 288(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **ancillary tax** paragraph (f): repealed, on 1 April 2017, by [section 288(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **ancillary tax** paragraph (g): repealed, on 1 April 2017, by [section 288(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
@@ -118182,6 +118740,8 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **attributed PIE loss**: inserted, on 1 April 2010, by [section 557(17)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **attributed repatriation**: repealed, on 24 February 2016, by [section 235(3)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **attribution period**: inserted, on 1 April 2010, by [section 557(18)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **Auckland Council**: inserted (with effect on 1 April 2024), on 29 March 2025, by [section 134(13)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS963810) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section YA 1 **Auckland Future Fund**: inserted (with effect on 1 April 2024), on 29 March 2025, by [section 134(14)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS963810) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section YA 1 **Australian complying superannuation scheme**: replaced, on 8 December 2021, by [section 135(4)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352689) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section YA 1 **Australian ICA company**: replaced (with effect on 15 March 2017), on 31 March 2023, by [section 114(2)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749816) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section YA 1 **Australian non-attributing shares**: inserted, on 17 July 2013, by [section 98(5)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
@@ -118226,6 +118786,7 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **bus service**: inserted, on 1 April 2023, by [section 114(4)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749816) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section YA 1 **business premises**: replaced (with effect on 27 March 2021), on 31 March 2023, by [section 114(5)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749816) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section YA 1 **business premises**: amended, on 1 July 2024, by [section 127](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945321) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section YA 1 **business use**: amended (with effect on 1 April 2008), on 29 March 2025, by [section 134(17)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS963810) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section YA 1 **calculation method**: amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(9)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **calculation period**: inserted, on 1 April 2010, by [section 557(24)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **cancellation**: amended (with effect on 1 April 2008), on 6 October 2009, by [section 557(25)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -118269,6 +118830,7 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **close company** paragraph (b): repealed (with effect on 1 April 2008), on 30 March 2017, by [section 288(9)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **close relative**: replaced, on 1 April 2017, by [section 288(10)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **code compliance certificate**: inserted (with effect on 27 March 2021), on 30 March 2022, by [section 171(9)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544192) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section YA 1 **collection agency**: inserted (with effect on 1 December 2024), on 29 March 2025, by [section 134(19)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS963810) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section YA 1 **combined imputation and CTR ratio**: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(10)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **combined imputation and FDP ratio**: repealed, on 1 April 2017, by [section 288(11)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **combined tax and earner-related payment** paragraph (b)(iii): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
@@ -118278,7 +118840,8 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **common market value interest** paragraph (a): amended (with effect on 1 April 2008), on 30 March 2017, by [section 288(12)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **common voting interest** paragraph (a): amended (with effect on 1 April 2008), on 30 March 2017, by [section 288(13)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **community housing entity**: inserted (with effect on 14 April 2014), on 30 June 2014, by [section 144(7)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section YA 1 **company** paragraph (ab): replaced (with effect on 1 April 2008), on 31 March 2023, by [section 114(6)(a)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749816) of theTaxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section YA 1 **company** paragraph (ab): replaced (with effect on 1 April 2010), on 29 March 2025, by [section 134(20)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS963810) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section YA 1 **company** paragraph (ab)(ii): amended (with effect on 26 August 2024), on 29 March 2025, by [section 134(21)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS963810) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section YA 1 **company** paragraph (abb): inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 132(7)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **company** paragraph (abc): inserted, on 29 March 2018, by [section 243(6)(a)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **company** paragraph (ac): repealed (with effect on 1 April 2008), on 31 March 2023, by [section 114(6)(b)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749816) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
@@ -118420,6 +118983,7 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **dispose** paragraph (f)(ib): inserted (with effect on 1 April 2015), on 24 February 2016, by [section 235(11)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **dispose** paragraph (g): amended, on 1 April 2008, by [section 23(4)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 **dispose** paragraph (h): added, on 1 April 2008, by [section 23(4)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section YA 1 **dispose** paragraph (h)(ii): amended (with effect on 1 April 2008), on 29 March 2025, by [section 134(27)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS963810) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section YA 1 **dispose** paragraph (i): inserted, on 1 July 2021, by [section 135(19)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352689) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section YA 1 **distant workplace**: inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by [section 144(9)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YA 1 **distant workplace**: amended (with effect on 1 April 2015), on 30 March 2017, by [section 288(21)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
@@ -118493,7 +119057,8 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **employer** paragraph (c)(ii): amended, on 1 April 2017, by [section 98(5)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912609) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section YA 1 **employer** paragraph (c)(ii): amended (with effect on 1 April 2008), on 6 October 2009, by [section 557(52)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **employer** paragraph (d): repealed, on 1 April 2022, by [section 171(18)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544192) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
-- Section YA 1 **employer** paragraph (db): inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by [section 144(12)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section YA 1 **employer** paragraph (db): replaced (with effect on 1 April 2015), on 29 March 2025, by [section 134(31)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS963810) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section YA 1 **employer** paragraph (dc): inserted (with effect on 1 April 2015), on 29 March 2025, by [section 134(31)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS963810) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section YA 1 **employer contribution**: inserted, on 1 April 2008, by [section 135(5)](110-taxation-kiwisaver-act-2007.md#DLM1107430) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section YA 1 **employer monthly schedule**: repealed, on 1 April 2019, by [section 243(20)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **employer-sourced superannuation savings** paragraph (a): amended (with effect on 1 April 2008), on 6 October 2009, by [section 557(55)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -118850,6 +119415,7 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **limited partnership net deduction**: repealed (with effect on 1 April 2008), on 6 October 2009, by [section 557(114)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **limited-recourse arrangement**: inserted (with effect on 20 May 2013), on 27 February 2014, by [section 127(16)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **lines trust**: inserted, on 1 April 2010, by [section 557(115)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **lines trust** paragraph (b): replaced (with effect on 1 April 2024), on 29 March 2025, by [section 134(36)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS963810) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section YA 1 **listed industrial mineral**: inserted, on 1 April 2014, by [section 127(17)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **listed limited partnership**: inserted, on 1 April 2008, by [section 23(9)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 **listed PAYE intermediary**: repealed, on 1 April 2020, by [section 243(43)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
@@ -118909,6 +119475,8 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **market value** paragraph (bb): inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by [section 98(25)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **market value circumstance** paragraph (a)(ii): amended (with effect on 1 April 2008), on 6 October 2009, by [section 557(118)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **market value interest** paragraph (a): amended, on 2 November 2012, by [section 154(23)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section YA 1 **market value interest** paragraph (ab): inserted (with effect on 1 April 2010), on 29 March 2025, by [section 134(38)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS963810) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section YA 1 **market value interest** paragraph (ab): amended (with effect on 26 August 2024), on 29 March 2025, by [section 134(39)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS963810) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section YA 1 **market value interest** paragraph (b): amended, on 17 July 2013, by [section 172](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256435) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **maximum deficit debit**: repealed, on 1 April 2017, by [section 288(65)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **maximum permitted ratio**: amended, on 1 April 2017, by [section 288(66)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
@@ -119009,6 +119577,7 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **non-IFRS designated FX hedge** paragraph (c): amended, on 24 February 2016, by [section 235(39)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **non-integral fee**: inserted, on 1 April 2008, by [section 550(33)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **non-Kyoto greenhouse gas unit**: repealed, on 30 November 2020, by [section 280](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS254576) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section YA 1 **non-listed horticultural plant**: amended (with effect on 1 April 2008), on 29 March 2025, by [section 134(41)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS963810) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section YA 1 **non-refundable tax credit** paragraph (a): amended, on 29 May 2012 (applying for the 2012–13 and later tax years), by [section 7(10)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482518) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 - Section YA 1 **non-refundable tax credit** paragraph (ab): inserted, on 6 January 2010, by [section 557(132)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **non-refundable tax credit** paragraph (d): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(28)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
@@ -119074,6 +119643,7 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **orphan’s benefit**: inserted (with effect on 20 April 2020), on 30 April 2020, by [section 15(10)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340936) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 - Section YA 1 **orphan’s benefit equivalent assistance**: inserted (with effect on 20 April 2020), on 30 April 2020, by [section 15(11)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340936) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 - Section YA 1 **other amortisation provision**: amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 242(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391965) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section YA 1 **other income**: inserted (with effect on 1 July 2024), on 29 March 2025, by [section 134(44)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS963810) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section YA 1 **out-of-town secondment**: inserted, on 1 April 2015, by [section 144(33)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YA 1 **out-of-town secondment**: amended (with effect on 1 April 2015), on 30 March 2017, by [section 288(78)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **out-of-town secondment**: inserted (with effect on 4 September 2010), on 30 March 2017, by [section 288(76)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
@@ -119102,6 +119672,7 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **partnership**: substituted, on 1 April 2008, by [section 23(11)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 **partnership** paragraph (a): amended, on 21 April 2020, by [section 86](../2019/53-partnership-law-act-2019.md#LMS206107) of the Partnership Law Act 2019 (2019 No 53).
 - Section YA 1 **partnership share**: inserted, on 1 April 2008, by [section 23(11)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section YA 1 **partnership share**: amended (with effect on 1 April 2010), on 29 March 2025, by [section 134(45)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS963810) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section YA 1 **partnership share**: amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 27 February 2014, by [section 127(41)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **pay** paragraph (bb): inserted, on 6 January 2010, by [section 557(145)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **pay** paragraph (bb): amended, on 1 April 2019, by [section 278(24)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55630) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
@@ -119320,11 +119891,12 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **replacement forest land emissions unit**: inserted (with effect on 1 January 2009), on 6 October 2009, by [section 557(181)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **replacement forest land emissions unit** paragraph (a): substituted (with effect on 1 January 2009), on 7 September 2010, by [section 117(22)(a)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **replacement forest land emissions unit** paragraph (b): amended (with effect on 1 January 2009), on 7 September 2010, by [section 117(22)(b)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section YA 1 **reportable income**: inserted (with effect on 1 April 2022), on 28 March 2024, by [section 118(40)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844368) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section YA 1 **reportable income**: replaced (with effect on 1 July 2024), on 29 March 2025, by [section 134(52)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS963810) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section YA 1 **reporting standard**: repealed (with effect on 1 April 2008), on 7 December 2009, by [section 118(24)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 **representative**: inserted, on 18 March 2019, by [section 278(33)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55630) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section YA 1 **request**: inserted, on 2 June 2016, by [section 71(10)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516082) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section YA 1 **required interest**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 557(182)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **resale royalty**: inserted (with effect on 1 December 2024), on 29 March 2025, by [section 134(53)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS963810) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section YA 1 **research**: amended (with effect on 1 April 2015), on 24 February 2016, by [section 235(50)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **research**: amended, on 1 April 2008, by [section 550(54)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **research and development activities**: repealed (with effect on 1 April 2009), on 30 March 2017, by [section 288(97)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
@@ -119403,11 +119975,15 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **schedular income** paragraph (j): inserted, on 29 March 2018 (with effect on 1 April 2017 and applying for a life insurance premium that is derived on or after that date by Lloyd’s of London), by [section 243(69)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **schedular income** paragraph (k): inserted (with effect on 1 April 2020), on 30 March 2021, by [section 135(39)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352689) (and see [section 135(46)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352689) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section YA 1 **schedular income** paragraph (l): inserted, on 1 April 2024, by [section 118(43)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844368) (and see [section 118(57)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844368) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section YA 1 **schedular income** paragraph (l): amended (with effect on 1 April 2024), on 29 March 2025, by [section 134(54)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS963810) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section YA 1 **schedular income** paragraph (m): inserted, on 1 April 2024, by [section 118(43)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844368) (and see [section 118(57)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844368) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section YA 1 **schedular income** paragraph (n): inserted (with effect on 1 April 2024), on 29 March 2025, by [section 134(55)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS963810) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section YA 1 **schedular income** paragraph (o): inserted (with effect on 1 April 2024), on 29 March 2025, by [section 134(55)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS963810) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section YA 1 **schedular policyholder base income**: inserted, on 1 July 2010, by [section 557(194)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **scheduled overhaul period**: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 288(101)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **scientific or technological uncertainty**: repealed (with effect on 1 April 2009), on 30 March 2017, by [section 288(102)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **secured amounts**: substituted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 132(40)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section YA 1 **securitisation entity**: inserted (with effect on 1 January 2025), on 29 March 2025, by [section 134(57)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS963810) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section YA 1 **securitisation trust**: inserted, on 1 April 2024, by [section 118(44)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844368) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section YA 1 **securitisation trust beneficiary**: inserted, on 1 April 2024, by [section 118(45)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844368) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section YA 1 **self-remission**: inserted (with effect on 1 April 2011), on 30 March 2017, by [section 288(103)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
@@ -119504,6 +120080,7 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **tax-base property**: amended, on 30 March 2017, by [section 288(110)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **tax charity**: replaced, on 1 April 2019, by [section 278(39)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55630) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section YA 1 **tax credit income**: inserted, on 1 July 2024, by [section 16(7)](../2024/19-taxation-budget-measures-act-2024.md#LMS964778) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
+- Section YA 1 **tax credit quarter**: inserted (with effect on 1 July 2024), on 29 March 2025, by [section 134(60)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS963810) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section YA 1 **tax file number** paragraph (b): replaced, on 1 April 2020, by [section 243(83)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **tax loss**: substituted (with effect on 1 April 2008), on 7 December 2009, by [section 118(31)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 **tax pooling account**: substituted (with effect on 1 April 2009), on 6 October 2009, by [section 557(209)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -119603,6 +120180,8 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **volunteer**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(219)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **voting interest** paragraph (a): amended, on 2 November 2012, by [section 154(41)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 **voting interest** paragraph (b): amended, on 17 July 2013, by [section 172](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256435) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section YA 1 **voting interest** paragraph (bb): inserted (with effect on 1 April 2010), on 29 March 2025, by [section 134(64)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS963810) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section YA 1 **voting interest** paragraph (bc): inserted (with effect on 26 August 2024), on 29 March 2025, by [section 134(65)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS963810) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section YA 1 **WFF tax credit**: inserted, on 1 April 2008, by [section 550(68)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **wholly-owned large multinational group**: inserted, on 1 July 2018, by [section 49(30)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) (and see [section 49(31)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section YA 1 **widely-held GIF**: substituted, on 1 April 2010, by [section 557(220)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -119809,6 +120388,7 @@ agent, trustee
 - (h) a settlor and a beneficiary, *see* [section YB 9](#DLM1523016):
 - (i) a trustee and a person with a power of appointment or removal, *see* [section YB 11](#DLM1523020):
 - (j) a partnership and a partner, *see* [section YB 12](#DLM1523022):
+- (jb) a look-through company and a holder of an interest, *see* [section YB 13](#DLM1523024):
 - (k) two persons who are each associated with the same third person, *see* [section YB 14](#DLM1523028).
 
 **Application**
@@ -119836,6 +120416,7 @@ associated person, company, low-turnover trader, New Zealand resident, nominee, 
 <details><summary>Amendment history</summary>
 
 - Section YB 1: substituted, on 1 April 2010, by [section 563(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401499) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YB 1(3)(jb): inserted (with effect on 1 April 2011), on 29 March 2025, by [section 135(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS967778) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section YB 1(5) heading: repealed, on 17 July 2013, pursuant to [section 172](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256435) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YB 1(5): repealed, on 17 July 2013, by [section 172](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256435) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YB 1(8) heading: repealed, on 1 April 2011, pursuant to [section 119](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586226) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
@@ -120124,19 +120705,23 @@ associated person, trustee
 
 #### YB 12 Partnership and partner
 
-**Association**
+**Partnerships other than limited partnerships**
 
-(1) A partnership and a partner in the partnership are associated persons.
+(1) For a partnership other than a limited partnership, the partnership and a partner in the partnership are associated persons.
 
-**Limited partnerships**
+**Limited partnerships and general partners**
 
-(2) Subsection (1) does not apply if the partner is a limited partner. Instead a limited partnership and a limited partner are associated persons if the limited partner has a partnership share of 25% or more in a right, obligation, or other property, status, or thing of the limited partnership.
+(1B) A limited partnership and a general partner in the limited partnership are associated persons.
 
-**Limited partnerships: general aggregation rule**
+**Limited partnerships and holders of 25% partnership shares**
+
+(2) If [section YB 16B](#LMS1427333) does not apply, a limited partnership and a person, other than a general partner in the limited partnership, are associated persons if the person has a partnership share of 25% or more in a right, obligation, or other property, status, or thing of the limited partnership.
+
+**Holders of 25% partnership shares: general aggregation rule**
 
 (3) For the purposes of subsection (2), if a person (**person A**) and another person (**person B**) are associated under any of [sections YB 2 to YB 11](#DLM1523001) and [YB 14](#DLM1523028), person A is treated as holding anything held by person B.
 
-**Limited partnerships: aggregation rule for land provisions**
+**Holders of 25% partnership shares: aggregation rule for land provisions**
 
 (4) For the purposes of subsection (2), if a person (**person A**) and another person (**person B**) are associated under any of [sections YB 2](#DLM1523001), [YB 3](#DLM1523003), [YB 4(1)(b) and (2) to (4)](#DLM1523005), [YB 7](#DLM1523012), [YB 8](#DLM1523014), [YB 10](#DLM1523018), [YB 11](#DLM1523020), and [YB 14](#DLM1523028), person A is treated as holding anything held by person B.
 
@@ -120145,26 +120730,35 @@ associated person, limited partner, limited partnership, partnership, share
 <details><summary>Amendment history</summary>
 
 - Section YB 12: substituted, on 1 April 2010, by [section 563(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401499) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YB 12(1) heading: replaced (with effect on 1 April 2010), on 29 March 2025, by [section 138(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS967781) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section YB 12(1): replaced (with effect on 1 April 2010), on 29 March 2025, by [section 138(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS967781) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section YB 12(1B) heading: inserted (with effect on 1 April 2010), on 29 March 2025, by [section 138(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS967781) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section YB 12(1B): inserted (with effect on 1 April 2010), on 29 March 2025, by [section 138(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS967781) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section YB 12(2) heading: replaced (with effect on 1 April 2010), on 29 March 2025, by [section 138(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS967781) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section YB 12(2): replaced (with effect on 1 April 2010), on 29 March 2025, by [section 138(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS967781) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section YB 12(2): amended (with effect on 26 August 2024), on 29 March 2025, by [section 138(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS967781) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section YB 12(3) heading: amended (with effect on 1 April 2010), on 29 March 2025, by [section 138(3)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS967781) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section YB 12(4) heading: amended (with effect on 1 April 2010), on 29 March 2025, by [section 138(3)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS967781) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 
 </details>
 
 <a id="DLM1523024"></a>
 
-#### YB 13 Look-through companies and owners of interests
+#### YB 13 Look-through companies and holders of interests
 
-**Association**
+**Look-through companies and directors or employees holding interests**
 
-(1) A look-through company and a person who has a look-through interest for the look-through company (an **owner**) and who is a director or employee for the look-through company are associated persons.
+(1) A look-through company and a person who has a look-through interest for the look-through company and is a director or employee of that company are associated persons.
 
-**Some owners**
+**Look-through companies and holders of 25% interests**
 
-(2) If subsection (1) does not apply to a look-through company and an owner, then they are associated persons if the owner has effective look-through interests of 25% or more in a right, obligation, or other property status, or thing of the look-through company.
+(2) A look-through company and a person who has an effective look-through interest of 25% or more in a right, obligation, or other property, status, or thing of the look-through company are associated persons.
 
-**Some owners: general aggregation rule**
+**Holders of 25% interests: general aggregation rule**
 
 (3) For the purposes of subsection (2), if a person (**person A**) and another person (**person B**) are associated under any of [sections YB 2 to YB 11](#DLM1523001) and [YB 14](#DLM1523028), person A is treated as holding anything held by person B.
 
-**Some owners: aggregation rule for land provisions**
+**Holders of 25% interests: aggregation rule for land provisions**
 
 (4) For the purposes of subsection (2), if a person (**person A**) and another person (**person B**) are associated under any of [sections YB 2](#DLM1523001), [YB 3](#DLM1523003), [YB 4(1)(b) and (2) to (4)](#DLM1523005), [YB 7](#DLM1523012), [YB 8](#DLM1523014), [YB 10](#DLM1523018), [YB 11](#DLM1523020), and [YB 14](#DLM1523028), person A is treated as holding anything held by person B.
 
@@ -120173,6 +120767,13 @@ associated person, director, effective look-through interest, employee, look-thr
 <details><summary>Amendment history</summary>
 
 - Section YB 13: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 134(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425816) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section YB 13 heading: amended (with effect on 1 April 2011), on 29 March 2025, by [section 139(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS967807) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section YB 13(1) heading: replaced (with effect on 1 April 2011), on 29 March 2025, by [section 139(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS967807) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section YB 13(1): replaced (with effect on 1 April 2011), on 29 March 2025, by [section 139(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS967807) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section YB 13(2) heading: replaced (with effect on 1 April 2011), on 29 March 2025, by [section 139(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS967807) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section YB 13(2): replaced (with effect on 1 April 2011), on 29 March 2025, by [section 139(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS967807) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section YB 13(3) heading: amended (with effect on 1 April 2011), on 29 March 2025, by [section 139(3)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS967807) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section YB 13(4) heading: amended (with effect on 1 April 2011), on 29 March 2025, by [section 139(3)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS967807) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 
 </details>
 
@@ -120200,7 +120801,7 @@ associated person, director, effective look-through interest, employee, look-thr
 
 **Applying test to limited partnership**
 
-(4) For the purpose of applying subsection (1), a limited partnership is treated as being a company.
+(4) For the purpose of applying subsections (1) and (2), a limited partnership is treated as being a company.
 
 associated person, company, limited partnership, tax credit
 
@@ -120215,6 +120816,7 @@ associated person, company, limited partnership, tax credit
 - Section YB 14(3): repealed (with effect on 1 April 2009), on 30 March 2017, by [section 290](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832848) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YB 14(4) heading: inserted (with effect on 1 April 2010 and applying for the purposes of provisions other than the land provisions, for the 2010–11 and later income years, or of the land provisions other than section CB 11, for land acquired on or after 6 October 2009, or of section CB 11, for land on which improvements are begun on or after 6 October 2009), on 17 July 2013, by [section 100(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256407) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YB 14(4): inserted (with effect on 1 April 2010 and applying for the purposes of provisions other than the land provisions, for the 2010–11 and later income years, or of the land provisions other than section CB 11, for land acquired on or after 6 October 2009, or of section CB 11, for land on which improvements are begun on or after 6 October 2009), on 17 July 2013, by [section 100(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256407) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section YB 14(4): amended (with effect on 1 April 2010), on 29 March 2025, by [section 140(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1018166) (and see [section 140(2) and (3)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1018166) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section YB 14 list of defined terms **limited partnership**: inserted (with effect on 1 April 2010), on 17 July 2013, by [section 100(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256407) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 
 </details>
@@ -120285,6 +120887,25 @@ charitable organisation, lines trust, unit trust
 <details><summary>Amendment history</summary>
 
 - Section YB 16: substituted, on 1 April 2010, by [section 563(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401499) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="LMS1427333"></a>
+
+#### YB 16B Limited partnerships treated as companies
+
+Notwithstanding anything else in this subpart, a limited partnership is treated as a company for the purposes of the tests of association in [sections YB 2](#DLM1523001), [YB 3](#DLM1523003), and [YB 12(2), (3), and (4)](#DLM1523022) and for [section YC 4](#DLM1523065) (Look-through rule for corporate shareholders) if—
+
+- (a) a company is a limited partner of the limited partnership:
+- (b) the limited partnership is a limited partner of another limited partnership:
+- (c) another limited partnership is a limited partner of the limited partnership:
+- (d) the limited partnership has a voting interest in a company or, if a market value circumstance exists for the company, a market value interest in the company.
+
+company, limited partner, limited partnership, market value circumstance, market value interest, voting interest
+
+<details><summary>Amendment history</summary>
+
+- Section YB 16B: inserted (with effect on 26 August 2024), on 29 March 2025, by [section 142](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS967819) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 
 </details>
 
@@ -120449,7 +121070,7 @@ company, market value, market value interest, option, share
 
 **When subsection (5) applies**
 
-(4) Subsection (5) applies if a company (the **shareholder company**) is or is treated as having, whether under subsection (5) or otherwise, a market value interest in another company (the **issuing company**).
+(4) Subsection (5) applies if a company (the **shareholder company**) has or is treated as having, whether under subsection (5) or otherwise, a market value interest in another company (the **issuing company**).
 
 **Attributing market value interest to shareholders**
 
@@ -120477,6 +121098,7 @@ company, direct market value circumstance, direct market value interest, direct 
 <details><summary>Amendment history</summary>
 
 - Section YC 4(1): amended, on 29 March 2018 (with effect on 1 April 2008 and applying for the 2008–09 and later income years), by [section 245(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175592) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section YC 4(4): amended (with effect on 1 April 2008), on 29 March 2025, by [section 143(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS982333) (and see [section 143(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS982333) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section YC 4 compare note: amended (with effect on 1 April 2008), on 6 October 2009, by [section 567](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178911) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
@@ -121628,7 +122250,9 @@ New Zealand, resident in New Zealand
 (17D) Income of a non-resident that may be taxed in New Zealand under a double tax agreement and does not have a source under subsections (15) to (17) has a source in New Zealand unless the income is—
 
 - (a) a dividend from a share in a foreign company that is not revenue account property:
-- (b) fees for technical, management, or similar services that are treated as royalties under a double tax agreement:
+- (b) fees for technical, management, or similar services that are—
+  - (i) treated as royalties under a double tax agreement:
+  - (ii) subject to article 12 of the double tax agreement between New Zealand and the Republic of India:
 - (c) a royalty or interest payment attributable, under a double tax agreement, to a permanent establishment outside New Zealand.
 
 **Any other source in New Zealand**
@@ -121648,6 +122272,7 @@ accident compensation payment, amount, business, company, debenture, deduction, 
 - Section YD 4(17C): inserted, on 1 July 2018, by [section 50(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7506014) (and see [section 50(3)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7506014) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section YD 4(17D) heading: inserted, on 1 July 2018, by [section 50(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7506014) (and see [section 50(3)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7506014) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section YD 4(17D): replaced (with effect on 1 July 2018), on 28 March 2024, by [section 120](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844370) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section YD 4(17D)(b): replaced (with effect on 1 July 2018), on 29 March 2025, by [section 144](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1008685) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - List of defined terms **dividend**: inserted, on 1 July 2018, by [section 50(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7506014) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - List of defined terms **double tax agreement**: inserted, on 1 July 2018, by [section 50(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7506014) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - List of defined terms **foreign company**: inserted, on 1 July 2018, by [section 50(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7506014) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
@@ -122571,13 +123196,14 @@ To the extent to which a trustee does not have a basic rate under [clause 4](#DL
 To the extent to which a trustee does not have a basic rate under [clause 4](#DLM1523203), the basic rate of income tax on each dollar of the trustee’s taxable income is 0.33 if the trustee is a trustee of—
 
 - (a) a disabled beneficiary trust:
-- (b) an estate referred to in [section HC 8B](#LMS960422) (Trustee income in income year of person’s death and following 3 income years):
+- (b) an estate referred to in [section HC 8B](#LMS960422) (Income in income year of person’s death and following 3 income years):
 - (c) a lines trust:
 - (d) a de minimis trust.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 part A clause 6B: inserted, on 1 April 2024, by [section 121(4)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844375) (and see [section 121(6)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844375) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Schedule 1 part A clause 6B(b): amended (with effect on 1 April 2024), on 29 March 2025, by [section 146(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979653) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 
 </details>
 
@@ -122661,11 +123287,12 @@ The basic rate of income tax on each dollar of taxable income derived by the Cro
 
 #### 13 Schedular taxable income: accident compensation payments for period of more than 1 year
 
-The basic rate of income tax for a person on each dollar of the person’s schedular taxable income that is income from a payment to which [section RD 20B](#LMS960469) (Payments of accident compensation for periods of more than 1 year) applies is the tax rate given by section RD 20B(3) for the payment and the tax year in which the person derives the payment.
+The basic rate of income tax for a person on each dollar of the person’s schedular taxable income that is income from a payment to which [section RD 20B](#LMS960469) (Treatment of certain support payments made for period of more than 1 year) applies is the tax rate given by section RD 20B(3) for the payment and the tax year in which the person derives the payment.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 part A clause 13: inserted, on 1 April 2024, by [section 121(5)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844375) (and see [section 121(7)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844375) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Schedule 1 part A clause 13: amended (with effect on 1 April 2024), on 29 March 2025, by [section 146(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979653) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 
 </details>
 
@@ -122678,6 +123305,30 @@ The basic rate of income tax for a person on each dollar of the person’s sched
 <details><summary>Amendment history</summary>
 
 - Schedule 1 part A clause 14: inserted, on 1 April 2024, by [section 121(5)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844375) (and see [section 121(7)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844375) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+
+</details>
+
+<a id="LMS1427346"></a>
+
+#### 15 Schedular taxable income: beneficiary income of minors
+
+The basic rate of income tax for a person on each dollar of the person’s schedular taxable income that is income from a trust to which [section HC 35](#DLM1517360) (Beneficiary income of minors) applies is 0.39.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 part A clause 15: inserted (with effect on 1 April 2024), on 29 March 2025, by [section 146(3)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979653) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+
+</details>
+
+<a id="LMS1427419"></a>
+
+#### 16 Schedular taxable income: beneficiary income of certain close companies
+
+The basic rate of income tax for a person on each dollar of the person’s schedular taxable income that is income from a trust to which [section HC 38](#LMS960436) (Beneficiary income of certain close companies) applies is 0.39.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 part A clause 16: inserted (with effect on 1 April 2024), on 29 March 2025, by [section 146(3)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979653) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 
 </details>
 
@@ -125385,6 +126036,8 @@ Against Malaria Foundation (New Zealand)
 
 Alhay Buhay Foundation Trust
 
+Altus Pacific Aid
+
 Amnesty International
 
 Anglican World Aid (Aotearoa) Limited
@@ -125413,13 +126066,11 @@ Christian World Service
 
 Circuit International
 
-Community Action Overseas (Oxfam NZ)
-
 Community Transformation Trust
 
 CORSO (Incorporated)
 
-Cotton On Foundation Limited
+Cotton On Foundation New Zealand Limited
 
 Cry for the World Foundation New Zealand Humanitarian Aid Fund
 
@@ -125517,6 +126168,8 @@ Joyya Trust
 
 Kailakuri Health Care Project – New Zealand Link
 
+Kapuna Education Charitable Trust
+
 Karunai Illam Trust
 
 Kiwilink
@@ -125526,6 +126179,8 @@ LIFT International
 Limbs 4 All Charitable Trust
 
 Little Brothers and Sisters International
+
+Kiwi Trust for Palestinian Children Relief
 
 Marama Global – Education
 
@@ -125579,6 +126234,8 @@ Orphans Aid International Charitable Trust
 
 Orphans of Nepal
 
+Oxfam Aotearoa
+
 Pacific Island Food Revolution Limited
 
 Partners Relief & Development - New Zealand
@@ -125596,6 +126253,10 @@ Project Moroto
 Reemi Charitable Trust
 
 Register of Engineers for Disaster Relief New Zealand
+
+ReliefAid
+
+Rescue and Prevent Trust
 
 RNZWCS Limited
 
@@ -125630,6 +126291,8 @@ Sport and Recreation New Zealand
 St Columban’s Mission Society Trust Board
 
 St Stanislas Charitable Trust of New Zealand
+
+Support Services for Humanity
 
 Surf Aid International Incorporated
 
@@ -125714,6 +126377,9 @@ Zonta International District 16 (New Zealand) Charitable Trust
 - Schedule 32 **Adullam Humanitarian Aid Trust**: inserted (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 240(5)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391964) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Schedule 32 **Against Malaria Foundation (New Zealand)**: inserted, on 29 March 2018 (with effect on 3 July 2008), by [section 256(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175606) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Schedule 32 **Akha Rescue Ministry Charitable Trust**: repealed, on 29 March 2024, by [section 124(4)(a)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844377) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Schedule 32 **Altus Pacific Aid**: inserted (with effect on 8 May 2024), on 29 March 2025, by [section 148(6)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS969103) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Schedule 32 **Altus Resource Trust**: repealed (with effect on 8 May 2024), on 29 March 2025, by [section 148(6)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS969103) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Schedule 32 **Altus Resource Trust**: inserted (with effect on 1 April 2024), on 29 March 2025, by [section 148(2)(a)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS969103) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Schedule 32 **Anglican World Aid (Aotearoa) Limited**: inserted (with effect on 11 April 2022), on 31 March 2023, by [section 119(8)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749820) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Schedule 32 **Aotearoa Development Cooperative**: repealed (with effect on 1 April 2015), on 24 February 2016, by [section 240(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391964) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Schedule 32 **Astha Childrens Home (Nepal/New Zealand)**: repealed, on 29 March 2024, by [section 124(4)(b)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844377) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
@@ -125732,8 +126398,10 @@ Zonta International District 16 (New Zealand) Charitable Trust
 - Schedule 32 **Children on the Edge (NZ) Trust**: repealed (with effect on 28 March 2011), on 24 February 2016, by [section 240(3)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391964) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Schedule 32 **Christian Children's Fund of New Zealand Limited (CCFNZ)**: repealed, on 1 April 2008, by [section 559](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1173065) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Schedule 32 **Circuit International**: inserted (with effect on 10 April 2016), on 18 March 2019, by [section 291(3)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55635) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Schedule 32 **Community Action Overseas (Oxfam NZ)**: repealed (with effect on 25 May 2021), on 29 March 2025, by [section 148(7)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS969103) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Schedule 32 **Community Transformation Trust**: inserted (with effect on 1 April 2021), on 30 March 2022, by [section 178(4)(a)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544198) (and see [section 178(6)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544198) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
-- Schedule 32 **Cotton On Foundation Limited**: inserted (with effect on 1 April 2022), on 31 March 2023, by [section 119(1)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749820) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Schedule 32 **Cotton On Foundation Limited**: repealed (with effect on 1 April 2022), on 29 March 2025, by [section 148(8)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS969103) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Schedule 32 **Cotton On Foundation New Zealand Limited**: inserted (with effect on 1 April 2022), on 29 March 2025, by [section 148(8)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS969103) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Schedule 32 **Cure Kids**: inserted (with effect on 1 April 2010), on 7 September 2010 (applying for the 2010–11 and later income years), by [section 124(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546376) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Schedule 32 **Cyclone Ofa Relief Fund**: repealed, on 30 March 2022, by [section 178(5)(c)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544198) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Schedule 32 **Cyclone Val Relief Fund**: repealed, on 30 March 2022, by [section 178(5)(d)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544198) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
@@ -125778,7 +126446,9 @@ Zonta International District 16 (New Zealand) Charitable Trust
 - Schedule 32 **Jasmine Charitable Trust No 2**: inserted, on 1 April 2012 (applying for the 2012–13 and later tax years), by [section 138(1)(a)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388877) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Schedule 32 **Joyya Trust**: inserted (with effect on 1 April 2022), on 31 March 2023, by [section 119(1)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749820) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Schedule 32 **Kailakuri Health Care Project – New Zealand Link**: inserted, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 129(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198424) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Schedule 32 **Kapuna Education Charitable Trust**: inserted (with effect on 1 April 2024), on 29 March 2025, by [section 148(2)(b)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS969103) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Schedule 32 **Kiwilink**: inserted (with effect on 1 April 2020), on 30 March 2021, by [section 139(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352693) (and see [section 139(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352693) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Schedule 32 **Kiwi Trust for Palestinian Children Relief**: inserted (with effect on 1 April 2024), on 29 March 2025, by [section 148(2)(c)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS969103) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Schedule 32 **Kyrgyzstan New Zealand Rural Trust**: repealed, on 30 March 2022, by [section 178(5)(e)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544198) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Schedule 32 **L Women of Africa Fund**: repealed, on 30 March 2022, by [section 178(5)(f)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544198) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Schedule 32 **LIFT International**: inserted (with effect on 1 April 2018), on 18 March 2019, by [section 291(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55635) (and see [section 291(4)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55635) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
@@ -125808,6 +126478,7 @@ Zonta International District 16 (New Zealand) Charitable Trust
 - Schedule 32 **Orphans Aid International Charitable Trust**: inserted (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 240(5)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391964) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Schedule 32 **Orphans of Nepal**: inserted, on 1 April 2013 (applying for the 2013–14 and later income years), by [section 168(1)(c)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985961) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Schedule 32 **Orphans Refugees and Aid (ORA International) of NZ Charitable Trust**: repealed (with effect on 15 June 2019), on 23 March 2020, by [section 189(4)(b)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217879) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Schedule 32 **Oxfam Aotearoa**: inserted (with effect on 25 May 2021), on 29 March 2025, by [section 148(7)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS969103) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Schedule 32 **Pacific Island Food Revolution Limited**: inserted (with effect on 1 April 2022), on 31 March 2023, by [section 119(6)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749820) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Schedule 32 **Partners Relief & Development - New Zealand**: inserted (with effect on 1 April 2019), on 23 March 2020, by [section 189(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217879) (and see [section 189(5)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217879) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Schedule 32 **Partners Relief and Development NZ**: repealed (with effect on 10 April 2016), on 18 March 2019, by [section 291(3)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55635) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
@@ -125816,6 +126487,8 @@ Zonta International District 16 (New Zealand) Charitable Trust
 - Schedule 32 **Project Moroto**: inserted (with effect on 1 April 2019), on 23 March 2020, by [section 189(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217879) (and see [section 189(5)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217879) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Schedule 32 **Queen Elizabeth II Diamond Jubilee Trust**: repealed, on 1 April 2014, by [section 168(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985961) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Schedule 32 **Reemi Charitable Trust**: inserted (with effect on 1 April 2021), on 30 March 2022, by [section 178(4)(i)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544198) (and see [section 178(6)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544198) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Schedule 32 **ReliefAid**: inserted (with effect on 1 April 2024), on 29 March 2025, by [section 148(2)(d)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS969103) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Schedule 32 **Rescue and Prevent Trust**: inserted (with effect on 1 April 2024), on 29 March 2025, by [section 148(2)(e)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS969103) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Schedule 32 **RNZWCS Limited**: inserted, on 1 April 2012 (applying for the 2012–13 and later tax years), by [section 138(1)(d)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388877) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Schedule 32 **Ruel Foundation**: inserted, on 1 April 2012 (applying for the 2012–13 and later tax years), by [section 138(1)(e)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388877) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Schedule 32 **Rwenzori Special Needs Foundation (NZ)**: inserted (with effect on 1 April 2018), on 18 March 2019, by [section 291(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55635) (and see [section 291(4)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55635) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
@@ -125828,6 +126501,7 @@ Zonta International District 16 (New Zealand) Charitable Trust
 - Schedule 32 **Solomon Outreach Society**: inserted (with effect on 1 April 2016 and applying for the 2016–17 and later income years), on 30 March 2017, by [section 297(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832859) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Schedule 32 **So They Can**: inserted (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 240(5)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391964) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Schedule 32 **SpinningTop Trust**: inserted (with effect on 28 March 2011), on 24 February 2016, by [section 240(4)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391964) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Schedule 32 **Support Services for Humanity**: inserted (with effect on 1 April 2024), on 29 March 2025, by [section 148(2)(f)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS969103) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Schedule 32 **St Columban’s Mission Society Trust Board**: inserted (with effect on 1 April 2018), on 18 March 2019, by [section 291(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55635) (and see [section 291(4)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55635) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Schedule 32 **Talalelei Life Futures Fund**: inserted (with effect on 1 April 2021), on 30 March 2022, by [section 178(4)(j)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544198) (and see [section 178(6)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544198) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Schedule 32 **Talkingtech Foundation Trust**: repealed (with effect on 4 September 2018), on 18 March 2019, by [section 291(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55635) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
@@ -142637,6 +143311,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9): [Part 2](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS963811)
 
 Te Ture Whakatupua mō Te Kāhui Tupua 2025/Taranaki Maunga Collective Redress Act 2025 (2025 No 1): [section 57](../2025/1-te-ture-whakatupua-mo-te-kahui-tupua-2025-taranaki-maunga-collective-redress.md#LMS899704)
 
