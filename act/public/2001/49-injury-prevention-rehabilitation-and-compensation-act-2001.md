@@ -9,9 +9,9 @@ assent: "2001-09-19"
 
 # Accident Compensation Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2024-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2025-03-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 June 2024
+**Version as at:** 29 March 2025
 
 **Former title:** Injury Prevention, Rehabilitation, and Compensation Act 2001
 
@@ -635,7 +635,7 @@ irrespective of whether or not the particular person qualifies for New Zealand s
 - (ab) any payment paid under the [Compensation for Live Organ Donors Act 2016](../2016/96-compensation-for-live-organ-donors-act-2016.md#DLM4297824); or
 - (b) any student allowance established in accordance with regulations made under [section 645](../2020/38-education-and-training-act-2020.md#LMS202230) of the Education and Training Act 2020; or
 - (c) any amount allocated to a person or persons, other than the person who is the employee in question, under [sections CD 11](../2007/97-income-tax-act-2007.md#DLM1512564), [CW 63](../2007/97-income-tax-act-2007.md#DLM1513322), [DB 58](../2007/97-income-tax-act-2007.md#DLM1513753), [GB 23](../2007/97-income-tax-act-2007.md#DLM1516959), and [GB 24](../2007/97-income-tax-act-2007.md#DLM1516961) of the Income Tax Act 2007; or
-- (cb) any benefit arising from a employee share scheme under [section CE 2](../2007/97-income-tax-act-2007.md#DLM1512781) of the Income Tax Act 2007 when the employer makes an election under [section RD 7B](../2007/97-income-tax-act-2007.md#DLM7269557) of that Act to withhold and pay tax in relation to the benefit; or
+- (cb) any benefit arising from a employee share scheme under [section CE 2](../2007/97-income-tax-act-2007.md#DLM1512781) of the Income Tax Act 2007; or
 - (d) any amount deemed to be a dividend paid by any person, to the person who is the employee in question, under [section GB 25](../2007/97-income-tax-act-2007.md#DLM1516963) of the Income Tax Act 2007; or
 - (e) any redundancy payment; or
 - (f) any retiring allowance; or
@@ -660,6 +660,7 @@ irrespective of whether or not the particular person qualifies for New Zealand s
 - Section 11(1)(b): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 11(1)(c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 11(1)(cb): inserted, on 1 April 2017 (applying for the 2017–18 and later income years, or as described in [s 228(2)(b)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516295) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016), by [section 228](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516295) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 11(1)(cb): amended (with effect on 1 April 2024), on 29 March 2025, by [section 266(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1024419) (and see [section 266(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1024419) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 11(1)(cb): amended (with effect on 29 September 2018), on 23 March 2020, by [section 275](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217932) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 11(1)(d): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 11(1)(g): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
@@ -764,7 +765,7 @@ The Corporation must treat the earnings of a private domestic worker as earnings
 - (a) first, determine the total amount the company pays or provides to the person in any capacity in the tax year; and
 - (b) second, deduct the **subsection (3) amount** from that total amount, and the result is the dividend of the person as a shareholder of the company and is not earnings of the person.
 
-(7) For the purposes of this section, **earnings as a shareholder-employee** do not include a benefit arising under [section CE 2(2) or (4)](../2007/97-income-tax-act-2007.md#DLM1512781) of the Income Tax Act 2007 in relation to which an employer has made an election under section RD 7B to withhold an amount of tax.
+(7) For the purposes of this section, **earnings as a shareholder-employee** do not include a benefit arising from an employee share scheme under [section CE 2](../2007/97-income-tax-act-2007.md#DLM1512781) of the Income Tax Act 2007.
 
 1998 No 114 s 21
 
@@ -780,6 +781,7 @@ The Corporation must treat the earnings of a private domestic worker as earnings
 - Section 15(3)(a)(ii): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 15(6)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 15(7): inserted, on 1 April 2017 (applying for the 2017–18 and later income years, or as described in [s 229(2)(b)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786837) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016), by [section 229](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786837) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 15(7): amended (with effect on 1 April 2024), on 29 March 2025, by [section 267(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1024420) (and see [section 267(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1024420) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 
 </details>
 
@@ -3449,7 +3451,7 @@ I = $2.14
   - (iii) the Corporation, if the Corporation is liable to provide the allowance and the Corporation agrees to the assignment; or
 - (c) [sections 4](../1935/34-native-housing-act-1935.md#DLM219060) and [5](../1935/34-native-housing-act-1935.md#DLM219062) of the Maori Housing Act 1935; or
 - (d) [sections 154 to 161](../2016/49-district-court-act-2016.md#DLM6942492) of the District Court Act 2016; or
-- (e) [sections 87(2)(b)](../1957/87-summary-proceedings-act-1957.md#DLM312228), 88AE(1)(a), [103](../1957/87-summary-proceedings-act-1957.md#DLM312591), [104](../1957/87-summary-proceedings-act-1957.md#DLM312596), [105](../1957/87-summary-proceedings-act-1957.md#DLM312606), [106](../1957/87-summary-proceedings-act-1957.md#DLM312616), [106A](../1957/87-summary-proceedings-act-1957.md#DLM312620), and [106B](../1957/87-summary-proceedings-act-1957.md#DLM312627) of the Summary Proceedings Act 1957; or
+- (e) [sections 87(2)(b)](../1957/87-summary-proceedings-act-1957.md#DLM312228), [88AE(1)(a)](../1957/87-summary-proceedings-act-1957.md#DLM4290130), [103](../1957/87-summary-proceedings-act-1957.md#DLM312591), [104](../1957/87-summary-proceedings-act-1957.md#DLM312596), [105](../1957/87-summary-proceedings-act-1957.md#DLM312606), [106](../1957/87-summary-proceedings-act-1957.md#DLM312616), [106A](../1957/87-summary-proceedings-act-1957.md#DLM312620), and [106B](../1957/87-summary-proceedings-act-1957.md#DLM312627) of the Summary Proceedings Act 1957; or
 - (f) [section 27Y](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 (as saved by [section 256(1)](../1991/142-child-support-act-1991.md#DLM257729) of the Child Support Act 1991) or regulations made under [section 444](../2018/32-social-security-act-2018.md#DLM6784017) of the Social Security Act 2018; or
 - (g) [sections 105](../1980/94-family-proceedings-act-1980.md#DLM41253), [110](../1980/94-family-proceedings-act-1980.md#DLM41263), [118](../1980/94-family-proceedings-act-1980.md#DLM41281), and [121](../1980/94-family-proceedings-act-1980.md#DLM41287) of the Family Proceedings Act 1980 (as saved by [section 259(1)](../1991/142-child-support-act-1991.md#DLM257735) of the Child Support Act 1991); or
 - (h) the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150); or
@@ -14489,6 +14491,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9): [sections 266](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1024419), [267](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1024420)
 
 [Accident Compensation (Interest on Instalment Plans) Amendment Act 2024](../2024/24-accident-compensation-interest-on-instalment-plans-amendment-act-2024.md#LMS945723) (2024 No 24)
 
