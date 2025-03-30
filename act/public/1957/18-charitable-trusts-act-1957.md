@@ -9,9 +9,9 @@ assent: "1957-10-04"
 
 # Charitable Trusts Act 1957
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/18-charitable-trusts-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/18-charitable-trusts-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/18-charitable-trusts-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/18/en/2023-10-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/18-charitable-trusts-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/18-charitable-trusts-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/18-charitable-trusts-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/18/en/2025-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 October 2023
+**Version as at:** 30 March 2025
 
 **Assent:** 4 October 1957
 
@@ -70,6 +70,18 @@ Recreational Charities Act 1958 s 5 (UK)
 <details><summary>Amendment history</summary>
 
 - Section 2A: inserted, on 2 October 1963, by section 2 of the Charitable Trusts Amendment Act 1963 (1963 No 21).
+
+</details>
+
+<a id="LMS1087455"></a>
+
+#### 2B Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS1087510) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 2B: inserted, on 30 March 2025, by [section 31](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS1014863) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 
 </details>
 
@@ -197,7 +209,8 @@ For the purposes of [section 7](#DLM309925), an application shall be deemed to b
 - (b) a statutory declaration made by one of the subscribers to the application setting forth any trusts on which the applicant or applicants hold any property, being trusts not set out in any document or copy of a document accompanying the application:
 - (c) in any case where the application for incorporation is made by the trustees of a society—
   - (i) a copy of the rules and other documents (if any) providing for the constitution of the society, certified by one of the subscribers to the application as a correct copy of the then current rules and documents, or (where there are neither any such rules nor any such documents) a statutory declaration made by one of the subscribers to the application setting forth the purposes of the society, the manner in which persons become members or cease to be members thereof, and the manner in which the society operates:
-  - (ii) a statutory declaration made by one of the subscribers to the application to the effect that the application is authorised by the society, and specifying the mode in which it is so authorised.
+  - (ii) a statutory declaration made by one of the subscribers to the application to the effect that the application is authorised by the society, and specifying the mode in which it is so authorised:
+- (d) an electronic address for the purposes of any communication with the board.
 
 (3) If the Registrar considers that any documents accompanying an application do not disclose sufficient information regarding the trusts on which any property is held by the applicant or applicants, the Registrar may refuse to register the trustees as provided in this Part until the further information that the Registrar requires is supplied to the Registrar.
 
@@ -210,6 +223,7 @@ For the purposes of [section 7](#DLM309925), an application shall be deemed to b
 - Section 10(1): replaced, on 20 September 2007, by [section 4](../2007/45-charitable-trusts-amendment-act-2007.md#DLM968117) of the Charitable Trusts Amendment Act 2007 (2007 No 45).
 - Section 10(2)(a): amended, on 5 October 2023, by [section 263(1)](../2022/12-incorporated-societies-act-2022.md#LMS101173) of the Incorporated Societies Act 2022 (2022 No 12).
 - Section 10(2)(c): amended, on 5 October 2023, by [section 263(2)](../2022/12-incorporated-societies-act-2022.md#LMS101173) of the Incorporated Societies Act 2022 (2022 No 12).
+- Section 10(2)(d): inserted, on 30 March 2025, by [section 32](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS563282) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 - Section 10(3): replaced, on 5 October 2023, by [section 263(3)](../2022/12-incorporated-societies-act-2022.md#LMS101173) of the Incorporated Societies Act 2022 (2022 No 12).
 
 </details>
@@ -273,28 +287,79 @@ Every board shall have perpetual succession and a common seal, and (subject to t
 
 #### 15 Name of board
 
-(1) No trustees or society shall be incorporated under a name which is identical with that of any other board, or of any company carrying on business in New Zealand (whether registered in New Zealand or not) or of any other body corporate established or registered in New Zealand under any Act, or which so nearly resembles that name as to be calculated to deceive, except where the other board, company, or body corporate, as the case may be, signifies its consent in such manner as the Registrar requires, and the Registrar is satisfied that registration of the board by that name will not be contrary to the public interest.
+(1) The Registrar must refuse to incorporate a board under a name if, in the Registrar’s opinion,—
 
-(2) The name of a board need not include—
+- (a) the use of the name would contravene any legislation; or
+- (b) the name is identical or almost identical to the name of any other board or company carrying on business in New Zealand (whether incorporated in New Zealand or not) or other body corporate established or registered in New Zealand; or
+- (c) the name is identical or almost identical to a name that has already been reserved under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) and that is still available for registration under that Act; or
+- (d) the name is likely to mislead the board’s members or the public about the board’s nature or identity; or
+- (e) the name is offensive.
 
-- (a) the words “Trust Board”:
-- (b) any of the following words, namely, “Trust”, “Board”, “Society”, and “Incorporated”.
+(2) If the Registrar refuses to incorporate the board under subsection (1), the board may be incorporated under a name that has been amended to address (to the Registrar’s satisfaction) the matter referred to in that subsection.
 
-1908 No 212 [s 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md); 1955 No 63 s 31(1)(a)
+(3) Subsection (1)(b) does not apply if—
+
+- (a) the other board, company, or body corporate gives its consent in any manner that the Registrar requires; and
+- (b) the Registrar is satisfied that board’s use of the name will not be contrary to the public interest.
+
+<details><summary>Amendment history</summary>
+
+- Section 15: replaced, on 30 March 2025, by [section 33](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS945633) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
+
+<a id="LMS1087462"></a>
+
+#### 15A Registrar may change name
+
+(1) If the Registrar is satisfied that the name under which a board is registered is not permitted under [section 15](#DLM309933), the Registrar may enter a new name on the register for the board that would be permitted under section 15 in place of the former name.
+
+(2) The name entered on the register under subsection (1) may be a name selected by the board after being given a reasonable opportunity to do so (pursuant to a resolution passed at a meeting of the board), or if the board does not select a name, a name selected by the Registrar.
+
+(3) If the Registrar registers a new name, the Registrar must issue a certificate of incorporation recording the change of name.
+
+<details><summary>Amendment history</summary>
+
+- Section 15A: inserted, on 30 March 2025, by [section 33](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS945633) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
 
 <a id="DLM309934"></a>
 
-#### 16 Change of name
+#### 16 Change of name at application of board
 
 (1) In any case where a society is incorporated as a board, or where the trustees of a society are incorporated as a board, the board may, pursuant to a resolution of the society passed at a general meeting, apply to the Registrar to change the name under which the board is registered.
 
 (2) In any other case where trustees are incorporated as a board, the board may, pursuant to a resolution passed at a meeting of the board, apply to the Registrar to change the name under which it is registered.
 
-(3) Where a board applies to the Registrar under this section to change the name under which it is registered and the Registrar approves of the change, the Registrar shall enter the new name in the register in place of the former name, and shall alter the certificate of incorporation to meet the circumstances of the case.
+(3) Where a board applies to the Registrar under this section to change the name under which it is registered and the Registrar approves of the change, the Registrar shall enter the new name in the register in place of the former name.
 
-(4) A change of name by a board under this section shall not affect any rights or obligations of the board, or render defective any legal proceedings by or against the board, and any legal proceedings that may have been continued or commenced by or against it in its former name may be continued or commenced by or against it in its new name.
+(3A) If the Registrar registers a new name under subsection (3), the Registrar must issue a certificate of incorporation recording the change of name.
+
+(4) *\[Repealed\]*
 
 1955 No 63 s 32
+
+<details><summary>Amendment history</summary>
+
+- Section 16 heading: amended, on 30 March 2025, by [section 34(1)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS679693) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 16(3): amended, on 30 March 2025, by [section 34(2)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS679693) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 16(3A): inserted, on 30 March 2025, by [section 34(3)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS679693) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 16(4): repealed, on 30 March 2025, by [section 34(4)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS679693) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
+
+<a id="LMS1087482"></a>
+
+#### 16A Effect of change of name
+
+A change of name under [section 15A](#LMS1087462) or [16](#DLM309934) does not affect any rights or obligations of the board, or render defective any legal proceedings by or against the board, and any legal proceedings that may have been continued or commenced by or against it in its former name may be continued or commenced by or against it in its new name.
+
+<details><summary>Amendment history</summary>
+
+- Section 16A: inserted, on 30 March 2025, by [section 35](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS1012865) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
 
 <a id="DLM309935"></a>
 
@@ -371,6 +436,24 @@ All acts or deeds done or made by any person acting in good faith as one of the 
 Nothing in this Act shall prevent any company, society, or corporation from being incorporated under any other Act or otherwise for any religious, educational, or other charitable purpose, or from including any such purpose among its objects:
 
 provided that no board incorporated under this Part shall be incorporated under any other Act.
+
+<a id="LMS1087494"></a>
+
+#### 22A Acknowledgement of registration
+
+(1) Every board must, on request from the Registrar, complete an acknowledgement of registration.
+
+(2) The Registrar may request an acknowledgement of registration at any time they think fit, but no more than once per year.
+
+(3) The acknowledgement of registration must contain the information prescribed by the regulations made under this Act or required by the Registrar.
+
+(4) This section does not apply to a charitable entity within the meaning of [section 4(1)](../2005/39-charities-act-2005.md#DLM344376) of the Charities Act 2005.
+
+<details><summary>Amendment history</summary>
+
+- Section 22A: inserted, on 30 March 2025, by [section 36](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS680238) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
 
 <a id="DLM309941"></a>
 
@@ -453,36 +536,46 @@ provided that no board incorporated under this Part shall be incorporated under 
 
 <a id="DLM309946"></a>
 
-#### 26 Dissolution by Registrar
+#### 26 Removal by Registrar
 
-(1) The Registrar may make a declaration (a **declaration of dissolution**) that a board is dissolved, if the Registrar is satisfied that the board—
+(1) The Registrar may remove a board from the register if the Registrar is satisfied that the board—
 
 - (a) is no longer carrying on its operations; or
 - (b) has been registered because of a mistake of fact or law.
 
-(2) The Registrar must ensure that, as soon as practicable after it is made, the declaration of dissolution is—
+(2) The Registrar must—
 
-- (a) recorded in the register; and
-- (b) published—
+- (a) record the removal in the register; and
+- (b) publish notice of the removal—
   - (i) in the *Gazette*; and
-  - (ii) on an Internet site maintained by, or on behalf of, the Registrar, at all reasonable times, for a period of not less than 20 working days.
+  - (ii) on an internet site maintained by, or on behalf of, the Registrar, at all reasonable times, for a period of not less than 20 working days.
 
-(3) A society is dissolved at the time the declaration of dissolution is recorded in the register, with effect from the date of the declaration.
-
-(4) If the Registrar is satisfied that a declaration of dissolution was made in error and should be revoked, the Registrar may make a declaration (a **declaration of revocation**) that the declaration of dissolution is revoked.
-
-(5) The Registrar must ensure that, as soon as practicable after it is made, the declaration of revocation is—
-
-- (a) recorded in the register; and
-- (b) published—
-  - (i) in the *Gazette*; and
-  - (ii) on an Internet site maintained by, or on behalf of, the Registrar, at all reasonable times, for a period of not less than 20 working days.
-
-(6) At the time the declaration of revocation is recorded in the register the society is revived, as if no dissolution had taken place, with effect from the time that the society was dissolved.
+(3) The board is removed at the time the removal is recorded in the register.
 
 <details><summary>Amendment history</summary>
 
-- Section 26: replaced, on 7 July 2010, by [section 4](../2010/51-charitable-trusts-amendment-act-2010.md#DLM3040205) of the Charitable Trusts Amendment Act 2010 (2010 No 51).
+- Section 26: replaced, on 30 March 2025, by [section 37](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS679694) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
+
+<a id="LMS1087501"></a>
+
+#### 26AA Restoration to register
+
+(1) The Registrar may restore a board to the register if the Registrar is satisfied that a removal under [section 26](#DLM309946) was made in error.
+
+(2) The Registrar must—
+
+- (a) record the restoration in the register; and
+- (b) publish notice of the restoration—
+  - (i) in the *Gazette*; and
+  - (ii) on an internet site maintained by, or on behalf of, the Registrar, at all reasonable times, for a period of not less than 20 working days.
+
+(3) The board is restored at the time the restoration is recorded in the register, as if no removal had taken place, with effect from the time that the board was removed.
+
+<details><summary>Amendment history</summary>
+
+- Section 26AA: inserted, on 30 March 2025, by [section 37](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS679694) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 
 </details>
 
@@ -533,6 +626,25 @@ On the liquidation of a board or on its dissolution by the Registrar, all surplu
 <details><summary>Amendment history</summary>
 
 - Section 28(1A): inserted, on 7 July 2010, by [section 5](../2010/51-charitable-trusts-amendment-act-2010.md#DLM3040210) of the Charitable Trusts Amendment Act 2010 (2010 No 51).
+
+</details>
+
+<a id="LMS1087504"></a>
+
+#### 28A Amendments to register
+
+The Registrar may make any amendments to the register that are necessary or desirable—
+
+- (a) to reflect any changes in the information that relates to a board; or
+- (b) to correct the register if the Registrar is satisfied that any information—
+  - (i) has been wrongly entered in, or omitted from, the register; or
+  - (ii) has been incorrectly entered in the register; or
+  - (iii) contains a typographical error or a mistake; or
+- (c) to comply with any court order.
+
+<details><summary>Amendment history</summary>
+
+- Section 28A: inserted, on 30 March 2025, by [section 38](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS680236) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 
 </details>
 
@@ -1116,6 +1228,42 @@ provided that this section shall not apply to any trust declared by the will of 
 
 </details>
 
+<a id="LMS1087510"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[s 2B](#LMS1087455)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 30 March 2025, by [section 39](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS1014865) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
+
+<a id="LMS1087509"></a>
+
+## Part 1 Provision relating to Regulatory Systems (Economic Development) Amendment Act 2025
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 1: inserted, on 30 March 2025, by [section 39](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS1014865) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
+
+<a id="LMS1087508"></a>
+
+#### 1 Application of sections 15 and 15A
+
+(1) [Sections 15](#DLM309933) and [15A](#LMS1087462) apply regardless of whether a board was incorporated before or after the commencement date.
+
+(2) In this clause, **commencement date** means the date on which [Part 4](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS563283) of the Regulatory Systems (Economic Development) Amendment Act 2025 comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 1: inserted, on 30 March 2025, by [section 39](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS1014865) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
+
 <a id="DLM310205"></a>
 
 ## Schedule 1 Memorandum of appointment of new trustees
@@ -1220,6 +1368,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11): [Part 4](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS563283)
 
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
