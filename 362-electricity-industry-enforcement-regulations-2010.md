@@ -10,9 +10,9 @@ gazetted: "2010-10-14"
 
 # Electricity Industry (Enforcement) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/362-electricity-industry-enforcement-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/362-electricity-industry-enforcement-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/362-electricity-industry-enforcement-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/362/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/362-electricity-industry-enforcement-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/362-electricity-industry-enforcement-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/362-electricity-industry-enforcement-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/362/en/2025-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 30 March 2025
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -22,13 +22,13 @@ At Wellington this 11th day of October 2010
 
 Present:<br>Her Excellency the Administrator of the Government in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
-Pursuant to [section 112](../../../act/public/2010/116-electricity-industry-act-2010.md#DLM2634527) of the Electricity Industry Act 2010, Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister of Energy and Resources, makes the following regulations.
+Pursuant to [section 112](../../../act/public/2010/116-electricity-industry-act-2010.md#DLM2634527) of the [Electricity Industry Act 2010](../../../act/public/2010/116-electricity-industry-act-2010.md#DLM2634200), Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister of Energy and Resources, makes the following regulations.
 
 **Regulations**
 
@@ -170,11 +170,11 @@ SR 2003/374 [rr 63](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 #### 8 Mandatory reporting of other breaches
 
-(1) An industry participant that believes, on reasonable grounds, that another industry participant has breached the Code must report the breach or possible breach to the Authority as soon as possible.
+(1) An industry participant that believes, on reasonable grounds, that another industry participant or a specified person has breached the Code must report the breach or possible breach to the Authority as soon as possible.
 
 (2) The report must be in writing and must specify—
 
-- (a) the industry participant that is alleged to have breached the Code; and
+- (a) the industry participant or specified person that is alleged to have breached the Code; and
 - (b) the provision of the Code allegedly breached; and
 - (c) the circumstances relating to the alleged breach; and
 - (d) the date and time the alleged breach occurred.
@@ -183,15 +183,26 @@ SR 2003/374 [rr 63](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 SR 2003/374 [r 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/374-electricity-governance-regulations-2003.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 8(1): amended, on 30 March 2025, by [section 68(1)](../../../act/public/2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS1006035) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Regulation 8(2)(a): amended, on 30 March 2025, by [section 68(2)](../../../act/public/2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS1006035) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
+
 ### Voluntary reporting of breaches
 
 <a id="DLM3285336"></a>
 
 #### 9 Voluntary reporting of breaches
 
-Any person other than an industry participant who believes on reasonable grounds that an industry participant has breached the Code may report the alleged breach to the Authority.
+Any person other than an industry participant who believes on reasonable grounds that an industry participant or a specified person has breached the Code may report the alleged breach to the Authority.
 
-SR 2003/374 [r 65](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/374-electricity-governance-regulations-2003.md)
+<details><summary>Amendment history</summary>
+
+- Regulation 9: replaced, on 30 March 2025, by [section 69](../../../act/public/2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS1006036) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
 
 ### Authority response to reported breaches
 
@@ -269,20 +280,27 @@ SR 2003/374 [rr 71](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - (a) is required to enable the Authority or an investigator or other person to carry out their obligations and duties under the Code or these regulations; or
 - (b) is otherwise compelled by law.
 
-(2) An investigator who requires an industry participant to disclose information must also require the participant to identify which of that information the participant—
+(2) An investigator who requires an industry participant or a specified person to disclose information must also require the participant or specified person to identify which of that information the participant or specified person—
 
 - (a) considers to be confidential; and
 - (b) considers should not be included in the investigator's report under [regulation 19](#DLM3285351).
 
 SR 2003/374 [r 73](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/374-electricity-governance-regulations-2003.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 15(2): amended, on 30 March 2025, by [section 70(1)](../../../act/public/2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS1006055) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Regulation 15(2): amended, on 30 March 2025, by [section 70(2)](../../../act/public/2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS1006055) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
+
 ### Before investigation starts
 
 <a id="DLM3285346"></a>
 
-#### 16 Notification to industry participant allegedly in breach
+#### 16 Notification to party allegedly in breach
 
-(1) Before commencing an investigation, an investigator must promptly notify the industry participant alleged to have breached the Code of the allegations that are being investigated.
+(1) Before commencing an investigation, an investigator must promptly notify the industry participant or specified person alleged to have breached the Code of the allegations that are being investigated.
 
 (2) The notice must be in writing and must specify—
 
@@ -296,6 +314,13 @@ SR 2003/374 [r 73](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 (4) Within 10 working days after receiving the notice (or any longer period that the investigator allows in writing), the recipient must respond to the allegations, in writing, to the investigator.
 
 SR 2003/374 [rr 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/374-electricity-governance-regulations-2003.md), [76](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/374-electricity-governance-regulations-2003.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 16 heading: amended, on 30 March 2025, by [section 71(1)](../../../act/public/2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS1006056) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Regulation 16(1): amended, on 30 March 2025, by [section 71(2)](../../../act/public/2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS1006056) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
 
 <a id="DLM3285347"></a>
 
@@ -317,11 +342,17 @@ SR 2003/374 [r 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 The parties to an investigation are as follows:
 
-- (a) the industry participant that is alleged to have breached the Code:
+- (a) the industry participant or specified person that is alleged to have breached the Code:
 - (b) the following:
   - (i) if the alleged breach was reported by another industry participant, that industry participant; or
   - (ii) if the alleged breach was reported by someone other than an industry participant, the Authority:
 - (c) any industry participant joined as a party under [regulation 17(3)](#DLM3285347).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 18(a): amended, on 30 March 2025, by [section 72](../../../act/public/2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS1006057) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
 
 ### Reports by investigators to Authority
 
@@ -331,7 +362,7 @@ The parties to an investigation are as follows:
 
 (1) This regulation applies to a report provided by an investigator to the Authority under any of the following regulations:
 
-- (a) [regulation 21](#DLM3285354) (where an industry participant that has been notified under [regulation 16](#DLM3285346) that it is alleged to have breached the Code has failed to respond to the notification as required by that regulation):
+- (a) [regulation 21](#DLM3285354) (where an industry participant or a specified person that has been notified under [regulation 16](#DLM3285346) that it is alleged to have breached the Code has failed to respond to the notification as required by that regulation):
 - (b) [regulation 23](#DLM3285357) (where no settlement has been reached):
 - (c) [regulation 24(3)](#DLM3285358) (where a settlement is submitted to the Authority for approval).
 
@@ -340,10 +371,10 @@ The parties to an investigation are as follows:
 (3) To the extent that is reasonably practicable and appropriate to the circumstances applying to the report, the report must set out or specify the following:
 
 - (a) the provision of the Code allegedly breached; and
-- (b) the industry participant alleged to have breached the Code; and
+- (b) the industry participant or specified person alleged to have breached the Code; and
 - (c) the estimated date and time the breach allegedly occurred; and
-- (d) any relevant issues raised by the industry participant alleged to be in breach in response to the allegations of breach; and
-- (e) any comments made to the investigator by any other person in response to relevant issues raised by the industry participant alleged to be in breach; and
+- (d) any relevant issues raised by the industry participant or specified person alleged to be in breach in response to the allegations of breach; and
+- (e) any comments made to the investigator by any other person in response to relevant issues raised by the industry participant or specified person alleged to be in breach; and
 - (f) any additional information that the investigator considers relevant to the decision of the Rulings Panel as to how the matter may be dealt with by the Rulings Panel; and
 - (g) the investigator's assessment of the impact of the conduct alleged to constitute the breach on the other industry participants; and
 - (h) the investigator's assessment of the likelihood of the alleged breach recurring; and
@@ -351,6 +382,15 @@ The parties to an investigation are as follows:
 - (j) a copy of all correspondence with the investigator or Authority relating to the alleged breach.
 
 SR 2003/374 [r 88](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/374-electricity-governance-regulations-2003.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 19(1)(a): amended, on 30 March 2025, by [section 73(1)](../../../act/public/2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS1006058) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Regulation 19(3)(b): amended, on 30 March 2025, by [section 73(2)](../../../act/public/2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS1006058) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Regulation 19(3)(d): amended, on 30 March 2025, by [section 73(2)](../../../act/public/2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS1006058) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Regulation 19(3)(e): amended, on 30 March 2025, by [section 73(2)](../../../act/public/2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS1006058) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
 
 ### Investigation, settlement, etc
 
@@ -364,9 +404,9 @@ SR 2003/374 [r 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 <a id="DLM3285354"></a>
 
-#### 21 What happens if industry participant allegedly in breach fails to respond
+#### 21 What happens if party allegedly in breach fails to respond
 
-(1) If an industry participant that has received notification under [regulation 16(1)](#DLM3285346) does not respond within the time allowed under regulation 16(4), the investigator must proceed to investigate the facts surrounding the alleged breach (as required by [regulation 20](#DLM3285353)) and then give the Authority a report that—
+(1) If an industry participant or a specified person that has received notification under [regulation 16(1)](#DLM3285346) does not respond within the time allowed under regulation 16(4), the investigator must proceed to investigate the facts surrounding the alleged breach (as required by [regulation 20](#DLM3285353)) and then give the Authority a report that—
 
 - (a) complies with [regulation 19](#DLM3285351); and
 - (b) includes a recommendation on whether a formal complaint should be laid with the Rulings Panel.
@@ -374,9 +414,17 @@ SR 2003/374 [r 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 (2) As soon as practicable after receiving the report and recommendation, the Authority must decide whether to—
 
 - (a) discontinue the investigation, in which case [regulation 28](#DLM3285362) applies; or
-- (b) lay a formal complaint with the Rulings Panel against the industry participant allegedly in breach, in which case [regulation 30](#DLM3285365) applies.
+- (b) lay a formal complaint with the Rulings Panel against the industry participant or a specified person allegedly in breach, in which case [regulation 30](#DLM3285365) applies.
 
 SR 2003/374 [rr 77](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/374-electricity-governance-regulations-2003.md), [90](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/374-electricity-governance-regulations-2003.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 21 heading: amended, on 30 March 2025, by [section 74(1)](../../../act/public/2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS1006059) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Regulation 21(1): amended, on 30 March 2025, by [section 74(2)](../../../act/public/2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS1006059) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Regulation 21(2)(b): amended, on 30 March 2025, by [section 74(3)](../../../act/public/2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS1006059) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
 
 <a id="DLM3285355"></a>
 
@@ -404,9 +452,15 @@ SR 2003/374 [r 82](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 (3) As soon as practicable after receiving the report, the Authority must decide whether to—
 
 - (a) discontinue the investigation, in which case [regulation 28](#DLM3285362) applies; or
-- (b) lay a formal complaint with the Rulings Panel against the industry participant allegedly in breach, in which case [regulation 30](#DLM3285365) applies.
+- (b) lay a formal complaint with the Rulings Panel against the industry participant or specified person allegedly in breach, in which case [regulation 30](#DLM3285365) applies.
 
 SR 2003/374 [rr 88(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/374-electricity-governance-regulations-2003.md), [89](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/374-electricity-governance-regulations-2003.md), [90](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/374-electricity-governance-regulations-2003.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 23(3)(b): amended, on 30 March 2025, by [section 75](../../../act/public/2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS1006060) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
 
 <a id="DLM3285358"></a>
 
@@ -415,7 +469,7 @@ SR 2003/374 [rr 88(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/gu
 (1) Every settlement must—
 
 - (a) be in writing; and
-- (b) specify the details of any breach of the Code that is admitted by the industry participant; and
+- (b) specify the details of any breach of the Code that is admitted by the industry participant or specified person; and
 - (c) record the terms of the settlement.
 
 (2) The parties to the investigation must notify their acceptance of the terms of the settlement in writing to the investigator.
@@ -432,6 +486,12 @@ SR 2003/374 [rr 88(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/gu
 - (b) reject the settlement, in which case [regulation 27](#DLM3285361) applies.
 
 SR 2003/374 [rr 83](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/374-electricity-governance-regulations-2003.md), [84](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/374-electricity-governance-regulations-2003.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 24(1)(b): amended, on 30 March 2025, by [section 76](../../../act/public/2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS1006061) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
 
 <a id="DLM3285359"></a>
 
@@ -513,7 +573,7 @@ SR 2003/374 [r 93](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 31 Industry participant independently laying formal complaint
 
-(1) An industry participant may lay a formal complaint with the Rulings Panel against another industry participant allegedly in breach if—
+(1) An industry participant may lay a formal complaint with the Rulings Panel against another industry participant or a specified person allegedly in breach if—
 
 - (a) the industry participant either notified the Authority of the alleged breach under [regulation 7](#DLM3285333) or [8](#DLM3285334), or has been joined as a party under [regulation 17](#DLM3285347); and
 - (b) the industry participant has suffered loss as a result of the alleged breach; and
@@ -527,6 +587,12 @@ SR 2003/374 [r 93](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 (3) The complaint may contain any additional evidence or material that the industry participant laying the complaint thinks fit.
 
 SR 2003/374 [rr 92](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/374-electricity-governance-regulations-2003.md), [94](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/374-electricity-governance-regulations-2003.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 31(1): amended, on 30 March 2025, by [section 77](../../../act/public/2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS1006063) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
 
 <a id="DLM3285367"></a>
 
@@ -542,10 +608,16 @@ SR 2003/374 [rr 92](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 The parties to a complaint referred to the Rulings Panel under [regulation 30](#DLM3285365) or [31](#DLM3285366) are—
 
-- (a) the industry participant allegedly in breach; and
+- (a) the industry participant or specified person allegedly in breach; and
 - (b) the complainant, being the industry participant that originally reported the breach; and
 - (c) the Authority; and
 - (d) any other industry participant that was a party to the investigation (as determined by [regulation 18](#DLM3285349)).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 32(a): amended, on 30 March 2025, by [section 78](../../../act/public/2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS1006064) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
 
 <a id="DLM3285370"></a>
 
@@ -570,11 +642,17 @@ SR 2003/374 [r 95](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 (1) The Rulings Panel must hold a hearing into a complaint if, by the deadline for submissions,—
 
 - (a) any party requests, in writing, a hearing into the complaint; or
-- (b) the Rulings Panel considers that a hearing should be held in order to give the Authority or any industry participant the opportunity to be heard.
+- (b) the Rulings Panel considers that a hearing should be held in order to give the Authority, an industry participant, or a specified person the opportunity to be heard.
 
 (2) If a hearing is to be held, the Rulings Panel must set a date and time for the hearing that is as soon as practicable, and determine where the hearing will be held.
 
 SR 2003/374 [r 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/374-electricity-governance-regulations-2003.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 34(1)(b): replaced, on 30 March 2025, by [section 79](../../../act/public/2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS1006065) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
 
 <a id="DLM3285372"></a>
 
@@ -598,13 +676,21 @@ SR 2003/374 [r 98](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (1) Hearings must be in public, unless the Rulings Panel directs otherwise.
 
-(2) If the Rulings Panel considers that a hearing should be held in private, it must notify all industry participants and the Authority of its decision and the grounds for that decision.
+(2) If the Rulings Panel considers that a hearing should be held in private, it must notify all industry participants and every party to the complaint of its decision and the grounds for that decision.
 
-(3) If an industry participant or the Authority disagrees with that decision, it may make a written submission to the Rulings Panel setting out the reasons for its disagreement, within 5 working days after receiving the notification referred to in this regulation.
+(3) If an industry participant or any party to the complaint disagrees with that decision, it may make a written submission to the Rulings Panel setting out the reasons for its disagreement, within 5 working days after receiving the notification referred to in this regulation.
 
-(4) The Rulings Panel must consider the submission and then notify all industry participants and the Authority of its decision and the grounds for that decision.
+(4) The Rulings Panel must consider the submission and then notify all industry participants and every party to the complaint of its decision and the grounds for that decision.
 
 SR 2003/374 [rr 97(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/374-electricity-governance-regulations-2003.md), [99](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/374-electricity-governance-regulations-2003.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 36(2): amended, on 30 March 2025, by [section 80(1)](../../../act/public/2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS1006066) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Regulation 36(3): amended, on 30 March 2025, by [section 80(2)](../../../act/public/2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS1006066) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Regulation 36(4): amended, on 30 March 2025, by [section 80(1)](../../../act/public/2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS1006066) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
 
 <a id="DLM3285374"></a>
 
@@ -651,11 +737,17 @@ SR 2003/374 [r 101](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (2) The Rulings Panel may make the request of its own initiative or following an application by any party to the complaint.
 
-(3) Industry participants must provide any information reasonably requested by the Rulings Panel or the investigator under this regulation.
+(3) Industry participants or specified persons must provide any information reasonably requested by the Rulings Panel or the investigator under this regulation.
 
 (4) [Section 48](../../../act/public/2010/116-electricity-industry-act-2010.md#DLM3019726) of the Act applies to any request by the Rulings Panel or the investigator under subclause (3).
 
 SR 2003/374 [r 103](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/374-electricity-governance-regulations-2003.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 40(3): amended, on 30 March 2025, by [section 81](../../../act/public/2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS1006067) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
 
 <a id="DLM3285379"></a>
 
@@ -699,21 +791,29 @@ SR 2003/374 [r 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 <a id="DLM3285384"></a>
 
-#### 45 Industry participants to comply with orders and directions
+#### 45 Industry participants or specified persons to comply with orders and directions
 
-(1) Every industry participant must comply with every order relating to it, including any direction or arrangement made by the Rulings Panel for the purpose of giving effect to the order.
+(1) Every industry participant or specified person must comply with every order relating to it, including any direction or arrangement made by the Rulings Panel for the purpose of giving effect to the order.
 
-(2) Every industry participant must perform any action, or make any payment, directed by the Rulings Panel within 10 working days after receiving notice of the direction, or any longer period that the Rulings Panel allows.
+(2) Every industry participant or specified person must perform any action, or make any payment, directed by the Rulings Panel within 10 working days after receiving notice of the direction, or any longer period that the Rulings Panel allows.
 
 SR 2003/374 [r 136](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/374-electricity-governance-regulations-2003.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 45 heading: amended, on 30 March 2025, by [section 82(1)](../../../act/public/2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS1006068) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Regulation 45(1): amended, on 30 March 2025, by [section 82(2)](../../../act/public/2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS1006068) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Regulation 45(2): amended, on 30 March 2025, by [section 82(2)](../../../act/public/2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS1006068) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
 
 <a id="DLM3285385"></a>
 
 #### 46 Sums to be paid by party are debt due
 
-(1) Any sum due to be paid by an industry participant under these regulations is a debt due by the industry participant and is recoverable as such in court.
+(1) Any sum due to be paid by an industry participant or a specified person under these regulations is a debt due by the industry participant or specified person and is recoverable as such in court.
 
-(2) A failure by an industry participant to pay a sum due to be paid under these regulations is a breach of the Code.
+(2) A failure by an industry participant or a specified person to pay a sum due to be paid under these regulations is a breach of the Code.
 
 (3) A sum that is not paid when due bears interest, which must be calculated in accordance with [Schedule 2](../../../act/public/2016/51-interest-on-money-claims-act-2016.md#DLM6943385) of the Interest on Money Claims Act 2016.
 
@@ -721,6 +821,8 @@ SR 2003/374 [r 137](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 <details><summary>Amendment history</summary>
 
+- Regulation 46(1): replaced, on 30 March 2025, by [section 83(1)](../../../act/public/2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS1006069) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Regulation 46(2): amended, on 30 March 2025, by [section 83(2)](../../../act/public/2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS1006069) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 - Regulation 46(3): amended, on 1 January 2018, by [section 29](../../../act/public/2016/51-interest-on-money-claims-act-2016.md#DLM6943370) of the Interest on Money Claims Act 2016 (2016 No 51).
 
 </details>
@@ -1737,11 +1839,19 @@ SR 2003/374 [r 178](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (3) The Rulings Panel may make the prohibition—
 
-- (a) on the application of any industry participant or the Authority or on its own application; but
-- (b) only after notifying each industry participant that the Rulings Panel considers would be affected by the publication, communication, or prohibition; and
-- (c) only after having regard to any views that the industry participant may make known to the Rulings Panel within the time specified by the Panel.
+- (a) on the application of any industry participant or party to the complaint or on its own application; but
+- (b) only after notifying each industry participant or specified person that the Rulings Panel considers would be affected by the publication, communication, or prohibition; and
+- (c) only after having regard to any views that the industry participant or specified person may make known to the Rulings Panel within the time specified by the Panel.
 
 SR 2003/374 [r 179](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/374-electricity-governance-regulations-2003.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 117(3)(a): amended, on 30 March 2025, by [section 84(1)](../../../act/public/2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS1006073) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Regulation 117(3)(b): amended, on 30 March 2025, by [section 84(2)](../../../act/public/2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS1006073) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Regulation 117(3)(c): amended, on 30 March 2025, by [section 84(2)](../../../act/public/2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS1006073) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
 
 ### Publication of procedures
 
@@ -1755,25 +1865,29 @@ SR 2003/374 [r 96(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 14 October 2010.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Electricity Industry (Enforcement) Regulations 2010 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Electricity Industry (Enforcement) Regulations 2010 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11): [sections 68–84](../../../act/public/2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS1006035)
 
 Public Service Act 2020 (2020 No 40): [section 135](../../../act/public/2020/40-public-service-act-2020.md#LMS176959)
 
