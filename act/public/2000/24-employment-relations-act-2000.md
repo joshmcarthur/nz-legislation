@@ -9,9 +9,9 @@ assent: "2000-08-19"
 
 # Employment Relations Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2024-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2025-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 November 2024
+**Version as at:** 30 March 2025
 
 **Assent:** 19 August 2000
 
@@ -2279,6 +2279,11 @@ The object of this Part is—
 - (a) signed the intended agreement; or
 - (b) agreed to any of the terms and conditions specified in the intended agreement.
 
+(2A) The employer’s obligation to retain an individual employment agreement or individual terms and conditions of employment under subsection (1), or an intended agreement under subsection (2), includes obligations to ensure that—
+
+- (a) the employee does not hold the only copy of the agreement, individual terms and conditions of employment, or intended agreement; and
+- (b) the employer’s copy of the agreement, individual terms and conditions of employment, or intended agreement is readily accessible.
+
 (3) If requested by the employee, the employer must, as soon as is reasonably practicable, provide the employee with a copy of the employee's—
 
 - (a) individual employment agreement or current terms and conditions of employment retained under subsection (1); or
@@ -2289,7 +2294,7 @@ The object of this Part is—
 (5) Before bringing an action under subsection (4), the Labour Inspector must—
 
 - (a) give the employer written notice of the breach of this section; and
-- (b) give the employer 7 working days to remedy the breach.
+- (b) give the employer 7 working days to remedy the breach by producing a copy of the agreement that was retained in accordance with subsection (1) or (2), or providing a copy of the agreement to the employee in accordance with a request under subsection (3) (as applicable).
 
 (6) To avoid doubt, an intended agreement must not be treated as the employee's employment agreement if the employee has not—
 
@@ -2299,7 +2304,9 @@ The object of this Part is—
 <details><summary>Amendment history</summary>
 
 - Section 64: substituted, on 1 July 2011, by [section 11](../2010/125-employment-relations-amendment-act-2010.md#DLM3172525) of the Employment Relations Amendment Act 2010 (2010 No 125).
+- Section 64(2A): inserted, on 30 March 2025, by [section 9(1)](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS963934) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
 - Section 64(4): amended, on 1 April 2016, by [section 7](../2016/9-employment-relations-amendment-act-2016.md#DLM6774122) of the Employment Relations Amendment Act 2016 (2016 No 9).
+- Section 64(5)(b): replaced, on 30 March 2025, by [section 9(2)](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS963934) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
 
 </details>
 
@@ -2307,12 +2314,12 @@ The object of this Part is—
 
 #### 65 Form and content of individual employment agreement
 
-(1) The individual employment agreement of an employee—
+(1) The individual employment agreement of an employee may contain such terms and conditions as the employee and employer think fit, but the employer must ensure that the agreement—
 
-- (a) must be in writing; and
-- (b) may contain such terms and conditions as the employee and employer think fit.
+- (a) is in writing; and
+- (b) complies with the requirements in subsection (2).
 
-(2) However, the individual employment agreement—
+(2) The individual employment agreement—
 
 - (a) must include—
   - (i) the names of the employee and employer concerned; and
@@ -2334,7 +2341,8 @@ The object of this Part is—
 <details><summary>Amendment history</summary>
 
 - Section 65 heading: replaced, on 6 March 2015, by [section 20(1)](../2014/61-employment-relations-amendment-act-2014.md#DLM5160237) of the Employment Relations Amendment Act 2014 (2014 No 61).
-- Section 65(1): amended, on 6 March 2015, by [section 20(2)](../2014/61-employment-relations-amendment-act-2014.md#DLM5160237) of the Employment Relations Amendment Act 2014 (2014 No 61).
+- Section 65(1): replaced, on 30 March 2025, by [section 10(1)](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS963935) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
+- Section 65(2): amended, on 30 March 2025, by [section 10(2)](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS963935) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
 - Section 65(2)(a)(iv): amended, on 1 April 2016, by [section 8(1)](../2016/9-employment-relations-amendment-act-2016.md#DLM6774123) of the Employment Relations Amendment Act 2016 (2016 No 9).
 - Section 65(2)(a)(vi): replaced, on 13 June 2023, by [section 5](../2023/28-employment-relations-extended-time-for-personal-grievance-for-sexual-harassment.md#LMS577478) of the Employment Relations (Extended Time for Personal Grievance for Sexual Harassment) Amendment Act 2023 (2023 No 28).
 - Section 65(3): repealed, on 6 March 2015, by [section 20(3)](../2014/61-employment-relations-amendment-act-2014.md#DLM5160237) of the Employment Relations Amendment Act 2014 (2014 No 61).
@@ -6375,7 +6383,7 @@ An employee who believes that he or she has a personal grievance may pursue that
 
 - (a) references in [sections 24 to 29](../1993/82-human-rights-act-1993.md#DLM304486), [31](../1993/82-human-rights-act-1993.md#DLM304497), and [32](../1993/82-human-rights-act-1993.md#DLM304499) of that Act to [section 22](../1993/82-human-rights-act-1993.md#DLM304483) of that Act must be read as if they were references to [section 104(1)](#DLM60329); and
 - (b) references in [section 30](../1993/82-human-rights-act-1993.md#DLM304492) or [section 34](../1993/82-human-rights-act-1993.md#DLM304603) of that Act—
-  - (i) to [section 22(1)(a) or 22(1)(b](../1993/82-human-rights-act-1993.md#DLM304483)) of that Act must be read as if they were references to [section 104(1)(a)](#DLM60329); and
+  - (i) to [section 22(1)(a) or 22(1)(b)](../1993/82-human-rights-act-1993.md#DLM304483) of that Act must be read as if they were references to [section 104(1)(a)](#DLM60329); and
   - (ii) to [section 22(1)(c)](../1993/82-human-rights-act-1993.md#DLM304483) of that Act must be read as if they were references to [section 104(1)(b)](#DLM60329); and
   - (iii) to [section 22(1)(d)](../1993/82-human-rights-act-1993.md#DLM304483) of that Act must be read as if they were references to [section 104(1)(c)](#DLM60329).
 
@@ -11020,7 +11028,7 @@ In [sections 235B to 235F](#DLM6803824),—
 
 **infringement offence** means—
 
-- (a) a failure by an employer to comply with the requirements of [section 64(1) or (2)](#DLM59155) or [130(1)](#DLM60375) of this Act or [section 81(2)](../2003/129-holidays-act-2003.md#DLM237190) of the Holidays Act 2003:
+- (a) a failure by an employer to comply with the requirements of [section 64(1) or (2)](#DLM59155), [65(1)(a)](#DLM59157), or [130(1)](#DLM60375) of this Act or [section 81(2)](../2003/129-holidays-act-2003.md#DLM237190) of the Holidays Act 2003:
 - (b) breaches of this Act that are prescribed by regulations as infringement offences:
 - (c) a failure by an employer to comply with a requirement made under [section 229(1)(d)](#DLM61457) within the time period required by section 229(2A).
 
@@ -11030,7 +11038,7 @@ In [sections 235B to 235F](#DLM6803824),—
 - Section 235A: amended, on 6 January 2024, by [section 19(1)](../2023/36-worker-protection-migrant-and-other-employees-act-2023.md#LMS761190) of the Worker Protection (Migrant and Other Employees) Act 2023 (2023 No 36).
 - Section 235A **infringement fee**: inserted, on 6 January 2024, by [section 19(2)](../2023/36-worker-protection-migrant-and-other-employees-act-2023.md#LMS761190) of the Worker Protection (Migrant and Other Employees) Act 2023 (2023 No 36).
 - Section 235A **infringement offence**: inserted, on 6 January 2024, by [section 19(2)](../2023/36-worker-protection-migrant-and-other-employees-act-2023.md#LMS761190) of the Worker Protection (Migrant and Other Employees) Act 2023 (2023 No 36).
-- Section 235A **infringement offence** paragraph (a): replaced, on 20 December 2023, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/65-fair-pay-agreements-act-repeal-act-2023.md) of the Fair Pay Agreements Act Repeal Act 2023 (2023 No 65).
+- Section 235A **infringement offence** paragraph (a): replaced, on 30 March 2025, by [section 11](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS963936) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
 - Section 235A **infringement offence** paragraph (c): inserted, on 6 January 2024, by [section 19(3)](../2023/36-worker-protection-migrant-and-other-employees-act-2023.md#LMS761190) of the Worker Protection (Migrant and Other Employees) Act 2023 (2023 No 36).
 
 </details>
@@ -14487,6 +14495,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10): [Part 2](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS963937)
 
 Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5): [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877)
 
