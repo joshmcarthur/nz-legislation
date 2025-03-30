@@ -9,9 +9,9 @@ assent: "2001-12-19"
 
 # Telecommunications Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/103-telecommunications-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/103-telecommunications-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/103-telecommunications-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/103/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/103-telecommunications-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/103-telecommunications-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/103-telecommunications-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/103/en/2025-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 30 March 2025
 
 **Assent:** 19 December 2001
 
@@ -2413,11 +2413,12 @@ For a determination made under this Part, the Commission—
 Every determination expires on the earlier of—
 
 - (a) the expiry date stated in the determination (if any); or
-- (b) the date on which the designated service or specified service to which the determination applies ceases to have that status because it has been omitted from [Schedule 1](#DLM127744) under [section 66(b)](#DLM126453).
+- (b) the date on which the designated service or specified service to which the determination applies ceases to have that status because it has been omitted from [Schedule 1](#DLM127744) under [section 66(1)(b)](#DLM126453).
 
 <details><summary>Amendment history</summary>
 
 - Section 62: substituted, on 22 December 2006, by [section 29](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM402645) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 62(b): editorial change made by the PCO, on 27 May 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(iii)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 
 </details>
 
@@ -3524,8 +3525,6 @@ In this subpart, unless the context otherwise requires,—
 - (c) Chorus's backhaul network (whether copper, fibre, or anything else) between the local loop network handover point in Chorus's distribution cabinet (or equivalent facility) or Chorus's local telephone exchange and the first data switch (including the first data switch); and
 - (d) Chorus's digital subscriber line access multiplexer (or equivalent facility)
 
-**local access and calling service** means the designated access service described in [subpart 1](#DLM127774) of Part 2 of Schedule 1 as local access and calling service offered by means of a fixed telecommunications network
-
 **non-discrimination**, in relation to the supply of a relevant service, means that Chorus must not treat access seekers differently or, where Chorus supplies itself with a relevant service, must not treat itself differently from other access seekers, except to the extent that a particular difference in treatment is objectively justifiable and does not harm, and is unlikely to harm, competition in any telecommunications market
 
 **relevant regulated services** means the following designated access services except if those services are services in relation to which the end-user’s building (or, where relevant, the building’s distribution frame) is located in a specified fibre area:
@@ -3549,6 +3548,7 @@ In this subpart, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 69XA: inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 51](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629159) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 69XA **local access and calling service**: repealed, on 30 March 2025, by [section 175](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS563371) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 - Section 69XA **relevant regulated services**: amended, on 13 November 2018, by [section 9(1)](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111388) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
 - Section 69XA **relevant services** paragraph (b): replaced, on 13 November 2018, by [section 9(2)](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111388) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
 
@@ -3574,7 +3574,7 @@ Chorus must give undertakings that—
 - (h) require Chorus to—
   - (i) implement a policy of control of commercial information provided by access seekers for relevant services and relevant regulated services, in consultation with the Commission; and
   - (ii) internally audit the effectiveness of that policy, at the end of each of the first two 6-month periods following separation day and then annually after that; and
-- (i) require Chorus to supply the UBA service in a bundle with the local access and calling service; and
+- (i) *\[Repealed\]*
 - (j) require the directors of Chorus to certify that Chorus has complied with the undertakings; and
 - (k) provide for disclosure of relevant information to the Commission, to support the Commission's assessment of compliance with the undertakings; and
 - (l) require Chorus to commit to a reasonable plan containing time frames for a transition to the end of the sharing arrangements referred to in subpart 2.
@@ -3582,6 +3582,7 @@ Chorus must give undertakings that—
 <details><summary>Amendment history</summary>
 
 - Section 69XB: inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 51](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629159) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 69XB(i): repealed, on 30 March 2025, by [section 176](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS654613) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 
 </details>
 
@@ -6880,13 +6881,16 @@ A notice required to be given to a person under this subpart must, unless otherw
 
 The statutory rights of access given by this subpart apply,—
 
-- (a) in relation to FTTP service providers and network operators installing fibre optic media, for the period starting on the date that this subpart comes into force and ending on 1 January 2025; and
+- (a) in relation to FTTP service providers and network operators installing fibre optic media, for the period that—
+  - (i) starts on the day after Royal assent of the [Regulatory Systems (Economic Development) Amendment Act 2025](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS563260); and
+  - (ii) ends on the day that is the third anniversary of Royal assent of that Act; and
 - (b) in relation to FTTP service providers and network operators exercising certain ongoing rights of access to installed fibre optic media, for the periods specified in [section 155ZD](#DLM7314759); and
 - (c) in relation to network operators and installations of prescribed other technology, for the prescribed period.
 
 <details><summary>Amendment history</summary>
 
 - Section 155H: replaced, on 9 June 2017, by [section 13](../2017/16-telecommunications-property-access-and-other-matters-amendment-act-2017.md#DLM6879734) of the Telecommunications (Property Access and Other Matters) Amendment Act 2017 (2017 No 16).
+- Section 155H(a): replaced, on 30 March 2025, by [section 177](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS1006196) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 
 </details>
 
@@ -7342,10 +7346,15 @@ If an FTTP service provider or a network operator wants to enter property and ca
 
 (1) The rights of access given by this section are for an FTTP service provider or a network operator to,—
 
-- (a) at any time before or after 1 January 2025, for an indefinite period, re-enter property to perform any act or operation necessary for the purpose of inspecting, maintaining, repairing, or upgrading all or any part of a fibre-to-the-premises access network that the service provider or network operator owns and that was installed (whether by the service provider or network operator who owns the fibre-to-the-premises network at the time of the re-entry or a previous owner) at any time after 1 July 2012; and
-- (b) at any time before 1 January 2025, re-enter property to—
+- (a) for an indefinite period, re-enter property to perform any act or operation necessary for the purpose of inspecting, maintaining, repairing, or upgrading all or any part of a fibre-to-the-premises access network that the service provider or network operator owns and that was installed (whether by the service provider or network operator who owns the fibre-to-the-premises network at the time of the re-entry or a previous owner) at any time after 1 July 2012; and
+- (b) for the period described in subsection (1A), re-enter property to—
   - (i) extend an installation that forms part of a fibre-to-the-premises access network described in paragraph (a) if the extension does not involve a change to the design plan originally provided under this subpart to affected persons and the person who placed the order for the FTTP service to be installed; or
   - (ii) permanently reinstate an area where, at the time of installing, maintaining, repairing, or upgrading part of the fibre-to-the-premises access network, the service provider or network operator reinstated the property on an interim basis only, until a permanent reinstatement could be undertaken.
+
+(1A) For the purposes of subsection (1)(b), the period—
+
+- (a) starts on the day after Royal assent of the [Regulatory Systems (Economic Development) Amendment Act 2025](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS563260); and
+- (b) ends on the day that is the third anniversary of Royal assent of that Act.
 
 (2) The rights of access apply if—
 
@@ -7372,6 +7381,9 @@ If an FTTP service provider or a network operator wants to enter property and ca
 <details><summary>Amendment history</summary>
 
 - Section 155ZD: inserted, on 9 June 2017, by [section 13](../2017/16-telecommunications-property-access-and-other-matters-amendment-act-2017.md#DLM6879734) of the Telecommunications (Property Access and Other Matters) Amendment Act 2017 (2017 No 16).
+- Section 155ZD(1)(a): amended, on 30 March 2025, by [section 178(1)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS1014871) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 155ZD(1)(b): amended, on 30 March 2025, by [section 178(2)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS1014871) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 155ZD(1A): inserted, on 30 March 2025, by [section 178(3)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS1014871) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 
 </details>
 
@@ -7465,7 +7477,7 @@ If an FTTP service provider or a network operator wants to enter property and ca
 
 (1) Every FTTP service provider and network operator that relies on a statutory right of access under this subpart (other than an FTTP service provider or network operator and that is referred to in subsection (2)),—
 
-- (a) in order to install fibre optic media, must be a member of the dispute resolution scheme and must remain a member of the scheme until 1 January 2026:
+- (a) in order to install fibre optic media, must be a member of the dispute resolution scheme and must remain a member of the scheme until the day that is the fourth anniversary of Royal assent of the [Regulatory Systems (Economic Development) Amendment Act 2025](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS563260):
 - (b) in order to install a prescribed other technology, must be a member of the dispute resolution scheme for the period that—
   - (i) starts on the day after the date on which the order prescribing that technology as other technology for the purposes of this subpart comes into force; and
   - (ii) ends on the date that is 10 years later.
@@ -7497,6 +7509,7 @@ If an FTTP service provider or a network operator wants to enter property and ca
 <details><summary>Amendment history</summary>
 
 - Section 155ZH: inserted, on 9 June 2017, by [section 13](../2017/16-telecommunications-property-access-and-other-matters-amendment-act-2017.md#DLM6879734) of the Telecommunications (Property Access and Other Matters) Amendment Act 2017 (2017 No 16).
+- Section 155ZH(1)(a): amended, on 30 March 2025, by [section 179](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS1014872) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 - Section 155ZH(7): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -12441,8 +12454,8 @@ If the consent process has not begun as at the commencement date, then, despite 
 
 - (a) obtain the necessary consents by continuing the process already begun; or
 - (b) meet the preconditions for exercising a statutory right of access under new [subpart 3](#DLM3877752) of Part 4 by—
-  - (i) giving affected persons the notice and the further information required under [section 155K](#DLM3874953), [155L](#DLM3874955), or 155R (whichever applies) as documents in substitution for the request for consent previously made; and
-  - (ii) proceeding in accordance with new subpart 3 of Part 4.
+  - (i) giving affected persons the notice and the further information required under [section 155K](#DLM3874953), [155L](#DLM3874955), or [155R](#DLM7314743) (whichever applies) as documents in substitution for the request for consent previously made; and
+  - (ii) proceeding in accordance with new [subpart 3](#DLM3877752) of Part 4.
 
 (2) Subclause (1)(b) does not affect the application of [section 155J](#DLM3874952) (general preconditions for statutory rights of access to apply) except to the extent that section 155J(1)(a) requires the order for the installation to have been placed after the commencement date.
 
@@ -12652,6 +12665,61 @@ In this Part,—
 
 [Section 229(4)](#LMS132053) does not apply in relation to the first regulations made under section 229.
 
+<a id="LMS1087761"></a>
+
+## Part 3 Provisions relating to Regulatory Systems (Economic Development) Amendment Act 2025
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 3: inserted, on 30 March 2025, by [section 180(a)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS1014873) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
+
+<a id="LMS1087758"></a>
+
+#### 17 Interpretation
+
+In this Part,—
+
+**commencement date** means the day after Royal assent of the [Regulatory Systems (Economic Development) Amendment Act 2025](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS563260)
+
+**consent process** has the same meaning as in [clause 1](#DLM7242963)
+
+**FTTP service** means a telecommunications service delivered over fibre optic media to an end-user’s premises
+
+**FTTP service provider** means the owner or operator of a fibre-to-the-premises access network.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 17: inserted, on 30 March 2025, by [section 180(a)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS1014873) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
+
+### Orders for FTTP services placed before commencement date
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 March 2025, by [section 180(a)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS1014873) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
+
+<a id="LMS1087760"></a>
+
+#### 18 Subpart 3 of Part 4 applies if consent process not begun before commencement date
+
+(1) This clause applies to an FTTP service provider or a network operator and an installation of an FTTP service if—
+
+- (a) an order for the installation was placed with a retail provider before the commencement date; and
+- (b) the installation is prescribed as a category 1 or category 2 installation for the purposes of [subpart 3](#DLM3877752) of Part 4.
+
+(2) If the consent process has not begun before the commencement date, then [subpart 3](#DLM3877752) of Part 4 applies as if the order had been placed after the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 18: inserted, on 30 March 2025, by [section 180(a)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS1014873) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
+
 <a id="DLM127744"></a>
 
 ## Schedule 1 Designated services and specified services
@@ -12678,15 +12746,6 @@ In this schedule, unless the context otherwise requires,—
 
 **Chorus's local telephone exchange** means a local telephone exchange (or equivalent facility) where Chorus's local loop network terminates, whether that local telephone exchange is owned and operated by Chorus or by any other person
 
-**fixed telecommunications network** means—
-
-- (a) any lines between a user's premises and the local telephone exchange or equivalent facility:
-- (b) any fixed PSTN:
-- (c) any telecommunications links between fixed PSTNs:
-- (d) any fixed PDN:
-- (e) any telecommunications links between fixed PDNs:
-- (f) any value-added telecommunications services associated with telecommunications services provided by those assets
-
 **forward-looking common costs**—
 
 - (a) means those costs efficiently incurred by the service provider in providing the service that are not directly attributable to providing an additional unit to that service; but
@@ -12706,6 +12765,7 @@ In this schedule, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 1 **Chorus's local telephone exchange**: inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 68](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629656) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Schedule 1 clause 1 **fixed telecommunications network**: repealed, on 30 March 2025, by [section 181](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS938521) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 - Schedule 1 clause 1 **geographically averaged price**: inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 68](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629656) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 - Schedule 1 clause 1 **local loop network**: substituted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 68](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629656) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 
@@ -13510,11 +13570,11 @@ The Commission may approve a draft code if the Commission is satisfied that the 
 
 (2) If an investigation has been requested by the Minister and the requirements set out in subclause (1) have been met, the Commission must commence the investigation not later than 10 working days after receiving the Minister's written request.
 
-(3) Despite subclause (1), the Commission must consider, at intervals of not more than 5 years after the date on which a designated service or specified service came into force, whether there are reasonable grounds for commencing an investigation into whether the service should be omitted from [Schedule 1](#DLM127744) under [section 66(b)](#DLM126453).
+(3) Despite subclause (1), the Commission must consider, at intervals of not more than 5 years after the date on which a designated service or specified service came into force, whether there are reasonable grounds for commencing an investigation into whether the service should be omitted from [Schedule 1](#DLM127744) under [section 66(1)(b)](#DLM126453).
 
 (4) *\[Repealed\]*
 
-(5) If the Commission decides that there are reasonable grounds for commencing an investigation into whether a designated service or specified service should be omitted from [Schedule 1](#DLM127744) under [section 66(b)](#DLM126453), the Commission must commence the investigation not later than 15 working days after making that decision.
+(5) If the Commission decides that there are reasonable grounds for commencing an investigation into whether a designated service or specified service should be omitted from [Schedule 1](#DLM127744) under [section 66(1)(b)](#DLM126453), the Commission must commence the investigation not later than 15 working days after making that decision.
 
 (6) The Commission must give public notice of the commencement of an investigation under this clause.
 
@@ -13530,7 +13590,9 @@ The Commission may approve a draft code if the Commission is satisfied that the 
 <details><summary>Amendment history</summary>
 
 - Schedule 3 clause 1: substituted, on 22 December 2006, by [section 58](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM403334) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Schedule 3 clause 1(3): editorial change made by the PCO, on 27 May 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(iii)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Schedule 3 clause 1(4): repealed, on 13 November 2018, by [section 15(1)](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111395) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+- Schedule 3 clause 1(5): editorial change made by the PCO, on 27 May 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(iii)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Schedule 3 clause 1(7): added, on 1 July 2011, by [section 88](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3387514) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 - Schedule 3 clause 1(7): amended, on 13 November 2018, by [section 15(2)](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111395) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
 - Schedule 3 clause 1(8): inserted, on 13 November 2018, by [section 15(3)](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111395) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
@@ -14807,6 +14869,12 @@ This Act is the [Telecommunications (TSO, Broadband, and Other Matters) Amendmen
 
 (4) **Separation day** has the meaning set out in section 69B of the principal Act (as inserted by section 51 of this Act).
 
+<details><summary>Amendment history</summary>
+
+- Section 2(2): subpart 2 of Part 2 and sections 52–68 brought into force, on 30 November 2011, being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150).
+
+</details>
+
 <a id="LMS130811"></a>
 
 ## Part 1 Telecommunications service obligations and general matters
@@ -15245,6 +15313,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11): [Part 22](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS563372)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
