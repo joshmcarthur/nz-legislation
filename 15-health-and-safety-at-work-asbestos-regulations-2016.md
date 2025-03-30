@@ -10,9 +10,9 @@ gazetted: "2016-02-18"
 
 # Health and Safety at Work (Asbestos) Regulations 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/15-health-and-safety-at-work-asbestos-regulations-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/15-health-and-safety-at-work-asbestos-regulations-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/15-health-and-safety-at-work-asbestos-regulations-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/15/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/15-health-and-safety-at-work-asbestos-regulations-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/15-health-and-safety-at-work-asbestos-regulations-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/15-health-and-safety-at-work-asbestos-regulations-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/15/en/2025-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 30 March 2025
 
 Jerry Mateparae, Governor-General
 
@@ -206,10 +206,16 @@ The transitional, savings, and related provisions (if any) set out in [Schedule 
 
 #### 6 Declaration of notifiable incident
 
-The following incidents are declared to be notifiable incidents under [section 24(1)(m)](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5976877) of the Act:
+The following incidents are declared to be notifiable incidents under [section 24(3)](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5976877) of the Act:
 
 - (a) events (relating to the emergency demolition of a structure or plant containing asbestos) that trigger the application of [regulation 23](#DLM6729227) or [24](#DLM6729233) (*see* regulations 23(1) and 24(1)):
 - (b) recorded respirable asbestos fibre levels at an asbestos removal area being at or above 0.02 fibres/ml (*see* [regulation 45](#DLM6729236)).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6: amended, on 30 March 2025, by [section 57](../../../act/public/2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS964005) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
+
+</details>
 
 <a id="DLM6729390"></a>
 
@@ -1713,7 +1719,7 @@ Model Work Health and Safety Regulations 2011 (Aust) r 499
   - (iii) any suspension or cancellation of the licence, if granted, including any disqualification from applying for any licence:
 - (e) the record of the applicant in relation to any matters arising under the Act or these regulations or under a corresponding law.
 
-(2) For the purposes of [64(2)(d) and (e)](#DLM6729220), if the applicant is a body corporate, WorkSafe must have regard to all relevant matters, including the matters referred to in subclause (1), in relation to—
+(2) For the purposes of [regulation 64(2)(d) and (e)](#DLM6729220), if the applicant is a body corporate, WorkSafe must have regard to all relevant matters, including the matters referred to in subclause (1), in relation to—
 
 - (a) the body corporate; and
 - (b) each officer of the body corporate.
@@ -2483,6 +2489,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10): [section 57](../../../act/public/2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS964005)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
