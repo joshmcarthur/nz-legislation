@@ -9,9 +9,9 @@ assent: "1965-09-17"
 
 # Building Societies Act 1965
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/22-building-societies-act-1965.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1965/22-building-societies-act-1965.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1965/22-building-societies-act-1965.md) · [Official version](https://www.legislation.govt.nz/act/public/1965/22/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/22-building-societies-act-1965.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1965/22-building-societies-act-1965.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1965/22-building-societies-act-1965.md) · [Official version](https://www.legislation.govt.nz/act/public/1965/22/en/2025-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2022
+**Version as at:** 30 March 2025
 
 **Assent:** 17 September 1965
 
@@ -480,16 +480,76 @@ provided that whenever the society proposes to repay any such funds it shall not
 
 #### 13 Mode of establishing society
 
-Any 20 or more persons may establish a society under this Act by—
+(1) Any 20 or more persons may establish a society under this Act by—
 
 - (a) agreeing upon rules for the government of the society, being rules that conform to the requirements of this Act relating to rules of building societies; and
 - (b) sending to the Registrar for registration a copy of those rules, signed by not less than 20 of those persons and by the intended secretary or other officer.
+
+(2) Subject to subsection (4) and [section 13A](#LMS1087224), the Registrar must not register a copy of the rules or send the building society a certificate of incorporation unless—
+
+- (a) the society has a director who lives in—
+  - (i) New Zealand; or
+  - (ii) an enforcement country (within the meaning of [section 2(1)](../1993/105-companies-act-1993.md#DLM319576) of the Companies Act 1993) and is a director or officer of a body corporate that is incorporated in an enforcement country; and
+- (b) the first 20 individuals who became members of the society are ordinarily resident in New Zealand; and
+- (c) the society's principal place of business is in New Zealand; and
+- (d) if the society is not also a registered bank, the society—
+  - (i) has an open NBDT regulated offer of debt securities; and
+  - (ii) carries on the business of borrowing and lending at all times after its rules are registered under this Act.
+
+(3) Subject to [section 13A](#LMS1087224), the building society must ensure that at all times it meets the requirements of subsection (2)(a) and (c).
+
+(4) Despite subsection (2)(d), a society may be registered under subsection (2) even if it does not comply with paragraph (d).
+
+(5) However, the society must, within 12 months of its registration, comply with subsection (2)(d) and continue to comply with it thereafter.
+
+(6) If the society fails to comply with subsection (5) within the 12-month period, the Registrar must—
+
+- (a) deregister the rules of the society; and
+- (b) cancel the registration of the society under [section 124](#DLM372387).
+
+(7) In this section,—
+
+**debt security** has the same meaning as in [section 4(1)](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3918922) of the Non-bank Deposit Takers Act 2013
+
+**NBDT** has the same meaning as in [section 4(1)](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3918922) of the Non-bank Deposit Takers Act 2013
+
+**NBDT regulated offer** has the same meaning as in [section 4(1)](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3918922) of the Non-bank Deposit Takers Act 2013
+
+**ordinarily resident in New Zealand**, in relation to an individual, means—
+
+- (a) the individual has their home in New Zealand; or
+- (b) New Zealand is their place of permanent abode even though they are temporarily absent from New Zealand.
 
 1908 No 18 ss 7, 13; 1955 No 97 s 5(a); Building Societies Act 1962 s 1(3) (UK)
 
 <details><summary>Amendment history</summary>
 
-- Section 13(b): amended, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
+- Section 13(1)(b): amended, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
+- Section 13(2): inserted, on 30 March 2025, by [section 26](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS563279) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 13(3): inserted, on 30 March 2025, by [section 26](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS563279) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 13(4): inserted, on 30 March 2025, by [section 26](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS563279) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 13(5): inserted, on 30 March 2025, by [section 26](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS563279) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 13(6): inserted, on 30 March 2025, by [section 26](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS563279) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 13(7): inserted, on 30 March 2025, by [section 26](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS563279) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
+
+<a id="LMS1087224"></a>
+
+#### 13A Transitional arrangements
+
+(1) Subsections (2) and (3) apply to a society whose rules were registered immediately before the commencement of [section 13(2)](#DLM371384).
+
+(2) The society continues to be registered on and after commencement and the society may continue in operation, but the society must, within 12 months of the date on which [section 13(2)](#DLM371384) commences, comply with section 13(2)(a), (c), and (d) and continue to comply with those provisions thereafter.
+
+(3) If the society fails to comply with subsection (2) within the 12-month period, the Registrar must—
+
+- (a) deregister the rules of the society, and amend the registers accordingly; and
+- (b) cancel the registration of the society under [section 124](#DLM372387).
+
+<details><summary>Amendment history</summary>
+
+- Section 13A: inserted, on 30 March 2025, by [section 27](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS943722) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 
 </details>
 
@@ -501,7 +561,7 @@ Any 20 or more persons may establish a society under this Act by—
 
 (2) If the Solicitor-General considers that the rules do not comply with those requirements, he or she may notify the society of the ways in which they do not comply.
 
-(3) If the Registrar is satisfied that the rules comply with those requirements, the Registrar must—
+(3) If the Registrar is satisfied that the rules comply with those requirements and that the requirements of [section 13(2)(a) to (d)](#DLM371384) are satisfied, the Registrar must—
 
 - (a) register the rules; and
 - (b) send a certificate of incorporation to the building society.
@@ -509,6 +569,7 @@ Any 20 or more persons may establish a society under this Act by—
 <details><summary>Amendment history</summary>
 
 - Section 14: replaced, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
+- Section 14(3): amended, on 30 March 2025, by [section 28](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS945563) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 
 </details>
 
@@ -1202,7 +1263,7 @@ whichever is the less.
 
 <a id="DLM371670"></a>
 
-#### 39 Meaning of **member** for the purposes of this Part
+#### 39 Meaning of member for the purposes of this Part
 
 <details><summary>Amendment history</summary>
 
@@ -2476,7 +2537,7 @@ Building Societies Act 1962 s 87 (UK)
 
 #### 103 Duty to make annual return
 
-(1) Every society shall, in the first 3 months of each financial year, send to the Registrar for registration a return relating to its affairs for the previous financial year:
+(1) Every society must, within 4 months of its balance date (within the meaning of [section 41](../2013/101-financial-reporting-act-2013.md#DLM4632954) of the Financial Reporting Act 2013), send to the Registrar for registration a return relating to its affairs for the previous financial year:
 
 provided that a society need not make a return under this subsection in the financial year in which it is incorporated.
 
@@ -2498,6 +2559,7 @@ provided that a society need not make a return under this subsection in the fina
 
 <details><summary>Amendment history</summary>
 
+- Section 103(1): amended, on 30 March 2025, by [section 29](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS710950) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 - Section 103(1): amended, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
 - Section 103(2): amended, on 30 May 2017, by [section 5(1)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971635) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Section 103(2A): inserted, on 30 May 2017, by [section 5(2)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971635) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
@@ -4368,6 +4430,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11): [Part 3](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS563280)
 
 Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
 
