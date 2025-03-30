@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Takeovers Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/107-takeovers-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/107-takeovers-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/107-takeovers-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/107/en/2022-05-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/107-takeovers-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/107-takeovers-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/107-takeovers-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/107/en/2025-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 May 2022
+**Version as at:** 30 March 2025
 
 **Assent:** 28 September 1993
 
@@ -175,8 +175,10 @@ Title
 - (a) that is a listed issuer that has financial products that confer voting rights quoted on a licensed market; or
 - (b) that was within paragraph (a) at any time during a period specified in the [takeovers code](../../../secondary-legislation/pco-drafted/2000/210-takeovers-code-approval-order-2000.md#DLM10106) (being a period not exceeding 12 months before any date or the occurrence of any event referred to in the code); or
 - (c) that—
-  - (i) has 50 or more shareholders and 50 or more share parcels; and
+  - (i) has 50 or more shareholders; and
   - (ii) is at least medium-sized.
+
+(2) If a financial product that confers a voting right is held jointly by 2 or more persons, those persons must be treated as a single shareholder for the purposes of counting the number of shareholders under subsection (1)(c)(i).
 
 (2) *\[Repealed\]*
 
@@ -197,6 +199,8 @@ Title
 - Section 2A(1)(a): amended, on 13 January 2020, by [section 117(2)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85736) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Section 2A(1)(b): amended, on 13 January 2020, by [section 117(3)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85736) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Section 2A(1)(c): replaced, on 13 January 2020, by [section 117(4)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85736) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 2A(1)(c)(i): amended, on 30 March 2025, by [section 169(1)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS697246) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 2A(2): inserted, on 30 March 2025, by [section 169(2)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS697246) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 - Section 2A(2): repealed, on 13 January 2020, by [section 117(5)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85736) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Section 2A(3): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 2A(4): inserted, on 13 January 2020, by [section 117(6)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85736) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
@@ -3182,6 +3186,40 @@ If the amount to be reimbursed is agreed, the amount is recoverable as a debt du
 
 </details>
 
+<a id="LMS1426478"></a>
+
+## Part 3 Provisions relating to Regulatory Systems (Economic Development) Amendment Act 2025
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 3: inserted, on 30 March 2025, by [section 170(a)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS697528) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
+
+<a id="LMS1426480"></a>
+
+#### 3 Interpretation
+
+In this Part, **commencement** means the commencement of [Part 21](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS563369) of the Regulatory Systems (Economic Development) Amendment Act 2025.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 3: inserted, on 30 March 2025, by [section 170(a)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS697528) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
+
+<a id="LMS1426485"></a>
+
+#### 4 Existing transactions unaffected
+
+This Act, the takeovers code, and any relevant exemptions from the takeovers code, as in force immediately before commencement, continue to apply to every transaction and event regulated under the code (or that would be regulated under the code but for an exemption) that has started but is not completed before commencement (an **existing transaction**), until the existing transaction is complete and all requirements of the code and any exemptions (as relevant) have been complied with.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 4: inserted, on 30 March 2025, by [section 170(a)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS697528) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
+
 <a id="DLM326773"></a>
 
 ## Schedule 1 Provisions applying to Takeovers Panel
@@ -3435,6 +3473,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11): [sections 169](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS697246), [170](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS697528)
 
 Commerce Amendment Act 2022 (2022 No 11): [section 46](../2022/11-commerce-amendment-act-2022.md#LMS446259)
 
