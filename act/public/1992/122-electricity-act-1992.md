@@ -9,9 +9,9 @@ assent: "1992-12-17"
 
 # Electricity Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/122-electricity-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/122-electricity-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/122-electricity-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/122/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/122-electricity-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/122-electricity-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/122-electricity-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/122/en/2025-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 30 March 2025
 
 **Assent:** 17 December 1992
 
@@ -228,7 +228,7 @@ The purposes of this Act are—
 
 **relocatable building** means any structure designed or adapted for human occupation that is designed to be relocatable; but does not include any tent
 
-**road** has the same meaning as in section 315 of the Local Government Act 1974; and includes a road under the jurisdiction of any local authority; and also includes a public footpath; and also includes a State highway within the meaning of section 2(1) of the Government Roading Powers Act 1989; but does not include—
+**road** has the same meaning as in section 315 of the Local Government Act 1974; and includes a road under the jurisdiction of any local authority; and also includes a public footpath; and also includes a State highway within the meaning of [section 2(1)](../1989/75-transit-new-zealand-act-1989.md#DLM173374) of the Government Roading Powers Act 1989; but does not include—
 
 - (a) a private road within the meaning of section 315 of the Local Government Act 1974; or
 - (b) a motorway within the meaning of the [Government Roading Powers Act 1989](../1989/75-transit-new-zealand-act-1989.md#DLM173368); or
@@ -473,6 +473,7 @@ This Act binds the Crown.
 
 - (a) to carry out such inquiries, tests, audits, or investigations as may be necessary to determine whether a person is complying with this Act:
 - (b) to take all such lawful steps as may be necessary to ensure the safe supply and use of electricity:
+- (ba) to develop electricity safety instruments:
 - (c) to perform such other functions as are provided for under this Act.
 
 (2) This section is subject to [section 5A](#DLM5834220).
@@ -480,6 +481,7 @@ This Act binds the Crown.
 <details><summary>Amendment history</summary>
 
 - Section 5: replaced, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 5(1)(ba): inserted, on 30 March 2025, by [section 4](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS963923) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
 
 </details>
 
@@ -4957,13 +4959,13 @@ The functions of the Board are—
 
 <a id="DLM283302"></a>
 
-#### 152 Delegation of functions and powers
+#### 152 Power of Board to delegate to Registrar
 
 (1) Except as otherwise provided in this Act, the Board may from time to time delegate any of its functions and powers to the Registrar.
 
 (2) No delegation under this section shall include—
 
-- (a) the power to delegate under this section:
+- (a) *\[Repealed\]*
 - (b) any function or power conferred or imposed on the Board by or under [Part 11](#DLM283119).
 
 (3) Subject to any general or special directions given or conditions imposed by the Board, the Registrar may, without confirmation by the Board, exercise or perform the delegated powers or functions in the same manner and with the same effect as the Board could itself have exercised or performed them.
@@ -4973,6 +4975,39 @@ The functions of the Board are—
 (5) Every such delegation shall be revocable at will, and no such delegation shall prevent the exercise or performance of any power or function by the Board.
 
 1979 No 139 s 13
+
+<details><summary>Amendment history</summary>
+
+- Section 152 heading: replaced, on 30 March 2025, by [section 5(1)](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS963924) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
+- Section 152(2)(a): repealed, on 30 March 2025, by [section 5(2)](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS963924) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
+
+</details>
+
+<a id="LMS1037224"></a>
+
+#### 152A Power of Registrar to delegate
+
+(1) The Registrar may delegate to any employee of the State services (within the meaning of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157)), either generally or specifically, any of the Registrar’s functions, duties, and powers.
+
+(2) The Registrar must not delegate the power of delegation.
+
+(3) A delegation—
+
+- (a) must be in writing; and
+- (b) may be made subject to any restrictions and conditions that the Registrar thinks fit; and
+- (c) may be revoked in writing at any time; and
+- (d) does not affect or prevent the performance or exercise of a function, duty, or power by the Registrar; and
+- (e) does not affect the responsibility of the Registrar for the actions of a person acting under the delegation.
+
+(4) A person to whom any functions, duties, or powers are delegated may, unless the delegation provides otherwise, perform and exercise them in the same manner, subject to the same restrictions, and with the same effect as if they had been conferred directly by this Act and not by delegation.
+
+(5) A person who purports to act under a delegation is, in the absence of proof to the contrary, presumed to be acting in accordance with the terms of the delegation.
+
+<details><summary>Amendment history</summary>
+
+- Section 152A: inserted, on 30 March 2025, by [section 6](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS963926) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
+
+</details>
 
 <a id="DLM283303"></a>
 
@@ -5935,28 +5970,99 @@ WorkSafe and the Registrar must pay all infringement fees received into a Crown 
 
 </details>
 
-### Safe work instruments—Legal effect
+### Electricity safety instruments
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Heading: replaced, on 30 March 2025, by [section 7](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS963931) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
 
 </details>
 
-<a id="DLM6815627"></a>
+<a id="LMS1037236"></a>
 
-#### 169C Legal effect of safe work instruments
+#### 169C Minister may approve electricity safety instruments
 
-(1) For the purposes of this Act, a safe work instrument made under [section 227](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977229) of the Health and Safety at Work Act 2015 has legal effect only to the extent that any regulations made under this Act refer to it.
+(1) The Minister may—
 
-(2) For the purposes of subsection (1), regulations may refer to—
+- (a) approve an electricity safety instrument developed by WorkSafe for the purposes referred to in subsection (2); and
+- (b) amend or revoke an approved electricity safety instrument.
 
-- (a) a particular safe work instrument as amended or replaced from time to time; or
-- (b) any safe work instrument that may be made for the purposes of regulations (even if the instrument is not or has not been made at the time the regulations are made).
+(2) The purposes of electricity safety instruments are to define terms, prescribe matters, or make other provision in relation to any activity or thing, including (without limitation) listing standards, control of substances, competency requirements, and certification requirements.
+
+(3) The Minister must not approve an electricity safety instrument unless the Minister is satisfied that all persons and organisations that the Minister thinks appropriate have been consulted, having regard to the subject matter of the proposed electricity safety instrument.
+
+(4) The Minister may approve an amendment to an electricity safety instrument (including approving incorporation of amendments to, or updates of, documents incorporated by reference) without complying with subsection (3) if the Minister is satisfied that the amendment is minor or technical.
+
+(5) To the extent that an electricity safety instrument is given effect to in accordance with [section 169D](#LMS1037232), it is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+(6) To the extent that an electricity safety instrument is not secondary legislation, subsection (7) applies.
+
+(7) The Minister must, as soon as practicable after an electricity safety instrument is made,—
+
+- (a) notify the electricity safety instrument in the *Gazette*; and
+- (b) ensure that a copy of the electricity safety instrument is published on an internet site—
+  - (i) that is maintained by or on behalf of WorkSafe; and
+  - (ii) from which members of the public can access and download it free of charge at all times (as far as practicable).
+
+(8) A failure to comply with subsection (3) does not affect the validity of an electricity safety instrument.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (5)** |  |  |
+| **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md#LMS470228) | LA19 [s 74(1)(aa)](../2019/58-legislation-act-2019.md#LMS260122) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
-- Section 169C: inserted, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Section 169C: replaced, on 30 March 2025, by [section 7](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS963931) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
+
+</details>
+
+<a id="LMS1037232"></a>
+
+#### 169D Legal effect of electricity safety instruments
+
+(1) An electricity safety instrument has legal effect only to the extent that any regulations made under this Act refer to it.
+
+(2) For the purposes of subsection (1), regulations may refer to—
+
+- (a) a particular electricity safety instrument as amended or replaced from time to time; or
+- (b) any electricity safety instrument that may be made for the purposes of regulations (even if the instrument is not or has not been made at the time the regulations are made).
+
+<details><summary>Amendment history</summary>
+
+- Section 169D: replaced, on 30 March 2025, by [section 7](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS963931) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
+
+</details>
+
+<a id="LMS1037237"></a>
+
+#### 169E Minister may delegate approval of electricity safety instruments to WorkSafe
+
+(1) The Minister may, either generally or specifically, delegate to WorkSafe the Minister’s power to approve, amend, or revoke an electricity safety instrument.
+
+(2) A delegation under this section must be in writing.
+
+(3) WorkSafe must not delegate the power to approve, amend, or revoke an electricity safety instrument delegated to it under subsection (1) except in accordance with the terms of the delegation.
+
+(4) The power of the Minister to delegate under this section—
+
+- (a) is subject to any prohibitions, restrictions, or conditions contained in any other Act in relation to the delegation of the Minister’s functions or powers; but
+- (b) does not limit any power of delegation conferred on the Minister by any other Act.
+
+(5) WorkSafe may, unless the delegation provides otherwise, exercise the power delegated to it under this section in the same manner, subject to the same restrictions, and with the same effect as if it had been conferred on WorkSafe directly.
+
+(6) If WorkSafe purports to act under a delegation under this section, WorkSafe is, in the absence of proof to the contrary, presumed to be acting in accordance with the terms of the delegation.
+
+(7) No delegation under this section affects or prevents the performance or exercise of any function or power by the Minister or affects the responsibility of the Minister for the actions of a person acting under the delegation.
+
+<details><summary>Amendment history</summary>
+
+- Section 169E: replaced, on 30 March 2025, by [section 7](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS963931) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
 
 </details>
 
@@ -8308,6 +8414,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10): [Part 1](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS963932)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
