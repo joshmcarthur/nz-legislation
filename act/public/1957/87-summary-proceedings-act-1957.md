@@ -9,9 +9,9 @@ assent: "1957-10-24"
 
 # Summary Proceedings Act 1957
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2024-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2025-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2024
+**Version as at:** 30 March 2025
 
 **Assent:** 24 October 1957
 
@@ -101,6 +101,7 @@ Title
 - (b) [section 14](../1979/41-litter-act-1979.md#DLM33463) of the Litter Act 1979; or
 - (baa) [section 514](../2013/69-financial-markets-conduct-act-2013.md#DLM4091744) of the Financial Markets Conduct Act 2013; or
 - (ba) [section 207Z](../1993/105-companies-act-1993.md#DLM6042207) of the Companies Act 1993; or
+- (bb) [section 63](../2025/14-customer-and-product-data-act-2025.md#LMS911693) of the Customer and Product Data Act 2025; or
 - (c) [section 32A](../1987/15-weights-and-measures-act-1987.md#DLM102942) of the Weights and Measures Act 1987; or
 - (ca) [section 57C](../1992/124-gas-act-1992.md#DLM2942857) of the Gas Act 1992; or
 - (d) [section 58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990; or
@@ -173,6 +174,7 @@ Title
 - Section 2(1) **infringement notice** paragraph (a): repealed, on 10 May 2011, by [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) **infringement notice** paragraph (baa): inserted, on 1 April 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 2(1) **infringement notice** paragraph (ba): replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 2(1) **infringement notice** paragraph (bb): inserted, on 30 March 2025, by [section 153](../2025/14-customer-and-product-data-act-2025.md#LMS911730) of the Customer and Product Data Act 2025 (2025 No 14).
 - Section 2(1) **infringement notice** paragraph (ca): inserted, on 4 May 2010, by [section 18](../2006/71-gas-amendment-act-2006.md#DLM396751) of the Gas Amendment Act 2006 (2006 No 71).
 - Section 2(1) **infringement notice** paragraph (da): inserted, on 1 April 2010, by [section 185](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397798) of the Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74).
 - Section 2(1) **infringement notice** paragraph (e): replaced, on 7 May 1999, by [section 6](../1999/29-biosecurity-amendment-act-1999.md#DLM23933) of the Biosecurity Amendment Act 1999 (1999 No 29).
@@ -7995,6 +7997,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Customer and Product Data Act 2025 (2025 No 14): [section 153](../2025/14-customer-and-product-data-act-2025.md#LMS911730)
 
 European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10): [section 87](../2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS922759)
 
