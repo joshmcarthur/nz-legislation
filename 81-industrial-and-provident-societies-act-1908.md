@@ -9,9 +9,9 @@ assent: "1908-08-04"
 
 # Industrial and Provident Societies Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/81-industrial-and-provident-societies-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/81-industrial-and-provident-societies-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/81-industrial-and-provident-societies-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/81/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/81-industrial-and-provident-societies-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/81-industrial-and-provident-societies-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/81-industrial-and-provident-societies-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/81/en/2025-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2022
+**Version as at:** 30 March 2025
 
 **Assent:** 4 August 1908
 
@@ -124,15 +124,18 @@ For the purposes of this Act there shall from time to time be appointed under th
 
 <a id="DLM144444"></a>
 
-#### 3D Registers to be kept
+#### 3D Register to be kept
 
-(1) The Registrar shall cause to be kept in the office of each District Registrar such registers as he considers necessary, in which shall be recorded all matters required by this Act or by regulations made under this Act to be recorded by the Registrar.
+(1) The Registrar must keep a register of all matters required by this Act to be recorded by the Registrar.
 
-(2) Whenever any act is by this Act or by any regulations under this Act directed to be done to or by the Registrar in respect of any society, it shall, unless the context otherwise requires, be done to or by the District Registrar in whose office the records relating to the society are kept, or to or by an Assistant Registrar in that office.
+(2) The register may be kept in any manner that the Registrar considers appropriate, including wholly or partly by means of a device or facility—
+
+- (a) that records or stores information electronically or by other means; and
+- (b) that permits the information so recorded or stored to be readily inspected or reproduced in usable form.
 
 <details><summary>Amendment history</summary>
 
-- Section 3D was inserted, as from 16 October 1957, by section 5 Industrial and Provident Societies Amendment Act 1957 (1957 No 28).
+- Section 3D: replaced, on 30 March 2025, by [section 134](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS717264) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 
 </details>
 
@@ -189,7 +192,6 @@ With respect to the registry of societies the following provisions shall have ef
 <details><summary>Amendment history</summary>
 
 - Section 5(b): amended, on 20 September 2007, by [section 4](../2007/65-industrial-and-provident-societies-amendment-act-2007.md#DLM968364) of the Industrial and Provident Societies Amendment Act 2007 (2007 No 65).
-- Paragraph (b) was amended, as from 16 October 1957, by section 7(2)(a) Industrial and Provident Societies Amendment Act 1957 by substituting the figure “3” for the figure “2”.
 - Paragraph (c) was substituted, as from 22 October 1952, by section 2 Industrial and Provident Societies Amendment Act 1952 (1952 No 45).
 - Paragraph (ca) was inserted, as from 14 October 1981, by section 2 Industrial and Provident Societies Amendment Act 1981 (1981 No 42).
 - Paragraph (d) was substituted , as from 22 October 1952, by section 3 Industrial and Provident Societies Amendment Act 1952 (1952 No 45).
@@ -228,10 +230,10 @@ With respect to the cancelling or suspension of registry the following provision
 
 - (a) the Registrar may cancel the registry of a society by writing under his hand—
   - (i) if he thinks fit, at the request of a society, to be evidenced in such manner as he from time to time directs:
-  - (ii) with the approval of the Governor-General, on proof to his satisfaction that an acknowledgment of registry has been obtained by fraud or mistake, or that a society exists for an illegal purpose, or has wilfully, and after notice from the Registrar, violated any of the provisions of this Act:
+  - (ii) on proof to his satisfaction that an acknowledgment of registry has been obtained by fraud or mistake, or that a society exists for an illegal purpose or has, after notice from the Registrar, violated any of the provisions of this Act:
   - (iii) if he has reasonable cause to believe that the society has ceased to exist:
-- (b) the Registrar in any case in which he might, with the approval of the Governor-General, cancel the registry of a society may suspend the same by writing under his hand for any term not exceeding 3 months, and may, with the approval of the Governor-General, renew such suspension from time to time for the like period:
-- (c) not less than 2 months' previous notice in writing, specifying briefly the ground of any proposed cancelling or suspension of registry, shall be given by the Registrar to a society before the registry of the same can be cancelled (except at its request) or suspended; and notice of every cancelling or suspension shall be published in the *Gazette* and in some newspaper circulating in the city, town, or place in which the registered office of the society is situated, as soon as practicable after the same takes place:
+- (b) the Registrar in any case in which he might cancel the registry of a society may suspend the same by writing under his hand for any term not exceeding 3 months, and may renew such suspension from time to time for the like period:
+- (c) not less than 2 months' previous notice in writing, specifying briefly the ground of any proposed cancelling or suspension of registry, shall be given by the Registrar to a society before the registry of the same can be cancelled (except at its request) or suspended; and notice of every cancelling or suspension shall be published in the *Gazette* and on an internet site maintained by or on behalf of the Registrar, as soon as practicable after the same takes place:
 - (d) a society may appeal from the cancelling of its registry, or (when the same has been suspended for 2 consecutive periods not exceeding 6 months in the whole) against any renewal of suspension, in manner herein provided for appeals from the Registrar's refusal to register:
 - (e) a society whose registry has been suspended or cancelled shall, from the time of such suspension or cancelling (but, if suspended, only while such suspension lasts, and subject also to the right of appeal hereby given), absolutely cease to enjoy as such the privileges of a registered society, but without prejudice to any liability actually incurred by such society, which may be enforced against the society as if such suspension or cancelling had not taken place.
 
@@ -239,8 +241,12 @@ With respect to the cancelling or suspension of registry the following provision
 
 <details><summary>Amendment history</summary>
 
+- Section 6(a)(ii): amended, on 30 March 2025, by [section 135(1)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS717265) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 6(a)(ii): amended, on 30 March 2025, by [section 135(2)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS717265) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 - Paragraph (a)(ii) was amended, as from 12 December 1944, by [section 32(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1944/25-statutes-amendment-act-1944.md) Statutes Amendment Act 1944 (1944 No 25) by omitting the words “or has ceased to exist”.
 - Paragraph (a)(iii) was inserted, as from 12 December 1944, by [section 32(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1944/25-statutes-amendment-act-1944.md) Statutes Amendment Act 1944 (1944 No 25).
+- Section 6(b): amended, on 30 March 2025, by [section 135(3)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS717265) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 6(c): amended, on 30 March 2025, by [section 135(4)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS717265) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 
 </details>
 
@@ -251,10 +257,11 @@ With respect to the cancelling or suspension of registry the following provision
 (1) With respect to the rules of societies the following provisions shall have effect:
 
 - (a) the rules of every society sent for registry shall contain provisions in respect of the several matters mentioned in [Schedule 2](#DLM144669):
-- (b) no amendment of a rule made by a registered society shall be valid until the same has been registered under this Act, for which purpose a copy of the same, signed by 3 members and the secretary, shall be sent to the Registrar:
+- (b) no amendment of a rule made by a registered society shall be valid until the same has been registered under this Act, for which purpose a copy of the rules (as amended), signed by 3 members and the secretary, shall be sent to the Registrar:
+- (ba) if the Registrar is satisfied that amendment of the rule does not contravene this Act, the Registrar must register the amendment:
 - (c) the provisions herein contained as to appeals from a refusal of registry shall apply to amendments of rules:
-- (d) the Registrar shall, on being satisfied that any amendment of a rule is not contrary to the provisions of this Act, issue to the society an acknowledgment of registry of the same in the [form numbered (2)](#DLM144690) in Schedule 4, which shall be conclusive evidence that the same is duly registered:
-- (e) a copy of the rules of a registered society shall be delivered by the society to every person, on demand, on payment of a sum not exceeding 10c:
+- (d) *\[Repealed\]*
+- (e) *\[Repealed\]*
 - (f) if any person, with intent to mislead or defraud, gives to any other person a copy of any rules, or other documents, other than rules for the time being registered under this Act, on the pretence that the same are existing rules of a registered society, or that there are no other rules of such society, or gives to any person a copy of any rules on the pretence that such rules are the rules of a registered society when the society is not registered, the person so offending commits an offence, and is liable on conviction to a fine not exceeding $100, or to imprisonment for any term not exceeding 2 years.
 
 (2) Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, a charging document may be filed at any time in respect of an offence under this section.
@@ -263,11 +270,49 @@ With respect to the cancelling or suspension of registry the following provision
 
 <details><summary>Amendment history</summary>
 
-- Section 7(b): amended, on 20 September 2007, by [section 5](../2007/65-industrial-and-provident-societies-amendment-act-2007.md#DLM968365) of the Industrial and Provident Societies Amendment Act 2007 (2007 No 65).
-- Paragraph (b) was amended, as from 16 October 1957, by section 7(2)(b) Industrial and Provident Societies Amendment Act 1957 (1957 No 28) by inserting the figure “3”.
+- Section 7(1)(b): amended, on 30 March 2025, by [section 136(1)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS717266) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 7(1)(ba): inserted, on 30 March 2025, by [section 136(2)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS717266) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 7(1)(d): repealed, on 30 March 2025, by [section 136(3)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS717266) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 7(1)(e): repealed, on 30 March 2025, by [section 136(3)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS717266) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 - Section 7(1)(f): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Paragraph (f) was amended, as from 1 January 1955, by section 40(1) Criminal Justice Act 1954 (1954 No 50) by omitting the words “with or without hard labour”.
 - Section 7(2): inserted, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
+<a id="LMS1426743"></a>
+
+#### 7A Amendments to register
+
+The Registrar may make any amendments to the register that are necessary—
+
+- (a) to reflect any changes in the information that relates to a society; or
+- (b) to change or correct the register if the Registrar is satisfied that any information—
+  - (i) has been wrongly entered in, or omitted from, the register; or
+  - (ii) has been incorrectly entered in the register; or
+  - (iii) contains a typographical error or a mistake; or
+- (c) to comply with any court order.
+
+<details><summary>Amendment history</summary>
+
+- Section 7A: inserted, on 30 March 2025, by [section 137](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS717269) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
+
+<a id="LMS1426746"></a>
+
+#### 7B Alteration of entries on register without application
+
+(1) This section applies if—
+
+- (a) a society has provided information about the society to the Registrar in addition to the information the society is required to provide under this Act or regulations made under it (regardless of whether the information was provided before or after the commencement of this section or is accessible by the public on the register); and
+- (b) that information is updated in the New Zealand Business Number Register.
+
+(2) The Registrar may update the information provided and, if applicable, the register, so that the information is consistent with the information in the New Zealand Business Number Register.
+
+<details><summary>Amendment history</summary>
+
+- Section 7B: inserted, on 30 March 2025, by [section 137](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS717269) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 
 </details>
 
@@ -1429,6 +1474,8 @@ This is a consolidation of the Industrial and Provident Societies Act 1908 that 
 This consolidation is not an official version of the legislation under [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
 
 ### 3 Amendments incorporated in this consolidation
+
+Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11): [Part 14](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS563333)
 
 Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
 
