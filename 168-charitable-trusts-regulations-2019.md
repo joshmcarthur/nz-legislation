@@ -10,7 +10,9 @@ gazetted: "2019-08-01"
 
 # Charitable Trusts Regulations 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/168-charitable-trusts-regulations-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/168-charitable-trusts-regulations-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/168-charitable-trusts-regulations-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/168/en/2019-07-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/168-charitable-trusts-regulations-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/168-charitable-trusts-regulations-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/168-charitable-trusts-regulations-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/168/en/2025-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 30 March 2025
 
 Patsy Reddy, Governor-General
 
@@ -19,6 +21,12 @@ Patsy Reddy, Governor-General
 At Wellington this 29th day of July 2019
 
 Present:<br>Her Excellency the Governor-General in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Ministry of Justice.
 
 These regulations are made under [section 62](../../../act/public/1957/18-charitable-trusts-act-1957.md#DLM310201) of the [Charitable Trusts Act 1957](../../../act/public/1957/18-charitable-trusts-act-1957.md#DLM308795) on the advice and with the consent of the Executive Council.
 
@@ -67,10 +75,16 @@ In addition to the information specified in [section 11(1)](../../../act/public/
 - (a) the date on which the board was registered:
 - (b) particulars as to whether the board is—
   - (i) registered:
-  - (ii) subject to a declaration of dissolution or revocation under [section 26](../../../act/public/1957/18-charitable-trusts-act-1957.md#DLM309946) of the Act:
+  - (ii) subject to removal under [section 26](../../../act/public/1957/18-charitable-trusts-act-1957.md#DLM309946) or restoration under [section 26AA](../../../act/public/1957/18-charitable-trusts-act-1957.md#LMS1087501) of the Act:
 - (c) the board’s incorporation number:
 - (d) the board’s New Zealand Business Number (if any):
 - (e) previous names of the board that are known to the Registrar (if any).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5(b)(ii): amended, on 30 March 2025, by [section 40(2)](../../../act/public/2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS682329) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
 
 <a id="LMS230238"></a>
 
@@ -86,18 +100,26 @@ There are no transitional, savings, or related provisions relating to these regu
 
 Rachel Hayward,<br>for the Clerk of the Executive Council.
 
-<a id="LMS230240"></a>
-
-## Explanatory note
-
-**This note is not part of the regulations, but is intended to indicate their general effect.**
-
-These regulations, which come into force on 30 September 2019, are made under the [Charitable Trusts Act 1957](../../../act/public/1957/18-charitable-trusts-act-1957.md#DLM308795) (the **Act**).
-
-[Section 28](../../../act/public/1957/18-charitable-trusts-act-1957.md#DLM309949) of the Act provides that the Registrar of Incorporated Societies must keep a register of boards incorporated under [Part 2](../../../act/public/1957/18-charitable-trusts-act-1957.md#DLM309917) of the Act. These regulations specify information that must be included in the register in respect of each board.
-
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 1 August 2019.
 
-These regulations are administered by the Ministry of Justice.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Charitable Trusts Regulations 2019 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11): [section 40(2)](../../../act/public/2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS682329)
