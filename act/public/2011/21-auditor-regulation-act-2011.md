@@ -9,9 +9,9 @@ assent: "2011-05-19"
 
 # Auditor Regulation Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/21-auditor-regulation-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/21-auditor-regulation-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/21-auditor-regulation-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/21/en/2022-05-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/21-auditor-regulation-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/21-auditor-regulation-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/21-auditor-regulation-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/21/en/2025-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 May 2022
+**Version as at:** 30 March 2025
 
 **Assent:** 19 May 2011
 
@@ -127,8 +127,15 @@ The FMA's functions under this Act are as follows:
 - (c) to grant accreditation to persons under [subpart 5](#DLM3231483) of Part 2:
 - (d) to monitor the audit regulatory systems of accredited bodies, report on the adequacy and effectiveness of those systems, and take action in respect of those systems that are inadequate or ineffective:
 - (e) to conduct quality reviews and investigations under [subparts 6](#DLM3231503) and [7](#DLM3231513) of Part 2:
+- (ea) to issue directions under [subpart 6A](#LMS1425945) of Part 2:
 - (f) to take over and perform regulatory functions under [subpart 8](#DLM3231520) of Part 2:
 - (g) to perform or exercise any other functions, powers, and duties conferred or imposed on it by or under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 5(ea): inserted, on 30 March 2025, by [section 8](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS939728) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
 
 <a id="DLM3230581"></a>
 
@@ -169,7 +176,7 @@ The FMA's functions under this Act are as follows:
   - (i) the financial statements or group financial statements of an FMC reporting entity that are prepared under the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503); or
   - (ii) the financial statements of a scheme or a fund prepared under [section 461A](../2013/69-financial-markets-conduct-act-2013.md#DLM6027067) of the Financial Markets Conduct Act 2013; or
   - (iii) the financial statements referred to in [section 461B](../2013/69-financial-markets-conduct-act-2013.md#DLM6027068) of the Financial Markets Conduct Act 2013; and
-- (b) includes any audit or review required to be carried out under the regulations made, or exemptions granted, under the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503) or the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) by a qualified auditor (within the meaning of either of those Acts); and
+- (b) includes any audit or review required to be carried out under the regulations made, or exemptions granted, under the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503) by a qualified FMC auditor (within the meaning of that Act); and
 - (c) includes any audit of the financial statements or group financial statements prepared under the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) in accordance with [section 55](../2013/101-financial-reporting-act-2013.md#DLM4632981) of the Financial Reporting Act 2013; and
 - (d) includes any issuer audit (as defined in this Act before the commencement of this paragraph); but
 - (e) does not include any audit carried out under the [Public Audit Act 2001](../2001/10-public-audit-act-2001.md#DLM88540) (whether the Auditor-General or any other person is acting as the auditor)
@@ -251,6 +258,7 @@ The FMA's functions under this Act are as follows:
 - Section 6(1) **engagement partner or director**: amended, on 1 July 2015, by [section 4(2)](../2014/62-auditor-regulation-amendment-act-2014.md#DLM5765320) of the Auditor Regulation Amendment Act 2014 (2014 No 62).
 - Section 6(1) **financial statements**: replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) **FMC audit**: inserted, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) **FMC audit** paragraph (b): amended, on 30 March 2025, by [section 106(1)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS676715) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 - Section 6(1) **FMC reporting entity**: inserted, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) **group financial statements**: replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) **issuer**: repealed, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
@@ -267,6 +275,18 @@ The FMA's functions under this Act are as follows:
 #### 7 Act binds the Crown
 
 This Act binds the Crown.
+
+<a id="LMS1425594"></a>
+
+#### 7A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1](#DLM3231602) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 7A: inserted, on 30 March 2025, by [section 9](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS943812) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
 
 ### Key provisions
 
@@ -364,7 +384,7 @@ This Act binds the Crown.
 [Sections 8](#DLM3231435) and [9](#DLM3616753) do not apply to an FMC audit if—
 
 - (a) the FMA has granted an exemption under the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503) that applies in relation to the FMC audit; and
-- (b) the effect of the exemption is that, for the purposes of that Act, the FMC audit is not required to be carried out by a qualified auditor (within the meaning of that Act); and
+- (b) the effect of the exemption is that, for the purposes of that Act, the FMC audit is not required to be carried out by a qualified FMC auditor (within the meaning of that Act); and
 - (c) the terms and conditions of the exemption are complied with.
 
 <details><summary>Amendment history</summary>
@@ -372,6 +392,7 @@ This Act binds the Crown.
 - Section 10A: inserted, on 1 April 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 10A: amended, on 1 April 2014, by [section 128(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 10A(a): amended, on 1 April 2014, by [section 128(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 10A(b): amended, on 30 March 2025, by [section 106(1)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS676715) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 - Section 10A(b): amended, on 1 April 2014, by [section 128(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
@@ -588,12 +609,13 @@ The FMA must, in considering what conditions to impose under [section 15(1)(c)](
 (4) A licence may also be—
 
 - (a) treated as cancelled under [section 61](#DLM3231498):
-- (b) cancelled by the FMA under [subpart 6](#DLM3231503) or [7](#DLM3231513).
+- (b) cancelled by the FMA under [subpart 6A](#LMS1425945) or [7](#DLM3231513).
 
 <details><summary>Amendment history</summary>
 
 - Section 20(1)(c): amended, on 1 April 2014, by [section 128(3)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 20(1)(c)(i): amended, on 1 April 2014, by [section 128(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 20(4)(b): amended, on 30 March 2025, by [section 10](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS939265) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 
 </details>
 
@@ -621,12 +643,13 @@ The FMA must, in considering what conditions to impose under [section 15(1)(c)](
 (5) A licence may also be—
 
 - (a) treated as suspended under section 61:
-- (b) suspended by the FMA under [subpart 6](#DLM3231503) or [7](#DLM3231513).
+- (b) suspended by the FMA under [subpart 6A](#LMS1425945) or [7](#DLM3231513).
 
 <details><summary>Amendment history</summary>
 
 - Section 21(1)(b): amended, on 1 April 2014, by [section 128(3)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 21(1)(b)(i): amended, on 1 April 2014, by [section 128(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 21(5)(b): amended, on 30 March 2025, by [section 11](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS939268) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 
 </details>
 
@@ -700,8 +723,8 @@ The FMA must, in considering what conditions to impose under [section 15(1)(c)](
 - (b) include conditions under [section 15(1)(b) or (c)](#DLM3231449) on the person's licence or proposed licence (or to act under section 15(3)); or
 - (c) suspend or cancel his or her licence; or
 - (d) decline to act on an application made by the person under [section 23](#DLM3231462) (or to include terms and conditions on an authorisation following such an application); or
-- (e) issue a direction to the person under [subpart 6](#DLM3231503); or
-- (f) make any other order under [subpart 6](#DLM3231503) or [7](#DLM3231513) in respect of the person.
+- (e) issue a direction to the person under [subpart 6A](#LMS1425945); or
+- (f) make any other order under [subpart 6A](#LMS1425945) or [7](#DLM3231513) in respect of the person.
 
 (2) A person may appeal to the District Court against any decision of a disciplinary body to cancel or suspend his or her licence unless the rules of the accredited body provide for an appeal against the decision to a body established to hear appeals against the decision (for example, the Appeals Council referred to in [section 6(1)(h)](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391405) of the New Zealand Institute of Chartered Accountants Act 1996).
 
@@ -713,6 +736,8 @@ The FMA must, in considering what conditions to impose under [section 15(1)(c)](
 <details><summary>Amendment history</summary>
 
 - Section 24(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 24(1)(e): amended, on 30 March 2025, by [section 12](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS939269) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 24(1)(f): amended, on 30 March 2025, by [section 12](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS939269) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 - Section 24(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 24(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
@@ -812,7 +837,7 @@ The FMA must, in considering what conditions to impose under [section 15(1)(c)](
 - (ca) no longer satisfies the requirements prescribed for the purposes of [section 25(1)(b)(iii)](#DLM3616756) or [26(1)(ab)(iv)](#DLM3616757); or
 - (cb) no longer satisfies the requirements of [section 26(1)(ab)(ii) or (iii)](#DLM3616757) (in the case of an overseas company); or
 - (d) has failed to comply with a condition of its registration; or
-- (e) has failed to comply with a direction issued under [subpart 6](#DLM3231503); or
+- (e) has failed to comply with a direction issued under [subpart 6A](#LMS1425945); or
 - (f) has failed to comply with [section 87(6)](#DLM3616770).
 
 (2) A suspension under subsection (1) is for the period that the relevant body thinks fit or until the audit firm satisfies any requirements specified by the relevant body (and that period or those requirements must be specified in the notice given under subsection (1)).
@@ -833,6 +858,7 @@ The FMA must, in considering what conditions to impose under [section 15(1)(c)](
 - Section 29(1)(a): replaced, on 1 July 2015, by [section 9(3)](../2014/62-auditor-regulation-amendment-act-2014.md#DLM5765337) of the Auditor Regulation Amendment Act 2014 (2014 No 62).
 - Section 29(1)(ca): inserted, on 1 July 2015, by [section 9(4)](../2014/62-auditor-regulation-amendment-act-2014.md#DLM5765337) of the Auditor Regulation Amendment Act 2014 (2014 No 62).
 - Section 29(1)(cb): inserted, on 1 July 2015, by [section 9(4)](../2014/62-auditor-regulation-amendment-act-2014.md#DLM5765337) of the Auditor Regulation Amendment Act 2014 (2014 No 62).
+- Section 29(1)(e): amended, on 30 March 2025, by [section 13](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS939271) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 - Section 29(2): replaced, on 1 July 2015, by [section 9(5)](../2014/62-auditor-regulation-amendment-act-2014.md#DLM5765337) of the Auditor Regulation Amendment Act 2014 (2014 No 62).
 - Section 29(3): inserted, on 1 July 2015, by [section 9(5)](../2014/62-auditor-regulation-amendment-act-2014.md#DLM5765337) of the Auditor Regulation Amendment Act 2014 (2014 No 62).
 - Section 29(4): inserted, on 1 July 2015, by [section 9(5)](../2014/62-auditor-regulation-amendment-act-2014.md#DLM5765337) of the Auditor Regulation Amendment Act 2014 (2014 No 62).
@@ -1287,9 +1313,9 @@ The Registrar may refuse to accept a document received by the Registrar under th
 
 #### 52 FMA must publish plan relating to auditor regulation and oversight
 
-(1) The FMA must, before the start of each financial year, publish on an Internet site maintained by or on behalf of the FMA a plan relating to its intentions in relation to auditor regulation and oversight under this Act.
+(1) The FMA must, at least once every 4 years, publish on an Internet site maintained by or on behalf of the FMA a plan relating to its intentions in relation to auditor regulation and oversight under this Act.
 
-(2) The plan must relate to the forthcoming financial year and 2 or more further financial years.
+(2) The plan must relate to the forthcoming financial year and 3 or more further financial years.
 
 (3) The plan must describe, in relation to auditor regulation and oversight,—
 
@@ -1297,7 +1323,15 @@ The Registrar may refuse to accept a document received by the Registrar under th
 - (b) the ways in which the FMA expects accredited bodies to contribute to those impacts, outcomes, or objectives; and
 - (c) how the FMA proposes to monitor accredited bodies under [section 54](#DLM3231491).
 
-(4) In this section and [section 55](#DLM3231492), **financial year** means a financial year of the FMA.
+(4) In this section, **financial year** means a financial year of the FMA.
+
+<details><summary>Amendment history</summary>
+
+- Section 52(1): amended, on 30 March 2025, by [section 14(1)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS732775) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 52(2): amended, on 30 March 2025, by [section 14(2)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS732775) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 52(4): amended, on 30 March 2025, by [section 14(3)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS732775) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
 
 <a id="DLM3231490"></a>
 
@@ -1333,20 +1367,28 @@ The FMA must publish on an Internet site maintained by or on behalf of the FMA i
 
 #### 55 FMA must report on audit regulatory systems of each accredited body
 
-(1) The FMA must, no later than 6 months after the start of each financial year, prepare a report on the extent to which the audit regulatory systems of each accredited body are adequate and effective.
+(1) The FMA must, at least once every 4 years, prepare a report on the extent to which the audit regulatory systems of each accredited body are adequate and effective.
 
-(2) Subsection (1) does not apply in respect of an accredited body if the FMA has, in the preceding financial year, been monitoring the accredited body under [section 54](#DLM3231491) for less than 6 months.
+(2) *\[Repealed\]*
 
 (3) The FMA must, no later than 1 month after preparing a report under subsection (1), publish a notice in the *Gazette* that—
 
 - (a) states that it has published a report on the adequacy and effectiveness of the audit regulatory systems of 1 or more accredited bodies; and
 - (b) names the accredited bodies covered by the report; and
-- (c) summarises any directions given under [section 56](#DLM3231493) in the preceding financial year (but not the reasons); and
+- (c) summarises any directions given under [section 56](#DLM3231493) in the period covered by the report (but not the reasons); and
 - (d) specifies where a copy of the report may be inspected or obtained.
 
 (4) The FMA must, after publishing a notice in the *Gazette* under subsection (3), publish a copy of the report on an Internet site maintained by or on behalf of the FMA.
 
 (5) This section does not prevent the FMA from preparing and publishing at any time any other reports about the extent to which the audit regulatory systems of an accredited body are adequate and effective.
+
+<details><summary>Amendment history</summary>
+
+- Section 55(1): amended, on 30 March 2025, by [section 15(1)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS732776) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 55(2): repealed, on 30 March 2025, by [section 15(2)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS732776) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 55(3)(c): amended, on 30 March 2025, by [section 15(3)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS732776) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
 
 <a id="DLM3231493"></a>
 
@@ -1559,21 +1601,25 @@ If an accredited body is not the Institute, [sections 9 to 13](../1996/39-instit
 
 (3) Subsection (2) does not limit subsection (1).
 
-(4) This section does not limit section 15A of the Public Audit Act 2001.
+(4) This section does not limit [section 15A](../2001/10-public-audit-act-2001.md#DLM4578009) of the Public Audit Act 2001.
 
 <a id="DLM3231507"></a>
 
-#### 68 Quality review must include certain matters
+#### 68 Miscellaneous matters relating to quality review
 
 (1) A quality review must include—
 
 - (a) an assessment of the design of the internal quality control system of the audit firm or licensed auditor in connection with the provision of audit services; and
 - (b) reasonable compliance testing of procedures, and a review of audit files in respect of a reasonable number of FMC audits, in order to verify the effectiveness of the internal quality control system; and
-- (c) a review of the systems, policies, and procedures of the audit firm or licensed auditor in respect of—
-  - (i) compliance with this Act and other enactments that relate to the conduct of FMC audits:
-  - (ii) compliance with auditing and assurance standards:
-  - (iii) the quantity and quality of resources used:
-  - (iv) compliance with competence programmes.
+- (c) *\[Repealed\]*
+
+(1A) A quality review may include a review of the systems, policies, and procedures of the audit firm or licensed auditor in respect of any 1 or more of the following:
+
+- (a) compliance with this Act and other enactments that relate to the conduct of FMC audits:
+- (b) compliance with auditing and assurance standards:
+- (c) the quantity and quality of resources used:
+- (d) compliance with competence programmes:
+- (e) any other matter that is consistent with the purpose of a quality review (*see* [section 65(2)](#DLM3231504)).
 
 (2) A quality review must otherwise be carried out in the prescribed manner.
 
@@ -1586,8 +1632,10 @@ If an accredited body is not the Institute, [sections 9 to 13](../1996/39-instit
 
 <details><summary>Amendment history</summary>
 
+- Section 68 heading: replaced, on 30 March 2025, by [section 16(1)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS732782) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 - Section 68(1)(b): amended, on 1 April 2014, by [section 128(3)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
-- Section 68(1)(c)(i): amended, on 1 April 2014, by [section 128(3)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 68(1)(c): repealed, on 30 March 2025, by [section 16(2)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS732782) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 68(1A): inserted, on 30 March 2025, by [section 16(3)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS732782) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 - Section 68(3): amended, on 1 April 2014, by [section 128(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 68(3)(a)(i): amended, on 1 April 2014, by [section 128(3)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
@@ -1625,11 +1673,54 @@ If an accredited body is not the Institute, [sections 9 to 13](../1996/39-instit
 
 </details>
 
+<a id="LMS1425597"></a>
+
+#### 69A FMA must prepare report on quality reviews
+
+(1) The FMA must, at least once every 4 years, prepare a report on the quality reviews that have been carried out under this subpart since the last report on quality reviews.
+
+(2) The FMA must, no later than 1 month after preparing the report, publish a notice in the *Gazette* that—
+
+- (a) states that it has prepared a report; and
+- (b) specifies where a copy of the report may be inspected or obtained.
+
+(3) The FMA must, after publishing the notice in the *Gazette*, publish a copy of the report on an internet site maintained by or on behalf of the FMA.
+
+<details><summary>Amendment history</summary>
+
+- Section 69A: inserted, on 30 March 2025, by [section 17](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS937283) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
+
+<a id="LMS1425960"></a>
+
+#### 69B FMA may prepare reports about particular quality reviews
+
+(1) The FMA may prepare a report on a quality review of the systems, policies, and procedures of a particular licensed auditor or audit firm.
+
+(2) The FMA may publish a copy of the report on an internet site maintained by or on behalf of the FMA.
+
+<details><summary>Amendment history</summary>
+
+- Section 69B: inserted, on 30 March 2025, by [section 17](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS937283) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
+
+<a id="LMS1425945"></a>
+
+### Subpart 6A Directions and orders
+
+<details><summary>Amendment history</summary>
+
+- Subpart 6A heading: inserted, on 30 March 2025, by [section 18](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS937287) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
+
 <a id="DLM3231509"></a>
 
 #### 70 FMA may issue directions
 
-(1) Subsection (2) applies if, after a quality review is completed, the FMA is satisfied on reasonable grounds that the systems, policies, and procedures of the audit firm or the licensed auditor are not sufficient in terms of—
+(1) Subsection (2) applies if the FMA is satisfied on reasonable grounds that the systems, policies, and procedures of the audit firm or the licensed auditor are not sufficient in terms of—
 
 - (a) promoting compliance with—
   - (i) the requirements imposed by or under this Act and other enactments that relate to the conduct of FMC audits; or
@@ -1653,6 +1744,7 @@ If an accredited body is not the Institute, [sections 9 to 13](../1996/39-instit
 
 <details><summary>Amendment history</summary>
 
+- Section 70(1): amended, on 30 March 2025, by [section 19](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS937289) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 - Section 70(1)(a)(i): amended, on 1 April 2014, by [section 128(3)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 70(1)(b): amended, on 1 April 2014, by [section 128(3)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 70(3): amended, on 1 April 2014, by [section 128(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
@@ -1727,22 +1819,25 @@ If an accredited body is not the Institute, [sections 9 to 13](../1996/39-instit
 
 #### 73 FMA must prepare annual report
 
-(1) The FMA must, no later than 6 months after the start of each financial year of the FMA, prepare a report on the quality reviews that have been carried out under this subpart in the previous financial year.
+<details><summary>Amendment history</summary>
 
-(2) The FMA must, no later than 1 month after preparing a report under subsection (1), publish a notice in the *Gazette* that—
+- Section 73: repealed, on 30 March 2025, by [section 20](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS937281) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 
-- (a) states that it has prepared a report under subsection (1); and
-- (b) specifies where a copy of the report may be inspected or obtained.
+</details>
 
-(3) The FMA must, after publishing a notice in the *Gazette* under subsection (2), publish a copy of the report on an Internet site maintained by or on behalf of the FMA.
+*\[Repealed\]*
 
 <a id="DLM3616767"></a>
 
 #### 74 FMA may prepare reports about particular quality reviews
 
-(1) The FMA may prepare a report on a quality review of the systems, policies, and procedures of a particular licensed auditor or audit firm.
+<details><summary>Amendment history</summary>
 
-(2) The FMA may publish a copy of the report on an Internet site maintained by or on behalf of the FMA.
+- Section 74: repealed, on 30 March 2025, by [section 21](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS937282) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM3231513"></a>
 
@@ -1919,13 +2014,19 @@ The FMA may take over and perform a regulatory function of an accredited body (i
 
 #### 82 Amendments to other Acts
 
-The enactments specified in the [Schedule](#DLM3231602) are amended in the manner indicated in that schedule.
-
 OIC 2012-07-01
 
 [Building Societies Act 1965](../1965/22-building-societies-act-1965.md#DLM367767) [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) [Financial Markets Authority Act 2011](5-financial-markets-authority-act-2011.md#DLM3231004) [Friendly Societies and Credit Unions Act 1982](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59731) [Industrial and Provident Societies Act 1908](../1908/81-industrial-and-provident-societies-act-1908.md#DLM144405) [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371) [New Zealand Institute of Chartered Accountants Act 1996](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391363) [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) [Public Audit Act 2001](../2001/10-public-audit-act-2001.md#DLM88540) [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md)
 
 Brought into force on 1 July 2012 unless brought into force by OIC before then.
+
+<details><summary>Amendment history</summary>
+
+- Section 82: repealed, on 30 March 2025, by [section 22](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS945794) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM3616768"></a>
 
@@ -2282,6 +2383,14 @@ Nothing in [section 8](#DLM3231435) or [9](#DLM3616753) applies to the Auditor-G
 
 (2) An officer, an employee, or a person acting on behalf of an accredited body is not liable for anything he or she may do or say or fail to do or say in the course of the performance or exercise or intended performance or exercise of the accredited body's functions, powers, or duties under this Act, unless it is shown that he or she acted in bad faith.
 
+(3) Despite subsections (1) and (2), this section does not affect or limit any person’s liability for an offence under this Act or any other enactment.
+
+<details><summary>Amendment history</summary>
+
+- Section 93(3): inserted, on 30 March 2025, by [section 23](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS563270) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
+
 <a id="DLM3231536"></a>
 
 #### 94 Sharing of information and documents with FMA
@@ -2343,233 +2452,80 @@ Nothing in [section 8](#DLM3231435) or [9](#DLM3616753) applies to the Auditor-G
 
 <a id="DLM3231602"></a>
 
-## Schedule Amendments to other Acts relating to auditor regulation
+## Schedule 1 Transitional, savings, and related provisions
 
-[s 82](#DLM3231525)
+[s 7A](#LMS1425594)
 
-<a id="DLM3616776"></a>
+<details><summary>Amendment history</summary>
 
-#### Building Societies Act 1965 (1965 No 22)
+- Schedule 1: replaced, on 30 March 2025, by [section 24](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS945793) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 
-[Section 2(1)](../1965/22-building-societies-act-1965.md#DLM367774): insert in their appropriate alphabetical order:
+</details>
 
-> **licensed auditor** has the same meaning as in section 6 of the Auditor Regulation Act 2011
->
-> **registered audit firm** has the same meaning as in section 6 of the Auditor Regulation Act 2011
+<a id="LMS1425959"></a>
 
-[Section 98(2)](../1965/22-building-societies-act-1965.md#DLM372070): omit “at the time of the appointment” and substitute “from time to time”.
+## Part 1 Provisions relating to Regulatory Systems (Economic Development) Amendment Act 2025
 
-[Section 98](../1965/22-building-societies-act-1965.md#DLM372070): insert after subsection (2):
+<details><summary>Amendment history</summary>
 
-> (2A) However, if the society is an issuer (within the meaning of section 4 of the Financial Reporting Act 1993),—
->
-> - (a) a partnership appointed by its firm name to be the auditors of the society must be a registered audit firm; and
-> - (b) the appointment of a registered audit firm by its firm name to be the auditors of the society is to be taken to be the appointment of all the partners in the firm, from time to time, who are licensed auditors.
+- Schedule 1 Part 1: inserted, on 30 March 2025, by [section 24](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS945793) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 
-[Section 100(1)](../1965/22-building-societies-act-1965.md#DLM372072): repeal and substitute:
+</details>
 
-> (1) No person is qualified for appointment as auditor of a society unless he or she is,—
->
-> - (a) in the case of a society that is an issuer (within the meaning of section 4 of the Financial Reporting Act 1993), a licensed auditor:
-> - (b) in any other case,—
->   - (i) a chartered accountant (within the meaning of section 19 of the New Zealand Institute of Chartered Accountants Act 1996); or
->   - (ii) a member, fellow, or associate of an association of accountants constituted outside New Zealand that is for the time being approved for the purposes of section 199 of the Companies Act 1993.
+<a id="LMS1425955"></a>
 
-<a id="DLM3231603"></a>
+#### 1 Interpretation
 
-#### Companies Act 1993 (1993 No 105)
+In this Part,—
 
-[Section 198](../1993/105-companies-act-1993.md#DLM320886): repeal and substitute:
+**amended** means amended by [Part 2](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS563271) of the Regulatory Systems (Economic Development) Amendment Act 2025
 
-> #### 198 Appointment of partnership
->
-> (1) A partnership may be appointed by the firm name to be the auditor of a company if,—
->
-> - (a) in the case of a company that is an issuer, the partnership is a registered audit firm:
-> - (b) in any other case, all or some of the partners are persons who are qualified to be appointed as auditors of the company.
->
-> (2) The appointment of a partnership by the firm name to be the auditor of a company is deemed, despite section 199, to be the appointment of,—
->
-> - (a) in the case of a company that is an issuer, all the partners in the firm, from time to time, who are licensed auditors:
-> - (b) in any other case, all the partners in the firm from time to time.
->
-> (3) If a partnership that includes persons who are not qualified to be appointed as auditors of a company is appointed as auditor of a company, the persons who are not qualified to be appointed as auditors must not act as auditors of the company.
->
-> (4) In this section and section 199, **issuer**, **registered audit firm**, and **licensed auditor** have the same meanings as in section 6 of the Auditor Regulation Act 2011.
+**commencement date** means the date on which [Part 2](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS563271) of the Regulatory Systems (Economic Development) Amendment Act 2025 comes into force.
 
-[Section 199(1)](../1993/105-companies-act-1993.md#DLM320887): insert after paragraph (a):
+<details><summary>Amendment history</summary>
 
-> - (ab) the person is a licensed auditor; or
+- Schedule 1 clause 1: inserted, on 30 March 2025, by [section 24](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS945793) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 
-[Section 199](../1993/105-companies-act-1993.md#DLM320887): insert after subsection (1):
+</details>
 
-> (1A) However, if the company is an issuer, a person must not be appointed or act as an auditor of the company unless he or she is a licensed auditor.
+<a id="LMS1425956"></a>
 
-<a id="DLM3701503"></a>
+#### 2 First plan published under amended section 52
 
-#### Financial Markets Authority Act 2011 (2011 No 5)
+Despite amended [section 52(1)](#DLM3231488), the FMA must publish its first plan under amended section 52 within 3 years of publishing its last plan under section 52 (as in force immediately before the commencement date).
 
-Paragraph (a) of the definition of **financial markets participant** in [section 4](5-financial-markets-authority-act-2011.md#DLM3231030): insert “accredited,” after “appointed,” in each place where it appears.
+<details><summary>Amendment history</summary>
 
-Definition of **law enforcement or regulatory agency** in [section 4](5-financial-markets-authority-act-2011.md#DLM3231030): add:
+- Schedule 1 clause 2: inserted, on 30 March 2025, by [section 24](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS945793) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 
-> - (i) an accredited body (within the meaning of section 6(1) of the Auditor Regulation Act 2011)
+</details>
 
-[Part 1](5-financial-markets-authority-act-2011.md#DLM3232235) of Schedule 1: insert before the item relating to the Financial Advisers Act 2008 “Auditor Regulation Act 2011”.
+<a id="LMS1425957"></a>
 
-<a id="DLM3616785"></a>
+#### 3 First report on each accredited body published under amended section 55
 
-#### Friendly Societies and Credit Unions Act 1982 (1982 No 118)
+The first 4-year period under amended [section 55](#DLM3231492), in relation to an accredited body, is calculated—
 
-[Section 2](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59737): insert in their appropriate alphabetical order:
+- (a) from the date of the last report prepared by the FMA under [section 55](#DLM3231492) (as in force immediately before the commencement date) that relates to the accredited body; or
+- (b) if there is no previous report on the accredited body, from the date on which the body was accredited (whether before or after the commencement date).
 
-> **licensed auditor** has the same meaning as in section 6 of the Auditor Regulation Act 2011
->
-> **registered audit firm** has the same meaning as in section 6 of the Auditor Regulation Act 2011
+<details><summary>Amendment history</summary>
 
-[Section 63(1)](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM60211): repeal and substitute:
+- Schedule 1 clause 3: inserted, on 30 March 2025, by [section 24](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS945793) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 
-> (1) No person is qualified for appointment as auditor of a registered society or branch under this Act unless he or she is,—
->
-> - (a) in the case of a registered society or branch that is an issuer (within the meaning of section 4 of the Financial Reporting Act 1993), a licensed auditor:
-> - (b) in any other case,—
->   - (i) a chartered accountant (within the meaning of section 19 of the New Zealand Institute of Chartered Accountants Act 1996); or
->   - (ii) a member, fellow, or associate of an association of accountants constituted outside New Zealand that is for the time being approved for the purposes of section 199 of the Companies Act 1993.
+</details>
 
-[Section 63(2)](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM60211): omit “at the time of the appointment” and substitute “from time to time”.
+<a id="LMS1425958"></a>
 
-[Section 63](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM60211): insert after subsection (2):
+#### 4 First report on quality reviews prepared under section 69A
 
-> (2A) However, if the registered society or branch is an issuer (within the meaning of section 4 of the Financial Reporting Act 1993),—
->
-> - (a) a partnership appointed by its firm name to be the auditors of the registered society or branch must be a registered audit firm; and
-> - (b) the appointment of a registered audit firm by its firm name to be the auditors of the registered society or branch is to be taken to be the appointment of all the partners in the firm, from time to time, who are licensed auditors.
+The first 4-year period under [section 69A](#LMS1425597) is calculated from the date of the last report prepared by the FMA under [section 73](#DLM3616766) (as in force immediately before the commencement date).
 
-[Section 63(5)](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM60211): insert “, (2A),” after “Subsections (1)”.
+<details><summary>Amendment history</summary>
 
-[Section 123(1)](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM60841): repeal and substitute:
+- Schedule 1 clause 4: inserted, on 30 March 2025, by [section 24](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS945793) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 
-> (1) For the purposes of section 122(1), no person is qualified for appointment as auditor of a credit union unless he or she is,—
->
-> - (a) in the case of a credit union that is an issuer (within the meaning of section 4 of the Financial Reporting Act 1993), a licensed auditor:
-> - (b) in any other case,—
->   - (i) a chartered accountant (within the meaning of section 19 of the New Zealand Institute of Chartered Accountants Act 1996); or
->   - (ii) a member, fellow, or associate of an association of accountants constituted outside New Zealand that is for the time being approved for the purposes of section 199 of the Companies Act 1993.
-
-[Section 123(2)](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM60841): omit “at the time of the appointment” and substitute “from time to time”.
-
-[Section 123](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM60841): insert after subsection (2):
-
-> (2A) However, if the credit union is an issuer (within the meaning of section 4 of the Financial Reporting Act 1993),—
->
-> - (a) a partnership appointed by its firm name to be the auditors of the credit union must be a registered audit firm; and
-> - (b) the appointment of a registered audit firm by its firm name to be the auditors of the credit union is to be taken to be the appointment of all the partners in the firm, from time to time, who are licensed auditors.
-
-[Section 123(5)](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM60841): insert “, (2A),” after “Subsections (1)”.
-
-<a id="DLM3616790"></a>
-
-#### Industrial and Provident Societies Act 1908 (1908 No 81)
-
-[Section 19](../1908/81-industrial-and-provident-societies-act-1908.md#DLM144646): insert after subsection (2):
-
-> (2A) However, if the registered society is an issuer, the registered society must appoint—
->
-> - (a) a licensed auditor as the auditor of the society; or
-> - (b) a registered audit firm by its firm name to be the auditors of the society (in which case, all the partners in the firm, from time to time, who are licensed auditors are deemed to be appointed as the auditors).
->
-> (2B) In subsection (2A), **issuer**, **registered audit firm**, and **licensed auditor** have the same meanings as in section 6 of the Auditor Regulation Act 2011.
-
-[Section 19(3)](../1908/81-industrial-and-provident-societies-act-1908.md#DLM144646): insert “(except subsection (2A))” after “Nothing in this section”.
-
-<a id="DLM3616794"></a>
-
-#### KiwiSaver Act 2006 (2006 No 40)
-
-[Section 174(b)](../2006/40-kiwisaver-act-2006.md#DLM379404): omit “audited” and substitute “audited by a licensed auditor or a registered audit firm (within the meaning of section 6 of the Auditor Regulation Act 2011)”.
-
-<a id="DLM3231604"></a>
-
-#### New Zealand Institute of Chartered Accountants Act 1996 (1996 No 39)
-
-[Section 15](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391416): add:
-
-> (5) Nothing in this section limits sections 8 and 9 of the Auditor Regulation Act 2011.
-
-<a id="DLM3231605"></a>
-
-#### Privacy Act 1993 (1993 No 28)
-
-[Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of Schedule 2: insert in its appropriate alphabetical order:
-
-> |  |  |
-> | --- | --- |
-> | Auditor Regulation Act 2011 | section 38 |
-
-<a id="DLM3616795"></a>
-
-#### Public Audit Act 2001 (2001 No 10)
-
-New section 15A: insert after [section 15](../2001/10-public-audit-act-2001.md#DLM88596):
-
-> #### 15A Auditor-General may ask for quality review in respect of audits of issuers
->
-> (1) The Auditor-General may ask the Financial Markets Authority to arrange for a quality review to be carried out of the systems, policies, and procedures applying to the employees of the Auditor-General who assist in the carrying out of audits of issuers under this Act.
->
-> (2) The purpose of a quality review under this section is to provide the Auditor-General with advice on whether those systems, policies, and procedures are satisfactory in terms of—
->
-> - (a) promoting, in relation to audits of issuers under this Act, compliance with the auditing and assurance standards that apply to those audits; and
-> - (b) otherwise promoting reasonable care, diligence, and skill in the carrying out of those audits.
->
-> (3) The Auditor-General must take reasonable steps to ensure that the period between quality reviews carried out under this section does not exceed 4 years.
->
-> (4) The Financial Markets Authority may—
->
-> - (a) prepare a report on a quality review carried out under this section; and
-> - (b) include recommendations in the report.
->
-> (5) The Auditor-General must have regard to a report prepared under subsection (4) (but is not required to comply with any recommendations).
-
-[Section 32](../2001/10-public-audit-act-2001.md#DLM88919): insert after subsection (1):
-
-> (1A) The Auditor-General must, before appointing a person to act as the auditor of an issuer under subsection (1)(a) or (b), be satisfied that the person—
->
-> - (a) meets the prescribed minimum standards for the issue of a licence prescribed under subpart 3 of Part 2 of the Auditor Regulation Act 2011; or
-> - (b) has the competence, qualifications, and experience that are equivalent to, or as satisfactory as, those standards.
->
-> (1B) The Auditor-General must, before appointing a partnership to act as the auditor of an issuer under subsection (1)(c), be satisfied that the partnership—
->
-> - (a) meets the prescribed minimum standards for the registration of an audit firm prescribed under subpart 3 of Part 2 of the Auditor Regulation Act 2011; or
-> - (b) meets other requirements that are equivalent to, or as satisfactory as, those standards.
->
-> (1C) Subsections (1A) and (1B) apply only after the relevant minimum standards have been prescribed under subpart 3 of Part 2 of the Auditor Regulation Act 2011.
-
-<a id="DLM3231607"></a>
-
-#### Securities Act 1978 (1978 No 103)
-
-[Section 2C(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md): repeal and substitute:
-
-> (1) For the purposes of this Act, **qualified auditor** means—
->
-> - (a) a licensed auditor; or
-> - (b) a registered audit firm; or
-> - (c) in the case of an issuer that is a public entity under the Public Audit Act 2001, the Auditor-General or any other person who may act as the auditor under that Act.
->
-> (1A) In this section, **licensed auditor** and **registered audit firm** have the same meanings as in section 6 of the Auditor Regulation Act 2011.
->
-> (1B) The appointment of a registered audit firm by the firm name to be the qualified auditor for the purposes of this Act is deemed to be the appointment of all the partners in the firm, from time to time, who are licensed auditors.
-
-<a id="DLM3616797"></a>
-
-#### Superannuation Schemes Act 1989 (1989 No 10)
-
-Definition of **auditor** in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md): repeal and substitute:
-
-> **auditor** means—
->
-> - (a) a chartered accountant (within the meaning of section 19 of the New Zealand Institute of Chartered Accountants Act 1996); or
-> - (b) a licensed auditor (within the meaning of section 6 of the Auditor Regulation Act 2011)
+</details>
 
 **Notes**
 
@@ -2588,6 +2544,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11): [Part 2](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS563271), [section 106(1)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS676715)
 
 Companies Office Registers Funding Validation Act 2022 (2022 No 27): [section 5](../2022/27-companies-office-registers-funding-validation-act-2022.md#LMS694848)
 
