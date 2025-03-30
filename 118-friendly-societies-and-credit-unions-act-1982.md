@@ -9,9 +9,9 @@ assent: "1982-12-01"
 
 # Friendly Societies and Credit Unions Act 1982
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/118/en/2023-06-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/118/en/2025-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 June 2023
+**Version as at:** 30 March 2025
 
 **Assent:** 1 December 1982
 
@@ -390,6 +390,11 @@ The Registrar may from time to time prepare, cause to be circulated, or publish,
 
 (3A) Subsection (3) does not apply to a licensed insurer.
 
+(3B) No society or branch may be registered under this Part unless it has at least 1 officer who lives in—
+
+- (a) New Zealand; or
+- (b) an enforcement country (within the meaning of [section 2(1)](../1993/105-companies-act-1993.md#DLM319576) of the Companies Act 1993) and is a director or an officer of a body corporate that is incorporated in an enforcement country.
+
 (4) In the case of specially authorised societies and their registered branches (if any) established pursuant to subsection (1)(d)—
 
 - (a) the rules shall bind the society or registered branch and its members, and all persons claiming through them respectively, to the same extent as if each member had subscribed his name and (where appropriate) affixed his seal, and there were in such rules a covenant on the part of himself, his executors and administrators, to conform to such rules subject to the provisions of this Act:
@@ -414,6 +419,7 @@ The Registrar may from time to time prepare, cause to be circulated, or publish,
 
 - Section 11(1)(d): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 11(3A): inserted, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+- Section 11(3B): inserted, on 30 March 2025, by [section 116](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS708031) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 - Section 11(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -1736,7 +1742,7 @@ Friendly Societies Act 1974 s 39 (UK)
 
 #### 70 Annual return
 
-(1) Every registered society and branch shall once in every year, within 3 months after the close of the financial year of the society or branch or such extended period as the Registrar may in any particular case allow, send to the Registrar an annual return.
+(1) Every registered society and branch shall once in every year, within 4 months after the balance date of the society or branch or such extended period as the Registrar may in any particular case allow, send to the Registrar an annual return.
 
 (2) Every annual return shall relate to the affairs of the society or branch for the financial year preceding that in which the return is required to be sent, and, subject to subsection (3), shall be made in such form and contain such particulars as the Registrar may from time to time require.
 
@@ -1756,6 +1762,7 @@ Friendly Societies Act 1974 s 39 (UK)
 
 <details><summary>Amendment history</summary>
 
+- Section 70(1): amended, on 30 March 2025, by [section 117](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS717260) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 - Section 70(3)(b): replaced, on 1 April 2014, by [section 73(1)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740437) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 70(3)(c): repealed, on 1 April 2014, by [section 73(1)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740437) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 70(5): replaced, on 1 April 2014, by [section 73(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740437) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
@@ -2537,7 +2544,10 @@ Credit Union Act 1969 s 28(3) (NSW)
 - (c) that the only objects of the credit union will be those of a credit union specified in [section 101](#DLM60287); and
 - (d) that the credit union will have a common bond as defined in [section 102](#DLM60288); and
 - (e) that the credit union’s name will comply with [section 103](#DLM60293); and
-- (f) that there is no reason to expect that the credit union will not be operated in accordance with its rules and this Part.
+- (f) that there is no reason to expect that the credit union will not be operated in accordance with its rules and this Part; and
+- (g) that the credit union has at least 1 officer who lives in—
+  - (i) New Zealand; or
+  - (ii) an enforcement country (within the meaning of [section 2(1)](../1993/105-companies-act-1993.md#DLM319576) of the Companies Act 1993) and is a director or an officer of a body corporate that is incorporated in an enforcement country.
 
 (2) The Registrar must—
 
@@ -2564,6 +2574,7 @@ Credit Union Act 1969 s 28(3) (NSW)
 <details><summary>Amendment history</summary>
 
 - Section 100B: inserted, on 1 April 2019, by [section 16](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223342) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+- Section 100B(1)(g): inserted, on 30 March 2025, by [section 118](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS717261) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 
 </details>
 
@@ -3964,9 +3975,7 @@ Credit Unions Act 1979 s 19 (UK)
 - (c) if the credit union has been put into liquidation, and—
   - (i) no liquidator is acting; or
   - (ii) the documents referred to in [section 257(1)(a)](../1993/105-companies-act-1993.md#DLM321914) of the Companies Act 1993 (as applied by [section 137A](#LMS185778) or [138](#DLM60874) of this Act) have not been sent or delivered to the Registrar within 6 months after the liquidation is completed; or
-- (d) if a liquidator sends or delivers to the Registrar—
-  - (i) the documents referred to in [section 257(1)(a)](../1993/105-companies-act-1993.md#DLM321914) of the Companies Act 1993 (as applied by [section 137A](#LMS185778) or [138](#DLM60874) of this Act); and
-  - (ii) a copy of the notice referred to in [section 140A(1)(a)](#LMS187032).
+- (d) if a liquidator sends or delivers to the Registrar the documents referred to in [section 257(1)(a)](../1993/105-companies-act-1993.md#DLM321914) of the Companies Act 1993 (as applied by [section 137A](#LMS185778) or [138](#DLM60874) of this Act).
 
 (3) A request may be made on the grounds—
 
@@ -3978,6 +3987,7 @@ Credit Unions Act 1979 s 19 (UK)
 <details><summary>Amendment history</summary>
 
 - Section 140: replaced, on 1 April 2019, by [section 41](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223392) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+- Section 140(2)(d): replaced, on 30 March 2025, by [section 119](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS1006091) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 
 </details>
 
@@ -3987,7 +3997,7 @@ Credit Unions Act 1979 s 19 (UK)
 
 (1) The Registrar may remove a credit union from the register under [section 140(2)(b) to (d)](#DLM60880) only if—
 
-- (a) the Registrar is satisfied that notice of the intention to remove the credit union from the register has been given in the prescribed manner to the public and all other prescribed persons (if any); and
+- (a) the Registrar has given notice to the public and all other prescribed persons (if any) of the Registrar’s intention to remove the credit union from the register in the prescribed manner and containing the prescribed information; and
 - (b) the Registrar—
   - (i) is satisfied that no person has objected to the removal under [section 140B](#LMS187040); or
   - (ii) if an objection to the removal has been received, has complied with [sections 140C](#LMS187050) and [140D](#LMS187055).
@@ -3997,6 +4007,7 @@ Credit Unions Act 1979 s 19 (UK)
 <details><summary>Amendment history</summary>
 
 - Section 140A: inserted, on 1 April 2019, by [section 41](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223392) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+- Section 140A(1)(a): replaced, on 30 March 2025, by [section 120](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS717262) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 
 </details>
 
@@ -5410,6 +5421,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11): [Part 12](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS563316)
 
 Coroners Amendment Act 2023 (2023 No 8): [section 36](../2023/8-coroners-amendment-act-2023.md#LMS737324)
 
