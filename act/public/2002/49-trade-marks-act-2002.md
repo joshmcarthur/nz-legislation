@@ -9,9 +9,9 @@ assent: "2002-12-04"
 
 # Trade Marks Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/49-trade-marks-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/49-trade-marks-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/49-trade-marks-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/49/en/2024-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/49-trade-marks-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/49-trade-marks-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/49-trade-marks-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/49/en/2025-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2024
+**Version as at:** 30 March 2025
 
 **Assent:** 4 December 2002
 
@@ -4654,9 +4654,9 @@ The Commissioner may, at the written request of the person who has made an appli
 
 - (d) prescribing classes of persons whom the Commissioner may refuse to recognise as agents in respect of proceedings:
 
-**Importation of infringing goods**
+**Importation or exportation of infringing goods**
 
-- (e) prescribing procedures, requirements, and other matters, not inconsistent with this Act, in respect of the importation of infringing goods under this Act, including—
+- (e) prescribing procedures, requirements, and other matters, not inconsistent with this Act, in respect of the importation or exportation of infringing goods under this Act, including—
   - (i) requiring a person to give security or an indemnity or both, subject to any conditions determined by the chief executive of the New Zealand Customs Service, for any costs incurred by the New Zealand Customs Service in relation to any 1 or more of the detention of goods, the disposal of goods, or the recovery of sums owed:
   - (ii) providing for exceptions to any requirement to give security or an indemnity imposed by any regulations made under subparagraph (i):
   - (iii) providing for the disposition of any security given under any regulations made under subparagraph (i):
@@ -4723,6 +4723,8 @@ The Commissioner may, at the written request of the person who has made an appli
 - Section 199(1)(b)(ia): inserted, on 16 September 2011, by [section 26(1)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290127) of the Trade Marks Amendment Act 2011 (2011 No 71).
 - Section 199(1)(c) heading: repealed, on 16 September 2011, by [section 26(2)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290127) of the Trade Marks Amendment Act 2011 (2011 No 71).
 - Section 199(1)(c): repealed, on 16 September 2011, by [section 26(2)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290127) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Section 199(1)(e) heading: amended, on 30 March 2025, by [section 183(1)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS563374) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 199(1)(e): amended, on 30 March 2025, by [section 183(2)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS563374) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 - Section 199(1)(e)(i): replaced, on 16 September 2011, by [section 26(3)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290127) of the Trade Marks Amendment Act 2011 (2011 No 71).
 - Section 199(1)(ga): inserted, on 13 May 2016, by [section 41](../2016/16-new-zealand-business-number-act-2016.md#DLM6431601) of the New Zealand Business Number Act 2016 (2016 No 16).
 - Section 199(1)(j): replaced, on 16 September 2011, by [section 26(4)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290127) of the Trade Marks Amendment Act 2011 (2011 No 71).
@@ -5062,6 +5064,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11): [Part 23](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS563375)
 
 European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10): [section 87](../2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS922759)
 
