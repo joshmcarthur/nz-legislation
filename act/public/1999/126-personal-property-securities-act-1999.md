@@ -9,9 +9,9 @@ assent: "1999-10-14"
 
 # Personal Property Securities Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/126-personal-property-securities-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/126-personal-property-securities-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/126-personal-property-securities-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/126/en/2024-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/126-personal-property-securities-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/126-personal-property-securities-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/126-personal-property-securities-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/126/en/2025-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2024
+**Version as at:** 30 March 2025
 
 **Assent:** 14 October 1999
 
@@ -509,7 +509,7 @@ A loan by a bank for the purchase of a car where the loan is secured over the ca
 
 **regulations** means regulations in force under this Act
 
-**related company** has the same meaning as in section [2(3)](../1993/105-companies-act-1993.md#DLM319576) of the Companies Act 1993
+**related company** has the same meaning as in [section 2(3)](../1993/105-companies-act-1993.md#DLM319576) of the Companies Act 1993
 
 **Secretary** means the chief executive of the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
@@ -3573,7 +3573,8 @@ Personal Property Security Act 1993 s 50(10) (New Brunswick)
 
 - (a) when the registration is no longer effective; or
 - (b) on the registration of a financing change statement discharging or partially discharging the registration; or
-- (c) if the Registrar is satisfied that the data is frivolous or vexatious.
+- (c) if the Registrar is satisfied that the data is frivolous or vexatious; or
+- (d) in accordance with [section 170B](#LMS1231612).
 
 (2) The Registrar must, before he or she makes a decision under subsection (1)(c), give the secured party notice to show cause, within 10 working days of the date on which the notice is given, why the data is not frivolous or vexatious.
 
@@ -3590,6 +3591,7 @@ Personal Property Security Act 1993 s 46 (New Brunswick)
 <details><summary>Amendment history</summary>
 
 - Section 170: substituted, on 15 April 2004, by [section 23](../2004/30-personal-property-securities-amendment-act-2004.md#DLM244571) of the Personal Property Securities Amendment Act 2004 (2004 No 30).
+- Section 170(1)(d): inserted, on 30 March 2025, by [section 157](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS563356) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 
 </details>
 
@@ -3602,6 +3604,29 @@ The Registrar may, with the consent of the secured party, correct any clerical e
 <details><summary>Amendment history</summary>
 
 - Section 170A: inserted, on 15 April 2004, by [section 23](../2004/30-personal-property-securities-amendment-act-2004.md#DLM244571) of the Personal Property Securities Amendment Act 2004 (2004 No 30).
+
+</details>
+
+<a id="LMS1231612"></a>
+
+#### 170B Registrar must remove registration for failure to pay prescribed fee
+
+(1) This section applies if—
+
+- (a) a person has registered a financing statement or financing change statement but has failed to pay a prescribed fee in relation to the registration in accordance with the regulations; and
+- (b) the Registrar has given the person a notice requiring them to pay the prescribed fee within 10 working days of the date on which the notice is given; and
+- (c) the person has failed to pay the prescribed fee within that 10-working-day period.
+
+(2) The Registrar must remove data from the register in respect of the registration.
+
+(3) If the Registrar acts under subsection (2),—
+
+- (a) the financing statement or financing change statement must be treated as if it had not been registered; and
+- (b) the registration must be treated as having not come into force.
+
+<details><summary>Amendment history</summary>
+
+- Section 170B: inserted, on 30 March 2025, by [section 158](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS679808) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 
 </details>
 
@@ -4675,6 +4700,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11): [Part 18](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS563357)
 
 Companies Office Registers Funding Validation Act 2022 (2022 No 27): [section 23](../2022/27-companies-office-registers-funding-validation-act-2022.md#LMS694922)
 
