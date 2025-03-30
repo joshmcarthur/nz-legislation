@@ -10,9 +10,9 @@ gazetted: "2014-11-04"
 
 # Financial Markets Conduct Regulations 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/326/en/2024-03-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/326/en/2025-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 March 2024
+**Version as at:** 30 March 2025
 
 Jerry Mateparae, Governor-General
 
@@ -2999,9 +2999,15 @@ A trust deed for a debt security must provide adequately for all of the followin
 - (g) the address for communications from the Registrar to the supervisor:
 - (h) if the manager is relying, or intends to rely, on an exemption granted under [subpart 2](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091820) of Part 9 of the Act in relation to the registration of the scheme, confirmation of that fact and the name of the exemption notice:
 - (i) the balance date of the scheme:
-- (j) the financial statements for the scheme (if any) for the most recently completed accounting period before the date of the application that are prepared in accordance with GAAP, and a copy of a qualified auditor’s report on those statements:
+- (j) the financial statements for the scheme (if any) for the most recently completed accounting period before the date of the application that are prepared in accordance with GAAP, and a copy of a qualified FMC auditor’s report on those statements:
 - (k) the annual report for the scheme for that accounting period (if any):
 - (l) if the assets of any fund in the scheme are available to be applied to meet the liabilities of any other fund in the scheme, confirmation of that fact.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 79(2)(j): amended, on 30 March 2025, by [section 106(2)](../../../act/public/2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS676715) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
 
 <a id="DLM6293236"></a>
 
@@ -3166,7 +3172,7 @@ A passport fund is prescribed as a type of registered scheme.
 
 #### 87 Custodian must obtain assurance engagement
 
-(1) A custodian must obtain, within 4 months after the relevant date, an assurance engagement with a qualified auditor (including obtaining the assurance report within that period).
+(1) A custodian must obtain, within 4 months after the relevant date, an assurance engagement with a qualified FMC auditor (including obtaining the assurance report within that period).
 
 (1A) The assurance engagement must be done in accordance with applicable auditing and assurance standards.
 
@@ -3199,6 +3205,7 @@ A passport fund is prescribed as a type of registered scheme.
 <details><summary>Amendment history</summary>
 
 - Regulation 87(1): replaced, on 15 March 2021, by [regulation 14](../2020/315-financial-markets-conduct-amendment-regulations-2020.md#LMS350860) of the Financial Markets Conduct Amendment Regulations 2020 (LI 2020/315).
+- Regulation 87(1): amended, on 30 March 2025, by [section 106(2)](../../../act/public/2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS676715) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 - Regulation 87(1A): inserted, on 15 March 2021, by [regulation 14](../2020/315-financial-markets-conduct-amendment-regulations-2020.md#LMS350860) of the Financial Markets Conduct Amendment Regulations 2020 (LI 2020/315).
 - Regulation 87(2): replaced, on 1 December 2015, by [regulation 26(1)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650044) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 - Regulation 87(4): inserted, on 1 December 2015, by [regulation 26(2)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650044) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
@@ -6821,7 +6828,7 @@ LI 2014/48 [r 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/p
 
 (1) This regulation and [regulation 229V](#LMS469613) apply for the purposes of [sections 431ZC(4)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#LMS465983), [431ZE(4)(b)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#LMS465985), and [431ZF](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#LMS465987) of the Act.
 
-(2) A custodian must obtain, within 4 months after the relevant date, an assurance engagement with a qualified auditor in relation to its relevant custodial service (including obtaining the assurance report within that period).
+(2) A custodian must obtain, within 4 months after the relevant date, an assurance engagement with a qualified FMC auditor in relation to its relevant custodial service (including obtaining the assurance report within that period).
 
 (3) The assurance engagement must be done in accordance with applicable auditing and assurance standards.
 
@@ -6850,6 +6857,7 @@ LI 2014/48 [r 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/p
 <details><summary>Amendment history</summary>
 
 - Regulation 229U: inserted, on 15 March 2021, by [regulation 25](../2020/315-financial-markets-conduct-amendment-regulations-2020.md#LMS314255) of the Financial Markets Conduct Amendment Regulations 2020 (LI 2020/315).
+- Regulation 229U(2): amended, on 30 March 2025, by [section 106(2)](../../../act/public/2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS676715) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 
 </details>
 
@@ -7578,7 +7586,7 @@ SR 1990/227 rr 3, 4
 
 #### 248 Assurance engagement
 
-(1) A derivatives issuer who holds derivatives investor money or derivatives investor property must, within 4 months after the issuer’s balance date, obtain an assurance engagement with a qualified auditor (including obtaining the assurance report within that period).
+(1) A derivatives issuer who holds derivatives investor money or derivatives investor property must, within 4 months after the issuer’s balance date, obtain an assurance engagement with a qualified FMC auditor (including obtaining the assurance report within that period).
 
 (1A) The assurance engagement must be done in accordance with applicable auditing and assurance standards.
 
@@ -7590,6 +7598,7 @@ SR 1990/227 rr 3, 4
 <details><summary>Amendment history</summary>
 
 - Regulation 248(1): replaced, on 15 March 2021, by [regulation 26](../2020/315-financial-markets-conduct-amendment-regulations-2020.md#LMS350861) of the Financial Markets Conduct Amendment Regulations 2020 (LI 2020/315).
+- Regulation 248(1): amended, on 30 March 2025, by [section 106(2)](../../../act/public/2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS676715) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 - Regulation 248(1A): inserted, on 15 March 2021, by [regulation 26](../2020/315-financial-markets-conduct-amendment-regulations-2020.md#LMS350861) of the Financial Markets Conduct Amendment Regulations 2020 (LI 2020/315).
 
 </details>
@@ -10241,7 +10250,7 @@ EBITDA/interest expense is a measure of the ability of an entity to pay interest
 
 (3) If a PDS includes a GAAP financial measure or a non-GAAP financial measure and either of the following applies, the PDS must include a statement to that effect:
 
-- (a) any information used to calculate the financial measure is derived from financial statements, or group financial statements, that have not been audited by a qualified auditor:
+- (a) any information used to calculate the financial measure is derived from financial statements, or group financial statements, that have not been audited by a qualified FMC auditor:
 - (b) any information used to calculate the financial measure is derived from audited financial statements, or audited group financial statements, in respect of which the auditor’s report was qualified or referred to a fundamental matter in any respect.
 
 (4) If subclause (3)(b) applies, the PDS must explain what the qualification or fundamental matter was.
@@ -10262,6 +10271,7 @@ EBITDA/interest expense is a measure of the ability of an entity to pay interest
 
 - Schedule 2 clause 39(1)(ga): inserted, on 28 October 2016, by [regulation 14(8)](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984871) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
 - Schedule 2 clause 39(1)(j): inserted, on 1 December 2015, by [regulation 39(10)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649030) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Schedule 2 clause 39(3)(a): amended, on 30 March 2025, by [section 106(2)](../../../act/public/2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS676715) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 
 </details>
 
@@ -10720,7 +10730,7 @@ The PDS—
 (2) For the purposes of subclause (1)(a),—
 
 - (a) the group financial statements for the most recent period must be prepared in accordance with GAAP (applied with all necessary modifications as if the issuer (or, if its holding company is a member of the issuing group, that holding company) were an FMC reporting entity with a higher level of public accountability than other FMC reporting entities as referred to in [section 461K(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM6027086) of the Act); and
-- (b) those group financial statements must be audited by a qualified auditor; and
+- (b) those group financial statements must be audited by a qualified FMC auditor; and
 - (c) the register entry must include a copy of the auditor’s report on those statements.
 
 (3) For the purposes of subclause (1)(a) and without limiting subclause (2), the register entry may, instead of including separate group financial statements for each of the most recent period, P<sub>-1</sub>, and P<sub>-2</sub>, include group financial statements for the issuing group for the most recent period that incorporate comparative information for P<sub>-1</sub> and P<sub>-2</sub>.
@@ -10742,6 +10752,7 @@ The PDS—
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 clause 64(2)(b): amended, on 30 March 2025, by [section 106(2)](../../../act/public/2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS676715) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 - Schedule 2 clause 64(7): inserted, on 1 December 2015, by [regulation 39(15)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649030) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 
 </details>
@@ -10935,7 +10946,7 @@ If the issuer is an NBDT, the register entry must also contain the following:
 
 (2) If a PDS includes a GAAP financial measure or a non-GAAP financial measure and either of the following applies, the PDS must include a statement to that effect:
 
-- (a) any information used to calculate the financial measure is derived from financial statements, or group financial statements, that have not been audited by a qualified auditor:
+- (a) any information used to calculate the financial measure is derived from financial statements, or group financial statements, that have not been audited by a qualified FMC auditor:
 - (b) any information used to calculate the financial measure is derived from audited financial statements, or audited group financial statements, in respect of which the auditor’s report was qualified or referred to a fundamental matter in any respect.
 
 (3) If subclause (2)(b) applies, the PDS must explain what the qualification or fundamental matter was.
@@ -10951,6 +10962,12 @@ If the issuer is an NBDT, the register entry must also contain the following:
 **non-GAAP financial measure** means a numerical measure of an issuer's or issuing group’s historical or future financial performance, financial position, or cash flows that is used as an alternative to, or to supplement, a GAAP financial measure
 
 **non-GAAP profit measure** means a non-GAAP financial measure that is used as an alternative to, or to supplement, net profit after tax.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 2(2)(a): amended, on 30 March 2025, by [section 106(2)](../../../act/public/2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS676715) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
 
 <a id="DLM6294055"></a>
 
@@ -12047,7 +12064,7 @@ In the section headed “Key features of \[*name of financial products*\]” (*s
 (2) For the purposes of subclause (1)(a),—
 
 - (a) the group financial statements for the most recent period must be prepared in accordance with GAAP (applied with all necessary modifications as if the issuer were an FMC reporting entity with a higher level of public accountability than other FMC reporting entities as referred to in [section 461K(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM6027086) of the Act); and
-- (b) those group financial statements must be audited by a qualified auditor; and
+- (b) those group financial statements must be audited by a qualified FMC auditor; and
 - (c) the register entry must include a copy of the auditor’s report on those statements.
 
 (3) For the purposes of subclause (1)(a) and without limiting subclause (2), the register entry may, instead of including separate group financial statements for each of the most recent period, P<sub>-1</sub>, and P<sub>-2</sub>, include group financial statements for the issuing group for the most recent period that incorporate comparative information for P<sub>-1</sub> and P<sub>-2</sub>.
@@ -12078,6 +12095,7 @@ In the section headed “Key features of \[*name of financial products*\]” (*s
 <details><summary>Amendment history</summary>
 
 - Schedule 3 clause 53(1)(b): replaced, on 1 December 2015, by [regulation 40(13)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649032) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Schedule 3 clause 53(2)(b): amended, on 30 March 2025, by [section 106(2)](../../../act/public/2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS676715) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 - Schedule 3 clause 53(4): revoked, on 1 December 2015, by [regulation 40(14)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649032) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 - Schedule 3 clause 53(5): amended, on 1 December 2015, by [regulation 40(15)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649032) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 - Schedule 3 clause 53(6): amended, on 1 December 2015, by [regulation 40(16)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649032) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
@@ -15172,7 +15190,7 @@ This table provides selected financial information about \[*name of scheme*\]. F
 
 (3) If a PDS includes a GAAP financial measure or a non-GAAP financial measure and either of the following applies, the PDS must include a statement to that effect:
 
-- (a) any information used to calculate the financial measure is derived from financial statements, or group financial statements, that have not been audited by a qualified auditor:
+- (a) any information used to calculate the financial measure is derived from financial statements, or group financial statements, that have not been audited by a qualified FMC auditor:
 - (b) any information used to calculate the financial measure is derived from audited financial statements, or audited group financial statements, in respect of which the auditor’s report was qualified or referred to a fundamental matter in any respect.
 
 (4) If subclause (3)(b) applies, the PDS must explain what the qualification or fundamental matter was.
@@ -15188,6 +15206,12 @@ This table provides selected financial information about \[*name of scheme*\]. F
 **non-GAAP financial measure** means a numerical measure of a scheme’s historical or future financial performance, financial position, or cash flows that is used as an alternative to, or to supplement, a GAAP financial measure
 
 **non-GAAP profit measure** means a non-GAAP financial measure that is used as an alternative to, or to supplement, net profit after tax.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 30(3)(a): amended, on 30 March 2025, by [section 106(2)](../../../act/public/2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS676715) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
 
 ### Risks to returns from \[*name of scheme*\]
 
@@ -15495,7 +15519,7 @@ The PDS—
 (2) For the purposes of subclause (1)(a),—
 
 - (a) the financial statements for the most recent period must be prepared in accordance with GAAP; and
-- (b) those financial statements must be audited by a qualified auditor; and
+- (b) those financial statements must be audited by a qualified FMC auditor; and
 - (c) the register entry must include a copy of the auditor’s report on those statements.
 
 (3) Financial statements included in the register entry are not required to include comparative information for any period before P<sub>-2</sub>.
@@ -15506,6 +15530,12 @@ The PDS—
 - (b) accompanied by the audit or review report on those statements (if any).
 
 (5) This clause does not require financial statements to be included in the register entry if those statements are on the scheme register.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 49(2)(b): amended, on 30 March 2025, by [section 106(2)](../../../act/public/2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS676715) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
 
 <a id="DLM6294448"></a>
 
@@ -16171,13 +16201,15 @@ The register entry must contain the following:
 The register entry must contain—
 
 - (a) a copy of—
-  - (i) the issuer’s financial statements or group financial statements for the most recently completed accounting period before the date of the PDS that comply with GAAP and have been audited by a qualified auditor; and
-  - (ii) the qualified auditor’s report on those statements; and
+  - (i) the issuer’s financial statements or group financial statements for the most recently completed accounting period before the date of the PDS that comply with GAAP and have been audited by a qualified FMC auditor; and
+  - (ii) the qualified FMC auditor’s report on those statements; and
 - (b) if the issuer is a registered bank, a link to the page on its Internet site where its disclosure statements are published (and in this paragraph **disclosure statements** has the same meaning as in the [Banking (Prudential Supervision) Act 1989](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363)).
 
 <details><summary>Amendment history</summary>
 
 - Schedule 6 clause 29(a): amended, on 1 December 2015, by [regulation 43(1)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649023) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Schedule 6 clause 29(a)(i): amended, on 30 March 2025, by [section 106(2)](../../../act/public/2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS676715) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Schedule 6 clause 29(a)(ii): amended, on 30 March 2025, by [section 106(2)](../../../act/public/2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS676715) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 - Schedule 6 clause 29(b): replaced, on 1 December 2015, by [regulation 43(2)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649023) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 - Schedule 6 clause 29(b): amended, on 1 July 2022, by [section 300(2)](../../../act/public/2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 
@@ -19691,9 +19723,16 @@ The LDD—
 
 #### 4 Duty to audit or review half-yearly financial statements
 
-(1) The issuer must have the half-yearly financial statements of the issuing group audited by a qualified auditor, unless the supervisor expressly waives this requirement.
+(1) The issuer must have the half-yearly financial statements of the issuing group audited by a qualified FMC auditor, unless the supervisor expressly waives this requirement.
 
-(2) If the supervisor waives the requirement for half-yearly audits, the issuer must instead have the half-yearly financial statements of the issuing group reviewed by a qualified auditor.
+(2) If the supervisor waives the requirement for half-yearly audits, the issuer must instead have the half-yearly financial statements of the issuing group reviewed by a qualified FMC auditor.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 10 clause 4(1): amended, on 30 March 2025, by [section 106(2)](../../../act/public/2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS676715) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Schedule 10 clause 4(2): amended, on 30 March 2025, by [section 106(2)](../../../act/public/2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS676715) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
 
 <a id="DLM6294766"></a>
 
@@ -23054,13 +23093,13 @@ LI 2020/233 cl 8
   - (i) details of any shortfalls that occurred in the client money held for a client in the client money trust account; and
   - (ii) details of any risks that a shortfall might arise in the client money held for a client in the client money trust account identified by the non-NZX provider; and
   - (iii) details of any payments of firm money into a client money trust account by way of, or on account of, a buffer:
-- (f) the provider must obtain, within 4 months after each relevant date, a report from a qualified auditor regarding the non-NZX provider’s compliance with the requirements in this schedule and [regulation 229ZA(2)(b)(iii) to (v)](#LMS469629) during the relevant period and provide a copy of that report to the FMA within 20 working days after it has been obtained:
-- (g) the provider must ensure that the qualified auditor provides to the FMA any information that the FMA may request from the qualified auditor regarding the non-NZX provider’s compliance with the requirements in this schedule and [regulation 229ZA(2)(b)(iii) to (v)](#LMS469629) during the relevant period as soon as practicable after the FMA makes any request:
-- (h) the provider must provide the qualified auditor with all necessary access to its systems and records, and otherwise co-operate fully with the qualified auditor, to enable the qualified auditor—
+- (f) the provider must obtain, within 4 months after each relevant date, a report from a qualified FMC auditor regarding the non-NZX provider’s compliance with the requirements in this schedule and [regulation 229ZA(2)(b)(iii) to (v)](#LMS469629) during the relevant period and provide a copy of that report to the FMA within 20 working days after it has been obtained:
+- (g) the provider must ensure that the qualified FMC auditor provides to the FMA any information that the FMA may request from the qualified FMC auditor regarding the non-NZX provider’s compliance with the requirements in this schedule and [regulation 229ZA(2)(b)(iii) to (v)](#LMS469629) during the relevant period as soon as practicable after the FMA makes any request:
+- (h) the provider must provide the qualified FMC auditor with all necessary access to its systems and records, and otherwise co-operate fully with the qualified FMC auditor, to enable the qualified FMC auditor—
   - (i) to assess ongoing compliance by the provider with the requirements in this schedule and [regulation 229ZA(2)(b)(iii) to (v)](#LMS469629); and
   - (ii) to provide the reports and other information required by this schedule:
-- (i) the provider must provide the FMA and the qualified auditor with a written consent authorising the qualified auditor to provide the FMA with the information required by this schedule:
-- (j) the provider must ensure that the report obtained from the qualified auditor under paragraph (f) is prepared in accordance with the applicable auditing and assurance standards issued by the External Reporting Board under [section 12](../../../act/public/2013/101-financial-reporting-act-2013.md#DLM4632900) of the Financial Reporting Act 2013 (for example, the Standard on Assurance Engagements 3100 Compliance Engagements (SAE 3100)).
+- (i) the provider must provide the FMA and the qualified FMC auditor with a written consent authorising the qualified FMC auditor to provide the FMA with the information required by this schedule:
+- (j) the provider must ensure that the report obtained from the qualified FMC auditor under paragraph (f) is prepared in accordance with the applicable auditing and assurance standards issued by the External Reporting Board under [section 12](../../../act/public/2013/101-financial-reporting-act-2013.md#DLM4632900) of the Financial Reporting Act 2013 (for example, the Standard on Assurance Engagements 3100 Compliance Engagements (SAE 3100)).
 
 (2) In this clause, unless the context otherwise requires,—
 
@@ -23080,6 +23119,11 @@ LI 2017/169 [cl 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 <details><summary>Amendment history</summary>
 
 - Schedule 21C clause 5: inserted, on 15 March 2021, by [regulation 36](../2020/315-financial-markets-conduct-amendment-regulations-2020.md#LMS315328) of the Financial Markets Conduct Amendment Regulations 2020 (LI 2020/315).
+- Schedule 21C clause 5(1)(f): amended, on 30 March 2025, by [section 106(2)](../../../act/public/2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS676715) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Schedule 21C clause 5(1)(g): amended, on 30 March 2025, by [section 106(2)](../../../act/public/2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS676715) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Schedule 21C clause 5(1)(h): amended, on 30 March 2025, by [section 106(2)](../../../act/public/2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS676715) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Schedule 21C clause 5(1)(i): amended, on 30 March 2025, by [section 106(2)](../../../act/public/2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS676715) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Schedule 21C clause 5(1)(j): amended, on 30 March 2025, by [section 106(2)](../../../act/public/2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS676715) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 
 </details>
 
@@ -24268,7 +24312,7 @@ If the licensee intends to cease generating or operating a specified financial b
 
 #### 31 Assurance engagement
 
-(1) The licensee must obtain an assurance engagement with a qualified auditor (including obtaining the assurance report within that period)—
+(1) The licensee must obtain an assurance engagement with a qualified FMC auditor (including obtaining the assurance report within that period)—
 
 - (a) within 4 months after the relevant date; or
 - (b) by any alternative date specified in a notice given by the FMA.
@@ -24298,6 +24342,7 @@ If the licensee intends to cease generating or operating a specified financial b
 <details><summary>Amendment history</summary>
 
 - Schedule 28 clause 31: inserted, on 15 March 2021, by [regulation 7](../2020/319-financial-markets-conduct-licensing-of-administrators-of-financial-benchmarks.md#LMS432107) of the Financial Markets Conduct (Licensing of Administrators of Financial Benchmarks) Amendment Regulations 2020 (LI 2020/319).
+- Schedule 28 clause 31(1): amended, on 30 March 2025, by [section 106(2)](../../../act/public/2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS676715) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 
 </details>
 
@@ -24324,6 +24369,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11): [section 106(2)](../../../act/public/2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS676715)
 
 Financial Markets Conduct (Climate-related Disclosures and Fees) Amendment Regulations 2023 (SL 2023/281): [Part 1](../2023/281-financial-markets-conduct-climate-related-disclosures-and-fees-amendment.md#LMS912355)
 
