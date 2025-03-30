@@ -9,9 +9,9 @@ assent: "2007-05-04"
 
 # Immigration Advisers Licensing Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/15-immigration-advisers-licensing-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/15-immigration-advisers-licensing-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/15-immigration-advisers-licensing-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/15/en/2022-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/15-immigration-advisers-licensing-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/15-immigration-advisers-licensing-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/15-immigration-advisers-licensing-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/15/en/2025-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 April 2022
+**Version as at:** 30 March 2025
 
 **Assent:** 4 May 2007
 
@@ -102,6 +102,8 @@ In this Act, unless the context otherwise requires,—
 - (e) a matter relating to an immigration obligation:
 - (f) an appeal in relation to an immigration matter
 
+**incorporated law firm** has the meaning given to it by [section 6](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Lawyers and Conveyancers Act 2006
+
 **lawyer** has the meaning given to it by [section 6](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Lawyers and Conveyancers Act 2006
 
 **licence** means a licence granted under this Act to operate as an immigration adviser
@@ -136,6 +138,7 @@ In this Act, unless the context otherwise requires,—
 - Section 5 **competency standards**: replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 5 **immigration application or request**: substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 - Section 5 **immigration matter**: substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Section 5 **incorporated law firm**: inserted, on 30 March 2025, by [section 25](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS1000440) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
 - Section 5 **permit**: repealed, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 - Section 5 **settlement services**: amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 - Section 5 **visa**: substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
@@ -194,17 +197,25 @@ No person may provide immigration advice unless that person—
 
 <a id="DLM407310"></a>
 
-#### 9 No acceptance of immigration applications or requests from unlicensed immigration advisers
+#### 9 Immigration applications or requests from unlicensed immigration advisers
 
-(1) No immigration application or request put forward on behalf of another person by an unlicensed immigration adviser may be accepted, unless the adviser is exempt from the requirement to be licensed under [section 11](#DLM407312).
+(1) Immigration applications or requests provided or prepared on behalf of a person (the **applicant**) by another person (the **agent**) must not be accepted unless the agent—
 
-(2) The chief executive of the department of State that has, with the authority of the Prime Minister, assumed responsibility for the administration of the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300) must, so far as practicable, ensure that immigration forms and information brochures prepared or provided by that department advise that, in accordance with subsection (1), immigration applications or requests provided or prepared on behalf of another person by persons who are neither licensed immigration advisers nor exempt from the requirement to be licensed will not be accepted.
+- (a) is a licensed immigration adviser; or
+- (b) is exempt from the requirement to be licensed under [section 11](#DLM407312).
 
-(3) Where an immigration application or request on behalf of another person is not accepted by reason of contravening subsection (1), the relevant person or body must notify that person in writing of that fact, and advise the person as to how the application or request may be relodged or advanced in an acceptable manner.
+(2) If an application or a request that must not be accepted is accepted automatically, in error, or for any other reason, the application must be refused.
+
+(3) The chief executive must, so far as practicable, ensure that immigration forms and information brochures prepared or provided by the Department contain advice about the effect of subsections (1) and (2).
+
+(4) If subsection (1) or (2) applies in a particular case, the chief executive must notify the applicant, in writing,—
+
+- (a) that the application or request is not accepted or is refused; and
+- (b) how the application or request may be resubmitted in an acceptable manner.
 
 <details><summary>Amendment history</summary>
 
-- Section 9(2): amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Section 9: replaced, on 30 March 2025, by [section 26](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS963971) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
 
 </details>
 
@@ -229,18 +240,19 @@ The following persons are exempt from the requirement to be licensed:
 - (b) members of Parliament, and members of their staff who provide immigration advice within the scope of their employment agreement:
 - (c) foreign diplomats and consular staff accorded protection as such under the [Diplomatic Privileges and Immunities Act 1968](../1968/36-diplomatic-privileges-and-immunities-act-1968.md#DLM387495) or the [Consular Privileges and Immunities Act 1971](../1971/11-consular-privileges-and-immunities-act-1971.md#DLM397288):
 - (d) employees of the public service who provide immigration advice within the scope of their employment agreement:
-- (e) lawyers:
+- (e) lawyers and employees of lawyers and of incorporated law firms:
 - (f) persons employed by or working as volunteers for community law centres (as defined in [section 6](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Lawyers and Conveyancers Act 2006), where at least 1 lawyer—
   - (i) is on the employing body of the community law centre; or
   - (ii) is employed by or working as a volunteer for the community law centre in a supervisory capacity:
 - (g) persons employed by or working as volunteers for citizens advice bureaux:
 - (h) persons who provide—
   - (i) immigration advice offshore; and
-  - (ii) advice only in respect of applications made under the Immigration Act 2009 for a temporary entry class visa—temporary visa—student visa:
+  - (ii) advice only in respect of applications made under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300) for a temporary entry class visa—temporary visa—student visa:
 - (i) persons exempted by regulations made under [section 12](#DLM407313).
 
 <details><summary>Amendment history</summary>
 
+- Section 11(e): amended, on 30 March 2025, by [section 27](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS963972) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
 - Section 11(h): substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 - Section 11(h)(ii): substituted, on 25 February 2011, by [regulation 3](../../../secondary-legislation/pco-drafted/2011/19-immigration-advisers-licensing-partial-removal-of-exemption-regulations-2011.md#DLM3547906) of the Immigration Advisers Licensing (Partial Removal of Exemption) Regulations 2011 (SR 2011/19).
 
@@ -355,18 +367,17 @@ The following persons are exempt from the requirement to be licensed:
 - (d) has been removed or deported from New Zealand under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300), the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), or the Immigration Act 1964; or
 - (e) is unlawfully in New Zealand.
 
-(2) Persons who hold or have held any of the following offices or employment are prohibited from being licensed while holding the office or employment or at any time within 12 months after leaving the office or employment:
+(2) A Minister of Immigration or an Associate Minister of Immigration in the New Zealand Government may not be licensed while holding that office and for the 12-month period after leaving that office.
 
-- (a) Ministers of Immigration and Associate Ministers of Immigration in the New Zealand Government:
-- (b) any immigration officer, visa officer, or refugee status officer (as defined in the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)):
-- (c) any immigration officer or refugee and protection officer (as defined in the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300)).
+(3) An immigration officer or a refugee and protection officer (as defined in the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300)) may not be licensed while employed in that role.
 
 <details><summary>Amendment history</summary>
 
 - Section 15(1)(b): amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 15(1)(c): substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 - Section 15(1)(d): substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
-- Section 15(2)(c): added, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Section 15(2): replaced, on 30 March 2025, by [section 28](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS963973) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
+- Section 15(3): inserted, on 30 March 2025, by [section 28](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS963973) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
 
 </details>
 
@@ -377,12 +388,19 @@ The following persons are exempt from the requirement to be licensed:
 The following persons must not be licensed unless the Registrar is satisfied that the nature of the relevant offence or matter is unlikely to adversely affect the person's fitness to provide immigration advice:
 
 - (a) a person who has been convicted, whether in New Zealand or in another country, of a crime involving dishonesty, an offence resulting in a term of imprisonment, or an offence against the [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438) (or any equivalent law of another country); or
+- (aa) a person who has been convicted of an offence under this Act; or
 - (b) a person who, under the law of another country,—
   - (i) is an undischarged bankrupt; or
   - (ii) has been prohibited or disqualified from managing a company; or
   - (iii) has been convicted of an immigration offence; or
   - (iv) has been removed or deported from the country; or
 - (c) a person to whom [section 15(1)(a) or (b)](#DLM407316) has applied in the past.
+
+<details><summary>Amendment history</summary>
+
+- Section 16(aa): inserted, on 30 March 2025, by [section 29](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS963974) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
+
+</details>
 
 <a id="DLM407318"></a>
 
@@ -392,7 +410,14 @@ In determining a person's fitness to be licensed, the Registrar may take into ac
 
 - (a) any conviction, whether in New Zealand or in another country, for an offence of a kind other than those referred to in [sections 15](#DLM407316) and [16](#DLM407317):
 - (b) any disciplinary proceedings, whether in New Zealand or in another country, and whether in relation to the provision of immigration advice or in relation to the conduct of any other occupation or profession, taken or being taken against the person (including any past cancellation or suspension of a licence under this Act, or any non-compliance with any other sanction imposed under this Act):
-- (c) whether or not the person is related by employment or association to a person to whom a licence would be refused under this section or [section 15](#DLM407316) or [16](#DLM407317).
+- (c) whether or not the person is related by employment or association to a person to whom a licence would be refused under this section or [section 15](#DLM407316) or [16](#DLM407317):
+- (d) any other matters that the Registrar considers relevant.
+
+<details><summary>Amendment history</summary>
+
+- Section 17(d): inserted, on 30 March 2025, by [section 30](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS963975) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
+
+</details>
 
 ### Licensing process
 
@@ -545,9 +570,16 @@ A licence—
 - (b) the licence was granted on the basis of any false or fraudulent representation or declaration, made either orally or in writing; or
 - (c) the application for the licence or its renewal was accompanied by payment of an application fee that has subsequently been dishonoured; or
 - (d) the payment of the immigration adviser's levy has subsequently been dishonoured; or
+- (da) having regard to the matters specified in [sections 16](#DLM407317) and [17](#DLM407318), the licensee is no longer fit to be licensed as an immigration adviser; or
 - (e) the person has died.
 
 (2) A licence is cancelled if the Tribunal has determined to impose on the licensee the sanction of cancellation of the licence in accordance with [section 51(1)(d)](#DLM407358).
+
+<details><summary>Amendment history</summary>
+
+- Section 27(1)(da): inserted, on 30 March 2025, by [section 31](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS963976) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
+
+</details>
 
 <a id="DLM407332"></a>
 
@@ -573,10 +605,16 @@ A licence—
 
 (1) A licence is suspended if the Tribunal has determined—
 
-- (a) to impose on the licensee the sanction of suspension of licence in accordance with [section 51(1)(c)](#DLM407358); or
+- (a) to impose on the licensee the sanction of suspension of licence in accordance with [section 51(1)(c) or (ca)](#DLM407358); or
 - (b) to suspend the licence under [section 53](#DLM407360).
 
 (2) A person whose licence has been suspended may not apply for a further licence during the period or duration of the suspension.
+
+<details><summary>Amendment history</summary>
+
+- Section 29(1)(a): amended, on 30 March 2025, by [section 32](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS1003283) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
+
+</details>
 
 <a id="DLM407334"></a>
 
@@ -640,6 +678,7 @@ If no application for the renewal of a licence is made on or before the date on 
 - (e) to facilitate public awareness of matters relating to the provision of immigration advice:
 - (f) to investigate and take enforcement action in relation to offences under this Act:
 - (g) to provide procedures for the lodging of complaints, including requiring immigration advisers to set up their own complaints processes:
+- (ga) to refer complaints to the Tribunal:
 - (h) to carry out such other functions as may be conferred on the Authority by this Act or any other enactment:
 - (i) to carry out any functions that are incidental and related to, or consequential on, the functions referred to in paragraphs (a) to (h).
 
@@ -648,6 +687,7 @@ If no application for the renewal of a licence is made on or before the date on 
 <details><summary>Amendment history</summary>
 
 - Section 35(1)(c): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 35(1)(ga): inserted, on 30 March 2025, by [section 33](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS963977) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
 
 </details>
 
@@ -885,13 +925,19 @@ The provisions of the [Schedule](#DLM407619) have effect in relation to the Trib
 - (d) dishonest or misleading behaviour:
 - (e) a breach of the code of conduct.
 
-(3) A complaint—
+(3) A complaint must—
 
-- (a) must be made in writing; and
-- (b) must specify the ground or grounds that form the basis of the complaint; and
-- (c) must state whether or not the complainant has made attempts to resolve the complaint using the immigration adviser's (or former licensed immigration adviser's) own complaints procedure, and the outcome (if any) of that process; and
-- (d) must be accompanied by copies of any supporting documentation; and
-- (e) may not be made anonymously.
+- (a) be made in writing; and
+- (b) include the name and contact details of the complainant; and
+- (c) state the subject matter of the complaint; and
+- (d) include any appropriate documentation held by, or available to, the complainant; and
+- (e) state whether or not the complainant has made attempts to resolve the complaint using the immigration adviser’s (or former licensed immigration adviser’s) own complaints procedure, and the outcome (if any) of that process.
+
+<details><summary>Amendment history</summary>
+
+- Section 44(3): replaced, on 30 March 2025, by [section 34](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS963978) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
+
+</details>
 
 <a id="DLM407352"></a>
 
@@ -1005,9 +1051,14 @@ After hearing a complaint, the Tribunal may—
 
 - (a) caution or censure:
 - (b) a requirement to undertake specified training or otherwise remedy any deficiency within a specified period:
-- (c) suspension of licence for the unexpired period of the licence, or until the person meets specified conditions:
+- (c) suspension of licence for the unexpired period of the licence:
+- (ca) suspension of licence until the Registrar is satisfied that the person meets specified conditions:
+- (cb) a downgrade to the type of licence (for example, downgrading a full licence to a limited licence or a provisional licence):
 - (d) cancellation of licence:
-- (e) an order preventing the person from reapplying for a licence for a period not exceeding 2 years, or until the person meets specified conditions:
+- (e) an order preventing the person from reapplying for a licence—
+  - (i) for a specified period that the Tribunal considers appropriate; or
+  - (ii) until the Registrar is satisfied that the person meets specified conditions; or
+  - (iii) until the Tribunal is satisfied that the order may be lifted or varied in accordance with [section 51A](#LMS1087359):
 - (f) an order for the payment of a penalty not exceeding $10,000:
 - (g) an order for the payment of all or any of the costs or expenses of the investigation, inquiry, or hearing, or any related prosecution:
 - (h) an order directing the licensed immigration adviser or former licensed immigration adviser to refund all or any part of fees or expenses paid by the complainant or another person to the licensed immigration adviser or former licensed immigration adviser:
@@ -1020,6 +1071,34 @@ After hearing a complaint, the Tribunal may—
 (4) If an immigration adviser fails to demonstrate, to the satisfaction of the Registrar, compliance with a requirement imposed under subsection (1)(b), the adviser's licence is deemed to be cancelled at the end of the specified period.
 
 (5) Any payment ordered by the Tribunal under subsection (1)(f) or (g) may be recovered as a debt due to the Crown.
+
+<details><summary>Amendment history</summary>
+
+- Section 51(1)(c): replaced, on 30 March 2025, by [section 35(1)](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS963979) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
+- Section 51(1)(ca): inserted, on 30 March 2025, by [section 35(1)](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS963979) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
+- Section 51(1)(cb): inserted, on 30 March 2025, by [section 35(1)](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS963979) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
+- Section 51(1)(e): replaced, on 30 March 2025, by [section 35(2)](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS963979) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
+
+</details>
+
+<a id="LMS1087359"></a>
+
+#### 51A Lifting or varying order
+
+(1) A person subject to an order under [section 51(1)(e)(iii)](#DLM407358) may apply to the Tribunal for the order to be lifted or varied.
+
+(2) The Tribunal may—
+
+- (a) lift the order if satisfied that the order is no longer necessary to achieve the purposes of the Act:
+- (b) vary the order if satisfied that there are grounds to do so.
+
+(3) The Tribunal must notify its decision to the person subject to the order.
+
+<details><summary>Amendment history</summary>
+
+- Section 51A: inserted, on 30 March 2025, by [section 36](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS1001669) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
+
+</details>
 
 <a id="DLM407359"></a>
 
@@ -1038,12 +1117,13 @@ The following orders for disciplinary sanctions made by the Tribunal under [sect
 
 #### 53 Suspension of licence pending outcome of complaint
 
-(1) The Tribunal may suspend a licence where—
+(1) The Tribunal may suspend a licence if—
 
 - (a) a complaint has been made about the licensed immigration adviser; and
-- (b) the complaint has been referred to the Tribunal by the Registrar under [section 45(3)](#DLM407352) or [46(2)](#DLM407353); and
-- (c) the complaint is being prepared for submission to the Tribunal; and
-- (d) the Tribunal considers that it is necessary or desirable to suspend the licence having regard to the interests of the public.
+- (b) the complaint—
+  - (i) has been referred to the Tribunal by the Registrar under [section 45(3)](#DLM407352) or [46(2)](#DLM407353); or
+  - (ii) is being prepared for submission to the Tribunal; and
+- (c) the Tribunal considers that it is necessary or desirable to suspend the licence having regard to the interests of the public.
 
 (2) The process for suspending a licence under this section is as follows:
 
@@ -1062,6 +1142,7 @@ The following orders for disciplinary sanctions made by the Tribunal under [sect
 
 <details><summary>Amendment history</summary>
 
+- Section 53(1): replaced, on 30 March 2025, by [section 37](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS963980) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
 - Section 53(3)(a): amended, on 24 October 2019, by [section 71](../2019/56-statutes-amendment-act-2019.md#LMS156043) of the Statutes Amendment Act 2019 (2019 No 56).
 
 </details>
@@ -1507,10 +1588,17 @@ Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-a
 
 #### 76 Independence of persons carrying out functions under Act
 
-No person who exercises any power of decision in relation to an immigration matter, or who has exercised any such power in the previous 2 years, may be employed or engaged to—
+The following persons may not be employed or engaged to consider or decide applications for licences, or for renewals of licences, or to carry out inspections under this Act:
 
-- (a) consider or decide applications for licences or for renewals of licences; or
-- (b) carry out inspections under this Act.
+- (a) an immigration officer or a refugee and protection officer (as defined in the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300)):
+- (b) any other person who exercises a power of decision in relation to an immigration matter:
+- (c) any person, other than a former immigration officer or refugee and protection officer, who has exercised a power of decision in relation to an immigration matter in the previous 2 years.
+
+<details><summary>Amendment history</summary>
+
+- Section 76: replaced, on 30 March 2025, by [section 38](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS963982) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
+
+</details>
 
 ### Register of licensed immigration advisers
 
@@ -1556,15 +1644,54 @@ No person who exercises any power of decision in relation to an immigration matt
 - (a) whose licence has been cancelled or suspended at any time; or
 - (b) whose application for a licence has been refused.
 
+(3) The register may also contain any other information that the Registrar considers relevant, taking into account the purposes of the register as set out in [section 77(2)](#DLM407389).
+
+<details><summary>Amendment history</summary>
+
+- Section 78(3): inserted, on 30 March 2025, by [section 39](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS963983) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
+
+</details>
+
+<a id="LMS1087385"></a>
+
+#### 78A Registrar may restrict public access to register
+
+(1) Despite [section 78](#DLM407390), the Registrar may, on a request from a person referred to in paragraph (a) or (b) or on the Registrar’s own motion, prevent or restrict public access to any information that relates to—
+
+- (a) a licensed immigration adviser or a person who is no longer a licensed immigration adviser if the Registrar considers that public access to that information would be likely to prejudice the privacy or safety of any person; or
+- (b) a licensed immigration adviser or a person who is no longer a licensed immigration adviser if that person is—
+  - (i) a protected person in relation to a protection order under the [Family Violence Act 2018](../2018/46-family-violence-act-2018.md#DLM7159300); or
+  - (ii) a person for whose benefit a suppression provision or order applies under any legislation.
+
+(2) For the purposes of subsection (1), the Registrar may prevent or restrict access subject to any terms and conditions that the Registrar thinks fit.
+
+(3) However, in the case of subsection (1)(b), the Registrar must ensure that those terms and conditions are consistent with the protection order or suppression provision or order.
+
+(4) This section does not limit the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784).
+
+<details><summary>Amendment history</summary>
+
+- Section 78A: inserted, on 30 March 2025, by [section 40](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS1000660) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
+
+</details>
+
 <a id="DLM407391"></a>
 
 #### 79 Alterations to register
 
-The Registrar may at any time make any amendments to the register that are necessary to—
+(1) The Registrar may at any time make any amendments to the register that are necessary to—
 
 - (a) reflect any changes in the information referred to in [section 18](#DLM407320); or
 - (b) correct a mistake caused by any error or omission on the part of the Registrar or any person to whom the Registrar has delegated his or her functions, duties, or powers; or
 - (c) accurately reflect the status of immigration advisers as licensed or not and, if licensed, the type of licence held.
+
+(2) Despite [section 78](#DLM407390), the Registrar may remove information from the register that the Registrar considers is no longer required to be retained for the purposes of the register as set out in [section 77(2)](#DLM407389).
+
+<details><summary>Amendment history</summary>
+
+- Section 79(2): inserted, on 30 March 2025, by [section 41](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS963984) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
+
+</details>
 
 <a id="DLM407392"></a>
 
@@ -1588,6 +1715,7 @@ The Registrar may at any time make any amendments to the register that are neces
 - (a) a decision of the Registrar to refuse to license the person as an immigration adviser:
 - (b) a decision of the Registrar to grant the person a limited or a provisional licence only, rather than a full licence:
 - (c) a decision of the Tribunal to cancel or suspend the person's licence:
+- (ca) a decision of the Tribunal under [section 50](#DLM407357):
 - (d) any other decision of the Tribunal imposing on the person a sanction of a kind referred to in [section 51(1)(a) to (i)](#DLM407358):
 - (e) a decision of the Tribunal to reject an appeal under [section 55](#DLM407362).
 
@@ -1599,6 +1727,7 @@ The Registrar may at any time make any amendments to the register that are neces
 <details><summary>Amendment history</summary>
 
 - Section 81(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 81(1)(ca): inserted, on 30 March 2025, by [section 42](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS963985) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
 - Section 81(2)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
@@ -1622,14 +1751,32 @@ The Registrar may at any time make any amendments to the register that are neces
 
 <a id="DLM407396"></a>
 
-#### 83 Duties of Registrar if interim order made
+#### 83 Effect of interim order
 
 (1) If an interim order is made allowing the appellant to engage in providing immigration advice,—
 
 - (a) that person is to be treated for the purposes of this Act as if they were licensed; and
 - (b) the Registrar must, as appropriate, enter, retain, or restore the person's name on the register.
 
+(1A) If an interim order applies to a person who is appealing against a decision of the Registrar to refuse to license the person as an immigration adviser, the interim order must be treated as a licence of the type for which the person applied that was granted on the date of the interim order and that is subject to any conditions imposed by the court in the interim order.
+
 (2) To enable the Registrar to fulfil the duties imposed by this section, the Registrar of the court in which the interim order is made must send a copy of the order to the Registrar as soon as practicable.
+
+(3) A person to whom an interim order applies—
+
+- (a) is liable to pay any fees or levies in respect of their licence under regulations made under this Act; and
+- (b) must, on or before the date on which the licence expires, apply for a renewal of their licence in accordance with [section 24](#DLM407326).
+
+(4) If a person to whom subsection (3)(b) applies fails to apply to renew their licence on or before the date on which it would otherwise expire, the interim order is deemed to be rescinded and the Registrar must record the expiry of the licence in the register in accordance with [section 33](#DLM407337).
+
+<details><summary>Amendment history</summary>
+
+- Section 83 heading: replaced, on 30 March 2025, by [section 43(1)](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS963986) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
+- Section 83(1A): inserted, on 30 March 2025, by [section 43(2)](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS963986) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
+- Section 83(3): inserted, on 30 March 2025, by [section 43(3)](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS963986) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
+- Section 83(4): inserted, on 30 March 2025, by [section 43(3)](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS963986) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
+
+</details>
 
 <a id="DLM407397"></a>
 
@@ -2226,6 +2373,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10): [Part 5](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS963987)
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
