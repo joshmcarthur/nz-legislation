@@ -10,9 +10,9 @@ gazetted: "2000-10-19"
 
 # Takeovers Regulations 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/210-takeovers-code-approval-order-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/210-takeovers-code-approval-order-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/210-takeovers-code-approval-order-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/210/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/210-takeovers-code-approval-order-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/210-takeovers-code-approval-order-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/210-takeovers-code-approval-order-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/210/en/2025-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 30 March 2025
 
 **Former title:** Takeovers Code Approval Order 2000
 
@@ -206,11 +206,6 @@ This code comes into force on 1 July 2001.
 
 **Act** means the [Takeovers Act 1993](../../../act/public/1993/107-takeovers-act-1993.md#DLM325508)
 
-**code company**—
-
-- (a) has the meaning given to it in [rule 3A](#DLM4721704); and
-- (b) includes, for the purpose set out in [rule 3AB](#LMS305549), a company for the time being treated as a code company under that rule
-
 **company** has the same meaning as in [section 2(1)](../../../act/public/1993/105-companies-act-1993.md#DLM319576) of the Companies Act 1993
 
 **compulsory sale** has the meaning set out in [rule 50](#DLM10549)
@@ -368,7 +363,7 @@ This code comes into force on 1 July 2001.
 
 <details><summary>Amendment history</summary>
 
-- Schedule rule 3(1) **code company**: replaced, on 13 January 2020, by [section 121](../../../act/public/2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85743) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Schedule rule 3(1) **code company**: revoked, on 30 March 2025, by [section 172](../../../act/public/2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS1008544) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 - Schedule rule 3(1) **custodian**: inserted, on 1 June 2013, by [regulation 4(1)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148407) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 - Schedule rule 3(1) **custodian**: amended, on 1 December 2014, by [regulation 4(1)](../2014/340-takeovers-code-approval-amendment-regulations-2014.md#DLM6288550) of the Takeovers Code Approval Amendment Regulations 2014 (LI 2014/340).
 - Schedule rule 3(1) **derivative**: inserted, on 1 December 2014, by [regulation 4(2)](../2014/340-takeovers-code-approval-amendment-regulations-2014.md#DLM6288550) of the Takeovers Code Approval Amendment Regulations 2014 (LI 2014/340).
@@ -423,40 +418,13 @@ This code comes into force on 1 July 2001.
 
 <a id="DLM4721704"></a>
 
-#### 3A Meaning of code company
+#### 3A Period specified for purposes of definition of code company
 
-(1) **Code company** means a company—
-
-- (a) that is a listed issuer that has financial products that confer voting rights quoted on a licensed market; or
-- (b) that was within paragraph (a) at any time during the period of 12 months before a date or the occurrence of an event referred to in this code; or
-- (c) that—
-  - (i) has 50 or more shareholders and 50 or more share parcels; and
-  - (ii) is at least medium-sized.
-
-(2) *\[Revoked\]*
-
-(3) In this rule, **shareholder** means a shareholder holding a financial product that confers a voting right.
-
-(3A) In this rule, a company is **at least medium-sized** if—
-
-- (a) the company has completed 1 or more accounting periods and either or both of the following is true:
-  - (i) on the last day of the company’s most recently completed accounting period, the total assets of the company and its subsidiaries (if any) are at least $30 million:
-  - (ii) in the most recently completed accounting period, the total revenue of the company and its subsidiaries (if any) is at least $15 million; or
-- (b) the company has not completed its first accounting period and on the last day of the most recently completed month the total assets of the company and its subsidiaries (if any) are at least $30 million.
-
-(4) The definition of **code company** in this rule specifies the period of time to be specified by the code for the purposes of the definition of code company in the Act.
+For the purposes of [section 2A(1)(b)](../../../act/public/1993/107-takeovers-act-1993.md#DLM4721602) of the Act, the period is the period of 12 months before a date or the occurrence of an event referred to in this code.
 
 <details><summary>Amendment history</summary>
 
-- Schedule rule 3A: inserted, on 31 August 2012, by [section 9](../../../act/public/2012/68-takeovers-amendment-act-2012.md#DLM4444819) of the Takeovers Amendment Act 2012 (2012 No 68).
-- Schedule rule 3A(1): amended, on 13 January 2020, by [section 121](../../../act/public/2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85743) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
-- Schedule rule 3A(1)(a): replaced, on 1 December 2014, by [regulation 5(1)](../2014/340-takeovers-code-approval-amendment-regulations-2014.md#DLM6288579) of the Takeovers Code Approval Amendment Regulations 2014 (LI 2014/340).
-- Schedule rule 3A(1)(a): amended, on 13 January 2020, by [section 121](../../../act/public/2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85743) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
-- Schedule rule 3A(1)(b): amended, on 13 January 2020, by [section 121](../../../act/public/2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85743) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
-- Schedule rule 3A(1)(c): replaced, on 13 January 2020, by [section 121](../../../act/public/2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85743) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
-- Schedule rule 3A(2): revoked, on 13 January 2020, by [section 121](../../../act/public/2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85743) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
-- Schedule rule 3A(3): amended, on 1 December 2014, by [regulation 5(2)](../2014/340-takeovers-code-approval-amendment-regulations-2014.md#DLM6288579) of the Takeovers Code Approval Amendment Regulations 2014 (LI 2014/340).
-- Schedule rule 3A(3A): inserted, on 13 January 2020, by [section 121](../../../act/public/2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85743) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Schedule rule 3A: replaced, on 30 March 2025, by [section 173](../../../act/public/2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS1008558) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 
 </details>
 
@@ -464,21 +432,13 @@ This code comes into force on 1 July 2001.
 
 #### 3AB Extended meaning of code company for purpose of completing code-regulated transactions
 
-(1) This rule applies if a company ceases to be a code company within the meaning of [rule 3A(1)](#DLM4721704) as the result of, or during, a transaction or an event regulated under this code.
-
-(2) The company continues to be treated as a code company for the purpose of completing the transaction or event until the transaction or event is complete and all requirements of the code in relation to the transaction or event have been complied with.
-
-(3) For the purposes of subclause (2), if, as a result of the transaction or event, a person becomes a dominant owner in the company, **completing the transaction or event** includes applying the compulsory acquisition rules in [Part 7](#DLM10548) (and the transaction or event is not complete until those rules are applied).
-
-(4) Subclause (2) does not prevent the company from again becoming a code company under [rule 3A(1)](#DLM4721704).
-
-(5) In this rule, **dominant owner**, in relation to a company, means a person who becomes the holder or controller, or 2 or more persons acting jointly or in concert who become the holders or controllers, of 90% or more of the voting rights in the company (whether by reason of acceptances of an offer or otherwise).
-
 <details><summary>Amendment history</summary>
 
-- Schedule rule 3AB: inserted, on 13 January 2020, by [section 121](../../../act/public/2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85743) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Schedule rule 3AB: revoked, on 30 March 2025, by [section 173](../../../act/public/2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS1008558) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM10305"></a>
 
@@ -3694,7 +3654,7 @@ A statement that the adviser has no conflict of interest that could affect the a
 
 (1) This clause applies to a report that is required under [rule 22](#DLM10357) (a **rule 22 report**) or a further rule 22 report obtained under [rule 30](#DLM10388) (a **further rule 22 report**).
 
-(2) A [rule 22](#DLM10357) report must contain the following statement in a prominent position at the front of the report:
+(2) A rule 22 report must contain the following statement in a prominent position at the front of the report:
 
 “*Purpose of report*
 
@@ -3704,7 +3664,7 @@ A statement that the adviser has no conflict of interest that could affect the a
 - (“4) A separate independent adviser's report on the merits of the offer, commissioned by the directors of \[*name of target company*\], must accompany \[*name of target company*\]'s target company statement.
 - (“5) The offer should be read in conjunction with this report and the separate independent adviser's report on the merits of the offer.”
 
-(3) A further [rule 22](#DLM10357) report must contain the following statement in a prominent position at the front of the report:
+(3) A further rule 22 report must contain the following statement in a prominent position at the front of the report:
 
 “*Purpose of report*
 
@@ -3724,7 +3684,7 @@ A statement that the adviser has no conflict of interest that could affect the a
 
 #### 5 Explanation for further rule 22 report
 
-If the report is a further [rule 22](#DLM10357) report, an explanation of why the further rule 22 report is required in addition to the rule 22 report.
+If the report is a further rule 22 report, an explanation of why the further rule 22 report is required in addition to the rule 22 report.
 
 <a id="DLM5269933"></a>
 
@@ -3797,9 +3757,9 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): [regulation 65](../2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS504282)
+Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11): [sections 172](../../../act/public/2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS1008544), [173](../../../act/public/2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS1008558)
 
-Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62): [section 121](../../../act/public/2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85743)
+Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): [regulation 65](../2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS504282)
 
 [Takeovers Code Approval Amendment Regulations 2018](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86866) (LI 2018/183)
 
