@@ -9,9 +9,9 @@ assent: "2010-10-05"
 
 # Electricity Industry Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/116-electricity-industry-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/116-electricity-industry-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/116-electricity-industry-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/116/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/116-electricity-industry-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/116-electricity-industry-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/116-electricity-industry-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/116/en/2025-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 30 March 2025
 
 **Assent:** 5 October 2010
 
@@ -200,6 +200,8 @@ In this Act, unless the context otherwise requires,—
 - (a) that is in a class specified in regulations made under [section 113A](#LMS748650); or
 - (b) if no such regulations have been made, that consumes less than 40 MWh of electricity per year
 
+**specified person** means a person (other than an industry participant) who is involved in both classes of industry participants that are the subject of any provisions made in accordance with [section 32(3)](#DLM2634364)
+
 **system operator** means the person who ensures the real-time co-ordination of the electricity system, and is the person referred to in [section 8](#DLM2634331)
 
 **trader in electricity** means a person who trades in electricity or electricity derivatives, and includes—
@@ -226,6 +228,7 @@ In this Act, unless the context otherwise requires,—
 - Section 5 **load aggregator**: amended, on 1 September 2022, by [section 5(2)](../2022/46-electricity-industry-amendment-act-2022.md#LMS543382) of the Electricity Industry Amendment Act 2022 (2022 No 46).
 - Section 5 **manager**: inserted, on 1 September 2022, by [section 5(3)](../2022/46-electricity-industry-amendment-act-2022.md#LMS543382) of the Electricity Industry Amendment Act 2022 (2022 No 46).
 - Section 5 **small business consumer**: inserted, on 1 September 2022, by [section 5(3)](../2022/46-electricity-industry-amendment-act-2022.md#LMS543382) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+- Section 5 **specified person**: inserted, on 30 March 2025, by [section 51](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS940093) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 
 </details>
 
@@ -297,7 +300,13 @@ SR 2003/374 [r 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 ### Subpart 1 Who does what
 
-### Industry participants
+### Industry participants *and specified persons*
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 30 March 2025, by [section 52](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS944310) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
 
 <a id="DLM2634330"></a>
 
@@ -361,7 +370,7 @@ SR 2003/374 [r 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 <a id="DLM2634332"></a>
 
-#### 9 Industry participants to register and comply with Code
+#### 9 Obligation to register and comply with Code
 
 (1) Every industry participant must—
 
@@ -372,6 +381,18 @@ SR 2003/374 [r 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 - (a) liable to conviction for an offence under [section 31](#DLM2634361), in the case of failure to register; and
 - (b) subject to the enforcement measures set out in this Part, in the case of failure to comply with the Code.
+
+(3) Every specified person must comply with any obligations imposed on them by the Code in accordance with [section 32(3)](#DLM2634364).
+
+(4) A failure to comply with subsection (3) may result in a specified person being subject to the enforcement measures set out in this Part.
+
+<details><summary>Amendment history</summary>
+
+- Section 9 heading: amended, on 30 March 2025, by [section 53(1)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS940100) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 9(3): inserted, on 30 March 2025, by [section 53(2)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS940100) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 9(4): inserted, on 30 March 2025, by [section 53(2)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS940100) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
 
 <a id="DLM2634333"></a>
 
@@ -421,26 +442,38 @@ SR 2003/374 [r 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
   - (i) identifies the industry participant that is exempt from the obligation to comply with the Code or specific provisions of the Code; and
   - (ii) gives reasons for the exemption.
 
-(2) The Authority may grant an individual exemption to an industry participant only if the Authority is satisfied that—
+(1A) Despite [section 9(3)](#DLM2634332), a specified person need not comply with the Code, or specific provisions of the Code, if the Authority exempts the specified person by issuing an individual exemption notice that—
 
-- (a) it is not necessary, for the purpose of achieving the Authority’s objectives under [section 15](#DLM2634339), for the participant to comply with the Code or the specific provisions of the Code; or
-- (b) exempting the participant from the requirement to comply with the Code or the specific provisions of the Code would better achieve the Authority’s objectives than requiring compliance.
+- (a) identifies the specified person that is exempt from the obligation to comply with the Code or specific provisions of the Code; and
+- (b) gives reasons for the exemption.
+
+(2) The Authority may grant an individual exemption to an industry participant or a specified person (as the case may be) only if the Authority is satisfied that—
+
+- (a) it is not necessary, for the purpose of achieving the Authority’s objectives under [section 15](#DLM2634339), for the participant or specified person to comply with the Code or the specific provisions of the Code; or
+- (b) exempting the participant or specified person from the requirement to comply with the Code or the specific provisions of the Code would better achieve the Authority’s objectives than requiring compliance.
 
 (3) The Authority may grant an individual exemption on any terms or conditions that it reasonably considers are necessary.
 
-(4) The Authority may amend or revoke an individual exemption, by issuing a notice that identifies the exempt participant and gives reasons for the amendment or revocation, but only if the Authority—
+(4) The Authority may amend or revoke an individual exemption, by issuing a notice that identifies the exempt participant or specified person (as the case may be) and gives reasons for the amendment or revocation, but only if the Authority—
 
-- (a) has given notice of the proposed amendment or revocation to the exempt participant and given the participant a reasonable opportunity to comment; and
+- (a) has given notice of the proposed amendment or revocation to the exempt participant or specified person and given the participant or specified person a reasonable opportunity to comment; and
 - (b) in relation to an amendment, is satisfied that the amendment is necessary or desirable for the purpose of achieving the Authority’s objectives in [section 15](#DLM2634339); and
 - (c) in relation to a revocation, is no longer satisfied of the matters in subsection (2).
 
-(5) A notice issued under subsection (1)(b) or (4) must be published in the *Gazette*.
+(5) A notice issued under subsection (1)(b), (1A), or (4) must be published in the *Gazette*.
 
 (6) The Authority must publicise a list of all current class and individual exemptions.
 
 <details><summary>Amendment history</summary>
 
 - Section 11: replaced, on 1 September 2022, by [section 9](../2022/46-electricity-industry-amendment-act-2022.md#LMS543404) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+- Section 11(1A): inserted, on 30 March 2025, by [section 54(1)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS940102) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 11(2): amended, on 30 March 2025, by [section 54(2)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS940102) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 11(2)(a): amended, on 30 March 2025, by [section 54(3)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS940102) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 11(2)(b): amended, on 30 March 2025, by [section 54(3)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS940102) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 11(4): amended, on 30 March 2025, by [section 54(4)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS940102) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 11(4)(a): amended, on 30 March 2025, by [section 54(5)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS940102) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 11(5): amended, on 30 March 2025, by [section 54(6)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS940102) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 
 </details>
 
@@ -513,7 +546,7 @@ SR 2003/374 [r 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 - (a) to maintain a register of industry participants in accordance with [subpart 2](#DLM2634354), and to exempt individual industry participants from the obligation to be registered:
 - (b) to make and administer the Electricity Industry Participation Code in accordance with [subpart 3](#DLM2634362):
-- (c) to monitor compliance with the Act, the regulations, and the Code, and to exempt individual industry participants from the obligation to comply with the Code or specific provisions of the Code:
+- (c) to monitor compliance with the Act, the regulations, and the Code, and to exempt individual industry participants and specified persons from the obligation to comply with the Code or specific provisions of the Code:
 - (d) to investigate and enforce compliance with this Part, [Part 4](#DLM2634493), the regulations, and the Code (*see* [subpart 4](#DLM2634383) of this Part):
 - (e) to investigate and enforce compliance with [Part 3](#DLM2634413) (*see* [subpart 2](#DLM2634472) of Part 3):
 - (f) to undertake market-facilitation measures (for example, providing education, guidelines, information, and model arrangements), and to monitor the operation and effectiveness of market facilitation measures:
@@ -532,6 +565,7 @@ SR 2003/374 [r 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 <details><summary>Amendment history</summary>
 
+- Section 16(1)(c): amended, on 30 March 2025, by [section 55](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS940103) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 - Section 16(1)(f): amended, on 1 September 2022, by [section 11(1)](../2022/46-electricity-industry-amendment-act-2022.md#LMS543406) of the Electricity Industry Amendment Act 2022 (2022 No 46).
 - Section 16(1)(ia): inserted, on 1 September 2022, by [section 11(2)](../2022/46-electricity-industry-amendment-act-2022.md#LMS543406) of the Electricity Industry Amendment Act 2022 (2022 No 46).
 
@@ -557,7 +591,7 @@ SR 2003/374 [r 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (a) comes into effect on the date specified in the *Gazette* notice, which must be on or after the date of the notice and is to be treated as the date on which the statement is issued; and
 - (b) may be amended, revoked, or replaced in the same way as it may be given.
 
-1992 No 122 s 172ZK; 1986 No 5 [s 26](../1986/5-commerce-act-1986.md#DLM88258); 2004 No 115 [s 115](../2004/115-crown-entities-act-2004.md#DLM330364)
+1992 No 122 [s 172ZK](../1992/122-electricity-act-1992.md#DLM284101); 1986 No 5 [s 26](../1986/5-commerce-act-1986.md#DLM88258); 2004 No 115 [s 115](../2004/115-crown-entities-act-2004.md#DLM330364)
 
 <a id="DLM2634342"></a>
 
@@ -866,15 +900,12 @@ SR 2003/374 [r 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (5) Subsections (3) and (4) do not limit subsection (1).
 
-(6) In this section,—
-
-**pricing methodologies** has the meaning given in [section 52C](../1986/5-commerce-act-1986.md#DLM1685406) of the Commerce Act 1986
-
-**specified person** means a person (other than an industry participant) who is involved in both classes of industry participant that are the subject of any provisions made in accordance with subsection (3).
+(6) In this section, **pricing methodologies** has the meaning given in [section 52C](../1986/5-commerce-act-1986.md#DLM1685406) of the Commerce Act 1986.
 
 <details><summary>Amendment history</summary>
 
 - Section 32: replaced, on 1 September 2022, by [section 14](../2022/46-electricity-industry-amendment-act-2022.md#LMS543417) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+- Section 32(6): replaced, on 30 March 2025, by [section 56](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS940097) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 
 </details>
 
@@ -1282,23 +1313,32 @@ The purposes for which the powers in [section 46](#DLM3019723) may be exercised 
 
 #### 46 Authority's monitoring, investigation, enforcement, and review powers
 
-(1) The Authority may exercise the powers in this section only for a purpose described in [section 45](#DLM2936200).
+(1) The Authority may exercise the powers in this section,—
 
-(2) The Authority may require an industry participant to do any of the following:
+- (a) in relation to an industry participant, only for a purpose described in [section 45](#DLM2936200); and
+- (b) in relation to a specified person, only for a purpose described in [section 45(a)(i) or (b)](#DLM2936200).
 
-- (a) provide, within any reasonable time specified by the Authority, any information, papers, recordings, and documents that are in the possession, or under the control, of the participant and that are requested for the purpose:
+(2) The Authority may require an industry participant or a specified person to do any of the following:
+
+- (a) provide, within any reasonable time specified by the Authority, any information, papers, recordings, and documents that are in the possession, or under the control, of the participant or specified person and that are requested for the purpose:
 - (b) permit its officers or employees to be interviewed (which interview may be recorded) and ensure as far as possible that they are made available for interview and answer truthfully and fully any questions put to them:
+- (ba) if a specified person is a natural person, make themselves available for interview (which may be recorded) and to answer truthfully and fully any questions put to them:
 - (c) give all other assistance that may be reasonable and necessary to enable the Authority to carry out its functions and exercise its powers.
 
 (3) Nothing in this section requires a person to give the Authority access to any premises, except for a purpose described in [section 45(b)](#DLM2936200) and under a warrant issued under [section 47](#DLM3019724).
 
-(4) If an industry participant, whether directly or through an officer or employee, fails to comply with a requirement of the Authority under this section, the failure is treated as if it were a breach of the Code and the Authority may apply to the Rulings Panel for any order under [section 54](#DLM2634394).
+(4) If an industry participant or a specified person, whether directly or through an officer or employee, fails to comply with a requirement of the Authority under this section, the failure is treated as if it were a breach of the Code and the Authority may apply to the Rulings Panel for any order under [section 54](#DLM2634394).
 
 1992 No 122 [s 172KB](../1992/122-electricity-act-1992.md#DLM283761)
 
 <details><summary>Amendment history</summary>
 
 - Section 46 heading: amended, on 1 September 2022, by [section 22](../2022/46-electricity-industry-amendment-act-2022.md#LMS543437) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+- Section 46(1): replaced, on 30 March 2025, by [section 57(1)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS940124) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 46(2): amended, on 30 March 2025, by [section 57(2)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS940124) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 46(2)(a): amended, on 30 March 2025, by [section 57(3)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS940124) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 46(2)(ba): inserted, on 30 March 2025, by [section 57(4)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS940124) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 46(4): amended, on 30 March 2025, by [section 57(5)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS940124) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 
 </details>
 
@@ -1306,9 +1346,9 @@ The purposes for which the powers in [section 46](#DLM3019723) may be exercised 
 
 #### 47 Power to search
 
-(1) The Authority may, for a purpose specified in [section 45(b)](#DLM2936200), authorise an employee of the Authority (an **authorised person**) to search, under a warrant issued under subsection (2), any place named in the warrant for the purpose of ascertaining whether an industry participant has breached, or may breach, this Part, [Part 4](#DLM2634493), the regulations, or the Code.
+(1) The Authority may, for a purpose specified in [section 45(b)](#DLM2936200), authorise an employee of the Authority (an **authorised person**) to search, under a warrant issued under subsection (2), any place named in the warrant for the purpose of ascertaining whether an industry participant or a specified person has breached, or may breach, this Part, [Part 4](#DLM2634493), the regulations, or the Code.
 
-(2) An issuing officer (within the meaning of [section 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012), on an application made in the manner provided in [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781) of Part 4 of that Act, who is satisfied that there are reasonable grounds to believe that it is necessary, for the purpose of ascertaining whether an industry participant has breached, or may breach, this Part, [Part 4](#DLM2634493), the regulations, or the Code, for an authorised person to search any place may, by warrant, authorise that person to search a place specified in the warrant.
+(2) An issuing officer (within the meaning of [section 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012), on an application made in the manner provided in [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781) of Part 4 of that Act, who is satisfied that there are reasonable grounds to believe that it is necessary, for the purpose of ascertaining whether an industry participant or a specified person has breached, or may breach, this Part, [Part 4](#DLM2634493), the regulations, or the Code, for an authorised person to search any place may, by warrant, authorise that person to search a place specified in the warrant.
 
 (3) The provisions of [Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770) of the Search and Surveillance Act 2012 (except for [sections 118](../2012/24-search-and-surveillance-act-2012.md#DLM2136813) and [119](../2012/24-search-and-surveillance-act-2012.md#DLM2136815)) apply, with any necessary modifications.
 
@@ -1316,6 +1356,8 @@ The purposes for which the powers in [section 46](#DLM3019723) may be exercised 
 
 <details><summary>Amendment history</summary>
 
+- Section 47(1): amended, on 30 March 2025, by [section 58](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS940214) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 47(2): amended, on 30 March 2025, by [section 58](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS940214) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 - Section 47(2): amended, on 1 October 2012, by [section 239(2)](../2012/24-search-and-surveillance-act-2012.md#DLM4356303) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 47(3): replaced, on 1 October 2012, by [section 239(3)](../2012/24-search-and-surveillance-act-2012.md#DLM4356303) of the Search and Surveillance Act 2012 (2012 No 24).
 
@@ -1396,11 +1438,18 @@ The purposes for which the powers in [section 46](#DLM3019723) may be exercised 
 
 (1) Nothing in [section 46](#DLM3019723) limits any claim for legal professional privilege.
 
-(2) If the Authority requires an industry participant to do anything referred to in [section 46](#DLM3019723), neither the industry participant nor any officer or employee of the industry participant is excused from answering a question or giving any information or document on the ground that to do so may incriminate or tend to incriminate the industry participant or the officer or employee.
+(2) If the Authority requires an industry participant or a specified person to do anything referred to in [section 46](#DLM3019723), the participant or specified person (as the case may be), and any officer or employee of the participant or specified person, is not excused from answering a question or giving any information or document on the ground that to do so may incriminate or tend to incriminate the participant or the specified person, or the officer or employee.
 
-(3) However, any self-incriminating statement or document made or given by an officer or employee, or an industry participant that is an individual, is not admissible as evidence in any criminal or civil proceedings against that person.
+(3) However, any self-incriminating statement or document made or given by an officer or employee, or an industry participant or a specified person that is an individual, is not admissible as evidence in any criminal or civil proceedings against that person.
 
 1992 No 122 [s 172KC](../1992/122-electricity-act-1992.md#DLM283763)
+
+<details><summary>Amendment history</summary>
+
+- Section 48(2): replaced, on 30 March 2025, by [section 59(1)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS940215) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 48(3): amended, on 30 March 2025, by [section 59(2)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS940215) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
 
 <a id="DLM3019727"></a>
 
@@ -1453,23 +1502,33 @@ SR 2003/374 [rr 143](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 (1) The Authority may at any time apply to the High Court for the grant of an interim injunction—
 
-- (a) restraining an industry participant from doing anything that is in breach of the Code; or
-- (b) requiring an industry participant to do something in accordance with the Code.
+- (a) restraining an industry participant or a specified person from doing anything that is in breach of the Code; or
+- (b) requiring an industry participant or a specified person to do something in accordance with the Code.
 
 (2) The court may grant the injunction if, in the opinion of the court, it is desirable to do so.
 
 (3) Subsection (2) applies, in the case of an injunction under subsection (1)(a),—
 
-- (a) whether or not the participant has done, or omitted to do, that thing; and
-- (b) whether or not there is an imminent danger of substantial damage to any person if the participant does, or omits to do, that thing.
+- (a) whether or not the participant or specified person has done, or omitted to do, that thing; and
+- (b) whether or not there is an imminent danger of substantial damage to any person if the participant or specified person does, or omits to do, that thing.
 
-(4) The court may rescind or vary the injunction on application by the Authority or any participant affected by the injunction.
+(4) The court may rescind or vary the injunction on application by the Authority, any participant, or any specified person affected by the injunction.
 
 (5) The court must not require the Authority, as a condition of granting an interim injunction, to give an undertaking as to damages, and must not, when determining the application, take into account the fact that the Authority is not required to give such an undertaking.
 
 (6) Nothing in this Act or the regulations prevents the Authority from seeking an interim injunction under this section at any time.
 
 SR 2003/374 [r 68](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/374-electricity-governance-regulations-2003.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 51(1)(a): amended, on 30 March 2025, by [section 60(1)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS940218) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 51(1)(b): amended, on 30 March 2025, by [section 60(1)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS940218) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 51(3)(a): amended, on 30 March 2025, by [section 60(2)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS940218) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 51(3)(b): amended, on 30 March 2025, by [section 60(2)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS940218) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 51(4): amended, on 30 March 2025, by [section 60(3)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS940218) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
 
 <a id="DLM2634391"></a>
 
@@ -1500,14 +1559,14 @@ SR 2003/374 [rr 96](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 #### 54 Remedial orders for breach of Code
 
-(1) On determining a complaint that an industry participant has breached the Code, the Rulings Panel may decide that no action should be taken, or do any 1 or more of the following:
+(1) On determining a complaint that an industry participant or a specified person has breached the Code, the Rulings Panel may decide that no action should be taken, or do any 1 or more of the following:
 
-- (a) issue a private warning or reprimand to an industry participant:
-- (b) make an order that a public warning or reprimand be issued to an industry participant:
+- (a) issue a private warning or reprimand to an industry participant or a specified person:
+- (b) make an order that a public warning or reprimand be issued to an industry participant or a specified person:
 - (c) impose additional or more stringent record-keeping or reporting requirements under or in connection with the Code:
-- (d) make a pecuniary penalty order requiring an industry participant to pay a pecuniary penalty to the Crown of an amount not exceeding $2 million and a further amount not exceeding $10,000 for every day or part of a day during which the breach continues (*see* [section 56](#DLM2634396)):
-- (e) make a compensation order requiring an industry participant to pay a sum by way of compensation to any other person:
-- (f) make a compliance order requiring an industry participant that is found not to be complying with the Code to take any action that is necessary to restore it to a position of compliance (*see* [section 57](#DLM2634397)):
+- (d) make a pecuniary penalty order requiring an industry participant or a specified person to pay a pecuniary penalty to the Crown of an amount not exceeding $2 million and a further amount not exceeding $10,000 for every day or part of a day during which the breach continues (*see* [section 56](#DLM2634396)):
+- (e) make a compensation order requiring an industry participant or a specified person to pay a sum by way of compensation to any other person:
+- (f) make a compliance order requiring an industry participant or a specified person that is found not to be complying with the Code to take any action that is necessary to restore it to a position of compliance (*see* [section 57](#DLM2634397)):
 - (g) make orders regarding the reasonable costs of any investigations or proceedings:
 - (h) recommend to the Authority that a change should be made to the Code or the regulations:
 - (i) recommend to the Minister that a change should be made to the regulations or the Act.
@@ -1516,15 +1575,22 @@ SR 2003/374 [rr 96](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (3) Two or more breaches relating to one event or series of closely related events arising from the same cause or circumstance must be treated as a single breach.
 
-(4) The Rulings Panel may also decide to make orders regarding the reasonable costs of any investigations or proceedings on determining that an industry participant has not breached the Code.
+(4) The Rulings Panel may also decide to make orders regarding the reasonable costs of any investigations or proceedings on determining that an industry participant or a specified person has not breached the Code.
 
 1992 No 122 [s 172KE](../1992/122-electricity-act-1992.md#DLM283767)
 
 <details><summary>Amendment history</summary>
 
+- Section 54(1): amended, on 30 March 2025, by [section 61](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS940219) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 54(1)(a): amended, on 30 March 2025, by [section 61](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS940219) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 54(1)(b): amended, on 30 March 2025, by [section 61](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS940219) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 - Section 54(1)(d): replaced, on 1 September 2022, by [section 24(1)](../2022/46-electricity-industry-amendment-act-2022.md#LMS631862) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+- Section 54(1)(d): amended, on 30 March 2025, by [section 61](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS940219) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 54(1)(e): amended, on 30 March 2025, by [section 61](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS940219) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 54(1)(f): amended, on 30 March 2025, by [section 61](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS940219) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 - Section 54(3): inserted, on 1 September 2022, by [section 24(2)](../2022/46-electricity-industry-amendment-act-2022.md#LMS631862) of the Electricity Industry Amendment Act 2022 (2022 No 46).
 - Section 54(4): inserted, on 1 September 2022, by [section 24(2)](../2022/46-electricity-industry-amendment-act-2022.md#LMS631862) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+- Section 54(4): amended, on 30 March 2025, by [section 61](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS940219) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 
 </details>
 
@@ -1558,19 +1624,24 @@ SR 2003/374 [rr 96](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - (b) the impact of the breach on other industry participants:
 - (c) the extent to which the breach was inadvertent, negligent, deliberate, or otherwise:
 - (d) the circumstances in which the breach occurred:
-- (e) any previous breach of the Code by the industry participant:
-- (f) whether the industry participant disclosed the matter to the Authority:
+- (e) any previous breach of the Code by the industry participant or specified person:
+- (f) whether the industry participant or specified person disclosed the matter to the Authority:
 - (g) the length of time the breach remained unresolved:
-- (h) the participant’s actions on learning of the breach:
-- (i) any benefit that the participant obtained, or expected to obtain, as a result of the breach:
-- (ia) the impact of the penalty on the participant and on the electricity industry:
+- (h) the participant’s or specified person’s actions on learning of the breach:
+- (i) any benefit that the participant or specified person obtained, or expected to obtain, as a result of the breach:
+- (ia) the impact of the penalty on the participant or specified person and on the electricity industry:
 - (j) any other matters that the Rulings Panel thinks fit.
 
 SR 2003/374 [r 109](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/374-electricity-governance-regulations-2003.md)
 
 <details><summary>Amendment history</summary>
 
+- Section 56(2)(e): amended, on 30 March 2025, by [section 62(1)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS940221) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 56(2)(f): amended, on 30 March 2025, by [section 62(1)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS940221) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 56(2)(h): amended, on 30 March 2025, by [section 62(2)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS940221) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 56(2)(i): amended, on 30 March 2025, by [section 62(3)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS940221) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 - Section 56(2)(ia): inserted, on 1 September 2022, by [section 25](../2022/46-electricity-industry-amendment-act-2022.md#LMS631863) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+- Section 56(2)(ia): amended, on 30 March 2025, by [section 62(3)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS940221) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 
 </details>
 
@@ -1578,12 +1649,13 @@ SR 2003/374 [r 109](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 #### 57 Offence to breach certain orders of Rulings Panel
 
-An industry participant that breaches a compliance order made under [section 54(1)(f)](#DLM2634394), or an order made under section 54(1)(c), commits an offence and is liable on conviction to a fine not exceeding $20,000.
+An industry participant or specified person that breaches a compliance order made under [section 54(1)(f)](#DLM2634394), or an order made under section 54(1)(c), commits an offence and is liable on conviction to a fine not exceeding $20,000.
 
 SR 2003/374 [r 108](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/374-electricity-governance-regulations-2003.md)
 
 <details><summary>Amendment history</summary>
 
+- Section 57: amended, on 30 March 2025, by [section 63](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS940223) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 - Section 57: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -1653,9 +1725,15 @@ Every order of the Rulings Panel under section 54 or 58—
 
 #### 63 Appeal on ground of lack of jurisdiction
 
-An industry participant that is affected by a decision of the Rulings Panel may appeal that decision to the High Court on the ground of lack of jurisdiction.
+An industry participant or a specified person that is affected by a decision of the Rulings Panel may appeal that decision to the High Court on the ground of lack of jurisdiction.
 
 1992 No 122 [s 172KH](../1992/122-electricity-act-1992.md#DLM283776)
+
+<details><summary>Amendment history</summary>
+
+- Section 63: amended, on 30 March 2025, by [section 64](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS940224) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
 
 <a id="DLM2634404"></a>
 
@@ -1669,7 +1747,7 @@ There is a right of appeal to the High Court, on a question of law only, against
 
 #### 65 Appeal against certain orders of Rulings Panel
 
-(1) The Authority or an industry participant may appeal to the High Court against the following orders made by the Rulings Panel:
+(1) The Authority, an industry participant, or a specified person may appeal to the High Court against the following orders made by the Rulings Panel:
 
 - (a) an order requiring a public warning or reprimand to be issued ([section 54(1)(b)](#DLM2634394)):
 - (b) a pecuniary penalty order, or the amount payable under a pecuniary penalty order ([section 54(1)(d)](#DLM2634394)):
@@ -1680,16 +1758,18 @@ There is a right of appeal to the High Court, on a question of law only, against
 
 (2) An industry participant may appeal to the High Court against a suspension order or termination order made by the Rulings Panel.
 
-(3) An industry participant may exercise a right of appeal under this section only if the participant is—
+(3) An industry participant or a specified person may exercise a right of appeal under this section only if the participant or specified person is—
 
-- (a) an industry participant in whose favour or against whom the order of the Rulings Panel is made; or
-- (b) an industry participant who joined or was joined as a party to the proceeding that is the subject of the appeal.
+- (a) an industry participant or a specified person in whose favour or against whom the order of the Rulings Panel is made; or
+- (b) an industry participant or a specified person who joined or was joined as a party to the proceeding that is the subject of the appeal.
 
 1992 No 122 [ss 172KK](../1992/122-electricity-act-1992.md#DLM283782), [172KL](../1992/122-electricity-act-1992.md#DLM283784)
 
 <details><summary>Amendment history</summary>
 
+- Section 65(1): amended, on 30 March 2025, by [section 65(1)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS940225) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 - Section 65(1)(e): amended, on 1 September 2022, by [section 26](../2022/46-electricity-industry-amendment-act-2022.md#LMS654974) of the Electricity Industry Amendment Act 2022 (2022 No 46).
+- Section 65(3): replaced, on 30 March 2025, by [section 65(2)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS940225) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 
 </details>
 
@@ -2454,7 +2534,7 @@ The trustees of a customer trust and the trustees of a community trust must, wit
 - (a) having been made aware that supply to the place has ceased in the circumstances described in [section 106(2)(a)](#DLM2634513), fails to resume supply as soon as is reasonable in the circumstances; or
 - (b) knowingly ceases to supply line function services or electricity (as the case may be) to the place, other than in the circumstances described in [section 106(2)(b) or (c)](#DLM2634513).
 
-(5) In this section and sections 106 to 108,—
+(5) In this section and [sections 106 to 108](#DLM2634513),—
 
 **landowner**, in relation to a place, means a person who owns the lines or electrical installations at the place, being lines or electrical installations to which a distributor's lines are connected
 
@@ -2639,15 +2719,17 @@ The trustees of a customer trust and the trustees of a community trust must, wit
 
 (1) The Governor-General may, by Order in Council made on the recommendation of the Minister responsible for [Part 2](#DLM2634327), given after consulting the Authority, make regulations for all or any of the following purposes:
 
-- (a) requiring industry participants to report breaches or possible breaches of the Code, and prescribing procedures relating to such reporting:
+- (a) requiring industry participants or specified persons to report breaches or possible breaches of the Code, and prescribing procedures relating to such reporting:
 - (b) prescribing the practices and procedures of the Authority in relation to monitoring compliance with the Code:
 - (c) prescribing the practices and procedures of the Authority and the Rulings Panel in relation to the investigation of breaches and possible breaches of the Code (including the appointment and powers of investigators) and other enforcement measures:
 - (d) prescribing the information that the Authority must or may require from industry participants generally, or classes of industry participants, and regulating what it must or may do with such information:
+- (da) prescribing the information that the Authority must or may require from specified persons, and regulating what it must or may do with such information:
 - (e) regulating the membership and operation of the Rulings Panel:
 - (f) identifying the kinds of appeals and disputes that may be determined by the Rulings Panel:
 - (g) prescribing, both generally and in relation to specific kinds of appeal or dispute, practices and procedures of the Rulings Panel for dealing with appeals and disputes, whether those appeals and disputes are identified in the regulations or the Code:
 - (h) prescribing determinations, orders, or directions, or imposing limits on any determinations, orders, or directions, that the Rulings Panel may make in relation to specific kinds of appeals and disputes (whether those appeals and disputes are identified in the regulations or the Code), and providing for any associated rights of appeal:
 - (i) restricting or limiting the amount of liability of, or the amount of any penalty that may be imposed upon, an industry participant or class of industry participant:
+- (ia) restricting or limiting the amount of liability of, or the amount of any penalty that may be imposed upon, a specified person:
 - (j) identifying regulations the breach of which are to be treated as a breach of the Code:
 - (k) providing for offences, punishable on conviction by a fine not exceeding $20,000, for breaching any regulation made under this section or breaching any order made by the Rulings Panel under the regulations.
 
@@ -2672,6 +2754,9 @@ The trustees of a customer trust and the trustees of a community trust must, wit
 
 <details><summary>Amendment history</summary>
 
+- Section 112(1)(a): amended, on 30 March 2025, by [section 66(1)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS940239) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 112(1)(da): inserted, on 30 March 2025, by [section 66(2)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS940239) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 112(1)(ia): inserted, on 30 March 2025, by [section 66(3)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS940239) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 - Section 112(1)(k): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 112(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
@@ -3065,7 +3150,7 @@ The purposes of [sections 121 to 126](#DLM3002223) are—
 
 (1) [Sections 88 to 121](../1991/69-resource-management-act-1991.md#DLM233858) and [127](../1991/69-resource-management-act-1991.md#DLM235220) of the Resource Management Act 1991 do not apply in respect of any matters under [sections 121 to 125](#DLM3002223).
 
-(2) There are no other appeal rights in respect of any matters under[sections 121 to 125](#DLM3002223).
+(2) There are no other appeal rights in respect of any matters under [sections 121 to 125](#DLM3002223).
 
 (3) To avoid doubt, the Waitaki Catchment Water Allocation Regional Plan is not changed by this Act, and its effect on permits that are transferred or changed under this subpart is not affected by the transfer or change.
 
@@ -3582,7 +3667,7 @@ On and after the commencement date, every reference in a document (other than an
 
 > **Authority** means the Electricity Authority established under the Electricity Industry Act 2010
 
-(2) [Section 2(1)](#DLM3019705) is amended by repealing the definition of **Electricity Commission**.
+(2) [Section 2(1)](../1986/5-commerce-act-1986.md#DLM87631) is amended by repealing the definition of **Electricity Commission**.
 
 <a id="DLM2634580"></a>
 
@@ -5124,6 +5209,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11): [Part 7](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS940091)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
