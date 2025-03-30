@@ -10,9 +10,9 @@ gazetted: "2016-02-18"
 
 # Health and Safety at Work (Adventure Activities) Regulations 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/19-health-and-safety-at-work-adventure-activities-regulations-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/19-health-and-safety-at-work-adventure-activities-regulations-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/19-health-and-safety-at-work-adventure-activities-regulations-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/19/en/2024-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/19-health-and-safety-at-work-adventure-activities-regulations-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/19-health-and-safety-at-work-adventure-activities-regulations-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/19-health-and-safety-at-work-adventure-activities-regulations-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/19/en/2025-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2024
+**Version as at:** 30 March 2025
 
 Jerry Mateparae, Governor-General
 
@@ -1350,7 +1350,7 @@ SR 2011/367 [r 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 19A Declaration of notifiable incidents
 
-(1) The following incidents, when they occur in connection with an adventure activity, are declared to be notifiable incidents under [section 24(1)(m)](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5976877) of the Act:
+(1) The following incidents, when they occur in connection with an adventure activity, are declared to be notifiable incidents under [section 24(3)](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5976877) of the Act:
 
 - (a) a natural hazard that, taking into account the hazard’s type, severity, and other distinguishing features, is not a hazard routinely encountered during the ordinary course of the adventure activity:
 - (b) entrapment, entanglement, or immobilisation, including while in a vehicle or vessel:
@@ -1371,6 +1371,7 @@ SR 2011/367 [r 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 <details><summary>Amendment history</summary>
 
 - Regulation 19A: inserted, on 1 April 2024, by [regulation 21](../2023/189-health-and-safety-at-work-adventure-activities-amendment-regulations-2023.md#LMS793203) of the Health and Safety at Work (Adventure Activities) Amendment Regulations 2023 (SL 2023/189).
+- Regulation 19A(1): amended, on 30 March 2025, by [section 55](../../../act/public/2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS964003) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
 
 </details>
 
@@ -1678,6 +1679,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10): [section 55](../../../act/public/2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS964003)
 
 [Health and Safety at Work (Adventure Activities) Amendment Regulations 2023](../2023/189-health-and-safety-at-work-adventure-activities-amendment-regulations-2023.md#LMS777723) (SL 2023/189)
 
