@@ -9,9 +9,9 @@ assent: "2019-10-21"
 
 # Partnership Law Act 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/53-partnership-law-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/53-partnership-law-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/53-partnership-law-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/53/en/2022-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/53-partnership-law-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/53-partnership-law-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/53-partnership-law-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/53/en/2025-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 June 2022
+**Version as at:** 30 March 2025
 
 **Assent:** 21 October 2019
 
@@ -665,11 +665,20 @@ The firm must indemnify a partner for payments made, and personal liabilities in
 
 #### 47 Entitlement to interest
 
-(1) If a partner makes, for the purpose of the partnership, an actual payment or an advance that is more than the capital that the partner has agreed to provide, the partner is entitled to interest at the rate of 5% per year from the date of the payment or advance.
+(1) If a partner makes, for the purpose of the partnership, an actual payment or an advance that is more than the capital that the partner has agreed to provide, the partner is entitled to interest from the date of the payment or advance.
+
+(1A) The interest must be calculated in accordance with [Schedule 2](../2016/51-interest-on-money-claims-act-2016.md#DLM6943385) of the Interest on Money Claims Act 2016.
 
 (2) A partner is not entitled, before the profits are ascertained, to interest on the capital provided by the partner.
 
 1908 No 139 [s 27(c), (d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/139-partnership-act-1908.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 47(1): amended, on 30 March 2025, by [section 153(1)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS563359) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 47(1A): inserted, on 30 March 2025, by [section 153(2)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS563359) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
 
 <a id="LMS206048"></a>
 
@@ -1120,11 +1129,23 @@ When a partnership is dissolved or when a partner leaves the firm, any partner m
 (2) A or A’s estate is entitled, at the option of A or A’s personal representative, to—
 
 - (a) a share of the profits that are made after the dissolution of the partnership and that the court finds to be attributable to the use of A’s share of the partnership assets; or
-- (b) interest at the rate of 5% per year on the amount of A’s share of the partnership assets.
+- (b) interest on the amount of A’s share of the partnership assets.
+
+(2A) The interest—
+
+- (a) is payable from the date of dissolution of the partnership; and
+- (b) must be calculated in accordance with [Schedule 2](../2016/51-interest-on-money-claims-act-2016.md#DLM6943385) of the Interest on Money Claims Act 2016.
 
 (3) Subsection (2) does not apply if there is an agreement to the contrary.
 
 1908 No 139 [s 45(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/139-partnership-act-1908.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 79(2)(b): replaced, on 30 March 2025, by [section 154(1)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS678096) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 79(2A): inserted, on 30 March 2025, by [section 154(2)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS678096) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
 
 <a id="LMS206100"></a>
 
@@ -1248,6 +1269,62 @@ The rules of equity and of common law that apply to a partnership continue to ap
 #### 4 Effect of repeal of Partnership Act 1908
 
 Nothing in this schedule limits [sections 17 to 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) of the Interpretation Act 1999 (for example, the repeal of the [Partnership Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/139-partnership-act-1908.md) by this Act does not affect the validity, invalidity, effect, or consequences of anything done or suffered, the previous operation of the Partnership Act 1908, or the bringing or completion of proceedings that relate to an existing right, interest, title, immunity, or duty).
+
+<a id="LMS1087777"></a>
+
+## Part 2 Provisions relating to Regulatory Systems (Economic Development) Amendment Act 2025
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2: inserted, on 30 March 2025, by [section 155(a)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS945350) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
+
+<a id="LMS1087784"></a>
+
+#### 5 Interpretation
+
+In this Part,—
+
+**commencement date** means the day on which [Part 17](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS563360) of the Regulatory Systems (Economic Development) Amendment Act 2025 comes into force
+
+**former section 47** means section 47 as in force immediately before the commencement date
+
+**former section 79** means section 79 as in force immediately before the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 5: inserted, on 30 March 2025, by [section 155(a)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS945350) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
+
+<a id="LMS1087785"></a>
+
+#### 6 When interest payable on extra payment or advance is calculated under former law
+
+(1) This clause applies to the calculation of interest for the purposes of [section 47](#LMS206047).
+
+(2) Former section 47 continues to apply to the calculation of interest for those purposes if the payment or advance referred to in that section is made before the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 6: inserted, on 30 March 2025, by [section 155(a)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS945350) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
+
+<a id="LMS1087786"></a>
+
+#### 7 When interest payable to outgoing partner or partner’s estate is calculated under former law
+
+(1) This clause applies to the calculation of interest for the purposes of [section 79](#LMS206099).
+
+(2) Former section 79 continues to apply to the calculation of interest for those purposes if the dissolution of the partnership referred to in that section occurs before the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 7: inserted, on 30 March 2025, by [section 155(a)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS945350) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
 
 <a id="LMS206119"></a>
 
@@ -1440,5 +1517,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11): [Part 17](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS563360)
 
 Partnership Law Act 2019 (2019 No 53): [section 34A](#LMS350772)
