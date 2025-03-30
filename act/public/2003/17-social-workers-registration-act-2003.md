@@ -9,9 +9,9 @@ assent: "2003-04-09"
 
 # Social Workers Registration Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/17-social-workers-registration-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/17-social-workers-registration-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/17-social-workers-registration-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/17/en/2023-06-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/17-social-workers-registration-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/17-social-workers-registration-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/17-social-workers-registration-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/17/en/2025-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 June 2023
+**Version as at:** 30 March 2025
 
 **Assent:** 9 April 2003
 
@@ -75,14 +75,14 @@ The purpose of this Act is—
   - (ii) accountable for the way in which they practise; and
 - (b) for the purposes of paragraph (a), to create a framework for the registration of social workers in New Zealand and determine their scopes of practice, and—
   - (i) establish a board to register social workers, and provide for its powers; and
-  - (ii) establish a tribunal to consider complaints about social workers; and
+  - (ii) establish a tribunal to exercise the disciplinary powers over social workers conferred by this Act; and
 - (c) *\[Repealed\]*
 - (d) to enhance the professionalism of social workers.
 
 <details><summary>Amendment history</summary>
 
 - Section 3(b): amended, on 27 February 2021, by [section 4(1)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396622) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
-- Section 3(b)(ii): amended, on 28 February 2019, by [section 144(1)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 3(b)(ii): amended, on 30 March 2025, by [section 4](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968611) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 3(c): repealed, on 27 February 2021, by [section 4(2)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396622) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 
 </details>
@@ -141,7 +141,7 @@ In this Act, unless the context otherwise requires,—
 
 **transition day** means the day 6 months after the commencement of [Parts 2 to 4](#DLM189968)
 
-**Tribunal** means the Social Workers Complaints and Disciplinary Tribunal established by [section 114](#DLM190609)
+**Tribunal** means the Social Workers Disciplinary Tribunal established by [section 114](#DLM190609)
 
 **working day** means a day of the week other than—
 
@@ -160,6 +160,7 @@ In this Act, unless the context otherwise requires,—
 - Section 4 **scope of practice**: replaced, on 27 February 2021, by [section 6(3)](../2019/3-social-workers-registration-legislation-act-2019.md#LMS119745) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 4 **social work service**: inserted, on 28 February 2019, by [section 5(2)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396623) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 4 **social worker**: inserted, on 28 February 2019, by [section 5(2)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396623) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 4 **Tribunal**: amended, on 30 March 2025, by [section 22](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968631) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 4 **working day**: replaced, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section 4 **working day** paragraph (a): replaced, on 12 April 2022, by [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 
@@ -379,12 +380,12 @@ This Act binds the Crown.
 
 (1) A person who has a prescribed qualification for a scope of practice is entitled to be registered within that scope of practice if the Board is satisfied—
 
-- (a) that his or her competence to practise as a social worker has been found satisfactory under [Part 3](#DLM190207); and
-- (b) that he or she is a fit and proper person to practise as a social worker; and
-- (c) that (whether because of the inclusion of an appropriate component in that qualification, or as a result of his or her satisfactory completion of a separate course or courses of training) he or she—
+- (a) that the person’s competence to practise as a social worker has been found satisfactory under [Part 3](#DLM190207); and
+- (b) that the person is a fit and proper person to practise as a social worker; and
+- (c) that (whether because of the inclusion of an appropriate component in that qualification, or as a result of the person’s satisfactory completion of a separate course or courses of training) the person—
   - (i) is competent to practise as a social worker with Māori; and
-  - (ii) is competent to practise as a social worker with different ethnic and cultural groups in New Zealand; and
-- (d) that he or she has enough practical experience in practising as a social worker.
+  - (ii) is competent to practise as a social worker with various ethnic and cultural groups in New Zealand; and
+- (d) that the person has enough practical experience in practising as a social worker.
 
 (2) Subsection (1)(a) applies to a person only if the Board has received information about that person and that information raises doubt about their competence to practise as a social worker.
 
@@ -393,10 +394,15 @@ This Act binds the Crown.
 - Section 6 heading: replaced, on 27 February 2021, by [section 13(1)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396639) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 6(1): amended, on 27 February 2021, by [section 13(2)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396639) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 6(1): amended, on 27 February 2021, by [section 13(3)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396639) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 6(1)(a): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 6(1)(a): amended, on 27 February 2021, by [section 144(2)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 6(1)(b): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 6(1)(b): amended, on 27 February 2021, by [section 144(2)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 6(1)(c): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 6(1)(c)(i): amended, on 27 February 2021, by [section 144(2)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 6(1)(c)(ii): amended, on 30 March 2025, by [section 5](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968612) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 6(1)(c)(ii): amended, on 27 February 2021, by [section 144(2)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 6(1)(d): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 6(1)(d): amended, on 27 February 2021, by [section 144(2)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 6(2): inserted, on 28 February 2019, by [section 12](../2019/3-social-workers-registration-legislation-act-2019.md#LMS118134) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 
@@ -408,34 +414,45 @@ This Act binds the Crown.
 
 A person who does not have a prescribed qualification for a scope of practice is entitled to be registered within that scope of practice if the Board is satisfied that—
 
-- (a) he or she has an overseas qualification equivalent to a prescribed qualification for a scope of practice (except to the extent that it may not include a component whose satisfactory completion ensures that its holder—
+- (a) the person has an overseas qualification equivalent to a prescribed qualification for a scope of practice (except to the extent that it may not include a component whose satisfactory completion ensures that its holder—
   - (i) is competent to practise as a social worker with Māori; and
-  - (ii) is competent to practise as a social worker with different ethnic and cultural groups in New Zealand); and
+  - (ii) is competent to practise as a social worker with various ethnic and cultural groups in New Zealand); and
 - (b) either—
-  - (i) he or she is registered or licensed as a social worker, or as the practitioner of a profession equivalent to that of a social worker, in a State other than New Zealand (whether the State in which the equivalent qualification was obtained or some other State); or
-  - (ii) there are good reasons for his or her not being so registered or licensed; and
-- (c) he or she has satisfactorily completed a course or courses of training ensuring that he or she—
+  - (i) the person is registered or licensed as a social worker, or as the practitioner of a profession equivalent to that of a social worker, in a State other than New Zealand (whether the State in which the equivalent qualification was obtained or some other State); or
+  - (ii) there are good reasons for the person not being so registered or licensed; and
+- (c) the person has satisfactorily completed a course or courses of training ensuring that the person—
   - (i) is competent to practise as a social worker with Māori; and
-  - (ii) is competent to practise as a social worker with different ethnic and cultural groups in New Zealand; and
-- (d) he or she can speak and write English reasonably effectively, and understand spoken and written English reasonably well; and
-- (e) he or she has enough practical experience in practising as a social worker; and
-- (f) his or her competence to practise as a social worker has been found satisfactory under [Part 3](#DLM190207); and
-- (g) he or she is a fit and proper person to practise as a social worker; and
-- (h) he or she intends to live and practise as a social worker in New Zealand.
+  - (ii) is competent to practise as a social worker with various ethnic and cultural groups in New Zealand; and
+- (d) the person can speak and write English reasonably effectively, and understand spoken and written English reasonably well; and
+- (e) the person has enough practical experience in practising as a social worker; and
+- (f) the person’s competence to practise as a social worker has been found satisfactory under [Part 3](#DLM190207); and
+- (g) the person is a fit and proper person to practise as a social worker; and
+- (h) the person intends to live and practise as a social worker in New Zealand.
 
 <details><summary>Amendment history</summary>
 
 - Section 7 heading: replaced, on 27 February 2021, by [section 14(1)](../2019/3-social-workers-registration-legislation-act-2019.md#LMS35524) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 7: amended, on 27 February 2021, by [section 14(2)](../2019/3-social-workers-registration-legislation-act-2019.md#LMS35524) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 7: amended, on 27 February 2021, by [section 14(3)](../2019/3-social-workers-registration-legislation-act-2019.md#LMS35524) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 7(a): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 7(a): amended, on 27 February 2021, by [section 14(2)](../2019/3-social-workers-registration-legislation-act-2019.md#LMS35524) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 7(a)(i): amended, on 27 February 2021, by [section 144(2)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 7(a)(ii): amended, on 30 March 2025, by [section 22](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968631) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 7(a)(ii): amended, on 27 February 2021, by [section 144(2)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 7(b)(i): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+- Section 7(b)(ii): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+- Section 7(c): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 7(c)(i): amended, on 27 February 2021, by [section 144(2)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 7(c)(ii): amended, on 30 March 2025, by [section 22](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968631) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 7(c)(ii): amended, on 27 February 2021, by [section 144(2)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 7(d): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+- Section 7(e): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 7(e): amended, on 27 February 2021, by [section 144(2)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 7(f): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 7(f): amended, on 27 February 2021, by [section 144(2)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 7(g): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 7(g): amended, on 27 February 2021, by [section 144(2)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 7(h): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 7(h): amended, on 27 February 2021, by [section 144(2)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 
 </details>
@@ -723,25 +740,33 @@ If an authorisation includes a condition referred to in [section 8B(3)(a)](#LMS4
 
 (1) The Board may decide that the applicant should be registered fully if—
 
-- (a) he or she has neither a recognised New Zealand qualification nor an overseas qualification equivalent to a recognised New Zealand qualification; but
+- (a) the applicant has neither a prescribed qualification nor an overseas qualification equivalent to a prescribed qualification; but
 - (b) the Board is satisfied that—
-  - (i) his or her practical experience in practising as a social worker in New Zealand is enough to compensate for the lack of such a qualification; and
-  - (ii) his or her competence to practise as a social worker has been found satisfactory under [Part 3](#DLM190207); and
-  - (iii) he or she is a fit and proper person to practise as a social worker; and
-  - (iv) that (whether as a result of his or her satisfactory completion of a course or courses of training, or because his or her practical experience in practising as a social worker in New Zealand is enough to compensate for not having completed such a course) he or she—
+  - (i) the applicant’s practical experience in practising as a social worker in New Zealand is enough to compensate for the lack of such a qualification; and
+  - (ii) the applicant’s competence to practise as a social worker has been found satisfactory under [Part 3](#DLM190207); and
+  - (iii) the applicant is a fit and proper person to practise as a social worker; and
+  - (iv) that (whether as a result of the applicant’s satisfactory completion of a course or courses of training, or because the applicant’s practical experience in practising as a social worker in New Zealand is enough to compensate for not having completed such a course) the applicant—
     - (A) is competent to practise as a social worker with Māori; and
-    - (B) is competent to practise as a social worker with different ethnic and cultural groups in New Zealand.
+    - (B) is competent to practise as a social worker with various ethnic and cultural groups in New Zealand.
 
-(2) Subsection (1) overrides [section 12](#DLM189978).
+(2) Subsection (1) overrides [section 8F](#LMS456477).
 
 <details><summary>Amendment history</summary>
 
+- Section 13(1)(a): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+- Section 13(1)(a): amended, on 30 March 2025, by [section 6(1)](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968613) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+- Section 13(1)(b)(i): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 13(1)(b)(i): amended, on 27 February 2021, by [section 144(2)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 13(1)(b)(ii): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 13(1)(b)(ii): amended, on 27 February 2021, by [section 144(2)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 13(1)(b)(iii): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 13(1)(b)(iii): amended, on 27 February 2021, by [section 144(2)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 13(1)(b)(iv): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 13(1)(b)(iv): amended, on 27 February 2021, by [section 144(2)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 13(1)(b)(iv)(A): amended, on 27 February 2021, by [section 144(2)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 13(1)(b)(iv)(B): amended, on 30 March 2025, by [section 22](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968631) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 13(1)(b)(iv)(B): amended, on 27 February 2021, by [section 144(2)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 13(2): amended, on 30 March 2025, by [section 6(2)](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968613) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 
 </details>
 
@@ -767,7 +792,7 @@ The Board must decide that the applicant should be registered provisionally if s
 
 #### 15 Criteria for temporary registration
 
-The Board must decide that the applicant should be registered temporarily if satisfied that he or she—
+The Board must decide that the applicant should be registered temporarily if satisfied that the applicant—
 
 - (a) is a fit and proper person to practise as a social worker; and
 - (b) can speak and write English reasonably effectively, and understand spoken and written English reasonably well; and
@@ -776,6 +801,7 @@ The Board must decide that the applicant should be registered temporarily if sat
 
 <details><summary>Amendment history</summary>
 
+- Section 15: amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 15: amended, on 28 February 2019, by [section 26](../2019/3-social-workers-registration-legislation-act-2019.md#LMS35526) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 15(a): amended, on 27 February 2021, by [section 144(2)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 15(c): amended, on 27 February 2021, by [section 144(2)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
@@ -787,9 +813,16 @@ The Board must decide that the applicant should be registered temporarily if sat
 
 #### 16 Applications by certain people previously registered
 
-(1) If the Tribunal has under [section 84(1)(b)](#DLM190267) imposed conditions that a person must meet before being re-registered, the Board must not decide that the person should be registered unless satisfied that he or she has met the conditions.
+(1) If the Tribunal has under [section 84(1)(b)](#DLM190267) imposed conditions that a person must meet before being re-registered, the Board must not decide that the person should be registered unless satisfied that the person has met the conditions.
 
-(2) Subsection (1) overrides [sections 6](#DLM189970), [7](#DLM189971), and [12 to 15](#DLM189978).
+(2) Subsection (1) overrides [sections 6](#DLM189970), [7](#DLM189971), [8F](#LMS456477), and [13 to 15](#DLM189979).
+
+<details><summary>Amendment history</summary>
+
+- Section 16(1): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+- Section 16(2): amended, on 30 March 2025, by [section 7](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968614) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+
+</details>
 
 <a id="DLM189983"></a>
 
@@ -866,18 +899,23 @@ The Board must decide that the applicant should be registered temporarily if sat
 
 #### 21 Surrender of certificate of registration
 
-(1) The cancellation or suspension of a social worker’s registration cancels any certificate of registration he or she holds.
+(1) The cancellation or suspension of a social worker’s registration cancels any certificate of registration the social worker holds.
 
-(2) A person must deliver to the Registrar the certificate of registration he or she holds, within 14 days after the Registrar—
+(2) A person must deliver to the Registrar the certificate of registration the social worker holds, within 14 days after the Registrar—
 
-- (a) gives him or her notice that his or her registration has been cancelled or suspended; or
-- (b) gives him or her—
-  - (i) notice that conditions (or varied conditions) have been placed on his or her registration; and
+- (a) gives the social worker notice that the social worker’s registration has been cancelled or suspended; or
+- (b) gives the social worker—
+  - (i) notice that conditions (or varied conditions) have been placed on the social worker’s registration; and
   - (ii) a new certificate of registration containing the current conditions.
 
 <details><summary>Amendment history</summary>
 
+- Section 21(1): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 21(1): amended, on 28 February 2019, by [section 144(1)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 21(2): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+- Section 21(2)(a): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+- Section 21(2)(b): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+- Section 21(2)(b)(i): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 21(2)(b)(i): amended, on 28 February 2019, by [section 33(1)](../2019/3-social-workers-registration-legislation-act-2019.md#LMS121890) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 21(2)(b)(ii): amended, on 28 February 2019, by [section 33(1)](../2019/3-social-workers-registration-legislation-act-2019.md#LMS121890) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 21(2)(b)(ii): amended, on 28 February 2019, by [section 33(2)](../2019/3-social-workers-registration-legislation-act-2019.md#LMS121890) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
@@ -914,7 +952,7 @@ The Board must decide that the applicant should be registered temporarily if sat
 
 (1) The Board must not direct the renewal of provisional registration unless satisfied,—
 
-- (a) in the case of an applicant to whom [section 14](#DLM189980) applies, that he or she—
+- (a) in the case of an applicant to whom [section 14](#DLM189980) applies, that the applicant—
   - (i) still intends to work towards meeting the criteria in [section 6](#DLM189970) or [section 7](#DLM189971) within the time frame originally set by the Board; or
   - (ii) still intends to work towards meeting the criteria in [section 6](#DLM189970) or [section 7](#DLM189971), but within a time frame longer than that originally set by the Board, and has good reasons for needing the longer time frame; and
 - (b) in any other case, that the applicant is still in the process of working towards meeting the criteria in [section 6](#DLM189970) or [section 7](#DLM189971), and—
@@ -925,6 +963,7 @@ The Board must decide that the applicant should be registered temporarily if sat
 
 <details><summary>Amendment history</summary>
 
+- Section 23(1)(a): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 23(1)(a): amended, on 28 February 2019, by [section 34](../2019/3-social-workers-registration-legislation-act-2019.md#LMS70854) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 
 </details>
@@ -998,22 +1037,26 @@ The Board must decide that the applicant should be registered temporarily if sat
 (1) If an application for a practising certificate complies with [section 26](#DLM189995) and subsection (3) does not apply to the applicant, the applicant must be treated as holding a practising certificate between the time the Registrar receives the application and the earlier of—
 
 - (a) the time the Registrar issues a practising certificate to the applicant; and
-- (b) the time the Registrar notifies the applicant in writing that he or she refuses to issue a practising certificate.
+- (b) the time the Registrar notifies the applicant in writing that the Registrar refuses to issue a practising certificate.
 
-(2) If an application for a practising certificate complies with [section 26](#DLM189995) but subsection (3) applies to the applicant, the applicant does not hold a practising certificate until the Registrar issues one to him or her.
+(2) If an application for a practising certificate complies with [section 26](#DLM189995) but subsection (3) applies to the applicant, the applicant does not hold a practising certificate until the Registrar issues one to the applicant.
 
 (3) This subsection applies to an applicant for a practising certificate if—
 
-- (a) he or she is a social worker whose registration is suspended; or
+- (a) the applicant is a social worker whose registration is suspended; or
 - (b) *\[Repealed\]*
 - (c) the Registrar—
-  - (i) has previously notified the applicant that he or she refuses to issue a practising certificate to the applicant; and
+  - (i) has previously notified the applicant that the Registrar refuses to issue a practising certificate to the applicant; and
   - (ii) has not later issued a practising certificate to the applicant.
 
 <details><summary>Amendment history</summary>
 
+- Section 27(1)(b): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+- Section 27(2): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+- Section 27(3)(a): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 27(3)(a): amended, on 28 February 2019, by [section 144(1)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 27(3)(b): repealed, on 28 February 2019, by [section 38](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396645) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 27(3)(c)(i): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 
 </details>
 
@@ -1047,7 +1090,7 @@ The Board must decide that the applicant should be registered temporarily if sat
 
 #### 30 Restrictions on issue of practising certificates
 
-(1) The Registrar must refer an application for a practising certificate to the Board if he or she—
+(1) The Registrar must refer an application for a practising certificate to the Board if the Registrar—
 
 - (a) believes on reasonable grounds that—
   - (i) the applicant has not completed a competence assessment required by this Act; or
@@ -1070,6 +1113,7 @@ The Board must decide that the applicant should be registered temporarily if sat
 
 <details><summary>Amendment history</summary>
 
+- Section 30(1): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 30(1)(b)(ii): amended, on 27 February 2021, by [section 144(2)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 30(1)(b)(ii): amended, on 28 February 2019, by [section 42(1)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396647) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 30(1)(b)(iii): amended, on 27 February 2021, by [section 144(2)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
@@ -1116,15 +1160,17 @@ The Board must decide that the applicant should be registered temporarily if sat
 
 (4) The notice must also state the substance of the grounds on which the Board is considering whether to act.
 
-(5) A person exercising his or her right to be heard personally is entitled to be accompanied by 1 person of his or her choice who agrees to attend.
+(5) A person exercising the person’s right to be heard personally is entitled to be accompanied by 1 person of the person’s choice who agrees to attend.
 
-(6) The Board may permit a person exercising his or her right to be heard personally to be accompanied by any number of people of his or her choice who agree to attend, in addition to the person by whom he or she is entitled to be accompanied by subsection (5).
+(6) The Board may permit a person exercising the person’s right to be heard personally to be accompanied by any number of people of the person’s choice who agree to attend, in addition to the person by whom the person is entitled to be accompanied by subsection (5).
 
 <details><summary>Amendment history</summary>
 
 - Section 32(1)(a): amended, on 27 February 2021, by [section 46(1)](../2019/3-social-workers-registration-legislation-act-2019.md#LMS109244) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 32(3)(a)(i): amended, on 27 February 2021, by [section 46(2)](../2019/3-social-workers-registration-legislation-act-2019.md#LMS109244) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 32(3)(b): amended, on 28 February 2019, by [section 45(3)](../2019/3-social-workers-registration-legislation-act-2019.md#LMS130507) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 32(5): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+- Section 32(6): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 
 </details>
 
@@ -1214,7 +1260,7 @@ The Board must decide that the applicant should be registered temporarily if sat
   - (i) cancelled under any of [sections 24](#DLM189992), [83(1)(a)(i)](#DLM190266), [127](#DLM190624), [128](#DLM190625), [129](#DLM190627), [131](#DLM190629), [132](#DLM190630), and [133(6)(b)(ii)](#DLM190631); or
   - (ii) suspended under any of [sections 45(1)(b)(ii)](#DLM190217), [49(2)(b)](#DLM190225), [57(2)(b)(ii)](#DLM190234), [57A](#LMS166701), [77(1)(a)](#DLM190260), [83(1)(a)(i)](#DLM190266), and [133(6)(b)(i)](#DLM190631).
 
-(2) If subsection (1) applies to the holder of a practising certificate that was issued in hard copy, he or she (or, in the case of a holder who has died, his or her personal representative) must deliver it to the Registrar within 14 days of receiving from the Registrar notice of the cancellation, suspension, or requirement for endorsement of changes to social work services or conditions (unless any of the things referred to in that subsection have been lifted or revoked).
+(2) If subsection (1) applies to the holder of a practising certificate that was issued in hard copy, the holder (or, in the case of a holder who has died, the holder’s personal representative) must deliver it to the Registrar within 14 days of receiving from the Registrar notice of the cancellation, suspension, or requirement for endorsement of changes to social work services or conditions (unless any of the things referred to in that subsection have been lifted or revoked).
 
 (3) If subsection (1) applies to the holder of a practising certificate that was issued electronically, they (or, in the case of a holder who has died, their personal representative) must, within 7 days of receiving notice of the cancellation, suspension, or requirement for endorsement of changes to social work services or conditions, acknowledge receipt of that notice to the Registrar.
 
@@ -1223,6 +1269,7 @@ The Board must decide that the applicant should be registered temporarily if sat
 - Section 36(1)(b): amended, on 27 February 2021, by [section 54(1)](../2019/3-social-workers-registration-legislation-act-2019.md#LMS130627) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 36(1)(c)(ii): amended, on 28 February 2019, by [section 53(2)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396652) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 36(1)(c)(ii): amended, on 28 February 2019, by [section 53(3)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396652) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 36(2): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 36(2): amended, on 27 February 2021, by [section 54(2)](../2019/3-social-workers-registration-legislation-act-2019.md#LMS130627) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 36(2): amended, on 28 February 2019, by [section 53(4)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396652) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 36(2): amended, on 28 February 2019, by [section 53(5)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396652) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
@@ -1272,16 +1319,16 @@ The Board must decide that the applicant should be registered temporarily if sat
 
 (1) At any time, the Board must find a person's competence to practise as a social worker is satisfactory for the purposes of this Act if—
 
-- (a) they have completed a competence assessment required by the Board for the purpose of determining whether their competence to practise as a social worker is satisfactory for the purposes of this Act; and
-- (b) in the Board's opinion, reached in the light of the outcome of the assessment, he or she—
-  - (i) has the skill and knowledge required to practise as a social worker in accordance with his or her registration (or proposed registration); and
+- (a) the person has completed a competence assessment required by the Board for the purpose of determining whether their competence to practise as a social worker is satisfactory for the purposes of this Act; and
+- (b) in the Board's opinion, reached in the light of the outcome of the assessment, the person—
+  - (i) has the skill and knowledge required to practise as a social worker in accordance with the person’s registration (or proposed registration); and
   - (ii) meets the professional standards reasonably to be expected of a social worker.
 
 (2) The Board may direct the Registrar to arrange for the applicants for registration to complete competence assessments for the purposes of subsection (1)(a).
 
 (2A) In the case of an applicant to whom [section 6](#DLM189970) applies, the Board can give a direction under subsection (2) only if section 6(2) applies.
 
-(3) Subsection (1) does not prevent the Board, when reviewing under [section 39](#DLM190210) a person's competence to practise as a social worker, from concluding, without the person's having completed a competence assessment, that it has no reason to believe that his or her competence may be unsatisfactory.
+(3) Subsection (1) does not prevent the Board, when reviewing under [section 39](#DLM190210) a person's competence to practise as a social worker, from concluding, without the person's having completed a competence assessment, that it has no reason to believe that the person’s competence may be unsatisfactory.
 
 <details><summary>Amendment history</summary>
 
@@ -1289,9 +1336,13 @@ The Board must decide that the applicant should be registered temporarily if sat
 - Section 38(1): amended, on 28 February 2019, by [section 57(1)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396653) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 38(1): amended, on 28 February 2019, by [section 57(2)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396653) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 38(1)(a): replaced, on 28 February 2019, by [section 57(3)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396653) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 38(1)(a): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+- Section 38(1)(b): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+- Section 38(1)(b)(i): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 38(1)(b)(i): amended, on 27 February 2021, by [section 144(2)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 38(1)(b)(ii): amended, on 28 February 2019, by [section 144(1)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 38(2A): inserted, on 28 February 2019, by [section 57(4)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396653) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 38(3): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 38(3): amended, on 27 February 2021, by [section 144(2)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 
 </details>
@@ -1373,7 +1424,7 @@ The Board must decide that the applicant should be registered temporarily if sat
 
 (1) The Board may at any time review a social worker’s competence to practise as a social worker, including if the Board receives information that reflects adversely on the social worker’s competence, for example, a report under [section 38B](#LMS166233).
 
-(2) Promptly after being notified of a determination under [section 71(1)(a)](#DLM190253) that the Board should review a social worker’s competence to practise as a social worker, the Board must review his or her competence to practise as a social worker.
+(2) Promptly after being notified of a determination under [section 71(1)(a)](#DLM190253) that the Board should review a social worker’s competence to practise as a social worker, the Board must review the social worker’s competence to practise as a social worker.
 
 <details><summary>Amendment history</summary>
 
@@ -1381,6 +1432,7 @@ The Board must decide that the applicant should be registered temporarily if sat
 - Section 39(1): amended, on 27 February 2021, by [section 144(2)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 39(1): amended, on 28 February 2019, by [section 61](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396657) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 39(1): amended, on 28 February 2019, by [section 144(1)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 39(2): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 39(2): amended, on 27 February 2021, by [section 144(2)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 39(2): amended, on 28 February 2019, by [section 144(1)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 
@@ -1393,16 +1445,16 @@ The Board must decide that the applicant should be registered temporarily if sat
 (1) When reviewing a social worker’s competence to practise as a social worker, the Board must—
 
 - (a) give the social worker written notice—
-  - (i) stating why his or her competence to practise as a social worker is being reviewed; and
-  - (ii) describing any information relating to his or her competence to practise as a social worker it has in its possession; and
-  - (iii) stating that he or she has a reasonable opportunity to make written submissions and to be heard on the review, either personally or by a representative; and
-- (b) give him or her a reasonable opportunity to make written submissions and to be heard on the review, either personally or by a representative.
+  - (i) stating why the social worker’s competence to practise as a social worker is being reviewed; and
+  - (ii) describing any information relating to the social worker’s competence to practise as a social worker it has in its possession; and
+  - (iii) stating that the social worker has a reasonable opportunity to make written submissions and to be heard on the review, either personally or by a representative; and
+- (b) give the social worker a reasonable opportunity to make written submissions and to be heard on the review, either personally or by a representative.
 
 (2) A statement under subsection (1)(a)(i) must contain enough detail to inform the social worker clearly of the particular grounds for the review.
 
-(3) A social worker exercising his or her right to be heard personally is entitled to be accompanied by 1 person of his or her choice who agrees to attend.
+(3) A social worker exercising the social worker’s right to be heard personally is entitled to be accompanied by 1 person of the social worker’s choice who agrees to attend.
 
-(4) The Board may permit a social worker exercising his or her right to be heard personally to be accompanied by any number of people of his or her choice who agree to attend, in addition to the person by whom he or she is entitled to be accompanied by subsection (3).
+(4) The Board may permit a social worker exercising the social worker’s right to be heard personally to be accompanied by any number of people of the social worker’s choice who agree to attend, in addition to the person by whom the social worker is entitled to be accompanied by subsection (3).
 
 (5) Except as provided in subsections (1) to (4) and [clause 33(1)](#DLM190946) of Schedule 1, the review may be conducted as the Board thinks fit.
 
@@ -1410,8 +1462,15 @@ The Board must decide that the applicant should be registered temporarily if sat
 
 - Section 40(1): amended, on 27 February 2021, by [section 144(2)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 40(1): amended, on 28 February 2019, by [section 144(1)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 40(1)(a)(i): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 40(1)(a)(i): amended, on 27 February 2021, by [section 144(2)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 40(1)(a)(ii): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 40(1)(a)(ii): amended, on 27 February 2021, by [section 144(2)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 40(1)(a)(iii): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+- Section 40(1)(b): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+- Section 40(3): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+- Section 40(4): editorial change made by the PCO, on 7 May 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(ii) and (iv)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 40(4): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 
 </details>
 
@@ -1419,7 +1478,7 @@ The Board must decide that the applicant should be registered temporarily if sat
 
 #### 41 Actions after review of competence
 
-(1) If, after reviewing a social worker's competence to practise as a social worker, the Board is satisfied that he or she should complete a competence assessment, it may direct the Registrar to arrange for the social worker to complete a competence assessment.
+(1) If, after reviewing a social worker's competence to practise as a social worker, the Board is satisfied that the social worker should complete a competence assessment, it may direct the Registrar to arrange for the social worker to complete a competence assessment.
 
 (2) The Board may also direct the Registrar to place conditions in the social worker’s individual scope of practice or cancel or vary an existing condition.
 
@@ -1434,6 +1493,7 @@ The Board must decide that the applicant should be registered temporarily if sat
 
 <details><summary>Amendment history</summary>
 
+- Section 41(1): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 41(1): amended, on 27 February 2021, by [section 144(2)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 41(1): amended, on 28 February 2019, by [section 144(1)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 41(2): amended, on 27 February 2021, by [section 62(1)](../2019/3-social-workers-registration-legislation-act-2019.md#LMS87455) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
@@ -1528,7 +1588,7 @@ The Board must decide that the applicant should be registered temporarily if sat
 - (a) a copy of the proposed direction; and
 - (b) notice stating—
   - (i) why the Board proposes to give the direction; and
-  - (ii) that he or she has a reasonable opportunity to make written submissions and to be heard on the matter, either personally or by a representative; and
+  - (ii) that the social worker has a reasonable opportunity to make written submissions and to be heard on the matter, either personally or by a representative; and
 - (c) a copy of any written information and a written summary of any other information on which the Board is relying in proposing to give the direction.
 
 (3) The statement under subsection (2)(b)(i) must contain enough detail to inform the person clearly of the particular grounds for the proposal to give the direction.
@@ -1542,9 +1602,9 @@ The Board must decide that the applicant should be registered temporarily if sat
 
 (6) Failing a competence assessment is not in itself grounds for the taking of disciplinary action.
 
-(7) A person exercising his or her right to be heard personally is entitled to be accompanied by 1 person of his or her choice who agrees to attend.
+(7) A person exercising the person’s right to be heard personally is entitled to be accompanied by 1 person of the person’s choice who agrees to attend.
 
-(8) The Board may permit a person exercising his or her right to be heard personally to be accompanied by any number of people of his or her choice who agree to attend, in addition to the person by whom he or she is entitled to be accompanied by subsection (7).
+(8) The Board may permit a person exercising the person’s right to be heard personally to be accompanied by any number of people of the person’s choice who agree to attend, in addition to the person by whom the person is entitled to be accompanied by subsection (7).
 
 (9) Nothing in this section prevents the Board from, at any time, exercising its power under [section 57A](#LMS166701) to give interim directions relating to a social worker’s registration or practising certificate.
 
@@ -1554,7 +1614,10 @@ The Board must decide that the applicant should be registered temporarily if sat
 - Section 45(1): amended, on 28 February 2019, by [section 144(1)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 45(1)(b)(i): replaced, on 27 February 2021, by [section 67](../2019/3-social-workers-registration-legislation-act-2019.md#LMS110915) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 45(2): amended, on 28 February 2019, by [section 144(1)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 45(2)(b)(ii): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 45(2)(c): amended, on 28 February 2019, by [section 66(1)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396659) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 45(7): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+- Section 45(8): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 45(9): inserted, on 28 February 2019, by [section 66(2)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396659) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 
 </details>
@@ -1615,20 +1678,25 @@ The Board must decide that the applicant should be registered temporarily if sat
 - (h) a finding or an order has been made against A in professional disciplinary proceedings or an investigation, and A has not satisfied the Board that the finding or order does not reflect adversely upon A’s fitness to practise as a social worker:
 - (i) the Board is satisfied on reasonable grounds that A may endanger the health or safety of a member or members of the public.
 
-(3) In the case only of an applicant for registration, the Board may reserve its decision on whether he or she is a fit and proper person to practise as a social worker if it is satisfied—
+(3) In the case only of an applicant for registration, the Board may reserve its decision on whether the applicant is a fit and proper person to practise as a social worker if it is satisfied—
 
 - (a) that—
-  - (i) professional disciplinary proceedings are being taken against him or her (whether in New Zealand or overseas); or
-  - (ii) a licensing or registration organisation (whether in New Zealand or overseas) is making investigations that may lead to the taking of professional disciplinary proceedings against him or her; or
-  - (iii) the Health and Disability Commissioner is making investigations that may lead to the taking of professional disciplinary proceedings against him or her; and
-- (b) that the circumstances suggest a reasonable possibility that he or she is not a fit and proper person to practise as a social worker.
+  - (i) professional disciplinary proceedings are being taken against the applicant (whether in New Zealand or overseas); or
+  - (ii) a licensing or registration organisation (whether in New Zealand or overseas) is making investigations that may lead to the taking of professional disciplinary proceedings against the applicant; or
+  - (iii) the Health and Disability Commissioner is making investigations that may lead to the taking of professional disciplinary proceedings against the applicant; and
+- (b) that the circumstances suggest a reasonable possibility that the applicant is not a fit and proper person to practise as a social worker.
 
 <details><summary>Amendment history</summary>
 
 - Section 47 heading: amended, on 27 February 2021, by [section 144(2)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 47(1): replaced, on 28 February 2019, by [section 69](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396662) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 47(2): replaced, on 28 February 2019, by [section 69](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396662) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 47(3): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 47(3): amended, on 27 February 2021, by [section 144(2)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 47(3)(a)(i): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+- Section 47(3)(a)(ii): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+- Section 47(3)(a)(iii): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+- Section 47(3)(b): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 47(3)(b): amended, on 27 February 2021, by [section 144(2)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 
 </details>
@@ -1670,7 +1738,7 @@ The Board must consider whether a person is a fit and proper person to practise 
 
 - (a) promptly after receiving from the Registrar a valid application for registration made by the person; or
 - (aa) promptly after receiving an application by the person for a practising certificate that has been referred by the Registrar under [section 30(1)(b)(iii)](#DLM189999) or (2A); or
-- (b) promptly after receiving a report under [section 47A](#LMS166345) or being notified of a determination under [section 71(1)(a)](#DLM190253) that the Board should review his or her fitness.
+- (b) promptly after receiving a report under [section 47A](#LMS166345) or being notified of a determination under [section 71(1)(a)](#DLM190253) that the Board should review the person’s fitness.
 
 <details><summary>Amendment history</summary>
 
@@ -1678,6 +1746,7 @@ The Board must consider whether a person is a fit and proper person to practise 
 - Section 48: amended, on 27 February 2021, by [section 144(2)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 48(a): amended, on 28 February 2019, by [section 71(1)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396666) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 48(aa): inserted, on 28 February 2019, by [section 71(2)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396666) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 48(b): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 48(b): amended, on 28 February 2019, by [section 71(3)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396666) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 
 </details>
@@ -1686,10 +1755,10 @@ The Board must consider whether a person is a fit and proper person to practise 
 
 #### 49 Action if Board considers social worker not fit and proper
 
-(1) This section applies to a social worker if, after receiving a report under [section 47A](#LMS166345) or being notified of a determination under [section 71(1)(a)](#DLM190253) that the Board should review his or her fitness, the Board—
+(1) This section applies to a social worker if, after receiving a report under [section 47A](#LMS166345) or being notified of a determination under [section 71(1)(a)](#DLM190253) that the Board should review the social worker’s fitness, the Board—
 
-- (a) has considered whether he or she is a fit and proper person to practise as a social worker; and
-- (b) determines that he or she may not be a fit and proper person to practise as a social worker.
+- (a) has considered whether the social worker is a fit and proper person to practise as a social worker; and
+- (b) determines that the social worker may not be a fit and proper person to practise as a social worker.
 
 (2) If this section applies to a social worker, the Board may—
 
@@ -1700,7 +1769,7 @@ The Board must consider whether a person is a fit and proper person to practise 
 
 - (a) notice stating—
   - (i) why the Board proposes to give the direction; and
-  - (ii) that he or she has a reasonable opportunity to make written submissions and to be heard on the matter, either personally or by a representative; and
+  - (ii) that the social worker has a reasonable opportunity to make written submissions and to be heard on the matter, either personally or by a representative; and
 - (b) a copy of any written information and a written summary of any other information on which the Board is relying in proposing to give the direction.
 
 (4) The statement under subsection (3)(a)(i) must contain enough detail to inform the person clearly of the particular grounds for the proposal to give the direction.
@@ -1714,24 +1783,30 @@ The Board must consider whether a person is a fit and proper person to practise 
 
 (7) The suspension does not take effect until the social worker is given a copy of the direction (*see* [section 145](#DLM190650)).
 
-(8) A person exercising his or her right to be heard personally is entitled to be accompanied by 1 person of his or her choice who agrees to attend.
+(8) A person exercising the person’s right to be heard personally is entitled to be accompanied by 1 person of the person’s choice who agrees to attend.
 
-(9) The Board may permit a person exercising his or her right to be heard personally to be accompanied by any number of people of his or her choice who agree to attend, in addition to the person by whom he or she is entitled to be accompanied by subsection (8).
+(9) The Board may permit a person exercising the person’s right to be heard personally to be accompanied by any number of people of the person’s choice who agree to attend, in addition to the person by whom the person is entitled to be accompanied by subsection (8).
 
 (10) Nothing in this section prevents the Board from, at any time, exercising its power under [section 57A](#LMS166701) to give interim directions relating to a social worker’s registration or practising certificate.
 
 <details><summary>Amendment history</summary>
 
 - Section 49 heading: amended, on 28 February 2019, by [section 144(1)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 49(1): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 49(1): amended, on 28 February 2019, by [section 72(1)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396667) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 49(1): amended, on 28 February 2019, by [section 144(1)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 49(1)(a): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 49(1)(a): amended, on 27 February 2021, by [section 144(2)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 49(1)(b): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 49(1)(b): amended, on 27 February 2021, by [section 144(2)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 49(2): amended, on 28 February 2019, by [section 144(1)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 49(3): amended, on 28 February 2019, by [section 144(1)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 49(3)(a)(ii): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 49(3)(b): amended, on 28 February 2019, by [section 72(2)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396667) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 49(5)(b): amended, on 27 February 2021, by [section 144(2)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 49(7): amended, on 28 February 2019, by [section 72(3)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396667) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 49(8): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+- Section 49(9): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 49(10): inserted, on 28 February 2019, by [section 72(4)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396667) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 
 </details>
@@ -1784,7 +1859,7 @@ The Board must consider whether a person is a fit and proper person to practise 
 
 - (a) be in writing; and
 - (b) state the reasons for the social worker’s or employer's belief; and
-- (c) if the report is made under subsection (1C), describe the action (if any) the employer has taken in relation to the allegation.
+- (c) if the report is made under subsection (1C), describe the action (if any) the employer has taken in relation to the matter.
 
 (2) No civil, criminal, or disciplinary proceedings may be taken against a person who makes a report under this section, unless that person has acted in bad faith.
 
@@ -1799,6 +1874,7 @@ The Board must consider whether a person is a fit and proper person to practise 
 - Section 51(1B): inserted, on 28 February 2019, by [section 74(2)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396669) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 51(1C): inserted, on 28 February 2019, by [section 74(2)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396669) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 51(1D): inserted, on 28 February 2019, by [section 74(2)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396669) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 51(1D)(c): amended, on 30 March 2025, by [section 8](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968615) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 51(2): replaced, on 28 February 2019, by [section 74(3)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396669) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 51(3): replaced, on 28 February 2019, by [section 74(3)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396669) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 
@@ -1808,12 +1884,13 @@ The Board must consider whether a person is a fit and proper person to practise 
 
 #### 52 Power to seek medical advice
 
-(1) A person who is considering reporting to the Registrar under [section 51](#DLM190228) may seek any medical advice, whether psychiatric or otherwise, he or she thinks appropriate to help him or her form an opinion.
+(1) A person who is considering reporting to the Registrar under [section 51](#DLM190228) may seek any medical advice, whether psychiatric or otherwise, the person thinks appropriate to help the person form an opinion.
 
 (2) A report under [section 51](#DLM190228) must include a copy or (if a copy is not available) a description of any medical advice obtained.
 
 <details><summary>Amendment history</summary>
 
+- Section 52(1): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 52(1): amended, on 28 February 2019, by [section 75(1)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396670) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 52(2): replaced, on 28 February 2019, by [section 75(2)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396670) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 
@@ -1825,13 +1902,14 @@ The Board must consider whether a person is a fit and proper person to practise 
 
 When the Registrar receives a report under [section 51](#DLM190228),—
 
-- (a) he or she must promptly put it before the chairperson of the Board; and
+- (a) the Registrar must promptly put it before the chairperson of the Board; and
 - (b) the chairperson must put it before the Board at its next meeting.
 
 <details><summary>Amendment history</summary>
 
 - Section 53 heading: amended, on 28 February 2019, by [section 76(1)](../2019/3-social-workers-registration-legislation-act-2019.md#LMS35527) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 53: amended, on 28 February 2019, by [section 76(2)](../2019/3-social-workers-registration-legislation-act-2019.md#LMS35527) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 53(a): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 
 </details>
 
@@ -1851,7 +1929,7 @@ When the Registrar receives a report under [section 51](#DLM190228),—
 
 #### 55 Power to order medical examination
 
-(1) If (whether or not as a result of a report under [section 51](#DLM190228)) the Board considers that a social worker may be unable to satisfactorily perform the functions required to practise as a social worker, it may give him or her written notice requiring him or her to submit himself or herself for examination by a medical practitioner chosen by the Board.
+(1) If (whether or not as a result of a report under [section 51](#DLM190228)) the Board considers that a social worker may be unable to satisfactorily perform the functions required to practise as a social worker, it may give the social worker written notice requiring them to attend for medical examination by a medical practitioner chosen by the Board.
 
 (2) The Board must first consult the social worker as to who should undertake the examination, unless—
 
@@ -1869,6 +1947,8 @@ When the Registrar receives a report under [section 51](#DLM190228),—
 
 <details><summary>Amendment history</summary>
 
+- Section 55(1): amended, on 30 March 2025, by [section 9](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968616) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+- Section 55(1): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 55(1): amended, on 28 February 2019, by [section 78(1)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396672) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 55(1): amended, on 28 February 2019, by [section 78(2)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396672) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 55(1): amended, on 28 February 2019, by [section 144(1)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
@@ -1886,10 +1966,10 @@ When the Registrar receives a report under [section 51](#DLM190228),—
 
 (2) The social worker—
 
-- (a) is entitled to have another medical practitioner, chosen by him or her, attend the examination as an observer; and
-- (b) whether or not a medical practitioner chosen by him or her attends, is entitled to be accompanied by 1 person of his or her choice who agrees to attend.
+- (a) is entitled to have another medical practitioner, of the social worker’s choice, attend the examination as an observer; and
+- (b) whether or not a medical practitioner chosen by the social worker attends, is entitled to be accompanied by 1 person of the social worker’s choice who agrees to attend.
 
-(3) The medical practitioner who examines the social worker must, as soon as reasonably practicable after the examination, give the Registrar a written report on the social worker's mental and physical condition (so far as it affects his or her ability to practise satisfactorily as a social worker).
+(3) The medical practitioner who examines the social worker must, as soon as reasonably practicable after the examination, give the Registrar a written report on the social worker's mental and physical condition (so far as it affects the social worker’s ability to practise satisfactorily as a social worker).
 
 (4) Promptly after receiving the report, the Registrar must—
 
@@ -1898,6 +1978,9 @@ When the Registrar receives a report under [section 51](#DLM190228),—
 
 <details><summary>Amendment history</summary>
 
+- Section 56(2)(a): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+- Section 56(2)(b): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+- Section 56(3): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 56(3): amended, on 28 February 2019, by [section 79](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396673) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 
 </details>
@@ -1909,9 +1992,9 @@ When the Registrar receives a report under [section 51](#DLM190228),—
 (1) Subsection (2) applies if a social worker has been given a notice under [section 55](#DLM190232), and—
 
 - (a) either—
-  - (i) the social worker submitted himself or herself for examination as required by the notice, and the Registrar has received a written report on the social worker's mental and physical condition from the medical practitioner named in it; or
-  - (ii) the social worker did not submit himself or herself for examination as required by the notice; and
-- (b) the Registrar has given the social worker notice that he or she has a reasonable opportunity to make written submissions and to be heard on the matter, either personally or by a representative; and
+  - (i) the social worker attended for examination as required by the notice, and the Registrar has received a written report on the social worker's mental and physical condition from the medical practitioner named in it; or
+  - (ii) the social worker did not attend for examination as required by the notice; and
+- (b) the Registrar has given the social worker notice that the social worker has a reasonable opportunity to make written submissions and to be heard on the matter, either personally or by a representative; and
 - (c) the Board has given the social worker that opportunity; and
 - (d) the Board considers that the matter should be dealt with urgently.
 
@@ -1929,7 +2012,7 @@ When the Registrar receives a report under [section 51](#DLM190228),—
 - (a) it is satisfied that—
   - (i) the social worker is unable to satisfactorily perform the functions required to practise as a social worker; and
   - (ii) it is necessary to do so, having regard to the need to protect the health and safety of members of the public; or
-- (b) it has been unable to decide whether the social worker is able to practise satisfactorily as a social worker, because he or she did not submit himself or herself for examination as required by the notice concerned.
+- (b) it has been unable to decide whether the social worker is able to practise satisfactorily as a social worker, because the social worker did not attend for examination as required by the notice concerned.
 
 (3A) The Board must not give a direction under subsection (2)(b)(i) unless it is satisfied that, in addition to the matters in subsection (3), the social worker will be able to satisfactorily perform the functions required to practise as a social worker if they do so in accordance with the proposed change to their scope of practice.
 
@@ -1946,21 +2029,27 @@ When the Registrar receives a report under [section 51](#DLM190228),—
 - (a) the day on which the social worker is given a copy (*see* [section 145](#DLM190650)); or
 - (b) a later day stated in it.
 
-(7) A person exercising his or her right to be heard personally is entitled to be accompanied by 1 person of his or her choice who agrees to attend.
+(7) A person exercising the person’s right to be heard personally is entitled to be accompanied by 1 person of the person’s choice who agrees to attend.
 
-(8) The Board may permit a person exercising his or her right to be heard personally to be accompanied by any number of people of his or her choice who agree to attend, in addition to the person by whom he or she is entitled to be accompanied by subsection (7).
+(8) The Board may permit a person exercising the person’s right to be heard personally to be accompanied by any number of people of the person’s choice who agree to attend, in addition to the person by whom the person is entitled to be accompanied by subsection (7).
 
 <details><summary>Amendment history</summary>
 
 - Section 57 heading: replaced, on 27 February 2021, by [section 81(1)](../2019/3-social-workers-registration-legislation-act-2019.md#LMS110918) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 57(1): amended, on 28 February 2019, by [section 144(1)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 57(1)(a)(i): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+- Section 57(1)(a)(ii): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+- Section 57(1)(b): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 57(2)(b)(i): replaced, on 27 February 2021, by [section 81(2)](../2019/3-social-workers-registration-legislation-act-2019.md#LMS110918) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 57(2)(b)(ii): amended, on 28 February 2019, by [section 80(2)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396674) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 57(3)(a)(i): amended, on 28 February 2019, by [section 80(3)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396674) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 57(3)(b): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 57(3)(b): amended, on 28 February 2019, by [section 80(4)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396674) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 57(3A): inserted, on 27 February 2021, by [section 81(3)](../2019/3-social-workers-registration-legislation-act-2019.md#LMS110918) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 57(4)(b): amended, on 28 February 2019, by [section 80(5)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396674) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 57(6)(a): amended, on 28 February 2019, by [section 80(6)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396674) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 57(7): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+- Section 57(8): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 
 </details>
 
@@ -1983,7 +2072,7 @@ When the Registrar receives a report under [section 51](#DLM190228),—
 
 - (a) because of competence issues, the social worker’s practice poses a risk of serious harm to the public; or
 - (b) the social worker may be unable to satisfactorily perform the functions required to practise as a social worker because of a mental or physical condition; or
-- (c) an investigation under this Act or the [Health and Disability Commissioner Act 1994](../1994/88-health-and-disability-commissioner-act-1994.md#DLM333583), or a criminal proceeding, relating to the social worker is underway and a reasonable doubt is raised about that person’s competence or whether the person is a fit and proper person to practise as a social worker.
+- (c) an investigation under this Act or the [Health and Disability Commissioner Act 1994](../1994/88-health-and-disability-commissioner-act-1994.md#DLM333583), or a criminal proceeding, relating to the social worker is underway, or is reasonably contemplated, and a reasonable doubt is raised about that person’s competence or whether the person is a fit and proper person to practise as a social worker.
 
 (3) The Board may, if the requirements of subsection (2) are met, instead of directing the suspension of a social worker’s registration or practising certificate or both, direct the Registrar to make changes to the social worker’s individual scope of practice under subsection (3A).
 
@@ -1995,7 +2084,7 @@ When the Registrar receives a report under [section 51](#DLM190228),—
 (4) A direction under this section may be made—
 
 - (a) for a period of not more than 10 working days from the date on which a copy of the direction is given to the social worker; and
-- (b) for a further period of 10 days, if that is reasonable and necessary to allow either further investigation or a medical examination to take place.
+- (b) for any further period or periods that are reasonable and necessary to allow the Board to satisfy itself of the matters referred to in [section 58](#DLM190235).
 
 (5) A direction given under this section must—
 
@@ -2006,8 +2095,10 @@ When the Registrar receives a report under [section 51](#DLM190228),—
 
 - Section 57A: inserted, on 28 February 2019, by [section 82](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396675) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 57A heading: amended, on 27 February 2021, by [section 84(1)](../2019/3-social-workers-registration-legislation-act-2019.md#LMS110214) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 57A(2)(c): amended, on 30 March 2025, by [section 10(1)](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968617) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 57A(3): amended, on 27 February 2021, by [section 84(2)](../2019/3-social-workers-registration-legislation-act-2019.md#LMS110214) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 57A(3A): inserted, on 27 February 2021, by [section 84(3)](../2019/3-social-workers-registration-legislation-act-2019.md#LMS110214) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 57A(4): replaced, on 30 March 2025, by [section 10(2)](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968617) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 
 </details>
 
@@ -2035,12 +2126,12 @@ When the Registrar receives a report under [section 51](#DLM190228),—
 
 #### 58 Revocation of suspension or change to individual scope of practice
 
-(1) The Board may give the Registrar a direction to revoke a suspension imposed under [section 57](#DLM190234) or [57A](#LMS166701) if it is satisfied that the social worker concerned—
+(1) The Board must give the Registrar a direction to revoke a suspension imposed under [section 57](#DLM190234) or [57A](#LMS166701) as soon as practicable after the Board is satisfied that the social worker concerned—
 
 - (a) was in fact able to practise satisfactorily as a social worker; or
 - (b) is again able to practise satisfactorily as a social worker.
 
-(2) The Board may give the Registrar a direction to revoke any change made to the individual scope of practice of the social worker under [section 57](#DLM190234) or [57A](#LMS166701) if it is satisfied that the change is no longer necessary.
+(2) The Board must give the Registrar a direction to revoke any change made to the individual scope of practice of the social worker under [section 57](#DLM190234) or [57A](#LMS166701) as soon as practicable after the Board is satisfied that the change is no longer necessary.
 
 (3) The Registrar must take all reasonably practicable steps to ensure that a copy of the direction is given to the social worker within 5 working days after the day on which it is given.
 
@@ -2049,9 +2140,10 @@ When the Registrar receives a report under [section 51](#DLM190228),—
 <details><summary>Amendment history</summary>
 
 - Section 58 heading: replaced, on 27 February 2021, by [section 86(1)](../2019/3-social-workers-registration-legislation-act-2019.md#LMS111131) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
-- Section 58(1): amended, on 28 February 2019, by [section 85(2)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396679) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 58(1): amended, on 30 March 2025, by [section 11(1)](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968618) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 58(1)(a): amended, on 28 February 2019, by [section 85(3)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396679) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 58(1)(b): amended, on 28 February 2019, by [section 85(3)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396679) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 58(2): amended, on 30 March 2025, by [section 11(2)](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968618) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 58(2): amended, on 27 February 2021, by [section 86(2)](../2019/3-social-workers-registration-legislation-act-2019.md#LMS111131) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 
 </details>
@@ -2427,7 +2519,7 @@ As soon as is practicable after a complaint about, or a notice of conviction of,
 
 #### 71 Determination of complaint or notice of conviction by professional conduct committee
 
-(1) As soon as is reasonably practicable after a complaint or notice of conviction is referred to a professional conduct committee, it must determine whether—
+(1) As soon as is reasonably practicable after a complaint or notice of conviction is referred to a professional conduct committee, the committee must make 1 or more of the following determinations—
 
 - (a) the Board should review the competence or fitness of the social worker concerned to practise as a social worker (or both); or
 - (ab) the Board should review the social worker’s individual scope of practice; or
@@ -2443,27 +2535,27 @@ As soon as is practicable after a complaint about, or a notice of conviction of,
 - (c) the committee should submit the complaint or conviction to the Tribunal; or
 - (d) no further steps should be taken under this Act in relation to the complaint or conviction.
 
-(2) In making its determination, the committee—
+(2) In making a determination, the committee—
 
 - (a) may undertake or arrange for any investigations it thinks necessary; and
 - (b) in the case of a complaint, may have regard to—
   - (i) any investigations or considerations of the subject matter of the complaint already carried out (whether by the Commissioner for Children, an employer or former employer of the social worker, or any other person, body, court, or tribunal); and
   - (ii) the consequences (if any) of any investigation or consideration carried out.
 
-(3) Before making its determination,—
+(3) Before making a determination,—
 
 - (a) the committee—
   - (i) must give the social worker a reasonable opportunity to make a written explanation or statement in relation to the complaint or conviction; and
-  - (ii) may, on the social worker's application or of its own motion, give him or her a reasonable opportunity to appear before it to make an explanation or statement in relation to the complaint or conviction; and
+  - (ii) may, on the social worker's application or of its own motion, give the social worker a reasonable opportunity to appear before it to make an explanation or statement in relation to the complaint or conviction; and
 - (b) in the case of a complaint, the committee—
   - (i) must give the complainant a reasonable opportunity to make a written statement in relation to it; and
-  - (ii) may, on the complainant's application or of its own motion, give him or her a reasonable opportunity to appear before the committee to make a statement in relation to it.
+  - (ii) may, on the complainant's application or of its own motion, give the social worker a reasonable opportunity to appear before the committee to make a statement in relation to it.
 
 (4) The committee may require a complaint referred to it to be supported by a statutory declaration.
 
-(5) A person exercising his or her right to appear before the committee to make a statement in relation to a complaint is entitled to be accompanied by 1 person of his or her choice who agrees to attend.
+(5) A person exercising the person’s right to appear before the committee to make a statement in relation to a complaint is entitled to be accompanied by 1 person of the person’s choice who agrees to attend.
 
-(6) The committee may permit a person exercising his or her right to appear before the committee to make a statement in relation to a complaint to be accompanied by any number of people of his or her choice who agree to attend, in addition to the person by whom he or she is entitled to be accompanied by subsection (5).
+(6) The committee may permit a person exercising the person’s right to appear before the committee to make a statement in relation to a complaint to be accompanied by any number of people of the person’s choice who agree to attend, in addition to the person by whom the person is entitled to be accompanied by subsection (5).
 
 (7) If the committee makes a determination that no further steps should be taken under this Act in relation to a complaint or conviction,—
 
@@ -2476,11 +2568,20 @@ As soon as is practicable after a complaint about, or a notice of conviction of,
 
 - Section 71 heading: amended, on 28 February 2019, by [section 96(1)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396695) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 71 heading: amended, on 28 February 2019, by [section 144(1)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 71(1): amended, on 30 March 2025, by [section 12(1)](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968619) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 71(1): amended, on 28 February 2019, by [section 144(1)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 71(1)(a): amended, on 27 February 2021, by [section 144(2)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 71(1)(a): amended, on 28 February 2019, by [section 144(1)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 71(1)(ab): inserted, on 27 February 2021, by [section 97](../2019/3-social-workers-registration-legislation-act-2019.md#LMS110919) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 71(1)(b): replaced, on 28 February 2019, by [section 96(2)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396695) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 71(2): amended, on 30 March 2025, by [section 12(2)](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968619) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+- Section 71(3): amended, on 30 March 2025, by [section 12(2)](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968619) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+- Section 71(3)(a)(ii): editorial change made by the PCO, on 7 May 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(ii) and (iv)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 71(3)(a)(ii): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+- Section 71(3)(b)(ii): editorial change made by the PCO, on 7 May 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(ii) and (iv)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 71(3)(b)(ii): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+- Section 71(5): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+- Section 71(6): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 
 </details>
 
@@ -2559,7 +2660,7 @@ As soon as is practicable after a complaint about, or a notice of conviction of,
 
 (1B) A conciliator (if the committee is not acting as the conciliator) or a mediator must report back to the committee on the outcome of the conciliation meeting or mediation.
 
-(2) If the committee thinks that the complaint has been successfully resolved by agreement, it must promptly give the chairperson of the Tribunal written notice to that effect.
+(2) If the committee thinks that the complaint has been successfully resolved by agreement, it must promptly give the Board written notice to that effect.
 
 (3) If the committee thinks that the complaint has not been successfully resolved by agreement, it must promptly determine whether—
 
@@ -2587,6 +2688,7 @@ As soon as is practicable after a complaint about, or a notice of conviction of,
 - Section 73(1): replaced, on 28 February 2019, by [section 100(2)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396696) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 73(1A): inserted, on 28 February 2019, by [section 100(2)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396696) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 73(1B): inserted, on 28 February 2019, by [section 100(2)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396696) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 73(2): amended, on 30 March 2025, by [section 13](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968620) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 
 </details>
 
@@ -2662,7 +2764,7 @@ A professional conduct committee that lays a charge before the Tribunal may reco
 
 (2) The chairperson must also give a copy of the notice to any complainant.
 
-(3) The notice must require the social worker to inform the Tribunal in writing, not later than a date specified in it (being not less than 10 working days after the date on which the social worker receives the notice), whether he or she wishes to be heard by the Tribunal, either personally or by a representative.
+(3) The notice must require the social worker to inform the Tribunal in writing, not later than a date specified in it (being not less than 10 working days after the date on which the social worker receives the notice), whether the social worker wishes to be heard by the Tribunal, either personally or by a representative.
 
 (4) If the social worker fails to notify the Tribunal as required by subsection (3), the social worker is entitled to appear and to be heard at the hearing, but only on conditions (as to payment of costs and expenses or otherwise) that the Tribunal thinks fit and orders.
 
@@ -2670,6 +2772,7 @@ A professional conduct committee that lays a charge before the Tribunal may reco
 
 - Section 76(1): amended, on 28 February 2019, by [section 144(1)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 76(1)(a): amended, on 28 February 2019, by [section 144(1)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 76(3): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 
 </details>
 
@@ -2756,7 +2859,7 @@ A professional conduct committee that lays a charge before the Tribunal may reco
 
 (4) If the Tribunal of its own motion proposes to make an order under subsection (2), it must consider the matter in private; but the parties to the proceedings and any complainant are entitled to be present and to make submissions.
 
-(5) Even if a hearing of the Tribunal is otherwise held in private, the Tribunal may allow any particular person to attend it if satisfied that he or she has a particular interest in the matter to be heard.
+(5) Even if a hearing of the Tribunal is otherwise held in private, the Tribunal may allow any particular person to attend it if satisfied that the person has a particular interest in the matter to be heard.
 
 (6) An order made under this section continues in force—
 
@@ -2773,6 +2876,7 @@ A professional conduct committee that lays a charge before the Tribunal may reco
 <details><summary>Amendment history</summary>
 
 - Section 79(2A): inserted, on 28 February 2019, by [section 105](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396697) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 79(5): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 
 </details>
 
@@ -2789,14 +2893,14 @@ A professional conduct committee that lays a charge before the Tribunal may reco
 
 (2) Before a witness at a hearing by the Tribunal begins to give oral evidence to which this section applies, the presiding officer must—
 
-- (a) tell the witness that he or she has a right to give the evidence in private; and
+- (a) tell the witness that the witness has a right to give the evidence in private; and
 - (b) ask if the witness wishes to give the evidence in private.
 
 (3) If the witness is aged under 18 years, or is a witness described in subsection (1)(b) and wishes to give the evidence in private, the presiding officer must—
 
 - (a) ensure that only people referred to in subsection (4) are present in the room in which the hearing is being held; and
-- (b) tell the witness that he or she has a right to request the presence of any person of his or her choice who agrees to be present; and
-- (c) tell the social worker that he or she has a right to request the presence of any person of his or her choice who agrees to be present.
+- (b) tell the witness that the witness has a right to request the presence of any person of the witness’s choice who agrees to be present; and
+- (c) tell the social worker that the witness has a right to request the presence of any person of the witness’s choice who agrees to be present.
 
 (4) If the witness is aged under 18 years, or is a witness described in subsection (1)(b) and wishes to give the evidence in private, only the following people may be present in the room while the witness is giving the evidence:
 
@@ -2830,7 +2934,10 @@ A professional conduct committee that lays a charge before the Tribunal may reco
 <details><summary>Amendment history</summary>
 
 - Section 80(1): replaced, on 28 February 2019, by [section 106(1)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396698) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 80(2)(a): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 80(3): amended, on 28 February 2019, by [section 106(2)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396698) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 80(3)(b): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+- Section 80(3)(c): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 80(4): amended, on 28 February 2019, by [section 106(2)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396698) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 80(6): replaced, on 28 February 2019, by [section 106(3)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396698) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 80(6A): inserted, on 28 February 2019, by [section 106(3)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396698) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
@@ -2865,19 +2972,19 @@ A professional conduct committee that lays a charge before the Tribunal may reco
 - (e) has performed a social work service that is included in a scope of practice of the social work profession but is not included in that social worker’s individual scope of practice; or
 - (f) has failed to act in accordance with any condition included in their individual scope of practice.
 
-(2) A social worker is guilty of professional misconduct if he or she—
+(2) A social worker is guilty of professional misconduct if the social worker—
 
 - (a) breaches the code of conduct; or
-- (b) while practising as a social worker, claims or holds himself or herself out to be registered while not holding a current practising certificate; or
+- (b) while practising as a social worker, claims or holds themselves out to be registered while not holding a current practising certificate; or
 - (c) fails to report to the Board as required by [section 51(1A)](#DLM190228); or
 - (d) commits an act or omission that, in the opinion of the Tribunal, has brought or is likely to bring discredit to the social work profession.
 
-(3) The Tribunal must not make an order under [section 83](#DLM190266) in respect of an offence for which a social worker was convicted if, when the Board decided he or she should be registered, it was—
+(3) The Tribunal must not make an order under [section 83](#DLM190266) in respect of an offence for which a social worker was convicted if, when the Board decided the social worker should be registered, it was—
 
 - (a) aware of the conviction; and
 - (b) adequately informed of the circumstances of the offence.
 
-(4) A social worker is not guilty of a disciplinary offence just because he or she has practised honestly and in good faith a theory of social work that is not in conflict with the code of conduct.
+(4) A social worker is not guilty of a disciplinary offence just because the social worker has practised honestly and in good faith a theory of social work that is not in conflict with the code of conduct.
 
 <details><summary>Amendment history</summary>
 
@@ -2888,12 +2995,16 @@ A professional conduct committee that lays a charge before the Tribunal may reco
 - Section 82(1)(d): amended, on 28 February 2019, by [section 107(1)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396699) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 82(1)(e): inserted, on 27 February 2021, by [section 108(3)](../2019/3-social-workers-registration-legislation-act-2019.md#LMS110920) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 82(1)(f): inserted, on 27 February 2021, by [section 108(3)](../2019/3-social-workers-registration-legislation-act-2019.md#LMS110920) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 82(2): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 82(2): amended, on 28 February 2019, by [section 144(1)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 82(2)(b): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 82(2)(b): amended, on 28 February 2019, by [section 107(2)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396699) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 82(2)(b): amended, on 28 February 2019, by [section 107(3)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396699) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 82(2)(c): inserted, on 28 February 2019, by [section 107(4)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396699) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 82(2)(d): inserted, on 28 February 2019, by [section 107(4)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396699) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 82(3): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 82(3): amended, on 28 February 2019, by [section 144(1)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 82(4): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 82(4): amended, on 28 February 2019, by [section 144(1)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 
 </details>
@@ -2906,12 +3017,12 @@ A professional conduct committee that lays a charge before the Tribunal may reco
 
 - (a) an order that—
   - (i) the registration of the social worker concerned be cancelled, or their registration or practising certificate be suspended for a period of not more than 3 years; or
-  - (ii) for a period of not more than 3 years, he or she may practise as a social worker only in accordance with stated conditions in their individual scope of practice (as to employment, supervision, or otherwise):
-- (b) an order that he or she is censured:
-- (c) an order that he or she pay a fine of not more than $10,000 to the Board:
-- (ca) an order that they apologise to the complainant:
-- (d) an order that he or she undergo stated additional training, professional development, or both:
-- (e) an order that he or she pay part or all of the costs and expenses of and incidental to any or all of the following:
+  - (ii) for a period of not more than 3 years, the social worker may practise as a social worker only in accordance with stated conditions in their individual scope of practice (as to employment, supervision, or otherwise):
+- (b) an order that the social worker is censured:
+- (c) an order that the social worker pay a fine of not more than $10,000 to the Board:
+- (ca) an order that the social worker apologise to the complainant:
+- (d) an order that the social worker undergo stated additional training, professional development, or both:
+- (e) an order that the social worker pay part or all of the costs and expenses of and incidental to any or all of the following:
   - (i) any investigation made by the Health and Disability Commissioner under the [Health and Disability Commissioner Act 1994](../1994/88-health-and-disability-commissioner-act-1994.md#DLM333583) in relation to the subject matter of any charge concerned:
   - (ii) any inquiry made by a professional conduct committee in relation to the subject matter of any charge concerned:
   - (iii) the prosecution of any charge concerned by the Director of Proceedings or professional conduct committee:
@@ -2923,7 +3034,7 @@ A professional conduct committee that lays a charge before the Tribunal may reco
 
 (4) The Tribunal must have regard to the amount of any award of damages against the social worker under [section 57](../1994/88-health-and-disability-commissioner-act-1994.md#DLM334121) of the Health and Disability Commissioner Act 1994 in respect of the conduct concerned, when determining—
 
-- (a) whether to make an order that he or she pay a fine; or
+- (a) whether to make an order that the social worker pay a fine; or
 - (b) the amount of any fine.
 
 (5) In this section, **stated conditions or imposition of conditions** includes stating or imposing a new condition or varying or cancelling an existing condition.
@@ -2933,13 +3044,20 @@ A professional conduct committee that lays a charge before the Tribunal may reco
 - Section 83(1)(a)(i): amended, on 28 February 2019, by [section 109(1)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396700) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 83(1)(a)(i): amended, on 28 February 2019, by [section 109(2)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396700) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 83(1)(a)(i): amended, on 28 February 2019, by [section 144(1)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 83(1)(a)(ii): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 83(1)(a)(ii): amended, on 27 February 2021, by [section 110(1)](../2019/3-social-workers-registration-legislation-act-2019.md#LMS110921) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 83(1)(a)(ii): amended, on 28 February 2019, by [section 109(3)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396700) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 83(1)(b): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+- Section 83(1)(c): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 83(1)(ca): inserted, on 28 February 2019, by [section 109(4)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396700) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 83(1)(ca): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+- Section 83(1)(d): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+- Section 83(1)(e): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 83(1)(e)(ii): amended, on 28 February 2019, by [section 144(1)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 83(1)(e)(iii): amended, on 28 February 2019, by [section 144(1)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 83(2): replaced, on 28 February 2019, by [section 109(5)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396700) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 83(2): amended, on 27 February 2021, by [section 110(2)](../2019/3-social-workers-registration-legislation-act-2019.md#LMS110921) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 83(4)(a): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 83(5): inserted, on 27 February 2021, by [section 110(3)](../2019/3-social-workers-registration-legislation-act-2019.md#LMS110921) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 
 </details>
@@ -2950,8 +3068,8 @@ A professional conduct committee that lays a charge before the Tribunal may reco
 
 (1) When making an order that the registration of a social worker be cancelled, the Tribunal may do either or both of the following things:
 
-- (a) fix a date before which he or she may not apply for registration again:
-- (b) impose 1 or more conditions that he or she must satisfy before he or she may apply for registration again.
+- (a) fix a date before which they may not apply for registration again:
+- (b) impose 1 or more conditions that they must satisfy before they may apply for registration again.
 
 (2) The conditions may include any or all of the following:
 
@@ -2964,13 +3082,16 @@ A professional conduct committee that lays a charge before the Tribunal may reco
 
 (3) The Tribunal must not impose a condition under paragraph (b) or paragraph (c) of subsection (2) unless the person consents to the examination, treatment, counselling, or therapy concerned.
 
-(4) If the Tribunal fixes a date before which the person may not apply for registration again, no application for registration from him or her may be received or considered before that date.
+(4) If the Tribunal fixes a date before which the person may not apply for registration again, no application for registration from the person may be received or considered before that date.
 
 (5) Subsection (2) does not limit subsection (1)(b).
 
 <details><summary>Amendment history</summary>
 
 - Section 84(1): amended, on 28 February 2019, by [section 144(1)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 84(1)(a): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+- Section 84(1)(b): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+- Section 84(4): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 
 </details>
 
@@ -3034,9 +3155,9 @@ A professional conduct committee that lays a charge before the Tribunal may reco
 
 #### 88 Rights of appeal
 
-(1) A person may appeal to the District Court against any decision or direction of the Board under this Act that adversely affects him or her (not being a decision or direction affecting a person only because he or she is a person of a particular kind or description).
+(1) A person may appeal to the District Court against any decision or direction of the Board under this Act that adversely affects the person (not being a decision or direction affecting a person only because the person is a person of a particular kind or description).
 
-(2) A person may appeal to the District Court against the whole or any part of a decision or order made in relation to him or her under [Part 4](#DLM190236) (other than a determination of a professional conduct committee).
+(2) A person may appeal to the District Court against the whole or any part of a decision or order made in relation to the person under [Part 4](#DLM190236) (other than a determination of a professional conduct committee).
 
 (3) For the purposes of subsection (2),—
 
@@ -3051,7 +3172,9 @@ A professional conduct committee that lays a charge before the Tribunal may reco
 
 <details><summary>Amendment history</summary>
 
+- Section 88(1): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 88(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 88(2): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 88(2): amended, on 28 February 2019, by [section 144(1)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 88(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 88(3)(c): amended, on 28 February 2019, by [section 144(1)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
@@ -3062,7 +3185,13 @@ A professional conduct committee that lays a charge before the Tribunal may reco
 
 #### 89 Notice of right of appeal
 
-When notifying a person under this Act of any decision or order against which [section 88](#DLM190272) gives him or her a right of appeal, the Registrar must also notify him or her in writing of the right of appeal, and the time within which an appeal must be lodged.
+When notifying a person under this Act of any decision or order against which [section 88](#DLM190272) gives the person a right of appeal, the Registrar must also notify the person in writing of the right of appeal, and the time within which an appeal must be lodged.
+
+<details><summary>Amendment history</summary>
+
+- Section 89: amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+
+</details>
 
 <a id="DLM190274"></a>
 
@@ -3183,7 +3312,13 @@ On any appeal under this Part, the District Court may order the person or body w
 
 <a id="DLM190281"></a>
 
-## Part 6 Social Workers Registration Board and Social Workers Complaints and Disciplinary Tribunal
+## Part 6 Social Workers Registration Board and Social Workers Disciplinary Tribunal
+
+<details><summary>Amendment history</summary>
+
+- Part 6 heading: amended, on 30 March 2025, by [section 22](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968631) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+
+</details>
 
 ### Social Workers Registration Board
 
@@ -3227,7 +3362,7 @@ On any appeal under this Part, the District Court may order the person or body w
 - (c) to maintain the Register:
 - (d) if it thinks fit, to adopt conditions subject to which the individual scopes of practice of all social workers, or of all social workers of a particular description, must be issued:
 - (e) to consider applications for practising certificates referred to it by the Registrar:
-- (f) to recognise or prescribe New Zealand educational qualifications for the purposes of this Act:
+- (f) to prescribe New Zealand educational qualifications for the purposes of this Act and monitor the provision and delivery of those qualifications:
 - (g) to review the competence of social workers:
 - (ga) to review social workers’ fitness to practise:
 - (h) to establish and maintain a code of conduct for social workers:
@@ -3269,7 +3404,7 @@ On any appeal under this Part, the District Court may order the person or body w
 <details><summary>Amendment history</summary>
 
 - Section 99(1)(d): amended, on 27 February 2021, by [section 113](../2019/3-social-workers-registration-legislation-act-2019.md#LMS119141) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
-- Section 99(1)(f): amended, on 28 February 2019, by [section 112(1)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396701)) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 99(1)(f): replaced, on 30 March 2025, by [section 14](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968621) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 99(1)(ga): inserted, on 28 February 2019, by [section 112(2)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396701) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 99(1)(h): amended, on 28 February 2019, by [section 144(1)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 99(1)(m): repealed, on 28 February 2019, by [section 112(3)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396701) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
@@ -3297,7 +3432,13 @@ On any appeal under this Part, the District Court may order the person or body w
 The Board—
 
 - (a) must maintain mechanisms (for example, appointing advisory committees or forming separate caucuses) to ensure that there are at all times readily accessible to it the views of Pacific people; and
-- (b) must either maintain, or from time to time set in place as the need arises, mechanisms to ensure that it has access to the views of other ethnic and cultural groups in New Zealand.
+- (b) must either maintain, or from time to time set in place as the need arises, mechanisms to ensure that it has access to the views of various ethnic and cultural groups in New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Section 101(b): amended, on 30 March 2025, by [section 15](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968622) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+
+</details>
 
 <a id="DLM190290"></a>
 
@@ -3423,7 +3564,7 @@ In addition to the information required by [section 151](../2004/115-crown-entit
 - (e) the issue of copies of certificates:
 - (f) the supply of a copy of an entry in the Register:
 - (g) inspecting the Register, or any other document kept by the Board that is open for inspection:
-- (h) supplying to any social worker any document, other than a certificate of registration, required by him or her for the purpose of seeking registration overseas:
+- (h) supplying to any social worker any document, other than a certificate of registration, required by the social worker for the purpose of seeking registration overseas:
 - (i) sitting any examination set or assessment recognised by the Board:
 - (j) the setting and conduct of competence assessments:
 - (k) any other matter relating to anything the Board is required to do in order to carry out its functions.
@@ -3445,6 +3586,7 @@ In addition to the information required by [section 151](../2004/115-crown-entit
 <details><summary>Amendment history</summary>
 
 - Section 108(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 108(1)(h): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 108(1)(h): amended, on 28 February 2019, by [section 144(1)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 108(1)(i): amended, on 28 February 2019, by [section 117(1)](../2019/3-social-workers-registration-legislation-act-2019.md#LMS71141) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 108(1)(j): amended, on 28 February 2019, by [section 117(2)](../2019/3-social-workers-registration-legislation-act-2019.md#LMS71141) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
@@ -3544,13 +3686,26 @@ In addition to the information required by [section 151](../2004/115-crown-entit
 
 The provisions set out in [Schedule 1](#DLM190656) apply to the Board.
 
-### Social Workers Complaints and Disciplinary Tribunal
+### Social Workers Disciplinary Tribunal
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 30 March 2025, by [section 22](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968631) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+
+</details>
 
 <a id="DLM190609"></a>
 
-#### 114 Social Workers Complaints and Disciplinary Tribunal established
+#### 114 Social Workers Disciplinary Tribunal established
 
-This section establishes the Social Workers Complaints and Disciplinary Tribunal.
+This section establishes the Social Workers Disciplinary Tribunal.
+
+<details><summary>Amendment history</summary>
+
+- Section 114 heading: amended, on 30 March 2025, by [section 16(1)](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968623) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+- Section 114: amended, on 30 March 2025, by [section 16(2)](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968623) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+
+</details>
 
 <a id="DLM190610"></a>
 
@@ -3575,15 +3730,19 @@ The Tribunal's functions are—
 
 (1) The Tribunal comprises the following members appointed by the Minister:
 
-- (a) a chairperson and a deputy chairperson (who must each be a barrister or solicitor of the High Court of not less than 7 years’ practice, whether or not the person holds or has held judicial office); and
-- (b) 5 social workers (not being social workers whose registration or practising certificate is suspended); and
+- (a) a chairperson and 1 or more deputy chairpersons; and
+- (b) at least 5 social workers to enable the Tribunal to be constituted; and
 - (c) at least 1 layperson.
 
-(2) A member of the Board is not eligible to be a member of the Tribunal.
+(2) A person referred to in subsection (1)(a) must be a barrister or solicitor of the High Court of not less than 7 years’ practice, whether or not the person holds or has held judicial office.
+
+(3) A person referred to in subsection (1)(b) must not be a person whose registration or practising certificate is suspended.
+
+(4) A member of the Board is not eligible to be a member of the Tribunal.
 
 <details><summary>Amendment history</summary>
 
-- Section 116(1): replaced, on 28 February 2019, by [section 119](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396704) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 116: replaced, on 30 March 2025, by [section 17](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968625) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 
 </details>
 
@@ -3593,18 +3752,20 @@ The Tribunal's functions are—
 
 In considering the suitability of any person to be appointed to the Tribunal under [section 116(1)(b)](#DLM190611), the Minister must—
 
-- (a) have regard not only to the person’s qualifications but also to his or her knowledge and experience of matters likely to come before the Tribunal; and
+- (a) have regard not only to the person’s qualifications but also to the person’s knowledge and experience of matters likely to come before the Tribunal; and
 - (b) *\[Repealed\]*
 - (c) have regard to the need to ensure that the Tribunal has—
   - (i) enough people who represent Māori; and
-  - (ii) enough people who represent different ethnic and cultural groups in New Zealand.
+  - (ii) enough people who represent various ethnic and cultural groups in New Zealand.
 
 <details><summary>Amendment history</summary>
 
 - Section 117: amended, on 28 February 2019, by [section 120(1)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396705) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 117: amended, on 28 February 2019, by [section 120(2)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396705) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 117(a): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 117(a): amended, on 28 February 2019, by [section 120(3)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396705) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 117(b): repealed, on 28 February 2019, by [section 120(4)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396705) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 117(c)(ii): amended, on 30 March 2025, by [section 22](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968631) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 
 </details>
 
@@ -3614,13 +3775,13 @@ In considering the suitability of any person to be appointed to the Tribunal und
 
 (1) The Minister must remove a person from the Tribunal if—
 
-- (a) he or she is adjudged bankrupt under the [Insolvency Act 2006](../2006/55-insolvency-act-2006.md#DLM385298); or
-- (b) 5 years has elapsed since the date on which he or she was appointed to the Tribunal; or
-- (c) he or she gives the Minister written notice asking to be removed from the Tribunal.
+- (a) the person is adjudged bankrupt under the [Insolvency Act 2006](../2006/55-insolvency-act-2006.md#DLM385298); or
+- (b) 5 years has elapsed since the date on which the person was appointed to the Tribunal; or
+- (c) the person gives the Minister written notice asking to be removed from the Tribunal.
 
 (2) The Minister may remove a person from the Tribunal if the chairperson recommends the person’s removal—
 
-- (a) because the person is unable to perform his or her duties adequately; or
+- (a) because the person is unable to perform the person’s duties adequately; or
 - (b) for neglect of duty or misconduct, proved to the chairperson's satisfaction.
 
 (3) A person may not be removed from the Tribunal under paragraph (b) or paragraph (c) of subsection (1) until any hearings in respect of which that person was appointed to the Tribunal have concluded.
@@ -3630,10 +3791,14 @@ In considering the suitability of any person to be appointed to the Tribunal und
 <details><summary>Amendment history</summary>
 
 - Section 118(1): amended, on 28 February 2019, by [section 121(1)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396706) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 118(1)(a): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 118(1)(a): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
+- Section 118(1)(b): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+- Section 118(1)(c): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 118(1)(c): amended, on 28 February 2019, by [section 121(1)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396706) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 118(2): amended, on 28 February 2019, by [section 121(1)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396706) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 118(2): amended, on 28 February 2019, by [section 121(2)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396706) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 118(2)(a): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 
 </details>
 
@@ -3644,7 +3809,7 @@ In considering the suitability of any person to be appointed to the Tribunal und
 (1) For the purposes of a particular hearing, the Tribunal comprises,—
 
 - (a) as presiding officer, the chairperson of the Tribunal or a deputy chairperson chosen by the chairperson; and
-- (b) of the 5 members who are social workers appointed under [section 116(1)(b)](#DLM190611), 3 members chosen by the chairperson; and
+- (b) of the members who are social workers appointed under [section 116(1)(b)](#DLM190611), 3 members chosen by the chairperson; and
 - (c) the layperson appointed under [section 116(1)(c)](#DLM190611) or, if 2 or more persons are appointed, 1 of those persons chosen by the chairperson.
 
 (2) A hearing of the Tribunal—
@@ -3657,6 +3822,7 @@ In considering the suitability of any person to be appointed to the Tribunal und
 <details><summary>Amendment history</summary>
 
 - Section 119(1): replaced, on 28 February 2019, by [section 122](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396707) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 119(1)(b): amended, on 30 March 2025, by [section 22](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968631) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 
 </details>
 
@@ -3734,9 +3900,16 @@ The Registrar must keep the Register in 3 separate parts—
 
 On payment of the fee (if any) set by the Board, the Registrar must give a person who asks for it a certificate—
 
-- (a) stating all the current information then entered in the Register in relation to a particular person (other than his or her home address); and
-- (b) stating that it is all the current information then entered in the Register in relation to the person (other than his or her home address); and
+- (a) stating all the current information then entered in the Register in relation to a particular person (other than the person’s home address); and
+- (b) stating that it is all the current information then entered in the Register in relation to the person (other than the person’s home address); and
 - (c) signed and dated by the Registrar.
+
+<details><summary>Amendment history</summary>
+
+- Section 124(a): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+- Section 124(b): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+
+</details>
 
 <a id="DLM190622"></a>
 
@@ -3819,7 +3992,7 @@ On payment of the fee (if any) set by the Board, the Registrar must give a perso
 
 - (a) has stopped practising as a social worker; or
 - (b) is living, or intends to continue to live, overseas; or
-- (c) for any reason wishes to have the entry in the Register relating to him or her cancelled.
+- (c) for any reason wishes to have the entry in the Register relating to the social worker cancelled.
 
 (2) The Registrar must ask—
 
@@ -3838,6 +4011,7 @@ On payment of the fee (if any) set by the Board, the Registrar must give a perso
 
 - Section 129(1): amended, on 28 February 2019, by [section 144(1)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 129(1)(a): amended, on 27 February 2021, by [section 144(2)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 129(1)(c): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 129(1)(c): amended, on 28 February 2019, by [section 128(1)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396708) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 129(2): replaced, on 28 February 2019, by [section 128(2)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396708) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 129(3): replaced, on 28 February 2019, by [section 128(3)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396708) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
@@ -3849,15 +4023,21 @@ On payment of the fee (if any) set by the Board, the Registrar must give a perso
 
 #### 130 Restoration of entries
 
-(1) This section applies to a person if the entry in the Register relating to him or her has been cancelled under [section 128(3)](#DLM190625), or subsection (3) or subsection (4) of [section 129](#DLM190627).
+(1) This section applies to a person if the entry in the Register relating to the person has been cancelled under [section 128(3)](#DLM190625), or subsection (3) or subsection (4) of [section 129](#DLM190627).
 
 (2) On the written application of a person to whom this section applies, the Board must direct the Registrar to restore the entry in the Register relating to the person.
+
+<details><summary>Amendment history</summary>
+
+- Section 130(1): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+
+</details>
 
 <a id="DLM190629"></a>
 
 #### 131 Review of registration of overseas qualified person
 
-(1) The Board may direct the Registrar to cancel the entry in the Register relating to a social worker who is registered by virtue of being entitled to registration under [section 7](#DLM189971), if it believes on reasonable grounds that he or she—
+(1) The Board may direct the Registrar to cancel the entry in the Register relating to a social worker who is registered by virtue of being entitled to registration under [section 7](#DLM189971), if it believes on reasonable grounds that the social worker—
 
 - (a) has in any period of 3 consecutive years since being registered resided outside New Zealand for a period of 6 consecutive months; and
 - (b) intends to continue to reside overseas.
@@ -3878,26 +4058,30 @@ On payment of the fee (if any) set by the Board, the Registrar must give a perso
   - (i) has given the social worker a reasonable opportunity to make written submissions and to be heard on the matter, either personally or by a representative; and
   - (ii) has considered any written or oral submissions made to it within a reasonable time of the social worker's being given the notice referred to in paragraph (a)(iv).
 
-(4) A person exercising his or her right to be heard personally is entitled to be accompanied by 1 person of his or her choice who agrees to attend.
+(4) A person exercising the person’s right to be heard personally is entitled to be accompanied by 1 person of the person’s choice who agrees to attend.
 
-(5) The Board may permit a person exercising his or her right to be heard personally to be accompanied by any number of people of his or her choice who agree to attend, in addition to the person by whom he or she is entitled to be accompanied by subsection (4).
+(5) The Board may permit a person exercising the person’s right to be heard personally to be accompanied by any number of people of the person’s choice who agree to attend, in addition to the person by whom the person is entitled to be accompanied by subsection (4).
 
 (6) The Registrar must make reasonable efforts to give a copy of a direction under subsection (1) to the social worker concerned.
 
 (7) The Board must direct the Registrar to restore the entry in the Register relating to a social worker whose entry has been cancelled under this section if—
 
 - (a) the social worker applies to the Board in writing to have the entry restored; and
-- (b) the Board is satisfied that he or she intends to reside in New Zealand.
+- (b) the Board is satisfied that the person intends to reside in New Zealand.
 
 (8) The direction to restore the entry may be made subject to the person's competence to practise as a social worker being found satisfactory under [Part 3](#DLM190207).
 
 <details><summary>Amendment history</summary>
 
 - Section 131 heading: replaced, on 28 February 2019, by [section 129(1)](../2019/3-social-workers-registration-legislation-act-2019.md#LMS97194) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 131(1): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 131(1): amended, on 28 February 2019, by [section 144(1)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 131(2): amended, on 28 February 2019, by [section 129(2)](../2019/3-social-workers-registration-legislation-act-2019.md#LMS97194) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 131(3)(a)(iii): amended, on 28 February 2019, by [section 129(3)](../2019/3-social-workers-registration-legislation-act-2019.md#LMS97194) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 131(4): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+- Section 131(5): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 131(7): amended, on 28 February 2019, by [section 144(1)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 131(7)(b): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 131(8): amended, on 27 February 2021, by [section 144(2)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 
 </details>
@@ -3906,7 +4090,7 @@ On payment of the fee (if any) set by the Board, the Registrar must give a perso
 
 #### 132 Cancellation of registration on Board's direction
 
-(1) The Board may direct the Registrar to cancel the entry in the Register relating to a social worker, and give him or her notice of the cancellation, if it is satisfied that he or she—
+(1) The Board may direct the Registrar to cancel the entry in the Register relating to a social worker, and give the social worker notice of the cancellation, if it is satisfied that the social worker—
 
 - (a) obtained registration by making a false or misleading representation or declaration (whether oral or written); or
 - (b) was not entitled to be registered.
@@ -3930,6 +4114,7 @@ On payment of the fee (if any) set by the Board, the Registrar must give a perso
 
 <details><summary>Amendment history</summary>
 
+- Section 132(1): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 132(1): amended, on 28 February 2019, by [section 144(1)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 132(1A): inserted, on 28 February 2019, by [section 130](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396709) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 132(1B): inserted, on 28 February 2019, by [section 130](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396709) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
@@ -3942,21 +4127,21 @@ On payment of the fee (if any) set by the Board, the Registrar must give a perso
 
 (1) The Board may review the registration of a social worker who is registered by virtue of being entitled to registration under [section 7](#DLM189971), if satisfied that—
 
-- (a) the educational establishment that gave him or her the overseas qualification equivalent to a recognised New Zealand qualification has cancelled or suspended it (or taken action equivalent to cancelling or suspending it); or
+- (a) the educational establishment that gave the social worker the overseas qualification equivalent to a prescribed New Zealand qualification has cancelled or suspended it (or taken action equivalent to cancelling or suspending it); or
 - (b) an overseas authority that maintains a register of people registered or licensed as social workers (or as practitioners of a profession equivalent to that of a social worker) has—
-  - (i) removed his or her name from that register; or
-  - (ii) suspended his or her registration; or
-  - (iii) taken action equivalent to removing his or her name from that register or suspending his or her registration.
+  - (i) removed the social worker’s name from that register; or
+  - (ii) suspended the social worker’s registration; or
+  - (iii) taken action equivalent to removing the social worker’s name from that register or suspending the social worker’s registration.
 
 (2) The Board must take all reasonably practicable steps to ensure that the social worker is given—
 
-- (a) written notice containing enough details to inform him or her clearly of the substance of the grounds on which the Board has decided to carry out the review; and
+- (a) written notice containing enough details to inform the social worker clearly of the substance of the grounds on which the Board has decided to carry out the review; and
 - (b) any written information and a written summary of any other information in the Board's possession relating to the cancellation, suspension, or removal concerned; and
 - (c) a reasonable opportunity to make written submissions and be heard on the matter, either personally or by a representative.
 
-(3) A person exercising his or her right to be heard personally is entitled to be accompanied by 1 person of his or her choice who agrees to attend.
+(3) A person exercising the person’s right to be heard personally is entitled to be accompanied by 1 person of the person’s choice who agrees to attend.
 
-(4) The Board may permit a person exercising his or her right to be heard personally to be accompanied by any number of people of his or her choice who agree to attend, in addition to the person by whom he or she is entitled to be accompanied by subsection (3).
+(4) The Board may permit a person exercising the person’s right to be heard personally to be accompanied by any number of people of the person’s choice who agree to attend, in addition to the person by whom the person is entitled to be accompanied by subsection (3).
 
 (5) Except as provided in subsections (2) to (4), the form of the review is at the Board's discretion.
 
@@ -3972,8 +4157,16 @@ On payment of the fee (if any) set by the Board, the Registrar must give a perso
 <details><summary>Amendment history</summary>
 
 - Section 133(1): amended, on 28 February 2019, by [section 144(1)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 133(1)(a): amended, on 30 March 2025, by [section 22](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968631) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+- Section 133(1)(a): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+- Section 133(1)(b)(i): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+- Section 133(1)(b)(ii): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+- Section 133(1)(b)(iii): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 133(2): amended, on 28 February 2019, by [section 144(1)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 133(2)(a): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 133(2)(b): amended, on 28 February 2019, by [section 131](../2019/3-social-workers-registration-legislation-act-2019.md#LMS130586) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 133(3): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+- Section 133(4): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 133(6)(b)(i): amended, on 28 February 2019, by [section 144(1)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 133(6)(b)(ii): amended, on 28 February 2019, by [section 144(1)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 133(7): amended, on 28 February 2019, by [section 144(1)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
@@ -4063,7 +4256,7 @@ Subject to [section 139](#DLM190640), the Registrar must promptly comply with a 
 
 #### 139 Registrar may refuse to act if fine or costs outstanding, or fee not paid
 
-(1) If a person has not paid a fine imposed on him or her under this Act, or any costs or expenses payable by him or her by an order under this Act, the Registrar may refuse to—
+(1) If a person has not paid a fine imposed on the person under this Act, or any costs or expenses payable by the person by an order under this Act, the Registrar may refuse to—
 
 - (a) issue a certificate of registration to the person:
 - (b) refer to the Board an application for registration made by the person:
@@ -4080,6 +4273,12 @@ Subject to [section 139](#DLM190640), the Registrar must promptly comply with a 
 
 - (a) must promptly review the refusal; and
 - (b) must either confirm it or (as the case requires) direct the Registrar to issue a certificate of registration or practising certificate to, or renew the registration of, or refer to the Board the application made by, the person.
+
+<details><summary>Amendment history</summary>
+
+- Section 139(1): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+
+</details>
 
 <a id="DLM190641"></a>
 
@@ -4127,12 +4326,13 @@ Nothing in this Act requires the Board to make available to any person any infor
 
 #### 143 Immunity of members and legal advisers of professional conduct committees and other from civil liability to third parties
 
-[Section 121(2)](../2004/115-crown-entities-act-2004.md#DLM330373) of the Crown Entities Act 2004 applies, with any necessary modifications, to a member of a professional conduct committee and any legal adviser appointed to assist a professional conduct committee as if he or she were an office holder.
+[Section 121(2)](../2004/115-crown-entities-act-2004.md#DLM330373) of the Crown Entities Act 2004 applies, with any necessary modifications, to a member of a professional conduct committee and any legal adviser appointed to assist a professional conduct committee as if the member or adviser were an office holder.
 
 <details><summary>Amendment history</summary>
 
 - Section 143: substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 143 heading: amended, on 28 February 2019, by [section 144(1)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 143: amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 143: amended, on 28 February 2019, by [section 144(1)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 
 </details>
@@ -4168,13 +4368,15 @@ Nothing in this Act requires the Board to make available to any person any infor
 
 (2) In the absence of proof to the contrary, a notice, document, or notification sent by post to a person in accordance with subsection (1)(b) must be treated as having been given to the person when it would have been delivered in the ordinary course of the post; and in proving the delivery, it is enough to prove the letter was properly addressed and posted.
 
-(3) If a person is absent from New Zealand, a notice, document, or notification given to the person's agent in New Zealand in accordance with subsection (1) must be treated as having been given to him or her.
+(3) If a person is absent from New Zealand, a notice, document, or notification given to the person's agent in New Zealand in accordance with subsection (1) must be treated as having been given to the person.
 
-(4) If a person has died, the notice, document, or notification may be given, in accordance with subsection (1), to his or her personal representative.
+(4) If a person has died, the notice, document, or notification may be given, in accordance with subsection (1), to the person’s personal representative.
 
 <details><summary>Amendment history</summary>
 
 - Section 145(1)(ba): inserted, on 28 February 2019, by [section 137](../2019/3-social-workers-registration-legislation-act-2019.md#LMS89909) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 145(3): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+- Section 145(4): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 
 </details>
 
@@ -4293,10 +4495,10 @@ Nothing in this Act requires the Board to make available to any person any infor
 
 #### 148 Offences
 
-(1) Every person commits an offence, and is liable on conviction to imprisonment for a term not exceeding 12 months or a fine not exceeding $10,000 or both, who, for the purpose of obtaining registration or a practising certificate (for himself or herself or for any other person),—
+(1) Every person commits an offence, and is liable on conviction to imprisonment for a term not exceeding 12 months or a fine not exceeding $10,000 or both, who, for the purpose of obtaining registration or a practising certificate (for the person or for any other person),—
 
-- (a) makes an oral or written declaration or representation that, to his or her knowledge, is false or misleading in a material particular; or
-- (b) produces a document to the Board, or otherwise uses a document, knowing that it contains a declaration or representation that, to his or her knowledge, is false or misleading in a material particular; or
+- (a) makes an oral or written declaration or representation that, to the person’s knowledge, is false or misleading in a material particular; or
+- (b) produces a document to the Board, or otherwise uses a document, knowing that it contains a declaration or representation that, to the person’s knowledge, is false or misleading in a material particular; or
 - (c) produces a document to the Board, or otherwise uses a document, knowing that it is not genuine.
 
 (2) A person who knowingly contravenes [section 6AA(1) or (2)](#LMS456236) commits an offence and is liable on conviction to a term of imprisonment not exceeding 3 months or a fine not exceeding $10,000, or both.
@@ -4313,9 +4515,9 @@ Nothing in this Act requires the Board to make available to any person any infor
 
 (5) A social worker commits an offence, and is liable on conviction to imprisonment for a term not exceeding 3 months or a fine not exceeding $10,000 or both, who—
 
-- (a) holds himself or herself out as holding a current practising certificate when—
-  - (i) he or she does not hold a current practising certificate; or
-  - (ii) his or her current practising certificate is suspended; or
+- (a) holds themselves out as holding a current practising certificate when—
+  - (i) the social worker does not hold a current practising certificate; or
+  - (ii) the social worker’s current practising certificate is suspended; or
 - (b) fails or refuses to comply with a condition imposed by the Board or the Tribunal in their individual scope of practice.
 
 (6) A person commits an offence, and is liable on conviction to a fine not exceeding $2,000, if they disclose information in breach of [section 46(1)](#DLM190218).
@@ -4334,12 +4536,18 @@ Nothing in this Act requires the Board to make available to any person any infor
 
 <details><summary>Amendment history</summary>
 
+- Section 148(1): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 148(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 148(1)(a): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+- Section 148(1)(b): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 148(2): replaced, on 27 February 2021, by [section 142(1)](../2019/3-social-workers-registration-legislation-act-2019.md#LMS110924) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 148(3): replaced, on 27 February 2021, by [section 142(1)](../2019/3-social-workers-registration-legislation-act-2019.md#LMS110924) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 148(4): replaced, on 28 February 2019, by [section 141(1)](../2019/3-social-workers-registration-legislation-act-2019.md#LMS110923) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 148(5): amended, on 28 February 2019, by [section 141(2](../2019/3-social-workers-registration-legislation-act-2019.md#LMS110923)) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 148(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 148(5)(a): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+- Section 148(5)(a)(i): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+- Section 148(5)(a)(ii): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 148(5)(b): replaced, on 27 February 2021, by [section 142(2)](../2019/3-social-workers-registration-legislation-act-2019.md#LMS110924) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 148(6): inserted, on 28 February 2019, by [section 141(4)](../2019/3-social-workers-registration-legislation-act-2019.md#LMS110923) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 148(7): inserted, on 28 February 2019, by [section 141(4)](../2019/3-social-workers-registration-legislation-act-2019.md#LMS110923) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
@@ -4410,11 +4618,17 @@ The enactments specified in [Schedule 3](#DLM191216) are amended in the manner i
 
 (2) Subclause (3) applies to a person who was registered as a social worker based on practical experience under [section 13](#DLM189979) of this Act before the commencement date.
 
-(3) The person’s registration continues to have effect on and after the commencement date as if the person had been registered under [section 12](#DLM189978) of this Act, subject to the other provisions of this Act (as the Act reads on and after the commencement date).
+(3) The person’s registration continues to have effect on and after the commencement date as if the person had been registered under [section 8F](#LMS456477) of this Act, subject to the other provisions of this Act (as the Act reads on and after the commencement date).
 
 (4) Subclause (5) applies to a person who makes an application to be registered as a social worker based on practical experience under [section 13](#DLM189979) before the commencement date but the application has not been decided by the Board by the commencement date.
 
 (5) The application must be considered on or after the commencement date under the criteria in [section 13](#DLM189979) as it read immediately before the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 2(3): amended, on 30 March 2025, by [section 20(1)](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968629) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+
+</details>
 
 <a id="LMS167974"></a>
 
@@ -4472,6 +4686,84 @@ The enactments specified in [Schedule 3](#DLM191216) are amended in the manner i
 - (a) continues as the chairperson or a deputy chairperson until their term of appointment expires; or
 - (b) continues as a member until 5 years has elapsed since the date on which they were appointed in accordance with [section 118(1)(b)](#DLM190613) of this Act.
 
+<a id="LMS1087618"></a>
+
+## Part 2 Provisions relating to Social Workers Registration Amendment Act 2025
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 2: inserted, on 30 March 2025, by [section 20(2)(a)](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968629) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+
+</details>
+
+<a id="LMS1087611"></a>
+
+#### 7 Interpretation
+
+In this Part, **amendment Act** means the [Social Workers Registration Amendment Act 2025](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968602).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 7: inserted, on 30 March 2025, by [section 20(2)(a)](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968629) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+
+</details>
+
+<a id="LMS1087613"></a>
+
+#### 8 Social worker subject to interim suspension or change to scope of practice before commencement date
+
+(1) In this clause, **commencement date** means the date on which [section 10](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968617) of the amendment Act comes into force.
+
+(2) This clause applies to a social worker who, immediately before the commencement date, was subject to an interim suspension of the social worker’s registration or practising certificate (or both) or to a change to the social worker’s individual scope of practice for 1 or both of the periods set out in [section 57A(4)](#LMS166701) (as it read immediately before the commencement date).
+
+(3) On and after the commencement date, the Board may make a further direction for any further period or periods if it considers that the direction is reasonable and necessary to allow further investigation or a medical examination to take place.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 8: inserted, on 30 March 2025, by [section 20(2)(a)](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968629) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+
+</details>
+
+<a id="LMS1087615"></a>
+
+#### 9 Transfer of specified information to Board
+
+(1) In this clause, **commencement date** means the date on which [section 18](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968626) of the amendment Act comes into force.
+
+(2) Subclause (3) applies to any information, document, or copy of or extract from a document (**specified information**) that, before the commencement date, was—
+
+- (a) given to the department by a person in accordance with a written notice issued by the chief executive under [section 147A(1)](#LMS457836) or following a request by the chief executive under section 147A(3); or
+- (b) voluntarily given to the department or the chief executive by a person for the purposes of [section 147A](#LMS457836); or
+- (c) produced or generated by the department or the chief executive for the purposes of [section 147A](#LMS457836).
+
+(3) On and after the commencement date, the specified information must be treated as if it were held by the Board.
+
+(4) Subclause (5) applies if, before the commencement date, the chief executive had asked a person in writing under [section 147A(3)](#LMS457836) to give information to the department before issuing a written notice to the person under section 147A(1).
+
+(5) On and after the commencement date, the Board may issue the written notice under [section 147(1)](#DLM190652) to the person in respect of the information.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 9: inserted, on 30 March 2025, by [section 20(2)(a)](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968629) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+
+</details>
+
+<a id="LMS1087617"></a>
+
+#### 10 Delegate may determine outstanding matters relating to pending application for registration
+
+(1) In this clause, **commencement date** means the date on which [section 21](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968630) of the amendment Act comes into force.
+
+(2) This clause applies to an application for registration as a social worker that was made before the commencement date but was not determined before that date.
+
+(3) On and after the commencement date, a person to whom the Board has delegated any of its functions, duties, and powers relating to registration may determine any outstanding matters relating to the application.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 10: inserted, on 30 March 2025, by [section 20(2)(a)](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968629) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+
+</details>
+
 <a id="DLM190656"></a>
 
 ## Schedule 1 Provisions applying to Social Workers Registration Board
@@ -4507,7 +4799,7 @@ The enactments specified in [Schedule 3](#DLM191216) are amended in the manner i
   - (ii) advocates for consumers of services provided by social workers; and
   - (iii) social work educators; and
   - (iv) Māori; and
-  - (v) different ethnic and cultural groups in New Zealand.
+  - (v) various ethnic and cultural groups in New Zealand.
 
 (3) Subclauses (1) and (2) do not limit [section 29](../2004/115-crown-entities-act-2004.md#DLM329955) of the Crown Entities Act 2004.
 
@@ -4518,6 +4810,7 @@ The enactments specified in [Schedule 3](#DLM191216) are amended in the manner i
 - Schedule 1 clause 2(1): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Schedule 1 clause 2(2)(a): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Schedule 1 clause 2(2)(b)(ia): inserted, on 28 February 2019, by [section 146(1)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396716) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Schedule 1 clause 2(2)(b)(v): amended, on 30 March 2025, by [section 22](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968631) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Schedule 1 clause 2(3): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Schedule 1 clause 2(4): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
@@ -4579,7 +4872,7 @@ The enactments specified in [Schedule 3](#DLM191216) are amended in the manner i
 
 (1) No person may be a member for more than 6 consecutive years.
 
-(2) A member whose term of office has expired or who has resigned from office may continue in office for the purpose of completing any proceedings heard by the Board before the expiry or resignation concerned, whether or not his or her successor has come into office.
+(2) A member whose term of office has expired or who has resigned from office may continue in office for the purpose of completing any proceedings heard by the Board before the expiry or resignation concerned, whether or not the member’s successor has come into office.
 
 (3) Subclause (2) overrides subclause (1).
 
@@ -4587,6 +4880,7 @@ The enactments specified in [Schedule 3](#DLM191216) are amended in the manner i
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 clause 7(2): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Schedule 1 clause 7(4): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
@@ -4623,19 +4917,22 @@ The enactments specified in [Schedule 3](#DLM191216) are amended in the manner i
 
 (1) A member who was a social worker registered under this Act when last appointed vacates office if their registration is cancelled or suspended or their practising certificate is suspended.
 
-(2) A member last appointed on or after the transition day who was not then a social worker vacates office if he or she becomes a social worker.
+(2) A member last appointed on or after the transition day who was not then a social worker vacates office if the member becomes a social worker.
 
-(3) A member appointed before the transition day who was then engaged or employed as a social worker vacates office on that day if he or she is not then a social worker.
+(3) A member appointed before the transition day who was then engaged or employed as a social worker vacates office on that day if the member is not then a social worker.
 
-(4) A member appointed before the transition day who was not then engaged or employed as a social worker vacates office if he or she becomes a social worker.
+(4) A member appointed before the transition day who was not then engaged or employed as a social worker vacates office if the member becomes a social worker.
 
 (5) This clause does not limit [section 45](../2004/115-crown-entities-act-2004.md#DLM329972) of the Crown Entities Act 2004.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 10(1): replaced, on 28 February 2019, by [section 146(2)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396716) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Schedule 1 clause 10(2): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Schedule 1 clause 10(2): amended, on 28 February 2019, by [section 144(1)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Schedule 1 clause 10(3): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Schedule 1 clause 10(3): amended, on 28 February 2019, by [section 144(1)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Schedule 1 clause 10(4): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Schedule 1 clause 10(4): amended, on 28 February 2019, by [section 144(1)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Schedule 1 clause 10(5): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
@@ -4787,7 +5084,7 @@ The enactments specified in [Schedule 3](#DLM191216) are amended in the manner i
 
 #### 20 Members representing other members
 
-(1) A member of the Board (the **appointing member**) may give the Registrar notice appointing another member of the Board (the **representative**) to represent him or her at 1 or more meetings of the Board stated in the notice.
+(1) A member of the Board (the **appointing member**) may give the Registrar notice appointing another member of the Board (the **representative**) to represent the appointing member at 1 or more meetings of the Board stated in the notice.
 
 (2) The appointment of the representative ceases if—
 
@@ -4798,17 +5095,25 @@ The enactments specified in [Schedule 3](#DLM191216) are amended in the manner i
 
 (3) A notice may be given in writing, or by mail or electronic transmission.
 
-(4) At a meeting of the Board stated in the notice appointing him or her (other than a meeting that the appointing member in fact attends), the representative may vote on behalf of the appointing member, as well as voting on his or her own behalf.
+(4) At a meeting of the Board stated in the notice appointing the representative (other than a meeting that the appointing member in fact attends), the representative may vote on behalf of the appointing member, as well as voting on the representative’s own behalf.
 
 (5) The representative—
 
-- (a) may not, in his or her capacity as a representative,—
+- (a) may not, in the representative’s capacity as a representative,—
   - (i) act as chairperson or deputy chairperson of the Board; or
   - (ii) cast a casting vote; or
   - (iii) witness the affixing of the Board's seal; and
 - (b) must be counted only once in determining whether the quorum necessary for transacting business at a meeting of the Board is present; and
 - (c) may not assent twice to a resolution under [clause 40](#DLM190961); and
 - (d) may not vote twice on a matter being considered by a teleconference meeting.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 20(1): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+- Schedule 1 clause 20(4): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+- Schedule 1 clause 20(5)(a): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+
+</details>
 
 ### *Duties of members*
 
@@ -5131,15 +5436,13 @@ The enactments specified in [Schedule 3](#DLM191216) are amended in the manner i
 
 #### 43 Restriction on delegation
 
-(1) The Board may not delegate its functions, duties, and powers relating to registration.
-
-(2) In other respects, [section 73](../2004/115-crown-entities-act-2004.md#DLM330308) of the Crown Entities Act 2004 applies.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 43: substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 43: repealed, on 30 March 2025, by [section 21](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968630) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM190970"></a>
 
@@ -5308,9 +5611,15 @@ The enactments specified in [Schedule 3](#DLM191216) are amended in the manner i
 
 <a id="DLM190997"></a>
 
-## Schedule 2 Provisions applying to Social Workers Complaints and Disciplinary Tribunal
+## Schedule 2 Provisions applying to Social Workers Disciplinary Tribunal
 
 [s 120](#DLM190615)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 heading: amended, on 30 March 2025, by [section 22](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968631) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+
+</details>
 
 <a id="DLM190998"></a>
 
@@ -5342,11 +5651,17 @@ The enactments specified in [Schedule 3](#DLM191216) are amended in the manner i
 
 (2) No person may hold office as chairperson or deputy chairperson of the Tribunal for more than 6 consecutive years.
 
-(3) A person whose term of office as chairperson or deputy chairperson of the Tribunal has expired or who has resigned from office as chairperson or as deputy chairperson of the Tribunal may continue in office for the purpose of completing any proceedings heard by the Tribunal before the expiry or resignation concerned, whether or not his or her successor has come into office.
+(3) A person whose term of office as chairperson or deputy chairperson of the Tribunal has expired or who has resigned from office as chairperson or as deputy chairperson of the Tribunal may continue in office for the purpose of completing any proceedings heard by the Tribunal before the expiry or resignation concerned, whether or not the person’s successor has come into office.
 
 (4) Subclause (1)(c) is subject to subclause (2).
 
 (5) Subclause (3) overrides subclauses (1) and (2).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 2(3): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+
+</details>
 
 <a id="DLM191200"></a>
 
@@ -5354,21 +5669,24 @@ The enactments specified in [Schedule 3](#DLM191216) are amended in the manner i
 
 (1) The chairperson or a deputy chairperson of the Tribunal may resign by written notice to the Minister.
 
-(2) The chairperson or a deputy chairperson of the Tribunal vacates office if he or she—
+(2) The chairperson or a deputy chairperson of the Tribunal vacates office if the chairperson or deputy chairperson—
 
 - (a) is adjudged bankrupt under the [Insolvency Act 2006](../2006/55-insolvency-act-2006.md#DLM385298); or
 - (b) becomes a member of the Board.
 
-(3) The Minister may, by written notice to the chairperson or a deputy chairperson of the Tribunal, remove him or her from office—
+(3) The Minister may, by written notice to the chairperson or a deputy chairperson of the Tribunal, remove the chairperson or deputy chairperson from office—
 
-- (a) because, in the Minister’s opinion, he or she is unable to perform his or her duties adequately; or
+- (a) because, in the Minister’s opinion, the person is unable to perform the person’s duties adequately; or
 - (b) for neglect of duty, or misconduct, proved to the Minister’s satisfaction.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 2 clause 3(1): amended, on 28 February 2019, by [section 147(1)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396717) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Schedule 2 clause 3(2): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Schedule 2 clause 3(2)(a): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
+- Schedule 2 clause 3(3): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Schedule 2 clause 3(3): amended, on 28 February 2019, by [section 147(1)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396717) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Schedule 2 clause 3(3)(a): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Schedule 2 clause 3(3)(a): amended, on 28 February 2019, by [section 147(2)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396717) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Schedule 2 clause 3(3)(b): amended, on 28 February 2019, by [section 147(2)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396717) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 
@@ -5427,14 +5745,21 @@ The enactments specified in [Schedule 3](#DLM191216) are amended in the manner i
 (1) For the purposes of dealing with the matters before it, the Tribunal or any person authorised by it in writing to do so may—
 
 - (a) inspect and examine any papers, documents, records, or things; or
-- (b) require any person to produce for examination any papers, documents, records, or things in his or her possession or under his or her control, and to allow copies of or extracts from any of them to be made; or
+- (b) require any person to produce for examination any papers, documents, records, or things in the person’s possession or under the person’s control, and to allow copies of or extracts from any of them to be made; or
 - (c) require any person to—
   - (i) provide, in a form approved by or acceptable to the Tribunal, any information or particulars that it may require; or
-  - (ii) provide copies of or extracts from any papers, documents, or records in his or her possession or under his or her control.
+  - (ii) provide copies of or extracts from any papers, documents, or records in the person’s possession or under the person’s control.
 
 (2) The Tribunal may, if it thinks fit, require that any written information or particulars or any copies or extracts furnished under this clause be verified, by statutory declaration or otherwise as the Tribunal requires.
 
 (3) For the purposes of its proceedings, the Tribunal may, of its own motion or on the application of any party to the proceedings, order that any information or particulars, or a copy of the whole or any part of any paper, document, or record, provided or produced to it be supplied to any person appearing before the Tribunal, and in the order impose such terms and conditions as it thinks fit in respect of such supply and of the use that is to be made of the information, particulars, or copy.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 7(1)(b): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+- Schedule 2 clause 7(1)(c)(ii): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+
+</details>
 
 <a id="DLM191206"></a>
 
@@ -5527,11 +5852,12 @@ The enactments specified in [Schedule 3](#DLM191216) are amended in the manner i
 
 (4) Every person who commits an offence against this clause is liable on conviction to a fine not exceeding $1,500.
 
-(5) No person summoned to attend before the Tribunal may be convicted of an offence against subclause (1) unless travelling expenses were tendered or paid to him or her in accordance with [clause 10](#DLM191208).
+(5) No person summoned to attend before the Tribunal may be convicted of an offence against subclause (1) unless travelling expenses were tendered or paid to the person in accordance with [clause 10](#DLM191208).
 
 <details><summary>Amendment history</summary>
 
 - Schedule 2 clause 12(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Schedule 2 clause 12(5): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 
 </details>
 
@@ -5566,10 +5892,11 @@ The Tribunal may, at any time during the hearing of any charge laid under [secti
 
 #### 15 Adjournments
 
-If the Tribunal is of the opinion that the social worker concerned would be embarrassed in his or her defence by reason of an amendment made or proposed to be made under [clause 14](#DLM191212), it may, at his or her request, adjourn the hearing.
+If the Tribunal is of the opinion that the social worker concerned would be embarrassed in the social worker’s defence by reason of an amendment made or proposed to be made under [clause 14](#DLM191212), it may, at the social worker’s request, adjourn the hearing.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 clause 15: amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Schedule 2 clause 15: amended, on 28 February 2019, by [section 144(1)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 
 </details>
@@ -5643,6 +5970,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Social Workers Registration Amendment Act 2025](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968602) (2025 No 17)
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
