@@ -9,9 +9,9 @@ assent: "2013-12-17"
 
 # Auctioneers Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/148-auctioneers-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/148-auctioneers-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/148-auctioneers-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/148/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/148-auctioneers-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/148-auctioneers-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/148-auctioneers-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/148/en/2025-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 30 March 2025
 
 **Assent:** 17 December 2013
 
@@ -103,7 +103,7 @@ This Act provides for the registration of auctioneers and for related matters, a
 - (b) an undischarged bankrupt; or
 - (c) a person whose registration under this Act has been cancelled within the preceding 5 years; or
 - (d) prohibited from being a director of, or being concerned or taking part in the management of, an incorporated or unincorporated body under any enactment or order made under any enactment; or
-- (e) a person who has been convicted of a crime involving dishonesty within the preceding 5 years; or
+- (e) a person who has been convicted of a crime involving dishonesty (as defined in [section 2(1)](../1961/43-crimes-act-1961.md#DLM327394) of the Crimes Act 1961) within the preceding 5 years; or
 - (f) a person who has been convicted, within the preceding 5 years, of—
   - (i) an offence against [section 40](../1986/121-fair-trading-act-1986.md#DLM96990) of the Fair Trading Act 1986 for contravention of any provision of [Part 1](../1986/121-fair-trading-act-1986.md#DLM96901) or [subpart 4](../1986/121-fair-trading-act-1986.md#DLM6156658) of Part 4A of that Act; or
   - (ii) an offence against [section 24](#DLM5788551) of this Act; or
@@ -114,6 +114,7 @@ This Act provides for the registration of auctioneers and for related matters, a
 (2) A company is disqualified from registration if—
 
 - (a) a person concerned in the management of the company is disqualified from registration under subsection (1); or
+- (aa) the company is not registered under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569); or
 - (b) the company's registration under this Act has been cancelled within the preceding 5 years; or
 - (c) the company has been convicted, within the preceding 5 years, of—
   - (i) an offence against [section 40](../1986/121-fair-trading-act-1986.md#DLM96990) of the Fair Trading Act 1986 for a contravention of any provision of [Part 1](../1986/121-fair-trading-act-1986.md#DLM96901) or [subpart 4](../1986/121-fair-trading-act-1986.md#DLM6156658) of Part 4A of that Act; or
@@ -124,6 +125,13 @@ This Act provides for the registration of auctioneers and for related matters, a
 - (g) the name of the company has been removed from the register of companies kept under [section 360(1)(a)](../1993/105-companies-act-1993.md#DLM323203) of the Companies Act 1993.
 
 2003 No 12 [ss 24](../2003/12-motor-vehicle-sales-act-2003.md#DLM188569), [25](../2003/12-motor-vehicle-sales-act-2003.md#DLM188571)
+
+<details><summary>Amendment history</summary>
+
+- Section 6(1)(e): amended, on 30 March 2025, by [section 4(1)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS563267) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 6(2)(aa): inserted, on 30 March 2025, by [section 4(2)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS563267) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
 
 ### Restriction on who registered auctioneers may engage as auctioneer
 
@@ -176,9 +184,15 @@ A registered auctioneer must not engage an auctioneer to conduct a sale on the r
 
 - (a) identify the place by reference to its street address; and
 - (b) include, if available, the applicant's fax number and email address; and
-- (c) not be that of a PO Box number, a document exchange, or a rural delivery.
+- (c) not be that of a PO Box number or a document exchange.
 
 2003 No 12 [ss 31](../2003/12-motor-vehicle-sales-act-2003.md#DLM188581), [32](../2003/12-motor-vehicle-sales-act-2003.md#DLM188582)
+
+<details><summary>Amendment history</summary>
+
+- Section 9(3)(c): amended, on 30 March 2025, by [section 5](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS563458) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
 
 <a id="DLM5788532"></a>
 
@@ -341,11 +355,18 @@ A registered auctioneer ceases to be registered on the date, determined by the R
 
 - (a) a constable:
 - (b) an employee of the Commerce Commission authorised, in writing, to inspect auctioneer records:
-- (c) a vendor who has sold property through the auctioneer, but only in respect of the parts of the record that relate to the vendor and that property.
+- (c) a vendor who has sold property through the auctioneer, but only in respect of the parts of the record that relate to the vendor and that property:
+- (d) the Registrar.
 
 (3) A registered auctioneer must, on request, give any person who has a right to inspect an auctioneer record a copy of any part of the record that he or she is entitled to inspect.
 
 2004 No 70 [ss 53](../2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305630), [54](../2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305631)
+
+<details><summary>Amendment history</summary>
+
+- Section 18(2)(d): inserted, on 30 March 2025, by [section 6](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS563459) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
 
 ### Registrar and register
 
@@ -715,6 +736,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11): [Part 1](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS563268)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
