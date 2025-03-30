@@ -9,9 +9,9 @@ assent: "1992-06-15"
 
 # Crown Research Institutes Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/47-crown-research-institutes-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/47-crown-research-institutes-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/47-crown-research-institutes-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/47/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/47-crown-research-institutes-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/47-crown-research-institutes-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/47-crown-research-institutes-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/47/en/2025-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 30 March 2025
 
 **Assent:** 15 June 1992
 
@@ -387,7 +387,7 @@ and any board to whom such a notice is given shall comply with the notice.
 - (d) the accounting policies:
 - (e) the performance targets and other measures by which the performance of the group may be judged in relation to its objectives:
 - (f) a statement of the principles adopted in determining the annual dividend (if any) together with an estimate of the amount or proportion of annual tax paid earnings (from both capital and revenue sources) that is intended to be distributed to the Crown:
-- (g) the kind of information to be provided to the shareholding Ministers by the Crown Research Institute during the course of those financial years, including the information to be included in each half-yearly report:
+- (g) the kind of information to be provided to the shareholding Ministers by the Crown Research Institute during the course of those financial years:
 - (h) the procedures to be followed before any member of the group subscribes for, purchases, or otherwise acquires shares in any company or other organisation:
 - (i) any activities for which the board seeks compensation from the Crown (whether or not the Crown has agreed to provide such compensation):
 - (j) such other matters as are agreed by the shareholding Ministers and the board.
@@ -413,6 +413,7 @@ and any board to whom such a notice is given shall comply with the notice.
 
 - Section 16(2): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 16(2)(aa): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 16(2)(g): amended, on 30 March 2025, by [section 46](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS563294) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 - Section 16(3A): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 16(3B): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 16(6): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
@@ -486,11 +487,13 @@ Section 17A is repealed on 1 December 2020
 
 #### 18 Half-yearly reports
 
-(1) Within 2 months after the end of the first half of each financial year of a Crown Research Institute, the board of the Crown Research Institute shall deliver to the shareholding Ministers a report of its operations during that half-year.
+<details><summary>Amendment history</summary>
 
-(2) Each report required by this section shall include the information required by the statement of corporate intent to be included in the report.
+- Section 18: repealed, on 30 March 2025, by [section 47](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS799153) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 
-1986 No 124 [s 16](../1986/124-state-owned-enterprises-act-1986.md#DLM98053)
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM265198"></a>
 
@@ -506,7 +509,7 @@ Section 17A is repealed on 1 December 2020
 
 (3) Where a statement of corporate intent for a Crown Research Institute has been modified pursuant to [section 16(5)](#DLM265184), the responsible Minister shall lay before the House of Representatives a copy of the notice making the modification within 5 working days after the date on which the Minister receives the notice.
 
-(4) Within 5 working days after a half-yearly report is given to the responsible Minister pursuant to [section 18](#DLM265197), the responsible Minister shall lay a copy of the report before the House of Representatives.
+(4) *\[Repealed\]*
 
 1986 No 124 [s 17](../1986/124-state-owned-enterprises-act-1986.md#DLM98054)
 
@@ -516,7 +519,7 @@ Section 17A is repealed on 1 December 2020
 - Section 19(2): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 19(2)(b): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 19(3): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 19(4): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 19(4): repealed, on 30 March 2025, by [section 48](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS799154) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 
 </details>
 
@@ -570,9 +573,15 @@ Section 17A is repealed on 1 December 2020
 
 #### 22 Protection from disclosure of sensitive information
 
-Nothing in this Act shall be construed as requiring the inclusion in any statement of corporate intent, annual report, financial statements, or half-yearly report referred to in [sections 16 to 18](#DLM265184) of any information that could be properly withheld if a request for that information were made under the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784).
+Nothing in this Act shall be construed as requiring the inclusion in any statement of corporate intent, annual report, or financial statements (as referred to in [section 16](#DLM265184) or [17](#DLM265189)) of any information that could be properly withheld if a request for that information were made under the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784).
 
 1986 No 124 [s 20](../1986/124-state-owned-enterprises-act-1986.md#DLM98063)
+
+<details><summary>Amendment history</summary>
+
+- Section 22: amended, on 30 March 2025, by [section 49](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS799155) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
 
 <a id="DLM265612"></a>
 
@@ -1338,6 +1347,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11): [Part 6](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS563295)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
