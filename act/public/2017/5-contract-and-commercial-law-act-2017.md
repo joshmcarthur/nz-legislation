@@ -9,9 +9,9 @@ assent: "2017-03-01"
 
 # Contract and Commercial Law Act 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/5-contract-and-commercial-law-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/5-contract-and-commercial-law-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/5-contract-and-commercial-law-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/5/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/5-contract-and-commercial-law-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/5-contract-and-commercial-law-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/5-contract-and-commercial-law-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/5/en/2025-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 30 March 2025
 
 **Assent:** 1 March 2017
 
@@ -679,7 +679,7 @@ A party is not entitled to cancel the contract if, with full knowledge of the re
 
 (2) The cancellation may be made known by words or by conduct showing an intention to cancel, or both. It is not necessary to use any particular form of words, so long as the intention to cancel is made known.
 
-1979 No 11 [s 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/11-contractual-remedies-act-1979.md), (2)
+1979 No 11 [s 8(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/11-contractual-remedies-act-1979.md)
 
 <a id="DLM6844109"></a>
 
@@ -694,7 +694,7 @@ A party is not entitled to cancel the contract if, with full knowledge of the re
 
 (3) Nothing in this section affects the right of a party to recover damages for a misrepresentation or the repudiation or breach of the contract by another party.
 
-1979 No 11 [s 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/11-contractual-remedies-act-1979.md), (4)
+1979 No 11 [s 8(3), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/11-contractual-remedies-act-1979.md)
 
 ### Power of court to grant relief
 
@@ -3218,6 +3218,11 @@ In this Part, unless the context otherwise requires,—
 
 **legal requirement** has the meaning set out in [section 219(2)](#DLM6844464)
 
+**security interest** means an interest in property created or provided for by a transaction that, in substance, secures payment or performance of an obligation, without regard to—
+
+- (a) the form of the transaction; and
+- (b) the identity of the person who has title to the property that is subject to the security interest
+
 **transaction** includes—
 
 - (a) a transaction of a non-commercial nature:
@@ -3225,6 +3230,12 @@ In this Part, unless the context otherwise requires,—
 - (c) the outcome of multiple related communications.
 
 2002 No 35 [s 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 209 **security interest**: inserted, on 30 March 2025, by [section 42](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS677411) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
 
 <a id="DLM6844450"></a>
 
@@ -3352,7 +3363,15 @@ An electronic communication is taken to be received at—
 - (d) the provisions of enactments that are described in [Part 3](#DLM6844945) of Schedule 5:
 - (e) the provisions of enactments that are described in [Part 4](#DLM6844946) of Schedule 5 except to the extent that rules of a court, or guidelines issued with the authority of a court, tribunal, or any other body, specified in that Part of [Schedule 5](#DLM6844926) provide for the use of electronic technology in accordance with this subpart.
 
-2002 No 35 [s 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md), (2)
+(3) Despite subsection (2)(d), this subpart applies to a deed that creates a power of attorney in connection with a security interest.
+
+2002 No 35 [s 14(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 218(3): inserted, on 30 March 2025, by [section 43](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS677410) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
 
 <a id="LMS348222"></a>
 
@@ -7289,7 +7308,7 @@ Provisions of enactments that relate to the following:
 - (b) information that is required to be given in writing either in person or by registered post:
 - (c) notices that are required to be attached to any thing or left or displayed in any place:
 - (d) affidavits, statutory declarations, or other documents given on oath or affirmation:
-- (e) powers of attorney or enduring powers of attorney:
+- (e) powers of attorney or enduring powers of attorney (other than powers of attorney referred to in [section 218(3)](#DLM6844463)):
 - (f) wills, codicils, or other testamentary instruments:
 - (g) negotiable instruments:
 - (h) bills of lading:
@@ -7298,6 +7317,12 @@ Provisions of enactments that relate to the following:
   - (ii) the search of any person, place, or thing; or
   - (iii) the seizure of any thing:
 - (j) information required in respect of any goods or services by a consumer information standard or a product safety standard or a services safety standard prescribed under the [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 Part 3 paragraph (e): amended, on 30 March 2025, by [section 44](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS677406) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
 
 <a id="DLM6844946"></a>
 
@@ -7965,6 +7990,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11): [Part 5](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS563289)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
