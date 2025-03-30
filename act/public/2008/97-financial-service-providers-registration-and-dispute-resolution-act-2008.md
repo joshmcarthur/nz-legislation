@@ -9,9 +9,9 @@ assent: "2008-09-29"
 
 # Financial Service Providers (Registration and Dispute Resolution) Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/97/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/97/en/2025-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2022
+**Version as at:** 30 March 2025
 
 **Assent:** 29 September 2008
 
@@ -1309,12 +1309,14 @@ The Registrar must amend the register if—
 - (b) a financial service provider informs the Registrar of information that is different from the information entered on the register (where the Registrar is satisfied that the situations described in [section 18(1)](#DLM1109518) do not apply); or
 - (c) a licensing authority informs the Registrar that a registered financial service provider has become a licensed provider in relation to a particular licensed service; or
 - (ca) a financial advice provider notifies the Registrar of a change under [section 17(1)(d) or (e)](#DLM1109516); or
+- (cb) the Registrar is satisfied at any time that the amendment is necessary or desirable for the purpose of ensuring that the register is consistent with the information on the New Zealand Business Number Register established under the [New Zealand Business Number Act 2016](../2016/16-new-zealand-business-number-act-2016.md#DLM6431501); or
 - (d) the Registrar is satisfied at any time that the register contains a typographical error or a mistake, or omits information supplied to the Registrar; or
 - (e) regulations made under this Act require the Registrar to do so in circumstances specified by the regulations.
 
 <details><summary>Amendment history</summary>
 
 - Section 29(ca): inserted, on 15 March 2021, by [section 84](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386599) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 29(cb): inserted, on 30 March 2025, by [section 113](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS563312) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 - Section 29(e): replaced, on 1 July 2010, by [section 22](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053660) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 
 </details>
@@ -1394,6 +1396,7 @@ A person who searches a public register for personal information for a purpose t
 - (c) the person responsible for an approved dispute resolution scheme:
 - (d) the Commerce Commission:
 - (da) the disciplinary committee:
+- (db) the Registrar of New Zealand Business Numbers appointed under the [New Zealand Business Number Act 2016](../2016/16-new-zealand-business-number-act-2016.md#DLM6431501):
 - (e) a prescribed agency that carries out supervisory or enforcement functions relating to money laundering or terrorist financing:
 - (f) a prescribed overseas agency that is the equivalent of the Registrar or of a body referred to in paragraphs (a) to (c), but only where there is a written agreement between the overseas agency and the Minister about sharing the information.
 
@@ -1404,6 +1407,7 @@ A person who searches a public register for personal information for a purpose t
 - Section 34(4)(ac): inserted, on 15 March 2021, by [section 85(1)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386600) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 34(4)(d): replaced, on 1 July 2014, by [section 24](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109847) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 34(4)(da): inserted, on 15 March 2021, by [section 85(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386600) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 34(4)(db): inserted, on 30 March 2025, by [section 114](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS845923) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 
 </details>
 
@@ -3133,6 +3137,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11): [Part 11](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS563313)
 
 Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
 
