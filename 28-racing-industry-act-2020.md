@@ -9,9 +9,9 @@ assent: "2020-06-30"
 
 # Racing Industry Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/28-racing-industry-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/28-racing-industry-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/28-racing-industry-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/28/en/2024-12-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/28-racing-industry-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/28-racing-industry-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/28-racing-industry-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/28/en/2025-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 December 2024
+**Version as at:** 30 March 2025
 
 **Assent:** 30 June 2020
 
@@ -915,9 +915,16 @@ If the Minister considers there is inadequate justification under [section 28(3)
 
 (1) This section applies if a racing code makes a final determination under [section 34(3)](#LMS350735) that a racing club is no longer racing.
 
-(2) The racing code may notify the Registrar that the club is no longer carrying out its operations and request that the Registrar exercise the Registrar’s powers to dissolve the racing club under [section 28(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) of the Incorporated Societies Act 1908 or [section 26(1)(a)](../1957/18-charitable-trusts-act-1957.md#DLM309946) of the Charitable Trusts Act 1957 (as the case may be).
+(2) The racing code may notify the Registrar that the club is no longer carrying out its operations and request that the Registrar exercise the Registrar’s powers to dissolve the racing club under [section 28(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) of the Incorporated Societies Act 1908 or to remove the club from the register under [section 26(1)(a)](../1957/18-charitable-trusts-act-1957.md#DLM309946) of the Charitable Trusts Act 1957 (as the case may be).
 
-(3) If the Registrar receives a notification under subsection (2), the Registrar must make a declaration of dissolution in respect of the club.
+(3) If the Registrar receives a notification under subsection (2), the Registrar must make a declaration of dissolution or record the removal of the club from the register of charitable trust boards (as the case may be).
+
+<details><summary>Amendment history</summary>
+
+- Section 36(2): amended, on 30 March 2025, by [section 40(1)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS682329) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 36(3): amended, on 30 March 2025, by [section 40(1)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS682329) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
 
 <a id="LMS292101"></a>
 
@@ -1419,7 +1426,7 @@ TAB NZ must operate in a financially responsible manner and, for that purpose, m
 - (c) endeavour to act as a successful going concern; and
 - (d) prudently manage its assets and liabilities.
 
-2003 No 3 s 18
+2003 No 3 [s 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md)
 
 <a id="LMS292110"></a>
 
@@ -4006,6 +4013,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11): [section 40(1)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS682329)
 
 [Racing Industry (Unlawful Destruction of Specified Greyhounds) Amendment Act 2024](../2024/51-racing-industry-unlawful-destruction-of-specified-greyhounds-amendment-act-2024.md#LMS1015592) (2024 No 51)
 
