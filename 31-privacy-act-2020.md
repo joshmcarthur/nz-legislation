@@ -9,9 +9,9 @@ assent: "2020-06-30"
 
 # Privacy Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/31-privacy-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/31-privacy-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/31-privacy-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/31/en/2025-01-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/31-privacy-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/31-privacy-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/31-privacy-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/31/en/2025-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 January 2025
+**Version as at:** 30 March 2025
 
 **Assent:** 30 June 2020
 
@@ -845,7 +845,7 @@ IPPs 2, 3, and 4(b) do not apply to personal information collected by an intelli
   - (i) a government inquiry, until the final report of that inquiry is presented to the appointing Minister:
   - (ii) a public inquiry (including a Royal commission), until the final report of that inquiry is presented to the House of Representatives:
   - (iii) a person or body appointed under any Act to inquire into a specified matter; or
-- (e) personal information contained in a video record made under the [Evidence Regulations 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/204-evidence-regulations-2007.md) or any copy or transcript of the video record; or
+- (e) personal information contained in a video record made under the [Evidence (Video Records and Very Young Children’s Evidence) Regulations 2023](../../../secondary-legislation/pco-drafted/2023/111-evidence-video-records-and-very-young-childrens-evidence-regulations-2023.md#LMS672473) or any copy or transcript of the video record; or
 - (f) personal information held by the Inspector-General of Defence, the Deputy Inspector-General of Defence, or any employee of the Inspector-General of Defence in connection with the performance or exercise of the Inspector-General of Defence’s functions, duties, or powers that is not personal information about any employee or former employee of the Inspector-General of Defence in their capacity as an employee.
 
 (2) IPP 7 does not apply to personal information collected by the Government Statistician under the [Data and Statistics Act 2022](../2022/39-data-and-statistics-act-2022.md#LMS418572).
@@ -854,6 +854,7 @@ IPPs 2, 3, and 4(b) do not apply to personal information collected by an intelli
 
 <details><summary>Amendment history</summary>
 
+- Section 29(1)(e): editorial change made by the PCO, on 8 May 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(o)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 29(1)(f): inserted, on 26 January 2025, by [section 56](../2023/42-inspector-general-of-defence-act-2023.md#LMS717728) of the Inspector-General of Defence Act 2023 (2023 No 42).
 - Section 29(2): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 
@@ -1762,7 +1763,8 @@ In this Part, unless the context otherwise requires,—
 - (a) an Ombudsman:
 - (b) the Health and Disability Commissioner:
 - (c) the Inspector-General of Intelligence and Security:
-- (d) the Independent Police Conduct Authority.
+- (d) the Independent Police Conduct Authority:
+- (e) the chief executive within the meaning of [section 5](../2025/14-customer-and-product-data-act-2025.md#LMS700103) of the Customer and Product Data Act 2025.
 
 (2) The Commissioner must—
 
@@ -1772,6 +1774,12 @@ In this Part, unless the context otherwise requires,—
 (3) If the Commissioner decides that the complaint should be dealt with, in whole or in part, by a person specified in subsection (1), the Commissioner must, as soon as practicable, refer the complaint, or the appropriate part of the complaint, to that person.
 
 1993 No 28 [ss 72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), [72A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), [72B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 75(1)(e): inserted, on 30 March 2025, by [section 150](../2025/14-customer-and-product-data-act-2025.md#LMS937265) of the Customer and Product Data Act 2025 (2025 No 14).
+
+</details>
 
 <a id="LMS23450"></a>
 
@@ -3780,7 +3788,7 @@ In this subpart, unless the context otherwise requires,—
 (1) The Governor-General may, by Order in Council made on the recommendation of the responsible Minister given after consultation with the Privacy Commissioner, amend [Schedule 4](#LMS23750) by—
 
 - (a) inserting, repealing, amending, or replacing any item in [Schedule 4](#LMS23750); or
-- (b) repealing Schedule 4 and substituting a new schedule.
+- (b) repealing [Schedule 4](#LMS23750) and substituting a new schedule.
 
 (2) However, no Order in Council may be made under subsection (1) that amends law enforcement information in [Schedule 4](#LMS23750) that is described in that schedule as court records.
 
@@ -4451,7 +4459,8 @@ For the purpose of enabling the Commissioner to respond to inquiries from the pu
 - (b) the Health and Disability Commissioner:
 - (c) the Inspector-General of Intelligence and Security:
 - (d) the Independent Police Conduct Authority:
-- (e) the Inspector-General of Defence.
+- (e) the Inspector-General of Defence:
+- (f) the chief executive within the meaning of [section 5](../2025/14-customer-and-product-data-act-2025.md#LMS700103) of the Customer and Product Data Act 2025.
 
 (2) For the purpose of consulting a person specified in subsection (1), the Commissioner may disclose to that person any information that the Commissioner considers necessary.
 
@@ -4463,6 +4472,8 @@ For the purpose of enabling the Commissioner to respond to inquiries from the pu
 
 - Section 208(1)(d): inserted, on 30 November 2022, by [section 101](../2022/75-statutes-amendment-act-2022.md#LMS600220) of the Statutes Amendment Act 2022 (2022 No 75).
 - Section 208(1)(e): inserted, on 26 January 2025, by [section 56](../2023/42-inspector-general-of-defence-act-2023.md#LMS717728) of the Inspector-General of Defence Act 2023 (2023 No 42).
+- Section 208(1)(f): editorial change made by the PCO, on 13 May 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(iii) and (iv)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 208(1)(f): inserted, as section 208(1)(e), on 30 March 2025, by [section 151](../2025/14-customer-and-product-data-act-2025.md#LMS937266) of the Customer and Product Data Act 2025 (2025 No 14).
 
 </details>
 
@@ -5219,6 +5230,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Customer and Product Data Act 2025 (2025 No 14): [sections 150](../2025/14-customer-and-product-data-act-2025.md#LMS937265), [151](../2025/14-customer-and-product-data-act-2025.md#LMS937266)
+
 Privacy (Information Sharing Agreement Facilitating Services for Veterans and Other Claimants) Order 2024 (SL 2024/59): [clause 16](../../../secondary-legislation/pco-drafted/2024/59-privacy-information-sharing-agreement-facilitating-services-for-veterans-and.md#LMS954493)
 
 Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5): [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877)
@@ -5249,11 +5262,11 @@ Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matari
 
 Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57): [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401)
 
+Privacy (Information Sharing Agreement between Inland Revenue and Ministry of Social Development) Amendment Order 2021 (LI 2021/300): [clause 10](../../../secondary-legislation/pco-drafted/2021/300-privacy-information-sharing-agreement-between-inland-revenue-and-ministry-of.md#LMS553874)
+
 Legislation Act (Amendments to Legislation) Regulations 2021 (SL 2021/247): [regulation 85](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS504302)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
-
-Privacy (Information Sharing Agreement between Inland Revenue and Ministry of Social Development) Amendment Order 2021 (LI 2021/300): [clause 10](../../../secondary-legislation/pco-drafted/2021/300-privacy-information-sharing-agreement-between-inland-revenue-and-ministry-of.md#LMS553874)
 
 Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48): [section 175(1)](48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883)
 
