@@ -10,9 +10,9 @@ gazetted: "2016-02-18"
 
 # Health and Safety at Work (Mining Operations and Quarrying Operations) Regulations 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/17-health-and-safety-at-work-mining-operations-and-quarrying-operations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/17-health-and-safety-at-work-mining-operations-and-quarrying-operations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/17-health-and-safety-at-work-mining-operations-and-quarrying-operations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/17/en/2024-07-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/17-health-and-safety-at-work-mining-operations-and-quarrying-operations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/17-health-and-safety-at-work-mining-operations-and-quarrying-operations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/17-health-and-safety-at-work-mining-operations-and-quarrying-operations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/17/en/2025-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 July 2024
+**Version as at:** 30 March 2025
 
 Jerry Mateparae, Governor-General
 
@@ -6436,7 +6436,13 @@ SR 2013/483 [r 224](#DLM6732050)
 
 (1) An injury or illness listed in [Schedule 5](#DLM6728130) is declared to be a notifiable injury or illness under [section 23(1)(e)](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5976868) of the Act.
 
-(2) An incident listed in [Schedule 5](#DLM6728130) is declared to be a notifiable incident under [section 24(1)(m)](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5976877) of the Act.
+(2) An incident listed in [Schedule 5](#DLM6728130) is declared to be a notifiable incident under [section 24(3)](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5976877) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 225(2): amended, on 30 March 2025, by [section 61](../../../act/public/2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS964009) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
+
+</details>
 
 <a id="DLM6732037"></a>
 
@@ -7949,6 +7955,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10): [section 61](../../../act/public/2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS964009)
 
 [Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698841) (SL 2022/176)
 
