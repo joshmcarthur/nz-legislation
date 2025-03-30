@@ -9,9 +9,9 @@ assent: "1978-10-17"
 
 # Heavy Engineering Research Levy Act 1978
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/81-heavy-engineering-research-levy-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/81-heavy-engineering-research-levy-act-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1978/81-heavy-engineering-research-levy-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/81/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/81-heavy-engineering-research-levy-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/81-heavy-engineering-research-levy-act-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1978/81-heavy-engineering-research-levy-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/81/en/2025-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 30 March 2025
 
 **Assent:** 18 October 1978
 
@@ -43,7 +43,7 @@ In this Act, unless the context otherwise requires,—
 
 **chief executive** means the chief executive of the Ministry (within the meaning of the [Research, Science, and Technology Act 2010](../2010/131-research-science-and-technology-act-2010.md#DLM3166910))
 
-**Customs** or **the Customs** has the meaning given to Customs by [section 5(1)](../2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018
+**Customs** has the same meaning as in [section 5(1)](../2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018
 
 **fabricate** means to use any levied item to make machines, equipment, or structures in which the original form of the levied item is substantially modified; and **fabrication** has a corresponding meaning
 
@@ -73,8 +73,8 @@ and which typically produces items of the kind described in [Schedule 1](#DLM259
 - Section 2 **chief executive**: inserted, on 2 August 1990, by [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/72-foundation-for-research-science-and-technology-act-1990.md) of the Foundation for Research, Science, and Technology Act 1990 (1990 No 72).
 - Section 2 **chief executive**: amended, on 1 February 2011, by [section 18](../2010/131-research-science-and-technology-act-2010.md#DLM3431046) of the Research, Science, and Technology Act 2010 (2010 No 131).
 - Section 2 **Collector of Customs**: repealed, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
-- Section 2 **Customs** or **the Customs**: inserted, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
-- Section 2 **Customs** or **the Customs**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 2 **Customs**: inserted, on 30 March 2025, by [section 122](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS796983) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 2 **Customs** or **the Customs**: repealed, on 30 March 2025, by [section 122](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS796983) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 - Section 2 **Director-General**: repealed, on 2 August 1990, by [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/72-foundation-for-research-science-and-technology-act-1990.md) of the Foundation for Research, Science, and Technology Act 1990 (1990 No 72).
 - Section 2 **importer**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 2 **levied items**: amended, on 6 November 1986, by section 2 of the Heavy Engineering Research Levy Amendment Act 1986 (1986 No 89).
@@ -155,7 +155,7 @@ as will accord with any amendments made to the Tariff.
 | **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
 | **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
 | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), 116 |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
@@ -178,11 +178,13 @@ as will accord with any amendments made to the Tariff.
 
 (2) Research levies imposed on levied items produced within New Zealand shall be payable by the producer directly to the Association within such period after the items were produced as may be specified by the Association.
 
-(3) Research levies imposed on any levied item imported into New Zealand shall be payable on demand by the Customs in addition to duties (if any) payable to the Customs under any other enactment, and shall be payable as if the levies were duty under the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920).
+(3) Research levies imposed on any levied item imported into New Zealand shall be payable on demand by Customs in addition to duties (if any) payable to Customs under any other enactment, and shall be payable as if the levies were duty under the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920).
 
 <details><summary>Amendment history</summary>
 
 - Section 6(3): substituted, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 6(3): amended, on 30 March 2025, by [section 123(1)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS796986) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 6(3): amended, on 30 March 2025, by [section 123(2)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS796986) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 - Section 6(3): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
@@ -212,14 +214,16 @@ as will accord with any amendments made to the Tariff.
 
 #### 8 Powers of Customs
 
-(1) The powers and authorities of the Customs under the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920) shall, with all necessary modifications, apply in the same manner to the collection of a research levy under this Act as they apply to the collection of duty under that Act.
+(1) The powers and authorities of Customs under the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920) shall, with all necessary modifications, apply in the same manner to the collection of a research levy under this Act as they apply to the collection of duty under that Act.
 
-(2) Without limiting subsection (1) of this section and notwithstanding [section 6(1)](#DLM25944) of this Act, [sections 74](../2018/4-customs-and-excise-act-2018.md#DLM7039281), [100](../2018/4-customs-and-excise-act-2018.md#DLM7039336), [122](../2018/4-customs-and-excise-act-2018.md#DLM7039376), [123](../2018/4-customs-and-excise-act-2018.md#DLM7039377), [129 to 131](../2018/4-customs-and-excise-act-2018.md#DLM7039389), [133](../2018/4-customs-and-excise-act-2018.md#DLM7039399), and [134](../2018/4-customs-and-excise-act-2018.md#DLM7039400) of the Customs and Excise Act 2018 shall apply in respect of any research levy required to be collected by the Customs as if it were duty to be collected under that Act.
+(2) Without limiting subsection (1) of this section and notwithstanding [section 6(1)](#DLM25944) of this Act, [sections 74](../2018/4-customs-and-excise-act-2018.md#DLM7039281), [100](../2018/4-customs-and-excise-act-2018.md#DLM7039336), [122](../2018/4-customs-and-excise-act-2018.md#DLM7039376), [123](../2018/4-customs-and-excise-act-2018.md#DLM7039377), [129 to 131](../2018/4-customs-and-excise-act-2018.md#DLM7039389), [133](../2018/4-customs-and-excise-act-2018.md#DLM7039399), and [134](../2018/4-customs-and-excise-act-2018.md#DLM7039400) of the Customs and Excise Act 2018 shall apply in respect of any research levy required to be collected by Customs as if it were duty to be collected under that Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 8: substituted, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 8(1): amended, on 30 March 2025, by [section 124(1)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS796987) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 - Section 8(1): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 8(2): amended, on 30 March 2025, by [section 124(2)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS796987) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 - Section 8(2): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
@@ -228,11 +232,11 @@ as will accord with any amendments made to the Tariff.
 
 #### 9 All research levies collected to be paid to Association
 
-Subject to [section 10](#DLM25953), all research levies received under this Act by the Customs shall be paid to the Association by the Customs.
+Subject to [section 10](#DLM25953), all research levies received under this Act by Customs shall be paid to the Association by Customs.
 
 <details><summary>Amendment history</summary>
 
-- Section 9: amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 9: amended, on 30 March 2025, by [section 125](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS796989) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 
 </details>
 
@@ -240,11 +244,12 @@ Subject to [section 10](#DLM25953), all research levies received under this Act 
 
 #### 10 Crown may be reimbursed for collection of research levies
 
-For the purpose of reimbursing the Crown for any expenses incurred by the Customs in collecting any research levy under this Act, the Customs may retain such percentage of every levy collected by him as may be determined by the Minister of Finance after consultation with the Association.
+For the purpose of reimbursing the Crown for any expenses incurred by Customs in collecting any research levy under this Act, Customs may retain such percentage of every levy collected as may be determined by the Minister of Finance after consultation with the Association.
 
 <details><summary>Amendment history</summary>
 
-- Section 10: amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 10: amended, on 30 March 2025, by [section 126(1)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS563430) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 10: amended, on 30 March 2025, by [section 126(2)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS563430) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 
 </details>
 
@@ -252,15 +257,17 @@ For the purpose of reimbursing the Crown for any expenses incurred by the Custom
 
 #### 11 Refunds
 
-(1) Notwithstanding [section 9](#DLM25951), in any case where a research levy has been paid to or collected by the Customs in error or in excess of the amount properly payable, the Customs may refund the amount of such levy paid or collected in error or, as the case may be, the amount of the excess, to the person by whom the levy was paid from money in the Customs' hands which would otherwise be payable to the Association.
+(1) Notwithstanding [section 9](#DLM25951), in any case where a research levy has been paid to or collected by Customs in error or in excess of the amount properly payable, Customs may refund the amount of such levy paid or collected in error or, as the case may be, the amount of the excess, to the person by whom the levy was paid from money in Customs' hands which would otherwise be payable to the Association.
 
 (2) In any case where the Association is satisfied that any person who has paid a research levy is not engaged in heavy engineering or has paid a research levy in error or in excess of the amount properly payable, it may refund to that person the amount of research levy which has been so paid.
 
-(3) In any case where the Minister is satisfied that, having regard to the purposes of this Act, it would be inequitable for a research levy to be paid by any particular person or in respect of any particular levied items, he may authorise the Association to remit or refund any research levy payable by that person or in respect of those levied items.
+(3) In any case where the Minister is satisfied that, having regard to the purposes of this Act, it would be inequitable for a research levy to be paid by any particular person or in respect of any particular levied items, the Minister may authorise the Association to remit or refund any research levy payable by that person or in respect of those levied items.
 
 <details><summary>Amendment history</summary>
 
-- Section 11(1): amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 11(1): amended, on 30 March 2025, by [section 127(1)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS563431) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 11(1): amended, on 30 March 2025, by [section 127(2)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS563431) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 11(3): amended, on 30 March 2025, by [section 127(3)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS563431) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 
 </details>
 
@@ -303,13 +310,20 @@ For the purpose of reimbursing the Crown for any expenses incurred by the Custom
 
 #### 13 Membership of Association
 
-(1) Notwithstanding anything to the contrary in the rules of the Association, but subject to subsection (3), every person engaged in heavy engineering and using goods subject to a levy under this Act shall be entitled, by virtue of that fact and without payment of any membership or other fee, to become an associate member of the Association on his making written application to the Association for the purpose.
+(1) Notwithstanding anything to the contrary in the rules of the Association, but subject to subsection (3), every person engaged in heavy engineering and using goods subject to a levy under this Act shall be entitled, by virtue of that fact and without payment of any membership or other fee, to become an associate member of the Association on making a written application to the Association for the purpose.
 
-(2) Every person who is an associate member of the Association shall, subject to his fulfilling his obligations as an associate member, be entitled to all the benefits of the Association conferred on associate members by its rules, but shall not have any right to exercise a vote at any general meeting of the association.
+(2) Every person who is an associate member of the Association shall, subject to fulfilling their obligations as an associate member, be entitled to all the benefits of the Association conferred on associate members by its rules, but shall not have any right to exercise a vote at any general meeting of the association.
 
 (3) Every person who is entitled pursuant to subsection (1) to become an associate member of the Association, and who agrees to pay an annual subscription as determined by the executive of the Association, shall be entitled to become, or to continue to be, an ordinary member of the Association having the right to vote at any general meeting of the Association.
 
 (4) Nothing in this section shall preclude the Association from admitting to membership in accordance with its rules any person other than one who is entitled to be an associate member of the Association by virtue of subsection (1) or an ordinary member of the Association by virtue of subsection (3).
+
+<details><summary>Amendment history</summary>
+
+- Section 13(1): amended, on 30 March 2025, by [section 128(1)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS563432) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 13(2): amended, on 30 March 2025, by [section 128(2)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS563432) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
 
 ### Financial provisions
 
@@ -337,7 +351,7 @@ For the purpose of reimbursing the Crown for any expenses incurred by the Custom
 
 (1) The Association shall, within 3 months after the expiration of each financial year or within such extended period as the Minister may allow, provide the Minister and the chief executive with a report on its proceedings and activities during that financial year. There shall be annexed to the report copies of the income and expenditure account and statement of financial position of the Association together with a copy of the report of the auditor or auditors on them.
 
-(2) The Minister shall, as soon as practicable after its receipt by him, lay before Parliament a copy of the report sent to him under subsection (1) (together with a copy of the Association's income and expenditure account and statement of financial position for the year to which the report relates).
+(2) The Minister shall, as soon as practicable after receiving the report, present a copy of it to the House of Representatives (together with a copy of the Association's income and expenditure account and statement of financial position for the year to which the report relates).
 
 (3) Within 3 months after the expiration of its financial year, the Association shall send to each of its members a copy of the report sent to the Minister under subsection (1), together with a copy of its income and expenditure account and statement of financial position for that year and a copy of the report of the auditor or auditors on them.
 
@@ -347,6 +361,7 @@ For the purpose of reimbursing the Crown for any expenses incurred by the Custom
 
 - Section 15(1): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
 - Section 15(1): amended, on 2 August 1990, by [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/72-foundation-for-research-science-and-technology-act-1990.md) of the Foundation for Research, Science, and Technology Act 1990 (1990 No 72).
+- Section 15(2): amended, on 30 March 2025, by [section 129](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS563433) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 - Section 15(2): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
 - Section 15(3): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
 
@@ -356,7 +371,13 @@ For the purpose of reimbursing the Crown for any expenses incurred by the Custom
 
 #### 16 Copy of rules to be sent to Minister
 
-If so required by the Minister, the Association shall, within such reasonable time as the Minister may specify, send him a copy of its rules, together with any amendments to them. Any such copy shall be duly certified by the Registrar of Incorporated Societies as being the registered rules of the Association.
+If so required by the Minister, the Association shall, within such reasonable time as the Minister may specify, send the Minister a copy of its rules, together with any amendments to them. Any such copy shall be duly certified by the Registrar of Incorporated Societies as being the registered rules of the Association.
+
+<details><summary>Amendment history</summary>
+
+- Section 16: amended, on 30 March 2025, by [section 130](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS563439) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
 
 <a id="DLM25967"></a>
 
@@ -374,16 +395,19 @@ The provisions of [sections 14 to 16](#DLM25963) shall apply to the Association 
 
 (2) Every person commits an offence, and is liable on conviction to a fine not exceeding $500, who—
 
-- (a) provides any information or makes any return pursuant to this Act which to his knowledge is false in any material particular:
-- (b) fraudulently avoids or attempts to avoid paying any research levy payable by him pursuant to this Act:
+- (a) provides any information or makes any return pursuant to this Act which to their knowledge is false in any material particular:
+- (b) fraudulently avoids or attempts to avoid paying any research levy payable by them pursuant to this Act:
 - (c) wilfully or recklessly discloses any information in contravention of [section 7](#DLM25947).
 
-(3) Where an offence under this section committed by a body corporate is proved to have been committed with the consent or connivance of, or to be attributable to any neglect on the part of, any director, manager, secretary, or other similar officer of the body corporate, or any person who was purporting to act in any such capacity, he, as well as the body corporate, shall be liable to be proceeded against for the offence and punished accordingly.
+(3) Where an offence under this section committed by a body corporate is proved to have been committed with the consent or connivance of, or to be attributable to any neglect on the part of, any director, manager, secretary, or other similar officer of the body corporate, or any person who was purporting to act in any such capacity, that person, as well as the body corporate, shall be liable to be proceeded against for the offence and punished accordingly.
 
 <details><summary>Amendment history</summary>
 
 - Section 18(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 18(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 18(2)(a): amended, on 30 March 2025, by [section 131(1)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS563440) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 18(2)(b): amended, on 30 March 2025, by [section 131(2)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS563440) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 18(3): amended, on 30 March 2025, by [section 131(3)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS563440) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 
 </details>
 
@@ -880,6 +904,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11): [Part 13](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS563327)
 
 [Heavy Engineering Research Levy Act Amendment Order 2021](../../../secondary-legislation/pco-drafted/2021/175-heavy-engineering-research-levy-act-amendment-order-2021.md#LMS511608) (LI 2021/175)
 
