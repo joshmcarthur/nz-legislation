@@ -9,9 +9,9 @@ assent: "1991-12-18"
 
 # Child Support Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/142-child-support-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/142-child-support-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/142-child-support-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/142/en/2024-03-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/142-child-support-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/142-child-support-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/142-child-support-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/142/en/2025-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 March 2024
+**Version as at:** 30 March 2025
 
 **Assent:** 18 December 1991
 
@@ -7476,7 +7476,7 @@ Where a payer deducts an amount under this Part from any money payable to a liab
 
 (3) In this section, **PAYE intermediary** means a PAYE intermediary as defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007.
 
-1964 No 136 s 27ZB
+1964 No 136 [s 27ZB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
 <details><summary>Amendment history</summary>
 
@@ -8960,7 +8960,7 @@ In any proceedings under this Act (other than criminal proceedings), a court may
 
 **dependent child,** in relation to a party, means a child whose day-to-day care is substantially the responsibility of the party
 
-**prescribed proportion** means the same proportion that is prescribed by regulations made under [section 147](../2004/90-care-of-children-act-2004.md#DLM317981) of the Care of Children Act 2004 for the purposes of section 135A of that Act
+**prescribed proportion** means the same proportion that is prescribed by regulations made under [section 147](../2004/90-care-of-children-act-2004.md#DLM317981) of the Care of Children Act 2004 for the purposes of [section 135A](../2004/90-care-of-children-act-2004.md#DLM6028012) of that Act
 
 **serious hardship**, in relation to a party or a dependent child of the party,—
 
@@ -9515,8 +9515,8 @@ in respect of any period before 1 July 1992, and every provision of this Act sha
 
 (1) Notwithstanding the Social Security Amendment Act (No 5) 1991,—
 
-- (a) [sections 10A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [12J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), 27I to 27ZI (except section 27X) and [Schedule 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 shall continue to apply; and
-- (b) section 27X of the Social Security Act 1964 shall continue to apply—
+- (a) [sections 10A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [12J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [27I to 27ZI](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) (except [section 27X](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)) and [Schedule 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 shall continue to apply; and
+- (b) [section 27X](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 shall continue to apply—
 
 in respect of any liable parent contributions assessed under that Act which are due but unpaid at the close of 30 June 1992 as if those sections and that schedule had not been repealed or amended by the Social Security Amendment Act (No 5) 1991.
 
@@ -9895,6 +9895,12 @@ the repealed provision shall be deemed to continue in effect for the purpose of 
 | Child Support Amendment Act 2013, etc: provisions relating to amendments effective on 1 April 2015 | 1 |
 | Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 | 1A |
 | Child Support Amendment Act 2013: Provisions relating to amendments effective on 1 April 2016 | 2 |
+| Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 | 3 |
+| Provisions relating to Child Support Amendment Act 2021 | 4 |
+| Provisions relating to Taxation (Budget 2021 and Remedial Measures) Act 2021 | 5 |
+| Provisions relating to Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 | 6 |
+| Provisions relating to Child Support (Pass On) Acts Amendment Act 2023 | 7 |
+| Provisions relating to Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 | 8 |
 
 <details><summary>Amendment history</summary>
 
@@ -9903,6 +9909,7 @@ the repealed provision shall be deemed to continue in effect for the purpose of 
 - Section 276(1): amended (with effect on 1 April 2015), on 25 February 2016, by [section 54(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391576) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 276(1): amended (with effect on 17 April 2013), on 27 February 2014, by [section 148](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933109) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section 276(2): inserted, on 25 February 2016, by [section 54(3)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391576) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 276(2) table: amended, on 30 March 2025, by [section 264(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS978265) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 276(2) table: amended, on 1 April 2016, by [section 62](../2013/12-child-support-amendment-act-2013.md#DLM4837669) of the Child Support Amendment Act 2013 (2013 No 12) (as amended by section 68 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
 </details>
@@ -10593,7 +10600,7 @@ The amendment to [section 152B](#DLM6439592) made by [section 241](../2022/10-ta
 
 #### 29 Application of amendments
 
-(1) In this clause, **amendments** means the amendments made to this Act by subpart 1 of [Part 1](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825303) of the Child Support (Pass On) Acts Amendment Act 2023.
+(1) In this clause, **amendments** means the amendments made to this Act by [subpart 1](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825291) of Part 1 of the Child Support (Pass On) Acts Amendment Act 2023.
 
 (2) The amendments apply only to child support in respect of a period (whether all, or any part, of a child support year) that starts on or after 1 July 2023.
 
@@ -11253,6 +11260,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9): [section 264](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS978265)
 
 Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11): [sections 173](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844419), [174](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844420)
 
