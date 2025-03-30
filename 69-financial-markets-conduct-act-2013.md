@@ -9,9 +9,9 @@ assent: "2013-09-13"
 
 # Financial Markets Conduct Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/69-financial-markets-conduct-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/69/en/2024-10-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/69-financial-markets-conduct-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/69/en/2025-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 October 2024
+**Version as at:** 30 March 2025
 
 **Assent:** 13 September 2013
 
@@ -654,7 +654,7 @@ This Act has the following additional purposes:
 
 **provider of a discretionary investment management service** has the meaning set out in [section 432A(3)](#LMS465846)
 
-**qualified auditor** has the meaning set out in [section 461E](#DLM6027074)
+**qualified FMC auditor** has the meaning set out in [section 461E](#DLM6027074)
 
 **qualified statutory accountant** has the same meaning as in [section 5(1)](101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013
 
@@ -934,7 +934,7 @@ This Act has the following additional purposes:
 - Section 6(1) **provider of a discretionary investment management service**: amended, on 15 March 2021, by [section 5(10)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) **QFE** or **qualifying financial entity**: repealed, on 15 March 2021, by [section 5(1)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) **QFE adviser**: repealed, on 15 March 2021, by [section 5(1)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
-- Section 6(1) **qualified auditor**: replaced, on 1 April 2014, by [section 46(4)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) **qualified FMC auditor** (previously **qualified auditor**): replaced, on 30 March 2025, by [section 88](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS563306) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 - Section 6(1) **qualified statutory accountant**: inserted, on 1 July 2015, by [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335) of the Financial Reporting Amendment Act 2014 (2014 No 64).
 - Section 6(1) **register entry**: replaced, on 9 August 2017, by [section 47(3)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971707) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Section 6(1) **registered bank**: amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
@@ -2101,9 +2101,15 @@ Corporations Act 2001 s 719(2), (4) (Aust)
 - (a) a statement that it is a replacement PDS; and
 - (b) an identification of the PDS that it replaces.
 
-(3) The replacement PDS must be dated with the date on which it is lodged with the Registrar.
+(3) The replacement PDS must be dated not later than the date on which it is lodged with the Registrar.
 
 Corporations Act 2001 s 719(3), (5) (Aust)
+
+<details><summary>Amendment history</summary>
+
+- Section 73(3): replaced, on 30 March 2025, by [section 95](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS673631) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
 
 <a id="DLM4091022"></a>
 
@@ -3272,6 +3278,10 @@ The manager of a registered scheme must ensure that, until all of the managed in
   - (ii) the reasons why it may exercise that power; and
 - (b) the FMA gives the manager or the manager's representative an opportunity to make written submissions on the matter within that notice period.
 
+(2A) In addition, the FMA must not direct removal under subsection (1) in the prescribed circumstances.
+
+(2B) Before making a recommendation for regulations for the purposes of subsection (2A), the Minister must be satisfied that the regulations are necessary or desirable for the purpose of enabling a recognition regime or an application regime (or both) to be implemented under [subpart 6](#DLM4091843) of Part 9.
+
 (3) The FMA may direct that a registered scheme be registered as a particular type of scheme on the written request of the manager of the scheme if the FMA is satisfied that the scheme meets the registration requirements for that type of scheme that apply to it under [sections 128 to 132](#DLM4091113).
 
 (4) A direction under subsection (1)(a) in relation to the removal of a registration as a restricted scheme must not take effect before the expiry of 6 months after the direction is made (unless the manager consents to an earlier date).
@@ -3286,6 +3296,8 @@ The manager of a registered scheme must ensure that, until all of the managed in
 <details><summary>Amendment history</summary>
 
 - Section 134(1)(b): amended, on 9 August 2017, by [section 54](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971726) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 134(2A): inserted, on 30 March 2025, by [section 96](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS674475) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 134(2B): inserted, on 30 March 2025, by [section 96](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS674475) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 
 </details>
 
@@ -4433,6 +4445,10 @@ Corporations Act 2001 s 230 (Aust)
   - (ii) the reasons why it may exercise that power; and
 - (b) the FMA gives the manager or the manager's representative an opportunity to make written submissions on the matter within that notice period.
 
+(2A) In addition, the FMA must not direct cancellation under subsection (1) in the prescribed circumstances.
+
+(2B) Before making a recommendation for regulations for the purposes of subsection (2A), the Minister must be satisfied that the regulations are necessary or desirable for the purpose of enabling a recognition regime or an application regime (or both) to be implemented under [subpart 6](#DLM4091843) of Part 9.
+
 (3) If the FMA makes a direction under this section,—
 
 - (a) the FMA must notify the manager and the supervisor of the registered scheme of the direction; and
@@ -4445,6 +4461,8 @@ Corporations Act 2001 s 230 (Aust)
 <details><summary>Amendment history</summary>
 
 - Section 195(1)(c): amended, on 9 August 2017, by [section 61](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971733) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 195(2A): inserted, on 30 March 2025, by [section 97](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS674487) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 195(2B): inserted, on 30 March 2025, by [section 97](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS674487) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 
 </details>
 
@@ -4890,13 +4908,19 @@ This subpart applies in relation to debt securities offered under a regulated of
 
 #### 218 Audit or review of registers
 
-(1) Every issuer of regulated products must ensure that registers kept by, or on behalf of, the issuer under this subpart are audited or reviewed in accordance with the prescribed requirements by a qualified auditor.
+(1) Every issuer of regulated products must ensure that registers kept by, or on behalf of, the issuer under this subpart are audited or reviewed in accordance with the prescribed requirements by a qualified FMC auditor.
 
 (2) An issuer that contravenes this section commits an offence and is liable on conviction to a fine not exceeding $50,000.
 
 (3) The offence in this section is an infringement offence (*see* [subpart 5](#DLM4091742) of Part 8).
 
 1978 No 103 [s 51(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 218(1): amended, on 30 March 2025, by [section 98](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS570984) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
 
 <a id="DLM4091244"></a>
 
@@ -10436,6 +10460,12 @@ Accounting records kept under this subpart, or copies of them, must be retained 
 - (a) is required to comply with this section; but
 - (b) is not required to comply with [sections 460](#DLM4702253) and [461](#DLM4702255).
 
+(5) This section does not apply in relation to a registered scheme and an accounting period if—
+
+- (a) the scheme was established during the accounting period; and
+- (b) no interests in the scheme were issued during the accounting period; and
+- (c) as at the balance date of the scheme, there are no liabilities in respect of the scheme.
+
 1993 No 106 [s 9A(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md)
 
 <details><summary>Amendment history</summary>
@@ -10443,6 +10473,7 @@ Accounting records kept under this subpart, or copies of them, must be retained 
 - Section 461A: inserted, on 1 April 2014, by [section 48](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740327) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 461A(2): amended, on 9 August 2017, by [section 80](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971755) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Section 461A(3): amended, on 9 August 2017, by [section 80](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971755) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 461A(5): inserted, on 30 March 2025, by [section 99](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS602261) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 
 </details>
 
@@ -10493,21 +10524,22 @@ Accounting records kept under this subpart, or copies of them, must be retained 
 
 #### 461D Financial statements must be audited
 
-Every FMC reporting entity must ensure that the financial statements or group financial statements that are required to be prepared under this subpart are audited by a qualified auditor.
+Every FMC reporting entity must ensure that the financial statements or group financial statements that are required to be prepared under this subpart are audited by a qualified FMC auditor.
 
 1978 No 103 [s 53E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 461D: inserted, on 1 April 2014, by [section 48](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740327) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 461D: amended, on 30 March 2025, by [section 100](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS570985) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 
 </details>
 
 <a id="DLM6027074"></a>
 
-#### 461E Meaning of qualified auditor
+#### 461E Meaning of qualified FMC auditor
 
-(1) For the purposes of this Act, **qualified auditor** means—
+(1) For the purposes of this Act, **qualified FMC auditor** means—
 
 - (a) a licensed auditor; or
 - (b) a registered audit firm; or
@@ -10515,23 +10547,28 @@ Every FMC reporting entity must ensure that the financial statements or group fi
 
 (2) In this section, **licensed auditor** and **registered audit firm** have the same meanings as in [section 6(1)](../2011/21-auditor-regulation-act-2011.md#DLM3230581) of the Auditor Regulation Act 2011.
 
-(3) The appointment of a registered audit firm that is a partnership by the firm name to be the qualified auditor for the purposes of this Act is deemed to be the appointment of all the partners in the firm, from time to time, who are licensed auditors.
+(3) The appointment of a registered audit firm that is a partnership by the firm name to be the qualified FMC auditor for the purposes of this Act is deemed to be the appointment of all the partners in the firm, from time to time, who are licensed auditors.
 
-(4) None of the following persons is qualified for appointment as the qualified auditor of an FMC reporting entity:
+(4) None of the following persons is qualified for appointment as the qualified FMC auditor of an FMC reporting entity:
 
 - (a) the FMC reporting entity, or a director, an officer, or an employee of the FMC reporting entity:
 - (b) a person who is a partner, or in the employment, of a person specified in paragraph (a):
 - (c) a body corporate that is not a registered audit firm.
 
-(5) A person is not qualified for appointment as the qualified auditor of an FMC reporting entity if the person is, by virtue of subsection (4), disqualified for appointment as auditor of a related body corporate.
+(5) A person is not qualified for appointment as the qualified FMC auditor of an FMC reporting entity if the person is, by virtue of subsection (4), disqualified for appointment as auditor of a related body corporate.
 
 1978 No 103 [s 2C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 461E: inserted, on 1 April 2014, by [section 48](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740327) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 461E heading: amended, on 30 March 2025, by [section 101(1)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS570990) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 461E(1): amended, on 30 March 2025, by [section 101(2)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS570990) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 461E(3): amended, on 30 March 2025, by [section 101(3)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS570990) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 - Section 461E(3): amended, on 1 July 2015, by [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335) of the Financial Reporting Amendment Act 2014 (2014 No 64).
+- Section 461E(4): amended, on 30 March 2025, by [section 101(3)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS570990) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 - Section 461E(4)(c): amended, on 1 July 2015, by [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335) of the Financial Reporting Amendment Act 2014 (2014 No 64).
+- Section 461E(5): amended, on 30 March 2025, by [section 101(3)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS570990) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 
 </details>
 
@@ -11562,12 +11599,15 @@ An assurance practitioner must, in carrying out an assurance engagement under th
   - (ii) contains any material misdescription or material error or any material matter that is not clearly legible; or
   - (iii) does not comply with this Act or the regulations; or
 - (ga) an issuer of financial products, or a person that provides a licensed market service, has contravened any provision of [Part 7](#DLM4702238) or 7A; or
-- (h) any provision of [section 388](#DLM4091564), [391](#DLM4091568), [423](#DLM4091612), [431G](#LMS465798), [431O](#LMS465822), or [431X](#LMS465975) has been, or is likely to be, contravened in respect of the supply of market services.
+- (h) any provision of [section 388](#DLM4091564), [391](#DLM4091568), [423](#DLM4091612), [431G](#LMS465798), [431O](#LMS465822), or [431X](#LMS465975) has been, or is likely to be, contravened in respect of the supply of market services; or
+- (i) 1 or more of the prescribed grounds apply.
 
 (2) If the FMA is satisfied that a provision referred to in subsection (1)(b) to (d) or (h) is likely to be contravened by a person (**A**) in the future, the FMA may make a stop order—
 
 - (a) whether or not A has previously contravened the provision; and
 - (b) whether or not there is an imminent danger of substantial damage to any person if the provision is contravened.
+
+(3) Before making a recommendation for regulations for the purposes of subsection (1)(i), the Minister must be satisfied that the regulations are necessary or desirable for the purpose of enabling a recognition regime or an application regime (or both) to be implemented under [subpart 6](#DLM4091843) of Part 9.
 
 <details><summary>Amendment history</summary>
 
@@ -11576,6 +11616,8 @@ An assurance practitioner must, in carrying out an assurance engagement under th
 - Section 462(1)(ga): inserted, on 1 April 2014, by [section 49](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740375) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 462(1)(ga): amended, on 27 October 2022, by [section 9](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479741) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 462(1)(h): amended, on 15 March 2021, by [section 35(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386505) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 462(1)(i): inserted, on 30 March 2025, by [section 102(1)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS674132) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 462(3): inserted, on 30 March 2025, by [section 102(2)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS674132) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 
 </details>
 
@@ -16297,7 +16339,8 @@ The trustees of an approved [Schedule 3](#DLM4092522) scheme must, at the prescr
 - (f) [Part 6](#LMS189565) provides for transitional provisions relating to the [Financial Services Legislation Amendment Act 2019](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386302):
 - (g) [Part 7](#DLM4702238) provides for transitional provisions relating to [Part 1](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479757) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021:
 - (h) [Part 8](#LMS876595) provides for transitional provisions relating to the [Financial Markets (Conduct of Institutions) Amendment Act 2022](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262878):
-- (i) [Part 9](#LMS1001917) provides for transitional provisions relating to [Part 2](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS507799) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021.
+- (i) [Part 9](#LMS1001917) provides for transitional provisions relating to [Part 2](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS507799) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021:
+- (j) [Part 10](#LMS1366246) provides for transitional provisions relating to the [Regulatory Systems (Economic Development) Amendment Act 2025](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS563260).
 
 (2) Subclause (1) is only a guide to the general scheme and effect of this schedule.
 
@@ -16308,7 +16351,8 @@ The trustees of an approved [Schedule 3](#DLM4092522) scheme must, at the prescr
 - Schedule 4 clause 1(1)(f): inserted, on 9 April 2019, by [section 59(3)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386543) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Schedule 4 clause 1(1)(g): inserted, on 27 October 2022, by [section 21(1)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479756) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Schedule 4 clause 1(1)(h): inserted, on 25 July 2023, by [section 23(1)](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262954) (and see [section 23(2)](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262954)) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
-- Schedule 4, clause 1(1)(i): inserted, on 27 October 2024, by [section 31(1)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS507817) (and see [section 31(2)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS507817)) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+- Schedule 4 clause 1(1)(i): inserted, on 27 October 2024, by [section 31(1)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS507817) (and see [section 31(2)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS507817)) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+- Schedule 4 clause 1(1)(j): inserted, on 30 March 2025, by [section 103(1)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS571002) (and see [section 103(2)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS571002)) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 
 </details>
 
@@ -17887,6 +17931,37 @@ The FMA must, after receiving an application for a transitional licence, issue t
 
 </details>
 
+<a id="LMS1366227"></a>
+
+#### 89A Complaints about financial adviser conduct under former code of conduct
+
+(1) This clause applies to a complaint that is made on or after the commencement of this clause if—
+
+- (a) the complaint is about—
+  - (i) the conduct of a person (**A**) in that person’s capacity as a financial adviser under the [Financial Advisers Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md), where that conduct occurred before 15 March 2021; or
+  - (ii) a breach of code standard 13 of the former code (to the extent continued by [clause 41](../../../secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md#LMS469855) of Schedule 1 of the FMC Regulations (as in force immediately before its revocation)) by a person to whom that clause applied (**A**); and
+- (b) the conduct or the breach is not the subject of a proceeding to which [clause 89](#LMS466700) applies; and
+- (c) the complaint is initiated by the FMA or is made by any other person.
+
+(2) The FMA and the disciplinary committee established under [clause 49](#LMS465939) of Schedule 5 may deal with the complaint under [Part 5](#LMS465956) of Schedule 5.
+
+(3) However, the disciplinary committee—
+
+- (a) may only do any 1 or more of the actions referred to in [section 101(3)(d) and (f) to (h)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008 (as in force immediately before its repeal); and
+- (b) may only do 1 or more of those actions if it is satisfied that A breached the code of professional conduct in force under [section 94](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008 (or as continued in effect under [clause 41](../../../secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md#LMS469855) of Schedule 1 of the FMC Regulations (as in force immediately before its revocation)).
+
+(4) In this clause,—
+
+**FMC Regulations** means the [Financial Markets Conduct Regulations 2014](../../../secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md#DLM6292900)
+
+**former code** means the code of professional conduct in force under [section 94](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 89A: inserted, on 30 March 2025, by [section 103(3)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS571002) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
+
 <a id="LMS189564"></a>
 
 ### Subpart 5 Transitional and savings regulations
@@ -18197,6 +18272,61 @@ In this Part,—
 <details><summary>Amendment history</summary>
 
 - Schedule 4 clause 100: inserted, on 27 October 2024, by [section 31(3)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS507817) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+
+</details>
+
+<a id="LMS1366246"></a>
+
+## Part 10 Provisions relating to Regulatory Systems (Economic Development) Amendment Act 2025
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 Part 10: inserted, on 30 March 2025, by [section 103(4)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS571002) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
+
+<a id="LMS1366243"></a>
+
+#### 101 Exemptions relating to transition from Securities Act 1978 may continue in force indefinitely
+
+(1) [Section 558](#DLM4091823) (exemption in force for not more than 5 years) does not apply to the following:
+
+- (a) the [Financial Markets Conduct (Communal Facilities in Real Property Developments) Exemption Notice 2021](../../../secondary-legislation/pco-drafted/2021/224-financial-markets-conduct-communal-facilities-in-real-property-developments.md#LMS536157):
+- (b) the [Financial Markets Conduct (Employee Share Purchase Scheme Shares Offered under Securities Act 1978) Exemption Notice 2021](../../../secondary-legislation/pco-drafted/2021/226-financial-markets-conduct-employee-share-purchase-scheme-shares-offered-under.md#LMS537865):
+- (c) the [Financial Markets Conduct (Equine Bloodstock) Exemption Notice 2021](../../../secondary-legislation/pco-drafted/2021/319-financial-markets-conduct-equine-bloodstock-exemption-notice-2021.md#LMS564505) (subject to subclause (2)):
+- (d) the [Financial Markets Conduct (Irrigation Companies) Exemption Notice 2022](../../../secondary-legislation/pco-drafted/2022/324-financial-markets-conduct-irrigation-companies-exemption-notice-2022.md#LMS758117) (subject to subclause (2)):
+- (e) the [Financial Markets Conduct (Multiple-participant Schemes—Participation Agreements) Exemption Notice 2022](../../../secondary-legislation/pco-drafted/2022/268-financial-markets-conduct-multiple-participant-schemesparticipation-agreements.md#LMS758419) (subject to subclause (2)):
+- (f) the [Financial Markets Conduct (Securities Offered under Securities Act 1978 Exemptions Recognising Overseas Regimes) Exemption Notice 2021](../../../secondary-legislation/pco-drafted/2021/342-financial-markets-conduct-securities-offered-under-securities-act-1978.md#LMS578632):
+- (g) the [Financial Markets Conduct (Small Co-operatives) Exemption Notice 2022](../../../secondary-legislation/pco-drafted/2022/325-financial-markets-conduct-small-co-operatives-exemption-notice-2022.md#LMS758566) (subject to subclause (2)).
+
+(2) However, [section 558](#DLM4091823) continues to apply to the following:
+
+- (a) [clauses 6 to 8](../../../secondary-legislation/pco-drafted/2021/319-financial-markets-conduct-equine-bloodstock-exemption-notice-2021.md#LMS564529) of the Financial Markets Conduct (Equine Bloodstock) Exemption Notice 2021:
+- (b) [clauses 4](../../../secondary-legislation/pco-drafted/2022/324-financial-markets-conduct-irrigation-companies-exemption-notice-2022.md#LMS758123), [8 to 18](../../../secondary-legislation/pco-drafted/2022/324-financial-markets-conduct-irrigation-companies-exemption-notice-2022.md#LMS758143), and [20 to 24](../../../secondary-legislation/pco-drafted/2022/324-financial-markets-conduct-irrigation-companies-exemption-notice-2022.md#LMS758162) and [Schedules 1 to 3](../../../secondary-legislation/pco-drafted/2022/324-financial-markets-conduct-irrigation-companies-exemption-notice-2022.md#LMS758173) of the Financial Markets Conduct (Irrigation Companies) Exemption Notice 2022 and the cross-heading above clause 8:
+- (c) [clauses 5 to 8](../../../secondary-legislation/pco-drafted/2022/268-financial-markets-conduct-multiple-participant-schemesparticipation-agreements.md#LMS758436) of the Financial Markets Conduct (Multiple-participant Schemes—Participation Agreements) Exemption Notice 2022:
+- (d) [clauses 4](../../../secondary-legislation/pco-drafted/2022/325-financial-markets-conduct-small-co-operatives-exemption-notice-2022.md#LMS758572), [7 to 9](../../../secondary-legislation/pco-drafted/2022/325-financial-markets-conduct-small-co-operatives-exemption-notice-2022.md#LMS758584), and [11 to 15](../../../secondary-legislation/pco-drafted/2022/325-financial-markets-conduct-small-co-operatives-exemption-notice-2022.md#LMS758573) and [Schedules 1](../../../secondary-legislation/pco-drafted/2022/325-financial-markets-conduct-small-co-operatives-exemption-notice-2022.md#LMS758608) and [2](../../../secondary-legislation/pco-drafted/2022/325-financial-markets-conduct-small-co-operatives-exemption-notice-2022.md#LMS758613) of the Financial Markets Conduct (Small Co-operatives) Exemption Notice 2022.
+
+(3) This clause does not prevent the FMA from exercising a power to amend or revoke a notice to which this clause applies.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 101: inserted, on 30 March 2025, by [section 103(4)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS571002) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
+
+<a id="LMS1366245"></a>
+
+#### 102 References to qualified auditor treated as references to qualified FMC auditor
+
+(1) This clause applies to a reference to a qualified auditor in an existing exemption if, immediately before the commencement of this clause, the reference has the same meaning as in this Act.
+
+(2) The reference must be treated as being a reference to a qualified FMC auditor.
+
+(3) In this clause, **existing exemption** means an exemption under [subpart 2](#DLM4091820) of Part 9 as in force immediately before the commencement of this clause.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 102: inserted, on 30 March 2025, by [section 103(4)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS571002) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 
 </details>
 
@@ -19761,6 +19891,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11): [Part 9](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS563307)
 
 Water Services Acts Repeal Act 2024 (2024 No 2): [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md)
 
