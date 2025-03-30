@@ -9,9 +9,9 @@ assent: "1996-06-24"
 
 # New Zealand Institute of Chartered Accountants Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/39/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/39/en/2025-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 30 March 2025
 
 **Former title:** Institute of Chartered Accountants of New Zealand Act 1996
 
@@ -105,7 +105,7 @@ In this Act, unless the context otherwise requires,—
 
 **Professional Conduct Committee** means the Professional Conduct Committee referred to in [section 6(1)(f)](#DLM391405)
 
-**Registrar** means the Registrar of Companies at Wellington
+**Registrar** has the same meaning as in [section 2(1)](../1993/105-companies-act-1993.md#DLM319576) of the Companies Act 1993
 
 **registration** means registration by the Registrar on a public file
 
@@ -119,6 +119,7 @@ In this Act, unless the context otherwise requires,—
 
 - Section 2 **Executive Board**: inserted, on 25 November 2014, by [section 4](../2014/65-new-zealand-institute-of-chartered-accountants-amendment-act-2014.md#DLM6188608) of the New Zealand Institute of Chartered Accountants Amendment Act 2014 (2014 No 65).
 - Section 2 **Institute**: amended, on 7 July 2010, by [section 6](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043107) of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
+- Section 2 **Registrar**: replaced, on 30 March 2025, by [section 151](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS708025) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 - Section 2 **specified association**: inserted, on 25 November 2014, by [section 4](../2014/65-new-zealand-institute-of-chartered-accountants-amendment-act-2014.md#DLM6188608) of the New Zealand Institute of Chartered Accountants Amendment Act 2014 (2014 No 65).
 
 </details>
@@ -939,6 +940,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11): [Part 16](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS563351)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
