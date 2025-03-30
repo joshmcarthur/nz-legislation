@@ -9,9 +9,9 @@ assent: "1988-07-28"
 
 # Disputes Tribunal Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/110-disputes-tribunals-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/110-disputes-tribunals-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/110-disputes-tribunals-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/110/en/2023-01-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/110-disputes-tribunals-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/110-disputes-tribunals-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/110-disputes-tribunals-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/110/en/2025-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 January 2023
+**Version as at:** 30 March 2025
 
 **Former title:** Disputes Tribunals Act 1988
 
@@ -2350,6 +2350,8 @@ Every reference to a Small Claims Tribunal in any enactment (other than an enact
 
 [Credit Contracts and Consumer Finance Act 2003](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211511)
 
+[Customer and Product Data Act 2025](../2025/14-customer-and-product-data-act-2025.md#LMS700094)
+
 [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438)
 
 [Fencing Act 1978](../1978/50-fencing-act-1978.md#DLM21806)
@@ -2362,6 +2364,7 @@ Motor Vehicle Securities Act 1989
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Part 2: amended, on 30 March 2025, by [section 148](../2025/14-customer-and-product-data-act-2025.md#LMS943712) of the Customer and Product Data Act 2025 (2025 No 14).
 - Schedule 1 Part 2: amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
 - Schedule 1 Part 2: amended, on 6 June 2015, by [section 82](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM5146630) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Schedule 1 Part 2: amended, on 1 April 2005, by [section 139](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213532) of the Credit Contracts and Consumer Finance Act 2003 (2003 No 52).
@@ -2433,6 +2436,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Customer and Product Data Act 2025 (2025 No 14): [section 148](../2025/14-customer-and-product-data-act-2025.md#LMS943712)
 
 Remuneration Authority Legislation Act 2022 (2022 No 74): Part 2 [subpart 1](../2022/74-remuneration-authority-legislation-act-2022.md#LMS563729)
 
