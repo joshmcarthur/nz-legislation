@@ -10,9 +10,9 @@ gazetted: "2016-02-18"
 
 # Health and Safety at Work (Major Hazard Facilities) Regulations 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/14-health-and-safety-at-work-major-hazard-facilities-regulations-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/14-health-and-safety-at-work-major-hazard-facilities-regulations-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/14-health-and-safety-at-work-major-hazard-facilities-regulations-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/14/en/2023-06-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/14-health-and-safety-at-work-major-hazard-facilities-regulations-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/14-health-and-safety-at-work-major-hazard-facilities-regulations-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/14-health-and-safety-at-work-major-hazard-facilities-regulations-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/14/en/2025-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 June 2023
+**Version as at:** 30 March 2025
 
 Jerry Mateparae, Governor-General
 
@@ -100,7 +100,7 @@ These regulations come into force on 4 April 2016.
 
 **control measures** means the measures to be implemented under [regulation 30](#DLM6243974)
 
-**design notice**, in relation to an upper tier major hazard facility, means the notice required under [regulation 40](#DLM6243980) and that contains the information required under Schedule [Schedule 6](#DLM6244035)
+**design notice**, in relation to an upper tier major hazard facility, means the notice required under [regulation 40](#DLM6243980) and that contains the information required under [Schedule 6](#DLM6244035)
 
 **emergency plan** means the plan required under [regulation 31](#DLM6243977) and, for upper tier major hazard facilities, that contains the matters to be included under [Schedule 3](#DLM6244029)
 
@@ -764,11 +764,17 @@ SR 2001/123 [r 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 33 Declaration of notifiable incidents
 
-The following incidents arising out of, or in connection with, a major hazard facility are declared to be notifiable incidents under [section 24(1)(m)](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5976877) of the Act:
+The following incidents arising out of, or in connection with, a major hazard facility are declared to be notifiable incidents under [section 24(3)](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5976877) of the Act:
 
 - (a) an unplanned event (other than a false alarm) that requires the emergency plan to be implemented:
 - (b) an event that does not cause, but has the potential to cause, a major incident:
 - (c) damage to, or failure of, a safety-critical element that requires intervention to ensure it will operate as designed.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 33: amended, on 30 March 2025, by [section 59](../../../act/public/2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS964007) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
+
+</details>
 
 ### Duty to notify notifiable incidents
 
@@ -2470,6 +2476,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10): [section 59](../../../act/public/2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS964007)
 
 [Health and Safety at Work (Major Hazard Facilities) Amendment Regulations 2023](../2023/65-health-and-safety-at-work-major-hazard-facilities-amendment-regulations-2023.md#LMS836251) (SL 2023/65)
 
