@@ -9,9 +9,9 @@ assent: "1971-10-28"
 
 # Gaming Duties Act 1971
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/34-gaming-duties-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/34-gaming-duties-act-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1971/34-gaming-duties-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/34/en/2025-03-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/34-gaming-duties-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/34-gaming-duties-act-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1971/34-gaming-duties-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/34/en/2025-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 March 2025
+**Version as at:** 30 March 2025
 
 **Assent:** 29 October 1971
 
@@ -280,7 +280,7 @@ In this Part, unless the context otherwise requires,—
 - (a) a corporate society licensed under the [Gambling Act 2003](../2003/51-gambling-act-2003.md#DLM207496) to conduct a dutiable game; and
 - (b) any person who conducts, otherwise than pursuant to a licence issued under that Act, any dutiable game;—
 
-and, in relation to any return period and to the obligations and liabilities under [sections 12D to 12F](#DLM399059) and [section 12K](#DLM399090) of any person who was at any time during that period a gaming machine operator, includes any such person notwithstanding that the person may have ceased during or after that return period to be a gaming machine operator within the meaning of paragraph (a) or paragraph (b)
+and, in relation to any return period and to the obligations and liabilities under sections [12D](#DLM399059), [12E](#DLM399062), and [12K](#DLM399090) of any person who was at any time during that period a gaming machine operator, includes any such person notwithstanding that the person may have ceased during or after that return period to be a gaming machine operator within the meaning of paragraph (a) or paragraph (b)
 
 **gaming machine profits**, in relation to any gaming machine operator and any return period, means an amount (not being less than zero) calculated in accordance with the following formula:
 
@@ -306,6 +306,7 @@ where—
 - Section 12B **corporate society**: inserted, on 3 March 2015, by [section 129(4)](../2015/3-gambling-amendment-act-2015.md#DLM1170772) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 12B **dutiable game**: replaced, on 1 July 2004, by [section 374](../2003/51-gambling-act-2003.md#DLM210735) of the Gambling Act 2003 (2003 No 51).
 - Section 12B **gaming machine**: amended, on 1 July 2004, by [section 374](../2003/51-gambling-act-2003.md#DLM210735) of the Gambling Act 2003 (2003 No 51).
+- Section 12B **gaming machine operator**: amended, on 30 March 2025, by [section 247](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979106) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 12B **gaming machine operator** paragraph (a): replaced, on 1 July 2004, by [section 374](../2003/51-gambling-act-2003.md#DLM210735) of the Gambling Act 2003 (2003 No 51).
 - Section 12B **gaming machine operator** paragraph (a): amended, on 3 March 2015, by [section 129(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170772) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 12B **society**: repealed, on 3 March 2015, by [section 129(3)](../2015/3-gambling-amendment-act-2015.md#DLM1170772) of the Gambling Amendment Act 2015 (2015 No 3).
@@ -379,12 +380,13 @@ Every gaming machine operator shall, not later than the last day allowed under [
 
 Where, in relation to any gaming machine duty payable by a gaming machine operator in respect of any return period, the amount of any such duty that remains unpaid at its due date for payment does not exceed $5,—
 
-- (a) the Commissioner may refrain from collecting that unpaid duty; and
-- (b) no interest shall be payable under [section 12F](#DLM399064) on that unpaid duty.
+- (a) the Commissioner may refrain from collecting that unpaid duty.
+- (b) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 12FA: inserted, on 14 December 1992, by section 3 of the Gaming Duties Amendment Act 1992 (1992 No 119).
+- Section 12FA(b): repealed, on 30 March 2025, by [section 248](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979111) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 
 </details>
 
@@ -399,7 +401,7 @@ Where, in relation to any gaming machine duty payable by a gaming machine operat
 - (c) the Commissioner is not satisfied that the amount of any gaming machine duty paid by any person is the correct amount; or
 - (d) the Commissioner has reason to suppose that any person, although the person has not delivered a statement under [section 12D](#DLM399059), is liable to pay gaming machine duty,—
 
-the Commissioner may make an assessment of the amount of gaming machine profits on which, in the Commissioner's judgment, gaming machine duty ought to be paid or to have been paid by the person, and of the amount of gaming machine duty payable and, if appropriate, the amount of any interest payable under [section 12F](#DLM399064).
+the Commissioner may make an assessment of the amount of gaming machine profits on which, in the Commissioner's judgment, gaming machine duty ought to be paid or to have been paid by the person, and of the amount of gaming machine duty payable.
 
 (2) The Commissioner may from time to time and at any time make all such alterations in or additions to an assessment made under this section as the Commissioner thinks necessary to ensure its correctness, notwithstanding that gaming machine duty already assessed may have been paid.
 
@@ -415,6 +417,7 @@ after the expiration of 4 years from the end of the month in which the statement
 <details><summary>Amendment history</summary>
 
 - Section 12G: inserted, on 20 December 1991 (applying to all dutiable games played on or after 1 March 1992 by means of a gaming machine), by section 3 of the Gaming Duties Amendment Act 1991 (1991 No 148).
+- Section 12G(1): amended, on 30 March 2025, by [section 249](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979112) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 12G(4)(b): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 265(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116882) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 
 </details>
@@ -692,7 +695,7 @@ Every casino operator shall, not later than the last day allowed under [section 
 
 <a id="DLM399254"></a>
 
-#### 12R Assessments, objections, and recovery of duty
+#### 12R Assessments, challenges, and recovery of duty
 
 [Sections 12G](#DLM399070), [12H](#DLM399073), [12HA](#DLM399077), [12K](#DLM399090), and [12L](#DLM399095) (except section 12K(2)), as far as they are applicable and with any necessary modifications, shall apply for the purposes of this Part, as if—
 
@@ -700,15 +703,17 @@ Every casino operator shall, not later than the last day allowed under [section 
 - (b) every reference in those provisions to a gaming machine operator were a reference to a casino operator; and
 - (bb) every reference in those provisions to gaming machine profits were a reference to casino wins; and
 - (c) every reference in those provisions to [section 12D](#DLM399059) were a reference to [section 12O](#DLM399242); and
-- (d) every reference in those provisions to [section 12E](#DLM399062) were a reference to [section 12P](#DLM399249); and
-- (e) every reference in those provisions to [section 12F](#DLM399064) were a reference to [section 12Q](#DLM399251).
+- (d) every reference in those provisions to [section 12E](#DLM399062) were a reference to [section 12P](#DLM399249).
+- (e) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 12R: inserted, on 20 December 1991 (applying to all casino wins arising on or after that date), by section 3 of the Gaming Duties Amendment Act 1991 (1991 No 148).
+- Section 12R heading: amended, on 30 March 2025, by [section 250(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979130) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 12R: amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 267(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116884) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 12R: amended, on 26 July 1996 (applying with respect to tax obligations, liabilities, and rights that are to be performed under or arise in respect of all races run, all lotteries drawn, all dutiable games played by means of a gaming machine, and all casino wins arising, on or after 1 April 1997), by [section 13](../1996/61-gaming-duties-amendment-act-1996.md#DLM393702) of the Gaming Duties Amendment Act 1996 (1996 No 61).
 - Section 12R(bb): inserted (with effect on 20 December 1991), on 29 March 2025, by [section 250(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979130) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section 12R(e): repealed, on 30 March 2025, by [section 250(3)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979130) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 
 </details>
 
@@ -1132,9 +1137,9 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9): [section 250(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979130)
+Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9): [sections 247–250](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979106)
 
-Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11): sections [179](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945323), [180](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945348)
+Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11): [sections 179](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945323), [180](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945348)
 
 Racing Industry Act 2020 (2020 No 28): [section 129](../2020/28-racing-industry-act-2020.md#LMS292230)
 
