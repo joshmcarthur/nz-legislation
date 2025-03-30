@@ -9,9 +9,9 @@ assent: "2015-09-04"
 
 # Health and Safety at Work Act 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/70/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/70/en/2025-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 30 March 2025
 
 **Assent:** 4 September 2015
 
@@ -817,12 +817,24 @@ Model Work Health and Safety Act (Aust) s 36
 - (i) the collapse or failure of an excavation or any shoring supporting an excavation; or
 - (j) the inrush of water, mud, or gas in workings in an underground excavation or tunnel; or
 - (k) the interruption of the main system of ventilation in an underground excavation or tunnel; or
-- (l) a collision between 2 vessels, a vessel capsize, or the inrush of water into a vessel; or
-- (m) any other incident declared by regulations to be a notifiable incident for the purposes of this section.
+- (l) a collision between 2 vessels, a vessel capsize, or the inrush of water into a vessel.
+- (m) *\[Repealed\]*
 
 (2) Despite subsection (1), **notifiable incident** does not include an incident declared by regulations not be a notifiable incident for the purposes of this Act.
 
+(3) In this Act, unless the context otherwise requires, a **notifiable incident** also means any unplanned or uncontrolled incident in relation to a workplace that—
+
+- (a) could expose a worker or any other person to serious risk to their health or safety; and
+- (b) is declared by regulations to be a notifiable incident for the purposes of this Act.
+
 Model Work Health and Safety Act (Aust) s 37
+
+<details><summary>Amendment history</summary>
+
+- Section 24(1)(m): repealed, on 30 March 2025, by [section 16(1)](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS963948) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
+- Section 25(3): inserted, on 30 March 2025, by [section 16(2)](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS963948) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
+
+</details>
 
 <a id="DLM5976880"></a>
 
@@ -2626,11 +2638,28 @@ Model Work Health and Safety Act (Aust) s 215
 
 (1) The regulator may accept an enforceable undertaking given by a person in writing in connection with a matter relating to a contravention or an alleged contravention by the person of this Act or regulations.
 
+(1A) However, the regulator may refuse to accept an enforceable undertaking if it does not provide for the reimbursement of any reasonable costs and expenses of the regulator incurred in relation to—
+
+- (a) the undertaking; and
+- (b) the contravention or alleged contravention.
+
+(1B) To avoid doubt, the costs and expenses of the regulator include any costs or expenses incurred in relation to an employee, agent, or contractor of the regulator.
+
+(1C) Subsection (1A) does not limit the discretion of the regulator to refuse to accept an enforceable undertaking.
+
 (2) The regulator must not accept an enforceable undertaking under subsection (1) if the regulator believes that the contravention or alleged contravention would amount to an offence against [section 47](#DLM5976917).
 
 (3) The giving of an enforceable undertaking does not constitute an admission of guilt by the person giving it in relation to the contravention or alleged contravention to which the undertaking relates.
 
 Model Work Health and Safety Act (Aust) s 216
+
+<details><summary>Amendment history</summary>
+
+- Section 123(1A): inserted, on 30 March 2025, by [section 17](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS963949) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
+- Section 123(1B): inserted, on 30 March 2025, by [section 17](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS963949) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
+- Section 123(1C): inserted, on 30 March 2025, by [section 17](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS963949) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
+
+</details>
 
 <a id="DLM5977081"></a>
 
@@ -2943,12 +2972,36 @@ In this subpart, unless the context otherwise requires, **enforcement action** m
 
 (2) If the regulator receives a notification under subsection (1), the regulator must—
 
-- (a) establish whether—
+- (a) make reasonable efforts to establish whether—
   - (i) it or any other regulator has made a decision to take any enforcement action in respect of the incident, situation, or set of circumstances; or
-  - (ii) any regulatory agency has made a decision to take prosecution action in respect of the same incident, situation, or set of circumstances; and
+  - (ii) any relevant regulatory agency has made a decision to take prosecution action in respect of the same incident, situation, or set of circumstances; and
 - (b) notify the person in writing of that decision, but not the reasons for the decision.
 
+(3) In subsection (2), **relevant regulatory agency** means—
+
+- (a) a regulator under this Act:
+- (b) the CAA:
+- (c) the New Zealand Police:
+- (d) the New Zealand Transport Agency:
+- (e) Maritime New Zealand:
+- (f) the EPA:
+- (g) Fire and Emergency New Zealand:
+- (h) the Ministry of Health:
+- (i) ACC:
+- (j) the Ministry of Business, Innovation, and Employment, including any statutory officer who carries out work for that agency:
+- (k) a local authority of the region or district in which the particular incident, situation, or set of circumstances occurred or arose:
+- (l) a medical officer of health for the health district in which the particular incident, situation, or set of circumstances occurred or arose:
+- (m) an agency prescribed as a relevant regulatory agency for the incident, situation, or set of circumstances that has occurred or arisen.
+
 1992 No 96 [s 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 142(2)(a): amended, on 30 March 2025, by [section 18(1)](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS963951) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
+- Section 142(2)(a)(ii): amended, on 30 March 2025, by [section 18(2)](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS963951) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
+- Section 142(3): inserted, on 30 March 2025, by [section 18(3)](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS963951) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
+
+</details>
 
 <a id="DLM5977120"></a>
 
@@ -4597,9 +4650,17 @@ Model Work Health and Safety Act (Aust) s 271
 (4) An exemption granted under subsection (1)—
 
 - (a) takes effect from the date specified in the notice published in accordance with [section 221](#DLM6544176) (which may not be earlier than the date of the notice); and
-- (b) expires on the close of the day that is 5 years after the date on which it took effect, unless it is sooner replaced or revoked.
+- (b) expires on the earlier of the following to occur unless it is sooner replaced or revoked:
+  - (i) an expiry date specified in the notice:
+  - (ii) the close of the day that is 5 years after the date on which it took effect.
 
 (5) The breach of a term or condition of an exemption granted under subsection (1) is a breach of the provision to which the exemption relates (unless the terms of the exemption provide otherwise).
+
+<details><summary>Amendment history</summary>
+
+- Section 220(4)(b): replaced, on 30 March 2025, by [section 20](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS963959) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
+
+</details>
 
 <a id="DLM6544176"></a>
 
@@ -4790,12 +4851,18 @@ The publication by the regulator of a notice under [section 223(1)](#DLM5977224)
 
 #### 228 Legal effect of safe work instruments
 
-(1) A safe work instrument made under [section 227](#DLM5977229) has legal effect only to the extent that any regulations made under the relevant health and safety legislation refer to it.
+(1) A safe work instrument made under [section 227](#DLM5977229) has legal effect only to the extent that any regulations made under this Act refer to it.
 
 (2) For the purposes of subsection (1), regulations may refer to—
 
 - (a) a particular safe work instrument as amended or replaced from time to time; or
 - (b) any safe work instrument that may be made for the purposes of regulations (even if the instrument has not been made at the time the regulations are made).
+
+<details><summary>Amendment history</summary>
+
+- Section 228(1): amended, on 30 March 2025, by [section 21](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS963960) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
+
+</details>
 
 ### General provisions
 
@@ -4890,14 +4957,30 @@ Amend the enactments specified in [Schedule 5](#DLM5977484) as set out in that s
 
 [s 4](#DLM5976668)
 
+<a id="LMS1366212"></a>
+
+## Part 1 Provisions relating to this Act as enacted
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1 heading: inserted, on 30 March 2025, by [section 22(b)](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS963961) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
+
+</details>
+
 <a id="DLM5977398"></a>
 
 #### 1 Interpretation
 
-In this schedule, **former Acts** means—
+In this Part, **former Acts** means—
 
 - (a) the [Health and Safety in Employment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md); and
 - (b) the [Machinery Act 1950](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/52-machinery-act-1950.md).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 1: amended, on 30 March 2025, by [section 22(b)](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS963961) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
+
+</details>
 
 ### Legislative instruments
 
@@ -5221,6 +5304,34 @@ If, before the commencement of this clause, a mine operator is liable to pay a l
 - (a) investigating an offence or a contravention to which this clause applies:
 - (b) commencing or completing proceedings for an offence or a contravention to which this clause applies:
 - (c) imposing a penalty or other remedy, or making an order, in relation to an offence or a contravention to which this clause applies.
+
+<a id="LMS1366231"></a>
+
+## Part 2 Provision relating to Regulatory Systems (Immigration and Workforce) Amendment Act 2025
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2: inserted, on 30 March 2025, by [section 22(a)](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS963961) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
+
+</details>
+
+<a id="LMS1366230"></a>
+
+#### 27 Transitional provision relating to definition of notifiable incident
+
+Despite the repeal of [section 24(1)(m)](#DLM5976877) by [section 16(1)](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS963948) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025, the following regulations continue in force (and may be amended and revoked) as if they had been made for the purposes of section 24(3) of this Act:
+
+- (a) [Health and Safety at Work (Adventure Activities) Regulations 2016](../../../secondary-legislation/pco-drafted/2016/19-health-and-safety-at-work-adventure-activities-regulations-2016.md#DLM6725702):
+- (b) [Health and Safety at Work (Asbestos) Regulations 2016](../../../secondary-legislation/pco-drafted/2016/15-health-and-safety-at-work-asbestos-regulations-2016.md#DLM6729705):
+- (c) [Health and Safety at Work (Major Hazard Facilities) Regulations 2016](../../../secondary-legislation/pco-drafted/2016/14-health-and-safety-at-work-major-hazard-facilities-regulations-2016.md#DLM6243900):
+- (d) [Health and Safety at Work (Mining Operations and Quarrying Operations) Regulations 2016](../../../secondary-legislation/pco-drafted/2016/17-health-and-safety-at-work-mining-operations-and-quarrying-operations.md#DLM6732828):
+- (e) [Health and Safety at Work (Petroleum Exploration and Extraction) Regulations 2016](../../../secondary-legislation/pco-drafted/2016/18-health-and-safety-at-work-petroleum-exploration-and-extraction-regulations-2016.md#DLM6728800).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 27: inserted, on 30 March 2025, by [section 22(a)](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS963961) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
+
+</details>
 
 <a id="DLM6544242"></a>
 
@@ -5694,13 +5805,22 @@ In this schedule,—
 
 **site senior executive** means a worker appointed as the site senior executive by the mine operator
 
-**tourist mining operation** means an operation that has the purpose of—
+**tourist mining operation** means an operation—
 
-- (a) mine education; or
-- (b) mine research; or
-- (c) mine tourism
+- (a) that is at a place where the extraction of coal or minerals has been carried out but is not currently being carried out and is not likely or intended to be carried out in the future; and
+- (b) where there are 1 or more principal hazards in relation to a mining operation, within the meaning prescribed by regulations; and
+- (c) that has 1 or more of the following purposes:
+  - (i) mine education:
+  - (ii) mine research:
+  - (iii) mine tourism
 
 **tunnelling operation** has the meaning given to it in [clause 4](#DLM5977455).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 1 **tourist mining operation**: replaced, on 30 March 2025, by [section 23(1)](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS963965) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
+
+</details>
 
 <a id="DLM5977451"></a>
 
@@ -5712,7 +5832,7 @@ In this schedule, **mining operation**—
 - (b) includes any of the following activities and the place at which they are carried out:
   - (i) exploring for coal:
   - (ii) mining for coal or minerals:
-  - (iii) processing coal or minerals associated with a mine:
+  - (iii) processing coal or minerals where the processing occurs at a place adjacent to, or in the vicinity of, the site at which the coal or minerals are extracted:
   - (iv) producing or maintaining tailings, spoil heaps, and waste dumps:
   - (v) the excavation, removal, handling, transport, and storage of coal, minerals, substances, contaminants, and wastes at the place where the activities described in subparagraphs (i) to (iv) are carried out:
   - (vi) the construction, operation, maintenance, and removal of plant and buildings at the place where the activities described in subparagraphs (i) to (iv) are carried out:
@@ -5728,6 +5848,12 @@ In this schedule, **mining operation**—
 
 1992 No 96 [s 19M](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 2(b)(iii): amended, on 30 March 2025, by [section 23(2)](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS963965) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
+
+</details>
+
 <a id="DLM5977453"></a>
 
 #### 3 Meaning of quarrying operation
@@ -5736,13 +5862,24 @@ In this schedule, **mining operation**—
 
 - (a) means an activity carried out above ground for the purpose of—
   - (i) extracting any material, other than coal or any mineral, from the earth; or
-  - (ii) processing any material, other than coal or any mineral, at the place where the material is extracted; and
-- (b) includes the place where an activity described in paragraph (a) is carried out; and
-- (c) includes any place in which any material extracted or processed in a quarry is crushed or screened.
+  - (ii) processing any material, other than coal or any mineral, at the place where the material is extracted or at a place adjacent to, or in the vicinity of, that place; and
+- (b) includes the place where an activity described in paragraph (a) is carried out; but
+- (c) does not include either of the following, or the place where they are carried out:
+  - (i) an activity carried out above ground on a farm for the purpose of extracting or processing any material, other than coal or any mineral, from the earth for the use of that farm; or
+  - (ii) an activity carried out above ground for the purpose of extracting, processing, or moving any material, other than coal or any mineral, from the earth for use on a roading or other civil, commercial, or residential construction project that is at the place of the extraction.
 
-(2) Subclause (1) applies whether or not the material is to be extracted or processed for commercial gain and whether or not the material is extracted or processed by the use of explosives.
+(2) To avoid doubt in relation to an activity described in subclause (1)(a) and (b), subclause (1) applies whether or not the material is to be extracted or processed for commercial gain and whether or not the material is extracted or processed by the use of explosives.
 
 1992 No 96 [s 19N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 3(1)(a)(ii): amended, on 30 March 2025, by [section 23(3)](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS963965) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
+- Schedule 3 clause 3(1)(b): amended, on 30 March 2025, by [section 23(4)](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS963965) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
+- Schedule 3 clause 3(1)(c): replaced, on 30 March 2025, by [section 23(5)](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS963965) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
+- Schedule 3 clause 3(2): amended, on 30 March 2025, by [section 23(6)](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS963965) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
+
+</details>
 
 <a id="DLM5977455"></a>
 
@@ -5750,11 +5887,17 @@ In this schedule, **mining operation**—
 
 In this schedule, **tunnelling operation**—
 
-- (a) means an operation involving extraction of fill with the purpose of creating a tunnel or shaft or enlarging or extending any tunnel or shaft; and
+- (a) means an operation involving extraction of material with the purpose of creating a tunnel or shaft or enlarging or extending any tunnel or shaft; and
 - (b) includes the place where an operation described in paragraph (a) is carried out; but
 - (c) excludes any tunnelling operation of a kind declared under [clause 5](#DLM5977457) not to be a tunnelling operation.
 
 1992 No 96 [s 19O](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 4(a): amended, on 30 March 2025, by [section 23(7)](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS963965) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
+
+</details>
 
 <a id="DLM5977457"></a>
 
@@ -6086,12 +6229,18 @@ WorkSafe must establish a board to be known as the New Zealand Mining Board of E
 
 The functions of the Board are—
 
-- (a) to advise WorkSafe on competency requirements for mine workers:
+- (a) to advise WorkSafe on competency requirements for mine workers, quarry workers, and alluvial mine workers:
 - (b) to examine applicants, or have applicants examined, for certificates of competence:
 - (c) to issue, renew, cancel, and suspend certificates of competence:
 - (d) any other function relating to training and competency requirements for participants in the extractives industry conferred on the Board by regulations made under this Act.
 
 1992 No 96 [s 20E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 28(a): amended, on 30 March 2025, by [section 23(8)](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS963965) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
+
+</details>
 
 <a id="DLM5977480"></a>
 
@@ -6105,10 +6254,10 @@ The functions of the Board are—
 
 (4) When appointing a member of the Board, WorkSafe must have regard to the need to ensure that the Board has among its members knowledge and experience of—
 
-- (a) mining operations:
-- (b) health and safety inspection in the mining industry:
-- (c) mining education:
-- (d) mining industry training.
+- (a) mining operations, quarrying operations, and alluvial mining operations:
+- (b) health and safety inspection in the mining industry, quarrying industry, and alluvial mining industry:
+- (c) mining education, quarrying education, and alluvial mining education:
+- (d) mining industry training, quarrying industry training, and alluvial mining industry training.
 
 (5) Without limiting subclause (4), the Board may include 1 or more employees of WorkSafe.
 
@@ -6117,6 +6266,15 @@ The functions of the Board are—
 (7) [Clause 15](../2004/115-crown-entities-act-2004.md#DLM331148) of Schedule 5 of the Crown Entities Act 2004 (**Schedule 5**) applies to the members of the Board as if they were members of a committee appointed under [clause 14](../2004/115-crown-entities-act-2004.md#DLM331147) of Schedule 5 by the board of a Crown entity.
 
 1992 No 96 [s 20F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 29(4)(a): replaced, on 30 March 2025, by [section 23(9)](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS963965) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
+- Schedule 3 clause 29(4)(b): replaced, on 30 March 2025, by [section 23(9)](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS963965) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
+- Schedule 3 clause 29(4)(c): replaced, on 30 March 2025, by [section 23(9)](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS963965) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
+- Schedule 3 clause 29(4)(d): replaced, on 30 March 2025, by [section 23(9)](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS963965) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
+
+</details>
 
 <a id="DLM5977482"></a>
 
@@ -6130,13 +6288,17 @@ The Board may determine its own procedure.
 
 #### 31 Board levy
 
-(1) The Governor-General may, by Order in Council, in accordance with a recommendation of the Minister, make regulations imposing a levy on mine operators to fund the direct and indirect costs incurred by the Board in performing the Board's functions to the extent that they relate to mining operations.
+(1) The Governor-General may, by Order in Council, in accordance with a recommendation of the Minister, make regulations imposing a levy on mine operators, quarry operators, and alluvial mine operators to fund the direct and indirect costs incurred by the Board in performing the Board’s functions to the extent that they relate to mining operations, quarrying operations, and alluvial mining operations.
 
 (2) The regulations must—
 
 - (a) specify how the levy rate or rates are calculated:
-- (b) specify the mine operators or classes of mine operators responsible for paying the levy:
-- (c) specify, if the levy is to be paid at different rates, the mine operators, mining operations, thing being extracted, or other things or the classes of mine operators, mining operations, thing being extracted, or other things to which the different rates apply:
+- (b) specify the mine operators, quarry operators, alluvial mine operators, or classes of mine operators, quarry operators, or alluvial mine operators, responsible for paying the levy:
+- (c) specify, if the levy is to be paid at different rates, what the different rates apply to, which may include—
+  - (i) mine operators, quarry operators, alluvial mine operators, or classes of those operators:
+  - (ii) mining operations, quarrying operations, alluvial mining operations, or classes of those operations:
+  - (iii) the thing being extracted:
+  - (iv) other things.
 - (d) specify when and how the levy is to be paid:
 - (e) specify the persons or classes of persons (if any) exempt from paying the levy.
 
@@ -6173,6 +6335,9 @@ The Board may determine its own procedure.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3 clause 31(1): replaced, on 30 March 2025, by [section 23(10)](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS963965) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
+- Schedule 3 clause 31(2)(b): replaced, on 30 March 2025, by [section 23(11)](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS963965) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
+- Schedule 3 clause 31(2)(c): replaced, on 30 March 2025, by [section 23(12)](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS963965) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
 - Schedule 3 clause 31(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -7243,6 +7408,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10): [Part 4](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS963966)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
