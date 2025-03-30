@@ -9,9 +9,9 @@ assent: "2013-11-18"
 
 # Mines Rescue Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/96-mines-rescue-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/96-mines-rescue-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/96-mines-rescue-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/96/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/96-mines-rescue-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/96-mines-rescue-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/96-mines-rescue-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/96/en/2025-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 30 March 2025
 
 **Assent:** 18 November 2013
 
@@ -50,8 +50,6 @@ This Act comes into force on 16 December 2013.
 #### 4 Interpretation
 
 (1) In this Act, unless the context otherwise requires,—
-
-**authorised person** means a person who is authorised by the chief executive to exercise the powers conferred by [section 13](#DLM5709377)
 
 **board** means the board recognised under [section 7](#DLM5709369)
 
@@ -122,6 +120,7 @@ This Act comes into force on 16 December 2013.
 
 <details><summary>Amendment history</summary>
 
+- Section 4(1) **authorised person**: repealed, on 30 March 2025, by [section 45](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS963990) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
 - Section 4(1) **coal**: amended, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 4(1) **mineral**: amended, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 4(1) **tourist mining operation**: amended, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
@@ -310,7 +309,15 @@ The Minister must be satisfied that the board comprises—
 - (a) before or on entry to the place; and
 - (b) whenever reasonably required to do so by the apparent occupier after entry.
 
+(4) In this section, **authorised person** means a person who is authorised by the chief executive of WorkSafe to exercise the powers conferred by this section.
+
 1992 No 97 [s 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/97-mines-rescue-trust-act-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 13(4): inserted, on 30 March 2025, by [section 46](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS963992) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
+
+</details>
 
 <a id="DLM5709378"></a>
 
@@ -571,6 +578,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10): [Part 6](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS963993)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
