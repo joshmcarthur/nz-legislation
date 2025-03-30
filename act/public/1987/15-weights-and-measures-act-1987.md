@@ -9,9 +9,9 @@ assent: "1987-03-16"
 
 # Weights and Measures Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/15-weights-and-measures-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/15-weights-and-measures-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/15-weights-and-measures-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/15/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/15-weights-and-measures-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/15-weights-and-measures-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/15-weights-and-measures-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/15/en/2025-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 30 March 2025
 
 **Assent:** 16 March 1987
 
@@ -475,13 +475,15 @@ Nothing in [section 10](#DLM102555) applies to the use by any person of any unit
 (4) For the purposes of subsections (2) and (3), the goods must be weighed or measured—
 
 - (a) before or at the time of sale; and
-- (b) using a weighing or measuring instrument that is situated where the purchaser can easily see that instrument, any necessary weights or measures, and the recorded or indicated weight or measurement of the goods.
+- (b) using a weighing or measuring instrument that is situated where the purchaser can easily see that instrument, any necessary weights or measures, and the recorded or indicated weight or measurement of the goods; and
+- (c) if the goods are being weighed or measured by the seller, using a weighing or measuring instrument that is situated where the seller can easily see that instrument, any necessary weights or measures, and the recorded or indicated weight or measurement of the goods.
 
 (5) A person who contravenes this section commits an offence.
 
 <details><summary>Amendment history</summary>
 
 - Section 15A: inserted, on 18 December 2013, by [section 11](../2013/145-weights-and-measures-amendment-act-2013.md#DLM5788026) of the Weights and Measures Amendment Act 2013 (2013 No 145).
+- Section 15A(4)(c): inserted, on 30 March 2025, by [section 185](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS926421) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 
 </details>
 
@@ -893,7 +895,12 @@ Notwithstanding anything in [section 28](#DLM102900), no person shall be require
 - (b) receives payment of the prescribed fee (if any); and
 - (c) is satisfied that the applicant continues to meet the requirements for accreditation prescribed by regulations made under this Act.
 
-(5) Where an application for the renewal of a letter of accreditation has been made but not dealt with before the letter of accreditation expires, the letter of accreditation shall continue in force until the application is dealt with by the Secretary.
+(5) Subsection (6) applies if—
+
+- (a) an application for the renewal of a letter of accreditation is made no later than 3 months before the letter of accreditation expires; and
+- (b) the application is not dealt with before the letter of accreditation expires.
+
+(6) The letter of accreditation continues in force until the application is dealt with by the Secretary.
 
 <details><summary>Amendment history</summary>
 
@@ -902,6 +909,8 @@ Notwithstanding anything in [section 28](#DLM102900), no person shall be require
 - Section 30C(1): amended, on 15 December 2005 (applying only to a letter of accreditation issued after that date), by [section 6(1)(b)](../2005/118-weights-and-measures-amendment-act-2005.md#DLM362676) of the Weights and Measures Amendment Act 2005 (2005 No 118).
 - Section 30C(2): amended, on 15 December 2005, by [section 6(3)](../2005/118-weights-and-measures-amendment-act-2005.md#DLM362676) of the Weights and Measures Amendment Act 2005 (2005 No 118).
 - Section 30C(4): substituted, on 15 December 2005 (applying only to an application for the renewal of a letter of accreditation received by the Secretary after that date), by [section 6(4)](../2005/118-weights-and-measures-amendment-act-2005.md#DLM362676) of the Weights and Measures Amendment Act 2005 (2005 No 118).
+- Section 30C(5): replaced, on 30 March 2025, by [section 186](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS775312) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+- Section 30C(6): inserted, on 30 March 2025, by [section 186](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS775312) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 
 </details>
 
@@ -1863,6 +1872,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11): [Part 24](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS563378)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
