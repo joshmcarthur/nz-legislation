@@ -10,9 +10,9 @@ gazetted: "2017-06-08"
 
 # Tax Administration (Reportable Jurisdictions for Application of CRS Standard) Regulations 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/122-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/122-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/122-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/122/en/2024-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/122-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/122-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/122-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/122/en/2025-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 March 2024
+**Version as at:** 31 March 2025
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -74,6 +74,8 @@ Andorra
 Antigua and Barbuda (1 April 2018)
 
 Argentina
+
+Armenia (1 April 2024)
 
 Aruba (1 April 2018)
 
@@ -169,6 +171,8 @@ Japan
 
 Jersey
 
+Jordan (1 April 2024)
+
 Kazakhstan (1 April 2019)
 
 Kenya (1 April 2024)
@@ -233,6 +237,8 @@ Romania (1 April 2018)
 
 Russian Federation
 
+Rwanda (1 April 2024)
+
 Saint Kitts and Nevis (1 April 2018)
 
 Saint Lucia (1 April 2018)
@@ -244,6 +250,8 @@ Samoa (1 April 2018)
 San Marino
 
 Saudi Arabia
+
+Senegal (1 April 2024)
 
 Seychelles
 
@@ -267,6 +275,8 @@ Thailand (1 April 2024)
 
 Trinidad and Tobago (1 April 2018)
 
+Tunisia (1 April 2024)
+
 Turkey (1 April 2018)
 
 Uganda (1 April 2024)
@@ -281,12 +291,59 @@ Vanuatu (1 April 2018)
 
 <details><summary>Amendment history</summary>
 
-- Schedule: amended, on 31 March 2024, by [regulation 4](../2024/17-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md#LMS937120) of the Tax Administration (Reportable Jurisdictions for Application of CRS Standard) Amendment Regulations 2024 (SL 2024/17).
-- Schedule: amended, on 31 March 2023, by [regulation 4](../2023/21-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md#LMS816529) of the Tax Administration (Reportable Jurisdictions for Application of CRS Standard) Amendment Regulations 2023 (SL 2023/21).
-- Schedule: amended, on 25 March 2021, by [regulation 4](../2021/22-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md#LMS448892) of the Tax Administration (Reportable Jurisdictions for Application of CRS Standard) Amendment Regulations 2021 (LI 2021/22).
-- Schedule: amended, on 26 March 2020, by [regulation 4](../2020/23-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md#LMS306381) of the Tax Administration (Reportable Jurisdictions for Application of CRS Standard) Amendment Regulations 2020 (LI 2020/23).
-- Schedule: amended, on 28 March 2019, by [regulation 4](../2019/34-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md#LMS155645) of the Tax Administration (Reportable Jurisdictions for Application of CRS Standard) Amendment Regulations 2019 (LI 2019/34).
-- Schedule: amended, on 29 March 2018, by [regulation 5](../2018/27-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md#LMS10020) of the Tax Administration (Reportable Jurisdictions for Application of CRS Standard) Amendment Regulations 2018 (LI 2018/27).
+- Schedule Albania: inserted, on 26 March 2020, by [regulation 4](../2020/23-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md#LMS306381) of the Tax Administration (Reportable Jurisdictions for Application of CRS Standard) Amendment Regulations 2020 (LI 2020/23).
+- Schedule Antigua and Barbuda: inserted, on 28 March 2019, by [regulation 4](../2019/34-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md#LMS155645) of the Tax Administration (Reportable Jurisdictions for Application of CRS Standard) Amendment Regulations 2019 (LI 2019/34).
+- Schedule Armenia: inserted, on 31 March 2025, by [regulation 4](../2025/15-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md#LMS1023369) of the Tax Administration (Reportable Jurisdictions for Application of CRS Standard) Amendment Regulations 2025 (SL 2025/15).
+- Schedule Aruba: inserted, on 28 March 2019, by [regulation 4](../2019/34-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md#LMS155645) of the Tax Administration (Reportable Jurisdictions for Application of CRS Standard) Amendment Regulations 2019 (LI 2019/34).
+- Schedule Azerbaijan: inserted, on 28 March 2019, by [regulation 4](../2019/34-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md#LMS155645) of the Tax Administration (Reportable Jurisdictions for Application of CRS Standard) Amendment Regulations 2019 (LI 2019/34).
+- Schedule Barbados: inserted, on 28 March 2019, by [regulation 4](../2019/34-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md#LMS155645) of the Tax Administration (Reportable Jurisdictions for Application of CRS Standard) Amendment Regulations 2019 (LI 2019/34).
+- Schedule Belize: inserted, on 28 March 2019, by [regulation 4](../2019/34-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md#LMS155645) of the Tax Administration (Reportable Jurisdictions for Application of CRS Standard) Amendment Regulations 2019 (LI 2019/34).
+- Schedule Brunei Darussalam: inserted, on 28 March 2019, by [regulation 4](../2019/34-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md#LMS155645) of the Tax Administration (Reportable Jurisdictions for Application of CRS Standard) Amendment Regulations 2019 (LI 2019/34).
+- Schedule Cook Islands: inserted, on 28 March 2019, by [regulation 4](../2019/34-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md#LMS155645) of the Tax Administration (Reportable Jurisdictions for Application of CRS Standard) Amendment Regulations 2019 (LI 2019/34).
+- Schedule Costa Rica: inserted, on 28 March 2019, by [regulation 4](../2019/34-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md#LMS155645) of the Tax Administration (Reportable Jurisdictions for Application of CRS Standard) Amendment Regulations 2019 (LI 2019/34).
+- Schedule Croatia: inserted, on 29 March 2018, by [regulation 5](../2018/27-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md#LMS10020) of the Tax Administration (Reportable Jurisdictions for Application of CRS Standard) Amendment Regulations 2018 (LI 2018/27).
+- Schedule Curaçao: inserted, on 28 March 2019, by [regulation 4](../2019/34-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md#LMS155645) of the Tax Administration (Reportable Jurisdictions for Application of CRS Standard) Amendment Regulations 2019 (LI 2019/34).
+- Schedule Cyprus: inserted, on 28 March 2019, by [regulation 4](../2019/34-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md#LMS155645) of the Tax Administration (Reportable Jurisdictions for Application of CRS Standard) Amendment Regulations 2019 (LI 2019/34).
+- Schedule Dominica: inserted, on 28 March 2019, by [regulation 4](../2019/34-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md#LMS155645) of the Tax Administration (Reportable Jurisdictions for Application of CRS Standard) Amendment Regulations 2019 (LI 2019/34).
+- Schedule Ecuador: inserted, on 26 March 2020, by [regulation 4](../2020/23-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md#LMS306381) of the Tax Administration (Reportable Jurisdictions for Application of CRS Standard) Amendment Regulations 2020 (LI 2020/23).
+- Schedule Georgia: inserted, on 31 March 2024, by [regulation 4](../2024/17-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md#LMS937120) of the Tax Administration (Reportable Jurisdictions for Application of CRS Standard) Amendment Regulations 2024 (SL 2024/17).
+- Schedule Ghana: inserted, on 28 March 2019, by [regulation 4](../2019/34-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md#LMS155645) of the Tax Administration (Reportable Jurisdictions for Application of CRS Standard) Amendment Regulations 2019 (LI 2019/34).
+- Schedule Grenada: inserted, on 28 March 2019, by [regulation 4](../2019/34-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md#LMS155645) of the Tax Administration (Reportable Jurisdictions for Application of CRS Standard) Amendment Regulations 2019 (LI 2019/34).
+- Schedule Indonesia: inserted, on 29 March 2018, by [regulation 5](../2018/27-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md#LMS10020) of the Tax Administration (Reportable Jurisdictions for Application of CRS Standard) Amendment Regulations 2018 (LI 2018/27).
+- Schedule Jamaica: inserted, on 31 March 2023, by [regulation 4](../2023/21-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md#LMS816529) of the Tax Administration (Reportable Jurisdictions for Application of CRS Standard) Amendment Regulations 2023 (SL 2023/21).
+- Schedule Jordan: inserted, on 31 March 2025, by [regulation 4](../2025/15-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md#LMS1023369) of the Tax Administration (Reportable Jurisdictions for Application of CRS Standard) Amendment Regulations 2025 (SL 2025/15).
+- Schedule Kazakhstan: inserted, on 26 March 2020, by [regulation 4](../2020/23-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md#LMS306381) of the Tax Administration (Reportable Jurisdictions for Application of CRS Standard) Amendment Regulations 2020 (LI 2020/23).
+- Schedule Kenya: inserted, on 31 March 2024, by [regulation 4](../2024/17-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md#LMS937120) of the Tax Administration (Reportable Jurisdictions for Application of CRS Standard) Amendment Regulations 2024 (SL 2024/17).
+- Schedule Lebanon: inserted, on 28 March 2019, by [regulation 4](../2019/34-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md#LMS155645) of the Tax Administration (Reportable Jurisdictions for Application of CRS Standard) Amendment Regulations 2019 (LI 2019/34).
+- Schedule Macao: inserted, on 28 March 2019, by [regulation 4](../2019/34-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md#LMS155645) of the Tax Administration (Reportable Jurisdictions for Application of CRS Standard) Amendment Regulations 2019 (LI 2019/34).
+- Schedule Maldives: inserted, on 26 March 2020, by [regulation 4](../2020/23-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md#LMS306381) of the Tax Administration (Reportable Jurisdictions for Application of CRS Standard) Amendment Regulations 2020 (LI 2020/23).
+- Schedule Moldova: inserted, on 31 March 2024, by [regulation 4](../2024/17-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md#LMS937120) of the Tax Administration (Reportable Jurisdictions for Application of CRS Standard) Amendment Regulations 2024 (SL 2024/17).
+- Schedule Montenegro: inserted, on 31 March 2024, by [regulation 4](../2024/17-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md#LMS937120) of the Tax Administration (Reportable Jurisdictions for Application of CRS Standard) Amendment Regulations 2024 (SL 2024/17).
+- Schedule Montserrat: inserted, on 28 March 2019, by [regulation 4](../2019/34-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md#LMS155645) of the Tax Administration (Reportable Jurisdictions for Application of CRS Standard) Amendment Regulations 2019 (LI 2019/34).
+- Schedule Morocco: inserted, on 31 March 2024, by [regulation 4](../2024/17-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md#LMS937120) of the Tax Administration (Reportable Jurisdictions for Application of CRS Standard) Amendment Regulations 2024 (SL 2024/17).
+- Schedule New Caledonia: inserted, on 25 March 2021, by [regulation 4](../2021/22-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md#LMS448892) of the Tax Administration (Reportable Jurisdictions for Application of CRS Standard) Amendment Regulations 2021 (LI 2021/22).
+- Schedule Nigeria: inserted, on 28 March 2019, by [regulation 4](../2019/34-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md#LMS155645) of the Tax Administration (Reportable Jurisdictions for Application of CRS Standard) Amendment Regulations 2019 (LI 2019/34).
+- Schedule Niue: inserted, on 28 March 2019, by [regulation 4](../2019/34-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md#LMS155645) of the Tax Administration (Reportable Jurisdictions for Application of CRS Standard) Amendment Regulations 2019 (LI 2019/34).
+- Schedule Oman: inserted, on 26 March 2020, by [regulation 4](../2020/23-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md#LMS306381) of the Tax Administration (Reportable Jurisdictions for Application of CRS Standard) Amendment Regulations 2020 (LI 2020/23).
+- Schedule Pakistan: inserted, on 28 March 2019, by [regulation 4](../2019/34-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md#LMS155645) of the Tax Administration (Reportable Jurisdictions for Application of CRS Standard) Amendment Regulations 2019 (LI 2019/34).
+- Schedule Panama: inserted, on 28 March 2019, by [regulation 4](../2019/34-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md#LMS155645) of the Tax Administration (Reportable Jurisdictions for Application of CRS Standard) Amendment Regulations 2019 (LI 2019/34).
+- Schedule Peru: inserted, on 26 March 2020, by [regulation 4](../2020/23-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md#LMS306381) of the Tax Administration (Reportable Jurisdictions for Application of CRS Standard) Amendment Regulations 2020 (LI 2020/23).
+- Schedule Romania: inserted, on 28 March 2019, by [regulation 4](../2019/34-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md#LMS155645) of the Tax Administration (Reportable Jurisdictions for Application of CRS Standard) Amendment Regulations 2019 (LI 2019/34).
+- Schedule Rwanda: inserted, on 31 March 2025, by [regulation 4](../2025/15-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md#LMS1023369) of the Tax Administration (Reportable Jurisdictions for Application of CRS Standard) Amendment Regulations 2025 (SL 2025/15).
+- Schedule Saint Kitts and Nevis: inserted, on 28 March 2019, by [regulation 4](../2019/34-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md#LMS155645) of the Tax Administration (Reportable Jurisdictions for Application of CRS Standard) Amendment Regulations 2019 (LI 2019/34).
+- Schedule Saint Lucia: inserted, on 28 March 2019, by [regulation 4](../2019/34-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md#LMS155645) of the Tax Administration (Reportable Jurisdictions for Application of CRS Standard) Amendment Regulations 2019 (LI 2019/34).
+- Schedule Saint Vincent and the Grenadines: inserted, on 28 March 2019, by [regulation 4](../2019/34-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md#LMS155645) of the Tax Administration (Reportable Jurisdictions for Application of CRS Standard) Amendment Regulations 2019 (LI 2019/34).
+- Schedule Samoa: inserted, on 28 March 2019, by [regulation 4](../2019/34-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md#LMS155645) of the Tax Administration (Reportable Jurisdictions for Application of CRS Standard) Amendment Regulations 2019 (LI 2019/34).
+- Schedule Senegal: inserted, on 31 March 2025, by [regulation 4](../2025/15-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md#LMS1023369) of the Tax Administration (Reportable Jurisdictions for Application of CRS Standard) Amendment Regulations 2025 (SL 2025/15).
+- Schedule Sint Maarten: inserted, on 28 March 2019, by [regulation 4](../2019/34-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md#LMS155645) of the Tax Administration (Reportable Jurisdictions for Application of CRS Standard) Amendment Regulations 2019 (LI 2019/34).
+- Schedule Switzerland: inserted, on 28 March 2019, by [regulation 4](../2019/34-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md#LMS155645) of the Tax Administration (Reportable Jurisdictions for Application of CRS Standard) Amendment Regulations 2019 (LI 2019/34).
+- Schedule Thailand: inserted, on 31 March 2024, by [regulation 4](../2024/17-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md#LMS937120) of the Tax Administration (Reportable Jurisdictions for Application of CRS Standard) Amendment Regulations 2024 (SL 2024/17).
+- Schedule Trinidad and Tobago: inserted, on 28 March 2019, by [regulation 4](../2019/34-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md#LMS155645) of the Tax Administration (Reportable Jurisdictions for Application of CRS Standard) Amendment Regulations 2019 (LI 2019/34).
+- Schedule Tunisia: inserted, on 31 March 2025, by [regulation 4](../2025/15-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md#LMS1023369) of the Tax Administration (Reportable Jurisdictions for Application of CRS Standard) Amendment Regulations 2025 (SL 2025/15).
+- Schedule Turkey: inserted, on 28 March 2019, by [regulation 4](../2019/34-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md#LMS155645) of the Tax Administration (Reportable Jurisdictions for Application of CRS Standard) Amendment Regulations 2019 (LI 2019/34).
+- Schedule Uganda: amended, on 31 March 2024, by [regulation 4](../2024/17-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md#LMS937120) of the Tax Administration (Reportable Jurisdictions for Application of CRS Standard) Amendment Regulations 2024 (SL 2024/17).
+- Schedule Ukraine: inserted, on 31 March 2024, by [regulation 4](../2024/17-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md#LMS937120) of the Tax Administration (Reportable Jurisdictions for Application of CRS Standard) Amendment Regulations 2024 (SL 2024/17).
+- Schedule Vanuatu: inserted, on 28 March 2019, by [regulation 4](../2019/34-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md#LMS155645) of the Tax Administration (Reportable Jurisdictions for Application of CRS Standard) Amendment Regulations 2019 (LI 2019/34).
 
 </details>
 
@@ -313,6 +370,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Tax Administration (Reportable Jurisdictions for Application of CRS Standard) Amendment Regulations 2025](../2025/15-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md#LMS1023363) (SL 2025/15)
 
 [Tax Administration (Reportable Jurisdictions for Application of CRS Standard) Amendment Regulations 2024](../2024/17-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md#LMS937114) (SL 2024/17)
 
