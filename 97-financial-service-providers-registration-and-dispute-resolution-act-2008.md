@@ -9,9 +9,9 @@ assent: "2008-09-29"
 
 # Financial Service Providers (Registration and Dispute Resolution) Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/97/en/2025-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/97/en/2025-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 March 2025
+**Version as at:** 31 March 2025
 
 **Assent:** 29 September 2008
 
@@ -313,6 +313,7 @@ In this Act, unless the context otherwise requires,—
   - (iv) acting as a derivatives issuer:
   - (v) acting as a provider of prescribed intermediary services:
   - (vi) acting as an administrator of a financial benchmark:
+  - (vii) acting as a financial institution:
 - (ic) acting as a custodian in respect of a registered scheme or a discretionary investment management service provided by a DIMS licensee:
 - (id) operating a financial product market:
 - (j) changing foreign currency:
@@ -342,6 +343,7 @@ In this Act, unless the context otherwise requires,—
 - Section 5(1)(i): replaced, on 15 March 2021, by [section 63(3)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386562) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 5(1)(ia): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5(1)(ib): replaced, on 15 March 2021, by [section 63(4)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386562) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 5(1)(ib)(vii): inserted, on 31 March 2025, by [section 26](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS279128) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
 - Section 5(1)(ic): inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5(1)(id): inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5(1)(k): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
@@ -1093,7 +1095,7 @@ The Registrar must not reregister a person (**A**) in respect of a financial adv
 
 Susan is employed by ABC Limited (**ABC**) to give regulated financial advice to ABC’s retail clients.
 
-ABC is required to be licensed under section 388(ba) of the Financial Markets Conduct Act 2013 and registered under this Act. Under section 431D of that Act, ABC is the entity that is providing the financial advice service. Susan is not providing the service because she is not in business and is only giving the advice on behalf of ABC to ABC’s clients.
+ABC is required to be licensed under [section 388(ba)](../2013/69-financial-markets-conduct-act-2013.md#DLM4091564) of the Financial Markets Conduct Act 2013 and registered under this Act. Under [section 431D](../2013/69-financial-markets-conduct-act-2013.md#LMS465788) of that Act, ABC is the entity that is providing the financial advice service. Susan is not providing the service because she is not in business and is only giving the advice on behalf of ABC to ABC’s clients.
 
 However, under the conditions of ABC’s market service licence, the type of service that Susan gives may not be given by a nominated representative. That type of service can be given only by a financial adviser (that is, a person who is registered under this Act). Subsection (1) allows Susan to register even though, as an employee, she is not in the business of providing a financial advice service.
 
@@ -3025,7 +3027,7 @@ The enactment specified in [Schedule 1](#DLM1109607) is amended in the manner in
 
 - (a) apply to be registered under [Part 2](#DLM1109503) of this Act for a service referred to in [section 5(1)(a)](#DLM1109499) (as replaced by [section 63](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386562) of the Financial Services Legislation Amendment Act 2019) before the commencement of that section 63; and
 - (b) apply to be registered under [section 22C](#LMS464647) (as inserted by [section 81](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386586) of the Financial Services Legislation Amendment Act 2019) before the commencement of that section 81; and
-- (c) notify, under section 17, changes relating to a financial service provider that are connected with [section 5(1)(a)](#DLM1109499) or [22C](#LMS464647) being replaced or inserted by [section 63](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386562) or [81](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386586) of the Financial Services Legislation Amendment Act 2019, before those provisions come into force.
+- (c) notify, under [section 17](#DLM1109516), changes relating to a financial service provider that are connected with [section 5(1)(a)](#DLM1109499) or [22C](#LMS464647) being replaced or inserted by [section 63](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386562) or [81](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386586) of the Financial Services Legislation Amendment Act 2019, before those provisions come into force.
 
 (2) For the purposes of dealing with the application or notification, [sections 63](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386562) and [81](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386586) of the Financial Services Legislation Amendment Act 2019, and any other provisions of that Act that are relevant to the matter that are not yet in force, must be treated as if they were in force.
 
@@ -3141,6 +3143,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11): [Part 11](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS563313)
 
 Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
+
+Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36): [section 26](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS279128)
 
 Companies Office Registers Funding Validation Act 2022 (2022 No 27): [section 13](../2022/27-companies-office-registers-funding-validation-act-2022.md#LMS694880)
 
