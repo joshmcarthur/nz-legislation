@@ -9,9 +9,9 @@ assent: "2022-06-29"
 
 # Financial Markets (Conduct of Institutions) Amendment Act 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/36/en/2023-07-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/36/en/2025-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 July 2023
+**Version as at:** 31 March 2025
 
 **Assent:** 29 June 2022
 
@@ -55,6 +55,7 @@ This Act is the Financial Markets (Conduct of Institutions) Amendment Act 2022.
 
 <details><summary>Amendment history</summary>
 
+- Section 2(2): the rest of this Act brought into force, on 31 March 2025, by [clause 2(2)](../../../secondary-legislation/pco-drafted/2023/122-financial-markets-conduct-of-institutions-amendment-act-2022-commencement-order.md#LMS830587) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 Commencement Order 2023 (SL 2023/122).
 - Section 2(2): section 23 brought into force, on 25 July 2023, by [clause 2(1)](../../../secondary-legislation/pco-drafted/2023/122-financial-markets-conduct-of-institutions-amendment-act-2022-commencement-order.md#LMS830587) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 Commencement Order 2023 (SL 2023/122).
 
 </details>
