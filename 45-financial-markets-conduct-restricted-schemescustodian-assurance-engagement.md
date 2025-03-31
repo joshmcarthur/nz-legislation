@@ -10,15 +10,21 @@ gazetted: "2020-03-24"
 
 # Financial Markets Conduct (Restricted Schemes—Custodian Assurance Engagement) Exemption Notice 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/45-financial-markets-conduct-restricted-schemescustodian-assurance-engagement.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/45-financial-markets-conduct-restricted-schemescustodian-assurance-engagement.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/45-financial-markets-conduct-restricted-schemescustodian-assurance-engagement.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/45/en/2022-04-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/45-financial-markets-conduct-restricted-schemescustodian-assurance-engagement.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/45-financial-markets-conduct-restricted-schemescustodian-assurance-engagement.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/45-financial-markets-conduct-restricted-schemescustodian-assurance-engagement.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/45/en/2025-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 April 2022
+**Version as at:** 31 March 2025
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
 This notice is administered by the Financial Markets Authority.
+
+<details><summary>Amendment history</summary>
+
+- Financial Markets Conduct (Restricted Schemes—Custodian Assurance Engagement) Exemption Notice 2020: revoked, on the close of 30 March 2025, by [clause 3](#LMS325020).
+
+</details>
 
 Pursuant to [section 556](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091821) of the [Financial Markets Conduct Act 2013](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090503), the Financial Markets Authority, being satisfied of the matters set out in [section 557](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091822) of that Act, gives the following notice.
 
@@ -273,4 +279,4 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 Financial Markets Conduct (Financial Reporting and Other Relief—COVID-19) Exemption Notice 2020 (LI 2020/71): [clause 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/71-financial-markets-conduct-financial-reporting-and-other-reliefcovid-19.md)
 
-Financial Markets Conduct (Restricted Schemes—Custodian Assurance Engagement) Exemption Notice 2020 (LI 2020/45): [clause 10(3)(b)](#LMS340646)
+Financial Markets Conduct (Restricted Schemes—Custodian Assurance Engagement) Exemption Notice 2020 (LI 2020/45): [clauses 3](#LMS325020), [10(3)(b)](#LMS340646)
