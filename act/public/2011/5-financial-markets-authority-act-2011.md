@@ -9,9 +9,9 @@ assent: "2011-04-18"
 
 # Financial Markets Authority Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/5-financial-markets-authority-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/5-financial-markets-authority-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/5-financial-markets-authority-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/5/en/2025-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/5-financial-markets-authority-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/5-financial-markets-authority-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/5-financial-markets-authority-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/5/en/2025-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 March 2025
+**Version as at:** 31 March 2025
 
 **Assent:** 18 April 2011
 
@@ -82,6 +82,7 @@ The purpose of this Act is to—
   - (iii) a person who acts, in respect of regulated products, as a supervisor, a manager, an investment manager, an administration manager, a custodian, or a qualified FMC auditor (within the meaning of those terms in [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013):
   - (iiia) a listed issuer (within the meaning of [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013):
   - (iiib) an operator of an FMI within the meaning of [section 5](../2021/13-financial-market-infrastructures-act-2021.md#LMS102992) of the Financial Market Infrastructures Act 2021 (other than a pure payment system within the meaning of [section 10(2)](../2021/13-financial-market-infrastructures-act-2021.md#LMS114317) of that Act):
+  - (iiic) a Lloyd’s managing agent (within the meaning of [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013):
   - (iv) an FMC reporting entity (within the meaning of [section 451](../2013/69-financial-markets-conduct-act-2013.md#DLM4702241) of the Financial Markets Conduct Act 2013); and
   - (v) a climate reporting entity (within the meaning of [section 461O](../2013/69-financial-markets-conduct-act-2013.md#LMS775093) of the Financial Markets Conduct Act 2013); and
 - (c) also includes any of the following:
@@ -152,6 +153,7 @@ The purpose of this Act is to—
 - Section 4(1) **financial markets participant** paragraph (b)(iii): amended, on 30 March 2025, by [section 106(1)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS676715) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 - Section 4(1) **financial markets participant** paragraph (b)(iiia): inserted, on 1 December 2014, by [section 63(3)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561285) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) **financial markets participant** paragraph (b)(iiib): inserted, on 11 May 2021, by [section 162](../2021/13-financial-market-infrastructures-act-2021.md#LMS464809) of the Financial Market Infrastructures Act 2021 (2021 No 13).
+- Section 4(1) **financial markets participant** paragraph (b)(iiic): inserted, on 31 March 2025, by [section 25](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS659244) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
 - Section 4(1) **financial markets participant** paragraph (b)(iv): replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 4(1) **financial markets participant** paragraph (b)(v): inserted, on 27 October 2022, by [section 55(2)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479816) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 4(1) **financial markets participant** paragraph (c)(i): replaced, on 1 December 2014, by [section 63(4)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561285) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
@@ -3934,6 +3936,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11): [section 106(1)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS676715)
+
+Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36): [section 25](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS659244)
 
 Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39): [section 55(2)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479816)
 
