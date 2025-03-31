@@ -9,9 +9,9 @@ assent: "2021-08-16"
 
 # Reserve Bank of New Zealand Act 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/31-reserve-bank-of-new-zealand-act-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2021/31-reserve-bank-of-new-zealand-act-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2021/31-reserve-bank-of-new-zealand-act-2021.md) · [Official version](https://www.legislation.govt.nz/act/public/2021/31/en/2023-12-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/31-reserve-bank-of-new-zealand-act-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2021/31-reserve-bank-of-new-zealand-act-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2021/31-reserve-bank-of-new-zealand-act-2021.md) · [Official version](https://www.legislation.govt.nz/act/public/2021/31/en/2025-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 December 2023
+**Version as at:** 31 March 2025
 
 **Assent:** 16 August 2021
 
@@ -3245,6 +3245,18 @@ The board of the Bank must supply to the Minister of Finance any information req
 (2) The Bank may also provide advice to the Minister, at any time, on any matters or subjects within the responsibility of the Bank.
 
 1989 No 157 [s 33](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM200022)
+
+<a id="LMS1036243"></a>
+
+#### 202A Consent to licence under Financial Markets Conduct Act 2013
+
+If the Financial Markets Authority has asked for the Bank’s consent under [section 409A](../2013/69-financial-markets-conduct-act-2013.md#LMS1428448) or [clause 91](../2013/69-financial-markets-conduct-act-2013.md#LMS775593) of Schedule 4 of the Financial Markets Conduct Act 2013, the Bank must consider that request in accordance with that provision.
+
+<details><summary>Amendment history</summary>
+
+- Section 202A: inserted, on 31 March 2025, by [section 26](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS279128) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+
+</details>
 
 <a id="LMS287336"></a>
 
@@ -7037,5 +7049,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 [Reserve Bank of New Zealand (Economic Objective) Amendment Act 2023](../2023/64-reserve-bank-of-new-zealand-economic-objective-amendment-act-2023.md#LMS926928) (2023 No 64)
 
 Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
+
+Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36): [section 26](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS279128)
 
 Reserve Bank of New Zealand Act 2021 Commencement Order 2022 (SL 2022/145): [clause 2](../../../secondary-legislation/pco-drafted/2022/145-reserve-bank-of-new-zealand-act-2021-commencement-order-2022.md#LMS684340)
