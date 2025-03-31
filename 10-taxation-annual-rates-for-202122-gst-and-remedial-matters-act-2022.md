@@ -9,9 +9,9 @@ assent: "2022-03-30"
 
 # Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/10/en/2024-03-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/10/en/2025-03-31B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 March 2024
+**Version as at:** 31 March 2025
 
 **Assent:** 30 March 2022
 
@@ -112,6 +112,15 @@ This Act is the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters)
 (38) [Sections 5(4)](#LMS543991), [12](#LMS544000), [19](#LMS544022), [21(1), (3), (4), and (9)](#LMS544025), [24](#LMS544028), [26(4) and (6)](#LMS544030), [27(4) and (6)](#LMS544031), [28](#LMS544032), [29](#LMS544033), [30](#LMS544034), [31(3), (6), (8), (9), (10), and (12)](#LMS544035), [32](#LMS544036), [33](#LMS544037), [34](#LMS544038), [36](#LMS544040), [37(6), (7), and (8)](#LMS544041), [38(2), (3), and (5)](#LMS544043), [39](#LMS544044), [40](#LMS544045), [42](#LMS544047), [43](#LMS544048), [44](#LMS544049), [219(2) and (7)](#LMS544244), and [220(2), (3), and (5)](#LMS544245) come into force on 1 April 2023.
 
 (39) [Section 231(2)](#LMS544256) comes into force on a date to be set by Order in Council.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Provisions commenced by Order in Council** |  |  |
+| **Provisions** | **Commencement date** | **Order in Council** |
+| [Section 231(2)](#LMS544256) | 1 October 2026 | [Clause 2](../../../secondary-legislation/pco-drafted/2026/257-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-commencement.md#LMS1657102) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act Commencement Order 2026 |
+| *This note is not part of the Act.* |  |  |
 
 (40) An Order in Council made under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
@@ -4334,11 +4343,11 @@ see section 2(37): sections 180(7), 190, 192, 211, 212, 213(1), 228
 
 see section 2(38): sections 219(2) and (7), and 220(2), (3), and (5)
 
-OIC
+OIC 2026-10-01
 
 [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342)
 
-see section 2(39): relates to section 231(2)
+see section 2(39): relates to section 231(2). Brought into force by SL 2026/257
 
 <a id="LMS544210"></a>
 
@@ -5048,13 +5057,19 @@ Repeal [section 225AA](../1994/166-tax-administration-act-1994.md#DLM1265203).
 
 (2) Repeal schedule 7, part C, subpart 1, [clause 36](../1994/166-tax-administration-act-1994.md#LMS185653).
 
-(3) Subsection (2) is repealed on 1 April 2025.
+(3) Subsection (2) is repealed on 1 April 2027.
 
-2025-04-01
+2027-04-01
 
 [Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022](#LMS543945)
 
 Section 231(3) repeals s 231(2) (which is to be brought into force by Order in Council)
+
+<details><summary>Amendment history</summary>
+
+- Section 231(3): amended, on 31 March 2025, by [section 262(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1030155) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+
+</details>
 
 <a id="LMS544257"></a>
 
@@ -5621,6 +5636,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9): [section 262](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1030155)
 
 Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11): [sections 182](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS938960), [183](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS938972)
 
