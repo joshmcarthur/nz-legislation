@@ -9,9 +9,9 @@ assent: "2013-09-13"
 
 # Financial Markets Conduct Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/69-financial-markets-conduct-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/69/en/2025-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/69-financial-markets-conduct-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/69/en/2025-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 March 2025
+**Version as at:** 31 March 2025
 
 **Assent:** 13 September 2013
 
@@ -126,6 +126,7 @@ This Act has the following additional purposes:
   - (iia) imposing other obligations on providers of financial advice services and persons who give financial advice:
   - (iib) providing for disclosure and conduct obligations for providers of client money or property services:
   - (iii) imposing other conduct obligations on providers of discretionary investment management services and on their custodians:
+  - (iiia) providing for financial institutions to treat consumers fairly, including by requiring those institutions to establish, implement, maintain, and comply with effective fair conduct programmes:
   - (iv) providing for the making of regulations regulating the holding and application of investor funds and property by issuers of derivatives:
 - (g) [Part 7](#DLM4702238) provides for financial reporting obligations:
 - (ga) [Part 7A](#LMS775089) provides for climate-related disclosure obligations:
@@ -147,6 +148,7 @@ This Act has the following additional purposes:
 - Section 5(1)(f)(i): amended, on 15 March 2021, by [section 4(1)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386319) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 5(1)(f)(iia): inserted, on 15 March 2021, by [section 4(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386319) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 5(1)(f)(iib): inserted, on 15 March 2021, by [section 4(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386319) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 5(1)(f)(iiia): inserted, on 31 March 2025, by [section 4](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS452645) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
 - Section 5(1)(ga): inserted, on 27 October 2022, by [section 4](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479638) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 5(1)(h)(iv): amended, on 15 March 2021, by [section 4(3)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386319) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 
@@ -367,6 +369,10 @@ This Act has the following additional purposes:
 
 **exhibiting films to the public** means to exhibit to the public films within the meaning of [section 2](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM313301) of the Films, Videos, and Publications Classification Act 1993
 
+**fair conduct principle** has the meaning set out in [section 446C](#LMS1428454)
+
+**fair conduct programme** means a fair conduct programme under [subpart 6A](#LMS1428525) of Part 6
+
 **financial advice** has the meaning set out in [section 431C(1)](#LMS465785)
 
 **financial advice product** means—
@@ -388,6 +394,8 @@ This Act has the following additional purposes:
 - (b) does not include a financial advice provider
 
 **financial benchmark** has the meaning set out subsections (6) and (7)
+
+**financial institution** has the meaning set out in [section 446E](#LMS1428458)
 
 **financial markets**—
 
@@ -477,6 +485,8 @@ This Act has the following additional purposes:
 
 **interim stop order** has the meaning set out in [section 465](#DLM4091673)
 
+**intermediary**, in [subpart 6A](#LMS1428525) of Part 6, has the meaning set out in [section 446Q](#LMS1428515)
+
 **investment authority** has the meaning set out in [section 432A(3)](#LMS465846)
 
 **investment manager** means, in relation to a managed investment scheme, a person to whom a manager of the scheme has contracted the investment of some or all of the scheme property
@@ -525,6 +535,8 @@ This Act has the following additional purposes:
 - (a) that are required to be licensed under [Part 6](#DLM4091561); or
 - (b) for which a person holds a licence under [Part 6](#DLM4091561) (whether or not required to do so)
 
+**licensed NBDT** has the same meaning as in [section 4(1)](104-non-bank-deposit-takers-act-2013.md#DLM3918922) of the Non-bank Deposit Takers Act 2013
+
 **limited disclosure document** or **LDD**, in relation to an offer referred to in [clause 26(1)](#DLM4092435) of Schedule 1, means a limited disclosure document for the offer required by regulations made for the purposes of that clause
 
 **listed issuer** means—
@@ -533,6 +545,12 @@ This Act has the following additional purposes:
 - (b) a person to which paragraph (a) previously applied, in respect of any action or event or circumstance to which this Act applied at that time
 
 **listing rules** means the rules for a financial product market that deal with the matters set out in [section 328(3)(a) to (e)](#DLM4091482)
+
+**Lloyd’s** means the society of that name incorporated by the Imperial Act known as the Lloyd’s Act 1871
+
+**Lloyd’s managing agent** means a person who has the permission of Lloyd’s to manage 1 or more syndicates and carry on underwriting and other functions on behalf of 1 or more Lloyd’s underwriters
+
+**Lloyd’s underwriter** means an underwriting member of Lloyd’s that is treated as being a licensed insurer under [section 204](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478565) of the Insurance (Prudential Supervision) Act 2010
 
 **local authority** has the meaning set out in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002 (and *see also* [section 8](../2011/77-local-government-borrowing-act-2011.md#DLM3620722) of the Local Government Borrowing Act 2011)
 
@@ -563,6 +581,7 @@ This Act has the following additional purposes:
 - (a) acting as a manager of a registered scheme:
 - (b) acting as an independent trustee of a restricted scheme:
 - (c) acting as a provider of a discretionary investment management service:
+- (ca) acting as a financial institution:
 - (d) acting as a derivatives issuer:
 - (e) acting as a custodian in respect of a registered scheme or a discretionary investment management service:
 - (ea) acting as a provider of a financial advice service:
@@ -723,7 +742,10 @@ This Act has the following additional purposes:
 
 **restricted scheme** means a scheme that is registered on the register of managed investment schemes as a KiwiSaver scheme, a superannuation scheme, or a workplace savings scheme and that is identified as a restricted scheme on that register
 
-**retail client**, in relation to a financial advice service or a client money or property service, has the meaning set out in [clause 3](#LMS465852) of Schedule 5
+**retail client**,—
+
+- (a) in relation to a financial advice service or a client money or property service, has the meaning set out in [clause 3](#LMS465852) of Schedule 5:
+- (b) in [subpart 6A](#LMS1428525) of Part 6, has the meaning set out in [section 446P](#LMS1428510)
 
 **retail investor** has the meaning set out in [clause 35](#DLM4702329) of Schedule 1
 
@@ -903,25 +925,34 @@ This Act has the following additional purposes:
 - Section 6(1) **dispose of** paragraph (b): amended, on 15 March 2021, by [section 5(6)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) **dispose of** paragraph (ba): inserted, on 15 March 2021, by [section 5(7)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) **engaged**: inserted, on 15 March 2021, by [section 5(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 6(1) **fair conduct principle**: inserted, on 31 March 2025, by [section 5(2)](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262895) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+- Section 6(1) **fair conduct programme**: inserted, on 31 March 2025, by [section 5(2)](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262895) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
 - Section 6(1) **financial advice**: inserted, on 15 March 2021, by [section 5(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) **financial advice product**: inserted, on 15 March 2021, by [section 5(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) **financial advice provider**: inserted, on 15 March 2021, by [section 5(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) **financial advice service**: inserted, on 15 March 2021, by [section 5(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) **financial adviser**: inserted, on 15 March 2021, by [section 5(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) **financial benchmark**: inserted, on 14 March 2021, by [section 33(2)](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158594) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+- Section 6(1) **financial institution**: inserted, on 31 March 2025, by [section 5(2)](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262895) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
 - Section 6(1) **financial statements**: inserted, on 1 April 2014, by [section 46(1)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) **FMC reporting entity**: inserted, on 1 April 2014, by [section 46(1)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) **generally accepted accounting practice**: inserted, on 1 April 2014, by [section 46(1)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) **group**: replaced, on 27 October 2022, by [section 5(2)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479664) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 6(1) **group climate statements**: inserted, on 27 October 2022, by [section 5(1)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479664) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 6(1) **group financial statements**: inserted, on 1 April 2014, by [section 46(1)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) **intermediary**: inserted, on 31 March 2025, by [section 5(2)](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262895) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
 - Section 6(1) **investment authority**: amended, on 15 March 2021, by [section 5(8)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) **issuer obligation** paragraph (f): replaced, on 1 May 2014, by [section 102](104-non-bank-deposit-takers-act-2013.md#DLM5742521) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 - Section 6(1) **licensed insurer**: inserted, on 1 April 2014, by [section 46(1)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) **licensed insurer** paragraph (b): amended, on 27 October 2022, by [section 5(3)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479664) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 6(1) **licensed insurer** paragraph (c): inserted, on 27 October 2022, by [section 5(4)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479664) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+- Section 6(1) **licensed NBDT**: inserted, on 31 March 2025, by [section 5(2)](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262895) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
 - Section 6(1) **limited disclosure document**: inserted, on 9 August 2017, by [section 47(2)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971707) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 6(1) **Lloyd’s**: inserted, on 31 March 2025, by [section 5(2)](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262895) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+- Section 6(1) **Lloyd’s managing agent**: inserted, on 31 March 2025, by [section 5(2)](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262895) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+- Section 6(1) **Lloyd’s underwriter**: inserted, on 31 March 2025, by [section 5(2)](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262895) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
 - Section 6(1) **local authority**: amended, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
+- Section 6(1) **market service** paragraph (ca): inserted, on 31 March 2025, by [section 5(1)](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262895) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
 - Section 6(1) **market service** paragraph (ea): inserted, on 15 March 2021, by [section 5(9)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) **market service** paragraph (eb): inserted, on 15 March 2021, by [section 5(9)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) **market service** paragraph (g): inserted, on 14 March 2021, by [section 33(1)](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158594) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
@@ -940,7 +971,7 @@ This Act has the following additional purposes:
 - Section 6(1) **registered bank**: amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 6(1) **regulated client money or property service**: inserted, on 15 March 2021, by [section 5(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) **regulated financial advice**: inserted, on 15 March 2021, by [section 5(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
-- Section 6(1) **retail client**: inserted, on 15 March 2021, by [section 5(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 6(1) **retail client**: replaced, on 31 March 2025, by [section 5(3)](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262895) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
 - Section 6(1) **separate fund**: inserted, on 27 October 2022, by [section 5(1)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479664) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 6(1) **subsidiary**: replaced, on 1 April 2014, by [section 46(5)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) **subsidiary**: amended, on 27 October 2022, by [section 5(5)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479664) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
@@ -7753,6 +7784,7 @@ The regulations made under [section 382](#DLM4091556) may, without limiting that
 - (ea) [subpart 5A](#LMS465835) regulates the giving of financial advice and the provision of financial advice services:
 - (eb) [subpart 5B](#LMS465996) provides disclosure and conduct obligations for providers of client money or property services:
 - (f) [subpart 6](#DLM4091621) regulates the provision of retail discretionary investment management services under a licence and the provision of related custodial services by a custodian:
+- (fa) [subpart 6A](#LMS1428525) regulates the conduct of financial institutions:
 - (g) [subpart 7](#DLM4091656) provides for the making of regulations on the holding and application of investors' funds and property by derivatives issuers (whether or not they are licensed or are making regulated offers of derivatives):
 - (ga) [subpart 7A](#LMS462767) provides for additional purposes relating to licences to act as an administrator of a financial benchmark, and additional powers in respect of licensees, authorised bodies, or contributors to financial benchmarks:
 - (h) [subpart 8](#DLM4091659) identifies the civil liability provisions under this Part.
@@ -7763,6 +7795,7 @@ The regulations made under [section 382](#DLM4091556) may, without limiting that
 
 - Section 386(1)(ea): inserted, on 15 March 2021, by [section 13](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386389) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 386(1)(eb): inserted, on 15 March 2021, by [section 13](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386389) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 386(1)(fa): inserted, on 31 March 2025, by [section 6](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262896) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
 - Section 386(1)(ga): inserted, on 14 March 2021, by [section 36](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158595) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 
 </details>
@@ -7778,12 +7811,18 @@ The regulations made under [section 382](#DLM4091556) may, without limiting that
 - (c) a prescribed intermediary service:
 - (d) a client money or property service.
 
+(1A) For the service of acting as a financial institution, *see*—
+
+- (a) [section 446B](#LMS1428451) (which provides for [subpart 6A](#LMS1428525) to apply to certain financial services and associated products that are provided to consumers in New Zealand); and
+- (b) [section 446E](#LMS1428458) (which provides for registered banks, licensed insurers, and licensed NBDTs to be financial institutions).
+
 (2) For other licensed market services that relate to regulated offers, *see* [section 47](#DLM4090978) as to the territorial scope of [Part 3](#DLM4090967).
 
 <details><summary>Amendment history</summary>
 
 - Section 387 heading: amended, on 15 March 2021, by [section 14(1)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386390) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 387(1): replaced, on 15 March 2021, by [section 14(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386390) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 387(1A): inserted, on 31 March 2025, by [section 7](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS659254) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
 
 </details>
 
@@ -7813,11 +7852,13 @@ A person must not provide any of the following market services without holding, 
 - (b) acting as an independent trustee of a restricted scheme:
 - (ba) acting as a provider of a financial advice service (*see* [section 431D](#LMS465788)):
 - (c) acting as a provider of a discretionary investment management service (*see* [subparts 4 to 6](#DLM4091610)):
+- (ca) acting as a financial institution (*see* [subpart 6A](#LMS1428525)):
 - (d) acting as a derivatives issuer in respect of a regulated offer of derivatives that is made by the derivatives issuer (*see* [subpart 5](#DLM4091618)).
 
 <details><summary>Amendment history</summary>
 
 - Section 388(ba): inserted, on 15 March 2021, by [section 16](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386393) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 388(ca): inserted, on 31 March 2025, by [section 8](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262898) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
 
 </details>
 
@@ -7863,6 +7904,19 @@ A person must not provide any of the following market services without holding, 
 
 - (b) the service is a prescribed exempt service.
 
+**Exemptions for service of acting as financial institution**
+
+(4) A person is exempt from the licensing requirement under [section 388(ca)](#DLM4091564) in respect of a service to the extent that—
+
+- (a) the person acts as a Lloyd’s underwriter; or
+- (b) the service is a prescribed exempt service.
+
+**Regulations may prescribe terms and conditions of exemption**
+
+(5) The exemptions in subsections (2)(b), (3)(b), and (4)(a) and (b) are subject to the prescribed terms and conditions (if any).
+
+(6) *See* [section 449A](#LMS1428663), which relates to prescribed terms and conditions in connection with the exemption for Lloyd’s underwriters under subsection (4)(a).
+
 <details><summary>Amendment history</summary>
 
 - Section 389(1) heading: inserted, on 15 March 2021, by [section 17(1)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386394) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
@@ -7872,6 +7926,11 @@ A person must not provide any of the following market services without holding, 
 - Section 389(2): replaced, on 15 March 2021, by [section 17(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386394) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 389(3) heading: inserted, on 15 March 2021, by [section 17(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386394) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 389(3): inserted, on 15 March 2021, by [section 17(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386394) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 389(4) heading: inserted, on 31 March 2025, by [section 9](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS358456) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+- Section 389(4): inserted, on 31 March 2025, by [section 9](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS358456) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+- Section 389(5) heading: inserted, on 31 March 2025, by [section 9](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS358456) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+- Section 389(5): inserted, on 31 March 2025, by [section 9](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS358456) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+- Section 389(6): inserted, on 31 March 2025, by [section 9](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS358456) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
 
 </details>
 
@@ -8153,7 +8212,8 @@ The FMA must, after receiving an application under [section 395](#DLM4091573), i
   - (i) engage an entity to give regulated financial advice to P’s retail clients on P’s behalf:
   - (ii) engage an individual through 1 or more interposed persons (as described in [section 431E(b)](#LMS465792)) to give advice to P’s retail clients on P’s behalf:
 - (c) if the licence includes an authorisation under paragraph (b), impose limits or restrictions on that authorisation (including, for example, by requiring the entity or an interposed person to be authorised by a licence (whether as licensee or an authorised body) to provide a financial advice service, or to be registered under the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400), or both):
-- (d) prohibit (whether absolutely, in specified circumstances, or unless specified requirements are met) P from engaging a financial adviser to give regulated financial advice on P’s behalf if P knows or ought to know that the financial adviser is also engaged by another financial advice provider to give regulated financial advice on that other provider’s behalf.
+- (d) prohibit (whether absolutely, in specified circumstances, or unless specified requirements are met) P from engaging a financial adviser to give regulated financial advice on P’s behalf if P knows or ought to know that the financial adviser is also engaged by another financial advice provider to give regulated financial advice on that other provider’s behalf:
+- (e) if P may be an intermediary in relation to the provision of any relevant service or associated product to consumers (as those terms are defined in [subpart 6A](#LMS1428525)), impose requirements to ensure that those consumers are treated fairly (and those requirements may relate to any aspect of P’s involvement in the provision of those services or products regardless of whether it involves P giving financial advice).
 
 (5) In the case of a licence to act as an administrator of a financial benchmark, a condition referred to in subsection (1) may also impose conditions to achieve the purposes set out in [section 448B](#LMS462790) (for example, to ensure that the benchmark complies with applicable international requirements).
 
@@ -8162,6 +8222,7 @@ The FMA must, after receiving an application under [section 395](#DLM4091573), i
 - Section 403(2): amended, on 14 March 2021, by [section 40(1)](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158599) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 - Section 403(3)(a): amended, on 15 March 2021, by [section 24(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386400) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 403(4): inserted, on 15 March 2021, by [section 24(3)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386400) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 403(4)(e): inserted, on 31 March 2025, by [section 10](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS273120) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
 - Section 403(5): inserted, on 14 March 2021, by [section 40(2)](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158599) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 
 </details>
@@ -8251,6 +8312,25 @@ The FMA may suspend (for a specified period or until a specified requirement is 
 (1) The expiry or cancellation of a licence does not, of itself, terminate an appointment held by the licensee or any authorised body (but, if the person continues to hold the appointment and does not obtain a licence, or authorisation under a licence, that covers the appointment, the person may contravene [section 388](#DLM4091564)).
 
 (2) If a licence is suspended, the person or persons to whom the suspension relates are taken not to hold, or be authorised by, that licence while the suspension is in effect.
+
+<a id="LMS1428448"></a>
+
+#### 409A Restriction on suspending or cancelling licence to act as financial institution
+
+(1) The FMA must not suspend or cancel a licence that covers the service of acting as a financial institution unless the Reserve Bank has given its consent.
+
+(2) The Reserve Bank may withhold its consent only if the Reserve Bank is satisfied,—
+
+- (a) in a case where the licensee is a registered bank or a licensed NBDT, that withholding the consent is necessary for maintaining a sound and efficient financial system:
+- (b) in a case where the licensee is a licensed insurer, that withholding the consent is necessary for maintaining a sound and efficient insurance sector.
+
+(3) This section does not prevent the FMA from exercising a power under [section 403](#DLM4091583) or [414(2)](#DLM4091600).
+
+<details><summary>Amendment history</summary>
+
+- Section 409A: inserted, on 31 March 2025, by [section 11](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS273046) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+
+</details>
 
 <a id="DLM4091592"></a>
 
@@ -9807,6 +9887,750 @@ In this Act,—
 
 </details>
 
+<a id="LMS1428525"></a>
+
+### Subpart 6A Regulating conduct of financial institutions
+
+<details><summary>Amendment history</summary>
+
+- Subpart 6A: inserted, on 31 March 2025, by [section 12](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262947) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+
+</details>
+
+<a id="LMS1428450"></a>
+
+#### 446A Overview
+
+(1) This subpart provides for financial institutions to treat consumers fairly by—
+
+- (a) requiring financial institutions to establish, implement, and maintain an effective fair conduct programme; and
+- (b) requiring financial institutions to comply with the programme; and
+- (c) requiring financial institutions and intermediaries to comply with regulations that regulate incentives.
+
+(2) Subsection (1) is only a guide to the general scheme and effect of this subpart.
+
+<details><summary>Amendment history</summary>
+
+- Section 446A: inserted, on 31 March 2025, by [section 12](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262947) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+
+</details>
+
+<a id="LMS1428451"></a>
+
+#### 446B Territorial scope of subpart
+
+(1) This subpart applies to the provision of a financial institution’s relevant services or associated products to consumers in New Zealand.
+
+(2) For the purposes of subsection (1), a relevant service or an associated product is provided to consumers in New Zealand if a consumer in New Zealand receives the service or product, unless the financial institution demonstrates that it has taken all reasonable steps to ensure that consumers in New Zealand may not receive the service or product.
+
+<details><summary>Amendment history</summary>
+
+- Section 446B: inserted, on 31 March 2025, by [section 12](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262947) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+
+</details>
+
+### Fair conduct principle
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 31 March 2025, by [section 12](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262947) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+
+</details>
+
+<a id="LMS1428454"></a>
+
+#### 446C What is the fair conduct principle
+
+(1) The **fair conduct principle** is that a financial institution must treat consumers fairly.
+
+(2) The requirement to treat consumers fairly includes—
+
+- (a) paying due regard to consumers’ interests; and
+- (b) acting ethically, transparently, and in good faith; and
+- (c) assisting consumers to make informed decisions; and
+- (d) ensuring that the relevant services and associated products that the financial institution provides are likely to meet the requirements and objectives of likely consumers (when viewed as a group); and
+- (e) not subjecting consumers to unfair pressure or tactics or undue influence.
+
+(3) Subsection (2) does not limit subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 446C: inserted, on 31 March 2025, by [section 12](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262947) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+
+</details>
+
+<a id="LMS1428455"></a>
+
+#### 446D When fair conduct principle applies
+
+(1) The fair conduct principle applies when a financial institution—
+
+- (a) is designing any relevant service or any associated product; or
+- (b) offers to provide any relevant service or any associated product to a consumer; or
+- (c) provides any relevant service or any associated product to a consumer; or
+- (d) has any dealings or interactions with a consumer in connection with any relevant service or any associated product (for example, responding to a complaint or handling a claim under an insurance contract).
+
+(2) The fair conduct principle also applies to a financial institution when an intermediary is involved in the provision of any of the financial institution’s relevant services or associated products to a consumer.
+
+(3) Subsection (1)(a) applies only to the extent that the relevant service or associated product will be provided to consumers.
+
+<details><summary>Amendment history</summary>
+
+- Section 446D: inserted, on 31 March 2025, by [section 12](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262947) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+
+</details>
+
+### Key definitions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 31 March 2025, by [section 12](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262947) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+
+</details>
+
+<a id="LMS1428458"></a>
+
+#### 446E Meaning of financial institution
+
+In this Act, a person is a **financial institution** if it—
+
+- (a) is a registered bank, a licensed insurer, or a licensed NBDT; and
+- (b) is in the business of providing 1 or more relevant services.
+
+<details><summary>Amendment history</summary>
+
+- Section 446E: inserted, on 31 March 2025, by [section 12](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262947) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+
+</details>
+
+<a id="LMS1428462"></a>
+
+#### 446F Meaning of relevant service and associated product
+
+(1) In this subpart, **relevant service**—
+
+- (a) means any of the following:
+  - (i) acting as an insurer:
+  - (ii) being a creditor under a consumer credit contract:
+  - (iii) any financial service referred to in [section 5(1)(a), (ab), (d), (f) to (ia), (ib)(i) to (v), or (ic) to (l)](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109499) of the Financial Service Providers (Registration and Dispute Resolution) Act 2008 where that service is a retail service (as defined in subsection (3)):
+  - (iv) acting as an intermediary for any services referred to in subparagraphs (i) to (iii); but
+- (b) does not include a service of a class excluded by the regulations (but those regulations may not exclude the services referred to in paragraph (a)(i) and (ii)).
+
+(2) A product is an **associated product** in relation to a relevant service if it is a financial advice product that a consumer acquires under the service.
+
+**Example**
+
+**Example**
+
+A company (**A**) provides the financial service of acting as an insurer. A contract of insurance entered into by A under the service is an associated product.
+
+(3) In this section, a service is a **retail service** if that service is or will be received by—
+
+- (a) a retail client; or
+- (b) a class of persons where there is at least 1 retail client in that class.
+
+<details><summary>Amendment history</summary>
+
+- Section 446F: inserted, on 31 March 2025, by [section 12](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262947) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+
+</details>
+
+### Fundamental duties to meet fair conduct principle
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 31 March 2025, by [section 12](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262947) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+
+</details>
+
+<a id="LMS1428465"></a>
+
+#### 446G Duty to establish, implement, and maintain effective fair conduct programme
+
+(1) Every financial institution must establish, implement, and maintain an effective fair conduct programme.
+
+(2) The financial institution must—
+
+- (a) ensure that the programme complies with [section 446J](#LMS1428469); and
+- (b) otherwise comply with the duty in subsection (1) in the prescribed manner.
+
+(3) A **fair conduct programme** means policies, processes, systems, and controls that are designed to ensure the financial institution’s compliance with the fair conduct principle.
+
+<details><summary>Amendment history</summary>
+
+- Section 446G: inserted, on 31 March 2025, by [section 12](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262947) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+
+</details>
+
+<a id="LMS1428466"></a>
+
+#### 446H Duty to make information about fair conduct programme publicly available
+
+(1) Every financial institution must ensure that the information about its fair conduct programme that is set out in subsection (2) is—
+
+- (a) published on an Internet site maintained by, or on behalf of, the financial institution at all reasonable times; and
+- (b) provided to any person who requests the information.
+
+(2) The information is—
+
+- (a) a summary of key matters about the fair conduct programme that is in sufficient detail to assist consumers to—
+  - (i) be reasonably aware of how the financial institution will comply with the fair conduct principle; and
+  - (ii) make informed decisions about dealings and interactions with the financial institution in relation to the relevant services and associated products that the financial institution provides; and
+  - (iii) understand how to make a complaint about those relevant services and associated products; and
+- (b) all other prescribed information about the fair conduct programme.
+
+(3) The information must be provided under subsection (1)(b)—
+
+- (a) as soon as practicable but, in any event, within 5 working days after the financial institution receives the request; and
+- (b) free of charge.
+
+(4) The financial institution must otherwise comply with this section in the prescribed manner.
+
+<details><summary>Amendment history</summary>
+
+- Section 446H: inserted, on 31 March 2025, by [section 12](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262947) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+
+</details>
+
+<a id="LMS1428467"></a>
+
+#### 446I Duty to comply with fair conduct programme
+
+(1) Every financial institution must take all reasonable steps to comply with its fair conduct programme.
+
+(2) The financial institution must comply with that duty in the prescribed manner (if any).
+
+<details><summary>Amendment history</summary>
+
+- Section 446I: inserted, on 31 March 2025, by [section 12](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262947) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+
+</details>
+
+<a id="LMS1428469"></a>
+
+#### 446J Minimum requirements for fair conduct programme
+
+(1) The fair conduct programme must be in writing and include effective policies, processes, systems, and controls for—
+
+- (a) enabling the financial institution to meet all of its legal obligations to consumers, including under this Act, the [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438), the [Credit Contracts and Consumer Finance Act 2003](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211511), the [Consumer Guarantees Act 1993](../1993/91-consumer-guarantees-act-1993.md#DLM311052), and the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400); and
+- (b) designing, and managing the provision of, the financial institution’s relevant services and associated products to consumers, including by—
+  - (i) providing for the methods by which the relevant services and associated products are provided to consumers (**distribution methods**) to operate in a manner that is consistent with the fair conduct principle; and
+
+    **Example**
+
+    **Example**
+
+    A life insurer provides a life insurance product directly through its Internet site (**method 1**). It also provides the product indirectly through insurance brokers (**method 2**). The life insurer’s fair conduct programme needs to provide for both method 1 and method 2 to operate consistently with the fair conduct principle.
+
+  - (ii) regularly reviewing whether the distribution methods are operating in a manner that is consistent with the fair conduct principle; and
+  - (iii) ensuring that any deficiencies identified under subparagraph (ii) are remedied within a reasonable time; and
+  - (iv) regularly reviewing the relevant services or associated products that are provided to consumers on an ongoing basis to determine whether they are likely to continue to meet the requirements and objectives of those consumers (when viewed as a group); and
+  - (v) regularly reviewing whether enhancements or improvements in the financial institution’s relevant services or associated products should be made available to those consumers (when viewed as a group); and
+  - (vi) ensuring that any enhancements or improvements identified under subparagraph (v) are made available within a reasonable time; and
+- (c) identifying, monitoring, and managing risks associated with conduct that fails to comply with the fair conduct principle, including—
+  - (i) having clearly defined roles, responsibilities, and accountability arrangements in relation to identifying, monitoring, and managing those risks; and
+  - (ii) requiring records to be maintained that are sufficient to allow an assessment to be made of the financial institution’s performance in complying with the fair conduct principle; and
+  - (iii) requiring regular and comprehensive reporting about those risks, and about failures to comply with the fair conduct principle, to the board or other governing body of the financial institution; and
+- (d) identifying conduct that fails to comply with the fair conduct principle and taking reasonable steps to mitigate any actual or potential adverse effects of the failure; and
+- (e) requiring the financial institution’s employees and agents to follow the procedures or processes that are necessary or desirable to support the financial institution’s compliance with the fair conduct principle; and
+- (f) requiring initial and regular ongoing training for each of those employees on the following matters to the extent that the training is relevant to their work in providing the financial institution’s relevant services or associated products to consumers:
+  - (i) the relevant services or associated products in respect of which the employee carries out work; and
+  - (ii) the fair conduct programme and the procedures or processes referred to in paragraph (e) that the employee must follow; and
+- (g) checking that each of those employees has completed that training and has a reasonable understanding of the matters that have been covered by that training; and
+- (h) managing or supervising each of those employees to ensure that they are supporting the financial institution’s compliance with the fair conduct principle, and monitoring whether those persons are giving that support, including by—
+  - (i) obtaining reasonable assurance that each employee is competent to carry out the range of work for which they will be, or are, employed (in relation to the financial institution’s relevant services or associated products); and
+  - (ii) setting conduct expectations for those persons; and
+  - (iii) establishing robust and transparent procedures or processes for dealing with misconduct by those persons; and
+  - (iv) monitoring whether consumers have been treated by those persons in a manner that is consistent with the fair conduct principle; and
+- (i) designing and managing incentives to mitigate or avoid the actual or potential adverse effects of incentives on the interests of consumers, so far as is reasonably practicable; and
+- (j) communicating with consumers about the financial institution’s relevant services or associated products in a timely, clear, concise, and effective manner; and
+- (k) ensuring that there are in place methods for regularly reviewing, and systematically identifying deficiencies in, the effectiveness of the programme; and
+- (l) ensuring that any deficiencies identified are promptly remedied; and
+- (m) complying with all requirements prescribed for the purposes of this section.
+
+(2) In considering what policies, processes, systems, and controls are effective for the purposes of subsection (1), the financial institution must have regard to the following:
+
+- (a) the nature, size, and complexity of its business; and
+- (b) the relevant services and associated products it offers; and
+- (c) the methods by which it provides relevant services and associated products to consumers; and
+- (d) the types of consumers it deals with, including consumers in vulnerable circumstances; and
+- (e) the types of intermediaries that are involved in the provision of its relevant services and associated products, including the nature and extent of the following:
+  - (i) their involvement; and
+  - (ii) their legal obligations in connection with that involvement (for example, under [subpart 5A](#LMS465835) in the case of financial advice providers); and
+- (f) the types of agents that are engaged to carry out work in relation to the financial institution’s relevant services or associated products, including the nature and extent of that work and of the authority of those agents; and
+- (g) any other factors that may be provided for in regulations.
+
+(3) Subsection (1)(a) to (l) does not limit what may be prescribed by regulations under [section 546(1)(oa)](#DLM4091807) (in particular, those regulations may prescribe additional, or more detailed, requirements relating to the matters set out in subsection (1)(a) to (l)).
+
+(4) Despite subsection (1), a fair conduct programme—
+
+- (a) must not impose in relation to an intermediary or agent a requirement of a kind prescribed for the purposes of this paragraph:
+- (b) is not required to impose in relation to an intermediary or agent a requirement of a kind prescribed for the purposes of this paragraph.
+
+(5) [Section 546(1)(oa)](#DLM4091807) (which allows regulations to prescribe requirements for the programme) is subject to subsection (4).
+
+<details><summary>Amendment history</summary>
+
+- Section 446J: inserted, on 31 March 2025, by [section 12](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262947) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+
+</details>
+
+### Duties relating to incentives regulations
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 31 March 2025, by [section 12](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262947) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+
+</details>
+
+<a id="LMS1428471"></a>
+
+#### 446K Financial institution must comply with incentives regulations
+
+Every financial institution must comply with the regulations made under [section 546(1)(og)](#DLM4091807) (which relate to incentives).
+
+**Example**
+
+**Example**
+
+A company (**A**) acts as an insurer. A offers motor vehicle insurance to consumers.
+
+A car dealer (**B**) offers A’s insurance to its customers when they buy cars. A gives B a commission when A’s insurance products are sold.
+
+A must comply with the regulations relating to incentives.
+
+<details><summary>Amendment history</summary>
+
+- Section 446K: inserted, on 31 March 2025, by [section 12](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262947) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+
+</details>
+
+<a id="LMS1428472"></a>
+
+#### 446L Intermediary must comply with incentives regulations
+
+Every intermediary that offers or gives an incentive to any of its employees or agents or to another intermediary in connection with the provision of a financial institution’s relevant services or associated products must also comply with the regulations made under [section 546(1)(og)](#DLM4091807) (which relate to incentives).
+
+**Example**
+
+**Example**
+
+From the example in [section 446K](#LMS1428471), the car dealer (**B**), in turn, offers incentives to its sales staff to encourage them to sell more of A’s insurance.
+
+B must comply with the regulations relating to incentives.
+
+<details><summary>Amendment history</summary>
+
+- Section 446L: inserted, on 31 March 2025, by [section 12](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262947) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+
+</details>
+
+<a id="LMS1428475"></a>
+
+#### 446M Meaning of incentive
+
+(1) In this subpart and [section 546](#DLM4091807), **incentive**, in relation to a relevant service or any associated product, means a commission, benefit, or other incentive (whether monetary or non-monetary and whether direct or indirect) that is offered or given to a person (**A**) if—
+
+- (a) the commission, benefit, or other incentive is offered or given to A in connection with A (directly or indirectly) being involved in the provision of the service or the products; and
+- (b) A’s entitlement to the commission, benefit, or other incentive, or the nature or value of the commission, benefit, or other incentive, is determined or calculated in any way by reference (directly or indirectly) to the volume or value of the services or products.
+
+**Example**
+
+**Examples**
+
+**Example 1**
+
+A person (**A**) is given a bonus based on A’s individual performance in selling life policies. A’s performance is measured by reference to the value of the premiums payable. The bonus is an incentive.
+
+**Example 2**
+
+A person (**A**) is a manager of a team of people who sell life policies. A will be entitled to a paid holiday if the team sells a certain number of life policies. The paid holiday is an incentive.
+
+(2) Subsection (1) applies—
+
+- (a) regardless of whether A’s entitlement, or the nature or value, is also determined or calculated by reference to 1 or more matters unrelated to the volume or value of the services or products involved:
+
+  **Example**
+
+  **Example**
+
+  In example 1 in subsection (1), A is only entitled to the bonus if a performance indicator relating to customer satisfaction is also satisfied. This factor does not prevent the bonus from being an incentive.
+
+- (b) regardless of whether A’s entitlement, or the nature or value, is determined or calculated by reference to a target or other threshold:
+
+  **Example**
+
+  **Example**
+
+  A financial adviser is paid a commission based on a fixed percentage of premiums paid under insurance contracts arranged by the adviser. The commission is an incentive regardless of the fact that no target is involved.
+
+- (c) whether A is an intermediary or is an employee or agent of a financial institution or an intermediary.
+
+(3) Determining or calculating a matter by reference to the volume or value of the services or products involved includes (without limitation) determining or calculating the matter—
+
+- (a) by reference to the number of consumers to whom the services or products are provided or the number of contracts entered into (for example, the number of bank accounts opened, the number of credit cards issued, or the number of policies underwritten); or
+- (b) by reference to any amount paid or payable in connection with the services or products (for example, fees, charges, commissions, interest, or premiums); or
+- (c) by reference to any amount related to the services or products (for example, the amount of credit advanced under a consumer credit contract); or
+- (d) by reference to a person’s performance compared to others in relation to the volume or value of the services or products involved; or
+
+  **Example**
+
+  **Example**
+
+  In example 1 in subsection (1), A’s bonus is $5,000 if A is in the top 20% of sellers (based on the value of the premiums payable).
+
+- (e) by reference to a person’s performance in a period in relation to the volume or value of the services or products involved compared with their own performance in another period; or
+- (f) by reference to avoiding or preventing something in connection with the volume or value of the services or products involved; or
+
+  **Example**
+
+  **Example**
+
+  A deals with requests from consumers to cancel insurance contracts. A is paid a bonus for every consumer they convince to not cancel a contract.
+
+- (g) on a linear basis (that is, on a per service or per product basis).
+
+  **Example**
+
+  **Example**
+
+  A is paid a 5% commission for each life policy that A arranges.
+
+<details><summary>Amendment history</summary>
+
+- Section 446M: inserted, on 31 March 2025, by [section 12](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262947) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+
+</details>
+
+### Miscellaneous provisions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 31 March 2025, by [section 12](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262947) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+
+</details>
+
+<a id="LMS1428477"></a>
+
+#### 446N FMA must obtain consent of Commerce Commission before commencing certain proceedings
+
+(1) The FMA must, before commencing a proceeding under [subpart 3](#DLM4091700) of Part 8 for a contravention of this subpart, obtain the consent of the Commerce Commission if the FMA considers that the conduct in question is likely to contravene any provision of—
+
+- (a) the [Credit Contracts and Consumer Finance Act 2003](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211511); or
+- (b) the [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438).
+
+(2) However, a failure to obtain consent does not affect any proceedings commenced by the FMA.
+
+<details><summary>Amendment history</summary>
+
+- Section 446N: inserted, on 31 March 2025, by [section 12](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262947) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+
+</details>
+
+<a id="LMS1428478"></a>
+
+#### 446O Pecuniary penalty order may not be made if failure relates only to certain legal obligations
+
+A pecuniary penalty order may not be made for a contravention, or involvement in a contravention, of [section 446I](#LMS1428467) if the contravention arises only in relation to a failure to meet a legal obligation referred to in [section 446J(1)(a)](#LMS1428469).
+
+<details><summary>Amendment history</summary>
+
+- Section 446O: inserted, on 31 March 2025, by [section 12](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262947) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+
+</details>
+
+<a id="LMS1428510"></a>
+
+#### 446P Other definitions used in subpart
+
+(1) In this subpart and [section 546](#DLM4091807),—
+
+**arrange**, in relation to a contract for a service or for the acquisition of a product, includes to negotiate, solicit, or procure the contract
+
+**associated product** has the meaning set out in [section 446F(2)](#LMS1428462)
+
+**consumer**, in relation to—
+
+- (a) the relevant service of acting as an insurer or an associated product, means any of the following:
+  - (i) a policyholder under a consumer insurance contract or a contract of insurance that provides for life insurance or health insurance (or both):
+  - (ii) any other person who is specified or referred to in a contract of a kind referred to in subparagraph (i), whether by name or otherwise, as a person to whom the benefit of the insurance cover provided by the contract extends:
+  - (iii) a person who is offered insurance under a contract of a kind referred to in subparagraph (i):
+- (b) the relevant service of acting as a creditor under a consumer credit contract or an associated product, means either of the following:
+  - (i) a debtor under a consumer credit contract:
+  - (ii) a person who is offered credit under a consumer credit contract:
+- (c) a relevant service referred to in [section 446F(1)(a)(iii)](#LMS1428462) or an associated product, means either of the following:
+  - (i) a person who receives the service as a retail client:
+  - (ii) a person who is offered the service and who would be a retail client if they received the service:
+- (d) a relevant service of acting as an intermediary for a service referred to in paragraph (a), (b), or (c), means a person who is a consumer under that paragraph
+
+**consumer credit contract**—
+
+- (a) has the same meaning as in [section 11](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM212749) of the Credit Contracts and Consumer Finance Act 2003 (and for that purpose [sections 12 to 14](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM212750) and [15(1)(a), (c), and (ca)](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM212753) of that Act apply and section 15(1)(b) of that Act must be disregarded); but
+- (b) does not include—
+  - (i) a contract referred to in [section 15(1)(d)](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM212753) of that Act unless the contract is of a class prescribed by regulations made under this Act to be a class of consumer credit contract for the purposes of this definition; or
+  - (ii) a lease referred to in [section 16](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM212754) of that Act
+
+**consumer insurance contract**—
+
+- (a) means a contract of insurance entered into by a New Zealand policyholder wholly or predominantly for personal, domestic, or household purposes (*see* [section 446S](#LMS1428518)); and
+- (b) also includes a contract referred to in subsection (2); but
+- (c) does not include—
+  - (i) a contract to the extent that it provides for life insurance or health insurance; or
+  - (ii) a contract that is subject to a certificate under [section 446T(1)](#LMS1428521)
+
+**contract of insurance** has the same meaning as in [section 7](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478259) of the Insurance (Prudential Supervision) Act 2010 (but does not include a contract of reinsurance within the meaning of that Act)
+
+**creditor** has the same meaning as in [section 5](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211520) of the Credit Contracts and Consumer Finance Act 2003
+
+**health insurance** means insurance against a liability to pay fees or charges relating to the provision of a health service (within the meaning of [section 5(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203321) of the Health Practitioners Competence Assurance Act 2003)
+
+**incentive** has the meaning set out in [section 446M](#LMS1428475)
+
+**insurer** means a person who—
+
+- (a) carries on insurance business in New Zealand (within the meaning of [section 8](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478262) of the Insurance (Prudential Supervision) Act 2010); and
+- (b) enters into any 1 or more of the following with 1 or more New Zealand policyholders:
+  - (i) a consumer insurance contract:
+  - (ii) a contract of insurance that provides for life insurance or health insurance (or both)
+
+**involved** has the meaning set out in [section 446Q(3) and (4)](#LMS1428515)
+
+**life insurance** means insurance of the kind described in [section 84(1)(a) to (f)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478381) of the Insurance (Prudential Supervision) Act 2010
+
+**New Zealand policyholder** has the same meaning as in [section 6](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478128) of the Insurance (Prudential Supervision) Act 2010
+
+**relevant service** has the meaning set out in [section 446F](#LMS1428462)
+
+**retail client**—
+
+- (a) has the same meaning as in [section 49](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1633910) of the Financial Service Providers (Registration and Dispute Resolution) Act 2008; but
+- (b) does not include a person who has given a certificate for the service under [section 446T(3)](#LMS1428521).
+
+(2) For the purposes of paragraph (b) of the definition of **consumer insurance contract** in subsection (1), a contract of the kind referred to in this subsection is a contract of insurance to the extent that—
+
+- (a) it is entered into by the policyholder in order to provide insurance cover for 1 or more other persons, or it is varied or extended in order to provide cover for 1 or more other persons; and
+- (b) those other persons are not parties to the contract; and
+- (c) those other persons have the benefit of that insurance cover wholly or predominantly for personal, domestic, or household purposes.
+
+**Example**
+
+**Example**
+
+A bank enters into a contract of insurance with an insurer.
+
+The bank then offers credit cards to its customers that provide them the benefit of travel insurance cover under that contract.
+
+The bank enters into the contract of insurance for commercial purposes. However, the contract is a consumer insurance contract to the extent that its customers have the benefit of the travel insurance cover for their personal purposes.
+
+<details><summary>Amendment history</summary>
+
+- Section 446P: inserted, on 31 March 2025, by [section 12](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262947) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+
+</details>
+
+<a id="LMS1428515"></a>
+
+#### 446Q Meaning of intermediary
+
+(1) In this Act, a person is an **intermediary** if—
+
+- (a) the person is involved in the provision of a relevant service or an associated product to a consumer (*see* subsections (3) and (4)); and
+- (b) the person is paid or provided with a commission or other consideration in connection with that involvement; and
+- (c) the commission or consideration is paid or provided, directly or indirectly, by or on behalf of any of the following:
+  - (i) the financial institution that provides the service or product:
+  - (ii) if the person referred to in paragraphs (a) and (b) is itself a financial institution, any other financial institution or person that provides the service or product:
+
+    **Example**
+
+    **Example**
+
+    A bank (**A**) is involved in the provision of interests in a KiwiSaver scheme issued by an entity. The entity pays A a commission for that involvement. A is acting as an intermediary in relation to the KiwiSaver scheme.
+
+  - (iii) another person who is an intermediary in relation to the service or products.
+
+**Example**
+
+**Examples**
+
+**Example 1**
+
+A bank enters into a master agreement with a company (**A**). The agreement provides for A to arrange home loans for the bank. It provides for a commission to be paid to A for arranging the home loans and for the processes to be followed by A.
+
+A is an intermediary.
+
+Independently of the bank, A arranges with mortgage brokers, including a person (**B**), for home loans to be arranged through A’s master agreement. The mortgage brokers and A agree on the commission, and the support services, that A will give to the mortgage brokers for arranging the loans.
+
+B arranges a loan for a consumer and submits the application through A’s processes and the master agreement. The bank pays A a commission for the loan. A deducts a portion of the commission for A’s involvement in arranging the loan and pays the balance of the commission to B.
+
+B is also an intermediary.
+
+**Example 2**
+
+A broker arranges contracts of insurance for policyholders. The broker is paid only by the policyholders (and has no arrangement with insurers that directly or indirectly provides for the payments). The broker is not an intermediary.
+
+(2) However, a person is not an **intermediary** if the person is involved only as—
+
+- (a) an employee of a financial institution; or
+- (b) an employee of an intermediary.
+
+(3) In this subpart, a person is **involved** in the provision of a relevant service or an associated product to a consumer if the person does either or both of the following:
+
+- (a) arranges a contract for the service or for the acquisition of the product:
+- (b) gives regulated financial advice in relation to the product.
+
+**Example**
+
+**Example**
+
+A person (**W**) maintains an Internet site that gives consumers information about 1 or more insurance contracts. Consumers are able to take steps towards entering into those contracts using the Internet site. W receives a fee from the insurer when a consumer enters into a contract using the Internet site.
+
+W is involved because W procured the contract. W is an intermediary.
+
+(4) However, a person is not **involved** in the provision of a relevant service or an associated product to a consumer merely because the person carries out 1 or more of the following activities:
+
+- (a) distributing an advertisement or other promotional material:
+- (b) carrying on a prescribed occupation and acting in relation to the service or product in the ordinary course of carrying on that occupation:
+- (c) carrying out a prescribed activity.
+
+<details><summary>Amendment history</summary>
+
+- Section 446Q: inserted, on 31 March 2025, by [section 12](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262947) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+
+</details>
+
+<a id="LMS1428517"></a>
+
+#### 446R Protection of person who reports contravention or failure to comply
+
+(1) This section applies if an employee or an agent (**A**) of a financial institution or of an intermediary—
+
+- (a) reasonably believes that a person has, in relation to a relevant service or an associated product,—
+  - (i) contravened a provision of this Act; or
+  - (ii) otherwise failed to comply with the fair conduct principle; and
+- (b) reports that belief to the FMA.
+
+(2) If A makes the report in good faith,—
+
+- (a) no civil, criminal, or disciplinary proceedings may be brought against A as a result of A having made the report; and
+- (b) no person may terminate A’s employment or appointment as a result of A having made the report; and
+- (c) no tribunal, body, or authority that has jurisdiction in respect of A’s professional conduct may make an order against, or do any act in relation to, A as a result of A having made the report.
+
+<details><summary>Amendment history</summary>
+
+- Section 446R: inserted, on 31 March 2025, by [section 12](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262947) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+
+</details>
+
+<a id="LMS1428518"></a>
+
+#### 446S Presumption relating to consumer insurance contract
+
+In any proceedings under this Act in which a party claims that an insurance contract is a consumer insurance contract, it is presumed that the contract is a consumer insurance contract unless the contrary is established.
+
+<details><summary>Amendment history</summary>
+
+- Section 446S: inserted, on 31 March 2025, by [section 12](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262947) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+
+</details>
+
+<a id="LMS1428521"></a>
+
+#### 446T Effect of certificate from policyholder or client
+
+(1) An insurance contract is not a consumer insurance contract if the policyholder (**P**) certifies in writing before entering into the contract that P is entering into it wholly or predominantly for business purposes.
+
+(2) Subsection (1) does not apply to a contract referred to in [section 446P(2)](#LMS1428510).
+
+(3) A person (**P**) is not a retail client in relation to a relevant service referred to in [section 446F(1)(a)(iii)](#LMS1428462) if P certifies in writing before receiving the service that P is receiving the service as a wholesale client (within the meaning of [section 49(2)](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1633910) of the Financial Service Providers (Registration and Dispute Resolution) Act 2008).
+
+(4) Subsection (1) or (3) does not apply if the financial institution, or the person who obtains the certificate, knew, or had reason to believe, at the time the certificate was given, that the certificate was false or misleading in a material particular.
+
+(5) A certificate is effective only if—
+
+- (a) the certificate is in a written document that is separate from the insurance contract or the contract for the relevant service; and
+- (b) P confirms that P has read and understood the consequences of giving the certificate (including that P will have fewer protections from unfair conduct).
+
+<details><summary>Amendment history</summary>
+
+- Section 446T: inserted, on 31 March 2025, by [section 12](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262947) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+
+</details>
+
+<a id="LMS1428522"></a>
+
+#### 446U Revocation of certification
+
+(1) A person may revoke a certificate given under [section 446T(3)](#LMS1428521) in relation to a relevant service by giving to the financial institution that provides the service a signed notification to that effect.
+
+(2) A revocation is effective only in relation to a service provided after it is given.
+
+<details><summary>Amendment history</summary>
+
+- Section 446U: inserted, on 31 March 2025, by [section 12](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262947) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+
+</details>
+
+<a id="LMS1428523"></a>
+
+#### 446V Application of subpart to Lloyd's underwriters
+
+(1) [Sections 446G](#LMS1428465), [446H](#LMS1428466), [446I](#LMS1428467), [446J](#LMS1428469), and [446K](#LMS1428471) do not apply to a Lloyd’s underwriter.
+
+(2) However, [sections 446G(1), (2)(b), and (3)](#LMS1428465), [446I](#LMS1428467), and [446K](#LMS1428471) apply to a Lloyd’s managing agent to the extent that they act as a managing agent in connection with any 1 or more of the following that are entered into with 1 or more New Zealand policyholders:
+
+- (a) consumer insurance contracts:
+- (b) contracts of insurance that provide for life insurance or health insurance (or both).
+
+(3) The following apply for the purposes of subsection (2):
+
+- (a) the provisions referred to in that subsection (and [sections 446C](#LMS1428454), [446D](#LMS1428455), and [449(3)(h), (i), and (k)](#DLM4091661)) apply to the Lloyd’s managing agent with all necessary modifications as if it were the financial institution that is acting as the insurer:
+- (b) the Lloyd’s managing agent must ensure that—
+  - (i) its fair conduct programme is in writing and complies with all requirements prescribed for the purposes of this subparagraph; and
+  - (ii) information about its fair conduct programme is made publicly available in the prescribed manner:
+- (c) if the Lloyd’s managing agent contravenes any of [sections 446G(1), (2)(b), or (3)](#LMS1428465), [446I](#LMS1428467), or [446K](#LMS1428471) or paragraph (b), the managing agent has civil liability under [subpart 3](#DLM4091700) of Part 8 for the contravention:
+
+  **Example**
+
+  **Guidance note**
+
+  *See* [section 449](#DLM4091661), which specifies the provisions referred to in paragraph (c) as Part 6 services provisions and, accordingly, civil liability provisions under [section 485](#DLM4091703).
+
+- (d) if the Lloyd’s managing agent contravenes or is likely to contravene any of [sections 446G(1), (2)(b), or (3)](#LMS1428465), [446I](#LMS1428467), or [446K](#LMS1428471) or paragraph (b), the FMA may exercise any 1 or more of its enforcement powers in respect of the matter (*see*, for example, the FMA’s powers to make direction orders under [section 468](#DLM4091678)).
+
+(4) Subsections (2) and (3) apply regardless of where the Lloyd’s managing agent is resident, is incorporated, or carries on business.
+
+<details><summary>Amendment history</summary>
+
+- Section 446V: inserted, on 31 March 2025, by [section 12](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262947) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+
+</details>
+
+<a id="LMS1428524"></a>
+
+#### 446W Review of subpart and licensing requirement for financial institutions
+
+(1) The Minister must—
+
+- (a) commence a review of the operation and effectiveness of—
+  - (i) the licensing requirement under [section 388](#DLM4091564) for the service of acting as a financial institution; and
+  - (ii) this subpart; and
+- (b) prepare a report on that review.
+
+(2) The review must be commenced before the fifth anniversary of the day on which this subpart comes into force.
+
+(3) The Minister must, in carrying out the review,—
+
+- (a) consider how effectively the licensing requirement and this subpart operate with other legislation and regulatory requirements that apply to financial institutions; and
+- (b) ensure that the people and organisations that the Minister thinks appropriate are consulted.
+
+(4) The Minister must present a copy of the report to the House of Representatives as soon as practicable after the report has been completed (but, in any event, before the seventh anniversary of the day on which this subpart comes into force).
+
+<details><summary>Amendment history</summary>
+
+- Section 446W: inserted, on 31 March 2025, by [section 12](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262947) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+
+</details>
+
 <a id="DLM4091656"></a>
 
 ### Subpart 7 Holding and application of investor funds and property by derivatives issuers
@@ -10087,7 +10911,11 @@ No civil or criminal proceedings may be brought against a person by reason of th
 - (ea) [section 431P](#LMS465823), to the extent that a person may be civilly liable for a contravention of the provision under [section 431H](#LMS465809) (false or misleading statements and omissions):
 - (eb) [section 431Y](#LMS465976) (false or misleading statements and omissions):
 - (f) [section 445](#DLM4091654) (requirements for custodian):
-- (g) [section 446](#DLM5155271) (certain client money or property service obligations under [subpart 5B](#LMS465996) apply to DIMS licensees and custodians).
+- (g) [section 446](#DLM5155271) (certain client money or property service obligations under [subpart 5B](#LMS465996) apply to DIMS licensees and custodians):
+- (h) [sections 446G](#LMS1428465), [446H](#LMS1428466), and [446I](#LMS1428467) (duties to have effective fair conduct programme, to make information about it publicly available, and to comply with it):
+- (i) [section 446K](#LMS1428471) (financial institution’s duty to comply with incentives regulations):
+- (j) [section 446L](#LMS1428472) (intermediary’s duty to comply with incentives regulations):
+- (k) [section 446V(3)(b)](#LMS1428523) (Lloyd’s managing agent’s duties relating to its fair conduct programme).
 
 (4) A contravention of any of the following may give rise to civil liability (*see* [subpart 3](#DLM4091700) of Part 8), including a pecuniary penalty not exceeding $200,000 in the case of an individual or $600,000 in any other case:
 
@@ -10111,6 +10939,7 @@ No civil or criminal proceedings may be brought against a person by reason of th
 - (j) [section 438](#DLM4091642) (action that must be taken on limit breaks):
 - (k) [section 440](#DLM4091647) (general prohibition on transactions giving related party benefits):
 - (ka) [section 448C](#LMS462797), [448D](#LMS462862), or [448G](#LMS463033) (directions to a contributor or an administrator of a financial benchmark):
+- (kb) [section 449A](#LMS1428663) (requirements relating to exemption for Lloyd’s underwriters):
 - (l) those conditions imposed on a market services licence by the regulations that are stated by those regulations to be Part 6 services provisions:
 - (m) those provisions of the regulations made under [subpart 7](#DLM4091656) that are stated by those regulations to be Part 6 services provisions.
 
@@ -10120,6 +10949,10 @@ No civil or criminal proceedings may be brought against a person by reason of th
 - Section 449(3)(ea): inserted, on 15 March 2021, by [section 32(1)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386502) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 449(3)(eb): inserted, on 15 March 2021, by [section 32(1)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386502) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 449(3)(g): replaced, on 15 March 2021, by [section 32(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386502) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 449(3)(h): inserted, on 31 March 2025, by [section 13(1)](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262948) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+- Section 449(3)(i): inserted, on 31 March 2025, by [section 13(1)](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262948) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+- Section 449(3)(j): inserted, on 31 March 2025, by [section 13(1)](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262948) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+- Section 449(3)(k): inserted, on 31 March 2025, by [section 13(1)](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262948) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
 - Section 449(4)(g): amended, on 30 March 2018, by [section 79(2)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971754) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Section 449(4)(ga): inserted, on 30 March 2018, by [section 79(3)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971754) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Section 449(4)(gb): inserted, on 15 March 2021, by [section 32(3)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386502) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
@@ -10130,6 +10963,27 @@ No civil or criminal proceedings may be brought against a person by reason of th
 - Section 449(4)(gg): inserted, on 15 March 2021, by [section 32(3)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386502) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 449(4)(gh): inserted, on 15 March 2021, by [section 32(3)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386502) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 449(4)(ka): inserted, on 14 March 2021, by [section 44](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158614) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+- Section 449(4)(kb): inserted, on 31 March 2025, by [section 13(2)](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262948) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+
+</details>
+
+### Requirements relating to exemption for Lloyd’s underwriters
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 31 March 2025, by [section 14](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS661846) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+
+</details>
+
+<a id="LMS1428663"></a>
+
+#### 449A Lloyd’s, Lloyd’s underwriter, or Lloyd’s managing agent must comply with term or condition of licensing exemption for Lloyd’s underwriters
+
+If a term or condition prescribed under [section 546(1)(cb)](#DLM4091807) imposes a requirement on Lloyd’s, a Lloyd’s underwriter, or a Lloyd’s managing agent, Lloyd’s, the Lloyd’s underwriter, or the Lloyd’s managing agent (as the case may be) must comply with the requirement.
+
+<details><summary>Amendment history</summary>
+
+- Section 449A: inserted, on 31 March 2025, by [section 14](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS661846) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
 
 </details>
 
@@ -10649,7 +11503,7 @@ An auditor must, in carrying out an audit for the purposes of [section 461D](#DL
 (1) An FMC reporting entity and every director of the entity commit an offence if—
 
 - (a) any of the following fail to comply with an applicable financial reporting standard:
-  - (i) the financial statements of the entity prepared under section 460:
+  - (i) the financial statements of the entity prepared under [section 460](#DLM4702253):
   - (ii) group financial statements in relation to a group comprising the entity and its subsidiaries prepared under [section 461](#DLM4702255):
   - (iii) in the case of a manager of a registered scheme, financial statements for the scheme or a fund referred to in [section 461A](#DLM6027067):
   - (iv) the financial statements prepared by the entity under [section 461B](#DLM6027068); and
@@ -10758,7 +11612,7 @@ An auditor must, in carrying out an audit for the purposes of [section 461D](#DL
 - (a) [section 455](#DLM4702247) (FMC reporting entities must keep proper accounting records):
 - (b) [sections 460](#DLM4702253), [461](#DLM4702255), [461A](#DLM6027067), and [461B](#DLM6027068) (financial statements and group financial statements must be prepared):
 - (c) [section 461D](#DLM6027073) (financial statements must be audited):
-- (d) section 461H (financial statements must be lodged).
+- (d) [section 461H](#DLM6027081) (financial statements must be lodged).
 
 (4) A contravention of [section 456](#DLM4702248) or [458](#DLM4702251) (place where, and period for which, accounting records to be kept) may give rise to civil liability (*see* [subpart 3](#DLM4091700) of Part 8), including a pecuniary penalty not exceeding $200,000 in the case of an individual or $600,000 in any other case.
 
@@ -10868,7 +11722,7 @@ An auditor must, in carrying out an audit for the purposes of [section 461D](#DL
 
 (5) In this section, **growth market** means a financial product market if—
 
-- (a) the operator has a licence to operate the market issued under section 316; and
+- (a) the operator has a licence to operate the market issued under [section 316](#DLM4091466); and
 - (b) either or both of the following apply:
   - (i) the licence is subject to a condition that limits the size of issuers that are eligible to become, or to remain, listed issuers on the financial product market (for example, a limit based on the issuer’s market capitalisation):
   - (ii) the market is otherwise designed for, and clearly targeted at, small- and medium-sized entities.
@@ -10940,7 +11794,7 @@ An auditor must, in carrying out an audit for the purposes of [section 461D](#DL
 
 #### 461S Meaning of large manager
 
-(1) For the purposes of this Part, a manager (**A**) that holds a market services licence that covers the service referred to in section 388(a) is a **large manager** in respect of an accounting period of A if, as at the balance date of each of A’s 2 preceding accounting periods, the total assets of the following schemes exceed $1 billion:
+(1) For the purposes of this Part, a manager (**A**) that holds a market services licence that covers the service referred to in [section 388(a)](#DLM4091564) is a **large manager** in respect of an accounting period of A if, as at the balance date of each of A’s 2 preceding accounting periods, the total assets of the following schemes exceed $1 billion:
 
 - (a) all schemes for which A is manager; and
 - (b) all schemes for which the manager is an authorised body that provides the service of acting as a manager of a registered scheme under A’s market services licence.
@@ -11721,7 +12575,7 @@ A stop order may, in relation to the offer, financial products, registered schem
 - (g) an infringement offence provision:
 - (h) an obligation under [Schedule 3](#DLM4092522) or under a trust deed for a Schedule 3 scheme:
 - (i) [clause 21](#DLM4702401), [22(1)(b) or (c)](#DLM4702402), [25](#DLM4702405), or [39](#DLM4702430) of Schedule 4 (transitional requirements):
-- (j) a term or condition of an exemption granted under [subpart 2](#DLM4091820) of Part 9.
+- (j) a term or condition of an exemption granted under [subpart 2](#DLM4091820) of Part 9 or an exemption from a licensing requirement under [section 546(1)(c) to (cc)](#DLM4091807).
 
 (2) If the FMA is satisfied that, by engaging in any conduct, the relevant person is likely to contravene a provision referred to in subsection (1) in the future, the FMA may make a direction order—
 
@@ -11733,6 +12587,7 @@ A stop order may, in relation to the offer, financial products, registered schem
 <details><summary>Amendment history</summary>
 
 - Section 468(1)(fa): inserted, on 27 October 2022, by [section 10](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479742) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
+- Section 468(1)(j): amended, on 31 March 2025, by [section 15](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS358457) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
 
 </details>
 
@@ -11758,9 +12613,24 @@ A stop order may, in relation to the offer, financial products, registered schem
   - (ii) prevent A for a specified period from being reregistered for a financial advice service under the FSP Act:
 - (c) direct the Registrar to suspend A's registration under the FSP Act for a period of no more than 12 months or until A meets specified conditions relating to the registration (but, in any case, not for a period of more than 12 months).
 
+(3) Subsection (4) applies if the FMA is satisfied that—
+
+- (a) the relevant person is Lloyd’s or a Lloyd’s underwriter, and that, by engaging in any conduct, the relevant person has contravened, or is likely to contravene, [section 449A](#LMS1428663); or
+- (b) the relevant person is a Lloyd’s managing agent who, by engaging in any conduct, has contravened, or is likely to contravene,—
+  - (i) [section 449A](#LMS1428663); or
+  - (ii) any provision of [subpart 6A](#LMS1428525) of Part 6 (as applied under [section 446V](#LMS1428523)).
+
+(4) A direction order may do any of the following (whether or not in addition to an order under subsection (1)):
+
+- (a) in the case of a contravention, or likely contravention, by Lloyd’s, prohibit all or any Lloyd’s underwriters from relying on the exemption in [section 389(4)(a)](#DLM4702224):
+- (b) in the case of a contravention, or likely contravention, by a Lloyd’s underwriter, prohibit the Lloyd’s underwriter from relying on the exemption in [section 389(4)(a)](#DLM4702224):
+- (c) in the case of a contravention, or likely contravention, by a Lloyd’s managing agent who acts for 1 or more Lloyd’s underwriters, prohibit all or any of those Lloyd’s underwriters from relying on the exemption in [section 389(4)(a)](#DLM4702224).
+
 <details><summary>Amendment history</summary>
 
 - Section 469(2): inserted, on 15 March 2021, by [section 36](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386506) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 469(3): amended, on 31 March 2025, by [section 16](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS661870) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+- Section 469(4): amended, on 31 March 2025, by [section 16](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS661870) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
 
 </details>
 
@@ -12086,6 +12956,7 @@ A declaration of contravention must state the following:
 (3) However, a pecuniary penalty order may not be made—
 
 - (a) for a contravention, or involvement in a contravention, of [section 19](#DLM4090948):
+- (ab) in the circumstances referred to in [section 446O](#LMS1428478):
 - (b) in the circumstances referred to in [section 431U](#LMS465834), [461C](#DLM6027070), or [461ZF](#LMS775352).
 
 (4) The court may make a pecuniary penalty order against a director who is treated as contravening a civil liability provision under [section 534](#DLM4702285) (but only if the FMA has applied for the order against the director).
@@ -12095,6 +12966,7 @@ A declaration of contravention must state the following:
 <details><summary>Amendment history</summary>
 
 - Section 489(3): replaced, on 1 April 2014, by [section 50](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740376) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 489(3)(ab): inserted, on 31 March 2025, by [section 17](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS266216) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
 - Section 489(3)(b): amended, on 27 October 2022, by [section 14](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS525392) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 489(3)(b): amended, on 15 March 2021, by [section 38](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386510) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 
@@ -12260,14 +13132,21 @@ A civil liability order under [section 497](#DLM4091725) may—
   - (i) vary the agreement or any collateral arrangement as specified in the order and, if the court thinks fit, declare the agreement or arrangement to have had effect as so varied on and after a date before the order was made, as specified in the order:
   - (ii) cancel the agreement and, if the court thinks fit, declare the cancellation to have had effect on and after a date before the order was made, as specified in the order:
   - (iii) require A to take any action the court thinks fit to reinstate the parties as near as may be possible to their former positions:
-- (c) restrain the exercise of rights attaching to financial products, or the exercise of relevant interests, or declare an exercise of those rights or relevant interests to be void and of no effect:
+- (c) restrain the exercise of rights attaching to financial advice products, or the exercise of relevant interests, or declare an exercise of those rights or relevant interests to be void and of no effect:
 - (d) restrain the issue or transfer of financial products or restrain any distribution due in relation to financial products:
-- (e) restrain the acquisition or disposal of financial products or of relevant interests, or restrain the registration of any transfer of that kind:
+- (e) restrain the acquisition or disposal of financial advice products or of relevant interests, or restrain the registration of any transfer of that kind:
 - (f) direct the disposal of financial products or of relevant interests (including the person or class of persons to which the products or interests must, or must not, be disposed of) and direct the payment of the proceeds of any disposal:
 - (g) require financial products to be forfeited and require the issuer to cancel the forfeited financial products:
 - (h) cancel an agreement for the acquisition or disposal of financial products or relevant interests.
 
 1988 No 234 [s 42ZF](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 498(c): amended, on 31 March 2025, by [section 18](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262952) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+- Section 498(e): amended, on 31 March 2025, by [section 18](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262952) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+
+</details>
 
 ### Defences for person in contravention of civil liability provisions
 
@@ -12426,22 +13305,36 @@ The court may make a civil liability order requiring forfeiture of financial pro
 
 <a id="DLM4091731"></a>
 
-#### 506 Only 1 pecuniary penalty order may be made for same conduct
+#### 506 Only 1 pecuniary penalty may be imposed for same conduct
 
-If conduct by a person constitutes a contravention, or the involvement in the contravention, of 2 or more civil liability provisions, proceedings may be brought against that person for the contravention, or involvement in the contravention, of any 1 or more of the provisions, but no person is liable to more than 1 pecuniary penalty order for the same conduct.
+(1) This section applies if conduct by a person constitutes a contravention, or the involvement in the contravention, of—
 
-1988 No 234 [s 42ZH](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)
+- (a) 2 or more civil liability provisions; or
+- (b) 1 or more civil liability provisions and 1 or more other pecuniary penalty provisions.
+
+(2) Proceedings may be brought against that person for the contravention, or involvement in the contravention, of any 1 or more of the provisions, but no person is liable to more than 1 pecuniary penalty for the same conduct.
+
+(3) In this section, a **pecuniary penalty provision** is a provision of another Act the contravention of which may give rise to civil liability to a pecuniary penalty.
+
+(4) Subsection (2) is subject to [section 446N](#LMS1428477).
+
+<details><summary>Amendment history</summary>
+
+- Section 506: replaced, on 31 March 2025, by [section 19](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS275690) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+
+</details>
 
 <a id="DLM4091732"></a>
 
 #### 507 No pecuniary penalty and fine for same conduct
 
-A person cannot be ordered to pay a pecuniary penalty and be liable for a fine under this Act, the [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438), or the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400) for the same conduct.
+A person cannot be ordered to pay a pecuniary penalty and be liable for a fine under this Act, the [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438), the [Credit Contracts and Consumer Finance Act 2003](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211511), or the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400) for the same conduct.
 
 1978 No 103 [s 65F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md); 1988 No 234 [s 43ZC](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)
 
 <details><summary>Amendment history</summary>
 
+- Section 507: amended, on 31 March 2025, by [section 20](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS275687) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
 - Section 507: amended, on 15 March 2021, by [section 43](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386515) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 
 </details>
@@ -13438,7 +14331,7 @@ Nothing in this Act limits or diminishes any liability that any person may incur
 - (b) prescribing overseas markets and circumstances for the purposes of [section 389(1)(c)](#DLM4702224):
 - (c) exempting (on terms and conditions, if any) services from the licensing requirement for providers of financial advice services for the purposes of [section 389(2)(b)](#DLM4702224):
 - (ca) exempting (on terms and conditions, if any) services from the licensing requirement for providers of discretionary investment management services for the purposes of [section 389(3)(b)](#DLM4702224):
-- (cb) prescribing terms and conditions of the exemption for Lloyd’s underwriters under [section 389(4)(a)](#DLM4702224), including any term or condition that imposes requirements on Lloyd’s, Lloyd’s underwriters, or Lloyd’s managing agents (*see* section 449A):
+- (cb) prescribing terms and conditions of the exemption for Lloyd’s underwriters under [section 389(4)(a)](#DLM4702224), including any term or condition that imposes requirements on Lloyd’s, Lloyd’s underwriters, or Lloyd’s managing agents (*see* [section 449A](#LMS1428663)):
 - (cc) exempting (on terms and conditions, if any) services from the licensing requirement for providers of the service of acting as a financial institution for the purposes of [section 389(4)(b)](#DLM4702224):
 
 **Conditions of licences**
@@ -13501,7 +14394,7 @@ Nothing in this Act limits or diminishes any liability that any person may incur
 
 **Regulating conduct of financial institutions**
 
-- (oa) prescribing requirements for fair conduct programmes, including (without limitation) additional, or more detailed, requirements relating to the matters set out in section 446J(1)(a) to (l) or requirements relating to 1 or more of the following in connection with a relevant service or an associated product:
+- (oa) prescribing requirements for fair conduct programmes, including (without limitation) additional, or more detailed, requirements relating to the matters set out in [section 446J(1)(a) to (l)](#LMS1428469) or requirements relating to 1 or more of the following in connection with a relevant service or an associated product:
   - (i) governance and management of conduct and risks associated with that conduct:
   - (ii) monitoring outcomes for consumers, including whether consumers’ interests are being had regard to:
   - (iii) how the services or products are designed and managed:
@@ -13510,14 +14403,14 @@ Nothing in this Act limits or diminishes any liability that any person may incur
   - (vi) communicating with consumers, including particular disclosure requirements and requirements for warnings:
   - (vii) procedures or processes that intermediaries or agents must follow to support the financial institution’s compliance with the fair conduct principle:
   - (viii) the design and management of incentives:
-- (ob) prescribing classes of service for the purposes of section 446F(1)(b):
-- (oc) prescribing matters for the purposes of section 446H:
-- (od) prescribing factors for the purposes of section 446J(2)(g):
-- (oe) prescribing requirements for the purposes of section 446J(4)(a) or (b):
-- (of) prescribing matters for the purposes of section 446Q(4)(b) and (c):
+- (ob) prescribing classes of service for the purposes of [section 446F(1)(b)](#LMS1428462):
+- (oc) prescribing matters for the purposes of [section 446H](#LMS1428466):
+- (od) prescribing factors for the purposes of [section 446J(2)(g)](#LMS1428469):
+- (oe) prescribing requirements for the purposes of [section 446J(4)(a) or (b)](#LMS1428469):
+- (of) prescribing matters for the purposes of [section 446Q(4)(b) and (c)](#LMS1428515):
 - (og) prohibiting or regulating any incentive, or any practice, activity, or other conduct in connection with offering or giving any incentive to any person, in connection with a relevant service or an associated product, including prescribing the manner in which an incentive may be offered or given:
-- (oh) prescribing classes of contract for the purposes of paragraph (b)(i) of the definition of consumer credit contract in section 446P:
-- (oi) prescribing matters for the purposes of section 446V(3)(b):
+- (oh) prescribing classes of contract for the purposes of paragraph (b)(i) of the definition of consumer credit contract in [section 446P](#LMS1428510):
+- (oi) prescribing matters for the purposes of [section 446V(3)(b)](#LMS1428523):
 
 **Miscellaneous**
 
@@ -13807,7 +14700,7 @@ The Minister must consult the FMA before making a recommendation under this subp
 - (da) [section 546(1)(me), (mf), (mg), (mh), and (mi)](#DLM4091807) (regulations may prescribe matters in relation to exclusions from definitions of financial advice, regulated financial advice, and regulated client money or property service):
 - (db) [section 546(1)(mn)](#DLM4091807) (regulations may prescribe circumstances in which requirements do not apply):
 - (e) [section 546(1)(o) and (oe)](#DLM4091807) (regulations may disapply requirements):
-- (ea) [section 546(1)(ob)](#DLM4091807) (regulations may exclude services from being relevant services under subpart 6A of [Part 6](#DLM4091561)):
+- (ea) [section 546(1)(ob)](#DLM4091807) (regulations may exclude services from being relevant services under [subpart 6A](#LMS1428525) of Part 6):
 - (eb) [section 546(1)(of)](#DLM4091807) (regulations may exclude occupations and activities from involvement in provision of relevant services or associated products):
 - (f) [section 548(1)(d)(i), (ii), (v), and (viii)](#DLM4091810) (regulations relating to definitions):
 - (g) [section 548(1)(h)](#DLM4091810) (regulations may prescribe circumstances in which [section 534](#DLM4702285) does not apply):
@@ -19896,7 +20789,7 @@ Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11): [Part
 
 Water Services Acts Repeal Act 2024 (2024 No 2): [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md)
 
-Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36): [sections 21](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262953), [22](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS263077), [23](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262954)
+Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36): [Part 1](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262955)
 
 Companies Office Registers Funding Validation Act 2022 (2022 No 27): [section 11](../2022/27-companies-office-registers-funding-validation-act-2022.md#LMS694872)
 
