@@ -10,9 +10,9 @@ gazetted: "2015-09-17"
 
 # Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Notice 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/211/en/2024-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/211/en/2025-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 September 2024
+**Version as at:** 31 March 2025
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -286,7 +286,7 @@ See cl 9(2)
 | CRA4 | 388 | 280 | 99.00 | 110.00 | Standard |
 | CRA5 | 514 | 350 | 99.00 | 110.00 | Standard |
 | CRA6 | 370 | 360 | 99.00 | 110.00 | Standard |
-| CRA7 | 134.5 | 111.5 | 99.00 | 110.00 | Standard |
+| CRA7 | 137.5 | 111.5 | 99.00 | 110.00 | Standard |
 | CRA8 | 1,601 | 1,392 | 99.00 | 110.00 | Standard |
 | CRA9 | 115.8 | 60.8 | 99.00 | 110.00 | Standard |
 | CRA10 |  | 0.086 | 72.00 | 80.00 | Standard |
@@ -940,6 +940,7 @@ See cl 9(2)
 
 - Schedule 1 Blue cod BCO5: amended, on 30 September 2024, by [clause 5(1)(a)](../2024/206-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS993565) (and see [clause 3](../2024/206-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS993562) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2024 (SL 2024/206).
 - Schedule 1 Blue cod BCO5: amended, on 30 September 2024, by [clause 5(2)](../2024/206-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS993565) (and see [clause 3](../2024/206-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS993562) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2024 (SL 2024/206).
+- Schedule 1 Rock lobster—spiny (red) CRA7: amended, on 31 March 2025, by [clause 5(1)](../2025/54-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1032563) (and see [clause 3(1)](../2025/54-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1032561) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice 2025 (SL 2025/54).
 - Schedule 1 Elephant fish ELE7: amended, on 30 September 2024, by [clause 5(1)(a)](../2024/206-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS993565) (and see [clause 3](../2024/206-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS993562) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2024 (SL 2024/206).
 - Schedule 1 Elephant fish ELE7: amended, on 30 September 2024, by [clause 5(2)](../2024/206-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS993565) (and see [clause 3](../2024/206-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS993562) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2024 (SL 2024/206).
 - Schedule 1 Flatfish FLA7: amended, on 30 September 2024, by [clause 5(1)(b)](../2024/206-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS993565) (and see [clause 3](../2024/206-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS993562) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2024 (SL 2024/206).
@@ -1266,6 +1267,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice 2025](../2025/54-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS1032556) (SL 2025/54)
 
 [Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2024](../2024/206-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS993557) (SL 2024/206)
 
