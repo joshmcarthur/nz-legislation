@@ -9,9 +9,9 @@ assent: "2015-09-04"
 
 # Health and Safety at Work Act 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/70/en/2025-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/70/en/2025-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 March 2025
+**Version as at:** 1 April 2025
 
 **Assent:** 4 September 2015
 
@@ -4003,13 +4003,17 @@ If requested by a coroner, the regulator must give the coroner a written report 
 
 #### 201 Funding levy
 
-(1) For the purpose of recovering certain Crown costs, the Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations requiring the persons specified in subsection (2) to pay a levy (a **funding levy**) on the earnings specified in relation to that person at a rate or rates prescribed by regulations.
+(1) For the purpose of recovering certain Crown costs, the Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations requiring the persons specified in subsection (2) to pay a levy (a **funding levy**) on the earnings or purchased weekly compensation specified in relation to that person at a rate or rates prescribed by regulations.
 
 (2) The funding levy is payable by—
 
 - (a) every employer, on the amount of earnings paid or deemed to have been paid by the employer to the employer's employees:
-- (b) every earner who has earnings as a self-employed person, on the amount of earnings as a self-employed person derived or deemed to have been derived by the earner:
-- (c) every shareholder-employee to whom [section RD 3B](../2007/97-income-tax-act-2007.md#DLM7224992) or [RD 3C](../2007/97-income-tax-act-2007.md#DLM7224994) of the Income Tax Act 2007 applies, on the amount of earnings derived or deemed to have been derived by the shareholder-employee.
+- (b) every earner who has earnings as a self-employed person—
+  - (i) on the amount of earnings as a self-employed person derived or deemed to have been derived by the earner; or
+  - (ii) if the earner has purchased weekly compensation under [section 208](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102809) of the Accident Compensation Act 2001, on the level of weekly compensation purchased:
+- (c) every earner who has earnings as a shareholder-employee—
+  - (i) on the amount of earnings as a shareholder-employee derived or deemed to be derived by the earner; or
+  - (ii) if the earner has purchased weekly compensation under [section 190](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102445) of the Accident Compensation Act 2001, on the level of weekly compensation purchased.
 
 (3) The funding levy must be added to, and is deemed to be part of, the Work Account levy, and—
 
@@ -4034,7 +4038,7 @@ If requested by a coroner, the regulator must give the coroner a written report 
 
 **chief executive** means the chief executive of the department responsible for administering this Act
 
-**earner**, **earnings**, and **earnings as a self-employed person** have the same meanings as in [section 6(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100103) of the Accident Compensation Act 2001
+**earner**, **earnings**, **earnings as a self-employed person**, and **earnings as a shareholder-employee** have the same meanings as in [section 6(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100103) of the Accident Compensation Act 2001
 
 **Work Account levy** means the levy payable under [section 168](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101876), [168A](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101878), [168B](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101883), or [211](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102814) of the Accident Compensation Act 2001.
 
@@ -4056,7 +4060,10 @@ If requested by a coroner, the regulator must give the coroner a written report 
 
 <details><summary>Amendment history</summary>
 
-- Section 201(2)(c): amended (with effect on 30 March 2017), on 29 March 2018, by [section 418](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12407) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 201(1): amended, on 1 April 2025, by [section 19(1)](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS963958) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
+- Section 201(2)(b): replaced, on 1 April 2025, by [section 19(2)](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS963958) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
+- Section 201(2)(c): replaced, on 1 April 2025, by [section 19(3)](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS963958) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
+- Section 201(7) **earner, earnings, earnings as a self-employed person**, and **earnings as a shareholder-employee** (previously **earner, earnings,** and **earnings as a self-employed person**): amended, on 1 April 2025, by [section 19(4)](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS963958) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
 - Section 201(9): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -7426,8 +7433,6 @@ Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-ac
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
 Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
-
-Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5): [section 418](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12407)
 
 Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
