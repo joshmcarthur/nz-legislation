@@ -10,9 +10,9 @@ gazetted: "1993-06-17"
 
 # Health Entitlement Cards Regulations 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1993/169/en/2024-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1993/169/en/2025-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 June 2024
+**Version as at:** 1 April 2025
 
 Catherine A Tizard, Governor-General
 
@@ -125,7 +125,7 @@ Pursuant to section 52 of the Health and Disability Services Act 1993, [section 
 - (a) New Zealand superannuation payable under [Part 1](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM113985) of the New Zealand Superannuation and Retirement Income Act 2001; and
 - (b) income which is derived outside New Zealand; and
 - (c) 50% of any amount received by way of a pension under a retirement scheme (within the meaning of [section 6(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013); and
-- (d) 50% of a pension or annuity to which [section EX 43(2) and (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2007 applies; and
+- (d) 50% of a pension or annuity to which [section EX 43(2) and (3)](../../../act/public/2007/97-income-tax-act-2007.md#DLM1515551) of the Income Tax Act 2007 applies; and
 - (e) 50% of any amount received under an annuity paid on or after 1 April 1990 in respect of a policy of life insurance—
   - (i) offered or entered into in New Zealand by a life insurer (as that term is defined in paragraph (a) of the definition of the term **life insurer** in [section YA 1](../../../act/public/2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007); or
   - (ii) offered or entered into outside of New Zealand by a life insurer (as so defined) that is resident in New Zealand within the meaning of [section YD 1](../../../act/public/2007/97-income-tax-act-2007.md#DLM1523134) or [YD 2](../../../act/public/2007/97-income-tax-act-2007.md#DLM1523137) (excluding section YD 2(2)) of the Income Tax Act 2007
@@ -462,23 +462,23 @@ The Director-General may make arrangements with any manufacturer, printer, or di
 
 (5) For the purposes of this regulation, the appropriate amount of family income is—
 
-- (a) for a single person living in shared accommodation, $33,181 per annum:
-- (b) for a single person living alone, $35,213 per annum:
-- (c) for a married or partnered person, $52,656 per annum.
+- (a) for a single person living in shared accommodation, $33,919 per annum:
+- (b) for a single person living alone, $35,997 per annum:
+- (c) for a married or partnered person, $53,828 per annum.
 
 (5A) For the purposes of subclause (1)(e), the appropriate amount of superannuation income is,—
 
-- (a) for a single person living in shared accommodation, $35,283 per annum:
-- (b) for a single person living alone, $37,531 per annum:
-- (c) for a married or partnered person, $56,327 per annum.
+- (a) for a single person living in shared accommodation, $36,245 per annum:
+- (b) for a single person living alone, $38,596 per annum:
+- (c) for a married or partnered person, $57,894 per annum.
 
 (6) For the purposes of this regulation, the appropriate amount of family credit income is—
 
-- (a) for a 2-person family, $64,316 per annum:
-- (b) for a 3-person family, $79,167 per annum:
-- (c) for a 4-person family, $91,332 per annum:
-- (d) for a 5-person family, $103,281 per annum:
-- (e) for a family with 6 or more persons, $116,434 for the first 6 people, plus a further $11,802 per annum for each additional person.
+- (a) for a 2-person family, $65,747 per annum:
+- (b) for a 3-person family, $80,928 per annum:
+- (c) for a 4-person family, $93,364 per annum:
+- (d) for a 5-person family, $105,578 per annum:
+- (e) for a family with 6 or more persons, $119,024 for the first 6 people, plus a further $12,065 per annum for each additional person.
 
 (7) For the purposes of subclause (6), **family** means a group of persons who live together in the same household, being a group that comprises not less than 1 adult or more than 2 adults who care for 1 or more dependent children who are part of the group, and the dependent children who are part of the group.
 
@@ -522,23 +522,23 @@ The Director-General may make arrangements with any manufacturer, printer, or di
 - Regulation 8(4)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../../../act/public/2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Regulation 8(4)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Regulation 8(5): substituted, on 1 July 1996, by regulation 3(3) of the Health Entitlement Cards Regulations 1993, Amendment No 4 (SR 1996/110).
-- Regulation 8(5)(a): amended, on 1 April 2024, by [regulation 4(1)](../2024/12-health-entitlement-cards-amendment-regulations-2024.md#LMS937630) of the Health Entitlement Cards Amendment Regulations 2024 (SL 2024/12).
+- Regulation 8(5)(a): amended, on 1 April 2025, by [regulation 4(1)](../2025/13-health-entitlement-cards-amendment-regulations-2025.md#LMS1025785) of the Health Entitlement Cards Amendment Regulations 2025 (SL 2025/13).
 - Regulation 8(5)(a): amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Regulation 8(5)(b): amended, on 1 April 2024, by [regulation 4(2)](../2024/12-health-entitlement-cards-amendment-regulations-2024.md#LMS937630) of the Health Entitlement Cards Amendment Regulations 2024 (SL 2024/12).
+- Regulation 8(5)(b): amended, on 1 April 2025, by [regulation 4(2)](../2025/13-health-entitlement-cards-amendment-regulations-2025.md#LMS1025785) of the Health Entitlement Cards Amendment Regulations 2025 (SL 2025/13).
 - Regulation 8(5)(b): amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Regulation 8(5)(c): amended, on 1 April 2024, by [regulation 4(3)](../2024/12-health-entitlement-cards-amendment-regulations-2024.md#LMS937630) of the Health Entitlement Cards Amendment Regulations 2024 (SL 2024/12).
+- Regulation 8(5)(c): amended, on 1 April 2025, by [regulation 4(3)](../2025/13-health-entitlement-cards-amendment-regulations-2025.md#LMS1025785) of the Health Entitlement Cards Amendment Regulations 2025 (SL 2025/13).
 - Regulation 8(5)(c): amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Regulation 8(5A): inserted, on 1 April 2016, by [regulation 4(2)](../2016/44-health-entitlement-cards-amendment-regulations-2016.md#DLM6746254) of the Health Entitlement Cards Amendment Regulations 2016 (LI 2016/44).
-- Regulation 8(5A)(a): amended, on 1 April 2024, by [regulation 4(4)](../2024/12-health-entitlement-cards-amendment-regulations-2024.md#LMS937630) of the Health Entitlement Cards Amendment Regulations 2024 (SL 2024/12).
-- Regulation 8(5A)(b): amended, on 1 April 2024, by [regulation 4(5)](../2024/12-health-entitlement-cards-amendment-regulations-2024.md#LMS937630) of the Health Entitlement Cards Amendment Regulations 2024 (SL 2024/12).
-- Regulation 8(5A)(c): amended, on 1 April 2024, by [regulation 4(6)](../2024/12-health-entitlement-cards-amendment-regulations-2024.md#LMS937630) of the Health Entitlement Cards Amendment Regulations 2024 (SL 2024/12).
+- Regulation 8(5A)(a): amended, on 1 April 2025, by [regulation 4(4)](../2025/13-health-entitlement-cards-amendment-regulations-2025.md#LMS1025785) of the Health Entitlement Cards Amendment Regulations 2025 (SL 2025/13).
+- Regulation 8(5A)(b): amended, on 1 April 2025, by [regulation 4(5)](../2025/13-health-entitlement-cards-amendment-regulations-2025.md#LMS1025785) of the Health Entitlement Cards Amendment Regulations 2025 (SL 2025/13).
+- Regulation 8(5A)(c): amended, on 1 April 2025, by [regulation 4(6)](../2025/13-health-entitlement-cards-amendment-regulations-2025.md#LMS1025785) of the Health Entitlement Cards Amendment Regulations 2025 (SL 2025/13).
 - Regulation 8(6): substituted, on 1 July 1996, by regulation 3(3) of the Health Entitlement Cards Regulations 1993, Amendment No 4 (SR 1996/110).
-- Regulation 8(6)(a): amended, on 1 April 2024, by [regulation 4(7)](../2024/12-health-entitlement-cards-amendment-regulations-2024.md#LMS937630) of the Health Entitlement Cards Amendment Regulations 2024 (SL 2024/12).
-- Regulation 8(6)(b): amended, on 1 April 2024, by [regulation 4(8)](../2024/12-health-entitlement-cards-amendment-regulations-2024.md#LMS937630) of the Health Entitlement Cards Amendment Regulations 2024 (SL 2024/12).
-- Regulation 8(6)(c): amended, on 1 April 2024, by [regulation 4(9)](../2024/12-health-entitlement-cards-amendment-regulations-2024.md#LMS937630) of the Health Entitlement Cards Amendment Regulations 2024 (SL 2024/12).
-- Regulation 8(6)(d): amended, on 1 April 2024, by [regulation 4(10)](../2024/12-health-entitlement-cards-amendment-regulations-2024.md#LMS937630) of the Health Entitlement Cards Amendment Regulations 2024 (SL 2024/12).
+- Regulation 8(6)(a): amended, on 1 April 2025, by [regulation 4(7)](../2025/13-health-entitlement-cards-amendment-regulations-2025.md#LMS1025785) of the Health Entitlement Cards Amendment Regulations 2025 (SL 2025/13).
+- Regulation 8(6)(b): amended, on 1 April 2025, by [regulation 4(8)](../2025/13-health-entitlement-cards-amendment-regulations-2025.md#LMS1025785) of the Health Entitlement Cards Amendment Regulations 2025 (SL 2025/13).
+- Regulation 8(6)(c): amended, on 1 April 2025, by [regulation 4(9)](../2025/13-health-entitlement-cards-amendment-regulations-2025.md#LMS1025785) of the Health Entitlement Cards Amendment Regulations 2025 (SL 2025/13).
+- Regulation 8(6)(d): amended, on 1 April 2025, by [regulation 4(10)](../2025/13-health-entitlement-cards-amendment-regulations-2025.md#LMS1025785) of the Health Entitlement Cards Amendment Regulations 2025 (SL 2025/13).
 - Regulation 8(6)(e): substituted, on 1 February 1999, by [regulation 6(3)](../1998/459-health-entitlement-cards-amendment-regulations-1998.md#DLM271841) of the Health Entitlement Cards Amendment Regulations 1998 (SR 1998/459).
-- Regulation 8(6)(e): amended, on 1 April 2024, by [regulation 4(11)](../2024/12-health-entitlement-cards-amendment-regulations-2024.md#LMS937630) of the Health Entitlement Cards Amendment Regulations 2024 (SL 2024/12).
+- Regulation 8(6)(e): amended, on 1 April 2025, by [regulation 4(11)](../2025/13-health-entitlement-cards-amendment-regulations-2025.md#LMS1025785) of the Health Entitlement Cards Amendment Regulations 2025 (SL 2025/13).
 - Regulation 8(7): substituted, on 1 July 1996, by regulation 3(3) of the Health Entitlement Cards Regulations 1993, Amendment No 4 (SR 1996/110).
 - Regulation 8(8): inserted, on 9 November 2020, by [section 50(2)](../../../act/public/2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS286973) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 
@@ -1042,9 +1042,9 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5): [section 43](../../../act/public/2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877)
+[Health Entitlement Cards Amendment Regulations 2025](../2025/13-health-entitlement-cards-amendment-regulations-2025.md#LMS1025779) (SL 2025/13)
 
-[Health Entitlement Cards Amendment Regulations 2024](../2024/12-health-entitlement-cards-amendment-regulations-2024.md#LMS937624) (SL 2024/12)
+Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5): [section 43](../../../act/public/2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877)
 
 [Health Entitlement Cards Amendment Regulations (No 2) 2022](../2022/250-health-entitlement-cards-amendment-regulations-no-2-2022.md#LMS741636) (SL 2022/250)
 
