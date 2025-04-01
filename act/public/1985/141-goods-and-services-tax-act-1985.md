@@ -9,9 +9,9 @@ assent: "1985-12-03"
 
 # Goods and Services Tax Act 1985
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2025-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2025-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 March 2025
+**Version as at:** 1 April 2025
 
 **Assent:** 3 December 1985
 
@@ -4065,7 +4065,8 @@ Despite [sections 19K to 19N](#LMS849294), in relation to a supply of listed ser
 (2) A registered person, when including an amount for a supply of goods or services as a deduction in a calculation of an amount of tax payable by the registered person, must,—
 
 - (a) for a supply, meet the requirements of [section 19F](#LMS849288); and
-- (b) for a supply that a registered person intends to claim a deduction for under [section 20(3)](#DLM83479) because of an adjustment made under [section 25(2)(b)](#DLM83995) to correct an inaccuracy, have provided supply correction information if required by [section 19N](#LMS849297); and; and
+- (b) for a supply that a registered person intends to claim a deduction for under [section 20(3)](#DLM83479) because of an adjustment made under [section 25(2)(b)](#DLM83995) to correct an inaccuracy, have provided supply correction information if required by [section 19N](#LMS849297); and
+- (bb) for a supply in relation to which a registered person intends to claim a deduction under subsection (3)(de), have obtained the information referred to in [section 60H(1)](#LMS952343); and
 - (c) for a supply, other than a taxable supply, of secondhand goods, meet the requirements of [section 19H](#LMS849290); and
 - (d) for a supply that the registered person treats as being within [section 5B](#DLM82288), have a record of the supply showing that—
   - (i) the supply meets the requirements for treatment under [section 5B](#DLM82288) as being made by the registered person; and
@@ -4108,7 +4109,7 @@ Despite [sections 19K to 19N](#LMS849294), in relation to a supply of listed ser
   - (i) physically performed in New Zealand; and
   - (ii) supplied to a non-resident person in New Zealand who is not a registered person; and
 - (dd) an amount of output tax charged on a supply of distantly taxable goods to the extent that the supplier has, in relation to the supply, incurred liability for, returned, and paid, a consumption tax in another country or territory when the goods are supplied to a person in New Zealand who is not a registered person; and
-- (de) for a supply of listed services referred to in [section 8C](#LMS952241) when the underlying supplier has not notified the operator of the electronic marketplace that they are a registered person at the time of the supply, the amount of input tax that the operator of an electronic marketplace is required under [section 8C(3)(b)(ii)](#LMS952241) to pass on to the underlying supplier as a flat-rate credit; and
+- (de) for a supply of listed services referred to in [section 8C](#LMS952241) when the underlying supplier is not a registered person at the time of the supply, the amount of input tax that the operator of an electronic marketplace is required under [section 8C(3)(b)(ii)](#LMS952241) to pass on to the underlying supplier as a flat-rate credit; and
 - (df) in relation to a supply of distantly taxable goods to which [section 8(1)](#DLM82299) applies, an amount included in the consideration for the supply that the supplier repays to a recipient under [section 12B(2)](#LMS289096); and
 - (e) any amount calculated under [sections 21D(1) and (3)(a)](#DLM83936), [21F](#DLM83944), and [21FB(2)](#LMS851151); and
 - (ea) *\[Repealed\]*
@@ -4120,6 +4121,7 @@ Despite [sections 19K to 19N](#LMS849294), in relation to a supply of listed ser
 - (hd) the amount given by [section 20H](#DLM7236707) in relation to the supply during the taxable period of certain financial services:
 - (i) any amount calculated in accordance with [section 26](#DLM84318); and
 - (ib) in the case of a registered person who receives a resale royalty during the taxable period for the resale of an original visual artwork under [section 18](../2023/59-resale-right-for-visual-artists-act-2023.md#LMS813927) of the Resale Right for Visual Artists Act 2023, the tax fraction of the amount of the resale royalty retained by the collection agency under [section 20](../2023/59-resale-right-for-visual-artists-act-2023.md#LMS817093) of that Act; and
+- (j) the amount equal to the tax fraction of a payment by a unit title body corporate where the payment is a monetary distribution to its members to reimburse the members for a levy or other amount that is treated as consideration for a taxable supply under [section 5(8A) or (8AB)](#DLM81877); and
 
 provided that a registered person who is entitled to deduct an amount from the output tax attributable to a taxable period may deduct that amount from the output tax attributable to a later taxable period if the amount has not previously been deducted from the output tax of the registered person and—
 
@@ -4277,7 +4279,9 @@ full input tax deduction × percentage intended use.
 
 - Section 20(2): replaced (with effect on 30 March 2022), on 31 March 2023, by [section 137(1)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749846) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 20(2)(a): amended, on 1 April 2023, by [section 137(2)(a)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749846) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 20(2)(b): amended, on 1 April 2025, by [section 221(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS975097) (and see [section 221(9)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS975097) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 20(2)(b): amended, on 1 April 2023, by [section 137(3)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749846) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 20(2)(bb): inserted, on 1 April 2025, by [section 221(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS975097) (and see [section 221(9)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS975097) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 20(2)(c): amended, on 1 April 2023, by [section 137(2)(b)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749846) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 20(3)(a): amended, on 25 November 2003, by [section 154(3)(a)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232941) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 20(3)(a)(i): amended, on 25 November 2003, by [section 154(3)(b)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232941) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
@@ -4323,6 +4327,7 @@ full input tax deduction × percentage intended use.
 - Section 20(3)(dc): inserted, on 1 October 2016, by [section 60(3)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656285) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 20(3)(dd): inserted, on 1 December 2019, by [section 21(2)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136900) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 20(3)(de): inserted, on 1 April 2024, by [section 137(4)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749846) (and see [section 137(29)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749846) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 20(2)(de): amended, on 1 April 2025, by [section 221(3)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS975097) (and see [section 221(9)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS975097) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 20(3)(df): inserted (with effect on 30 March 2022), on 29 March 2025, by [section 221(4)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS975097) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 20(3)(e): substituted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 14(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123445) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 20(3)(e): amended, on 30 March 2017, by [section 356(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832914) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
@@ -4337,6 +4342,7 @@ full input tax deduction × percentage intended use.
 - Section 20(3)(hd): inserted, on 1 April 2017, by [section 356(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832914) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 20(3)(i): added, on 25 November 2003, by [section 154(6)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232941) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 20(3)(ib): inserted (with effect on 1 December 2024), on 29 March 2025, by [section 221(5)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS975097) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section 20(3)(j): inserted, on 1 April 2025, by [section 221(6)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS975097) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 20(3) proviso: substituted, on 21 December 2004 (applying for taxable periods beginning on or after 1 April 2005), by [section 149(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326446) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 20(3) proviso paragraph (a)(ii): amended, on 1 April 2023, by [section 21(4)(a)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544025) (and see [section 21(11)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544025) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 20(3) proviso paragraph (b)(i): amended, on 1 April 2023, by [section 21(4)(b)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544025) (and see [section 21(11)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544025) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
@@ -4566,23 +4572,11 @@ If a person makes a return that includes a figure for the value of supplies char
 
 #### 20F Election that sections 11A(1)(q) and (r) and 20C apply
 
-(1) A person may give notice to the Commissioner of an election that the person be subject to [sections 11A(1)(q) and (r)](#DLM83012) and [20C](#DLM83884).
-
-(2) An election under subsection (1)—
-
-- (a) applies for the taxable period in which the Commissioner receives the notice and for subsequent taxable periods until the election is cancelled:
-- (b) is cancelled from the end of the taxable period—
-  - (i) in which the registered person ceases to have a taxable activity, if subparagraphs (ii) and (iii) do not require an earlier cancellation; or
-  - (ii) that is nominated in a notice of cancellation that the Commissioner receives from the registered person, if the notice of cancellation nominates a taxable period after which the cancellation is to be effective; or
-  - (iii) in which the Commissioner receives from the registered person a notice of cancellation, if the notice of cancellation does not nominate a taxable period after which the cancellation is to be effective.
+A person may choose to apply the rules in [sections 11A(1)(q) and (r)](#DLM83012) and [20C](#DLM83884) in relation to certain supplies of financial services. The person makes the election by taking a tax position in a return for the taxable period.
 
 <details><summary>Amendment history</summary>
 
-- Section 20F: inserted, on 1 January 2005, by [section 155](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232942) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 20F(1): amended, on 18 December 2006, by [section 217](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401656) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section 20F(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 20F(2)(b)(ii): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 20F(2)(b)(iii): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 20F: replaced, on 1 April 2025, by [section 222(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979238) (and see [section 222(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979238) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 
 </details>
 
