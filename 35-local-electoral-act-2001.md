@@ -9,9 +9,9 @@ assent: "2001-05-29"
 
 # Local Electoral Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/35-local-electoral-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/35-local-electoral-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/35-local-electoral-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/35/en/2024-07-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/35-local-electoral-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/35-local-electoral-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/35-local-electoral-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/35/en/2025-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 July 2024
+**Version as at:** 1 April 2025
 
 **Assent:** 29 May 2001
 
@@ -231,7 +231,7 @@ The purpose of this Act is to modernise the law governing the conduct of local e
 
 **New Zealand method of counting single transferable votes** means the method of counting votes described in [Schedule 1A](../../../secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md#DLM57125) of the Local Electoral Regulations 2001
 
-**nomination day** means the 57th day before polling day
+**nomination day** means the 71st day before polling day
 
 **official document** includes any facsimile, electronic document, or electronic message created or transmitted by or to an electoral officer or other electoral official under this Act or regulations made under this Act
 
@@ -280,7 +280,7 @@ The purpose of this Act is to modernise the law governing the conduct of local e
 **voting period**, in relation to an election or poll, means—
 
 - (a) if booth voting is the method of voting used at the election or poll, the period between 9 am and 7 pm on polling day and any earlier prescribed period:
-- (b) if postal voting is the method of voting used at the election or poll, the period of 22 and a half days ending with 12 noon on polling day:
+- (b) if postal voting is the method of voting used at the election or poll, the period of 32 and a half days ending with 12 noon on polling day:
 - (c) if any other method of voting is used at the election or poll, the prescribed period during which an elector may cast a vote at the election or poll
 
 **ward** means a ward established under this Act and resulting from the division, for electoral purposes, of the district of a territorial authority.
@@ -329,7 +329,7 @@ The purpose of this Act is to modernise the law governing the conduct of local e
 - Section 5(1) **Meek's method of counting votes**: repealed, on 25 December 2002, by [section 4(3)](../2002/85-local-electoral-amendment-act-2002.md#DLM179990) of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 5(1) **New Zealand method of counting single transferable votes**: inserted, on 25 December 2002, by [section 4(1)](../2002/85-local-electoral-amendment-act-2002.md#DLM179990) of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 5(1) **New Zealand method of counting single transferable votes**: amended, on 7 July 2004, by [section 3(2)](../2004/62-local-electoral-amendment-act-2004.md#DLM303160) of the Local Electoral Amendment Act 2004 (2004 No 62).
-- Section 5(1) **nomination day**: amended, on 29 June 2013, by [section 4(3)](../2013/40-local-electoral-amendment-act-2013.md#DLM4803514) of the Local Electoral Amendment Act 2013 (2013 No 40).
+- Section 5(1) **nomination day**: amended, on 1 April 2025, by [section 4(1)](../2024/28-local-government-electoral-legislation-and-maori-wards-and-maori-constituencies.md#LMS962313) of the Local Government (Electoral Legislation and Māori Wards and Māori Constituencies) Amendment Act 2024 (2024 No 28).
 - Section 5(1) **on census day**: inserted, on 31 March 2023, by [section 14(1)](../2022/62-electoral-maori-electoral-option-legislation-act-2022.md#LMS704208) of the Electoral (Māori Electoral Option) Legislation Act 2022 (2022 No 62).
 - Section 5(1) **region**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 5(1) **regional council**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
@@ -339,6 +339,7 @@ The purpose of this Act is to modernise the law governing the conduct of local e
 - Section 5(1) **territorial authority**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 5(1) **unitary authority**: inserted, on 31 August 2023, by [section 4(1)](../2023/57-local-government-electoral-legislation-act-2023.md#LMS867930) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
 - Section 5(1) **voting method** paragraph (d): amended, on 9 April 2019, by [section 4](../2019/7-local-electoral-matters-act-2019.md#LMS31181) of the Local Electoral Matters Act 2019 (2019 No 7).
+- Section 5(1) **voting period** paragraph (b): amended, on 1 April 2025, by [section 4(2)](../2024/28-local-government-electoral-legislation-and-maori-wards-and-maori-constituencies.md#LMS962313) of the Local Government (Electoral Legislation and Māori Wards and Māori Constituencies) Amendment Act 2024 (2024 No 28).
 - Section 5(1) **ward**: added, on 25 December 2002, by [section 4(1)](../2002/85-local-electoral-amendment-act-2002.md#DLM179990) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
@@ -882,7 +883,7 @@ Every governing body of a regional council is to consist of not fewer than 6 mem
 - (a) be members of, and must be appointed by, the territorial authority for the district in respect of which the community is constituted; and
 - (b) if the territorial authority is divided into wards, also be members of the territorial authority representing a ward in which the community is situated.
 
-1974 No 66 [s 101ZQ(1), (2), (5)](../1974/66-local-government-act-1974.md#DLM417913)
+1974 No 66[s 101ZQ(1), (2), (5)](../1974/66-local-government-act-1974.md#DLM417913)
 
 <details><summary>Amendment history</summary>
 
@@ -2086,7 +2087,7 @@ Two or more electors of a local government area or, in the case of an election i
 - (a) notice of that resolution; and
 - (b) a statement that a poll is required to countermand that resolution.
 
-(2A) Despite subsections (1) and (2), if, on or before the date referred to in subsection (1), the local authority has passed a resolution under [section 31](#DLM93989) and has specified a date for the holding of the poll that is on or before 14 March in the year before the next triennial general election, subsection (1) does not apply.
+(2A) Despite subsections (1) and (2), if, on or before the date referred to in subsection (1), the local authority has passed a resolution under [section 31](#DLM93989) and has specified a date for the holding of the poll that is on or before 28 March in the year before the next triennial general election, subsection (1) does not apply.
 
 (3) This section is subject to [section 32](#DLM93993).
 
@@ -2096,7 +2097,7 @@ Two or more electors of a local government area or, in the case of an election i
 - Section 28(1): amended, on 25 December 2002, by [section 10(1)](../2002/85-local-electoral-amendment-act-2002.md#DLM181475) of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 28(2): amended, on 25 December 2002, by [section 10(2)](../2002/85-local-electoral-amendment-act-2002.md#DLM181475) of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 28(2A): inserted, on 25 December 2002, by [section 10(3)](../2002/85-local-electoral-amendment-act-2002.md#DLM181475) of the Local Electoral Amendment Act 2002 (2002 No 85).
-- Section 28(2A): amended, on 31 August 2023, by [section 24](../2023/57-local-government-electoral-legislation-act-2023.md#LMS781497) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
+- Section 28(2A): amended, on 1 April 2025, by [section 8](../2024/28-local-government-electoral-legislation-and-maori-wards-and-maori-constituencies.md#LMS962329) of the Local Government (Electoral Legislation and Māori Wards and Māori Constituencies) Amendment Act 2024 (2024 No 28).
 
 </details>
 
@@ -2150,7 +2151,7 @@ Two or more electors of a local government area or, in the case of an election i
 
 (3A) If a valid demand is received after 11 December in the year that is 2 years before the next triennial general election, the poll required by the demand—
 
-- (a) must be held after 14 March in the year before that election; and
+- (a) must be held after 28 March in the year before that election; and
 - (b) has effect in accordance with [section 34(2)](#DLM94300) (which provides that the poll has effect for the purposes of the next but one triennial general election of the local authority and the subsequent triennial general election).
 
 (4) The chief executive of the local authority must, within 2 working days after receiving it, give notice to the electoral officer of every valid demand for a poll made in accordance with [section 29](#DLM93979) and this section.
@@ -2164,6 +2165,7 @@ Two or more electors of a local government area or, in the case of an election i
 - Section 30(2)(c)(i): amended, on 21 March 2017, by [section 114](../2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
 - Section 30(3A): inserted, on 25 December 2002, by [section 12(2)](../2002/85-local-electoral-amendment-act-2002.md#DLM181477) of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 30(3A): amended, on 31 August 2023, by [section 25(1)](../2023/57-local-government-electoral-legislation-act-2023.md#LMS776438) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
+- Section 30(3A)(a): amended, on 1 April 2025, by [section 9](../2024/28-local-government-electoral-legislation-and-maori-wards-and-maori-constituencies.md#LMS962330) of the Local Government (Electoral Legislation and Māori Wards and Māori Constituencies) Amendment Act 2024 (2024 No 28).
 - Section 30(3A)(a): amended, on 31 August 2023, by [section 25(2)](../2023/57-local-government-electoral-legislation-act-2023.md#LMS776438) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
 - Section 30(4): amended, on 31 August 2023, by [section 25(3)](../2023/57-local-government-electoral-legislation-act-2023.md#LMS776438) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
 - Section 30(4): amended, on 25 December 2002, by [section 12(3)](../2002/85-local-electoral-amendment-act-2002.md#DLM181477) of the Local Electoral Amendment Act 2002 (2002 No 85).
@@ -2222,7 +2224,7 @@ Two or more electors of a local government area or, in the case of an election i
 
 (2) Despite subsection (1), if an electoral officer for a local authority receives 1 or more notices under both [sections 30(4)](#DLM93985) and [31(3)](#DLM93989), or more than 1 notice under either section, in any period between 2 triennial general elections, the polls required to be taken under each notice may, to the extent that the result of those polls would take effect at the same election, and if it is practicable to combine those polls, be combined.
 
-(3) A poll held under this section must be held not later than 89 days after the date on which—
+(3) A poll held under this section must be held not later than 103 days after the date on which—
 
 - (a) the notice referred to in subsection (1) is received; or
 - (b) the last notice referred to in subsection (2) is received.
@@ -2231,7 +2233,7 @@ Two or more electors of a local government area or, in the case of an election i
 
 (3B) Voters at a poll held under this section decide the proposal or proposals that are the subject of the poll by voting for one of the electoral systems named in the voting document or, as the case may require, expressing a preference in respect of each of the electoral systems named in the voting document.
 
-(4) Every poll under this section that is held in conjunction with a triennial general election or held after that election but not later than 14 March in the year immediately before the year in which the next triennial general election is to be held determines whether the electoral system to be used for the next 2 triennial general elections of the local authority and its local boards or community boards (if any) and any associated election is to be—
+(4) Every poll under this section that is held in conjunction with a triennial general election or held after that election but not later than 28 March in the year immediately before the year in which the next triennial general election is to be held determines whether the electoral system to be used for the next 2 triennial general elections of the local authority and its local boards or community boards (if any) and any associated election is to be—
 
 - (a) the electoral system used at the previous general election of the local authority; or
 - (b) the electoral system specified in any resolution under [section 27](#DLM93969); or
@@ -2248,11 +2250,11 @@ Two or more electors of a local government area or, in the case of an election i
 <details><summary>Amendment history</summary>
 
 - Section 33(2): substituted, on 25 December 2002, by [section 15(1)](../2002/85-local-electoral-amendment-act-2002.md#DLM181480) of the Local Electoral Amendment Act 2002 (2002 No 85).
-- Section 33(3): amended, on 26 March 2015, by [section 8](../2015/19-local-electoral-amendment-act-2015.md#DLM6403312) of the Local Electoral Amendment Act 2015 (2015 No 19).
+- Section 33(3): amended, on 1 April 2025, by [section 10(1)](../2024/28-local-government-electoral-legislation-and-maori-wards-and-maori-constituencies.md#LMS962331) of the Local Government (Electoral Legislation and Māori Wards and Māori Constituencies) Amendment Act 2024 (2024 No 28).
 - Section 33(3A): inserted, on 25 December 2002, by [section 15(2)](../2002/85-local-electoral-amendment-act-2002.md#DLM181480) of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 33(3B): inserted, on 25 December 2002, by [section 15(2)](../2002/85-local-electoral-amendment-act-2002.md#DLM181480) of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 33(4): substituted, on 25 December 2002, by [section 15(3)](../2002/85-local-electoral-amendment-act-2002.md#DLM181480) of the Local Electoral Amendment Act 2002 (2002 No 85).
-- Section 33(4): amended, on 31 August 2023, by [section 27](../2023/57-local-government-electoral-legislation-act-2023.md#LMS776481) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
+- Section 33(4): amended, on 1 April 2025, by [section 10(2)](../2024/28-local-government-electoral-legislation-and-maori-wards-and-maori-constituencies.md#LMS962331) of the Local Government (Electoral Legislation and Māori Wards and Māori Constituencies) Amendment Act 2024 (2024 No 28).
 - Section 33(4): amended, on 8 August 2014, by [section 76](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707313) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 33(5): added, on 25 December 2002, by [section 15(3)](../2002/85-local-electoral-amendment-act-2002.md#DLM181480) of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 33(5): amended, on 8 August 2014, by [section 76](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707313) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
@@ -2263,7 +2265,7 @@ Two or more electors of a local government area or, in the case of an election i
 
 #### 34 Effect of poll
 
-(1) If a poll is held under [section 33](#DLM93995) in conjunction with a triennial general election or held after that election but not later than 14 March in the year immediately before the year in which the next triennial general election is to be held, the electoral system adopted or confirmed must be used—
+(1) If a poll is held under [section 33](#DLM93995) in conjunction with a triennial general election or held after that election but not later than 28 March in the year immediately before the year in which the next triennial general election is to be held, the electoral system adopted or confirmed must be used—
 
 - (a) for the next 2 triennial general elections:
 - (b) for any associated election:
@@ -2278,7 +2280,7 @@ Two or more electors of a local government area or, in the case of an election i
 <details><summary>Amendment history</summary>
 
 - Section 34: substituted, on 25 December 2002, by [section 16](../2002/85-local-electoral-amendment-act-2002.md#DLM181481) of the Local Electoral Amendment Act 2002 (2002 No 85).
-- Section 34(1): amended, on 31 August 2023, by [section 28](../2023/57-local-government-electoral-legislation-act-2023.md#LMS776477) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
+- Section 34(1): amended, on 1 April 2025, by [section 11](../2024/28-local-government-electoral-legislation-and-maori-wards-and-maori-constituencies.md#LMS962332) of the Local Government (Electoral Legislation and Māori Wards and Māori Constituencies) Amendment Act 2024 (2024 No 28).
 - Section 34(1)(c): amended, on 5 December 2012, by [section 43](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499305) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 - Section 34(2)(c): amended, on 5 December 2012, by [section 43](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499305) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 
@@ -2619,7 +2621,7 @@ The electoral officer must, as soon as practicable after the closing of the elec
 - (g) *\[Repealed\]*
 - (h) containing any other information that is required or allowed to be included in the notice by regulations made under this Act.
 
-(2) Notice under subsection (1) must be given not later than 28 days before the earlier of—
+(2) Notice under subsection (1) must be given not later than 25 days before the earlier of—
 
 - (a) the closing of the electoral roll; or
 - (b) the day and time by which nominations must be received.
@@ -2631,6 +2633,7 @@ The electoral officer must, as soon as practicable after the closing of the elec
 <details><summary>Amendment history</summary>
 
 - Section 52(1)(g): repealed, on 25 December 2002, by [section 18](../2002/85-local-electoral-amendment-act-2002.md#DLM181484) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 52(2): amended, on 1 April 2025, by [section 12](../2024/28-local-government-electoral-legislation-and-maori-wards-and-maori-constituencies.md#LMS962333) of the Local Government (Electoral Legislation and Māori Wards and Māori Constituencies) Amendment Act 2024 (2024 No 28).
 
 </details>
 
@@ -4056,8 +4059,8 @@ The District Court Judge must determine whether,—
 
 (2) The new election or poll must be held or taken,—
 
-- (a) in a case where the election or poll is declared void in the period beginning on 25 December in any year and ending on 8 November in the following year, as soon as is practicable, but not later than 89 days after the date on which the electoral officer is notified of the declaration:
-- (b) in a case where the election or poll is declared void in the period after 8 November and before 25 December in any year, on a day not more than 89 days after 27 December.
+- (a) in a case where the election or poll is declared void in the period beginning on 25 December in any year and ending on 25 October in the following year, as soon as is practicable, but not later than 103 days after the date on which the electoral officer is notified of the declaration:
+- (b) in a case where the election or poll is declared void in the period after 25 October and before 25 December in any year, on a day not more than 103 days after 27 December.
 
 (3) The only persons eligible to vote at the new election or poll are the persons who were eligible to vote at the void election or poll.
 
@@ -4075,8 +4078,10 @@ The District Court Judge must determine whether,—
 
 <details><summary>Amendment history</summary>
 
-- Section 102(2)(a): amended, on 26 March 2015, by [section 9](../2015/19-local-electoral-amendment-act-2015.md#DLM6403313) of the Local Electoral Amendment Act 2015 (2015 No 19).
-- Section 102(2)(b): amended, on 26 March 2015, by [section 9](../2015/19-local-electoral-amendment-act-2015.md#DLM6403313) of the Local Electoral Amendment Act 2015 (2015 No 19).
+- Section 102(2)(a): amended, on 1 April 2025, by [section 13(a)](../2024/28-local-government-electoral-legislation-and-maori-wards-and-maori-constituencies.md#LMS962334) of the Local Government (Electoral Legislation and Māori Wards and Māori Constituencies) Amendment Act 2024 (2024 No 28).
+- Section 102(2)(a): amended, on 1 April 2025, by [section 13(b)](../2024/28-local-government-electoral-legislation-and-maori-wards-and-maori-constituencies.md#LMS962334) of the Local Government (Electoral Legislation and Māori Wards and Māori Constituencies) Amendment Act 2024 (2024 No 28).
+- Section 102(2)(b): amended, on 1 April 2025, by [section 13(a)](../2024/28-local-government-electoral-legislation-and-maori-wards-and-maori-constituencies.md#LMS962334) of the Local Government (Electoral Legislation and Māori Wards and Māori Constituencies) Amendment Act 2024 (2024 No 28).
+- Section 102(2)(b): amended, on 1 April 2025, by [section 13(b)](../2024/28-local-government-electoral-legislation-and-maori-wards-and-maori-constituencies.md#LMS962334) of the Local Government (Electoral Legislation and Māori Wards and Māori Constituencies) Amendment Act 2024 (2024 No 28).
 
 </details>
 
@@ -5084,7 +5089,7 @@ If, under [section 117(3)(b)](#DLM94773), a local authority or local board or co
 (1) If an extraordinary vacancy is to be filled by an election,—
 
 - (a) the chief executive of the local authority concerned must give notice of the vacancy to the electoral officer; and
-- (b) the election must be held not later than 89 days after the date on which the electoral officer receives notice of the vacancy, and the provisions of this Act and any regulations made under this Act apply accordingly and with any necessary modifications.
+- (b) the election must be held not later than 103 days after the date on which the electoral officer receives notice of the vacancy, and the provisions of this Act and any regulations made under this Act apply accordingly and with any necessary modifications.
 
 (2) If an election is to be held under subsection (1), an election must be held at the same time to fill every extraordinary vacancy on the local authority or local board or community board—
 
@@ -5103,7 +5108,7 @@ If, under [section 117(3)(b)](#DLM94773), a local authority or local board or co
 <details><summary>Amendment history</summary>
 
 - Section 120(1)(a): amended, on 25 December 2002, by [section 41](../2002/85-local-electoral-amendment-act-2002.md#DLM181919) of the Local Electoral Amendment Act 2002 (2002 No 85).
-- Section 120(1)(b): amended, on 26 March 2015, by [section 10](../2015/19-local-electoral-amendment-act-2015.md#DLM6403314) of the Local Electoral Amendment Act 2015 (2015 No 19).
+- Section 120(1)(b): amended, on 1 April 2025, by [section 14](../2024/28-local-government-electoral-legislation-and-maori-wards-and-maori-constituencies.md#LMS962335) of the Local Government (Electoral Legislation and Māori Wards and Māori Constituencies) Amendment Act 2024 (2024 No 28).
 - Section 120(2): amended, on 8 August 2014, by [section 76](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707313) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 
 </details>
@@ -5556,9 +5561,9 @@ In any proceedings for an offence in relation to any voting documents or other o
 
 (1) Despite [section 33(3)](#DLM93995) and [section 120(1)](#DLM94782),—
 
-- (a) if an electoral officer receives a notice under [section 30(4)](#DLM93985), [section 31(3)](#DLM93989), or [section 120(1)(a)](#DLM94782) in the period that begins on 28 September in any year and ends with the close of 20 November in that year, the polling day for the poll under [section 33](#DLM93995), or for the election under section 120(1), must be a day not earlier than 17 February in the following year; and
-- (b) if an electoral officer receives a notice under [section 30(4)](#DLM93985), [section 31(3)](#DLM93989), or [section 120(1)(a)](#DLM94782) in the period that begins on 21 November in any year and ends with the close of 15 December in that year, the polling day for the poll under [section 33](#DLM93995), or for the election under section 120(1), must be a day not earlier than 14 March in the following year; and
-- (c) if an electoral officer receives a notice under [section 30(4)](#DLM93985), [section 31(3)](#DLM93989), or [section 120(1)(a)](#DLM94782) in the period that begins on 16 December in any year and ends with the close of 12 January in the following year, the polling day for the poll under [section 33](#DLM93995), or for the election under section 120(1), must be a day not earlier than 11 April in that following year.
+- (a) if an electoral officer receives a notice under [section 30(4)](#DLM93985), [section 31(3)](#DLM93989), or [section 120(1)(a)](#DLM94782) in the period that begins on 14 September in any year and ends with the close of 20 November in that year, the polling day for the poll under [section 33](#DLM93995), or for the election under section 120(1), must be a day not earlier than 3 March in the following year; and
+- (b) if an electoral officer receives a notice under [section 30(4)](#DLM93985), [section 31(3)](#DLM93989), or [section 120(1)(a)](#DLM94782) in the period that begins on 21 November in any year and ends with the close of 15 December in that year, the polling day for the poll under [section 33](#DLM93995), or for the election under section 120(1), must be a day not earlier than 28 March in the following year; and
+- (c) if an electoral officer receives a notice under [section 30(4)](#DLM93985), [section 31(3)](#DLM93989), or [section 120(1)(a)](#DLM94782) in the period that begins on 16 December in any year and ends with the close of 12 January in the following year, the polling day for the poll under [section 33](#DLM93995), or for the election under section 120(1), must be a day not earlier than 24 April in that following year.
 
 (2) In any case to which paragraph (a) or paragraph (b) or paragraph (c) of subsection (1) applies, the requirements of this Act apply as if the notice referred to in the paragraph had been received by the electoral officer on the last day of the period specified in that paragraph.
 
@@ -5568,15 +5573,16 @@ In any proceedings for an offence in relation to any voting documents or other o
 
 - Section 138A: inserted, on 25 December 2002, by [section 44](../2002/85-local-electoral-amendment-act-2002.md#DLM181923) of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 138A(1): amended, on 2 March 2021, by [section 8(a)](../2021/3-local-electoral-maori-wards-and-maori-constituencies-amendment-act-2021.md#LMS442445) of the Local Electoral (Māori Wards and Māori Constituencies) Amendment Act 2021 (2021 No 3).
+- Section 138A(1)(a): amended, on 1 April 2025, by [section 15(1)(a)](../2024/28-local-government-electoral-legislation-and-maori-wards-and-maori-constituencies.md#LMS962336) of the Local Government (Electoral Legislation and Māori Wards and Māori Constituencies) Amendment Act 2024 (2024 No 28)
+- Section 138A(1)(a): amended, on 1 April 2025, by [section 15(1)(b)](../2024/28-local-government-electoral-legislation-and-maori-wards-and-maori-constituencies.md#LMS962336) of the Local Government (Electoral Legislation and Māori Wards and Māori Constituencies) Amendment Act 2024 (2024 No 28)
 - Section 138A(1)(a): amended, on 2 March 2021, by [section 8(b)](../2021/3-local-electoral-maori-wards-and-maori-constituencies-amendment-act-2021.md#LMS442445) of the Local Electoral (Māori Wards and Māori Constituencies) Amendment Act 2021 (2021 No 3).
 - Section 138A(1)(a): amended, on 2 March 2021, by [section 8(c)](../2021/3-local-electoral-maori-wards-and-maori-constituencies-amendment-act-2021.md#LMS442445) of the Local Electoral (Māori Wards and Māori Constituencies) Amendment Act 2021 (2021 No 3).
-- Section 138A(1)(a): amended, on 26 March 2015, by [section 11(1)](../2015/19-local-electoral-amendment-act-2015.md#DLM6403315) of the Local Electoral Amendment Act 2015 (2015 No 19).
+- Section 138A(1)(b): amended, on 1 April 2025, by [section 15(2)](../2024/28-local-government-electoral-legislation-and-maori-wards-and-maori-constituencies.md#LMS962336) of the Local Government (Electoral Legislation and Māori Wards and Māori Constituencies) Amendment Act 2024 (2024 No 28)
 - Section 138A(1)(b): amended, on 2 March 2021, by [section 8(b)](../2021/3-local-electoral-maori-wards-and-maori-constituencies-amendment-act-2021.md#LMS442445) of the Local Electoral (Māori Wards and Māori Constituencies) Amendment Act 2021 (2021 No 3).
 - Section 138A(1)(b): amended, on 2 March 2021, by [section 8(c)](../2021/3-local-electoral-maori-wards-and-maori-constituencies-amendment-act-2021.md#LMS442445) of the Local Electoral (Māori Wards and Māori Constituencies) Amendment Act 2021 (2021 No 3).
-- Section 138A(1)(b): amended, on 26 March 2015, by [section 11(2)](../2015/19-local-electoral-amendment-act-2015.md#DLM6403315) of the Local Electoral Amendment Act 2015 (2015 No 19).
+- Section 138A(1)(c): amended, on 1 April 2025, by [section 15(3)](../2024/28-local-government-electoral-legislation-and-maori-wards-and-maori-constituencies.md#LMS962336) of the Local Government (Electoral Legislation and Māori Wards and Māori Constituencies) Amendment Act 2024 (2024 No 28)
 - Section 138A(1)(c): amended, on 2 March 2021, by [section 8(b)](../2021/3-local-electoral-maori-wards-and-maori-constituencies-amendment-act-2021.md#LMS442445) of the Local Electoral (Māori Wards and Māori Constituencies) Amendment Act 2021 (2021 No 3).
 - Section 138A(1)(c): amended, on 2 March 2021, by [section 8(c)](../2021/3-local-electoral-maori-wards-and-maori-constituencies-amendment-act-2021.md#LMS442445) of the Local Electoral (Māori Wards and Māori Constituencies) Amendment Act 2021 (2021 No 3).
-- Section 138A(1)(c): amended, on 26 March 2015, by [section 11(3)](../2015/19-local-electoral-amendment-act-2015.md#DLM6403315) of the Local Electoral Amendment Act 2015 (2015 No 19).
 
 </details>
 
@@ -7501,8 +7507,6 @@ Local Government Regulatory Systems Amendment Act 2019 (2019 No 6): [Part 2](../
 Electoral Amendment Act 2017 (2017 No 9): [section 114](../2017/9-electoral-amendment-act-2017.md#DLM6963887)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
-
-[Local Electoral Amendment Act 2015](../2015/19-local-electoral-amendment-act-2015.md#DLM6403302) (2015 No 19)
 
 Local Government Act 2002 Amendment Act 2014 (2014 No 55): [section 76](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707313)
 
