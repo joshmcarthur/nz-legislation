@@ -10,7 +10,9 @@ gazetted: "2024-09-05"
 
 # Protection of Personal and Property Rights Order 2024
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/185-protection-of-personal-and-property-rights-order-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2024/185-protection-of-personal-and-property-rights-order-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2024/185-protection-of-personal-and-property-rights-order-2024.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2024/185/en/2024-09-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/185-protection-of-personal-and-property-rights-order-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2024/185-protection-of-personal-and-property-rights-order-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2024/185-protection-of-personal-and-property-rights-order-2024.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2024/185/en/2025-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 April 2025
 
 Cindy Kiro, Governor-General
 
@@ -19,6 +21,12 @@ Cindy Kiro, Governor-General
 At Wellington this 2nd day of September 2024
 
 Present:<br>Her Excellency the Governor-General in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This order is administered by the Ministry of Justice.
 
 This order is made under [section 11(2)](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126585) of the [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527) on the advice and with the consent of the Executive Council.
 
@@ -66,15 +74,19 @@ For the purposes of [section 11(2)(a)](../../../act/public/1988/4-protection-of-
 
 #### 5 Prescribed amount for purposes of section 11(2)(b) of Act: 3 October 2024 to 31 March 2025
 
-(1) For the purposes of [section 11(2)(b)](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126585) of the Act, the prescribed amount is $38,800.
-
-(2) This clause is revoked at the close of 31 March 2025.
-
 2025-04-01
 
 [Protection of Personal and Property Rights Order 2024](#LMS984839)
 
 Clause 5 revoked
+
+<details><summary>Amendment history</summary>
+
+- Clause 5: revoked, at the close of 31 March 2025, by clause 5(2).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="LMS984848"></a>
 
@@ -170,30 +182,26 @@ The [Protection of Personal and Property Rights Order 2007](https://github.com/j
 
 Rachel Hayward,<br>Clerk of the Executive Council.
 
-<a id="LMS984855"></a>
-
-## Explanatory note
-
-**This note is not part of the order but is intended to indicate its general effect.**
-
-This order, which comes into force on 3 October 2024, increases the maximum value of any item of property, and any annual income or benefit, in respect of which an order to administer any property, income, or benefit may be made under [section 11](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126585) of the Protection of Personal and Property Rights Act 1988, as follows:
-
-- the maximum value of any item of property is increased from $5,000 to $25,000; and
-- the maximum annual income or benefit is increased from $20,000 to $45,000 incrementally over 5 years, with the initial increment increasing the amount to $38,800.
-
-The [Protection of Personal and Property Rights Order 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/196-protection-of-personal-and-property-rights-order-2007.md) (SR 2007/196) is revoked because it is superseded.
-
-**Regulatory and cost recovery impact statement**
-
-The Ministry of Justice produced a regulatory and cost recovery impact statement on 16 July 2024 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of this regulatory and cost recovery impact statement can be found at—
-
-- https://www.justice.govt.nz/justice-sector-policy/regulatory-stewardship/regulatory-impact-assessments/
-- https://www.treasury.govt.nz/publications/legislation/regulatory-impact-assessments
-
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 5 September 2024.
 
-This order is administered by the Ministry of Justice.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Protection of Personal and Property Rights Order 2024 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Protection of Personal and Property Rights Order 2024 (SL 2024/185): [clause 5(2)](#LMS984847)
