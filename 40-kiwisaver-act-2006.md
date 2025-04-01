@@ -9,9 +9,9 @@ assent: "2006-09-06"
 
 # KiwiSaver Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2024-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2025-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2024
+**Version as at:** 1 April 2025
 
 **Assent:** 6 September 2006
 
@@ -185,6 +185,8 @@ This Act is the KiwiSaver Act 2006.
 
 **FMA** means the Financial Markets Authority established under [Part 2](../2011/5-financial-markets-authority-act-2011.md#DLM3231062) of the Financial Markets Authority Act 2011
 
+**foreign superannuation withdrawal** has the same meaning as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
+
 **gross salary or wages** means salary or wages before the deduction of tax (as tax is defined in [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994)
 
 **guardian** has the same meaning as in the [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232), but excludes a Oranga Tamariki guardian
@@ -239,7 +241,7 @@ This Act is the KiwiSaver Act 2006.
 **net value** means,—
 
 - (a) in relation to contributions, the values of the contributions once appropriate debits and credits have been made for positive and negative returns; and
-- (b) in relation to a member’s accumulation, or a member’s interest, means the value of the member’s accumulation or member’s interest (as applicable) once any other appropriate debits and credits have been made to account for things like fees, permitted withdrawals, and positive and negative returns
+- (b) in relation to a member’s accumulation, a member’s QROPS accumulation, or a member’s interest, means the value of the member’s accumulation, the member’s QROPS accumulation, or member’s interest (as applicable) once any other appropriate debits and credits have been made to account for things like fees, permitted withdrawals, and positive and negative returns
 
 **new employment** has the meaning given to it by [sections 11 to 14](#DLM378831)
 
@@ -284,6 +286,14 @@ This Act is the KiwiSaver Act 2006.
 **provider** has the meaning given by [section 5](#DLM378819)
 
 **provisionally allocated** means provisionally allocated to a KiwiSaver scheme under [section 50](#DLM378898)
+
+**QROPS** has the same meaning as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
+
+**QROPS accumulation**, in relation to a member of a KiwiSaver scheme, means the net value of the amount of the foreign superannuation withdrawal derived by the member from an interest in a superannuation scheme constituted in the United Kingdom and reinvested in the KiwiSaver scheme in accordance with [section CF 3(2)(b)](../2007/97-income-tax-act-2007.md#DLM6033105) of the Income Tax Act 2007 before 17 June 2015, whether directly or through 1 or more of the following:
+
+- (a) a KiwiSaver scheme:
+- (b) a QROPS:
+- (c) a superannuation scheme constituted outside New Zealand that is a qualifying recognised overseas pension scheme for the purposes of the Finance Act 2004 (UK)
 
 **register of managed investment schemes** means the register of managed investment schemes kept under [Schedule 2](../2013/69-financial-markets-conduct-act-2013.md#DLM4092497) of the Financial Markets Conduct Act 2013
 
@@ -368,6 +378,7 @@ This Act is the KiwiSaver Act 2006.
 - Section 4(1) **fee** paragraph (d): amended, on 1 December 2014, by [section 75(8)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) **fee subsidy**: repealed, on 1 December 2014, by [section 75(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) **FMA**: inserted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 4(1) **foreign superannuation withdrawal**: inserted, on 1 April 2025, by [section 242(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS980706) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 4(1) **Government Actuary**: repealed, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 4(1) **guardian**: inserted, on 7 September 2010, by [section 176(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546428) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 4(1) **guardian**: amended, on 27 August 2019, by [section 4(2)](../2019/45-kiwisaver-oranga-tamariki-guardians-amendment-act-2019.md#LMS145022) of the KiwiSaver (Oranga Tamariki Guardians) Amendment Act 2019 (2019 No 45).
@@ -386,6 +397,8 @@ This Act is the KiwiSaver Act 2006.
 - Section 4(1) **member's accumulation**: replaced, on 1 December 2014, by [section 75(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) **member's interest**: replaced, on 1 December 2014, by [section 75(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) **Minister**: replaced, on 1 December 2014, by [section 75(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) **net value** paragraph (b): amended, on 1 April 2025, by [section 242(3)(a)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS980706) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section 4(1) **net value** paragraph (b): amended, on 1 April 2025, by [section 242(3)(b)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS980706) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 4(1) **New Zealand resident**: inserted, on 1 May 2011, by [section 4(7)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638121) of the KiwiSaver Amendment Act 2011 (2011 No 8).
 - Section 4(1) **nominated person**: repealed, on 1 December 2014, by [section 75(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) **nominee**: repealed, on 1 December 2014, by [section 75(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
@@ -399,6 +412,8 @@ This Act is the KiwiSaver Act 2006.
 - Section 4(1) **private domestic worker**: substituted, on 1 April 2008, by [section 27(12)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107191) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) **product disclosure statement**: inserted, on 1 December 2014, by [section 75(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) **promoter**: repealed, on 1 December 2014, by [section 75(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) **QROPS**: inserted, on 1 April 2025, by [section 242(4)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS980706) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section 4(1) **QROPS accumulation**: inserted, on 1 April 2025, by [section 242(5)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS980706) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 4(1) **register of managed investment schemes**: inserted, on 1 December 2014, by [section 75(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) **registered superannuation scheme**: repealed, on 1 December 2014, by [section 75(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) **related company**: repealed, on 1 December 2014, by [section 75(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
@@ -6032,6 +6047,48 @@ For the avoidance of doubt, the Crown or any other person does not provide a fin
 
 </details>
 
+### Transfers of QROPS accumulation
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2025, by [section 244](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS980716) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+
+</details>
+
+<a id="LMS1429084"></a>
+
+#### 220C Members may transfer QROPS accumulations to QROPS
+
+(1) A member may, at any time during that person’s membership of a KiwiSaver scheme, give notice to the provider of the scheme to transfer the member’s QROPS accumulation to a QROPS.
+
+(2) On notification by a member, the provider must, if the member has obtained the written consent of the QROPS to accept that transfer,—
+
+- (a) transfer the member’s QROPS accumulation to the QROPS; and
+- (b) give notice to the member of the amount so transferred.
+
+<details><summary>Amendment history</summary>
+
+- Section 220C: inserted, on 1 April 2025, by [section 244](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS980716) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+
+</details>
+
+<a id="LMS1429085"></a>
+
+#### 220D Providers may transfer QROPS accumulations to QROPS
+
+(1) A provider of a KiwiSaver scheme may, at any time during a person’s membership of that scheme, transfer the member’s QROPS accumulation to a QROPS in accordance with this section.
+
+(2) The provider must obtain the written consent of—
+
+- (a) the member to the transfer of the member’s QROPS accumulation to the QROPS; and
+- (b) the QROPS to receive the transfer of the member’s QROPS accumulation.
+
+<details><summary>Amendment history</summary>
+
+- Section 220D: inserted, on 1 April 2025, by [section 244](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS980716) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+
+</details>
+
 ### Miscellaneous provisions
 
 <a id="DLM379470"></a>
@@ -7303,6 +7360,22 @@ An employee member may, at any time, take a savings suspension in accordance wit
 
 </details>
 
+<a id="LMS1429081"></a>
+
+#### 16B Transfer of QROPS accumulation
+
+(1) A member may, at any time during that person’s membership of a KiwiSaver scheme, give notice to the provider of the scheme to transfer the member’s QROPS accumulation to a QROPS.
+
+(2) On notification by a member, the provider must, if the member has obtained the written consent of the QROPS to accept that transfer, transfer the member’s QROPS accumulation to the QROPS in accordance with [section 220C](#LMS1429084).
+
+(3) A member’s QROPS accumulation may, at any time during that person’s membership of a KiwiSaver scheme, be transferred to a QROPS by the provider in the circumstances provided for in [section 220D](#LMS1429085).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 16B: inserted, on 1 April 2025, by [section 245](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS980724) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+
+</details>
+
 <a id="DLM379713"></a>
 
 #### 17 Crown contributions: tax credits
@@ -7561,6 +7634,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9): [sections 242–245](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS980706)
 
 Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11): [sections 170](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844415), [171](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844416)
 
