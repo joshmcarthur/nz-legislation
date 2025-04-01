@@ -10,9 +10,9 @@ gazetted: "2018-10-18"
 
 # Social Security Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2024-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2025-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2024
+**Version as at:** 1 April 2025
 
 Patsy Reddy, Governor-General
 
@@ -1245,13 +1245,13 @@ A payment made under [section 90](../../../act/public/2018/32-social-security-ac
 
 #### 55 Funeral grants: amounts
 
-A funeral grant under [section 90](../../../act/public/2018/32-social-security-act-2018.md#DLM6783287) of the Act is of an amount, not exceeding $2,559.20, that MSD determines is appropriate to meet the deceased person’s reasonable funeral expenses.
+A funeral grant under [section 90](../../../act/public/2018/32-social-security-act-2018.md#DLM6783287) of the Act is of an amount, not exceeding $2,616.12, that MSD determines is appropriate to meet the deceased person’s reasonable funeral expenses.
 
 1964 No 136 [ss 61DB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [61DC](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [61DD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
 <details><summary>Amendment history</summary>
 
-- Regulation 55: amended, on 1 April 2024, by [regulation 4](../2024/10-social-security-amendment-regulations-2024.md#LMS937610) of the Social Security Amendment Regulations 2024 (SL 2024/10).
+- Regulation 55: amended, on 1 April 2025, by [regulation 4](../2025/10-social-security-amendment-regulations-2025.md#LMS1025918) of the Social Security Amendment Regulations 2025 (SL 2025/10).
 
 </details>
 
@@ -1876,26 +1876,26 @@ SR 2005/334 Schedule 1, [cls 5AA](https://github.com/joshmcarthur/nz-legislation
 
 (3) The kinds of expenses and limits referred to in subclause (2) are as follows:
 
-- (a) the person’s accommodation costs (as defined in subclause (5)) less $32.38:
+- (a) the person’s accommodation costs (as defined in subclause (5)) less $33.10:
 - (b) agreed period payments (as defined in subclause (6)), not exceeding the maximum weekly amount in column 3 of the following table, and made in connection with the acquisition of any of the items in column 1 of that table (within the maximum number of those items in column 2 of that table):
 
   **Payments for essential household items**
 
   | **Column 1**<br>**Essential household item** | **Column 2**<br>**Maximum number of items** | **Column 3**<br>**Maximum weekly amount ($)** |
   | --- | --- | --- |
-  | Beds (including mattresses) |  | 38.14 |
-  | Combined refrigerator-freezer | 1 | 30.17 |
+  | Beds (including mattresses) |  | 38.99 |
+  | Combined refrigerator-freezer | 1 | 30.84 |
   | *or* | *or* | *or* |
-  | Separate refrigerator and separate freezer | 1 of each if separate items | 30.17 in total if separate items |
-  | Dining suite | 1 | 38.14 |
-  | Lounge suite | 1 | 38.14 |
-  | Portable heaters |  | 20.64 |
-  | Washing machine | 1 | 30.17 |
-  | Stove | 1 | 30.17 |
-  | Television set | 1 | 28.58 |
+  | Separate refrigerator and separate freezer | 1 of each if separate items | 30.84 in total if separate items |
+  | Dining suite | 1 | 38.99 |
+  | Lounge suite | 1 | 38.99 |
+  | Portable heaters |  | 21.10 |
+  | Washing machine | 1 | 30.84 |
+  | Stove | 1 | 30.84 |
+  | Television set | 1 | 29.22 |
 
 - (c) revolving credit payments (as defined in subclause (7)) for any of the items in column 1 of the table in paragraph (b) (being items acquired in accordance with subclause (4) and within the maximum numbers in column 2 of that table) and not exceeding (in terms of the rate of the payments, and either on a monthly or a weekly basis) the lesser of the maximum monthly payment (as defined in subclause (8)) and the maximum weekly payment in column 3 of that table:
-- (d) costs for laundry or laundrette services, being costs incurred instead of regular payments for a washing machine or within a period during which the applicant could reasonably arrange to have repaired a washing machine available to the applicant, and not exceeding $30.17 per week:
+- (d) costs for laundry or laundrette services, being costs incurred instead of regular payments for a washing machine or within a period during which the applicant could reasonably arrange to have repaired a washing machine available to the applicant, and not exceeding $30.84 per week:
 - (e) disability costs (as defined in [regulation 57](#LMS96392)),—
   - (i) including any disability costs that are payments to which subclause (9) or (10) applies; but
   - (ii) excluding in all cases any costs of residential care services in respect of which temporary additional support must not be granted under [section 96(2)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783290) of the Act:
@@ -1903,14 +1903,14 @@ SR 2005/334 Schedule 1, [cls 5AA](https://github.com/joshmcarthur/nz-legislation
   - (i) claimed by the person; and
   - (ii) treated by MSD as an additional expense under [section 69C(2A)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964:
 - (g) running costs, at a per kilometre rate set by MSD, for a motor vehicle where no suitable public transport is available for the purpose of transporting the applicant and the applicant’s spouse or partner to and from their places of employment and where the vehicle is essential for that purpose:
-- (h) agreed period payments (as defined in subclause (6)) not exceeding $81.56 a week made in connection with the acquisition of a motor vehicle or other vehicle (for example, a bicycle)—
+- (h) agreed period payments (as defined in subclause (6)) not exceeding $83.37 a week made in connection with the acquisition of a motor vehicle or other vehicle (for example, a bicycle)—
   - (i) for the applicant and the applicant’s spouse or partner (if any) (whether or not either or both of them are beneficiaries), where no suitable public transport is available for the relevant purpose and the vehicle is essential—
     - (A) for the purpose of transporting the applicant and the applicant’s spouse or partner to and from their places of employment; or
     - (B) for the purpose of transporting the applicant or a member of the applicant’s family who is chronically ill or has a disability; or
   - (ii) for an applicant who is a beneficiary where—
     - (A) there is no public transport reasonably available to the applicant; and
     - (B) the contract or arrangement to acquire the vehicle was entered into before the applicant became a beneficiary:
-- (i) revolving credit payments (as defined in subclause (7)) for a motor vehicle or other vehicle (for example, a bicycle) acquired in accordance with subclause (4) and where paragraph (h)(i) or (ii)(A) applies to the applicant and vehicle, and not exceeding (in terms of the rate of the payments, and either on a monthly or a weekly basis) the lesser of the maximum monthly payment (as defined in subclause (8)) and $81.56 per week:
+- (i) revolving credit payments (as defined in subclause (7)) for a motor vehicle or other vehicle (for example, a bicycle) acquired in accordance with subclause (4) and where paragraph (h)(i) or (ii)(A) applies to the applicant and vehicle, and not exceeding (in terms of the rate of the payments, and either on a monthly or a weekly basis) the lesser of the maximum monthly payment (as defined in subclause (8)) and $83.37 per week:
 - (j) the costs of public transport of the applicant and the applicant’s spouse or partner to and from their places of employment:
 - (k) the net costs of essential childcare (that is, the gross costs of essential childcare, as defined in subclause (12), minus any childcare assistance payable under [section 77](../../../act/public/2018/32-social-security-act-2018.md#DLM6783265) of the Act or by way of special assistance under [section 101](../../../act/public/2018/32-social-security-act-2018.md#DLM6783311) of the Act):
 - (l) essential expenses in respect of a child in the care of the applicant or the applicant’s spouse or partner for whom an orphan’s benefit or an unsupported child’s benefit is paid that are not able to be met from the total of that benefit and any disability allowance payable in respect of the child:
@@ -1957,9 +1957,9 @@ SR 2005/334 Schedule 1, [cls 5AA](https://github.com/joshmcarthur/nz-legislation
 
 (8) The **maximum monthly payment**, in relation to an item to which subclause (3)(c) or (i) or (10) applies, means 5% of the cash price of the item.
 
-(9) The payments (referred to in subclause (3)(e)(i)) to which this subclause applies are agreed period payments (as defined in subclause (6)) not exceeding $30.17 per week made in connection with the acquisition of 1 clothes dryer for a person for whom the costs of acquiring a clothes dryer are additional costs arising from the person’s disability.
+(9) The payments (referred to in subclause (3)(e)(i)) to which this subclause applies are agreed period payments (as defined in subclause (6)) not exceeding $30.84 per week made in connection with the acquisition of 1 clothes dryer for a person for whom the costs of acquiring a clothes dryer are additional costs arising from the person’s disability.
 
-(10) The payments (referred to in subclause (3)(e)(i)) to which this subclause applies are revolving credit payments (as defined in subclause (7)) for 1 clothes dryer, acquired in accordance with subclause (4), for a person for whom the costs of acquiring a clothes dryer are additional costs arising from the person’s disability, and not exceeding (in terms of the rate of the payments, and either on a monthly or a weekly basis) the lesser of the maximum monthly payment (as defined in subclause (8)) and $30.17 per week.
+(10) The payments (referred to in subclause (3)(e)(i)) to which this subclause applies are revolving credit payments (as defined in subclause (7)) for 1 clothes dryer, acquired in accordance with subclause (4), for a person for whom the costs of acquiring a clothes dryer are additional costs arising from the person’s disability, and not exceeding (in terms of the rate of the payments, and either on a monthly or a weekly basis) the lesser of the maximum monthly payment (as defined in subclause (8)) and $30.84 per week.
 
 (11) In subclause (3)(f) and (m), **telephone rental costs**—
 
@@ -1975,11 +1975,11 @@ SR 2005/334 [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/gui
 
 <details><summary>Amendment history</summary>
 
-- Regulation 71(3)(a): amended, on 1 April 2024, by [regulation 5(1)](../2024/10-social-security-amendment-regulations-2024.md#LMS937612) of the Social Security Amendment Regulations 2024 (SL 2024/10).
-- Regulation 71(3)(b) table: replaced, on 1 April 2024, by [regulation 5(2)](../2024/10-social-security-amendment-regulations-2024.md#LMS937612) of the Social Security Amendment Regulations 2024 (SL 2024/10).
-- Regulation 71(3)(d): amended, on 1 April 2024, by [regulation 5(3)](../2024/10-social-security-amendment-regulations-2024.md#LMS937612) of the Social Security Amendment Regulations 2024 (SL 2024/10).
-- Regulation 71(3)(h): amended, on 1 April 2024, by [regulation 5(4)](../2024/10-social-security-amendment-regulations-2024.md#LMS937612) of the Social Security Amendment Regulations 2024 (SL 2024/10).
-- Regulation 71(3)(i): amended, on 1 April 2024, by [regulation 5(4)](../2024/10-social-security-amendment-regulations-2024.md#LMS937612) of the Social Security Amendment Regulations 2024 (SL 2024/10).
+- Regulation 71(3)(a): amended, on 1 April 2025, by [regulation 5(1)](../2025/10-social-security-amendment-regulations-2025.md#LMS1025920) of the Social Security Amendment Regulations 2025 (SL 2025/10).
+- Regulation 71(3)(b) table: replaced, on 1 April 2025, by [regulation 5(2)](../2025/10-social-security-amendment-regulations-2025.md#LMS1025920) of the Social Security Amendment Regulations 2025 (SL 2025/10).
+- Regulation 71(3)(d): amended, on 1 April 2025, by [regulation 5(3)](../2025/10-social-security-amendment-regulations-2025.md#LMS1025920) of the Social Security Amendment Regulations 2025 (SL 2025/10).
+- Regulation 71(3)(h): amended, on 1 April 2025, by [regulation 5(4)](../2025/10-social-security-amendment-regulations-2025.md#LMS1025920) of the Social Security Amendment Regulations 2025 (SL 2025/10).
+- Regulation 71(3)(i): amended, on 1 April 2025, by [regulation 5(4)](../2025/10-social-security-amendment-regulations-2025.md#LMS1025920) of the Social Security Amendment Regulations 2025 (SL 2025/10).
 - Regulation 71(3)(n): inserted, on 1 July 2023, by [section 53](../../../act/public/2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825435) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Regulation 71(5)(a)(ii): replaced, on 4 September 2023, by [regulation 6](../2023/208-social-security-temporary-additional-supportnorth-island-weather-events-taa.md#LMS882110) of the Social Security (Temporary Additional Support—North Island Weather Events TAA Programme) Amendment Regulations 2023 (SL 2023/208).
 - Regulation 71(5)(a)(ii): amended, on 25 September 2023, by [regulation 6(a)](../2023/255-social-security-temporary-additional-supportsevere-weather-events-taa-programme.md#LMS904689) of the Social Security (Temporary Additional Support—Severe Weather Events TAA Programme) Amendment Regulations 2023 (SL 2023/255).
@@ -1989,8 +1989,8 @@ SR 2005/334 [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/gui
 - Regulation 71(5)(b)(iv): inserted, on 1 April 2024, by [regulation 5](../2024/26-social-security-temporary-additional-supportsevere-weather-events-taa-programme.md#LMS945648) of the Social Security (Temporary Additional Support—Severe Weather Events TAA Programme) Amendment Regulations 2024 (SL 2024/26).
 - Regulation 71(5)(c): inserted, on 30 March 2020, by [regulation 5](../2020/20-social-security-emergency-housing-and-transitional-housing-amendment.md#LMS311275) of the Social Security (Emergency Housing and Transitional Housing) Amendment Regulations 2020 (LI 2020/20).
 - Regulation 71(5)(d): inserted, on 30 March 2020, by [regulation 5](../2020/20-social-security-emergency-housing-and-transitional-housing-amendment.md#LMS311275) of the Social Security (Emergency Housing and Transitional Housing) Amendment Regulations 2020 (LI 2020/20).
-- Regulation 71(9): amended, on 1 April 2024, by [regulation 5(3)](../2024/10-social-security-amendment-regulations-2024.md#LMS937612) of the Social Security Amendment Regulations 2024 (SL 2024/10).
-- Regulation 71(10): amended, on 1 April 2024, by [regulation 5(3)](../2024/10-social-security-amendment-regulations-2024.md#LMS937612) of the Social Security Amendment Regulations 2024 (SL 2024/10).
+- Regulation 71(9): amended, on 1 April 2025, by [regulation 5(3)](../2025/10-social-security-amendment-regulations-2025.md#LMS1025920) of the Social Security Amendment Regulations 2025 (SL 2025/10).
+- Regulation 71(10): amended, on 1 April 2025, by [regulation 5(3)](../2025/10-social-security-amendment-regulations-2025.md#LMS1025920) of the Social Security Amendment Regulations 2025 (SL 2025/10).
 
 </details>
 
@@ -7274,30 +7274,30 @@ The following continue to be subject to these regulations (as in force immediate
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2: replaced, on 1 April 2024, by [regulation 6](../2024/10-social-security-amendment-regulations-2024.md#LMS937613) of the Social Security Amendment Regulations 2024 (SL 2024/10).
+- Schedule 2: replaced, on 1 April 2025, by [regulation 6](../2025/10-social-security-amendment-regulations-2025.md#LMS1025921) of the Social Security Amendment Regulations 2025 (SL 2025/10).
 
 </details>
 
 | **Item** | **Caregiver** |  | **Rate** |
 | --- | --- | --- | --- |
 | 1 | For a principal caregiver or temporary OB or UCB caregiver with 1 dependent child where household income before the deduction of income tax is— |  |  |
-|  | (a) | less than $1,062 a week | $6.38 per hour |
-|  | (b) | $1,062 or more but less than $1,934 a week | $5.09 per hour |
-|  | (c) | $1,934 or more but less than $2,095 a week | $3.56 per hour |
-|  | (d) | $2,095 or more but less than $2,257 a week | $1.99 per hour |
-|  | (e) | $2,257 or more a week | Nil |
+|  | (a) | less than $1,099 a week | $6.52 per hour |
+|  | (b) | $1,099 or more but less than $2,002 a week | $5.20 per hour |
+|  | (c) | $2,002 or more but less than $2,169 a week | $3.64 per hour |
+|  | (d) | $2,169 or more but less than $2,336 a week | $2.03 per hour |
+|  | (e) | $2,336 or more a week | Nil |
 | 2 | For a principal caregiver or temporary OB or UCB caregiver with 2 dependent children where household income before the deduction of income tax is— |  |  |
-|  | (a) | less than $1,221 a week | $6.38 per hour |
-|  | (b) | $1,221 or more but less than $2,225 a week | $5.09 per hour |
-|  | (c) | $2,225 or more but less than $2,401 a week | $3.56 per hour |
-|  | (d) | $2,401 or more but less than $2,579 a week | $1.99 per hour |
-|  | (e) | $2,579 or more a week | Nil |
+|  | (a) | less than $1,264 a week | $6.52 per hour |
+|  | (b) | $1,264 or more but less than $2,303 a week | $5.20 per hour |
+|  | (c) | $2,303 or more but less than $2,485 a week | $3.64 per hour |
+|  | (d) | $2,485 or more but less than $2,670 a week | $2.03 per hour |
+|  | (e) | $2,670 or more a week | Nil |
 | 3 | For a principal caregiver or temporary OB or UCB caregiver with 3 or more dependent children where household income before the deduction of income tax is— |  |  |
-|  | (a) | less than $1,368 a week | $6.38 per hour |
-|  | (b) | $1,368 or more but less than $2,482 a week | $5.09 per hour |
-|  | (c) | $2,482 or more but less than $2,692 a week | $3.56 per hour |
-|  | (d) | $2,692 or more but less than $2,902 a week | $1.99 per hour |
-|  | (e) | $2,902 or more a week | Nil |
+|  | (a) | less than $1,416 a week | $6.52 per hour |
+|  | (b) | $1,416 or more but less than $2,569 a week | $5.20 per hour |
+|  | (c) | $2,569 or more but less than $2,787 a week | $3.64 per hour |
+|  | (d) | $2,787 or more but less than $3,004 a week | $2.03 per hour |
+|  | (e) | $3,004 or more a week | Nil |
 
 <a id="LMS96982"></a>
 
@@ -8010,6 +8010,7 @@ In this Part, unless the context otherwise requires,—
   - (xii) payments received on or after 1 April 2022 but before the close of 31 March 2023, $3.89 per hour; and
   - (xiii) payments received on or after 1 April 2023 but before the close of 31 March 2024, $4.17 per hour; and
   - (xiv) payments received on or after 1 April 2024 but before the close of 31 March 2025, $4.36 per hour; and
+  - (xv) payments received on or after 1 April 2025 but before the close of 31 March 2026, $4.46 per hour; and
 - (b) the educator’s actual expenses per hour of providing a home-based education and care service to that child in accordance with the [Education (Early Childhood Services) Regulations 2008](../2008/204-education-early-childhood-services-regulations-2008.md#DLM1412500), verified by receipts and supporting documents that are needed to calculate those expenses and that are provided by the educator in a form acceptable to MSD.
 
 <details><summary>Amendment history</summary>
@@ -8020,6 +8021,7 @@ In this Part, unless the context otherwise requires,—
 - Schedule 8 clause 18(2)(a)(xii): inserted, on 1 April 2022, by [regulation 7](../2022/27-social-security-amendment-regulations-2022.md#LMS645125) of the Social Security Amendment Regulations 2022 (SL 2022/27).
 - Schedule 8 clause 18(2)(a)(xiii): inserted, on 1 April 2023, by [regulation 7](../2023/37-social-security-amendment-regulations-2023.md#LMS821717) of the Social Security Amendment Regulations 2023 (SL 2023/37).
 - Schedule 8 clause 18(2)(a)(xiv): inserted, on 1 April 2024, by [regulation 7](../2024/10-social-security-amendment-regulations-2024.md#LMS937614) of the Social Security Amendment Regulations 2024 (SL 2024/10).
+- Schedule 8 clause 18(2)(a)(xv): inserted, on 1 April 2025, by [regulation 7](../2025/10-social-security-amendment-regulations-2025.md#LMS1025922) of the Social Security Amendment Regulations 2025 (SL 2025/10).
 
 </details>
 
@@ -9013,6 +9015,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Social Security Amendment Regulations 2025](../2025/10-social-security-amendment-regulations-2025.md#LMS1025912) (SL 2025/10)
 
 [Social Security (Cash Assets and Income Exemptions—FamilyBoost) Amendment Regulations 2024](../2024/163-social-security-cash-assets-and-income-exemptionsfamilyboost-amendment.md#LMS981008) (SL 2024/163)
 
