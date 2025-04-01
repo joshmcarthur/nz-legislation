@@ -9,9 +9,9 @@ assent: "2021-08-16"
 
 # Reserve Bank of New Zealand Act 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/31-reserve-bank-of-new-zealand-act-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2021/31-reserve-bank-of-new-zealand-act-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2021/31-reserve-bank-of-new-zealand-act-2021.md) · [Official version](https://www.legislation.govt.nz/act/public/2021/31/en/2025-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/31-reserve-bank-of-new-zealand-act-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2021/31-reserve-bank-of-new-zealand-act-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2021/31-reserve-bank-of-new-zealand-act-2021.md) · [Official version](https://www.legislation.govt.nz/act/public/2021/31/en/2025-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 March 2025
+**Version as at:** 1 April 2025
 
 **Assent:** 16 August 2021
 
@@ -242,7 +242,7 @@ The purposes of this Act are to—
 
 **prudential legislation** means—
 
-- (a) the Banking (Prudential Supervision) Act 1989:
+- (a) the [Banking (Prudential Supervision) Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363):
 - (b) the [Insurance (Prudential Supervision) Act 2010](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478100):
 - (c) the [Non-bank Deposit Takers Act 2013](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3918902):
 - (d) the [Financial Market Infrastructures Act 2021](13-financial-market-infrastructures-act-2021.md#LMS102904):
@@ -346,6 +346,7 @@ This Act binds the Crown.
   - (ii) imposing prudential standards or other requirements; and
   - (iii) monitoring compliance with, investigating conduct that constitutes or may constitute a contravention of, and enforcing that legislation; and
   - (iv) taking appropriate action in respect of persons that have contravened, are contravening, or are likely to contravene that legislation or are otherwise in financial or other difficulties:
+- (ba) to manage and administer the depositor compensation scheme under the [Deposit Takers Act 2023](../2023/35-deposit-takers-act-2023.md#LMS469447), including doing the things set out in [section 195](../2023/35-deposit-takers-act-2023.md#LMS501260) of that Act:
 - (c) to monitor the financial system, including by collecting and analysing information and publishing statistics and other information in connection with the financial system (for example, publishing a financial stability report under [section 170](#LMS287215)); and
 - (d) to monitor the needs of the public for bank notes and coins; and
 - (e) to co-operate with—
@@ -372,6 +373,7 @@ This Act binds the Crown.
 <details><summary>Amendment history</summary>
 
 - Section 10(1)(a)(i): amended, on 20 December 2023, by [section 6](../2023/64-reserve-bank-of-new-zealand-economic-objective-amendment-act-2023.md#LMS926944) of the Reserve Bank of New Zealand (Economic Objective) Amendment Act 2023 (2023 No 64).
+- Section 10(1)(ba): inserted, on 1 April 2025, by [section 479(3)](../2023/35-deposit-takers-act-2023.md#LMS489275) of the Deposit Takers Act 2023 (2023 No 35).
 
 </details>
 
@@ -942,7 +944,14 @@ The board must ensure that the Bank complies with [subpart 8](#LMS287156).
 
 - (a) fit and proper standards issued under [section 36](../2010/111-insurance-prudential-supervision-act-2010.md#DLM3005124) of the Insurance (Prudential Supervision) Act 2010:
 - (b) solvency standards issued under [section 55](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478341) of the Insurance (Prudential Supervision) Act 2010:
-- (c) standards issued under [section 31](13-financial-market-infrastructures-act-2021.md#LMS114339) of the Financial Market Infrastructures Act 2021.
+- (c) standards issued under [section 31](13-financial-market-infrastructures-act-2021.md#LMS114339) of the Financial Market Infrastructures Act 2021:
+- (d) standards issued under [subpart 2](../2023/35-deposit-takers-act-2023.md#LMS469475) of Part 3 of the Deposit Takers Act 2023.
+
+<details><summary>Amendment history</summary>
+
+- Section 49(2) **standards** paragraph (d): inserted, on 1 April 2025, by [section 495(1)](../2023/35-deposit-takers-act-2023.md#LMS469483) of the Deposit Takers Act 2023 (2023 No 35).
+
+</details>
 
 ### Individual duties of members
 
@@ -2328,7 +2337,7 @@ If a notice is given under [section 138](#LMS287185), the MPC and the Bank are n
 
 (2) The Minister must, without further appropriation, pay to the Bank out of a Crown Bank Account the amount of any exchange losses (whether realised or unrealised) incurred by the Bank as a result of dealing in foreign exchange under [section 134](#LMS287183).
 
-1989 No 157[s 21](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM200008)
+1989 No 157 [s 21](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM200008)
 
 ### Foreign reserves management and co-ordination framework
 
@@ -3143,7 +3152,7 @@ The address for service in New Zealand of the Bank is the address of the head of
 - (a) consult with the Bank on the purpose and nature of the review; and
 - (b) consider any submissions made by the Bank on the proposed review.
 
-2004 No 115[s 132(1)–(3)](../2004/115-crown-entities-act-2004.md#DLM330500)
+2004 No 115 [s 132(1)–(3)](../2004/115-crown-entities-act-2004.md#DLM330500)
 
 <a id="LMS290134"></a>
 
@@ -4340,7 +4349,7 @@ An assessment of the expected regulatory impacts of any proposed policy must inc
 
 (2) If a relevant person is required to supply information under [section 262](#LMS287198) relating to the affairs of a natural person, the Bank must comply with the information privacy principles set out in [section 22](../2020/31-privacy-act-2020.md#LMS23342) of the Privacy Act 2020.
 
-1989 No 157[s 36(5)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM200025)
+1989 No 157 [s 36(5)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM200025)
 
 <a id="LMS320884"></a>
 
@@ -4611,7 +4620,7 @@ A reminder notice must be in the form prescribed in the regulations, and must in
 
 - (a) a law enforcement or regulatory agency:
 - (b) overseas central banks:
-- (c) Australian financial authorities prescribed under section 68A of the Banking (Prudential Supervision) Act 1989:
+- (c) Australian financial authorities prescribed under [section 68A](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM200337) of the Banking (Prudential Supervision) Act 1989:
 - (d) other overseas bodies that perform functions that correspond with, or are similar to, any of those conferred on the Bank.
 
 (3) However, the Bank may provide information to an overseas person or agency under this section only if the Bank is satisfied that appropriate protections are or will be in place for the purpose of maintaining the confidentiality of anything provided (in particular, information that is personal information within the meaning of the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193)).
@@ -4679,7 +4688,7 @@ The function of the council is to facilitate co-operation and co-ordination betw
 - (a) the Bank; and
 - (b) the Financial Markets Authority; and
 - (c) the Treasury; and
-- (d) the department that, with the authority of the Prime Minister, is responsible for the administration of the Financial Markets Conduct Act 2013; and
+- (d) the department that, with the authority of the Prime Minister, is responsible for the administration of the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503); and
 - (e) any other department, entity, or agency that joins the council with the agreement of a chairperson of the council.
 
 (2) A department, an entity, or an agency referred to in subsection (1)(e) may—
@@ -7047,6 +7056,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 [Reserve Bank of New Zealand (Economic Objective) Amendment Act 2023](../2023/64-reserve-bank-of-new-zealand-economic-objective-amendment-act-2023.md#LMS926928) (2023 No 64)
+
+Deposit Takers Act 2023 (2023 No 35): [sections 479(3)](../2023/35-deposit-takers-act-2023.md#LMS489275), [495(1)](../2023/35-deposit-takers-act-2023.md#LMS469483)
 
 Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
 
