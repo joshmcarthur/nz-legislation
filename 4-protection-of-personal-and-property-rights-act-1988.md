@@ -9,9 +9,9 @@ assent: "1988-03-11"
 
 # Protection of Personal and Property Rights Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/4/en/2024-10-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/4/en/2025-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 October 2024
+**Version as at:** 1 April 2025
 
 **Assent:** 12 March 1988
 
@@ -250,7 +250,7 @@ the court may, subject to subsection (2), by order, appoint any person (but only
 (2) No order may be made under this section in respect of either—
 
 - (a) any item of property that exceeds $25,000 in value, or such other amount as is, from time to time, prescribed by Order in Council for the purposes of this paragraph; or
-- (b) any income or benefit in excess, in any one year, of $38,800 or such other amount as is, from time to time, prescribed by Order in Council for the purposes of this paragraph.
+- (b) any income or benefit in excess, in any one year, of $40,000 or such other amount as is, from time to time, prescribed by Order in Council for the purposes of this paragraph.
 
 (3) Every person who administers any property, income, or benefit pursuant to an order made under this section shall do so in such a way as to enable or encourage the person for whom he or she is acting to exercise and develop such capacity as that person has to the greatest extent possible.
 
@@ -274,7 +274,7 @@ the court may, subject to subsection (2), by order, appoint any person (but only
 
 - Section 11(2): substituted, on 28 July 1997, by [section 2](../1997/52-protection-of-personal-and-property-rights-amendment-act-1997.md#DLM410710) of the Protection of Personal and Property Rights Amendment Act 1997 (1997 No 52).
 - Section 11(2)(a): $25,000 is the prescribed amount, on 3 October 2024, by [clause 4](../../../secondary-legislation/pco-drafted/2024/185-protection-of-personal-and-property-rights-order-2024.md#LMS984846) of the Protection of Personal and Property Rights Order 2024 (SL 2024/185).
-- Section 11(2)(b): $38,800 is the prescribed amount, on 3 October 2024, by [clause 5(1)](../../../secondary-legislation/pco-drafted/2024/185-protection-of-personal-and-property-rights-order-2024.md#LMS984847) of the Protection of Personal and Property Rights Order 2024 (SL 2024/185).
+- Section 11(2)(b): $40,000 is the prescribed amount, on 1 April 2025, by [clause 6(1)](../../../secondary-legislation/pco-drafted/2024/185-protection-of-personal-and-property-rights-order-2024.md#LMS984848) of the Protection of Personal and Property Rights Order 2024 (SL 2024/185).
 - Section 11(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
