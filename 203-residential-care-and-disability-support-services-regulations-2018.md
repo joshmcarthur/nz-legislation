@@ -10,9 +10,9 @@ gazetted: "2018-10-18"
 
 # Residential Care and Disability Support Services Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/203/en/2024-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/203/en/2025-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2024
+**Version as at:** 1 April 2025
 
 Patsy Reddy, Governor-General
 
@@ -147,13 +147,13 @@ SR 2005/183 [r 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (1) A clothing allowance is payable on, or as soon as is practicable after, 1 April of each year to both classes of persons specified in [section 71(a) and (b)](../../../act/public/2018/33-residential-care-and-disability-support-services-act-2018.md#LMS41676) of the Act.
 
-(2) The clothing allowance is $347.17.
+(2) The clothing allowance is $354.89.
 
 SR 2005/183 [r 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md)
 
 <details><summary>Amendment history</summary>
 
-- Regulation 8(2): amended, on 1 April 2024, by [regulation 4](../2024/13-residential-care-and-disability-support-services-amendment-regulations-2024.md#LMS937533) of the Residential Care and Disability Support Services Amendment Regulations 2024 (SL 2024/13).
+- Regulation 8(2): amended, on 1 April 2025, by [regulation 4](../2025/12-residential-care-and-disability-support-services-amendment-regulations-2025.md#LMS1025989) of the Residential Care and Disability Support Services Amendment Regulations 2025 (SL 2025/12).
 
 </details>
 
@@ -212,7 +212,7 @@ SR 2005/183 [r 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
     - (B) provided to the person being means assessed a high level of care that enabled the person being means assessed to remain in the community without receipt of home-based disability support services (as defined in [section 59](../../../act/public/2018/33-residential-care-and-disability-support-services-act-2018.md#LMS41658) of the Act); and
   - (ii) is not the spouse, partner, or dependent child of the person being means assessed; and
 - (d) is of an amount up to $8,000 for each 12-month period of care provided; and
-- (e) is not of an amount that, together with the amounts of any other gifts in recognition of care, exceeds the difference between $40,000 and the total value of all gifts allowable under regulation 10.
+- (e) is not of an amount that, together with the amounts of any other gifts in recognition of care, exceeds the difference between $40,000 and the total value of all gifts allowable under [regulation 10](#LMS95895).
 
 (3) If the person being means assessed and that person’s spouse or partner are both in long-term residential care, then the value of any gift in recognition of care gifted jointly by that person and that person’s spouse or partner in respect of the care they both received from the same person may be apportioned equally between the person being means assessed and that person’s spouse or partner.
 
@@ -399,13 +399,13 @@ SR 2005/183 [r 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 19 Personal allowance
 
-The personal allowance defined in [section 24(2)](../../../act/public/2018/33-residential-care-and-disability-support-services-act-2018.md#LMS41579) of the Act is $55.35 per week.
+The personal allowance defined in [section 24(2)](../../../act/public/2018/33-residential-care-and-disability-support-services-act-2018.md#LMS41579) of the Act is $56.58 per week.
 
 SR 2005/183 [r 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md)
 
 <details><summary>Amendment history</summary>
 
-- Regulation 19: amended, on 1 April 2024, by [regulation 5](../2024/13-residential-care-and-disability-support-services-amendment-regulations-2024.md#LMS937534) of the Residential Care and Disability Support Services Amendment Regulations 2024 (SL 2024/13).
+- Regulation 19: amended, on 1 April 2025, by [regulation 5](../2025/12-residential-care-and-disability-support-services-amendment-regulations-2025.md#LMS1025990) of the Residential Care and Disability Support Services Amendment Regulations 2025 (SL 2025/12).
 
 </details>
 
@@ -1129,7 +1129,7 @@ In this Part, unless the context otherwise requires,—
   - (ii) a person (**B**) who, during any lump sum eligibility period, is or was the spouse or partner of A and is or was entitled, under [regulation 191](202-social-security-regulations-2018.md#LMS96732) of the Social Security Regulations 2018, to an apportionment of any other benefit payable to A; and
 - (c) calculated after the deduction of the amount of the special benefit that was paid to A or B during any lump sum eligibility period
 
-**special benefit** means the special benefit as continued under [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (as saved by [clause 19](../../../act/public/2018/32-social-security-act-2018.md#DLM6784319)of Schedule 1 of the Social Security Act 2018)
+**special benefit** means the special benefit as continued under [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (as saved by [clause 19](../../../act/public/2018/32-social-security-act-2018.md#DLM6784319) of Schedule 1 of the Social Security Act 2018)
 
 **temporary additional support** means the benefit described in [section 61G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 or in [subpart 16](../../../act/public/2018/32-social-security-act-2018.md#DLM6783288) of Part 2 of the Social Security Act 2018.
 
@@ -1486,11 +1486,11 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-[Residential Care and Disability Support Services (Exempt Assets—FamilyBoost) Amendment Regulations 2024](../2024/164-residential-care-and-disability-support-services-exempt-assetsfamilyboost.md#LMS981066) (SL 2024/167)
+[Residential Care and Disability Support Services Amendment Regulations 2025](../2025/12-residential-care-and-disability-support-services-amendment-regulations-2025.md#LMS1025983) (SL 2025/12)
+
+[Residential Care and Disability Support Services (Exempt Assets—FamilyBoost) Amendment Regulations 2024](../2024/164-residential-care-and-disability-support-services-exempt-assetsfamilyboost.md#LMS981066) (SL 2024/164)
 
 [Residential Care and Disability Support Services Amendment Regulations (No 2) 2024](../2024/79-residential-care-and-disability-support-services-amendment-regulations-no-2-2024.md#LMS961782) (SL 2024/79)
-
-[Residential Care and Disability Support Services Amendment Regulations 2024](../2024/13-residential-care-and-disability-support-services-amendment-regulations-2024.md#LMS937527) (SL 2024/13)
 
 [Residential Care and Disability Support Services (Exempt Assets—Severe Weather Events) Amendment Regulations 2023](../2023/275-residential-care-and-disability-support-services-exempt-assetssevere-weather.md#LMS913196) (SL 2023/275)
 
