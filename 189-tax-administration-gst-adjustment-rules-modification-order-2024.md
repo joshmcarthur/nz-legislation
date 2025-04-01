@@ -10,7 +10,9 @@ gazetted: "2024-09-10"
 
 # Tax Administration (GST Adjustment Rules) Modification Order 2024
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/189-tax-administration-gst-adjustment-rules-modification-order-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2024/189-tax-administration-gst-adjustment-rules-modification-order-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2024/189-tax-administration-gst-adjustment-rules-modification-order-2024.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2024/189/en/2024-09-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/189-tax-administration-gst-adjustment-rules-modification-order-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2024/189-tax-administration-gst-adjustment-rules-modification-order-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2024/189-tax-administration-gst-adjustment-rules-modification-order-2024.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2024/189/en/2025-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 April 2025
 
 Cindy Kiro, Governor-General
 
@@ -19,6 +21,18 @@ Cindy Kiro, Governor-General
 At Wellington this 9th day of September 2024
 
 Present:<br>Her Excellency the Governor-General in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This order is administered by the Inland Revenue Department.
+
+<details><summary>Amendment history</summary>
+
+- Tax Administration (GST Adjustment Rules) Modification Order 2024: revoked, on the close of 31 March 2025, by [clause 3](#LMS985081).
+
+</details>
 
 This order is made under [section 6D](../../../act/public/1994/166-tax-administration-act-1994.md#LMS222062) of the [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md#DLM348342)—
 
@@ -198,4 +212,22 @@ Issued under the authority of the [Legislation Act 2019](../../../act/public/201
 
 Date of notification in *Gazette*: 10 September 2024.
 
-This order is administered by the Inland Revenue Department.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Tax Administration (GST Adjustment Rules) Modification Order 2024 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Tax Administration (GST Adjustment Rules) Modification Order 2024 (SL 2024/189): [clause 3](#LMS985081)
