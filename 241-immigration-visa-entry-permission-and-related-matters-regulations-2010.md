@@ -10,9 +10,9 @@ gazetted: "2010-08-12"
 
 # Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/241/en/2025-02-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/241/en/2025-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 February 2025
+**Version as at:** 1 April 2025
 
 Anand Satyanand, Governor-General
 
@@ -109,7 +109,16 @@ These regulations come into force at 2 am on 29 November 2010.
 
 **positioning aircraft crew** means a person who is travelling to New Zealand as a passenger (other than a transit passenger) on a commercial aircraft for the purpose of leaving New Zealand as aircraft crew in the course of a scheduled international service
 
-**positioning crew** means positioning aircraft crew or positioning cruise ship crew
+**positioning cargo ship crew** means a person who is travelling to New Zealand as a passenger (other than a transit passenger) on a commercial aircraft for the purpose of—
+
+- (a) leaving New Zealand as crew on one of the following ships:
+  - (i) a cargo ship in the ordinary course of business of the ship:
+  - (ii) a foreign ship authorised by the Minister of Transport under [section 198(2)](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM336787) of the Maritime Transport Act 1994 to carry coastal cargo (within the meaning of section 198(6) of that Act); or
+- (b) staying in New Zealand as crew on one of the following ships, and then leaving New Zealand as a passenger on a commercial aircraft:
+  - (i) a cargo ship in the ordinary course of business of the ship:
+  - (ii) a foreign ship authorised by the Minister of Transport under [section 198(2)](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM336787) of the Maritime Transport Act 1994 to carry coastal cargo (within the meaning of section 198(6) of that Act)
+
+**positioning crew** means positioning aircraft crew, positioning cargo ship crew, or positioning cruise ship crew
 
 **positioning cruise ship crew** means a person who is travelling to New Zealand as a passenger (other than a transit passenger) on a commercial aircraft for the purpose of—
 
@@ -148,7 +157,8 @@ These regulations come into force at 2 am on 29 November 2010.
 - Regulation 4(1) **military craft**: inserted, at 2 am on 29 November 2010, by [regulation 5(1)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317308) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
 - Regulation 4(1) **person who previously held a resident visa**: inserted, at 2 am on 29 November 2010, by [regulation 5(1)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317308) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
 - Regulation 4(1) **positioning aircraft crew**: inserted, on 1 July 2019, by [regulation 4](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210021) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
-- Regulation 4(1) **positioning crew**: inserted, on 1 July 2019, by [regulation 4](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210021) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
+- Regulation 4(1) **positioning cargo ship crew**: inserted, on 1 April 2025, by [regulation 4(1)](../2024/196-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#LMS982670) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 4) 2024 (SL 2024/196).
+- Regulation 4(1) **positioning crew**: replaced, on 1 April 2025, by [regulation 4(2)](../2024/196-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#LMS982670) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 4) 2024 (SL 2024/196).
 - Regulation 4(1) **positioning cruise ship crew**: inserted, on 1 July 2019, by [regulation 4](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210021) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
 - Regulation 4(1) **prescribed fee**: replaced, on 19 September 2014, by [regulation 4](../2014/283-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6233609) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2014 (LI 2014/283).
 - Regulation 4(1) **scheduled international service**: inserted, on 8 May 2017, by [regulation 4](../2017/52-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2017.md#DLM7177408) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2017 (LI 2017/52).
@@ -978,7 +988,7 @@ A person who holds a transit visa or to whom a transit visa waiver applies may b
 - (b) the applicant must apply for the visa in the normal way in accordance with the other provisions of these regulations and using the approved form; and
 - (c) any prescribed fee paid in relation to the application under [regulation 21](#DLM3148144) must be refunded or applied towards any application made in accordance with paragraph (b); and
 - (d) any immigration levy paid by the applicant in relation to the application under [regulation 21](#DLM3148144) must be refunded or applied towards any application made in accordance with paragraph (b); and
-- (e) any IVL paid by the applicant in relation to the application under regulation 21 must be refunded or applied towards any application made in accordance with paragraph (b).
+- (e) any IVL paid by the applicant in relation to the application under [regulation 21](#DLM3148144) must be refunded or applied towards any application made in accordance with paragraph (b).
 
 <details><summary>Amendment history</summary>
 
@@ -1214,11 +1224,15 @@ It is a condition of a visa waiver under [regulation 18](#DLM3148141) that the f
 
 - (a) cruise ship crew travelling in the ordinary course of business of the ship:
 - (b) aircraft crew of an aircraft on a flight between any other country or territory and New Zealand in the course of a scheduled international service:
-- (c) positioning crew.
+- (c) positioning crew:
+- (d) cargo ship crew travelling in the ordinary course of business of the ship between any foreign port and New Zealand:
+- (e) crew on a foreign ship authorised by the Minister of Transport under [section 198(2)](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM336787) of the Maritime Transport Act 1994 to carry coastal cargo (within the meaning of section 198(6) of that Act).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 23C: inserted, on 1 October 2019, by [regulation 5](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210041) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
+- Regulation 23C(d): inserted, on 1 April 2025, by [regulation 5](../2024/196-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#LMS982675) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 4) 2024 (SL 2024/196).
+- Regulation 23C(e): inserted, on 1 April 2025, by [regulation 5](../2024/196-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#LMS982675) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 4) 2024 (SL 2024/196).
 
 </details>
 
@@ -1241,8 +1255,8 @@ Unless [regulation 23C](#LMS261797) applies, it is a condition of a visa waiver 
 [Regulations 23B to 23D](#LMS261796) do not apply to—
 
 - (a) a citizen of Australia; or
-- (b) a person described in item 6 or 7 of [Schedule 1](#LMS261948); or
-- (c) a person described in item 3 or 4 of [Schedule 2](#DLM3148162).
+- (b) a person described in [item 6](#LMS261941) or [7](#LMS261942) of Schedule 1; or
+- (c) a person described in [item 3](#DLM3148165) or [4](#DLM3148166) of Schedule 2.
 
 <details><summary>Amendment history</summary>
 
@@ -1733,7 +1747,7 @@ No prescribed fee may be paid in cash unless accepted by special direction.
 - (c) the person is travelling on a United Nations laissez-passer that was issued by the Secretariat of the United Nations under the—
   - (i) United Nations Convention on the Privileges and Immunities of the United Nations, done at New York on 13 February 1946; or
   - (ii) United Nations Convention on the Privileges and Immunities of the Specialized Agencies of the United Nations, done at New York on 21 November 1947:
-- (d) the person is a domestic staff member of a person described in any of items 1 to 7 of [Schedule 5](#DLM3463820):
+- (d) the person is a domestic staff member of a person described in any of [items 1 to 7](#DLM3463821) of Schedule 5:
 - (e) the person is a member of, or a person associated with, a scientific programme or expedition under the auspices of a Contracting Party to the Antarctic Treaty (within the meaning of the [Antarctica Act 1960](../../../act/public/1960/47-antarctica-act-1960.md#DLM325093)) or a person to whom [section 5](../../../act/public/1960/47-antarctica-act-1960.md#DLM325218) of that Act applies:
 - (f) the person is a member of a visiting force (including a member of the civilian component of the visiting force) who is travelling to and arriving in New Zealand in the ordinary course of the person’s duty or employment:
 - (g) the person is a crew member of a military craft who, in the ordinary course of the person’s duty or employment, is transporting members of a visiting force (including members of the civilian component of the visiting force) to New Zealand:
@@ -2347,7 +2361,7 @@ A citizen of any of the following countries:
 - (v) Tuvalu:
 - (w) Vanuatu:
 - (x) Venezuela:
-- (y) a country specified in item 8(1) to (54) of [Schedule 2](#DLM3148162).
+- (y) a country specified in [item 8(1) to (54)](#DLM3148170) of Schedule 2.
 
 <details><summary>Amendment history</summary>
 
@@ -2512,6 +2526,42 @@ Positioning crew.
 
 </details>
 
+<a id="LMS1430965"></a>
+
+#### 7E
+
+Cargo ship passengers travelling between any foreign port and New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 item 7E: inserted, on 1 April 2025, by [regulation 8](../2024/196-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#LMS982662) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 4) 2024 (SL 2024/196).
+
+</details>
+
+<a id="LMS1430967"></a>
+
+#### 7F
+
+Cargo ship crew travelling in the ordinary course of business of the ship between any foreign port and New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 item 7F: inserted, on 1 April 2025, by [regulation 8](../2024/196-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#LMS982662) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 4) 2024 (SL 2024/196).
+
+</details>
+
+<a id="LMS1430968"></a>
+
+#### 7G
+
+Crew on a foreign ship authorised by the Minister of Transport under [section 198(2)](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM336787) of the Maritime Transport Act 1994 to carry coastal cargo (within the meaning of section 198(6) of that Act).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 item 7G: inserted, on 1 April 2025, by [regulation 8](../2024/196-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#LMS982662) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 4) 2024 (SL 2024/196).
+
+</details>
+
 <a id="DLM3148170"></a>
 
 #### 8
@@ -2613,10 +2663,10 @@ Citizens of the following countries, but only if the person concerned is seeking
 | --- | --- | --- | --- |
 | 1 | Cruise ship passengers travelling on board the ship if—<br>- (a) pratique has been granted to the ship (*see* [section 107](../../../act/public/1956/65-health-act-1956.md#DLM307713) of the Health Act 1956); and<br>- (b) the passengers—<br>- (i) have arrived in New Zealand; and<br>- (ii) hold an ETA or are exempted by [regulation 23E(a)](#LMS261799) from the requirement to hold one | Temporary visa | Until the earlier of—<br>- (a) the day and time the ship is given clearance to leave its last port of entry in New Zealand for that voyage; and<br>- (b) the expiry of 28 days (calculated on and from the day the ship arrives at its first port of entry in New Zealand on that voyage) |
 | 2 | Cruise ship crew travelling in the ordinary course of business of the ship if—<br>- (a) pratique has been granted to the ship (*see* [section 107](../../../act/public/1956/65-health-act-1956.md#DLM307713) of the Health Act 1956); and<br>- (b) the crew—<br>- (i) have arrived in New Zealand; and<br>- (ii) hold an ETA or are exempted by [regulation 23E(a)](#LMS261799) from the requirement to hold one | Temporary visa | Until the earlier of—<br>- (a) the day and time the ship is given clearance to leave its last port of entry in New Zealand for that voyage; and<br>- (b) the expiry of 28 days (calculated on and from the day the ship arrives at its first port of entry in New Zealand on that voyage) |
-| 3 | Cargo ship passengers travelling between any foreign port and New Zealand | Temporary visa | Until the earlier of—<br>- (a) the day and time the ship is given clearance to leave its last port of entry in New Zealand for that voyage; and<br>- (b) the expiry of 28 days (calculated on and from the day the ship arrives at its first port of entry in New Zealand on that voyage) |
-| 4 | Cargo ship crew travelling in the ordinary course of business of the ship, between any foreign port and New Zealand | Temporary visa | Until the earlier of—<br>- (a) the day and time the ship is given clearance to leave its last port of entry in New Zealand for that voyage; and<br>- (b) the expiry of 28 days (calculated on and from the day the ship arrives at its first port of entry in New Zealand on that voyage) |
+| 3 | Cargo ship passengers travelling between any foreign port and New Zealand who—<br>- (a) have arrived in New Zealand; and<br>- (b) hold an ETA or are exempted by [regulation 23E(a)](#LMS261799) from the requirement to hold one | Temporary visa | Until the earlier of—<br>- (a) the day and time the ship is given clearance to leave its last port of entry in New Zealand for that voyage; and<br>- (b) the expiry of 28 days (calculated on and from the day the ship arrives at its first port of entry in New Zealand on that voyage) |
+| 4 | Cargo ship crew travelling in the ordinary course of business of the ship between any foreign port and New Zealand who—<br>- (a) have arrived in New Zealand; and<br>- (b) hold an ETA or are exempted by [regulation 23E(a)](#LMS261799) from the requirement to hold one | Temporary visa | Until the earlier of—<br>- (a) the day and time the ship is given clearance to leave its last port of entry in New Zealand for that voyage; and<br>- (b) the expiry of 28 days (calculated on and from the day the ship arrives at its first port of entry in New Zealand on that voyage) |
 | 5 | *\[Revoked\]* |  |  |
-| 6 | Crew on a foreign ship authorised by the Minister of Transport under [section 198(2)](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM336787) of the Maritime Transport Act 1994 to carry coastal cargo (within the meaning of subsection (6) of that section) | Temporary visa | 28 days (the first day being the day on which the ship first arrives in New Zealand) |
+| 6 | Crew on a foreign ship authorised by the Minister of Transport under [section 198(2)](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM336787) of the Maritime Transport Act 1994 to carry coastal cargo (within the meaning of section 198(6) of that Act) who—<br>- (a) have arrived in New Zealand; and<br>- (b) hold an ETA or are exempted by [regulation 23E(a)](#LMS261799) from the requirement to hold one | Temporary visa | 28 days (the first day being the day on which the ship first arrives in New Zealand) |
 | 7 | Aircraft crew of an aircraft on a flight between any other country or territory and New Zealand in the course of a scheduled international service who—<br>- (a) have arrived in New Zealand; and<br>- (b) hold an ETA, unless exempted under [regulation 23E(a)](#LMS261799) | Temporary visa | 7 days (the first day being the day on which the aircraft first arrives in New Zealand) |
 | 8 | Aircraft crew of a private or commercial aircraft on a flight between any other country or territory and New Zealand that is not in the course of a scheduled international service | Temporary visa | 21 days (the first day being the day on which the aircraft first arrives in New Zealand) |
 | 9 | Members of a visiting force (including members of the civilian component of the visiting force) travelling to and arriving in New Zealand—<br>- (a) in the ordinary course of their duty or employment; and<br>- (b) on a military craft | Temporary visa | Until the earlier of—<br>- (a) the day that the holder ceases to be a member of the visiting force; and<br>- (b) the day that the holder’s duty or employment in New Zealand finishes |
@@ -2631,8 +2681,11 @@ Citizens of the following countries, but only if the person concerned is seeking
 - Schedule 3 item 1: replaced, on 18 March 2020, by [regulation 6](../2020/40-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2020.md#LMS324241) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2020 (LI 2020/40).
 - Schedule 3 item 2: replaced, on 18 March 2020, by [regulation 6](../2020/40-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2020.md#LMS324241) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2020 (LI 2020/40).
 - Schedule 3 item 3: inserted, on 1 October 2019, by [regulation 13(1)](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210053) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
+- Schedule 3 item 3: amended, on 1 April 2025, by [regulation 9(1)](../2024/196-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#LMS982690) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 4) 2024 (SL 2024/196).
 - Schedule 3 item 4: inserted, on 1 October 2019, by [regulation 13(1)](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210053) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
+- Schedule 3 item 4: amended, on 1 April 2025, by [regulation 9(2)](../2024/196-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#LMS982690) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 4) 2024 (SL 2024/196).
 - Schedule 3 item 5: revoked, on 9 November 2020, by [regulation 8](../2020/277-immigration-visa-entry-permission-and-related-matters-amendment-covid.md#LMS409409) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment (COVID-19—Applications and Fees) Regulations (No 2) 2020 (LI 2020/277).
+- Schedule 3 item 6: amended, on 1 April 2025, by [regulation 9(3)](../2024/196-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#LMS982690) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 4) 2024 (SL 2024/196).
 - Schedule 3 item 7: replaced, on 8 May 2017, by [regulation 9](../2017/52-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2017.md#DLM7177415) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2017 (LI 2017/52).
 - Schedule 3 item 7: amended, on 1 October 2019, by [regulation 13(2)](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210053) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
 - Schedule 3 item 8: inserted, on 8 May 2017, by [regulation 9](../2017/52-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2017.md#DLM7177415) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2017 (LI 2017/52).
