@@ -10,9 +10,9 @@ gazetted: "2001-06-28"
 
 # Local Electoral Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/145/en/2023-12-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/145/en/2025-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 December 2023
+**Version as at:** 1 April 2025
 
 Silvia Cartwright, Governor-General
 
@@ -210,22 +210,25 @@ The voting methods that may be used at an election or poll are—
 
 #### 10 Relevant date for inclusion of electors on roll
 
-(1) Residential electors are entitled to be included on the electoral roll (if compiled for use at a triennial general election) if, as at 7 July in the year in which a triennial general election is to be held, they are qualified under [section 23](../../../act/public/2001/35-local-electoral-act-2001.md#DLM93948) of the Act.
+(1) Residential electors are entitled to be included on the electoral roll (if compiled for use at a triennial general election) if, as at 18 June in the year in which a triennial general election is to be held, they are qualified under [section 23](../../../act/public/2001/35-local-electoral-act-2001.md#DLM93948) of the Act.
 
-(2) Ratepayer electors are entitled to be included on the electoral roll (if compiled for use at a triennial general election) if, in the period beginning on 2 March and ending with the close of 6 July in the year in which a triennial general election is to be held, they are qualified under [section 24](../../../act/public/2001/35-local-electoral-act-2001.md#DLM93949) of the Act.
+(2) Ratepayer electors are entitled to be included on the electoral roll (if compiled for use at a triennial general election) if, in the period beginning on 2 March and ending with the close of 17 June in the year in which a triennial general election is to be held, they are qualified under [section 24](../../../act/public/2001/35-local-electoral-act-2001.md#DLM93949) of the Act.
 
-(3) Residential electors are entitled to be included on the electoral roll (if compiled for use at an election to fill an extraordinary vacancy or vacancies, or at a poll that is not held in conjunction with a triennial general election) if, as at the 57th day before polling day, they are qualified under [section 23](../../../act/public/2001/35-local-electoral-act-2001.md#DLM93948) of the Act.
+(3) Residential electors are entitled to be included on the electoral roll (if compiled for use at an election to fill an extraordinary vacancy or vacancies, or at a poll that is not held in conjunction with a triennial general election) if, as at the 71st day before polling day, they are qualified under [section 23](../../../act/public/2001/35-local-electoral-act-2001.md#DLM93948) of the Act.
 
-(4) Ratepayer electors are entitled to be included on the electoral roll (if compiled for use at an election to fill an extraordinary vacancy or vacancies, or at a poll that is not held in conjunction with a triennial general election) if, as at the 57th day before polling day, they are qualified under [section 24](../../../act/public/2001/35-local-electoral-act-2001.md#DLM93949) of the Act.
+(4) Ratepayer electors are entitled to be included on the electoral roll (if compiled for use at an election to fill an extraordinary vacancy or vacancies, or at a poll that is not held in conjunction with a triennial general election) if, as at the 71st day before polling day, they are qualified under [section 24](../../../act/public/2001/35-local-electoral-act-2001.md#DLM93949) of the Act.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 10(1): amended, on 1 April 2025, by [section 30(1)](../../../act/public/2024/28-local-government-electoral-legislation-and-maori-wards-and-maori-constituencies.md#LMS962313) of the Local Government (Electoral Legislation and Māori Wards and Māori Constituencies) Amendment Act 2024 (2024 No 28).
 - Regulation 10(1): amended, on 16 October 2001, by [regulation 3(1)](315-local-electoral-amendment-regulations-2001.md#DLM88638) of the Local Electoral Amendment Regulations 2001 (SR 2001/315).
+- Regulation 10(2): amended, on 1 April 2025, by [section 30(2)](../../../act/public/2024/28-local-government-electoral-legislation-and-maori-wards-and-maori-constituencies.md#LMS962313) of the Local Government (Electoral Legislation and Māori Wards and Māori Constituencies) Amendment Act 2024 (2024 No 28).
 - Regulation 10(2): amended, on 16 October 2001, by [regulation 3(2)](315-local-electoral-amendment-regulations-2001.md#DLM88638) of the Local Electoral Amendment Regulations 2001 (SR 2001/315).
 - Regulation 10(3): added, on 16 October 2001, by [regulation 3(3)](315-local-electoral-amendment-regulations-2001.md#DLM88638) of the Local Electoral Amendment Regulations 2001 (SR 2001/315).
+- Regulation 10(3): amended, on 1 April 2025, by [section 30(3)](../../../act/public/2024/28-local-government-electoral-legislation-and-maori-wards-and-maori-constituencies.md#LMS962313) of the Local Government (Electoral Legislation and Māori Wards and Māori Constituencies) Amendment Act 2024 (2024 No 28).
 - Regulation 10(3): amended, on 29 June 2013, by [section 46](../../../act/public/2013/40-local-electoral-amendment-act-2013.md#DLM4803602) of the Local Electoral Amendment Act 2013 (2013 No 40).
 - Regulation 10(4): added, on 16 October 2001, by [regulation 3(3)](315-local-electoral-amendment-regulations-2001.md#DLM88638) of the Local Electoral Amendment Regulations 2001 (SR 2001/315).
-- Regulation 10(4): amended, on 29 June 2013, by [section 46](../../../act/public/2013/40-local-electoral-amendment-act-2013.md#DLM4803602) of the Local Electoral Amendment Act 2013 (2013 No 40).
+- Regulation 10(4): amended, on 1 April 2025, by [section 30(4)](../../../act/public/2024/28-local-government-electoral-legislation-and-maori-wards-and-maori-constituencies.md#LMS962313) of the Local Government (Electoral Legislation and Māori Wards and Māori Constituencies) Amendment Act 2024 (2024 No 28).
 
 </details>
 
@@ -422,11 +425,11 @@ Every application or nomination for enrolment as a ratepayer elector must be in 
 
 #### 21 Closing of roll
 
-Every electoral roll is to be treated as closed at the close of business on the 57th day before polling day.
+Every electoral roll is to be treated as closed at the close of business on the 71st day before polling day.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 21: amended, on 29 June 2013, by [section 46](../../../act/public/2013/40-local-electoral-amendment-act-2013.md#DLM4803602) of the Local Electoral Amendment Act 2013 (2013 No 40).
+- Regulation 21: amended, on 1 April 2025, by [section 31](../../../act/public/2024/28-local-government-electoral-legislation-and-maori-wards-and-maori-constituencies.md#LMS962354) of the Local Government (Electoral Legislation and Māori Wards and Māori Constituencies) Amendment Act 2024 (2024 No 28).
 
 </details>
 
@@ -434,13 +437,25 @@ Every electoral roll is to be treated as closed at the close of business on the 
 
 #### 22 Certification of roll
 
-Every electoral roll must be certified by the electoral officer under [section 51](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94323) of the Act before the 25th day before polling day.
+Every electoral roll must be certified by the electoral officer under [section 51](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94323) of the Act before the 36th day before polling day.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 22: amended, on 1 April 2025, by [section 32](../../../act/public/2024/28-local-government-electoral-legislation-and-maori-wards-and-maori-constituencies.md#LMS962355) of the Local Government (Electoral Legislation and Māori Wards and Māori Constituencies) Amendment Act 2024 (2024 No 28).
+
+</details>
 
 <a id="DLM55177"></a>
 
 #### 23 When roll in force
 
-Every electoral roll comes into force on the 25th day before polling day.
+Every electoral roll comes into force on the 36th day before polling day.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 23: amended, on 1 April 2025, by [section 33](../../../act/public/2024/28-local-government-electoral-legislation-and-maori-wards-and-maori-constituencies.md#LMS962356) of the Local Government (Electoral Legislation and Māori Wards and Māori Constituencies) Amendment Act 2024 (2024 No 28).
+
+</details>
 
 <a id="DLM55178"></a>
 
@@ -889,7 +904,7 @@ A candidate forfeits his or her deposit under [section 59](../../../act/public/2
 
 #### 51 Issue of voting documents
 
-(1) As soon as practicable after the 23rd day before the close of voting and, in any case, not later than the 17th day before the close of voting, the electoral officer must send to each elector on the electoral roll—
+(1) As soon as practicable after the 33rd day before the close of voting and, in any case, not later than the 19th day before the close of voting, the electoral officer must send to each elector on the electoral roll—
 
 - (a) the voting documents for any election or poll for which the elector is eligible to vote; and
 - (b) in the case of an election, the candidate profile statements as set out in [regulation 29](#DLM55185); and
@@ -903,6 +918,13 @@ A candidate forfeits his or her deposit under [section 59](../../../act/public/2
 - (b) at the elector's usual postal address if, to the electoral officer's knowledge, that address is different from the address shown on the roll.
 
 (3) The envelope referred to in subclause (1)(d) must include the information necessary to identify the elector on the electoral roll to whom the voting documents have been sent.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 51(1): amended, on 1 April 2025, by [section 34(a)](../../../act/public/2024/28-local-government-electoral-legislation-and-maori-wards-and-maori-constituencies.md#LMS962357) of the Local Government (Electoral Legislation and Māori Wards and Māori Constituencies) Amendment Act 2024 (2024 No 28).
+- Regulation 51(1): amended, on 1 April 2025, by [section 34(b)](../../../act/public/2024/28-local-government-electoral-legislation-and-maori-wards-and-maori-constituencies.md#LMS962357) of the Local Government (Electoral Legislation and Māori Wards and Māori Constituencies) Amendment Act 2024 (2024 No 28).
+
+</details>
 
 <a id="DLM55652"></a>
 
@@ -1729,7 +1751,7 @@ A candidate forfeits his or her deposit under [section 59](../../../act/public/2
 
 #### 96 Issue of voting documents
 
-(1) As soon as practicable after the 23rd day before the close of voting and, in any case, not later than the 17th day before the close of voting, the electoral officer must send to each elector on the electoral roll—
+(1) As soon as practicable after the 33rd day before the close of voting and, in any case, not later than the 19th day before the close of voting, the electoral officer must send to each elector on the electoral roll—
 
 - (a) the voting documents for any election or poll for which the elector is eligible to vote; and
 - (b) in the case of an election, the candidate profile statements as set out in [regulation 29](#DLM55185); and
@@ -1747,6 +1769,8 @@ A candidate forfeits his or her deposit under [section 59](../../../act/public/2
 <details><summary>Amendment history</summary>
 
 - Regulation 96: substituted, on 13 December 2002, by [regulation 20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) of the Local Electoral Amendment Regulations 2002 (SR 2002/399).
+- Regulation 96(1): amended, on 1 April 2025, by [section 35(a)](../../../act/public/2024/28-local-government-electoral-legislation-and-maori-wards-and-maori-constituencies.md#LMS962358) of the Local Government (Electoral Legislation and Māori Wards and Māori Constituencies) Amendment Act 2024 (2024 No 28).
+- Regulation 96(1): amended, on 1 April 2025, by [section 35(b)](../../../act/public/2024/28-local-government-electoral-legislation-and-maori-wards-and-maori-constituencies.md#LMS962358) of the Local Government (Electoral Legislation and Māori Wards and Māori Constituencies) Amendment Act 2024 (2024 No 28).
 
 </details>
 
@@ -3515,6 +3539,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Local Government (Electoral Legislation and Māori Wards and Māori Constituencies) Amendment Act 2024 (2024 No 28): [Part 3](../../../act/public/2024/28-local-government-electoral-legislation-and-maori-wards-and-maori-constituencies.md#LMS962359)
 
 [Local Electoral Amendment Regulations 2023](../2023/236-local-electoral-amendment-regulations-2023.md#LMS884082) (SL 2023/236)
 
