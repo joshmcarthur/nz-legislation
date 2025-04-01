@@ -9,9 +9,9 @@ assent: "2022-03-11"
 
 # Russia Sanctions Act 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/6-russia-sanctions-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/6-russia-sanctions-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/6-russia-sanctions-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/6/en/2023-07-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/6-russia-sanctions-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/6-russia-sanctions-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/6-russia-sanctions-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/6/en/2025-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 July 2023
+**Version as at:** 1 April 2025
 
 **Assent:** 11 March 2022
 
@@ -428,7 +428,7 @@ must, as soon as practicable after forming that suspicion (but no later than 3 w
 
 (2) The Commissioner, constables, and employees of the Police or the Ministry must not disclose any information to which this section applies except for the purposes of the enforcement of this Act or any regulations made under this Act, or for the purposes of the detection, investigation, or prosecution of an offence against [section 24](#LMS652963).
 
-(3) Nothing in subsection (2) limits the provision of assistance under the Mutual Assistance in Criminal Matters Act 1992.
+(3) Nothing in subsection (2) limits the provision of assistance under the [Mutual Assistance in Criminal Matters Act 1992](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM273056).
 
 (4) No person may disclose, in any judicial proceeding (within the meaning of [section 108](../1961/43-crimes-act-1961.md#DLM328793) of the Crimes Act 1961), any information to which this section applies unless the Judge or the person presiding at the proceeding is satisfied that the disclosure of the information is necessary in the interests of justice.
 
@@ -692,6 +692,7 @@ All the provisions of the [Customs and Excise Act 2018](../2018/4-customs-and-ex
 - (c) the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569):
 - (d) the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920):
 - (e) the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md):
+- (ea) the [Deposit Takers Act 2023](../2023/35-deposit-takers-act-2023.md#LMS469447):
 - (f) the [Financial Markets Authority Act 2011](../2011/5-financial-markets-authority-act-2011.md#DLM3231004):
 - (g) the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503):
 - (h) the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400):
@@ -719,6 +720,7 @@ All the provisions of the [Customs and Excise Act 2018](../2018/4-customs-and-ex
 
 <details><summary>Amendment history</summary>
 
+- Section 31(3)(ea): inserted, on 1 April 2025, by [section 495(1)](../2023/35-deposit-takers-act-2023.md#LMS469483) of the Deposit Takers Act 2023 (2023 No 35).
 - Section 31(3)(ia): inserted, on 17 May 2022, by [regulation 8(1)](../../../secondary-legislation/pco-drafted/2022/137-russia-sanctions-amendment-regulations-no-5-2022.md#LMS693176) of the Russia Sanctions Amendment Regulations (No 5) 2022 (SL 2022/137).
 - Section 31(3)(ka): inserted, on 21 July 2023, by [regulation 8](../../../secondary-legislation/pco-drafted/2023/174-russia-sanctions-amendment-regulations-no-6-2023.md#LMS870018) of the Russia Sanctions Amendment Regulations (No 6) 2023 (SL 2023/174).
 - Section 31(3)(na): inserted, on 17 May 2022, by [regulation 8(2)](../../../secondary-legislation/pco-drafted/2022/137-russia-sanctions-amendment-regulations-no-5-2022.md#LMS693176) of the Russia Sanctions Amendment Regulations (No 5) 2022 (SL 2022/137).
@@ -833,5 +835,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 Russia Sanctions Amendment Regulations (No 6) 2023 (SL 2023/174): [regulation 8](../../../secondary-legislation/pco-drafted/2023/174-russia-sanctions-amendment-regulations-no-6-2023.md#LMS870018)
+
+Deposit Takers Act 2023 (2023 No 35): [section 495(1)](../2023/35-deposit-takers-act-2023.md#LMS469483)
 
 Russia Sanctions Amendment Regulations (No 5) 2022 (SL 2022/137): [regulation 8](../../../secondary-legislation/pco-drafted/2022/137-russia-sanctions-amendment-regulations-no-5-2022.md#LMS693176)
