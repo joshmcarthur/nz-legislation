@@ -9,9 +9,9 @@ assent: "2011-08-29"
 
 # Student Loan Scheme Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/62-student-loan-scheme-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/62/en/2025-03-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/62-student-loan-scheme-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/62/en/2025-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 March 2025
+**Version as at:** 1 April 2025
 
 **Assent:** 29 August 2011
 
@@ -87,7 +87,7 @@ The purposes of this Act are to—
 
 **base interest rate** means the interest rate that applies for a tax year, calculated in accordance with the formula—
 
-a% = b% + 0.74%
+a% = b% + 1.74%
 
 where—
 
@@ -307,6 +307,7 @@ where—
 - Section 4(1) **adjusted net income**: amended (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 6(1)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682917) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 4(1) **annual gross income**: repealed, on 1 April 2014 (applying for 2014–2015 and later tax years), by [section 71](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683058) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 4(1) **annual total deduction**: repealed, on 1 April 2014 (applying for 2014–2015 and later tax years), by [section 71](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683058) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 4(1) **base interest rate** formula: amended, on 1 April 2025, by [section 44(2)](../2024/19-taxation-budget-measures-act-2024.md#LMS964822) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
 - Section 4(1) **borrower deduction**: replaced (with effect on 1 April 2012), on 8 March 2014, by [section 4](../2014/6-student-loan-scheme-amendment-act-2014.md#DLM5534917) of the Student Loan Scheme Amendment Act 2014 (2014 No 6).
 - Section 4(1) **charity**: replaced, on 14 May 2016, by [section 4(2)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656120) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 4(1) **chief executive**: amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
@@ -7130,6 +7131,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9): [sections 258–261](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1030150)
+
+Taxation (Budget Measures) Act 2024 (2024 No 19): [section 44](../2024/19-taxation-budget-measures-act-2024.md#LMS964822)
 
 Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10): [sections 265](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544293), [266](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544294)
 
