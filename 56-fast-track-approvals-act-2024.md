@@ -9,11 +9,19 @@ assent: "2024-12-23"
 
 # Fast-track Approvals Act 2024
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/56-fast-track-approvals-act-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2024/56-fast-track-approvals-act-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2024/56-fast-track-approvals-act-2024.md) · [Official version](https://www.legislation.govt.nz/act/public/2024/56/en/2024-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/56-fast-track-approvals-act-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2024/56-fast-track-approvals-act-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2024/56-fast-track-approvals-act-2024.md) · [Official version](https://www.legislation.govt.nz/act/public/2024/56/en/2025-04-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 4 April 2025
 
 **Assent:** 23 December 2024
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Ministry for the Environment.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -1022,7 +1030,7 @@ If the Minister receives a referral application from the responsible agency unde
 (2) If the decisions are to accept the referral application and refer a project, the responsible agency must also give written notice to—
 
 - (a) the panel convener; and
-- (b) any iwi authorities or Treaty settlement entities (other than those that must be notified under subsection (1)(b)) that the Minister considers have an interest in the matter; and
+- (b) any iwi authorities or Treaty settlement entities (other than those that must be notified under subsection (1)(a)(ii)) that the Minister considers have an interest in the matter; and
 - (c) the EPA; and
 - (d) if a proposed approval would require an aquaculture decision under [section 80](#LMS985132), the relevant chief executive; and
 - (e) the relevant administering agencies.
@@ -1046,6 +1054,12 @@ If the Minister receives a referral application from the responsible agency unde
 - (d) if a report was obtained under [section 19](#LMS978270), that report.
 
 2020 No 35 [s 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md); 2023 No 46 Schedule 10 [cl 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 28(2)(b): editorial change made by the PCO, on 12 May 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(iii)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="LMS970111"></a>
 
@@ -1135,7 +1149,7 @@ If the Minister receives a referral application from the responsible agency unde
 
 #### 33 Land exchange application lodged with Director-General of Conservation
 
-(1) Before lodging the substantive application, the authorised person for the project must lodge with the Department of Conservation a land exchange application that consists of—
+(1) Before lodging the substantive application, the authorised person for the project must lodge with the Director-General of Conservation a land exchange application that consists of—
 
 - (a) the information set out in [clause 24](#LMS1003389) of Schedule 6; and
 - (b) the information relevant to the land exchange that,—
@@ -1148,6 +1162,12 @@ If the Minister receives a referral application from the responsible agency unde
 (3) The information must not be lodged unless any fee, charge, or levy payable under regulations in respect of the land exchange application is paid.
 
 (4) If there is more than 1 authorised person for a project, any 1 of the authorised persons may comply with subsection (1) on behalf of all of them (and, if that occurs, each reference in [sections 34](#LMS1008289) to [36](#LMS1001165) to the applicant must be read as a reference to that authorised person).
+
+<details><summary>Amendment history</summary>
+
+- Section 33(1): editorial change made by the PCO, on 12 May 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(i)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="LMS1008289"></a>
 
@@ -1266,7 +1286,7 @@ At any time before the Director-General of Conservation provides a report under 
 
 - (a) the project needs to be progressed urgently; and
 - (b) there is a risk that, if a substantive application for the project is lodged, a panel may not be set up within a period that reflects the urgency of the project; and
-- (c) there is no information before the Minister to indicate that the substantive application would be a competing application.
+- (c) there is no information before the Minister to indicate that the substantive application would have a competing application.
 
 (4) The Minister must give written notice of a decision under this section, and the reasons for it, to—
 
@@ -1281,6 +1301,12 @@ At any time before the Director-General of Conservation provides a report under 
 - (b) give the written agreement referred to in subsection (1)(b).
 
 (6) *See* [section 50(2)](#LMS1015668) (which relates to setting up panels for priority projects).
+
+<details><summary>Amendment history</summary>
+
+- Section 38(3)(c): editorial change made by the PCO, on 12 May 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(i)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="LMS1005726"></a>
 
@@ -1443,7 +1469,7 @@ If a substantive application seeks an approval under this Act,—
 
 (3) The requirements referred to in subsection (1)(e)(ii) are those set out in,—
 
-- (a) for an approval described in [section 42(4)(a)](#LMS981887) (resource consent), [clauses 5](#LMS985251) to [8](#LMS985254) of Schedule 5:
+- (a) for an approval described in [section 42(4)(a)](#LMS981887) (resource consent), [clauses 5 to 9](#LMS985251) of Schedule 5:
 - (b) for an approval described in [section 42(4)(b)](#LMS981887) (change or cancellation of resource consent condition), [clause 10](#LMS1002375) of Schedule 5:
 - (c) for an approval described in [section 42(4)(c)](#LMS981887) (certificate of compliance), [clause 11](#LMS990208) of Schedule 5:
 - (d) for an approval described in [section 42(4)(d)](#LMS981887) (designation), [clause 12](#LMS985255) of Schedule 5:
@@ -1460,6 +1486,12 @@ If a substantive application seeks an approval under this Act,—
 (4) The EPA must approve an application form for the purposes of this section and ensure that it is made available on an internet site administered by or on behalf of the EPA.
 
 2020 No 35 Schedule 6 [cl 2(2), (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md); 2023 No 46 Schedule 10 [cl 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 43(3)(a): editorial change made by the PCO, on 12 May 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(i) and (iii)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="LMS1012124"></a>
 
@@ -2104,9 +2136,16 @@ There is no requirement for a panel to hold a hearing in respect of a substantiv
 
 <a id="LMS1015669"></a>
 
-#### 73 Sections 74 and 78 apply to concession, land exchange, and access arrangement
+#### 73 Sections 74 to 78 apply to concession, land exchange, and access arrangement
 
-[Sections 74](#LMS1015670) and [78](#LMS1003408) apply to an approval described in [section 42(4)(e), (f), (l), or (m)](#LMS981887) (concession, land exchange, or access arrangement).
+Sections [74 to 78](#LMS1015670) apply to an approval described in [section 42(4)(e), (f), (l), or (m)](#LMS981887) (concession, land exchange, or access arrangement).
+
+<details><summary>Amendment history</summary>
+
+- Section 73 heading: editorial change made by the PCO, on 12 May 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(iii)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 73: editorial change made by the PCO, on 12 May 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(iii)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="LMS1015670"></a>
 
@@ -2456,7 +2495,13 @@ Despite [section 90](#LMS1015671), if information sensitive to an iwi or a hapū
 
 (3) In complying with subsection (1), the EPA may withhold information if the EPA is satisfied that there would be good reason to withhold the information under the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) if the information were requested under that Act.
 
-2020 No 35 Schedule 6 [cl 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md); 2023 No 46 Schedule 10 [cl 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+2020 No 35 Schedule 6 [cl 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md); 2023 No 46 Schedule 10 [cl 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 93 compare note: editorial change made by the PCO, on 12 May 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(iii)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="LMS970055"></a>
 
@@ -2676,7 +2721,7 @@ To avoid doubt, no right of appeal, review, or reconsideration under a specified
 
 #### 103 Interpretation
 
-In [subpart 2](#LMS970111) and [sections 104](#LMS1015675) to [112](#LMS1013721), unless the context otherwise requires,—
+In [subpart 2](#LMS970111) and [sections 104 to 112](#LMS1015675), unless the context otherwise requires,—
 
 **administering agency** has the meaning given in [section 4(1)](#LMS943260), and also includes the Ministry for Primary Industries, the Office for Māori Crown Relations—Te Arawhiti, and the Ministry of Māori Development—Te Puni Kōkiri in relation to their functions, duties, and powers under this Act
 
@@ -2828,7 +2873,7 @@ In [subpart 2](#LMS970111) and [sections 104](#LMS1015675) to [112](#LMS1013721)
 (2) Regulations made for a purpose described in subsection (1) must—
 
 - (a) specify the persons primarily responsible for paying the levy; and
-- (b) specify the amount of the levy or a method of calculating or ascertaining the amount of the levy:
+- (b) specify the amount of the levy or a method of calculating or ascertaining the amount of the levy; and
 - (c) specify whether the levy is payable at the time of lodging a referral application, substantive application, both applications, or at some other time.
 
 (3) Regulations made for a purpose described in subsection (1) may,—
@@ -2862,6 +2907,12 @@ In [subpart 2](#LMS970111) and [sections 104](#LMS1015675) to [112](#LMS1013721)
 | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 109(2)(b): editorial change made by the PCO, on 12 May 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(ii)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="LMS1015678"></a>
 
@@ -3253,7 +3304,7 @@ The following may not be lodged before 7 February 2025:
 | Tararua Wind Power Limited | Waikokowai Wind Farm | Construct and operate a wind farm comprising approximately 51 wind turbines, and connect and supply electricity to the national grid | Rotowaro Road, near Glen Afton and Pukemiro, 10 kilometres west of Huntly |
 | Tararua Wind Power Limited | Tararua Wind Farm Repowering | Disestablish and remove approximately 134 existing wind turbines, construct and operate approximately 43 new turbines, including works to connect and supply electricity to the national grid, and works to widen existing local roads approaching the site from the state highway | Foothills of the Tararua Range, south of the Manawatu Gorge and north of the Pahiatua Track, 5.5 kilometres west of Woodville |
 | Tauhara North No.2 Trust | Rotokawa Solar Farm | Construct and operate a solar farm across approximately 362 hectares, and connect and supply electricity to the national grid | 362 hectares at 162 Rapids Road, Rotokawa, Taupō |
-| Tauriko Property Group Limited Partnership | Mt Welcome, Pukerua Bay, Porirua | In stages, develop approximately 900 residential allotments, a commercial centre, and associated infrastructure, including a water reservoir, wastewater storage facilities, roading, and improved pedestrian and cycle trails to Pukerua Bay Village | 422A and 422B State Highway 59, Pukerua Bay, Porirua |
+| Pukerua Property Group Limited Partnership | Mt Welcome, Pukerua Bay, Porirua | In stages, develop approximately 900 residential allotments, a commercial centre, and associated infrastructure, including a water reservoir, wastewater storage facilities, roading, and improved pedestrian and cycle trails to Pukerua Bay Village | 422A and 422B State Highway 59, Pukerua Bay, Porirua |
 | Tauriko Property Group Limited Partnership | Tauriko West by Tauriko Property Group | Develop approximately 1,250 residential dwellings | 132 hectares at Redwood Lane and State Highway 29, east of the Wairoa River, Tauriko, Tauranga |
 | Te Ārai South Joint Venture (Ngāti Manuhiri Settlement Trust and Te Ārai South Holdings Limited) | Integrated Development Plan for Te Ārai South Precinct and Regional Park | In stages, develop Te Ārai South Precinct and Regional Park, comprising—<br>- expanding the existing land-based sand mining operations to enable the extraction of up to approximately 300,000 cubic metres of sand per annum<br>- developing the Te Ārai Regional Park and establishing a Ngāti Manuhiri Te Ārai Regional Park “gateway village” visitor development, including approximately 180 accommodation units<br>- developing approximately 420 residential, papakāinga, retirement, and worker accommodation units (in stages)<br>- land-based aquaculture development operations | Te Ārai South Precinct, Te Ārai, Auckland |
 | Te Aupouri Fisheries Management Limited | Muriwhenua Aquaculture | In stages, develop 9 shellfish farms for commercial and research purposes, including constructing and operating seabed, subsurface, and surface marine-farming infrastructure and associated marine safety and navigation infrastructure | 25,000 hectares (total) across 9 sites in the Northland coastal marine area: Cape Reinga / Te Rerenga Wairua, Motuopao, Murimoto, Ōtaipango / Henderson Bay, Te Kowhai Bay, Houhora Bay, Karikari Peninsula, Kaimaumau East Beach, and Te Oneroa-a-Tōhe / Ninety Mile Beach |
@@ -3282,6 +3333,12 @@ The following may not be lodged before 7 February 2025:
 | Winstone Aggregates (a division of Fletcher Concrete and Infrastructure Limited) | Flat Top Quarry Development | Expand the existing quarry to enable the extraction of approximately 9.2 million cubic metres of rock resource | 560 Haruru Road, Kaukapakapa, Auckland |
 | Winstone Aggregates (a division of Fletcher Concrete and Infrastructure Limited) | Hunua Quarry Development | Expand the existing quarry to increase annual quarry production to approximately 5.4 million tonnes of aggregate, and to enable the extraction of aggregate for a further 80 years | 489 Hunua Road, Hunua, 5 kilometres southeast of Papakura, South Auckland |
 | Winton Land Limited | Sunfield | Develop approximately 3,400 residential dwellings, an approximately 7.6 hectare town centre, retail and healthcare buildings, 3 retirement villages (with approximately 600 independent living units and care beds), approximately 27.7 hectares of open spaces, green links, recreation parks and reserves, and enable the potential development of a school | 244.5 hectares at Old Wairoa Road, Cosgrave Road, and Airfield Road, between Takanini and Papakura, Auckland |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Mt Welcome, Pukerua Bay, Porirua: amended, on 4 April 2025, by [clause 4](../../../secondary-legislation/pco-drafted/2025/56-fast-track-approvals-pukerua-property-group-limited-partnership-order-2025.md#LMS1033023) of the Fast-track Approvals (Pukerua Property Group Limited Partnership) Order 2025 (SL 2025/56).
+
+</details>
 
 <a id="LMS943348"></a>
 
@@ -5764,18 +5821,22 @@ After [section 17(4)(a)](../2010/24-waikato-tainui-raupatu-claims-waikato-river-
 
 > - (aa) Fast-track Approvals Act 2024:
 
-**Legislative history**
+**Notes**
 
-2024-03-07 Introduction (Bill 31–1), first reading and referral to Environment Committee
+### 1 General
 
-2024-10-18 Reported from Environment Committee (Bill 31–2)
+This is a consolidation of the Fast-track Approvals Act 2024 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2024-11-13 Second reading
+### 2 Legal status
 
-2024-12-10 Committee of the whole House (Bill 31–3)
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-2024-12-17 Third reading
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-2024-12-23 Royal assent
+### 3 Editorial and format changes
 
-This Act is administered by the Ministry for the Environment.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+[Fast-track Approvals (Pukerua Property Group Limited Partnership) Order 2025](../../../secondary-legislation/pco-drafted/2025/56-fast-track-approvals-pukerua-property-group-limited-partnership-order-2025.md#LMS1033017) (SL 2025/56)
