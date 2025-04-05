@@ -9,9 +9,9 @@ assent: "1958-09-18"
 
 # Geneva Conventions Act 1958
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/19-geneva-conventions-act-1958.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1958/19-geneva-conventions-act-1958.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1958/19-geneva-conventions-act-1958.md) · [Official version](https://www.legislation.govt.nz/act/public/1958/19/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/19-geneva-conventions-act-1958.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1958/19-geneva-conventions-act-1958.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1958/19-geneva-conventions-act-1958.md) · [Official version](https://www.legislation.govt.nz/act/public/1958/19/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 5 April 2025
 
 **Assent:** 18 September 1958
 
@@ -53,7 +53,7 @@ This Act may be cited as the Geneva Conventions Act 1958.
 
 **the Fourth Convention** means the Geneva Convention relative to the Protection of Civilian Persons in Time of War, adopted at Geneva on 12 August 1949, a copy of which Convention (not including the annexes to that Convention) is set out in [Schedule 4](#DLM318914)
 
-**New Zealand aircraft** means any aircraft that is registered or required to be registered in New Zealand under the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md); and includes any aircraft belonging to or in the service of the Sovereign in right of New Zealand, whether a civil or a military aircraft
+**New Zealand aircraft** means any aircraft that is registered or required to be registered in New Zealand under the [Civil Aviation Act 2023](../2023/10-civil-aviation-act-2023.md#LMS49344); and includes any aircraft belonging to or in the service of the Sovereign in right of New Zealand, whether a civil or a military aircraft
 
 **New Zealand ship** means a New Zealand ship or ship belonging to the Sovereign as those terms are defined in the Shipping and Seamen Act 1952; and includes an unregistered ship which is by Part 12 of that Act required to be registered in New Zealand or in some other Commonwealth country
 
@@ -76,8 +76,8 @@ This Act may be cited as the Geneva Conventions Act 1958.
 <details><summary>Amendment history</summary>
 
 - Section 2(1) **court**: repealed, on 1 July 2009, by [section 87](../2007/101-court-martial-act-2007.md#DLM1002056) of the Court Martial Act 2007 (2007 No 101).
+- Section 2(1) **New Zealand aircraft**: amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 2(1) **New Zealand aircraft**: editorial change made by the PCO, on 29 October 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
-- Section 2(1) **New Zealand aircraft**: amended, on 1 September 1990, pursuant to [section 101(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990 (1990 No 98).
 - Section 2(1) **New Zealand ship**: editorial change made by the PCO, on 29 October 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 2(1) **the Protecting Power**: amended, on 23 April 2014, by [section 4(1)](../2012/96-geneva-conventions-third-protocolred-crystal-emblem-amendment-act-2012.md#DLM2827811) of the Geneva Conventions (Third Protocol—Red Crystal Emblem) Amendment Act 2012 (2012 No 96).
 - Section 2(1) **the Protocols**: inserted, on 10 July 1987, by section 3(1) of the Geneva Conventions Amendment Act 1987 (1987 No 144).
@@ -6501,6 +6501,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Civil Aviation Act 2023 (2023 No 10): [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163)
+
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 [Geneva Conventions (Third Protocol—Red Crystal Emblem) Amendment Act 2012](../2012/96-geneva-conventions-third-protocolred-crystal-emblem-amendment-act-2012.md#DLM2827800) (2012 No 96)
@@ -6516,8 +6518,6 @@ International Crimes and International Criminal Court Act 2000 (2000 No 26): [se
 Foreign Affairs Amendment Act 1993 (1993 No 48): [section 6(1)](../1993/48-foreign-affairs-amendment-act-1993.md#DLM302525)
 
 Legal Services Act 1991 (1991 No 71): section 159(1)
-
-Civil Aviation Act 1990 (1990 No 98): [section 101(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 Geneva Conventions Amendment Act 1987 (1987 No 144)
 
