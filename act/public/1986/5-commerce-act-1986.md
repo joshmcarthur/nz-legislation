@@ -9,9 +9,9 @@ assent: "1986-04-28"
 
 # Commerce Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/5-commerce-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/5-commerce-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/5-commerce-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/5/en/2024-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/5-commerce-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/5-commerce-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/5-commerce-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/5/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 June 2024
+**Version as at:** 5 April 2025
 
 **Assent:** 28 April 1986
 
@@ -1221,7 +1221,7 @@ This section repeals itself (see 28B(5))
 (2) The provisions are—
 
 - (a) [sections 27](#DLM88263), [28](#DLM88264), [28A](#LMS713157), [36](#DLM88281), and [47](#DLM88421) of this Act; and
-- (b) [sections 7](121-fair-trading-act-1986.md#DLM96497), [8](121-fair-trading-act-1986.md#DLM96499), [23](121-fair-trading-act-1986.md#DLM96949), and [26B](121-fair-trading-act-1986.md#LMS736908) of the Fair Trading Act 1986.
+- (b) [sections 7](121-fair-trading-act-1986.md#LMS736890), [8](121-fair-trading-act-1986.md#LMS736892), [23](121-fair-trading-act-1986.md#DLM96949), and [26B](121-fair-trading-act-1986.md#LMS736908) of the Fair Trading Act 1986.
 
 (3) [Part 7](#DLM89916) applies to a notice under subsection (1) as if it were a notice given under [section 98](#DLM89917).
 
@@ -4901,24 +4901,61 @@ Gas pipeline services are subject to default/customised price-quality regulation
 
 (1) In this subpart,—
 
+**aircraft and freight activities** means the activities undertaken (including the facilities and services provided) to enable, within a security area or areas of the relevant airport, the servicing and maintenance of aircraft and the handling of freight transported, or to be transported, by aircraft; and includes—
+
+- (a) the provision, within a security area or areas of the relevant airport, of any 1 or more of the following:
+  - (i) hangars:
+  - (ii) facilities and services for the refuelling of aircraft, flight catering, and waste disposal:
+  - (iii) facilities and services for the storing of freight:
+  - (iv) security, customs, and quarantine services for freight:
+- (b) the holding of any facilities and assets (including land) acquired or held to provide aircraft and freight activities in the future (whether or not used for any other purpose in the meantime)
+
+**airfield activities** means the activities undertaken (including the facilities and services provided) to enable the landing and take-off of aircraft; and includes—
+
+- (a) the provision of any 1 or more of the following:
+  - (i) airfields, runways, taxiways, and parking aprons for aircraft:
+  - (ii) facilities and services for air traffic and parking apron control:
+  - (iii) airfield and associated lighting:
+  - (iv) services to maintain and repair airfields, runways, taxiways, and parking aprons for aircraft:
+  - (v) rescue, fire, safety, and environmental hazard control services:
+  - (vi) airfield supervisory and security services:
+- (b) the holding of any facilities and assets (including land) acquired or held to provide airfield activities in the future (whether or not used for any other purpose in the meantime)
+
 **specified airport company** means—
 
 - (a) the company (as defined in [section 2](../1987/195-auckland-airport-act-1987.md#DLM125376) of the Auckland Airport Act 1987) that operates Auckland International Airport or any subsidiary of, or successor to, that company that operates all or part of the airport; and
 - (b) the company (as defined in [section 2](../1990/56-wellington-airport-act-1990.md#DLM211896) of the Wellington Airport Act 1990) that operates Wellington International Airport or any subsidiary of, or successor to, that company that operates all or part of the airport; and
-- (c) the airport company (as defined in [section 2](../1966/51-airport-authorities-act-1966.md#DLM379829) of the Airport Authorities Act 1966) that operates Christchurch International Airport or any subsidiary of, or successor to, that company that operates all or part of the airport
+- (c) the company that operates Christchurch International Airport or any subsidiary of, or successor to, that company that operates all or part of the airport
 
 **specified airport services** means all of the services supplied by specified airport companies in markets directly related to the following activities (whether for international or domestic flights):
 
 - (a) aircraft and freight activities:
 - (b) airfield activities:
 - (c) specified passenger terminal activities:
-- (d) any other services declared to be specified airport services by Order in Council made under [section 56M](#LMS117280).
+- (d) any other services declared to be specified airport services by Order in Council made under [section 56M](#LMS117280)
 
-(2) In subsection (1), **aircraft and freight activities**, **airfield activities**, and **specified passenger terminal activities** have the same meanings as in [section 2](../1966/51-airport-authorities-act-1966.md#DLM379829) of the Airport Authorities Act 1966.
+**specified passenger terminal activities** means the activities undertaken (including the facilities and services provided) in relation to aircraft passengers while those passengers are in a security area or areas of the relevant airport; and—
+
+- (a) includes the provision, within a security area or security areas of the relevant airport, of any 1 or more of the following:
+  - (i) passenger seating areas, thoroughfares, and airbridges:
+  - (ii) flight information and public address systems:
+  - (iii) facilities and services for the operation of customs, immigration, and quarantine checks and control:
+  - (iv) facilities for the collection of duty-free items:
+  - (v) facilities and services for the operation of security and Police services:
+- (b) includes any activities undertaken (including the facilities and services provided) in a passenger terminal to enable the check-in of aircraft passengers, including services for baggage handling:
+- (c) includes the holding of any facilities and assets (including land) acquired or held to provide specified passenger terminal activities in the future (whether or not used for any other purpose in the meantime):
+- (d) does not include the provision of any space for retail activities.
+
+(2) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 56A: replaced, on 26 October 2018, by [section 10](../2018/42-commerce-amendment-act-2018.md#LMS25565) of the Commerce Amendment Act 2018 (2018 No 42).
+- Section 56A(1) **aircraft and freight activities**: inserted, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
+- Section 56A(1) **airfield activities**: inserted, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
+- Section 56A(1) **specified airport company** paragraph (c): replaced, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
+- Section 56A(1) **specified passenger terminal activities**: inserted, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
+- Section 56A(2): repealed, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 
 </details>
 
@@ -4978,11 +5015,12 @@ In addition to information disclosure regulation, specified airport services are
 
 #### 56E Duty to supply information to Secretary
 
-A specified airport company must, as soon as practicable after disclosing information under this Part, supply a copy of the information to the Secretary (as defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990).
+A specified airport company must, as soon as practicable after disclosing information under this Part, supply a copy of the information to the Secretary (as defined in [section 5](../2023/10-civil-aviation-act-2023.md#LMS49500) of the Civil Aviation Act 2023).
 
 <details><summary>Amendment history</summary>
 
 - Section 56E: replaced, on 26 October 2018, by [section 10](../2018/42-commerce-amendment-act-2018.md#LMS25565) of the Commerce Amendment Act 2018 (2018 No 42).
+- Section 56E: amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 
 </details>
 
@@ -8373,7 +8411,7 @@ The Commission may exercise any power under [sections 98](#DLM89917) and [98A](#
 
 (2) The Commission may take evidence on oath and for that purpose a member of the Commission or any employee of the Commission duly appointed for the purpose may administer an oath.
 
-(3) The Commission may require the evidence referred to in [section 98(c)](#DLM89917) to be given on oath, and for that purpose a member of the Commission or any employee of the Commission duly appointed for the purpose may administer an oath.
+(3) The Commission may require the evidence referred to in [section 98(1)(c)](#DLM89917) to be given on oath, and for that purpose a member of the Commission or any employee of the Commission duly appointed for the purpose may administer an oath.
 
 (4) The Commission may permit a person appearing as a witness before the Commission to give evidence by tendering and, if the Commission thinks fit, verifying by oath, a written statement.
 
@@ -8385,7 +8423,7 @@ The Commission may exercise any power under [sections 98](#DLM89917) and [98A](#
 
 - Section 99(2): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 99(3): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 99(3): amended, on 1 July 1990, by [section 35](../1990/41-commerce-amendment-act-1990.md#DLM210489) of the Commerce Amendment Act 1990 (1990 No 41).
+- Section 99(3): editorial change made by the PCO, on 9 May 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(iii) and (iv)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 
 </details>
 
@@ -10159,6 +10197,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 Water Services Acts Repeal Act 2024 (2024 No 2): [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md)
 
 Grocery Industry Competition Act 2023 (2023 No 31): [sections 200](../2023/31-grocery-industry-competition-act-2023.md#LMS823747), [201](../2023/31-grocery-industry-competition-act-2023.md#LMS823748)
+
+Civil Aviation Act 2023 (2023 No 10): [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163)
 
 Electricity Industry Amendment Act 2022 (2022 No 46): [section 52](../2022/46-electricity-industry-amendment-act-2022.md#LMS543483)
 
