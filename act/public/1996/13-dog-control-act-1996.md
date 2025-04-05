@@ -9,9 +9,9 @@ assent: "1996-05-02"
 
 # Dog Control Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/13-dog-control-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/13-dog-control-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/13-dog-control-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/13/en/2024-12-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/13-dog-control-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/13-dog-control-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/13-dog-control-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/13/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 December 2024
+**Version as at:** 5 April 2025
 
 **Assent:** 2 May 1996
 
@@ -97,7 +97,7 @@ but does not include any person who has seized or taken custody of the dog under
 **specified agency**—
 
 - (a) means—
-  - (i) the Aviation Security Service established under [section 72B(2)(ca)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990:
+  - (i) AvSec as defined in [section 5](../2023/10-civil-aviation-act-2023.md#LMS49500) of the Civil Aviation Act 2023:
   - (ii) the Department of Conservation:
   - (iii) the Department of Corrections:
   - (iv) the Ministry of Agriculture and Forestry:
@@ -128,7 +128,7 @@ but does not include any person who has seized or taken custody of the dog under
   - (iii) kept by the Department of Conservation or any officer or employee of that department solely or principally for the purposes of carrying out the functions, duties, and powers of that department; or
   - (iv) kept solely or principally for the purposes of destroying pests or pest agents under any pest management plan under the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622); or
   - (iva) kept by the Department of Corrections or any officer or employee of that department solely or principally for the purposes of carrying out the functions, duties, and powers of that department; or
-  - (ivb) kept by the Aviation Security Service established under [section 72B(2)(ca)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990, or any officer or employee of that service solely or principally for the purposes of carrying out the functions, duties, and powers of that service; or
+  - (ivb) kept by AvSec as defined in [section 5](../2023/10-civil-aviation-act-2023.md#LMS49500) of the Civil Aviation Act 2023, or any officer or employee of that service solely or principally for the purposes of carrying out the functions, duties, and powers of that service; or
   - (ivc) certified for use by the Director of Civil Defence Emergency Management for the purposes of carrying out the functions, duties, and powers conferred by the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md); or
   - (v) owned by a property guard as defined in [section 9](../2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594505) of the Private Security Personnel and Private Investigators Act 2010 or a property guard employee as defined in [section 17](../2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM2840721) of that Act, and kept solely or principally for the purpose of doing the things specified in [section 9(1)(a) to (c)](../2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594505) of that Act; or
   - (vi) declared by resolution of the territorial authority to be a working dog for the purposes of this Act, or any dog of a class so declared by the authority, being a dog owned by any class of persons specified in the resolution and kept solely or principally for the purposes specified in the resolution.
@@ -148,6 +148,7 @@ but does not include any person who has seized or taken custody of the dog under
 - Section 2 **register**: inserted, on 28 June 2006, by section 4(2) of the Dog Control Amendment Act 2006 (2006 No 23).
 - Section 2 **registration year**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 2 **specified agency**: inserted, on 1 December 2003, by [section 3(2)](../2003/119-dog-control-amendment-act-2003.md#DLM229329) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 2 **specified agency** paragraph (a)(i): replaced, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 2 **stock** paragraph (b): amended, on 12 December 2012, by [section 4](../2012/100-dog-control-amendment-act-2012.md#DLM4989809) of the Dog Control Amendment Act 2012 (2012 No 100).
 - Section 2 **territorial authority**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 2 **veterinarian**: inserted, on 28 June 2006, by section 4(2) of the Dog Control Amendment Act 2006 (2006 No 23).
@@ -157,6 +158,7 @@ but does not include any person who has seized or taken custody of the dog under
 - Section 2 **working dog** paragraph (b)(iv): amended, on 18 September 2012, by [section 93](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 2 **working dog** paragraph (b)(iva): inserted, on 1 December 2003, by [section 3(3)](../2003/119-dog-control-amendment-act-2003.md#DLM229329) of the Dog Control Amendment Act 2003 (2003 No 119).
 - Section 2 **working dog** paragraph (b)(ivb): inserted, on 1 December 2003, by [section 3(3)](../2003/119-dog-control-amendment-act-2003.md#DLM229329) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 2 **working dog** paragraph (b)(ivb): amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 2 **working dog** paragraph (b)(ivc): inserted, on 1 December 2003, by [section 3(3)](../2003/119-dog-control-amendment-act-2003.md#DLM229329) of the Dog Control Amendment Act 2003 (2003 No 119).
 - Section 2 **working dog** paragraph (b)(v): substituted, on 1 April 2011, by [section 121(1)](../2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594656) of the Private Security Personnel and Private Investigators Act 2010 (2010 No 115).
 
@@ -3301,6 +3303,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 [Dog Control (Schedule 5) Order 2024](../../../secondary-legislation/pco-drafted/2024/236-dog-control-schedule-5-order-2024.md#LMS1003474) (SL 2024/236)
+
+Civil Aviation Act 2023 (2023 No 10): [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163)
 
 Statutes Amendment Act 2022 (2022 No 75): [Part 13](../2022/75-statutes-amendment-act-2022.md#LMS600090)
 
