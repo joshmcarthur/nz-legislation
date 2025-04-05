@@ -9,9 +9,9 @@ assent: "1973-11-22"
 
 # Admiralty Act 1973
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/119-admiralty-act-1973.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1973/119-admiralty-act-1973.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1973/119-admiralty-act-1973.md) · [Official version](https://www.legislation.govt.nz/act/public/1973/119/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/119-admiralty-act-1973.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1973/119-admiralty-act-1973.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1973/119-admiralty-act-1973.md) · [Official version](https://www.legislation.govt.nz/act/public/1973/119/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 5 April 2025
 
 **Assent:** 23 November 1973
 
@@ -65,7 +65,7 @@ An Act to make provision with respect to the jurisdiction in admiralty of the Hi
 
 In this Act, unless the context otherwise requires,—
 
-**aircraft** has the same meaning as in the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
+**aircraft** has the same meaning as in the [Civil Aviation Act 2023](../2023/10-civil-aviation-act-2023.md#LMS49344)
 
 **Collision Regulations** has the same meaning as in [section 168](../1994/104-maritime-transport-act-1994.md#DLM336722) of the Maritime Transport Act 1994
 
@@ -87,7 +87,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 2 **aircraft**: amended, on 1 September 1990, pursuant to [section 101(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990 (1990 No 98).
+- Section 2 **aircraft**: amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 2 **Collision Regulations**: replaced, on 1 February 1995, by [section 203](../1994/104-maritime-transport-act-1994.md#DLM336920) of the Maritime Transport Act 1994 (1994 No 104).
 - Section 2 **New Zealand territorial waters**: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
 - Section 2 **New Zealand territorial waters**: amended, on 1 October 1977, pursuant to [section 33(2)(a)](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442752) of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977 (1977 No 28).
@@ -379,6 +379,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Civil Aviation Act 2023 (2023 No 10): [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
