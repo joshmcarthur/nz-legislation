@@ -10,9 +10,9 @@ gazetted: "2002-03-28"
 
 # Civil Aviation (Safety and Security) Levies Order 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/84-civil-aviation-safety-levies-order-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/84-civil-aviation-safety-levies-order-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/84-civil-aviation-safety-levies-order-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/84/en/2021-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/84-civil-aviation-safety-levies-order-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/84-civil-aviation-safety-levies-order-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/84-civil-aviation-safety-levies-order-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/84/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2021
+**Version as at:** 5 April 2025
 
 **Former title:** Civil Aviation (Safety) Levies Order 2002
 
@@ -70,19 +70,19 @@ This order comes into force on 1 May 2002.
 
 (1) In this order, unless the context otherwise requires,—
 
-**Act** means the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
+**Act** means the [Civil Aviation Act 2023](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS49344)
 
 **aerodrome operator** means a holder of an aerodrome operating certificate for an aerodrome from which international civil air passengers depart
 
 **agricultural product** means an agricultural chemical or other substance intended for plant nourishment, soil treatment, propagation of plant life, or pest control
 
-**Authority** means the Civil Aviation Authority of New Zealand established under [section 72A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Act
+**Authority** means the Civil Aviation Authority of New Zealand continued under [section 20](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS50100) of the Act
 
-**aviation operator** means a person who holds a valid certificate of registration issued under [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Act for an aircraft
+**aviation operator** means a person who holds a valid certificate of registration issued under [subpart 1](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS142603) or [2](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS49641) of Part 4 of the Act for an aircraft
 
 **departing international passenger levy** means the levy imposed by [clause 9](#DLM119516)
 
-**Director** means the person who is for the time being the Director of Civil Aviation under [section 72I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Act
+**Director** means the person who is for the time being the Director of Civil Aviation under [section 31](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS351650) of the Act
 
 **domestic air passenger operator** means an operator who—
 
@@ -123,17 +123,22 @@ This order comes into force on 1 May 2002.
 (2) In this order,—
 
 - (a) a reference to a numbered Part is a reference to the Part so numbered in the Civil Aviation Rules; and
-- (b) except in [clauses 10A to 10C](#DLM7344526) and [Schedule 2](#DLM7344546),a reference to a certificate is a reference to a certificate issued under [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Act.
+- (b) except in [clauses 10A to 10C](#DLM7344526) and [Schedule 2](#DLM7344546),a reference to a certificate is a reference to a certificate issued under [subpart 1](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS142603) or [2](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS49641) of Part 4 of the Act.
 
 (3) Any term or expression that is defined in the Act and used, but not defined, in this order (for example, aerodrome, aircraft, Australian AOC with ANZA privileges, Minister, and operator) has the same meaning as in the Act.
 
 <details><summary>Amendment history</summary>
 
+- Clause 3(1) **Act**: editorial change made by the PCO, on 5 April 2025, under [sections 86(1)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(i), (iii), and (iv)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Clause 3(1) **agricultural product**: inserted, on 1 July 2017, by [clause 4(1)](../2017/108-civil-aviation-safety-levies-amendment-order-2017.md#DLM7263108) of the Civil Aviation (Safety) Levies Amendment Order 2017 (LI 2017/108).
+- Clause 3(1) **Authority**: amended, on 5 April 2025, by [section 486](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
+- Clause 3(1) **aviation operator**: amended, on 5 April 2025, by [section 486](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
+- Clause 3(1) **Director**: amended, on 5 April 2025, by [section 486](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Clause 3(1) **domestic passenger levy**: amended, on 4 December 2009, by [clause 4](../2009/341-civil-aviation-safety-levies-amendment-order-2009.md#DLM2504719) of the Civil Aviation (Safety) Levies Amendment Order 2009 (SR 2009/341).
 - Clause 3(1) **freight**: inserted, on 1 July 2017, by [clause 4(1)](../2017/108-civil-aviation-safety-levies-amendment-order-2017.md#DLM7263108) of the Civil Aviation (Safety) Levies Amendment Order 2017 (LI 2017/108).
 - Clause 3(1) **international operator**: replaced, on 1 November 2012, by [clause 4(1)](../2012/306-civil-aviation-safety-levies-amendment-order-2012.md#DLM4765807) of the Civil Aviation (Safety) Levies Amendment Order 2012 (SR 2012/306).
 - Clause 3(1) **maximum certificated take-off weight**: inserted, on 1 November 2012, by [clause 4(2)](../2012/306-civil-aviation-safety-levies-amendment-order-2012.md#DLM4765807) of the Civil Aviation (Safety) Levies Amendment Order 2012 (SR 2012/306).
+- Clause 3(2)(b): amended, on 5 April 2025, by [section 486](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Clause 3(2)(b): amended, on 1 July 2017, by [clause 4(2)](../2017/108-civil-aviation-safety-levies-amendment-order-2017.md#DLM7263108) of the Civil Aviation (Safety) Levies Amendment Order 2017 (LI 2017/108).
 - Clause 3(3): inserted, on 1 July 2019, by [clause 5](../2019/108-civil-aviation-safety-and-security-levies-amendment-order-2019.md#LMS181679) of the Civil Aviation (Safety and Security) Levies Amendment Order 2019 (LI 2019/108).
 
@@ -182,7 +187,7 @@ Nothing in this order applies to the carriage of persons in aircraft operated by
 
 - (a) holds an Australian AOC with ANZA privileges; and
 - (b) conducts or intends to conduct a regular air transport passenger service under the Australian AOC with ANZA privileges; and
-- (c) has complied with [section 11B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Act; and
+- (c) has complied with [section 86](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS49630) of the Act; and
 - (d) either—
   - (i) has carried more than 20 000 passengers in the previous 12 months; or
   - (ii) if the operator is a new operator, intends to carry more than 20 000 passengers in the next 12 months.
@@ -194,6 +199,7 @@ Nothing in this order applies to the carriage of persons in aircraft operated by
 <details><summary>Amendment history</summary>
 
 - Clause 5A: inserted, on 4 December 2009, by [clause 5](../2009/341-civil-aviation-safety-levies-amendment-order-2009.md#DLM2504721) of the Civil Aviation (Safety) Levies Amendment Order 2009 (SR 2009/341).
+- Clause 5A(1)(c): amended, on 5 April 2025, by [section 486](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Clause 5A(2): amended, on 1 July 2017, by [clause 7](../2017/108-civil-aviation-safety-levies-amendment-order-2017.md#DLM7263116) of the Civil Aviation (Safety) Levies Amendment Order 2017 (LI 2017/108).
 
 </details>
@@ -321,7 +327,7 @@ For each regular air transport passenger service flight, a domestic passenger le
 - (a) in any case to which subclause (6)(a) applies, the date in the applicable financial year on which the aircraft was registered; and
 - (b) in any case to which subclause (6)(b) or (c) applies, the date in the applicable financial year on which the aircraft became operable
 
-**registered**, in relation to an aircraft, means that a certificate of registration has been issued under [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Act for the aircraft and continues to be valid.
+**registered**, in relation to an aircraft, means that a certificate of registration has been issued under [subpart 1](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS142603) or [2](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS49641) of Part 4 of the Act for the aircraft and continues to be valid.
 
 **Application exceptions**
 
@@ -388,6 +394,7 @@ where—
 <details><summary>Amendment history</summary>
 
 - Clause 10: replaced, on 1 July 2017, by [clause 9](../2017/108-civil-aviation-safety-levies-amendment-order-2017.md#DLM7263118) of the Civil Aviation (Safety) Levies Amendment Order 2017 (LI 2017/108).
+- Clause 10(1) **registered**: amended, on 5 April 2025, by [section 486](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 
 </details>
 
@@ -513,7 +520,7 @@ where—
 
 #### 10E Domestic passenger security levies
 
-(1) A domestic passenger security levy is imposed by this clause for the purpose of enabling the Authority to carry out its function to continue the Aviation Security Service under [section 72B(2)(ca)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Act.
+(1) A domestic passenger security levy is imposed by this clause for the purpose of enabling the Authority to carry out its function to provide and oversee the Aviation Security Service under [section 23(d)](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS50103) of the Act.
 
 (2) A person described in subclause (3) must, in respect of an air operation conducted in New Zealand on an aircraft with a passenger seating capacity of 90 or more passengers, pay to the Authority the appropriate domestic passenger security levy specified in the table in subclause (4) for each passenger carried on each domestic sector of the operation.
 
@@ -543,6 +550,7 @@ where—
 <details><summary>Amendment history</summary>
 
 - Clause 10E: inserted, on 1 July 2019, by [clause 6](../2019/108-civil-aviation-safety-and-security-levies-amendment-order-2019.md#LMS181686) of the Civil Aviation (Safety and Security) Levies Amendment Order 2019 (LI 2019/108).
+- Clause 10E(1): amended, on 5 April 2025, by [section 486](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Clause 10E(4): replaced, on 1 November 2021, by [clause 4](../2021/339-civil-aviation-safety-and-security-levies-amendment-order-2021.md#LMS553677) of the Civil Aviation (Safety and Security) Levies Amendment Order 2021 (LI 2021/339).
 
 </details>
@@ -579,7 +587,7 @@ where—
 
 #### 10G International passenger security levies
 
-(1) An international passenger security levy is imposed by this clause for the purpose of enabling the Authority to carry out its function to continue the Aviation Security Service under [section 72B(2)(ca)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Act.
+(1) An international passenger security levy is imposed by this clause for the purpose of enabling the Authority to carry out its function to provide and oversee the Aviation Security Service under [section 23(d)](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS50103) of the Act.
 
 (2) An international operator must pay to the Authority the appropriate international passenger security levy specified in the table in subclause (3) for each person described in subclause (4) in respect of—
 
@@ -624,6 +632,7 @@ where—
 <details><summary>Amendment history</summary>
 
 - Clause 10G: inserted, on 1 July 2019, by [clause 6](../2019/108-civil-aviation-safety-and-security-levies-amendment-order-2019.md#LMS181686) of the Civil Aviation (Safety and Security) Levies Amendment Order 2019 (LI 2019/108).
+- Clause 10G(1): amended, on 5 April 2025, by [section 486](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Clause 10G(3): replaced, on 1 November 2021, by [clause 5](../2021/339-civil-aviation-safety-and-security-levies-amendment-order-2021.md#LMS553679) of the Civil Aviation (Safety and Security) Levies Amendment Order 2021 (LI 2021/339).
 
 </details>
@@ -908,6 +917,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Civil Aviation Act 2023 (2023 No 10): [section 486](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS50163)
 
 [Civil Aviation (Safety and Security) Levies Amendment Order 2021](../2021/339-civil-aviation-safety-and-security-levies-amendment-order-2021.md#LMS553670) (LI 2021/339)
 
