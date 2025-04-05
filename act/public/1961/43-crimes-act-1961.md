@@ -9,9 +9,9 @@ assent: "1961-11-01"
 
 # Crimes Act 1961
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2025-03-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 March 2025
+**Version as at:** 5 April 2025
 
 **Assent:** 1 November 1961
 
@@ -86,9 +86,9 @@ An Act to consolidate and amend the Crimes Act 1908 and certain other enactments
 
 (1) In this Act, unless the context otherwise requires,—
 
-**aerodrome** has the same meaning as in the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
+**aerodrome** has the same meaning as in the [Civil Aviation Act 2023](../2023/10-civil-aviation-act-2023.md#LMS49344)
 
-**aircraft** has the same meaning as in the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md); and includes any aircraft for the time being used as an aircraft of any of the armed forces of any country other than New Zealand
+**aircraft** has the same meaning as in the [Civil Aviation Act 2023](../2023/10-civil-aviation-act-2023.md#LMS49344); and includes any aircraft for the time being used as an aircraft of any of the armed forces of any country other than New Zealand
 
 **assault** means the act of intentionally applying or attempting to apply force to the person of another, directly or indirectly, or threatening by any act or gesture to apply such force to the person of another, if the person making the threat has, or causes the other to believe on reasonable grounds that he or she has, present ability to effect his or her purpose; and **to assault** has a corresponding meaning
 
@@ -133,7 +133,7 @@ An Act to consolidate and amend the Crimes Act 1908 and certain other enactments
 
 **New Zealand** includes all waters within the outer limits of the territorial sea of New Zealand (as defined by [section 3](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442665) of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977)
 
-**New Zealand aircraft** means any aircraft that is registered or required to be registered in New Zealand under the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md); and includes any aircraft for the time being used as an aircraft of the New Zealand forces
+**New Zealand aircraft** means any aircraft that is registered or required to be registered in New Zealand under the [Civil Aviation Act 2023](../2023/10-civil-aviation-act-2023.md#LMS49344); and includes any aircraft for the time being used as an aircraft of the New Zealand forces
 
 **New Zealand forces** means the New Zealand Naval Forces, the New Zealand Army, and the Royal New Zealand Air Force
 
@@ -206,8 +206,8 @@ An Act to consolidate and amend the Crimes Act 1908 and certain other enactments
 
 <details><summary>Amendment history</summary>
 
-- Section 2(1) **aerodrome**: amended, on 1 September 1990, pursuant to [section 101(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990 (1990 No 98).
-- Section 2(1) **aircraft**: amended, on 1 September 1990, pursuant to [section 101(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990 (1990 No 98).
+- Section 2(1) **aerodrome**: amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
+- Section 2(1) **aircraft**: amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 2(1) **claim of right**: inserted, on 1 October 2003, by [section 4(1)](../2003/39-crimes-amendment-act-2003.md#DLM199774) of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 2(1) **claim of right**: amended, on 19 March 2012, by [section 4(2)](../2011/79-crimes-amendment-act-no-3-2011.md#DLM3650013) of the Crimes Amendment Act (No 3) 2011 (2011 No 79).
 - Section 2(1) **colour of right**: repealed, on 1 October 2003, by [section 4(1)](../2003/39-crimes-amendment-act-2003.md#DLM199774) of the Crimes Amendment Act 2003 (2003 No 39).
@@ -225,7 +225,7 @@ An Act to consolidate and amend the Crimes Act 1908 and certain other enactments
 - Section 2(1) **New Zealand**: replaced, on 1 January 1966, by section 11 of the Territorial Sea and Fishing Zone Act 1965 (1965 No 11).
 - Section 2(1) **New Zealand**: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
 - Section 2(1) **New Zealand**: amended, on 1 October 1977, by [section 33(1)](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442752) of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977 (1977 No 28).
-- Section 2(1) **New Zealand aircraft**: amended, on 1 September 1990, pursuant to [section 101(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990 (1990 No 98).
+- Section 2(1) **New Zealand aircraft**: amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 2(1) **obtain a material benefit**: inserted, on 18 June 2002, by [section 3](../2002/20-crimes-amendment-act-2002.md#DLM145425) of the Crimes Amendment Act 2002 (2002 No 20).
 - Section 2(1) **offence**: repealed, on 1 July 2013, by [section 6](../2011/85-crimes-amendment-act-no-4-2011.md#DLM4057909) of the Crimes Amendment Act (No 4) 2011 (2011 No 85).
 - Section 2(1) **penis**: inserted, on 20 May 2005, by [section 3(1)](../2005/41-crimes-amendment-act-2005.md#DLM346161) of the Crimes Amendment Act 2005 (2005 No 41).
@@ -427,7 +427,7 @@ provided that paragraph (c) shall not apply where the act was done or omitted by
 
 (6) In this section, the expression **British subject** includes a British protected person within the meaning of the British Nationality and Citizenship Act 1948.
 
-(7) Nothing in this section shall apply with respect to any offence against the [Maritime Transport Act 1994](../1994/104-maritime-transport-act-1994.md#DLM334659) or [Part 5A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990.
+(7) Nothing in this section shall apply with respect to any offence against the [Maritime Transport Act 1994](../1994/104-maritime-transport-act-1994.md#DLM334659) or [subpart 20](../2023/10-civil-aviation-act-2023.md#LMS49816) of Part 9 of the Civil Aviation Act 2023.
 
 1908 No 32 s 4A(2); 1948 No 77 [s 8](../1948/77-statutes-amendment-act-1948.md#DLM255056); 1953 No 120 ss 2, 3, 4, 6; Criminal Code (1954, as amended 1959) s 5A (Canada)
 
@@ -436,6 +436,7 @@ provided that paragraph (c) shall not apply where the act was done or omitted by
 - Section 8(2): replaced, on 1 July 2013, by [section 4(1)](../2013/27-crimes-amendment-act-2013.md#DLM5189020) of the Crimes Amendment Act 2013 (2013 No 27).
 - Section 8(2A): inserted, on 1 July 2013, by [section 4(1)](../2013/27-crimes-amendment-act-2013.md#DLM5189020) of the Crimes Amendment Act 2013 (2013 No 27).
 - Section 8(3): amended, on 1 July 2013, by [section 4(2)](../2013/27-crimes-amendment-act-2013.md#DLM5189020) of the Crimes Amendment Act 2013 (2013 No 27).
+- Section 8(7): amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 8(7): amended, on 1 July 2013, by [section 4(3)](../2013/27-crimes-amendment-act-2013.md#DLM5189020) of the Crimes Amendment Act 2013 (2013 No 27).
 - Section 8(7): amended, on 1 June 2004, by [section 41(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
 - Section 8(7): amended, on 1 February 1995, pursuant to [section 202(1)](../1994/104-maritime-transport-act-1994.md#DLM336918) of the Maritime Transport Act 1994 (1994 No 104).
@@ -9747,7 +9748,7 @@ except with the consent of the Attorney-General and on his or her certificate th
 
 provided that a person alleged to have committed any such offence may be arrested, or a warrant for his or her arrest may be issued and executed, and he or she may be remanded in custody or on bail, notwithstanding that the consent of the Attorney-General to the filing of a charging document for the offence has not been obtained; but no further or other proceedings shall be taken until that consent has been obtained.
 
-(2) Nothing in this section shall apply with respect to any offence against the [Maritime Transport Act 1994](../1994/104-maritime-transport-act-1994.md#DLM334659) or [Part 5A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990.
+(2) Nothing in this section shall apply with respect to any offence against the [Maritime Transport Act 1994](../1994/104-maritime-transport-act-1994.md#DLM334659) or [subpart 20](../2023/10-civil-aviation-act-2023.md#LMS49816) of Part 9 of the Civil Aviation Act 2023.
 
 1953 No 120 s 5(1)
 
@@ -9761,6 +9762,7 @@ provided that a person alleged to have committed any such offence may be arreste
 - Section 400(1)(b): amended, on 1 January 1981, by section 4(1)(b) of the Crimes Amendment Act 1980 (1980 No 63).
 - Section 400(1) proviso: amended, on 1 July 2013, by [section 6](../2011/85-crimes-amendment-act-no-4-2011.md#DLM4057909) of the Crimes Amendment Act (No 4) 2011 (2011 No 85).
 - Section 400(1) proviso: amended, on 1 January 1981, by section 4(1)(d) of the Crimes Amendment Act 1980 (1980 No 63).
+- Section 400(2): amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 400(2): amended, on 1 June 2004, by [section 41(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
 - Section 400(2): amended, on 1 February 1995, pursuant to [section 202(1)](../1994/104-maritime-transport-act-1994.md#DLM336918) of the Maritime Transport Act 1994 (1994 No 104).
 
@@ -10679,9 +10681,11 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 [Crimes (Theft by Employer) Amendment Act 2025](../2025/8-crimes-theft-by-employer-amendment-act-2025.md#LMS830251) (2025 No 8)
 
-Corrections Amendment Act 2024 (2024 No 41): [section 52](../2025/14-customer-and-product-data-act-2025.md#LMS851529)
+Corrections Amendment Act 2024 (2024 No 41): [section 52](../2024/41-corrections-amendment-act-2024.md#LMS955569)
 
 [Crimes (Child Exploitation Offences) Amendment Act 2023](../2023/16-crimes-child-exploitation-offences-amendment-act-2023.md#LMS531209) (2023 No 16)
+
+Civil Aviation Act 2023 (2023 No 10): [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163)
 
 Coroners Amendment Act 2023 (2023 No 8): [section 36](../2023/8-coroners-amendment-act-2023.md#LMS737324)
 
@@ -10840,8 +10844,6 @@ Foreign Affairs Amendment Act 1993 (1993 No 48): [sections 2(3)](../1993/48-fore
 Crimes Amendment Act 1993 (1993 No 33)
 
 Defamation Act 1992 (1992 No 105): [section 56(2)](../1992/105-defamation-act-1992.md#DLM281277)
-
-Civil Aviation Act 1990 (1990 No 98): [section 101(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 Regulations (Disallowance) Act 1989 (1989 No 143): [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md)
 
