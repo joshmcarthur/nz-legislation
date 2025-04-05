@@ -9,9 +9,9 @@ assent: "1950-11-23"
 
 # Crown Proceedings Act 1950
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/54-crown-proceedings-act-1950.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1950/54-crown-proceedings-act-1950.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1950/54-crown-proceedings-act-1950.md) · [Official version](https://www.legislation.govt.nz/act/public/1950/54/en/2023-11-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/54-crown-proceedings-act-1950.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1950/54-crown-proceedings-act-1950.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1950/54-crown-proceedings-act-1950.md) · [Official version](https://www.legislation.govt.nz/act/public/1950/54/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 November 2023
+**Version as at:** 5 April 2025
 
 **Assent:** 23 November 1950
 
@@ -64,8 +64,6 @@ This Act may be cited as the Crown Proceedings Act 1950 and shall come into forc
 
 **servant**, in relation to the Crown, means any servant of the Sovereign, and accordingly (but without prejudice to the generality of the foregoing provision) includes a Minister of the Crown, and a member of the New Zealand armed forces; but does not include the Governor-General, or any Judge, District Court Judge, Justice of the Peace, Community Magistrate, or other judicial officer
 
-**service aircraft** means any aircraft within the meaning of the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) which is being used exclusively for the purposes of the Armed Forces of New Zealand
-
 **ship** includes every description of vessel used in navigation not propelled by oars
 
 **the Sovereign** or **the Crown** means the Sovereign in right of his or her Government in New Zealand
@@ -92,7 +90,7 @@ provided that the Attorney-General shall not be deemed to be the Crown in relati
 - Section 2(1) **servant**: inserted, on 2 October 1958, by section 2 of the Crown Proceedings Amendment Act 1958 (1958 No 61).
 - Section 2(1) **servant**: amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
 - Section 2(1) **servant**: amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 2(1) **service aircraft**: replaced, on 1 September 1990, by [section 101(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990 (1990 No 98).
+- Section 2(1) **service aircraft**: repealed, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 
 </details>
 
@@ -227,26 +225,13 @@ Crown Proceedings Act 1947 s 4 (UK)
 
 #### 9 Crown not liable to pay compensation or damages for death or disablement of members of New Zealand armed forces where pension may be claimed
 
-(1) *\[Repealed\]*
-
-(2) *\[Repealed\]*
-
-(2A) *\[Repealed\]*
-
-(3) Where any claim is made against the Crown in respect of any damage, loss, or injury sustained or alleged to have been sustained by or through or in connection with the use of any service aircraft, the provisions of [section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990 shall, notwithstanding anything in [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of that Act, apply with respect to the aircraft as if the applicable provisions of that Act and of any rules made under that Act (if any) have been complied with.
-
-1940 No 24 s 10; 1945 No 40 [s 22(2)](../1945/40-statutes-amendment-act-1945.md#DLM239131); Crown Proceedings Act 1947 s 10 (UK)
-
 <details><summary>Amendment history</summary>
 
-- Section 9 heading: replaced, on 14 December 1962, by [section 2](../1962/120-crown-proceedings-amendment-act-1962.md#DLM340764) of the Crown Proceedings Amendment Act 1962 (1962 No 120).
-- Section 9(1): repealed, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
-- Section 9(2): repealed, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
-- Section 9(2A): repealed, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
-- Section 9(3): replaced, on 1 September 1990, by [section 101(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990 (1990 No 98).
-- Section 9(3): amended, on 28 November 1991, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/116-civil-aviation-amendment-act-1991.md) of the Civil Aviation Amendment Act 1991 (1991 No 116).
+- Section 9: repealed, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM261938"></a>
 
@@ -971,6 +956,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Civil Aviation Act 2023 (2023 No 10): [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163)
+
 Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72): [section 86](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782236)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
@@ -990,8 +977,6 @@ Judicial Review Procedure Act 2016 (2016 No 50): [section 24](../2016/50-judicia
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Senior Courts Act 2016 (2016 No 48): [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564)
-
-Veterans’ Support Act 2014 (2014 No 56): [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587)
 
 Food Act 2014 (2014 No 32): [section 447](../2014/32-food-act-2014.md#DLM2996621)
 
@@ -1017,11 +1002,7 @@ District Courts Amendment Act 1998 (1998 No 76): [section 7](https://github.com/
 
 Te Ture Whenua Maori Act 1993 (1993 No 4): [section 362(2)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293026)
 
-Civil Aviation Amendment Act 1991 (1991 No 116): [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/116-civil-aviation-amendment-act-1991.md)
-
 District Courts Amendment Act 1991 (1991 No 61): [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/61-district-courts-amendment-act-1991.md)
-
-Civil Aviation Act 1990 (1990 No 98): [section 101(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 Public Finance Act 1989 (1989 No 44): [section 83(7)](../1989/44-public-finance-act-1989.md#DLM163167)
 
@@ -1042,8 +1023,6 @@ Crown Proceedings Amendment Act 1974 (1974 No 81)
 Judicature Amendment Act 1972 (1972 No 130): [sections 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md), [18(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md)
 
 Crown Proceedings Amendment Act 1969 (1969 No 74)
-
-Crown Proceedings Amendment Act 1962 (1962 No 120)
 
 Carriage by Air Act 1962 (1962 No 19): section 14
 
