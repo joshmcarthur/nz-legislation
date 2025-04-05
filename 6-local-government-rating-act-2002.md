@@ -9,9 +9,9 @@ assent: "2002-03-30"
 
 # Local Government (Rating) Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/6-local-government-rating-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/6-local-government-rating-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/6-local-government-rating-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/6/en/2024-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/6-local-government-rating-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/6-local-government-rating-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/6-local-government-rating-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/6/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2024
+**Version as at:** 5 April 2025
 
 **Assent:** 30 March 2002
 
@@ -4547,12 +4547,18 @@ Land vested in the Crown or a local authority that is formed and used for a road
 
 #### 18
 
-Land vested in and occupied by the Crown, or by any airport authority, that is—
+Land vested in and occupied by the Crown, or by any airport authority or airport operator, that is—
 
 - (a) within the operational area of an aerodrome; and
 - (b) used solely or principally—
   - (i) for the landing, departure, or movement of aircraft; or
   - (ii) for the loading of goods and passengers on to or from aircraft.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1 clause 18: amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
+
+</details>
 
 <a id="DLM1733724"></a>
 
@@ -4629,9 +4635,11 @@ Structures that are—
 
 - (1) For the purposes of this Part, unless the context otherwise requires,—
 
-  **aerodrome** has the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990
+  **aerodrome** has the same meaning as in [section 5](../2023/10-civil-aviation-act-2023.md#LMS49500) of the Civil Aviation Act 2023
 
   **airport authority** has the same meaning as in [section 2](../1966/51-airport-authorities-act-1966.md#DLM379829) of the Airport Authorities Act 1966
+
+  **airport operator** has the same meaning as in [section 5](../2023/10-civil-aviation-act-2023.md#LMS49500) of the Civil Aviation Act 2023
 
   **meeting place** means any church, meeting house, hall, dining hall, kitchen, or other building (other than a dwelling) used as a meeting place and includes any land attached or appurtenant to and commonly used in connection with any such building
 
@@ -4669,6 +4677,8 @@ Structures that are—
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Part 1 note 1 **aerodrome**: amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
+- Schedule 1 Part 1 note 1 **airport operator**: inserted, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Schedule 1 Part 1 note 1 **meeting place**: inserted, on 1 July 2021, by [section 52(5)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS290593) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
 - Schedule 1 Part 1 note 1 **railway line**: substituted, on 20 July 2005, by [section 103(3)](../2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
 - Schedule 1 Part 1 note 4A: inserted, on 1 July 2021, by [section 52(6)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS290593) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
@@ -5814,6 +5824,8 @@ Education and Training Amendment Act 2024 (2024 No 40): [section 70](../2024/40-
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
 Water Services Entities Amendment Act 2023 (2023 No 44): [section 39](../2023/44-water-services-entities-amendment-act-2023.md#LMS855455)
+
+Civil Aviation Act 2023 (2023 No 10): [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163)
 
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
