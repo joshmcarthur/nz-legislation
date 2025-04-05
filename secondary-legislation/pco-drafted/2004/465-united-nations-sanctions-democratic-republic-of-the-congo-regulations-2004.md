@@ -10,9 +10,9 @@ gazetted: "2004-12-23"
 
 # United Nations Sanctions (Democratic Republic of the Congo) Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/465-united-nations-sanctions-democratic-republic-of-the-congo-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/465-united-nations-sanctions-democratic-republic-of-the-congo-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/465-united-nations-sanctions-democratic-republic-of-the-congo-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/465/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/465-united-nations-sanctions-democratic-republic-of-the-congo-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/465-united-nations-sanctions-democratic-republic-of-the-congo-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/465-united-nations-sanctions-democratic-republic-of-the-congo-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/465/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2022
+**Version as at:** 5 April 2025
 
 Silvia Cartwright, Governor-General
 
@@ -83,7 +83,7 @@ In these regulations, unless the context otherwise requires,—
 
 **New Zealand** includes Tokelau
 
-**New Zealand aircraft** means an aircraft that is registered or required to be registered in New Zealand under the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
+**New Zealand aircraft** means an aircraft that is registered or required to be registered in New Zealand under the [Civil Aviation Act 2023](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS49344)
 
 **New Zealand ship** means a ship registered in New Zealand, or recognised by the law of New Zealand as a ship belonging to New Zealand.
 
@@ -96,6 +96,7 @@ In these regulations, unless the context otherwise requires,—
 - Regulation 3 **designated person**: replaced, on 1 September 2022, by [regulation 4(1)](../2022/221-united-nations-sanctions-democratic-republic-of-the-congo-amendment-regulations.md#LMS724922) of the United Nations Sanctions (Democratic Republic of the Congo) Amendment Regulations 2022 (SL 2022/221).
 - Regulation 3 **MONUC**: revoked, on 1 September 2022, by [regulation 4(2)](../2022/221-united-nations-sanctions-democratic-republic-of-the-congo-amendment-regulations.md#LMS724922) of the United Nations Sanctions (Democratic Republic of the Congo) Amendment Regulations 2022 (SL 2022/221).
 - Regulation 3 **MONUSCO**: inserted, on 1 September 2022, by [regulation 4(2)](../2022/221-united-nations-sanctions-democratic-republic-of-the-congo-amendment-regulations.md#LMS724922) of the United Nations Sanctions (Democratic Republic of the Congo) Amendment Regulations 2022 (SL 2022/221).
+- Regulation 3 **New Zealand aircraft**: amended, on 5 April 2025, by [section 486](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Regulation 3 **resolution**: revoked, on 1 September 2022, by [regulation 4(3)](../2022/221-united-nations-sanctions-democratic-republic-of-the-congo-amendment-regulations.md#LMS724922) of the United Nations Sanctions (Democratic Republic of the Congo) Amendment Regulations 2022 (SL 2022/221).
 
 </details>
@@ -509,6 +510,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Civil Aviation Act 2023 (2023 No 10): [section 486](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS50163)
 
 [United Nations Sanctions (Democratic Republic of the Congo) Amendment Regulations 2022](../2022/221-united-nations-sanctions-democratic-republic-of-the-congo-amendment-regulations.md#LMS724909) (SL 2022/221)
 
