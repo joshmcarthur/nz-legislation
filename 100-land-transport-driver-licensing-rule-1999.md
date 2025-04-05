@@ -10,9 +10,9 @@ gazetted: "1999-04-01"
 
 # Land Transport (Driver Licensing) Rule 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/100/en/2024-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/100/en/2025-04-05B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2024
+**Version as at:** 5 April 2025
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -1742,7 +1742,7 @@ The Director must give written notice to an applicant whose application for the 
 - (a) obtain, from a person who is a member of 1 or more of the class or classes of health practitioner qualified to issue the certificate, a certificate that states whether the person is medically fit to drive under the applicable class of licence or type of endorsement, having regard to the document issued by the Director entitled Medical Aspects of Fitness to Drive: A Guide for Health Practitioners; and
 - (b) pay the appropriate fee (if any) specified in or assessed in accordance with regulations made under the Act.
 
-(1A) In the case of a person applying for a driver licence of Classes 2 to 5, a Class 1 medical certificate issued under [Part 2A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990 and Part 67 of the Civil Aviation Rules may be produced instead of a medical certificate described in subclause (1)(a).
+(1A) In the case of a person applying for a driver licence of Classes 2 to 5, a Class 1 medical certificate issued under [subpart 5](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS146002) of Part 4 of the Civil Aviation Act 2023 and Part 67 of the Civil Aviation Rules may be produced instead of a medical certificate described in subclause (1)(a).
 
 (2) A medical certificate produced under this rule is valid only if it is issued within 60 days before the date on which it is produced.
 
@@ -1769,6 +1769,7 @@ The Director must give written notice to an applicant whose application for the 
 - Clause 44(1)(a): amended, on 1 June 2019, by [clause 8(1)(a)](../2019/82-land-transport-driver-licensing-amendment-rule-2019.md#LMS136013) of the Land Transport (Driver Licensing) Amendment Rule 2019 (LI 2019/82).
 - Clause 44(1)(a): amended, on 1 June 2019, by [clause 8(1)(b)](../2019/82-land-transport-driver-licensing-amendment-rule-2019.md#LMS136013) of the Land Transport (Driver Licensing) Amendment Rule 2019 (LI 2019/82).
 - Clause 44(1A): inserted, on 1 June 2006, by [clause 16(1)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376105) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
+- Clause 44(1A): amended, on 5 April 2025, by [section 486](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Clause 44(2A): inserted, on 1 June 2006, by [clause 16(2)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376105) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
 - Clause 44(2A)(b): amended, on 1 June 2019, by [clause 8(2)](../2019/82-land-transport-driver-licensing-amendment-rule-2019.md#LMS136013) of the Land Transport (Driver Licensing) Amendment Rule 2019 (LI 2019/82).
 - Clause 44(4): substituted, on 1 October 2011, by [clause 24](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956729) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
@@ -4308,11 +4309,17 @@ Republic of Korea
 | Veteran SuperGold Card | Ministry of Social Development |
 | New Zealand student photo identification card | New Zealand educational institution |
 | New Zealand employee photo identification card | Employer |
-| New Zealand electoral roll record | Electoral Enrolment Centre of New Zealand Post Limited |
+| New Zealand electoral roll record | Electoral Commission |
 | Inland Revenue number | Inland Revenue Department |
 | New Zealand issued utility bill, issued not more than 6 months before application |  |
 | Overseas driver licence | Overseas licensing authority |
 | Steps to freedom form | Department of Corrections |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 9 Part 2: editorial change made by the PCO, on 29 April 2026, under [sections 86(1)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298378) and [87(d)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="DLM6358124"></a>
 
@@ -4461,6 +4468,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 [Land Transport (Driver Licensing) Amendment Rule 2024](../2024/222-land-transport-driver-licensing-amendment-rule-2024.md#LMS1000131) (SL 2024/222)
+
+Civil Aviation Act 2023 (2023 No 10): [section 486](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS50163)
 
 [Land Transport (Driver Licensing) Amendment Rule (No 2) 2021](../2021/381-land-transport-driver-licensing-amendment-rule-no-2-2021.md#LMS590835) (SL 2021/381)
 
