@@ -9,9 +9,9 @@ assent: "1979-11-02"
 
 # Litter Act 1979
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/41-litter-act-1979.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1979/41-litter-act-1979.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1979/41-litter-act-1979.md) · [Official version](https://www.legislation.govt.nz/act/public/1979/41/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/41-litter-act-1979.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1979/41-litter-act-1979.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1979/41-litter-act-1979.md) · [Official version](https://www.legislation.govt.nz/act/public/1979/41/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 5 April 2025
 
 **Assent:** 2 November 1979
 
@@ -56,7 +56,7 @@ This Act may be cited as the Litter Act 1979.
 
 **public authority** means—
 
-- (a) a territorial authority, the New Zealand Transport Agency, the Wellington Regional Water Board, the Auckland Harbour Bridge Authority, a harbour board, an airport authority within the meaning of [section 2](../1966/51-airport-authorities-act-1966.md#DLM379829) of the Airport Authorities Act 1966, and an administering body within the meaning of [section 2](../1977/66-reserves-act-1977.md#DLM444310) of the Reserves Act 1977:
+- (a) a territorial authority, the New Zealand Transport Agency, the Wellington Regional Water Board, the Auckland Harbour Bridge Authority, a harbour board, an airport authority within the meaning of [section 2](../1966/51-airport-authorities-act-1966.md#DLM379829) of the Airport Authorities Act 1966, an airport operator within the meaning of [section 5](../2023/10-civil-aviation-act-2023.md#LMS49500) of the Civil Aviation Act 2023, and an administering body within the meaning of [section 2](../1977/66-reserves-act-1977.md#DLM444310) of the Reserves Act 1977:
 - (b) in relation to any cemetery, any persons for the time being holding office as trustees of that cemetery under the [Burial and Cremation Act 1964](../1964/75-burial-and-cremation-act-1964.md#DLM355078):
 - (c) all other bodies or classes of bodies which by any Act, or by the Governor-General by Order in Council (*see* subsection (2)), are from time to time declared to be public authorities for the purposes of this Act
 
@@ -69,7 +69,7 @@ This Act may be cited as the Litter Act 1979.
 - (e) any waters to which the public traditionally has access, whether with or without payment of any fee, for bathing or other recreational purposes:
 - (f) every wharf, pier, or jetty (whether under the control of a harbour board or not) to which the public has access:
 - (g) any conservation area within the meaning of the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609):
-- (h) any airport within the meaning of [section 2](../1966/51-airport-authorities-act-1966.md#DLM379829) of the Airport Authorities Act 1966:
+- (h) any aerodrome within the meaning of [section 5](../2023/10-civil-aviation-act-2023.md#LMS49500) of the Civil Aviation Act 2023:
 - (i) any cemetery within the meaning of [section 2](../1964/75-burial-and-cremation-act-1964.md#DLM355084) of the Burial and Cremation Act 1964:
 - (j) any land vested in or controlled by any local authority (within the meaning of [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002) or the Crown, being land that is not occupied pursuant to any lease, licence, or other authority by any private person:
 - (k) any national park constituted under the [National Parks Act 1980](../1980/66-national-parks-act-1980.md#DLM36962):
@@ -99,11 +99,13 @@ but does not include any site for the disposal of litter, or any receptacle inst
 
 - Section 2(1) **depositing** paragraph (b): amended, on 28 June 2006, by [section 4](../2006/24-litter-amendment-act-2006.md#DLM373585) of the Litter Amendment Act 2006 (2006 No 24).
 - Section 2(1) **Litter Control Council**: repealed, on 17 December 1985, by section 2(2) of the Litter Amendment Act 1985 (1985 No 185).
+- Section 2(1) **public authority** paragraph (a): amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 2(1) **public authority** paragraph (a): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 2(1) **public authority** paragraph (a): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) **public authority** paragraph (a): amended, on 1 April 1981, by [section 80(1)](../1980/66-national-parks-act-1980.md#DLM38526) of the National Parks Act 1980 (1980 No 66).
 - Section 2(1) **public authority** paragraph (c): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) **public place** paragraph (g): substituted, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
+- Section 2(1) **public place** paragraph (h): replaced, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 2(1) **public place** paragraph (j): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) **public place** paragraph (k): amended, on 1 April 1981, by [section 80(1)](../1980/66-national-parks-act-1980.md#DLM38526) of the National Parks Act 1980 (1980 No 66).
 - Section 2(1) **public place** paragraph (l): amended, on 30 September 2008, by [section 82](../2008/101-walking-access-act-2008.md#DLM1244216) of the Walking Access Act 2008 (2008 No 101).
@@ -690,6 +692,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Civil Aviation Act 2023 (2023 No 10): [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
