@@ -9,9 +9,9 @@ assent: "1977-12-23"
 
 # Wild Animal Control Act 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/111-wild-animal-control-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/111-wild-animal-control-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/111-wild-animal-control-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/111/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/111-wild-animal-control-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/111-wild-animal-control-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/111-wild-animal-control-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/111/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 5 April 2025
 
 **Assent:** 23 December 1977
 
@@ -39,9 +39,9 @@ This Act may be cited as the Wild Animal Control Act 1977.
 
 **activity** includes a business, trade, or occupation
 
-**aerodrome** has the meaning for the time being defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990; and includes any casual landing site or take-off site used by aircraft
+**aerodrome** has the meaning for the time being defined in [section 5](../2023/10-civil-aviation-act-2023.md#LMS49500) of the Civil Aviation Act 2023; and includes any casual landing site or take-off site used by aircraft
 
-**aircraft** has the meaning for the time being defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990; and includes a helicopter
+**aircraft** has the meaning for the time being defined in [section 5](../2023/10-civil-aviation-act-2023.md#LMS49500) of the Civil Aviation Act 2023; and includes a helicopter
 
 **brand** has the meaning for the time being defined in Part 5 of the Animals Act 1967
 
@@ -177,8 +177,8 @@ This Act may be cited as the Wild Animal Control Act 1977.
 <details><summary>Amendment history</summary>
 
 - Section 2(1) **activity**: inserted, on 1 October 1999, by [section 2(1)](../1997/80-wild-animal-control-amendment-act-1997.md#DLM413161) of the Wild Animal Control Amendment Act 1997 (1997 No 80).
-- Section 2(1) **aerodrome**: amended, on 1 September 1990, pursuant to [section 101(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990 (1990 No 98).
-- Section 2(1) **aircraft**: amended, on 1 September 1990, pursuant to [section 101(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990 (1990 No 98).
+- Section 2(1) **aerodrome**: amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
+- Section 2(1) **aircraft**: amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 2(1) **catchment authority**: repealed, on 1 October 1997, by [section 2(2)](../1997/80-wild-animal-control-amendment-act-1997.md#DLM413161) of the Wild Animal Control Amendment Act 1997 (1997 No 80).
 - Section 2(1) **concession**: inserted, on 1 October 1999, by [section 2(3)](../1997/80-wild-animal-control-amendment-act-1997.md#DLM413161) of the Wild Animal Control Amendment Act 1997 (1997 No 80).
 - Section 2(1) **Conservancy**: repealed, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
@@ -187,7 +187,7 @@ This Act may be cited as the Wild Animal Control Act 1977.
 - Section 2(1) **Crown-owned land**: editorial change made by the PCO, on 15 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 2(1) **Department**: inserted, 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 2(1) **Director-General**: substituted, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
-- Section 2(1) **firearm**: amended, on 12 October 1982, by section 2(1) of the Wild Animal Control Amendment Act 1982 (1982 No 26).
+- Section 2(1) **firearm**: amended, on 12 October 1982, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/26-wild-animal-control-amendment-act-1982.md) of the Wild Animal Control Amendment Act 1982 (1982 No 26).
 - Section 2(1) **Forest Officer**: repealed, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 2(1) **Forest Service**: repealed, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 2(1) **hunt or kill** paragraph (e): added, on 1 October 1999, by [section 2(4)](../1997/80-wild-animal-control-amendment-act-1997.md#DLM413161) of the Wild Animal Control Amendment Act 1997 (1997 No 80).
@@ -195,19 +195,19 @@ This Act may be cited as the Wild Animal Control Act 1977.
 - Section 2(1) **infringement offence**: inserted, on 21 December 2018, by [section 55](../2018/61-conservation-infringement-system-act-2018.md#DLM7116342) of the Conservation (Infringement System) Act 2018 (2018 No 61).
 - Section 2(1) **licence** or **permit**: amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 2(1) **local authority**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
-- Section 2(1) **Minister**: substituted, on 1 April 1987, by section 11(1) of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).
+- Section 2(1) **Minister**: substituted, on 1 April 1987, by [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/117-state-owned-enterprises-amendment-act-1987.md) of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).
 - Section 2(1) **regional council**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) **regulated deer farm**: inserted, on 25 November 1994, by [section 2(1)](../1994/114-wild-animal-control-amendment-act-1994.md#DLM341465) of the Wild Animal Control Amendment Act 1994 (1994 No 114).
 - Section 2(1) **safari park**: inserted, on 25 November 1994, by [section 2(1)](../1994/114-wild-animal-control-amendment-act-1994.md#DLM341465) of the Wild Animal Control Amendment Act 1994 (1994 No 114).
 - Section 2(1) **warranted officer**: inserted, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
-- Section 2(1) **wild animal** paragraph (a)(i): substituted, on 14 December 1979, by section 2(2) of the Wild Animal Control Amendment Act 1979 (1979 No 146).
-- Section 2(1) **wild animal** paragraph (a)(ii): substituted, on 14 December 1979, by section 2(2) of the Wild Animal Control Amendment Act 1979 (1979 No 146).
+- Section 2(1) **wild animal** paragraph (a)(i): substituted, on 14 December 1979, by [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/146-wild-animal-control-amendment-act-1979.md) of the Wild Animal Control Amendment Act 1979 (1979 No 146).
+- Section 2(1) **wild animal** paragraph (a)(ii): substituted, on 14 December 1979, by [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/146-wild-animal-control-amendment-act-1979.md) of the Wild Animal Control Amendment Act 1979 (1979 No 146).
 - Section 2(1) **wild animal** paragraph (a)(ii): amended, on 18 September 2012, by [section 90(2)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388547) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 2(1) **wild animal** paragraph (a)(iii): substituted, on 25 November 1994, by [section 2(2)](../1994/114-wild-animal-control-amendment-act-1994.md#DLM341465) of the Wild Animal Control Amendment Act 1994 (1994 No 114).
 - Section 2(1) **wild animal** paragraph (a)(iii)(B): amended, on 21 February 2012, by [section 75](../2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430572) of the National Animal Identification and Tracing Act 2012 (2012 No 2).
 - Section 2(1) **wild animal** paragraph (a)(iii)(B): amended, on 7 May 1999, by [section 2](../1999/52-wild-animal-control-amendment-act-1999.md#DLM25228) of the Wild Animal Control Amendment Act 1999 (1999 No 52).
 - Section 2(1) **wild animal** paragraph (a)(v): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
-- Section 2(1) **wild animal** paragraph (c): amended, on 12 October 1982, by section 3(1) of the Wild Animal Control Amendment Act 1982 (1982 No 26).
+- Section 2(1) **wild animal** paragraph (c): amended, on 12 October 1982, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/26-wild-animal-control-amendment-act-1982.md) of the Wild Animal Control Amendment Act 1982 (1982 No 26).
 - Section 2(1) **wild animal** paragraph (d): inserted, on 28 November 2013, by [section 41(2)](../2013/98-game-animal-council-act-2013.md#DLM4105502) of the Game Animal Council Act 2013 (2013 No 98).
 - Section 2(1) **wild animal recovery operation**: added, on 1 October 1999, by [section 2(7)](../1997/80-wild-animal-control-amendment-act-1997.md#DLM413161) of the Wild Animal Control Amendment Act 1997 (1997 No 80).
 - Section 2(1) **wild animal recovery service**: repealed, on 1 October 1999, by [section 2(7)](../1997/80-wild-animal-control-amendment-act-1997.md#DLM413161) of the Wild Animal Control Amendment Act 1997 (1997 No 80).
@@ -375,7 +375,7 @@ provided that the Director-General shall not delegate any power delegated to him
 <details><summary>Amendment history</summary>
 
 - Section 7(1): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
-- Section 7(1): amended, on 12 October 1982, by section 3(2) of the Wild Animal Control Amendment Act 1982 (1982 No 26).
+- Section 7(1): amended, on 12 October 1982, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/26-wild-animal-control-amendment-act-1982.md) of the Wild Animal Control Amendment Act 1982 (1982 No 26).
 
 </details>
 
@@ -420,14 +420,14 @@ provided that the Minister shall, following prior consultation with the person o
 
 <details><summary>Amendment history</summary>
 
-- Section 8(2): amended, on 14 December 1979, by section 3(a) of the Wild Animal Control Amendment Act 1979 (1979 No 146).
-- Section 8(2): amended, on 14 December 1979, by section 3(b) of the Wild Animal Control Amendment Act 1979 (1979 No 146).
+- Section 8(2): amended, on 14 December 1979, by [section 3(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/146-wild-animal-control-amendment-act-1979.md) of the Wild Animal Control Amendment Act 1979 (1979 No 146).
+- Section 8(2): amended, on 14 December 1979, by [section 3(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/146-wild-animal-control-amendment-act-1979.md) of the Wild Animal Control Amendment Act 1979 (1979 No 146).
 - Section 8(3): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 8(3): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 8(4): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 8(4): amended, on 1 October 1999, by [section 5](../1997/80-wild-animal-control-amendment-act-1997.md#DLM413170) of the Wild Animal Control Amendment Act 1997 (1997 No 80).
 - Section 8(4) proviso: amended, on 7 July 2010, by [section 4](../2010/92-wild-animal-control-amendment-act-2010.md#DLM3045005) of the Wild Animal Control Amendment Act 2010 (2010 No 92).
-- Section 8(4) proviso: amended, on 1 April 1987, by section 11(1) of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).
+- Section 8(4) proviso: amended, on 1 April 1987, by [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/117-state-owned-enterprises-amendment-act-1987.md) of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).
 - Section 8(4)(a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 8(4)(b): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 8(6): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
@@ -458,7 +458,7 @@ provided also that nothing in this subsection shall have effect so as to impose 
 
 - (a) while he is on any land without the express authority of the owner or occupier or authority in control of the land, or in any case where, while recovering any animal or the carcass thereof, he lands on or enters upon any land without the express authority of the owner or occupier or authority in control of the land; or
 - (b) by any unlawful means while he is lawfully on any land; or
-- (c) in the course of any hunting if, during that hunting, he commits or has committed any offence against this Act, or against the [Trespass Act 1980](../1980/65-trespass-act-1980.md#DLM36926), the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), or any other enactment directly related to the purposes of this Act or to the protection or administration of the land or of the flora or fauna of the land whereon the offence took place; or
+- (c) in the course of any hunting if, during that hunting, he commits or has committed any offence against this Act, or against the [Trespass Act 1980](../1980/65-trespass-act-1980.md#DLM36926), the [Civil Aviation Act 2023](../2023/10-civil-aviation-act-2023.md#LMS49344), or any other enactment directly related to the purposes of this Act or to the protection or administration of the land or of the flora or fauna of the land whereon the offence took place; or
 - (d) by discharging a firearm into or over or across any land without the authority of the owner or occupier or authority in control of the land.
 
 (4) Where the carcass of any wild animal, including any specified wild animal, of a kind which may be farmed under any Act is to be sold or delivered to a game depot or game packing house by the person who killed the animal or by his agent or employer, it shall be an offence against this Act to so sell or deliver that carcass, or for the licensee of the game depot or game packing house to receive that carcass, without the ears attached to the hide.
@@ -469,10 +469,10 @@ provided also that nothing in this subsection shall have effect so as to impose 
 
 - Section 9(2): substituted, on 7 May 1999, by [section 3](../1999/52-wild-animal-control-amendment-act-1999.md#DLM25229) of the Wild Animal Control Amendment Act 1999 (1999 No 52).
 - Section 9(2)(d)(i): replaced, on 21 February 2012, by [section 75](../2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430572) of the National Animal Identification and Tracing Act 2012 (2012 No 2).
-- Section 9(3)(c): amended, on 1 September 1990, pursuant to [section 101(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990 (1990 No 98).
+- Section 9(3)(c): amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 9(3)(c): amended, on 1 January 1981, pursuant to [section 14](../1980/65-trespass-act-1980.md#DLM36961) of the Trespass Act 1980 (1980 No 65).
-- Section 9(4): substituted, on 19 October 1978, by section 2 of the Wild Animal Control Amendment Act 1978 (1978 No 135).
-- Section 9(4): amended, on 12 October 1982, by section 4 of the Wild Animal Control Amendment Act 1982 (1982 No 26).
+- Section 9(4): substituted, on 19 October 1978, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/135-wild-animal-control-amendment-act-1978.md) of the Wild Animal Control Amendment Act 1978 (1978 No 135).
+- Section 9(4): amended, on 12 October 1982, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/26-wild-animal-control-amendment-act-1982.md) of the Wild Animal Control Amendment Act 1982 (1982 No 26).
 
 </details>
 
@@ -581,7 +581,7 @@ provided that a warranted officer shall not enter any dwellinghouse or the enclo
 
 <details><summary>Amendment history</summary>
 
-- Section 12(1): amended, on 14 December 1979, by section 4(1) of the Wild Animal Control Amendment Act 1979 (1979 No 146).
+- Section 12(1): amended, on 14 December 1979, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/146-wild-animal-control-amendment-act-1979.md) of the Wild Animal Control Amendment Act 1979 (1979 No 146).
 - Section 12(1)(b): substituted, on 1 October 1997, by [section 6(1)](../1997/80-wild-animal-control-amendment-act-1997.md#DLM413171) of the Wild Animal Control Amendment Act 1997 (1997 No 80).
 - Section 12(1)(c): added, on 1 October 1997, by [section 6(1)](../1997/80-wild-animal-control-amendment-act-1997.md#DLM413171) of the Wild Animal Control Amendment Act 1997 (1997 No 80).
 - Section 12(2): amended, on 21 February 2012, by [section 75](../2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430572) of the National Animal Identification and Tracing Act 2012 (2012 No 2).
@@ -597,7 +597,7 @@ provided that a warranted officer shall not enter any dwellinghouse or the enclo
 - Section 12(5)(a): amended, on 25 February 2012, by [section 5](../2012/21-wild-animal-control-amendment-act-2012.md#DLM4015309) of the Wild Animal Control Amendment Act 2012 (2012 No 21).
 - Section 12(5A): inserted, on 1 January 2000, by [section 194](../1999/142-animal-welfare-act-1999.md#DLM51965) of the Animal Welfare Act 1999 (1999 No 142).
 - Section 12(6): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
-- Section 12(6): amended, on 14 December 1979, by section 4(5) of the Wild Animal Control Amendment Act 1979 (1979 No 146).
+- Section 12(6): amended, on 14 December 1979, by [section 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/146-wild-animal-control-amendment-act-1979.md) of the Wild Animal Control Amendment Act 1979 (1979 No 146).
 - Section 12(7): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 12(9): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 12(10): amended, on 1 October 2012, by [section 308(2)(a)](../2012/24-search-and-surveillance-act-2012.md#DLM2137088) of the Search and Surveillance Act 2012 (2012 No 24).
@@ -794,13 +794,13 @@ provided that a warranted officer shall not enter any dwellinghouse or the enclo
 - Section 13 heading: amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 13(1): amended, on 1 October 2012, by [section 308(5)](../2012/24-search-and-surveillance-act-2012.md#DLM2137088) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 13(1): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
-- Section 13(1)(c): amended, on 12 October 1982, by section 5(1)(a) of the Wild Animal Control Amendment Act 1982 (1982 No 26).
+- Section 13(1)(c): amended, on 12 October 1982, by [section 5(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/26-wild-animal-control-amendment-act-1982.md) of the Wild Animal Control Amendment Act 1982 (1982 No 26).
 - Section 13(1)(g): amended, on 25 January 2005, pursuant to [section 83(7)](../1989/44-public-finance-act-1989.md#DLM163167) of the Public Finance Act 1989 (1989 No 44).
 - Section 13(1)(g): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 13(2): repealed, on 21 December 2018, by [section 56](../2018/61-conservation-infringement-system-act-2018.md#DLM7116347) of the Conservation (Infringement System) Act 2018 (2018 No 61).
-- Section 13(3A): inserted, on 19 October 1978, by section 3(1) of the Wild Animal Control Amendment Act 1978 (1978 No 135).
+- Section 13(3A): inserted, on 19 October 1978, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/135-wild-animal-control-amendment-act-1978.md) of the Wild Animal Control Amendment Act 1978 (1978 No 135).
 - Section 13(3A): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
-- Section 13(3A): amended, on 12 October 1982, by section 5(1)(c) of the Wild Animal Control Amendment Act 1982 (1982 No 26).
+- Section 13(3A): amended, on 12 October 1982, by [section 5(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/26-wild-animal-control-amendment-act-1982.md) of the Wild Animal Control Amendment Act 1982 (1982 No 26).
 - Section 13(5): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 13(5A): inserted, on 1 October 2012, by [section 308(6)](../2012/24-search-and-surveillance-act-2012.md#DLM2137088) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 13(6): amended, on 1 October 2012, by [section 308(7)(a)](../2012/24-search-and-surveillance-act-2012.md#DLM2137088) of the Search and Surveillance Act 2012 (2012 No 24).
@@ -810,11 +810,11 @@ provided that a warranted officer shall not enter any dwellinghouse or the enclo
 - Section 13(7): amended, on 1 October 2012, by [section 308(8)(a)](../2012/24-search-and-surveillance-act-2012.md#DLM2137088) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 13(7): amended, on 1 October 2012, by [section 308(8)(b)](../2012/24-search-and-surveillance-act-2012.md#DLM2137088) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 13(7): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
-- Section 13(7): amended, on 19 October 1978, by section 3(2) of the Wild Animal Control Amendment Act 1978 (1978 No 135).
+- Section 13(7): amended, on 19 October 1978, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/135-wild-animal-control-amendment-act-1978.md) of the Wild Animal Control Amendment Act 1978 (1978 No 135).
 - Section 13(8): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
-- Section 13(8): amended, on 12 October 1982, by section 5(1)(d) of the Wild Animal Control Amendment Act 1982 (1982 No 26).
-- Section 13(8): amended, on 14 December 1979, by section 7(2) of the Wild Animal Control Amendment Act 1979 (1979 No 146).
-- Section 13(9): added, on 14 December 1979, by section 7(3) of the Wild Animal Control Amendment Act 1979 (1979 No 146).
+- Section 13(8): amended, on 12 October 1982, by [section 5(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/26-wild-animal-control-amendment-act-1982.md) of the Wild Animal Control Amendment Act 1982 (1982 No 26).
+- Section 13(8): amended, on 14 December 1979, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/146-wild-animal-control-amendment-act-1979.md) of the Wild Animal Control Amendment Act 1979 (1979 No 146).
+- Section 13(9): added, on 14 December 1979, by [section 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/146-wild-animal-control-amendment-act-1979.md) of the Wild Animal Control Amendment Act 1979 (1979 No 146).
 - Section 13(9): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 13(10): inserted, on 1 October 2012, by [section 308(9)](../2012/24-search-and-surveillance-act-2012.md#DLM2137088) of the Search and Surveillance Act 2012 (2012 No 24).
 
@@ -932,12 +932,12 @@ the Director-General may request the owner or occupier or person in control of t
 <details><summary>Amendment history</summary>
 
 - Section 17 heading: amended, on 7 July 2010, pursuant to [section 5](../2010/92-wild-animal-control-amendment-act-2010.md#DLM3045006) of the Wild Animal Control Amendment Act 2010 (2010 No 92).
-- Section 17 heading: amended, on 1 April 1987, pursuant to section 11(1) of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).
+- Section 17 heading: amended, on 1 April 1987, pursuant to [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/117-state-owned-enterprises-amendment-act-1987.md) of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).
 - Section 17(1): amended, on 7 July 2010, by [section 5](../2010/92-wild-animal-control-amendment-act-2010.md#DLM3045006) of the Wild Animal Control Amendment Act 2010 (2010 No 92).
-- Section 17(1): amended, on 1 April 1987, by section 11(1) of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).
-- Section 17(1 ): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
+- Section 17(1): amended, on 1 April 1987, by [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/117-state-owned-enterprises-amendment-act-1987.md) of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).
+- Section 17(1): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 17(1): amended, on 1 June 1984, pursuant to [section 77](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Arms Act 1983 (1983 No 44).
-- Section 17(1): amended, on 12 October 1982, by section 6 of the Wild Animal Control Amendment Act 1982 (1982 No 26).
+- Section 17(1): amended, on 12 October 1982, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/26-wild-animal-control-amendment-act-1982.md) of the Wild Animal Control Amendment Act 1982 (1982 No 26).
 - Section 17(2): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 
 </details>
@@ -1489,10 +1489,10 @@ No matter or thing done by any person in good faith in the exercise of his power
 
 <details><summary>Amendment history</summary>
 
-- Section 34A: inserted, on 12 October 1982, by section 8 of the Wild Animal Control Amendment Act 1982 (1982 No 26).
+- Section 34A: inserted, on 12 October 1982, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/26-wild-animal-control-amendment-act-1982.md) of the Wild Animal Control Amendment Act 1982 (1982 No 26).
 - Section 34A(1): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
-- Section 34A(1): amended, on 11 June 1985, by section 2(a) of the Wild Animal Control Amendment Act 1985 (1985 No 100).
-- Section 34A(2): amended, on 11 June 1985, by section 2(b) of the Wild Animal Control Amendment Act 1985 (1985 No 100).
+- Section 34A(1): amended, on 11 June 1985, by [section 2(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/100-wild-animal-control-amendment-act-1985.md) of the Wild Animal Control Amendment Act 1985 (1985 No 100).
+- Section 34A(2): amended, on 11 June 1985, by [section 2(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/100-wild-animal-control-amendment-act-1985.md) of the Wild Animal Control Amendment Act 1985 (1985 No 100).
 
 </details>
 
@@ -1506,7 +1506,7 @@ No matter or thing done by any person in good faith in the exercise of his power
 
 <details><summary>Amendment history</summary>
 
-- Section 35(2): repealed, on 12 October 1982, by section 9 of the Wild Animal Control Amendment Act 1982 (1982 No 26).
+- Section 35(2): repealed, on 12 October 1982, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/26-wild-animal-control-amendment-act-1982.md) of the Wild Animal Control Amendment Act 1982 (1982 No 26).
 
 </details>
 
@@ -1534,11 +1534,11 @@ No matter or thing done by any person in good faith in the exercise of his power
 - Section 36(1)(a): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 36(1)(b): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 36(1)(c): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
-- Section 36(1)(d): substituted, on 14 December 1979, by section 11(1) of the Wild Animal Control Amendment Act 1979 (1979 No 146).
+- Section 36(1)(d): substituted, on 14 December 1979, by [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/146-wild-animal-control-amendment-act-1979.md) of the Wild Animal Control Amendment Act 1979 (1979 No 146).
 - Section 36(1)(d): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 36(1)(e): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 36(2): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
-- Section 36(2): amended, on 14 December 1979, by section 11(2) of the Wild Animal Control Amendment Act 1979 (1979 No 146).
+- Section 36(2): amended, on 14 December 1979, by [section 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/146-wild-animal-control-amendment-act-1979.md) of the Wild Animal Control Amendment Act 1979 (1979 No 146).
 - Section 36(3): added, on 1 October 1999, by [section 11](../1997/80-wild-animal-control-amendment-act-1997.md#DLM413180) of the Wild Animal Control Amendment Act 1997 (1997 No 80).
 
 </details>
@@ -1589,15 +1589,15 @@ No matter or thing done by any person in good faith in the exercise of his power
 
 <details><summary>Amendment history</summary>
 
-- Section 38(1): amended, on 12 October 1982, by section 10(1) of the Wild Animal Control Amendment Act 1982 (1982 No 26).
+- Section 38(1): amended, on 12 October 1982, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/26-wild-animal-control-amendment-act-1982.md) of the Wild Animal Control Amendment Act 1982 (1982 No 26).
 - Section 38(2): amended, on 1 October 1999, by [section 12(1)](../1997/80-wild-animal-control-amendment-act-1997.md#DLM413181) of the Wild Animal Control Amendment Act 1997 (1997 No 80).
 - Section 38(3): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
-- Section 38(4): added, on 12 October 1982, by section 10(2) of the Wild Animal Control Amendment Act 1982 (1982 No 26).
+- Section 38(4): added, on 12 October 1982, by [section 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/26-wild-animal-control-amendment-act-1982.md) of the Wild Animal Control Amendment Act 1982 (1982 No 26).
 - Section 38(4): amended, on 1 October 1999, by [section 12(2)(a)](../1997/80-wild-animal-control-amendment-act-1997.md#DLM413181) of the Wild Animal Control Amendment Act 1997 (1997 No 80).
 - Section 38(4)(a): amended, on 1 October 1999, by [section 12(2)(b)](../1997/80-wild-animal-control-amendment-act-1997.md#DLM413181) of the Wild Animal Control Amendment Act 1997 (1997 No 80).
 - Section 38(4)(b): amended, on 1 October 1999, by [section 12(2)(b)](../1997/80-wild-animal-control-amendment-act-1997.md#DLM413181) of the Wild Animal Control Amendment Act 1997 (1997 No 80).
-- Section 38(4)(b): amended, on 11 June 1985, by section 3(1) of the Wild Animal Control Amendment Act 1985 (1985 No 100).
-- Section 38(5): substituted, on 11 June 1985, by section 3(2) of the Wild Animal Control Amendment Act 1985 (1985 No 100).
+- Section 38(4)(b): amended, on 11 June 1985, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/100-wild-animal-control-amendment-act-1985.md) of the Wild Animal Control Amendment Act 1985 (1985 No 100).
+- Section 38(5): substituted, on 11 June 1985, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/100-wild-animal-control-amendment-act-1985.md) of the Wild Animal Control Amendment Act 1985 (1985 No 100).
 
 </details>
 
@@ -1638,7 +1638,7 @@ No matter or thing done by any person in good faith in the exercise of his power
 - (b) in the case of a body corporate, a fine not exceeding $200,000:
 - (c) in any case, where the offence is a continuing one, a further fine not exceeding $10,000 for every day on which the offence continues.
 
-(4) Any wild animal taken or killed during the commission of any offence against this Act, the [Trespass Act 1980](../1980/65-trespass-act-1980.md#DLM36926), the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), or any other Act or bylaw relating to the land or the natural waters of the land or the flora or fauna of the land whereon the offence was committed, and any part of the carcass of any wild animal so taken or killed during the commission of any offence against any of the said Acts, shall be deemed to be unlawfully taken or killed, and shall remain the property of the Crown, and any money paid in respect of the animal or its carcass shall be paid to the Department for credit to a Crown Bank Account, or shall be recoverable from the person who sold the animal or carcass as a debt due to the Crown, and every person who fails to comply with this subsection commits an offence against this Act.
+(4) Any wild animal taken or killed during the commission of any offence against this Act, the [Trespass Act 1980](../1980/65-trespass-act-1980.md#DLM36926), the [Civil Aviation Act 2023](../2023/10-civil-aviation-act-2023.md#LMS49344), or any other Act or bylaw relating to the land or the natural waters of the land or the flora or fauna of the land whereon the offence was committed, and any part of the carcass of any wild animal so taken or killed during the commission of any offence against any of the said Acts, shall be deemed to be unlawfully taken or killed, and shall remain the property of the Crown, and any money paid in respect of the animal or its carcass shall be paid to the Department for credit to a Crown Bank Account, or shall be recoverable from the person who sold the animal or carcass as a debt due to the Crown, and every person who fails to comply with this subsection commits an offence against this Act.
 
 1956 No 6 s 23
 
@@ -1650,8 +1650,8 @@ No matter or thing done by any person in good faith in the exercise of his power
 - Section 39(3): replaced, on 25 October 2013, by [section 36](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM4425538) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
 - Section 39(3): amended, on 21 December 2018, by [section 60](../2018/61-conservation-infringement-system-act-2018.md#DLM7116371) of the Conservation (Infringement System) Act 2018 (2018 No 61).
 - Section 39(3A): inserted, on 25 October 2013, by [section 36](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM4425538) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
+- Section 39(4): amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 39(4): amended, on 25 January 2005, pursuant to [section 83(7)](../1989/44-public-finance-act-1989.md#DLM163167) of the Public Finance Act 1989 (1989 No 44).
-- Section 39(4): amended, on 1 September 1990, pursuant to [section 101(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990 (1990 No 98).
 - Section 39(4): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 39(4): amended, on 1 January 1981, pursuant to [section 14](../1980/65-trespass-act-1980.md#DLM36961) of the Trespass Act 1980 (1980 No 65).
 
@@ -1821,7 +1821,7 @@ The Director-General shall, in his annual report with respect to all operations 
 
 <details><summary>Amendment history</summary>
 
-- Section 43: amended (with effect on 1 April 1987), on 1 July 1987, by section 11(1) of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).
+- Section 43: amended (with effect on 1 April 1987), on 1 July 1987, by [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/117-state-owned-enterprises-amendment-act-1987.md) of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).
 
 </details>
 
@@ -1924,6 +1924,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Civil Aviation Act 2023 (2023 No 10): [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163)
+
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
@@ -1950,7 +1952,7 @@ Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-proc
 
 Local Government Act 2002 (2002 No 84): [section 262](../2002/84-local-government-act-2002.md#DLM174088)
 
-Animal Welfare Act 1999 (1999 No 142):[section 194](../1999/142-animal-welfare-act-1999.md#DLM51965)
+Animal Welfare Act 1999 (1999 No 142): [section 194](../1999/142-animal-welfare-act-1999.md#DLM51965)
 
 [Wild Animal Control Amendment Act 1999](../1999/52-wild-animal-control-amendment-act-1999.md#DLM25222) (1999 No 52)
 
@@ -1962,28 +1964,26 @@ Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31): [se
 
 [Wild Animal Control Amendment Act 1994](../1994/114-wild-animal-control-amendment-act-1994.md#DLM341459) (1994 No 114)
 
-Civil Aviation Act 1990 (1990 No 98): [section 101(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
-
-Conservation Law Reform Act 1990 (1990 No 31):[section 37](../1990/31-conservation-law-reform-act-1990.md#DLM208750)
+Conservation Law Reform Act 1990 (1990 No 31): [section 37](../1990/31-conservation-law-reform-act-1990.md#DLM208750)
 
 Public Finance Act 1989 (1989 No 44): [section 83(7)](../1989/44-public-finance-act-1989.md#DLM163167)
 
-State-Owned Enterprises Amendment Act 1987 (1987 No 117): section 11(1)
+State-Owned Enterprises Amendment Act 1987 (1987 No 117): [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/117-state-owned-enterprises-amendment-act-1987.md)
 
 Conservation Act 1987 (1987 No 65): [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995)
 
 Residential Tenancies Act 1986 (1986 No 120): [section 144(1)](../1986/120-residential-tenancies-act-1986.md#DLM96427)
 
-Wild Animal Control Amendment Act 1985 (1985 No 100)
+[Wild Animal Control Amendment Act 1985](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/100-wild-animal-control-amendment-act-1985.md) (1985 No 100)
 
 Arms Act 1983 (1983 No 44): [section 77](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md)
 
 Pesticides (Vertebrate Pest Control) Regulations 1983 (SR 1983/16): regulation 29(a)
 
-Wild Animal Control Amendment Act 1982 (1982 No 26)
+[Wild Animal Control Amendment Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/26-wild-animal-control-amendment-act-1982.md) (1982 No 26)
 
-Trespass Act 1980 (1980 No 65):[section 14](../1980/65-trespass-act-1980.md#DLM36961)
+Trespass Act 1980 (1980 No 65): [section 14](../1980/65-trespass-act-1980.md#DLM36961)
 
-Wild Animal Control Amendment Act 1979 (1979 No 146)
+[Wild Animal Control Amendment Act 1979](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/146-wild-animal-control-amendment-act-1979.md) (1979 No 146)
 
-Wild Animal Control Amendment Act 1978 (1978 No 135)
+[Wild Animal Control Amendment Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/135-wild-animal-control-amendment-act-1978.md) (1978 No 135)
