@@ -9,9 +9,9 @@ assent: "2014-02-14"
 
 # Airports (Cost Recovery for Processing of International Travellers) Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/3-airports-cost-recovery-for-processing-of-international-travellers-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/3-airports-cost-recovery-for-processing-of-international-travellers-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/3-airports-cost-recovery-for-processing-of-international-travellers-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/3/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/3-airports-cost-recovery-for-processing-of-international-travellers-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/3-airports-cost-recovery-for-processing-of-international-travellers-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/3-airports-cost-recovery-for-processing-of-international-travellers-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/3/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 5 April 2025
 
 **Assent:** 14 February 2014
 
@@ -61,15 +61,15 @@ In this Act, unless the context otherwise requires,—
 
 - (a) the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622), the Ministry for Primary Industries:
 - (b) the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920), Customs:
-- (c) the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), the Aviation Security Service
+- (c) the [Civil Aviation Act 2023](../2023/10-civil-aviation-act-2023.md#LMS49344), the Aviation Security Service
 
-**Aviation Security Service** means the Aviation Security Service established and continued by the Civil Aviation Authority under [section 72B(2)(ca)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990
+**Aviation Security Service** means the Aviation Security Service established and continued by the Civil Aviation Authority under [section 23(d)](../2023/10-civil-aviation-act-2023.md#LMS50103) of the Civil Aviation Act 2023
 
 **chief executive** means one of the following:
 
 - (a) in relation to the Ministry for Primary Industries, the Director-General:
 - (b) in relation to Customs, the Comptroller of Customs:
-- (c) in relation to the Aviation Security Service, the General Manager of the Aviation Security Service
+- (c) in relation to the Aviation Security Service, the Director of Civil Aviation
 
 **cost recovery period** means—
 
@@ -91,7 +91,7 @@ In this Act, unless the context otherwise requires,—
 
 **Minister** means the Minister for Primary Industries
 
-**operator**, in relation to an international airport, means the holder of an aerodrome operating certificate issued in relation to the international airport in accordance with a rule made under [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) or [34A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990
+**operator**, in relation to an international airport, means the holder of an aerodrome operating certificate issued in relation to the international airport in accordance with a rule made under [section 52](../2023/10-civil-aviation-act-2023.md#LMS50073) or [63](../2023/10-civil-aviation-act-2023.md#LMS50092) of the Civil Aviation Act 2023
 
 **prescribed charge** means a charge prescribed or provided for by regulations made under [section 11](#DLM3186553)
 
@@ -100,8 +100,8 @@ In this Act, unless the context otherwise requires,—
 - (a) the activities carried out at international airports by the Ministry for Primary Industries under the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622) to—
   - (i) determine what goods are in the possession or control of the traveller; and
   - (ii) ascertain whether any or all of the goods may be cleared for entry into New Zealand under [section 26](../1993/95-biosecurity-act-1993.md#DLM315292) of that Act; or
-- (b) the activities carried out at international airports by the Aviation Security Service under the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) to—
-  - (i) screen the traveller and the traveller's baggage; and
+- (b) the activities carried out at international airports by the Aviation Security Service under the [Civil Aviation Act 2023](../2023/10-civil-aviation-act-2023.md#LMS49344) to—
+  - (i) search the traveller and the traveller's baggage; and
   - (ii) ensure the safety and security of the civil aviation system; or
 - (c) the activities carried out at international airports by Customs under the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920) to—
   - (i) determine the traveller's eligibility to enter or leave New Zealand; and
@@ -118,7 +118,13 @@ In this Act, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 4 **agency** paragraph (b): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 4 **agency** paragraph (c): amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
+- Section 4 **Aviation Security Service**: amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
+- Section 4 **chief executive** paragraph (c): amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 4 **Customs**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 4 **operator**: amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
+- Section 4 **processing** paragraph (b): amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
+- Section 4 **processing** paragraph (b)(i): amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 4 **processing** paragraph (c): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
@@ -203,8 +209,14 @@ Despite [sections 8](#DLM3186549) and [9](#DLM3186550), a prescribed charge for 
 - (e) a person travelling on an aircraft that is being used specifically for the military, diplomatic, or ceremonial purposes of a government:
 - (f) a person in transit through New Zealand who—
   - (i) does not leave the transit, arrival, or departure area of the airport; or
-  - (ii) leaves the transit, arrival, or departure area of the airport only because of an interruption to a flight caused by unserviceability of an aircraft or other essential facility or caused by any other delay beyond the control of the person or the airline concerned:
-- (g) any other person or class of persons that the Minister responsible for the administration of the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) specifies by notice in the *Gazette* under [regulation 20(2)(g)](../../../secondary-legislation/pco-drafted/1991/143-civil-aviation-charges-regulations-no-2-1991.md#DLM148613) of the Civil Aviation Charges Regulations (No 2) 1991.
+  - (ii) leaves the transit, arrival, or departure area of the airport only because of an interruption to a flight caused by unserviceability of an aircraft or other essential facility or caused by any other delay beyond the control of the person or the airline concerned.
+- (g) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 10(g): repealed, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
+
+</details>
 
 ### Cost recovery
 
@@ -284,7 +296,7 @@ Despite [sections 8](#DLM3186549) and [9](#DLM3186550), a prescribed charge for 
 (3) The Director-General must carry out the consultation required by subsection (2) in conjunction with—
 
 - (a) the Comptroller of Customs, if the regulations relate to the processing of travellers by Customs:
-- (b) the General Manager of the Aviation Security Service if the regulations relate to the processing of travellers by the Aviation Security Service.
+- (b) the Director of Civil Aviation if the regulations relate to the processing of travellers by the Aviation Security Service.
 
 (4) The process for consultation must, to the extent practicable in the circumstances, include—
 
@@ -292,6 +304,12 @@ Despite [sections 8](#DLM3186549) and [9](#DLM3186550), a prescribed charge for 
 - (b) providing a reasonable opportunity for interested persons to make submissions.
 
 (5) A failure to comply with this section does not affect the validity of any regulations.
+
+<details><summary>Amendment history</summary>
+
+- Section 13(3)(b): amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
+
+</details>
 
 <a id="DLM3186556"></a>
 
@@ -455,6 +473,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Civil Aviation Act 2023 (2023 No 10): [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
