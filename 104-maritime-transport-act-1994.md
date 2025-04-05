@@ -9,9 +9,9 @@ assent: "1994-11-17"
 
 # Maritime Transport Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/104-maritime-transport-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/104-maritime-transport-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/104-maritime-transport-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/104/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/104-maritime-transport-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/104-maritime-transport-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/104-maritime-transport-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/104/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 5 April 2025
 
 **Assent:** 17 November 1994
 
@@ -112,7 +112,7 @@ An Act—
 - (g) a person is lost at sea (whether or not subsequently found) or is missing; or
 - (h) the ship is foundering, capsizing, being abandoned, stranding, missing, or has foundered, capsized, been abandoned, stranded, been in a collision, or has had a major fire on board
 
-**aircraft** has the same meaning as in the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
+**aircraft** has the same meaning as in the [Civil Aviation Act 2023](../2023/10-civil-aviation-act-2023.md#LMS49344)
 
 **Articles of Agreement** means an agreement between an employer and 1 or more seafarers setting out the terms and conditions of the seafarers’ employment
 
@@ -368,6 +368,7 @@ and includes a consular officer of New Zealand in any other country
 
 <details><summary>Amendment history</summary>
 
+- Section 2(1) **aircraft**: amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 2(1) **all practicable steps**: repealed, on 5 May 2003, by [section 35(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
 - Section 2(1) **Authority**: substituted, on 1 July 2005, by [section 11(2)](../2004/98-maritime-transport-amendment-act-2004.md#DLM322600) of the Maritime Transport Amendment Act 2004 (2004 No 98).
 - Section 2(1) **ballast water**: inserted, on 8 September 2017, by [section 86(2)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388532) of the Biosecurity Law Reform Act 2012 (2012 No 73).
@@ -6545,6 +6546,53 @@ the Director or the chief executive of the New Zealand Customs Service may detai
 
 *\[Repealed\]*
 
+<a id="LMS1431414"></a>
+
+#### 199 Search and rescue operations
+
+(1) The Minister—
+
+- (a) must establish, maintain, and operate a search and rescue co-ordination centre to co-ordinate and conduct—
+  - (i) an aviation search and rescue operation; and
+  - (ii) a maritime search and rescue operation; and
+  - (iii) any other search and rescue operation that the Minister considers appropriate; and
+- (b) may exercise any powers that may be necessary or desirable—
+  - (i) for the effective co-ordination and performance of a search and rescue operation specified in paragraph (a); and
+  - (ii) to implement any international convention or agreement relating to search and rescue to which New Zealand is a party; and
+- (c) may appoint persons to, either generally or in any particular case, participate in or co-ordinate a search and rescue operation specified in paragraph (a).
+
+(2) The Minister may authorise the payment, out of money appropriated for the purpose by Parliament, of an amount that the Minister considers appropriate to—
+
+- (a) any person who assisted in a search and rescue operation specified in subsection (1)(a) at the request of a person appointed under subsection (1)(c); or
+- (b) the owner of any vehicle, ship, or aircraft used in a search and rescue operation specified in subsection (1)(a) in response to a request by a person appointed under subsection (1)(c).
+
+1990 No 98 [s 14B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 199: inserted, on 5 April 2025, by [section 478](../2023/10-civil-aviation-act-2023.md#LMS176943) of the Civil Aviation Act 2023 (2023 No 10).
+
+</details>
+
+<a id="LMS1431415"></a>
+
+#### 199A Minister may direct agencies with respect to search and rescue operations
+
+The Minister may direct the Civil Aviation Authority or Maritime New Zealand, or any other Crown entity or government agency for which the Minister is responsible and whose functions are consistent with search and rescue operations, to do any or all of the following:
+
+- (a) operate and maintain the search and rescue co-ordination centre established under [section 199(1)(a)](#LMS1431414):
+- (b) co-ordinate, or participate in the co-ordination of, any search and rescue operation specified in [section 199(1)(a)](#LMS1431414):
+- (c) perform, or participate in the performance of, any search and rescue operation specified in [section 199(1)(a)](#LMS1431414):
+- (d) exercise any or all of the powers of the Minister under [section 199(1)(b) and (c) and (2)](#LMS1431414).
+
+1990 No 98 [s 14C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 199A: inserted, on 5 April 2025, by [section 478](../2023/10-civil-aviation-act-2023.md#LMS176943) of the Civil Aviation Act 2023 (2023 No 10).
+
+</details>
+
 <a id="DLM336900"></a>
 
 #### 200 Navigational aids
@@ -7158,7 +7206,7 @@ shall take action to enforce that indemnity within 2 years of the liability aris
 
 **National On-Scene Commander** has the meaning given to it by [section 281](#DLM337618)
 
-**New Zealand aircraft** has the same meaning as the term New Zealand registered aircraft is given by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990
+**New Zealand aircraft** has the same meaning as the term New Zealand registered aircraft is given by [section 5](../2023/10-civil-aviation-act-2023.md#LMS49500) of the Civil Aviation Act 2023
 
 **New Zealand continental waters** means—
 
@@ -7280,6 +7328,7 @@ shall take action to enforce that indemnity within 2 years of the liability aris
 - Section 222(1) **marine protection product**: replaced, on 16 November 2021, by [section 4(3)](../2021/45-maritime-transport-marpol-annex-vi-amendment-act-2021.md#LMS495970) of the Maritime Transport (MARPOL Annex VI) Amendment Act 2021 (2021 No 45).
 - Section 222(1) **mining activity**: inserted, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 222(1) **mining discharge**: inserted, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 222(1) **New Zealand aircraft**: amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 222(1) **New Zealand structure**: inserted, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 222(1) **oil**: amended, on 23 October 2013, by [section 41(3)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698861) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 222(1) **reception facility**: repealed, on 16 November 2021, by [section 4(4)](../2021/45-maritime-transport-marpol-annex-vi-amendment-act-2021.md#LMS495970) of the Maritime Transport (MARPOL Annex VI) Amendment Act 2021 (2021 No 45).
@@ -12608,12 +12657,12 @@ The objective of the Authority is to undertake its safety, security, marine prot
 
 (2) The Authority shall carry out such other maritime functions, and such maritime duties, as the Minister may from time to time direct in accordance with [section 112](../2004/115-crown-entities-act-2004.md#DLM330360) of the Crown Entities Act 2004.
 
-(3) The Authority must, if directed by the Minister under [section 14C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990, do any or all of the following:
+(3) The Authority must, if directed by the Minister under [section 199A](#LMS1431415), do any or all of the following:
 
-- (a) maintain and operate the search and rescue co-ordination centre established under [section 14B(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990:
-- (b) co-ordinate, or participate in the co-ordination of, any search and rescue operation specified in [section 14B(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990:
-- (c) perform, or participate in the performance of, any search and rescue operation specified in [section 14B(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990:
-- (d) exercise any or all of the powers of the Minister under [section 14B(1)(b) and (c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) and section 14B(2) of the Civil Aviation Act 1990.
+- (a) maintain and operate the search and rescue co-ordination centre established under [section 199(1)(a)](#LMS1431414):
+- (b) co-ordinate, or participate in the co-ordination of, any search and rescue operation specified in [section 199(1)(a)](#LMS1431414):
+- (c) perform, or participate in the performance of, any search and rescue operation specified in [section 199(1)(a)](#LMS1431414):
+- (d) exercise any or all of the powers of the Minister under [section 199(1)(b) and (c) and (2)](#LMS1431414).
 
 1993 No 89 s 5
 
@@ -12629,7 +12678,7 @@ The objective of the Authority is to undertake its safety, security, marine prot
 - Section 431(1)(ia): inserted, on 1 December 2004, by [section 9(3)](../2004/98-maritime-transport-amendment-act-2004.md#DLM322198) of the Maritime Transport Amendment Act 2004 (2004 No 98).
 - Section 431(1)(j): amended, on 6 April 2004, by [section 81(8)](../2004/16-maritime-security-act-2004.md#DLM241890) of the Maritime Security Act 2004 (2004 No 16).
 - Section 431(2): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 431(3): added, on 1 December 2004, by [section 9(4)](../2004/98-maritime-transport-amendment-act-2004.md#DLM322198) of the Maritime Transport Amendment Act 2004 (2004 No 98).
+- Section 431(3): replaced, on 5 April 2025, by [section 479](../2023/10-civil-aviation-act-2023.md#LMS176955) of the Civil Aviation Act 2023 (2023 No 10).
 
 </details>
 
@@ -16762,6 +16811,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
+
+Civil Aviation Act 2023 (2023 No 10): [sections 477](../2023/10-civil-aviation-act-2023.md#LMS176942), [486](../2023/10-civil-aviation-act-2023.md#LMS50163)
 
 Statutes Amendment Act 2022 (2022 No 75): [Part 24](../2022/75-statutes-amendment-act-2022.md#LMS600178)
 
