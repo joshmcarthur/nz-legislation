@@ -9,9 +9,21 @@ assent: "2004-03-23"
 
 # Civil Aviation Amendment Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/8-civil-aviation-amendment-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/8-civil-aviation-amendment-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/8/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/8-civil-aviation-amendment-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/8-civil-aviation-amendment-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/8/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 5 April 2025
 
 **Assent:** 23 March 2004
+
+Changes authorised by [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
+
+This Act is administered by the Ministry of Transport.
+
+<details><summary>Amendment history</summary>
+
+- Civil Aviation Amendment Act 2004: repealed, on 5 April 2025, pursuant to [section 487](../2023/10-civil-aviation-act-2023.md#LMS50161) of the Civil Aviation Act 2023 (2023 No 10).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -31,16 +43,16 @@ The Parliament of New Zealand enacts as follows:
 
 #### 2 Commencement
 
-(1) Sections [4(1)](#DLM239452), [6](#DLM239474), [7(1)](#DLM239475) and [(2)](#DLM239447), [8](#DLM239476), [9](#DLM239492), [10(1)](#DLM239493), [11](#DLM239494), [13](#DLM239496), [14(1) to (4)](#DLM239497) and [(6) to (8)](#DLM239474), [16](#DLM240001), [17](#DLM240002), [19](#DLM240004), [20](#DLM240005), [29(1)](#DLM240043), [29(2)](#DLM240043), [31](#DLM240046), [32](#DLM240047), [33(1)](#DLM240048), and [41(1)](#DLM240092), and Part [1](#DLM240094) of Schedule 1 come into force on a date to be appointed by the Governor-General by Order in Council; and 1 or more Orders in Council may be made appointing different dates for different provisions.
+(1) [Sections 4(1)](#DLM239452), [6](#DLM239474), [7(1) and (2)](#DLM239475), [8](#DLM239476), [9](#DLM239492), [10(1)](#DLM239493), [11](#DLM239494), [13](#DLM239496), [14(1) to (4) and (6) to (8)](#DLM239497), [16](#DLM240001), [17](#DLM240002), [19](#DLM240004), [20](#DLM240005), [29(1)](#DLM240043), [29(2)](#DLM240043), [31](#DLM240046), [32](#DLM240047), [33(1)](#DLM240048), and [41(1)](#DLM240092), and [Part 1](#DLM240094) of Schedule 1 come into force on a date to be appointed by the Governor-General by Order in Council; and 1 or more Orders in Council may be made appointing different dates for different provisions.
 
-(2) Section [36](#DLM240051) comes into force on the day after the date on which this Act receives the Royal assent.
+(2) [Section 36](#DLM240051) comes into force on the day after the date on which this Act receives the Royal assent.
 
 (3) The rest of this Act comes into force on 1 June 2004.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 15 December 2005, by section [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/94-civil-aviation-amendment-act-2005.md) Civil Aviation Amendment Act 2005 (2005 No 94) by substituting the expression “29(1), 29(2)” for the expression “29”.
-- Subsection (1) was amended, as from 15 December 2005, by section [3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/94-civil-aviation-amendment-act-2005.md) Civil Aviation Amendment Act 2005 (2005 No 94) by inserting the words “; and 1 or more Orders in Council may be made appointing different dates for different provisions”.
+- Subsection (1) was amended, as from 15 December 2005, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/94-civil-aviation-amendment-act-2005.md) Civil Aviation Amendment Act 2005 (2005 No 94) by substituting the expression “29(1), 29(2)” for the expression “29”.
+- Subsection (1) was amended, as from 15 December 2005, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/94-civil-aviation-amendment-act-2005.md) Civil Aviation Amendment Act 2005 (2005 No 94) by inserting the words “; and 1 or more Orders in Council may be made appointing different dates for different provisions”.
 
 </details>
 
@@ -64,7 +76,7 @@ The purpose of this Act is to—
 
 #### 4 Interpretation
 
-(1) Section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by inserting, in their appropriate alphabetical order, the following definitions:
+(1) [Section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by inserting, in their appropriate alphabetical order, the following definitions:
 
 > **ANZA** means Australia New Zealand Aviation
 >
@@ -85,18 +97,14 @@ The purpose of this Act is to—
 >
 > **New Zealand temporary stop notice** means a notice issued under section 11C(1)
 
-.
-
-(2) Section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by repealing the definition of **dangerous goods**, and substituting the following definition:
+(2) [Section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by repealing the definition of **dangerous goods**, and substituting the following definition:
 
 > **dangerous goods** means articles or substances that are capable of posing risk to health, safety, property, or the environment and—
 >
 > - (a) are listed in, or classified in accordance with, the ICAO's Technical Instructions for the Safe Transport of Dangerous Goods by Air ; or
 > - (b) have properties that would result in the articles or substances being classified as dangerous goods under the ICAO's Technical Instructions for the Safe Transport of Dangerous Goods by Air
 
-.
-
-(3) Section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by adding the following definition:
+(3) [Section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by adding the following definition:
 
 > **unruly passenger offence** —
 >
@@ -107,13 +115,13 @@ The purpose of this Act is to—
 
 #### 5 Application of Act
 
-Section [4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by inserting, after the expression “section 53A”, the words “, Part 5A,”.
+[Section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by inserting, after the expression “section 53A”, the words “, Part 5A,”.
 
 <a id="DLM239474"></a>
 
 #### 6 Grant or renewal of aviation document
 
-Section [9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by inserting, after paragraph [(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), the following paragraph:
+[Section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by inserting, after paragraph (b), the following paragraph:
 
 > - (ba) in the case of a New Zealand AOC with ANZA privileges,—
 >   - (i) the requirements in section 11G(2) are met; and
@@ -123,13 +131,13 @@ Section [9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/pub
 
 #### 7 Criteria for fit and proper person test
 
-(1) Section [10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by adding the following paragraph:
+(1) [Section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by adding the following paragraph:
 
 > - (g) in the case where a New Zealand AOC with ANZA privileges applies, the person's compliance with the conditions specified in section 11G(4).
 
-(2) Section [10(4)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by omitting the words “and (f)”, and substituting the words “(f), and (g)”.
+(2) [Section 10(4)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by omitting the words “and (f)”, and substituting the words “(f), and (g)”.
 
-(3) Section [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by repealing subsection [(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), and substituting the following subsection:
+(3) [Section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by repealing subsection (7), and substituting the following subsection:
 
 > (7) If the Director determines not to disclose any information in reliance on subsection (6), the Director must inform the person of the fact of non-disclosure and,—
 >
@@ -142,9 +150,9 @@ Section [9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/pub
 
 <a id="DLM239476"></a>
 
-#### 8 New Part [1A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) inserted
+#### 8 New Part 1A inserted
 
-The principal Act is amended by inserting, after Part [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), the following Part:
+The principal Act is amended by inserting, after [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), the following Part:
 
 > ## Part 1A ANZA mutual recognition
 >
@@ -289,13 +297,13 @@ The principal Act is amended by inserting, after Part [1](https://github.com/jos
 
 #### 9 Director may require or carry out safety and security inspections and monitoring
 
-(1) Section [15(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by inserting, after the words “aviation document”, the words “or an Australian AOC with ANZA privileges”.
+(1) [Section 15(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by inserting, after the words “aviation document”, the words “or an Australian AOC with ANZA privileges”.
 
-(2) Section [15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by inserting, after subsection [(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), the following subsection:
+(2) [Section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by inserting, after subsection (1), the following subsection:
 
 > (1A) In the case of an Australian AOC with ANZA privileges, the Director may only carry out inspections and monitoring at the request of CASA.
 
-(3) Section [15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by inserting, after subsection [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), the following subsection:
+(3) [Section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by inserting, after subsection (2), the following subsection:
 
 > (2A) The Director may, in respect of a holder of a New Zealand AOC with ANZA privileges, carry out in Australia any inspections and monitoring that the Director considers necessary in the interests of civil aviation safety.
 
@@ -303,15 +311,15 @@ The principal Act is amended by inserting, after Part [1](https://github.com/jos
 
 #### 10 Power of Director to suspend aviation document or impose conditions
 
-(1) Section [17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by adding the word “; or” and also by adding the following paragraph:
+(1) [Section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by adding the word “; or” and also by adding the following paragraph:
 
 > - (e) in the case of a holder of a New Zealand AOC with ANZA privileges, has received from the Director of CASA a copy of an Australian temporary stop notice given to the holder.
 
-(2) Section [17(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by adding the following paragraph:
+(2) [Section 17(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by adding the following paragraph:
 
 > - (e) impose permanent conditions under section 18.
 
-(3) Section [17(4A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended—
+(3) [Section 17(4A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended—
 
 - (a) by inserting, after the words “aviation document”, the words “, or notice of the proposed imposition of permanent conditions,”:
 - (b) by inserting, after the word “document” in the last place where it appears, the words “or to impose permanent conditions on the document”.
@@ -320,7 +328,7 @@ The principal Act is amended by inserting, after Part [1](https://github.com/jos
 
 #### 11 Power to revoke aviation document or impose conditions
 
-Section [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by inserting, after subsection [(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), the following subsection:
+[Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by inserting, after subsection (1), the following subsection:
 
 > (1A) Without limiting subsection (1), the Director may revoke or impose permanent conditions on an aviation document if the Director—
 >
@@ -329,9 +337,9 @@ Section [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/publi
 
 <a id="DLM239495"></a>
 
-#### 12 Criteria for action taken under section [17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) or section [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
+#### 12 Criteria for action taken under section 17 or section 18
 
-Section [19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by repealing subsection [(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), and substituting the following subsection:
+[Section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by repealing subsection (7), and substituting the following subsection:
 
 > (7) If the Director determines not to disclose any information in reliance on subsection (6), the Director must inform the person of the fact of non-disclosure and,—
 >
@@ -346,7 +354,7 @@ Section [19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/publi
 
 #### 13 Delegation of Authority's or Director's functions or powers to persons outside Authority
 
-Section [23B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by inserting, after subsection [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), the following subsection:
+[Section 23B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by inserting, after subsection (2), the following subsection:
 
 > (2A) Any function or power that may be delegated under subsection (2) to a person in New Zealand who is not an employee of the Authority may be delegated under that subsection to an officer of CASA for the purpose of enabling that officer to perform the function or exercise the power in Australia in respect of New Zealand AOCs with ANZA privileges.
 
@@ -354,27 +362,27 @@ Section [23B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/publ
 
 #### 14 General power of entry
 
-(1) Section [24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by inserting, after the words “rules made under this Act”, the words “or for the purpose of the ANZA mutual recognition agreements”.
+(1) [Section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by inserting, after the words “rules made under this Act”, the words “or for the purpose of the ANZA mutual recognition agreements”.
 
-(2) Section [24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by inserting, after subsection [(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), the following subsection:
+(2) [Section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by inserting, after subsection (1), the following subsection:
 
 > (1A) In the case of an Australian AOC with ANZA privileges, the power conferred by subsection (1) may only be exercised at the request of CASA.
 
-(3) Section [24(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by inserting, after paragraph [(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), the following paragraph:
+(3) [Section 24(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by inserting, after paragraph (a), the following paragraph:
 
 > - (ab) in the case of an Australian AOC with ANZA privileges, a breach of the Civil Aviation 1988 (Aust) or of regulations or orders made under that Act is being, or is about to be, committed; or
 
-(4) Section [24(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by inserting, after the word “document”, the words “or Australian AOC with ANZA privileges”.
+(4) [Section 24(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by inserting, after the word “document”, the words “or Australian AOC with ANZA privileges”.
 
-(5) Section [24(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by inserting, after the word “authorised”, the words “to have access to or”.
+(5) [Section 24(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by inserting, after the word “authorised”, the words “to have access to or”.
 
-(6) Section [24(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by inserting, after the word “Act”, the words “or, in the case of an Australian AOC with ANZA privileges, under Australian law”.
+(6) [Section 24(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by inserting, after the word “Act”, the words “or, in the case of an Australian AOC with ANZA privileges, under Australian law”.
 
-(7) Section [24(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by repealing paragraph [(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), and substituting the following paragraph:
+(7) [Section 24(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by repealing paragraph (b), and substituting the following paragraph:
 
 > - (b) must, if a document is surrendered under paragraph (a), orally inform the relevant aviation document holders or, if applicable, the relevant Australian AOC with ANZA privileges holder, as soon as practicable, and in writing that the document has been surrendered.
 
-(8) Section [24(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by adding the word “; and” and the following paragraph:
+(8) [Section 24(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by adding the word “; and” and the following paragraph:
 
 > - (c) in the case of an Australian AOC with ANZA privileges, that the power is being exercised at the request of CASA.
 
@@ -382,44 +390,38 @@ Section [23B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/publ
 
 #### 15 Interpretation
 
-Section [27A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by repealing the definition of **medical certificate**, and substituting the following definition:
+[Section 27A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by repealing the definition of **medical certificate**, and substituting the following definition:
 
 > **medical certificate** means a medical certificate—
 >
 > - (a) issued by the Director under this Part to an applicant or licence holder; or
 > - (b) recognised by the Director under the rules
 
-.
-
 <a id="DLM240001"></a>
 
 #### 16 Power of Minister to make ordinary rules
 
-Section [28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by inserting, after paragraph [(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), the following paragraph:
+[Section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by inserting, after paragraph (a), the following paragraph:
 
 > - (ab) to allow for the mutual recognition of safety certifications in accordance with the ANZA mutual recognition agreements:
-
-.
 
 <a id="DLM240002"></a>
 
 #### 17 Rules relating to general matters
 
-Section [30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by inserting, after paragraph [(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), the following paragraph:
+[Section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by inserting, after paragraph (c), the following paragraph:
 
 > - (ca) to provide for the privileges of an air operator certificate to include conducting air operations in Australia:
-
-.
 
 <a id="DLM240003"></a>
 
 #### 18 Procedures relating to rules
 
-(1) Section [32(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by repealing paragraph [(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), and substituting the following paragraph:
+(1) [Section 32(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by repealing paragraph (c), and substituting the following paragraph:
 
 > - (c) set out fully the requirements of the rule, except where certain information is, under section 36, incorporated in the rule by reference.
 
-(2) Section [32(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by repealing paragraph [(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), and substituting the following paragraph:
+(2) [Section 32(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by repealing paragraph (c), and substituting the following paragraph:
 
 > - (c) set out fully the requirements of the rule, except where certain information is, under section 36, incorporated in the rule by reference.
 
@@ -427,19 +429,17 @@ Section [30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/publi
 
 #### 19 Matters to be taken into account in making rules
 
-Section [33(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by repealing paragraph [(g)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), and substituting the following paragraph:
+[Section 33(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by repealing paragraph (g), and substituting the following paragraph:
 
 > - (g) the international circumstances in respect of—
 >   - (i) aviation safety and security; and
 >   - (ii) mutual recognition of safety certifications in accordance with the ANZA mutual recognition agreements:
 
-.
-
 <a id="DLM240005"></a>
 
-#### 20 New sections [46D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) and [46E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) inserted
+#### 20 New sections 46D and 46E inserted
 
-The principal Act is amended by inserting, after section [46C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), the following sections:
+The principal Act is amended by inserting, after [section 46C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), the following sections:
 
 > #### 46D Failure to provide information to Director relating to Australian AOCs with ANZA privileges
 >
@@ -463,34 +463,34 @@ The principal Act is amended by inserting, after section [46C](https://github.co
 
 #### 21 Communicating false information or failing to disclose information relevant to granting or holding of aviation document
 
-Section [49(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by—
+[Section 49(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by—
 
-- (a) omitting from paragraph [(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) the expression “\$5,000”, and substituting the expression “\$10,000”:
-- (b) omitting from paragraph [(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) the expression “\$30,000”, and substituting the expression “\$50,000”.
+- (a) omitting from paragraph (a) the expression “\$5,000”, and substituting the expression “\$10,000”:
+- (b) omitting from paragraph (b) the expression “\$30,000”, and substituting the expression “\$50,000”.
 
 <a id="DLM240009"></a>
 
 #### 22 Carrying on scheduled international air service without licence or contrary to licence
 
-Section [49A(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by—
+[Section 49A(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by—
 
-- (a) omitting from paragraph [(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) the expression “\$5,000”, and substituting the expression “\$10,000”:
-- (b) omitting from paragraph [(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) the expression “\$30,000”, and substituting the expression “\$50,000”.
+- (a) omitting from paragraph (a) the expression “\$5,000”, and substituting the expression “\$10,000”:
+- (b) omitting from paragraph (b) the expression “\$30,000”, and substituting the expression “\$50,000”.
 
 <a id="DLM240010"></a>
 
 #### 23 Operating unauthorised non-scheduled international flight or carrying on non-scheduled international flight contrary to licence
 
-Section [49B(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by—
+[Section 49B(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by—
 
-- (a) omitting from paragraph [(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) the expression “\$3,000”, and substituting the expression “\$6,000”:
-- (b) omitting from paragraph [(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) the expression “\$15,000”, and substituting the expression “\$30,000”.
+- (a) omitting from paragraph (a) the expression “\$3,000”, and substituting the expression “\$6,000”:
+- (b) omitting from paragraph (b) the expression “\$15,000”, and substituting the expression “\$30,000”.
 
 <a id="DLM240011"></a>
 
 #### 24 Failure to notify accident or incident
 
-Section [52B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by repealing subsection [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), and substituting the following subsection:
+[Section 52B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by repealing subsection (2), and substituting the following subsection:
 
 > (2) Every pilot-in-command or operator who commits an offence against subsection (1) is liable,—
 >
@@ -501,30 +501,30 @@ Section [52B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/publ
 
 #### 25 Failure to provide identifying information
 
-Section [52C(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by—
+[Section 52C(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by—
 
-- (a) omitting from paragraph [(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) the expression “\$5,000”, and substituting the expression “\$10,000”:
-- (b) omitting from paragraph [(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) the expression “\$30,000”, and substituting the expression “\$50,000”.
+- (a) omitting from paragraph (a) the expression “\$5,000”, and substituting the expression “\$10,000”:
+- (b) omitting from paragraph (b) the expression “\$30,000”, and substituting the expression “\$50,000”.
 
 <a id="DLM240013"></a>
 
 #### 26 Infringement offences
 
-(1) Section [57(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by adding the words “or an offence against a provision specified in section 65Q(2)”.
+(1) [Section 57(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by adding the words “or an offence against a provision specified in section 65Q(2)”.
 
-(2) Section [57(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by omitting the word “Where”, and substituting the words “Subject to section 65P, if”.
+(2) [Section 57(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by omitting the word “Where”, and substituting the words “Subject to section 65P, if”.
 
 <a id="DLM240014"></a>
 
 #### 27 Offences to be punishable on summary conviction
 
-Section [65(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by omitting the words “of this Act”, and substituting the words “and Part 5A”.
+[Section 65(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by omitting the words “of this Act”, and substituting the words “and Part 5A”.
 
 <a id="DLM240015"></a>
 
-#### 28 New Part [5A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) inserted
+#### 28 New Part 5A inserted
 
-The principal Act is amended by inserting, after Part [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), the following Part:
+The principal Act is amended by inserting, after [Part 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), the following Part:
 
 > ## Part 5A Unruly passenger offences
 >
@@ -788,7 +788,7 @@ The principal Act is amended by inserting, after Part [5](https://github.com/jos
 
 #### 29 Appeal to District Court
 
-(1) Section [66(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by adding the following paragraphs:
+(1) [Section 66(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by adding the following paragraphs:
 
 > - (e) concerning the issue of a medical certificate under section 27B (other than a decision under subsection (5)(b) of that section):
 > - (f) to impose or amend conditions, restrictions, or endorsements on a medical certificate under section 27I(7)(a):
@@ -796,13 +796,13 @@ The principal Act is amended by inserting, after Part [5](https://github.com/jos
 > - (h) to revoke a medical certificate under section 27I(7)(d) and (11):
 > - (i) concerning the implementation of the results of a report by the convener under section 27L or section 27M.
 
-(2) Section [66(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by adding the following paragraph:
+(2) [Section 66(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by adding the following paragraph:
 
 > - (j) to amend an AOC with ANZA privileges or withdraw those privileges under section 11I(3).
 
 <details><summary>Amendment history</summary>
 
-- Section 29 was substituted, as from 15 December 2005, by section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/94-civil-aviation-amendment-act-2005.md) Civil Aviation Amendment Act 2005 (2005 No 94).
+- Section 29 was substituted, as from 15 December 2005, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/94-civil-aviation-amendment-act-2005.md) Civil Aviation Amendment Act 2005 (2005 No 94).
 
 </details>
 
@@ -810,13 +810,13 @@ The principal Act is amended by inserting, after Part [5](https://github.com/jos
 
 #### 30 Civil Aviation Authority of New Zealand established
 
-Section [72A(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by omitting the words “who shall be New Zealand citizens or permanent residents of New Zealand”.
+[Section 72A(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by omitting the words “who shall be New Zealand citizens or permanent residents of New Zealand”.
 
 <a id="DLM240046"></a>
 
 #### 31 Functions of Authority
 
-Section [72B(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by adding the following paragraph:
+[Section 72B(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by adding the following paragraph:
 
 > - (j) to enter into technical or operational arrangements, or both, with civil aviation authorities of other countries.
 
@@ -824,7 +824,7 @@ Section [72B(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/p
 
 #### 32 Director of Civil Aviation
 
-Section [72I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by inserting, after subsection [(3C)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), the following subsection:
+[Section 72I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by inserting, after subsection (3C), the following subsection:
 
 > (3D) The Director may enter into arrangements with CASA for the purpose of giving effect to the ANZA mutual recognition agreements.
 
@@ -832,13 +832,11 @@ Section [72I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/publ
 
 #### 33 Civil Aviation Registry
 
-(1) Section [74(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by inserting, after paragraph [(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), the following paragraph:
+(1) [Section 74(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by inserting, after paragraph (a), the following paragraph:
 
 > - (ab) every Australian AOC with ANZA privileges:
 
-.
-
-(2) Section [74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by adding the following subsection:
+(2) [Section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by adding the following subsection:
 
 > (4) Subsection (3) is subject to the Privacy Act 1993.
 
@@ -846,7 +844,7 @@ Section [72I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/publ
 
 #### 34 Powers and duties of Minister to require screening
 
-Section [77A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by inserting, after subsection [(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), the following subsection:
+[Section 77A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by inserting, after subsection (5), the following subsection:
 
 > (5A) A direction is not a regulation for the purposes of the Acts and Regulations Publication Act 1989.
 
@@ -854,7 +852,7 @@ Section [77A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/publ
 
 #### 35 Powers and duties of Director to require screening
 
-Section [77B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by inserting, after subsection [(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), the following subsection:
+[Section 77B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by inserting, after subsection (5), the following subsection:
 
 > (5A) A direction is not a regulation for the purposes of the Acts and Regulations Publication Act 1989.
 
@@ -862,19 +860,17 @@ Section [77B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/publ
 
 #### 36 Functions and duties of Aviation Security Service
 
-Section [80](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by inserting, after paragraph [(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), the following paragraph:
+[Section 80](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by inserting, after paragraph (e), the following paragraph:
 
 > - (ea) to provide security support services to the police when requested by the Commissioner of Police, but only subject to the following conditions:
 >   - (i) the Commissioner of Police is satisfied that the provision of those services to the New Zealand Police is necessary to enable the New Zealand Police to carry out its security duties; and
 >   - (ii) the Aviation Security Service is satisfied that the provision of those services to the New Zealand Police will not compromise aviation security:
 
-.
-
 <a id="DLM240052"></a>
 
-#### 37 New Part [9B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) inserted
+#### 37 New Part 9B inserted
 
-The principal Act is amended by inserting, after Part [9A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), the following Part:
+The principal Act is amended by inserting, after [Part 9A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), the following Part:
 
 > ## Part 9B Domestic carriage by air
 >
@@ -1118,34 +1114,30 @@ The principal Act is amended by inserting, after Part [9A](https://github.com/jo
 >
 > 1967 No 151 s 40
 
-.
-
 <a id="DLM240089"></a>
 
 #### 38 Minister may prohibit smoking on international air routes
 
-Section [96A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by omitting from the definition of **to smoke** the word “tobacco”.
+[Section 96A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by omitting from the definition of **to smoke** the word “tobacco”.
 
 <a id="DLM240090"></a>
 
 #### 39 Regulations
 
-(1) Section [100(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended—
+(1) [Section 100(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended—
 
-- (a) by omitting from subparagraph [(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) the expression “\$5,000”, and substituting the expression “\$10,000”:
-- (b) by omitting from subparagraph [(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) the expression “\$30,000”, and substituting the expression “\$50,000”.
+- (a) by omitting from subparagraph (i) the expression “\$5,000”, and substituting the expression “\$10,000”:
+- (b) by omitting from subparagraph (ii) the expression “\$30,000”, and substituting the expression “\$50,000”.
 
-(2) Section [100(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by inserting, after paragraph [(ec)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), the following paragraph:
+(2) [Section 100(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by inserting, after paragraph (ec), the following paragraph:
 
 > - (ed) specifying, for the purposes of Part 1A, the agreements or arrangements between the Governments of Australia and New Zealand regarding mutual recognition of aviation-related certification:
-
-.
 
 <a id="DLM240091"></a>
 
 #### 40 Repeals
 
-(1) Sections [96B(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) and [(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) and [96C to 96F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act are repealed.
+(1) [Sections 96B(3) and (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) and [96C to 96F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act are repealed.
 
 (2) The Carriage by Air Act 1967 is repealed.
 
@@ -1153,11 +1145,11 @@ Section [96A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/p
 
 #### 41 Consequential amendments
 
-(1) The Civil Aviation Rules are amended in the manner set out in Part [1](#DLM240094) of Schedule 1 as from the date of commencement specified in, or appointed under, section [2(1)](#DLM239447).
+(1) The Civil Aviation Rules are amended in the manner set out in [Part 1](#DLM240094) of Schedule 1 as from the date of commencement specified in, or appointed under, [section 2(1)](#DLM239447).
 
-(2) The Civil Aviation Rules are amended in the manner set out in Part [2](#DLM240220) of Schedule 1 as from the date of commencement specified in section [2(2)](#DLM239447).
+(2) The Civil Aviation Rules are amended in the manner set out in [Part 2](#DLM240220) of Schedule 1 as from the date of commencement specified in [section 2(2)](#DLM239447).
 
-(3) The Acts specified in Schedule [2](#DLM240232) are amended in the manner set out in that schedule.
+(3) The Acts specified in [Schedule 2](#DLM240232) are amended in the manner set out in that schedule.
 
 (4) Schedule 1 of the Civil Aviation (Offences) Regulations 1997 (SR 1997/56) is amended by—
 
@@ -1177,18 +1169,18 @@ Section [96A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/p
 
 (5) The Civil Aviation (Offences) Regulations 1997 (SR 1997/56) are amended by—
 
-- (a) adding the Schedule 3 set out in Schedule [3](#DLM240244), and
+- (a) adding the Schedule 3 set out in [Schedule 3](#DLM240244), and
 - (b) inserting in clause 5, after the words “Schedule 2”, the words “, and every infringement notice under section 65P of the Act must be in the form set out in Schedule 3”.
 
 <a id="DLM240093"></a>
 
 ## Schedule 1 Consequential amendments to Civil Aviation Rules
 
-s [41(1)](#DLM240092), [(2)](#DLM239447)
+[s 41(1), (2)](#DLM240092)
 
 <a id="DLM240094"></a>
 
-### 1 Amendments coming into force on a date appointed by Order in Council
+### Part 1 Amendments coming into force on a date appointed by Order in Council
 
 <a id="DLM240095"></a>
 
@@ -1200,8 +1192,6 @@ Insert, in their appropriate alphabetical order:
 >
 > **New Zealand AOC with ANZA privileges** has the meaning set out in section 11G of the Act
 
-.
-
 <a id="DLM240200"></a>
 
 ###### Rule 1.3
@@ -1209,8 +1199,6 @@ Insert, in their appropriate alphabetical order:
 Insert, after the abbreviation **AMSL**, the following abbreviation:
 
 > **ANZA** means Australia New Zealand Aviation
-
-.
 
 <a id="DLM240203"></a>
 
@@ -1366,7 +1354,7 @@ Revoke this rule and substitute the following rule:
 
 <a id="DLM240220"></a>
 
-### 2 Amendments coming into force on 1 June 2004
+### Part 2 Amendments coming into force on 1 June 2004
 
 <a id="DLM240221"></a>
 
@@ -1435,91 +1423,89 @@ Omit the words “an aviation security organisation certificate issued under Par
 
 ## Schedule 2 Consequential amendments to other Acts
 
-s [41(3)](#DLM240092)
+[s 41(3)](#DLM240092)
 
 <a id="DLM240233"></a>
 
-###### [Aviation Crimes Act 1972](../1972/137-aviation-crimes-act-1972.md#DLM409116) (1972 No 137)
+###### Aviation Crimes Act 1972 (1972 No 137)
 
-Insert in section [2(1)](../1972/137-aviation-crimes-act-1972.md#DLM409123), after **aviation security officer**:
+Insert in [section 2(1)](../1972/137-aviation-crimes-act-1972.md#DLM409123), after **aviation security officer**:
 
 > **carrier and contract** in relation to any contract of carriage, have the same meanings as in section 91U of the Civil Aviation Act 1990, whether the contract of carriage is for international carriage or domestic carriage; and passenger includes a person who has reported to a servant or agent of the carrier for the purpose of going on board an aircraft pursuant to a contract to carry him or her as a passenger
 
-.
-
-Insert, in section [2(1)](../1972/137-aviation-crimes-act-1972.md#DLM409123), after the definition of **ordinarily resident in New Zealand**, the following definition:
+Insert, in [section 2(1)](../1972/137-aviation-crimes-act-1972.md#DLM409123), after the definition of **ordinarily resident in New Zealand**, the following definition:
 
 > **passenger** means a person carried under a contract for carriage other than a person—
 >
 > - (a) assigned by the carrier for duty as a member of the crew of the aircraft; or
 > - (b) carried for the sole purpose of receiving or giving instruction in the control or navigation of aircraft in flight
 
-.
-
-Repeal the definition of **baggage**, **cargo**, **carrier**, **contract**, and **passenger** in section [2(1)](../1972/137-aviation-crimes-act-1972.md#DLM409123).
+Repeal the definition of **baggage**, **cargo**, **carrier**, **contract**, and **passenger** in [section 2(1)](../1972/137-aviation-crimes-act-1972.md#DLM409123).
 
 <a id="DLM240238"></a>
 
-###### [Civil Aviation Amendment Act 2002](../2002/15-civil-aviation-amendment-act-2002.md#DLM143133) (2002 No 15)
+###### Civil Aviation Amendment Act 2002 (2002 No 15)
 
 *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
-- The item relating to the Civil Aviation Amendment Act 2002 was repealed, as from 1 December 2004, by section [12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/95-civil-aviation-amendment-act-no-2-2004.md) Civil Aviation Amendment Act (No 2) 2004 (2004 No 95). *See* section [13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/95-civil-aviation-amendment-act-no-2-2004.md) of that Act for the transitional provisions relating to rules.
+- The item relating to the Civil Aviation Amendment Act 2002 was repealed, as from 1 December 2004, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/95-civil-aviation-amendment-act-no-2-2004.md) Civil Aviation Amendment Act (No 2) 2004 (2004 No 95). *See* [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/95-civil-aviation-amendment-act-no-2-2004.md) of that Act for the transitional provisions relating to rules.
 
 </details>
 
 <a id="DLM240240"></a>
 
-###### [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) (1961 No 43)
+###### Crimes Act 1961 (1961 No 43)
 
-Insert in sections [8(7)](../1961/43-crimes-act-1961.md#DLM328038) and [400(2)](../1961/43-crimes-act-1961.md#DLM332165), after the expression “1994”, the words “or Part 5A of the Civil Aviation Act 1990”.
+Insert in [sections 8(7)](../1961/43-crimes-act-1961.md#DLM328038) and [400(2)](../1961/43-crimes-act-1961.md#DLM332165), after the expression “1994”, the words “or Part 5A of the Civil Aviation Act 1990”.
 
 <a id="DLM240241"></a>
 
-###### [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034) (1985 No 141)
+###### Goods and Services Tax Act 1985 (1985 No 141)
 
-Omit from section [11A(1)(b)](../1985/141-goods-and-services-tax-act-1985.md#DLM83012) the words “the Carriage by Air Act 1967”, and substitute the words “that Act”.
+Omit from [section 11A(1)(b)](../1985/141-goods-and-services-tax-act-1985.md#DLM83012) the words “the Carriage by Air Act 1967”, and substitute the words “that Act”.
 
 <a id="DLM240242"></a>
 
-###### [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) (1908 No 89)
+###### Judicature Act 1908 (1908 No 89)
 
-Omit from rules [219(j)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) and [223](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) in Schedule 2 the words “the Carriage by Air Act 1967, or Part 9A” and substitute in each case the words “Part 9A or Part 9B”.
+Omit from [rules 219(j)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) and [223](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) in Schedule 2 the words “the Carriage by Air Act 1967, or Part 9A” and substitute in each case the words “Part 9A or Part 9B”.
 
 <a id="DLM240243"></a>
 
-###### [Smoke-free Environments Act 1990](../1990/108-smoke-free-environments-act-1990.md#DLM223190) (1990 No 108)
+###### Smoke-free Environments Act 1990 (1990 No 108)
 
-Repeal section [8(2)](../1990/108-smoke-free-environments-act-1990.md#DLM223935).
+Repeal [section 8(2)](../1990/108-smoke-free-environments-act-1990.md#DLM223935).
 
-Repeal section [17(9)](../1990/108-smoke-free-environments-act-1990.md#DLM223968).
+Repeal [section 17(9)](../1990/108-smoke-free-environments-act-1990.md#DLM223968).
 
 <a id="DLM240244"></a>
 
 ## Schedule 3 New Schedule 3 added to Civil Aviation (Offences) Regulations 1997
 
-s [41(5)](#DLM240092)
+[s 41(5)](#DLM240092)
 
 > ## Schedule 3 Unruly passenger infringement notice
 >
 > r 5
 >
-> ![Image](8-civil-aviation-amendment-act-2004/act_nzl_pub.2004_008_end_sch.3_gph.28_v1.jpg)
+> ![text of Schedule 3 - part 1](8-civil-aviation-amendment-act-2004/act_nzl_pub.2004_008_end_sch.3_gph.28_v1.jpg)
 >
-> ![Image](8-civil-aviation-amendment-act-2004/act_nzl_pub.2004_008_end_sch.3_gph.29_v1.jpg)
+> ![text of Schedule 3 - part 2](8-civil-aviation-amendment-act-2004/act_nzl_pub.2004_008_end_sch.3_gph.29_v1.jpg)
 >
-> ![Image](8-civil-aviation-amendment-act-2004/act_nzl_pub.2004_008_end_sch.3_gph.30_v1.jpg)
+> ![text of Schedule 3 - part 3](8-civil-aviation-amendment-act-2004/act_nzl_pub.2004_008_end_sch.3_gph.30_v1.jpg)
 
-**Legislative history**
+**Consolidation notes**
 
-1 July 2003 Introduction (Bill 64--1)
+### 1 General
 
-29 July 2003 First reading and referral to Transport and Industrial Relations Committee
+This is a consolidation of the Civil Aviation Amendment Act 2004 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-10 November 2003 Reported from Transport and Industrial Relations Committee (Bill 64--2)
+### 2 About this consolidation
 
-19 February 2004 Second reading
+This consolidation is not an official version of the legislation under [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
 
-24, 25 February, 2 March 2004 Committee of the whole House (Bill 64--3)18 March 2004 Third reading
+### 3 Amendments incorporated in this consolidation
+
+Civil Aviation Act 2023 (2023 No 10): [section 487](../2023/10-civil-aviation-act-2023.md#LMS50161)
