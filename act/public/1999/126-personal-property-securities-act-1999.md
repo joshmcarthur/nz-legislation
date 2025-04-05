@@ -9,9 +9,9 @@ assent: "1999-10-14"
 
 # Personal Property Securities Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/126-personal-property-securities-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/126-personal-property-securities-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/126-personal-property-securities-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/126/en/2025-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/126-personal-property-securities-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/126-personal-property-securities-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/126-personal-property-securities-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/126/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 March 2025
+**Version as at:** 5 April 2025
 
 **Assent:** 14 October 1999
 
@@ -763,17 +763,20 @@ Personal Property Security Act 1993 s 4 (Saskatchewan)
 
 #### 23A Act subject to application of Cape Town Convention and Aircraft Protocol
 
-(1) This Act is subject to [section 106](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990 (which provides for the primacy of the provisions of the Cape Town Convention and the Aircraft Protocol) and the rest of [Part 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990 (which implements the Cape Town Convention and the Aircraft Protocol).
+(1) This Act is subject to [section 435](../2023/10-civil-aviation-act-2023.md#LMS49994) of the Civil Aviation Act 2023 (which provides for the primacy of the provisions of the Cape Town Convention and the Aircraft Protocol) and the rest of [subpart 4](../2023/10-civil-aviation-act-2023.md#LMS50002) of Part 10 of the Civil Aviation Act 2023 (which implements the Cape Town Convention and the Aircraft Protocol).
 
 (2) In this section,—
 
-**Aircraft Protocol** has the same meaning as in [section 104(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990
+**Aircraft Protocol** has the same meaning as in [section 433(1)](../2023/10-civil-aviation-act-2023.md#LMS49992) of the Civil Aviation Act 2023
 
-**Cape Town Convention** has the same meaning as in [section 104(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990.
+**Cape Town Convention** has the same meaning as in [section 433(1)](../2023/10-civil-aviation-act-2023.md#LMS49992) of the Civil Aviation Act 2023.
 
 <details><summary>Amendment history</summary>
 
 - Section 23A: inserted, on 1 November 2010, by [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/42-civil-aviation-cape-town-convention-and-other-matters-amendment-act-2010.md) of the Civil Aviation (Cape Town Convention and Other Matters) Amendment Act 2010 (2010 No 42).
+- Section 23A(1): amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
+- Section 23A(2) **Aircraft Protocol**: amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
+- Section 23A(2) **Cape Town Convention**: amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 
 </details>
 
@@ -4702,6 +4705,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11): [Part 18](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS563357)
+
+Civil Aviation Act 2023 (2023 No 10): [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163)
 
 Companies Office Registers Funding Validation Act 2022 (2022 No 27): [section 23](../2022/27-companies-office-registers-funding-validation-act-2022.md#LMS694922)
 
