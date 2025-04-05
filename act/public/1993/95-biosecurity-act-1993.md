@@ -9,9 +9,9 @@ assent: "1993-08-26"
 
 # Biosecurity Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/95-biosecurity-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/95-biosecurity-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/95-biosecurity-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/95/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/95-biosecurity-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/95-biosecurity-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/95-biosecurity-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/95/en/2025-04-05C/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 5 April 2025
 
 **Assent:** 26 August 1993
 
@@ -2555,6 +2555,8 @@ Any person who moves risk goods within a biosecurity control area shall comply w
 - (b) the cost to the port operator of each alternative arrangement, facility, and system; and
 - (c) the extent to which each alternative arrangement, facility, and system would assist the Director-General in managing the risks associated with the importation of risk goods.
 
+(3A) The Director-General must, when considering the arrangements, facilities, and systems available at an airport in accordance with subsection (1), have regard to any regulatory airport spatial undertaking given by the airport operator under [subpart 3](../2023/10-civil-aviation-act-2023.md#LMS438871) of Part 7 of the Civil Aviation Act 2023 that is in effect.
+
 (4) All arrangements, facilities (other than office or parking facilities), and systems required in accordance with subsection (1) are available for use by the Crown at no expense to the Crown.
 
 (5) The Director-General must,—
@@ -2598,6 +2600,7 @@ Any person who moves risk goods within a biosecurity control area shall comply w
 <details><summary>Amendment history</summary>
 
 - Section 37: replaced, on 26 November 1997, by [section 19](../1997/89-biosecurity-amendment-act-1997.md#DLM415950) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 37(3A): inserted, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 37(10): inserted, on 8 September 2018, by [section 16](../2018/27-statutes-amendment-act-2018.md#DLM7227058) of the Statutes Amendment Act 2018 (2018 No 27).
 - Section 37(11): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 37(12): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
@@ -5811,12 +5814,6 @@ A management agency must not spend funds to meet the costs of implementing a pla
 - (a) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
 - (b) must be confirmed by an Act (*see* [subpart 3](../2019/58-legislation-act-2019.md#DLM7298438) of Part 5 of the Legislation Act 2019).
 
-2026-01-01
-
-[Biosecurity (Mycoplasma Bovis—Cattle Levy) Order 2024](../../../secondary-legislation/pco-drafted/2024/248-biosecurity-mycoplasma-boviscattle-levy-order-2024.md#LMS1006355)
-
-Biosecurity (Mycoplasma Bovis—Cattle Levy) Order 2024 must be confirmed before the close of 31 December 2025, or be revoked on the close of that date.
-
 **Example**
 
 |  |  |  |
@@ -7002,7 +6999,7 @@ An inspector who suspects on reasonable grounds that a person may be in possessi
   - (i) is, under an enactment, liable to be detained because of an infectious disease; or
   - (ii) is liable to be arrested under a warrant issued by a court or a registrar; or
   - (iii) is liable to be prosecuted for an offence punishable by imprisonment; or
-  - (iv) has contravened the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md); or
+  - (iv) has contravened the [Civil Aviation Act 2023](../2023/10-civil-aviation-act-2023.md#LMS49344); or
   - (v) has contravened the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920); or
   - (vi) has contravened the [Human Assisted Reproductive Technology Act 2004](../2004/92-human-assisted-reproductive-technology-act-2004.md#DLM319240); or
   - (vii) has contravened the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300); or
@@ -7030,6 +7027,7 @@ An inspector who suspects on reasonable grounds that a person may be in possessi
 <details><summary>Amendment history</summary>
 
 - Section 107B: inserted, on 18 September 2012, by [section 42](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388409) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 107B(1)(b)(iv): amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 107B(1)(b)(v): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
@@ -7269,7 +7267,7 @@ An inspector or authorised person who has lawfully entered a place under [sectio
 
 (3) Any person specified in an approval or person of the class specified in an approval given in accordance with subsection (1) may, after public notice has been given in accordance with this section, act in accordance with that approval.
 
-(4) Nothing in this section derogates from any provision of the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) or any rule or regulation made under that Act.
+(4) Nothing in this section derogates from any provision of the [Civil Aviation Act 2023](../2023/10-civil-aviation-act-2023.md#LMS49344) or any rule or regulation made under that Act.
 
 (5) Subject to subsection (6), public notice for the purposes of this section is given by publishing, at least 2 weeks before the intended date when the article or substance is to be applied, in a newspaper circulating in the area in which the place is situated, a notice specifying the following information:
 
@@ -7295,6 +7293,7 @@ An inspector or authorised person who has lawfully entered a place under [sectio
 <details><summary>Amendment history</summary>
 
 - Section 114A: inserted, on 26 November 1997, by [section 78](../1997/89-biosecurity-amendment-act-1997.md#DLM416564) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 114A(4): amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 114A(5): amended, on 8 July 2003, by [section 18(1)](../2003/38-biosecurity-amendment-act-2003.md#DLM199751) of the Biosecurity Amendment Act 2003 (2003 No 38).
 - Section 114A(6): inserted, on 8 July 2003, by [section 18(2)](../2003/38-biosecurity-amendment-act-2003.md#DLM199751) of the Biosecurity Amendment Act 2003 (2003 No 38).
 - Section 114A(7): inserted, on 8 July 2003, by [section 18(2)](../2003/38-biosecurity-amendment-act-2003.md#DLM199751) of the Biosecurity Amendment Act 2003 (2003 No 38).
@@ -8031,6 +8030,12 @@ A declaration of a restricted place or a controlled area shall remain in force u
 - (b) it is imposed on a sector that is not specified in a *Gazette* notice under [section 100ZA](#DLM4758147).
 
 1967 No 50 s 107
+
+2027-07-01
+
+[Biosecurity (Import Levies and Commercial Vessel Levy) Order 2026](../../../secondary-legislation/pco-drafted/2026/32-biosecurity-import-levies-and-commercial-vessel-levy-order-2026.md#LMS1549011)
+
+This order must be confirmed by an Act before the close of 30 June 2027.
 
 **Example**
 
@@ -12367,6 +12372,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
+
+Civil Aviation Act 2023 (2023 No 10): [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163)
 
 Statutes Amendment Act 2022 (2022 No 75): [Part 5](../2022/75-statutes-amendment-act-2022.md#LMS600064)
 
