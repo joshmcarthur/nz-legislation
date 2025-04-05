@@ -9,9 +9,9 @@ assent: "1996-06-10"
 
 # Hazardous Substances and New Organisms Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/30/en/2025-03-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/30/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 March 2025
+**Version as at:** 5 April 2025
 
 **Assent:** 10 June 1996
 
@@ -67,7 +67,7 @@ An Act to restate and reform the law relating to the management of hazardous sub
 
 **advertisement** means any publication to the community or to any section of the community of any words, whether written or printed, spoken, or in any electronic form, or of any pictorial representation or design or device, used to promote the sale of any hazardous substance; and **to advertise** has a corresponding meaning
 
-**aircraft** has the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990
+**aircraft** has the same meaning as in [section 5](../2023/10-civil-aviation-act-2023.md#LMS49500) of the Civil Aviation Act 2023
 
 **amenity values** means those natural or physical qualities and characteristics of an area that contribute to people's appreciation of its pleasantness, aesthetic coherence, and cultural and recreational attributes
 
@@ -417,6 +417,7 @@ and **explosion** has a corresponding meaning
 <details><summary>Amendment history</summary>
 
 - Section 2(1) **aerodrome**: repealed, on 20 April 2010, by [section 4(1)](../2010/18-hazardous-substances-and-new-organisms-amendment-act-2010.md#DLM2852881) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
+- Section 2(1) **aircraft**: amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 2(1) **approved form**: inserted, on 31 December 2000, by [section 3(1)](../2000/89-hazardous-substances-and-new-organisms-amendment-act-2000.md#DLM79506) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
 - Section 2(1) **approved form**: amended, on 1 July 2011, by [section 12](../2011/16-hazardous-substances-and-new-organisms-amendment-act-2011.md#DLM3719025) of the Hazardous Substances and New Organisms Amendment Act 2011 (2011 No 16).
 - Section 2(1) **Authority** or **EPA**: substituted, on 1 July 2011, by [section 4](../2011/16-hazardous-substances-and-new-organisms-amendment-act-2011.md#DLM3719008) of the Hazardous Substances and New Organisms Amendment Act 2011 (2011 No 16).
@@ -10977,6 +10978,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
 [Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2023](../../../secondary-legislation/pco-drafted/2023/233-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2023.md#LMS879841) (SL 2023/233)
+
+Civil Aviation Act 2023 (2023 No 10): [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163)
 
 [Hazardous Substances and New Organisms (Hazardous Substances Assessments) Amendment Act 2022](../2022/57-hazardous-substances-and-new-organisms-hazardous-substances-assessments.md#LMS522316) (2022 No 57)
 
