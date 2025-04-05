@@ -9,9 +9,9 @@ assent: "1981-10-03"
 
 # Public Works Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/35-public-works-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/35-public-works-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/35-public-works-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/35/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/35-public-works-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/35-public-works-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/35-public-works-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/35/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 5 April 2025
 
 **Assent:** 3 October 1981
 
@@ -40,10 +40,6 @@ An Act to consolidate and amend the law relating to public works
 #### 2 Interpretation
 
 In this Act, unless the context otherwise requires,—
-
-**aerodrome** means any defined area of land or water intended or designed to be used either wholly or partly for the landing, departure, movement, and servicing of aircraft; and includes any buildings, installations, roads, and equipment on or adjacent to any such area used in connection with the aerodrome or its administration; and also includes any defined air space required for the safe operation of aircraft using the aerodrome; and also includes a military airfield
-
-**airport authority** has the same meaning as in the [Airport Authorities Act 1966](../1966/51-airport-authorities-act-1966.md#DLM379823)
 
 **Chief Surveyor** means the Chief Surveyor appointed for the land district in which is situated any land to be dealt with under this Act; and includes his deputy
 
@@ -79,7 +75,7 @@ In this Act, unless the context otherwise requires,—
   - (ii) the council of a university:
   - (iii) a wānanga:
   - (iv) Te Pūkenga—New Zealand Institute of Skills and Technology or any of its subsidiaries that provide education or training (or both):
-- (c) an airport authority:
+- (c) *\[Repealed\]*
 - (d) any other person or body (however designated) having authority, under any Act, to undertake the construction or execution of any public work
 
 **local SPV work** means eligible infrastructure—
@@ -142,7 +138,8 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 2 **airport authority**: inserted, on 18 December 1986, by section 9 of the Airport Authorities Amendment Act 1986 (1986 No 128).
+- Section 2 **aerodrome**: repealed, on 5 April 2025, by [section 483(1)](../2023/10-civil-aviation-act-2023.md#LMS497663) of the Civil Aviation Act 2023 (2023 No 10).
+- Section 2 **airport authority**: repealed, on 5 April 2025, by [section 483(2)](../2023/10-civil-aviation-act-2023.md#LMS497663) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 2 **common marine and coastal area**: inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2 **District Land Registrar**: repealed, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 2 **eligible infrastructure**: inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
@@ -159,6 +156,7 @@ In this Act, unless the context otherwise requires,—
 - Section 2 **intellectual property**: amended, on 1 January 1995, by [section 236(1)](../1994/143-copyright-act-1994.md#DLM347117) of the Copyright Act 1994 (1994 No 143).
 - Section 2 **local authority**: replaced, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 2 **local authority** paragraph (b)(iv): amended, on 25 September 2020, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 2 **local authority** paragraph (c): repealed, on 5 April 2025, by [section 483(3)](../2023/10-civil-aviation-act-2023.md#LMS497663) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 2 **local SPV work**: inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
 - Section 2 **local work**: replaced, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
 - Section 2 **Minister**: repealed, on 1 April 1988, by section 2(1) of the Public Works Amendment Act 1988 (1988 No 43).
@@ -6752,6 +6750,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
+Civil Aviation Act 2023 (2023 No 10): [section 483](../2023/10-civil-aviation-act-2023.md#LMS497663)
+
 Plant Variety Rights Act 2022 (2022 No 61): [section 159](../2022/61-plant-variety-rights-act-2022.md#LMS352274)
 
 Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
@@ -6883,8 +6883,6 @@ Public Works Amendment Act (No 2) 1987 (1987 No 67)
 Conservation Act 1987 (1987 No 65): [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995)
 
 Public Works Amendment Act 1987 (1987 No 62)
-
-Airport Authorities Amendment Act 1986 (1986 No 128): section 9
 
 Public Works Amendment Act 1983 (1983 No 150)
 
