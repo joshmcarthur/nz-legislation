@@ -9,9 +9,9 @@ assent: "2015-09-04"
 
 # Health and Safety at Work Act 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/70/en/2025-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/70/en/2025-04-05B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2025
+**Version as at:** 5 April 2025
 
 **Assent:** 4 September 2015
 
@@ -378,7 +378,7 @@ In this Act, unless the context otherwise requires,—
 
 **adverse conduct** has the meaning given in [section 88](#DLM5977023)
 
-**aircraft** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990
+**aircraft** has the same meaning as in [section 5](../2023/10-civil-aviation-act-2023.md#LMS49500) of the Civil Aviation Act 2023
 
 **approved code of practice** means a code of practice approved by the Minister under [section 222](#DLM5977223)
 
@@ -388,7 +388,7 @@ In this Act, unless the context otherwise requires,—
 
 **authorised** has the meaning given in [section 203](#DLM6544166)
 
-**CAA** means the Civil Aviation Authority of New Zealand established by [section 72A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990
+**CAA** means the Civil Aviation Authority of New Zealand continued by [section 20](../2023/10-civil-aviation-act-2023.md#LMS50100) of the Civil Aviation Act 2023
 
 **cease work** has the meaning given in [section 82](#DLM5977014)
 
@@ -611,7 +611,9 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Section 16 **aircraft**: amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 16 **associate coroner**: inserted, on 5 April 2023, by [section 36](../2023/8-coroners-amendment-act-2023.md#LMS737324) of the Coroners Amendment Act 2023 (2023 No 8).
+- Section 16 **CAA**: amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 16 **coroner**: inserted, on 5 April 2023, by [section 36](../2023/8-coroners-amendment-act-2023.md#LMS737324) of the Coroners Amendment Act 2023 (2023 No 8).
 - Section 16 **importation**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 16 **New Zealand Fire Service**: repealed, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
@@ -832,7 +834,7 @@ Model Work Health and Safety Act (Aust) s 37
 <details><summary>Amendment history</summary>
 
 - Section 24(1)(m): repealed, on 30 March 2025, by [section 16(1)](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS963948) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
-- Section 25(3): inserted, on 30 March 2025, by [section 16(2)](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS963948) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
+- Section 24(3): inserted, on 30 March 2025, by [section 16(2)](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS963948) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
 
 </details>
 
@@ -7421,6 +7423,8 @@ Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10): 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
 Health and Safety at Work (Health and Safety Representatives and Committees) Amendment Act 2023 (2023 No 30): [Part 1](../2023/30-health-and-safety-at-work-health-and-safety-representatives-and-committees.md#LMS788036)
+
+Civil Aviation Act 2023 (2023 No 10): [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163)
 
 Coroners Amendment Act 2023 (2023 No 8): [section 36](../2023/8-coroners-amendment-act-2023.md#LMS737324)
 
