@@ -9,9 +9,9 @@ assent: "1972-10-19"
 
 # Aviation Crimes Act 1972
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/137-aviation-crimes-act-1972.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1972/137-aviation-crimes-act-1972.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1972/137-aviation-crimes-act-1972.md) · [Official version](https://www.legislation.govt.nz/act/public/1972/137/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/137-aviation-crimes-act-1972.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1972/137-aviation-crimes-act-1972.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1972/137-aviation-crimes-act-1972.md) · [Official version](https://www.legislation.govt.nz/act/public/1972/137/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 5 April 2025
 
 **Assent:** 20 October 1972
 
@@ -71,21 +71,23 @@ An Act to give effect to the provisions of the Hague Convention for the Suppress
 - (a) an assault as defined in any of [sections 192](../1961/43-crimes-act-1961.md#DLM329381), [193](../1961/43-crimes-act-1961.md#DLM329382), [194](../1961/43-crimes-act-1961.md#DLM329383), [194A](../1961/43-crimes-act-1961.md#LMS139002), [196](../1961/43-crimes-act-1961.md#DLM329385), or [202C](../1961/43-crimes-act-1961.md#DLM329725) of the Crimes Act 1961; or
 - (b) any of the crimes specified in [sections 188](../1961/43-crimes-act-1961.md#DLM329371), [189](../1961/43-crimes-act-1961.md#DLM329374), [189A](../1961/43-crimes-act-1961.md#LMS138999), [190](../1961/43-crimes-act-1961.md#DLM329377), [191](../1961/43-crimes-act-1961.md#DLM329378), [197](../1961/43-crimes-act-1961.md#DLM329386), [198](../1961/43-crimes-act-1961.md#DLM329389), [198A](../1961/43-crimes-act-1961.md#DLM329392), [198B](../1961/43-crimes-act-1961.md#DLM329394), [199](../1961/43-crimes-act-1961.md#DLM329398), [200](../1961/43-crimes-act-1961.md#DLM329701), [202](../1961/43-crimes-act-1961.md#DLM329707), [203](../1961/43-crimes-act-1961.md#DLM329729), or [209](../1961/43-crimes-act-1961.md#DLM329775) of the Crimes Act 1961
 
-**aircraft** has the same meaning as in the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
+**aircraft** has the same meaning as in the [Civil Aviation Act 2023](../2023/10-civil-aviation-act-2023.md#LMS49344)
 
-**aviation security officer** means an aviation security officer within the meaning of the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
+**aviation security officer** means an aviation security officer within the meaning of the [Civil Aviation Act 2023](../2023/10-civil-aviation-act-2023.md#LMS49344)
 
-**carrier and contract** in relation to any contract of carriage, have the same meanings as in [section 91U](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990, whether the contract of carriage is for international carriage or domestic carriage; and **passenger** includes a person who has reported to a servant or agent of the carrier for the purpose of going on board an aircraft pursuant to a contract to carry him or her as a passenger
+**carrier and contract** in relation to any contract of carriage, have the same meanings as in [section 269(1)](../2023/10-civil-aviation-act-2023.md#LMS49958) of the Civil Aviation Act 2023, whether the contract of carriage is for international carriage or domestic carriage; and **passenger** includes a person who has reported to a servant or agent of the carrier for the purpose of going on board an aircraft pursuant to a contract to carry him or her as a passenger
 
 **commander**, in relation to an aircraft, means the pilot for the time being in lawful command of the aircraft
 
 **international airport** means any airport designated as an airport of entry and departure for international air traffic where the formalities incident to customs, immigration, public health, animal and plant quarantine, and similar procedures are carried out
 
+**landside security area** has the same meaning as in [section 5](../2023/10-civil-aviation-act-2023.md#LMS49500) of the Civil Aviation Act 2023
+
 **military service** includes naval and air force service; and a certificate by the Minister of Foreign Affairs that any aircraft is or is not used in military service for the purposes of this Act shall be conclusive evidence of the fact certified
 
 **New Zealand** includes all waters within the outer limits of the territorial sea of New Zealand as defined by [section 3](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442665) of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977
 
-**New Zealand aircraft** means an aircraft that is registered or required to be registered in New Zealand under the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
+**New Zealand aircraft** means an aircraft that is registered or required to be registered in New Zealand under the [Civil Aviation Act 2023](../2023/10-civil-aviation-act-2023.md#LMS49344)
 
 **ordinarily resident in New Zealand** has the same meaning as in [section 4](../1961/43-crimes-act-1961.md#DLM328020) of the Crimes Act 1961
 
@@ -94,9 +96,9 @@ An Act to give effect to the provisions of the Hague Convention for the Suppress
 - (a) assigned by the carrier for duty as a member of the crew of the aircraft; or
 - (b) carried for the sole purpose of receiving or giving instruction in the control or navigation of aircraft in flight
 
-**security enhanced area** has the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990
+**security enhanced area** has the same meaning as in [section 5](../2023/10-civil-aviation-act-2023.md#LMS49500) of the Civil Aviation Act 2023
 
-**sterile area** has the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990
+**sterile area** has the same meaning as in [section 5](../2023/10-civil-aviation-act-2023.md#LMS49500) of the Civil Aviation Act 2023
 
 **the Hague Convention** means the Convention for the Suppression of Unlawful Seizure of Aircraft, done at the Hague on 16 December 1970
 
@@ -124,19 +126,23 @@ whichever is the latest.
 - Section 2(1) **act of violence**: inserted, on 1 September 1999, by [section 3](../1999/57-aviation-crimes-amendment-act-1999.md#DLM28264) of the Aviation Crimes Amendment Act 1999 (1999 No 57).
 - Section 2(1) **act of violence** paragraph (a): amended, on 3 December 2018, by [section 31(1)](../2018/47-family-violence-amendments-act-2018.md#LMS113495) of the Family Violence (Amendments) Act 2018 (2018 No 47).
 - Section 2(1) **act of violence** paragraph (b): amended, on 3 December 2018, by [section 31(2)](../2018/47-family-violence-amendments-act-2018.md#LMS113495) of the Family Violence (Amendments) Act 2018 (2018 No 47).
-- Section 2(1) **aircraft**: amended, on 1 September 1990, pursuant to [section 101(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990 (1990 No 98).
+- Section 2(1) **aircraft**: amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 2(1)  **aviation security officer**: inserted, on 14 December 1976, by section 6(1) of the Civil Aviation Amendment Act 1976 (1976 No 153).
-- Section 2(1)  **aviation security officer**: amended, on 1 September 1990, pursuant to [section 101(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990 (1990 No 98).
+- Section 2(1) **aviation security officer**: amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 2(1) **baggage**, **cargo**, **carrier**, **contract**, and **passenger**: repealed, on 1 June 2004, by [section 41(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
 - Section 2(1) **carrier and contract**: inserted, on 1 June 2004, by [section 41(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 2(1) **carrier and contract**: amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 2(1) **conviction on indictment**: repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 2(1)  **international airport**: inserted, on 1 September 1999, by [section 3](../1999/57-aviation-crimes-amendment-act-1999.md#DLM28264) of the Aviation Crimes Amendment Act 1999 (1999 No 57).
+- Section 2(1) **landside security area**: inserted, on 5 April 2025, by [section 475](../2023/10-civil-aviation-act-2023.md#LMS528586) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 2(1) **New Zealand**: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
 - Section 2(1) **New Zealand**: amended, on 1 October 1977, by [section 33(2)(a)](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442752) of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977 (1977 No 28).
-- Section 2(1) **New Zealand aircraft**: amended, on 1 September 1990, pursuant to [section 101(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990 (1990 No 98).
+- Section 2(1) **New Zealand aircraft**: amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 2(1) **passenger**: inserted, on 1 June 2004, by [section 41(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
 - Section 2(1) **security enhanced area**: inserted, on 26 September 2007, by [section 4(2)](../2007/88-aviation-crimes-amendment-act-2007.md#DLM968767) of the Aviation Crimes Amendment Act 2007 (2007 No 88).
+- Section 2(1) **security enhanced area**: amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 2(1) **sterile area**: inserted, on 26 September 2007, by [section 4(3)](../2007/88-aviation-crimes-amendment-act-2007.md#DLM968767) of the Aviation Crimes Amendment Act 2007 (2007 No 88).
+- Section 2(1) **sterile area**: amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 2(1) **the Montreal Protocol**: inserted, on 1 September 1999, by [section 3](../1999/57-aviation-crimes-amendment-act-1999.md#DLM28264) of the Aviation Crimes Amendment Act 1999 (1999 No 57).
 
 </details>
@@ -367,7 +373,7 @@ Nothing in [section 8](../1961/43-crimes-act-1961.md#DLM328038) of the Crimes Ac
 
 <a id="DLM409201"></a>
 
-#### 11 Taking firearms, explosives, etc, on to aircraft or into sterile area or security enhanced area
+#### 11 Taking firearms, explosives, etc, on to aircraft or into landside security area, sterile area, or security enhanced area
 
 (1) Everyone commits a crime, and is liable on conviction to imprisonment for a term not exceeding 5 years, who, without lawful authority or reasonable excuse, or without the permission of the owner or operator of the aircraft or of a person duly authorised by either of them to give such permission, takes or attempts to take on board any aircraft—
 
@@ -377,12 +383,12 @@ Nothing in [section 8](../1961/43-crimes-act-1961.md#DLM328038) of the Crimes Ac
 - (d) any explosive substance or device, or any other injurious substance or device of any kind whatsoever which could be used to endanger the safety of the aircraft or of persons on board the aircraft; or
 - (e) an imitation of an item or substance specified in paragraphs (a) to (d).
 
-(1A) Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 5 years, who, without lawful authority or reasonable excuse, takes, or attempts to take, into a sterile area or a security enhanced area an item or substance specified in subsection (1).
+(1A) Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 5 years, who, without lawful authority or reasonable excuse, takes, or attempts to take, into a landside security area, a sterile area, or a security enhanced area an item or substance specified in subsection (1).
 
 (1B) Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 5 years, who—
 
 - (a) has the intention of causing bodily injury or of doing any act that would constitute a crime under [section 3](#DLM409172), [4](#DLM409173), [5](#DLM409174), or [5A](#DLM409176); and
-- (b) takes on board an aircraft or into a sterile area or a security enhanced area an item or substance that is capable of—
+- (b) takes on board an aircraft or into a landside security area, a sterile area, or a security enhanced area an item or substance that is capable of—
   - (i) causing bodily injury or of endangering the safety of an aircraft or an airport when combined with another item or substance; or
   - (ii) activating another item or substance that is capable of causing bodily injury or of endangering the safety of an aircraft or an airport.
 
@@ -392,14 +398,17 @@ Nothing in [section 8](../1961/43-crimes-act-1961.md#DLM328038) of the Crimes Ac
 
 <details><summary>Amendment history</summary>
 
+- Section 11 heading: amended, on 5 April 2025, by [section 476(1)](../2023/10-civil-aviation-act-2023.md#LMS526347) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 11 heading: amended, on 26 September 2007, by [section 5(1)](../2007/88-aviation-crimes-amendment-act-2007.md#DLM968776) of the Aviation Crimes Amendment Act 2007 (2007 No 88).
 - Section 11(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 11(1)(d): amended, on 26 September 2007, by [section 5(2)](../2007/88-aviation-crimes-amendment-act-2007.md#DLM968776) of the Aviation Crimes Amendment Act 2007 (2007 No 88).
 - Section 11(1)(e): inserted, on 26 September 2007, by [section 5(2)](../2007/88-aviation-crimes-amendment-act-2007.md#DLM968776) of the Aviation Crimes Amendment Act 2007 (2007 No 88).
 - Section 11(1A): inserted, on 26 September 2007, by [section 5(3)](../2007/88-aviation-crimes-amendment-act-2007.md#DLM968776) of the Aviation Crimes Amendment Act 2007 (2007 No 88).
+- Section 11(1A): amended, on 5 April 2025, by [section 476(2)](../2023/10-civil-aviation-act-2023.md#LMS526347) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 11(1A): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 11(1B): inserted, on 26 September 2007, by [section 5(3)](../2007/88-aviation-crimes-amendment-act-2007.md#DLM968776) of the Aviation Crimes Amendment Act 2007 (2007 No 88).
 - Section 11(1B): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 11(1B)(b): amended, on 5 April 2025, by [section 476(3)](../2023/10-civil-aviation-act-2023.md#LMS526347) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 11(3): inserted, on 26 September 2007, by [section 5(4)](../2007/88-aviation-crimes-amendment-act-2007.md#DLM968776) of the Aviation Crimes Amendment Act 2007 (2007 No 88).
 
 </details>
@@ -489,15 +498,15 @@ the member of the Police may, without warrant, search that first-mentioned perso
 
 #### 14 Evidence of offences
 
-(1) Nothing found in the course of a search or examination made pursuant to [section 12](#DLM409204) or [section 13](#DLM409207) of this Act or [sections 80](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), [80B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), and [80C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990 shall be admissible as evidence in any criminal proceedings against the person who, or whose baggage, has been searched, or, as the case may be, the consignor of any cargo that has been examined, other than proceedings in respect of a crime against this Act or the crime of treason or any crime punishable by imprisonment for life or for a term of 3 years or more, or in respect of an offence against section 16 of the Arms Act 1958 (which relates to the unlawful carriage or possession of firearms, ammunition, or explosives), or in respect of an offence against the [Misuse of Drugs Act 1975](../1975/116-misuse-of-drugs-act-1975.md#DLM436100).
+(1) No item or substance specified in [section 11(1)](#DLM409201) of the Aviation Crimes Act 1972 that is found in the course of a search or examination made under [section 12](#DLM409204) or [13](#DLM409207) of this Act or the [Civil Aviation Act 2023](../2023/10-civil-aviation-act-2023.md#LMS49344) is admissible as evidence in any criminal proceedings against the person who, or whose baggage, has been searched, or, as the case may be, the consignor of any cargo that has been examined, other than proceedings in respect of a crime against this Act or the crime of treason or any crime punishable by imprisonment for life or for a term of 3 years or more, or in respect of an offence against section 16 of the Arms Act 1958 (which relates to the unlawful carriage or possession of firearms, ammunition, or explosives), or in respect of an offence against the [Misuse of Drugs Act 1975](../1975/116-misuse-of-drugs-act-1975.md#DLM436100).
 
-(2) For the purposes of this section, if any dangerous goods (as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990) are found in the course of a search or examination made under this Act, the dangerous goods must be regarded as having been detected in the exercise of the powers conferred by [sections 80(a) and (ab)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) and [80A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990 and not found under this Act.
+(2) For the purposes of this section, if dangerous goods (as defined in [section 5](../2023/10-civil-aviation-act-2023.md#LMS49500) of the Civil Aviation Act 2023) are found in the course of a search or examination made under this Act, the dangerous goods must be regarded as having been detected in the exercise of the powers conferred by [Part 5](../2023/10-civil-aviation-act-2023.md#LMS49716) of the Civil Aviation Act 2023 and not found under this Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 14(1): amended, on 11 April 2008, by [section 8](../2007/88-aviation-crimes-amendment-act-2007.md#DLM968782) of the Aviation Crimes Amendment Act 2007 (2007 No 88).
+- Section 14(1): amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 14(1): amended, on 1 June 1977, pursuant to [section 39(1)](../1975/116-misuse-of-drugs-act-1975.md#DLM436572) of the Misuse of Drugs Act 1975 (1975 No 116).
-- Section 14(2): inserted, on 1 June 2002, by [section 43](../2002/15-civil-aviation-amendment-act-2002.md#DLM143610) of the Civil Aviation Amendment Act 2002 (2002 No 15).
+- Section 14(2): replaced, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 
 </details>
 
@@ -626,6 +635,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Civil Aviation Act 2023 (2023 No 10): sections [475](../2023/10-civil-aviation-act-2023.md#LMS528586), [476](../2023/10-civil-aviation-act-2023.md#LMS526347), [486](../2023/10-civil-aviation-act-2023.md#LMS50163)
+
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Family Violence (Amendments) Act 2018 (2018 No 47): [section 31](../2018/47-family-violence-amendments-act-2018.md#LMS113495)
@@ -640,15 +651,11 @@ Immigration Act 2009 (2009 No 51): [section 406(1)](../2009/51-immigration-act-2
 
 Civil Aviation Amendment Act 2004 (2004 No 8): [section 41(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md)
 
-Civil Aviation Amendment Act 2002 (2002 No 15): [section 43](../2002/15-civil-aviation-amendment-act-2002.md#DLM143610)
-
 [Aviation Crimes Amendment Act 1999](../1999/57-aviation-crimes-amendment-act-1999.md#DLM28257) (1999 No 57)
 
 Extradition Act 1999 (1999 No 55): [section 111](../1999/55-extradition-act-1999.md#DLM27330)
 
 Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74): section 5(4)
-
-Civil Aviation Act 1990 (1990 No 98): [section 101(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977 (1977 No 28): [section 33(2)(a)](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442752)
 
