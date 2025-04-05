@@ -9,9 +9,9 @@ assent: "1994-12-06"
 
 # Antarctica (Environmental Protection) Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/119-antarctica-environmental-protection-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/119-antarctica-environmental-protection-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/119-antarctica-environmental-protection-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/119/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/119-antarctica-environmental-protection-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/119-antarctica-environmental-protection-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/119-antarctica-environmental-protection-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/119/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 5 April 2025
 
 **Assent:** 6 December 1994
 
@@ -158,7 +158,7 @@ shall not, by virtue only of the provisions of this Act, be instituted in any co
 
 **Minister** means the Minister of Foreign Affairs and Trade
 
-**New Zealand aircraft** means any aircraft that is registered or required to be registered in New Zealand under the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md); and includes any aircraft for the time being used as an aircraft of the New Zealand Defence Force
+**New Zealand aircraft** means any aircraft that is registered or required to be registered in New Zealand under the [Civil Aviation Act 2023](../2023/10-civil-aviation-act-2023.md#LMS49344); and includes any aircraft for the time being used as an aircraft of the New Zealand Defence Force
 
 **New Zealand corporation** means a body corporate that is incorporated in New Zealand or whose activities are carried on principally in New Zealand
 
@@ -184,6 +184,12 @@ shall not, by virtue only of the provisions of this Act, be instituted in any co
 (3) Terms and expressions used and not defined in this Act but defined in the Protocol shall, unless the context otherwise requires, have the same meaning as in the Protocol.
 
 1960 No 47 [s 2](../1960/47-antarctica-act-1960.md#DLM325200)
+
+<details><summary>Amendment history</summary>
+
+- Section 7(1) **New Zealand aircraft**: amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
+
+</details>
 
 <a id="DLM343239"></a>
 
@@ -2283,6 +2289,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Civil Aviation Act 2023 (2023 No 10): [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
