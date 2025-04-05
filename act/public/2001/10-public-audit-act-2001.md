@@ -9,9 +9,9 @@ assent: "2001-04-06"
 
 # Public Audit Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/10-public-audit-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/10-public-audit-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/10-public-audit-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/10/en/2025-02-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/10-public-audit-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/10-public-audit-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/10-public-audit-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/10/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 February 2025
+**Version as at:** 5 April 2025
 
 **Assent:** 6 April 2001
 
@@ -1053,7 +1053,7 @@ Nothing in this Act—
 
 Administering bodies as defined in [section 2(1)](../1977/66-reserves-act-1977.md#DLM444310) of the Reserves Act 1977, except any Board as defined in that section.
 
-Airport companies authorised by the [Airport Authorities Act 1966](../1966/51-airport-authorities-act-1966.md#DLM379823) to exercise the functions of a local authority.
+Airport companies authorised by the [Airport Authorities Act 1966](../1966/51-airport-authorities-act-1966.md#DLM379823) to exercise the functions of a local authority and airport operators as defined in [section 5](../2023/10-civil-aviation-act-2023.md#LMS49500) of the Civil Aviation Act 2023.
 
 Charter Schools Authorisation Board established under [section 212A](../2020/38-education-and-training-act-2020.md#LMS997634) of the Education and Training Act 2020
 
@@ -1099,6 +1099,7 @@ Wānanga that are not Crown entities.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Airport companies authorised by the Airport Authorities Act 1966: amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Schedule 1 Charter Schools Authorisation Board established under section 212A of the Education and Training Act 2020: inserted, on 1 October 2024, by [section 74](../2024/40-education-and-training-amendment-act-2024.md#LMS965399) of the Education and Training Amendment Act 2024 (2024 No 40).
 - Schedule 1 Community trusts continued in existence by section 298 of the Local Government Act 2002: amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Schedule 1 Community trusts established or amalgamated under Part 3 of the Sale and Supply of Alcohol Act 2012: inserted, on 18 December 2013, by [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
@@ -2086,6 +2087,8 @@ Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 N
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
 Education and Training Amendment Act 2023 (2023 No 45): [section 49](../2023/45-education-and-training-amendment-act-2023.md#LMS855753)
+
+Civil Aviation Act 2023 (2023 No 10): [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163)
 
 Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39): Part 4 [subpart 1](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479815)
 
