@@ -10,7 +10,9 @@ gazetted: "2018-05-17"
 
 # United Nations Sanctions (Libya) Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/69-united-nations-sanctions-libya-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/69-united-nations-sanctions-libya-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/69-united-nations-sanctions-libya-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/69/en/2018-05-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/69-united-nations-sanctions-libya-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/69-united-nations-sanctions-libya-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/69-united-nations-sanctions-libya-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/69/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 5 April 2025
 
 Patsy Reddy, Governor-General
 
@@ -19,6 +21,12 @@ Patsy Reddy, Governor-General
 At Wellington this 14th day of May 2018
 
 Present:<br>The Right Hon Jacinda Ardern presiding in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Ministry of Foreign Affairs and Trade.
 
 These regulations are made under [section 2(1)](../../../act/public/1946/7-united-nations-act-1946.md#DLM240510) of the [United Nations Act 1946](../../../act/public/1946/7-united-nations-act-1946.md#DLM240501) on the advice and with the consent of the Executive Council.
 
@@ -95,7 +103,7 @@ In these regulations, unless the context otherwise requires,—
 
 - (a) means a craft registered in New Zealand; and
 - (b) includes, whether or not it is actually registered,—
-  - (i) an aircraft required to be registered in New Zealand under the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md); and
+  - (i) an aircraft required to be registered in New Zealand under the [Civil Aviation Act 2023](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS49344); and
   - (ii) a ship required or entitled to be registered in New Zealand under the [Ship Registration Act 1992](../../../act/public/1992/89-ship-registration-act-1992.md#DLM275026)
 
 **owner**, in relation to a craft, includes a person acting as the agent of the owner
@@ -127,6 +135,12 @@ In these regulations, unless the context otherwise requires,—
 **ship** has the same meaning as in [section 2(1)](../../../act/public/1992/89-ship-registration-act-1992.md#DLM275032) of the Ship Registration Act 1992
 
 **specified financial body** means the Libyan Investment Authority or the Libyan Africa Investment Portfolio.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3 **New Zealand registered craft** paragraph (b)(i): amended, on 5 April 2025, by [section 486](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
+
+</details>
 
 <a id="LMS39105"></a>
 
@@ -453,69 +467,26 @@ There are no transitional, savings, or related provisions relating to these regu
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="LMS39138"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 14 June 2018, replace the [United Nations Sanctions (Libya) Regulations 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/77-united-nations-sanctions-libya-regulations-2011.md). They give effect to the following resolutions of the Security Council of the United Nations, adopted pursuant to the United Nations Charter:
-
-- resolution 1970 (2011), adopted on 26 February 2011:
-- resolution 1973 (2011), adopted on 17 March 2011:
-- resolution 2009 (2011), adopted on 16 September 2011:
-- resolution 2095 (2013), adopted on 14 March 2013:
-- resolution 2146 (2014), adopted on 19 March 2014:
-- resolution 2174 (2014), adopted on 27 August 2014:
-- resolution 2213 (2015), adopted on 27 March 2015:
-- resolution 2278 (2016), adopted on 31 March 2016:
-- resolution 2292 (2016), adopted on 14 June 2016:
-- resolution 2362 (2017), adopted on 29 June 2017.
-
-These regulations give effect to the prohibitions established and amended by those resolutions, including arms embargoes and asset freezes. The sanctions implemented by these regulations relate to export and import of arms, transport of petroleum from Libya, transport of other prohibited items, property of designated persons, and entry and transit of designated persons in New Zealand.
-
-*[Regulation 1](#LMS39042)* names these regulations as the United Nations Sanctions (Libya) Regulations 2018.
-
-*[Regulation 2](#LMS39043)* provides that these regulations commence on 14 June 2018.
-
-*[Regulation 3](#LMS39104)* contains necessary definitions, including definitions of arms, designated person, designated ship, and property.
-
-*[Regulation 4](#LMS39105)* gives effect to *[Schedule 1](#LMS39137)* (transitional, savings, and related provisions). *Schedule 1* does not contain any provisions at present.
-
-The arms embargo provisions (*[regulations 5 to 12](#LMS39107)*) prohibit—
-
-- the exportation of arms to Libya or for use in or for the benefit of Libya (subject to stated exceptions) and the importation of arms from Libya:
-- the loading onto craft of arms intended to be exported to Libya or for use in or for the benefit of Libya:
-- persons in New Zealand, and New Zealand citizens outside New Zealand, from selling, transferring, or otherwise dealing with arms that are covered by the exportation prohibition:
-- New Zealand craft from carrying arms that are covered by the exportation prohibition:
-- the provision of military assistance or training to any person in Libya, subject to stated exceptions.
-
-The petroleum embargo provisions (*[regulations 13 to 17](#LMS39117)*) prohibit—
-
-- the entry of designated ships into New Zealand ports:
-- transporting petroleum by a designated ship to any place from Libya, loading petroleum onto a designated ship for that purpose, and discharging from a designated ship in New Zealand petroleum transported from Libya:
-- financial transactions relating to petroleum being transported by a designated ship to any place from Libya:
-- bunkering services for a designated ship, subject to stated exceptions.
-
-*[Regulation 18](#LMS39123)* prohibits an aircraft carrying any item the exportation or importation of which is prohibited by the principal regulations from taking off from, landing in, or flying over New Zealand.
-
-The property provisions (*[regulations 19 to 22](#LMS39125)*)—
-
-- prohibit any dealing with property located in New Zealand that is owned or controlled by a designated person or their agent, subject to specified exceptions (including the consent of the Minister of Foreign Affairs):
-- prohibit the sending, transfer, or delivery of any property to or for the benefit of a designated person, subject to specified exceptions (including the Minister’s consent):
-- regulate the application of those prohibitions to the property of a specified financial body according to when the body acquired the property:
-- provide how the Minister may give consent that overrides those prohibitions.
-
-*[Regulation 23](#LMS39130)* prohibits designated individuals from entering or transiting through New Zealand, subject to stated exceptions.
-
-*[Regulation 24](#LMS39132)* provides that a contravention of or failure to comply with a provision of these regulations is an offence.
-
-*[Regulation 25](#LMS39133)* provides that the consent and certificate of the Attorney-General are required before a person can be prosecuted for an offence committed outside New Zealand.
-
-*[Regulation 26](#LMS39134)* revokes the regulations that these regulations replace.
-
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 17 May 2018.
 
-These regulations are administered by the Ministry of Foreign Affairs and Trade.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the United Nations Sanctions (Libya) Regulations 2018 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Civil Aviation Act 2023 (2023 No 10): [section 486](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS50163)
