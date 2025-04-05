@@ -9,9 +9,21 @@ assent: "1999-06-08"
 
 # Civil Aviation Amendment Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/70-civil-aviation-amendment-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/70-civil-aviation-amendment-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/70-civil-aviation-amendment-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/70/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/70-civil-aviation-amendment-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/70-civil-aviation-amendment-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/70-civil-aviation-amendment-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/70/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 5 April 2025
 
 **Assent:** 8 June 1999
+
+Changes authorised by [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
+
+This Act is administered by the Ministry of Transport.
+
+<details><summary>Amendment history</summary>
+
+- Civil Aviation Amendment Act 1999: repealed, on 5 April 2025, pursuant to [section 487](../2023/10-civil-aviation-act-2023.md#LMS50161) of the Civil Aviation Act 2023 (2023 No 10).
+
+</details>
 
 An Act to—
 
@@ -26,7 +38,7 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 (1) This Act may be cited as the Civil Aviation Amendment Act 1999, and is part of the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) (**the principal Act**).
 
-(2) Except as provided in section [2](#DLM30800) and section [6](#DLM30806), this Act comes into force on the day after the date on which it receives the Royal assent.
+(2) Except as provided in [section 2](#DLM30800) and [section 6](#DLM30806), this Act comes into force on the day after the date on which it receives the Royal assent.
 
 <a id="DLM30599"></a>
 
@@ -42,13 +54,13 @@ This Part and the Schedule come into force on a date to be appointed by the Gove
 
 #### 3 New Part 9A inserted
 
-This section inserted Part [9A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) (comprising ss 91A to 91T) of the principal Act.
+This section inserted [Part 9A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) (comprising ss 91A to 91T) of the principal Act.
 
 <a id="DLM30802"></a>
 
 #### 4 New Schedules inserted
 
-The principal Act is amended by adding the Schedules [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) and [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) set out in the Schedule.
+The principal Act is amended by adding the [Schedules 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) and [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) set out in the [Schedule](#DLM30833).
 
 <a id="DLM30803"></a>
 
@@ -66,7 +78,7 @@ The following enactments are repealed:
 
 <details><summary>Amendment history</summary>
 
-- Part 2 (comprising sections 6-17) expired, as from the close of 30 June 2000, pursuant to section [7](#DLM30808) of this Act.
+- Part 2 (comprising sections 6-17) expired, as from the close of 30 June 2000, pursuant to [section 7](#DLM30808) of this Act.
 
 </details>
 
@@ -76,7 +88,7 @@ The following enactments are repealed:
 
 <details><summary>Amendment history</summary>
 
-- Part 2 (comprising sections 6-17) expired, as from the close of 30 June 2000, pursuant to section [7](#DLM30808) of this Act.
+- Part 2 (comprising sections 6-17) expired, as from the close of 30 June 2000, pursuant to [section 7](#DLM30808) of this Act.
 
 </details>
 
@@ -88,7 +100,7 @@ The following enactments are repealed:
 
 <details><summary>Amendment history</summary>
 
-- Part 2 (comprising sections 6-17) expired, as from the close of 30 June 2000, pursuant to section [7](#DLM30808) of this Act.
+- Part 2 (comprising sections 6-17) expired, as from the close of 30 June 2000, pursuant to [section 7](#DLM30808) of this Act.
 
 </details>
 
@@ -100,7 +112,7 @@ The following enactments are repealed:
 
 <details><summary>Amendment history</summary>
 
-- Part 2 (comprising sections 6-17) expired, as from the close of 30 June 2000, pursuant to section [7](#DLM30808) of this Act.
+- Part 2 (comprising sections 6-17) expired, as from the close of 30 June 2000, pursuant to [section 7](#DLM30808) of this Act.
 
 </details>
 
@@ -112,7 +124,7 @@ The following enactments are repealed:
 
 <details><summary>Amendment history</summary>
 
-- Part 2 (comprising sections 6-17) expired, as from the close of 30 June 2000, pursuant to section [7](#DLM30808) of this Act.
+- Part 2 (comprising sections 6-17) expired, as from the close of 30 June 2000, pursuant to [section 7](#DLM30808) of this Act.
 
 </details>
 
@@ -126,7 +138,7 @@ The following enactments are repealed:
 
 <details><summary>Amendment history</summary>
 
-- Part 2 (comprising sections 6-17) expired, as from the close of 30 June 2000, pursuant to section [7](#DLM30808) of this Act.
+- Part 2 (comprising sections 6-17) expired, as from the close of 30 June 2000, pursuant to [section 7](#DLM30808) of this Act.
 
 </details>
 
@@ -138,7 +150,7 @@ The following enactments are repealed:
 
 <details><summary>Amendment history</summary>
 
-- Part 2 (comprising sections 6-17) expired, as from the close of 30 June 2000, pursuant to section [7](#DLM30808) of this Act.
+- Part 2 (comprising sections 6-17) expired, as from the close of 30 June 2000, pursuant to [section 7](#DLM30808) of this Act.
 
 </details>
 
@@ -150,7 +162,7 @@ The following enactments are repealed:
 
 <details><summary>Amendment history</summary>
 
-- Part 2 (comprising sections 6-17) expired, as from the close of 30 June 2000, pursuant to section [7](#DLM30808) of this Act.
+- Part 2 (comprising sections 6-17) expired, as from the close of 30 June 2000, pursuant to [section 7](#DLM30808) of this Act.
 
 </details>
 
@@ -164,7 +176,7 @@ The following enactments are repealed:
 
 <details><summary>Amendment history</summary>
 
-- Part 2 (comprising sections 6-17) expired, as from the close of 30 June 2000, pursuant to section [7](#DLM30808) of this Act.
+- Part 2 (comprising sections 6-17) expired, as from the close of 30 June 2000, pursuant to [section 7](#DLM30808) of this Act.
 
 </details>
 
@@ -176,7 +188,7 @@ The following enactments are repealed:
 
 <details><summary>Amendment history</summary>
 
-- Part 2 (comprising sections 6-17) expired, as from the close of 30 June 2000, pursuant to section [7](#DLM30808) of this Act.
+- Part 2 (comprising sections 6-17) expired, as from the close of 30 June 2000, pursuant to [section 7](#DLM30808) of this Act.
 
 </details>
 
@@ -188,7 +200,7 @@ The following enactments are repealed:
 
 <details><summary>Amendment history</summary>
 
-- Part 2 (comprising sections 6-17) expired, as from the close of 30 June 2000, pursuant to section [7](#DLM30808) of this Act.
+- Part 2 (comprising sections 6-17) expired, as from the close of 30 June 2000, pursuant to [section 7](#DLM30808) of this Act.
 
 </details>
 
@@ -202,7 +214,7 @@ The following enactments are repealed:
 
 <details><summary>Amendment history</summary>
 
-- Part 2 (comprising sections 6-17) expired, as from the close of 30 June 2000, pursuant to section [7](#DLM30808) of this Act.
+- Part 2 (comprising sections 6-17) expired, as from the close of 30 June 2000, pursuant to [section 7](#DLM30808) of this Act.
 
 </details>
 
@@ -214,7 +226,7 @@ The following enactments are repealed:
 
 <details><summary>Amendment history</summary>
 
-- Part 2 (comprising sections 6-17) expired, as from the close of 30 June 2000, pursuant to section [7](#DLM30808) of this Act.
+- Part 2 (comprising sections 6-17) expired, as from the close of 30 June 2000, pursuant to [section 7](#DLM30808) of this Act.
 
 </details>
 
@@ -224,4 +236,18 @@ The following enactments are repealed:
 
 ## Schedule New Schedules 4 and 5 added to principal Act
 
-Section [4](#DLM30802)
+[Section 4](#DLM30802)
+
+**Consolidation notes**
+
+### 1 General
+
+This is a consolidation of the Civil Aviation Amendment Act 1999 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 About this consolidation
+
+This consolidation is not an official version of the legislation under [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
+
+### 3 Amendments incorporated in this consolidation
+
+Civil Aviation Act 2023 (2023 No 10): [section 487](../2023/10-civil-aviation-act-2023.md#LMS50161)
