@@ -2,6 +2,7 @@
 title: "Civil Aviation (Offences) Amendment Regulations 2006"
 work: "secondary-legislation/pco-drafted/2006/243"
 number: "SR 2006/243"
+made: "2006-08-28"
 gazetted: "2006-08-31"
 ---
 
@@ -9,9 +10,19 @@ gazetted: "2006-08-31"
 
 # Civil Aviation (Offences) Amendment Regulations 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/243-civil-aviation-offences-amendment-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/243-civil-aviation-offences-amendment-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/243-civil-aviation-offences-amendment-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/243/en/2007-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/243-civil-aviation-offences-amendment-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/243-civil-aviation-offences-amendment-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/243-civil-aviation-offences-amendment-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/243/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 5 April 2025
+
+Changes authorised by [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
 
 These regulations are administered by the Ministry of Transport.
+
+<details><summary>Amendment history</summary>
+
+- Civil Aviation (Offences) Amendment Regulations 2006: revoked, on 5 April 2025, pursuant to [section 489(2)](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS50162) of the Civil Aviation Act 2023 (2023 No 10).
+
+</details>
 
 <a id="DLM404974"></a>
 
@@ -77,6 +88,20 @@ These regulations amend the [Civil Aviation (Offences) Regulations 2006](https:/
 
 The regulations come into force on 10 October 2006.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 31 August 2006.
+
+**Consolidation notes**
+
+### 1 General
+
+This is a consolidation of the Civil Aviation (Offences) Amendment Regulations 2006 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 About this consolidation
+
+This consolidation is not an official version of the legislation under [section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
+
+### 3 Amendments incorporated in this consolidation
+
+Civil Aviation Act 2023 (2023 No 10): [section 489(2)](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS50162)
