@@ -9,9 +9,9 @@ assent: "2006-08-29"
 
 # Coroners Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/38-coroners-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/38-coroners-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/38-coroners-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/38/en/2023-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/38-coroners-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/38-coroners-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/38-coroners-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/38/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2023
+**Version as at:** 5 April 2025
 
 **Assent:** 29 August 2006
 
@@ -280,7 +280,7 @@ In this Act, unless the context otherwise requires,—
 **other investigating authority**, in relation to a death, means an authority (other than a coroner) permitted or required by law to investigate the death; and includes, without limitation, any of the following authorities:
 
 - (a) *\[Repealed\]*
-- (b) the Civil Aviation Authority of New Zealand established by [section 72A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990:
+- (b) the Civil Aviation Authority of New Zealand continued by [section 20](../2023/10-civil-aviation-act-2023.md#LMS50100) of the Civil Aviation Act 2023:
 - (c) the Corporation as defined in [section 39](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100961) of the Accident Compensation Act 2001:
 - (d) the Director or a Deputy Director or a district inspector as defined in [section 2(1)](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262181) of the Mental Health (Compulsory Assessment and Treatment) Act 1992:
 - (e) a district inspector as defined in [section 5(1)](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM224587) of the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003:
@@ -297,7 +297,7 @@ In this Act, unless the context otherwise requires,—
 
 **overseas death** means a death that occurs outside New Zealand other than a death on or from—
 
-- (a) a New Zealand registered aircraft (as defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990); or
+- (a) a New Zealand registered aircraft (as defined in [section 5](../2023/10-civil-aviation-act-2023.md#LMS49500) of the Civil Aviation Act 2023; or
 - (b) a New Zealand ship (as defined in [section 2(1)](../1994/104-maritime-transport-act-1994.md#DLM334667) of the Maritime Transport Act 1994); or
 - (c) an aircraft or a ship of the Armed Forces (as defined in [section 2(1)](../1990/28-defence-act-1990.md#DLM204978) of the Defence Act 1990)
 
@@ -350,6 +350,7 @@ In this Act, unless the context otherwise requires,—
 - Section 9 **listed pathologist**: repealed, on 21 July 2016, by [section 7(7)](../2016/29-coroners-amendment-act-2016.md#DLM6223423) of the Coroners Amendment Act 2016 (2016 No 29).
 - Section 9 **medical procedure**: inserted, on 21 July 2016, by [section 7(6)](../2016/29-coroners-amendment-act-2016.md#DLM6223423) of the Coroners Amendment Act 2016 (2016 No 29).
 - Section 9 **other investigating authority** paragraph (a): repealed, on 1 July 2023, by [section 41](../2022/44-children-and-young-peoples-commission-act-2022.md#LMS733241) of the Children and Young People's Commission Act 2022 (2022 No 44).
+- Section 9 **other investigating authority** paragraph (b): amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 9 **other investigating authority** paragraph (c): amended, on 21 July 2016, by [section 7(5)](../2016/29-coroners-amendment-act-2016.md#DLM6223423) of the Coroners Amendment Act 2016 (2016 No 29).
 - Section 9 **other investigating authority** paragraph (g): replaced, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
 - Section 9 **other investigating authority** paragraph (h): replaced, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
@@ -357,6 +358,7 @@ In this Act, unless the context otherwise requires,—
 - Section 9 **other investigating authority** paragraph (l): amended, on 29 November 2007, by [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
 - Section 9 **other investigating authority** paragraph (o): inserted, on 27 August 2013, by [section 39](../2013/60-inquiries-act-2013.md#DLM1566190) of the Inquiries Act 2013 (2013 No 60).
 - Section 9 **overseas death**: inserted, on 21 July 2016, by [section 7(6)](../2016/29-coroners-amendment-act-2016.md#DLM6223423) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 9 **overseas death** paragraph (a): amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 9 **pathologist’s report**: inserted, on 21 July 2016, by [section 7(6)](../2016/29-coroners-amendment-act-2016.md#DLM6223423) of the Coroners Amendment Act 2016 (2016 No 29).
 - Section 9 **responsible coroner**: inserted, on 21 July 2016, by [section 7(6)](../2016/29-coroners-amendment-act-2016.md#DLM6223423) of the Coroners Amendment Act 2016 (2016 No 29).
 - Section 9 **specified recommendations or comments**: repealed, on 21 July 2016, by [section 7(7)](../2016/29-coroners-amendment-act-2016.md#DLM6223423) of the Coroners Amendment Act 2016 (2016 No 29).
@@ -481,7 +483,7 @@ This Act binds the Crown.
 
 (1) A death of a kind described in subsection (2) must be reported under [section 13(2)](#DLM377532) if the death occurred in New Zealand or on or from—
 
-- (a) a New Zealand registered aircraft (as defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990); or
+- (a) a New Zealand registered aircraft (as defined in [section 5](../2023/10-civil-aviation-act-2023.md#LMS49500) of the Civil Aviation Act 2023); or
 - (b) a New Zealand ship (as defined in [section 2(1)](../1994/104-maritime-transport-act-1994.md#DLM334667) of the Maritime Transport Act 1994); or
 - (c) an aircraft or a ship of the Armed Forces (as defined in [section 2(1)](../1990/28-defence-act-1990.md#DLM204978) of the Defence Act 1990).
 
@@ -506,6 +508,7 @@ This Act binds the Crown.
 <details><summary>Amendment history</summary>
 
 - Section 14: replaced, on 21 July 2016, by [section 10](../2016/29-coroners-amendment-act-2016.md#DLM6223453) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 14(1)(a): amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 
 </details>
 
@@ -1576,7 +1579,7 @@ In ascertaining whether the family members or other people to whom the body is t
   - (ii) the person was in New Zealand immediately before the person’s death; or
 - (c) the body of the person concerned is not in New Zealand, or is destroyed, irrecoverable, or lost, and—
   - (i) the death occurred on or from—
-    - (A) a New Zealand registered aircraft (as defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990); or
+    - (A) a New Zealand registered aircraft (as defined in [section 5](../2023/10-civil-aviation-act-2023.md#LMS49500) of the Civil Aviation Act 2023); or
     - (B) a New Zealand ship (as defined in [section 2(1)](../1994/104-maritime-transport-act-1994.md#DLM334667) of the Maritime Transport Act 1994); or
     - (C) an aircraft or a ship of the Armed Forces (as defined in [section 2(1)](../1990/28-defence-act-1990.md#DLM204978) of the Defence Act 1990); or
   - (ii) the death occurred outside New Zealand on or from an aircraft or a ship (other than an aircraft or ship referred to in subparagraph (i)) and the Solicitor-General has authorised the coroner to open an inquiry into the death.
@@ -1586,6 +1589,7 @@ In ascertaining whether the family members or other people to whom the body is t
 <details><summary>Amendment history</summary>
 
 - Section 59: replaced, on 21 July 2016, by [section 38](../2016/29-coroners-amendment-act-2016.md#DLM6223491) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 59(1)(c)(i)(A): amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 
 </details>
 
@@ -2307,7 +2311,7 @@ A person who gives evidence at an inquest—
 - (b) is destroyed, irrecoverable, or lost, and—
   - (i) the person was in New Zealand immediately before the body was destroyed or became irrecoverable or lost; or
   - (ii) the death occurred on or from—
-    - (A) a New Zealand registered aircraft (as defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990); or
+    - (A) a New Zealand registered aircraft (as defined in [section 5](../2023/10-civil-aviation-act-2023.md#LMS49500) of the Civil Aviation Act 2023); or
     - (B) a New Zealand ship (as defined in [section 2(1)](../1994/104-maritime-transport-act-1994.md#DLM334667) of the Maritime Transport Act 1994); or
     - (C) an aircraft or a ship of the Armed Forces (as defined in [section 2(1)](../1990/28-defence-act-1990.md#DLM204978) of the Defence Act 1990).
 
@@ -2316,6 +2320,7 @@ A person who gives evidence at an inquest—
 <details><summary>Amendment history</summary>
 
 - Section 92: replaced, on 21 July 2016, by [section 52](../2016/29-coroners-amendment-act-2016.md#DLM6223515) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 92(1)(b)(ii)(A): amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 
 </details>
 
@@ -4195,6 +4200,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Civil Aviation Act 2023 (2023 No 10): [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163)
 
 [Coroners Amendment Act 2023](../2023/8-coroners-amendment-act-2023.md#LMS737255) (2023 No 8)
 
