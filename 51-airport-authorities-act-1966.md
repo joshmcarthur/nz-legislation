@@ -9,9 +9,9 @@ assent: "1966-10-18"
 
 # Airport Authorities Act 1966
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/51-airport-authorities-act-1966.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1966/51-airport-authorities-act-1966.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1966/51-airport-authorities-act-1966.md) · [Official version](https://www.legislation.govt.nz/act/public/1966/51/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/51-airport-authorities-act-1966.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1966/51-airport-authorities-act-1966.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1966/51-airport-authorities-act-1966.md) · [Official version](https://www.legislation.govt.nz/act/public/1966/51/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 5 April 2025
 
 **Assent:** 19 October 1966
 
@@ -21,7 +21,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-This Act is administered by the Ministry of Transport.
+This Act is administered by the Ministry for Cities, Environment, Regions, and Transport.
 
 An Act to consolidate and amend the Local Authorities Empowering (Aviation Encouragement) Act 1929 and its amendments and to confer powers on certain local authorities and other persons in respect of airports
 
@@ -81,7 +81,7 @@ This Act may be cited as the Airport Authorities Act 1966.
 
 **Minister** means the Minister of Transport
 
-**security area** means an area of an airport that the Director has declared to be a security area under [section 84](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990
+**security area** has the meaning given to that term in [section 5](../2023/10-civil-aviation-act-2023.md#LMS49500) of the Civil Aviation Act 2023
 
 **specified airport company** means an airport company that, in its last accounting period, received revenue that exceeded $10 million, or such other amount of revenue that the Governor-General may from time to time prescribe for the purposes of this definition by Order in Council (*see* subsection (2))
 
@@ -126,8 +126,7 @@ but does not include the provision of any space for retail activities
 - Section 2(1) **local authority**: replaced, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) **Minister**: replaced, on 20 July 1973, by section 6(1) of the Ministry of Transport Amendment Act 1973 (1973 No 6).
 - Section 2(1) **Minister**: amended, on 1 September 1990, pursuant to [section 102(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990 (1990 No 98).
-- Section 2(1) **security area**: inserted, on 26 November 1998, by [section 2](../1997/90-airport-authorities-amendment-act-1997.md#DLM417060) of the Airport Authorities Amendment Act 1997 (1997 No 90).
-- Section 2(1) **security area**: amended, on 10 August 1992, pursuant to [section 46(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 2(1) **security area**: replaced, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 2(1) **specified airport company**: inserted, on 26 November 1998, by [section 2](../1997/90-airport-authorities-amendment-act-1997.md#DLM417060) of the Airport Authorities Amendment Act 1997 (1997 No 90).
 - Section 2(1) **specified airport company**: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) **specified passenger terminal activities**: inserted, on 26 November 1998, by [section 2](../1997/90-airport-authorities-amendment-act-1997.md#DLM417060) of the Airport Authorities Amendment Act 1997 (1997 No 90).
@@ -156,6 +155,18 @@ but does not include the provision of any space for retail activities
 
 </details>
 
+<a id="LMS1431073"></a>
+
+#### 2AB Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1](#LMS1431089) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 2AB: inserted, on 5 April 2025, by [section 468](../2023/10-civil-aviation-act-2023.md#LMS678058) of the Civil Aviation Act 2023 (2023 No 10).
+
+</details>
+
 <a id="DLM379882"></a>
 
 #### 3 Airport authorities may establish and carry on airports
@@ -166,7 +177,7 @@ but does not include the provision of any space for retail activities
 
 (3) The powers conferred on local authorities by this section may, with the prior consent of, and in accordance with conditions prescribed by the Governor-General by Order in Council, be exercised by any person or association of persons referred to in the Order in Council.
 
-(4) Any Order in Council under this section may be at any time in like manner amended or revoked.
+(4) Despite subsections (1) and (3), no Order in Council may be made under this section on or after the date on which [section 487](../2023/10-civil-aviation-act-2023.md#LMS50161) of the Civil Aviation Act 2023 comes into force.
 
 (5) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
@@ -185,6 +196,7 @@ but does not include the provision of any space for retail activities
 <details><summary>Amendment history</summary>
 
 - Section 3(1): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 3(4): replaced, on 5 April 2025, by [section 469](../2023/10-civil-aviation-act-2023.md#LMS826037) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 3(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 3(5): repealed, on 1 July 1998, by [section 16(1)](../1996/83-local-government-amendment-act-no-3-1996.md#DLM394152) of the Local Government Amendment Act (No 3) 1996 (1996 No 83).
 
@@ -362,7 +374,7 @@ An airport operated or managed by an airport authority which is not a local auth
 
 #### 4A Charges
 
-(1) Subject to [section 4B](#DLM380028), every airport company may, notwithstanding the provision of any regulations in force under [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) or [section 100](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990, set such charges as it from time to time thinks fit for the use of the airport operated or managed by it, or the services or facilities associated therewith.
+(1) Subject to [section 4B](#DLM380028), every airport company may, notwithstanding the provision of any regulations in force under [section 407](../2023/10-civil-aviation-act-2023.md#LMS50045) or [415](../2023/10-civil-aviation-act-2023.md#LMS50053) of the Civil Aviation Act 2023, set such charges as it from time to time thinks fit for the use of the airport operated or managed by it, or the services or facilities associated therewith.
 
 (2) Any charges set under this section may be charged to persons or classes of persons owning or operating aircraft, or to persons or classes of persons using or otherwise enjoying the benefit of the airport, services, or facilities, or to any other persons.
 
@@ -373,6 +385,7 @@ An airport operated or managed by an airport authority which is not a local auth
 <details><summary>Amendment history</summary>
 
 - Section 4A: inserted, on 26 November 1998, by [section 4(1)](../1997/90-airport-authorities-amendment-act-1997.md#DLM417062) of the Airport Authorities Amendment Act 1997 (1997 No 90).
+- Section 4A(1): amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 4A(4): inserted, on 14 October 2008, by [section 32(2)](../2008/70-commerce-amendment-act-2008.md#DLM1194784) of the Commerce Amendment Act 2008 (2008 No 70).
 
 </details>
@@ -524,16 +537,16 @@ Subject to the provisions of this section, any local authority may, for the purp
 - (b) the more effectual carrying out of the functions and powers of the airport authority in respect of the airport:
 - (c) protecting any property used in connection with the airport from damage or injury:
 - (d) prescribing precautions to be taken for the protection of persons or property from accident or damage:
-- (e) regulating traffic, whether pedestrian or vehicular, and the provision and use of parking places for vehicles at the airport:
+- (e) regulating (other than on a road as defined in [section 2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998) traffic, whether pedestrian or vehicular, and the provision and use of parking places for vehicles at the airport:
 - (f) prescribing the times, terms, and conditions upon which the public may enter or be in or upon the airport:
 - (ff) providing for the establishing and maintaining of facilities at the airport for the reception and storage of lost property, and, after publicising the sale in what the authority considers to be a fair and reasonable manner, providing for the sale by way of auction of any such property that is unclaimed after being held by the authority for not less than 3 months:
 
   provided that in the case of lost property which is perishable or valueless the bylaws may provide for the disposal of the property in such manner as may be determined by the authority:
 
 - (g) prescribing charges for the use of parking spaces for vehicles or for the admission of members of the public to the airport or to any land adjacent to the airport owned or controlled by the airport authority:
-- (h) prescribing charges for the use of the airport or any part thereof for air pageants, sports meetings, and such other matters in respect of which no charge is prescribed by regulations under the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md):
-- (i) prescribing charges in respect of the commercial use of any part of the airport, including the delivery of goods to or from the airport and the provision of services at the airport, in respect of which no charge is prescribed under the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md):
-- (ia) prescribing charges in respect of aviation security services provided at the airport, in respect of which no charge is prescribed under the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md):
+- (h) prescribing charges for the use of the airport or any part thereof for air pageants, sports meetings, and such other matters in respect of which no charge is prescribed by regulations under the [Civil Aviation Act 2023](../2023/10-civil-aviation-act-2023.md#LMS49344):
+- (i) prescribing charges in respect of the commercial use of any part of the airport, including the delivery of goods to or from the airport and the provision of services at the airport, in respect of which no charge is prescribed under the [Civil Aviation Act 2023](../2023/10-civil-aviation-act-2023.md#LMS49344):
+- (ia) prescribing charges in respect of aviation security services provided at the airport, in respect of which no charge is prescribed under the [Civil Aviation Act 2023](../2023/10-civil-aviation-act-2023.md#LMS49344):
 - (j) generally for the administration of the airport, or for the control of trading activities thereon or for the management of any business ancillary thereto that may be carried on pursuant to this Act:
 
 provided that an airport authority which is an airport company shall not have the power to make bylaws for the purposes set out in paragraphs (g) to (j).
@@ -556,6 +569,8 @@ provided that an airport authority which is an airport company shall not have th
 - (b) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 (7) For the purposes of the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612), any bylaw made under subsection (1)(e) or (g) is to be treated as being made by the authority under [section 22AB](../1998/110-land-transport-act-1998.md#DLM2609705) of the Land Transport Act 1998.
+
+(7A) For the purpose of a bylaw to which subsection (7) applies, the definition of enforcement authority in [section 2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998 and [sections 22AD(1A)](../1998/110-land-transport-act-1998.md#DLM2609708), [139(7)](../1998/110-land-transport-act-1998.md#DLM435155), and [141(8)](../1998/110-land-transport-act-1998.md#DLM435158) of that Act (as they were immediately before the date on which [section 487](../2023/10-civil-aviation-act-2023.md#LMS50161) of the Civil Aviation Act 2023 came into force) continue to have effect despite their repeal by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023.
 
 (8) Every person who commits a breach of any bylaw in force under this section is liable on conviction to a fine not exceeding $500 and, where the breach is a continuing one, to a further fine not exceeding $50 for every day or part of a day during which the breach has continued.
 
@@ -580,11 +595,13 @@ provided that an airport authority which is an airport company shall not have th
 
 <details><summary>Amendment history</summary>
 
+- Section 9(1)(e): replaced, on 5 April 2025, by [section 470(1)](../2023/10-civil-aviation-act-2023.md#LMS503966) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 9(1)(ff): inserted, on 13 December 1968, by section 2(1) of the Airport Authorities Amendment Act 1968 (1968 No 66).
 - Section 9(1)(ff): amended, on 17 December 2016, by [section 6](../2016/104-statutes-amendment-act-2016.md#DLM7017910) of the Statutes Amendment Act 2016 (2016 No 104).
-- Section 9(1)(h): amended, on 1 February 1998, by [section 8(1)](../1996/93-airport-authorities-amendment-act-1996.md#DLM403224) of the Airport Authorities Amendment Act 1996 (1996 No 93).
-- Section 9(1)(i): amended, on 1 February 1998, by [section 8(1)](../1996/93-airport-authorities-amendment-act-1996.md#DLM403224) of the Airport Authorities Amendment Act 1996 (1996 No 93).
+- Section 9(1)(h): amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
+- Section 9(1)(i): amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 9(1)(ia): inserted, on 1 September 1990, by [section 101(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990 (1990 No 98).
+- Section 9(1)(ia): amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 9(1) proviso: inserted, on 18 December 1986, by section 7(1) of the Airport Authorities Amendment Act 1986 (1986 No 128).
 - Section 9(1A): inserted, on 13 December 1968, by section 2(2) of the Airport Authorities Amendment Act 1968 (1968 No 66).
 - Section 9(1A): amended, on 1 July 2001, pursuant to [section 52](../2001/10-public-audit-act-2001.md#DLM88956) of the Public Audit Act 2001 (2001 No 10).
@@ -594,6 +611,7 @@ provided that an airport authority which is an airport company shall not have th
 - Section 9(5): replaced, on 18 December 1986, by section 7(2) of the Airport Authorities Amendment Act 1986 (1986 No 128).
 - Section 9(6): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 9(7): replaced, on 10 May 2011, by [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 9(7A): inserted, on 5 April 2025, by [section 470(2)](../2023/10-civil-aviation-act-2023.md#LMS503966) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 9(8): inserted, on 18 December 1986, by section 7(2) of the Airport Authorities Amendment Act 1986 (1986 No 128).
 - Section 9(8): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 9(9): inserted, on 18 December 1986, by section 7(2) of the Airport Authorities Amendment Act 1986 (1986 No 128).
@@ -734,15 +752,75 @@ A failure by a specified airport company to comply with [section 4C](#DLM380030)
 
 #### 10 Repeals and savings
 
-(1) The enactments specified in the [Schedule](#DLM380076) are hereby repealed.
+(1) The enactments specified in [Schedule 2](#DLM380076) are hereby repealed.
 
 (2) All references to an aviation authority or to a recognised aviation authority in any Act, regulation, rule, bylaw, order, other enactment, agreement, deed, instrument, application, notice, or other document whatsoever in force at the commencement of this Act shall, unless the context otherwise requires, be read as references to an airport authority.
 
+<details><summary>Amendment history</summary>
+
+- Section 10(1): amended, on 5 April 2025, by [section 471](../2023/10-civil-aviation-act-2023.md#LMS694356) of the Civil Aviation Act 2023 (2023 No 10).
+
+</details>
+
+<a id="LMS1431089"></a>
+
+## Schedule 1 Transitional, savings, and related provisions
+
+[s 2AB](#LMS1431073)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: inserted, on 5 April 2025, by [section 472](../2023/10-civil-aviation-act-2023.md#LMS678059) of the Civil Aviation Act 2023 (2023 No 10).
+
+</details>
+
+<a id="LMS1431088"></a>
+
+## Part 1 Provisions relating to amendments made by Civil Aviation Act 2023
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1: inserted, on 5 April 2025, by [section 472](../2023/10-civil-aviation-act-2023.md#LMS678059) of the Civil Aviation Act 2023 (2023 No 10).
+
+</details>
+
+<a id="LMS1431086"></a>
+
+#### 1 Interpretation
+
+In this Part, **commencement date** means the date on which [section 487](../2023/10-civil-aviation-act-2023.md#LMS50161) of the Civil Aviation Act 2023 comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 1: inserted, on 5 April 2025, by [section 472](../2023/10-civil-aviation-act-2023.md#LMS678059) of the Civil Aviation Act 2023 (2023 No 10).
+
+</details>
+
+<a id="LMS1431087"></a>
+
+#### 2 Airport bylaws: application to roads
+
+(1) This clause applies to a bylaw made under this Act by a local authority or an airport authority that is in force immediately before the commencement date.
+
+(2) The bylaw continues in force according to its tenor (and [section 9(7) and (7A)](#DLM380054) of this Act applies to it) despite the amendment to section 9(1)(e) of this Act by [section 470](../2023/10-civil-aviation-act-2023.md#LMS503966) of the Civil Aviation Act 2023.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 2: inserted, on 5 April 2025, by [section 472](../2023/10-civil-aviation-act-2023.md#LMS678059) of the Civil Aviation Act 2023 (2023 No 10).
+
+</details>
+
 <a id="DLM380076"></a>
 
-## Schedule Enactments repealed
+## Schedule 2 Enactments repealed
 
 [s 10](#DLM380075)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 schedule number: inserted, on 5 April 2025, by [section 473](../2023/10-civil-aviation-act-2023.md#LMS694391) of the Civil Aviation Act 2023 (2023 No 10).
+
+</details>
 
 <a id="DLM4367815"></a>
 
@@ -781,6 +859,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
+
+Civil Aviation Act 2023 (2023 No 10): [sections 468–473](../2023/10-civil-aviation-act-2023.md#LMS678058), [486](../2023/10-civil-aviation-act-2023.md#LMS50163)
 
 Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): [regulation 89](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS506595)
 
