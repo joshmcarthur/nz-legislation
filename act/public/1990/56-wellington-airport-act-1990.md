@@ -9,9 +9,9 @@ assent: "1990-07-03"
 
 # Wellington Airport Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/56-wellington-airport-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/56-wellington-airport-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/56-wellington-airport-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/56/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/56-wellington-airport-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/56-wellington-airport-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/56-wellington-airport-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/56/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 5 April 2025
 
 **Assent:** 3 July 1990
 
@@ -68,7 +68,7 @@ In this Act, unless the context otherwise requires,—
 
 **liabilities** has the same meaning as in [section 29(1)](../1986/124-state-owned-enterprises-act-1986.md#DLM98411) of the State-Owned Enterprises Act 1986
 
-**local authority** has the same meaning as in [section 2](../1966/51-airport-authorities-act-1966.md#DLM379829) of the Airport Authorities Act 1966
+**local authority** has the same meaning as in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002
 
 **Ministers** means the Minister of Finance and the Minister for State-Owned Enterprises acting on behalf of the Crown
 
@@ -78,6 +78,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Section 2 **local authority**: amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 2 **Ministers**: substituted, on 1 February 1998, by [section 2](../1996/95-wellington-airport-amendment-act-1996.md#DLM403241) of the Wellington Airport Amendment Act 1996 (1996 No 95).
 
 </details>
@@ -111,13 +112,18 @@ This Act shall bind the Crown.
 
 (7) On and after the vesting day the company shall be deemed to be an airport company within the meaning, and for the purposes, of the [Airport Authorities Act 1966](../1966/51-airport-authorities-act-1966.md#DLM379823).
 
-(8) Nothing in section 134 of the Companies Act 1955 or [section 3A](../1966/51-airport-authorities-act-1966.md#DLM379886) of the Airport Authorities Act 1966 applies to the company.
+(7A) Subsection (7) is subject to [clause 39](../2023/10-civil-aviation-act-2023.md#LMS448989) of Schedule 1 of the Civil Aviation Act 2023.
+
+(8) Nothing in section 134 of the Companies Act 1955, [section 3A](../1966/51-airport-authorities-act-1966.md#DLM379886) of the Airport Authorities Act 1966, or [sections 228 to 230](../2023/10-civil-aviation-act-2023.md#LMS826072) of the Civil Aviation Act 2023 applies to the company.
 
 1987 No 195 [s 4](../1987/195-auckland-airport-act-1987.md#DLM125617); 1988 No 128 [s 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/128-finance-act-no-2-1988.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 4(5): amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
+- Section 4(7A): inserted, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
+- Section 4(8): editorial change made by the PCO, on 10 July 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(ii)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 4(8): amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 
 </details>
 
@@ -419,6 +425,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Civil Aviation Act 2023 (2023 No 10): [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
