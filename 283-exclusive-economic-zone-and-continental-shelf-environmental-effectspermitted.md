@@ -10,9 +10,9 @@ gazetted: "2013-06-27"
 
 # Exclusive Economic Zone and Continental Shelf (Environmental Effects—Permitted Activities) Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/283-exclusive-economic-zone-and-continental-shelf-environmental-effectspermitted.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/283-exclusive-economic-zone-and-continental-shelf-environmental-effectspermitted.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/283-exclusive-economic-zone-and-continental-shelf-environmental-effectspermitted.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/283/en/2018-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/283-exclusive-economic-zone-and-continental-shelf-environmental-effectspermitted.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/283-exclusive-economic-zone-and-continental-shelf-environmental-effectspermitted.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/283-exclusive-economic-zone-and-continental-shelf-environmental-effectspermitted.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/283/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 April 2018
+**Version as at:** 5 April 2025
 
 Jerry Mateparae, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 24th day of June 2013
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry for the Environment.
 
@@ -104,7 +104,7 @@ In these regulations, unless the context otherwise requires,—
 
 **space vehicle** means a vehicle that—
 
-- (a) travels or is intended to travel above controlled airspace (meaning controlled airspace designated by rules made under [section 29A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990); and
+- (a) travels or is intended to travel above controlled airspace (meaning controlled airspace designated by rules made under [section 52](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS50073) of the Civil Aviation Act 2023); and
 - (b) jettisons nothing other than the following material during its normal operation:
   - (i) aluminium, brass, copper, Inconel, nickel, steel, and zinc; and
   - (ii) adhesive, cork, foam, paint, glass fibre composite, carbon fibre composite, plastic, lithium batteries, and printed circuit boards
@@ -117,6 +117,7 @@ In these regulations, unless the context otherwise requires,—
 - Regulation 3 **authorised test launch deposit area**: revoked, on 5 April 2018, by [regulation 4(2)](../2018/53-exclusive-economic-zone-and-continental-shelf-environmental-effectspermitted.md#LMS22697) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects—Permitted Activities) Amendment Regulations 2018 (LI 2018/53).
 - Regulation 3 **closed seamount area**: inserted, on 5 April 2018, by [regulation 4(3)](../2018/53-exclusive-economic-zone-and-continental-shelf-environmental-effectspermitted.md#LMS22697) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects—Permitted Activities) Amendment Regulations 2018 (LI 2018/53).
 - Regulation 3 **space vehicle**: inserted, on 21 October 2016, by [regulation 5](../2016/235-exclusive-economic-zone-and-continental-shelf-environmental-effectspermitted.md#DLM6980421) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects—Permitted Activities) Amendment Regulations 2016 (LI 2016/235).
+- Regulation 3 **space vehicle** paragraph (a): amended, on 5 April 2025, by [section 486](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 
 </details>
 
@@ -778,25 +779,29 @@ Title:
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 27 June 2013.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Exclusive Economic Zone and Continental Shelf (Environmental Effects—Permitted Activities) Regulations 2013 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Exclusive Economic Zone and Continental Shelf (Environmental Effects—Permitted Activities) Regulations 2013 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Civil Aviation Act 2023 (2023 No 10): [section 486](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS50163)
 
 [Exclusive Economic Zone and Continental Shelf (Environmental Effects—Permitted Activities) Amendment Regulations 2018](../2018/53-exclusive-economic-zone-and-continental-shelf-environmental-effectspermitted.md#LMS22684) (LI 2018/53)
 
