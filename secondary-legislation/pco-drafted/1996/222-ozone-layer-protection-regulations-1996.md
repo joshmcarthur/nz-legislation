@@ -10,9 +10,9 @@ gazetted: "1996-08-15"
 
 # Ozone Layer Protection Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/222-ozone-layer-protection-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/222-ozone-layer-protection-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/222-ozone-layer-protection-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/222/en/2022-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/222-ozone-layer-protection-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/222-ozone-layer-protection-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/222-ozone-layer-protection-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/222/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 April 2022
+**Version as at:** 5 April 2025
 
 Michael Hardie Boys, Governor-General
 
@@ -26,7 +26,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-These regulations are administered by the Ministry for the Environment.
+These regulations are administered by the Ministry for Cities, Environment, Regions, and Transport.
 
 Pursuant to [Part 3](../../../act/public/1996/40-ozone-layer-protection-act-1996.md#DLM391913) of the [Ozone Layer Protection Act 1996](../../../act/public/1996/40-ozone-layer-protection-act-1996.md#DLM391468), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council and on the recommendation of the Minister for the Environment whose recommendation has been made—
 
@@ -1317,10 +1317,16 @@ Any party to an appeal under [regulation 41](#DLM218414) may appeal to the Court
 (2) For the purposes of this regulation, a foreign ship or aircraft is any ship or aircraft except—
 
 - (a) a New Zealand ship within the meaning of [section 2(1)](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM334667) of the Maritime Transport Act 1994; or
-- (b) a New Zealand registered aircraft within the meaning of [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990; or
+- (b) a New Zealand registered aircraft within the meaning of [section 5](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS49500) of the Civil Aviation Act 2023; or
 - (c) a ship or aircraft fully owned by New Zealanders.
 
 (3) **Fully owned by New Zealanders** means that all of the legal and equitable interests (except interests by way of security only for any advance made by that person to the owner) are held by New Zealand citizens.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 45(2)(b): amended, on 5 April 2025, by [section 486](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
+
+</details>
 
 <a id="DLM218421"></a>
 
@@ -1987,7 +1993,7 @@ Each Party shall ensure that for the twelve-month period commencing on 1 January
   - (b) Imports and exports, respectively, by following, *mutatis mutandis*, the procedure set out in subparagraph (a); and
   - (c) Consumption by adding together its calculated levels of production and imports and subtracting its calculated level of exports as determined in accordance with subparagraphs (a) and (b). However, beginning on 1 January 1993, any export of controlled substances to non-Parties shall not be subtracted in calculating the consumption level of the exporting Party; and
   - (d) Emissions of Annex F, Group II, substances generated in each facility that generates Annex C, Group I, or Annex F substances by including, among other things, amounts emitted from equipment leaks, process vents and destruction devices, but excluding amounts captured for use, destruction or storage.
-- (2.) When calculating levels, expressed in CO<sub>2 </sub> equivalents, of production, consumption, imports, exports and emissions of Annex F and Annex C, Group I, substances for the purposes of Article 2J, paragraph 5 *bis* of Article 2 and paragraph 1 (d) of Article 3, each Party shall use the global warming potentials of those substances specified in Group I of Annex A, Annex C and Annex F.
+- (2.) When calculating levels, expressed in CO<sub>2</sub> equivalents, of production, consumption, imports, exports and emissions of Annex F and Annex C, Group I, substances for the purposes of Article 2J, paragraph 5 *bis* of Article 2 and paragraph 1 (d) of Article 3, each Party shall use the global warming potentials of those substances specified in Group I of Annex A, Annex C and Annex F.
 
 <a id="LMS156237"></a>
 
@@ -2514,6 +2520,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Civil Aviation Act 2023 (2023 No 10): [section 486](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS50163)
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../../../act/public/2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../../../act/public/2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
