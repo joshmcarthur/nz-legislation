@@ -9,9 +9,9 @@ assent: "1978-10-19"
 
 # Marine Mammals Protection Act 1978
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/80-marine-mammals-protection-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/80-marine-mammals-protection-act-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1978/80-marine-mammals-protection-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/80/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/80-marine-mammals-protection-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/80-marine-mammals-protection-act-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1978/80-marine-mammals-protection-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/80/en/2025-04-05B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 5 April 2025
 
 **Assent:** 20 October 1978
 
@@ -45,7 +45,7 @@ An Act to make provision for the protection, conservation, and management of mar
 
 (1) In this Act, unless the context otherwise requires,—
 
-**aircraft** has the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990
+**aircraft** has the same meaning as in [section 5](../2023/10-civil-aviation-act-2023.md#LMS49500) of the Civil Aviation Act 2023
 
 **approved** means approved by the Minister
 
@@ -138,6 +138,7 @@ An Act to make provision for the protection, conservation, and management of mar
 <details><summary>Amendment history</summary>
 
 - Section 2(1) **aircraft**: substituted, on 1 February 1995, by [section 203](../1994/104-maritime-transport-act-1994.md#DLM336920) of the Maritime Transport Act 1994 (1994 No 104).
+- Section 2(1) **aircraft**: amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 2(1) **aquatic life**: inserted, on 1 October 1996, by [section 316(1)](../1996/88-fisheries-act-1996.md#DLM399975) of the Fisheries Act 1996 (1996 No 88).
 - Section 2(1) **Board**: inserted, on 10 April 1990, by [section 106](../1990/31-conservation-law-reform-act-1990.md#DLM209173) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) **Conservation Authority**: inserted, on 10 April 1990, by [section 106](../1990/31-conservation-law-reform-act-1990.md#DLM209173) of the Conservation Law Reform Act 1990 (1990 No 31).
@@ -621,7 +622,7 @@ No action or proceedings shall be brought against the Crown, or any officer, or 
 
 #### 16 Reporting of accidental death or injury
 
-(1) Where any person, in the course of fishing pursuant to any licence, permit, or permission granted or given under the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), accidentally or incidentally kills or injures a marine mammal he shall—
+(1) Where any person, in the course of fishing pursuant to any licence, permit, or permission granted or given under the [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191), accidentally or incidentally kills or injures a marine mammal he shall—
 
 - (a) if fishing from a vessel, record the event in the vessel's log and report the event in writing to an officer or a fishery officer (as defined in [section 2(1)](../1996/88-fisheries-act-1996.md#DLM394199) of the Fisheries Act 1996) not later than 48 hours after the arrival of the vessel in port; and
 - (b) in any other case, report the event in writing to an officer or a fishery officer (as defined in [section 2(1)](../1996/88-fisheries-act-1996.md#DLM394199) of the Fisheries Act 1996) as soon as practicable.
@@ -644,6 +645,7 @@ No action or proceedings shall be brought against the Crown, or any officer, or 
 
 <details><summary>Amendment history</summary>
 
+- Section 16(1): editorial change made by the PCO, on 18 March 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(iii) and (iv)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 16(1): amended, on 1 October 1996, by [section 316(1)](../1996/88-fisheries-act-1996.md#DLM399975) of the Fisheries Act 1996 (1996 No 88).
 - Section 16(1): amended, on 1 October 1983, by [section 108(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the Fisheries Act 1983 (1983 No 14).
 - Section 16(1)(a): amended, on 1 October 1996, by [section 316(1)](../1996/88-fisheries-act-1996.md#DLM399975) of the Fisheries Act 1996 (1996 No 88).
@@ -1288,6 +1290,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Civil Aviation Act 2023 (2023 No 10): [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
