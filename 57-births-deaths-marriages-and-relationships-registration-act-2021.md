@@ -9,9 +9,9 @@ assent: "2021-12-15"
 
 # Births, Deaths, Marriages, and Relationships Registration Act 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md) · [Official version](https://www.legislation.govt.nz/act/public/2021/57/en/2023-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md) · [Official version](https://www.legislation.govt.nz/act/public/2021/57/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 April 2023
+**Version as at:** 5 April 2025
 
 **Assent:** 15 December 2021
 
@@ -352,7 +352,7 @@ In this Part,—
 
 **New Zealand aircraft** means—
 
-- (a) an aircraft registered in New Zealand under the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md); or
+- (a) an aircraft registered in New Zealand under the [Civil Aviation Act 2023](../2023/10-civil-aviation-act-2023.md#LMS49344); or
 - (b) an aircraft of the armed forces (within the meaning of the [Armed Forces Discipline Act 1971](../1971/53-armed-forces-discipline-act-1971.md#DLM401062))
 
 **New Zealand ship** means—
@@ -363,6 +363,12 @@ In this Part,—
 **service marriage** has the meaning given to it by [section 2(1)](../1955/92-marriage-act-1955.md#DLM292034) of the Marriage Act 1955.
 
 1995 No 16 [s 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 7 **New Zealand aircraft** paragraph (a): amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
+
+</details>
 
 ### Notification of information
 
@@ -3814,6 +3820,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Civil Aviation Act 2023 (2023 No 10): [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163)
 
 Coroners Amendment Act 2023 (2023 No 8): [section 36](../2023/8-coroners-amendment-act-2023.md#LMS737324)
 
