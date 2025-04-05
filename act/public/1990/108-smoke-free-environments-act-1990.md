@@ -9,9 +9,9 @@ assent: "1990-08-28"
 
 # Smokefree Environments and Regulated Products Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/108-smoke-free-environments-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/108-smoke-free-environments-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/108-smoke-free-environments-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/108/en/2024-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/108-smoke-free-environments-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/108-smoke-free-environments-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/108-smoke-free-environments-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/108/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 December 2024
+**Version as at:** 5 April 2025
 
 **Former title:** Smoke-free Environments Act 1990
 
@@ -74,7 +74,7 @@ Title
   - (ii) any wrapping forming part of the product that is not itself dried, or dried and cured, vegetable matter; and
 - (c) in relation to a vaping substance, means a substance that is not propylene glycol or vegetable glycerin
 
-**aircraft** has the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990
+**aircraft** has the same meaning as in [section 5](../2023/10-civil-aviation-act-2023.md#LMS49500) of the Civil Aviation Act 2023
 
 **approved evidence of age document** has the meaning given by [section 5(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339341) of the Sale and Supply of Alcohol Act 2012
 
@@ -422,7 +422,7 @@ Title
 
 - Section 2(1) **additive**: inserted, on 11 December 2003, by [section 3(1)](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM234946) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 2(1) **additive** paragraph (c): inserted, on 11 November 2020, by [section 5(4)](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS313913) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
-- Section 2(1) **aircraft**: amended, on 1 September 1990, pursuant to [section 101(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990 (1990 No 98).
+- Section 2(1) **aircraft**: amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 2(1) **approved evidence of age document**: inserted, on 18 December 2013, by [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 - Section 2(1) **approved Internet site**: inserted, on 11 November 2020, by [section 5(2)](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS313913) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
 - Section 2(1) **approved smoked tobacco retail premises**: repealed, on 6 March 2024, by [section 4](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939057) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
@@ -5959,6 +5959,8 @@ Smokefree Environments and Regulated Products Amendment Act (No 2) 2024 (2024 No
 
 Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6): [Part 1](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939079)
 
+Civil Aviation Act 2023 (2023 No 10): [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163)
+
 [Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708150) (2022 No 79)
 
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
@@ -6024,5 +6026,3 @@ Electoral Act 1993 (1993 No 87): [section 284](../1993/87-electoral-act-1993.md#
 Health Sector (Transfers) Act 1993 (1993 No 23): [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182)
 
 Public Finance Amendment Act 1992 (1992 No 142): [section 42](../1992/142-public-finance-amendment-act-1992.md#DLM289849)
-
-Civil Aviation Act 1990 (1990 No 98): section 101(1)
