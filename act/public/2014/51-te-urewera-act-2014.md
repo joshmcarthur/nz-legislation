@@ -9,9 +9,9 @@ assent: "2014-07-27"
 
 # Te Urewera Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/51-te-urewera-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/51-te-urewera-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/51-te-urewera-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/51/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/51-te-urewera-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/51-te-urewera-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/51-te-urewera-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/51/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 5 April 2025
 
 **Assent:** 27 July 2014
 
@@ -465,7 +465,7 @@ The purposes of the Board are—
 (2) The purpose of subsection (1) is to recognise and reflect—
 
 - (a) Tūhoetanga; and
-- (b) the Crown's responsibility under the Treaty of Waitangi (Te Tiriti o Waitangi).
+- (b) the Crown's responsibility under the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) ([Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)).
 
 ### Membership of Board
 
@@ -3531,7 +3531,13 @@ A concessionaire may, to the extent that the concession document provides, impos
 
 (5) For the purposes of this section, **landing** includes the hovering of any aircraft and the setting down or taking on of goods or persons from an aircraft.
 
-(6) In this clause, **certified aerodrome** means an aerodrome licensed under the Civil Aviation Regulations 1953 or certificated under rules made under the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md).
+(6) In this clause, **certified aerodrome** means an aerodrome certificated under rules made under the [Civil Aviation Act 2023](../2023/10-civil-aviation-act-2023.md#LMS49344).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 29(6): replaced, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
+
+</details>
 
 <a id="DLM6184035"></a>
 
@@ -3768,7 +3774,7 @@ Before a warranted officer exercises a power under this Act, unless it is imprac
 
 (2) Despite [subpart 6](../2012/24-search-and-surveillance-act-2012.md#DLM2136860) of Part 4 of the Search and Surveillance Act 2012, subclauses (3) and (4) apply if proceedings are not taken in respect of an offence under subclause (1) within 6 months after that seizure, or if proceedings are taken within that period but the charge is dismissed.
 
-(3) The charge must be dealt with under the Wildlife Act 1953 if the item seized is, or is any part of, protected wildlife, the nest or egg of protected wildlife, or the body of protected wildlife.
+(3) The charge must be dealt with under the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813) if the item seized is, or is any part of, protected wildlife, the nest or egg of protected wildlife, or the body of protected wildlife.
 
 (4) If the item seized is a taonga tūturu, it must be delivered to the person who is entitled to its custody under [section 11(4)(a)(i)](../1975/41-antiquities-act-1975.md#DLM432422) of the Protected Objects Act 1975.
 
@@ -4260,6 +4266,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Civil Aviation Act 2023 (2023 No 10): [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
