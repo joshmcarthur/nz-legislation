@@ -9,9 +9,9 @@ assent: "2017-07-10"
 
 # Outer Space and High-altitude Activities Act 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/29-outer-space-and-high-altitude-activities-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/29-outer-space-and-high-altitude-activities-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/29-outer-space-and-high-altitude-activities-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/29/en/2023-11-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/29-outer-space-and-high-altitude-activities-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/29-outer-space-and-high-altitude-activities-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/29-outer-space-and-high-altitude-activities-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/29/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 November 2023
+**Version as at:** 5 April 2025
 
 **Assent:** 10 July 2017
 
@@ -65,17 +65,17 @@ In this Act, unless the context otherwise requires,—
 
 **accident** includes a launch failure
 
-**aircraft** has the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990
+**aircraft** has the same meaning as in [section 5](../2023/10-civil-aviation-act-2023.md#LMS49500) of the Civil Aviation Act 2023
 
 **chief executive** means the chief executive of the department of State that, with the authority of the Prime Minister, is responsible for the administration of this Act
 
-**Director of Civil Aviation** means the Director of Civil Aviation appointed under [section 72I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990
+**Director of Civil Aviation** means the Director of Civil Aviation appointed under [section 31](../2023/10-civil-aviation-act-2023.md#LMS351650) of the Civil Aviation Act 2023
 
 **enforcement officer** means a person appointed under [section 57](#DLM6966509)
 
 **facility licence** means a licence granted under [subpart 5](#DLM6966477) of Part 2
 
-**flight level**, if defined in rules made under the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), has the meaning given to it in those rules
+**flight level**, if defined in rules made under the [Civil Aviation Act 2023](../2023/10-civil-aviation-act-2023.md#LMS49344), has the meaning given to it in those rules
 
 **ground station**, subject to any regulations made under [section 88(1)(12)](#DLM6966562), means a facility or place in New Zealand in which equipment is used to track or communicate with—
 
@@ -86,7 +86,7 @@ In this Act, unless the context otherwise requires,—
 **high altitude** means an altitude above the higher of—
 
 - (a) flight level 600; and
-- (b) the highest upper limit of controlled airspace under the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
+- (b) the highest upper limit of controlled airspace under the [Civil Aviation Act 2023](../2023/10-civil-aviation-act-2023.md#LMS49344)
 
 **high-altitude licence** means a licence granted under [subpart 6](#DLM6966485) of Part 2
 
@@ -184,6 +184,15 @@ In this Act, unless the context otherwise requires,—
   - (ii) that is required for the design, engineering, development, production, processing, manufacture, use, operation, overhaul, repair, maintenance, modification, enhancement, or modernisation of launch vehicles, payloads, high-altitude vehicles, high-altitude payloads, or related equipment; but
 - (b) does not include publicly available information.
 
+<details><summary>Amendment history</summary>
+
+- Section 4 **aircraft**: amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
+- Section 4 **Director of Civil Aviation**: amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
+- Section 4 **flight level**: amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
+- Section 4 **high altitude** paragraph (b): amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
+
+</details>
+
 <a id="DLM6966439"></a>
 
 #### 5 Transitional, savings, and related provisions
@@ -277,7 +286,7 @@ A person must not launch a launch vehicle from a launch facility in New Zealand,
   - (i) minimises the risk of contamination of outer space or adverse changes to the earth’s environment; and
   - (ii) takes into account the activities of others in the use of outer space; and
   - (iii) is consistent with New Zealand’s international obligations; and
-  - (iv) complies with New Zealand law, including, without limitation, the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), any regulations and rules made under that Act, and all health and safety and environmental legislation; and
+  - (iv) complies with New Zealand law, including, without limitation, the [Civil Aviation Act 2023](../2023/10-civil-aviation-act-2023.md#LMS49344), any regulations and rules made under that Act, and all health and safety and environmental legislation; and
 - (h) comply with any conditions prescribed by regulations relating to the launch and operation of a launch vehicle; and
 - (i) comply with any other conditions imposed by the Minister including, without limitation, any conditions that the Minister considers necessary or desirable in order to—
   - (i) give effect to New Zealand’s international obligations; or
@@ -293,6 +302,12 @@ A person must not launch a launch vehicle from a launch facility in New Zealand,
 
 - (a) any claim brought against the Crown under the Liability Convention or the Outer Space Treaty; or
 - (b) any other claim brought against the Crown under international law in relation to an act or omission of the licensee under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 10(1)(g)(iv): amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
+
+</details>
 
 <a id="DLM6966447"></a>
 
@@ -858,7 +873,7 @@ A person must not operate a launch facility in New Zealand unless the person has
   - (iii) the proposed launch or launches under the licence are consistent with New Zealand’s international obligations; and
   - (iv) the applicant and the proposed launch or launches meet any prescribed requirements; and
 - (b) in relation to each high-altitude vehicle proposed to be launched under the licence that is an aircraft, the Minister—
-  - (i) has received confirmation from the Director of Civil Aviation that the aircraft or (where relevant) the operator of the aircraft has the appropriate permits, certificates, or other documents under the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) (if any) or, in the case of a foreign aircraft, that the aircraft is recognised under New Zealand law; and
+  - (i) has received confirmation from the Director of Civil Aviation that the aircraft or (where relevant) the operator of the aircraft has the appropriate permits, certificates, or other documents under the [Civil Aviation Act 2023](../2023/10-civil-aviation-act-2023.md#LMS49344) (if any) or, in the case of a foreign aircraft, that the aircraft is recognised under New Zealand law; and
   - (ii) has taken into account any advice or information provided by the Director of Civil Aviation in relation to the safety of the operation of the aircraft at high altitude.
 
 (2) The Minister may, despite being satisfied of all the matters in subsection (1)(a) and, if relevant, having received the advice in subsection (1)(b), decline to grant a high-altitude licence if the Minister is not satisfied that—
@@ -878,6 +893,12 @@ A person must not operate a launch facility in New Zealand unless the person has
 
 (5) The Minister must not grant a high-altitude licence if a certificate is issued under [section 55](#DLM6966502) in relation to a proposed launch or launches under the licence.
 
+<details><summary>Amendment history</summary>
+
+- Section 47(1)(b)(i): amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
+
+</details>
+
 <a id="DLM6966491"></a>
 
 #### 48 Conditions and insurance relating to high-altitude licence
@@ -891,13 +912,19 @@ A person must not operate a launch facility in New Zealand unless the person has
 - (b) comply with any request by the Minister under [section 50](#DLM6966494); and
 - (c) notify the Minister, in accordance with any prescribed requirements, if the high-altitude vehicle deviates from operational parameters; and
 - (d) obtain advance approval from the Minister for any intended deviation from operational parameters; and
-- (e) conduct the launch and operation in a manner that complies with the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) and any regulations and rules made under that Act; and
+- (e) conduct the launch and operation in a manner that complies with the [Civil Aviation Act 2023](../2023/10-civil-aviation-act-2023.md#LMS49344) and any regulations and rules made under that Act; and
 - (f) comply with any other conditions prescribed by regulations relating to the launch and operation of a high-altitude vehicle; and
 - (g) comply with any other conditions imposed by the Minister including, without limitation, any conditions that the Minister considers necessary or desirable in order to—
   - (i) regulate any high-altitude payload carried by the high-altitude vehicle; or
   - (ii) protect national security or other national interests.
 
 (2) The Minister may require a licensee, as a condition of the licence, to hold insurance of a type and an amount (including a type and an amount calculated in a manner prescribed in regulations) specified by the Minister.
+
+<details><summary>Amendment history</summary>
+
+- Section 48(1)(e): amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
+
+</details>
 
 <a id="DLM6966492"></a>
 
@@ -1920,6 +1947,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Civil Aviation Act 2023 (2023 No 10): [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163)
 
 Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72): [section 102](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782273)
 
