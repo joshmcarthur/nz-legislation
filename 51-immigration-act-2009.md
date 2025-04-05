@@ -9,9 +9,9 @@ assent: "2009-11-16"
 
 # Immigration Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/51-immigration-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/51-immigration-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/51-immigration-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/51/en/2024-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/51-immigration-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/51-immigration-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/51-immigration-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/51/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 November 2024
+**Version as at:** 5 April 2025
 
 **Assent:** 16 November 2009
 
@@ -117,7 +117,7 @@ In this Act, unless the context otherwise requires,—
 
 **administrative error**, in relation to the granting of a visa or entry permission, has the meaning given to it in [section 8](#DLM1440586)
 
-**airport** has the meaning given to it in [section 2](../1966/51-airport-authorities-act-1966.md#DLM379829) of the Airport Authorities Act 1966
+**airport** means an aerodrome as defined in [section 5](../2023/10-civil-aviation-act-2023.md#LMS49500) of the Civil Aviation Act 2023
 
 **appeal on humanitarian grounds** means an appeal to the Tribunal against liability for deportation on the grounds set out in [section 207](#DLM1440921)
 
@@ -166,7 +166,7 @@ In this Act, unless the context otherwise requires,—
 **chief executive** means—
 
 - (a) the chief executive of the Department:
-- (b) when used in relation to a relevant agency, the chief executive of that agency (including, where appropriate, the Commissioner of Police, the Chief of Defence Force, and the General Manager of the Aviation Security Service)
+- (b) when used in relation to a relevant agency, the chief executive of that agency (including, where appropriate, the Commissioner of Police, the Chief of Defence Force, and the Director of Civil Aviation)
 
 **claim** means a claim by a person in New Zealand for recognition, as the case may be, as—
 
@@ -329,9 +329,9 @@ In this Act, unless the context otherwise requires,—
 - (a) in relation to a port, means—
   - (i) the owner of the port; or
   - (ii) if the owner is not responsible for the operation or management of the port, the manager of the port or any other person who is, for the time being, responsible for the operation or management of the port:
-- (b) in relation to an airport,—
-  - (i) means a local authority for the time being authorised under [section 3](../1966/51-airport-authorities-act-1966.md#DLM379882) of the Airport Authorities Act 1966 to operate or manage the airport; and
-  - (ii) includes any person or association of persons or airport company authorised under [section 3(3)](../1966/51-airport-authorities-act-1966.md#DLM379882) of the Airport Authorities Act 1966 to exercise the powers or functions of a local authority under that section
+- (b) in relation to an airport, means—
+  - (i) an airport authority within the meaning of the [Airport Authorities Act 1966](../1966/51-airport-authorities-act-1966.md#DLM379823) that operates or manages the airport; and
+  - (ii) an airport operator registered under [Part 7](../2023/10-civil-aviation-act-2023.md#LMS352512) of the Civil Aviation Act 2023 in relation to the airport
 
 **passenger**, in relation to a craft,—
 
@@ -486,10 +486,12 @@ In this Act, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 4 **address for service**: inserted, on 7 May 2015, by [section 4(8)](../2015/48-immigration-amendment-act-2015.md#DLM5655027) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 4 **airport**: replaced, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 4 **approved system**: replaced, on 28 September 2017, by [section 267(1)](../2017/10-intelligence-and-security-act-2017.md#DLM6921343) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 4 **arrival hall**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 4 **biometric information**: replaced, on 22 August 2017, by [section 30](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887921) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
 - Section 4 **chief executive** paragraph (b): replaced, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 4 **chief executive** paragraph (b): amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 4 **commercial craft infringement offence**: inserted, on 6 January 2024, by [section 13](../2023/36-worker-protection-migrant-and-other-employees-act-2023.md#LMS761175) of the Worker Protection (Migrant and Other Employees) Act 2023 (2023 No 36).
 - Section 4 **compulsory education** paragraph (a): replaced, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 4 **conservation**: inserted, on 1 July 2019, by [section 5(1)](../2019/24-immigration-international-visitor-conservation-and-tourism-levy-amendment-act.md#LMS206964) of the Immigration (International Visitor Conservation and Tourism Levy) Amendment Act 2019 (2019 No 24).
@@ -511,6 +513,7 @@ In this Act, unless the context otherwise requires,—
 - Section 4 **Minister**: amended, on 1 July 2019, by [section 5(2)(b)](../2019/24-immigration-international-visitor-conservation-and-tourism-levy-amendment-act.md#LMS206964) of the Immigration (International Visitor Conservation and Tourism Levy) Amendment Act 2019 (2019 No 24).
 - Section 4 **New Zealand** paragraph (c): amended, on 7 May 2015, by [section 4(4)](../2015/48-immigration-amendment-act-2015.md#DLM5655027) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 4 **New Zealand address**: repealed, on 7 May 2015, by [section 4(7)](../2015/48-immigration-amendment-act-2015.md#DLM5655027) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 4 **operator** paragraph (b): replaced, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 4 **passenger**: replaced, on 5 June 2024, by [section 4](../2024/17-immigration-mass-arrivals-amendment-act-2024.md#LMS797394) of the Immigration (Mass Arrivals) Amendment Act 2024 (2024 No 17).
 - Section 4 **review proceedings** paragraph (a): amended, on 1 March 2017, by [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157) of the Judicial Review Procedure Act 2016 (2016 No 50).
 - Section 4 **scheduled international service**: inserted, on 28 September 2017, by [section 267(2)](../2017/10-intelligence-and-security-act-2017.md#DLM6921343) of the Intelligence and Security Act 2017 (2017 No 10).
@@ -8239,12 +8242,13 @@ An immigration officer who is provided with a document (or a copy of a document)
 - (a) the New Zealand Police:
 - (b) the department of State responsible for the administration of the [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848):
 - (c) the department of State responsible for the administration of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md):
-- (d) the Civil Aviation Authority of New Zealand established under [section 72A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990.
+- (d) the Civil Aviation Authority of New Zealand continued by [section 20](../2023/10-civil-aviation-act-2023.md#LMS50100) of the Civil Aviation Act 2023.
 
 <details><summary>Amendment history</summary>
 
 - Section 303A: inserted, on 28 September 2017, by [section 276](../2017/10-intelligence-and-security-act-2017.md#DLM6921359) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 303A(5) **person of interest** paragraph (a): replaced, on 5 October 2021, by [section 57](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479456) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 303A(5) **specified agency** paragraph (d): amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 
 </details>
 
@@ -10716,11 +10720,20 @@ Section 380(1)(ca) to (cd) and paragraph (da) and subsection (1A) are repealed a
 
 (1) The operator of an airport or a port that is subject to a designation under [section 382](#DLM1441201) must provide and maintain the operating areas, accommodation, facilities, buildings, equipment, and storage in the airport or port as the chief executive determines is reasonably necessary and suitable for carrying out immigration functions in relation to people arriving in and departing from New Zealand.
 
+(1A) The chief executive must, when making a determination in relation to an airport under subsection (1), have regard to any regulatory airport spatial undertaking given by the airport operator under [subpart 3](../2023/10-civil-aviation-act-2023.md#LMS438871) of Part 7 of the Civil Aviation Act 2023 that is in effect.
+
 (2) The operator of the airport or port may impose a reasonable charge or charges on the Department for providing the operating areas, accommodation, facilities, buildings, equipment, and storage required by the chief executive under subsection (1), but no charge may be imposed on the Department in respect of any operating area used for the processing of persons arriving in or departing from New Zealand (including any area used for the purposes of ensuring that a person is placed on the first available craft leaving New Zealand).
 
-(3) Subsection (2) applies despite anything to the contrary in the [Airport Authorities Act 1966](../1966/51-airport-authorities-act-1966.md#DLM379823).
+(3) Subsection (2) applies despite anything to the contrary in the [Airport Authorities Act 1966](../1966/51-airport-authorities-act-1966.md#DLM379823) or [Part 7](../2023/10-civil-aviation-act-2023.md#LMS352512) of the Civil Aviation Act 2023.
 
 1996 No 27 [s 18(1), (2), (3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 385(1A): inserted, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
+- Section 385(3): amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
+
+</details>
 
 ### Notice requirements and addresses for communications
 
@@ -14942,6 +14955,8 @@ Citizenship (Western Samoa) (Restoration) Amendment Act 2024 (2024 No 48): Part 
 [Immigration (Mass Arrivals) Amendment Act 2024](../2024/17-immigration-mass-arrivals-amendment-act-2024.md#LMS797381) (2024 No 17)
 
 Worker Protection (Migrant and Other Employees) Act 2023 (2023 No 36): [Part 1](../2023/36-worker-protection-migrant-and-other-employees-act-2023.md#LMS761180)
+
+Civil Aviation Act 2023 (2023 No 10): [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163)
 
 Remuneration Authority Legislation Act 2022 (2022 No 74): [subpart 4](../2022/74-remuneration-authority-legislation-act-2022.md#LMS563751)
 
