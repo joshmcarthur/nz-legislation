@@ -10,9 +10,9 @@ gazetted: "2015-11-12"
 
 # Customs and Excise (Border Processing Levy) Order 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/262-customs-and-excise-border-processing-levy-order-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/262-customs-and-excise-border-processing-levy-order-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/262-customs-and-excise-border-processing-levy-order-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/262/en/2024-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/262-customs-and-excise-border-processing-levy-order-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/262-customs-and-excise-border-processing-levy-order-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/262-customs-and-excise-border-processing-levy-order-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/262/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 November 2024
+**Version as at:** 5 April 2025
 
 Jerry Mateparae, Governor-General
 
@@ -75,7 +75,7 @@ In this order, unless the context otherwise requires,—
 
 **initial levy period** means the period of 30 months beginning with 1 January 2016 and ending with 30 June 2018
 
-**international air service licensee** means a person who is licensed to carry on a scheduled international air service in New Zealand under [Part 8A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990
+**international air service licensee** means a person who is licensed to carry on a scheduled international air service in New Zealand under [subpart 1](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS183420) of Part 6 of the Civil Aviation Act 2023
 
 **international aircraft** means an aircraft that—
 
@@ -112,17 +112,19 @@ In this order, unless the context otherwise requires,—
 - (a) who is employed or engaged under a contract of service or a contract for services; and
 - (b) who, under that contract, provides services on the craft during the flight or voyage wholly for the purposes of the business of the craft
 
-**scheduled international air service** has the meaning given by [section 87A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990
+**scheduled international air service** has the meaning given by [section 174](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS49840) of the Civil Aviation Act 2023
 
 **traveller** has the meaning given by [section 413(1)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039895) of the Act.
 
 <details><summary>Amendment history</summary>
 
 - Clause 3 **Act**: amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Clause 3 **international air service licensee**: amended, on 5 April 2025, by [section 486](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Clause 3 **levy**: amended, on 29 November 2024, by [clause 4(1)](../2024/218-customs-and-excise-border-processing-levy-amendment-order-2024.md#LMS999258) of the Customs and Excise (Border Processing Levy) Amendment Order 2024 (SL 2024/218).
 - Clause 3 **levy period**: replaced, on 26 March 2021, by [clause 4](../2021/26-customs-and-excise-border-processing-levy-amendment-order-2021.md#LMS450433) of the Customs and Excise (Border Processing Levy) Amendment Order 2021 (LI 2021/26).
 - Clause 3 **levy period** paragraph (d): amended, on 25 November 2021, by [clause 4](../2021/337-customs-and-excise-border-processing-levy-amendment-order-no-2-2021.md#LMS570680) of the Customs and Excise (Border Processing Levy) Amendment Order (No 2) 2021 (LI 2021/337).
 - Clause 3 **levy period** paragraph (e): inserted, on 29 November 2024, by [clause 4(2)](../2024/218-customs-and-excise-border-processing-levy-amendment-order-2024.md#LMS999258) of the Customs and Excise (Border Processing Levy) Amendment Order 2024 (SL 2024/218).
+- Clause 3 **scheduled international air service**: amended, on 5 April 2025, by [section 486](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Clause 3 **traveller**: amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
@@ -684,6 +686,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 [Customs and Excise (Border Processing Levy) Amendment Order 2024](../2024/218-customs-and-excise-border-processing-levy-amendment-order-2024.md#LMS999250) (SL 2024/218)
+
+Civil Aviation Act 2023 (2023 No 10): [section 486](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS50163)
 
 [Customs and Excise (Border Processing Levy) Amendment Order (No 2) 2021](../2021/337-customs-and-excise-border-processing-levy-amendment-order-no-2-2021.md#LMS570674) (LI 2021/337)
 
