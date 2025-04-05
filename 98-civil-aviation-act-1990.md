@@ -9,9 +9,9 @@ assent: "1990-08-08"
 
 # Civil Aviation Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/98-civil-aviation-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/98-civil-aviation-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/98/en/2024-12-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/98-civil-aviation-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/98-civil-aviation-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/98/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 December 2024
+**Version as at:** 5 April 2025
 
 **Assent:** 8 August 1990
 
@@ -22,6 +22,12 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Transport.
+
+<details><summary>Amendment history</summary>
+
+- Civil Aviation Act 1990: repealed, on 5 April 2025, by [section 487](../2023/10-civil-aviation-act-2023.md#LMS50161) of the Civil Aviation Act 2023 (2023 No 10).
+
+</details>
 
 An Act—
 
@@ -2953,12 +2959,6 @@ and that the risk to safety will not be significantly increased by the granting 
 
 - (a) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
 - (b) must be confirmed by an Act (*see* [subpart 3](../2019/58-legislation-act-2019.md#DLM7298438) of Part 5 of the Legislation Act 2019).
-
-2026-07-01
-
-[Civil Aviation (Safety and Security) Levies Amendment Order 2025](../../../secondary-legislation/pco-drafted/2025/48-civil-aviation-safety-and-security-levies-amendment-order-2025.md#LMS1029102)
-
-Revoked at the close of 30 June 2026, unless earlier confirmed by an Act of Parliament.
 
 **Example**
 
@@ -13261,9 +13261,11 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 Civil Aviation (Montreal Convention) Order 2024 (SL 2024/269): [clause 4](../../../secondary-legislation/pco-drafted/2024/269-civil-aviation-montreal-convention-order-2024.md#LMS1013734)
 
-Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
+Civil Aviation Act 2023 (2023 No 10): [section 487](../2023/10-civil-aviation-act-2023.md#LMS50161)
 
 Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9): [section 55](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290399)
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62): [section 30](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS314081)
 
