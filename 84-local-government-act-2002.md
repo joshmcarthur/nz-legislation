@@ -9,9 +9,9 @@ assent: "2002-12-24"
 
 # Local Government Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2025-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 March 2025
+**Version as at:** 5 April 2025
 
 **Assent:** 24 December 2002
 
@@ -269,7 +269,7 @@ In order to recognise and respect the Crown's responsibility to take appropriate
 - (b) any land or building owned by the local authority and required to maintain the local authority's capacity to provide affordable housing as part of its social policy; and
 - (c) any equity securities held by the local authority in—
   - (i) a port company within the meaning of the [Port Companies Act 1988](../1988/91-port-companies-act-1988.md#DLM131682):
-  - (ii) an airport company within the meaning of the [Airport Authorities Act 1966](../1966/51-airport-authorities-act-1966.md#DLM379823)
+  - (ii) an airport company within the meaning of the [Airport Authorities Act 1966](../1966/51-airport-authorities-act-1966.md#DLM379823) or an airport operator within the meaning of [section 5](../2023/10-civil-aviation-act-2023.md#LMS49500) of the Civil Aviation Act 2023
 
 **territorial authority** means a city council or a district council named in [Part 2](#DLM174261) of Schedule 2
 
@@ -378,6 +378,7 @@ In order to recognise and respect the Crown's responsibility to take appropriate
 - Section 5(1) **SPV**: inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
 - Section 5(1) **statutory obligation**: inserted, on 8 August 2014, by [section 4(1)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706814) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 5(1) **strategic asset** paragraph (a): amended, on 8 August 2014, by [section 4(6)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706814) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 5(1) **strategic asset** paragraph (c)(ii): amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 5(1) **unitary authority**: amended, on 22 October 2019, by [section 4(2)](../2019/54-local-government-act-2002-amendment-act-2019.md#DLM6868116) of the Local Government Act 2002 Amendment Act 2019 (2019 No 54).
 - Section 5(1) **waterworks**: substituted, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 5(1) **working day**: replaced, on 21 March 2019, by [section 14(3)](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS49060) of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
@@ -23450,6 +23451,8 @@ Local Government Electoral Legislation Act 2023 (2023 No 57): [Part 2](../2023/5
 Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
 
 Water Services Entities Amendment Act 2023 (2023 No 44): Part 2 [subpart 4](../2023/44-water-services-entities-amendment-act-2023.md#LMS855446)
+
+Civil Aviation Act 2023 (2023 No 10): [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163)
 
 Water Services Entities Act 2022 (2022 No 77): [section 223](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/77-water-services-entities-act-2022.md)
 
