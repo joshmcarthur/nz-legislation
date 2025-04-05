@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Resource Management Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2025-03-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 March 2025
+**Version as at:** 5 April 2025
 
 **Assent:** 22 July 1991
 
@@ -348,8 +348,8 @@ but does not include any production land
 - (f) a drainage or sewerage system:
 - (g) structures for transport on land by cycleways, rail, roads, walkways, or any other means:
 - (h) facilities for the loading or unloading of cargo or passengers transported on land by any means:
-- (i) an airport as defined in [section 2](../1966/51-airport-authorities-act-1966.md#DLM379829) of the Airport Authorities Act 1966:
-- (j) a navigation installation as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990:
+- (i) an aerodrome as defined in [section 5](../2023/10-civil-aviation-act-2023.md#LMS49500) of the Civil Aviation Act 2023:
+- (j) a navigation installation as defined in [section 5](../2023/10-civil-aviation-act-2023.md#LMS49500) of the Civil Aviation Act 2023:
 - (k) facilities for the loading or unloading of cargo or passengers carried by sea, including a port related commercial undertaking as defined in [section 2(1)](../1988/91-port-companies-act-1988.md#DLM131688) of the Port Companies Act 1988:
 - (l) anything described as a network utility operation in regulations made for the purposes of the definition of network utility operator in [section 166](#DLM236206)
 
@@ -847,6 +847,8 @@ and **production** has a corresponding meaning
 - Section 2(1) **infrastructure**: inserted, on 10 August 2005, by [section 4(1)](../2005/87-resource-management-amendment-act-2005.md#DLM359908) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 2(1) **infrastructure**: amended, on 19 April 2017, by section 4(2) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 2(1) **infrastructure** paragraph (a): amended, on 1 October 2008, by [section 17](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382846) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 2(1) **infrastructure** paragraph (i): replaced, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
+- Section 2(1) **infrastructure** paragraph (j): amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 2(1) **infringed boundary**: inserted, on 18 October 2017, by [section 124(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669359) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 2(1) **intensification planning instrument** or **IPI**: inserted, on 21 December 2021, by [section 4](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566093) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
 - Section 2(1) **intensification streamlined planning process** or **ISPP**: inserted, on 21 December 2021, by [section 4](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566093) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
@@ -3259,8 +3261,8 @@ to carry out all or any of the functions and powers as an enforcement officer un
 
 - (a) the holder of a licence as a property guard issued under [section 34](../2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594545) of the Private Security Personnel and Private Investigators Act 2010; or
 - (b) employed by a person authorised under paragraph (a) and who is—
-  - (i) the holder of a certificate of approval issued under [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/48-private-investigators-and-security-guards-act-1974.md) of that Act; or
-  - (ii) a person in respect of whom permission granted under [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/48-private-investigators-and-security-guards-act-1974.md) of that Act is in force—
+  - (i) the holder of a certificate of approval issued under [section 40](../2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594553) of that Act; or
+  - (ii) a person in respect of whom permission granted under [section 37](../2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594548) of that Act is in force—
 
 to exercise or carry out all or any of the functions and powers of an enforcement officer under [sections 327](#DLM238596) and [328](#DLM238597) (which relate to excessive noise).
 
@@ -16475,7 +16477,7 @@ The regional council must make and publicly notify its decision on the concurren
 
 #### 166 Definitions
 
-In this Act—
+(1) In this Act—
 
 **designation** means a provision made in a district plan to give effect to a requirement made by a requiring authority under [section 168](#DLM236221) or [section 168A](#DLM236227) or [clause 4](#DLM241208) of Schedule 1
 
@@ -16491,8 +16493,10 @@ In this Act—
 - (d) undertakes or proposes to undertake the distribution of water for supply (including irrigation); or
 - (e) undertakes or proposes to undertake a drainage or sewerage system; or
 - (f) constructs, operates, or proposes to construct or operate, a road or railway line; or
-- (g) is an airport authority as defined by the [Airport Authorities Act 1966](../1966/51-airport-authorities-act-1966.md#DLM379823) for the purposes of operating an airport as defined by that Act; or
-- (h) is a provider of any approach control service within the meaning of the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md); or
+- (g) is—
+  - (i) an airport authority as defined in the [Airport Authorities Act 1966](../1966/51-airport-authorities-act-1966.md#DLM379823), for the purpose of operating an airport as defined in that Act; or
+  - (ii) an airport operator as defined in [section 5](../2023/10-civil-aviation-act-2023.md#LMS49500) of the Civil Aviation Act 2023, for the purpose of operating an aerodrome in relation to which the airport operator is registered under that Act; or
+- (h) *\[Repealed\]*
 - (ha) is a responsible SPV that is constructing or proposing to construct eligible infrastructure; or
 - (i) undertakes or proposes to undertake a project or work prescribed as a network utility operation for the purposes of this definition by regulations made under this Act,—
 
@@ -16527,6 +16531,8 @@ and the words **network utility operation** have a corresponding meaning
 - Section 166(1) **network utility operator** paragraph (a): amended, on 1 October 2008, by [section 17](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382846) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
 - Section 166(1) **network utility operator** paragraph (b): replaced, on 20 December 2001, by [section 158](../2001/103-telecommunications-act-2001.md#DLM127740) of the Telecommunications Act 2001 (2001 No 103).
 - Section 166(1) **network utility operator** paragraph (c): replaced, on 7 July 1993, by [section 83(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303505) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 166(1) **network utility operator** paragraph (g): replaced, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
+- Section 166(1) **network utility operator** paragraph (h): repealed, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 166(1) **network utility operator** paragraph (ha): inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
 - Section 166(1) **public work**: inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
 - Section 166(1) **responsible infrastructure authority**: inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
@@ -34739,6 +34745,8 @@ Water Services Acts Repeal Act 2024 (2024 No 2): [section 12(1)](https://github.
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
 Natural and Built Environment Act 2023 (2023 No 46): [section 805(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+
+Civil Aviation Act 2023 (2023 No 10): [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163)
 
 Ngāti Kahungunu ki Wairarapa Tāmaki nui-a-Rua Claims Settlement Act 2022 (2022 No 78): [section 39](../2022/78-ngati-kahungunu-ki-wairarapa-tamaki-nui-a-rua-claims-settlement-act-2022.md#LMS15158)
 
