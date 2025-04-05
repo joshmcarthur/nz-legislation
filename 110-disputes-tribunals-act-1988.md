@@ -9,9 +9,9 @@ assent: "1988-07-28"
 
 # Disputes Tribunal Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/110-disputes-tribunals-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/110-disputes-tribunals-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/110-disputes-tribunals-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/110/en/2025-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/110-disputes-tribunals-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/110-disputes-tribunals-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/110-disputes-tribunals-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/110/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 March 2025
+**Version as at:** 5 April 2025
 
 **Former title:** Disputes Tribunals Act 1988
 
@@ -2346,6 +2346,8 @@ Every reference to a Small Claims Tribunal in any enactment (other than an enact
 
 </details>
 
+Civil Aviation Act 2023, [subparts 2](../2023/10-civil-aviation-act-2023.md#LMS49941) and [3](../2023/10-civil-aviation-act-2023.md#LMS49979) of Part 8
+
 [Consumer Guarantees Act 1993](../1993/91-consumer-guarantees-act-1993.md#DLM311052)
 
 [Credit Contracts and Consumer Finance Act 2003](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211511)
@@ -2364,6 +2366,7 @@ Motor Vehicle Securities Act 1989
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Part 2: amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Schedule 1 Part 2: amended, on 30 March 2025, by [section 148](../2025/14-customer-and-product-data-act-2025.md#LMS943712) of the Customer and Product Data Act 2025 (2025 No 14).
 - Schedule 1 Part 2: amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
 - Schedule 1 Part 2: amended, on 6 June 2015, by [section 82](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM5146630) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
@@ -2438,6 +2441,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 Customer and Product Data Act 2025 (2025 No 14): [section 148](../2025/14-customer-and-product-data-act-2025.md#LMS943712)
+
+Civil Aviation Act 2023 (2023 No 10): [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163)
 
 Remuneration Authority Legislation Act 2022 (2022 No 74): Part 2 [subpart 1](../2022/74-remuneration-authority-legislation-act-2022.md#LMS563729)
 
