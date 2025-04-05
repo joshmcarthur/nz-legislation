@@ -9,9 +9,9 @@ assent: "2022-03-11"
 
 # Russia Sanctions Act 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/6-russia-sanctions-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/6-russia-sanctions-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/6-russia-sanctions-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/6/en/2025-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/6-russia-sanctions-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/6-russia-sanctions-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/6-russia-sanctions-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/6/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2025
+**Version as at:** 5 April 2025
 
 **Assent:** 11 March 2022
 
@@ -591,7 +591,7 @@ No person is entitled to compensation or any other remedy for good faith and rea
 - (b) if any of the acts or omissions are alleged to have occurred on board—
   - (i) a ship registered, or required to be registered, under the [Ship Registration Act 1992](../1992/89-ship-registration-act-1992.md#DLM275026); or
   - (ii) a ship used as a ship of the New Zealand Defence Force; or
-  - (iii) an aircraft registered, or required to be registered, in New Zealand under the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md); or
+  - (iii) an aircraft registered, or required to be registered, in New Zealand under the [Civil Aviation Act 2023](../2023/10-civil-aviation-act-2023.md#LMS49344); or
   - (iv) an aircraft for the time being used as an aircraft of the New Zealand Defence Force; or
   - (v) an aircraft that is leased to a lessee whose principal place of business is in New Zealand, or who is a New Zealand citizen or a person ordinarily resident in New Zealand.
 
@@ -611,6 +611,12 @@ No person is entitled to compensation or any other remedy for good faith and rea
 (4) For the purposes of this section, **ordinarily resident in New Zealand** has the same meaning as in [section 4](../1961/43-crimes-act-1961.md#DLM328020) of the Crimes Act 1961.
 
 1961 No 43 [s 7A](../1961/43-crimes-act-1961.md#DLM328025); 2004 No 69 [s 13](../2004/69-mercenary-activities-prohibition-act-2004.md#DLM304854)
+
+<details><summary>Amendment history</summary>
+
+- Section 26(1)(b)(iii): amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
+
+</details>
 
 ### Attorney-General’s consent
 
@@ -837,5 +843,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 Russia Sanctions Amendment Regulations (No 6) 2023 (SL 2023/174): [regulation 8](../../../secondary-legislation/pco-drafted/2023/174-russia-sanctions-amendment-regulations-no-6-2023.md#LMS870018)
 
 Deposit Takers Act 2023 (2023 No 35): [section 495(1)](../2023/35-deposit-takers-act-2023.md#LMS469483)
+
+Civil Aviation Act 2023 (2023 No 10): [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163)
 
 Russia Sanctions Amendment Regulations (No 5) 2022 (SL 2022/137): [regulation 8](../../../secondary-legislation/pco-drafted/2022/137-russia-sanctions-amendment-regulations-no-5-2022.md#LMS693176)
