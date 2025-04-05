@@ -9,9 +9,9 @@ assent: "1982-12-17"
 
 # Official Information Act 1982
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/156-official-information-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/156-official-information-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/156-official-information-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/156/en/2025-01-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/156-official-information-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/156-official-information-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/156-official-information-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/156/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 January 2025
+**Version as at:** 5 April 2025
 
 **Assent:** 17 December 1982
 
@@ -1670,6 +1670,8 @@ Accreditation Council
 
 Airport companies (as defined in [section 2](../1966/51-airport-authorities-act-1966.md#DLM379829) of the Airport Authorities Act 1966) in which more than 50% of the ordinary shares are owned by, or by any combination of, the Crown, any local authority (as defined in section 2 of that Act), or any council-controlled organisation (as defined in [section 6](../2002/84-local-government-act-2002.md#DLM171482) of the Local Government Act 2002)
 
+Airport operators (as defined in [section 5](../2023/10-civil-aviation-act-2023.md#LMS49500) of the Civil Aviation Act 2023) that are companies in which more than 50% of the ordinary shares are owned by, or by any combination of, the Crown, any local authority (as defined in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002), or any council-controlled organisation (as defined in [section 6(1)](../2002/84-local-government-act-2002.md#DLM171482) of the Local Government Act 2002)
+
 Airways Corporation of New Zealand Limited
 
 Animal Control Products Limited
@@ -1800,6 +1802,7 @@ Winston Churchill Memorial Trust Board
 - Schedule 1 Air New Zealand Limited: repealed, on 12 May 1989, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/128-finance-act-no-2-1988.md) of the Finance Act (No 2) 1988 (1988 No 128).
 - Schedule 1 Airport companies (as defined in section 2 of the Airport Authorities Act 1966): repealed, on 22 October 2003, by [section 6(1)](../2003/90-official-information-amendment-act-2003.md#DLM218149) of the Official Information Amendment Act 2003 (2003 No 90).
 - Schedule 1 Airport companies (as defined in section 2 of the Airport Authorities Act 1966) in which more than 50% of the ordinary shares are owned by, or by any combination of, the Crown, any local authority (as defined in section 2 of that Act), or any council-controlled organisation (as defined in section 6 of the Local Government Act 2002): inserted, on 22 October 2003, by [section 6(1)](../2003/90-official-information-amendment-act-2003.md#DLM218149) of the Official Information Amendment Act 2003 (2003 No 90).
+- Schedule 1 Airport operators (as defined in section 5 of the Civil Aviation Act 2023) that are companies in which more than 50% of the ordinary shares are owned by, or by any combination of, the Crown, any local authority (as defined in section 5(1) of the Local Government Act 2002), or any council-controlled organisation (as defined in section 6(1) of the Local Government Act 2002): inserted, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Schedule 1 Alcohol Advisory Council of New Zealand: repealed, on 1 July 2012, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md) of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 - Schedule 1 Alcoholic Liquor Advisory Council: repealed, on 20 August 2000, by [section 25(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/25-alcohol-advisory-council-amendment-act-2000.md) of the Alcohol Advisory Council Amendment Act 2000 (2000 No 25).
 - Schedule 1 Animal Control Products Limited: inserted, on 1 July 1992, by [section 19](../1991/36-animal-control-products-limited-act-1991.md#DLM229571) of the Animal Control Products Limited Act 1991 (1991 No 36).
@@ -2065,6 +2068,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 Fast-track Approvals Act 2024 (2024 No 56): [section 121](../2024/56-fast-track-approvals-act-2024.md#LMS943311)
 
 Inspector-General of Defence Act 2023 (2023 No 42): [section 56](../2023/42-inspector-general-of-defence-act-2023.md#LMS717728)
+
+Civil Aviation Act 2023 (2023 No 10): [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163)
 
 Oversight of Oranga Tamariki System Act 2022 (2022 No 43): [section 60](../2022/43-oversight-of-oranga-tamariki-system-act-2022.md#LMS591539)
 
