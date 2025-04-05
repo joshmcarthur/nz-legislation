@@ -9,9 +9,9 @@ assent: "1957-10-24"
 
 # Summary Proceedings Act 1957
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2025-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 March 2025
+**Version as at:** 5 April 2025
 
 **Assent:** 24 October 1957
 
@@ -104,7 +104,7 @@ Title
 - (bb) [section 63](../2025/14-customer-and-product-data-act-2025.md#LMS911693) of the Customer and Product Data Act 2025; or
 - (c) [section 32A](../1987/15-weights-and-measures-act-1987.md#DLM102942) of the Weights and Measures Act 1987; or
 - (ca) [section 57C](../1992/124-gas-act-1992.md#DLM2942857) of the Gas Act 1992; or
-- (d) [section 58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990; or
+- (d) [section 373](../2023/10-civil-aviation-act-2023.md#LMS176679) of the Civil Aviation Act 2023; or
 - (da) [section 129](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397732) of the Plumbers, Gasfitters, and Drainlayers Act 2006; or
 - (e) [section 159](../1993/95-biosecurity-act-1993.md#DLM316728) or [section 159A](../1993/95-biosecurity-act-1993.md#DLM316729) of the Biosecurity Act 1993; or
 - (ea) [section 112](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384916) of the Hazardous Substances and New Organisms Act 1996; or
@@ -176,6 +176,7 @@ Title
 - Section 2(1) **infringement notice** paragraph (ba): replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) **infringement notice** paragraph (bb): inserted, on 30 March 2025, by [section 153](../2025/14-customer-and-product-data-act-2025.md#LMS911730) of the Customer and Product Data Act 2025 (2025 No 14).
 - Section 2(1) **infringement notice** paragraph (ca): inserted, on 4 May 2010, by [section 18](../2006/71-gas-amendment-act-2006.md#DLM396751) of the Gas Amendment Act 2006 (2006 No 71).
+- Section 2(1) **infringement notice** paragraph (d): replaced, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 2(1) **infringement notice** paragraph (da): inserted, on 1 April 2010, by [section 185](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397798) of the Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74).
 - Section 2(1) **infringement notice** paragraph (e): replaced, on 7 May 1999, by [section 6](../1999/29-biosecurity-amendment-act-1999.md#DLM23933) of the Biosecurity Amendment Act 1999 (1999 No 29).
 - Section 2(1) **infringement notice** paragraph (ea): inserted, on 1 December 2017, by [section 55](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565020) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
@@ -8011,6 +8012,8 @@ Worker Protection (Migrant and Other Employees) Act 2023 (2023 No 36): [section 
 Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24): [section 58](../2023/24-self-contained-motor-vehicles-legislation-act-2023.md#LMS737673)
 
 Organic Products and Production Act 2023 (2023 No 14): [section 166](../2023/14-organic-products-and-production-act-2023.md#LMS456125)
+
+Civil Aviation Act 2023 (2023 No 10): [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163)
 
 Data and Statistics Act 2022 (2022 No 39): [section 106](../2022/39-data-and-statistics-act-2022.md#LMS450254)
 
