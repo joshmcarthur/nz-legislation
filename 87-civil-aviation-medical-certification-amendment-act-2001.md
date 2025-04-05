@@ -9,11 +9,21 @@ assent: "2001-10-24"
 
 # Civil Aviation (Medical Certification) Amendment Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/87-civil-aviation-medical-certification-amendment-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/87-civil-aviation-medical-certification-amendment-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/87-civil-aviation-medical-certification-amendment-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/87/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/87-civil-aviation-medical-certification-amendment-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/87-civil-aviation-medical-certification-amendment-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/87-civil-aviation-medical-certification-amendment-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/87/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 5 April 2025
 
 **Assent:** 24 October 2001
 
+Changes authorised by [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
+
 This Act is administered in the Ministry of Transport.
+
+<details><summary>Amendment history</summary>
+
+- Civil Aviation (Medical Certification) Amendment Act 2001: repealed, on 5 April 2025, pursuant to [section 487](../2023/10-civil-aviation-act-2023.md#LMS50161) of the Civil Aviation Act 2023 (2023 No 10).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -49,7 +59,7 @@ The purpose of this Act is to amend the principal Act by incorporating provision
 
 #### 4 Interpretation
 
-Section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by inserting, in their appropriate alphabetical order, the following definitions:
+[Section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by inserting, in their appropriate alphabetical order, the following definitions:
 
 > **aviation examiner** means a health professional; and includes any registered medical practitioner to whom the Director has issued an aviation document under section 27F(2) or section 27Q(2)(c) to conduct specified examinations under Part 2A
 >
@@ -73,9 +83,9 @@ Section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public
 
 <a id="DLM117813"></a>
 
-#### 5 New Part [2A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) inserted
+#### 5 New Part 2A inserted
 
-The principal Act is amended by inserting, after Part [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), the following Part:
+The principal Act is amended by inserting, after [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), the following Part:
 
 > ## Part 2A Medical certification
 >
@@ -453,7 +463,7 @@ The principal Act is amended by inserting, after Part [2](https://github.com/jos
 
 #### 6 Requirement for aviation document
 
-Section [7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by adding the following paragraph:
+[Section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by adding the following paragraph:
 
 > - (s) any person who is an aviation examiner or medical examiner.
 
@@ -461,36 +471,30 @@ Section [7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/pub
 
 #### 7 Rules relating to general matters
 
-(1) Section [30(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by inserting, after subparagraph [(vi)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), the following subparagraph:
+(1) [Section 30(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by inserting, after subparagraph (vi), the following subparagraph:
 
 > - (via) aviation examiners or medical examiners:
 
-.
-
-(2) Section [30(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by adding the following subparagraphs:
+(2) [Section 30(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by adding the following subparagraphs:
 
 > - (ix) the requirements relating to the classification of aviation examiners and medical examiners and any related standards and restrictions on the exercise of their functions and powers:
 > - (x) the requirements for the grant of delegations by the Director under section 27O(2):
 > - (xi) the requirements for the purposes of determining suitably qualified medical examiners and establishing the criteria for standard medical assessments under section 27O(2):
 > - (xii) the requirements and criteria for determining medical experts acceptable to the Director for the purposes of reaching an accredited medical conclusion:
 
-.
-
 <a id="DLM117848"></a>
 
 #### 8 Fees and charges
 
-Section [38(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by inserting, after paragraph [(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), the following paragraph:
+[Section 38(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by inserting, after paragraph (b), the following paragraph:
 
 > - (ba) to reimburse the Authority and the convener for costs directly associated with the Director's functions and the convener's functions under Part 2A:
-
-.
 
 <a id="DLM117849"></a>
 
 #### 9 Amendments to offence provisions
 
-The principal Act is amended by inserting, after section [46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), the following sections:
+The principal Act is amended by inserting, after [section 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), the following sections:
 
 > #### 46A Acting without required medical certificate
 >
@@ -523,23 +527,19 @@ The principal Act is amended by inserting, after section [46](https://github.com
 
 #### 10 Evidence and proof
 
-(1) Section [71(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by inserting, after paragraph [(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), the following paragraph:
+(1) [Section 71(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by inserting, after paragraph (c), the following paragraph:
 
 > - (ca) the production of a written statement signed by the Director to the effect that on a specified date a person was or was not the holder of a medical certificate issued under Part 2A, or the rules before the commencement of the Civil Aviation (Medical Certification) Amendment Act 2001, is sufficient evidence of the matter stated, until the contrary is proved:
 
-.
-
-(2) Section [72I(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by inserting, after paragraph [(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), the following paragraph:
+(2) [Section 72I(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by inserting, after paragraph (a), the following paragraph:
 
 > - (aa) the issue, suspension, or revocation of medical certificates; or
-
-.
 
 <a id="DLM117854"></a>
 
 #### 11 Consequential amendments to principal Act
 
-The principal Act is consequentially amended in the manner indicated in the Schedule.
+The principal Act is consequentially amended in the manner indicated in the [Schedule](#DLM117858).
 
 <a id="DLM117855"></a>
 
@@ -615,30 +615,26 @@ The principal Act is consequentially amended in the manner indicated in the Sche
 
 ## Schedule Consequential amendments to principal Act
 
-s [11](#DLM117854)
+[s 11](#DLM117854)
 
 <a id="DLM117859"></a>
 
-###### Section [15(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
+###### Section 15(1)(b)
 
 Insert, after the word “procedure”, the word “; or” and the following paragraph:
 
 > - (c) is designated as an aviation examiner or medical examiner under Part 2A
 
-.
+**Consolidation notes**
 
-**Legislative history**
+### 1 General
 
-20 February 2001 Introduction (Bill 104-1)
+This is a consolidation of the Civil Aviation (Medical Certification) Amendment Act 2001 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-27 February 2001 First reading and referral to Transport and Industrial Relations Committee
+### 2 About this consolidation
 
-29 June 2001 Reported from Transport and Industrial Relations Committee (Bill 104-2)
+This consolidation is not an official version of the legislation under [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
 
-9 October 2001 Second reading
+### 3 Amendments incorporated in this consolidation
 
-10 October 2001 Committee of the whole House (Bill 104-3)
-
-16 October 2001 Third reading
-
-24 October 2001 Royal assent
+Civil Aviation Act 2023 (2023 No 10): [section 487](../2023/10-civil-aviation-act-2023.md#LMS50161)
