@@ -10,9 +10,9 @@ gazetted: "2014-05-15"
 
 # United Nations Sanctions (Central African Republic) Regulations 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/147-united-nations-sanctions-central-african-republic-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/147-united-nations-sanctions-central-african-republic-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/147-united-nations-sanctions-central-african-republic-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/147/en/2022-09-01B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/147-united-nations-sanctions-central-african-republic-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/147-united-nations-sanctions-central-african-republic-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/147-united-nations-sanctions-central-african-republic-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/147/en/2025-04-05B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2022
+**Version as at:** 5 April 2025
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -85,7 +85,7 @@ These regulations come into force on 16 May 2014.
 
 **New Zealand chartered ship** means a ship that is not a New Zealand registered ship but is, for the time being, chartered to a New Zealand citizen, or to any entity incorporated or constituted under the law of New Zealand
 
-**New Zealand registered aircraft** means any aircraft registered or required to be registered in New Zealand under the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
+**New Zealand registered aircraft** means any aircraft registered or required to be registered in New Zealand under the [Civil Aviation Act 2023](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS49344)
 
 **New Zealand registered ship** means a ship registered in New Zealand, or recognised by the law of New Zealand as a ship belonging to New Zealand
 
@@ -139,6 +139,7 @@ These regulations come into force on 16 May 2014.
 - Regulation 3(1) **MICOPAX**: revoked, on 1 September 2022, by [regulation 4(1)](../2022/220-united-nations-sanctions-central-african-republic-amendment-regulations-2022.md#LMS724822) of the United Nations Sanctions (Central African Republic) Amendment Regulations 2022 (SL 2022/220).
 - Regulation 3(1) **MINUSCA**: inserted, on 1 September 2022, by [regulation 4(2)](../2022/220-united-nations-sanctions-central-african-republic-amendment-regulations-2022.md#LMS724822) of the United Nations Sanctions (Central African Republic) Amendment Regulations 2022 (SL 2022/220).
 - Regulation 3(1) **MISCA**: revoked, on 1 September 2022, by [regulation 4(1)](../2022/220-united-nations-sanctions-central-african-republic-amendment-regulations-2022.md#LMS724822) of the United Nations Sanctions (Central African Republic) Amendment Regulations 2022 (SL 2022/220).
+- Regulation 3(1) **New Zealand registered aircraft**: amended, on 5 April 2025, by [section 486](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Regulation 3(1) **resolution 2149**: inserted, on 1 September 2022, by [regulation 4(2)](../2022/220-united-nations-sanctions-central-african-republic-amendment-regulations-2022.md#LMS724822) of the United Nations Sanctions (Central African Republic) Amendment Regulations 2022 (SL 2022/220).
 - Regulation 3(1) **resolution 2588**: inserted, on 1 September 2022, by [regulation 4(2)](../2022/220-united-nations-sanctions-central-african-republic-amendment-regulations-2022.md#LMS724822) of the United Nations Sanctions (Central African Republic) Amendment Regulations 2022 (SL 2022/220).
 - Regulation 3(1) **specified missions**: amended, on 1 September 2022, by [regulation 4(4)](../2022/220-united-nations-sanctions-central-african-republic-amendment-regulations-2022.md#LMS724822) of the United Nations Sanctions (Central African Republic) Amendment Regulations 2022 (SL 2022/220).
@@ -301,7 +302,7 @@ These regulations come into force on 16 May 2014.
 <details><summary>Amendment history</summary>
 
 - Regulation 8(1): amended, on 1 September 2022, by [regulation 10(1)](../2022/220-united-nations-sanctions-central-african-republic-amendment-regulations-2022.md#LMS724831) of the United Nations Sanctions (Central African Republic) Amendment Regulations 2022 (SL 2022/220).
-- Regulation 8(2): inserted, on 1 September 2022, by regulation 10(2) of the United Nations Sanctions (Central African Republic) Amendment Regulations 2022 (SL 2022/220).
+- Regulation 8(2): inserted, on 1 September 2022, by [regulation 10(2)](../2022/220-united-nations-sanctions-central-african-republic-amendment-regulations-2022.md#LMS724831) of the United Nations Sanctions (Central African Republic) Amendment Regulations 2022 (SL 2022/220).
 
 </details>
 
@@ -559,6 +560,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Civil Aviation Act 2023 (2023 No 10): [section 486](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS50163)
 
 [United Nations Sanctions (Central African Republic) Amendment Regulations 2022](../2022/220-united-nations-sanctions-central-african-republic-amendment-regulations-2022.md#LMS724801) (SL 2022/220)
 
