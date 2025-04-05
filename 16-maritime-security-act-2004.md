@@ -9,9 +9,9 @@ assent: "2004-04-05"
 
 # Maritime Security Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/16-maritime-security-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/16-maritime-security-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/16-maritime-security-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/16/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/16-maritime-security-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/16-maritime-security-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/16-maritime-security-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/16/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 5 April 2025
 
 **Assent:** 5 April 2004
 
@@ -1005,7 +1005,7 @@ Code, Part A s 16
 - (a) appoint a government department or Crown entity as a maritime security organisation:
 - (b) assign particular port security functions to a government department or Crown entity appointed as a maritime security organisation.
 
-(2) For the purposes of this section, **Crown entity** includes the Aviation Security Service established under the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md).
+(2) For the purposes of this section, **Crown entity** includes the AvSec as defined in [section 5](../2023/10-civil-aviation-act-2023.md#LMS49500) of the Civil Aviation Act 2023.
 
 (3) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
@@ -1021,6 +1021,7 @@ Code, Part A s 16
 
 <details><summary>Amendment history</summary>
 
+- Section 44(2): amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 44(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -1848,7 +1849,7 @@ Every person who intentionally contravenes [section 61](#DLM241857) by entering 
 - (a) in the case of an individual, a fine of $10,000; and
 - (b) in the case of a body corporate, a fine of $50,000.
 
-(3) For the purposes of this section, **Crown entity** includes the Aviation Security Service established under the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md).
+(3) For the purposes of this section, **Crown entity** includes the AvSec as defined in [section 5](../2023/10-civil-aviation-act-2023.md#LMS49500) of the Civil Aviation Act 2023.
 
 (4) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
@@ -1867,6 +1868,7 @@ Every person who intentionally contravenes [section 61](#DLM241857) by entering 
 - Section 76(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 76(2)(a): amended, on 1 April 2021, by [section 25(1)](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290351) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
 - Section 76(2)(b): amended, on 1 April 2021, by [section 25(2)](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290351) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+- Section 76(3): amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 76(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -2193,6 +2195,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Civil Aviation Act 2023 (2023 No 10): [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
