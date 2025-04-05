@@ -9,9 +9,9 @@ assent: "2006-11-07"
 
 # Insolvency Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/55-insolvency-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/55-insolvency-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/55-insolvency-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/55/en/2024-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/55-insolvency-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/55-insolvency-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/55-insolvency-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/55/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 September 2024
+**Version as at:** 5 April 2025
 
 **Assent:** 7 November 2006
 
@@ -7444,17 +7444,20 @@ OIC SR 2007/332 2007-12-03
 
 #### 445A Act subject to application of Cape Town Convention and Aircraft Protocol
 
-(1) [Part 3](#DLM386401) and all other provisions of this Act are subject to [section 106](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990 (which provides for the primacy of the provisions of the Cape Town Convention and the Aircraft Protocol) and the rest of [Part 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990 (which implements the Cape Town Convention and the Aircraft Protocol).
+(1) [Part 3](#DLM386401) and all other provisions of this Act are subject to [section 435](../2023/10-civil-aviation-act-2023.md#LMS49994) of the Civil Aviation Act 2023 (which provides for the primacy of the provisions of the Cape Town Convention and the Aircraft Protocol) and the rest of [subpart 4](../2023/10-civil-aviation-act-2023.md#LMS50002) of Part 10 of the Civil Aviation Act 2023 (which implements the Cape Town Convention and the Aircraft Protocol).
 
 (2) In this section,—
 
-**Aircraft Protocol** has the same meaning as in [section 104(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990
+**Aircraft Protocol** has the same meaning as in [section 433(1)](../2023/10-civil-aviation-act-2023.md#LMS49992) of the Civil Aviation Act 2023
 
-**Cape Town Convention** has the same meaning as in [section 104(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990.
+**Cape Town Convention** has the same meaning as in [section 433(1)](../2023/10-civil-aviation-act-2023.md#LMS49992) of the Civil Aviation Act 2023.
 
 <details><summary>Amendment history</summary>
 
 - Section 445A: inserted, on 1 November 2010, by [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/42-civil-aviation-cape-town-convention-and-other-matters-amendment-act-2010.md) of the Civil Aviation (Cape Town Convention and Other Matters) Amendment Act 2010 (2010 No 42).
+- Section 445A(1): amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
+- Section 445A(2) **Aircraft protocol**: amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
+- Section 445A(2) **Cape Town Convention**: amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 
 </details>
 
@@ -8797,6 +8800,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 Insolvency (Maximum Priority Amount) Order 2024 (SL 2024/170): [clause 3](../../../secondary-legislation/pco-drafted/2024/170-insolvency-maximum-priority-amount-order-2024.md#LMS983665)
+
+Civil Aviation Act 2023 (2023 No 10): [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163)
 
 Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5): [section 223](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749978)
 
