@@ -9,9 +9,9 @@ assent: "1975-06-26"
 
 # Ombudsmen Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2025-01-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 January 2025
+**Version as at:** 5 April 2025
 
 **Assent:** 26 June 1975
 
@@ -2004,6 +2004,8 @@ WorkSafe New Zealand
 
 Airport authorities
 
+Airport operators as defined in [section 5](../2023/10-civil-aviation-act-2023.md#LMS49500) of the Civil Aviation Act 2023
+
 Aotea Centre Board of Management
 
 Area welfare executive committees established under section 7K of the Social Security Act 1964
@@ -2102,6 +2104,7 @@ Wellington Regional Water Board
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Part 3 Airport operators as defined in section 5 of the Civil Aviation Act 2023: amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Schedule 1 Part 3 America's Cup Planning Authority: repealed, on 1 August 1990, by [section 2(2)](../1990/76-americas-cup-planning-act-repeal-act-1990.md#DLM214603) of the America's Cup (Planning) Act Repeal Act 1990 (1990 No 76).
 - Schedule 1 Part 3 Aotea Centre Board of Management: inserted, on 17 December 1985, by [section 19(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1985/9-auckland-aotea-centre-empowering-act-1985.md) of the Auckland Aotea Centre Empowering Act 1985 (1985 No 9 (L)).
 - Schedule 1 Part 3 Approved organisations under the Dog Control and Hydatids Act 1982: repealed, on 1 July 1996, by [section 79](../1996/13-dog-control-act-1996.md#DLM375484) of the Dog Control Act 1996 (1996 No 13).
@@ -2148,7 +2151,7 @@ Wellington Regional Water Board
 - Schedule 1 Part 3 Local boards within the meaning of the Local Government Act 2002: inserted, on 8 August 2014, by [section 78](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707315) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Schedule 1 Part 3 Marlborough Forestry Corporation: repealed, on 1 July 1996, by section 11(2) of the Marlborough Forestry Corporation Act Repeal Act 1996 (1996 No 2 (L)).
 - Schedule 1 Part 3 Museum of Transport and Technology Board: inserted, on 1 April 2000, by [section 28(1)](../../private/2000/1-museum-of-transport-and-technology-act-2000.md#DLM119840) of the Museum of Transport and Technology Act 2000 (2000 No 1 (P)).
-- Schedule 1 Part 3 National park board committees: repealed, on 1 April 1981, pursuant to section 72(1) of the Naitonal Parks Act 1980 (1980 No 66).
+- Schedule 1 Part 3 National park board committees: repealed, on 1 April 1981, pursuant to section 72(1) of the National Parks Act 1980 (1980 No 66).
 - Schedule 1 Part 3 National park boards: repealed, on 1 April 1981, by section 80(1) of the National Parks Act 1980 (1980 No 66).
 - Schedule 1 Part 3 National parks and reserves boards: repealed, on 10 April 1990, by [section 37](../1990/31-conservation-law-reform-act-1990.md#DLM208750) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Schedule 1 Part 3 Pest destruction boards: repealed, on 1 July 1991, by [section 25(1)](../1991/49-local-government-amendment-act-1991.md#DLM229888) of the Local Government Amendment Act 1991 (1991 No 49).
@@ -2331,6 +2334,8 @@ Education and Training Amendment Act 2023 (2023 No 45): [section 47](../2023/45-
 Inspector-General of Defence Act 2023 (2023 No 42): [section 56](../2023/42-inspector-general-of-defence-act-2023.md#LMS717728)
 
 [Ombudsmen (Spatial Planning Board) Order 2023](../../../secondary-legislation/pco-drafted/2023/73-ombudsmen-spatial-planning-board-order-2023.md#LMS825948) (SL 2023/73)
+
+Civil Aviation Act 2023 (2023 No 10): [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163)
 
 [Ombudsmen (Aroturuki Tamariki—Independent Children’s Monitor) Order 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/33-ombudsmen-aroturuki-tamarikiindependent-childrens-monitor-order-2023.md) (SL 2023/33)
 
