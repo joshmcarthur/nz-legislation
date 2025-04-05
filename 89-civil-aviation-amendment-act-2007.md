@@ -9,17 +9,21 @@ assent: "2007-09-25"
 
 # Civil Aviation Amendment Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/89-civil-aviation-amendment-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/89-civil-aviation-amendment-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/89/en/2008-04-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/89-civil-aviation-amendment-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/89-civil-aviation-amendment-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/89/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 April 2008
+**Version as at:** 5 April 2025
 
 **Assent:** 25 September 2007
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
-
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+Changes authorised by [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
 
 This Act is administered by the Ministry of Transport.
+
+<details><summary>Amendment history</summary>
+
+- Civil Aviation Amendment Act 2007: repealed, on 5 April 2025, pursuant to [section 487](../2023/10-civil-aviation-act-2023.md#LMS50161) of the Civil Aviation Act 2023 (2023 No 10).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -33,7 +37,7 @@ This Act is the Civil Aviation Amendment Act 2007.
 
 #### 2 Commencement
 
-(1) Sections [3](#DLM968800), [4(2)](#DLM968801) and [(3)](#DLM968801), [8](#DLM968813), [12(2)](#DLM968819), [13](#DLM968830), [14(1)](#DLM968831), [16](#DLM968842), [17](#DLM968843), and [19(1)](#DLM968849), and [(2)](#DLM968849) come into force on the day after the date on which this Act receives the Royal assent.
+(1) [Sections 3](#DLM968800), [4(2) and (3)](#DLM968801), [8](#DLM968813), [12(2)](#DLM968819), [13](#DLM968830), [14(1)](#DLM968831), [16](#DLM968842), [17](#DLM968843), and [19(1)](#DLM968849), and (2) come into force on the day after the date on which this Act receives the Royal assent.
 
 RA 2007-09-26
 
@@ -47,7 +51,7 @@ OIC SR 2007/404 2008-01-18
 
 OIC SR 2008/62 2008-04-11
 
-[ss 4(4), 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
+[ss 4(4), 5](#DLM968801)
 
 OIC
 
@@ -55,8 +59,8 @@ OIC
 
 <details><summary>Amendment history</summary>
 
-- Section 2(2): sections 7, 9 to 11, 14(2), 15, and 19(3), and Part 2 of the Schedule brought into force, on 18 January 2008, by the [Civil Aviation Amendment Act 2007 Commencement Order 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/404-civil-aviation-amendment-act-2007-commencement-order-2007.md) (SR 2007/404).
-- Section 2(2): sections 4(4) and 5 brought into force, on 11 April 2008, by the [Civil Aviation Amendment Act 2007 Commencement Order 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/62-civil-aviation-amendment-act-2007-commencement-order-2008.md) (SR 2008/62).
+- Section 2(2): sections 7, 9 to 11, 14(2), 15, and 19(3), and Part 2 of the Schedule brought into force, on 18 January 2008, by [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/404-civil-aviation-amendment-act-2007-commencement-order-2007.md) of the Civil Aviation Amendment Act 2007 Commencement Order 2007 (SR 2007/404).
+- Section 2(2): sections 4(4) and 5 brought into force, on 11 April 2008, by [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/62-civil-aviation-amendment-act-2007-commencement-order-2008.md) of the Civil Aviation Amendment Act 2007 Commencement Order 2008 (SR 2008/62).
 
 </details>
 
@@ -64,13 +68,13 @@ OIC
 
 #### 3 Principal Act amended
 
-Sections [4 to 17](#DLM968801) amend the Civil Aviation Act 1990.
+[Sections 4 to 17](#DLM968801) amend the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md).
 
 <a id="DLM968801"></a>
 
 #### 4 Interpretation
 
-(1) Section 2 is amended by inserting the following definitions in their appropriate alphabetical order:
+(1) [Section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) is amended by inserting the following definitions in their appropriate alphabetical order:
 
 > **foreign in-flight security officer** means an enforcement officer or authorised person from a country other than New Zealand who is—
 >
@@ -79,21 +83,15 @@ Sections [4 to 17](#DLM968801) amend the Civil Aviation Act 1990.
 >
 > **in-flight security officer** means a member of the police authorised under section 15A of the Aviation Crimes Act 1972
 
-.
-
-(2) Section 2 is amended by inserting the following definition in its appropriate alphabetical order:
+(2) [Section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) is amended by inserting the following definition in its appropriate alphabetical order:
 
 > **security enhanced area** means an area that the Director has declared to be a security enhanced area under section 84(1A)
 
-.
-
-(3) Section 2 is amended by inserting the following definition in its appropriate alphabetical order:
+(3) [Section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) is amended by inserting the following definition in its appropriate alphabetical order:
 
 > **sterile area** means the area at an aerodrome, between the passenger inspection and screening station and the aircraft, into which access is strictly controlled
 
-.
-
-(4) Section 2 is amended by adding the following subsection as subsection (2):
+(4) [Section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) is amended by adding the following subsection as subsection (2):
 
 > (2) For the purposes of this Act, an aviation identity card issued or approved by the Director under any regulations or rules made under this Act is not an aviation document.
 
@@ -101,13 +99,13 @@ Sections [4 to 17](#DLM968801) amend the Civil Aviation Act 1990.
 
 #### 5 General requirements for participants in civil aviation system
 
-Section 12(2) is amended by inserting “or regulations” after “rules”.
+[Section 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) is amended by inserting “or regulations” after “rules”.
 
 <a id="DLM968811"></a>
 
 #### 6 Rules relating to safety and security
 
-Section 29 is amended by adding the following paragraph:
+[Section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) is amended by adding the following paragraph:
 
 > - (e) rules providing for in-flight safety and security, including, but not limited to, the following:
 >   - (i) the possession, carriage, and use of an item, being a firearm, weapon, ammunition, or any other equipment, by an in-flight security officer on board an aircraft operated by an operator certified under Part 119 of the Civil Aviation Rules:
@@ -117,11 +115,11 @@ Section 29 is amended by adding the following paragraph:
 
 #### 7 Security area offences
 
-(1) The heading to section 54 is amended by inserting “**and security enhanced area**” after “**area**”.
+(1) The heading to [section 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) is amended by inserting “**and security enhanced area**” after “**area**”.
 
-(2) Section 54(1) is amended by inserting “or security enhanced area” after “security area” in each place where it appears.
+(2) [Section 54(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) is amended by inserting “or security enhanced area” after “security area” in each place where it appears.
 
-(3) Section 54 is amended by repealing subsection (2) and substituting the following subsection:
+(3) [Section 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) is amended by repealing subsection (2) and substituting the following subsection:
 
 > (2) Every person who commits an offence under subsection (1) in relation to a—
 >
@@ -132,7 +130,7 @@ Section 29 is amended by adding the following paragraph:
 
 #### 8 New section 56A inserted
 
-The following section is inserted after section 56:
+The following section is inserted after [section 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md):
 
 > #### 56A Security check offences
 >
@@ -147,9 +145,9 @@ The following section is inserted after section 56:
 
 #### 9 Powers and duties of Minister to require screening
 
-(1) The heading to section 77A is amended by adding “**, searching, and seizing**”.
+(1) The heading to [section 77A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) is amended by adding “**, searching, and seizing**”.
 
-(2) Section 77A is amended by repealing subsection (1) and substituting the following subsections:
+(2) [Section 77A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) is amended by repealing subsection (1) and substituting the following subsections:
 
 > (1) The Minister may, if the Minister considers it necessary to improve or enhance aviation security to enable New Zealand to be part of a concerted international response to a threat to aviation security, or if the Minister considers it is in the public interest or national interest to do so, direct an aviation security service provider, by notice in the *Gazette*,—
 >
@@ -181,17 +179,17 @@ The following section is inserted after section 56:
 >
 > (1A) An aviation security service provider directed under subsection (1) must screen and search for any item or substance specified in the *Gazette* notice.
 
-(3) Section 77A(2) is amended by omitting “, to determine whether or not the direction is necessary to improve or enhance aviation security to enable New Zealand to be part of a concerted international response to a threat to aviation security,”.
+(3) [Section 77A(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) is amended by omitting “, to determine whether or not the direction is necessary to improve or enhance aviation security to enable New Zealand to be part of a concerted international response to a threat to aviation security,”.
 
-(4) Section 77A(2)(b) is amended by omitting “appropriate,” and substituting “appropriate and practical, other ministers,”.
+(4) [Section 77A(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) is amended by omitting “appropriate,” and substituting “appropriate and practical, other ministers,”.
 
 <a id="DLM968816"></a>
 
 #### 10 Powers and duties of Director to require screening
 
-(1) The heading to section 77B is amended by adding “**, searching, and seizing**”.
+(1) The heading to [section 77B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) is amended by adding “**, searching, and seizing**”.
 
-(2) Section 77B is amended by repealing subsection (1) and substituting the following subsections:
+(2) [Section 77B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) is amended by repealing subsection (1) and substituting the following subsections:
 
 > (1) The Director may, if he or she believes on reasonable grounds that a security risk exists, direct an aviation security service provider, by notice in the *Gazette*,—
 >
@@ -223,13 +221,13 @@ The following section is inserted after section 56:
 >
 > (1A) An aviation security service provider directed under subsection (1) must screen and search for any item or substance specified in the *Gazette* notice.
 
-(3) Section 77B(2) is amended by inserting “and practical” after “appropriate”.
+(3) [Section 77B(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) is amended by inserting “and practical” after “appropriate”.
 
 <a id="DLM968817"></a>
 
 #### 11 New section 77BA inserted
 
-The following section is inserted after section 77B:
+The following section is inserted after [section 77B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md):
 
 > #### 77BA Certain *Gazette* notices may not include security sensitive information
 >
@@ -361,11 +359,11 @@ The following section is inserted after section 77B:
 
 #### 13 Functions and duties of Aviation Security Service
 
-(1) The heading to section 80 is amended by omitting “**Functions**” and substituting “**Powers, functions,**”.
+(1) The heading to [section 80](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) is amended by omitting “**Functions**” and substituting “**Powers, functions,**”.
 
-(2) Section 80 is amended by omitting “functions” in the second place where it appears and substituting “powers, functions,”.
+(2) [Section 80](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) is amended by omitting “functions” in the second place where it appears and substituting “powers, functions,”.
 
-(3) Section 80(a)(ii) is amended by inserting “, reasonable searches, or seizures” after “screening”.
+(3) [Section 80(a)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) is amended by inserting “, reasonable searches, or seizures” after “screening”.
 
 <a id="DLM968831"></a>
 
@@ -536,28 +534,28 @@ The following section is inserted after section 77B:
 
 #### 15 Security areas
 
-(1) The heading to section 84 is amended by adding “**and security enhanced areas**”.
+(1) The heading to [section 84](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) is amended by adding “**and security enhanced areas**”.
 
-(2) Section 84(1) is amended by omitting “thereof” and substituting “of the area”.
+(2) [Section 84(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) is amended by omitting “thereof” and substituting “of the area”.
 
-(3) Section 84 is amended by inserting the following subsection after subsection (1):
+(3) [Section 84](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) is amended by inserting the following subsection after subsection (1):
 
 > (1A) The Director may declare, by appropriate notification, that an area within a security area is a security enhanced area.
 
-(4) Section 84 is amended by repealing subsection (2) and substituting the following subsection:
+(4) [Section 84](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) is amended by repealing subsection (2) and substituting the following subsection:
 
 > (2) No person other than a member of the police on official duties or an aviation security officer on official duties may enter or remain in any security area or security enhanced area unless the person is—
 >
 > - (a) wearing an airport identity card issued under the rules (or other identity document approved by the Director under the rules) and worn in accordance with the rules; and
 > - (b) authorised by the Director or the airport manager or other person having control of the area.
 
-(5) Section 84(3) is amended by inserting “or security enhanced area” after “security area” in each place where it appears.
+(5) [Section 84(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) is amended by inserting “or security enhanced area” after “security area” in each place where it appears.
 
-(6) Section 84(4) is amended by omitting “aviation security area” and substituting “security area or security enhanced area”.
+(6) [Section 84(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) is amended by omitting “aviation security area” and substituting “security area or security enhanced area”.
 
-(7) Section 84(5) is amended by inserting “or security enhanced area” after “security area” in each place where it appears.
+(7) [Section 84(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) is amended by inserting “or security enhanced area” after “security area” in each place where it appears.
 
-(8) Section 84 is amended by repealing subsection (7) and substituting the following subsections:
+(8) [Section 84](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) is amended by repealing subsection (7) and substituting the following subsections:
 
 > (7) Despite subsection (2), a passenger embarking or disembarking directly through a gateway or thoroughfare in an airport approved for that purpose by the airport manager may pass through a security area or security enhanced area fanning part of the gateway or thoroughfare without an airport identity card.
 >
@@ -567,11 +565,11 @@ The following section is inserted after section 77B:
 
 #### 16 Powers of arrest
 
-(1) The heading to section 85 is amended by adding “**and seizure of items or substances**”.
+(1) The heading to [section 85](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) is amended by adding “**and seizure of items or substances**”.
 
-(2) Section 85(1)(a) is amended by inserting “5A,” after “5,”.
+(2) [Section 85(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) is amended by inserting “5A,” after “5,”.
 
-(3) Section 85 is amended by inserting the following subsections after subsection (1):
+(3) [Section 85](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) is amended by inserting the following subsections after subsection (1):
 
 > (1A) An aviation security officer may—
 >
@@ -591,9 +589,9 @@ The following section is inserted after section 77B:
 >
 > (1D) An aviation security officer who undertakes a search under this section must, within 3 working days of the search, give the Director a written report of the search, the circumstances in which it was conducted, and the matters that gave rise to the reasonable grounds to believe required by subsection (1A)(b).
 
-(4) Section 85(3) is amended by inserting “, and any item or substance he or she seizes,” after “arrests”.
+(4) [Section 85(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) is amended by inserting “, and any item or substance he or she seizes,” after “arrests”.
 
-(5) Section 85 is amended by adding the following subsection:
+(5) [Section 85](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) is amended by adding the following subsection:
 
 > (4) An aviation security officer may seize an item or substance in the possession of a person that the aviation security officer arrests if the aviation security officer has reasonable grounds to believe that the item or substance is evidence of an offence against an enactment specified in subsection (1).
 
@@ -601,19 +599,15 @@ The following section is inserted after section 77B:
 
 #### 17 Regulations
 
-(1) Section 100(1) is amended by inserting the following paragraph after paragraph (b):
+(1) [Section 100(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) is amended by inserting the following paragraph after paragraph (b):
 
 > - (ba) prescribing those breaches of regulations made under paragraph (ee) that constitute offences under this Act:
 
-.
-
-(2) Section 100(1) is amended by inserting the following paragraph after paragraph (c):
+(2) [Section 100(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) is amended by inserting the following paragraph after paragraph (c):
 
 > - (ca) prescribing those breaches of regulations made under paragraph (ee) that constitute infringement offences against this Act:
 
-.
-
-(3) Section 100(1) is amended by inserting the following paragraph after paragraph (ed):
+(3) [Section 100(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) is amended by inserting the following paragraph after paragraph (ed):
 
 > - (ee) assisting aviation security, including (but not limited to)—
 >   - (i) the specification and application of security controls for—
@@ -627,9 +621,7 @@ The following section is inserted after section 77B:
 >     - (A) rule made under section 28, 29, 29A, or 30; or
 >     - (B) direction made under section 77A:
 
-.
-
-(4) Section 100 is amended by adding the following subsections:
+(4) [Section 100](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) is amended by adding the following subsections:
 
 > (3) To the extent that a rule made under section 28, 29, 29A, or 30 or a direction made under section 77A is inconsistent with a regulation made under subsection (1)(ee), the rule or direction is subject to the regulation.
 >
@@ -641,21 +633,17 @@ The following section is inserted after section 77B:
 
 #### 18 Consequential amendments to Arms Act 1983
 
-(1) This section consequentially amends the Arms Act 1983.
+(1) This section consequentially amends the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md).
 
-(2) Section 2 is amended by inserting the following definitions in their appropriate alphabetical order:
+(2) [Section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) is amended by inserting the following definitions in their appropriate alphabetical order:
 
 > **foreign in-flight security officer** has the same meaning as in section 2 of the Civil Aviation Act 1990
 >
 > **in-flight security officer** has the same meaning as in section 2 of the Civil Aviation Act 1990
 
-.
-
-(3) Section 3(2)(a) is amended by adding “; or” and the following subparagraph:
+(3) [Section 3(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) is amended by adding “; or” and the following subparagraph:
 
 > - (viii) an in-flight security officer or a foreign in-flight security officer:
-
-.
 
 OIC
 
@@ -667,21 +655,21 @@ OIC
 
 (1) This section consequentially amends the Civil Aviation Rules.
 
-(2) The Civil Aviation Rules specified in Part [1](#DLM968851) of the Schedule are amended in the manner indicated in that Part of the Schedule.
+(2) The Civil Aviation Rules specified in [Part 1](#DLM968851) of the Schedule are amended in the manner indicated in that Part of the Schedule.
 
-(3) The Civil Aviation Rules specified in Part [2](#DLM968856) of the Schedule are amended in the manner indicated in that Part of the Schedule.
+(3) The Civil Aviation Rules specified in [Part 2](#DLM968856) of the Schedule are amended in the manner indicated in that Part of the Schedule.
 
-(4) The Civil Aviation Rules specified in Part [3](#DLM968883) of the Schedule are amended in the manner indicated in that Part of the Schedule.
+(4) The Civil Aviation Rules specified in [Part 3](#DLM968883) of the Schedule are amended in the manner indicated in that Part of the Schedule.
 
 <a id="DLM968850"></a>
 
 ## Schedule Consequential amendments to Civil Aviation Rules
 
-s [19](#DLM968849)
+[s 19](#DLM968849)
 
 <a id="DLM968851"></a>
 
-### 1 Rules amended on day after date on which Act receives Royal assent
+### Part 1 Rules amended on day after date on which Act receives Royal assent
 
 <a id="DLM968852"></a>
 
@@ -718,7 +706,7 @@ Appendix A.8: revoke.
 
 <a id="DLM968856"></a>
 
-### 2 Rules amended when specified by Order in Council
+### Part 2 Rules amended when specified by Order in Council
 
 <a id="DLM968857"></a>
 
@@ -938,7 +926,7 @@ Appendix A: add:
 
 <a id="DLM968883"></a>
 
-### 3 Rules amended when specified by Order in Council
+### Part 3 Rules amended when specified by Order in Council
 
 <a id="DLM968884"></a>
 
@@ -1011,17 +999,19 @@ Add:
 
 Appendix A.4(1): insert “(other than in-flight security officers authorised by the Commissioner of Police and foreign in-flight security officers authorised by the Director)” after “person”.
 
-**Notes**
+**Consolidation notes**
 
 ### 1 General
 
-This is an eprint of the Civil Aviation Amendment Act 2007. It incorporates all the amendments to the Civil Aviation Amendment Act 2007 as at 11 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 5 November 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is a consolidation of the Civil Aviation Amendment Act 2007 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-### 2 About this eprint
+### 2 About this consolidation
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This consolidation is not an official version of the legislation under [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+### 3 Amendments incorporated in this consolidation
+
+Civil Aviation Act 2023 (2023 No 10): [section 487](../2023/10-civil-aviation-act-2023.md#LMS50161)
 
 [Civil Aviation Amendment Act 2007 Commencement Order 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/62-civil-aviation-amendment-act-2007-commencement-order-2008.md) (SR 2008/62)
 
