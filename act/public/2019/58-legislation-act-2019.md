@@ -9,9 +9,9 @@ assent: "2019-10-28"
 
 # Legislation Act 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/58-legislation-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/58-legislation-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/58-legislation-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/58/en/2024-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/58-legislation-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/58-legislation-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/58-legislation-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/58/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2024
+**Version as at:** 5 April 2025
 
 **Assent:** 28 October 2019
 
@@ -2325,7 +2325,7 @@ If secondary legislation to which this subpart applies is not confirmed on or be
 
 (2) Subsection (1)(a) does not apply to any of the following:
 
-- (a) levies to which [section 42C(3) or (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990 applies; or
+- (a) *\[Repealed\]*
 - (b) orders made under [section 5(1)](../1976/71-energy-resources-levy-act-1976.md#DLM439852) of the Energy Resources Levy Act 1976; or
 - (c) fees or charges to which [section 270(4) to (6)](../1998/110-land-transport-act-1998.md#DLM2214276) of the Land Transport Act 1998 applies; or
 - (d) levy rates set by regulations made under [section 41(1)(e)](../2008/89-waste-minimisation-act-2008.md#DLM1154618) of the Waste Minimisation Act 2008.
@@ -2333,6 +2333,12 @@ If secondary legislation to which this subpart applies is not confirmed on or be
 (3) However, this section does not apply if the unconfirmed legislation is made under an empowering provision listed in [Part 2](#DLM7298611) of Schedule 4.
 
 2012 No 119 [ss 47G–47I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 125(2)(a): repealed, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
+
+</details>
 
 <a id="DLM7298448"></a>
 
@@ -3579,13 +3585,17 @@ A failure to comply with this schedule does not invalidate secondary legislation
 | [Section 167(1](../1999/93-animal-products-act-1999.md#DLM36133)) (for the purposes of [section 38(2)(b)](../1999/93-animal-products-act-1999.md#DLM34391) or [60](../1999/93-animal-products-act-1999.md#DLM34835)) |  |  | Exemption applies |
 | **Child Poverty Reduction Act 2018** |  |  |  |
 | [Section 6](../2018/57-child-poverty-reduction-act-2018.md#LMS8363) (in combination with [section 34](../2018/57-child-poverty-reduction-act-2018.md#LMS8395)) |  |  | Exemption applies |
-| **Civil Aviation Act 1990** |  |  |  |
-| [Section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) | **Exemption ground**<br>Compliance is inappropriate for reasons of security. | Exemption applies if exemption ground is met |  |
-| [Section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) | **Exemption ground**<br>Compliance is inappropriate for reasons of security. | Exemption applies if exemption ground is met |  |
-| [Section 34A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) | **Exemption ground**<br>Compliance is inappropriate for reasons of security. | Exemption applies if exemption ground is met |  |
-| [Section 77A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) | **Exemption ground**<br>Compliance would prejudice the national security interests of New Zealand. | Exemption applies if exemption ground is met |  |
-| [Section 77B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) | **Exemption ground**<br>Compliance would prejudice the national security interests of New Zealand. | Exemption applies if exemption ground is met |  |
-| [Section 107(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) |  |  | Exemption applies |
+| **Civil Aviation Act 2023** |  |  |  |
+| [Section 52](../2023/10-civil-aviation-act-2023.md#LMS50073) | **Exemption ground**<br>Compliance is inappropriate for reasons of security. | Exemption applies if exemption ground is met |  |
+| [Section 63](../2023/10-civil-aviation-act-2023.md#LMS50092) | **Exemption ground**<br>Compliance is inappropriate for reasons of security. | Exemption applies if exemption ground is met |  |
+| [Section 64](../2023/10-civil-aviation-act-2023.md#LMS50081) | **Exemption ground**<br>Compliance is inappropriate for reasons of security. | Exemption applies if exemption ground is met |  |
+| [Section 67](../2023/10-civil-aviation-act-2023.md#LMS50086) | **Exemption ground**<br>Compliance is inappropriate for reasons of security. | Exemption applies if exemption ground is met |  |
+| [Section 70](../2023/10-civil-aviation-act-2023.md#LMS448137) | **Exemption ground**<br>Compliance is inappropriate for reasons of security. | Exemption applies if exemption ground is met |  |
+| [Section 152](../2023/10-civil-aviation-act-2023.md#LMS49696) | **Exemption ground**<br>Compliance would prejudice the national security interests of New Zealand. | Exemption applies if exemption ground is met |  |
+| [Section 154](../2023/10-civil-aviation-act-2023.md#LMS49698) | **Exemption ground**<br>Compliance would prejudice the national security interests of New Zealand. | Exemption applies if exemption ground is met |  |
+| [Section 322(1)(b)](../2023/10-civil-aviation-act-2023.md#LMS334951) | **Exemption ground**<br>Compliance would prejudice the national security interests of New Zealand. | Exemption applies if exemption ground is met |  |
+| [Section 430](../2023/10-civil-aviation-act-2023.md#LMS402873) (where transport instrument provided for by rule made under [s 52](../2023/10-civil-aviation-act-2023.md#LMS50073), [63](../2023/10-civil-aviation-act-2023.md#LMS50092), [67](../2023/10-civil-aviation-act-2023.md#LMS50086), or [70](../2023/10-civil-aviation-act-2023.md#LMS448137)) | **Exemption ground**<br>Compliance would prejudice the national security interests of New Zealand. | Exemption applies if exemption ground is met |  |
+| [Section 436](../2023/10-civil-aviation-act-2023.md#LMS49995) |  |  | Exemption applies |
 | **Civil Defence Emergency Management Act 2002** |  |  |  |
 | [Section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) |  |  | Exemption applies |
 | **Commerce Act 1986** |  |  |  |
@@ -3666,6 +3676,7 @@ A failure to comply with this schedule does not invalidate secondary legislation
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3: amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Schedule 3: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Schedule 3: amended, on 6 April 2023, by [section 163(2)](../2023/14-organic-products-and-production-act-2023.md#LMS538135) of the Organic Products and Production Act 2023 (2023 No 14).
 
@@ -3790,6 +3801,8 @@ Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
 Organic Products and Production Act 2023 (2023 No 14): [section 163](../2023/14-organic-products-and-production-act-2023.md#LMS538135)
+
+Civil Aviation Act 2023 (2023 No 10): [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163)
 
 Statutes Amendment Act 2022 (2022 No 75): [Part 22](../2022/75-statutes-amendment-act-2022.md#LMS600163)
 
