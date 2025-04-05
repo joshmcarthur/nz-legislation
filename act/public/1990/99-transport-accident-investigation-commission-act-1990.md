@@ -9,9 +9,9 @@ assent: "1990-08-08"
 
 # Transport Accident Investigation Commission Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/99-transport-accident-investigation-commission-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/99-transport-accident-investigation-commission-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/99-transport-accident-investigation-commission-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/99/en/2023-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/99-transport-accident-investigation-commission-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/99-transport-accident-investigation-commission-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/99-transport-accident-investigation-commission-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/99/en/2025-04-05B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 April 2023
+**Version as at:** 5 April 2025
 
 **Assent:** 8 August 1990
 
@@ -60,13 +60,13 @@ In this Part, unless the context otherwise requires,—
 
 **accident**,—
 
-- (a) in relation to aviation, has the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990; and
+- (a) in relation to aviation, has the same meaning as in [section 6](../2023/10-civil-aviation-act-2023.md#LMS49502) of the Civil Aviation Act 2023; and
 - (b) in relation to rail transport, has the same meaning as in [section 4(1)](../2005/37-railways-act-2005.md#DLM341575) of the Railways Act 2005; and
 - (c) in relation to maritime transport, has the same meaning as in [section 2(1)](../1994/104-maritime-transport-act-1994.md#DLM334667) of the Maritime Transport Act 1994
 
-**aeronautical product** has the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990
+**aeronautical product** has the same meaning as in [section 5](../2023/10-civil-aviation-act-2023.md#LMS49500) of the Civil Aviation Act 2023
 
-**Civil Aviation Authority** means the Civil Aviation Authority of New Zealand established by [section 72A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990
+**Civil Aviation Authority** means the Civil Aviation Authority of New Zealand continued by [section 20](../2023/10-civil-aviation-act-2023.md#LMS50100) of the Civil Aviation Act 2023
 
 **Commission** means the Transport Accident Investigation Commission established under this Act
 
@@ -80,7 +80,7 @@ In this Part, unless the context otherwise requires,—
 
 **incident**,—
 
-- (a) in relation to aviation, has the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990; and
+- (a) in relation to aviation, has the same meaning as in [section 5](../2023/10-civil-aviation-act-2023.md#LMS49500) of the Civil Aviation Act 2023; and
 - (b) in relation to rail transport, has the same meaning as in [section 4(1)](../2005/37-railways-act-2005.md#DLM341575) of the Railways Act 2005; and
 - (c) in relation to maritime transport, has the same meaning as in [section 2(1)](../1994/104-maritime-transport-act-1994.md#DLM334667) of the Maritime Transport Act 1994
 
@@ -103,13 +103,17 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 2 **accident**: substituted, on 1 April 1993, by section 2 of the Transport Accident Investigation Commission Amendment Act 1992 (1992 No 112).
+- Section 2 **accident** paragraph (a): amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 2 **accident** paragraph (b): substituted, on 20 July 2005, by [section 103(3)](../2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
 - Section 2 **accident** paragraph (c): added, on 1 February 1995, by [section 203](../1994/104-maritime-transport-act-1994.md#DLM336920) of the Maritime Transport Act 1994 (1994 No 104).
 - Section 2 **aeronautical product**: inserted, on 1 February 1995, by [section 203](../1994/104-maritime-transport-act-1994.md#DLM336920) of the Maritime Transport Act 1994 (1994 No 104).
+- Section 2 **aeronautical product**: amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 2 **Authority**: repealed, on 1 February 1995, by [section 203](../1994/104-maritime-transport-act-1994.md#DLM336920) of the Maritime Transport Act 1994 (1994 No 104).
 - Section 2 **Civil Aviation Authority**: inserted, on 1 February 1995, by [section 203](../1994/104-maritime-transport-act-1994.md#DLM336920) of the Maritime Transport Act 1994 (1994 No 104).
+- Section 2 **Civil Aviation Authority**: amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 2 **Convention**: inserted, on 28 November 1991, by [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/116-civil-aviation-amendment-act-1991.md) of the Civil Aviation Amendment Act 1991 (1991 No 116).
 - Section 2 **incident**: substituted, on 1 April 1993, by section 2 of the Transport Accident Investigation Commission Amendment Act 1992 (1992 No 112).
+- Section 2 **incident** paragraph (a): amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 2 **incident** paragraph (b): substituted, on 20 July 2005, by [section 103(3)](../2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
 - Section 2 **incident** paragraph (c): added, on 1 February 1995, by [section 203](../1994/104-maritime-transport-act-1994.md#DLM336920) of the Maritime Transport Act 1994 (1994 No 104).
 - Section 2 **Land Transport Authority**: substituted, on 1 December 2004, by [section 19(1)](../2004/97-land-transport-management-amendment-act-2004.md#DLM321838) of the Land Transport Management Amendment Act 2004 (2004 No 97).
@@ -260,7 +264,7 @@ The provisions of the [Schedule](#DLM3695405) shall apply in relation to the Com
 - (d) if requested by the Minister, to deliver a written report on each investigation to the Minister, including any recommendations for changes and improvements that it considers will ensure the avoidance of accidents and incidents in the future:
 - (e) to co-operate and co-ordinate with other accident investigation organisations overseas, including taking evidence on their behalf:
 - (f) where—
-  - (i) a notification under [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990; or
+  - (i) a notification under [section 50](../2023/10-civil-aviation-act-2023.md#LMS446834) of the Civil Aviation Act 2023; or
   - (ii) a notification under [section 13(4)](../2005/37-railways-act-2005.md#DLM342275) of the Railways Act 2005; or
   - (iii) a notification under [section 60](../1994/104-maritime-transport-act-1994.md#DLM335742) of the Maritime Transport Act 1994—
 
@@ -278,6 +282,7 @@ The provisions of the [Schedule](#DLM3695405) shall apply in relation to the Com
 - Section 8(2)(f): substituted, on 1 February 1995, by [section 203](../1994/104-maritime-transport-act-1994.md#DLM336920) of the Maritime Transport Act 1994 (1994 No 104).
 - Section 8(2)(f): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 8(2)(f): amended, on 1 July 2005, by [section 11(3)](../2004/98-maritime-transport-amendment-act-2004.md#DLM322600) of the Maritime Transport Amendment Act 2004 (2004 No 98).
+- Section 8(2)(f)(i): amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 8(2)(f)(ii): amended, on 20 July 2005, by [section 103(3)](../2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
 - Section 8(3): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
@@ -409,7 +414,7 @@ The Commission shall notify the Civil Aviation Authority, the New Zealand Transp
 
 #### 13 Accidents to be investigated
 
-(1) As soon as practicable after an accident or incident has been notified to the Commission under [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990 or [section 13(4)](../2005/37-railways-act-2005.md#DLM342275) of the Railways Act 2005 or [section 60](../1994/104-maritime-transport-act-1994.md#DLM335742) of the Maritime Transport Act 1994, the Commission shall investigate the accident or incident if,—
+(1) As soon as practicable after an accident or incident has been notified to the Commission under [section 50](../2023/10-civil-aviation-act-2023.md#LMS446834) of the Civil Aviation Act 2023 or [section 13(4)](../2005/37-railways-act-2005.md#DLM342275) of the Railways Act 2005 or [section 60](../1994/104-maritime-transport-act-1994.md#DLM335742) of the Maritime Transport Act 1994, the Commission shall investigate the accident or incident if,—
 
 - (a) *\[Repealed\]*
 - (b) the Commission believes that the circumstances of the accident or incident have, or are likely to have, significant implications for transport safety, or may allow the Commission to establish findings or make recommendations which may increase transport safety; or
@@ -425,11 +430,11 @@ unless the Minister directs the Commission to investigate that accident or incid
 
 (3) The duty to investigate an accident or incident referred to in subsection (1) shall include the power to investigate any aviation, maritime, or rail accident or incident that involves any combination of military and non-military persons, transport related things, or transport related services.
 
-(4) The Commission may investigate such additional accidents or incidents notified to it in accordance with [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990 or [section 13(4)](../2005/37-railways-act-2005.md#DLM342275) of the Railways Act 2005 or [section 60](../1994/104-maritime-transport-act-1994.md#DLM335742) of the Maritime Transport Act 1994 as it deems necessary.
+(4) The Commission may investigate such additional accidents or incidents notified to it in accordance with [section 50](../2023/10-civil-aviation-act-2023.md#LMS446834) of the Civil Aviation Act 2023 or [section 13(4)](../2005/37-railways-act-2005.md#DLM342275) of the Railways Act 2005 or [section 60](../1994/104-maritime-transport-act-1994.md#DLM335742) of the Maritime Transport Act 1994 as it deems necessary.
 
-(5) If an accident or incident has not been notified to the Commission in accordance with [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990 or [section 13(4)](../2005/37-railways-act-2005.md#DLM342275) of the Railways Act 2005 or [section 60](../1994/104-maritime-transport-act-1994.md#DLM335742) of the [Maritime Transport Act 1994](../1994/104-maritime-transport-act-1994.md#DLM334659), and the accident or incident is one that the Commission would investigate under paragraph (a) or paragraph (b) of subsection (1) if it were so notified, the Commission may commence an investigation of the accident or incident.
+(5) If an accident or incident has not been notified to the Commission in accordance with [section 50](../2023/10-civil-aviation-act-2023.md#LMS446834) of the Civil Aviation Act 2023 or [section 13(4)](../2005/37-railways-act-2005.md#DLM342275) of the Railways Act 2005 or [section 60](../1994/104-maritime-transport-act-1994.md#DLM335742) of the Maritime Transport Act 1994, and the accident or incident is one that the Commission would investigate under paragraph (a) or paragraph (b) of subsection (1) if it were so notified, the Commission may commence an investigation of the accident or incident.
 
-(6) Where an accident or incident has not been notified to the Commission in accordance with [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990 or [section 13(4)](../2005/37-railways-act-2005.md#DLM342275) of the Railways Act 2005 or [section 60](../1994/104-maritime-transport-act-1994.md#DLM335742) of the Maritime Transport Act 1994, the Minister may,—
+(6) Where an accident or incident has not been notified to the Commission in accordance with [section 50](../2023/10-civil-aviation-act-2023.md#LMS446834) of the Civil Aviation Act 2023 or [section 13(4)](../2005/37-railways-act-2005.md#DLM342275) of the Railways Act 2005 or [section 60](../1994/104-maritime-transport-act-1994.md#DLM335742) of the Maritime Transport Act 1994, the Minister may,—
 
 - (a) where the Commission has decided not to investigate the accident or incident under subsection (5); or
 - (b) where the accident is one that the Minister would direct the Commission to investigate under subsection (2) if the accident had been notified to the Commission,—
@@ -443,11 +448,15 @@ direct the Commission to investigate the accident or incident, and in any such c
 <details><summary>Amendment history</summary>
 
 - Section 13: substituted, on 13 August 1996, by section 5 of the Transport Accident Investigation Commission Amendment Act 1996 (1996 No 92).
+- Section 13(1): amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 13(1): amended, on 20 July 2005, by [section 103(3)](../2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
 - Section 13(1)(a): repealed, on 10 September 1999, by [section 5](../1999/113-transport-accident-investigation-commission-amendment-act-1999.md#DLM43031) of the Transport Accident Investigation Commission Amendment Act 1999 (1999 No 113).
 - Section 13(3): amended, on 20 July 2005, by [section 103(3)](../2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
+- Section 13(4): amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 13(4): amended, on 20 July 2005, by [section 103(3)](../2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
+- Section 13(5): amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 13(5): amended, on 20 July 2005, by [section 103(3)](../2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
+- Section 13(6): amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 13(6): amended, on 20 July 2005, by [section 103(3)](../2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
 - Section 13(7): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 13(7): amended, on 1 July 2005, by [section 11(3)](../2004/98-maritime-transport-amendment-act-2004.md#DLM322600) of the Maritime Transport Amendment Act 2004 (2004 No 98).
@@ -510,6 +519,20 @@ direct the Commission to investigate the accident or incident, and in any such c
 
 For the purposes of this Part, unless the context otherwise requires,—
 
+**cockpit video recorder**, in relation to an aircraft, means—
+
+- (a) a cockpit video recorder that is required to be installed in any aircraft (whether or not it is required to be installed in that aircraft) for the purpose of complementing an accident or incident investigation; or
+- (b) any other video recording device approved for installation under rules made under the [Civil Aviation Act 2023](../2023/10-civil-aviation-act-2023.md#LMS49344) and installed for the purpose of complementing an accident or incident investigation
+
+**cockpit video recording** means a video recording on or from a cockpit video recorder
+
+**cockpit voice recorder**, in relation to an aircraft, means—
+
+- (a) a cockpit voice recorder that is required to be installed in any aircraft (whether or not it is required to be installed in that aircraft) for the purpose of complementing an accident or incident investigation; or
+- (b) any other voice recording device approved for installation under rules made under the [Civil Aviation Act 2023](../2023/10-civil-aviation-act-2023.md#LMS49344) and installed for the purpose of complementing an accident or incident investigation
+
+**cockpit voice recording** means a voice recording on or from a cockpit voice recorder
+
 **disclose**, in relation to a record referred to in this Part, includes—
 
 - (a) relating the whole or part of the contents of the record orally; and
@@ -531,6 +554,10 @@ and **disclosed** and **disclosure** have corresponding meanings
 <details><summary>Amendment history</summary>
 
 - Section 14A: inserted, on 10 September 1999, by [section 7](../1999/113-transport-accident-investigation-commission-amendment-act-1999.md#DLM43033) of the Transport Accident Investigation Commission Amendment Act 1999 (1999 No 113).
+- Section 14A **cockpit video recorder**: inserted, on 5 April 2025, by [section 481](../2023/10-civil-aviation-act-2023.md#LMS497662) of the Civil Aviation Act 2023 (2023 No 10).
+- Section 14A **cockpit video recording**: inserted, on 5 April 2025, by [section 481](../2023/10-civil-aviation-act-2023.md#LMS497662) of the Civil Aviation Act 2023 (2023 No 10).
+- Section 14A **cockpit voice recorder**: inserted, on 5 April 2025, by [section 481](../2023/10-civil-aviation-act-2023.md#LMS497662) of the Civil Aviation Act 2023 (2023 No 10).
+- Section 14A **cockpit voice recording**: inserted, on 5 April 2025, by [section 481](../2023/10-civil-aviation-act-2023.md#LMS497662) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 14A **proceedings** paragraph (a)(i): amended, on 1 July 2009, by [section 81](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034362) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 14A **proceedings** paragraph (b): amended, on 5 April 2023, by [section 36](../2023/8-coroners-amendment-act-2023.md#LMS737324) of the Coroners Amendment Act 2023 (2023 No 8).
 - Section 14A **proceedings** paragraph (e): amended, on 27 August 2013, by [section 39](../2013/60-inquiries-act-2013.md#DLM1566190) of the Inquiries Act 2013 (2013 No 60).
@@ -668,13 +695,13 @@ and **disclosed** and **disclosure** have corresponding meanings
 
 (4) Only the following persons are permitted to be present at the hearing of an application under this section:
 
-- (a) the Judge or Master and officers of the court:
+- (a) the Judge or Associate Judge of the High Court and officers of the court:
 - (b) the applicant and the applicant's counsel:
 - (c) other parties to the proceedings to which the application relates (or intended parties in the case of an application under [section 14E](#DLM221865)) and their counsel:
 - (d) witnesses:
 - (e) any person referred to in subsection (3).
 
-(5) The Judge or Master may exclude any witness or person referred to in subsection (3) from any part of the hearing of the application.
+(5) The Judge or Associate Judge of the High Court may exclude any witness or person referred to in subsection (3) from any part of the hearing of the application.
 
 (6) The court may adjourn the hearing of an application under [section 14E](#DLM221865) or [section 14F](#DLM221868) at any time if it appears to the court, on the application of any person or on the court's own motion, that the making of a disclosure order will prejudice any investigation into an accident or incident that is being undertaken by the Commission.
 
@@ -685,6 +712,8 @@ and **disclosed** and **disclosure** have corresponding meanings
 <details><summary>Amendment history</summary>
 
 - Section 14G: inserted, on 10 September 1999, by [section 7](../1999/113-transport-accident-investigation-commission-amendment-act-1999.md#DLM43033) of the Transport Accident Investigation Commission Amendment Act 1999 (1999 No 113).
+- Section 14G(4)(a): editorial change made by the PCO, on 29 April 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(c)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 14G(5): editorial change made by the PCO, on 29 April 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(c)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 14G(8): added, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
 </details>
@@ -712,12 +741,13 @@ and **disclosed** and **disclosure** have corresponding meanings
 (2) Despite subsection (1), a person may publish—
 
 - (a) the names and addresses of the parties:
-- (b) the name of the presiding Judge or Master:
+- (b) the name of the presiding Judge or Associate Judge of the High Court:
 - (c) the order made by the court.
 
 <details><summary>Amendment history</summary>
 
 - Section 14I: inserted, on 10 September 1999, by [section 7](../1999/113-transport-accident-investigation-commission-amendment-act-1999.md#DLM43033) of the Transport Accident Investigation Commission Amendment Act 1999 (1999 No 113).
+- Section 14I(2)(b): editorial change made by the PCO, on 29 April 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(c)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 
 </details>
 
@@ -1448,6 +1478,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Civil Aviation Act 2023 (2023 No 10): [sections 481](../2023/10-civil-aviation-act-2023.md#LMS497662), [486](../2023/10-civil-aviation-act-2023.md#LMS50163)
 
 Coroners Amendment Act 2023 (2023 No 8): [section 36](../2023/8-coroners-amendment-act-2023.md#LMS737324)
 
