@@ -9,9 +9,9 @@ assent: "2018-03-29"
 
 # Customs and Excise Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/4-customs-and-excise-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/4-customs-and-excise-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/4-customs-and-excise-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/4/en/2023-06-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/4-customs-and-excise-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/4-customs-and-excise-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/4-customs-and-excise-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/4/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 June 2023
+**Version as at:** 5 April 2025
 
 **Assent:** 29 March 2018
 
@@ -1798,7 +1798,7 @@ The chief executive may, at any time, require an applicant to provide any furthe
 (1) In determining whether an applicant is a fit and proper person to be granted a licence for an area, the chief executive may consider any of the following:
 
 - (a) any serious or repeated failure by the applicant to comply with this Act or the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622):
-- (b) any conviction of the applicant for an offence under the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221), the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300), the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), the [Wine Act 2003](../2003/114-wine-act-2003.md#DLM222446), or the [Maritime Transport Act 1994](../1994/104-maritime-transport-act-1994.md#DLM334659):
+- (b) any conviction of the applicant for an offence under the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221), the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300), the [Civil Aviation Act 2023](../2023/10-civil-aviation-act-2023.md#LMS49344), the [Wine Act 2003](../2003/114-wine-act-2003.md#DLM222446), or the [Maritime Transport Act 1994](../1994/104-maritime-transport-act-1994.md#DLM334659):
 - (c) any current or previous bankruptcy of the applicant under the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) or the [Insolvency Act 2006](../2006/55-insolvency-act-2006.md#DLM385298):
 - (d) any conviction of the applicant, in New Zealand or in another country, for an offence involving dishonesty or drugs:
 - (e) whether the applicant is or has been prohibited, under [section 382](../1993/105-companies-act-1993.md#DLM323249), [383](../1993/105-companies-act-1993.md#DLM323252), [385](../1993/105-companies-act-1993.md#DLM323259), or [386A](../1993/105-companies-act-1993.md#DLM323263) of the Companies Act 1993, from being a director or a promoter of, or from taking part in the management of, a company:
@@ -1806,6 +1806,12 @@ The chief executive may, at any time, require an applicant to provide any furthe
 - (g) any other matters that the chief executive considers relevant.
 
 (2) In subsection (1)(a) to (e), references to the applicant include references to any of the applicant's directors or senior managers.
+
+<details><summary>Amendment history</summary>
+
+- Section 60(1)(b): amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
+
+</details>
 
 <a id="DLM7039266"></a>
 
@@ -1984,15 +1990,24 @@ Duty is immediately due and payable on all goods within a Customs-controlled are
 - (a) provide and maintain any operating areas, accommodation, facilities, buildings, equipment, or storage that the chief executive considers reasonably necessary and suitable for Customs to carry out any of its functions under this Act:
 - (b) store goods subject to the control of Customs in any manner and location that the chief executive considers appropriate.
 
+(1A) The chief executive must, when considering for the purpose of subsection (1) what is reasonably necessary and suitable at an airport, have regard to any regulatory airport spatial undertaking given by the airport operator under [subpart 3](../2023/10-civil-aviation-act-2023.md#LMS438871) of Part 7 of the Civil Aviation Act 2023 that is in effect.
+
 (2) A licensee who is dissatisfied with a requirement imposed by the chief executive under subsection (1) may, within 20 working days after the date on which notice of the requirement is given, appeal to a Customs Appeal Authority against the requirement.
 
 (3) The licensee of a Customs-controlled area may, subject to subsection (4), levy Customs a reasonable charge for any operating areas, accommodation, facilities, buildings, equipment, or storage provided in accordance with subsection (1)(a).
 
 (4) A licensee may not levy any charge on Customs for any operating area in a Customs-controlled area where that operating area is used for processing persons, craft, or postal articles arriving in, or departing from, New Zealand.
 
-(5) Subsection (4) applies despite anything to the contrary in the [Airport Authorities Act 1966](../1966/51-airport-authorities-act-1966.md#DLM379823).
+(5) Subsection (4) applies despite anything to the contrary in the [Airport Authorities Act 1966](../1966/51-airport-authorities-act-1966.md#DLM379823) or [Part 7](../2023/10-civil-aviation-act-2023.md#LMS352512) of the Civil Aviation Act 2023.
 
 1996 No 27 [s 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 70(1A): inserted, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
+- Section 70(5): amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
+
+</details>
 
 <a id="DLM7039276"></a>
 
@@ -4561,7 +4576,7 @@ Goods are forfeited immediately at the time the act or event that gives rise to 
 
 #### 184 Application for review of seizure
 
-(1) Any person who has an interest in goods that have been seized under [section 178](#DLM7039433) may apply to the chief executive in accordance with [clause 1](#DLM7039960) of Schedule 5 for a review of the seizure.
+(1) Any person who has an interest in goods that have been seized under [section 178](#DLM7039433) may apply to the chief executive in accordance with [clause 1](#DLM7040140) of Schedule 5 for a review of the seizure.
 
 (2) [Schedule 5](#DLM7040139) applies to reviews of seizures of goods.
 
@@ -6166,20 +6181,32 @@ A Customs officer may require the licensee of a Customs-controlled area to produ
 
 (2) If a Customs officer detains goods under this section, he or she must, as soon as practicable, deliver those goods into the custody of—
 
-- (a) the Aviation Security Service to be dealt with under [section 80A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990; or
+- (a) the Aviation Security Service to be dealt with under [section 149](../2023/10-civil-aviation-act-2023.md#LMS49692) of the Civil Aviation Act 2023 as if the goods are suspected by an aviation security officer under that section of being a relevant item or substance; or
 - (b) the operator.
 
 (3) Once goods have been delivered under subsection (2), responsibility for them passes from Customs to the Aviation Security Service or the operator (as the case may be).
 
 (4) In this section,—
 
-**Aviation Security Service** has the meaning given to that term in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990
+**Aviation Security Service** has the meaning given to that term in [section 5](../2023/10-civil-aviation-act-2023.md#LMS49500) of the Civil Aviation Act 2023
 
-**dangerous civil aviation goods** has the meaning given to dangerous goods in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990
+**dangerous civil aviation goods** has the meaning given to dangerous goods in [section 5](../2023/10-civil-aviation-act-2023.md#LMS49500) of the Civil Aviation Act 2023
 
-**operator** has the meaning given to that term in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990.
+**operator** has the meaning given to that term in [section 5](../2023/10-civil-aviation-act-2023.md#LMS49500) of the Civil Aviation Act 2023.
+
+**relevant item or substance** has the meaning given to that term in [section 5](../2023/10-civil-aviation-act-2023.md#LMS49500) of the Civil Aviation Act 2023.
 
 1996 No 27 [s 175A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 250(2)(a): amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
+- Section 250(4) **Aviation Security Service**: amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
+- Section 250(4) **dangerous civil aviation goods**: amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
+- Section 250(4) **operator**: amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
+- Section 250(4) **relevant item or substance**: inserted, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
+
+</details>
 
 ### Powers in relation to documents
 
@@ -16472,6 +16499,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 [Customs and Excise (Arrival Information) Amendment Act 2023](../2023/21-customs-and-excise-arrival-information-amendment-act-2023.md#LMS774541) (2023 No 21)
+
+Civil Aviation Act 2023 (2023 No 10): [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163)
 
 Statutes Amendment Act 2022 (2022 No 75): [Part 12](../2022/75-statutes-amendment-act-2022.md#LMS600087)
 
