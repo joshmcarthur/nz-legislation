@@ -9,9 +9,9 @@ assent: "1987-03-31"
 
 # Conservation Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/65-conservation-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/65-conservation-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/65-conservation-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/65/en/2025-02-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/65-conservation-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/65-conservation-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/65-conservation-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/65/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 February 2025
+**Version as at:** 5 April 2025
 
 **Assent:** 31 March 1987
 
@@ -45,7 +45,7 @@ An Act to promote the conservation of New Zealand's natural and historic resourc
 
 **activity** includes a trade, business, or occupation
 
-**aircraft** has the same meaning as in the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
+**aircraft** has the same meaning as in the [Civil Aviation Act 2023](../2023/10-civil-aviation-act-2023.md#LMS49344)
 
 **amend**, in relation to any conservation management strategy, conservation management plan, freshwater fisheries management plan, or sports fish and game management plan, means any change that does not affect the objectives of the strategy or plan
 
@@ -62,7 +62,7 @@ An Act to promote the conservation of New Zealand's natural and historic resourc
 - (a) in relation to any river, the space of land which the waters of the river cover at its fullest flow without overtopping the banks; and
 - (b) in relation to a lake, the space of land which the waters of the lake cover at its highest level without exceeding its physical margin
 
-**certified aerodrome** means an aerodrome licensed under the Civil Aviation Regulations 1953 or certificated under rules made under the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
+**certified aerodrome** means an aerodrome certificated under rules made under the [Civil Aviation Act 2023](../2023/10-civil-aviation-act-2023.md#LMS49344)
 
 **common marine and coastal area** has the meaning given in [section 9(1)](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213146) of the Marine and Coastal Area (Takutai Moana) Act 2011
 
@@ -376,13 +376,13 @@ but does not include any person who has seized or taken custody of the dog under
 <details><summary>Amendment history</summary>
 
 - Section 2(1) **activity**: inserted, on 13 March 1996, by [section 2(4)](../1996/1-conservation-amendment-act-1996.md#DLM372890) of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 2(1) **aircraft**: amended, on 1 September 1990, pursuant to [section 101(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990 (1990 No 98).
+- Section 2(1) **aircraft**: amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 2(1) **amend**: inserted, on 10 April 1990, by [section 3(1)](../1990/31-conservation-law-reform-act-1990.md#DLM207919) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) **Anglers Notice**: inserted, on 13 March 1996, by [section 2(3)](../1996/1-conservation-amendment-act-1996.md#DLM372890) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 2(1) **Anglers Notice**: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) **aquatic life**: inserted, on 10 April 1990, by [section 3(1)](../1990/31-conservation-law-reform-act-1990.md#DLM207919) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) **bed**: inserted, on 10 April 1990, by [section 3(1)](../1990/31-conservation-law-reform-act-1990.md#DLM207919) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 2(1) **certified aerodrome**: inserted, on 13 March 1996, by [section 2(4)](../1996/1-conservation-amendment-act-1996.md#DLM372890) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 2(1) **certified aerodrome**: replaced, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 2(1) **common marine and coastal area**: inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2(1) **companion dog**: inserted, on 2 May 1996, by section 2(1) of the Conservation Amendment Act (No 2) 1996 (1996 No 14).
 - Section 2(1) **concession** or **concession document**: inserted, on 13 March 1996, by [section 2(4)](../1996/1-conservation-amendment-act-1996.md#DLM372890) of the Conservation Amendment Act 1996 (1996 No 1).
@@ -8674,6 +8674,8 @@ Te Ture Whakatupua mō Te Kāhui Tupua 2025/Taranaki Maunga Collective Redress A
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
+Civil Aviation Act 2023 (2023 No 10): [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163)
+
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
 Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): [regulations 4](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS506280), [5](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS516126)
@@ -8825,8 +8827,6 @@ Resource Management Act 1991 (1991 No 69): [section 362](../1991/69-resource-man
 Sugar Loaf Islands Marine Protected Area Act 1991 (1991 No 8): [section 12](../1991/8-sugar-loaf-islands-marine-protected-area-act-1991.md#DLM228919)
 
 Conservation Amendment Act 1990 (1990 No 106)
-
-Civil Aviation Act 1990 (1990 No 98): [section 101(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 [Conservation Act Commencement Order (No 2) 1990](../../../secondary-legislation/pco-drafted/1990/169-conservation-act-commencement-order-no-2-1990.md#DLM138992) (SR 1990/169)
 
