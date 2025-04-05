@@ -10,9 +10,9 @@ gazetted: "1991-08-01"
 
 # Civil Aviation Charges Regulations (No 2) 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/143-civil-aviation-charges-regulations-no-2-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1991/143-civil-aviation-charges-regulations-no-2-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1991/143-civil-aviation-charges-regulations-no-2-1991.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1991/143/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/143-civil-aviation-charges-regulations-no-2-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1991/143-civil-aviation-charges-regulations-no-2-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1991/143-civil-aviation-charges-regulations-no-2-1991.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1991/143/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2019
+**Version as at:** 5 April 2025
 
 Catherine A Tizard, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 29th day of July 1991
 
 Present:<br>Her Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry of Transport.
 
@@ -46,7 +46,7 @@ Pursuant to [sections 38](https://github.com/joshmcarthur/nz-legislation/blob/gu
 
 (1) In these regulations, unless the context otherwise requires,—
 
-**the Act** means the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
+**the Act** means the [Civil Aviation Act 2023](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS49344)
 
 **air operator certificate** means an airline air operator certificate or a general aviation air operator certificate
 
@@ -78,17 +78,17 @@ Pursuant to [sections 38](https://github.com/joshmcarthur/nz-legislation/blob/gu
 
 **MCTOW** means maximum certificated take-off weight
 
-**Minister** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Act
+**Minister** has the same meaning as in [section 5](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS49500) of the Act
 
-**Ministry** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Act
+**Ministry** has the same meaning as in [section 5](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS49500) of the Act
 
-**monitoring** includes any form of audit, inspection, checking monitoring, or investigation (other than any investigation under [section 15A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Act or an investigation in relation to an offence under the Act)
+**monitoring** includes any form of audit, inspection, checking monitoring, or investigation (other than an investigation in relation to an offence under the Act)
 
 **operator** means any person that flies or uses an aircraft, or causes or permits an aircraft to fly, be used, or be in any place, whether or not the person is present with the aircraft
 
-**Register** means the New Zealand Register of Aircraft established under [section 73](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Act
+**Register** means the New Zealand Register of Aircraft established under [section 36](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS50115) of the Act
 
-**Secretary** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Act.
+**Secretary** has the same meaning as in [section 5](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS49500) of the Act.
 
 (2) In determining the gross operating revenue of any operator for the purposes of these regulations, the following provisions shall apply:
 
@@ -100,6 +100,7 @@ Pursuant to [sections 38](https://github.com/joshmcarthur/nz-legislation/blob/gu
 
 <details><summary>Amendment history</summary>
 
+- Regulation 2(1) **the Act**: amended, on 5 April 2025, by [regulation 486](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Regulation 2(1) **air operator certificate**: replaced, on 1 November 2012, by [regulation 4(1)](../2012/305-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2012.md#DLM4771208) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2012 (SR 2012/305).
 - Regulation 2(1) **Authority**: inserted, on 12 August 1992, by regulation 2 of the Civil Aviation Charges Regulations (No 2) 1991, Amendment No 1 (SR 1992/221).
 - Regulation 2(1) **Director**: inserted, on 12 August 1992, by regulation 2 of the Civil Aviation Charges Regulations (No 2) 1991, Amendment No 1 (SR 1992/221).
@@ -113,12 +114,16 @@ Pursuant to [sections 38](https://github.com/joshmcarthur/nz-legislation/blob/gu
 - Regulation 2(1) **maximum certificated take-off weight**: inserted, on 1 November 2012, by [regulation 4(5)](../2012/305-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2012.md#DLM4771208) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2012 (SR 2012/305).
 - Regulation 2(1) **MCTOW**: inserted, on 1 November 2012, by [regulation 4(5)](../2012/305-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2012.md#DLM4771208) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2012 (SR 2012/305).
 - Regulation 2(1) **Minister**: replaced, on 1 November 2012, by [regulation 4(6)](../2012/305-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2012.md#DLM4771208) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2012 (SR 2012/305).
+- Regulation 2(1) **Minister**: amended, on 5 April 2025, by [regulation 486](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Regulation 2(1) **Ministry**: replaced, on 1 November 2012, by [regulation 4(7)](../2012/305-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2012.md#DLM4771208) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2012 (SR 2012/305).
-- Regulation 2(1) **monitoring**: amended, on 1 November 2012, by [regulation 4(8)](../2012/305-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2012.md#DLM4771208) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2012 (SR 2012/305).
+- Regulation 2(1) **Ministry**: amended, on 5 April 2025, by [regulation 486](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
+- Regulation 2(1) **monitoring**: amended, on 5 April 2025, by [regulation 486](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Regulation 2(1) **operator**: replaced, on 1 November 2012, by [regulation 4(9)](../2012/305-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2012.md#DLM4771208) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2012 (SR 2012/305).
 - Regulation 2(1) **public licensed aerodrome**: revoked, on 29 September 1994, by regulation 2 of the Civil Aviation Charges Regulations (No 2) 1991, Amendment No 2 (SR 1994/194).
 - Regulation 2(1) **Register**: inserted, on 1 November 2012, by [regulation 4(10)](../2012/305-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2012.md#DLM4771208) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2012 (SR 2012/305).
+- Regulation 2(1) **Register**: amended, on 5 April 2025, by [regulation 486](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Regulation 2(1) **Secretary**: replaced, on 1 November 2012, by [regulation 4(11)](../2012/305-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2012.md#DLM4771208) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2012 (SR 2012/305).
+- Regulation 2(1) **Secretary**: amended, on 5 April 2025, by [regulation 486](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Regulation 2(3): amended, on 1 November 2012, by [regulation 4(12)(a)](../2012/305-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2012.md#DLM4771208) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2012 (SR 2012/305).
 - Regulation 2(3): amended, on 1 November 2012, by [regulation 4(12)(b)](../2012/305-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2012.md#DLM4771208) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2012 (SR 2012/305).
 
@@ -676,13 +681,14 @@ Any monitoring activity that was subject to be charged for under these regulatio
 
 - (1) In this schedule,—
 
-  **non-routine monitoring** means any inspections or monitoring that ensues from the identification, as a result of general inspections or monitoring carried out under [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Act, of a civil aviation safety or security issue relating to a particular person or particular persons described in subsection (1)(a), (b), or (c) of that section
+  **non-routine monitoring** means any inspections or monitoring that ensues from the identification, as a result of general inspections or monitoring carried out under the Act, of a civil aviation safety or security issue relating to an aviation participant
 
   **standard rate** means $284 per person hour.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 1: replaced, on 1 July 2017, by [regulation 5(1)](../2017/107-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2017.md#DLM7265110) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2017 (LI 2017/107).
+- Schedule 1 clause 1 **non-routine monitoring**: replaced, on 5 April 2025, by [regulation 486](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 
 </details>
 
@@ -738,12 +744,13 @@ Any monitoring activity that was subject to be charged for under these regulatio
   | Flight tests for which a fee is not otherwise prescribed | Standard rate |
   | *Medical* |  |
   | Medical certificate application | 120.75 |
-  | For any time over 2 person hours required to reach an accredited medical conclusion, within the meaning of [section 27A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Act, as it relates to a medical certificate application (in addition to the fee for a medical certificate application) | Standard rate |
+  | For any time over 2 person hours required to reach an accredited medical conclusion, within the meaning of [clause 1(1)](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS143428) of Schedule 2 of the Act, as it relates to a medical certificate application (in addition to the fee for a medical certificate application) | Standard rate |
   | *Trans-Tasman Mutual Recognition Agreement* |  |
   | Registration of licensees recognised under the Trans-Tasman Mutual Recognition Agreement | 197 |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 clause 2: amended, on 5 April 2025, by [regulation 486](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Schedule 1 clause 2: amended, on 1 July 2017, by [regulation 5(2)](../2017/107-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2017.md#DLM7265110) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2017 (LI 2017/107).
 - Schedule 1 clause 2: amended, on 1 July 2017, by [regulation 5(3)](../2017/107-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2017.md#DLM7265110) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2017 (LI 2017/107).
 
@@ -918,19 +925,20 @@ Any monitoring activity that was subject to be charged for under these regulatio
   - (e) any investigation carried out for the purpose of assessing an application for acceptance of a means of compliance (other than a means of compliance considered to be acceptable in the relevant advisory information) with any rules made under the Act:
   - (f) any investigation carried out for the purpose of assessing an application for approval of any written examinations or their equivalents:
   - (g) any aeronautical study or safety review conducted for the purposes of rules made under the Act:
-  - (h) any aeronautical study conducted to determine whether the proposed construction or alteration of a structure, or any other proposed activity, could constitute a hazard in navigable airspace.
-  - (i) any non-routine monitoring for which a specific fee or charge is not otherwise prescribed, including any carried out under [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Act:
+  - (h) any aeronautical study conducted to determine whether the proposed construction or alteration of a structure, or any other proposed activity, could constitute a hazard in navigable airspace:
+  - (i) any non-routine monitoring for which a specific fee or charge is not otherwise prescribed:
   - (j) any assessment of an application in respect of the grant or renewal of, or any amendment to, any approval, or any monitoring, for any purpose under the Act or any rules made under the Act, that is carried out by any employee of the Authority and for which a fee or charge is not otherwise prescribed or fixed.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 13(i): replaced, on 1 July 2017, by [regulation 5(6)](../2017/107-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2017.md#DLM7265110) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2017 (LI 2017/107).
+- Schedule 1 clause 13(i): amended, on 5 April 2025, by [regulation 486](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 
 </details>
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in Gazette: 1 August 1991.
 
@@ -977,21 +985,25 @@ Michael Webster,<br>for Clerk of the Executive Council.
 
 Date of notification in *Gazette*: 4 October 2012.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Civil Aviation Charges Regulations (No 2) 1991 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Civil Aviation Charges Regulations (No 2) 1991 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Civil Aviation Act 2023 (2023 No 10): [section 486](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS50163)
 
 [Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2019](../2019/107-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2019.md#LMS200658) (LI 2019/107)
 
