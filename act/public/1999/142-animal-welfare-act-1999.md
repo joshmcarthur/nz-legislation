@@ -9,9 +9,9 @@ assent: "1999-10-14"
 
 # Animal Welfare Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/142-animal-welfare-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/142-animal-welfare-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/142-animal-welfare-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/142/en/2023-04-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/142-animal-welfare-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/142-animal-welfare-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/142-animal-welfare-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/142/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 April 2023
+**Version as at:** 5 April 2025
 
 **Assent:** 14 October 1999
 
@@ -57,7 +57,7 @@ An Act—
 
 **accredited reviewer** means a person accredited under [section 109](#DLM51235) to carry out independent reviews under [section 105](#DLM51231)
 
-**aircraft** has the meaning given to it by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990
+**aircraft** has the meaning given to it by [section 5](../2023/10-civil-aviation-act-2023.md#LMS49500) of the Civil Aviation Act 2023
 
 **animal**—
 
@@ -275,6 +275,7 @@ requires the declaration to be made.
 
 <details><summary>Amendment history</summary>
 
+- Section 2(1) **aircraft**: amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 2(1) **animal** paragraph (a)(vii): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) **controlled surgical procedure**: repealed, on 9 May 2021, by [section 5(1)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174815) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 - Section 2(1) **cosmetic**: inserted, on 10 May 2015, by [section 5(2)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174815) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
@@ -1177,7 +1178,7 @@ The Minister must, in deciding whether or not to recommend the making of an Orde
 - (a) the nature and purpose of the trap or device; and
 - (b) whether any pain or distress that the trap or device is likely to cause would be unreasonable; and
 - (c) whether the use of other instruments under this Act, or instruments under other Acts, are adequate to manage the effects of the trap or device on animal welfare; and
-- (d) whether the trap or device conforms to any relevant New Zealand standard within the meaning of the [Standards Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/5-standards-act-1988.md); and
+- (d) whether the trap or device conforms to any relevant New Zealand standard within the meaning of the [Standards and Accreditation Act 2015](../2015/91-standards-and-accreditation-act-2015.md#DLM5946900); and
 - (e) the availability and cost-effectiveness of, and the feasibility of a transition to, other means of achieving the purpose of the trap or device (whether by means of another trap or device or by different means); and
 - (f) whether the trap or device could be modified, or the method of use controlled, to avoid unacceptable effects on animal welfare; and
 - (g) the consultation conducted under [section 32(1)](#DLM50437) or section 32(6), as the case may be, and any consultation conducted under [section 184(1)](#DLM51946); and
@@ -1185,6 +1186,7 @@ The Minister must, in deciding whether or not to recommend the making of an Orde
 
 <details><summary>Amendment history</summary>
 
+- Section 33(d): editorial change made by the PCO, on 27 May 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(iii)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 33(e): substituted, on 19 December 2002, by [section 8](../2002/53-animal-welfare-amendment-act-2002.md#DLM167421) of the Animal Welfare Amendment Act 2002 (2002 No 53).
 
 </details>
@@ -5771,6 +5773,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Civil Aviation Act 2023 (2023 No 10): [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163)
 
 Statutes Amendment Act 2022 (2022 No 75): [section 9](../2022/75-statutes-amendment-act-2022.md#LMS600037)
 
