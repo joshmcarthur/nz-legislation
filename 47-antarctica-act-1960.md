@@ -9,9 +9,9 @@ assent: "1960-10-20"
 
 # Antarctica Act 1960
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/47-antarctica-act-1960.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1960/47-antarctica-act-1960.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1960/47-antarctica-act-1960.md) · [Official version](https://www.legislation.govt.nz/act/public/1960/47/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/47-antarctica-act-1960.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1960/47-antarctica-act-1960.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1960/47-antarctica-act-1960.md) · [Official version](https://www.legislation.govt.nz/act/public/1960/47/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 5 April 2025
 
 **Assent:** 21 October 1960
 
@@ -64,7 +64,7 @@ An Act to confer jurisdiction on the courts of New Zealand to deal with offences
 
 **exchanged scientist** means a person exchanged pursuant to subparagraph (b) of paragraph 1 of Article III of the Treaty (which relates to the exchange of scientific personnel between expeditions and stations in Antarctica)
 
-**New Zealand aircraft** means any aircraft that is registered or required to be registered in New Zealand under the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md); and includes any aircraft for the time being used as an aircraft of any of the armed forces of New Zealand
+**New Zealand aircraft** means any aircraft that is registered or required to be registered in New Zealand under the [Civil Aviation Act 2023](../2023/10-civil-aviation-act-2023.md#LMS49344); and includes any aircraft for the time being used as an aircraft of any of the armed forces of New Zealand
 
 **New Zealand ship** means a ship registered in New Zealand, or recognised by the law of New Zealand as a ship belonging to New Zealand; and includes any ship for the time being used as a ship of any of the armed forces of New Zealand
 
@@ -80,7 +80,7 @@ An Act to confer jurisdiction on the courts of New Zealand to deal with offences
 
 <details><summary>Amendment history</summary>
 
-- Section 2(1) **New Zealand aircraft**: amended, on 1 September 1990, pursuant to [section 101(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990 (1990 No 98).
+- Section 2(1) **New Zealand aircraft**: amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 2(1) **observer**: replaced, on 23 January 1998, by [section 56(1)](../1994/119-antarctica-environmental-protection-act-1994.md#DLM343623) of the Antarctica (Environmental Protection) Act 1994 (1994 No 119).
 - Section 2(1) **Treaty**: amended, on 29 October 1970, by section 3(a) of the Antarctica Amendment Act 1970 (1970 No 34).
 
@@ -359,6 +359,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Civil Aviation Act 2023 (2023 No 10): [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163)
+
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
@@ -366,8 +368,6 @@ Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-proc
 Antarctica (Environmental Protection) Act 1994 (1994 No 119): [section 56(1)](../1994/119-antarctica-environmental-protection-act-1994.md#DLM343623)
 
 Foreign Affairs Amendment Act 1993 (1993 No 48): [section 6(1)](../1993/48-foreign-affairs-amendment-act-1993.md#DLM302525)
-
-Civil Aviation Act 1990 (1990 No 98): [section 101(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 Antarctica Amendment Act 1970 (1970 No 34)
 
