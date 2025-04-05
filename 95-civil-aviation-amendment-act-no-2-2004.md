@@ -9,9 +9,21 @@ assent: "2004-11-30"
 
 # Civil Aviation Amendment Act (No 2) 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/95-civil-aviation-amendment-act-no-2-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/95-civil-aviation-amendment-act-no-2-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/95-civil-aviation-amendment-act-no-2-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/95/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/95-civil-aviation-amendment-act-no-2-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/95-civil-aviation-amendment-act-no-2-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/95-civil-aviation-amendment-act-no-2-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/95/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 5 April 2025
 
 **Assent:** 30 November 2004
+
+Changes authorised by [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
+
+This Act is administered by the Ministry of Transport.
+
+<details><summary>Amendment history</summary>
+
+- Civil Aviation Amendment Act (No 2) 2004: repealed, on 5 April 2025, pursuant to [section 487](../2023/10-civil-aviation-act-2023.md#LMS50161) of the Civil Aviation Act 2023 (2023 No 10).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -33,7 +45,7 @@ This Act comes into force on 1 December 2004.
 
 #### 3 Interpretation
 
-Section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by repealing the definitions of **Minister**, **Ministry**, and **Secretary**, and substituting, in their appropriate alphabetical order, the following definitions:
+[Section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by repealing the definitions of **Minister**, **Ministry**, and **Secretary**, and substituting, in their appropriate alphabetical order, the following definitions:
 
 > **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act or the relevant Part or provision of this Act
 >
@@ -41,13 +53,11 @@ Section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public
 >
 > **Secretary** means the chief executive of the Ministry
 
-.
-
 <a id="DLM321236"></a>
 
-#### 4 New sections [14 to 14C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) substituted
+#### 4 New sections 14 to 14C substituted
 
-The principal Act is amended by repealing section [14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), and substituting the following sections:
+The principal Act is amended by repealing [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), and substituting the following sections:
 
 > #### 14 Objectives of Minister
 >
@@ -96,7 +106,7 @@ The principal Act is amended by repealing section [14](https://github.com/joshmc
 
 #### 5 Power of Minister to make ordinary rules
 
-Section [28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by repealing paragraph [(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), and substituting the following paragraphs:
+[Section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by repealing paragraph (c), and substituting the following paragraphs:
 
 > - (c) assisting aviation safety and security, including (but not limited to) personal security:
 > - (ca) assisting economic development:
@@ -110,13 +120,11 @@ Section [28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/pu
 >   - (iv) the Authority's functions and duties under section 72B:
 >   - (v) the Director's functions and powers under section 72I:
 
-.
-
 <a id="DLM321242"></a>
 
 #### 6 Matters to be taken into account in making rules
 
-Section [33(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by repealing paragraphs [(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) and [(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), and substituting the following paragraphs:
+[Section 33(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by repealing paragraphs (e) and (f), and substituting the following paragraphs:
 
 > - (e) the need to maintain and improve aviation safety and security, including (but not limited to) personal security:
 > - (f) whether the proposed rule—
@@ -126,13 +134,11 @@ Section [33(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/pu
 >   - (iv) ensures environmental sustainability:
 > - (fa) the costs of implementing measures for which the rule is being proposed:
 
-.
-
 <a id="DLM321243"></a>
 
-#### 7 New section [72AA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) inserted
+#### 7 New section 72AA inserted
 
-The principal Act is amended by inserting, after section [72A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), the following section:
+The principal Act is amended by inserting, after [section 72A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), the following section:
 
 > #### 72AA Objective of Authority
 >
@@ -142,25 +148,21 @@ The principal Act is amended by inserting, after section [72A](https://github.co
 
 #### 8 Functions of Authority
 
-(1) Section [72B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by repealing subsections [(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) and [(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md).
+(1) [Section 72B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by repealing subsections (1) and (4).
 
-(2) Section [72B(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by omitting the words “In furtherance of its principal function, the Authority shall also have the following functions:”, and substituting the words “The Authority has the following functions:”.
+(2) [Section 72B(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by omitting the words “In furtherance of its principal function, the Authority shall also have the following functions:”, and substituting the words “The Authority has the following functions:”.
 
-(3) Section [72B(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by repealing paragraphs [(a) to (c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), and substituting the following paragraphs:
+(3) [Section 72B(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by repealing paragraphs (a) to (c), and substituting the following paragraphs:
 
 > - (a) to promote civil aviation safety and security in New Zealand:
 > - (b) to promote civil aviation safety and security beyond New Zealand in accordance with New Zealand's international obligations:
 
-.
-
-(4) Section [72B(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by repealing paragraph [(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), and substituting the following paragraphs:
+(4) [Section 72B(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by repealing paragraph (i), and substituting the following paragraphs:
 
 > - (i) to co-operate with, or to provide advice and assistance to, any government agency or local government agency when requested to do so by the Minister, but only if the Minister and the Authority are satisfied that the performance of the functions and duties of the Authority will not be compromised:
 > - (ia) to provide information and advice with respect to civil aviation, and to foster appropriate information education programmes with respect to civil aviation, that promote its objective:
 
-.
-
-(5) Section [72B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by repealing subsection [(2A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), and substituting the following subsection:
+(5) [Section 72B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by repealing subsection (2A), and substituting the following subsection:
 
 > (2A) The Authority must, if directed to do so by the Minister under section 14C, do any or all of the following:
 >
@@ -169,7 +171,7 @@ The principal Act is amended by inserting, after section [72A](https://github.co
 > - (c) perform, or participate in the performance of, any search and rescue operation specified in section 14B(1)(a):
 > - (d) exercise any or all of the powers of the Minister under section 14B(1)(b) and (c) and section 14B(2).
 
-(6) Section [72B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by repealing subsection [(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), and substituting the following subsection:
+(6) [Section 72B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by repealing subsection (3), and substituting the following subsection:
 
 > (3) The Authority must carry out any other civil aviation functions and duties that—
 >
@@ -180,7 +182,7 @@ The principal Act is amended by inserting, after section [72A](https://github.co
 
 #### 9 Director of Civil Aviation
 
-Section [72I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by inserting, after subsection [(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), the word “; and” and the following paragraphs:
+[Section 72I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by inserting, after subsection (3)(b), the word “; and” and the following paragraphs:
 
 > - (c) monitor adherence, within the civil aviation system, to any regulatory requirements relating to—
 >   - (i) safety and security, including (but not limited to) personal security:
@@ -194,19 +196,17 @@ Section [72I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/publ
 
 #### 10 Functions and duties of Aviation Security Service
 
-Section [80](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by inserting, after paragraph [(ea)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), the following paragraph:
+[Section 80](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by inserting, after paragraph (ea), the following paragraph:
 
 > - (eb) to co-operate with, or to provide advice and assistance to, any government agency or local government agency when requested to do so by the Minister, but only if the Minister and the Aviation Security Service are satisfied that the performance of the functions and duties of the Aviation Security Service will not be compromised:
-
-.
 
 <a id="DLM321248"></a>
 
 #### 11 Limitation of liability
 
-(1) Section [91G(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by omitting the words “Articles 21 and 22” in both places where they occur, and substituting in each case the words “Article 21 or Article 22”.
+(1) [Section 91G(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by omitting the words “Articles 21 and 22” in both places where they occur, and substituting in each case the words “Article 21 or Article 22”.
 
-(2) Section [91G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by repealing subsection [(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), and substituting the following subsection:
+(2) [Section 91G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act is amended by repealing subsection (3), and substituting the following subsection:
 
 > (3) A court before which proceedings are brought to enforce a liability that is limited by Article 21 or Article 22 of the Montreal Convention or Article 22 of the amended Convention has jurisdiction, where the liability is, or may be, partly enforceable in other proceedings in New Zealand or elsewhere, to—
 >
@@ -217,11 +217,11 @@ Section [80](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/publi
 
 #### 12 Repeals
 
-(1) Schedule [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the [Civil Aviation Amendment Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) is amended by repealing the item relating to the [Civil Aviation Amendment Act 2002](../2002/15-civil-aviation-amendment-act-2002.md#DLM143133).
+(1) [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 is amended by repealing the item relating to the Civil Aviation Amendment Act 2002.
 
-(2) Section [29(5)](../2002/15-civil-aviation-amendment-act-2002.md#DLM143186) of the [Civil Aviation Amendment Act 2002](../2002/15-civil-aviation-amendment-act-2002.md#DLM143133) is repealed.
+(2) [Section 29(5)](../2002/15-civil-aviation-amendment-act-2002.md#DLM143186) of the Civil Aviation Amendment Act 2002 is repealed.
 
-(3) Section [199](../1994/104-maritime-transport-act-1994.md#DLM336798) of the [Maritime Transport Act 1994](../1994/104-maritime-transport-act-1994.md#DLM334659) is repealed.
+(3) [Section 199](../1994/104-maritime-transport-act-1994.md#DLM336798) of the Maritime Transport Act 1994 is repealed.
 
 <a id="DLM321250"></a>
 
@@ -232,13 +232,21 @@ Section [80](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/publi
 - (a) was in force immediately before the commencement of this Act; or
 - (b) has been made but is to come into force after the commencement of this Act.
 
-(2) If a notice of intention to make a rule has been published under section [34(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act as in force immediately before the commencement of this Act, but has not been made before that commencement,—
+(2) If a notice of intention to make a rule has been published under [section 34(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the principal Act as in force immediately before the commencement of this Act, but has not been made before that commencement,—
 
 - (a) the proposed rule may be made in accordance with the law in force immediately before that commencement; or
 - (b) if the Minister so directs, a new rule may be prepared, notified, and made in accordance with the law in force on the commencement of this Act.
 
-**Legislative history**
+**Consolidation notes**
 
-16 November 2004 Divided from Transport Legislation Bill (Bill 172-2) as Bill 172-3A
+### 1 General
 
-30 November 2004 Third reading
+This is a consolidation of the Civil Aviation Amendment Act (No 2) 2004 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 About this consolidation
+
+This consolidation is not an official version of the legislation under [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
+
+### 3 Amendments incorporated in this consolidation
+
+Civil Aviation Act 2023 (2023 No 10): [section 487](../2023/10-civil-aviation-act-2023.md#LMS50161)
