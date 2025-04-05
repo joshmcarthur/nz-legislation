@@ -9,9 +9,9 @@ assent: "1980-12-17"
 
 # National Parks Act 1980
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/66-national-parks-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/66-national-parks-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/66-national-parks-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/66/en/2025-02-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/66-national-parks-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/66-national-parks-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/66-national-parks-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/66/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 February 2025
+**Version as at:** 5 April 2025
 
 **Assent:** 17 December 1980
 
@@ -41,7 +41,7 @@ In this Act, unless the context otherwise requires,—
 
 **activity** includes a trade, business, or occupation
 
-**aircraft** has the same meaning as in the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
+**aircraft** has the same meaning as in the [Civil Aviation Act 2023](../2023/10-civil-aviation-act-2023.md#LMS49344)
 
 **animal** means any mammal, bird, reptile, amphibian, fish (including shellfish) or related organism, insect, crustacean, or organism of every kind; but does not include a human being
 
@@ -51,7 +51,7 @@ In this Act, unless the context otherwise requires,—
 
 **boat** means every description of vessel (including barges, rafts, lighters, and like vessels) however propelled; and includes a hovercraft
 
-**certified aerodrome** means an aerodrome licensed under the Civil Aviation Regulations 1953 or certificated under rules made under the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
+**certified aerodrome** means an aerodrome certificated under rules made under the [Civil Aviation Act 2023](../2023/10-civil-aviation-act-2023.md#LMS49344)
 
 **Chief Surveyor** means the Chief Surveyor for each land district in which the park or any part of the park is situated
 
@@ -196,10 +196,10 @@ and **permit holder** has a corresponding meaning
 <details><summary>Amendment history</summary>
 
 - Section 2 **activity**: inserted, on 1 July 1996, by [section 2](../1996/4-national-parks-amendment-act-1996.md#DLM373605) of the National Parks Amendment Act 1996 (1996 No 4).
-- Section 2 **aircraft**: amended, on 1 September 1990, pursuant to [section 101(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990 (1990 No 98).
+- Section 2 **aircraft**: amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 2 **Authority**: inserted, on 10 April 1990, by [section 109(2)](../1990/31-conservation-law-reform-act-1990.md#DLM209189) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2 **Board**: inserted, on 10 April 1990, by [section 109(2)](../1990/31-conservation-law-reform-act-1990.md#DLM209189) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 2 **certified aerodrome**: inserted, on 1 July 1996, by [section 2](../1996/4-national-parks-amendment-act-1996.md#DLM373605) of the National Parks Amendment Act 1996 (1996 No 4).
+- Section 2 **certified aerodrome**: replaced, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 2 **Commissioner**: repealed, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 2 **companion dog**: inserted, on 2 May 1996, by section 2(1) of the National Parks Amendment Act (No 2) 1996 (1996 No 15).
 - Section 2 **concession** or **concession document**: inserted, on 1 July 1996, by [section 2](../1996/4-national-parks-amendment-act-1996.md#DLM373605) of the National Parks Amendment Act 1996 (1996 No 4).
@@ -2913,6 +2913,8 @@ Te Ture Whakatupua mō Te Kāhui Tupua 2025/Taranaki Maunga Collective Redress A
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
+Civil Aviation Act 2023 (2023 No 10): [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163)
+
 Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): [regulation 9](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS504251)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
@@ -2976,8 +2978,6 @@ National Parks Amendment Act 1994 (1994 No 112)
 Crown Minerals Act 1991 (1991 No 70): section 121
 
 Resource Management Act 1991 (1991 No 69): [section 362](../1991/69-resource-management-act-1991.md#DLM239393)
-
-Civil Aviation Act 1990 (1990 No 98): [section 101(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 Conservation Law Reform Act 1990 (1990 No 31): [sections 109](../1990/31-conservation-law-reform-act-1990.md#DLM209189), [111](../1990/31-conservation-law-reform-act-1990.md#DLM209198), [112(2)](../1990/31-conservation-law-reform-act-1990.md#DLM209199), [113](../1990/31-conservation-law-reform-act-1990.md#DLM209400), [114(2)](../1990/31-conservation-law-reform-act-1990.md#DLM209401), [115–119](../1990/31-conservation-law-reform-act-1990.md#DLM209402), [121(1)(a), (2)](../1990/31-conservation-law-reform-act-1990.md#DLM209412), [124–126](../1990/31-conservation-law-reform-act-1990.md#DLM209418)
 
