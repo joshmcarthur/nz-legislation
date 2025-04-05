@@ -9,9 +9,9 @@ assent: "2012-04-05"
 
 # Search and Surveillance Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2025-03-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 March 2025
+**Version as at:** 5 April 2025
 
 **Assent:** 5 April 2012
 
@@ -7357,7 +7357,13 @@ Until the commencement date (within the meaning of [section 394](../2011/81-crim
 |  |  | [207I](../2004/72-building-act-2004.md#LMS299297) |  | Chief executive may obtain and execute a warrant to enter a household unit and exercise powers of investigation when investigating a building failure |  | [Subpart 3](#DLM2136781) |
 |  |  | [207J](../2004/72-building-act-2004.md#LMS299298) |  | Chief executive may take samples or other evidence from the investigation site when investigating a building failure |  | [Sections 152](#DLM2136864), [154](#DLM2136866), [155](#DLM2136867), and [159](#DLM2136872) |
 | [Chemical Weapons (Prohibition) Act 1996](../1996/37-chemical-weapons-prohibition-act-1996.md#DLM386863) |  | [23](../1996/37-chemical-weapons-prohibition-act-1996.md#DLM388306) |  | Constable or appointed person may apply for search warrant |  | [Subparts 3](#DLM2136781) and [4](#DLM2136801) |
-| [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) |  | [24(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) |  | Authorised person may obtain and execute warrant to enter dwellinghouse or marae for purposes of exercising powers of inspection conferred on Director of Civil Aviation by [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) |  | [Subparts 1](#DLM2136771), [3](#DLM2136781), [4](#DLM2136801), [5](#DLM2136842), [7](#DLM2136877), [9](#DLM2136888), and [10](#DLM2136896) (except that [sections 118](#DLM2136813) and [119](#DLM2136815) apply to constables only) |
+| [Civil Aviation Act 2023](../2023/10-civil-aviation-act-2023.md#LMS49344) |  | [285](../2023/10-civil-aviation-act-2023.md#LMS346099) |  | Inspector may obtain and execute search warrant to enter home or marae to exercise powers in [section 284](../2023/10-civil-aviation-act-2023.md#LMS49606) |  | [Subpart 3](#DLM2136781) |
+|  |  | [287](../2023/10-civil-aviation-act-2023.md#LMS347800) |  | Inspector who has entered aviation place or former aviation place under [section 284](../2023/10-civil-aviation-act-2023.md#LMS49606) or [285](../2023/10-civil-aviation-act-2023.md#LMS346099) may take or remove sample of any material, substance, or thing for analysis, or seize and retain any material, substance, or thing for specified purposes |  | [Sections 154](#DLM2136866), [155](#DLM2136867), and [159](#DLM2136872) |
+|  |  | [288](../2023/10-civil-aviation-act-2023.md#LMS347802) |  | Specified person may obtain and execute search warrant in relation to place, vehicle, or thing to search for evidence of contravention of civil aviation legislation |  | All (except that [sections 118](#DLM2136813) and [119](#DLM2136815) apply to constables only) |
+|  |  | [313](../2023/10-civil-aviation-act-2023.md#LMS49607) |  | Director or specified person may obtain and execute search warrant in relation to place, vehicle, or thing if grounds to believe operation or use of aerodrome, aircraft, or aeronautical product or class of aircraft or aeronautical products may endanger people or property |  | [Subpart 3](#DLM2136781) |
+|  |  | [315](../2023/10-civil-aviation-act-2023.md#LMS49608) |  | Obligations of Director if action taken under [section 313](../2023/10-civil-aviation-act-2023.md#LMS49607) or [314](../2023/10-civil-aviation-act-2023.md#LMS496454) |  | All (except [subparts 2](#DLM4355336) and [3](#DLM2136781)) |
+|  |  | [317](../2023/10-civil-aviation-act-2023.md#LMS402165) |  | Constable or response officer may obtain and execute search warrant to enter home or marae to exercise powers in [section 316](../2023/10-civil-aviation-act-2023.md#LMS348855) |  | [Subpart 3](#DLM2136781) |
+|  |  | [320](../2023/10-civil-aviation-act-2023.md#LMS348857) |  | Provisions relating to seizure or detention of aircraft under [section 316](../2023/10-civil-aviation-act-2023.md#LMS348855) |  | All (except [subparts 2](#DLM4355336) and [3](#DLM2136781)) |
 | [Commerce Act 1986](../1986/5-commerce-act-1986.md#DLM87622) |  | [98A(2)](../1986/5-commerce-act-1986.md#DLM89919) |  | Authorised employee of Commerce Commission may obtain and execute warrant to search for evidence of offence against most provisions of [Commerce Act 1986](../1986/5-commerce-act-1986.md#DLM87622) |  | All (except [sections 118](#DLM2136813) and [119](#DLM2136815)) |
 | [Commodity Levies Act 1990](../1990/127-commodity-levies-act-1990.md#DLM226673) |  | [19(1)](../1990/127-commodity-levies-act-1990.md#DLM227348) |  | Constable or designated person may obtain and execute warrant to enter and search for evidence of offence against [Commodity Levies Act 1990](../1990/127-commodity-levies-act-1990.md#DLM226673) |  | All (except that [sections 118](#DLM2136813) and [119](#DLM2136815) apply to constables only) |
 | [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) |  | [40(1) and (5)](../1987/65-conservation-act-1987.md#DLM106658) |  | Warranted officer may seize various things held in contravention of [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) and exercise other powers; constable or warranted officer may seize thing in respect of which it is believed offence is being committed under Conservation Act 1987 |  | All (except [subpart 3](#DLM2136781)) |
@@ -7574,6 +7580,7 @@ Until the commencement date (within the meaning of [section 394](../2011/81-crim
 
 <details><summary>Amendment history</summary>
 
+- Schedule: amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Schedule: amended, on 1 July 2024, by [section 163](../2023/1-natural-hazards-insurance-act-2023.md#LMS544756) of the Natural Hazards Insurance Act 2023 (2023 No 1).
 - Schedule: amended, on 1 May 2024, by [section 87](../2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS922759) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
 - Schedule: amended, on 1 March 2024, by [section 163(1)](../2021/13-financial-market-infrastructures-act-2021.md#LMS103180) of the Financial Market Infrastructures Act 2021 (2021 No 13).
@@ -7652,6 +7659,8 @@ Resource Management (Natural and Built Environment and Spatial Planning Repeal a
 Organic Products and Production Act 2023 (2023 No 14): [section 165](../2023/14-organic-products-and-production-act-2023.md#LMS456122)
 
 Construction Contracts (Retention Money) Amendment Act 2023 (2023 No 12): [section 17](../2023/12-construction-contracts-retention-money-amendment-act-2023.md#LMS697245)
+
+Civil Aviation Act 2023 (2023 No 10): [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163)
 
 Criminal Activity Intervention Legislation Act 2023 (2023 No 7): Part 1 [subpart 4](../2023/7-criminal-activity-intervention-legislation-act-2023.md#LMS754028), [Part 3](../2023/7-criminal-activity-intervention-legislation-act-2023.md#LMS754077), [Part 5](../2023/7-criminal-activity-intervention-legislation-act-2023.md#LMS754111)
 
