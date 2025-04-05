@@ -10,9 +10,9 @@ gazetted: "2016-02-18"
 
 # United Nations (Iran—Joint Comprehensive Plan of Action) Regulations 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/9-united-nations-iranjoint-comprehensive-plan-of-action-regulations-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/9-united-nations-iranjoint-comprehensive-plan-of-action-regulations-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/9-united-nations-iranjoint-comprehensive-plan-of-action-regulations-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/9/en/2023-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/9-united-nations-iranjoint-comprehensive-plan-of-action-regulations-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/9-united-nations-iranjoint-comprehensive-plan-of-action-regulations-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/9-united-nations-iranjoint-comprehensive-plan-of-action-regulations-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/9/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 October 2023
+**Version as at:** 5 April 2025
 
 Jerry Mateparae, Governor-General
 
@@ -129,7 +129,7 @@ The rest of these regulations
 
 - (a) means a craft registered in New Zealand; and
 - (b) includes, whether or not it is actually registered,—
-  - (i) an aircraft required to be registered in New Zealand under the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md); and
+  - (i) an aircraft required to be registered in New Zealand under the [Civil Aviation Act 2023](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS49344); and
   - (ii) a ship required or entitled to be registered in New Zealand under the [Ship Registration Act 1992](../../../act/public/1992/89-ship-registration-act-1992.md#DLM275026)
 
 **nuclear-related material, equipment, or technology** means items, materials, equipment, goods, or technology—
@@ -185,6 +185,7 @@ The rest of these regulations
 - Regulation 4(1) **Customs and Excise Act 1996**: revoked, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Regulation 4(1) **Customs and Excise Act 2018**: inserted, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Regulation 4(1) **Customs officer**: amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Regulation 4(1) **New Zealand registered craft** paragraph (b)(i): amended, on 5 April 2025, by [section 486](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Regulation 4(1) **the Customs**: amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
@@ -657,6 +658,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-United Nations (Iran—Joint Comprehensive Plan of Action) Regulations 2016 (LI 2016/9): [regulation 3](#DLM6730306)
+Civil Aviation Act 2023 (2023 No 10): [section 486](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS50163)
 
 Customs and Excise Act 2018 (2018 No 4): [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957)
+
+United Nations (Iran—Joint Comprehensive Plan of Action) Regulations 2016 (LI 2016/9): [regulation 3](#DLM6730306)
