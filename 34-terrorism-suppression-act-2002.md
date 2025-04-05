@@ -9,9 +9,9 @@ assent: "2002-10-17"
 
 # Terrorism Suppression Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/34-terrorism-suppression-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/34-terrorism-suppression-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/34-terrorism-suppression-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/34/en/2023-11-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/34-terrorism-suppression-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/34-terrorism-suppression-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/34-terrorism-suppression-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/34/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 November 2023
+**Version as at:** 5 April 2025
 
 **Assent:** 17 October 2002
 
@@ -1197,7 +1197,7 @@ Proceedings may be brought in a New Zealand court for any offence against this A
 - (a) by a New Zealand citizen:
 - (b) by a person who is ordinarily resident in New Zealand but is not a citizen of any State:
 - (c) by any other person on board any aircraft—
-  - (i) registered or required to be registered in New Zealand under the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md); or
+  - (i) registered or required to be registered in New Zealand under the [Civil Aviation Act 2023](../2023/10-civil-aviation-act-2023.md#LMS49344); or
   - (ii) for the time being used as an aircraft of the New Zealand Defence Force:
 - (d) by any other person on board any ship—
   - (i) registered under the [Ship Registration Act 1992](../1992/89-ship-registration-act-1992.md#DLM275026); or
@@ -1207,6 +1207,7 @@ Proceedings may be brought in a New Zealand court for any offence against this A
 <details><summary>Amendment history</summary>
 
 - Section 15: amended, on 12 December 2003, by [section 9(2)](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219472) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
+- Section 15(c)(i): amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 15(d)(ii): amended, on 5 October 2021, by [section 18](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479379) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 
 </details>
@@ -5636,6 +5637,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18): [Part 1](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766357)
+
+Civil Aviation Act 2023 (2023 No 10): [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163)
 
 Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72): [sections 63–84](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782192) (as amended by [Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766322) (2023 No 18))
 
