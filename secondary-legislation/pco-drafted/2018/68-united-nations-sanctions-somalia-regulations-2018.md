@@ -10,9 +10,9 @@ gazetted: "2018-05-17"
 
 # United Nations Sanctions (Somalia) Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/68-united-nations-sanctions-somalia-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/68-united-nations-sanctions-somalia-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/68-united-nations-sanctions-somalia-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/68/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/68-united-nations-sanctions-somalia-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/68-united-nations-sanctions-somalia-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/68-united-nations-sanctions-somalia-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/68/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2022
+**Version as at:** 5 April 2025
 
 Patsy Reddy, Governor-General
 
@@ -109,7 +109,7 @@ In these regulations, unless the context otherwise requires,—
 
 - (a) means a craft registered in New Zealand; and
 - (b) includes, whether or not it is actually registered,—
-  - (i) an aircraft required to be registered in New Zealand under the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md); and
+  - (i) an aircraft required to be registered in New Zealand under the [Civil Aviation Act 2023](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS49344); and
   - (ii) a ship required or entitled to be registered in New Zealand under the [Ship Registration Act 1992](../../../act/public/1992/89-ship-registration-act-1992.md#DLM275026)
 
 **owner**, in relation to a craft, includes a person acting as the agent of the owner
@@ -150,6 +150,7 @@ In these regulations, unless the context otherwise requires,—
 - Regulation 3 **craft**: amended, on 1 September 2022, by [regulation 4(4)](../2022/222-united-nations-sanctions-somalia-amendment-regulations-2022.md#LMS724515) of the United Nations Sanctions (Somalia) Amendment Regulations 2022 (SL 2022/222).
 - Regulation 3 **Customs officer**: amended, on 1 September 2022, by [regulation 4(5)](../2022/222-united-nations-sanctions-somalia-amendment-regulations-2022.md#LMS724515) of the United Nations Sanctions (Somalia) Amendment Regulations 2022 (SL 2022/222).
 - Regulation 3 **improvised explosive device component or IED component**: inserted, on 1 September 2022, by [regulation 4(6)](../2022/222-united-nations-sanctions-somalia-amendment-regulations-2022.md#LMS724515) of the United Nations Sanctions (Somalia) Amendment Regulations 2022 (SL 2022/222).
+- Regulation 3 **New Zealand registered craft** paragraph (b)(i): amended, on 5 April 2025, by [section 486](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Regulation 3 **prohibited arms**: inserted, on 1 September 2022, by [regulation 4(6)](../2022/222-united-nations-sanctions-somalia-amendment-regulations-2022.md#LMS724515) of the United Nations Sanctions (Somalia) Amendment Regulations 2022 (SL 2022/222).
 - Regulation 3 **resolution 2607**: inserted, on 1 September 2022, by [regulation 4(6)](../2022/222-united-nations-sanctions-somalia-amendment-regulations-2022.md#LMS724515) of the United Nations Sanctions (Somalia) Amendment Regulations 2022 (SL 2022/222).
 
@@ -724,5 +725,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Civil Aviation Act 2023 (2023 No 10): [section 486](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS50163)
 
 [United Nations Sanctions (Somalia) Amendment Regulations 2022](../2022/222-united-nations-sanctions-somalia-amendment-regulations-2022.md#LMS724491) (SL 2022/222)
