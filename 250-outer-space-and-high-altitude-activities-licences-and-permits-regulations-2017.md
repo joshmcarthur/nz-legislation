@@ -10,7 +10,9 @@ gazetted: "2017-08-24"
 
 # Outer Space and High-altitude Activities (Licences and Permits) Regulations 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/250-outer-space-and-high-altitude-activities-licences-and-permits-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/250-outer-space-and-high-altitude-activities-licences-and-permits-regulations-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/250-outer-space-and-high-altitude-activities-licences-and-permits-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/250/en/2017-08-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/250-outer-space-and-high-altitude-activities-licences-and-permits-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/250-outer-space-and-high-altitude-activities-licences-and-permits-regulations-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/250-outer-space-and-high-altitude-activities-licences-and-permits-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/250/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 5 April 2025
 
 Patsy Reddy, Governor-General
 
@@ -20,7 +22,13 @@ At Wellington this 21st day of August 2017
 
 Present:<br>Her Excellency the Governor-General in Council
 
-These regulations are made under [section 88](../../../act/public/2017/29-outer-space-and-high-altitude-activities-act-2017.md#DLM6966562) of the Outer Space and High-altitude Activities Act 2017—
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
+
+These regulations are made under [section 88](../../../act/public/2017/29-outer-space-and-high-altitude-activities-act-2017.md#DLM6966562) of the [Outer Space and High-altitude Activities Act 2017](../../../act/public/2017/29-outer-space-and-high-altitude-activities-act-2017.md#DLM6966258)—
 
 - (a) on the advice and with the consent of the Executive Council; and
 - (b) on the recommendation of the Minister for Economic Development.
@@ -147,13 +155,13 @@ An application to the Minister under [section 8](../../../act/public/2017/29-out
 
 (1) An application for a launch licence under [section 8](../../../act/public/2017/29-outer-space-and-high-altitude-activities-act-2017.md#DLM6966444) of the Act or an overseas launch licence under [section 24](../../../act/public/2017/29-outer-space-and-high-altitude-activities-act-2017.md#DLM6966462) of the Act must contain the information described in [Schedules 2](#DLM7364136) and [3](#DLM7364139).
 
-(2) This regulation is subject to regulation 11.
+(2) This regulation is subject to [regulation 11](#DLM7401500).
 
 <a id="DLM7364124"></a>
 
 #### 8 Information required for payload permit or overseas payload permit application
 
-(1) An application for a payload permit under section 16 of the Act or an overseas payload permit under section 32 of the Act must contain the information described in Schedules 2 and 4.
+(1) An application for a payload permit under [section 16](../../../act/public/2017/29-outer-space-and-high-altitude-activities-act-2017.md#DLM6966453) of the Act or an overseas payload permit under [section 32](../../../act/public/2017/29-outer-space-and-high-altitude-activities-act-2017.md#DLM6966471) of the Act must contain the information described in [Schedules 2](#DLM7364136) and [4](#DLM7364146).
 
 (2) This regulation is subject to [regulation 11](#DLM7401500).
 
@@ -171,8 +179,8 @@ An application to the Minister under [section 8](../../../act/public/2017/29-out
 
 An application for a high-altitude licence under [section 46](../../../act/public/2017/29-outer-space-and-high-altitude-activities-act-2017.md#DLM6966489) of the Act must contain, in relation to each high-altitude vehicle that is proposed to be launched under the licence and—
 
-- (a) that is an aircraft, the information described in [Schedule 2](#DLM7364136) and [Part 1 of Schedule 6](#DLM7364157):
-- (b) that is not an aircraft, the information described in [Schedule 2](#DLM7364136) and [Parts 1 and 2 of Schedule 6](#DLM7364157).
+- (a) that is an aircraft, the information described in [Schedule 2](#DLM7364136) and [Part 1](#DLM7364158) of Schedule 6:
+- (b) that is not an aircraft, the information described in [Schedule 2](#DLM7364136) and [Parts 1](#DLM7364158) and [2](#DLM7364162) of Schedule 6.
 
 ### Application process if applicant seeks to have Minister treat licence, permit, or other authorisation granted or likely to be granted outside New Zealand as satisfying criteria
 
@@ -187,9 +195,9 @@ An application for a high-altitude licence under [section 46](../../../act/publi
 (3) If the Minister advises the applicant that the Minister is considering treating the licence, permit, or other authorisation as satisfying some or all of the criteria under [section 51](../../../act/public/2017/29-outer-space-and-high-altitude-activities-act-2017.md#DLM6966495) of the Act, the applicant—
 
 - (a) must provide the information described in the following provisions:
-  - (i) if the application is for a launch licence or an overseas launch licence, [items 1 to 8](#DLM7389701), [12(e)](#DLM7389711), [13(e)](#DLM7390700), [14](#DLM7389712), and [15](#DLM7389713) of Schedule 3:
-  - (ii) if the application is for a payload permit or an overseas payload permit, [items 1 to 14](#DLM7390001), [17(b)](#DLM7400807), [18(b)](#DLM7400808), [19](#DLM7390013), and [20](#DLM7390014) of Schedule 4:
-  - (iii) if the application is for a facility licence, [items 1 to 3](#DLM7390302) and [6(e)](#DLM7390701) and [7(e)](#DLM7390702) of Schedule 5; and
+  - (i) if the application is for a launch licence or an overseas launch licence, items 1 to 8, 12(e), 13(e), 14, and 15 of [Schedule 3](#DLM7364139):
+  - (ii) if the application is for a payload permit or an overseas payload permit, items 1 to 14, 17(b), 18(b), 19, and 20 of [Schedule 4](#DLM7364146):
+  - (iii) if the application is for a facility licence, items 1 to 3 and 6(e) and 7(e) of [Schedule 5](#DLM7364152); and
 - (b) is required to provide any other information described in [Schedule 3](#DLM7364139), [4](#DLM7364146), or [5](#DLM7364152) (as applicable) only if and when required by the Minister.
 
 (4) An applicant to whom this regulation applies may provide information required under subclause (2) or (3) by,—
@@ -461,10 +469,17 @@ A declaration as to whether the applicant, or any other person who is to have or
 
 - (a) has ever been convicted of or found guilty of any offence in New Zealand or any other jurisdiction:
 - (b) is currently charged with any offence in New Zealand or any other jurisdiction:
-- (c) has had an aviation document under the Civil Aviation Act 1990, or regulations or rules made under that Act, suspended or revoked (other than a revocation at the request of the applicant) or had conditions imposed on an aviation document:
-- (d) has ever received notice of a proposed adverse decision from the Director of Civil Aviation under [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990 (or a proposed decision by a regulator under the law of a country other than New Zealand to the effect that a person is not a fit and proper person to hold a licence, a permit, or any other authorisation in respect of the type of activity to which the application relates):
+- (c) has had an aviation document under the [Civil Aviation Act 2023](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS49344) or any former enactment suspended or revoked (other than a revocation at the request of the applicant) or had conditions imposed on an aviation document:
+- (d) has ever received notice of a proposed adverse decision from the Director of Civil Aviation under [section 82](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS49535) of the Civil Aviation Act 2023 or the corresponding provision of any former enactment (or a proposed decision by a regulator under the law of a country other than New Zealand to the effect that a person is not a fit and proper person to hold a licence, a permit, or any other authorisation in respect of the type of activity to which the application relates):
 - (e) has ever had a licence, a permit, or any other authorisation refused, suspended, or revoked under the law of a country other than New Zealand in respect of the type of activity to which the application relates:
 - (f) if the applicant or other person is an individual, has been subject to a compulsory treatment order under [Part 2](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263029) of the Mental Health (Compulsory Assessment and Treatment) Act 1992 (or an equivalent order under the law of a country other than New Zealand).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 12(c): amended, on 5 April 2025, by [section 486](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
+- Schedule 3 clause 12(d): amended, on 5 April 2025, by [section 486](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
+
+</details>
 
 <a id="DLM7390700"></a>
 
@@ -781,10 +796,18 @@ A declaration as to whether the applicant, or any other person who is to have or
 
 - (a) has ever been convicted of or found guilty of any offence in New Zealand or any other jurisdiction:
 - (b) is currently charged with any offence in New Zealand or any other jurisdiction:
-- (c) has had an aviation document under the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), or regulations or rules made under that Act, suspended or revoked (other than a revocation at the request of the applicant) or had conditions imposed on an aviation document:
-- (d) has ever received notice of a proposed adverse decision from the Director of Civil Aviation under [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990 (or a proposed decision by a regulator under the law of a country other than New Zealand to the effect that a person is not a fit and proper person to hold a licence, a permit, or any other authorisation in respect of the type of activity to which the application relates):
+- (c) has had an aviation document under the [Civil Aviation Act 2023](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS49344) or any former enactment suspended or revoked (other than a revocation at the request of the applicant) or had conditions imposed on an aviation document:
+- (d) has ever received notice of a proposed adverse decision from the Director of Civil Aviation under [section 82](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS49535) of the Civil Aviation Act 2023 or the corresponding provision of any former enactment (or a proposed decision by a regulator under the law of a country other than New Zealand to the effect that a person is not a fit and proper person to hold a licence, a permit, or any other authorisation in respect of the type of activity to which the application relates):
 - (e) has ever had a licence, a permit, or any other authorisation refused, suspended, or revoked under the law of a country other than New Zealand in respect of the type of activity to which the application relates:
 - (f) if the applicant or other person is an individual, has been subject to a compulsory treatment order under [Part 2](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263029) of the Mental Health (Compulsory Assessment and Treatment) Act 1992 (or an equivalent order under the law of a country other than New Zealand).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 6(c): editorial changes made by the PCO, on 29 July 2025, under [sections 86(1)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298378) and [87(ii) and (iv)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Schedule 5 clause 6(c): amended, on 5 April 2025, by [section 486](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
+- Schedule 5 clause 6(d): amended, on 5 April 2025, by [section 486](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
+
+</details>
 
 <a id="DLM7390702"></a>
 
@@ -872,10 +895,17 @@ A declaration as to whether the applicant, or other person who is to have or is 
 
 - (a) has ever been convicted of or found guilty of any offence in New Zealand or any other jurisdiction:
 - (b) is currently charged with any offence in New Zealand or any other jurisdiction:
-- (c) has had an aviation document under the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), or regulations or rules made under that Act, suspended or revoked (other than a revocation at the request of the applicant) or had conditions imposed on an aviation document:
-- (d) has ever received notice of a proposed adverse decision from the Director of Civil Aviation under [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990 (or a proposed decision by a regulator under the law of a country other than New Zealand to the effect that a person is not a fit and proper person to hold a licence, a permit, or any other authorisation in respect of the type of activity to which the application relates):
+- (c) has had an aviation document under the [Civil Aviation Act 2023](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS49344) or any former enactment suspended or revoked (other than a revocation at the request of the applicant) or had conditions imposed on an aviation document:
+- (d) has ever received notice of a proposed adverse decision from the Director of Civil Aviation under [section 82](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS49535) of the Civil Aviation Act 2023 or the corresponding provision of any former enactment (or a proposed decision by a regulator under the law of a country other than New Zealand to the effect that a person is not a fit and proper person to hold a licence, a permit, or any other authorisation in respect of the type of activity to which the application relates):
 - (e) has ever had a licence, a permit, or any other authorisation refused, suspended, or revoked under the law of a country other than New Zealand in respect of the type of activity to which the application relates:
 - (f) if the applicant or other person is an individual, has been subject to a compulsory treatment order under [Part 2](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263029) of the Mental Health (Compulsory Assessment and Treatment) Act 1992 (or an equivalent order under the law of a country other than New Zealand).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 5(c): amended, on 5 April 2025, by [section 486](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
+- Schedule 6 clause 5(d): amended, on 5 April 2025, by [section 486](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
+
+</details>
 
 <a id="DLM7390704"></a>
 
@@ -1122,42 +1152,26 @@ If there is anything in these notes you do not understand, you should consult a 
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="DLM7364168"></a>
-
-## Explanatory note
-
-**This note is not part of the regulations, but is intended to indicate their general effect.**
-
-These regulations, which come into force on 21 December 2017, are made under the [Outer Space and High-altitude Activities Act 2017](../../../act/public/2017/29-outer-space-and-high-altitude-activities-act-2017.md#DLM6966258) (the **Act**).
-
-*[Part 1](#DLM7364118)* prescribes requirements in relation to—
-
-- applications for launch licences, payload permits, overseas launch licences, overseas payload permits, facility licences, and high-altitude licences; and
-- orbital debris mitigation plans.
-
-*[Regulations 5](#DLM7364120) and [6](#DLM7364121)* deal with general requirements for all applications under the Act.
-
-*[Regulations 7 to 10](#DLM7364123)* prescribe the specific information requirements in relation to applications for different types of licences and permits.
-
-*[Regulations 11](#DLM7401500) and [12](#DLM7417308)* provide for an alternative procedure in relation to applications for launch licences, payload permits, overseas launch licences, overseas payload permits, and facility licences if an applicant seeks to have the Minister treat a licence, a permit, or any other authorisation granted or likely to be granted outside New Zealand as satisfying criteria for granting the relevant licence or permit under [section 51](../../../act/public/2017/29-outer-space-and-high-altitude-activities-act-2017.md#DLM6966495) of the Act.
-
-*[Regulation 13](#DLM7399703)* prescribes the requirements for an orbital debris mitigation plan.
-
-*[Regulation 14](#DLM7364130)* provides that an applicant must notify the Minister of any new information or material changes in circumstances relevant to the application as soon as is reasonably practicable after becoming aware of the information or changes.
-
-*[Part 2 (regulation 15)](#DLM7364132)* prescribes the form of infringement notices for the purposes of [section 82](../../../act/public/2017/29-outer-space-and-high-altitude-activities-act-2017.md#DLM6966549) of the Act.
-
-**Regulatory impact statement**
-
-The Ministry of Business, Innovation, and Employment produced a regulatory impact statement on 14 August 2017 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of this regulatory impact statement can be found at—
-
-- http://www.mbie.govt.nz/info-services/sectors-industries/space/new-zealand-space-agency/document-image-library/folder-pdf-library/ris-oshaa-2017-regulations.pdf
-- http://www.treasury.govt.nz/publications/informationreleases/ris
-
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 24 August 2017.
 
-These regulations are administered by the Ministry of Business, Innovation, and Employment.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Outer Space and High-altitude Activities (Licences and Permits) Regulations 2017 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Civil Aviation Act 2023 (2023 No 10): [section 486](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS50163)
