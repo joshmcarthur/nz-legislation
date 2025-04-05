@@ -9,9 +9,9 @@ assent: "1998-12-08"
 
 # Land Transport Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2024-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2024
+**Version as at:** 5 April 2025
 
 **Assent:** 8 December 1998
 
@@ -205,7 +205,7 @@ An Act—
 
 - (a) the New Zealand Police, in any case:
 - (b) the Agency or the Director, in the case of an infringement offence for which an infringement notice is issued by an employee of the Agency or the Director or on behalf of the Agency:
-- (ba) an airport authority:
+- (ba) an airport operator, in the case of an infringement offence for which an infringement notice is issued by an employee of the airport operator or on behalf of the airport operator:
 - (c) *\[Repealed\]*
 - (d) a local authority, in the case of an infringement offence for which an infringement notice is issued by an employee of the local authority or on behalf of the local authority:
 - (e) a public road controlling authority that is an enforcement authority for the purposes of an Order in Council made under [section 46](../2003/118-land-transport-management-act-2003.md#DLM227550) of the Land Transport Management Act 2003, in the case of an infringement offence that is a toll offence
@@ -875,7 +875,7 @@ used on a road for the purpose of traffic control
 - Section 2(1) **enforcement authority**: amended, on 1 May 2011, by [section 35(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 2(1) **enforcement authority** paragraph (b): replaced, on 1 September 2020, by [section 24(5)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286695) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 2(1) **enforcement authority** paragraph (b): amended, on 1 April 2021, by [section 175(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
-- Section 2(1) **enforcement authority** paragraph (ba): inserted, on 10 May 2011, by [section 4(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 2(1) **enforcement authority** paragraph (ba): replaced, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 2(1) **enforcement authority** paragraph (c): repealed, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) **enforcement authority** paragraph (d): substituted, on 10 May 2011, by [section 4(2)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) **enforcement officer** paragraph (a): amended, on 1 October 2008, pursuant to [section 116(a)(vii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
@@ -1840,7 +1840,7 @@ If an enforcement officer, acting in the course of his or her official duties, b
 
 (1) [Section 156](../2002/84-local-government-act-2002.md#DLM173404) of the Local Government Act 2002 applies to a bylaw under [section 22AB](#DLM2609705) made by a road controlling authority that is a local authority as if that bylaw had been made under that Act.
 
-(1A) [Section 9(4) and (5)](../1966/51-airport-authorities-act-1966.md#DLM380054) of the Airport Authorities Act 1966 applies to any bylaw made under [section 22AB](#DLM2609705) by a local authority or an airport authority in respect of an airport operated by that local authority or airport authority.
+(1A) *\[Repealed\]*
 
 (2) A road controlling authority that is not a local authority may not make a bylaw under [section 22AB](#DLM2609705) unless it has consulted with—
 
@@ -1861,7 +1861,7 @@ If an enforcement officer, acting in the course of his or her official duties, b
 
 - Section 22AD: inserted, on 1 December 2009, by [section 8](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095527) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 22AD(1): replaced, on 22 July 2015, by [section 12](../2015/64-land-transport-speed-limits-validation-and-other-matters-act-2015.md#DLM6542739) of the Land Transport (Speed Limits Validation and Other Matters) Act 2015 (2015 No 64).
-- Section 22AD(1A): inserted, on 22 July 2015, by [section 12](../2015/64-land-transport-speed-limits-validation-and-other-matters-act-2015.md#DLM6542739) of the Land Transport (Speed Limits Validation and Other Matters) Act 2015 (2015 No 64).
+- Section 22AD(1A): repealed, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 
 </details>
 
@@ -9948,9 +9948,15 @@ Any enforcement officer who is in uniform or who produces evidence of identity a
 - (a) that person were an officer or employee of the local authority (whether or not that is the case); and
 - (b) any directions given or control exercised by any other person over the parking warden in that capacity were directions given or control exercised by the local authority.
 
+(5) An airport operator (as defined for the purpose of [Part 7](../2023/10-civil-aviation-act-2023.md#LMS352512) of the Civil Aviation Act 2023) may appoint a person to hold the office of parking warden, and—
+
+- (a) subsection (3) applies as if the reference to the district or region of the local authority were a reference to the airport operated by the airport operator; and
+- (b) subsection (4) applies as if each reference to a local authority were a reference to the airport operator.
+
 <details><summary>Amendment history</summary>
 
 - Section 128D: inserted, on 10 May 2011, by [section 71](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231247) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 128D(5): inserted, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 
 </details>
 
@@ -10411,7 +10417,7 @@ whether or not (in the case of a person referred to in paragraph (b) or paragrap
 
 (6A) Despite [section 24(1)(e)](../1957/87-summary-proceedings-act-1957.md#DLM311378) of the Summary Proceedings Act 1957, a reminder notice may be served on a person for the purposes of [section 21(2)](../1957/87-summary-proceedings-act-1957.md#DLM311346) of that Act by serving the notice in accordance with subsection (2)(c)(ii) or (d)(ii) in addition to the other modes of service set out in section 24(1) of that Act and without otherwise limiting or affecting the operation of section 24 of that Act.
 
-(7) For the purposes of any proceedings in respect of an infringement offence that is an offence against a bylaw made under [section 9(1)(e) or (g)](../1966/51-airport-authorities-act-1966.md#DLM380054) of the Airport Authorities Act 1966, **enforcement officer** includes officers appointed by an airport authority.
+(7) *\[Repealed\]*
 
 (8) In this section, unless the context otherwise requires, **electronic address**, in relation to a person, means—
 
@@ -10454,7 +10460,7 @@ Subsections 139(8) to (13) and the heading above subsection (8) are repealed (by
 - Section 139(6)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 139(6A) heading: inserted, on 1 March 2024, by [section 25(5)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842476) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 139(6A): inserted, on 1 March 2024, by [section 25(5)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842476) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
-- Section 139(7): added, on 10 May 2011, by [section 75](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231254) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 139(7): repealed, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 139(8): inserted, on 1 March 2024, by [section 25(6)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842476) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 139(8) heading: repealed, on 20 October 2022, by section 139(13).
 - Section 139(8): repealed, on 20 October 2022, by section 139(13).
@@ -10626,12 +10632,13 @@ The Agency must ensure that an automated infringement system undergoes annually 
 
 (7) For the purposes of subsections (4) and (5), the Minister of Finance may approve the retention of different portions for road controlling authorities or enforcement authorities and different categories of infringement offences.
 
-(8) For the purposes of this section, **road controlling authority** includes an airport authority.
+(8) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 141: substituted, on 10 May 2011, by [section 77](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3664107) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 141(4): amended, on 1 April 2021, by [section 109](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286789) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 141(8): repealed, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 
 </details>
 
@@ -12056,6 +12063,7 @@ is, in the absence of evidence to the contrary, sufficient evidence of the rule 
 - (md) prescribing, for the purpose of [section 98D(2)(a)](#LMS303024), the maximum amount that may be charged by an operator:
 - (me) prescribing criteria for the purpose of considering whether an operator has complied with [section 98D(3)](#LMS303024):
 - (mf) providing for any matter necessary to establish, maintain, and operate the register of land transport records established by [section 200E](#LMS411539):
+- (mg) specifying any stationary vehicle offence for which a parking warden appointed by an airport operator is not permitted to issue an infringement notice:
 - (n) providing for such other matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for its due administration.
 
 (2) The maximum number of demerit points that may be set by regulations made under subsection (1) in respect of any offence—
@@ -12106,6 +12114,7 @@ is, in the absence of evidence to the contrary, sufficient evidence of the rule 
 - Section 167(1)(md): inserted, on 2 January 2020, by [section 6](../2019/70-land-transport-wheel-clamping-amendment-act-2019.md#LMS174620) of the Land Transport (Wheel Clamping) Amendment Act 2019 (2019 No 70).
 - Section 167(1)(me): inserted, on 2 January 2020, by [section 6](../2019/70-land-transport-wheel-clamping-amendment-act-2019.md#LMS174620) of the Land Transport (Wheel Clamping) Amendment Act 2019 (2019 No 70).
 - Section 167(1)(mf): inserted, on 1 September 2020, by [section 118(3)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286800) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 167(1)(mg): inserted, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 167(2)(aaa): inserted, on 11 March 2023, by [section 36](../2022/5-land-transport-drug-driving-amendment-act-2022.md#LMS378935) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
 - Section 167(2)(a)(ii): amended, on 1 December 2014, by [section 15](../2014/57-land-transport-amendment-act-no-2-2014.md#DLM5735725) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 - Section 167(2)(a)(ii): amended, on 1 May 2011, by [section 35(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
@@ -17517,6 +17526,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 Land Transport (Clean Vehicle Discount Scheme Repeal) Amendment Act 2023 (2023 No 66): [Part 1](../2023/66-land-transport-clean-vehicle-discount-scheme-repeal-amendment-act-2023.md#LMS927089)
 
 Land Transport (Road Safety) Amendment Act 2023 (2023 No 62): [Part 1](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS812663)
+
+Civil Aviation Act 2023 (2023 No 10): [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163)
 
 Criminal Activity Intervention Legislation Act 2023 (2023 No 7): [Part 2](../2023/7-criminal-activity-intervention-legislation-act-2023.md#LMS754037)
 
