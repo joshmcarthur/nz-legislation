@@ -9,9 +9,9 @@ assent: "2012-12-18"
 
 # Sale and Supply of Alcohol Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/120/en/2024-08-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/120/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 August 2024
+**Version as at:** 5 April 2025
 
 **Assent:** 18 December 2012
 
@@ -543,7 +543,13 @@ Nothing in this Act applies to the sale or supply of alcohol by a person, in the
 
 #### 11 Authorised sales of alcohol at international airports exempted
 
-This Act is subject to [section 96](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990.
+This Act is subject to [sections 252](../2023/10-civil-aviation-act-2023.md#LMS352510) and [426](../2023/10-civil-aviation-act-2023.md#LMS50067) of the Civil Aviation Act 2023.
+
+<details><summary>Amendment history</summary>
+
+- Section 11: amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
+
+</details>
 
 <a id="DLM3339473"></a>
 
@@ -8472,6 +8478,8 @@ Sale and Supply of Alcohol (Community Participation) Amendment Act 2023 (2023 No
 [Sale and Supply of Alcohol (Rugby World Cup 2023 Extended Trading Hours) Amendment Act 2023](../2023/39-sale-and-supply-of-alcohol-rugby-world-cup-2023-extended-trading-hours.md#LMS853465) (2023 No 39)
 
 [Sale and Supply of Alcohol (Exemption for Race Meetings) Amendment Act 2023](../2023/29-sale-and-supply-of-alcohol-exemption-for-race-meetings-amendment-act-2023.md#LMS577493) (2023 No 29)
+
+Civil Aviation Act 2023 (2023 No 10): [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163)
 
 Statutes Amendment Act 2022 (2022 No 75): [Part 38](../2022/75-statutes-amendment-act-2022.md#LMS600251)
 
