@@ -9,9 +9,9 @@ assent: "2014-12-15"
 
 # Ngāti Hauā Claims Settlement Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/75-ngati-haua-claims-settlement-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/75-ngati-haua-claims-settlement-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/75-ngati-haua-claims-settlement-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/75/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/75-ngati-haua-claims-settlement-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/75-ngati-haua-claims-settlement-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/75-ngati-haua-claims-settlement-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/75/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 5 April 2025
 
 **Assent:** 15 December 2014
 
@@ -174,11 +174,11 @@ This Act binds the Crown.
 
 #### 9 Acknowledgements
 
-(1) In the Waikato-Tainui Deed of Settlement and the Waikato Raupatu Claims Settlement Act 1995, the Crown acknowledged the grave injustice of its actions during the Waikato War of 1863–1864 upon 33 groups descending from the Tainui waka, including Ngāti Hauā. In particular, the Crown acknowledged that its representatives and advisers acted unjustly and in breach of the Treaty of Waitangi in its dealings with the Kīngitanga, which included Ngāti Hauā, in sending its forces across the Mangatawhiri River in July 1863, and in occupying and subsequently confiscating land in the Waikato region, and that these actions resulted in Ngāti Hauā being unfairly labelled as rebels.
+(1) In the Waikato-Tainui Deed of Settlement and the Waikato Raupatu Claims Settlement Act 1995, the Crown acknowledged the grave injustice of its actions during the Waikato War of 1863–1864 upon 33 groups descending from the Tainui waka, including Ngāti Hauā. In particular, the Crown acknowledged that its representatives and advisers acted unjustly and in breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) in its dealings with the Kīngitanga, which included Ngāti Hauā, in sending its forces across the Mangatawhiri River in July 1863, and in occupying and subsequently confiscating land in the Waikato region, and that these actions resulted in Ngāti Hauā being unfairly labelled as rebels.
 
 (2) In the Waikato-Tainui Waikato River Deed of Settlement signed in 2009 and the [Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010](../2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md#DLM1630000), the Crown acknowledged that—
 
-- (a) in occupying and subsequently confiscating Waikato land, it unjustly, and in breach of the Treaty of Waitangi, denied the hapū of Waikato-Tainui, including Ngāti Hauā, their rights and interests in, and mana whakahaere over, the Waikato River; and
+- (a) in occupying and subsequently confiscating Waikato land, it unjustly, and in breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009), denied the hapū of Waikato-Tainui, including Ngāti Hauā, their rights and interests in, and mana whakahaere over, the Waikato River; and
 - (b) for Waikato-Tainui, including Ngāti Hauā, their relationship with, and respect for, the Waikato River gives rise to their responsibilities to protect the mana and mauri of the River and exercise their mana whakahaere in accordance with their long-established tikanga; and
 - (c) the deterioration of the health of the Waikato River, including Ngāti Hauā, while under the authority of the Crown, has been a source of distress for the people of Waikato-Tainui; and
 - (d) the Crown respects the deeply felt obligation of Waikato-Tainui, including Ngāti Hauā, to protect te mana o te awa.
@@ -200,17 +200,17 @@ This Act binds the Crown.
 
 - (a) it did not consult Ngāti Hauā about the introduction of the native land laws; and
 - (b) the resulting individualisation of land tenure was inconsistent with Ngāti Hauā tikanga; and
-- (c) the operation and impact of the native land laws, in particular the award of land to individual Ngāti Hauā and the enabling of individuals to deal with that land without reference to iwi or hapū, made those lands more susceptible to partition, fragmentation, and alienation. This undermined the traditional tribal structures, mana, and rangatiratanga of Ngāti Hauā, which were based on collective tribal and hapū custodianship of the land. The Crown failed to protect those collective tribal structures, which had a prejudicial effect on Ngāti Hauā and was a breach of the Treaty of Waitangi and its principles.
+- (c) the operation and impact of the native land laws, in particular the award of land to individual Ngāti Hauā and the enabling of individuals to deal with that land without reference to iwi or hapū, made those lands more susceptible to partition, fragmentation, and alienation. This undermined the traditional tribal structures, mana, and rangatiratanga of Ngāti Hauā, which were based on collective tribal and hapū custodianship of the land. The Crown failed to protect those collective tribal structures, which had a prejudicial effect on Ngāti Hauā and was a breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 (7) The Crown acknowledges that,—
 
 - (a) between 1866 and 1873, Ngāti Hauā were awarded interests in several land blocks in the names of only 10 owners who were able to act as absolute owners, rather than for or on behalf of Ngāti Hauā; and
 - (b) by 1884, some owners of Matamata, Puketutu, and Hinuera 1 sold their interests against the wishes of the other owners; and
-- (c) by allowing these individuals to sell Ngāti Hauā land in these blocks, the native land legislation did not reflect the Crown’s obligation to actively protect the interests of Ngāti Hauā in these blocks, and this was a breach of the Treaty of Waitangi and its principles.
+- (c) by allowing these individuals to sell Ngāti Hauā land in these blocks, the native land legislation did not reflect the Crown’s obligation to actively protect the interests of Ngāti Hauā in these blocks, and this was a breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
-(8) The Crown acknowledges that, in purchasing over 1 400 acres of Matamata North between 1918 and 1930 from individuals, it disregarded the collective decision of the Ngāti Hauā owners not to sell their land, and that this was a breach of the Treaty of Waitangi and its principles.
+(8) The Crown acknowledges that, in purchasing over 1 400 acres of Matamata North between 1918 and 1930 from individuals, it disregarded the collective decision of the Ngāti Hauā owners not to sell their land, and that this was a breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
-(9) The Crown acknowledges that the cumulative effect of the Crown’s actions and omissions, particularly its confiscation of Ngāti Hauā land after the Waikato War, the operation and impact of its native land laws, Crown and private purchasing, and takings under public works legislation, has left Ngāti Hauā virtually landless. The Crown’s failure to ensure Ngāti Hauā had sufficient land for their present and future needs was a breach of the Treaty of Waitangi and its principles.
+(9) The Crown acknowledges that the cumulative effect of the Crown’s actions and omissions, particularly its confiscation of Ngāti Hauā land after the Waikato War, the operation and impact of its native land laws, Crown and private purchasing, and takings under public works legislation, has left Ngāti Hauā virtually landless. The Crown’s failure to ensure Ngāti Hauā had sufficient land for their present and future needs was a breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 (10) The Crown acknowledges that Ngāti Hauā experienced land loss as a result of takings by the Crown for public works, including lands taken for railway purposes in the nineteenth and twentieth centuries.
 
@@ -228,11 +228,11 @@ This Act binds the Crown.
 
 **He Whakaaturanga**
 
-(14) I te Whakataunga o Waikato-Tainui me te Ture Whakatau i te Kereeme Raupatu a Waikato-Tainui 1995 e whakaatu ana Te Karauna i toona hara nui i te waa o te pakanga i Waikato i ngaa tau 1863-1864 ki ngaa hunga e toru tekau maa toru noo te waka o Tainui, tae atu ana ki a Ngaati Hauaa. Eerangi rawa ia, e whakaatu ana anoo Te Karauna i te hee o oona maangai me aana kaitohutohu, ki te takahi i Te Tiriti o Waitangi i aana whakapaanga ki Te Kiingitanga, tae atu ana ki a Ngaati Hauaa, i tana tuku i ana hooia ki te whakawhiti i te Awa o Mangataawhiri i te Huurae o te tau 1863, aa, noo te nohoanga me te raupatu i ngaa whenua o Waikato rohe o muri mai, ka puta ai te hee o te kii he whakakeke a Ngaati Hauaa.
+(14) I te Whakataunga o Waikato-Tainui me te Ture Whakatau i te Kereeme Raupatu a Waikato-Tainui 1995 e whakaatu ana Te Karauna i toona hara nui i te waa o te pakanga i Waikato i ngaa tau 1863-1864 ki ngaa hunga e toru tekau maa toru noo te waka o Tainui, tae atu ana ki a Ngaati Hauaa. Eerangi rawa ia, e whakaatu ana anoo Te Karauna i te hee o oona maangai me aana kaitohutohu, ki te takahi i [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) i aana whakapaanga ki Te Kiingitanga, tae atu ana ki a Ngaati Hauaa, i tana tuku i ana hooia ki te whakawhiti i te Awa o Mangataawhiri i te Huurae o te tau 1863, aa, noo te nohoanga me te raupatu i ngaa whenua o Waikato rohe o muri mai, ka puta ai te hee o te kii he whakakeke a Ngaati Hauaa.
 
 (15) I te Whakataunga o Te Awa o Waikato o te tau 2009 me te Ture Whakatau i ngaa Kereeme a Waikato-Tainui (Te Awa o Waikato) 2010 e whakaatu ana Te Karauna—
 
-- (a) i te hee o tana noho tonu me tana raupatu i ngaa whenua o Waikato i muri mai, ka takahia ai e ia Te Tiriti o Waitangi, ka whakakorehia ai hoki ngaa mootika, ngaa paanga, me te mana whakahaere o ngaa hapuu o Waikato-Tainui, tae atu ana ki a Ngaati Hauaa, i Te Awa o Waikato:
+- (a) i te hee o tana noho tonu me tana raupatu i ngaa whenua o Waikato i muri mai, ka takahia ai e ia [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013), ka whakakorehia ai hoki ngaa mootika, ngaa paanga, me te mana whakahaere o ngaa hapuu o Waikato-Tainui, tae atu ana ki a Ngaati Hauaa, i Te Awa o Waikato:
 - (b) moo Waikato-Tainui, tae atu ana ki a Ngaati Hauaa, naa too raatou huaangatanga me too raatou whakaawe ki Te Awa o Waikato i tupu ake ai aa raatou kawenga ki te manaaki i te mana me te mauri o Te Awa, heoti raa too raatou mana whakahaere e ai ki aa raatou tikanga mai raa anoo:
 - (c) ko te takakino i te ora o Te Awa o Waikato, tae atu ana ki a Ngaati Hauaa, i te waa i raro i te mana o Te Karauna, kua noho teenei hei tuuaapapa moo te manawapaa o te iwi o Waikato-Tainui:
 - (d) e whakaawe ana Te Karauna i te hoohonu o ngaa here o Waikato-Tainui, otiraa o Ngaati Hauaa ki te manaaki i te mana o Te Awa.
@@ -254,17 +254,17 @@ This Act binds the Crown.
 
 - (a) kaaore ia i whakapaa ki a Ngaati Hauaa moo te whakarite i ngaa ture whenua Maaori:
 - (b) ko taana tuku i te mana o te whenua ki te tangata kotahi, kaaore i piri ki ngaa tikanga o Ngaati Hauaa:
-- (c) ko te whakahaerenga me te paanga o ngaa ture whenua Maaori, eerangi rawa ia te tuku i te whenua ki te tangata kotahi o Ngaati Hauaa me te whakaahei i taua tangata kotahi ki te whakahaere i taua whenua i runga i te kore e whai paanga o te iwi, o te hapuu raanei, he whakamaamaa teenei i te whakawehewehenga, i te waawaahi, i te rironga o aua whenua. Naa reira te rangatiratanga, te mana, ngaa whakahaerenga tuuturu o te iwi o Ngaati Hauaa i whara ai. Ko te tuuaapapa o taua iwitanga ko toona kaitiakitanga aa-hapuu, aa-iwi. Kaaore Te Karauna i tiaki pai i aua tikanga-aa-iwi, ka mutu, ko teenei wharanga nui ki runga o Ngaati Hauaa, he takahi anoo hoki i Te Tiriti o Waitangi me oona maataapono.
+- (c) ko te whakahaerenga me te paanga o ngaa ture whenua Maaori, eerangi rawa ia te tuku i te whenua ki te tangata kotahi o Ngaati Hauaa me te whakaahei i taua tangata kotahi ki te whakahaere i taua whenua i runga i te kore e whai paanga o te iwi, o te hapuu raanei, he whakamaamaa teenei i te whakawehewehenga, i te waawaahi, i te rironga o aua whenua. Naa reira te rangatiratanga, te mana, ngaa whakahaerenga tuuturu o te iwi o Ngaati Hauaa i whara ai. Ko te tuuaapapa o taua iwitanga ko toona kaitiakitanga aa-hapuu, aa-iwi. Kaaore Te Karauna i tiaki pai i aua tikanga-aa-iwi, ka mutu, ko teenei wharanga nui ki runga o Ngaati Hauaa, he takahi anoo hoki i [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) me oona maataapono.
 
 (20) E whakaatu ana Te Karauna—
 
 - (a) i ngaa tau 1866 ki te 1873 ka tukua ki a Ngaati Hauaa he paanga ki eetehi poraka whenua maha, ka tekau noa iho ngaa uri whenua, noo raatou anahe te tino mana o aua whenua kaaore kau he paanga o Ngaati Hauaa whaanui:
 - (b) ki te tau 1884 ka hokona e eetehi o ngaa uri whenua o Matamata, o Puketutu, me Hinuera aa raatou paanga, hei aha koa ngaa hiahia o eetehi atu o ngaa uri whenua:
-- (c) naa te whakaae a Te Karauna kia hokona e aua taangata nei te whenua o Ngaati Hauaa ki eenei poraka, kaaore te ture whenua Maaori i whai i te here a Te Karauna ki te tiaki i ngaa paanga o Ngaati Hauaa ki aua poraka nei, he takahi anoo teenei i Te Tiriti o Waitangi me oona maataapono.
+- (c) naa te whakaae a Te Karauna kia hokona e aua taangata nei te whenua o Ngaati Hauaa ki eenei poraka, kaaore te ture whenua Maaori i whai i te here a Te Karauna ki te tiaki i ngaa paanga o Ngaati Hauaa ki aua poraka nei, he takahi anoo teenei i [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) me oona maataapono.
 
-(21) E whakaatu ana anoo Te Karauna naa tana hoko i ngaa eka 1 400 neke atu i te Raki o Matamata i ngaa tau 1918, ki te 1930 mai i eetehi taangata, he haukoti taana i te whakataunga a ngaa uri whenua o Ngaati Hauaa kia kaua rawa oo raatou whenua e hokona, he takahi anoo teenei i Te Tiriti o Waitangi me oona maataapono.
+(21) E whakaatu ana anoo Te Karauna naa tana hoko i ngaa eka 1 400 neke atu i te Raki o Matamata i ngaa tau 1918, ki te 1930 mai i eetehi taangata, he haukoti taana i te whakataunga a ngaa uri whenua o Ngaati Hauaa kia kaua rawa oo raatou whenua e hokona, he takahi anoo teenei i [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) me oona maataapono.
 
-(22) E whakaatu ana Te Karauna ko ngaa paanga hui katoa o aana mahi, eerangi rawa ia te raupatu i ngaa whenua o Ngaati Hauaa i muri mai o te pakanga ki Waikato, te whakahaere me nga paanga o ana ture whenua Maaori, te hoko a Te Karauna me te hoko paraiweti me ngaa murunga i raro o ngaa ture mahinga o te iwi whaanui, kua noho tata kore-whenua a Ngaati Hauaa. Ko taa Te Karauna kore e whakarite whenua e whai ora ai a Ngaati Hauaa moo teenei waa ahu atu, he takahi i Te Tiriti o Waitangi me oona maataapono.
+(22) E whakaatu ana Te Karauna ko ngaa paanga hui katoa o aana mahi, eerangi rawa ia te raupatu i ngaa whenua o Ngaati Hauaa i muri mai o te pakanga ki Waikato, te whakahaere me nga paanga o ana ture whenua Maaori, te hoko a Te Karauna me te hoko paraiweti me ngaa murunga i raro o ngaa ture mahinga o te iwi whaanui, kua noho tata kore-whenua a Ngaati Hauaa. Ko taa Te Karauna kore e whakarite whenua e whai ora ai a Ngaati Hauaa moo teenei waa ahu atu, he takahi i [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) me oona maataapono.
 
 (23) E whakaatu ana Te Karauna naa ngaa murunga whenua a Te Karauna moo ngaa mahinga a te iwi whaanui, tae atu ana ki ngaa whenua i murua moo ngaa take rerewee i roto i ngaa rautau tekau maa iwa, rua tekau hoki, ka noho whenua kore a Ngaati Hauaa.
 
@@ -286,19 +286,19 @@ This Act binds the Crown.
 
 (1) The Crown makes this apology to Ngāti Hauā, to their ancestors, and to their descendants—
 
-- (a) the Crown is deeply sorry for its breaches of the Treaty of Waitangi and its principles, which have left Ngāti Hauā virtually landless. The Crown profoundly regrets that the loss of land has undermined the social and traditional structures of Ngāti Hauā, and your ability to exercise customary rights and responsibilities over resources and sites of significance in your rohe; and
-- (b) the Crown recognises that the burden of pursuing justice for the Crown’s wrongs has been the work of generations of Ngāti Hauā. Wiremu Tamehana began Ngāti Hauā’s pursuit of justice, and his petitions speak to this day of the great prejudice Ngāti Hauā suffered at the hands of the Crown. Since the days of Wiremu Tamehana and his son Tupu Taingakawa, your iwi has a long tradition of seeking a meaningful relationship with the Crown in accordance with the Treaty of Waitangi and its principles; and
+- (a) the Crown is deeply sorry for its breaches of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles, which have left Ngāti Hauā virtually landless. The Crown profoundly regrets that the loss of land has undermined the social and traditional structures of Ngāti Hauā, and your ability to exercise customary rights and responsibilities over resources and sites of significance in your rohe; and
+- (b) the Crown recognises that the burden of pursuing justice for the Crown’s wrongs has been the work of generations of Ngāti Hauā. Wiremu Tamehana began Ngāti Hauā’s pursuit of justice, and his petitions speak to this day of the great prejudice Ngāti Hauā suffered at the hands of the Crown. Since the days of Wiremu Tamehana and his son Tupu Taingakawa, your iwi has a long tradition of seeking a meaningful relationship with the Crown in accordance with the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles; and
 - (c) the Crown has for too many years failed to respond to your grievances in an appropriate and meaningful way, and profoundly apologises for its past failures to acknowledge the mana and rangatiratanga of Ngāti Hauā and its leaders; and
-- (d) the Crown sincerely hopes this settlement will mark the beginning of a new relationship between the Crown and Ngāti Hauā founded on mutual trust, co-operation, and respect for the Treaty of Waitangi and its principles.
+- (d) the Crown sincerely hopes this settlement will mark the beginning of a new relationship between the Crown and Ngāti Hauā founded on mutual trust, co-operation, and respect for the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 **He whakapaaha**
 
 (2) Ko ia teenei te whakapaaha a Te Karauna ki a Ngaati Hauaa, ki oo raatou tuupuna, ki oo raatou uri—
 
-- (a) ka nui te poouri o Te Karauna moona i takahi nei i Te Tiriti o Waitangi me oona maataapono, naa reira i noho tata kore-whenua ai a Ngaati Hauaa. Ka nui hoki te whakapaaha a Te Karauna moo te rironga o te whenua i raruraru nui ai ngaa tuuaapapa aa-papori, aa-ahurea o Ngaati Hauaa, me too koutou aahei ki te whakahaere i aa koutou tikanga aa-iwi me aa koutou kawenga aa-mana whakahaere ki runga o aa koutou rawa me ngaa waahi mana o too koutou rohe:
+- (a) ka nui te poouri o Te Karauna moona i takahi nei i [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) me oona maataapono, naa reira i noho tata kore-whenua ai a Ngaati Hauaa. Ka nui hoki te whakapaaha a Te Karauna moo te rironga o te whenua i raruraru nui ai ngaa tuuaapapa aa-papori, aa-ahurea o Ngaati Hauaa, me too koutou aahei ki te whakahaere i aa koutou tikanga aa-iwi me aa koutou kawenga aa-mana whakahaere ki runga o aa koutou rawa me ngaa waahi mana o too koutou rohe:
 - (b) kei te maarama Te Karauna ki te toimaha o te whai a ngaa whakatupuranga o Ngaati Hauaa ki te whakatika i ngaa hee a Te Karauna. Naa Wiremu Tamehana i kookiri, aa taka mai ki teenei raa, kei aana petihana ngaa whakamaarama moo ngaa whakaparahako a Te Karauna ki runga i a Ngaati Hauaa. Mai i te waa i a Wiremu Tamehana me taana tama a Tupu Taingaakawa, kei too koutou iwi taua tikanga mauroa o te whai huaangatanga tuuturu me Te Karauna i raro i Te Tiriti me oona maataapono:
 - (c) ka whia tau nei Te Karauna e kore e whakautu ana i aa koutou whakapae i runga i te tootika tuuturu, noo reira ka nui taana whakapaaha moo toona hee ki te kore e whakahoonore i te mana me te rangatiratanga o Ngaati Hauaa me oona rangatira:
-- (d) kei te tino tuumanako Te Karauna ka noho teenei whakataunga hei tohu i te tiimatatanga o teetehi huaangatanga i waenga i Te Karauna me Ngaati Hauaa, ko toona tuuaapapa, ko te piripono a teetehi ki teetehi, ko te mahi ngaatahi, me te whakaawe ki Te Tiriti o Waitangi me oona maataapono.
+- (d) kei te tino tuumanako Te Karauna ka noho teenei whakataunga hei tohu i te tiimatatanga o teetehi huaangatanga i waenga i Te Karauna me Ngaati Hauaa, ko toona tuuaapapa, ko te piripono a teetehi ki teetehi, ko te mahi ngaatahi, me te whakaawe ki [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) me oona maataapono.
 
 ### Interpretation provisions
 
@@ -482,7 +482,7 @@ In this Act, unless the context otherwise requires,—
 (2) The non-raupatu historical claims are every claim that Ngāti Hauā or a representative entity had on or before the settlement date, or may have after the settlement date, and that—
 
 - (a) is founded on a right arising—
-  - (i) from the Treaty of Waitangi or its principles; or
+  - (i) from the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) or its principles; or
   - (ii) under legislation; or
   - (iii) at common law (including aboriginal title or customary law); or
   - (iv) from a fiduciary duty; or
@@ -1796,11 +1796,20 @@ A member of the committee is not precluded by the [Local Authorities (Members' I
 (1) Except as provided in [section 95](#DLM5658205), that section does not—
 
 - (a) affect the functions and powers of the Minister under the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) in relation to the Waharoa Aerodrome land (or part of it); or
-- (b) affect the functions and powers of the local authority in which the land is vested as a reserve for aerodrome purposes under the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) and the [Airport Authorities Act 1966](../1966/51-airport-authorities-act-1966.md#DLM379823) in relation to the Waharoa Aerodrome land (or part of it); or
+- (b) affect the functions and powers of the local authority in which the land is vested as a reserve for aerodrome purposes under the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304), the [Airport Authorities Act 1966](../1966/51-airport-authorities-act-1966.md#DLM379823), and the [Civil Aviation Act 2023](../2023/10-civil-aviation-act-2023.md#LMS49344) in relation to the Waharoa Aerodrome land (or part of it); or
 - (c) mean or imply that the Minister will revoke the reserve status of the Waharoa Aerodrome land (or part of it); or
 - (d) give any member of Ngāti Hauā, the trustees, or any representative entity any further right of action in respect of the exercise of any functions or powers under the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) in relation to the Waharoa Aerodrome land (or part of it) than would otherwise have been available had [section 95(3)](#DLM5658205) not been enacted.
 
 (2) Despite [section 3A(1), (7), and (7A)](../1966/51-airport-authorities-act-1966.md#DLM379886) of the Airport Authorities Act 1966, neither the Crown nor a local authority may transfer the Waharoa Aerodrome land to an airport company.
+
+(3) Neither the Crown nor a local authority may transfer the Waharoa Aerodrome land to an airport operator as defined in [section 5](../2023/10-civil-aviation-act-2023.md#LMS49500) of the Civil Aviation Act 2023.
+
+<details><summary>Amendment history</summary>
+
+- Section 96(1)(b): amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
+- Section 96(3): inserted, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
+
+</details>
 
 <a id="DLM5658207"></a>
 
@@ -2672,7 +2681,7 @@ To the extent that instruments under the Waikato-Tainui Act or the Ngati Tuwhare
 
 ## Schedule 2 Overlay area
 
-s 45
+[s 45](#DLM5658109)
 
 | **Overlay area** | **Location** | **Description** |
 | --- | --- | --- |
@@ -2776,6 +2785,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Civil Aviation Act 2023 (2023 No 10): [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163)
 
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
