@@ -10,9 +10,9 @@ gazetted: "2015-11-12"
 
 # Biosecurity (Border Processing Levy) Order 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/259-biosecurity-border-processing-levy-order-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/259-biosecurity-border-processing-levy-order-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/259-biosecurity-border-processing-levy-order-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/259/en/2021-11-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/259-biosecurity-border-processing-levy-order-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/259-biosecurity-border-processing-levy-order-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/259-biosecurity-border-processing-levy-order-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/259/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 November 2021
+**Version as at:** 5 April 2025
 
 Jerry Mateparae, Governor-General
 
@@ -69,7 +69,7 @@ In this order, unless the context otherwise requires,—
 
 **exempt traveller** means a traveller who is exempt from the levy under [clause 9(1)](#DLM6642069)
 
-**international air service licensee** means a person who is licensed to carry on a scheduled international air service in New Zealand under [Part 8A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990
+**international air service licensee** means a person who is licensed to carry on a scheduled international air service in New Zealand under [subpart 1](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS183420) of Part 6 of the Civil Aviation Act 2023
 
 **international aircraft** means an aircraft that—
 
@@ -102,7 +102,7 @@ In this order, unless the context otherwise requires,—
 - (a) who is employed or engaged under a contract of service or a contract for services; and
 - (b) who, under that contract, provides services on the craft during the flight or voyage wholly for the purposes of the business of the craft
 
-**scheduled international air service** has the meaning given by [section 87A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990
+**scheduled international air service** has the meaning given by [section 174](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS49840) of the Civil Aviation Act 2023
 
 **special levy period** means the period beginning on 16 April 2021 and ending on 30 November 2021
 
@@ -111,10 +111,12 @@ In this order, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Clause 3 **initial levy period**: revoked, on 16 April 2021, by [clause 4(1)](../2021/45-biosecurity-border-processing-levy-amendment-order-2021.md#LMS460467) of the Biosecurity (Border Processing Levy) Amendment Order 2021 (LI 2021/45).
+- Clause 3 **international air service licensee**: amended, on 5 April 2025, by [section 486](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Clause 3 **levy**: amended, on 16 April 2021, by [clause 4(2)](../2021/45-biosecurity-border-processing-levy-amendment-order-2021.md#LMS460467) of the Biosecurity (Border Processing Levy) Amendment Order 2021 (LI 2021/45).
 - Clause 3 **levy period** paragraph (a): replaced, on 16 April 2021, by [clause 4(3)](../2021/45-biosecurity-border-processing-levy-amendment-order-2021.md#LMS460467) of the Biosecurity (Border Processing Levy) Amendment Order 2021 (LI 2021/45).
 - Clause 3 **levy period** paragraph (b): replaced, on 25 November 2021, by [clause 4(1)](../2021/338-biosecurity-border-processing-levy-amendment-order-no-2-2021.md#LMS571063) of the Biosecurity (Border Processing Levy) Amendment Order (No 2) 2021 (LI 2021/338).
 - Clause 3 **non-levy funded exempt traveller**: amended, on 16 April 2021, by [clause 4(4)](../2021/45-biosecurity-border-processing-levy-amendment-order-2021.md#LMS460467) of the Biosecurity (Border Processing Levy) Amendment Order 2021 (LI 2021/45).
+- Clause 3 **scheduled international air service**: amended, on 5 April 2025, by [section 486](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Clause 3 **special levy period**: inserted, on 16 April 2021, by [clause 4(5)](../2021/45-biosecurity-border-processing-levy-amendment-order-2021.md#LMS460467) of the Biosecurity (Border Processing Levy) Amendment Order 2021 (LI 2021/45).
 - Clause 3 **special levy period**: amended, on 25 November 2021, by [clause 4(2)](../2021/338-biosecurity-border-processing-levy-amendment-order-no-2-2021.md#LMS571063) of the Biosecurity (Border Processing Levy) Amendment Order (No 2) 2021 (LI 2021/338).
 
@@ -576,6 +578,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Civil Aviation Act 2023 (2023 No 10): [section 486](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS50163)
 
 [Biosecurity (Border Processing Levy) Amendment Order (No 2) 2021](../2021/338-biosecurity-border-processing-levy-amendment-order-no-2-2021.md#LMS571057) (LI 2021/338)
 
