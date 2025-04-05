@@ -9,9 +9,9 @@ assent: "1977-12-23"
 
 # Reserves Act 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/66-reserves-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/66-reserves-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/66-reserves-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/66/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/66-reserves-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/66-reserves-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/66-reserves-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/66/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 5 April 2025
 
 **Assent:** 23 December 1977
 
@@ -51,15 +51,13 @@ An Act to consolidate and amend certain enactments of the Parliament of New Zeal
 
 **animal** means any mammal, bird, reptile, amphibian, fish (including shellfish) or related organism, insect, crustacean, or organism of every kind; but does not include a human being
 
-**applicable financial reporting standard** has the same meaning as in section 5 of the Financial Reporting Act 2013
+**applicable financial reporting standard** has the same meaning as in [section 5](../2013/101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013
 
-**Authority** means the New Zealand Conservation Authority established under [section 6A](../1987/65-conservation-act-1987.md#DLM104086) of the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609)
+**Authority** means the New Zealand Conservation Authority established under [section 6A](../1987/65-conservation-act-1987.md#DLM104086) of the Conservation Act 1987
 
 **board** means any reserves board, trust, trust board, or other special board appointed under this Act or any corresponding former Act
 
 **boat** means every description of vessel (including barges, rafts, lighters, and like vessels) used in navigation, however propelled
-
-**certified aerodrome** means an aerodrome licensed under the Civil Aviation Regulations 1953 or certificated under rules made under the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 **Commissioner**, in relation to any reserve, means an officer designated by the Director-General for the purposes of this Act
 
@@ -100,21 +98,21 @@ under [section 59A](#DLM444760)
 
 **fauna** means animals of any kind
 
-**financial statements** has the same meaning as in section 6 of the Financial Reporting Act 2013
+**financial statements** has the same meaning as in [section 6](../2013/101-financial-reporting-act-2013.md#DLM4632890) of the Financial Reporting Act 2013
 
 **flora** means plants of any kind
 
 **foreshore** means all land lying between the high-water mark of the sea at ordinary spring tides and its low-water mark at ordinary spring tides
 
-**generally accepted accounting practice** has the same meaning as in section 8 of the Financial Reporting Act 2013
+**generally accepted accounting practice** has the same meaning as in [section 8](../2013/101-financial-reporting-act-2013.md#DLM4632894) of the Financial Reporting Act 2013
 
-**Heritage New Zealand Pouhere Taonga** means the Crown entity established by section 9 of the Heritage New Zealand Pouhere Taonga Act 2014
+**Heritage New Zealand Pouhere Taonga** means the Crown entity established by [section 9](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005508) of the Heritage New Zealand Pouhere Taonga Act 2014
 
 **infringement fee**, in relation to an infringement offence, means the infringement fee for the offence prescribed in regulations made under this Act
 
 **infringement offence** means—
 
-- (a) an offence in sections 105B to 105I; or
+- (a) an offence in [sections 105B to 105I](#LMS149435); or
 - (b) an offence against regulations or bylaws made under this Act that is declared by regulations to be an infringement offence
 
 **Land Settlement Board** means the Land Settlement Board established by the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585)
@@ -160,7 +158,7 @@ and **licensee** has a corresponding meaning
 
 **Nga Whenua Rahui kawenata** means an agreement entered into under [section 77A](#DLM444916)
 
-**non-GAAP standard** has the same meaning as in section 5 of the Financial Reporting Act 2013
+**non-GAAP standard** has the same meaning as in [section 5](../2013/101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013
 
 **owner**, in relation to any land, means the person who is the owner of an estate in fee simple in the land; and, in relation to Crown land that is subject to a lease or licence, means the lessee or licensee
 
@@ -206,7 +204,7 @@ but does not include—
 - (l) any land taken, purchased, or otherwise in any manner acquired, whether before or after the commencement of this Act, by a local authority, unless the land is acquired subject to a trust or a condition that it shall be held by the local authority as a reserve:
 - (m) any Maori reservation
 
-**specified not-for-profit entity** has the same meaning as in section 46 of the Financial Reporting Act 2013
+**specified not-for-profit entity** has the same meaning as in [section 46](../2013/101-financial-reporting-act-2013.md#DLM4632962) of the Financial Reporting Act 2013
 
 **territorial authority** means a territorial authority within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)
 
@@ -231,7 +229,7 @@ but does not include—
 - Section 2(1) **antiquity**: repealed, on 1 November 2006, by [section 35](../2006/37-protected-objects-amendment-act-2006.md#DLM376605) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 2(1) **applicable financial reporting standard**: inserted, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) **Authority**: inserted, on 10 April 1990, by [section 91](../1990/31-conservation-law-reform-act-1990.md#DLM209142) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 2(1) **certified aerodrome**: inserted, on 1 July 1996, by [section 2(2)](../1996/3-reserves-amendment-act-1996.md#DLM373378) of the Reserves Amendment Act 1996 (1996 No 3).
+- Section 2(1) **certified aerodrome**: repealed, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 2(1) **Commissioner**: replaced, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 2(1) **concession** or **concession document**: inserted, on 1 July 1996, by [section 2(3)](../1996/3-reserves-amendment-act-1996.md#DLM373378) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 2(1) **concessionaire**: inserted, on 1 July 1996, by [section 2(3)](../1996/3-reserves-amendment-act-1996.md#DLM373378) of the Reserves Amendment Act 1996 (1996 No 3).
@@ -1591,7 +1589,7 @@ The Minister may provide, with or without charge, advice, guidance, and technica
 
 (3) The Minister must not give a consent unless satisfied on reasonable grounds that in all the circumstances the preparation of all the statements referred to in subsection (1)—
 
-- (a) is not essential because any remaining statements for the financial year (including those appended to the Department of Conservation annual report in accordance with [section 45O](../1989/44-public-finance-act-1989.md#DLM162725) of the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808)) can fairly reflect the financial position and operations of the board; and
+- (a) is not essential because any remaining statements for the financial year (including those appended to the Department of Conservation annual report in accordance with [section 45O](../1989/44-public-finance-act-1989.md#DLM162725) of the Public Finance Act 1989) can fairly reflect the financial position and operations of the board; and
 - (b) would be unduly onerous on the board.
 
 <details><summary>Amendment history</summary>
@@ -2479,11 +2477,14 @@ Subject to [sections 22](#DLM444621) and [40](#DLM444673), the administering bod
 
 #### 61A Leases in respect of reserves for aerodrome purposes
 
-Nothing in this Act shall prevent any airport authority (as defined in the [Airport Authorities Act 1966](../1966/51-airport-authorities-act-1966.md#DLM379823)) from exercising the powers conferred by [section 6](../1966/51-airport-authorities-act-1966.md#DLM380043) of that Act in respect of any reserve vested in that authority as a local purpose reserve for aerodrome purposes.
+(1) Nothing in this Act shall prevent any airport authority (as defined in the [Airport Authorities Act 1966](../1966/51-airport-authorities-act-1966.md#DLM379823)) from exercising the powers conferred by [section 6](../1966/51-airport-authorities-act-1966.md#DLM380043) of that Act in respect of any reserve vested in that authority as a local purpose reserve for aerodrome purposes.
+
+(2) Nothing in this Act prevents an airport authority (as defined in the [Airport Authorities Act 1966](../1966/51-airport-authorities-act-1966.md#DLM379823)) or an airport operator (as defined in [section 5](../2023/10-civil-aviation-act-2023.md#LMS49500) of the Civil Aviation Act 2023) from granting a lease of any land vested in that airport authority or airport operator as a local purpose reserve for aerodrome purposes or from exercising the powers conferred by [section 6(3)](../1966/51-airport-authorities-act-1966.md#DLM380043) of the Airport Authorities Act 1966 or [section 233](../2023/10-civil-aviation-act-2023.md#LMS352498) of the Civil Aviation Act 2023, as the case may be, in respect of the reserve.
 
 <details><summary>Amendment history</summary>
 
 - Section 61A: inserted, on 1 January 1980, by section 20(1) of the Reserves Amendment Act 1979 (1979 No 63).
+- Section 61A(2): inserted, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 
 </details>
 
@@ -3533,7 +3534,7 @@ Despite [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of th
 
 #### 100A Removal of boats in certain circumstances
 
-(1) Where any boat is found in circumstances such that any person who is an officer within the meaning of [section 100](#DLM445003) (in this section called **the officer**) has good cause to suspect that the person in charge of the boat is committing an offence against paragraph (d) or paragraph (da) of section 94(2) and the officer has good cause to suspect that the person in charge of the vessel is likely to continue to commit the offence or is likely to commit a further offence against those provisions, the officer may, while the boat is within the territorial sea of New Zealand (as defined in [section 3](28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442665) of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977), seize the boat and remove it to the nearest practicable port or place of safe anchorage, or to a safe position more than half a nautical mile from the shore of the reserve.
+(1) Where any boat is found in circumstances such that any person who is an officer within the meaning of [section 100](#DLM445003) (in this section called **the officer**) has good cause to suspect that the person in charge of the boat is committing an offence against paragraph (d) or paragraph (da) of [section 94(2)](#DLM444971) and the officer has good cause to suspect that the person in charge of the vessel is likely to continue to commit the offence or is likely to commit a further offence against those provisions, the officer may, while the boat is within the territorial sea of New Zealand (as defined in [section 3](28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442665) of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977), seize the boat and remove it to the nearest practicable port or place of safe anchorage, or to a safe position more than half a nautical mile from the shore of the reserve.
 
 (2) Any officer may exercise the powers conferred on him or her by subsection (1) with the aid of such assistants as he or she considers to be necessary for the purpose.
 
@@ -4220,7 +4221,7 @@ expressions defined in the [Land Transport Act 1998](../1998/110-land-transport-
 
 (3) If the interest of the lessee or licensee is at the time of registration of the memorandum of variation subject to a mortgage, the memorandum shall not be binding on the mortgagee unless he or she has consented in writing thereto in the memorandum.
 
-(4) Nothing in the foregoing provisions of this section shall apply with respect to any lease over any government purpose reserve for railway purposes, and the appropriate provisions of the New Zealand Railways Corporation Act 1981 shall apply with respect to variations of such leases.
+(4) Nothing in the foregoing provisions of this section shall apply with respect to any lease over any government purpose reserve for railway purposes, and the appropriate provisions of the [New Zealand Railways Corporation Act 1981](../1981/119-new-zealand-railways-corporation-act-1981.md#DLM57005) shall apply with respect to variations of such leases.
 
 (5) *\[Repealed\]*
 
@@ -4242,7 +4243,7 @@ expressions defined in the [Land Transport Act 1998](../1998/110-land-transport-
 
 (2) The administering body shall at all times have power in the public interest and in its discretion to refuse any application for consent whatsoever or to grant its consent subject to such conditions as it thinks fit.
 
-(3) The administering body shall not grant its consent to a transfer or sublease of a lease or licence issued under paragraph (b) or paragraph (c) of section 54(1) unless the transferee or sublessee is a voluntary organisation whose aims and objects are similar to those of the lessee or licensee.
+(3) The administering body shall not grant its consent to a transfer or sublease of a lease or licence issued under paragraph (b) or paragraph (c) of [section 54(1)](#DLM444717) unless the transferee or sublessee is a voluntary organisation whose aims and objects are similar to those of the lessee or licensee.
 
 (4) *\[Repealed\]*
 
@@ -4856,6 +4857,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
+
+Civil Aviation Act 2023 (2023 No 10): [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
