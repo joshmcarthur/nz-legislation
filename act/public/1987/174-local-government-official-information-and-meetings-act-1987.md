@@ -9,9 +9,9 @@ assent: "1987-07-17"
 
 # Local Government Official Information and Meetings Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/174/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/174/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 5 April 2025
 
 **Assent:** 17 July 1987
 
@@ -1674,6 +1674,8 @@ Administering bodies of reserves as defined in [section 2(1)](../1977/66-reserve
 
 Airport authorities (other than airport companies (as defined in [section 2](../1966/51-airport-authorities-act-1966.md#DLM379829) of the Airport Authorities Act 1966))
 
+Airport operator as defined in [section 5](../2023/10-civil-aviation-act-2023.md#LMS49500) of the Civil Aviation Act 2023 (other than an airport operator that is a company in which more than 50% of the ordinary shares are owned by, or by any combination of, the Crown, any local authority (as defined in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002), or any council-controlled organisation (as defined in [section 6(1)](../2002/84-local-government-act-2002.md#DLM171482) of the Local Government Act 2002))
+
 Community boards
 
 Community boards, boards of inquiry, freshwater hearings panels, public bodies, special tribunals, or any person given authority to conduct hearings under [section 33](../1991/69-resource-management-act-1991.md#DLM232593), [34](../1991/69-resource-management-act-1991.md#DLM233000), [34A](../1991/69-resource-management-act-1991.md#DLM233006), [117](../1991/69-resource-management-act-1991.md#DLM234875), [149J](../1991/69-resource-management-act-1991.md#DLM2417778), or [202](../1991/69-resource-management-act-1991.md#DLM236756) or [clause 58](../1991/69-resource-management-act-1991.md#DLM7239191) of Schedule 1 of the Resource Management Act 1991
@@ -1692,6 +1694,7 @@ Territorial authorities within the meaning of the [Local Government Act 2002](..
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Part 1: amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Schedule 1 Part 1: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Schedule 1 Part 1: amended, on 1 July 2020, by [section 109](../2020/30-resource-management-amendment-act-2020.md#LMS259278) of the Resource Management Amendment Act 2020 (2020 No 30).
 - Schedule 1 Part 1: amended, on 8 August 2014, by [section 78](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707315) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
@@ -2146,6 +2149,8 @@ Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://gi
 Education and Training Amendment Act 2023 (2023 No 45): [section 45](../2023/45-education-and-training-amendment-act-2023.md#LMS823980)
 
 Local Government Official Information and Meetings Amendment Act 2023 (2023 No 41): [Part 2](../2023/41-local-government-official-information-and-meetings-amendment-act-2023.md#LMS748489)
+
+Civil Aviation Act 2023 (2023 No 10): [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163)
 
 Statutes Amendment Act 2022 (2022 No 75): [Part 23](../2022/75-statutes-amendment-act-2022.md#LMS600166)
 
