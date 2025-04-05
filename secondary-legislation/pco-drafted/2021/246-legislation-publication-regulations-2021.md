@@ -10,9 +10,9 @@ gazetted: "2021-09-16"
 
 # Legislation (Publication) Regulations 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/246/en/2024-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/246/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 November 2024
+**Version as at:** 5 April 2025
 
 Patsy Reddy, Governor-General
 
@@ -258,12 +258,15 @@ Sch 3 cl 3 and Sch 3 Pt 2 item relating to Sch 2 cl 4 of Juries Act 1981. COVID-
 
 | **Empowering legislation** |  | **Empowering provisions** | **Customised publication requirement** |
 | --- | --- | --- | --- |
+| [Civil Aviation Act 2023](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS49344) |  | [ss 52](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS50073), [63](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS50092), [64](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS50081), [67](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS50086), [70](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS448137), [152](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS49696), [154](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS49698), [322(1)(b)](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS334951) | Publication not required if publication is inappropriate for reasons of security |
+| [s 430](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS402873) (where transport instrument provided for by rule made under s 52, 63, or 70) |  |  |  |
 | [Epidemic Preparedness Act 2006](../../../act/public/2006/85-epidemic-preparedness-act-2006.md#DLM404458) |  | [s 24A](../../../act/public/2006/85-epidemic-preparedness-act-2006.md#LMS595086) | If a modification made under this section is to be, or is, in force,— |
 | (a) | all information necessary or desirable to enable a user to access, using the legislation website (https://www.legislation.govt.nz), that modification must be forwarded, without delay, to the PCO; and |  |  |
 | (b) | the PCO must indicate that fact in a suitable place on the legislation website. |  |  |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3 Part 2: amended, on 5 April 2025, by [section 485](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS636293) of the Civil Aviation Act 2023 (2023 No 10).
 - Schedule 3 Part 2: amended, on 26 November 2024, by Schedule 3 clause 3.
 - Schedule 3 Part 2: amended, on 3 November 2021, by Schedule 6 [clause 12(1)](../../../act/public/2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS565289) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
 - Schedule 3 Part 2: amended, on 3 November 2021, by Schedule 6 [clause 12(2)](../../../act/public/2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS565289) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
@@ -339,6 +342,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
 Organic Products and Production Act 2023 (2023 No 14): [section 164](../../../act/public/2023/14-organic-products-and-production-act-2023.md#LMS538136)
+
+Civil Aviation Act 2023 (2023 No 10): [section 485](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS636293)
 
 COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42): Schedule 6 [clause 12](../../../act/public/2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS565289)
 
