@@ -9,7 +9,7 @@ assent: "2025-04-07"
 
 # Building (Overseas Building Products, Standards, and Certification Schemes) Amendment Act 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/19-building-overseas-building-products-standards-and-certification-schemes.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/19-building-overseas-building-products-standards-and-certification-schemes.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/19-building-overseas-building-products-standards-and-certification-schemes.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/19/en/2025-04-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/19-building-overseas-building-products-standards-and-certification-schemes.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/19-building-overseas-building-products-standards-and-certification-schemes.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/19-building-overseas-building-products-standards-and-certification-schemes.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/19/en/2025-04-07B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 7 April 2025
 
@@ -27,7 +27,7 @@ This Act is the Building (Overseas Building Products, Standards, and Certificati
 
 #### 2 Commencement
 
-(1) This Act comes into force on the day after Royal assent.
+(1) This Act comes into force on 8 April 2025.
 
 (2) However, the following sections come into force on a date or dates set by Order in Council:
 
@@ -39,7 +39,16 @@ This Act is the Building (Overseas Building Products, Standards, and Certificati
 - (f) [section 14](#LMS986793) (to the extent that it inserts section 390(1)(ce) and (cf) into the Building Act 2004):
 - (g) [section 15(3) and (4)](#LMS986794).
 
-(3) Any part of this Act that has not come into force 2 years after Royal assent comes into force then.
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Provisions commenced by Order in Council** |  |  |
+| **Provisions** | **Commencement date** | **Order in Council** |
+| [Section 5(2)](#LMS986772); [section 6](#LMS986774); [section 10(2)](#LMS986782); [section 12](#LMS986785); [section 13](#LMS986791); [section 14](#LMS986793) (to the extent that it inserts section 390(1)(ce) and (cf) into the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035)); [section 15(3) and (4)](#LMS986794) | 8 August 2025 | [Clause 2(2)](../../../secondary-legislation/pco-drafted/2025/167-building-overseas-building-products-standards-and-certification-schemes.md#LMS1459693) of the Building (Overseas Building Products, Standards, and Certification Schemes) Amendment Act 2025 Commencement Order 2025 |
+| *This note is not part of the Act.* |  |  |
+
+(3) Any part of this Act that has not come into force before 7 April 2027 comes into force then.
 
 (4) An Order in Council made under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
@@ -53,6 +62,13 @@ This Act is the Building (Overseas Building Products, Standards, and Certificati
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
 
+<details><summary>Amendment history</summary>
+
+- Section 2(1): editorial change made by the PCO, on 9 May 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(m)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 2(3): editorial change made by the PCO, on 9 May 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(m) and (q)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
+
 <a id="LMS986760"></a>
 
 #### 3 Principal Act
@@ -65,7 +81,7 @@ This Act amends the [Building Act 2004](../2004/72-building-act-2004.md#DLM30603
 
 ss 4, 5(1), 7, 8, 9, 10(1), 11, 14(only new (cd)), 15(1), (2), 16, & 17 — all others OiC or backstop date.
 
-2027-04-08
+OIC SL 2025/167 2025-08-08
 
 [Building Act 2004](../2004/72-building-act-2004.md#DLM306035)
 
