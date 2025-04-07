@@ -9,9 +9,9 @@ assent: "2013-09-13"
 
 # Financial Markets Conduct Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/69-financial-markets-conduct-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/69/en/2025-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/69-financial-markets-conduct-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/69/en/2025-04-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 March 2025
+**Version as at:** 7 April 2025
 
 **Assent:** 13 September 2013
 
@@ -251,6 +251,8 @@ This Act has the following additional purposes:
 
 **consumer credit contract** has the same meaning as in [section 11](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM212749) of the Credit Contracts and Consumer Finance Act 2003
 
+**consumer insurance contract** has the meaning set out in [section 446P(1)](#LMS1428510)
+
 **continuous disclosure exemption** means an exemption or a waiver of a continuous disclosure provision or provisions of the listing rules of the licensed market
 
 **continuous disclosure obligation** means an obligation under [section 270](#DLM4091387) and any listing rules with which that section requires compliance
@@ -264,7 +266,10 @@ This Act has the following additional purposes:
 
 **continuous issuer** means an issuer that in the ordinary course of its business continuously offers financial products
 
-**contract of insurance** has the same meaning as in [section 7](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478259) of the Insurance (Prudential Supervision) Act 2010
+**contract of insurance**—
+
+- (a) has the same meaning as in [section 7](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478259) of the Insurance (Prudential Supervision) Act 2010; but
+- (b) in [subparts 6A](#LMS1428525) and 6B of Part 6, does not include a contract of reinsurance within the meaning of that Act
 
 **contributor**, in relation to a financial benchmark, has the meaning set out in [section 448C(4)](#LMS462797)
 
@@ -447,6 +452,8 @@ This Act has the following additional purposes:
 
 **group financial statements** has the same meaning as in [section 7](101-financial-reporting-act-2013.md#DLM4632892) of the Financial Reporting Act 2013
 
+**health insurance** means insurance against a liability to pay fees or charges relating to the provision of a health service (within the meaning of [section 5(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203321) of the Health Practitioners Competence Assurance Act 2003)
+
 **in the business of**, in relation to any service or other activity, means carrying on a business of that type (whether or not the business is the person's only business or the person's principal business)
 
 **indemnify** includes relieve, exempt, or excuse from liability, whether before or after the liability arises
@@ -536,6 +543,11 @@ This Act has the following additional purposes:
 - (b) for which a person holds a licence under [Part 6](#DLM4091561) (whether or not required to do so)
 
 **licensed NBDT** has the same meaning as in [section 4(1)](104-non-bank-deposit-takers-act-2013.md#DLM3918922) of the Non-bank Deposit Takers Act 2013
+
+**life insurance**—
+
+- (a) means insurance of the kind described in [section 84(1)(a) to (f)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478381) of the Insurance (Prudential Supervision) Act 2010; but
+- (b) does not include insurance under a contract referred to in [section 84(3) or (4)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478381) of that Act
 
 **limited disclosure document** or **LDD**, in relation to an offer referred to in [clause 26(1)](#DLM4092435) of Schedule 1, means a limited disclosure document for the offer required by regulations made for the purposes of that clause
 
@@ -911,7 +923,8 @@ This Act has the following additional purposes:
 - Section 6(1) **climate statements**: inserted, on 27 October 2022, by [section 5(1)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479664) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 6(1) **code of conduct** or **code**: inserted, on 15 March 2021, by [section 5(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) **consumer credit contract**: inserted, on 15 March 2021, by [section 5(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
-- Section 6(1) **contract of insurance**: inserted, on 15 March 2021, by [section 5(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 6(1) **consumer insurance contract**: inserted, on 7 April 2025, by [section 14(2)](../2024/47-contracts-of-insurance-repeals-and-amendments-act-2024.md#LMS1000764) of the Contracts of Insurance (Repeals and Amendments) Act 2024 (2024 No 47).
+- Section 6(1) **contract of insurance**: replaced, on 7 April 2025, by [section 14(1)](../2024/47-contracts-of-insurance-repeals-and-amendments-act-2024.md#LMS1000764) of the Contracts of Insurance (Repeals and Amendments) Act 2024 (2024 No 47).
 - Section 6(1) **contributor**: replaced, on 14 March 2021, by [section 33(2)](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158594) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 - Section 6(1) **CRD records**: inserted, on 27 October 2022, by [section 5(1)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479664) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 6(1) **custodial service**: inserted, on 15 March 2021, by [section 5(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
@@ -940,6 +953,7 @@ This Act has the following additional purposes:
 - Section 6(1) **group**: replaced, on 27 October 2022, by [section 5(2)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479664) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 6(1) **group climate statements**: inserted, on 27 October 2022, by [section 5(1)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479664) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 6(1) **group financial statements**: inserted, on 1 April 2014, by [section 46(1)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) **health insurance**: inserted, on 7 April 2025, by [section 14(2)](../2024/47-contracts-of-insurance-repeals-and-amendments-act-2024.md#LMS1000764) of the Contracts of Insurance (Repeals and Amendments) Act 2024 (2024 No 47).
 - Section 6(1) **intermediary**: inserted, on 31 March 2025, by [section 5(2)](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262895) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
 - Section 6(1) **investment authority**: amended, on 15 March 2021, by [section 5(8)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) **issuer obligation** paragraph (f): replaced, on 1 May 2014, by [section 102](104-non-bank-deposit-takers-act-2013.md#DLM5742521) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
@@ -947,6 +961,7 @@ This Act has the following additional purposes:
 - Section 6(1) **licensed insurer** paragraph (b): amended, on 27 October 2022, by [section 5(3)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479664) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 6(1) **licensed insurer** paragraph (c): inserted, on 27 October 2022, by [section 5(4)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479664) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 6(1) **licensed NBDT**: inserted, on 31 March 2025, by [section 5(2)](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262895) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+- Section 6(1) **life insurance**: inserted, on 7 April 2025, by [section 14(2)](../2024/47-contracts-of-insurance-repeals-and-amendments-act-2024.md#LMS1000764) of the Contracts of Insurance (Repeals and Amendments) Act 2024 (2024 No 47).
 - Section 6(1) **limited disclosure document**: inserted, on 9 August 2017, by [section 47(2)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971707) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Section 6(1) **Lloyd’s**: inserted, on 31 March 2025, by [section 5(2)](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262895) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
 - Section 6(1) **Lloyd’s managing agent**: inserted, on 31 March 2025, by [section 5(2)](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262895) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
@@ -10372,17 +10387,13 @@ A pecuniary penalty order may not be made for a contravention, or involvement in
 
 **consumer insurance contract**—
 
-- (a) means a contract of insurance entered into by a New Zealand policyholder wholly or predominantly for personal, domestic, or household purposes (*see* [section 446S](#LMS1428518)); and
+- (a) means a contract of insurance ordinarily entered into by a New Zealand policyholder wholly or predominantly for personal, domestic, or household purposes; and
 - (b) also includes a contract referred to in subsection (2); but
 - (c) does not include—
   - (i) a contract to the extent that it provides for life insurance or health insurance; or
   - (ii) a contract that is subject to a certificate under [section 446T(1)](#LMS1428521)
 
-**contract of insurance** has the same meaning as in [section 7](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478259) of the Insurance (Prudential Supervision) Act 2010 (but does not include a contract of reinsurance within the meaning of that Act)
-
 **creditor** has the same meaning as in [section 5](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211520) of the Credit Contracts and Consumer Finance Act 2003
-
-**health insurance** means insurance against a liability to pay fees or charges relating to the provision of a health service (within the meaning of [section 5(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203321) of the Health Practitioners Competence Assurance Act 2003)
 
 **incentive** has the meaning set out in [section 446M](#LMS1428475)
 
@@ -10394,8 +10405,6 @@ A pecuniary penalty order may not be made for a contravention, or involvement in
   - (ii) a contract of insurance that provides for life insurance or health insurance (or both)
 
 **involved** has the meaning set out in [section 446Q(3) and (4)](#LMS1428515)
-
-**life insurance** means insurance of the kind described in [section 84(1)(a) to (f)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478381) of the Insurance (Prudential Supervision) Act 2010
 
 **New Zealand policyholder** has the same meaning as in [section 6](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478128) of the Insurance (Prudential Supervision) Act 2010
 
@@ -10410,7 +10419,7 @@ A pecuniary penalty order may not be made for a contravention, or involvement in
 
 - (a) it is entered into by the policyholder in order to provide insurance cover for 1 or more other persons, or it is varied or extended in order to provide cover for 1 or more other persons; and
 - (b) those other persons are not parties to the contract; and
-- (c) those other persons have the benefit of that insurance cover wholly or predominantly for personal, domestic, or household purposes.
+- (c) those other persons would ordinarily have the benefit of that insurance cover wholly or predominantly for personal, domestic, or household purposes.
 
 **Example**
 
@@ -10422,9 +10431,17 @@ The bank then offers credit cards to its customers that provide them the benefit
 
 The bank enters into the contract of insurance for commercial purposes. However, the contract is a consumer insurance contract to the extent that its customers have the benefit of the travel insurance cover for their personal purposes.
 
+(3) Subsection (2) does not apply to a contract if the insurance cover referred to in that subsection is only a minor or an incidental part of the insurance cover provided by the contract as a whole.
+
 <details><summary>Amendment history</summary>
 
 - Section 446P: inserted, on 31 March 2025, by [section 12](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262947) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+- Section 446P(1) **consumer insurance contract** paragraph (a): replaced, on 7 April 2025, by [section 17(2)](../2024/47-contracts-of-insurance-repeals-and-amendments-act-2024.md#LMS1000771) of the Contracts of Insurance (Repeals and Amendments) Act 2024 (2024 No 47).
+- Section 446P(1) **contract of insurance**: repealed, on 7 April 2025, by [section 17(1)](../2024/47-contracts-of-insurance-repeals-and-amendments-act-2024.md#LMS1000771) of the Contracts of Insurance (Repeals and Amendments) Act 2024 (2024 No 47).
+- Section 446P(1) **health insurance**: repealed, on 7 April 2025, by [section 17(1)](../2024/47-contracts-of-insurance-repeals-and-amendments-act-2024.md#LMS1000771) of the Contracts of Insurance (Repeals and Amendments) Act 2024 (2024 No 47).
+- Section 446P(1) **life insurance**: repealed, on 7 April 2025, by [section 17(1)](../2024/47-contracts-of-insurance-repeals-and-amendments-act-2024.md#LMS1000771) of the Contracts of Insurance (Repeals and Amendments) Act 2024 (2024 No 47).
+- Section 446P(2)(c): amended, on 7 April 2025, by [section 17(3)](../2024/47-contracts-of-insurance-repeals-and-amendments-act-2024.md#LMS1000771) of the Contracts of Insurance (Repeals and Amendments) Act 2024 (2024 No 47).
+- Section 446P(3): inserted, on 7 April 2025, by [section 17(4)](../2024/47-contracts-of-insurance-repeals-and-amendments-act-2024.md#LMS1000771) of the Contracts of Insurance (Repeals and Amendments) Act 2024 (2024 No 47).
 
 </details>
 
@@ -10525,19 +10542,19 @@ W is involved because W procured the contract. W is an intermediary.
 
 #### 446S Presumption relating to consumer insurance contract
 
-In any proceedings under this Act in which a party claims that an insurance contract is a consumer insurance contract, it is presumed that the contract is a consumer insurance contract unless the contrary is established.
-
 <details><summary>Amendment history</summary>
 
-- Section 446S: inserted, on 31 March 2025, by [section 12](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262947) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+- Section 446S: repealed, on 7 April 2025, by [section 18](../2024/47-contracts-of-insurance-repeals-and-amendments-act-2024.md#LMS1000772) of the Contracts of Insurance (Repeals and Amendments) Act 2024 (2024 No 47).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS1428521"></a>
 
 #### 446T Effect of certificate from policyholder or client
 
-(1) An insurance contract is not a consumer insurance contract if the policyholder (**P**) certifies in writing before entering into the contract that P is entering into it wholly or predominantly for business purposes.
+(1) A contract of insurance is not a consumer insurance contract if the policyholder (**P**) certifies in writing before entering into the contract that P is entering into it wholly or predominantly for business purposes.
 
 (2) Subsection (1) does not apply to a contract referred to in [section 446P(2)](#LMS1428510).
 
@@ -10547,12 +10564,14 @@ In any proceedings under this Act in which a party claims that an insurance cont
 
 (5) A certificate is effective only if—
 
-- (a) the certificate is in a written document that is separate from the insurance contract or the contract for the relevant service; and
+- (a) the certificate is in a written document that is separate from the contract of insurance or the contract for the relevant service; and
 - (b) P confirms that P has read and understood the consequences of giving the certificate (including that P will have fewer protections from unfair conduct).
 
 <details><summary>Amendment history</summary>
 
 - Section 446T: inserted, on 31 March 2025, by [section 12](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262947) of the Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36).
+- Section 446T(1): amended, on 7 April 2025, by [section 19(1)](../2024/47-contracts-of-insurance-repeals-and-amendments-act-2024.md#LMS1000773) of the Contracts of Insurance (Repeals and Amendments) Act 2024 (2024 No 47).
+- Section 446T(5)(a): amended, on 7 April 2025, by [section 19(2)](../2024/47-contracts-of-insurance-repeals-and-amendments-act-2024.md#LMS1000773) of the Contracts of Insurance (Repeals and Amendments) Act 2024 (2024 No 47).
 
 </details>
 
@@ -20786,6 +20805,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11): [Part 9](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS563307)
+
+Contracts of Insurance (Repeals and Amendments) Act 2024 (2024 No 47): [sections 14(1) and (2)](../2024/47-contracts-of-insurance-repeals-and-amendments-act-2024.md#LMS1000764), [17–19](../2024/47-contracts-of-insurance-repeals-and-amendments-act-2024.md#LMS1000771)
 
 Water Services Acts Repeal Act 2024 (2024 No 2): [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md)
 
