@@ -9,9 +9,9 @@ assent: "2004-08-24"
 
 # Building Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2024-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2025-04-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 November 2024
+**Version as at:** 8 April 2025
 
 **Assent:** 24 August 2004
 
@@ -301,6 +301,8 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 
 **building product** has the meaning given to it by [section 9A](#LMS750502)
 
+**building product specifications** means building product specifications issued under [section 25B](#LMS1434878)
+
 **building work**—
 
 - (a) means work that is either of the following:
@@ -512,6 +514,8 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 
 **NUO system** means a system owned or controlled by a network utility operator
 
+**NZ Standards Organisation** has the same meaning as in [section 4(1)](../2015/91-standards-and-accreditation-act-2015.md#DLM5946909) of the Standards and Accreditation Act 2015
+
 **other property**—
 
 - (a) means any land or buildings, or part of any land or buildings, that are—
@@ -520,6 +524,8 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 - (b) includes a road
 
 **outbuilding** has the same meaning as in the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576)
+
+**overseas standards organisation** means an international, national, or regional organisation with functions similar to the NZ Standards Organisation
 
 **owner**, in relation to land and any buildings on the land,—
 
@@ -682,6 +688,10 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 - (a) a territorial authority; or
 - (b) a regional authority
 
+**standards certification organisation** means an organisation that administers or operates under a standards certification scheme
+
+**standards certification scheme** means a scheme under which a building product is assessed against a standard
+
 **statutory authority** means an authority or organisation that has the statutory power to classify or register land or buildings for any purpose
 
 **supervise**, in relation to building work, means provide control or direction and oversight of the building work to an extent that is sufficient to ensure that the building work—
@@ -738,6 +748,7 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 - Section 7(1) **building method**: inserted, on 7 September 2022, by [section 6(2)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS307751) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 - Section 7(1) **building method or product**: repealed, on 7 September 2022, by [section 6(1)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS307751) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 - Section 7(1) **building product**: inserted, on 7 September 2022, by [section 6(2)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS307751) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
+- Section 7(1) **building product specifications**: inserted, on 8 April 2025, by [section 4](../2025/19-building-overseas-building-products-standards-and-certification-schemes.md#LMS986771) of the Building (Overseas Building Products, Standards, and Certification Schemes) Amendment Act 2025 (2025 No 19).
 - Section 7(1) **building work** paragraph (a): amended, on 7 September 2022, by [section 6(3)(a)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS307751) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 - Section 7 **building work** paragraph (a)(i): amended, on 7 September 2022, by [section 6(3)(b)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS307751) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 - Section 7(1) **building work** paragraph (b): replaced, on 14 April 2005, by [section 3(1)](../2005/31-building-amendment-act-2005.md#DLM340844) of the Building Amendment Act 2005 (2005 No 31).
@@ -790,7 +801,9 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 - Section 7(1) **modular component design**: inserted, on 7 September 2022, by [section 6(2)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS307751) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 - Section 7(1) **national multiple-use approval**: inserted, on 1 February 2010, by [section 5](../2009/25-building-amendment-act-2009.md#DLM1524719) of the Building Amendment Act 2009 (2009 No 25).
 - Section 7(1) **network utility operator** paragraph (a): amended, on 1 October 2008, by [section 17](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382846) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 7(1) **NZ Standards Organisation**: inserted, on 8 April 2025, by [section 4](../2025/19-building-overseas-building-products-standards-and-certification-schemes.md#LMS986771) of the Building (Overseas Building Products, Standards, and Certification Schemes) Amendment Act 2025 (2025 No 19).
 - Section 7(1) **outbuilding**: inserted, on 28 November 2013, by [section 4(6)](../2013/100-building-amendment-act-2013.md#DLM3957243) of the Building Amendment Act 2013 (2013 No 100).
+- Section 7(1) **overseas standards organisation**: inserted, on 8 April 2025, by [section 4](../2025/19-building-overseas-building-products-standards-and-certification-schemes.md#LMS986771) of the Building (Overseas Building Products, Standards, and Certification Schemes) Amendment Act 2025 (2025 No 19).
 - Section 7(1) **owner** paragraph (b)(ii): replaced, on 15 March 2008, by [section 6(3)](../2008/4-building-amendment-act-2008.md#DLM1149749) of the Building Amendment Act 2008 (2008 No 4).
 - Section 7(1) **owner** paragraph (b)(ii): amended, on 13 March 2012, by [section 6(9)](../2012/23-building-amendment-act-2012.md#DLM3387719) of the Building Amendment Act 2012 (2012 No 23).
 - Section 7(1) **owner-builder**: inserted, on 13 March 2012, by [section 6(4)](../2012/23-building-amendment-act-2012.md#DLM3387719) of the Building Amendment Act 2012 (2012 No 23).
@@ -828,6 +841,8 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 - Section 7(1) **specified system** paragraph (a)(i): replaced, on 13 March 2012, by [section 6(11)](../2012/23-building-amendment-act-2012.md#DLM3387719) of the Building Amendment Act 2012 (2012 No 23).
 - Section 7(1) **specified system** paragraph (a)(iii): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 7(1) **stand-alone building consent authority**: inserted, on 26 November 2024, by [section 4(1)](../2024/49-building-earthquake-prone-building-deadlines-and-other-matters-amendment-act.md#LMS982077) of the Building (Earthquake-prone Building Deadlines and Other Matters) Amendment Act 2024 (2024 No 49).
+- Section 7(1) **standards certification organisation**: inserted, on 8 April 2025, by [section 4](../2025/19-building-overseas-building-products-standards-and-certification-schemes.md#LMS986771) of the Building (Overseas Building Products, Standards, and Certification Schemes) Amendment Act 2025 (2025 No 19).
+- Section 7(1) **standards certification scheme**: inserted, on 8 April 2025, by [section 4](../2025/19-building-overseas-building-products-standards-and-certification-schemes.md#LMS986771) of the Building (Overseas Building Products, Standards, and Certification Schemes) Amendment Act 2025 (2025 No 19).
 - Section 7(1) **territorial authority**: replaced, on 13 March 2012, by [section 6(6)](../2012/23-building-amendment-act-2012.md#DLM3387719) of the Building Amendment Act 2012 (2012 No 23).
 - Section 7(1) **territorial authority** paragraph (a)(ii): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 7(1) **verification method**: replaced, on 28 November 2013, by [section 4(5)](../2013/100-building-amendment-act-2013.md#DLM3957243) of the Building Amendment Act 2013 (2013 No 100).
@@ -1038,6 +1053,7 @@ In this Act, **building** does not include—
 Under this Act, the chief executive—
 
 - (a) issues acceptable solutions or verification methods and reviews those documents; and
+- (aa) issues building product specifications and ensures that the matters required to be published and kept available under [section 25C](#LMS1434884) are published and kept available; and
 - (b) warns against, or bans the use of, particular building products or building methods; and
 - (ba) determines applications for national multiple-use approvals; and
 - (c) specifies the kinds of applications for a building consent that must be copied to Fire and Emergency New Zealand under [section 46](#DLM306382); and
@@ -1080,6 +1096,7 @@ Under this Act, the chief executive—
 <details><summary>Amendment history</summary>
 
 - Section 11(a): amended, on 28 November 2013, by [section 75(1)](../2013/100-building-amendment-act-2013.md#DLM4818957) of the Building Amendment Act 2013 (2013 No 100).
+- Section 11(aa): inserted, on 8 April 2025, by [section 5(1)](../2025/19-building-overseas-building-products-standards-and-certification-schemes.md#LMS986772) of the Building (Overseas Building Products, Standards, and Certification Schemes) Amendment Act 2025 (2025 No 19).
 - Section 11(b): amended, on 7 September 2022, by [section 8(1)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS307753) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 - Section 11(ba): inserted, on 1 February 2010, by [section 6](../2009/25-building-amendment-act-2009.md#DLM1524724) of the Building Amendment Act 2009 (2009 No 25).
 - Section 11(c): amended, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
@@ -1543,11 +1560,15 @@ A person may comply with an acceptable solution or a verification method in orde
 - (b) relates to regulatory approvals, dispensations, or waivers; or
 - (c) is inconsistent with this Act or the regulations.
 
-(3) Material may be incorporated by reference in an acceptable solution or a verification method in accordance with [sections 405 to 413](#DLM309074).
+(2A) An acceptable solution or a verification method may refer to building product specifications.
+
+(3) Other material may be incorporated by reference in an acceptable solution or a verification method in accordance with [sections 405 to 413](#DLM309074).
 
 <details><summary>Amendment history</summary>
 
 - Section 25: replaced, on 28 November 2013, by [section 11](../2013/100-building-amendment-act-2013.md#DLM3957263) of the Building Amendment Act 2013 (2013 No 100).
+- Section 25(2A): inserted, on 8 April 2025, by [section 7(1)](../2025/19-building-overseas-building-products-standards-and-certification-schemes.md#LMS986775) of the Building (Overseas Building Products, Standards, and Certification Schemes) Amendment Act 2025 (2025 No 19).
+- Section 25(3): amended, on 8 April 2025, by [section 7(2)](../2025/19-building-overseas-building-products-standards-and-certification-schemes.md#LMS986775) of the Building (Overseas Building Products, Standards, and Certification Schemes) Amendment Act 2025 (2025 No 19).
 
 </details>
 
@@ -1566,6 +1587,64 @@ The chief executive must ensure that—
 <details><summary>Amendment history</summary>
 
 - Section 25A: replaced, on 28 November 2013, by [section 11](../2013/100-building-amendment-act-2013.md#DLM3957263) of the Building Amendment Act 2013 (2013 No 100).
+
+</details>
+
+<a id="LMS1434878"></a>
+
+#### 25B Building product specifications for use in complying with acceptable solutions or verification methods
+
+(1) The chief executive may, by notice, issue building product specifications that may be referred to in an acceptable solution or a verification method.
+
+(2) Building product specifications may include specifications for building products in relation to any of the following:
+
+- (a) manufacture:
+- (b) fabrication:
+- (c) testing:
+- (d) quality control:
+- (e) physical properties:
+- (f) performance:
+- (g) installation:
+- (h) maintenance.
+
+(3) The chief executive may, by notice, amend or revoke building product specifications at any time.
+
+(4) [Sections 29](#DLM306358), [30](#DLM306359), and [409](#DLM309078) do not apply if any amendments need to be made to an acceptable solution or a verification method—
+
+- (a) to refer to building product specifications; or
+- (b) because of the amendment or revocation of building product specifications.
+
+<details><summary>Amendment history</summary>
+
+- Section 25B: inserted, on 8 April 2025, by [section 8](../2025/19-building-overseas-building-products-standards-and-certification-schemes.md#LMS986778) of the Building (Overseas Building Products, Standards, and Certification Schemes) Amendment Act 2025 (2025 No 19).
+
+</details>
+
+<a id="LMS1434884"></a>
+
+#### 25C Public notification and availability
+
+(1) The chief executive must ensure that, promptly after making a notice under [section 25B(1) or (3)](#LMS1434878), notice of its making is published in the *Gazette*.
+
+(2) The notice in the *Gazette* must include the following information:
+
+- (a) a statement that a notice was made under [section 25B(1) or (3)](#LMS1434878) (as applicable) by the chief executive:
+- (b) the title of the notice made under [section 25B(1) or (3)](#LMS1434878):
+- (c) the date on which the notice under [section 25B(1) or (3)](#LMS1434878) was made:
+- (d) the Ministry’s Internet site where the notice made under [section 25B(1) or (3)](#LMS1434878), and the related building product specifications, are published.
+
+(3) The chief executive must also ensure that—
+
+- (a) each notice made under [section 25B(1) or (3)](#LMS1434878) is publicly available on the Ministry’s Internet site; and
+- (b) promptly after the building product specifications are issued by notice under [section 25B(1)](#LMS1434878), those specifications are made publicly available on the Ministry’s Internet site; and
+- (c) even after the building product specifications have been amended or revoked by notice under [section 25B(3)](#LMS1434878), a digital copy of them in their original form continues to be publicly available on the Ministry’s Internet site; and
+- (d) promptly after the building product specifications are amended by notice under [section 25B(3)](#LMS1434878), each of the following is made publicly available on the Ministry’s Internet site:
+  - (i) a digital copy of the amendment:
+  - (ii) a digital copy of the building product specifications in their up-to-date form.
+
+<details><summary>Amendment history</summary>
+
+- Section 25C: inserted, on 8 April 2025, by [section 8](../2025/19-building-overseas-building-products-standards-and-certification-schemes.md#LMS986778) of the Building (Overseas Building Products, Standards, and Certification Schemes) Amendment Act 2025 (2025 No 19).
 
 </details>
 
@@ -7934,7 +8013,7 @@ The chief executive must—
 
 (1) The chief executive must monitor current and emerging trends in building design, building technologies, and other factors that may affect—
 
-- (a) the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576) and acceptable solutions and verification methods:
+- (a) the building code, acceptable solutions, verification methods, and building product specifications:
 - (b) any warnings or bans under [section 26(2)](#DLM306354) in force in relation to a building product or building method:
 - (c) any guidance information published by the chief executive under [section 175](#DLM307372):
 - (d) any other functions and duties of the chief executive under this Act.
@@ -7943,7 +8022,7 @@ The chief executive must—
 
 <details><summary>Amendment history</summary>
 
-- Section 169(1)(a): amended, on 28 November 2013, by [section 75(2)](../2013/100-building-amendment-act-2013.md#DLM4818957) of the Building Amendment Act 2013 (2013 No 100).
+- Section 169(1)(a): replaced, on 8 April 2025, by [section 9](../2025/19-building-overseas-building-products-standards-and-certification-schemes.md#LMS986781) of the Building (Overseas Building Products, Standards, and Certification Schemes) Amendment Act 2025 (2025 No 19).
 - Section 169(1)(b): replaced, on 7 September 2022, by [section 46](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS307934) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 
 </details>
@@ -7984,7 +8063,7 @@ The chief executive must, in performing his or her functions, consult with,—
 (1) The chief executive may, at any time, seek advice from a building advisory panel appointed under [section 172](#DLM307369) on—
 
 - (a) current and emerging trends in building design, building technologies, and other factors that may affect—
-  - (i) the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576) and acceptable solutions and verification methods:
+  - (i) the building code, acceptable solutions, verification methods, and building product specifications:
   - (ii) any warnings or bans under [section 26(2)](#DLM306354) in force in relation to a building product or building method:
   - (iii) any guidance information published by the chief executive under [section 175](#DLM307372):
 - (b) whether this Act or the regulations are achieving their purpose:
@@ -7995,7 +8074,7 @@ The chief executive must, in performing his or her functions, consult with,—
 
 <details><summary>Amendment history</summary>
 
-- Section 171(1)(a)(i): amended, on 28 November 2013, by [section 75(3)](../2013/100-building-amendment-act-2013.md#DLM4818957) of the Building Amendment Act 2013 (2013 No 100).
+- Section 171(1)(a)(i): replaced, on 8 April 2025, by [section 10(1)](../2025/19-building-overseas-building-products-standards-and-certification-schemes.md#LMS986782) of the Building (Overseas Building Products, Standards, and Certification Schemes) Amendment Act 2025 (2025 No 19).
 - Section 171(1)(a)(ii): replaced, on 7 September 2022, by [section 47](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS307936) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 
 </details>
@@ -8060,6 +8139,9 @@ The chief executive must, in performing his or her functions, consult with,—
 
 (1) The chief executive may publish information for the guidance of—
 
+- (aaa) each person living or incorporated in New Zealand who—
+  - (i) is the manufacturer or importer of a building product; or
+  - (ii) sells a building product by wholesale or otherwise distributes the building product by wholesale; and
 - (a) any of the following persons to assist them in complying with this Act:
   - (i) territorial authorities:
   - (ii) disciplinable entities (as defined in [section 200](#DLM307820)):
@@ -8078,6 +8160,7 @@ The chief executive must, in performing his or her functions, consult with,—
 
 <details><summary>Amendment history</summary>
 
+- Section 175(1)(aaa): inserted, on 8 April 2025, by [section 11](../2025/19-building-overseas-building-products-standards-and-certification-schemes.md#LMS986783) of the Building (Overseas Building Products, Standards, and Certification Schemes) Amendment Act 2025 (2025 No 19).
 - Section 175(1)(a)(ii): replaced, on 7 September 2022, by [section 48](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308188) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 - Section 175(1)(b)(iii): amended, on 1 July 2017, by [section 28(1)](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5717778) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
 - Section 175(1)(c): inserted, on 1 July 2017, by [section 28(2)](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5717778) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
@@ -11303,8 +11386,8 @@ the period referred to in subsection (1)(b) is extended until the application is
 |  |  |  |
 | --- | --- | --- |
 | **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | The maker must notify it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md#LMS470228) | LA19 [s 74(1)(aa)](../2019/58-legislation-act-2019.md#LMS260122) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
 
@@ -12210,8 +12293,8 @@ the 12-month period referred to in subsection (1)(b) is extended until the appli
 |  |  |  |
 | --- | --- | --- |
 | **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | The maker must notify it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md#LMS470228) | LA19 [s 74(1)(aa)](../2019/58-legislation-act-2019.md#LMS260122) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
 
@@ -15629,6 +15712,7 @@ On an application under [section 381(1)](#DLM309033), the District Court may dir
 - (ca) any person engaged by the chief executive under [section 207F](#LMS299294) to exercise a power of investigation to assist in the investigation of a building failure; and
 - (cb) a responsible person under [subpart 6B](#LMS297730) of Part 2 and any person engaged or authorised by a responsible person under that subpart to exercise a power under that subpart; and
 - (cc) a constable who exercises a power under [section 133BR](#LMS297717); and
+- (cd) any person engaged by the chief executive to assist the chief executive in relation to decisions to be made under [section 22(1)](#DLM306347) or [25B](#LMS1434878); and
 - (d) any member, employee, or agent of a territorial authority or regional authority; and
 - (e) any member of a committee appointed by the chief executive, a territorial authority, or a regional authority.
 
@@ -15642,6 +15726,7 @@ On an application under [section 381(1)](#DLM309033), the District Court may dir
 - Section 390(1)(ca): inserted, on 17 December 2019, by [section 26(2)](../2019/27-building-amendment-act-2019.md#LMS73763) of the Building Amendment Act 2019 (2019 No 27).
 - Section 390(1)(cb): inserted, on 17 December 2019, by [section 26(2)](../2019/27-building-amendment-act-2019.md#LMS73763) of the Building Amendment Act 2019 (2019 No 27).
 - Section 390(1)(cc): inserted, on 17 December 2019, by [section 26(2)](../2019/27-building-amendment-act-2019.md#LMS73763) of the Building Amendment Act 2019 (2019 No 27).
+- Section 390(1)(cd): inserted, on 8 April 2025, by [section 14](../2025/19-building-overseas-building-products-standards-and-certification-schemes.md#LMS986793) of the Building (Overseas Building Products, Standards, and Certification Schemes) Amendment Act 2025 (2025 No 19).
 
 </details>
 
@@ -15664,9 +15749,10 @@ Any civil proceedings against a building consent authority in respect of the per
 
 #### 392 Building consent authority not liable
 
-(1) No civil proceedings may be brought against a building consent authority for anything done or omitted to be done in good faith in reliance on any of the following documents:
+(1) No civil proceedings may be brought against a building consent authority for anything done or omitted to be done in good faith in reliance on any of the following documents or matters:
 
 - (a) an acceptable solution or a verification method:
+- (aa) any building product specifications:
 - (b) a determination made by the chief executive under [subpart 1](#DLM307364) of Part 3:
 - (c) a current registered product certificate:
 - (caa) a current manufacturer’s certificate for a modular component:
@@ -15693,8 +15779,10 @@ Any civil proceedings against a building consent authority in respect of the per
 <details><summary>Amendment history</summary>
 
 - Section 392 heading: amended, on 14 April 2005, by [section 16(2)(s)](../2005/31-building-amendment-act-2005.md#DLM340868) of the Building Amendment Act 2005 (2005 No 31).
+- Section 392(1): amended, on 8 April 2025, by [section 15(1)](../2025/19-building-overseas-building-products-standards-and-certification-schemes.md#LMS986794) of the Building (Overseas Building Products, Standards, and Certification Schemes) Amendment Act 2025 (2025 No 19).
 - Section 392(1): amended, on 14 April 2005, by [section 16(2)(o)](../2005/31-building-amendment-act-2005.md#DLM340868) of the Building Amendment Act 2005 (2005 No 31).
 - Section 392(1)(a): replaced, on 28 November 2013, by [section 65](../2013/100-building-amendment-act-2013.md#DLM3957675) of the Building Amendment Act 2013 (2013 No 100).
+- Section 392(1)(aa): inserted, on 8 April 2025, by [section 15(2)](../2025/19-building-overseas-building-products-standards-and-certification-schemes.md#LMS986794) of the Building (Overseas Building Products, Standards, and Certification Schemes) Amendment Act 2025 (2025 No 19).
 - Section 392(1)(c): replaced, on 7 September 2022, by [section 92](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308283) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 - Section 392(1)(caa): inserted, on 7 September 2022, by [section 92](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308283) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 - Section 392(1)(ca): inserted, on 1 February 2010, by [section 29](../2009/25-building-amendment-act-2009.md#DLM1524761) of the Building Amendment Act 2009 (2009 No 25).
@@ -16084,37 +16172,40 @@ Any civil proceedings against a building consent authority in respect of the per
   - (ii) for the purposes of [section 263(1)](#DLM308242),—
     - (A) requirements for policies, procedures, and systems:
     - (B) other criteria and standards for accreditation:
-  - (iii) for the purposes of section 267A,—
+  - (iii) for the purposes of [section 267A](#LMS752391),—
     - (A) requirements to have adequate means to cover civil liabilities:
     - (B) other criteria and standards for registration:
 - (u) prescribing, in relation to product certification bodies,—
   - (i) the criteria and standards for certification of a building product or building method for the purposes of [section 269](#DLM308249) (which must include, without limitation, criteria and standards about the effects on human health of the building product or building methods):
   - (ii) in relation to reviews under [section 270](#DLM308250), matters that a registered PCB must take into account, and requirements that a registered PCB must comply with, in carrying out an audit:
+- (uaa) prescribing the criteria—
+  - (i) to be applied by the chief executive under section 272HA(2); or
+  - (ii) to be applied by the Minister under section 272HB(2) or (3):
 - (ua) prescribing the kinds of building products that are modular components for the purposes of the definition of modular component in [section 7](#DLM306054):
 - (ub) prescribing, in relation to modular component manufacturer certification bodies,—
-  - (i) for the purposes of section 272J(1),—
+  - (i) for the purposes of [section 272J(1)](#LMS753318),—
     - (A) requirements for policies, procedures, and systems:
     - (B) other criteria and standards for accreditation:
-  - (ii) in relation to audits under section 272K,—
+  - (ii) in relation to audits under [section 272K](#LMS753320),—
     - (A) the frequency with which audits must be conducted:
     - (B) matters that an MCMC accreditation body must take into account in carrying out an audit:
     - (C) other requirements that an MCMC accreditation body must comply with in carrying out an audit:
     - (D) the fees payable for an audit or the rate at which, or method by which, those fees are to be calculated:
-  - (iii) for the purposes of section 272N,—
+  - (iii) for the purposes of [section 272N](#LMS753331),—
     - (A) requirements to have adequate means to cover civil liabilities:
     - (B) other criteria and standards for registration:
 - (uc) prescribing, in relation to modular component manufacturers,—
-  - (i) for the purposes of section 272U(1),—
+  - (i) for the purposes of [section 272U(1)](#LMS753361),—
     - (A) requirements for policies, procedures, and systems:
     - (B) other criteria and standards for certification:
-  - (ii) in relation to audits under section 272V,—
+  - (ii) in relation to audits under [section 272V](#LMS753366),—
     - (A) the frequency with which audits must be conducted:
     - (B) matters that a registered MCMCB must take into account in carrying out an audit:
     - (C) other requirements that a registered MCMCB must comply with in carrying out an audit:
-  - (iii) for the purposes of section 272Y,—
+  - (iii) for the purposes of [section 272Y](#LMS753377),—
     - (A) requirements to have adequate means to cover civil liabilities:
     - (B) other criteria and standards for registration:
-- (ud) prescribing the information to be included in, and other requirements for, manufacturers’ certificates for modular components for the purposes of section 272ZF:
+- (ud) prescribing the information to be included in, and other requirements for, manufacturers’ certificates for modular components for the purposes of [section 272ZF](#LMS753794):
 - (v) determining or fixing scales of charges or other criteria for the purpose of fixing charges by the chief executive under [Part 3](#DLM307363):
 - (w) prescribing—
   - (i) the matters in respect of which fees are payable under this Act, and the amount of those fees; or
@@ -16131,7 +16222,7 @@ Any civil proceedings against a building consent authority in respect of the per
 - (xd) prescribing the minimum price for building work for the purposes of [section 362F(1)](#DLM6371124) or prescribing the methodology for calculating that minimum price, or both:
 - (xe) prescribing the content of, or information or clauses or terms that must be contained in, a residential building contract for the purposes of [section 362F(2)(c)](#DLM6371124):
 - (xf) prescribing any or all of the information and documentation for the purposes of [section 362T(2)](#DLM6371148):
-- (xg) prescribing information requirements for building products for the purposes of section 362VA:
+- (xg) prescribing information requirements for building products for the purposes of [section 362VA](#LMS753933):
 - (y) specifying infringement offences for the purposes of this Act:
 - (z) setting the infringement fee for each infringement offence (which may not exceed $20,000):
 - (za) prescribing the forms that must be used for issuing an infringement notice:
@@ -16182,6 +16273,7 @@ Any civil proceedings against a building consent authority in respect of the per
 - Section 402(1)(ta): amended, on 8 June 2021, by [section 95(4)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308064) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 - Section 402(1)(tb): inserted, on 8 June 2021, by [section 95(5)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308064) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 - Section 402(1)(u): replaced, on 8 June 2021, by [section 95(6)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308064) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
+- Section 402(1)(uaa): inserted, on 8 April 2025, by [section 16](../2025/19-building-overseas-building-products-standards-and-certification-schemes.md#LMS986796) of the Building (Overseas Building Products, Standards, and Certification Schemes) Amendment Act 2025 (2025 No 19).
 - Section 402(1)(ua): inserted, on 8 June 2021, by [section 95(6)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308064) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 - Section 402(1)(ub): inserted, on 8 June 2021, by [section 95(6)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308064) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 - Section 402(1)(uc): inserted, on 8 June 2021, by [section 95(6)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308064) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
@@ -16283,6 +16375,7 @@ Any regulations made under [section 402(1)(n)](#DLM309069) must not come into fo
 
 - (a) any regulations; and
 - (b) any acceptable solution or verification method; and
+- (ba) any building product specifications; and
 - (c) any Order in Council made under [section 9A](#LMS750502), [9B](#LMS750508), [41](#DLM306377), or [285](#DLM308297); and
 - (d) the EPB methodology set under [section 133AV](#DLM7337100); and
 - (e) product certification scheme rules made under [section 272E](#LMS752610); and
@@ -16294,6 +16387,7 @@ Any regulations made under [section 402(1)(n)](#DLM309069) must not come into fo
 - Section 405(1): amended, on 15 March 2008, by [section 88(2)](../2008/4-building-amendment-act-2008.md#DLM1149870) of the Building Amendment Act 2008 (2008 No 4).
 - Section 405(4): inserted, on 15 March 2008, by [section 88(3)](../2008/4-building-amendment-act-2008.md#DLM1149870) of the Building Amendment Act 2008 (2008 No 4).
 - Section 405(4)(b): replaced, on 28 November 2013, by [section 68(2)](../2013/100-building-amendment-act-2013.md#DLM3957678) of the Building Amendment Act 2013 (2013 No 100).
+- Section 405(4)(ba): inserted, on 8 April 2025, by [section 17](../2025/19-building-overseas-building-products-standards-and-certification-schemes.md#LMS986798) of the Building (Overseas Building Products, Standards, and Certification Schemes) Amendment Act 2025 (2025 No 19).
 - Section 405(4)(c): amended, on 7 September 2022, by [section 97(1)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS308289) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 - Section 405(4)(c): amended, on 1 July 2017, by [section 40(2)](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616164) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
 - Section 405(4)(d): inserted, on 1 July 2017, by [section 40(3)](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616164) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
@@ -19119,6 +19213,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Building (Overseas Building Products, Standards, and Certification Schemes) Amendment Act 2025](../2025/19-building-overseas-building-products-standards-and-certification-schemes.md#LMS986752) (2025 No 19)
 
 Building (Earthquake-prone Building Deadlines and Other Matters) Amendment Act 2024 (2024 No 49): [Part 1](../2024/49-building-earthquake-prone-building-deadlines-and-other-matters-amendment-act.md#LMS982128)
 
