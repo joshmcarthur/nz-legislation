@@ -9,9 +9,9 @@ assent: "2022-08-29"
 
 # Oversight of Oranga Tamariki System Act 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/43-oversight-of-oranga-tamariki-system-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/43-oversight-of-oranga-tamariki-system-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/43-oversight-of-oranga-tamariki-system-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/43/en/2024-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/43-oversight-of-oranga-tamariki-system-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/43-oversight-of-oranga-tamariki-system-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/43-oversight-of-oranga-tamariki-system-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/43/en/2025-04-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 June 2024
+**Version as at:** 8 April 2025
 
 **Assent:** 29 August 2022
 
@@ -478,10 +478,13 @@ The Monitor must, at least once every 3 years, prepare a State of the Oranga Tam
 
 (1) The Monitor must prepare an annual report on the performance of the Oranga Tamariki system in respect of outcomes being achieved for Māori children and young people and their whānau.
 
-(2) When preparing the report, the Monitor must consider and be informed by—
+(2) When preparing the report, the Monitor must consider and be informed by any information obtained in accordance with this Act.
 
-- (a) reports published under [section 7AA(5)](../1989/24-children-young-persons-and-their-families-act-1989.md#LMS216331) of the Oranga Tamariki Act 1989; and
-- (b) any other information obtained in accordance with this Act.
+<details><summary>Amendment history</summary>
+
+- Section 24(2): replaced, on 8 April 2025, by [section 8](../2025/20-oranga-tamariki-repeal-of-section-7aa-amendment-act-2025.md#LMS960303) of the Oranga Tamariki (Repeal of Section 7AA) Amendment Act 2025 (2025 No 20).
+
+</details>
 
 <a id="LMS591475"></a>
 
@@ -1042,7 +1045,7 @@ The Monitor must notify the person (or persons) prescribed by regulations made u
 **Monitor’s reports**
 
 - (e) prescribing the minimum matters to be contained in the 3-yearly State of the Oranga Tamariki system report to be prepared by the Monitor under [section 22](#LMS591472), as those matters pertain generally, and with a specific focus on,—
-  - (i) the application of [section 7AA](../1989/24-children-young-persons-and-their-families-act-1989.md#LMS216331) of the Oranga Tamariki Act 1989; and
+  - (i) the performance of the duties of the chief executive of Oranga Tamariki set out in [section 7(2)(h) and (i)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149444) of the Oranga Tamariki Act 1989; and
   - (ii) Māori children and young people and their whānau; and
   - (iii) disabled children and young people:
 - (f) prescribing the minimum matters to be contained in a report prepared by the Monitor under [section 23](#LMS591473) (annual report on compliance with national care standards regulations) or [section 24](#LMS591474) (annual report on outcomes for Māori children and young people and their whānau):
@@ -1064,6 +1067,12 @@ The Monitor must notify the person (or persons) prescribed by regulations made u
 | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 57(1)(e)(i): replaced, on 8 April 2025, by [section 9](../2025/20-oranga-tamariki-repeal-of-section-7aa-amendment-act-2025.md#LMS960304) of the Oranga Tamariki (Repeal of Section 7AA) Amendment Act 2025 (2025 No 20).
+
+</details>
 
 <a id="LMS591528"></a>
 
@@ -1415,6 +1424,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Oranga Tamariki (Repeal of Section 7AA) Amendment Act 2025 (2025 No 20): Part 2 [subpart 1](../2025/20-oranga-tamariki-repeal-of-section-7aa-amendment-act-2025.md#LMS960305)
 
 Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5): [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877)
 
