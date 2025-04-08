@@ -9,9 +9,9 @@ assent: "1989-05-27"
 
 # Oranga Tamariki Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/24/en/2024-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/24/en/2025-04-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 June 2024
+**Version as at:** 8 April 2025
 
 **Other title:** Children’s and Young People’s Well-being Act 1989
 
@@ -501,7 +501,7 @@ This Act binds the Crown.
 - (e) ensuring that, where children and young persons require care under the Act, they have—
   - (i) a safe, stable, and loving home from the earliest opportunity; and
   - (ii) support to address their needs:
-- (f) providing a practical commitment to the principles of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) (te Tiriti o Waitangi) in the way described in this Act:
+- (f) providing a practical commitment to the principles of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) (te Tiriti o Waitangi):
 - (g) recognising mana tamaiti (tamariki), whakapapa, and the practice of whanaungatanga for children and young persons who come to the attention of the department:
 - (h) maintaining and strengthening the relationship between children and young persons who come to the attention of the department and their—
   - (i) family, whānau, hapū, iwi, and family group; and
@@ -520,6 +520,7 @@ This Act binds the Crown.
 <details><summary>Amendment history</summary>
 
 - Section 4: replaced, on 1 July 2019, by [section 9](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064549) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 4(1)(f): amended, on 8 April 2025, by [section 4](../2025/20-oranga-tamariki-repeal-of-section-7aa-amendment-act-2025.md#LMS960299) of the Oranga Tamariki (Repeal of Section 7AA) Amendment Act 2025 (2025 No 20).
 
 </details>
 
@@ -659,7 +660,15 @@ This Act binds the Crown.
 - (d) establish and fund care and protection resource panels:
 - (e) establish procedures to ensure that the cases of children and young persons in respect of whom action has been taken under this Act are regularly reviewed in order to assess the adequacy and appropriateness of that action:
 - (f) ensure that persons providing services under this Act receive adequate training and comply with appropriate standards:
-- (g) monitor and assess the services provided under this Act by the department and by other organisations, groups, and individuals.
+- (g) monitor and assess the services provided under this Act by the department and by other organisations, groups, and individuals:
+- (h) ensure that the department seeks to develop strategic partnerships with iwi and Māori organisations, including iwi authorities, in order to—
+  - (i) provide opportunities to, and invite innovative proposals from, those organisations to improve outcomes for Māori children, young persons, and their whānau who come to the attention of the department:
+  - (ii) set expectations and targets to improve outcomes for Māori children and young persons who come to the attention of the department:
+  - (iii) enable the robust, regular, and genuine exchange of information between the department and those organisations:
+  - (iv) provide opportunities for the chief executive to delegate functions under this Act or regulations made under this Act to appropriately qualified people within those organisations:
+  - (v) provide, and regularly review, guidance to persons discharging functions under this Act to support cultural competency as a best-practice feature of the department’s workforce:
+  - (vi) agree on any action both or all parties consider is appropriate:
+- (i) consider and respond to any invitation from 1 or more iwi or Māori organisations to enter into a strategic partnership in accordance with paragraph (h) and subsection (7).
 
 (3) The services referred to in subsection (2)(bb) must operate independently from other services provided under this Act.
 
@@ -676,6 +685,8 @@ This Act binds the Crown.
 **caregiver** includes a caregiver within the meaning given in [section 386AAA](#LMS223404)
 
 **young person** includes a young person within the meaning given in [section 386AAA](#LMS223404).
+
+(7) For the purposes of subsection (2)(h) and (i), 1 or more iwi or Māori organisations may invite the chief executive to enter into a strategic partnership.
 
 1974 No 72 ss 5, 6
 
@@ -699,11 +710,14 @@ This Act binds the Crown.
 - Section 7(2)(ba): inserted, on 1 July 1995, by [section 4(1)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM343896) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 7(2)(bb): inserted, on 1 April 2017, by [section 6(2)](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856717) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 7(2)(c)(iia): inserted, on 1 April 2017, by [section 6(3)](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856717) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
+- Section 7(2)(h): inserted, on 8 April 2025, by [section 5(1)](../2025/20-oranga-tamariki-repeal-of-section-7aa-amendment-act-2025.md#LMS995693) of the Oranga Tamariki (Repeal of Section 7AA) Amendment Act 2025 (2025 No 20).
+- Section 7(2)(i): inserted, on 8 April 2025, by [section 5(1)](../2025/20-oranga-tamariki-repeal-of-section-7aa-amendment-act-2025.md#LMS995693) of the Oranga Tamariki (Repeal of Section 7AA) Amendment Act 2025 (2025 No 20).
 - Section 7(3): inserted, on 1 April 2017, by [section 6(4)](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856717) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 7(4): inserted, on 1 April 2017, by [section 6(4)](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856717) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 7(4)(b): amended, on 1 July 2019, by [section 13(6)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064558) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 7(5): inserted, on 1 July 2019, by [section 13(7)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064558) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 7(6): inserted, on 1 July 2019, by [section 13(7)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064558) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 7(7): inserted, on 8 April 2025, by [section 5(2)](../2025/20-oranga-tamariki-repeal-of-section-7aa-amendment-act-2025.md#LMS995693) of the Oranga Tamariki (Repeal of Section 7AA) Amendment Act 2025 (2025 No 20).
 
 </details>
 
@@ -711,33 +725,13 @@ This Act binds the Crown.
 
 #### 7AA Duties of chief executive in relation to Treaty of Waitangi (Tiriti o Waitangi)
 
-(1) The duties of the chief executive set out in subsection (2) are imposed in order to recognise and provide a practical commitment to the principles of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) (te Tiriti o Waitangi).
-
-(2) The chief executive must ensure that—
-
-- (a) the policies and practices of the department that impact on the well-being of children and young persons have the objective of reducing disparities by setting measurable outcomes for Māori children and young persons who come to the attention of the department:
-- (b) the policies, practices, and services of the department have regard to mana tamaiti (tamariki) and the whakapapa of Māori children and young persons and the whanaungatanga responsibilities of their whānau, hapū, and iwi:
-- (c) the department seeks to develop strategic partnerships with iwi and Māori organisations, including iwi authorities, in order to—
-  - (i) provide opportunities to, and invite innovative proposals from, those organisations to improve outcomes for Māori children, young persons, and their whānau who come to the attention of the department:
-  - (ii) set expectations and targets to improve outcomes for Māori children and young persons who come to the attention of the department:
-  - (iii) enable the robust, regular, and genuine exchange of information between the department and those organisations:
-  - (iv) provide opportunities for the chief executive to delegate functions under this Act or regulations made under this Act to appropriately qualified people within those organisations:
-  - (v) provide, and regularly review, guidance to persons discharging functions under this Act to support cultural competency as a best-practice feature of the department’s workforce:
-  - (vi) agree on any action both or all parties consider is appropriate.
-
-(3) One or more iwi or Māori organisations may invite the chief executive to enter into a strategic partnership.
-
-(4) The chief executive must consider and respond to any invitation.
-
-(5) The chief executive must report to the public at least once a year on the measures taken by the chief executive to carry out the duties in subsections (2) and (4), including the impact of those measures in improving outcomes for Māori children and young persons who come to the attention of the department under this Act and the steps to be taken in the immediate future.
-
-(6) A copy of each report under subsection (5) must be published on an Internet site maintained by the department.
-
 <details><summary>Amendment history</summary>
 
-- Section 7AA: inserted, on 1 July 2019, by [section 14](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064559) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 7AA: repealed, on 8 April 2025, by [section 6](../2025/20-oranga-tamariki-repeal-of-section-7aa-amendment-act-2025.md#LMS960300) of the Oranga Tamariki (Repeal of Section 7AA) Amendment Act 2025 (2025 No 20).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM7220900"></a>
 
@@ -9523,7 +9517,7 @@ No order shall be made under paragraph (k) or paragraph (m) of [section 283](#DL
 
 Any sum ordered to be paid pursuant to [section 283(f)](#DLM153436) in respect of the loss of or damage to property shall be limited to the cost of replacement or (as the case may require) the cost of repair, and shall not include any loss or damage of a consequential nature.
 
-1985 No 120 s [22(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md); 1987 No 168 s 4
+1985 No 120 [s 22(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md); 1987 No 168 s 4
 
 <a id="DLM153449"></a>
 
@@ -10037,7 +10031,7 @@ If a young person is placed under the supervision of the chief executive by an o
 
 (7) A Judge exercising the jurisdiction of the court to impose an electronic monitoring condition under subsection (6) must when imposing the condition record in writing the Judge’s reasons for doing so.
 
-2002 No 9 [ss 69B(3)–(5)](../2002/9-sentencing-act-2002.md#DLM136069), [69E(1)(a)](../2002/9-sentencing-act-2002.md#DLM136072), (1)(e), (2)
+2002 No 9 [ss 69B(3)–(5)](../2002/9-sentencing-act-2002.md#DLM136069), [69E(1)(a), (1)(e), (2)](../2002/9-sentencing-act-2002.md#DLM136072)
 
 <details><summary>Amendment history</summary>
 
@@ -13212,7 +13206,7 @@ Where a child or young person to whom this section applies dies, the following p
   - (ii) within 24 hours of learning of it, to the principal manager of the department for the area in which the child or young person was residing at the time of their death:
 - (c) where the child or young person was, at the time of their death, residing in a residence established under [section 364](#DLM154320), the person in charge of that residence shall, on learning of that death, forthwith notify a constable.
 
-1974 No 72 ss 69A, 82; 1988 No 111 s [46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md)
+1974 No 72 ss 69A, 82; 1988 No 111 [s 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md)
 
 <details><summary>Amendment history</summary>
 
@@ -15933,6 +15927,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Oranga Tamariki (Repeal of Section 7AA) Amendment Act 2025 (2025 No 20): [Part 1](../2025/20-oranga-tamariki-repeal-of-section-7aa-amendment-act-2025.md#LMS960301)
 
 Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5): [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877)
 
