@@ -10,7 +10,9 @@ gazetted: "2023-03-23"
 
 # Oversight of Oranga Tamariki System Regulations 2023
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/36-oversight-of-oranga-tamariki-system-regulations-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/36-oversight-of-oranga-tamariki-system-regulations-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2023/36-oversight-of-oranga-tamariki-system-regulations-2023.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/36/en/2023-03-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/36-oversight-of-oranga-tamariki-system-regulations-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/36-oversight-of-oranga-tamariki-system-regulations-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2023/36-oversight-of-oranga-tamariki-system-regulations-2023.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/36/en/2025-04-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 8 April 2025
 
 Cindy Kiro, Governor-General
 
@@ -19,6 +21,12 @@ Cindy Kiro, Governor-General
 At Wellington this 20th day of March 2023
 
 Present:<br>Her Excellency the Governor-General in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Ministry of Social Development.
 
 These regulations are made under [section 57](../../../act/public/2022/43-oversight-of-oranga-tamariki-system-act-2022.md#LMS591527) of the [Oversight of Oranga Tamariki System Act 2022](../../../act/public/2022/43-oversight-of-oranga-tamariki-system-act-2022.md#LMS591351) on the advice and with the consent of the Executive Council.
 
@@ -72,10 +80,10 @@ The transitional, savings, and related provisions (if any) set out in [Schedule 
 
 (1) The State of the Oranga Tamariki system report prepared by the Monitor under [section 22](../../../act/public/2022/43-oversight-of-oranga-tamariki-system-act-2022.md#LMS591472) of the Act must, at a minimum, contain a report on the following matters:
 
-- (a) the number of children and young people who have received services or support under the Oranga Tamariki Act 1989; and
+- (a) the number of children and young people who have received services or support under the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087); and
 - (b) compliance with the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087), national care standards regulations, and other regulations made under that Act; and
 - (c) the quality and impact of service delivery by Oranga Tamariki or approved providers; and
-- (d) the performance of the duties of the chief executive of Oranga Tamariki set out in [section 7AA](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#LMS216331) of the Oranga Tamariki Act 1989 and an assessment of outcomes being achieved for Māori children and young people and their whānau in relation to compliance with that section; and
+- (d) an assessment of outcomes being achieved for Māori children and young people and their whānau; and
 - (e) how the services or support provided under the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) interface with other systems and Ombudsmen; and
 - (f) how the Oranga Tamariki system is supporting disabled children and young people, including (without limitation) a report on the provision of reasonable accommodations to ensure inclusive care of disabled children and young people; and
 - (g) areas of good practice and areas for improvement in relation to services or support provided in the Oranga Tamariki system; and
@@ -87,6 +95,12 @@ The transitional, savings, and related provisions (if any) set out in [Schedule 
 - (j) any identified incidents of abuse or neglect found to have occurred in care or custody, and the procedures followed to resolve those incidents.
 
 (2) The report must contain specific information or results relating to the matters set out in subclause (1)(f) for Māori disabled children and young people.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6(1)(d): replaced, on 8 April 2025, by [section 11](../../../act/public/2025/20-oranga-tamariki-repeal-of-section-7aa-amendment-act-2025.md#LMS1001194) of the Oranga Tamariki (Repeal of Section 7AA) Amendment Act 2025 (2025 No 20).
+
+</details>
 
 <a id="LMS821907"></a>
 
@@ -116,8 +130,8 @@ The transitional, savings, and related provisions (if any) set out in [Schedule 
 
 (1) The annual report on outcomes for Māori children and young people and their whānau prepared by the Monitor under [section 24](../../../act/public/2022/43-oversight-of-oranga-tamariki-system-act-2022.md#LMS591474) of the Act must, at a minimum, contain a report on the following matters:
 
-- (a) the performance of the duties of the chief executive of Oranga Tamariki set out in [section 7AA](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#LMS216331) of the Oranga Tamariki Act 1989 and an assessment of the outcomes being achieved for Māori children and young people and their whānau in relation to compliance with that section; and
-- (b) the measures taken by the chief executive of Oranga Tamariki to carry out the duties specified in [section 7AA(2) and (4)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#LMS216331) of the Oranga Tamariki Act 1989, including a report on the impact of those measures in improving outcomes for Māori children and young people who come to the attention of Oranga Tamariki under that Act; and
+- (a) an assessment of the outcomes being achieved by the chief executive of Oranga Tamariki for Māori children and young people and their whānau; and
+- (b) the impact of measures taken by the chief executive of Oranga Tamariki in improving outcomes for Māori children and young people who come to the attention of Oranga Tamariki under the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087); and
 - (c) the extent to which practices within the Oranga Tamariki system have regard to mana tamaiti and the whakapapa of Māori children and young people and the whanaungatanga responsibilities of their whānau, hapū, and iwi; and
 - (d) the strategic partnerships Oranga Tamariki has with iwi and Māori organisations.
 
@@ -125,6 +139,13 @@ The transitional, savings, and related provisions (if any) set out in [Schedule 
 
 - (a) for Māori disabled children and young people:
 - (b) relating to the impact that the matters referred to in subclause (1) have had on measurable outcomes that have been set to reduce disparities for Māori children and young people.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8(1)(a): replaced, on 8 April 2025, by [section 12](../../../act/public/2025/20-oranga-tamariki-repeal-of-section-7aa-amendment-act-2025.md#LMS1000711) of the Oranga Tamariki (Repeal of Section 7AA) Amendment Act 2025 (2025 No 20).
+- Regulation 8(1)(b): replaced, on 8 April 2025, by [section 12](../../../act/public/2025/20-oranga-tamariki-repeal-of-section-7aa-amendment-act-2025.md#LMS1000711) of the Oranga Tamariki (Repeal of Section 7AA) Amendment Act 2025 (2025 No 20).
+
+</details>
 
 ### Time frame for publishing reports and responses
 
@@ -153,22 +174,26 @@ There are no transitional, savings, or related provisions in these regulations a
 
 Rachel Hayward,<br>Clerk of the Executive Council.
 
-<a id="LMS821914"></a>
-
-## Explanatory note
-
-**This note is not part of the regulations, but is intended to indicate their general effect.**
-
-These regulations, which come into force on 1 May 2023, prescribe the following matters for the purposes of the [Oversight of Oranga Tamariki System Act 2022](../../../act/public/2022/43-oversight-of-oranga-tamariki-system-act-2022.md#LMS591351) (the **Act**):
-
-- the persons whom the Independent Monitor of the Oranga Tamariki System (the **Monitor**) must notify when they become aware of any non-compliance with regulations made under the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) that set out national care standards for children and young persons in care or custody (**national care standards regulations**) or any other matter that places a child or young person in care or custody at immediate risk of suffering, or being likely to suffer, serious harm:
-- the minimum matters that must be contained in the Monitor’s 3-yearly State of the Oranga Tamariki system report prepared under [section 22](../../../act/public/2022/43-oversight-of-oranga-tamariki-system-act-2022.md#LMS591472) of the Act:
-- the minimum matters that must be contained in the Monitor’s annual report on compliance with national care standards regulations prepared under [section 23](../../../act/public/2022/43-oversight-of-oranga-tamariki-system-act-2022.md#LMS591473) of the Act:
-- the minimum matters that must be contained in the Monitor’s annual report on outcomes for Māori children and young people and their whānau prepared under [section 24](../../../act/public/2022/43-oversight-of-oranga-tamariki-system-act-2022.md#LMS591474) of the Act:
-- the time frame within which a final report of the Monitor prepared under [section 22](../../../act/public/2022/43-oversight-of-oranga-tamariki-system-act-2022.md#LMS591472), [23](../../../act/public/2022/43-oversight-of-oranga-tamariki-system-act-2022.md#LMS591473), [24](../../../act/public/2022/43-oversight-of-oranga-tamariki-system-act-2022.md#LMS591474), [25](../../../act/public/2022/43-oversight-of-oranga-tamariki-system-act-2022.md#LMS591475), or [26](../../../act/public/2022/43-oversight-of-oranga-tamariki-system-act-2022.md#LMS591476) of the Act and the response by the chief executive of an agency that is the subject of a final report must be published on an Internet site maintained by or on behalf of the Monitor.
-
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 23 March 2023.
 
-These regulations are administered by the Ministry of Social Development.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Oversight of Oranga Tamariki System Regulations 2023 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Oranga Tamariki (Repeal of Section 7AA) Amendment Act 2025 (2025 No 20): Part 2 [subpart 2](../../../act/public/2025/20-oranga-tamariki-repeal-of-section-7aa-amendment-act-2025.md#LMS960309)
