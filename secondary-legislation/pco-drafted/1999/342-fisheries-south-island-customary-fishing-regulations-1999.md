@@ -10,9 +10,9 @@ gazetted: "1999-10-14"
 
 # Fisheries (South Island Customary Fishing) Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/342-fisheries-south-island-customary-fishing-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/342-fisheries-south-island-customary-fishing-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/342-fisheries-south-island-customary-fishing-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/342/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/342-fisheries-south-island-customary-fishing-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/342-fisheries-south-island-customary-fishing-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/342-fisheries-south-island-customary-fishing-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/342/en/2025-04-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 10 April 2025
 
 Michael Hardie Boys, Governor-General
 
@@ -48,9 +48,13 @@ Pursuant to [section 89](https://github.com/joshmcarthur/nz-legislation/blob/gui
 
 (1) In these regulations, unless the context otherwise requires,—
 
+**bylaw** means a bylaw approved under [regulation 26](#DLM297650)
+
 **chief executive** means, subject to any enactment, the chief executive for the time being of the Ministry that has, with the authority of the Prime Minister, assumed responsibility for these regulations
 
 **customary food gathering** means the exercise of traditional rights confirmed by the [Treaty of Waitangi](../../../act/public/1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and the [Treaty of Waitangi (Fisheries Claims) Settlement Act 1992](../../../act/public/1992/121-treaty-of-waitangi-fisheries-claims-settlement-act-1992.md#DLM281432), which include, in this context, the right to take, and the right to manage, fisheries resources for a purpose authorised by Tāngata Tiaki/Kaitiaki, including koha, to the extent that such purpose is consistent with tikanga Māori and is neither commercial in any way nor for pecuniary gain or trade; and **customary food gathering area/rohe moana** and **area/rohe moana** have a corresponding meaning
+
+**daily limit**, in relation to a species of fish, aquatic life, or seaweed, means the maximum number or quantity of that species that a person may, on any day, take or possess from or in a specified area prescribed by a bylaw
 
 **local community** means those persons—
 
@@ -95,8 +99,10 @@ Pursuant to [section 89](https://github.com/joshmcarthur/nz-legislation/blob/gui
 
 <details><summary>Amendment history</summary>
 
+- Regulation 2(1) **bylaw**: inserted, on 10 April 2025, by [regulation 4](../2025/39-fisheries-south-island-customary-fishing-amendment-regulations-2025.md#LMS1029581) of the Fisheries (South Island Customary Fishing) Amendment Regulations 2025 (SL 2025/39).
 - Regulation 2(1) **customary food gathering**: amended, on 1 January 2020, by [regulation 4(1)(a)](../2019/293-fisheries-south-island-customary-fishing-amendment-regulations-2019.md#LMS45871) of the Fisheries (South Island Customary Fishing) Amendment Regulations 2019 (LI 2019/293).
 - Regulation 2(1) **customary food gathering**: amended, on 1 January 2020, by [regulation 4(1)(b)](../2019/293-fisheries-south-island-customary-fishing-amendment-regulations-2019.md#LMS45871) of the Fisheries (South Island Customary Fishing) Amendment Regulations 2019 (LI 2019/293).
+- Regulation 2(1) **daily limit**: inserted, on 10 April 2025, by [regulation 4](../2025/39-fisheries-south-island-customary-fishing-amendment-regulations-2025.md#LMS1029581) of the Fisheries (South Island Customary Fishing) Amendment Regulations 2025 (SL 2025/39).
 - Regulation 2(1) **mātaitai reserve**: amended, on 1 January 2020, by [regulation 4(2)(a)](../2019/293-fisheries-south-island-customary-fishing-amendment-regulations-2019.md#LMS45871) of the Fisheries (South Island Customary Fishing) Amendment Regulations 2019 (LI 2019/293).
 - Regulation 2(1) **mātaitai reserve**: amended, on 1 January 2020, by [regulation 4(2)(b)](../2019/293-fisheries-south-island-customary-fishing-amendment-regulations-2019.md#LMS45871) of the Fisheries (South Island Customary Fishing) Amendment Regulations 2019 (LI 2019/293).
 - Regulation 2(1) **Tangata Tiaki/Kaitiaki**: replaced, on 1 January 2020, by [regulation 4(3)](../2019/293-fisheries-south-island-customary-fishing-amendment-regulations-2019.md#LMS45871) of the Fisheries (South Island Customary Fishing) Amendment Regulations 2019 (LI 2019/293).
@@ -138,9 +144,9 @@ The transitional, savings, and related provisions set out in [Schedule 1](#LMS30
 
 <a id="DLM297622"></a>
 
-#### 4 Relationship between these regulations and other regulations
+#### 4 Relationship between these regulations and other secondary legislation
 
-(1) In the event of any inconsistency between these regulations and any other regulations made under the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191), these regulations prevail over such other regulations.
+(1) In the event of any inconsistency between these regulations and any other secondary legislation made under the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191), these regulations prevail over such other secondary legislation.
 
 (2) Until a Tangata Tiaki/Kaitiaki is appointed for a customary food gathering area/rohe moana, [regulations 50 to 52](../2013/482-fisheries-amateur-fishing-regulations-2013.md#DLM3630195) of the Fisheries (Amateur Fishing) Regulations 2013 apply to the taking of fish, aquatic life, or seaweed for customary food gathering purposes from that customary food gathering area/rohe moana.
 
@@ -148,6 +154,8 @@ The transitional, savings, and related provisions set out in [Schedule 1](#LMS30
 
 <details><summary>Amendment history</summary>
 
+- Regulation 4 heading: amended, on 10 April 2025, by [regulation 5(1)](../2025/39-fisheries-south-island-customary-fishing-amendment-regulations-2025.md#LMS1029582) of the Fisheries (South Island Customary Fishing) Amendment Regulations 2025 (SL 2025/39).
+- Regulation 4(1): amended, on 10 April 2025, by [regulation 5(2)](../2025/39-fisheries-south-island-customary-fishing-amendment-regulations-2025.md#LMS1029582) of the Fisheries (South Island Customary Fishing) Amendment Regulations 2025 (SL 2025/39).
 - Regulation 4(1): amended, on 1 January 2020, by [regulation 7(1)](../2019/293-fisheries-south-island-customary-fishing-amendment-regulations-2019.md#LMS203554) of the Fisheries (South Island Customary Fishing) Amendment Regulations 2019 (LI 2019/293).
 - Regulation 4(2): replaced, on 1 January 2020, by [regulation 7(2)](../2019/293-fisheries-south-island-customary-fishing-amendment-regulations-2019.md#LMS203554) of the Fisheries (South Island Customary Fishing) Amendment Regulations 2019 (LI 2019/293).
 
@@ -1169,6 +1177,32 @@ A person charged with an offence of taking fish, aquatic life, or seaweed contra
 
 A person commits an offence against these regulations if, otherwise than in accordance with these regulations, the person alters in any way any authorisation granted under these regulations.
 
+<a id="LMS1435476"></a>
+
+#### 42A Breach of bylaws is infringement offence
+
+(1) A person commits an infringement offence if they breach—
+
+- (a) a bylaw by—
+  - (i) taking or possessing more than the daily limit but not more than 2 times that limit; or
+  - (ii) taking or possessing more than 2 times the daily limit but not more than 3 times that limit; or
+- (b) any other provision of a bylaw.
+
+(2) A person who commits an infringement offence under subclause (1) is liable to—
+
+- (a) the infringement fee specified for that offence in the third column of [Schedule 3](#LMS1435479); or
+- (b) a fine imposed by a court not exceeding an amount prescribed in [regulation 44](#DLM297671).
+
+(3) An infringement notice issued under [section 260A](../../../act/public/1996/88-fisheries-act-1996.md#DLM399320) of the Fisheries Act 1996 for an infringement offence must be in [form 1](../2013/482-fisheries-amateur-fishing-regulations-2013.md#LMS667210) of Schedule 20 of the Fisheries (Amateur Fishing) Regulations 2013.
+
+(4) An infringement offence reminder notice issued under [section 260B](../../../act/public/1996/88-fisheries-act-1996.md#DLM399322) of the Fisheries Act 1996 must be in [form 2](../2013/482-fisheries-amateur-fishing-regulations-2013.md#LMS667211) of Schedule 20 of the Fisheries (Amateur Fishing) Regulations 2013.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 42A: inserted, on 10 April 2025, by [regulation 6](../2025/39-fisheries-south-island-customary-fishing-amendment-regulations-2025.md#LMS1029584) of the Fisheries (South Island Customary Fishing) Amendment Regulations 2025 (SL 2025/39).
+
+</details>
+
 <a id="DLM297670"></a>
 
 #### 43 Breach of bylaws is offence
@@ -1458,6 +1492,24 @@ Notes:
 
 </details>
 
+<a id="LMS1435479"></a>
+
+## Schedule 3 Infringement fees
+
+[r 42A](#LMS1435476)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3: inserted, on 10 April 2025, by [regulation 7](../2025/39-fisheries-south-island-customary-fishing-amendment-regulations-2025.md#LMS1029585) of the Fisheries (South Island Customary Fishing) Amendment Regulations 2025 (SL 2025/39).
+
+</details>
+
+| **Regulation** | **General description of offence** | **Infringement fee ($)** |
+| --- | --- | --- |
+| [42A(1)(a)(i)](#LMS1435476) | Breaches bylaw by taking or possessing more than the daily limit of a species but not more than 2 times that limit | 250 |
+| [42A(1)(a)(ii)](#LMS1435476) | Breaches bylaw by taking or possessing more than 2 times the daily limit of a species but not more than 3 times that limit | 500 |
+| [42A(1)(b)](#LMS1435476) | Breaches any other provision in a bylaw | 500 |
+
 Marie Shroff,<br>Clerk of the Executive Council.
 
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
@@ -1481,6 +1533,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Fisheries (South Island Customary Fishing) Amendment Regulations 2025](../2025/39-fisheries-south-island-customary-fishing-amendment-regulations-2025.md#LMS1029571) (SL 2025/39)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
