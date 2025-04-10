@@ -10,9 +10,9 @@ gazetted: "1986-09-04"
 
 # Fisheries (South-East Area Commercial Fishing) Regulations 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/219/en/2023-10-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/219/en/2025-04-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 October 2023
+**Version as at:** 10 April 2025
 
 Paul Reeves, Governor-General
 
@@ -1224,10 +1224,11 @@ No commercial fisher may—
 
 #### 9 Tailing at sea permitted in specified area
 
-Notwithstanding [regulation 42](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM77081) of the Fisheries (Commercial Fishing) Regulations 2001 or any other regulations made pursuant to the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) or the Act relating to tailing of rock lobsters, it shall be lawful for the holder of a current southern rock lobster controlled fishery licence to tail at sea in the uncooked state any rock lobster lawfully taken from that part of the sea lying seaward of the mean high-water mark south of quota management area CRA7.
+Notwithstanding [regulation 42](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM77081) of the Fisheries (Commercial Fishing) Regulations 2001 or any other regulations made pursuant to the Act relating to tailing of rock lobsters, it shall be lawful for the holder of a current southern rock lobster controlled fishery licence to tail at sea in the uncooked state any rock lobster lawfully taken from that part of the sea lying seaward of the mean high-water mark south of quota management area CRA7.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 9: amended, on 10 April 2025, by [regulation 4](../2025/38-fisheries-south-east-area-commercial-fishing-amendment-regulations-2025.md#LMS1029935) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2025 (SL 2025/38).
 - Regulation 9: amended, on 1 October 2013, by [regulation 8(2)](../2013/327-fisheries-south-east-area-commercial-fishing-amendment-regulations-2013.md#DLM5544721) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2013 (SR 2013/327).
 - Regulation 9: amended, on 1 October 2001, by [regulation 6](../2001/273-fisheries-south-east-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM84034) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/273).
 - Regulation 9: amended, on 1 October 2001, by [regulation 12](../2001/273-fisheries-south-east-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM84042) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/273).
@@ -1581,7 +1582,7 @@ No commercial fisher shall take any kina from any of the following waters, or be
 
 (2) No commercial fisher shall be in possession of any oysters taken in contravention of subclause (1).
 
-(3) Nothing in [regulation 34](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM77070) of the [Fisheries (Commercial Fishing) Regulations 2001](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM76406) shall apply in relation to the taking of oysters from the waters of the Chatham Islands shellfish fishery or to oysters taken from those waters.
+(3) Nothing in [regulation 34](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM77070) of the Fisheries (Commercial Fishing) Regulations 2001 shall apply in relation to the taking of oysters from the waters of the Chatham Islands shellfish fishery or to oysters taken from those waters.
 
 <details><summary>Amendment history</summary>
 
@@ -1902,17 +1903,56 @@ No commercial fisher may—
 
 </details>
 
+<a id="LMS1435912"></a>
+
+#### 11S Use of spears prohibited in defined areas
+
+Commercial fishers must not use spears to take fish, and must not possess fish that have been speared, within the following waters:
+
+- (a) *Kaikōura Marine Area (Clarence Point to Conway River)*—the waters defined as Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area in [Schedule 17](../2013/482-fisheries-amateur-fishing-regulations-2013.md#DLM5790236) of the Fisheries (Amateur Fishing) Regulations 2013:
+- (b) *Motunau Island*—the waters within the area enclosed by a line that encircles Motunau Island at a consistent distance of 0.5 nautical miles from the mean high-water mark of Motunau Island:
+- (c) *Banks Peninsula (Sumner Head to Lake Forsyth / Wairewa including Lyttelton Harbour)*—the waters within the area enclosed by a line that—
+  - (i) commences at Sumner Head (at 43°34.151′S and 172°46.534′E); and
+  - (ii) then proceeds in a straight line in a northerly direction to a point at 43°33.141′S and 172°46.537′E; and
+  - (iii) then proceeds in a generally southerly direction along a line 1 nautical mile from the mean high-water mark to a point at 43°50.655′S and 172°42.594′E; and
+  - (iv) then proceeds in a straight line in a northerly direction to a point near Te Roto o Wairewa (entrance to Lake Forsyth) at 43°49.655′S and 172°42.599′E; and
+  - (v) then proceeds along the mean high-water mark to the commencement point at Sumner Head (at 43°34.151′S and 172°46.534′E):
+- (d) *Shag Point/Matakaea*—the waters within the area enclosed by a line that—
+  - (i) commences at a point south of the Waihemo / Shag River mouth at 45°28.876′S and 170°49.025′E; and
+  - (ii) then proceeds in a straight line in a south-easterly direction to a point at 45°29.030′S and 170°49.343′E; and
+  - (iii) then proceeds in a generally northerly direction along a line 500 metres from the mean high-water mark to a point at 45°26.477′S and 170°49.098′E; and
+  - (iv) then proceeds in a straight line in a westerly direction to a point on the coast approximately 4 kilometres north of Shag Point/Matakaea at 45°26.480′S and 170°48.715′E; and
+  - (v) then proceeds in a generally southerly direction along the mean high-water mark to a point on the north of the Waihemo / Shag River mouth at 45°28.775′S and 170°49.149′E; and
+  - (vi) then proceeds in a straight line in a south-westerly direction to the commencement point on the south of the Waihemo / Shag River mouth (at 45°28.876′S and 170°49.025′E):
+- (e) *East Otago taiapure (Cornish Head to Potato Point)*—the waters within the area described as East Otago taiapure in the [Schedule](../1999/210-fisheries-east-otago-taiapure-order-1999.md#DLM288988) of the Fisheries (East Otago Taiapure) Order 1999:
+- (f) *Otago Peninsula to Taieri Island (Heyward Point to Taieri Island/Moturata including Otago Harbour)*—the waters within the area enclosed by a line that—
+  - (i) commences at Heyward Point (at 45°45.357′S and 170°41.512′E); and
+  - (ii) then proceeds in a straight line in a northerly direction to a point at 45°44.320′S and 170°41.564′E; and
+  - (iii) then proceeds in a generally south-westerly direction along a line 1 nautical mile from the mean high-water mark (including islands) to a point at 46°04.506′S and 170°13.531′E; and
+  - (iv) then proceeds in a straight line in a westerly direction to a point on the coast approximately 2 kilometres south of the Taieri River mouth at 46°04.465′S and 170°12.025′E; and
+  - (v) then proceeds in a generally northerly direction along the mean high-water mark to a point on the south bank of the Taieri River mouth at 46°03.351′S and 170°11.920′E; and
+  - (vi) then proceeds in a straight line to a point on the north bank of the Taieri River mouth at 46°03.080′S and 170°11.920′E; and
+  - (vii) then proceeds in a generally north-easterly direction along the mean high-water mark to the commencement point at Heyward Point (at 45°45.357′S and 170°41.512′E).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11S: inserted, on 10 April 2025, by [regulation 5](../2025/38-fisheries-south-east-area-commercial-fishing-amendment-regulations-2025.md#LMS1029937) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2025 (SL 2025/38).
+
+</details>
+
 <a id="DLM111048"></a>
 
 #### 12 Offences
 
-(1) A person commits an offence and is liable on conviction to a fine not exceeding $20,000 if the person acts in contravention of, or fails to comply with, any of [regulations 3(3)](#DLM110319), [3E](#DLM110338), [3F](#DLM1092701), [4B(4)](#DLM110348), [7(1)(c)](#DLM110384), [7(1)(d)](#DLM110384), [10AA](#DLM110714), [11G](#DLM110775), [11K](#DLM111008), or [11P(1)](#DLM111040).
+(1) A person commits an offence and is liable on conviction to a fine not exceeding $20,000 if the person acts in contravention of, or fails to comply with, any of [regulations 3(3)](#DLM110319), [3E](#DLM110338), [3F](#DLM1092701), [4B(4)](#DLM110348), [7(1)(c)](#DLM110384), [7(1)(d)](#DLM110384), [7(4)](#DLM110384), [10AA](#DLM110714), [11G](#DLM110775), [11K](#DLM111008), or [11P(1)](#DLM111040), [11S](#LMS1435912).
 
 (2) A person commits an offence and is liable on conviction to a fine not exceeding $100,000 if the person acts in contravention of, or fails to comply with, any of [regulations 2A](#DLM110305), [2B](#DLM110310), [2C](#DLM110316), [3(1), (2), or (4)](#DLM110319), [3A](#DLM110324), [3D](#DLM110335), [4](#DLM110341), [4A](#DLM110344), [4B(1)](#DLM110348), [4C](#DLM110355), [5](#DLM110358), [5AAA](#DLM1659915), [5AAC](#DLM1659917), [5A](#DLM110365), [5B](#DLM110368), [6](#DLM110372), [6A](#DLM110380), [7(1)(a)](#DLM110384) and [7(1)(b)](#DLM110384), [7A](#DLM110391), [8B](#DLM110700), [10](#DLM110705), [10A](#DLM110707), [10B](#DLM110720), [10BA](#DLM3296139), [10E](#DLM3296142), [11A](#DLM110737), [11D to 11F](#DLM110763), [11H(2) and (3)](#DLM110779), [11J](#DLM110790), [11L to 11O](#DLM111016), [11P(2)](#DLM111040), [11Q](#DLM111046), or [11R](#LMS295367).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 12: substituted, on 1 October 2001, by [regulation 11](../2001/273-fisheries-south-east-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM84040) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/273).
+- Regulation 12(1): amended, on 10 April 2025, by [regulation 6(a)](../2025/38-fisheries-south-east-area-commercial-fishing-amendment-regulations-2025.md#LMS1029938) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2025 (SL 2025/38).
+- Regulation 12(1): amended, on 10 April 2025, by [regulation 6(b)](../2025/38-fisheries-south-east-area-commercial-fishing-amendment-regulations-2025.md#LMS1029938) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2025 (SL 2025/38).
 - Regulation 12(1): amended, on 1 October 2013, by [regulation 8(3)](../2013/327-fisheries-south-east-area-commercial-fishing-amendment-regulations-2013.md#DLM5544721) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2013 (SR 2013/327).
 - Regulation 12(1): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Regulation 12(1): amended, on 1 June 2009, by [regulation 9(1)(a)](../2009/103-fisheries-south-east-area-commercial-fishing-amendment-regulations-2009.md#DLM1947212) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2009 (SR 2009/103).
@@ -1968,6 +2008,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2025](../2025/38-fisheries-south-east-area-commercial-fishing-amendment-regulations-2025.md#LMS1029929) (SL 2025/38)
 
 Fisheries Amendment Regulations 2023 (SL 2023/243): [Part 12](../2023/243-fisheries-amendment-regulations-2023.md#LMS892094)
 
