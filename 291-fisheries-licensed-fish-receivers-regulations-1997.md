@@ -10,9 +10,9 @@ gazetted: "1997-11-06"
 
 # Fisheries (Licensed Fish Receivers) Regulations 1997
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/291-fisheries-licensed-fish-receivers-regulations-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1997/291-fisheries-licensed-fish-receivers-regulations-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1997/291-fisheries-licensed-fish-receivers-regulations-1997.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1997/291/en/2023-10-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/291-fisheries-licensed-fish-receivers-regulations-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1997/291-fisheries-licensed-fish-receivers-regulations-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1997/291-fisheries-licensed-fish-receivers-regulations-1997.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1997/291/en/2025-04-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 October 2023
+**Version as at:** 10 April 2025
 
 Michael Hardie Boys, Governor-General
 
@@ -142,7 +142,7 @@ Every application for a fish receiver’s licence must be made to the chief exec
 
 unless the chief executive is satisfied that the fish receiving operations will be conducted in a proper manner.
 
-(3) After consulting the applicant, the chief executive may impose on any licence issued to the applicant under subclause (1) such conditions relating to—
+(3) The chief executive may, by written notice to the applicant, impose on any licence issued to the applicant under subclause (1) such conditions relating to—
 
 - (a) the location and type of fish receiving operations; and
 - (b) the location and type of fish receiving premises; and
@@ -151,16 +151,64 @@ unless the chief executive is satisfied that the fish receiving operations will 
 
 as the chief executive considers necessary to enable the chief executive to enforce the provisions of these regulations and to audit the operation for the purpose of ensuring compliance with these provisions.
 
-(4) After consulting the holder of a fish receiver’s licence, the chief executive may, by notice in writing to the holder,—
+(4) The chief executive may, by written notice to the holder of a fish receiver’s licence,—
 
 - (a) amend or revoke any conditions imposed on the licence; or
 - (b) impose on the licence any new conditions that could be imposed on a licence under subclause (3).
 
 <details><summary>Amendment history</summary>
 
-- Regulation 6(4): amended, on 1 October 2001, by [regulation 6(1)](../2001/256-fisheries-licensed-fish-receivers-amendment-regulations-2001.md#DLM79667) of the Fisheries (Licensed Fish Receivers) Amendment Regulations 2001 (SR 2001/256).
+- Regulation 6(3): amended, on 10 April 2025, by [regulation 4(1)](../2025/35-fisheries-licensed-fish-receivers-amendment-regulations-2025.md#LMS1029749) of the Fisheries (Licensed Fish Receivers) Amendment Regulations 2025 (SL 2025/35).
+- Regulation 6(4): amended, on 10 April 2025, by [regulation 4(2)](../2025/35-fisheries-licensed-fish-receivers-amendment-regulations-2025.md#LMS1029749) of the Fisheries (Licensed Fish Receivers) Amendment Regulations 2025 (SL 2025/35).
 - Regulation 6(4)(a): amended, on 1 October 2001, by [regulation 6(2)](../2001/256-fisheries-licensed-fish-receivers-amendment-regulations-2001.md#DLM79667) of the Fisheries (Licensed Fish Receivers) Amendment Regulations 2001 (SR 2001/256).
 - Regulation 6(4)(b): amended, on 1 October 2001, by [regulation 6(2)](../2001/256-fisheries-licensed-fish-receivers-amendment-regulations-2001.md#DLM79667) of the Fisheries (Licensed Fish Receivers) Amendment Regulations 2001 (SR 2001/256).
+
+</details>
+
+<a id="LMS1435621"></a>
+
+#### 6A Right of review of decision to impose, amend, or revoke conditions
+
+(1) A holder of a fish receiver’s licence may apply for a review of the chief executive’s decision to impose, amend, or revoke conditions on the licence.
+
+(2) An application for a review must—
+
+- (a) be in writing; and
+- (b) state the grounds on which the applicant believes that the decision was inappropriate; and
+- (c) be provided to the chief executive within 30 days after the decision was notified to the applicant.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6A: inserted, on 10 April 2025, by [regulation 5](../2025/35-fisheries-licensed-fish-receivers-amendment-regulations-2025.md#LMS1029752) of the Fisheries (Licensed Fish Receivers) Amendment Regulations 2025 (SL 2025/35).
+
+</details>
+
+<a id="LMS1435625"></a>
+
+#### 6B Conduct of review
+
+(1) If the chief executive receives an application for a review under [regulation 6A](#LMS1435621), they must—
+
+- (a) conduct the review; or
+- (b) designate a person who was not involved in making the decision to conduct the review, and ensure that the application is forwarded to that person.
+
+(2) The chief executive or designated person must conduct the review within—
+
+- (a) 60 days; or
+- (b) a further extended period of no more than 30 days specified by the chief executive or designated person by notice in writing to the applicant.
+
+(3) The decision being reviewed remains valid unless and until altered by the chief executive or designated person.
+
+(4) The chief executive or designated person must, as soon as practicable after completing the review, notify the applicant in writing of—
+
+- (a) the decision on the review; and
+- (b) the reasons for the decision.
+
+(5) A decision by the chief executive or a designated person under this regulation is final, unless determined otherwise by a court of law of competent jurisdiction.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6B: inserted, on 10 April 2025, by [regulation 5](../2025/35-fisheries-licensed-fish-receivers-amendment-regulations-2025.md#LMS1029752) of the Fisheries (Licensed Fish Receivers) Amendment Regulations 2025 (SL 2025/35).
 
 </details>
 
@@ -184,10 +232,13 @@ as the chief executive considers necessary to enable the chief executive to enfo
 
 (2) Every holder of a fish receiver’s licence must, during the currency of the licence, advise the chief executive of any conviction for an offence involving or relating to fish that is entered against any person involved in the management of a fish receiving operation.
 
+(3) The holder of a fish receiver’s licence must comply with any conditions imposed on the licence.
+
 <details><summary>Amendment history</summary>
 
 - Regulation 8(1): amended, on 1 October 2001, by [regulation 8(1)](../2001/256-fisheries-licensed-fish-receivers-amendment-regulations-2001.md#DLM79669) of the Fisheries (Licensed Fish Receivers) Amendment Regulations 2001 (SR 2001/256).
 - Regulation 8(2): substituted, on 1 October 2001, by [regulation 8(2)](../2001/256-fisheries-licensed-fish-receivers-amendment-regulations-2001.md#DLM79669) of the Fisheries (Licensed Fish Receivers) Amendment Regulations 2001 (SR 2001/256).
+- Regulation 8(3): inserted, on 10 April 2025, by [regulation 6](../2025/35-fisheries-licensed-fish-receivers-amendment-regulations-2025.md#LMS1029753) of the Fisheries (Licensed Fish Receivers) Amendment Regulations 2025 (SL 2025/35).
 
 </details>
 
@@ -465,6 +516,20 @@ Every fish receiver’s licence continues to have effect until the licence is re
 
 </details>
 
+<a id="LMS1435633"></a>
+
+#### 23A Offence relating to failure to comply with conditions on fish receiver’s licence
+
+(1) A person commits an offence if they contravene, or fail to comply with, [regulation 8(3)](#DLM241483).
+
+(2) A person who commits an offence against subclause (1) is liable on conviction to a fine not exceeding $20,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 23A: inserted, on 10 April 2025, by [regulation 7](../2025/35-fisheries-licensed-fish-receivers-amendment-regulations-2025.md#LMS1029755) of the Fisheries (Licensed Fish Receivers) Amendment Regulations 2025 (SL 2025/35).
+
+</details>
+
 <a id="DLM241934"></a>
 
 #### 24 Revocations
@@ -511,6 +576,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Fisheries (Licensed Fish Receivers) Amendment Regulations 2025](../2025/35-fisheries-licensed-fish-receivers-amendment-regulations-2025.md#LMS1029743) (SL 2025/35)
 
 Fisheries Amendment Regulations 2023 (SL 2023/243): [Part 9](../2023/243-fisheries-amendment-regulations-2023.md#LMS892057)
 
