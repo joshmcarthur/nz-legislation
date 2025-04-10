@@ -10,9 +10,9 @@ gazetted: "2001-09-20"
 
 # Fisheries (Commercial Fishing) Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/253/en/2024-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/253/en/2025-04-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2024
+**Version as at:** 10 April 2025
 
 Silvia Cartwright, Governor-General
 
@@ -1908,10 +1908,7 @@ SR 1986/215 r 46
 - (a) the nets may lawfully be used by the commercial fisher from that vessel in another area of New Zealand fisheries waters; and
 - (b) the vessel is to be used or has been used on that voyage to fish in that area.
 
-(5) Subclause (1) does not prohibit a commercial fisher from using for fishing or possessing on a vessel trawl nets with a mesh not less than 80 mm in the body of the net, and not less than 55 mm in the cod-end of the net, if the fisher—
-
-- (a) is fishing for or intends to fish for scampi or prawn killer; and
-- (b) has notified the chief executive in writing of the fisher's intention to fish for scampi or prawn killer in that fishing year.
+(5) Subclause (1) does not prohibit a commercial fisher from using for fishing or possessing on a vessel trawl nets with a mesh not less than 80 mm in the body of the net, and not less than 55 mm in the cod-end of the net, if the fisher is fishing for or intends to fish for scampi or prawn killer.
 
 (6) In this regulation, **liner** means any material that is attached to any part of the inside of a trawl net in a way that means it acts to reduce the ability of fish to escape the net.
 
@@ -1921,9 +1918,7 @@ SR 1986/215 r 47
 
 - Regulation 71(1): replaced, on 1 October 2017, by [regulation 6](../2017/157-fisheries-trawling-amendment-regulations-2017.md#DLM7330588) of the Fisheries (Trawling) Amendment Regulations 2017 (LI 2017/157).
 - Regulation 71(2): replaced, on 1 October 2017, by [regulation 6](../2017/157-fisheries-trawling-amendment-regulations-2017.md#DLM7330588) of the Fisheries (Trawling) Amendment Regulations 2017 (LI 2017/157).
-- Regulation 71(5): added, on 1 October 2004, by [regulation 3](../2004/329-fisheries-commercial-fishing-amendment-regulations-no-3-2004.md#DLM290808) of the Fisheries (Commercial Fishing) Amendment Regulations (No 3) 2004 (SR 2004/329).
-- Regulation 71(5)(a): amended, on 1 October 2007, by [regulation 5](../2007/252-fisheries-commercial-fishing-amendment-regulations-no-2-2007.md#DLM972174) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2007 (SR 2007/252).
-- Regulation 71(5)(b): amended, on 1 October 2007, by [regulation 5](../2007/252-fisheries-commercial-fishing-amendment-regulations-no-2-2007.md#DLM972174) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2007 (SR 2007/252).
+- Regulation 71(5): replaced, on 10 April 2025, by [regulation 4](../2025/32-fisheries-commercial-fishing-amendment-regulations-2025.md#LMS1029561) of the Fisheries (Commercial Fishing) Amendment Regulations 2025 (SL 2025/32).
 - Regulation 71(6): inserted, on 6 October 2023, by [regulation 83](../2023/243-fisheries-amendment-regulations-2023.md#LMS892032) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 
 </details>
@@ -2131,6 +2126,7 @@ SR 1986/215 r 51
 - (a) deepwater clam:
 - (b) horse mussel:
 - (c) sea cucumber:
+- (ca) scallop:
 - (d) kina, if taken from quota management area SUR4:
 - (e) paua, if taken from quota management area PAU4.
 
@@ -2158,6 +2154,7 @@ SR 1986/215 r 51
 <details><summary>Amendment history</summary>
 
 - Regulation 76A: replaced, on 1 October 2013, by [regulation 6](../2013/325-fisheries-commercial-fishing-amendment-regulations-2013.md#DLM5548020) of the Fisheries (Commercial Fishing) Amendment Regulations 2013 (SR 2013/325).
+- Regulation 76A(1)(ca): inserted, on 10 April 2025, by [regulation 5](../2025/32-fisheries-commercial-fishing-amendment-regulations-2025.md#LMS1029562) of the Fisheries (Commercial Fishing) Amendment Regulations 2025 (SL 2025/32).
 - Regulation 76A(2): amended, on 1 October 2017, by [regulation 13](../2017/155-fisheries-geospatial-position-reporting-regulations-2017.md#DLM7329793) of the Fisheries (Geospatial Position Reporting) Regulations 2017 (LI 2017/155).
 
 </details>
@@ -2290,9 +2287,25 @@ SR 1986/215 r 54
 
 #### 80 Use of spears prohibited
 
-Commercial fishers must not use spears to take fish and must not possess fish that have been speared.
+(1) Commercial fishers must not use spears to take fish and must not possess fish that have been speared in—
 
-SR 1986/215 r 55
+- (a) fishery management area 1—Auckland (East):
+- (b) fishery management area 6—Sub-Antarctic:
+- (c) fishery management area 9—Auckland (West):
+- (d) fishery management area 10—Kermadec.
+
+(2) *See* the following regulations where the use of spears is prohibited in defined areas:
+
+- (a) [Fisheries (South-East Area Commercial Fishing) Regulations 1986](../1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md#DLM109258):
+- (b) [Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986](../1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md#DLM111063):
+- (c) [Fisheries (Challenger Area Commercial Fishing) Regulations 1986](../1986/218-fisheries-challenger-area-commercial-fishing-regulations-1986.md#DLM107954):
+- (d) [Fisheries (Central Area Commercial Fishing) Regulations 1986](../1986/217-fisheries-central-area-commercial-fishing-regulations-1986.md#DLM106538).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 80: replaced, on 10 April 2025, by [regulation 6](../2025/32-fisheries-commercial-fishing-amendment-regulations-2025.md#LMS1029564) of the Fisheries (Commercial Fishing) Amendment Regulations 2025 (SL 2025/32).
+
+</details>
 
 ### Wire traces and shark lines
 
@@ -2547,15 +2560,15 @@ SR 1986/215 r 56A
 
 (1) A person commits an offence who contravenes or fails to comply with [regulation 6](#DLM77026).
 
-(2) A person commits an offence who contravenes or fails to comply with [regulations 5](#DLM77025), [7](#DLM77027), [8(1)](#DLM77028), [16(1) to (6)](#DLM77037), [17(4) to (6)](#DLM77040), [18](#DLM77041), [19(3), (7), (8) or (10)](#DLM77042), [20(1), (3), (5) or (7)](#DLM77043), [21(1)](#DLM77044), [22](#DLM77045), [25](#DLM77049), [42(1) or (2)](#DLM77081), [43(1), (2) or (4)](#DLM77083),   [52A](#DLM78001), [53 to 57](#DLM78005), [58B(2) or (3)](#DLM78015), [62](#DLM78023), [71A(6)](#DLM7459338), [76](#DLM78047), [77](#DLM78051), [80](#DLM78058), [80A](#DLM6700827), or [80B](#LMS877375).
+(2) A person commits an offence who contravenes or fails to comply with [regulations 5](#DLM77025), [7](#DLM77027), [8(1)](#DLM77028), [16(1) to (6)](#DLM77037), [17(4) to (6)](#DLM77040), [18](#DLM77041), [19(3), (7), (8) or (10)](#DLM77042), [20(1), (3), (5) or (7)](#DLM77043), [21(1)](#DLM77044), [22](#DLM77045), [25](#DLM77049), [42(1) or (2)](#DLM77081), [43(1), (2) or (4)](#DLM77083),   [52A](#DLM78001), [53 to 57](#DLM78005), [58B(2) or (3)](#DLM78015), [62](#DLM78023), [71A(6)](#DLM7459338), [76](#DLM78047), [77](#DLM78051), [80(1)](#DLM78058), [80A](#DLM6700827), or [80B](#LMS877375).
 
 (3) A person commits an offence who contravenes or fails to comply with [regulations 9](#DLM77030), [10(2) or (3)](#DLM77031), [11 to 13](#DLM77032), [14](#DLM77035), [17(3) or (7) to (10)](#DLM77040), [19(2), (4) to (6) or (9)](#DLM77042), [23](#DLM77046), [24(2)](#DLM77048), [27 to 29](#DLM77053), [30(2) to (4)](#DLM77060), [31(1), (5) or (6)](#DLM77062), [32(1) to (3)](#DLM77067), [33(1) or (2)](#DLM77069), [34](#DLM77070), [35](#DLM77071), [36(1) or (2)](#DLM77072), [37(1) or (2)](#DLM77074), [41(2) or (3)](#DLM77080), [44(1) or (2)](#DLM77085), [45(1)](#DLM77087), [46 to 48](#DLM77088), [50(1) or (2)](#DLM77093), [51(1) or (2)](#DLM77096), [52B](#DLM6279825), [58](#DLM78012), [58B(1)](#DLM78015), [58C(1) and (2)](#LMS643211), [58D](#LMS416732), [60](#DLM78021), [61](#DLM78022), [63](#DLM78024), [64](#DLM78026), [65(1), (3), or (9)](#DLM78028), [66](#DLM78030), [67(1)](#DLM78032), [68](#DLM78033), [69(1)](#DLM78035), [70](#DLM78036), [71(1)](#DLM78038), [72](#DLM78040), [73](#DLM78041), [74](#DLM78043), [75](#DLM78045), [78](#DLM78053), [79(1) to (4)](#DLM78055), [79A](#DLM2117328), or [81B(1)(a), (b), or (c)](#LMS915810).
 
 <details><summary>Amendment history</summary>
 
+- Regulation 84(2): amended, on 10 April 2025, by [regulation 7](../2025/32-fisheries-commercial-fishing-amendment-regulations-2025.md#LMS1029565) of the Fisheries (Commercial Fishing) Amendment Regulations 2025 (SL 2025/32).
 - Regulation 84(2): amended, on 3 August 2023, by [regulation 6](../2023/171-fisheries-commercial-fishing-amendment-regulations-2023.md#LMS860854) of the Fisheries (Commercial Fishing) Amendment Regulations 2023 (SL 2023/171).
 - Regulation 84(2): amended, on 10 January 2019, by [regulation 5](../2018/261-fisheries-commercial-fishing-amendment-regulations-2018.md#LMS141225) of the Fisheries (Commercial Fishing) Amendment Regulations 2018 (LI 2018/261).
-- Regulation 84(2): amended, on 20 December 2015, by [regulation 8(1)](../2015/268-fisheries-commercial-fishing-amendment-regulations-2015.md#DLM6646040) of the Fisheries (Commercial Fishing) Amendment Regulations 2015 (LI 2015/268).
 - Regulation 84(2): amended, on 1 October 2013, by [regulation 7](../2013/325-fisheries-commercial-fishing-amendment-regulations-2013.md#DLM5548031) of the Fisheries (Commercial Fishing) Amendment Regulations 2013 (SR 2013/325).
 - Regulation 84(2): amended, on 1 October 2009, by [regulation 7(1)](../2009/243-fisheries-commercial-fishing-amendment-regulations-no-2-2009.md#DLM2284025) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2009 (SR 2009/243).
 - Regulation 84(2): amended, on 1 June 2009, by [regulation 11(1)](../2009/94-fisheries-commercial-fishing-amendment-regulations-2009.md#DLM1943317) of the Fisheries (Commercial Fishing) Amendment Regulations 2009 (SR 2009/94).
@@ -3273,6 +3286,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+[Fisheries (Commercial Fishing) Amendment Regulations 2025](../2025/32-fisheries-commercial-fishing-amendment-regulations-2025.md#LMS1029555) (SL 2025/32)
+
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
 Fisheries Amendment Regulations 2023 (SL 2023/243): [Part 5](../2023/243-fisheries-amendment-regulations-2023.md#LMS892039)
@@ -3336,8 +3351,6 @@ Fisheries Regulations Revocation Order 2011 (SR 2011/96): [clause 3](../2011/96-
 Maritime Transport Amendment Act 2004 (2004 No 98): [section 11(4)](../../../act/public/2004/98-maritime-transport-amendment-act-2004.md#DLM322600)
 
 [Fisheries (Commercial Fishing) Amendment Regulations (No 4) 2004](../2004/381-fisheries-commercial-fishing-amendment-regulations-no-4-2004.md#DLM296427) (SR 2004/381)
-
-[Fisheries (Commercial Fishing) Amendment Regulations (No 3) 2004](../2004/329-fisheries-commercial-fishing-amendment-regulations-no-3-2004.md#DLM290801) (SR 2004/329)
 
 Fisheries Amendment Act (No 3) 2004 (2004 No 76): [section 65(1)](../../../act/public/2004/76-fisheries-amendment-act-no-3-2004.md#DLM310949)
 
