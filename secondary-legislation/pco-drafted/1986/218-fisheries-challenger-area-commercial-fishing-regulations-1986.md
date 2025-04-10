@@ -10,9 +10,9 @@ gazetted: "1986-09-04"
 
 # Fisheries (Challenger Area Commercial Fishing) Regulations 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/218-fisheries-challenger-area-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/218-fisheries-challenger-area-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/218-fisheries-challenger-area-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/218/en/2023-10-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/218-fisheries-challenger-area-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/218-fisheries-challenger-area-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/218-fisheries-challenger-area-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/218/en/2025-04-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 October 2023
+**Version as at:** 10 April 2025
 
 Paul Reeves, Governor-General
 
@@ -1090,13 +1090,61 @@ No commercial fisher shall use a trawl net, Danish seine net, or dredge in those
 
 </details>
 
+<a id="LMS1435884"></a>
+
+#### 11A Use of spears prohibited in defined areas
+
+Commercial fishers must not use spears to take fish, and must not possess fish that have been speared, within the following waters:
+
+- (a) *Eastern Tasman Bay and Marlborough Sounds*—the waters within the area enclosed by a line that—
+  - (i) commences at a point on Tāhunanui Beach (at 41°16.741′S and 173°14.717′E); and
+  - (ii) then proceeds in a straight line in a northerly direction to a point at 41°15.556′S and 173°14.860′E; and
+  - (iii) then proceeds in a straight line in a north-easterly direction to a point at 41°14.957′S and 173°15.335′E; and
+  - (iv) then proceeds in a straight line in a north-easterly direction to a point at 41°11.781′S and 173°18.961′E; and
+  - (v) then proceeds in a straight line in a north-easterly direction to a point at 41°07.986′S and 173°24.249′E; and
+  - (vi) then proceeds in a straight line in a north-easterly direction to a point at 41°05.787′S and 173°30.630′E; and
+  - (vii) then proceeds in a straight line in a north-easterly direction to a point at 41°03.621′S and 173°33.702′E; and
+  - (viii) then proceeds in a straight line in a north-easterly direction to a point at 41°02.663′S and 173°35.335′E; and
+  - (ix) then proceeds in a straight line in a north-easterly direction to a point at 41°01.850′S and 173°37.832′E; and
+  - (x) then proceeds in a straight line in a north-easterly direction to a point at 41°01.603′S and 173°38.855′E; and
+  - (xi) then proceeds in a straight line in a north-easterly direction to a point at 40°59.768′S and 173°42.958′E; and
+  - (xii) then proceeds in a straight line in a northerly direction to a point at 40°52.759′S and 173°45.278′E; and
+  - (xiii) then proceeds in a straight line in a northerly direction to a point at 40°50.289′S and 173°46.004′E; and
+  - (xiv) then proceeds in a straight line in a northerly direction to a point at 40°48.897′S and 173°46.974′E; and
+  - (xv) then proceeds in a straight line in an easterly direction to Two Bay Point on D’Urville Island (at 40°48.897′S and 173°47.641′E); and
+  - (xvi) then proceeds along the mean high-water mark of D’Urville Island in a generally southerly direction towards Sauvage Point and continues in a north-easterly direction to a point on D’Urville Peninsula (at 40°51.640′S and 173°54.920′E); and
+  - (xvii) then proceeds in a straight line in an easterly direction to a point at 40°51.640′S and 173°55.575′E; and
+  - (xviii) then proceeds in a straight line in a south-easterly direction to a point at 40°52.893′S and 173°59.145′E; and
+  - (xix) then proceeds in a straight line in a south-easterly direction to a point at 40°54.180′S and 174°01.716′E; and
+  - (xx) then proceeds in a straight line in a south-easterly direction to a point at 40°55.998′S and 174°05.267′E; and
+  - (xxi) then proceeds in a straight line in a south-easterly direction to a point at 40°56.427′S and 174°08.452′E; and
+  - (xxii) then proceeds in a straight line in a south-easterly direction to a point at 40°58.625′S and 174°14.128′E; and
+  - (xxiii) then proceeds in a straight line in a generally easterly direction to a point at 40°59.116′S and 174°18.909′E; and
+  - (xxiv) then proceeds in a straight line in a south-easterly direction to a point at 40°59.325′S and 174°19.430′E; and
+  - (xxv) then proceeds in a straight line in a south-easterly direction to a point at 41°04.785′S and 174°22.925′E; and
+  - (xxvi) then proceeds in a straight line in a southerly direction to Cape Koamaru (at 41°05.293′S and 174°22.925′E); and
+  - (xxvii) then proceeds along the mean high-water mark of the western coast of Arapaoa Island to East Head (at 41°12.632′S and 174°19.402′E); and
+  - (xxviii) then proceeds in a straight line in a south-westerly direction to West Head (at 41°12.793′S and 174°18.949′E); and
+  - (xxix) then proceeds along the mean high-water mark to the commencement point on Tāhunanui Beach (at 41°16.741′S and 173°14.717′E):
+- (b) *Port Underwood*—the waters within the area enclosed by a line that—
+  - (i) commences at Robertson Point (at 41°21.069′S and 174°07.252′E); and
+  - (ii) then proceeds in a straight line in a south-westerly direction to a point at 41°23.557′S and 174°04.604′E; and
+  - (iii) then proceeds in a straight line in a westerly direction to a point at the north end of Te Koko-o-Kupe / Cloudy Bay (at 41°23.557′S and 174°02.968′E); and
+  - (iv) then proceeds along the mean high-water mark to the commencement point at Robertson Point (at 41°21.069′S and 174°07.252′E).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11A: inserted, on 10 April 2025, by [regulation 4](../2025/31-fisheries-challenger-area-commercial-fishing-amendment-regulations-2025.md#LMS1030016) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2025 (SL 2025/31).
+
+</details>
+
 <a id="DLM108860"></a>
 
 #### 12 Conditions for taking oysters
 
 (1) The taking of oysters from within the prescribed area (as defined in subclause (2)) shall be subject to the following conditions:
 
-- (a) notwithstanding [regulation 78](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM78053) of the Fisheries (Commercial Fishing) Regulations 2001 or any other regulation made pursuant to the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) or the Act relating to shellfish dredge requirements, any commercial fisher lawfully dredging for oysters may use not more than 2 dredges, and the bar or bit of any dredge used shall not exceed 2.5 m in length:
+- (a) notwithstanding [regulation 78](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM78053) of the Fisheries (Commercial Fishing) Regulations 2001 or any other regulation made pursuant to the Act relating to shellfish dredge requirements, any commercial fisher lawfully dredging for oysters may use not more than 2 dredges, and the bar or bit of any dredge used shall not exceed 2.5 m in length:
 - (b) no commercial fisher shall dredge for oysters between sunset and sunrise:
 - (c) no commercial fisher shall use any dredge on which there is any tine:
 - (d) no commercial fisher shall take any oyster, or possess any oyster taken, from those waters on the landward side of straight lines drawn from Foul Point (at 40°54.337′S and 173°03.802′E) to Adolphe Point (at 40°57.685′S and 173°04.145′E) to Jules Point (at 40°58.583′S and 173°04.131′E) on Adele Island; then along the mean high-water mark to the south-eastern tip of Adele Island (at 40°59.064′S and 173°03.742′E) to the south-eastern tip of Fishermens Island (at 40°59.622′S and 173°03.151′E) to Guilbert Point (at 40°59.377′S and 173°02.118′E).
@@ -1106,6 +1154,7 @@ No commercial fisher shall use a trawl net, Danish seine net, or dredge in those
 <details><summary>Amendment history</summary>
 
 - Regulation 12: substituted, on 18 August 1992, by regulation 2 of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 12 (SR 1992/227).
+- Regulation 12(1)(a): amended, on 10 April 2025, by [regulation 5](../2025/31-fisheries-challenger-area-commercial-fishing-amendment-regulations-2025.md#LMS1030017) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2025 (SL 2025/31).
 - Regulation 12(1)(a): amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 12(1)(a): amended, on 1 October 2001, by [regulation 5](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83220) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 12(1)(a): amended, on 1 October 2001, by [regulation 11](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83227) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
@@ -1130,9 +1179,9 @@ No commercial fisher shall use a trawl net, Danish seine net, or dredge in those
 
 (1) The taking of scallops from within the prescribed area (as defined in [regulation 12(2)](#DLM108860)) shall be subject to the following conditions:
 
-- (a) notwithstanding [regulation 78](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM78053) of the Fisheries (Commercial Fishing) Regulations 2001 or any other regulation made pursuant to the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) or the Act relating to shellfish dredge requirements, any commercial fisher lawfully dredging for scallops may use not more than 2 dredges, and the bar or bit of any dredge used shall not exceed 2.5 m in length:
-- (b) no commercial fisher shall dredge for scallops between sunset and sunrise:
-- (c) no commercial fisher shall dredge for scallops on any Friday or Saturday:
+- (a) notwithstanding [regulation 78](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM78053) of the Fisheries (Commercial Fishing) Regulations 2001 or any other regulation made pursuant to the Act relating to shellfish dredge requirements, any commercial fisher lawfully dredging for scallops may use not more than 2 dredges, and the bar or bit of any dredge used shall not exceed 2.5 m in length:
+- (b) no commercial fisher shall dredge or dive for scallops between sunset and sunrise:
+- (c) no commercial fisher shall dredge or dive for scallops on any Friday or Saturday:
 - (d) no commercial fisher shall use any dredge on which there is any tine.
 
 (2) No commercial fisher shall take any scallop, or possess any scallop taken, from those waters on the landward side of straight lines drawn from Foul Point (at 40°54.337′S and 173°03.802′E) to Adolphe Point (at 40°57.685′S and 173°04.145′E) to Jules Point (at 40°58.583′S and 173°04.131′E) on Adele Island; then along the mean high-water mark to the south-eastern tip of Adele Island (at 40°59.064′S and 173°03.742′E) to the south-eastern tip of Fishermens Island (at 40°59.622′S and 173°03.151′E) to Guilbert Point (at 40°59.377′S and 173°02.118′E).
@@ -1145,17 +1194,20 @@ No commercial fisher shall use a trawl net, Danish seine net, or dredge in those
 - (d) those waters of Kenepuru Sound on the landward side of a line drawn from Schnapper Point (at 41°12.030′S and 173°56.869′E) in a north-easterly direction to a point on the opposite shore at the south-west extremity of St Omer Bay (at 41°11.161′S and 173°58.050′E); or
 - (e) those waters of Nydia Bay, Pelorus Sound, on the landward side of a line drawn from a point on the shore at the north side of the mouth of the bay (at 41°08.66′S and 173°50.14′E) to a point on the shore at the side of the mouth of the bay (at 41°09.25′S and 173°50.77′E).
 
-(4) No commercial fisher shall dredge for scallops in those waters within 3 kilometres in any direction of the Nelson sewage discharge at sea (at 41°12.170′S and 173°19.388′E) off the Boulder Bank at Port Nelson.
+(4) No commercial fisher shall dredge or dive for scallops in those waters within 3 kilometres in any direction of the Nelson sewage discharge at sea (at 41°12.170′S and 173°19.388′E) off the Boulder Bank at Port Nelson.
 
 (5) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
 - Regulation 12A: substituted, on 18 August 1992, by regulation 2 of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 12 (SR 1992/227).
+- Regulation 12A(1)(a): amended, on 10 April 2025, by [regulation 6(1)](../2025/31-fisheries-challenger-area-commercial-fishing-amendment-regulations-2025.md#LMS1030018) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2025 (SL 2025/31).
 - Regulation 12A(1)(a): amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 12A(1)(a): amended, on 1 October 2001, by [regulation 6](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83221) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 12A(1)(a): amended, on 1 October 2001, by [regulation 11](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83227) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
+- Regulation 12A(1)(b): amended, on 10 April 2025, by [regulation 6(2)](../2025/31-fisheries-challenger-area-commercial-fishing-amendment-regulations-2025.md#LMS1030018) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2025 (SL 2025/31).
 - Regulation 12A(1)(b): amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
+- Regulation 12A(1)(c): amended, on 10 April 2025, by [regulation 6(2)](../2025/31-fisheries-challenger-area-commercial-fishing-amendment-regulations-2025.md#LMS1030018) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2025 (SL 2025/31).
 - Regulation 12A(1)(c): amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 12A(1)(d): amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 12A(2): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
@@ -1178,6 +1230,7 @@ No commercial fisher shall use a trawl net, Danish seine net, or dredge in those
 - Regulation 12A(3)(d): amended, on 1 October 2008, by [regulation 22(5)(b)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563533) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 - Regulation 12A(3)(e): added, on 20 November 1992, by regulation 2(1) of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 13 (SR 1992/321).
 - Regulation 12A(3)(e): amended, on 1 October 2008, by [regulation 22(6)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563533) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
+- Regulation 12A(4): amended, on 10 April 2025, by [regulation 6(2)](../2025/31-fisheries-challenger-area-commercial-fishing-amendment-regulations-2025.md#LMS1030018) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2025 (SL 2025/31).
 - Regulation 12A(4): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 12A(4): amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 12A(5): revoked, on 20 November 1992, by regulation 2(2) of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 13 (SR 1992/321).
@@ -1451,13 +1504,14 @@ No commercial fisher shall take from the waters of fishery management area 7 any
 
 #### 15 Offences
 
-(1) A person commits an offence and is liable on conviction to a fine not exceeding $20,000 if the person acts in contravention of, or fails to comply with, any of [regulations 2BB](#DLM108802), [9A(2)](#DLM108852), [12(1)(a), (b), or (c)](#DLM108860), [12A(1) or (4)](#DLM108865), [12B](#DLM108871), [14](#DLM108886), [14E](#DLM109216), [14F](#DLM109219) or [14I](#DLM109232).
+(1) A person commits an offence and is liable on conviction to a fine not exceeding $20,000 if the person acts in contravention of, or fails to comply with, any of [regulations 2BB](#DLM108802), [9A(2)](#DLM108852), [11A](#LMS1435884), [12(1)(a), (b), or (c)](#DLM108860), [12A(1) or (4)](#DLM108865), [12B](#DLM108871), [14](#DLM108886), [14E](#DLM109216), [14F](#DLM109219) or [14I](#DLM109232).
 
 (2) A person commits an offence and is liable on conviction to a fine not exceeding $100,000 if the person acts in contravention of, or fails to comply with, any of [regulations 2A to 2BA](#DLM108689), [2BC](#DLM1651724), [2BD](#DLM1651725), [2C to 3A](#DLM108805), [4](#DLM1654704), [5 to 9](#DLM108828), [9A(1)](#DLM108852), [10](#DLM108855), [10A](#DLM6534012), [11](#DLM108857), [12(1)(d)](#DLM108860), [12A(2) or (3)](#DLM108865), [12C](#DLM108875), [14H](#DLM109229), or [14J](#DLM109235).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 15: substituted, on 1 October 2001, by [regulation 10](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83225) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
+- Regulation 15(1): amended, on 10 April 2025, by [regulation 7](../2025/31-fisheries-challenger-area-commercial-fishing-amendment-regulations-2025.md#LMS1030019) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2025 (SL 2025/31).
 - Regulation 15(1): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Regulation 15(1): amended, on 16 December 2010, by [regulation 5](../2010/403-fisheries-challenger-area-commercial-fishing-amendment-regulations-2010.md#DLM3346608) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2010 (SR 2010/403).
 - Regulation 15(1): amended, on 21 October 2004, by [regulation 5](../2004/334-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2004.md#DLM290862) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2004 (SR 2004/334).
@@ -1515,6 +1569,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2025](../2025/31-fisheries-challenger-area-commercial-fishing-amendment-regulations-2025.md#LMS1030009) (SL 2025/31)
 
 Fisheries Amendment Regulations 2023 (SL 2023/243): [Part 4](../2023/243-fisheries-amendment-regulations-2023.md#LMS891999)
 
