@@ -10,9 +10,9 @@ gazetted: "2001-10-18"
 
 # Fisheries (Infringement Offences) Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/316-fisheries-infringement-offences-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/316-fisheries-infringement-offences-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/316-fisheries-infringement-offences-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/316/en/2023-10-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/316-fisheries-infringement-offences-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/316-fisheries-infringement-offences-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/316-fisheries-infringement-offences-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/316/en/2025-04-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 October 2023
+**Version as at:** 10 April 2025
 
 Silvia Cartwright, Governor-General
 
@@ -193,6 +193,101 @@ Every infringement offence reminder notice issued under [section 260B](../../../
 
 </details>
 
+<a id="LMS1435640"></a>
+
+##### Fisheries (Commercial Fishing) Regulations 2001
+
+| **Provision** | **Description of offence** | **Fee ($)** |
+| --- | --- | --- |
+| [r 58B(1)](253-fisheries-commercial-fishing-regulations-2001.md#DLM78015) | Failing to comply with any seabird mitigation measure authorised or required by any circular issued under [regulation 58A(1)(a)](253-fisheries-commercial-fishing-regulations-2001.md#DLM78013) | 500 |
+| [r 58B(2)(a)](253-fisheries-commercial-fishing-regulations-2001.md#DLM78015) | Failing to ensure that a seabird mitigation measure complies with any standards and requirements specified under [regulation 58A(1)(b)](253-fisheries-commercial-fishing-regulations-2001.md#DLM78013) | 250 |
+| [r 58B(2)(b)](253-fisheries-commercial-fishing-regulations-2001.md#DLM78015) | Failing to ensure that a seabird mitigation measure is carried, used, or adopted (as the case may be) in accordance with any standards and requirements specified under [regulation 58A(1)(b)](253-fisheries-commercial-fishing-regulations-2001.md#DLM78013) | 250 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Fisheries (Commercial Fishing) Regulations 2001: inserted, on 10 April 2025, by [regulation 4(1)](../2025/33-fisheries-infringement-offences-amendment-regulations-2025.md#LMS1029814) of the Fisheries (Infringement Offences) Amendment Regulations 2025 (SL 2025/33).
+
+</details>
+
+<a id="LMS1435647"></a>
+
+##### Fisheries (Recordkeeping) Regulations 1990
+
+| **Provision** | **Description of offence** | **Fee ($)** |
+| --- | --- | --- |
+| [r 4(a)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140057) | Failure to keep a record of fish sold or otherwise supplied to a licensed fish receiver | 400 |
+| [r 4(b)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140057) | Failure to keep an invoice relating to fish sold or otherwise supplied to a licensed fish receiver | 400 |
+| [r 4(b)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140057) | Failure to include the required information on an invoice relating to fish sold or otherwise supplied to a licensed fish receiver | 400 |
+| [r 4(c)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140057) | Failure to keep a record relating to fish sold or otherwise supplied to a person other than a licensed fish receiver | 400 |
+| [r 4(c)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140057) | Failure to include the required information on a record relating to fish sold or otherwise supplied to a person other than a licensed fish receiver | 400 |
+| [r 4(d)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140057) | Failure to keep a record of fish held or stored in the possession or under control of a commercial fisher | 400 |
+| [r 4(d)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140057) | Failure to include the required information on a record relating to fish held or stored in the possession or under control of a commercial fisher | 400 |
+| [r 6(1)(a)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140066) | Failure to keep a record of fish purchased or otherwise acquired by a dealer | 400 |
+| [r 6(1)(b)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140066) | Failure to keep an invoice relating to fish purchased or otherwise acquired by a dealer | 400 |
+| [r 6(1)(b)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140066) | Failure to include the required information on an invoice relating to fish purchased or otherwise acquired by a dealer | 400 |
+| [r 6(1)(c)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140066) | Failure to keep a record of fish held by a dealer on behalf of any amateur fisher | 400 |
+| [r 6(1)(c)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140066) | Failure to include the required information in a record of fish held by a dealer on behalf of any amateur fisher | 400 |
+| [r 6(1)(d)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140066) | Failure to keep a record of fish sold or otherwise disposed of by a dealer (other than by way of consumer sale) | 400 |
+| [r 6(1)(d)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140066) | Failure to include the required information in a record of fish sold or otherwise disposed of by a dealer (other than by way of consumer sale) | 400 |
+| [r 6(1)(e)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140066) | Failure to keep a record of all fish held or stored in the possession or under the control of a dealer | 400 |
+| [r 6(1)(e)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140066) | Failure to include the required information in a record of fish held or stored in the possession or under the control of a dealer | 400 |
+| [r 6(1)(f)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140066) | Failure to keep a statement of fish inventory held at the end of each financial year of a dealer, and all records of stock-takings from which any such statement has been or is to be prepared | 400 |
+| [r 6(1)(f)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140066) | Failure to include the required information in statements of fish inventory held at the end of each financial year of a dealer, and all records of stock-takings from which any such statement has been or is to be prepared | 400 |
+| [r 6(2)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140066) | Failure to complete a record required to be kept under [regulation 6](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140066) at the time a dealer in fish acquires, purchases, or disposes of the fish | 400 |
+| [r 8(1)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140070) | Failure to keep source documents in required manner | 400 |
+| [r 8(2)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140070) | Failure to date source documents in required manner | 400 |
+| [r 8(3)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140070) | Failure to retain source documents and make them available for inspection | 400 |
+| [r 8(4)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140070) | Failure to indicate on source documents required information that is not applicable in a particular case | 400 |
+| [r 9](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140072) | Failure to produce records and make them available for inspection | 400 |
+| [r 10](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140074) | Failure to comply with direction from chief executive as to manner of keeping records | 400 |
+| [r 11(1)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140079) | Failure to include the required information on a source document specified in [regulation 11(1)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140079) | 400 |
+| [r 11(1)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140079) | Failure to keep an unloading docket in accordance with [regulation 12(1)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140080) | 400 |
+| [r 11(1)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140079) | Failure to complete an unloading docket at the time when possession of the fish is taken in accordance with [regulation 12(1A)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140080) | 400 |
+| [r 11(1)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140079) | Failure to include the required information in an unloading docket in accordance with [regulation 12(2)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140080) | 400 |
+| [r 11(1)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140079) | Failure to keep a purchase invoice where a commercial fisher sells or otherwise supplies fish to a licensed fish receiver in accordance with [regulation 13(1)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140085) | 400 |
+| [r 11(1)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140079) | Failure to complete a purchase invoice within the required time frame in accordance with [regulation 13(2)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140085) | 400 |
+| [r 11(1)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140079) | Failure to include the required information in a purchase invoice in accordance with [regulation 13(3)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140085) | 400 |
+| [r 11(1)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140079) | Failure to keep a stock transfer document in accordance with [regulation 14(1)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140095) | 400 |
+| [r 11(1)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140079) | Failure to complete a stock transfer document within the required time frame in accordance with [regulation 14(2)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140095) | 400 |
+| [r 11(1)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140079) | Failure to include the required information in a stock transfer document in accordance with [regulation 14(3)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140095) | 400 |
+| [r 11(1)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140079) | Failure to keep an internal retail transfer record in accordance with [regulation 15(1)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140096) | 400 |
+| [r 11(1)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140079) | Failure to complete an internal retail transfer record at the time fish enters the retail outlet in accordance with [regulation 15(1A)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140096) | 400 |
+| [r 11(1)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140079) | Failure to include the required information in an internal retail transfer record in accordance with [regulation 15(2)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140096) | 400 |
+| [r 11(1)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140079) | Failure to keep a retail sales document in accordance with [regulation 16(1)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140098) | 400 |
+| [r 11(1)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140079) | Failure to complete a retail sales document at the time fish are sold in accordance with [regulation 16(1A)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140098) | 400 |
+| [r 11(1)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140079) | Failure to include the required information in a retail sales document in accordance with [regulation 16(2)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140098) | 400 |
+| [r 11(1)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140079) | Failure to keep a sales invoice in accordance with [regulation 17(1)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140600) | 400 |
+| [r 11(1)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140079) | Failure to prepare a sales invoice within the required time frame in accordance with [regulation 17(2)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140600) | 400 |
+| [r 11(1)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140079) | Failure to include the required information on a sales invoice in accordance with [regulation 17(3)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140600) | 400 |
+| [r 11(1)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140079) | Failure to keep export documentation in accordance with [regulation 18](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140601) | 400 |
+| [r 11(2)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140079) | Failure to prenumber source documents required by [regulation 11(1)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140079) in continuous series of not less than 50 documents | 400 |
+| [r 19(1)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140604) | Failure to mark containers with the required information | 400 |
+| [r 19(2)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140604) | Failure to ensure landings of Foveaux Strait dredge oysters are marked or labelled as required | 400 |
+| [r 20(1)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140607) | Failure to maintain an accounting system that includes the required records | 400 |
+| [r 20(2)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140607) | Failure to keep accounting systems and records distinct between licensed fish receiver functions and fish receiving and handling functions | 400 |
+| [r 20(3)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140607) | Failure to respond to a notice in writing to make adaptations to accounting systems | 400 |
+| [r 21(1)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140610) | Failure to comply with any requirement in [regulation 21(1)(a) to (d)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140610) | 400 |
+| [r 21(2)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140610) | Failure to complete records required under [regulation 21(1)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140610) as soon as practicable | 400 |
+| [r 22(1)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140612) | Failure to comply with any requirement in [regulation 22(1)(a) to (e)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140612) | 400 |
+| [r 22(2)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140612) | Failure to complete records required under [regulation 22(1)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140612) as soon as practicable | 400 |
+| [r 23(1)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140615) | Failure to comply with any requirement in [regulation 23(1)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140615) | 400 |
+| [r 23(1A)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140615) | Failure to enter records required under [regulation 23(1)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140615) as soon as practicable after the information concerned has been received | 400 |
+| [r 23(2)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140615) | Failure to comply with requirements to label or physically segregate fish to allow clear identification of ownership | 400 |
+| [r 23(3)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140615) | Failure to make stock lists in accordance with required time frames | 400 |
+| [r 23(3)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140615) | Failure to include the required information in a stock list | 400 |
+| [r 26A(1)(a)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140630) | Failure to generate and keep purchase invoices for all stock purchased | 400 |
+| [r 26A(1)(a)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140630) | Failure to ensure purchase invoices comply with the requirements of [regulation 26A(2) to (4)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140630) | 400 |
+| [r 26A(1)(b)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140630) | Failure to generate and keep sales invoices for all stock sold | 400 |
+| [r 26A(1)(b)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140630) | Failure to ensure sales invoices comply with the requirements of [regulation 26A(2) to (4)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140630) | 400 |
+| [r 26B(1)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140633) | Failure to generate and keep specific records in relation to high-risk species | 400 |
+| [r 26B(2)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140633) | Failure to prepare the records referred to in [regulation 26B(1)](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140633) in accordance with, and containing the information required by, [regulations 26C to 26E](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140636) | 400 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Fisheries (Recordkeeping) Regulations 1990: inserted, on 10 April 2025, by [regulation 4(1)](../2025/33-fisheries-infringement-offences-amendment-regulations-2025.md#LMS1029814) of the Fisheries (Infringement Offences) Amendment Regulations 2025 (SL 2025/33).
+
+</details>
+
 <a id="DLM2704181"></a>
 
 ##### Fisheries (Reporting) Regulations 2017
@@ -240,6 +335,8 @@ Every infringement offence reminder notice issued under [section 260B](../../../
 | [r 35(1)](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324190) | Failing to provide a licensed fish receiver details annual update form by the due date | 400 |
 | [r 35(3)](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324190) | Failing to advise of updated licensed fish receiver details as soon as is practicable | 400 |
 | [r 36](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324193) | Failing to record identifying information in a report | 400 |
+| [r 44(1)(b)](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324203) | Failing to provide a report in accordance with a direction of the chief executive | 200 |
+| [r 44(2)(b)](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324203) | Failing to complete a report in accordance with a direction of the chief executive | 200 |
 
 <a id="LMS74840"></a>
 
@@ -293,6 +390,7 @@ The following infringement offences and infringement fees apply in respect of a 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 Fisheries (Reporting) Regulations 2017: inserted, on 1 October 2017, by [regulation 51](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324211) of the Fisheries (Reporting) Regulations 2017 (LI 2017/154).
+- Schedule 1 Fisheries (Reporting) Regulations 2017: amended, on 10 April 2025, by [regulation 4(2)](../2025/33-fisheries-infringement-offences-amendment-regulations-2025.md#LMS1029814) of the Fisheries (Infringement Offences) Amendment Regulations 2025 (SL 2025/33).
 - Schedule 1 Fisheries (Reporting) Regulations 2017: amended, on 10 January 2019, by [regulation 5(1)(a)](../2018/262-fisheries-infringement-offences-amendment-regulations-2018.md#LMS141027) of the Fisheries (Infringement Offences) Amendment Regulations 2018 (LI 2018/262).
 - Schedule 1 Fisheries (Reporting) Regulations 2017: amended, on 10 January 2019, by [regulation 5(1)(b)](../2018/262-fisheries-infringement-offences-amendment-regulations-2018.md#LMS141027) of the Fisheries (Infringement Offences) Amendment Regulations 2018 (LI 2018/262).
 - Schedule 1 Fisheries (Reporting) Regulations 2017: amended, on 10 January 2019, by [regulation 5(1)(c)](../2018/262-fisheries-infringement-offences-amendment-regulations-2018.md#LMS141027) of the Fisheries (Infringement Offences) Amendment Regulations 2018 (LI 2018/262).
@@ -664,6 +762,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Fisheries (Infringement Offences) Amendment Regulations 2025](../2025/33-fisheries-infringement-offences-amendment-regulations-2025.md#LMS1029803) (SL 2025/33)
 
 [Fisheries (Infringement Offences) Amendment Regulations 2023](../2023/241-fisheries-infringement-offences-amendment-regulations-2023.md#LMS882626) (SL 2023/241)
 
