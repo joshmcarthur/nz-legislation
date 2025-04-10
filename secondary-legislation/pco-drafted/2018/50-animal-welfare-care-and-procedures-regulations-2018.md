@@ -10,9 +10,9 @@ gazetted: "2018-03-29"
 
 # Animal Welfare (Care and Procedures) Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/50-animal-welfare-care-and-procedures-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/50-animal-welfare-care-and-procedures-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/50-animal-welfare-care-and-procedures-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/50/en/2021-05-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/50-animal-welfare-care-and-procedures-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/50-animal-welfare-care-and-procedures-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/50-animal-welfare-care-and-procedures-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/50/en/2025-04-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 9 May 2021
+**Version as at:** 10 April 2025
 
 Patsy Reddy, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 26th day of March 2018
 
 Present:<br>Her Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry for Primary Industries.
 
@@ -1971,11 +1971,11 @@ Regulation 55M is revoked on the date that is 5 years after the commencement dat
 
 </details>
 
-### Cutting and extracting teeth
+### Dental procedures
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 9 May 2021, by [regulation 17](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329929) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+- Heading: replaced, on 10 April 2025, by [regulation 4](../2025/47-animal-welfare-care-and-procedures-amendment-regulations-2025.md#LMS1027393) of the Animal Welfare (Care and Procedures) Amendment Regulations 2025 (SL 2025/47).
 
 </details>
 
@@ -2071,6 +2071,45 @@ Regulation 55M is revoked on the date that is 5 years after the commencement dat
 <details><summary>Amendment history</summary>
 
 - Regulation 56E: inserted, on 9 May 2021, by [regulation 17](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329929) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+
+</details>
+
+<a id="LMS1435766"></a>
+
+#### 56F Subgingival dental procedures on cats and dogs
+
+(1) A person must not perform a subgingival dental procedure on a cat or dog unless throughout the procedure the cat or dog is under general anaesthesia that is authorised by a veterinarian for the purpose of the procedure.
+
+(2) The owner of, and every person in charge of, a cat or dog must not allow the cat or dog to have a subgingival dental procedure performed on it in breach of subclause (1).
+
+(3) A person who performs a subgingival dental procedure on a cat or dog must—
+
+- (a) be experienced with, or have received training in, the correct use of the method being used; and
+- (b) be able to recognise early signs of significant distress, injury, or ill-health so that the person can take prompt remedial action or seek advice.
+
+(4) The owner of, and every person in charge of, a cat or dog that is to have a subgingival dental procedure performed on it must ensure that the health and welfare needs of the cat or dog are met during the procedure and recovery, by ensuring that at all times a person is available who—
+
+- (a) has suitable equipment; and
+- (b) has the relevant knowledge, has received relevant training, or is under appropriate supervision.
+
+(5) A person who fails to comply with subclause (1) or (2) commits an offence and is liable on conviction,—
+
+- (a) in the case of an individual, to a fine not exceeding $3,000; or
+- (b) in the case of a body corporate, to a fine not exceeding $15,000.
+
+(6) In this regulation,—
+
+**gingival sulcus** means the furrow below the gingival margin, between the gingiva and a tooth
+
+**subgingival dental procedure** means a dental procedure beneath the gingival margin, and includes—
+
+- (a) the insertion of a dental probe or other tool into the gingival sulcus; and
+- (b) exploration of the subgingival surface of a tooth (including the root) with a dental probe or other tool; and
+- (c) smoothing or scaling the subgingival tooth surface.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 56F: inserted, on 10 April 2025, by [regulation 5](../2025/47-animal-welfare-care-and-procedures-amendment-regulations-2025.md#LMS1027399) of the Animal Welfare (Care and Procedures) Amendment Regulations 2025 (SL 2025/47).
 
 </details>
 
@@ -3036,25 +3075,29 @@ There are no transitional, savings, or related provisions relating to these regu
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 29 March 2018.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Animal Welfare (Care and Procedures) Regulations 2018 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Animal Welfare (Care and Procedures) Regulations 2018 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+[Animal Welfare (Care and Procedures) Amendment Regulations 2025](../2025/47-animal-welfare-care-and-procedures-amendment-regulations-2025.md#LMS1027386) (SL 2025/47)
 
 [Animal Welfare (Care and Procedures) Amendment Regulations (No 2) 2020](../2020/310-animal-welfare-care-and-procedures-amendment-regulations-no-2-2020.md#LMS437150) (LI 2020/310)
 
