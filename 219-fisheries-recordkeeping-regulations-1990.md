@@ -10,9 +10,9 @@ gazetted: "1990-08-30"
 
 # Fisheries (Recordkeeping) Regulations 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/219-fisheries-recordkeeping-regulations-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1990/219-fisheries-recordkeeping-regulations-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1990/219-fisheries-recordkeeping-regulations-1990.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1990/219/en/2023-10-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/219-fisheries-recordkeeping-regulations-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1990/219-fisheries-recordkeeping-regulations-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1990/219-fisheries-recordkeeping-regulations-1990.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1990/219/en/2025-04-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 October 2023
+**Version as at:** 10 April 2025
 
 Paul Reeves, Governor-General
 
@@ -398,7 +398,7 @@ Where the chief executive considers that any person who is required to keep reco
 - (f) where applicable, a reference to the number of any unloading docket given in respect of the fish:
 - (g) where the purchase invoice contains information from more than 1 unloading docket, the period during which fish to which the purchase invoice relates were received:
 - (h) where an unloading docket has not been kept in respect of the fish, the number and type of the containers in which the fish were received:
-- (i) in relation to any freshwater eel or green-lipped mussel subject to the quota management system, separate greenweight entries for long-finned freshwater eel, short-finned freshwater eel, green-lipped mussel, and green-lipped mussel spat must be made using the codes specified in circulars issued under [regulation 47(1)(a)(v)](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324206) of the Fisheries (Reporting) Regulations 2017.
+- (i) separate greenweight entries for each species with a code required to be used on monthly harvest returns (which differs from the code required to be used for the same species on any other report) as specified in circulars issued under [regulation 47(1)(a)(v)](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324206) of the Fisheries (Reporting) Regulations 2017.
 
 <details><summary>Amendment history</summary>
 
@@ -409,8 +409,7 @@ Where the chief executive considers that any person who is required to keep reco
 - Regulation 13(3)(d): substituted, on 4 December 1997, by [regulation 4](../1997/290-fisheries-recordkeeping-amendment-regulations-1997.md#DLM241420) of the Fisheries (Recordkeeping) Amendment Regulations 1997 (SR 1997/290).
 - Regulation 13(3)(d): amended, on 1 October 2017, by [regulation 51](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324211) of the Fisheries (Reporting) Regulations 2017 (LI 2017/154).
 - Regulation 13(3)(h): added, on 1 October 1991, by regulation 3 of the Fisheries (Recordkeeping) Regulations 1990, Amendment No 1 (SR 1991/157).
-- Regulation 13(3)(i): substituted, on 1 October 2004, by [regulation 3](../2004/285-fisheries-recordkeeping-amendment-regulations-2004.md#DLM285302) of the Fisheries (Recordkeeping) Amendment Regulations 2004 (SR 2004/285).
-- Regulation 13(3)(i): amended, on 1 October 2017, by [regulation 51](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324211) of the Fisheries (Reporting) Regulations 2017 (LI 2017/154).
+- Regulation 13(3)(i): replaced, on 10 April 2025, by [regulation 4](../2025/37-fisheries-recordkeeping-amendment-regulations-2025.md#LMS1029839) of the Fisheries (Recordkeeping) Amendment Regulations 2025 (SL 2025/37).
 
 </details>
 
@@ -935,6 +934,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+[Fisheries (Recordkeeping) Amendment Regulations 2025](../2025/37-fisheries-recordkeeping-amendment-regulations-2025.md#LMS1029833) (SL 2025/37)
+
 Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2023 (SL 2023/242): [regulation 9](../2023/242-fisheries-commercial-fishing-amendment-regulations-no-2-2023.md#LMS892261)
 
 Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248): [regulations 47](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS509168), [48](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS473428)
@@ -946,8 +947,6 @@ Fisheries (Reporting) Regulations 2017 (LI 2017/154): [regulation 51](../2017/15
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Fisheries (Recordkeeping) Amendment Regulations 2005](../2005/320-fisheries-recordkeeping-amendment-regulations-2005.md#DLM360093) (SR 2005/320)
-
-[Fisheries (Recordkeeping) Amendment Regulations 2004](../2004/285-fisheries-recordkeeping-amendment-regulations-2004.md#DLM284695) (SR 2004/285)
 
 [Fisheries (Recordkeeping) Amendment Regulations (No 2) 2001](../2001/189-fisheries-recordkeeping-amendment-regulations-no-2-2001.md#DLM64837) (SR 2001/189)
 
