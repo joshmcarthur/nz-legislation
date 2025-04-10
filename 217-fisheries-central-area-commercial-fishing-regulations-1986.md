@@ -10,9 +10,9 @@ gazetted: "1986-09-04"
 
 # Fisheries (Central Area Commercial Fishing) Regulations 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/217-fisheries-central-area-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/217-fisheries-central-area-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/217-fisheries-central-area-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/217/en/2023-10-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/217-fisheries-central-area-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/217-fisheries-central-area-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/217-fisheries-central-area-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/217/en/2025-04-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 October 2023
+**Version as at:** 10 April 2025
 
 Paul Reeves, Governor-General
 
@@ -1080,17 +1080,46 @@ No commercial fisher shall take from the waters of fishery management area 2 or 
 
 *\[Revoked\]*
 
+<a id="LMS1435431"></a>
+
+#### 15A Use of spears prohibited in defined areas
+
+Commercial fishers must not use spears to take fish, and must not possess fish that have been speared, within the following waters:
+
+- (a) *Ōhau Point to Waikanae Beach*—the waters within the area enclosed by a line that—
+  - (i) commences at Ōhau Point (at 41°14.251′S and 174°38.698′E):
+  - (ii) then proceeds in a northerly direction to a point at 41°13.249′S and 174°38.672′E:
+  - (iii) then proceeds generally north-east along a line 1 nautical mile from the mean high-water mark, including Mana Island, to a point at 40°51.352′S and 174°59.746′E:
+  - (iv) then proceeds in a straight line in a southerly direction to a point south of the Waikanae River mouth (at 40°52.529′S and 174°59.783′E):
+  - (v) then proceeds along the mean high-water mark to the point of commencement at Ōhau Point (at 41°14.251′S and 174°38.698′E):
+- (b) *Tongue Point to Pencarrow Head*—the waters within the area enclosed by a line that—
+  - (i) commences at Pencarrow Head (at 41°21.568′S and 174°50.872′E):
+  - (ii) then proceeds in a generally westerly direction along a line 1 nautical mile from the mean high-water mark to a point at 41°21.528′S and 174°39.567′E:
+  - (iii) then proceeds in a northerly direction to Tongue Point (at 41°20.524′S and 174°39.544′E):
+  - (iv) then proceeds along the mean high-water mark to the point of commencement at Pencarrow Head (at 41°21.568′S and 174°50.872′E):
+- (c) *Kapiti Island*—the waters lying within 1 nautical mile of the mean high-water mark of Kapiti Island, which include—
+  - (i) Tokomāpuna Island / Aeroplane Island:
+  - (ii) Motungārara Island / Fishermans Island:
+  - (iii) Tahoramaurea Island / Browns Island.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15A: inserted, on 10 April 2025, by [regulation 4](../2025/30-fisheries-central-area-commercial-fishing-amendment-regulations-2025.md#LMS1029699) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations 2025 (SL 2025/30).
+
+</details>
+
 <a id="DLM107935"></a>
 
 #### 16 Offences
 
-(1) A person commits an offence and is liable on conviction to a fine not exceeding $20,000 if the person acts in contravention of, or fails to comply with, any of [regulations 7B](#DLM107723), [13](#DLM107750), [13A](#DLM107754), [14B(4)](#DLM107772) or (5), [14D](#DLM107783), or [14E](#DLM107786).
+(1) A person commits an offence and is liable on conviction to a fine not exceeding $20,000 if the person acts in contravention of, or fails to comply with, any of [regulations 7B](#DLM107723), [13](#DLM107750), [13A](#DLM107754), [14B(4)](#DLM107772) or (5), [14D](#DLM107783), [14E](#DLM107786), or [15A](#LMS1435431).
 
 (2) A person commits an offence and is liable on conviction to a fine not exceeding $100,000 if the person acts in contravention of, or fails to comply with, any of [regulations 3](#DLM107693), [3A](#DLM107696), [4 to 6](#DLM107701), [6A](#DLM107708), [6B](#DLM107713), [6C](#DLM1651303), [7](#DLM107716), [7A](#DLM107719), [7C](#DLM107727), [7D](#DLM107730), [8](#DLM107734), [9](#DLM107736), [9A](#DLM107741), [9B](#DLM2416035), [10 to 12](#DLM107744), [14](#DLM107757), [14G](#DLM107796), [14H](#DLM107799), [14I](#DLM107901),  and [14M](#DLM107928).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 16: substituted, on 1 October 2001, by [regulation 8](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82125) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 16(1): amended, on 10 April 2025, by [regulation 5](../2025/30-fisheries-central-area-commercial-fishing-amendment-regulations-2025.md#LMS1029700) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations 2025 (SL 2025/30).
 - Regulation 16(1): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Regulation 16(1): amended, on 1 April 2004, by [regulation 4(1)](../2004/69-fisheries-central-area-commercial-fishing-amendment-regulations-2004.md#DLM250208) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations 2004 (SR 2004/69).
 - Regulation 16(1): amended, on 2 October 2003, by [regulation 5(1)](../2003/225-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2003.md#DLM208863) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2003 (SR 2003/225).
@@ -1266,6 +1295,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Fisheries (Central Area Commercial Fishing) Amendment Regulations 2025](../2025/30-fisheries-central-area-commercial-fishing-amendment-regulations-2025.md#LMS1029692) (SL 2025/30)
 
 Fisheries Amendment Regulations 2023 (SL 2023/243): [Part 3](../2023/243-fisheries-amendment-regulations-2023.md#LMS891980)
 
