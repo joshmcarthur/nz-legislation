@@ -10,9 +10,9 @@ gazetted: "2017-07-13"
 
 # Fisheries (Ngāti Tūwharetoa, Raukawa, and Te Arawa River Iwi) Regulations 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/158-fisheries-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/158-fisheries-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-regulations-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/158-fisheries-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/158/en/2023-10-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/158-fisheries-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/158-fisheries-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-regulations-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/158-fisheries-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/158/en/2025-04-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 October 2023
+**Version as at:** 10 April 2025
 
 Patsy Reddy, Governor-General
 
@@ -96,17 +96,25 @@ These regulations are the Fisheries (Ngāti Tūwharetoa, Raukawa, and Te Arawa R
 
 <a id="DLM7292708"></a>
 
-#### 4 Relationship between these regulations and other regulations
+#### 4 Relationship between these regulations and other secondary legislation
 
-(1) A person holding a customary authorisation may undertake customary gathering in the Upper Waikato fisheries area or the sub-catchment, as appropriate, under these regulations without regard to any other regulations made under the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191).
+(1) A person holding a customary authorisation may undertake customary gathering in the Upper Waikato fisheries area or the sub-catchment, as appropriate, under these regulations without regard to any other secondary legislation made under the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191).
 
 (2) A person who does not hold a customary authorisation may undertake customary gathering in the Upper Waikato fisheries area or the sub-catchment only to the extent permitted by regulations under the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191).
 
 (3) A mātaitai reserve as provided for in the [Fisheries (Kaimoana Customary Fishing) Regulations 1998](../1998/434-fisheries-kaimoana-customary-fishing-regulations-1998.md#DLM267986) must not be established in the Upper Waikato fisheries area or in the sub-catchment.
 
-(4) These regulations prevail over any other regulations made under the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191) if these regulations and the other regulations would both apply and there is an inconsistency between them.
+(4) These regulations prevail over any other secondary legislation made under the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191) if these regulations and the other secondary legislation would both apply and there is an inconsistency between them.
 
 (5) Subclauses (1) and (2) apply to any activity described in [regulation 6(1)](#DLM7292755), whether that activity is undertaken within the Upper Waikato fisheries area or the sub-catchment or outside those areas.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4 heading: amended, on 10 April 2025, by [regulation 4(1)](../2025/36-fisheries-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-amendment-regulations.md#LMS1029654) of the Fisheries (Ngāti Tūwharetoa, Raukawa, and Te Arawa River Iwi) Amendment Regulations 2025 (SL 2025/36).
+- Regulation 4(1): amended, on 10 April 2025, by [regulation 4(2)](../2025/36-fisheries-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-amendment-regulations.md#LMS1029654) of the Fisheries (Ngāti Tūwharetoa, Raukawa, and Te Arawa River Iwi) Amendment Regulations 2025 (SL 2025/36).
+- Regulation 4(4): amended, on 10 April 2025, by [regulation 4(2)](../2025/36-fisheries-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-amendment-regulations.md#LMS1029654) of the Fisheries (Ngāti Tūwharetoa, Raukawa, and Te Arawa River Iwi) Amendment Regulations 2025 (SL 2025/36).
+
+</details>
 
 ### Terms used in regulations
 
@@ -116,7 +124,9 @@ These regulations are the Fisheries (Ngāti Tūwharetoa, Raukawa, and Te Arawa R
 
 (1) In these regulations, unless the context otherwise requires,—
 
-**2010 Act** means the Ngati Tuwharetoa, Raukawa, and Te Arawa River Iwi Waikato River Act 2010
+**2010 Act** means the [Ngati Tuwharetoa, Raukawa, and Te Arawa River Iwi Waikato River Act 2010](../../../act/public/2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md#DLM2921817)
+
+**bylaw** means a bylaw made under [regulation 17(7)](#DLM7292775)
 
 **chief executive** has the meaning given in [section 2(1)](../../../act/public/1996/88-fisheries-act-1996.md#DLM394199) of the Fisheries Act 1996
 
@@ -125,6 +135,8 @@ These regulations are the Fisheries (Ngāti Tūwharetoa, Raukawa, and Te Arawa R
 **customary authoriser** means a person appointed under [regulation 7](#DLM7292757) to authorise customary gathering
 
 **customary gathering** has the meaning given in [regulation 6(1)](#DLM7292755)
+
+**daily limit**, in relation to a species of fish, aquatic life, or seaweed, means the maximum number or quantity of that species that a person may, on any day, take or possess from or in a specified area prescribed by a bylaw
 
 **environmental plan** means a plan prepared under [section 41](../../../act/public/2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md#DLM2922946) of the 2010 Act
 
@@ -172,6 +184,13 @@ These regulations are the Fisheries (Ngāti Tūwharetoa, Raukawa, and Te Arawa R
 
 - (a) may use a term different from, but having the same meaning as, **customary authorisation** or **customary authoriser**; and
 - (b) if it does, must notify the Minister in writing or electronically of the term it uses.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5(1) **bylaw**: inserted, on 10 April 2025, by [regulation 5](../2025/36-fisheries-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-amendment-regulations.md#LMS1029659) of the Fisheries (Ngāti Tūwharetoa, Raukawa, and Te Arawa River Iwi) Amendment Regulations 2025 (SL 2025/36).
+- Regulation 5(1) **daily limit**: inserted, on 10 April 2025, by [regulation 5](../2025/36-fisheries-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-amendment-regulations.md#LMS1029659) of the Fisheries (Ngāti Tūwharetoa, Raukawa, and Te Arawa River Iwi) Amendment Regulations 2025 (SL 2025/36).
+
+</details>
 
 <a id="DLM7292755"></a>
 
@@ -615,7 +634,51 @@ Bylaws made under these regulations come into force and take effect—
 
 </details>
 
-### Enforcement
+### Offences and penalties
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 10 April 2025, by [regulation 6](../2025/36-fisheries-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-amendment-regulations.md#LMS1029661) of the Fisheries (Ngāti Tūwharetoa, Raukawa, and Te Arawa River Iwi) Amendment Regulations 2025 (SL 2025/36).
+
+</details>
+
+<a id="LMS1435321"></a>
+
+#### 20A Breach of bylaws is infringement offence
+
+(1) A person commits an infringement offence if they breach—
+
+- (a) a bylaw by—
+  - (i) taking or possessing more than the daily limit but not more than 2 times that limit; or
+  - (ii) taking or possessing more than 2 times the daily limit but not more than 3 times that limit; or
+- (b) any other provision of a bylaw.
+
+(2) A person who commits an infringement offence under subclause (1) is liable to—
+
+- (a) the infringement fee specified for that offence in the third column of the [Schedule](#LMS1435334); or
+- (b) a fine imposed by a court not exceeding an amount prescribed in [regulation 23(2)](#DLM7292788).
+
+(3) An infringement notice issued under [section 260A](../../../act/public/1996/88-fisheries-act-1996.md#DLM399320) of the Fisheries Act 1996 for an infringement offence must be in [form 1](../2013/482-fisheries-amateur-fishing-regulations-2013.md#LMS667210) of Schedule 20 of the Fisheries (Amateur Fishing) Regulations 2013.
+
+(4) An infringement offence reminder notice issued under [section 260B](../../../act/public/1996/88-fisheries-act-1996.md#DLM399322) of the Fisheries Act 1996 must be in [form 2](../2013/482-fisheries-amateur-fishing-regulations-2013.md#LMS667211) of Schedule 20 of the Fisheries (Amateur Fishing) Regulations 2013.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 20A: inserted, on 10 April 2025, by [regulation 7](../2025/36-fisheries-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-amendment-regulations.md#LMS1029664) of the Fisheries (Ngāti Tūwharetoa, Raukawa, and Te Arawa River Iwi) Amendment Regulations 2025 (SL 2025/36).
+
+</details>
+
+<a id="LMS1435338"></a>
+
+#### 20B Application of regulation 20A(1)
+
+[Regulation 20A(1)](#LMS1435321) does not apply if the person holds a customary authorisation for an activity described in [regulation 6(2)(a)](#DLM7292755) to which [regulation 18](#DLM7292781) applies.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 20B: inserted, on 10 April 2025, by [regulation 7](../2025/36-fisheries-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-amendment-regulations.md#LMS1029664) of the Fisheries (Ngāti Tūwharetoa, Raukawa, and Te Arawa River Iwi) Amendment Regulations 2025 (SL 2025/36).
+
+</details>
 
 <a id="DLM7292786"></a>
 
@@ -637,7 +700,7 @@ A person commits an offence against these regulations if the person—
 
 (1) The defence to an offence under any of [regulation 21(a) to (f)](#DLM7292786) is in [section 241](../../../act/public/1996/88-fisheries-act-1996.md#DLM398695) of the Fisheries Act 1996.
 
-(2) The following are defences to an offence under [regulation 21(g)](#DLM7292786):
+(2) The following are defences to an infringement offence under [regulation 20A](#LMS1435321) or to an offence under [regulation 21(g)](#DLM7292786):
 
 - (a) the defence in [section 241](../../../act/public/1996/88-fisheries-act-1996.md#DLM398695) of the Fisheries Act 1996:
 - (b) the defence that the defendant—
@@ -653,6 +716,7 @@ A person commits an offence against these regulations if the person—
 
 <details><summary>Amendment history</summary>
 
+- Regulation 22(2): amended, on 10 April 2025, by [regulation 8](../2025/36-fisheries-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-amendment-regulations.md#LMS1029665) of the Fisheries (Ngāti Tūwharetoa, Raukawa, and Te Arawa River Iwi) Amendment Regulations 2025 (SL 2025/36).
 - Regulation 22(2)(d): inserted, on 6 October 2023, by [regulation 6](../2023/244-fisheries-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-amendment-regulations.md#LMS884161) of the Fisheries (Ngāti Tūwharetoa, Raukawa, and Te Arawa River Iwi) Amendment Regulations 2023 (SL 2023/244).
 
 </details>
@@ -714,6 +778,24 @@ A person commits an offence against these regulations if the person—
 
 [Fisheries (Kaimoana Customary Fishing) Regulations 1998](../1998/434-fisheries-kaimoana-customary-fishing-regulations-1998.md#DLM267986)
 
+<a id="LMS1435334"></a>
+
+## Schedule Infringement fees
+
+[r 20A](#LMS1435321)
+
+<details><summary>Amendment history</summary>
+
+- Schedule: inserted, on 10 April 2025, by [regulation 9](../2025/36-fisheries-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-amendment-regulations.md#LMS1029666) of the Fisheries (Ngāti Tūwharetoa, Raukawa, and Te Arawa River Iwi) Amendment Regulations 2025 (SL 2025/36).
+
+</details>
+
+| **Regulation** | **General description of offence** | **Infringement fee ($)** |
+| --- | --- | --- |
+| [20A(1)(a)(i)](#LMS1435321) | Breaches bylaw by taking or possessing more than the daily limit of a species but not more than 2 times that limit | 250 |
+| [20A(1)(a)(ii)](#LMS1435321) | Breaches bylaw by taking or possessing more than 2 times the daily limit of a species but not more than 3 times that limit | 500 |
+| [20A(1)(b)](#LMS1435321) | Breaches any other provision in a bylaw | 500 |
+
 Michael Webster,<br>Clerk of the Executive Council.
 
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
@@ -737,6 +819,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Fisheries (Ngāti Tūwharetoa, Raukawa, and Te Arawa River Iwi) Amendment Regulations 2025](../2025/36-fisheries-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-amendment-regulations.md#LMS1029648) (SL 2025/36)
 
 [Fisheries (Ngāti Tūwharetoa, Raukawa, and Te Arawa River Iwi) Amendment Regulations 2023](../2023/244-fisheries-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-amendment-regulations.md#LMS884152) (SL 2023/244)
 
