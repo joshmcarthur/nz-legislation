@@ -10,9 +10,9 @@ gazetted: "1998-12-10"
 
 # Fisheries (Kaimoana Customary Fishing) Regulations 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/434-fisheries-kaimoana-customary-fishing-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/434-fisheries-kaimoana-customary-fishing-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/434-fisheries-kaimoana-customary-fishing-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/434/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/434-fisheries-kaimoana-customary-fishing-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/434-fisheries-kaimoana-customary-fishing-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/434-fisheries-kaimoana-customary-fishing-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/434/en/2025-04-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 10 April 2025
 
 Michael Hardie Boys, Governor-General
 
@@ -62,9 +62,13 @@ Now, therefore, pursuant to [section 89](https://github.com/joshmcarthur/nz-legi
 
 (1) In these regulations, unless the context otherwise requires,—
 
+**bylaw** means a bylaw approved under [regulation 29](#DLM268658)
+
 **chief executive** means, subject to any enactment, the chief executive for the time being of the Ministry that has, with the authority of the Prime Minister, assumed responsibility for the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191)
 
 **customary food gathering** means the traditional rights confirmed by the Treaty of Waitangi and the [Treaty of Waitangi (Fisheries Claims) Settlement Act 1992](../../../act/public/1992/121-treaty-of-waitangi-fisheries-claims-settlement-act-1992.md#DLM281432), being the taking of fish, aquatic life, or seaweed or managing of fisheries resources, for a purpose authorised by Tangata Kaitiaki/Tiaki, including koha, to the extent that such purpose is consistent with Tikanga Māori and is neither commercial in any way nor for pecuniary gain or trade
+
+**daily limit**, in relation to a species of fish, aquatic life, or seaweed, means the maximum number or quantity of that species that a person may, on any day, take or possess from or in a specified area prescribed by a bylaw
 
 **fisheries resources** means any 1 or more stocks or species of fish, aquatic life, or seaweed
 
@@ -99,16 +103,21 @@ Now, therefore, pursuant to [section 89](https://github.com/joshmcarthur/nz-legi
 - (ab) if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
 - (b) a day in the period commencing with 20 December in any year and ending with 15 January in the following year.
 
-(2) A reference to a numbered form is a reference to the form so numbered in the [Schedule](#DLM268680).
+(2) A reference to a numbered form is a reference to the form so numbered in [Schedule 1](#DLM268680).
 
-(3) Expressions not defined in these regulations but defined in the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) or [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191) have, in these regulations, the meanings defined in those Acts.
+(3) Expressions not defined in these regulations but defined in the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191) have, in these regulations, the meanings defined in that Act.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 2(1) **bylaw**: inserted, on 10 April 2025, by [regulation 4(1)](../2025/34-fisheries-kaimoana-customary-fishing-amendment-regulations-2025.md#LMS1029855) of the Fisheries (Kaimoana Customary Fishing) Amendment Regulations 2025 (SL 2025/34).
+- Regulation 2(1) **daily limit**: inserted, on 10 April 2025, by [regulation 4(1)](../2025/34-fisheries-kaimoana-customary-fishing-amendment-regulations-2025.md#LMS1029855) of the Fisheries (Kaimoana Customary Fishing) Amendment Regulations 2025 (SL 2025/34).
 - Regulation 2(1) **included species**: inserted, on 26 September 2006, by [section 100(2)](../../../act/public/2006/43-te-arawa-lakes-settlement-act-2006.md#DLM382170) of the Te Arawa Lakes Settlement Act 2006 (2006 No 43).
 - Regulation 2(1) **Te Arawa fisheries area**: inserted, on 26 September 2006, by [section 100(2)](../../../act/public/2006/43-te-arawa-lakes-settlement-act-2006.md#DLM382170) of the Te Arawa Lakes Settlement Act 2006 (2006 No 43).
 - Regulation 2(1) **working day** paragraph (a): replaced, on 12 April 2022, by [wehenga 7](../../../act/public/2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../../../act/public/2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 - Regulation 2(1) **working day** paragraph (ab): inserted, on 1 January 2014, by [section 8](../../../act/public/2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
+- Regulation 2(2): editorial change made by the PCO, on 24 September 2025, under [sections 86(1)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(iii) and (iv)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Regulation 2(3): amended, on 10 April 2025, by [regulation 4(2)](../2025/34-fisheries-kaimoana-customary-fishing-amendment-regulations-2025.md#LMS1029855) of the Fisheries (Kaimoana Customary Fishing) Amendment Regulations 2025 (SL 2025/34).
+- Regulation 2(3): amended, on 10 April 2025, by [regulation 4(3)](../2025/34-fisheries-kaimoana-customary-fishing-amendment-regulations-2025.md#LMS1029855) of the Fisheries (Kaimoana Customary Fishing) Amendment Regulations 2025 (SL 2025/34).
 
 </details>
 
@@ -118,21 +127,21 @@ Now, therefore, pursuant to [section 89](https://github.com/joshmcarthur/nz-legi
 
 (1) These regulations apply to the taking of fisheries resources for customary food gathering purposes from any New Zealand fisheries waters except South Island fisheries waters.
 
-(2) These regulations apply only in respect of fisheries resources managed under the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191), or any regulations made under either or both of those Acts.
+(2) These regulations apply only in respect of fisheries resources managed under the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191) or any regulations made under that Act.
 
 (3) Any person exercising functions, duties, or powers under these regulations must do so in accordance with the provisions of the [Treaty of Waitangi (Fisheries Claims) Settlement Act 1992](../../../act/public/1992/121-treaty-of-waitangi-fisheries-claims-settlement-act-1992.md#DLM281432).
 
 <details><summary>Amendment history</summary>
 
-- Regulation 3(2): substituted, on 20 November 2008, by [regulation 3](../2008/400-fisheries-kaimoana-customary-fishing-amendment-regulations-2008.md#DLM1688806) of the Fisheries (Kaimoana Customary Fishing) Amendment Regulations 2008 (SR 2008/400).
+- Regulation 3(2): replaced, on 10 April 2025, by [regulation 5](../2025/34-fisheries-kaimoana-customary-fishing-amendment-regulations-2025.md#LMS1029856) of the Fisheries (Kaimoana Customary Fishing) Amendment Regulations 2025 (SL 2025/34).
 
 </details>
 
 <a id="DLM268626"></a>
 
-#### 4 Relationship between these and other regulations
+#### 4 Relationship between these and other secondary legislation
 
-(1) In the event of any inconsistency between these regulations and any other regulations made under the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) or the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191), these regulations prevail over such other regulations.
+(1) In the event of any inconsistency between these regulations and any other secondary legislation made under the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191), these regulations prevail over such other secondary legislation.
 
 (1A) However, these regulations do not limit any regulations made under—
 
@@ -148,6 +157,9 @@ Now, therefore, pursuant to [section 89](https://github.com/joshmcarthur/nz-legi
 
 <details><summary>Amendment history</summary>
 
+- Regulation 4 heading: amended, on 10 April 2025, by [regulation 6(1)](../2025/34-fisheries-kaimoana-customary-fishing-amendment-regulations-2025.md#LMS1029857) of the Fisheries (Kaimoana Customary Fishing) Amendment Regulations 2025 (SL 2025/34).
+- Regulation 4(1): amended, on 10 April 2025, by [regulation 6(2)](../2025/34-fisheries-kaimoana-customary-fishing-amendment-regulations-2025.md#LMS1029857) of the Fisheries (Kaimoana Customary Fishing) Amendment Regulations 2025 (SL 2025/34).
+- Regulation 4(1): amended, on 10 April 2025, by [regulation 6(3)](../2025/34-fisheries-kaimoana-customary-fishing-amendment-regulations-2025.md#LMS1029857) of the Fisheries (Kaimoana Customary Fishing) Amendment Regulations 2025 (SL 2025/34).
 - Regulation 4(1A): substituted, on 25 November 2010, by [section 96](../../../act/public/2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md#DLM1630172) of the Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010 (2010 No 24).
 - Regulation 4(1A)(c): inserted, on 30 May 2019, by [section 131](../../../act/public/2019/19-nga-rohe-moana-o-nga-hapu-o-ngati-porou-act-2019.md#LMS16984) of the Ngā Rohe Moana o Ngā Hapū o Ngāti Porou Act 2019 (2019 No 19).
 - Regulation 4(1B): inserted, on 10 August 2017, by [regulation 26(2)](../2017/158-fisheries-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-regulations-2017.md#DLM7292793) of the Fisheries (Ngāti Tūwharetoa, Raukawa, and Te Arawa River Iwi) Regulations 2017 (LI 2017/158).
@@ -299,7 +311,13 @@ If a fishery officer has reasonable cause to suspect an offence has been committ
 
 #### 13 Commercial fishing and customary fishing on same trip
 
-If, on any fishing trip, a person takes fish, aquatic life, or seaweed for customary food gathering purposes under an authorisation under [regulation 11](#DLM268637) and also takes fish, aquatic life, or seaweed for commercial purposes under a fishing permit issued under the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) or the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191), all fish, aquatic life, or seaweed taken on that trip for customary food gathering purposes must be treated as having been taken otherwise than under these regulations unless they are placed in separate, marked containers and are clearly identified as having been taken for customary food gathering purposes.
+If, on any fishing trip, a person takes fish, aquatic life, or seaweed for customary food gathering purposes under an authorisation under [regulation 11](#DLM268637) and also takes fish, aquatic life, or seaweed for commercial purposes under a fishing permit issued under the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191), all fish, aquatic life, or seaweed taken on that trip for customary food gathering purposes must be treated as having been taken otherwise than under these regulations unless they are placed in separate, marked containers and are clearly identified as having been taken for customary food gathering purposes.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 13: amended, on 10 April 2025, by [regulation 7](../2025/34-fisheries-kaimoana-customary-fishing-amendment-regulations-2025.md#LMS1029858) of the Fisheries (Kaimoana Customary Fishing) Amendment Regulations 2025 (SL 2025/34).
+
+</details>
 
 ### Participation of Tangata Kaitiaki/Tiaki in fisheries management
 
@@ -468,7 +486,7 @@ As soon as practicable after submissions have been made in accordance with [regu
 
 #### 27 Fishing in mātaitai reserve
 
-(1) Subject to this regulation and to [regulations 28 to 32](#DLM268657), the [Fisheries (Amateur Fishing) Regulations 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) and [regulation 11](#DLM268637) of these regulations apply to fishing in a mātaitai reserve.
+(1) Subject to this regulation and to [regulations 28 to 32](#DLM268657), the [Fisheries (Amateur Fishing) Regulations 2013](../2013/482-fisheries-amateur-fishing-regulations-2013.md#DLM3629900) and [regulation 11](#DLM268637) of these regulations apply to fishing in a mātaitai reserve.
 
 (2) No person may engage in commercial fishing in a mātaitai reserve.
 
@@ -477,6 +495,12 @@ As soon as practicable after submissions have been made in accordance with [regu
 (4) On receipt of a request from the Tangata Kaitiaki/Tiaki made under subclause (3), the Minister may recommend to the Governor-General the making of regulations under [section 186](../../../act/public/1996/88-fisheries-act-1996.md#DLM397972) and [section 297](../../../act/public/1996/88-fisheries-act-1996.md#DLM399599) of the Fisheries Act 1996 to provide for commercial fishing in that mātaitai reserve for such species of fisheries resources in such quantities and for such time as may be requested under subclause (3).
 
 (5) If regulations of the kind referred to in subclause (3) are made, such commercial fishing must be conducted in accordance with the provisions of the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191) and the relevant commercial fishing regulations applying under that Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 27(1): amended, on 10 April 2025, by [regulation 8](../2025/34-fisheries-kaimoana-customary-fishing-amendment-regulations-2025.md#LMS1029859) of the Fisheries (Kaimoana Customary Fishing) Amendment Regulations 2025 (SL 2025/34).
+
+</details>
 
 <a id="DLM268657"></a>
 
@@ -724,6 +748,32 @@ A person commits an offence against these regulations if the person is in posses
 
 A person commits an offence against these regulations if, otherwise than in accordance with these regulations, the person alters in any way any authorisation granted under these regulations.
 
+<a id="LMS1435024"></a>
+
+#### 43A Breach of bylaws is infringement offence
+
+(1) A person commits an infringement offence if they breach—
+
+- (a) a bylaw by—
+  - (i) taking or possessing more than the daily limit but not more than 2 times that limit; or
+  - (ii) taking or possessing more than 2 times the daily limit but not more than 3 times that limit; or
+- (b) any other provision of a bylaw.
+
+(2) A person who commits an infringement offence under subclause (1) is liable to—
+
+- (a) the infringement fee specified for that offence in the third column of [Schedule 2](#LMS1435028); or
+- (b) a fine imposed by a court not exceeding an amount prescribed in [regulation 46](#DLM268678).
+
+(3) An infringement notice issued under [section 260A](../../../act/public/1996/88-fisheries-act-1996.md#DLM399320) of the Fisheries Act 1996 for an infringement offence must be in [form 1](../2013/482-fisheries-amateur-fishing-regulations-2013.md#LMS667210) of Schedule 20 of the Fisheries (Amateur Fishing) Regulations 2013.
+
+(4) An infringement offence reminder notice issued under [section 260B](../../../act/public/1996/88-fisheries-act-1996.md#DLM399322) of the Fisheries Act 1996 must be in [form 2](../2013/482-fisheries-amateur-fishing-regulations-2013.md#LMS667211) of Schedule 20 of the Fisheries (Amateur Fishing) Regulations 2013.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 43A: inserted, on 10 April 2025, by [regulation 9](../2025/34-fisheries-kaimoana-customary-fishing-amendment-regulations-2025.md#LMS1029861) of the Fisheries (Kaimoana Customary Fishing) Amendment Regulations 2025 (SL 2025/34).
+
+</details>
+
 <a id="DLM268676"></a>
 
 #### 44 Breach of bylaws an offence
@@ -770,7 +820,7 @@ A person who commits an offence against these regulations is liable as follows:
 
 <a id="DLM268680"></a>
 
-## Schedule Forms
+## Schedule 1 Forms
 
 <a id="DLM268681"></a>
 
@@ -977,6 +1027,25 @@ PO Box 1020
 
 Wellington
 
+<a id="LMS1435028"></a>
+
+## Schedule 2 Infringement fees
+
+[r 43A](#LMS1435024)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2: inserted, on 10 April 2025, by [regulation 10](../2025/34-fisheries-kaimoana-customary-fishing-amendment-regulations-2025.md#LMS1029862) of the Fisheries (Kaimoana Customary Fishing) Amendment Regulations 2025 (SL 2025/34).
+
+</details>
+
+|  |  |  |
+| --- | --- | --- |
+| **Regulation** | **General description of offence** | **Infringement fee ($)** |
+| [43A(1)(a)(i)](#LMS1435024) | Breaches bylaw by taking or possessing more than the daily limit of a species but not more than 2 times that limit | 250 |
+| [43A(1)(a)(ii)](#LMS1435024) | Breaches bylaw by taking or possessing more than 2 times the daily limit of a species but not more than 3 times that limit | 500 |
+| [43A(1)(b)](#LMS1435024) | Breaches any other provision in a bylaw | 500 |
+
 Marie Shroff,<br>Clerk of the Executive Council.
 
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
@@ -1001,6 +1070,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+[Fisheries (Kaimoana Customary Fishing) Amendment Regulations 2025](../2025/34-fisheries-kaimoana-customary-fishing-amendment-regulations-2025.md#LMS1029845) (SL 2025/34)
+
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
 Fisheries Amendment Regulations 2023 (SL 2023/243): [Part 8](../2023/243-fisheries-amendment-regulations-2023.md#LMS892053)
@@ -1016,8 +1087,6 @@ Fisheries (Ngāti Tūwharetoa, Raukawa, and Te Arawa River Iwi) Regulations 2017
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../../../act/public/2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
 
 Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010 (2010 No 24): [section 96](../../../act/public/2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md#DLM1630172)
-
-[Fisheries (Kaimoana Customary Fishing) Amendment Regulations 2008](../2008/400-fisheries-kaimoana-customary-fishing-amendment-regulations-2008.md#DLM1688800) (SR 2008/400)
 
 Te Arawa Lakes Settlement Act 2006 (2006 No 43): [section 100(2), (3)](../../../act/public/2006/43-te-arawa-lakes-settlement-act-2006.md#DLM382170)
 
