@@ -10,9 +10,9 @@ gazetted: "2011-08-25"
 
 # Waikato-Tainui (Waikato River Fisheries) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/294-waikato-tainui-waikato-river-fisheries-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/294-waikato-tainui-waikato-river-fisheries-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/294-waikato-tainui-waikato-river-fisheries-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/294/en/2023-10-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/294-waikato-tainui-waikato-river-fisheries-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/294-waikato-tainui-waikato-river-fisheries-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/294-waikato-tainui-waikato-river-fisheries-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/294/en/2025-04-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 October 2023
+**Version as at:** 10 April 2025
 
 Anand Satyanand, Governor-General
 
@@ -69,15 +69,23 @@ These regulations are the Waikato-Tainui (Waikato River Fisheries) Regulations 2
 
 <a id="DLM3931000"></a>
 
-#### 4 Relationship between these regulations and other regulations
+#### 4 Relationship between these regulations and other secondary legislation
 
-(1) A whakaaetanga holder may undertake customary food gathering in the Waikato-Tainui fisheries area without regard to any other regulations under the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191).
+(1) A whakaaetanga holder may undertake customary food gathering in the Waikato-Tainui fisheries area without regard to any other secondary legislation under the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191).
 
 (2) A person who is not a whakaaetanga holder may undertake customary food gathering in the Waikato-Tainui fisheries area only to the extent permitted by regulations under the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191).
 
 (3) A mataitai reserve as provided for in the [Fisheries (Kaimoana Customary Fishing) Regulations 1998](../1998/434-fisheries-kaimoana-customary-fishing-regulations-1998.md#DLM267986) must not be established in the Waikato-Tainui fisheries area.
 
-(4) These regulations prevail over any other regulations made under the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191) if these regulations and the other regulations would both apply and there is an inconsistency between them.
+(4) These regulations prevail over any other secondary legislation made under the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191) if these regulations and the other secondary legislation would both apply and there is an inconsistency between them.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4 heading: amended, on 10 April 2025, by [regulation 4(1)](../2025/41-waikato-tainui-waikato-river-fisheries-amendment-regulations-2025.md#LMS1029718) of the Waikato-Tainui (Waikato River Fisheries) Amendment Regulations 2025 (SL 2025/41).
+- Regulation 4(1): amended, on 10 April 2025, by [regulation 4(2)](../2025/41-waikato-tainui-waikato-river-fisheries-amendment-regulations-2025.md#LMS1029718) of the Waikato-Tainui (Waikato River Fisheries) Amendment Regulations 2025 (SL 2025/41).
+- Regulation 4(4): amended, on 10 April 2025, by [regulation 4(2)](../2025/41-waikato-tainui-waikato-river-fisheries-amendment-regulations-2025.md#LMS1029718) of the Waikato-Tainui (Waikato River Fisheries) Amendment Regulations 2025 (SL 2025/41).
+
+</details>
 
 ### Terms used in regulations
 
@@ -90,6 +98,8 @@ In these regulations, unless the context requires another meaning,—
 **Act** means the [Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010](../../../act/public/2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md#DLM1630000)
 
 **application** means an application under [regulation 12](#DLM3930920)
+
+**bylaw** means a bylaw published under [regulation 23(6)](#DLM3930970)
 
 **customary food gathering** has the meaning given to it in [regulation 6](#DLM3930922)
 
@@ -117,6 +127,12 @@ In these regulations, unless the context requires another meaning,—
 **whakaaetanga kohikohia** has the meaning given to it in [regulation 7(1)](#DLM3930928)
 
 **whakaaetanga noho** has the meaning given to it in [regulation 7(2)](#DLM3930928).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5 **bylaw**: inserted, on 10 April 2025, by [regulation 5](../2025/41-waikato-tainui-waikato-river-fisheries-amendment-regulations-2025.md#LMS1029721) of the Waikato-Tainui (Waikato River Fisheries) Amendment Regulations 2025 (SL 2025/41).
+
+</details>
 
 <a id="DLM3930922"></a>
 
@@ -781,6 +797,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Waikato-Tainui (Waikato River Fisheries) Amendment Regulations 2025](../2025/41-waikato-tainui-waikato-river-fisheries-amendment-regulations-2025.md#LMS1029712) (SL 2025/41)
 
 [Waikato-Tainui (Waikato River Fisheries) Amendment Regulations 2023](../2023/246-waikato-tainui-waikato-river-fisheries-amendment-regulations-2023.md#LMS884131) (SL 2023/246)
 
