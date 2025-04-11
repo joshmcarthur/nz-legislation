@@ -10,9 +10,9 @@ gazetted: "2022-03-17"
 
 # Russia Sanctions Regulations 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/74/en/2025-03-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/74/en/2025-04-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 March 2025
+**Version as at:** 11 April 2025
 
 Cindy Kiro, Governor-General
 
@@ -1987,12 +1987,10 @@ A formal warning issued under [section 20(2)(a)](../../../act/public/2022/6-russ
 | A relative of a person listed in Part 2 of this schedule as a person sanctioned by [regulation 10A](#LMS681154) | [r 10A](#LMS681154) |
 | An associate of a person listed in Part 1 or Part 2 of this schedule as a person sanctioned by [regulation 11](#LMS659645) | [r 11](#LMS659645) |
 | Evraz plc and any of its subsidiaries that are incorporated or registered in Russia | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
-| *Part 4: Persons with interests in New Zealand and related classes of persons* |  |
-| Alexander Grigoryevich Abramov | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636) |
-| A relative of Alexander Grigoryevich Abramov | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636) |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2: amended, on 11 April 2025, by [regulation 4](../2025/62-russia-sanctions-amendment-regulations-no-2-2025.md#LMS1033498) of the Russia Sanctions Amendment Regulations (No 2) 2025 (SL 2025/62).
 - Schedule 2: amended, on 21 February 2025, by [regulation 5](../2025/6-russia-sanctions-amendment-regulations-2025.md#LMS1024560) of the Russia Sanctions Amendment Regulations 2025 (SL 2025/6).
 - Schedule 2: amended, on 21 February 2025, by [regulation 6](../2025/6-russia-sanctions-amendment-regulations-2025.md#LMS1024561) of the Russia Sanctions Amendment Regulations 2025 (SL 2025/6).
 - Schedule 2: amended, on 29 November 2024, by [regulation 4](../2024/242-russia-sanctions-amendment-regulations-no-5-2024.md#LMS1006121) of the Russia Sanctions Amendment Regulations (No 5) 2024 (SL 2024/242).
@@ -2042,7 +2040,6 @@ A formal warning issued under [section 20(2)(a)](../../../act/public/2022/6-russ
 - Schedule 2: amended, on 12 October 2022, by [regulation 7(1)](273-russia-sanctions-amendment-regulations-no-11-2022.md#LMS767942) of the Russia Sanctions Amendment Regulations (No 11) 2022 (SL 2022/273).
 - Schedule 2: amended, on 12 October 2022, by [regulation 7(2)](273-russia-sanctions-amendment-regulations-no-11-2022.md#LMS767942) of the Russia Sanctions Amendment Regulations (No 11) 2022 (SL 2022/273).
 - Schedule 2: amended, on 12 October 2022, by [regulation 7(3)](273-russia-sanctions-amendment-regulations-no-11-2022.md#LMS767942) of the Russia Sanctions Amendment Regulations (No 11) 2022 (SL 2022/273).
-- Schedule 2: amended, on 12 October 2022, by [regulation 8](273-russia-sanctions-amendment-regulations-no-11-2022.md#LMS767944) of the Russia Sanctions Amendment Regulations (No 11) 2022 (SL 2022/273).
 - Schedule 2: amended, on 28 September 2022, by [regulation 4](263-russia-sanctions-amendment-regulations-no-10-2022.md#LMS759204) of the Russia Sanctions Amendment Regulations (No 10) 2022 (SL 2022/263).
 - Schedule 2: amended, on 23 August 2022, by [regulation 4](235-russia-sanctions-amendment-regulations-no-9-2022.md#LMS739371) of the Russia Sanctions Amendment Regulations (No 9) 2022 (SL 2022/235).
 - Schedule 2: amended, on 23 August 2022, by [regulation 5](235-russia-sanctions-amendment-regulations-no-9-2022.md#LMS739372) of the Russia Sanctions Amendment Regulations (No 9) 2022 (SL 2022/235).
@@ -3039,6 +3036,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Russia Sanctions Amendment Regulations (No 2) 2025](../2025/62-russia-sanctions-amendment-regulations-no-2-2025.md#LMS1033492) (SL 2025/62)
 
 [Russia Sanctions Amendment Regulations 2025](../2025/6-russia-sanctions-amendment-regulations-2025.md#LMS1024551) (SL 2025/6)
 
