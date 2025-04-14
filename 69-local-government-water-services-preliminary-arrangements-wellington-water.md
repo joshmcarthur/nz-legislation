@@ -10,7 +10,7 @@ gazetted: "2025-04-17"
 
 # Local Government (Water Services Preliminary Arrangements) (Wellington Water Limited) Order 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/69-local-government-water-services-preliminary-arrangements-wellington-water.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2025/69-local-government-water-services-preliminary-arrangements-wellington-water.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2025/69-local-government-water-services-preliminary-arrangements-wellington-water.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2025/69/en/2025-04-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/69-local-government-water-services-preliminary-arrangements-wellington-water.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2025/69-local-government-water-services-preliminary-arrangements-wellington-water.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2025/69-local-government-water-services-preliminary-arrangements-wellington-water.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2025/69/en/2025-04-14B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 Cindy Kiro, Governor-General
 
@@ -37,7 +37,13 @@ This order is the Local Government (Water Services Preliminary Arrangements) (We
 
 #### 2 Commencement
 
-This order comes into force on the 28th day after it is notified in the *Gazette*.
+This order comes into force on the 15 May 2025.
+
+<details><summary>Amendment history</summary>
+
+- Clause 2: editorial change made by the PCO, on 9 May 2025, under [sections 86(1)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298378) and [87(m)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="LMS1107581"></a>
 
