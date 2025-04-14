@@ -10,7 +10,7 @@ gazetted: "2025-04-17"
 
 # Local Government (Natural Hazard Information in Land Information Memoranda) Regulations 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/68-local-government-natural-hazard-information-in-land-information-memoranda.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2025/68-local-government-natural-hazard-information-in-land-information-memoranda.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2025/68-local-government-natural-hazard-information-in-land-information-memoranda.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2025/68/en/2025-04-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/68-local-government-natural-hazard-information-in-land-information-memoranda.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2025/68-local-government-natural-hazard-information-in-land-information-memoranda.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2025/68-local-government-natural-hazard-information-in-land-information-memoranda.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2025/68/en/2025-04-14B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 Cindy Kiro, Governor-General
 
@@ -37,7 +37,13 @@ These regulations are the Local Government (Natural Hazard Information in Land I
 
 #### 2 Commencement
 
-These regulations come into force 6 months after they are notified in the *Gazette*.
+These regulations come into force on 17 October 2025.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 2: editorial change made by the PCO, on 9 May 2025, under [sections 86(1)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298378) and [87(m) and (q)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="LMS1240620"></a>
 
