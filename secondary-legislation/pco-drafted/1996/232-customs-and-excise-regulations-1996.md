@@ -10,9 +10,9 @@ gazetted: "1996-08-22"
 
 # Customs and Excise Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2024-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2025-04-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2024
+**Version as at:** 21 April 2025
 
 Michael Hardie Boys, Governor General
 
@@ -3286,11 +3286,13 @@ Where goods do not meet the tariff classification change requirements specified 
 
 In this regulation and in [regulations 51ZN to 51ZX](#DLM2683067), unless the context otherwise requires,—
 
-**AANZFTA** means the Agreement Establishing the ASEAN–Australia–New Zealand Free Trade Area done at Cha-am, Phetchaburi, Thailand on 27 February 2009
+**AANZFTA** means the Agreement Establishing the ASEAN–Australia–New Zealand Free Trade Area done at Cha-am, Phetchaburi, Thailand on 27 February 2009 and includes the first protocol and, where applicable, the second protocol
 
 **aquaculture** means the farming of aquatic organisms including fish, molluscs, crustaceans, and other aquatic invertebrates and aquatic plants, from seedstock such as eggs, fry, fingerlings, and larvae, by intervention in the rearing or growth processes to enhance production such as regular stocking, feeding, or protection from predators
 
 **CIF** or **CIF value** means the value (determined in accordance with [Schedule 4](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7040081) of the Act) of imported goods, and includes the cost of insurance and freight up to the port or place of entry into the country of importation
+
+**first protocol** means the First Protocol done at Nay Pyi Taw, Myanmar on 26 August 2014, to the Agreement Establishing the ASEAN-Australia-New Zealand Free Trade Area done at Cha-am, Phetchaburi, Thailand on 27 February 2009
 
 **FOB** or **FOB value** means the free on board value (determined in accordance with [Schedule 4](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7040081) of the Act) of imported goods, including the cost of transport to the port or site of final shipment abroad
 
@@ -3344,18 +3346,30 @@ In this regulation and in [regulations 51ZN to 51ZX](#DLM2683067), unless the co
 
 **producer** means a person who grows, mines, raises, harvests, fishes, traps, hunts, farms, captures, gathers, collects, breeds, extracts, manufactures, processes, or assembles goods
 
-**product specific rule** means a rule in the document entitled *Product Specific Rules of Origin for AANZFTA goods (2022)*, as certified on 9 November 2021 by the chief executive under [clause 4](../../../act/public/2019/58-legislation-act-2019.md#DLM7298602) of Schedule 2 of the Legislation Act 2019 and published by the chief executive on the Customs’ Internet site (to align with the Harmonised System as in force in respect of New Zealand as at 1 January 2022), that specifies that goods used to produce goods have undergone a change in tariff classification or a specific manufacturing or processing operation, or that requires that goods satisfy a regional value content criterion, or that requires any combination of these requirements to be fulfilled
+**product specific rule** means a rule or rules that specify that goods used to produce goods must have undergone a change in tariff classification or a specific manufacturing or processing operation, or that require that goods satisfy a regional value content criterion, and—
 
-**production** means methods of obtaining goods, including, but not limited to, growing, mining, harvesting, farming, raising, breeding, extracting, gathering, collecting, capturing, fishing, trapping, hunting, manufacturing, producing, processing, or assembling goods.
+- (a) in relation to a party to the AANZFTA, in respect of which the Secretary of Foreign Affairs and Trade has not published a notice under [regulation 51ZPA](#LMS1436505) or at any time before the second protocol applies to any party, a rule or rules specified in the document entitled *Product Specific Rules of Origin for AANZFTA goods (2022)*—
+  - (i) as certified by the chief executive as a true copy of the product specific rules set out in *Product Specific Rules of Origin for AANZFTA goods (2022)*; and
+  - (ii) published by the chief executive on the Customs’ internet site:
+- (b) in relation to a party to the AANZFTA, in respect of which the Secretary of Foreign Affairs and Trade has published a notice under [regulation 51ZPA](#LMS1436505), and 180 days after the commencement of the second protocol and subsequently, a rule or rules specified in the document entitled *Chapter 3 Annex 3B, Product Specific Rules*—
+  - (i) as certified by the chief executive as a true copy of *Chapter 3 Annex 3B, Product Specific Rules*; and
+  - (ii) published by the chief executive on the Customs’ internet site
+
+**production** means methods of obtaining goods, including, but not limited to, growing, mining, harvesting, farming, raising, breeding, extracting, gathering, collecting, capturing, fishing, trapping, hunting, manufacturing, producing, processing, or assembling goods
+
+**second protocol** means the Second Protocol signed by New Zealand at Semarang, Indonesia on 21 August 2023, to the Agreement Establishing the ASEAN-Australia-New Zealand Free Trade Area done at Cha-am, Phetchaburi, Thailand on 27 February 2009.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 51ZM: inserted, on 1 January 2010, by [regulation 11](../2009/349-customs-and-excise-rules-of-origin-for-aanzfta-goods-amendment-regulations-2009.md#DLM2552314) of the Customs and Excise (Rules of Origin for AANZFTA Goods) Amendment Regulations 2009 (SR 2009/349).
+- Regulation 51ZM **AANZFTA**: amended, on 21 April 2025, by [regulation 4(1)](../2025/42-customs-and-excise-aanzfta-amendment-regulations-2025.md#LMS1030188) of the Customs and Excise (AANZFTA) Amendment Regulations 2025 (SL 2025/42).
 - Regulation 51ZM **AANZFTA**: amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Regulation 51ZM **CIF** or **CIF value**: amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Regulation 51ZM **first protocol**: inserted, on 21 April 2025, by [regulation 4(2)](../2025/42-customs-and-excise-aanzfta-amendment-regulations-2025.md#LMS1030188) of the Customs and Excise (AANZFTA) Amendment Regulations 2025 (SL 2025/42).
 - Regulation 51ZM **FOB** or **FOB value**: amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Regulation 51ZM **HS Code**: repealed, on 1 January 2011, by [regulation 5](../2010/430-customs-and-excise-rules-of-origin-for-new-zealandhong-kong-china-closer.md#DLM3369644) of the Customs and Excise (Rules of Origin for New Zealand–Hong Kong, China Closer Economic Partnership Agreement Goods) Amendment Regulations 2010 (SR 2010/430).
-- Regulation 51ZM **product specific rule**: replaced, on 1 January 2022, by [regulation 14](../2021/422-customs-and-excise-rules-of-originharmonised-system-and-other-matters-amendment.md#LMS611081) of the Customs and Excise (Rules of Origin—Harmonised System and Other Matters) Amendment Regulations 2021 (SL 2021/422).
+- Regulation 51ZM **product specific rule**: replaced, on 21 April 2025, by [regulation 4(3)](../2025/42-customs-and-excise-aanzfta-amendment-regulations-2025.md#LMS1030188) of the Customs and Excise (AANZFTA) Amendment Regulations 2025 (SL 2025/42).
+- Regulation 51ZM **second protocol**: inserted, on 21 April 2025, by [regulation 4(2)](../2025/42-customs-and-excise-aanzfta-amendment-regulations-2025.md#LMS1030188) of the Customs and Excise (AANZFTA) Amendment Regulations 2025 (SL 2025/42).
 
 </details>
 
@@ -3435,6 +3449,23 @@ Where [regulations 51ZM to 51ZX](#DLM2683027) or the document referred to in the
 
 </details>
 
+<a id="LMS1436505"></a>
+
+#### 51ZPA Notice issued by Secretary of Foreign Affairs and Trade
+
+(1) The Secretary of Foreign Affairs and Trade must, as soon as practicable after New Zealand accepts a party’s ratification of the second protocol, publish a notice on an internet site maintained by or on behalf of the Ministry of Foreign Affairs and Trade and accessible to the public specifying—
+
+- (a) the name of the party; and
+- (b) whether that party has opted to adopt the articles of the second protocol relating to extended accumulation.
+
+(2) Any failure to comply with this regulation does not invalidate the effect of New Zealand’s acceptance of a party’s ratification of the second protocol.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 51ZPA: inserted, on 21 April 2025, by [regulation 5](../2025/42-customs-and-excise-aanzfta-amendment-regulations-2025.md#LMS1030190) of the Customs and Excise (AANZFTA) Amendment Regulations 2025 (SL 2025/42).
+
+</details>
+
 <a id="DLM2683074"></a>
 
 #### 51ZQ Accumulation
@@ -3444,6 +3475,22 @@ For the purposes of [regulation 51ZN](#DLM2683067), originating goods used in an
 <details><summary>Amendment history</summary>
 
 - Regulation 51ZQ: inserted, on 1 January 2010, by [regulation 11](../2009/349-customs-and-excise-rules-of-origin-for-aanzfta-goods-amendment-regulations-2009.md#DLM2552314) of the Customs and Excise (Rules of Origin for AANZFTA Goods) Amendment Regulations 2009 (SR 2009/349).
+
+</details>
+
+<a id="LMS1436508"></a>
+
+#### 51ZQA Extended accumulation
+
+(1) This regulation applies, 180 days after the commencement of the second protocol and subsequently, to every party to the AANZFTA specified in a notice published under [regulation 51ZPA](#LMS1436505) that has opted to adopt the articles of the second protocol relating to extended accumulation (*see* Article 6.2 of Chapter 3 of the second protocol).
+
+(2) Production undertaken on, or value added to, a non-originating material in 1 or more participating parties contributes towards the originating content of a good or material for the purpose of determining the origin of a good or material finished in a participating party, regardless of whether that production or value was sufficient to confer originating status to the material itself.
+
+(3) In this regulation **participating party** means every party to AANZFTA to whom this regulation applies.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 51ZQA: inserted, on 21 April 2025, by [regulation 6](../2025/42-customs-and-excise-aanzfta-amendment-regulations-2025.md#LMS1030193) of the Customs and Excise (AANZFTA) Amendment Regulations 2025 (SL 2025/42).
 
 </details>
 
@@ -3550,18 +3597,20 @@ An indirect material must be treated as an originating material without regard t
 
 <a id="DLM2683081"></a>
 
-#### 51ZX Direct consignment
+#### 51ZX Direct consignment, transit, or transhipment
 
 Goods will retain their originating status as determined under [regulation 51ZN](#DLM2683067) only if—
 
 - (a) the goods have been transported to New Zealand without passing through any non-party; or
 - (b) where goods have transited through a non-party—
   - (i) the goods have not undergone subsequent production or any other operation outside the territory of a party other than unloading, reloading, storing, or any other operations necessary to preserve them in good condition or to transport them to New Zealand; and
-  - (ii) the goods have not entered the commerce of a non-party.
+  - (ii) the goods have not entered the commerce of a non-party or free circulation in that party, as described in Article 14 of Chapter 3 of the second protocol.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 51ZX: inserted, on 1 January 2010, by [regulation 11](../2009/349-customs-and-excise-rules-of-origin-for-aanzfta-goods-amendment-regulations-2009.md#DLM2552314) of the Customs and Excise (Rules of Origin for AANZFTA Goods) Amendment Regulations 2009 (SR 2009/349).
+- Regulation 51ZX heading: amended, on 21 April 2025, by [regulation 7(1)](../2025/42-customs-and-excise-aanzfta-amendment-regulations-2025.md#LMS1030194) of the Customs and Excise (AANZFTA) Amendment Regulations 2025 (SL 2025/42).
+- Regulation 51ZX(b)(ii): amended, on 21 April 2025, by [regulation 7(2)](../2025/42-customs-and-excise-aanzfta-amendment-regulations-2025.md#LMS1030194) of the Customs and Excise (AANZFTA) Amendment Regulations 2025 (SL 2025/42).
 
 </details>
 
@@ -6921,6 +6970,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Customs and Excise (AANZFTA) Amendment Regulations 2025](../2025/42-customs-and-excise-aanzfta-amendment-regulations-2025.md#LMS1030174) (SL 2025/42)
 
 [Customs and Excise (Fees) Amendment Regulations 2024](../2024/122-customs-and-excise-fees-amendment-regulations-2024.md#LMS964303) (SL 2024/122)
 
