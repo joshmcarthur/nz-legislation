@@ -10,9 +10,9 @@ gazetted: "2022-03-17"
 
 # Waste Minimisation (Plastic and Related Products) Regulations 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/69-waste-minimisation-plastic-and-related-products-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/69-waste-minimisation-plastic-and-related-products-regulations-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/69-waste-minimisation-plastic-and-related-products-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/69/en/2023-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/69-waste-minimisation-plastic-and-related-products-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/69-waste-minimisation-plastic-and-related-products-regulations-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/69-waste-minimisation-plastic-and-related-products-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/69/en/2025-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2023
+**Version as at:** 1 May 2025
 
 Cindy Kiro, Governor-General
 
@@ -295,7 +295,7 @@ In this Part, **Amendment Regulations** means the [Waste Minimisation (Plastic a
 
 #### 4 Transition period for sale of certain plastic produce labels
 
-(1) This clause applies during the period commencing on 1 July 2023 and ending on 1 July 2025.
+(1) This clause applies during the period commencing on 1 July 2023 and ending at the close of 30 June 2028.
 
 (2) [Regulation 6(b)](#LMS865928) (as inserted by [regulation 6](312-waste-minimisation-plastic-and-related-products-amendment-regulations-2022.md#LMS787539) of the Amendment Regulations) does not apply to plastic produce labels that are used, or intended for use, on imported fruit and vegetables.
 
@@ -304,6 +304,7 @@ In this Part, **Amendment Regulations** means the [Waste Minimisation (Plastic a
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 4: inserted, on 1 July 2023, by [regulation 7](312-waste-minimisation-plastic-and-related-products-amendment-regulations-2022.md#LMS787540) of the Waste Minimisation (Plastic and Related Products) Amendment Regulations 2022 (SL 2022/312).
+- Schedule 1 clause 4(1): amended, on 1 May 2025, by [regulation 4](../2025/51-waste-minimisation-plastic-and-related-products-amendment-regulations-2025.md#LMS1030220) of the Waste Minimisation (Plastic and Related Products) Amendment Regulations 2025 (SL 2025/51).
 
 </details>
 
@@ -330,5 +331,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Waste Minimisation (Plastic and Related Products) Amendment Regulations 2025](../2025/51-waste-minimisation-plastic-and-related-products-amendment-regulations-2025.md#LMS1030214) (SL 2025/51)
 
 [Waste Minimisation (Plastic and Related Products) Amendment Regulations 2022](312-waste-minimisation-plastic-and-related-products-amendment-regulations-2022.md#LMS787514) (SL 2022/312)
