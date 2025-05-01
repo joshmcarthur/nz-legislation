@@ -10,9 +10,9 @@ gazetted: "2002-03-28"
 
 # Civil Aviation (Safety and Security) Levies Order 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/84-civil-aviation-safety-levies-order-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/84-civil-aviation-safety-levies-order-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/84-civil-aviation-safety-levies-order-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/84/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/84-civil-aviation-safety-levies-order-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/84-civil-aviation-safety-levies-order-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/84-civil-aviation-safety-levies-order-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/84/en/2025-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 April 2025
+**Version as at:** 1 May 2025
 
 **Former title:** Civil Aviation (Safety) Levies Order 2002
 
@@ -619,8 +619,8 @@ where—
 - (b) a member of the crew of an aircraft being carried on an aircraft departing from, or transiting through, New Zealand solely for the purposes of positioning the crew member to carry out the crew member’s duties as an employee of an international operator:
 - (c) a child under the age of 2 years:
 - (d) a passenger travelling on an aircraft used for the purposes of the New Zealand Defence Force:
-- (e) a passenger travelling on any aircraft being used specifically for the military, diplomatic, or ceremonial purposes of any Government:
-- (f) a passenger on an aircraft departing from an international airport to which [section 7](../../../act/public/2014/3-airports-cost-recovery-for-processing-of-international-travellers-act-2014.md#DLM3186548) of the Airports (Cost Recovery for Processing of International Travellers) Act 2014 applies.
+- (e) a passenger travelling on any aircraft being used specifically for the military, diplomatic, or ceremonial purposes of any Government.
+- (f) *\[Revoked\]*
 
 (6) In this clause and [clause 10H](#LMS228418), **international operator** means a person who operates an aircraft in respect of journeys—
 
@@ -634,6 +634,7 @@ where—
 - Clause 10G: inserted, on 1 July 2019, by [clause 6](../2019/108-civil-aviation-safety-and-security-levies-amendment-order-2019.md#LMS181686) of the Civil Aviation (Safety and Security) Levies Amendment Order 2019 (LI 2019/108).
 - Clause 10G(1): amended, on 5 April 2025, by [section 486](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Clause 10G(3): replaced, on 1 November 2021, by [clause 5](../2021/339-civil-aviation-safety-and-security-levies-amendment-order-2021.md#LMS553679) of the Civil Aviation (Safety and Security) Levies Amendment Order 2021 (LI 2021/339).
+- Clause 10G(5)(f): revoked, on 1 May 2025, by [clause 4](../2025/48-civil-aviation-safety-and-security-levies-amendment-order-2025.md#LMS1029108) of the Civil Aviation (Safety and Security) Levies Amendment Order 2025 (SL 2025/48).
 
 </details>
 
@@ -917,6 +918,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Civil Aviation (Safety and Security) Levies Amendment Order 2025](../2025/48-civil-aviation-safety-and-security-levies-amendment-order-2025.md#LMS1029102) (SL 2025/48)
 
 Civil Aviation Act 2023 (2023 No 10): [section 486](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS50163)
 
