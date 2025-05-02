@@ -10,9 +10,9 @@ gazetted: "2015-11-12"
 
 # Passport (Fees) Regulations 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/264-passport-fees-regulations-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/264-passport-fees-regulations-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/264-passport-fees-regulations-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/264/en/2022-05-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/264-passport-fees-regulations-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/264-passport-fees-regulations-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/264-passport-fees-regulations-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/264/en/2025-05-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 May 2022
+**Version as at:** 2 May 2025
 
 Jerry Mateparae, Governor-General
 
@@ -71,17 +71,13 @@ In these regulations, unless the context otherwise requires,—
 
 #### 3A Periods to which fees relate
 
-The fees prescribed in the tables in the [Schedule](#DLM6638979) apply to the following periods:
-
-- (a) the fees set out in the third column apply to applications lodged in the period beginning on 25 May 2022 and ending on 24 May 2023:
-- (b) the fees set out in the fourth column apply to applications lodged in the period beginning on 25 May 2023 and ending on 24 May 2024:
-- (c) the fees set out in the fifth column apply to applications lodged on and from 25 May 2024.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 3A: inserted, on 25 May 2022, by [regulation 4](../2022/144-passport-fees-amendment-regulations-2022.md#LMS691980) of the Passport (Fees) Amendment Regulations 2022 (SL 2022/144).
+- Regulation 3A: revoked, on 2 May 2025, by [regulation 4](../2025/75-passport-fees-amendment-regulations-2025.md#LMS1033331) of the Passport (Fees) Amendment Regulations 2025 (SL 2025/75).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM6638972"></a>
 
@@ -169,11 +165,11 @@ The [Passport (Fees) Regulations 1996](https://github.com/joshmcarthur/nz-legisl
 
 ## Schedule Fees
 
-[rr 3A](#LMS697516), [4](#DLM6638972), [5](#DLM6638973)
+[rr 4](#DLM6638972), [5](#DLM6638973)
 
 <details><summary>Amendment history</summary>
 
-- Schedule: replaced, on 25 May 2022, by [regulation 5](../2022/144-passport-fees-amendment-regulations-2022.md#LMS691981) of the Passport (Fees) Amendment Regulations 2022 (SL 2022/144).
+- Schedule: replaced, on 2 May 2025, by [regulation 5](../2025/75-passport-fees-amendment-regulations-2025.md#LMS1033332) of the Passport (Fees) Amendment Regulations 2025 (SL 2025/75).
 
 </details>
 
@@ -183,14 +179,14 @@ The [Passport (Fees) Regulations 1996](https://github.com/joshmcarthur/nz-legisl
 
 <details><summary>Amendment history</summary>
 
-- Schedule Part 1: replaced, on 25 May 2022, by [regulation 5](../2022/144-passport-fees-amendment-regulations-2022.md#LMS691981) of the Passport (Fees) Amendment Regulations 2022 (SL 2022/144).
+- Schedule Part 1: replaced, on 2 May 2025, by [regulation 5](../2025/75-passport-fees-amendment-regulations-2025.md#LMS1033332) of the Passport (Fees) Amendment Regulations 2025 (SL 2025/75).
 
 </details>
 
-| **Item** |  | **Fee ($) (excluding GST) 25 May 2022 to 24 May 2023** | **Fee ($) (excluding GST) 25 May 2023 to 24 May 2024** | **Fee ($) (excluding GST) on and from 25 May 2024** |
-| --- | --- | --- | --- | --- |
-| 1 | For the issue of an adult passport | 173.04 | 179.13 | 186.96 |
-| 2 | For the issue of a child passport | 100.00 | 104.35 | 108.70 |
+| **Item** |  | **Fee ($) (excluding GST)** |
+| --- | --- | --- |
+| 1 | For the issue of an adult passport | 214.78 |
+| 2 | For the issue of a child passport | 125.22 |
 
 <a id="LMS697547"></a>
 
@@ -198,17 +194,17 @@ The [Passport (Fees) Regulations 1996](https://github.com/joshmcarthur/nz-legisl
 
 <details><summary>Amendment history</summary>
 
-- Schedule Part 2: replaced, on 25 May 2022, by [regulation 5](../2022/144-passport-fees-amendment-regulations-2022.md#LMS691981) of the Passport (Fees) Amendment Regulations 2022 (SL 2022/144).
+- Schedule Part 2: replaced, on 2 May 2025, by [regulation 5](../2025/75-passport-fees-amendment-regulations-2025.md#LMS1033332) of the Passport (Fees) Amendment Regulations 2025 (SL 2025/75).
 
 </details>
 
-| **Item** |  | **Fee ($) (excluding GST) 25 May 2022 to 24 May 2023** | **Fee ($) (excluding GST) 25 May 2023 to 24 May 2024** | **Fee ($) (excluding GST) on and from 25 May 2024** |
-| --- | --- | --- | --- | --- |
-| 1 | For the issue of an adult passport (not being an application described in item 3) | 173.04 | 179.13 | 186.96 |
-| 2 | For the issue of a child passport (not being an application described in item 3) | 100.00 | 104.35 | 108.70 |
-| 3 | For the issue of a replacement passport on the surrender, before its expiry, of an emergency travel document | No fee | No fee | No fee |
-| 4 | For the issue of a certificate of identity | 100.00 | 104.35 | 108.70 |
-| 5 | For the issue of a refugee travel document | 100.00 | 104.35 | 108.70 |
+| **Item** |  | **Fee ($) (excluding GST)** |
+| --- | --- | --- |
+| 1 | For the issue of an adult passport (not being an application described in item 3) | 214.78 |
+| 2 | For the issue of a child passport (not being an application described in item 3) | 125.22 |
+| 3 | For the issue of a replacement passport on the surrender, before its expiry, of an emergency travel document | No fee |
+| 4 | For the issue of a certificate of identity | 125.22 |
+| 5 | For the issue of a refugee travel document | 125.22 |
 
 <a id="LMS697549"></a>
 
@@ -216,15 +212,15 @@ The [Passport (Fees) Regulations 1996](https://github.com/joshmcarthur/nz-legisl
 
 <details><summary>Amendment history</summary>
 
-- Schedule Part 3: replaced, on 25 May 2022, by [regulation 5](../2022/144-passport-fees-amendment-regulations-2022.md#LMS691981) of the Passport (Fees) Amendment Regulations 2022 (SL 2022/144).
+- Schedule Part 3: replaced, on 2 May 2025, by [regulation 5](../2025/75-passport-fees-amendment-regulations-2025.md#LMS1033332) of the Passport (Fees) Amendment Regulations 2025 (SL 2025/75).
 
 </details>
 
-| **Item** |  | **Fee ($) (excluding GST) 25 May 2022 to 24 May 2023** | **Fee ($) (excluding GST) 25 May 2023 to 24 May 2024** | **Fee ($) (excluding GST) on and from 25 May 2024** |
-| --- | --- | --- | --- | --- |
-| 1 | For the issue of an adult passport (not being an application described in item 3) | 253.00 | 263.00 | 273.00 |
-| 2 | For the issue of a child passport (not being an application described in item 3) | 148.00 | 154.00 | 160.00 |
-| 3 | For the issue of a replacement passport on the surrender, before its expiry, of an emergency travel document | No fee | No fee | No fee |
+| **Item** |  | **Fee ($) (excluding GST)** |
+| --- | --- | --- |
+| 1 | For the issue of an adult passport (not being an application described in item 3) | 314.00 |
+| 2 | For the issue of a child passport (not being an application described in item 3) | 184.00 |
+| 3 | For the issue of a replacement passport on the surrender, before its expiry, of an emergency travel document | No fee |
 
 <a id="LMS697551"></a>
 
@@ -232,14 +228,14 @@ The [Passport (Fees) Regulations 1996](https://github.com/joshmcarthur/nz-legisl
 
 <details><summary>Amendment history</summary>
 
-- Schedule Part 4: replaced, on 25 May 2022, by [regulation 5](../2022/144-passport-fees-amendment-regulations-2022.md#LMS691981) of the Passport (Fees) Amendment Regulations 2022 (SL 2022/144).
+- Schedule Part 4: replaced, on 2 May 2025, by [regulation 5](../2025/75-passport-fees-amendment-regulations-2025.md#LMS1033332) of the Passport (Fees) Amendment Regulations 2025 (SL 2025/75).
 
 </details>
 
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
-| **Item** |  | **Fee ($) (excluding GST) 25 May 2022 to 24 May 2023** | **Fee ($) (excluding GST) 25 May 2023 to 24 May 2024** | **Fee ($) (excluding GST) on and from 25 May 2024** |
-| 1 | For the issue of an emergency travel document | 551.00 | 573.00 | 596.00 |
+|  |  |  |
+| --- | --- | --- |
+| **Item** |  | **Fee ($) (excluding GST)** |
+| 1 | For the issue of an emergency travel document | 685.00 |
 
 <a id="LMS697553"></a>
 
@@ -247,22 +243,22 @@ The [Passport (Fees) Regulations 1996](https://github.com/joshmcarthur/nz-legisl
 
 <details><summary>Amendment history</summary>
 
-- Schedule Part 5: replaced, on 25 May 2022, by [regulation 5](../2022/144-passport-fees-amendment-regulations-2022.md#LMS691981) of the Passport (Fees) Amendment Regulations 2022 (SL 2022/144).
+- Schedule Part 5: replaced, on 2 May 2025, by [regulation 5](../2025/75-passport-fees-amendment-regulations-2025.md#LMS1033332) of the Passport (Fees) Amendment Regulations 2025 (SL 2025/75).
 
 </details>
 
-| **Item** |  |  | **Fee ($) (excluding GST) 25 May 2022 to 24 May 2023** | **Fee ($) (excluding GST) 25 May 2023 to 24 May 2024** | **Fee ($) (excluding GST) on and from 25 May 2024** |
-| --- | --- | --- | --- | --- | --- |
-| 1 | **Priority fee** |  |  |  |  |
-|  | For— |  |  |  |  |
-|  | (a) | an application for the issue of a passport or certificate of identity being lodged in a passports office in New Zealand: | 173.04 | 179.13 | 186.96 |
-|  | (b) | an application for the issue of a passport being lodged in a passports office in London or Sydney | 253.00 | 263.00 | 273.00 |
-| 2 | **Callout fee** |  |  |  |  |
-|  | For— |  |  |  |  |
-|  | (a) | an application for the issue of a passport or certificate of identity being lodged in a passports office in New Zealand: | 527.83 | 548.70 | 570.43 |
-|  | (b) | an application for the issue of a passport being lodged in a passports office in London or Sydney | 717.00 | 746.00 | 776.00 |
-| 3 | **Handling fee** |  |  |  |  |
-|  | For a New Zealand overseas mission to forward an application for a passport to a passports office in New Zealand, London, or Sydney |  | 52.00 | 54.00 | 56.00 |
+| **Item** |  |  | **Fee ($) (excluding GST)** |
+| --- | --- | --- | --- |
+| 1 | **Priority fee** |  |  |
+|  | For— |  |  |
+|  | (a) | an application for the issue of a passport or certificate of identity being lodged in a passports office in New Zealand or online: | 214.78 |
+|  | (b) | an application for the issue of a passport being lodged in a passports office in London or Sydney | 314.00 |
+| 2 | **Callout fee** |  |  |
+|  | For— |  |  |
+|  | (a) | an application for the issue of a passport or certificate of identity being lodged in a passports office in New Zealand: | 655.65 |
+|  | (b) | an application for the issue of a passport being lodged in a passports office in London or Sydney | 892.00 |
+| 3 | **Handling fee** |  |  |
+|  | For a New Zealand overseas mission to forward an application for a passport to a passports office in New Zealand, London, or Sydney |  | 64.00 |
 
 Michael Webster,<br>Clerk of the Executive Council.
 
@@ -288,6 +284,4 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-[Passport (Fees) Amendment Regulations 2022](../2022/144-passport-fees-amendment-regulations-2022.md#LMS691973) (SL 2022/144)
-
-[Passport (Fees) Amendment Regulations 2019](../2019/9-passport-fees-amendment-regulations-2019.md#LMS135968) (LI 2019/9)
+[Passport (Fees) Amendment Regulations 2025](../2025/75-passport-fees-amendment-regulations-2025.md#LMS1033325) (SL 2025/75)
