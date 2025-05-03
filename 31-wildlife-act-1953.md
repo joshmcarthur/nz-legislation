@@ -9,9 +9,9 @@ assent: "1953-10-30"
 
 # Wildlife Act 1953
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/31-wildlife-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/31-wildlife-act-1953.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1953/31-wildlife-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/31/en/2022-05-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/31-wildlife-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/31-wildlife-act-1953.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1953/31-wildlife-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/31/en/2025-05-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 May 2022
+**Version as at:** 3 May 2025
 
 **Assent:** 31 October 1953
 
@@ -4221,6 +4221,10 @@ Silvereye (*Zosterops lateralis*)
 
 </details>
 
+**Northland Fish and Game Region**
+
+- (aaa) Mangakahia (Whangārei): 359 ha, more or less, being Sections 6–8 and 16 Block XI Mangakahia SD, and Lot 1 DP 64375, Lot 2 DP 497257, Lots 2 and 3 DP 40927, Pt Lot 1 DP 208325, and Pt Lot 1 DP 45308 North Auckland Land District:
+
 **Eastern Fish and Game Region**
 
 - (a) Equine and Cropp Farms (Rotoma): 283 ha, more or less, being Pt Section 2 Blk I Rotoma SD (SO 17091) and Lot 5 DPS 34925; and 316 ha, more or less, being Secs 17 (SO 17091), 22 and 23 (SO 49960) Blk I Rotoma SD:
@@ -4241,6 +4245,7 @@ Silvereye (*Zosterops lateralis*)
 
 - (i) Rathmoy (Hunterville): (a) 1531 ha, more or less, being Certificates of Title WN40B/749, WN40B/748, WN52D/111, WN432/197, WN40C/405, WN538/44, WN538/45, WN538/46, WN5D/245, WN5D/244, WN257/17, WN33D/15, WN319/55, WN188/149, WN538/43, WN50D/387, WN441/119, and WN264/131, and Pt Lot 1 DP 5613, Lot 2 DP 326478, and Lots 90–99 DP 297; and (b) adjoining land 64 ha, more or less, being Sections 125–128 Blk VII Ongo SD and Pt Lot 3 DP 2689; and (c) adjoining land 21 ha, more or less, being Pt Lot 8A DP 309, Pt Lot 2 DP 2689, and Section 102 Blk VII Ongo SD:
 - (j) Te Para Hut (Taihape): 128 ha, more or less, being Lots 1 and 2 DP 58801 Block VI Hautapu SD:
+- (ja) Lagoon Hill (southern Wairarapa): 653 ha, more or less, being Lots 1 and 4 DP 579663 Wellington Land District:
 - (k) Papanui (Wellington): 302 ha, more or less, being Lot 3 DP 423315:
 
 **Nelson/Marlborough Fish and Game Region**
@@ -4254,6 +4259,7 @@ Silvereye (*Zosterops lateralis*)
 **Central South Island Fish and Game Region**
 
 - (m) Craigmore (Timaru): 1291 ha, more or less, being Lots 1–3 DP 14945, Section 3 SO 18577, and Lots 1 and 2 DP 315289:
+- (ma) Grange Hill (Timaru): 2481 ha, more or less, being the area covered by Certificates of Title CB24B/742, CB24B/723, CB20B/632, and CB529/225 Canterbury Land District:
 - (n) Pinegrove (Timaru): 65 ha, more or less, being Lot 2 DP 437900 and Lot 2 DP 321973:
 - (o) Waituna (Waimate): 1044 ha, more or less, being the land covered by Titles 330672, 656084, 749455, 749453, CB37C/1038, CB23K/728-729, and CB774/85; and the land covered by Titles 305507 and 330671:
 
@@ -4263,10 +4269,14 @@ Silvereye (*Zosterops lateralis*)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3 Part 2 paragraph (aaa) heading: inserted, on 3 May 2025, by [clause 5(1)](../../../secondary-legislation/pco-drafted/2025/22-wildlife-order-2025.md#LMS1025521) of the Wildlife Order 2025 (SL 2025/22).
+- Schedule 3 Part 2 paragraph (aaa): inserted, on 3 May 2025, by [clause 5(1)](../../../secondary-legislation/pco-drafted/2025/22-wildlife-order-2025.md#LMS1025521) of the Wildlife Order 2025 (SL 2025/22).
 - Schedule 3 Part 2 paragraph (ha): inserted, on 6 May 2022, by [clause 5(1)](../../../secondary-legislation/pco-drafted/2022/122-wildlife-order-2022.md#LMS675894) of the Wildlife Order 2022 (SL 2022/122).
 - Schedule 3 Part 2 paragraph (hb): inserted, on 6 May 2022, by [clause 5(1)](../../../secondary-legislation/pco-drafted/2022/122-wildlife-order-2022.md#LMS675894) of the Wildlife Order 2022 (SL 2022/122).
+- Schedule 3 Part 2 paragraph (ja): inserted, on 3 May 2025, by [clause 5(2)](../../../secondary-legislation/pco-drafted/2025/22-wildlife-order-2025.md#LMS1025521) of the Wildlife Order 2025 (SL 2025/22).
 - Schedule 3 Part 2 paragraph (ka) heading: inserted, on 6 May 2022, by [clause 5(2)](../../../secondary-legislation/pco-drafted/2022/122-wildlife-order-2022.md#LMS675894) of the Wildlife Order 2022 (SL 2022/122).
 - Schedule 3 Part 2 paragraph (ka): inserted, on 6 May 2022, by [clause 5(2)](../../../secondary-legislation/pco-drafted/2022/122-wildlife-order-2022.md#LMS675894) of the Wildlife Order 2022 (SL 2022/122).
+- Schedule 3 Part 2 paragraph (ma): inserted, on 3 May 2025, by [clause 5(3)](../../../secondary-legislation/pco-drafted/2025/22-wildlife-order-2025.md#LMS1025521) of the Wildlife Order 2025 (SL 2025/22).
 
 </details>
 
@@ -4932,6 +4942,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Wildlife Order 2025](../../../secondary-legislation/pco-drafted/2025/22-wildlife-order-2025.md#LMS1025513) (SL 2025/22)
 
 [Wildlife Order 2022](../../../secondary-legislation/pco-drafted/2022/122-wildlife-order-2022.md#LMS675886) (SL 2022/122)
 
