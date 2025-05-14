@@ -9,9 +9,9 @@ assent: "2020-08-06"
 
 # Public Service Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/40-public-service-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/40-public-service-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/40-public-service-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/40/en/2024-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/40-public-service-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/40-public-service-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/40-public-service-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/40/en/2025-05-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 December 2024
+**Version as at:** 14 May 2025
 
 **Assent:** 6 August 2020
 
@@ -1531,7 +1531,7 @@ In [sections 82 to 83B](#LMS268149),—
 
 (3) The Commissioner’s responsibility under subsection (1)—
 
-- (a) includes, without limiting that subsection, responsibility for acknowledging receipt of and giving notice of the claim, forming a view on whether the claim is arguable, conducting the pay equity bargaining process, and settling a pay equity claim; but
+- (a) includes, without limiting that subsection, responsibility for acknowledging receipt of and giving notice of the claim, forming views on whether the claim meets all requirements set out in [section 13E](../1972/118-equal-pay-act-1972.md#LMS427250) of the Equal Pay Act 1972 and on whether the claim has merit, conducting the pay equity bargaining process, and settling a pay equity claim; but
 - (b) does not include responsibility for the following, unless the Commissioner thinks it appropriate to continue the Commissioner’s responsibility during that time:
   - (i) attendance in mediation under the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316) in relation to the claim or any aspect of the claim; or
   - (ii) participation in any facilitation of bargaining or participation in relation to any application lodged in the Employment Relations Authority or filed in a tribunal or a court in relation to the claim or any aspect of the claim.
@@ -1546,6 +1546,7 @@ In [sections 82 to 83B](#LMS268149),—
 <details><summary>Amendment history</summary>
 
 - Section 82: replaced, on 6 November 2020, by [section 30](45-equal-pay-amendment-act-2020.md#LMS378244) of the Equal Pay Amendment Act 2020 (2020 No 45).
+- Section 82(3)(a): amended, on 14 May 2025, by [section 54](../2025/21-equal-pay-amendment-act-2025.md#LMS1436476) of the Equal Pay Amendment Act 2025 (2025 No 21).
 
 </details>
 
@@ -1573,11 +1574,12 @@ In [sections 82 to 83B](#LMS268149),—
 
 #### 83A Commissioner to enter negotiations in consultation with affected department or interdepartmental venture
 
-When the Commissioner enters into the pay equity bargaining process under [sections 13ZC to 13ZZE](../1972/118-equal-pay-act-1972.md#LMS427317) of the Equal Pay Act 1972, the Commissioner must do so in consultation with the chief executive or board of each affected department or interdepartmental venture.
+When the Commissioner enters into the pay equity bargaining process under [sections 13ZC to 13ZZC](../1972/118-equal-pay-act-1972.md#LMS427317) of the Equal Pay Act 1972, the Commissioner must do so in consultation with the chief executive or board of each affected department or interdepartmental venture.
 
 <details><summary>Amendment history</summary>
 
 - Section 83A: inserted, on 6 November 2020, by [section 30](45-equal-pay-amendment-act-2020.md#LMS378244) of the Equal Pay Amendment Act 2020 (2020 No 45).
+- Section 83A: amended, on 14 May 2025, by [section 55](../2025/21-equal-pay-amendment-act-2025.md#LMS1436477) of the Equal Pay Amendment Act 2025 (2025 No 21).
 
 </details>
 
@@ -4137,6 +4139,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Equal Pay Amendment Act 2025 (2025 No 21): [sections 54](../2025/21-equal-pay-amendment-act-2025.md#LMS1436476), [55](../2025/21-equal-pay-amendment-act-2025.md#LMS1436477)
 
 Public Service (Chief Executive for School Property) Order 2024 (SL 2024/226): [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/226-public-service-chief-executive-for-school-property-order-2024.md)
 
