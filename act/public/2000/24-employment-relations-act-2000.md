@@ -9,9 +9,9 @@ assent: "2000-08-19"
 
 # Employment Relations Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2025-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2025-05-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 March 2025
+**Version as at:** 14 May 2025
 
 **Assent:** 19 August 2000
 
@@ -1061,8 +1061,8 @@ The object of this Part is—
   - (i) bargaining for, or being a party to, a collective agreement; or
   - (ii) including rates of wages or salary in a collective agreement; or
 - (b) disagreement about including a bargaining fee clause under [Part 6B](#DLM59913) in a collective agreement; or
-- (c) the existence of an unsettled pay equity claim between an employer and a claimant under the [Equal Pay Act 1972](../1972/118-equal-pay-act-1972.md#DLM407769); or
-- (d) the existence of a requirement to review a pay equity claim settlement under the [Equal Pay Act 1972](../1972/118-equal-pay-act-1972.md#DLM407769).
+- (c) the existence of an unsettled pay equity claim between an employer and a claimant under the [Equal Pay Act 1972](../1972/118-equal-pay-act-1972.md#DLM407769).
+- (d) *\[Repealed\]*
 - (e) *\[Repealed\]*
 
 (3) For the purposes of subsection (1), opposition to concluding a multi-employer collective agreement is a genuine reason not to conclude a collective agreement if that opposition is based on reasonable grounds.
@@ -1075,7 +1075,7 @@ The object of this Part is—
 
 - Section 33: replaced, on 6 May 2019, by [section 14](../2018/53-employment-relations-amendment-act-2018.md#LMS8134) of the Employment Relations Amendment Act 2018 (2018 No 53).
 - Section 33(2)(c): inserted, on 6 November 2020, by [section 33](../2020/45-equal-pay-amendment-act-2020.md#LMS86563) of the Equal Pay Amendment Act 2020 (2020 No 45).
-- Section 33(2)(d): inserted, on 6 November 2020, by [section 33](../2020/45-equal-pay-amendment-act-2020.md#LMS86563) of the Equal Pay Amendment Act 2020 (2020 No 45).
+- Section 33(2)(d): repealed, on 14 May 2025, by [section 51](../2025/21-equal-pay-amendment-act-2025.md#LMS1436472) of the Equal Pay Amendment Act 2025 (2025 No 21).
 - Section 33(2)(e): repealed, on 20 December 2023, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/65-fair-pay-agreements-act-repeal-act-2023.md) of the Fair Pay Agreements Act Repeal Act 2023 (2023 No 65).
 
 </details>
@@ -8684,13 +8684,17 @@ If a matter before the Authority relates principally to an alleged breach of emp
 - (qc) determining whether an employer has complied with [section 30D](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM6808508) of the Parental Leave and Employment Protection Act 1987:
 - (qd) all matters arising under the [Equal Pay Act 1972](../1972/118-equal-pay-act-1972.md#DLM407769) and, in particular,—
   - (i) determining equal pay claims and unlawful discrimination claims:
-  - (ii) determining disputes as to whether a pay equity claim is arguable:
-  - (iii) determining disputes as to whether work is comparable work for the purpose of assessing a pay equity claim:
-  - (iv) determining disputes as to whether work is in fact undervalued:
-  - (v) fixing remuneration that is consistent with pay equity under that Act:
+  - (ia) determining whether a pay equity claim meets all requirements set out in [section 13E](../1972/118-equal-pay-act-1972.md#LMS427250) of that Act (*see* [section 13ZY(1)(a), (b), and (c)(i)](../1972/118-equal-pay-act-1972.md#LMS427374) of that Act):
+  - (ib) determining whether an employee’s work is the same as, or substantially similar to, work that is the subject of a pay equity claim raised by a union with the employee’s employer, for the purposes of determining whether or not the employee is, or is to be, covered by the claim (*see* [section 13ZY(1)(d)](../1972/118-equal-pay-act-1972.md#LMS427374) of that Act):
+  - (ii) determining disputes as to whether a pay equity claim has merit (*see* [section 13ZY(1)(e)](../1972/118-equal-pay-act-1972.md#LMS427374) of that Act):
+  - (iii) determining whether 1 or more comparators selected for use in assessing a pay equity claim are appropriate comparators or whether 1 or more appropriate comparators are available for selection (*see* [section 13ZY(1)(g) and (h)](../1972/118-equal-pay-act-1972.md#LMS427374) of that Act):
+  - (iiia) determining, in relation to a decision by an employer under [section 13ZEB](../1972/118-equal-pay-act-1972.md#LMS1440052) of that Act, whether all employees covered by a pay equity claim raised by 1 or more unions perform work that is the same or substantially similar (*see* [section 13ZY(1)(c)(ii)](../1972/118-equal-pay-act-1972.md#LMS427374) of that Act):
+  - (iv) determining disputes as to whether work is in fact undervalued (*see* [section 13ZY(1)(f)](../1972/118-equal-pay-act-1972.md#LMS427374) of that Act):
+  - (v) fixing remuneration that is consistent with pay equity under that Act and specifying 3 annual phases of equal amounts or proportions (starting at the date of the pay equity claim settlement) by which the remuneration will be increased (*see* [section 13ZY(1)(i) and (6)](../1972/118-equal-pay-act-1972.md#LMS427374) of that Act):
+  - (va) determining whether remuneration agreed by the parties to a pay equity claim is to be increased to the agreed level in phases and, if so, the particulars of those phases (*see* [section 13ZY(1)(j)](../1972/118-equal-pay-act-1972.md#LMS427374) of that Act):
   - (vi) determining whether the terms and conditions of employment in an employee’s employment agreement are more or less favourable than the terms and conditions of employment in a pay equity claim settlement for the purposes of [section 13ZM](../1972/118-equal-pay-act-1972.md#LMS427344) of that Act:
-  - (vii) determining whether to provide for recovery of an amount of remuneration for past work, and the amount to provide, under [section 13ZZD](../1972/118-equal-pay-act-1972.md#LMS427385) of that Act:
-  - (viii) determining the applicable start date for the purposes of [section 13ZZE](../1972/118-equal-pay-act-1972.md#LMS427390) of that Act:
+  - (vii) *\[Repealed\]*
+  - (viii) *\[Repealed\]*
 - (qe) *\[Repealed\]*
 - (r) any other action (being an action that is not directly within the jurisdiction of the court) arising from or related to the employment relationship or related to the interpretation of this Act (other than an action founded on tort):
 - (s) determinations under such other powers and functions as are conferred on it by this or any other Act.
@@ -8729,6 +8733,16 @@ If a matter before the Authority relates principally to an alleged breach of emp
 - Section 161(1)(qb): inserted, on 13 September 2014, by [section 249](../2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
 - Section 161(1)(qc): inserted, on 1 April 2016, by [section 83](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553895) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section 161(1)(qd): inserted, on 6 November 2020, by [section 33](../2020/45-equal-pay-amendment-act-2020.md#LMS86563) of the Equal Pay Amendment Act 2020 (2020 No 45).
+- Section 161(1)(qd)(ia): inserted, on 14 May 2025, by [section 52(1)](../2025/21-equal-pay-amendment-act-2025.md#LMS1436473) of the Equal Pay Amendment Act 2025 (2025 No 21).
+- Section 161(1)(qd)(ib): inserted, on 14 May 2025, by [section 52(1)](../2025/21-equal-pay-amendment-act-2025.md#LMS1436473) of the Equal Pay Amendment Act 2025 (2025 No 21).
+- Section 161(1)(qd)(ii): amended, on 14 May 2025, by [section 52(2)](../2025/21-equal-pay-amendment-act-2025.md#LMS1436473) of the Equal Pay Amendment Act 2025 (2025 No 21).
+- Section 161(1)(qd)(iii): replaced, on 14 May 2025, by [section 52(3)](../2025/21-equal-pay-amendment-act-2025.md#LMS1436473) of the Equal Pay Amendment Act 2025 (2025 No 21).
+- Section 161(1)(qd)(iiia): inserted, on 14 May 2025, by [section 52(3)](../2025/21-equal-pay-amendment-act-2025.md#LMS1436473) of the Equal Pay Amendment Act 2025 (2025 No 21).
+- Section 161(1)(qd)(iv): amended, on 14 May 2025, by [section 52(4)](../2025/21-equal-pay-amendment-act-2025.md#LMS1436473) of the Equal Pay Amendment Act 2025 (2025 No 21).
+- Section 161(1)(qd)(v): amended, on 14 May 2025, by [section 52(5)](../2025/21-equal-pay-amendment-act-2025.md#LMS1436473) of the Equal Pay Amendment Act 2025 (2025 No 21).
+- Section 161(1)(qd)(va): inserted, on 14 May 2025, by [section 52(6)](../2025/21-equal-pay-amendment-act-2025.md#LMS1436473) of the Equal Pay Amendment Act 2025 (2025 No 21).
+- Section 161(1)(qd)(vii): repealed, on 14 May 2025, by [section 52(7)](../2025/21-equal-pay-amendment-act-2025.md#LMS1436473) of the Equal Pay Amendment Act 2025 (2025 No 21).
+- Section 161(1)(qd)(viii): repealed, on 14 May 2025, by [section 52(7)](../2025/21-equal-pay-amendment-act-2025.md#LMS1436473) of the Equal Pay Amendment Act 2025 (2025 No 21).
 - Section 161(1)(qe): repealed, on 20 December 2023, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/65-fair-pay-agreements-act-repeal-act-2023.md) of the Fair Pay Agreements Act Repeal Act 2023 (2023 No 65).
 - Section 161(2): amended, on 6 November 2020, by [section 33](../2020/45-equal-pay-amendment-act-2020.md#LMS86563) of the Equal Pay Amendment Act 2020 (2020 No 45).
 - Section 161(2): amended, on 12 December 2018, by [section 35(2)](../2018/53-employment-relations-amendment-act-2018.md#LMS8163) of the Employment Relations Amendment Act 2018 (2018 No 53).
@@ -14495,6 +14509,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Equal Pay Amendment Act 2025 (2025 No 21): [sections 51](../2025/21-equal-pay-amendment-act-2025.md#LMS1436472), [52](../2025/21-equal-pay-amendment-act-2025.md#LMS1436473)
 
 Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10): [Part 2](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS963937)
 
