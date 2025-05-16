@@ -9,9 +9,9 @@ assent: "1989-07-26"
 
 # Public Finance Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2025-02-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2025-05-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 February 2025
+**Version as at:** 16 May 2025
 
 **Assent:** 26 July 1989
 
@@ -6669,6 +6669,7 @@ This Part is repealed 4 years after the commencement date.
 | Crown Infrastructure Delivery Limited | ✓ | ✓ | ✓ | ✓ |  |
 | Crown Regional Holdings Limited |  | ✓ |  | ✓ |  |
 | Education Payroll Limited | ✓ | ✓ | ✓ | ✓ |  |
+| Ferry Holdings Limited | ✓ | ✓ | ✓ | ✓ |  |
 | Health Benefits Limited | ✓ | ✓ | ✓ | ✓ |  |
 | Kiwi Group Capital Limited |  |  |  |  |  |
 | National Infrastructure Funding and Financing Limited | ✓ | ✓ | ✓ | ✓ |  |
@@ -6690,6 +6691,7 @@ This Part is repealed 4 years after the commencement date.
 - Schedule 4A Crown Regional Holdings Limited: inserted, on 5 August 2021, by [clause 3(2)](../../../secondary-legislation/pco-drafted/2021/177-public-finance-crown-regional-holdings-limited-order-2021.md#LMS511928) of the Public Finance (Crown Regional Holdings Limited) Order 2021 (LI 2021/177).
 - Schedule 4A Education Payroll Limited: inserted, on 5 September 2014, by [clause 3](../../../secondary-legislation/pco-drafted/2014/290-public-finance-education-payroll-limited-order-2014.md#DLM6217003) of the Public Finance (Education Payroll Limited) Order 2014 (LI 2014/290).
 - Schedule 4A Fairway Resolution Limited: repealed, on 11 August 2017, by [clause 3](../../../secondary-legislation/pco-drafted/2017/183-public-finance-fairway-resolution-limited-order-2017.md#DLM7355606) of the Public Finance (Fairway Resolution Limited) Order 2017 (LI 2017/183).
+- Schedule 4A Ferry Holdings Limited: inserted, on 16 May 2025, by [clause 4](../../../secondary-legislation/pco-drafted/2025/77-public-finance-schedule-4a-amendment-order-no-2-2025.md#LMS1426998) of the Public Finance (Schedule 4A) Amendment Order (No 2) 2025 (SL 2025/77).
 - Schedule 4A Kiwi Group Capital Limited: inserted, on 16 December 2022, by [clause 4](../../../secondary-legislation/pco-drafted/2022/333-public-finance-kiwi-group-capital-limited-order-2022.md#LMS791460) of the Public Finance (Kiwi Group Capital Limited) Order 2022 (SL 2022/333).
 - Schedule 4A National Infrastructure Funding and Financing Limited: inserted, on 21 February 2025, by [clause 4(3)](../../../secondary-legislation/pco-drafted/2025/7-public-finance-schedule-4a-amendment-order-2025.md#LMS1025066) of the Public Finance (Schedule 4A) Amendment Order 2025 (SL 2025/7).
 - Schedule 4A New Zealand Green Investment Finance Limited: inserted, on 31 May 2019, by [clause 3](../../../secondary-legislation/pco-drafted/2019/106-public-finance-new-zealand-green-investment-finance-limited-order-2019.md#LMS200644) of the Public Finance (New Zealand Green Investment Finance Limited) Order 2019 (LI 2019/106).
@@ -6881,6 +6883,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Public Finance (Schedule 4A) Amendment Order (No 2) 2025](../../../secondary-legislation/pco-drafted/2025/77-public-finance-schedule-4a-amendment-order-no-2-2025.md#LMS1426992) (SL 2025/77)
 
 [Public Finance (Schedule 4A) Amendment Order 2025](../../../secondary-legislation/pco-drafted/2025/7-public-finance-schedule-4a-amendment-order-2025.md#LMS1025060) (SL 2025/7)
 
