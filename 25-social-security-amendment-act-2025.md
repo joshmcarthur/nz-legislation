@@ -9,7 +9,7 @@ assent: "2025-05-21"
 
 # Social Security Amendment Act 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/25-social-security-amendment-act-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/25-social-security-amendment-act-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/25-social-security-amendment-act-2025.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/25/en/2025-05-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/25-social-security-amendment-act-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/25-social-security-amendment-act-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/25-social-security-amendment-act-2025.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/25/en/2025-05-21B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 21 May 2025
 
@@ -753,7 +753,7 @@ After section 236D, insert:
 > (1) This section applies if, at any time after report job search that is imposed on P has effect,—
 >
 > - (a) P has not met the requirements that apply to P under section 236E(4) (*see also* section 236F(2) and (3)); and
-> - (b) P has satisfied MSD within the reasonable period specified in section 236H(4) that a good and sufficient reason existed as to why P could not meet those requirements.
+> - (b) P has satisfied MSD within the reasonable period specified in section 236F(4) that a good and sufficient reason existed as to why P could not meet those requirements.
 >
 > **MSD must impose replacement sanction**
 >
@@ -909,6 +909,12 @@ After section 236D, insert:
 > **Relationship with other sections**
 >
 > (4) This section is subject to sections 243AAA, 243, 245 to 248, and 320 to 322.
+
+<details><summary>Amendment history</summary>
+
+- Section 19: editorial change made by the PCO, on 20 November 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(iii)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="LMS1014338"></a>
 
