@@ -9,9 +9,9 @@ assent: "2018-09-28"
 
 # Social Security Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/32-social-security-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/32-social-security-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/32-social-security-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/32/en/2025-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/32-social-security-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/32-social-security-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/32-social-security-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/32/en/2025-05-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2025
+**Version as at:** 26 May 2025
 
 **Assent:** 28 September 2018
 
@@ -176,7 +176,7 @@ Every person performing or exercising a duty, function, or power under this Act 
 
 **Factors affecting benefits**
 
-(4) [Part 4](#DLM6783484) contains provisions on factors affecting benefits (for example, insurance, entitlement to overseas pensions, shared care of a dependent child, hospitalisation, being in custody in prison or on remand, and absence from New Zealand—*see* the guide in [section 183](#DLM6783486)).
+(4) [Part 4](#DLM6783484) contains provisions on factors affecting benefits (for example, jobseeker profiles, insurance, entitlement to overseas pensions, shared care of a dependent child, hospitalisation, being in custody in prison or on remand, and absence from New Zealand—*see* the guide in [section 183](#DLM6783486)).
 
 **Enforcement, sanctions, and offences**
 
@@ -209,6 +209,7 @@ Every person performing or exercising a duty, function, or power under this Act 
 
 <details><summary>Amendment history</summary>
 
+- Section 5(4): amended, on 26 May 2025, by [section 4](../2025/25-social-security-amendment-act-2025.md#LMS1014299) of the Social Security Amendment Act 2025 (2025 No 25).
 - Section 5(4): amended, on 1 April 2020, by [section 4](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206289) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
 
 </details>
@@ -328,13 +329,13 @@ The dictionary in [Schedule 2](#DLM6784375) defines terms used in this Act.
 
 (2) [Schedule 12](#DLM6785173) has the following 3 parts:
 
-- (a) Part A lists each provision in the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and—
+- (a) [Part A](#DLM6785174) lists each provision in the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and—
   - (i) indicates the corresponding provision in this Act or the [Residential Care and Disability Support Services Act 2018](33-residential-care-and-disability-support-services-act-2018.md#LMS41457); or
   - (ii) states that the provision has been omitted:
-- (b) Part B lists each provision in the [Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) and—
+- (b) [Part B](#DLM6785176) lists each provision in the [Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) and—
   - (i) indicates the corresponding provision in this Act or the [Artificial Limb Service Act 2018](34-artificial-limb-service-act-2018.md#LMS41744); or
   - (ii) states that the provision has been omitted:
-- (c) Part C lists each provision in this Act and the corresponding provision in those former enactments, or states that the provision is new.
+- (c) [Part C](#DLM6785179) lists each provision in this Act and the corresponding provision in those former enactments, or states that the provision is new.
 
 (3) [Schedule 12](#DLM6785173)—
 
@@ -569,7 +570,7 @@ An applicant for jobseeker support meets the **age requirement** if the applican
 
 (4) P is eligible under this subsection, during the period between the end of one academic year and the start of the next, if P is a full-time student who is aged 16 or 17 years and MSD is satisfied that—
 
-- (a) P has a parental support gap (as defined in [section 52(1)(a), (b), or (c)](#DLM6783210), but not as defined in [section 52(1)(d)](#DLM6783210)); or
+- (a) P has a parental support gap (as defined in [section 52(1)(a), (b), or (c)](#DLM6783210), but not as defined in section 52(1)(d)); or
 - (b) P is in a relationship.
 
 1964 No 136 [s 88C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
@@ -667,8 +668,8 @@ For the purposes of this subpart, MSD may regard a dependent child as being a ch
 
 - (a) the child is being maintained by A and was at any time maintained by A’s spouse or partner; or
 - (b) neither an orphan’s benefit nor an unsupported child’s benefit is payable in respect of the child, but—
-  - (i) [section 43(2)](#LMS5959) is complied with for each of the child’s parents (as that term is defined in [section 43(3)](#LMS5959)); or
-  - (ii) [section 46(1) and (2)](#LMS5963) is complied with for each of the child’s parents (as that term is defined in [section 46(3)](#LMS5963)) for care for the child and full provision for the child’s support; or
+  - (i) [section 43(2)](#LMS5959) is complied with for each of the child’s parents (as that term is defined in section 43(3)); or
+  - (ii) [section 46(1) and (2)](#LMS5963) is complied with for each of the child’s parents (as that term is defined in section 46(3)) for care for the child and full provision for the child’s support; or
 - (c) the child’s parents are unwilling to support the child because of circumstances MSD considers exceptional.
 
 1964 No 136 [s 20B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
@@ -1821,8 +1822,8 @@ A deceased person meets the criteria in this section if—
   - (iii) any other dependent child or dependent children (whether dependent on the deceased or any other person) aged 16 years or 17 years of whom the deceased person was the parent; and
 - (b) the person’s funeral expenses cannot be paid from the total of—
   - (i) the person’s assessable estate before the payment of any other debts; and
-  - (ii) the assets, other than non-assessable assets, of any spouse or partner who survives the deceased person in excess of the amount in clause 2 of Part 1 of [Schedule 5](#DLM6784890); and
-- (c) the annual income of any spouse or partner who survives the deceased person is less than 52 times the appropriate amount in Part 2 of [Schedule 5](#DLM6784890).
+  - (ii) the assets, other than non-assessable assets, of any spouse or partner who survives the deceased person in excess of the amount in clause 2 of [Part 1](#DLM6784891) of Schedule 5; and
+- (c) the annual income of any spouse or partner who survives the deceased person is less than 52 times the appropriate amount in [Part 2](#DLM6784893) of Schedule 5.
 
 1964 No 136 [s 61DB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
@@ -1846,8 +1847,8 @@ A deceased person meets the criteria in this section if—
 - (a) the person is a child; and
 - (b) the person’s funeral expenses cannot be paid from the total of—
   - (i) the deceased person’s assessable estate before the payment of any other debts; and
-  - (ii) the combined assets, other than non-assessable assets, of the person’s parents, or of any other person or persons, who were liable in law to maintain the deceased person on the date of death in excess of the amount in clause 2 of Part 1 of [Schedule 5](#DLM6784890); and
-- (c) the combined annual income of the person’s parents, or any other person or persons, who were liable in law to maintain the deceased child on the date of death is less than 52 times the appropriate amount in Part 2 of [Schedule 5](#DLM6784890).
+  - (ii) the combined assets, other than non-assessable assets, of the person’s parents, or of any other person or persons, who were liable in law to maintain the deceased person on the date of death in excess of the amount in clause 2 of [Part 1](#DLM6784891) of Schedule 5; and
+- (c) the combined annual income of the person’s parents, or any other person or persons, who were liable in law to maintain the deceased child on the date of death is less than 52 times the appropriate amount in [Part 2](#DLM6784893) of Schedule 5.
 
 1964 No 136 [s 61DD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
@@ -1893,7 +1894,7 @@ The purpose of temporary additional support is to provide temporary financial as
 
 (3) Temporary additional support granted under subsection (1) must be granted in the prescribed amount and for the prescribed period.
 
-(4) This section is subject to [clause 20](#DLM6784846) (how commitments for temporary additional support may be affected by debt, or health or disability, insurance payment) of [Schedule 3](#DLM6784812).
+(4) This section is subject to [clause 20](#DLM6784846) (how commitments for temporary additional support may be affected by debt, or health or disability, insurance payment) of Schedule 3.
 
 1964 No 136 [s 61G(2), (3), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
@@ -2046,7 +2047,7 @@ In this subpart and in [section 428](#DLM6783998),—
 - (a) must be administered by MSD; and
 - (b) may provide for any specified provision of this Act to apply to the programme and to any specified class or classes of person as if the special assistance authorised by the programme were a benefit under this Act.
 
-(3) This section is subject to [clause 21](#DLM6784848) (how costs, etc, for approved programme of special assistance may be affected by debt, or health or disability, insurance payment) of [Schedule 3](#DLM6784812).
+(3) This section is subject to [clause 21](#DLM6784848) (how costs, etc, for approved programme of special assistance may be affected by debt, or health or disability, insurance payment) of Schedule 3.
 
 (4) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
@@ -2409,9 +2410,15 @@ MSD must not require a person who receives a supported living payment on the gro
 
 #### 119 Person who fails to comply with requirement to undergo work ability assessment is subject to sanction
 
-A person (**P**) is subject to a sanction under [section 236](#DLM6783630), [237](#DLM6783632), or [238](#DLM6783634) if MSD is satisfied that **P** has, without a good and sufficient reason, failed to comply with a requirement under [section 118](#DLM6783348) to attend and participate in a work ability assessment or reassessment.
+A person (**P**) is subject to a sanction under [section 236](#DLM6783630), [236A](#LMS1444297), [236B](#LMS1444299), [237](#DLM6783632), or [238](#DLM6783634) if MSD is satisfied that **P** has, without a good and sufficient reason, failed to comply with a requirement under [section 118](#DLM6783348) to attend and participate in a work ability assessment or reassessment.
 
 1964 No 136 [s 116B(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 119: amended, on 26 May 2025, by [section 6(1)](../2025/25-social-security-amendment-act-2025.md#LMS1014301) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
 
 ### Specific obligations: work preparation
 
@@ -2511,9 +2518,15 @@ A person to whom this section applies must, as required by MSD from time to time
 
 #### 126 Person who fails to comply with work-preparation obligation subject to sanction
 
-A person (**P**) is subject to a sanction under [section 236](#DLM6783630), [237](#DLM6783632), or [238](#DLM6783634) if MSD is satisfied that P has, without a good and sufficient reason, failed to comply with a work-preparation obligation.
+A person (**P**) is subject to a sanction under [section 236](#DLM6783630), [236A](#LMS1444297), [237](#DLM6783632), or [238](#DLM6783634) if MSD is satisfied that P has, without a good and sufficient reason, failed to comply with a work-preparation obligation.
 
 1964 No 136 [s 116B(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 126: amended, on 26 May 2025, by [section 7(1)](../2025/25-social-security-amendment-act-2025.md#LMS1014302) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
 
 ### Specific obligations: social obligations in relation to dependent children
 
@@ -2588,12 +2601,12 @@ A beneficiary is subject to the obligations set out in [sections 131 to 135](#DL
 
 (1) A person to whom this section applies (**A**) must take all reasonable steps to ensure that each dependent child aged 5 or 6 years either—
 
-- (a) is enrolled in an approved early childhood education programme (as defined in regulations made under [section 430](#DLM6784001)) and attends that programme in the manner and to the minimum extent prescribed by regulations made under [section 430](#DLM6784001); or
+- (a) is enrolled in an approved early childhood education programme (as defined in regulations made under [section 430](#DLM6784001)) and attends that programme in the manner and to the minimum extent prescribed by regulations made under section 430; or
 - (b) is enrolled at and regularly attends a registered school (as defined in regulations made under [section 430](#DLM6784001)).
 
 (2) This section does not apply if A qualifies for an exemption from his or her work-test obligations on the active teaching out of school grounds specified by—
 
-- (a) regulation 6(2)(c) of the Social Security (Exemptions under Section 105) Regulations 1998 (as saved by [clause 27](#DLM6784328) of Schedule 1); or
+- (a) [regulation 6(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/270-social-security-exemptions-under-section-105-regulations-1998.md) of the Social Security (Exemptions under Section 105) Regulations 1998 (as saved by [clause 27](#DLM6784328) of Schedule 1); or
 - (b) any regulations made under [section 431(1)(e)](#DLM6784002).
 
 1964 No 136 [ss 60RA(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [60RAB(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
@@ -2642,11 +2655,18 @@ A person to whom this section applies must, as required by MSD,—
 
 #### 136 Person who fails to comply with obligations in relation to dependent children is subject to sanction
 
-(1) A person (**P**) is subject to a sanction under [section 236](#DLM6783630), [237](#DLM6783632), or [238](#DLM6783634) if MSD is satisfied that P has, without a good and sufficient reason, failed to comply with an obligation in relation to dependent children under [sections 131 to 135](#DLM6783366).
+(1) A person (**P**) is subject to a sanction under [section 236](#DLM6783630), [236A](#LMS1444297), [236B](#LMS1444299), [237](#DLM6783632), or [238](#DLM6783634) if MSD is satisfied that P has, without a good and sufficient reason, failed to comply with an obligation in relation to dependent children under [sections 131 to 135](#DLM6783366).
 
-(2) However, P is not subject to a sanction under [section 233(c)](#DLM6783618) if imposition of a sanction is precluded by [section 243](#DLM6783643) or [255](#DLM6783665).
+(2) However, P is not subject to a sanction under [section 233(c)](#DLM6783618) if imposition of a sanction is precluded by [section 243AAA](#LMS1444427), [243](#DLM6783643), or [255](#DLM6783665).
 
 1964 No 136 [s 116B(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 136(1): amended, on 26 May 2025, by [section 8(1)](../2025/25-social-security-amendment-act-2025.md#LMS1014303) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 136(2): amended, on 26 May 2025, by [section 8(3)](../2025/25-social-security-amendment-act-2025.md#LMS1014303) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
 
 <a id="DLM6783374"></a>
 
@@ -2850,7 +2870,7 @@ A **compliant drug test** is a drug test that complies with the requirements pre
 
 #### 150 Use of drug test result
 
-MSD may, in accordance with regulations made under [section 431](#DLM6784002), use the result of a drug test undertaken under [section 147](#DLM6783388) and disclosed to MSD under section 149.
+MSD may, in accordance with regulations made under [section 431](#DLM6784002), use the result of a drug test undertaken under [section 147](#DLM6783388) and disclosed to MSD under [section 149](#DLM6783391).
 
 1964 No 136 [s 102E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
@@ -3020,7 +3040,7 @@ The procedure for the granting of an exemption under [section 158](#DLM6783415),
   - (ii) how the young person has spent the young person’s youth support payments and, if applicable, young parent payments:
 - (i) give to MSD or to a contracted service provider assigned to the young person (within 20 working days starting on the day after the date on which MSD informs the young person of the requirement) the following information:
   - (i) details of the young person’s accommodation costs and service costs and other lawful debts and liabilities; and
-  - (ii) any other information reasonably required by MSD to effect money management under [section 341](#DLM6783826).
+  - (ii) any other information reasonably required by MSD to effect youth money management under [section 341](#DLM6783826).
 
 (2) In this section,—
 
@@ -3039,12 +3059,13 @@ The procedure for the granting of an exemption under [section 158](#DLM6783415),
 
 (4) In this section and in [sections 164 to 167](#DLM6783433) and [200](#DLM6783530), **work-based learning**, in relation to any person, means a course or programme undertaken (or to be undertaken), in the course of or by virtue of his or her employment, that comprises, or includes a component of, practical or on-the-job vocational learning (for example, an industry training programme or apprenticeship).
 
-(5) A failure without good and sufficient reason to comply with obligations under this section is subject to sanctions, as provided in Part 5.
+(5) A failure without good and sufficient reason to comply with obligations under this section is subject to sanctions, as provided in [Part 5](#DLM6783612).
 
 1964 No 136 [ss 157](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [170(1)(a), (b), (d)–(g)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
 <details><summary>Amendment history</summary>
 
+- Section 162(1)(i)(ii): amended, on 26 May 2025, by [section 61](../2025/25-social-security-amendment-act-2025.md#LMS1014401) of the Social Security Amendment Act 2025 (2025 No 25).
 - Section 162(3) **full-time course** paragraph (b): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 
 </details>
@@ -3127,13 +3148,19 @@ The procedure for the granting of an exemption under [section 158](#DLM6783415),
 - (b) [sections 55](#DLM6783217) and [289](#DLM6783745) as if the appropriate incentive payments were those set out in clauses 8 and 9 in [subpart 3](#DLM6784873) of Part 6 of Schedule 4:
 - (c) [section 288](#DLM6783744):
 - (d) [sections 341](#DLM6783826) and [378](#DLM6783889):
-- (e) [regulations 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/207-social-security-criteria-for-incentive-payments-and-money-management.md) and [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/207-social-security-criteria-for-incentive-payments-and-money-management.md) and [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/207-social-security-criteria-for-incentive-payments-and-money-management.md) of the Social Security (Criteria for Incentive Payments and Money Management) Regulations 2012 (as saved by [clauses 12](#DLM6784314) and [41(3)](#DLM6784343) of Schedule 1), or regulations made under [section 418(1)(c), (d), (k), and (l)](#DLM6783988).
+- (e) regulations made under [section 418(1)(c), (d), (k), and (l)](#DLM6783988).
 
 (8) MSD may from time to time review a requirement placed on a young person under subsection (2) and may confirm or revoke it.
 
 (9) In this section, **risk of long-term welfare dependency**, in relation to a person, means the risk, determined using risk factors set by the Minister for the purposes of this section and [section 168](#DLM6783443) by direction under [section 7](#DLM6783125), that the person will, for an indefinite period, not be able to obtain full-time employment and will be likely to remain wholly or largely dependent for the person’s financial support on all or part of a main benefit under this Act.
 
 1964 No 136 s 171A
+
+<details><summary>Amendment history</summary>
+
+- Section 165(7)(e): amended, on 26 May 2025, by [section 61](../2025/25-social-security-amendment-act-2025.md#LMS1014401) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
 
 ### Obligations of, and incentives for, young person who is spouse or partner of beneficiary
 
@@ -3160,7 +3187,7 @@ The procedure for the granting of an exemption under [section 158](#DLM6783415),
 - (f) co-operate with MSD, or a contracted service provider assigned to P, in managing the spending of the benefit received by P, as if that benefit were a youth support benefit:
 - (g) attend and participate in regular discussions on budgeting with an MSD employee or a contracted service provider.
 
-(3) If P meets the criteria prescribed in regulations made for the purposes of [section 55](#DLM6783217) under section 418(1)(c), P is entitled to receive the appropriate incentive payment (if any) stated in [subpart 3](#DLM6784873) of Part 6 of Schedule 4 as if he or she were receiving a youth payment.
+(3) If P meets the criteria prescribed in regulations made for the purposes of [section 55](#DLM6783217) under [section 418(1)(c)](#DLM6783988), P is entitled to receive the appropriate incentive payment (if any) stated in [subpart 3](#DLM6784873) of Part 6 of Schedule 4 as if he or she were receiving a youth payment.
 
 (4) P is not subject to the work test, or to work-preparation obligations.
 
@@ -3254,16 +3281,22 @@ The procedure for the granting of an exemption under [section 158](#DLM6783415),
 (6) The following apply to a young person who is required to receive youth services under subsection (2) as if the person’s jobseeker support, or the portion of the jobseeker support or the specified beneficiary’s benefit payable to the young person under [section 337](#DLM6783822), were a youth payment:
 
 - (a) the obligations in [section 162(1)(b) to (i)](#DLM6783420) in addition to the young person’s work-test obligations or obligations under [sections 124](#DLM6783357) and [125](#DLM6783358):
-- (b) [sections 55](#DLM6783217) and [289](#DLM6783745) as if the appropriate incentive payments were those set out in clauses 8 and 9 in subpart 3 of [Part 6](#DLM6784867) of Schedule 4:
+- (b) [sections 55](#DLM6783217) and [289](#DLM6783745) as if the appropriate incentive payments were those set out in clauses 8 and 9 in [subpart 3](#DLM6784873) of Part 6 of Schedule 4:
 - (c) [section 288](#DLM6783744):
 - (d) [sections 339](#DLM6783824), [340](#DLM6783825), [341](#DLM6783826), and [378](#DLM6783889):
-- (e) [regulations 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/207-social-security-criteria-for-incentive-payments-and-money-management.md) and [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/207-social-security-criteria-for-incentive-payments-and-money-management.md) and [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/207-social-security-criteria-for-incentive-payments-and-money-management.md) of the Social Security (Criteria for Incentive Payments and Money Management) Regulations 2012 (as saved by [clauses 12](#DLM6784314) and [41(3)](#DLM6784343) of Schedule 1), or replacement regulations made under [section 418(1)(c), (d), (l), and (m)](#DLM6783988).
+- (e) regulations made under [section 418(1)(c), (d), (l), and (m)](#DLM6783988).
 
 (7) MSD may from time to time review a requirement placed on a young person under subsection (2) and may confirm or revoke it.
 
 (8) In this section, **risk of long-term welfare dependency**, in relation to a person, means the risk, determined using risk factors set by the Minister for the purposes of [section 165](#DLM6783435) and this section by direction under [section 7](#DLM6783125), that the person will, for an indefinite period, not be able to obtain full-time employment and will be likely to remain wholly or largely dependent for the person’s financial support on all or part of a main benefit under this Act.
 
 1964 No 136 s 171A
+
+<details><summary>Amendment history</summary>
+
+- Section 168(6)(e): amended, on 26 May 2025, by [section 61](../2025/25-social-security-amendment-act-2025.md#LMS1014401) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
 
 <a id="DLM6783446"></a>
 
@@ -3281,7 +3314,7 @@ In [sections 164 to 167](#DLM6783433),—
 **specified beneficiary** means a person who is in a relationship and receives in his or her own right—
 
 - (a) an emergency benefit, supported living payment under [section 34](#DLM6783175), or jobseeker support; or
-- (b) New Zealand superannuation paid at a rate specified in clause 1 of Part 2 of [Schedule 1](../2001/84-new-zealand-superannuation-act-2001.md#DLM115004) of the New Zealand Superannuation and Retirement Income Act 2001; or
+- (b) New Zealand superannuation paid at a rate specified in clause 1 of [Part 2](../2001/84-new-zealand-superannuation-act-2001.md#LMS424862) of Schedule 1 of the New Zealand Superannuation and Retirement Income Act 2001; or
 - (c) a veteran’s pension at the relationship (partner not receiving superannuation or pension) rate specified in regulations referred to in [section 169](../2014/56-veterans-support-act-2014.md#DLM5538031) of the Veterans’ Support Act 2014.
 
 1964 No 136 [ss 60RAB(1), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [157](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
@@ -3479,7 +3512,9 @@ In [sections 177 to 179](#DLM6783471), **rate**, in relation to an overseas pens
 (1) This section applies if a person (**P**)—
 
 - (a) is doing work as part of a job search activity in accordance with P’s work-test obligations or under [section 261](#DLM6783679) or [324](#DLM6783799); or
-- (b) is a beneficiary and is doing work as part of an employment-related activity or activity in the community arranged by MSD.
+- (b) is a beneficiary and is doing work as part of—
+  - (i) an employment-related activity arranged by MSD; or
+  - (ii) an activity in the community arranged by MSD.
 
 (2) The [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602) and the [Human Rights Act 1993](../1993/82-human-rights-act-1993.md#DLM304211) apply to P, and to the person (**B**) providing the work that person P is doing, as if P were—
 
@@ -3489,6 +3524,12 @@ In [sections 177 to 179](#DLM6783471), **rate**, in relation to an overseas pens
 (3) Except as provided in subsection (2), nothing in this Part creates or implies an employment relationship between P and B.
 
 1964 No 136 [s 123C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 181(1)(b): replaced, on 26 May 2025, by [section 9(2)](../2025/25-social-security-amendment-act-2025.md#LMS1025330) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
 
 <a id="DLM6783482"></a>
 
@@ -3514,6 +3555,7 @@ In [sections 177 to 179](#DLM6783471), **rate**, in relation to an overseas pens
 
 (2) The factors affecting a benefit are:
 
+- (aaa) jobseeker profiles:
 - (a) pre-benefit activities:
 - (b) insurance recovery:
 - (c) entitlement to an overseas pension:
@@ -3537,6 +3579,7 @@ In [sections 177 to 179](#DLM6783471), **rate**, in relation to an overseas pens
 
 <details><summary>Amendment history</summary>
 
+- Section 183(2)(aaa): inserted, on 26 May 2025, by [section 10](../2025/25-social-security-amendment-act-2025.md#LMS1014304) of the Social Security Amendment Act 2025 (2025 No 25).
 - Section 183(2)(d): repealed, on 1 April 2020, by [section 5](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206290) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
 - Section 183(2)(r): repealed, on 8 November 2021, by [section 6](../2021/38-social-security-subsequent-child-policy-removal-amendment-act-2021.md#LMS466975) of the Social Security (Subsequent Child Policy Removal) Amendment Act 2021 (2021 No 38).
 
@@ -3545,6 +3588,130 @@ In [sections 177 to 179](#DLM6783471), **rate**, in relation to an overseas pens
 <a id="DLM6783487"></a>
 
 ### Subpart 2 Factors affecting benefits
+
+### Factors affecting benefits: jobseeker profiles
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 26 May 2025, by [section 11](../2025/25-social-security-amendment-act-2025.md#LMS1014310) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
+
+<a id="LMS1444236"></a>
+
+#### 183A Requirement to have completed jobseeker profile
+
+**When this section applies**
+
+(1) This section applies if—
+
+- (a) MSD is contacted by a person (**P**) (or by some other person acting on P’s behalf) requesting financial assistance under this Act for P; and
+- (b) the request for financial assistance for P is not a request for the regrant under [section 336](#DLM6783819) of a specified benefit (as defined in [section 331](#DLM6783809)) that is—
+  - (i) jobseeker support; or
+  - (ii) sole parent support; and
+- (c) MSD considers that—
+  - (i) the appropriate financial assistance would be a benefit that is jobseeker support or sole parent support; or
+  - (ii) the appropriate financial assistance would be a benefit that is an emergency benefit and, if that financial assistance were granted to P, P would, or would likely, be subject to conditions that are or include that P be available for, and take reasonable steps to obtain, suitable employment.
+
+**Requirement for P**
+
+(2) MSD must require P to have a jobseeker profile completed to MSD’s satisfaction.
+
+**Requirement for specified spouse or partner of P**
+
+(3) If P has a spouse or partner who is not, in the spouse’s or partner’s own right, receiving or applying for a main benefit under this Act, New Zealand superannuation, or a veteran’s pension, and who is not, or is not likely to be, subject to obligations under [section 166](#DLM6783439) or [167](#DLM6783441), MSD must also require P’s spouse or partner to have a jobseeker profile completed to MSD’s satisfaction.
+
+**Jobseeker profile**
+
+(4) In this section and [sections 183B to 183D](#LMS1444238), **jobseeker profile** means a form provided—
+
+- (a) by or on behalf of MSD to P or P’s spouse or partner; and
+- (b) to enable P or P’s spouse or partner, by completing the form, to record P’s or P’s spouse or partner’s work experience, qualifications, and work preferences.
+
+**Form and revocation of requirement**
+
+(5) A requirement under subsection (2) or (3)—
+
+- (a) may be oral or written; and
+- (b) may be revoked orally or in writing if, and only if, MSD considers the requirement is not reasonable in the circumstances of P, of P’s spouse or partner, or of both.
+
+<details><summary>Amendment history</summary>
+
+- Section 183A: inserted, on 26 May 2025, by [section 11](../2025/25-social-security-amendment-act-2025.md#LMS1014310) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
+
+<a id="LMS1444238"></a>
+
+#### 183B If person does not have jobseeker profile completed
+
+(1) MSD is not required under [section 298(1)](#DLM6783766) to inquire into a claim for any benefit referred to in [section 183A(1)](#LMS1444236) made by or on behalf of a person (**P**) specified in section 183A(1) unless—
+
+- (a) P has the jobseeker profile completed to MSD’s satisfaction; or
+- (b) MSD has revoked the requirement under [section 183A(2)](#LMS1444236) for P to have the jobseeker profile completed to MSD’s satisfaction.
+
+(2) Subsection (1) applies whether or not an application for a benefit has been completed by or on behalf of P.
+
+(3) Any application for a benefit made by or on behalf of P lapses unless—
+
+- (a) P has the jobseeker profile completed to MSD’s satisfaction within the period allowed under [section 183D(1)](#LMS1444241); or
+- (b) MSD has revoked the requirement under [section 183A(2)](#LMS1444236) for P to have the jobseeker profile completed to MSD’s satisfaction.
+
+<details><summary>Amendment history</summary>
+
+- Section 183B: inserted, on 26 May 2025, by [section 11](../2025/25-social-security-amendment-act-2025.md#LMS1014310) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
+
+<a id="LMS1444240"></a>
+
+#### 183C If person’s spouse or partner does not have jobseeker profile completed
+
+(1) This section applies if—
+
+- (a) a person specified in [section 183A(1)](#LMS1444236) (**P**) has a spouse or partner who is required to have a jobseeker profile completed to MSD’s satisfaction under section 183A(3); and
+- (b) P’s spouse or partner fails to have the jobseeker profile completed to MSD’s satisfaction within the period allowed under [section 183D(1)](#LMS1444241).
+
+(2) If this section applies under subsection (1), it applies until—
+
+- (a) P’s spouse or partner has the jobseeker profile completed to MSD’s satisfaction; or
+- (b) MSD revokes the requirement under [section 183A(3)](#LMS1444236) for P’s spouse or partner to have the jobseeker profile completed to MSD’s satisfaction.
+
+(3) P receives the following forms of assistance (if all or any of them is granted) at the following rate or rates only:
+
+- (a) any benefit referred to in [section 183A(1)](#LMS1444236) that P is granted, at half of the rate of that benefit payable to a beneficiary—
+  - (i) who is in a relationship; and
+  - (ii) whose spouse or partner is not granted a benefit in the spouse’s or partner’s own right; and
+- (b) the accommodation supplement, temporary additional support, or both (if any), to which P and P’s spouse or partner would apart from this subsection be entitled, at half of the otherwise applicable rate or rates.
+
+<details><summary>Amendment history</summary>
+
+- Section 183C: inserted, on 26 May 2025, by [section 11](../2025/25-social-security-amendment-act-2025.md#LMS1014310) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
+
+<a id="LMS1444241"></a>
+
+#### 183D Period allowed for completion
+
+**Default period allowed**
+
+(1) The period allowed (*see* [sections 183B(3)(a)](#LMS1444238) and [183C(1)(b)](#LMS1444240)) is—
+
+- (a) the period that—
+  - (i) starts on the date of first contact by or on behalf of P; and
+  - (ii) ends on the 20th working day after that date; or
+- (b) a longer period allowed by MSD under subsection (2).
+
+**MSD may allow longer period**
+
+(2) Before or after the end of the 20-working-day period referred to in subsection (1)(a), MSD may allow P or P’s spouse or partner a longer period if MSD considers that good and sufficient reason exists for P or P’s spouse or partner not being able to have the jobseeker profile completed to MSD’s satisfaction within that 20-working-day period.
+
+<details><summary>Amendment history</summary>
+
+- Section 183D: inserted, on 26 May 2025, by [section 11](../2025/25-social-security-amendment-act-2025.md#LMS1014310) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
 
 ### Factors affecting benefits: pre-benefit activities
 
@@ -4107,7 +4274,7 @@ In [section 213](#DLM6783566),—
 - (a) a young person (as defined in [section 2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Oranga Tamariki Act 1989):
 - (b) a person who falls within a class, description, or kind of beneficiary that is excluded from the operation of [section 213](#DLM6783566) by regulations made under [section 435](#DLM6784006)
 
-**offence** excludes an offence of a class, description, or kind excluded from the operation of [section 213](#DLM6783566) by regulations made under section 435.
+**offence** excludes an offence of a class, description, or kind excluded from the operation of [section 213](#DLM6783566) by regulations made under [section 435](#DLM6784006).
 
 1964 No 136 [s 75B(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
@@ -4378,6 +4545,7 @@ For the purposes of this section and [sections 225 to 228](#DLM6783595),—
 
 - (a) a non-entitlement period; or
 - (b) a stand down under [section 316](#DLM6783788) (start and calculation of stand-down period); or
+- (ba) a reduction of the rate of a main benefit to zero under [section 236](#DLM6783630), [236A](#LMS1444297), or [236C](#LMS1444300); or
 - (c) a sanction of suspension of 100% of a benefit under [section 237](#DLM6783632), [270](#DLM6783715), or [280](#DLM6783728).
 
 (2) The person is not entitled to receive—
@@ -4391,6 +4559,12 @@ For the purposes of this section and [sections 225 to 228](#DLM6783595),—
 (4) If a person’s spouse or partner is under [section 316](#DLM6783788) (start and calculation of stand-down period) not entitled to a benefit, then (under this subsection, and despite any contrary provision of this Act) the person is also not entitled to the benefit.
 
 1964 No 136 [s 80C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 230(1)(ba): inserted, on 26 May 2025, by [section 12(1)](../2025/25-social-security-amendment-act-2025.md#LMS1436681) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
 
 <a id="DLM6783612"></a>
 
@@ -4423,11 +4597,23 @@ This Part sets out—
 
 (2) The sanction is 1 of the following (in accordance with [section 234](#DLM6783620)):
 
-- (a) reduction in a main benefit:
+- (a) reduction of the rate of a main benefit or imposition of a non-financial sanction in accordance with [sections 236](#DLM6783630), [236A](#LMS1444297), and [236B](#LMS1444299):
 - (b) suspension of a main benefit:
 - (c) cancellation of a main benefit.
 
+(3) MSD must not impose under this section a non-financial sanction on a young person to whom [section 276(2)(a) or (b)](#DLM6783725) or [278(2)(a) or (b)](#DLM6959008) applies.
+
+(4) This section is subject to [sections 243AAA](#LMS1444427), [243](#DLM6783643), and [245 to 248](#DLM6783645).
+
 1964 No 136 [s 116B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 232(2)(a): replaced, on 26 May 2025, by [section 13(1)](../2025/25-social-security-amendment-act-2025.md#LMS1014311) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 232(3): inserted, on 26 May 2025, by [section 13(3)](../2025/25-social-security-amendment-act-2025.md#LMS1014311) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 232(4): inserted, on 26 May 2025, by [section 13(3)](../2025/25-social-security-amendment-act-2025.md#LMS1014311) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
 
 <a id="DLM6783618"></a>
 
@@ -4446,12 +4632,34 @@ The obligations referred to in [section 232(1)](#DLM6783617) are the following:
 
   A work-test obligation—
 
-  - (a) under section 144(a), 144(c), 146(1)(d)(ii), or 146(1)(d)(iv); and
-  - (b) that, under section 147(2), includes the obligation under section 147(1) to undertake and pass a drug test.
+  - (a) under [section 144(a)](#DLM6783383), 144(c), [146(1)(d)(ii)](#DLM6783387), or 146(1)(d)(iv); and
+  - (b) that, under [section 147(2)](#DLM6783388), includes the obligation under section 147(1) to undertake and pass a drug test.
 - (e) obligation to comply with a requirement under [section 158(4)](#DLM6783415) to attend an interview:
 - (f) obligation to comply with a requirement under [section 170(2)](#DLM6783454) in relation to working with contracted service providers.
 
 1964 No 136 [s 116B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<a id="LMS1444277"></a>
+
+#### 233A Cancellation of main benefit for continuing failure to comply
+
+(1) MSD must cancel a person’s (**P’s**) main benefit if—
+
+- (a) MSD has, under [section 232](#DLM6783617), imposed a sanction described in subsection (2)(a) or (b) of that section on P; and
+- (b) P fails to recomply, within 13 weeks after the sanction takes effect, with each obligation—
+  - (i) for which the sanction was imposed for a failure to comply with; and
+  - (ii) that P has not ceased to have (including, without limitation, under [section 321](#DLM6783795) or [322](#DLM6783796)); and
+- (c) [section 320](#DLM6783793) does not apply to P.
+
+(2) On cancellation under this section of P’s main benefit, to be again entitled to a main benefit under this Act, P must apply for the benefit and establish that P is eligible for it.
+
+(3) This section is subject to [sections 236D(3)(d)](#LMS1444301) and [245 to 248](#DLM6783645).
+
+<details><summary>Amendment history</summary>
+
+- Section 233A: inserted, on 26 May 2025, by [section 14(1)](../2025/25-social-security-amendment-act-2025.md#LMS1014313) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
 
 ### Hierarchy of sanctions
 
@@ -4459,13 +4667,20 @@ The obligations referred to in [section 232(1)](#DLM6783617) are the following:
 
 #### 234 Hierarchy of sanctions
 
-The sanction that MSD must impose under [section 232(1)](#DLM6783617) is,—
+The sanction that MSD must impose under [section 232(1)](#DLM6783617) (subject to section 232(3) and (4)) is,—
 
-- (a) for a first failure, reduction in a main benefit:
+- (a) for a first failure, reduction of the rate of a main benefit or imposition of a non-financial sanction in accordance with [sections 236](#DLM6783630), [236A](#LMS1444297), and [236B](#LMS1444299):
 - (b) for a second failure, suspension of a main benefit:
 - (c) for a third failure, cancellation of a main benefit.
 
-1964 No [136 s 117](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+1964 No 136 [s 117](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 234: amended, on 26 May 2025, by [section 15(1)](../2025/25-social-security-amendment-act-2025.md#LMS1014314) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 234(a): replaced, on 26 May 2025, by [section 15(2)](../2025/25-social-security-amendment-act-2025.md#LMS1014314) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
 
 <a id="DLM6783621"></a>
 
@@ -4473,38 +4688,329 @@ The sanction that MSD must impose under [section 232(1)](#DLM6783617) is,—
 
 In this subpart,—
 
-**failure** means a failure to comply with an obligation for which MSD must impose a sanction
+**failure**, in relation to a person, means a failure—
 
-**first failure** means the first failure to comply with an obligation for which MSD must impose a sanction
+- (a) by the person, or in relation to the person’s dependent children or the person’s spouse or partner’s dependent children, to comply with an obligation that is specified in [section 233](#DLM6783618); and
+- (b) that occurred at any time (however, if it occurred more than 24 months or, if applicable, 12 months, before the failure for which the calculation is made, then *see also* [section 242(1) and (3)](#DLM6783641) and, if applicable, the express modifications made to section 242(1) and (3) by [sections 287](#DLM6783742) and [287A](#LMS1444779)); and
+- (c) that, for the purposes of [section 242(1)](#DLM6783641), is taken to have occurred on the date MSD decides that the person has, as a beneficiary, failed, without a good and sufficient reason, to comply with the appropriate obligation (*see* section 242(2))
 
-**second failure** means a failure that occurs after a person has recomplied with the obligation to which a first failure related
+**first failure**, in relation to a person, means a failure (as defined in this section)—
 
-**third failure** means a failure that occurs after a person has recomplied with the obligation to which a second failure related.
+- (a) by the person, or in relation to the person’s dependent children or the person’s spouse or partner’s dependent children; and
+- (b) that is the first one by the person, or in relation to the person’s dependent children or the person’s spouse or partner’s dependent children
+
+**second failure**, in relation to a person, means a failure (as defined in this section)—
+
+- (a) by the person, or in relation to the person’s dependent children or the person’s spouse or partner’s dependent children; and
+- (b) that occurs after the person has recomplied with the obligation to which a first failure related
+
+**third failure**, in relation to a person, means a failure (as defined in this section)—
+
+- (a) by the person, or in relation to the person’s dependent children or the person’s spouse or partner’s dependent children; and
+- (b) that occurs after the person has recomplied with the obligation to which a second failure related.
 
 1964 No 136 [s 117](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 235 **failure**: replaced, on 26 May 2025, by [section 16](../2025/25-social-security-amendment-act-2025.md#LMS1014327) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 235 **first failure**: replaced, on 26 May 2025, by [section 16](../2025/25-social-security-amendment-act-2025.md#LMS1014327) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 235 **second failure**: replaced, on 26 May 2025, by [section 16](../2025/25-social-security-amendment-act-2025.md#LMS1014327) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 235 **third failure**: replaced, on 26 May 2025, by [section 16](../2025/25-social-security-amendment-act-2025.md#LMS1014327) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
+
 <a id="DLM6783630"></a>
 
-#### 236 Sanction for first failure: reduction in main benefit
+#### 236 Sanction for first failure: reduction of rate of main benefit
 
-(1) For a first failure by a person (**P**), MSD must—
+**Eligibility**
 
-- (a) reduce P’s main benefit by half until P recomplies; and
-- (b) if P fails to recomply within 4 weeks after the initial reduction takes effect, reduce P’s main benefit to zero until P complies.
+(1) This section applies to a person (**P**) if P has a first failure, and either—
 
-(2) This section is subject to [sections 245 to 248](#DLM6783645) and [320 to 324](#DLM6783793).
+- (a) P does not meet the eligibility requirements in [sections 236A(1)(b)](#LMS1444297) and [236B(1)(b)](#LMS1444299) because—
+  - (i) P is not subject to active case management by MSD; and
+  - (ii) P does not have 1 or more dependent children; or
+- (b) P does meet the eligibility requirements in [sections 236A(1)(b)](#LMS1444297) and [236B(1)(b)](#LMS1444299), and MSD does not impose a non-financial sanction for P’s first failure.
 
-1964 No 136 [s 117(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+**Imposition**
+
+(2) If this section applies to P, MSD must, for the first failure of P, reduce the rate of P’s main benefit by half until P recomplies.
+
+**Effect**
+
+(3) If the rate of P’s main benefit is reduced by half under this section, MSD must not, for the first failure of P, do the following:
+
+- (a) impose money management; or
+- (b) impose community work experience.
+
+(4) If P fails to recomply within 4 weeks after the initial reduction under this section takes effect, MSD must reduce the rate of P’s main benefit to zero until the earlier of the following events:
+
+- (a) P recomplies:
+- (b) MSD cancels P’s main benefit under [section 233A](#LMS1444277).
+
+**Relationship with other sections**
+
+(5) This section is subject to [sections 243AAA](#LMS1444427), [243](#DLM6783643), [245 to 248](#DLM6783645), and [320 to 322](#DLM6783793).
+
+<details><summary>Amendment history</summary>
+
+- Section 236: replaced, on 26 May 2025, by [section 17](../2025/25-social-security-amendment-act-2025.md#LMS1014337) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
+
+<a id="LMS1444297"></a>
+
+#### 236A Sanction for first failure: money management
+
+**Eligibility**
+
+(1) This section applies to a person (**P**) if—
+
+- (a) P has a first failure; and
+- (b) either—
+  - (i) P is subject to active case management by MSD; or
+  - (ii) P has 1 or more dependent children; and
+- (c) MSD is satisfied—
+  - (i) that it is appropriate in the circumstances to impose money management on P; and
+  - (ii) that it is more appropriate to impose that sanction than any other sanction that can be imposed for P’s first failure.
+
+**Imposition**
+
+(2) If this section applies to P, MSD must, for the first failure of P, impose money management—
+
+- (a) under [section 232(2)(a)](#DLM6783617) and this section; and
+- (b) only if, in the 5 working days from the giving of the section 252 notice, P discusses with MSD, in an appointment with MSD, P’s failure to comply.
+
+**Effect: general**
+
+(3) If money management is imposed on P, MSD must not, for the first failure of P,—
+
+- (a) reduce the rate of P’s main benefit by half under [section 236(2)](#DLM6783630); or
+- (b) impose a non-financial sanction other than money management.
+
+(4) While money management that is imposed on P has effect,—
+
+- (a) the prescribed proportion of an instalment of P’s main benefit that is an instalment payable to P (*see* regulations made under [section 418(1)(ia)](#DLM6783988)) is paid by the required manner of payment for money management (*see* regulations made under section 418(1)(jb)):
+- (b) the rest of the instalment is paid under [section 339](#DLM6783824):
+- (c) specified arrears are credited or paid, and specified debt is recovered, under regulations made under [section 418(1)(jb)](#DLM6783988).
+
+(5) If P fails to recomply (*see* [section 261A](#LMS1444485)) within the prescribed period starting when the sanction takes effect under subsection (6)(a) (*see* regulations made under [section 418(1)(ib)](#DLM6783988)), MSD must reduce the rate of P’s main benefit to zero until the earlier of the following events:
+
+- (a) P recomplies (*see* [section 261A](#LMS1444485)):
+- (b) MSD cancels P’s main benefit under [section 233A](#LMS1444277).
+
+**Duration**
+
+(6) Money management that is imposed on P has effect for the following duration:
+
+- (a) from the date stated in the notice of non-financial sanction under [section 252A(2)(c)](#LMS1444465); and
+- (b) until the end of the prescribed period from that date (*see* regulations made under [section 418(1)(ib)](#DLM6783988)), even if P recomplies (that is, both of the things specified in [section 261A(2)(a) and (b)](#LMS1444485) have occurred) within the prescribed period.
+
+(7) Subsection (6)(b) applies even if P’s main benefit is suspended for reasons unrelated to a sanction for failure to comply with 1 or more obligations under this Act that are specified in [section 233](#DLM6783618).
+
+**Relationship with other sections**
+
+(8) This section is subject to [sections 243AAA](#LMS1444427), [243](#DLM6783643), [245 to 248](#DLM6783645), and [320 to 322](#DLM6783793).
+
+<details><summary>Amendment history</summary>
+
+- Section 236A: inserted, on 26 May 2025, by [section 17](../2025/25-social-security-amendment-act-2025.md#LMS1014337) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
+
+<a id="LMS1444299"></a>
+
+#### 236B Sanction for first failure: community work experience: general
+
+**Eligibility**
+
+(1) This section applies to a person (**P**) if—
+
+- (a) P has a first failure; and
+- (b) either—
+  - (i) P is subject to active case management by MSD; or
+  - (ii) P has 1 or more dependent children; and
+- (c) P’s first failure is not a failure to comply with a drug-testing obligation; and
+- (d) P has—
+  - (i) work-test obligations under either or both of [sections 144](#DLM6783383) and [146](#DLM6783387); and
+  - (ii) no currently-in-force deferrals of, or exemptions from, those work-test obligations; and
+- (e) P’s first failure does not involve either or both of the following:
+  - (i) more than 1 failure of the same obligation:
+  - (ii) a failure of more than 1 obligation; and
+- (f) MSD is satisfied—
+  - (i) that it is appropriate in the circumstances to impose community work experience on P; and
+  - (ii) that it is more appropriate to impose that sanction than any other sanction that can be imposed for P’s first failure.
+
+**Imposition**
+
+(2) If this section applies to P, MSD must, for the first failure of P, impose community work experience—
+
+- (a) under [section 232(2)(a)](#DLM6783617) and this section; and
+- (b) only if, in the 5 working days from the giving of the section 252 notice, P discusses with MSD, in an appointment with MSD, P’s failure to comply.
+
+**Effect: general**
+
+(3) If community work experience is imposed on P, MSD must not, for the first failure of P, do the following (except under [section 236D](#LMS1444301)):
+
+- (a) reduce the rate of P’s main benefit by half under [section 236(2)](#DLM6783630); or
+- (b) impose a non-financial sanction other than community work experience.
+
+(4) While community work experience that is imposed on P has effect,—
+
+- (a) P must, within the prescribed search period starting when the sanction takes effect under subsection (5)(a) (*see* regulations made under [section 418(1)(ic)](#DLM6783988)), and with the support from MSD (if any) that MSD considers it appropriate to provide to P for the purpose, find 1 or more positions—
+  - (i) each of which is a position—
+    - (A) with a community or voluntary sector organisation that MSD is satisfied is reasonably suitable; and
+    - (B) that MSD is satisfied is reasonably suitable; and
+  - (ii) that alone is, or that together are, for at least the following (*see* regulations made under [section 418(1)(id)](#DLM6783988)):
+    - (A) the prescribed minimum number of hours per week; and
+    - (B) the prescribed minimum number of weeks that start as specified in paragraph (b)(ii); and
+  - (iii) that may be or include 1 or more positions that start in the prescribed search period, in which case the prescribed minimum number of weeks start at the earliest start of those 1 or more positions (*see* paragraph (b)(ii)); and
+- (b) P must perform the duties of the 1 or more positions that comply with paragraph (a) for at least the following:
+  - (i) the prescribed minimum number of hours per week; and
+  - (ii) the prescribed minimum number of weeks that start—
+    - (A) immediately after the prescribed search period; or
+    - (B) if paragraph (a)(iii) applies, at the earliest start in the prescribed search period of those 1 or more positions.
+
+**Duration**
+
+(5) Community work experience that is imposed on P has effect—
+
+- (a) from the date stated in the notice of non-financial sanction under [section 252A(2)(c)](#LMS1444465); and
+- (b) until whichever occurs first of the following:
+  - (i) P recomplies after the community work experience is imposed on P (*see* [section 261B](#LMS1445458)):
+  - (ii) the rate of P’s main benefit is reduced to zero under [section 236C](#LMS1444300):
+  - (iii) a replacement sanction imposed under [section 236D](#LMS1444301) takes effect.
+
+**Relationship with other sections**
+
+(6) This section is subject to [sections 236C](#LMS1444300), [236D](#LMS1444301), [243AAA](#LMS1444427), [243](#DLM6783643), [245 to 248](#DLM6783645), and [320 to 322](#DLM6783793).
+
+<details><summary>Amendment history</summary>
+
+- Section 236B: inserted, on 26 May 2025, by [section 17](../2025/25-social-security-amendment-act-2025.md#LMS1014337) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
+
+<a id="LMS1444300"></a>
+
+#### 236C Sanction for first failure: community work experience: failure without good and sufficient reason to meet requirements
+
+**When this section applies**
+
+(1) This section applies if, after community work experience that is imposed on P has effect,—
+
+- (a) P has not met the requirements that apply to P under [section 236B(4)](#LMS1444299) (*see* subsections (2) and (3)); and
+- (b) P has not satisfied MSD within the reasonable period specified in subsection (4) that a good and sufficient reason existed as to why P failed to meet those requirements.
+
+**When P has not met requirements that apply to P**
+
+(2) For the purposes of subsection (1)(a) and of [section 236D(1)(a)](#LMS1444301), P has not met the requirements that apply to P under [section 236B(4)](#LMS1444299) if—
+
+- (a) at the end of the prescribed search period (*see* regulations made under [section 418(1)(ic)](#DLM6783988)), MSD has not been provided with supporting evidence of P’s compliance with requirements under [section 236B(4)(a)](#LMS1444299); or
+- (b) at the end of the prescribed search period (*see* regulations made under [section 418(1)(ic)](#DLM6783988)), MSD has been provided with supporting evidence of P’s compliance with requirements under [section 236B(4)(a)](#LMS1444299), but at the end of 5 days after the prescribed search period that evidence has not satisfied MSD of P’s compliance with those requirements; or
+- (c) at the end of 5 days after the prescribed minimum number of weeks (*see* regulations made under [section 418(1)(id)](#DLM6783988)), MSD has not been provided with supporting evidence that has satisfied MSD of P’s compliance with requirements under [section 236B(4)(b)](#LMS1444299).
+
+(3) Subsection (2) does not limit the generality of subsection (1)(a) or of [section 236D(1)(a)](#LMS1444301).
+
+**Reasonable period**
+
+(4) The reasonable period mentioned in subsection (1)(b) and in [section 236D(1)(b)](#LMS1444301) must be one that—
+
+- (a) MSD considers reasonable in the circumstances of P; and
+- (b) ends no later than the end of the prescribed minimum number of weeks (*see* regulations made under [section 418(1)(id)](#DLM6783988)).
+
+**MSD must reduce rate of P’s main benefit to zero**
+
+(5) MSD must reduce the rate of P’s main benefit to zero with effect—
+
+- (a) starting on the first day of the week of P’s non-compliance or, if MSD is unable to determine the date of P’s non-compliance,—
+  - (i) starting on the first day after the prescribed search period or (if applicable) after the prescribed minimum number of weeks, if P has not in that period or (if applicable) in those weeks contacted MSD about P’s non-compliance; or
+  - (ii) starting on the first day of the prescribed search period or (if applicable) of the prescribed minimum number of weeks if—
+    - (A) P has in or after that period or (if applicable) in or after those weeks contacted MSD about P’s non-compliance; and
+    - (B) MSD has not been provided with supporting evidence that satisfies MSD of the date of P’s non-compliance; and
+- (b) ending on whichever occurs first of the following events:
+  - (i) P recomplies (*see* [section 261B(3) and (4)](#LMS1445458)):
+  - (ii) MSD cancels P’s main benefit under [section 233A](#LMS1444277).
+
+**Exception to general rule about when reduction to zero takes effect**
+
+(6) However, if P satisfies MSD within a period that complies with subsection (4)(a), but that does not also comply with subsection (4)(b), that a good and sufficient reason existed as to why P failed to meet the requirements that apply to P under [section 236B(4)](#LMS1444299), then MSD must reduce the rate of P’s main benefit to zero under subsection (5) with effect on and after the first day after the prescribed minimum number of weeks (*see* regulations made under [section 418(1)(id)](#DLM6783988)).
+
+**Consequences of rate of P’s main benefit being reduced to zero**
+
+(7) If the rate of P’s main benefit is reduced to zero under subsection (5),—
+
+- (a) P is no longer required to meet the requirements that apply to P under [section 236B(4)](#LMS1444299); and
+- (b) P recomplies under [section 261B(3) and (4)](#LMS1445458); and
+- (c) the 13-week period in [section 233A(1)(b)](#LMS1444277) starts when community work experience imposed on P takes effect.
+
+**Relationship with other sections**
+
+(8) This section is subject to [sections 243AAA](#LMS1444427), [243](#DLM6783643), [245 to 248](#DLM6783645), and [320 to 322](#DLM6783793).
+
+<details><summary>Amendment history</summary>
+
+- Section 236C: inserted, on 26 May 2025, by [section 17](../2025/25-social-security-amendment-act-2025.md#LMS1014337) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
+
+<a id="LMS1444301"></a>
+
+#### 236D Sanction for first failure: community work experience: replacement sanction if good and sufficient reason why cannot meet requirements
+
+**When this section applies**
+
+(1) This section applies if, at any time after community work experience that is imposed on P has effect,—
+
+- (a) P has not met the requirements that apply to P under [section 236B(4)](#LMS1444299) (*see also* [section 236C(2) and (3)](#LMS1444300)); and
+- (b) P has satisfied MSD within the reasonable period specified in [section 236C(4)](#LMS1444300) that a good and sufficient reason existed as to why P could not meet those requirements.
+
+**MSD must impose replacement sanction**
+
+(2) MSD must impose on P, without giving a section 252 notice, a replacement sanction under [section 236(2)](#DLM6783630) that is to reduce the rate of P’s main benefit by half until P recomplies, and that starts to take effect—
+
+- (a) at the time that P satisfied MSD that the good and sufficient reason existed, if the good and sufficient reason relates to requirements that apply to P under [section 236B(4)(a)](#LMS1444299) and that time is before or at the end of the prescribed search period (*see* regulations made under [section 418(1)(ic)](#DLM6783988)); and
+- (b) on the first day after the end of the prescribed search period (*see* regulations made under [section 418(1)(ic)](#DLM6783988)), if the good and sufficient reason relates to requirements that apply to P under [section 236B(4)(a)](#LMS1444299) and the time that P satisfied MSD that the good and sufficient reason existed is—
+  - (i) after the end of the prescribed search period; and
+  - (ii) before or at the end of the prescribed minimum number of weeks (*see* regulations made under [section 418(1)(id)](#DLM6783988)); and
+- (c) at the time (within the reasonable period specified in [section 236C(4)](#LMS1444300)) that P satisfied MSD that the good and sufficient reason existed, if the good and sufficient reason relates to the requirements that apply to P under [section 236B(4)(b)](#LMS1444299).
+
+**Consequences of replacement sanction**
+
+(3) If a replacement sanction under [section 236(2](#DLM6783630)) is imposed under subsection (2),—
+
+- (a) P is no longer required to meet the requirements that apply to P under [section 236B(4)](#LMS1444299); and
+- (b) the replacement sanction under [section 236(2)](#DLM6783630) operates in the same way as any other reduction of the rate of P’s main benefit by half under section 236(2); and
+- (c) P recomplies under [section 261](#DLM6783679) (*see* section 261(3)(b)); but
+- (d) for the purposes of the 13-week period in [section 233A(1)(b)](#LMS1444277), the replacement sanction must be treated as if it takes effect when community work experience that it replaces takes effect.
+
+**Relationship with other sections**
+
+(4) This section is subject to [sections 243AAA](#LMS1444427), [243](#DLM6783643), [245 to 248](#DLM6783645), and [320 to 322](#DLM6783793).
+
+<details><summary>Amendment history</summary>
+
+- Section 236D: inserted, on 26 May 2025, by [section 17](../2025/25-social-security-amendment-act-2025.md#LMS1014337) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
 
 <a id="DLM6783632"></a>
 
 #### 237 Sanction for second failure: suspension of main benefit
 
-(1) For a second failure by a person (**P**), MSD must suspend P’s main benefit until P recomplies.
+(1) For a second failure by a person (**P**), MSD must suspend P’s main benefit until the earlier of the following events:
 
-(2) This section is subject to [sections 245 to 248](#DLM6783645) and [320 to 324](#DLM6783793).
+- (a) P recomplies:
+- (b) MSD cancels P’s main benefit under [section 233A](#LMS1444277).
 
-1964 No 136 [s 117(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+(2) This section is subject to [sections 243AAA](#LMS1444427), [243](#DLM6783643), [245 to 248](#DLM6783645), and [320 to 322](#DLM6783793).
+
+<details><summary>Amendment history</summary>
+
+- Section 237: replaced, on 26 May 2025, by [section 17](../2025/25-social-security-amendment-act-2025.md#LMS1014337) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
 
 <a id="DLM6783634"></a>
 
@@ -4517,17 +5023,39 @@ In this subpart,—
 - (a) P is not entitled to receive any main benefit under this Act for 13 weeks from the date of cancellation; and
 - (b) to be again entitled to a main benefit under this Act, P must apply for the benefit and establish that P is eligible for it.
 
-(3) This section is subject to [sections 245 to 248](#DLM6783645) and [320 to 324](#DLM6783793).
+(3) This section is subject to [sections 243](#DLM6783643), [245 to 248](#DLM6783645), and [320 to 324](#DLM6783793).
 
 1964 No 136 [s 117(1)(c), (2), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 238: amended, on 26 May 2025, by [section 20](../2025/25-social-security-amendment-act-2025.md#LMS1014338) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
+
 <a id="DLM6783636"></a>
 
-#### 239 Reduction or suspension of reduced benefit
+#### 239 Continuation of sanction following regrant of specified benefit
 
-If a person’s specified benefit (as defined in [section 331](#DLM6783809)) is reduced under [section 236](#DLM6783630) or suspended under [section 237](#DLM6783632), and the person is regranted a specified benefit under [section 336](#DLM6783819), the reduction or suspension continues to apply to the regranted specified benefit on and after its commencement until the person recomplies.
+(1) This section applies to a person’s (**P’s**) specified benefit (as defined in [section 331](#DLM6783809)) if,—
 
-1964 No 136 [s 117(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+- (a) when P’s specified benefit expires under [section 332](#DLM6783814),—
+  - (i) the rate of P’s specified benefit is reduced under [section 236](#DLM6783630); or
+  - (ii) money management imposed on P has effect (*see* [section 236A](#LMS1444297)); or
+  - (iii) community work experience imposed on P has effect (*see* [section 236B](#LMS1444299)); or
+  - (iv) P’s specified benefit is suspended under [section 237](#DLM6783632); and
+- (b) P is regranted a specified benefit under [section 336](#DLM6783819).
+
+(2) P’s regranted specified benefit under [section 336](#DLM6783819) is subject to the relevant sanction specified in subsection (1)(a)(i), (ii), (iii), or (iv)—
+
+- (a) on and after the commencement of that specified benefit; but
+- (b) otherwise in the same way as that sanction would have continued to apply to P’s specified benefit had it not expired under [section 332](#DLM6783814).
+
+<details><summary>Amendment history</summary>
+
+- Section 239: replaced, on 26 May 2025, by [section 21(1)](../2025/25-social-security-amendment-act-2025.md#LMS1014341) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
 
 ### How number of failures is counted
 
@@ -4571,15 +5099,38 @@ If a person’s specified benefit (as defined in [section 331](#DLM6783809)) is 
 
 #### 242 Failures that cannot be counted
 
-(1) A failure cannot be counted if it occurred more than 12 months before the failure for which the calculation is made.
+(1) A failure cannot be counted if it occurred more than 24 months before the failure for which the calculation is made.
 
 (2) For the purposes of subsection (1), a failure occurs on the date MSD decides that the beneficiary has failed, without a good and sufficient reason, to comply with the appropriate obligation.
 
-(3) This section does not affect the implementation, after the 12-month period, of a sanction based on any prior calculation of the number of failures by a person to comply with the appropriate work-test obligation or other obligation imposed by this Act.
+(3) This section does not affect the implementation, after the 24-month period, of a sanction based on any prior calculation of the number of failures by a person to comply with the appropriate work-test obligation or other obligation imposed by this Act.
 
 1964 No 136 [s 119(1)(b)(ii), (2), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 242(1): amended, on 26 May 2025, by [section 22(1)](../2025/25-social-security-amendment-act-2025.md#LMS1014342) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 242(3): amended, on 26 May 2025, by [section 22(2)](../2025/25-social-security-amendment-act-2025.md#LMS1014342) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
+
 ### Special cases: variations on ordinary sanctions rules
+
+<a id="LMS1444427"></a>
+
+#### 243AAA Exclusion of sanction for first or second failure, if not failure to accept offer of suitable employment, and timely recompliance occurs
+
+MSD must cancel the imposition of a sanction (for example, a non-financial sanction) for a first or second failure by a person (**P**) if—
+
+- (a) the failure is not a failure to comply with the work-test obligation to accept any offer of suitable employment (*see* [section 144(b)](#DLM6783383)); and
+- (b) P has been given a section 252 notice stating that, on the basis of P’s failure, MSD is reducing the rate of, or suspending, P’s benefit; and
+- (c) P recomplies under [section 261(1) or (2)](#DLM6783679) or [263](#DLM6783683) within 5 working days from the giving of the section 252 notice in relation to the failure.
+
+<details><summary>Amendment history</summary>
+
+- Section 243AAA: inserted, on 26 May 2025, by [section 23](../2025/25-social-security-amendment-act-2025.md#LMS1014344) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
 
 <a id="DLM6783643"></a>
 
@@ -4609,78 +5160,153 @@ MSD must not impose a sanction for a person’s failure to comply with the oblig
 
 1964 No 136 [s 117(1B), (1C)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
+<a id="LMS1444431"></a>
+
+#### 244A Meaning of default amount of main benefit payable
+
+In [sections 245 to 248](#DLM6783645), **default amount of main benefit payable**, for a spouse or partner or sole parent, means any amount of a main benefit payable to them in accordance with the following (applied before, and disregarding, all variations under sections 245 to 248):
+
+- (a) the applicable rate of the main benefit payable to them (before any reduction on account of income):
+- (b) the appropriate income test applying to that rate:
+- (c) regulations made under [section 442(2)(e)](#DLM6784014) (regulations: payments: apportionment) for the purposes of [section 337](#DLM6783822) (how benefits are paid):
+- (d) all other legislation that affects (for example, that requires deductions from) any amount of the main benefit payable to them.
+
+<details><summary>Amendment history</summary>
+
+- Section 244A: inserted, on 26 May 2025, by [section 24(1)](../2025/25-social-security-amendment-act-2025.md#LMS1436707) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
+
 <a id="DLM6783645"></a>
 
-#### 245 Variation for breach of work-test obligation by 1 spouse or partner
+#### 245 Variation for breach of specified obligation by one spouse or partner
 
-(1) This section applies when—
+**When this section applies**
+
+(1) This section applies if—
 
 - (a) a main benefit is payable at a work-test couple rate; and
-- (b) the benefit is reduced, suspended, or cancelled under [section 227](#DLM6783597) or [232](#DLM6783617); and
-- (c) the reduction, suspension, or cancellation results from the failure of one spouse or partner to comply with a work-test obligation or results from the application of [section 227](#DLM6783597).
+- (b) the rate of the benefit is reduced (by half or to zero), or the benefit is money managed, suspended, or cancelled, under any 1 or more of [sections 227](#DLM6783597), [232](#DLM6783617), [233A](#LMS1444277), [236](#DLM6783630), [236A](#LMS1444297), [236C](#LMS1444300), and [236D](#LMS1444301); and
+- (c) the reduction of the rate of benefit (by half or to zero), or the money management, suspension, or cancellation of the benefit, results from—
+  - (i) the failure of one spouse or partner (**P**) to comply with 1 or more specified obligations under this Act; or
+  - (ii) the application to one spouse or partner (**P**) of [section 227](#DLM6783597).
 
-(2) In a case to which this section applies,—
+**Reduction (by half or to zero) of rate of benefit, or money management, suspension, or cancellation of benefit**
 
-- (a) the reduction, suspension, or cancellation applies to only half the applicable rate of main benefit before any reduction on account of income; and
-- (b) the other spouse or partner is entitled to receive half that rate (and the appropriate income test applies to that rate, but at half the abatement rate in that test).
+(2) For the period that the rate of benefit is reduced (by half or to zero), or the benefit is money managed, suspended, or cancelled, under any 1 or more of [sections 227](#DLM6783597), [232](#DLM6783617), [233A](#LMS1444277), [236](#DLM6783630), [236A](#LMS1444297), [236C](#LMS1444300), and [236D](#LMS1444301),—
 
-1964 No 136 [s 120(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+- (a) the reduction of the rate of benefit (by half or to zero), or the money management, suspension, or cancellation, applies only to any default amount of main benefit payable to P; and
+- (b) the other spouse or partner is entitled to receive any default amount of main benefit payable to them.
+
+(3) Any amount remaining after a reduction by half, or money management, is applied under subsection (2)(a) is payable to P.
+
+<details><summary>Amendment history</summary>
+
+- Section 245: replaced, on 26 May 2025, by [section 24(1)](../2025/25-social-security-amendment-act-2025.md#LMS1436707) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
 
 <a id="DLM6783646"></a>
 
-#### 246 Variation for breach of work-test obligation by both partners or spouses
+#### 246 Variation for breach of specified obligation by both spouses or partners
 
-(1) This section applies when—
+**When this section applies**
+
+(1) This section applies if—
 
 - (a) a main benefit is payable at a work-test couple rate; and
-- (b) the benefit is reduced, suspended, or cancelled under [section 227](#DLM6783597) or [232](#DLM6783617); and
-- (c) the reduction, suspension, or cancellation results from the failure of both partners or spouses to comply with a work-test obligation or results from the application of [section 227](#DLM6783597); and
+- (b) the benefit or the rate of the benefit is, under any 1 or more of [sections 227](#DLM6783597), [232](#DLM6783617), [233A](#LMS1444277), [236](#DLM6783630), [236A](#LMS1444297), [236C](#LMS1444300), and [236D](#LMS1444301), subject to a reduction (by half or to zero), money management, a suspension, or cancellation (**sanction A**) because of—
+  - (i) the failure of one spouse or partner (**P**) to comply with 1 or more specified obligations under this Act; or
+  - (ii) the application to one spouse or partner (**P**) of [section 227](#DLM6783597); and
+- (c) the benefit or the rate of the benefit is, under any 1 or more of [sections 227](#DLM6783597), [232](#DLM6783617), [233A](#LMS1444277), [236](#DLM6783630), [236A](#LMS1444297), [236C](#LMS1444300), and [236D](#LMS1444301), subject to a reduction (by half or to zero), money management, a suspension, or cancellation (**sanction B**) because of—
+  - (i) the failure of the other spouse or partner to comply with 1 or more specified obligations under this Act; or
+  - (ii) the application to the other spouse or partner of [section 227](#DLM6783597); and
 - (d) the couple have no dependent children.
 
-(2) The reduction, suspension, or cancellation in respect of each spouse or partner applies to only half the applicable rate of main benefit before reduction on account of income that is payable in respect of that spouse or partner.
+**Reduction (by half or to zero) of rate of benefit, or money management, suspension, or cancellation of benefit**
 
-(3) Any amount of the main benefit payable to the spouses or partners after the reduction, suspension, or cancellation is applied is subject to the appropriate income test but at half the abatement rate in that test.
+(2) For the period that sanction A and sanction B both apply,—
 
-1964 No 136 [s 120(1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+- (a) sanction A applies only to any default amount of main benefit payable to P; and
+- (b) sanction B applies only to any default amount of main benefit payable to the other spouse or partner.
+
+(3) Any amount remaining after a sanction is applied under subsection (2)(a) or (b) is payable to the spouse or partner referred to in that paragraph.
+
+<details><summary>Amendment history</summary>
+
+- Section 246: replaced, on 26 May 2025, by [section 24(1)](../2025/25-social-security-amendment-act-2025.md#LMS1436707) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
 
 <a id="DLM6783647"></a>
 
-#### 247 Variation for suspension or cancellation of benefit or non-entitlement period affecting couple with 1 or more dependent children
+#### 247 Variation for reduction of rate of benefit (by half or to zero), or money management, suspension, or cancellation of benefit, or non-entitlement period, affecting couple with 1 or more dependent children
 
-(1) This section applies when—
+**When this section applies**
+
+(1) This section applies if—
 
 - (a) a main benefit is payable at a work-test couple rate; and
-- (b) the benefit is reduced, suspended, or cancelled under [section 227](#DLM6783597) or [232](#DLM6783617); and
-- (c) the reduction, suspension, or cancellation results from—
-  - (i) the failure of both spouses or partners to comply with 1 or more specified obligations under this Act; or
-  - (ii) the application of [section 227](#DLM6783597) to both spouses or partners; and
+- (b) either—
+  - (i) the benefit or the rate of the benefit is, under any 1 or more of [sections 227](#DLM6783597), [232](#DLM6783617), [233A](#LMS1444277), [236](#DLM6783630), [236A](#LMS1444297), [236C](#LMS1444300), and [236D](#LMS1444301), subject to a reduction (by half or to zero), money management, a suspension, or cancellation (**sanction A**) because of—
+    - (A) the failure of one spouse or partner (**P**) to comply with 1 or more specified obligations under this Act; or
+    - (B) the application to one spouse or partner (**P**) of [section 227](#DLM6783597); or
+  - (ii) under [sections 225](#DLM6783595) and [227](#DLM6783597), one spouse or partner (**P**)—
+    - (A) has not been granted a main benefit; and
+    - (B) is not entitled for a period of 13 weeks (**non-entitlement period A**) to a work-tested benefit that would be payable at the work-test couple rate; and
+- (c) either—
+  - (i) the benefit or the rate of the benefit is, under any 1 or more of [sections 227](#DLM6783597), [232](#DLM6783617), [233A](#LMS1444277), [236](#DLM6783630), [236A](#LMS1444297), [236C](#LMS1444300), and [236D](#LMS1444301), subject to a reduction (by half or to zero), money management, a suspension, or cancellation (**sanction B**) because of—
+    - (A) the failure of the other spouse or partner to comply with 1 or more specified obligations under this Act; or
+    - (B) the application to the other spouse or partner of [section 227](#DLM6783597); or
+  - (ii) under [sections 225](#DLM6783595) and [227](#DLM6783597), the other spouse or partner—
+    - (A) has not been granted a main benefit; and
+    - (B) is not entitled for a period of 13 weeks (**non-entitlement period B**) to a work-tested benefit that would be payable at the work-test couple rate; and
 - (d) the couple have 1 or more dependent children.
 
-(2) This section also applies when, under [sections 225](#DLM6783595) and [227](#DLM6783597), a person with 1 or more dependent children who is in a relationship has not been granted a main benefit and is not entitled for a period of 13 weeks to a work-tested benefit that would be payable at the work-test couple rate.
+**Reduction (by half or to zero) of rate of benefit, or benefit subject to money management, suspension, cancellation, or non-entitlement period**
 
-(3) In a case to which this section applies,—
+(2) For the period that sanction A or non-entitlement period A, and sanction B or non-entitlement period B, applies,—
 
-- (a) the reduction, suspension, cancellation, or non-entitlement period applies to only half the applicable rate of main benefit before any reduction on account of income; and
-- (b) the spouses or partners are entitled to receive half that rate (and the appropriate income test applies to that rate).
+- (a) sanction A or non-entitlement period A applies,—
+  - (i) if it is a reduction by half or money management, only to any default amount of main benefit payable to P; or
+  - (ii) if it is a reduction to zero, a suspension, or cancellation, or a non-entitlement period, only to half of any default amount of main benefit payable to P; and
+- (b) sanction B or non-entitlement period B applies,—
+  - (i) if it is a reduction by half or money management, only to any default amount of main benefit payable to the other spouse or partner; or
+  - (ii) if it is a reduction to zero, a suspension, or cancellation, or a non-entitlement period, only to half of any default amount of main benefit payable to the other spouse or partner.
 
-(4) Subsection (3)(b) is subject to regulations made under [section 442(2)(e)](#DLM6784014) (regulations: payments: apportionment) for the purposes of [section 337](#DLM6783822) (how benefits are paid).
+(3) Any amount remaining after a sanction or a non-entitlement period is applied under subsection (2)(a) or (b) is payable to the spouse or partner referred to in that paragraph.
 
-1964 No 136 [s 120(2), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+<details><summary>Amendment history</summary>
+
+- Section 247: replaced, on 26 May 2025, by [section 24(1)](../2025/25-social-security-amendment-act-2025.md#LMS1436707) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
 
 <a id="DLM6783648"></a>
 
-#### 248 Variation for suspension or cancellation of main benefit or non-entitlement period affecting sole parent
+#### 248 Variation for reduction to zero of rate of main benefit, or suspension or cancellation of main benefit, or non-entitlement period, affecting sole parent
 
-(1) This section applies when the main benefit of a person (**P**) who is a sole parent is suspended or cancelled under [section 227](#DLM6783597) or [232](#DLM6783617).
+**When this section applies**
 
-(2) This section also applies when, under [sections 225](#DLM6783595) and [227](#DLM6783597), a sole parent (**P**) has not been granted a main benefit and is not entitled for a period of 13 weeks to a work-tested benefit.
+(1) This section applies if,—
 
-(3) In a case to which this section applies,—
+- (a) under any 1 or more of [sections 227](#DLM6783597), [232](#DLM6783617), [233A](#LMS1444277), [236](#DLM6783630), [236A](#LMS1444297), [236C](#LMS1444300), and [236D](#LMS1444301), for a main benefit of a person (**P**) who is a sole parent, the rate of the benefit is reduced to zero, or the benefit is suspended or cancelled; or
+- (b) under [sections 225](#DLM6783595) and [227](#DLM6783597), a sole parent (**P**)—
+  - (i) has not been granted a main benefit; and
+  - (ii) is not entitled for a period of 13 weeks to a work-tested benefit.
 
-- (a) the suspension or cancellation applies to only half the applicable rate of main benefit before any reduction on account of income; and
-- (b) P is entitled during the period of suspension, cancellation, or non-entitlement to receive only half of that rate, and the appropriate income test applies to that rate but at half the abatement rate in that income test.
+**Reduction to zero of rate of benefit, or benefit subject to suspension, cancellation, or non-entitlement period**
 
-1964 No 136 [s 121](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+(2) For the period of the reduction to zero, suspension, cancellation, or non-entitlement,—
+
+- (a) the reduction to zero, suspension, cancellation, or non-entitlement applies only to half of any default amount of main benefit payable to P; and
+- (b) P is entitled to receive half of any default amount of main benefit payable to P.
+
+<details><summary>Amendment history</summary>
+
+- Section 248: replaced, on 26 May 2025, by [section 24(1)](../2025/25-social-security-amendment-act-2025.md#LMS1436707) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
 
 ### Good and sufficient reason for non-compliance
 
@@ -4729,20 +5355,57 @@ A good and sufficient reason for failure to comply with an obligation under [sec
 
 #### 252 MSD must give notice of sanction
 
-(1) MSD must not under [section 232](#DLM6783617) reduce, suspend, or cancel a benefit payable to a person (**P**) unless MSD has first given P a written notice for the purposes of this section (a **section 252 notice**) that complies with subsection (2).
+(1) MSD must not under [section 232](#DLM6783617) reduce the rate of, suspend, or cancel a benefit payable to a person (**P**) unless MSD has first given P a written notice for the purposes of this section (a **section 252 notice**) that complies with subsection (2).
 
 (2) The notice must—
 
 - (a) state that P has failed to comply with a specified obligation under this Act; and
 - (b) specify the nature of P’s failure to comply; and
-- (c) state that, on the basis of P’s failure, MSD is reducing, suspending, or cancelling P’s benefit; and
+- (c) either,—
+  - (i) if P’s failure is a first or second failure and the specified obligation is not the work-test obligation to accept any offer of suitable employment (*see* [section 144(b)](#DLM6783383)), state that, on the basis of P’s failure, MSD will reduce the rate of P’s benefit or suspend P’s benefit unless P recomplies within 5 working days from the giving of the notice; or
+  - (ii) if P’s failure is a third failure or the specified obligation is the work-test obligation to accept any offer of suitable employment, state that, on the basis of P’s failure, MSD is cancelling P’s benefit; and
 - (d) specify the date on which the reduction, suspension, or cancellation is to take effect; and
 - (e) in the case of a reduction or suspension, state the nature and duration of the reduction or suspension; and
 - (f) state that P has 5 working days from the giving of the notice to dispute the reduction, suspension, or cancellation; and
-- (g) advise P to contact MSD if P wants to dispute or discuss the decision to reduce, suspend, or cancel the benefit; and
+- (g) advise P to contact MSD if P wants to dispute or discuss the decision to reduce the rate of, suspend, or cancel the benefit; and
+- (ga) advise P that MSD may, instead of reducing the rate of the benefit, impose a non-financial sanction on P, but only if—
+  - (i) P is eligible for a non-financial sanction (*see* [sections 236A(1)](#LMS1444297) and [236B(1)](#LMS1444299)); and
+  - (ii) in the 5 working days from the giving of the notice, P discusses with MSD, in an appointment with MSD, P’s failure to comply; and
 - (h) contain a clear statement of P's right, under [section 391](#DLM6783930), to apply for a review of the decision, and of the procedure for applying for a review.
 
+(3) No section 252 notice is required for a replacement sanction imposed under [section 236D](#LMS1444301).
+
 1964 No 136 [s 113(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 252(1): amended, on 26 May 2025, by [section 25(1)](../2025/25-social-security-amendment-act-2025.md#LMS1014349) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 252(2)(c): replaced, on 26 May 2025, by [section 25(2)](../2025/25-social-security-amendment-act-2025.md#LMS1014349) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 252(2)(g): amended, on 26 May 2025, by [section 25(3)](../2025/25-social-security-amendment-act-2025.md#LMS1014349) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 252(2)(ga): inserted, on 26 May 2025, by [section 25(4)](../2025/25-social-security-amendment-act-2025.md#LMS1014349) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 252(3): inserted, on 26 May 2025, by [section 25(6)](../2025/25-social-security-amendment-act-2025.md#LMS1014349) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
+
+<a id="LMS1444465"></a>
+
+#### 252A MSD must give notice of non-financial sanction
+
+(1) Before, on, or as soon as is reasonably practicable after, imposing a non-financial sanction on a person (**P**), MSD must give P a written notice for the purposes of this section (a **section 252A notice**) that complies with subsection (2).
+
+(2) The notice must state—
+
+- (a) the non-financial sanction that is to be, or has been, imposed on P; and
+- (b) that sanction’s requirements (including, without limitation, what P must do while P is subject to that sanction); and
+- (c) the date (which must be after the 5 working days from the giving of the related section 252 notice) on which that sanction takes effect; and
+- (d) the duration of that sanction (*see* [sections 236A(6)](#LMS1444297) and [236B(5)](#LMS1444299)); and
+- (e) how P recomplies with an obligation if the failure to comply with it resulted in that non-financial sanction being imposed and taking effect (*see* [section 261](#DLM6783679), [261A](#LMS1444485), or [261B](#LMS1445458)).
+
+<details><summary>Amendment history</summary>
+
+- Section 252A: inserted, on 26 May 2025, by [section 26(1)](../2025/25-social-security-amendment-act-2025.md#LMS1014353) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
 
 <a id="DLM6783661"></a>
 
@@ -4758,9 +5421,9 @@ A good and sufficient reason for failure to comply with an obligation under [sec
 
 <a id="DLM6783663"></a>
 
-#### 254 How notice of sanction may be given
+#### 254 How notice of sanction or of non-financial sanction may be given
 
-(1) MSD may give a person (**P**) a [section 252](#DLM6783658) notice—
+(1) MSD may give a person (**P**) a section 252 notice or a section 252A notice—
 
 - (a) by delivering it to P personally; or
 - (b) by delivering it to P by electronic means (with the individual’s express or inferred consent) in accordance with [Part 4](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844429) (Electronic transactions) of the Contract and Commercial Law Act 2017; or
@@ -4773,21 +5436,38 @@ A good and sufficient reason for failure to comply with an obligation under [sec
 
 1964 No 136 [s 114](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 254 heading: amended, on 26 May 2025, by [section 27(1)](../2025/25-social-security-amendment-act-2025.md#LMS1014354) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 254(1): amended, on 26 May 2025, by [section 27(2)](../2025/25-social-security-amendment-act-2025.md#LMS1014354) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
+
 <a id="DLM6783665"></a>
 
 #### 255 Breach of obligation in relation to dependent children: additional steps before notice may be given
 
-MSD must not give a person (**P**) a [section 252](#DLM6783658) notice in relation to a failure to comply with an obligation in relation to dependent children under [sections 131 to 135](#DLM6783366) unless MSD is satisfied that, on at least 3 previous occasions, MSD has had communication (of any kind, and in any manner) with P in respect of P’s compliance with, or an actual or potential failure of P to comply with, any obligation P has under sections 131 to 135.
+MSD must not give a person (**P**) a section 252 notice in relation to a failure to comply with an obligation in relation to dependent children under [sections 131 to 135](#DLM6783366) unless MSD is satisfied that, on at least 3 previous occasions, MSD has had communication (of any kind, and in any manner) with P in respect of P’s compliance with, or an actual or potential failure of P to comply with, any obligation P has under sections 131 to 135.
 
 1964 No 136 [s 60RC(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
 <a id="DLM6783667"></a>
 
-#### 256 When reduction, suspension, or cancellation of benefit takes effect
+#### 256 When sanction takes effect
 
-The reduction, suspension, or cancellation of a benefit under [section 232](#DLM6783617) must not take effect before the close of the 5 working days specified in the [section 252](#DLM6783658) notice in accordance with section 252(2)(f).
+(1) A sanction (including, without limitation, a non-financial sanction) under [section 232](#DLM6783617) must not take effect before the close of the 5 working days specified in the section 252 notice in accordance with [section 252(2)(f)](#DLM6783658).
+
+(2) However, a replacement sanction imposed under [section 236D](#LMS1444301) starts to take effect as specified in section 236D(2).
 
 1964 No 136 [s 113(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 256 heading: amended, on 26 May 2025, by [section 28(1)](../2025/25-social-security-amendment-act-2025.md#LMS1014355) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 256(1): amended, on 26 May 2025, by [section 28(2)](../2025/25-social-security-amendment-act-2025.md#LMS1014355) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 256(2): inserted, on 26 May 2025, by [section 28(3)](../2025/25-social-security-amendment-act-2025.md#LMS1014355) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
 
 ### Evidential drug test
 
@@ -4795,13 +5475,13 @@ The reduction, suspension, or cancellation of a benefit under [section 232](#DLM
 
 #### 257 Request for evidential drug test if sanction imposed for failing screening drug test
 
-(1) A person (**P**) who has failed a screening drug test and has been given a [section 252](#DLM6783658) notice (the **section 252 notice**) of a sanction on the basis of failing that test may request that P’s sample taken for the screening drug test be subjected to an evidential drug test.
+(1) A person (**P**) who has failed a screening drug test and has been given a section 252 notice (the **section 252 notice**) of a sanction on the basis of failing that test may request that P’s sample taken for the screening drug test be subjected to an evidential drug test.
 
 (2) P’s request for an evidential drug test—
 
 - (a) must be in writing in a form approved by MSD for the purpose; and
 - (b) must include the necessary consents and authorisations; and
-- (c) may be made only after P has disputed the sanction specified in the [section 252](#DLM6783658) notice in accordance with section 252(2)(f); and
+- (c) may be made only after P has disputed the sanction specified in the section 252 notice in accordance with [section 252(2)(f)](#DLM6783658); and
 - (d) must be made within a reasonable period, as specified by MSD, of disputing the sanction.
 
 (3) In this section and in [section 258](#DLM6783673), **necessary consents and authorisations** means any consent or authority—
@@ -4858,19 +5538,88 @@ Failure of an evidential drug test that is requested by a person under [section 
 
 (1) A person (**P**) recomplies after a failure to comply with an obligation if P remedies the failure.
 
-(2) If a [section 252](#DLM6783658) notice specifies more than 1 failure of the same obligation, or a failure of more than 1 obligation, P recomplies if P remedies all the failures.
+(2) If a section 252 notice specifies more than 1 failure of the same obligation, or a failure of more than 1 obligation, P recomplies if P remedies all the failures.
 
-(3) This section does not apply to recompliance with a drug-testing obligation.
+(3) This section does not apply to recompliance with—
+
+- (a) an obligation, if a failure to comply with it resulted in money management being imposed and taking effect (*see* [section 261A](#LMS1444485)):
+- (b) an obligation, if a failure to comply with it resulted in community work experience being imposed and taking effect (*see* [section 261B](#LMS1445458)), unless a replacement sanction is imposed (*see* [section 236D](#LMS1444301)):
+- (c) a drug-testing obligation (*see* [section 263](#DLM6783683)).
 
 1964 No 136 [s 122(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 261(3): replaced, on 26 May 2025, by [section 29(1)](../2025/25-social-security-amendment-act-2025.md#LMS1014356) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
+
+<a id="LMS1444485"></a>
+
+#### 261A How person recomplies after failure that resulted in money management being imposed and taking effect
+
+(1) This section sets out how a person (**P**) recomplies after a failure—
+
+- (a) to comply with an obligation; and
+- (b) that resulted in money management being imposed on P and taking effect.
+
+(2) P recomplies when both of the following have occurred:
+
+- (a) P remedies the failure (if a section 252 notice does not specify more than 1 failure of the same obligation, or a failure of more than 1 obligation) or P remedies all the failures (if a section 252 notice specifies more than 1 failure of the same obligation, or a failure of more than 1 obligation):
+- (b) money management imposed on P ceases to have effect under [section 236A(6)](#LMS1444297).
+
+(3) However, if the obligation that P failed to comply with is a drug-testing obligation, subsection (2)(a) requires P to recomply under [section 263](#DLM6783683) (how person recomplies after failure to comply with drug-testing obligation).
+
+(4) However, subsection (5) applies instead of subsection (2) if MSD has—
+
+- (a) reduced the rate of P’s main benefit to zero under [section 236A](#LMS1444297); but
+- (b) not yet cancelled P’s main benefit under [section 233A](#LMS1444277).
+
+(5) P recomplies if P remedies P’s failure under [section 261](#DLM6783679).
+
+(6) However, if the obligation that P failed to comply with is a drug-testing obligation, subsection (5) requires P to recomply under [section 263](#DLM6783683) (how person recomplies after failure to comply with drug-testing obligation).
+
+<details><summary>Amendment history</summary>
+
+- Section 261A: inserted, on 26 May 2025, by [section 30](../2025/25-social-security-amendment-act-2025.md#LMS1014361) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
+
+<a id="LMS1445458"></a>
+
+#### 261B How person recomplies after failure that resulted in community work experience being imposed and taking effect
+
+(1) This section sets out how a person (**P**) recomplies after a failure—
+
+- (a) to comply with an obligation; and
+- (b) that resulted in community work experience being imposed on P and taking effect.
+
+(2) P recomplies if P meets the requirements of community work experience that apply to P under [section 236B(4)](#LMS1444299).
+
+(3) However, subsection (4) applies instead of subsection (2) if MSD has—
+
+- (a) reduced the rate of P’s main benefit to zero under [section 236C](#LMS1444300); but
+- (b) not yet cancelled P’s main benefit under [section 233A](#LMS1444277).
+
+(4) P recomplies if P remedies P’s failure under [section 261](#DLM6783679).
+
+<details><summary>Amendment history</summary>
+
+- Section 261B: inserted, on 26 May 2025, by [section 30](../2025/25-social-security-amendment-act-2025.md#LMS1014361) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
+
 <a id="DLM6783681"></a>
 
-#### 262 Impossibility of remedying failure of work-test obligation
+#### 262 Impossibility of remedying failure of work-preparation or work-test obligation
 
-If it is impossible to remedy a failure to comply with a work-test obligation, a person (**P**) recomplies if P undertakes, to MSD’s satisfaction, an activity that is the same as, or substantially similar to, the activity that P failed to undertake under the work-test obligation in question.
+If it is impossible to remedy a failure to comply with a work-preparation or work-test obligation, a person (**P**) recomplies if P undertakes, to MSD’s satisfaction, an activity that is the same as, or substantially similar to, the activity that P failed to undertake under the obligation in question.
 
-1964 No 136 [s 122(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+<details><summary>Amendment history</summary>
+
+- Section 262: replaced, on 26 May 2025, by [section 32](../2025/25-social-security-amendment-act-2025.md#LMS1014363) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
 
 <a id="DLM6783683"></a>
 
@@ -4878,9 +5627,9 @@ If it is impossible to remedy a failure to comply with a work-test obligation, a
 
 (1) In this section, **drug test failure** means a failure by a person (**P**) to comply with a drug-testing obligation.
 
-(2) In the case of a first drug test failure within a 12–month period, P recomplies if P undertakes, in a manner that is satisfactory to MSD, not to use any controlled drugs (except any particular controlled drugs that are lawfully prescribed, and only at the dosage that is lawfully prescribed, for P by a health practitioner).
+(2) In the case of a first drug test failure within a 24-month period, P recomplies if P undertakes, in a manner that is satisfactory to MSD, not to use any controlled drugs (except any particular controlled drugs that are lawfully prescribed, and only at the dosage that is lawfully prescribed, for P by a health practitioner).
 
-(3) In the case of a second drug test failure within a 12-month period of the first failure, P recomplies if P undertakes, in a manner satisfactory to MSD, to undergo drug testing in accordance with [section 264](#DLM6783686).
+(3) In the case of a second drug test failure within a 24-month period of the first failure, P recomplies if P undertakes, in a manner satisfactory to MSD, to undergo drug testing in accordance with [section 264](#DLM6783686).
 
 (4) MSD must take reasonable and appropriate steps to make a person who has given an undertaking under subsection (3) aware of the following matters:
 
@@ -4889,6 +5638,13 @@ If it is impossible to remedy a failure to comply with a work-test obligation, a
 - (c) the matters in [sections 264(5)](#DLM6783686) and [266](#DLM6783690) (which relate to the costs of drug testing for the purpose of recompliance).
 
 1964 No 136 [s 122(3), (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 263(2): amended, on 26 May 2025, by [section 33(1)](../2025/25-social-security-amendment-act-2025.md#LMS1014364) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 263(3): amended, on 26 May 2025, by [section 33(2)](../2025/25-social-security-amendment-act-2025.md#LMS1014364) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
 
 <a id="DLM6783686"></a>
 
@@ -4913,9 +5669,15 @@ If it is impossible to remedy a failure to comply with a work-test obligation, a
 
 #### 265 Failure of drug test for purposes of recompliance constitutes third failure
 
-A person who fails a drug test stated in [section 264(2)(a) or (b)](#DLM6783686) must be treated, for purposes of the imposition of a sanction, as a person who has failed for a third time within a 12-month period to comply with a drug-testing obligation.
+A person who fails a drug test stated in [section 264(2)(a) or (b)](#DLM6783686) must be treated, for purposes of the imposition of a sanction, as a person who has failed for a third time within a 24-month period to comply with a drug-testing obligation.
 
 1964 No 136 [s 122A(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 265: amended, on 26 May 2025, by [section 34](../2025/25-social-security-amendment-act-2025.md#LMS1014365) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
 
 <a id="DLM6783690"></a>
 
@@ -5004,6 +5766,36 @@ The sanction for failure to comply with a young person obligation depends on whe
 
 1964 No 136 [s 173(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
+<a id="LMS1444519"></a>
+
+#### 270A Cancellation of youth payment and incentive payments for continuing failure to comply
+
+(1) MSD must cancel a young person’s (**P’s**) youth payment and incentive payments if—
+
+- (a) MSD has, under [section 270](#DLM6783715), imposed a sanction described in section 270(2) on P; and
+- (b) P fails to recomply, within 13 weeks after the sanction takes effect, with each obligation—
+  - (i) for which the sanction was imposed for a failure to comply with; and
+  - (ii) that P has not ceased to have; and
+- (c) [section 320](#DLM6783793) does not apply to P.
+
+(2) On cancellation under this section of P’s youth payment,—
+
+- (a) MSD must also cancel the following benefits if P is receiving them:
+  - (i) accommodation supplement:
+  - (ii) temporary additional support:
+  - (iii) disability allowance (but not child disability allowance); but
+- (b) that cancellation of those benefits does not, if P reapplies for all or any of them, affect or limit P’s entitlement to all or any of them.
+
+(3) On cancellation under this section of P’s youth payment, to be again entitled to youth payment under this Act, P must apply for youth payment and establish that P is eligible for youth payment.
+
+(4) If P is again entitled to youth payment under this Act, to be entitled again to incentive payments, P must satisfy the criteria for incentive payments (as those criteria are prescribed for the purposes of [section 55](#DLM6783217) by regulations made under [section 418(1)(c)](#DLM6783988)).
+
+<details><summary>Amendment history</summary>
+
+- Section 270A: inserted, on 26 May 2025, by [section 35](../2025/25-social-security-amendment-act-2025.md#LMS1014367) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
+
 <a id="DLM6783717"></a>
 
 #### 271 Sanction for third failure: cancellation of youth payment and incentive payments
@@ -5039,8 +5831,8 @@ The sanction for failure to comply with a young person obligation depends on whe
 
 (3) If P is not single, and P’s spouse’s or partner’s youth payment is not also cancelled under [section 271(2)](#DLM6783717),—
 
-- (a) any accommodation supplement or temporary additional support otherwise payable to P must be reduced by half and be paid to P’s spouse or partner; and
-- (b) any accommodation supplement or temporary additional support otherwise payable to P’s spouse or partner must be reduced by half.
+- (a) the rate of any accommodation supplement or temporary additional support otherwise payable to P must be reduced by half and be paid to P’s spouse or partner; and
+- (b) the rate of any accommodation supplement or temporary additional support otherwise payable to P’s spouse or partner must be reduced by half.
 
 (4) If P is not single, and the youth payment of P’s spouse or partner is also cancelled under [section 271(2)](#DLM6783717),—
 
@@ -5048,6 +5840,13 @@ The sanction for failure to comply with a young person obligation depends on whe
 - (b) P’s spouse or partner is not entitled to receive an accommodation supplement or temporary additional support payable to P’s spouse or partner.
 
 1964 No 136 [s 175(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 272(3)(a): amended, on 26 May 2025, by [section 36](../2025/25-social-security-amendment-act-2025.md#LMS1028111) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 272(3)(b): amended, on 26 May 2025, by [section 36](../2025/25-social-security-amendment-act-2025.md#LMS1028111) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
 
 <a id="DLM6783721"></a>
 
@@ -5067,12 +5866,12 @@ Despite the cancellation under [section 271(2)](#DLM6783717) of the youth paymen
 
 <a id="DLM6783724"></a>
 
-#### 275 Sanctions for failure by young person required to receive youth services to comply with obligations: money management
+#### 275 Sanctions for failure by young person required to receive youth services to comply with obligations: youth money management
 
 (1) This section applies to a young person—
 
 - (a) who has been required to receive youth services under [section 165(2)](#DLM6783435) or [168(2)](#DLM6783443); and
-- (b) whose benefit is subject to money management under [section 344](#DLM6783831); and
+- (b) whose benefit is subject to youth money management under [section 344](#DLM6783831); and
 - (c) who MSD is satisfied has, without good and sufficient reason, failed to comply with an obligation that applies to the young person under [section 165(7)(a)](#DLM6783435) or [168(6)(a)](#DLM6783443), and that is—
   - (i) an obligation in [section 166(2)(b) and (d) to (g)](#DLM6783439); or
   - (ii) the work test (in the case of a work-tested beneficiary); or
@@ -5082,6 +5881,13 @@ Despite the cancellation under [section 271(2)](#DLM6783717) of the youth paymen
 
 1964 No 136 [s 174AB(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 275 heading: amended, on 26 May 2025, by [section 61](../2025/25-social-security-amendment-act-2025.md#LMS1014401) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 275(1)(b): amended, on 26 May 2025, by [section 61](../2025/25-social-security-amendment-act-2025.md#LMS1014401) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
+
 <a id="DLM6783725"></a>
 
 #### 276 Sanctions for failure by young person required to receive youth services to comply with obligations: other cases
@@ -5089,7 +5895,7 @@ Despite the cancellation under [section 271(2)](#DLM6783717) of the youth paymen
 (1) This section applies to a young person—
 
 - (a) who has been required to receive youth services under [section 165(2)](#DLM6783435) or [168(2)](#DLM6783443); and
-- (b) whose benefit is not subject to money management under [section 344](#DLM6783831); and
+- (b) whose benefit is not subject to youth money management under [section 344](#DLM6783831); and
 - (c) who MSD is satisfied has, without good and sufficient reason, failed to comply with an obligation that applies to the young person under [section 165(7)(a)](#DLM6783435) or [168(6)(a)](#DLM6783443), and that is—
   - (i) an obligation in [section 166(2)(b) and (d) to (g)](#DLM6783439); or
   - (ii) the work test (in the case of a work-tested beneficiary); or
@@ -5098,30 +5904,47 @@ Despite the cancellation under [section 271(2)](#DLM6783717) of the youth paymen
 (2) MSD must treat the young person’s failure referred to in subsection (1)(c)(i), (ii), or (iii),—
 
 - (a) in the case of a young person who is subject to the work test, as a failure to comply with the work test for the purposes of [sections 233](#DLM6783618) and [236 to 239](#DLM6783630); and
-- (b) in the case of a young person who is required to comply with [section 124](#DLM6783357), as a failure to comply with a work-preparation obligation under [section 124](#DLM6783357) or [125](#DLM6783358) for the purposes of [sections 233](#DLM6783618) and [236 to 239](#DLM6783630).
+- (b) in the case of a young person who is required to comply with section 124, as a failure to comply with a work-preparation obligation under [section 124](#DLM6783357) or [125](#DLM6783358) for the purposes of [sections 233](#DLM6783618) and [236 to 239](#DLM6783630).
 
 (3) MSD must, in the case of a young person who is subject to a sanction under [sections 233](#DLM6783618) and [236 to 239](#DLM6783630) for a failure that subsection (2)(a) or (b) of this section requires to be treated as having occurred:
 
-- (a) suspend the young person’s incentive payments (if any) (if that sanction is a reduction or suspension of the young person’s benefit) until the young person recomplies; or
+- (a) suspend the young person’s incentive payments (if any) (if that sanction is a reduction in the rate of or suspension of the young person’s benefit) until the young person recomplies; or
 - (b) cancel the young person’s incentive payments (if any) (if that sanction is the cancellation of the young person’s benefit).
+
+(4) [Section 232(3)](#DLM6783617) prevents MSD from imposing under section 232 a non-financial sanction on a young person to whom subsection (2)(a) or (b) of this section applies.
 
 1964 No 136 [s 174AB(3), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 276(1)(b): amended, on 26 May 2025, by [section 61](../2025/25-social-security-amendment-act-2025.md#LMS1014401) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 276(3)(a): amended, on 26 May 2025, by [section 37(1)](../2025/25-social-security-amendment-act-2025.md#LMS1014368) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 276(4): inserted, on 26 May 2025, by [section 37(2)](../2025/25-social-security-amendment-act-2025.md#LMS1014368) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
+
 <a id="DLM6959007"></a>
 
-#### 277 Sanctions for failure by young spouse or partner of specified beneficiary to comply with obligations: money management
+#### 277 Sanctions for failure by young spouse or partner of specified beneficiary to comply with obligations: youth money management
 
 (1) This section applies to a young person—
 
 - (a) who is—
   - (i) aged 16 or 17 years, without dependent children, and is the spouse or partner of a specified beneficiary; or
   - (ii) aged 16 to 19 years, with a dependent child or children, and is the spouse or partner of a specified beneficiary; and
-- (b) whose benefit is subject to money management; and
+- (b) whose benefit is subject to youth money management; and
 - (c) who MSD is satisfied has, without good and sufficient reason, failed to comply with an obligation that applies to the young person under [section 166(2)](#DLM6783439) or [167(2) and (3)](#DLM6783441).
 
 (2) The sanctions in [sections 270](#DLM6783715) and [271](#DLM6783717) apply (and [sections 272 to 274](#DLM6783719) and [283 to 288](#DLM6783733) apply) as if the young person’s benefit were a youth support payment.
 
 1964 No 136 [s 174A(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 277 heading: amended, on 26 May 2025, by [section 61](../2025/25-social-security-amendment-act-2025.md#LMS1014401) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 277(1)(b): amended, on 26 May 2025, by [section 61](../2025/25-social-security-amendment-act-2025.md#LMS1014401) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
 
 <a id="DLM6959008"></a>
 
@@ -5132,20 +5955,30 @@ Despite the cancellation under [section 271(2)](#DLM6783717) of the youth paymen
 - (a) who is—
   - (i) aged 16 or 17 years, without dependent children, and is the spouse or partner of a specified beneficiary; or
   - (ii) aged 16 to 19 years, with a dependent child or children, and is the spouse or partner of a specified beneficiary; and
-- (b) whose benefit is not subject to money management; and
+- (b) whose benefit is not subject to youth money management; and
 - (c) who MSD is satisfied has, without good and sufficient reason, failed to comply with an obligation that applies to the young person under [section 166(2)](#DLM6783439) or [167(2) and (3)](#DLM6783441).
 
 (2) MSD must treat the young person’s failure referred to in subsection (1)(c),—
 
 - (a) in the case of a young person who would, but for [section 166(4)](#DLM6783439) or [167(5)](#DLM6783441), be subject to the work test, as a failure to comply with the work test for the purposes of [sections 233](#DLM6783618) and [236 to 239](#DLM6783630); and
-- (b) in the case of a young person who would, but for [section 166(4)](#DLM6783439) or [167(5)](#DLM6783441), be required to comply with [section 124](#DLM6783357), as a failure to comply with a work-preparation obligation under [section 124](#DLM6783357) or [125](#DLM6783358) for the purposes of [sections 233](#DLM6783618) and [236 to 239](#DLM6783630).
+- (b) in the case of a young person who would, but for [section 166(4)](#DLM6783439) or [167(5)](#DLM6783441), be required to comply with section 124, as a failure to comply with a work-preparation obligation under [section 124](#DLM6783357) or [125](#DLM6783358) for the purposes of [sections 233](#DLM6783618) and [236 to 239](#DLM6783630).
 
 (3) MSD must, in the case of a young person who is subject to a sanction under [sections 233](#DLM6783618) and [236 to 239](#DLM6783630) for a failure that subsection (2)(a) or (b) of this section requires to be treated as having occurred,—
 
-- (a) suspend the young person’s incentive payments (if any) (if that sanction is a reduction or suspension of the young person’s benefit) until the young person recomplies; or
+- (a) suspend the young person’s incentive payments (if any) (if that sanction is a reduction in the rate of or suspension of the young person’s benefit) until the young person recomplies; or
 - (b) cancel the young person’s incentive payments (if any) (if that sanction is the cancellation of the young person’s benefit).
 
+(4) [Section 232(3)](#DLM6783617) prevents MSD from imposing under section 232 a non-financial sanction on a young person to whom subsection (2)(a) or (b) of this section applies.
+
 1964 No 136 [s 174A(3), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 278(1)(b): amended, on 26 May 2025, by [section 61](../2025/25-social-security-amendment-act-2025.md#LMS1014401) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 278(3)(a): amended, on 26 May 2025, by [section 38(1)](../2025/25-social-security-amendment-act-2025.md#LMS1014369) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 278(4): inserted, on 26 May 2025, by [section 38(2)](../2025/25-social-security-amendment-act-2025.md#LMS1014369) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
 
 ### Sanctions: young parent obligations
 
@@ -5166,6 +5999,36 @@ The sanction for failure to comply with a young parent obligation depends on whe
 (3) If P has not satisfied the obligation or obligations within 4 weeks after the suspension takes effect, MSD must suspend the whole of P’s young parent payment and any incentive payments until P satisfies the obligation or obligations.
 
 1964 No 136 [s 174(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<a id="LMS1444620"></a>
+
+#### 280A Cancellation of young parent payment and incentive payments for continuing failure to comply
+
+(1) MSD must cancel a young person’s (**P’s**) young parent payment and incentive payments if—
+
+- (a) MSD has, under [section 280](#DLM6783728), imposed a sanction described in section 280(2) on P; and
+- (b) P fails to recomply, within 13 weeks after the sanction takes effect, with each obligation—
+  - (i) for which the sanction was imposed for a failure to comply with; and
+  - (ii) that P has not ceased to have; and
+- (c) [section 320](#DLM6783793) does not apply to P.
+
+(2) On cancellation under this section of P’s young parent payment,—
+
+- (a) MSD must also cancel the following benefits if P is receiving them:
+  - (i) accommodation supplement:
+  - (ii) temporary additional support:
+  - (iii) disability allowance (but not child disability allowance); but
+- (b) that cancellation of those benefits does not, if P reapplies for all or any of them, affect or limit P’s entitlement to all or any of them.
+
+(3) On cancellation under this section of P’s young parent payment, to be again entitled to young parent payment under this Act, P must apply for young parent payment and establish that P is eligible for young parent payment.
+
+(4) If P is again entitled to young parent payment under this Act, to be entitled again to incentive payments, P must satisfy the criteria for incentive payments (as those criteria are prescribed for the purposes of [section 62](#DLM6783234) by regulations made under [section 418(1)(d)](#DLM6783988)).
+
+<details><summary>Amendment history</summary>
+
+- Section 280A: inserted, on 26 May 2025, by [section 39](../2025/25-social-security-amendment-act-2025.md#LMS1014371) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
 
 <a id="DLM6783730"></a>
 
@@ -5188,7 +6051,7 @@ The sanction for failure to comply with a young parent obligation depends on whe
 - (a) P is not entitled to receive any main benefit under this Act for 13 weeks from the date of cancellation; and
 - (b) to be again entitled to a main benefit under this Act, P must apply for the benefit and establish that P is eligible for it.
 
-(2) Subsection (1) is subject to subsection (3) and to [sections 320 to 324](#DLM6783793) (restoration of entitlement after suspension, reduction, cancellation, or non-entitlement).
+(2) Subsection (1) is subject to subsection (3) and to [sections 320 to 324](#DLM6783793) (restoration of entitlement after suspension, reduction, non-financial sanction, cancellation, or non-entitlement).
 
 (3) However, during the period of cancellation,—
 
@@ -5206,6 +6069,12 @@ The sanction for failure to comply with a young parent obligation depends on whe
 
 1964 No 136 [ss 174(2)–(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [177(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 282(2): amended, on 26 May 2025, by [section 40](../2025/25-social-security-amendment-act-2025.md#LMS1014372) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
+
 <a id="DLM6783733"></a>
 
 #### 283 Effect of cancellation of young parent payment on accommodation supplement or temporary additional support
@@ -5216,12 +6085,19 @@ The sanction for failure to comply with a young parent obligation depends on whe
 
 (3) If P is not single, and P’s spouse’s or partner’s young parent payment is not also cancelled under [section 281(2)](#DLM6783730),—
 
-- (a) any accommodation supplement or temporary additional support otherwise payable to P must be reduced by half and be paid to P’s spouse or partner; and
-- (b) any accommodation supplement or temporary additional support otherwise payable to P’s spouse or partner must be reduced by half.
+- (a) the rate of any accommodation supplement or temporary additional support otherwise payable to P must be reduced by half and be paid to P’s spouse or partner; and
+- (b) the rate of any accommodation supplement or temporary additional support otherwise payable to P’s spouse or partner must be reduced by half.
 
 (4) If P is not single, and the young parent payment of P’s spouse or partner is also cancelled under [section 281(2)](#DLM6783730), P and P’s spouse or partner are each entitled to receive only half of any accommodation supplement or temporary additional support that would otherwise be payable to P or P’s spouse or partner.
 
 1964 No 136 [s 175(2)–(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 283(3)(a): amended, on 26 May 2025, by [section 41](../2025/25-social-security-amendment-act-2025.md#LMS1028114) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 283(3)(b): amended, on 26 May 2025, by [section 41](../2025/25-social-security-amendment-act-2025.md#LMS1028114) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
 
 <a id="DLM6783735"></a>
 
@@ -5238,6 +6114,26 @@ A young person whose young parent payment is cancelled under [section 281(2)](#D
 Despite the cancellation under [section 281(2)](#DLM6783730) of the young parent payment payable to a young person (**P**), P must be treated as continuing to receive a young parent payment for the purposes of [section 85(1)(a) and (2)(c)(i)](#DLM6783280) and the cancellation has no effect on P’s entitlement to receive any disability allowance or child disability allowance.
 
 1964 No 136 [s 175(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+### Special cases: variations on ordinary sanctions rules
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 26 May 2025, by [section 42](../2025/25-social-security-amendment-act-2025.md#LMS1014375) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
+
+<a id="LMS1445459"></a>
+
+#### 285A Exclusion of sanction for first or second failure if timely recompliance occurs
+
+MSD must not impose a sanction under [section 270](#DLM6783715) or [280](#DLM6783728) for a first or second failure by a young person if the young person recomplies within 5 working days of being given a section 252 notice in relation to the failure.
+
+<details><summary>Amendment history</summary>
+
+- Section 285A: inserted, on 26 May 2025, by [section 42](../2025/25-social-security-amendment-act-2025.md#LMS1014375) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
 
 ### How obligation satisfied
 
@@ -5258,9 +6154,46 @@ For the purposes of [sections 270](#DLM6783715), [271](#DLM6783717), [280](#DLM6
 
 #### 287 Procedure for imposing sanctions for failure to comply with young person or young parent obligation
 
-[Sections 240 to 242](#DLM6783638) (how number of failures is counted) and [sections 252 to 256](#DLM6783658) (procedure for imposing sanctions) apply with all necessary modifications to the imposition of sanctions under [sections 270](#DLM6783715), [271](#DLM6783717), [280](#DLM6783728), and [281](#DLM6783730).
+(1) The following sections apply with all necessary modifications, and subject to the express modifications set out in subsection (2), to the imposition of sanctions under [sections 270](#DLM6783715), [271](#DLM6783717), [280](#DLM6783728), and [281](#DLM6783730):
 
-1964 No 136 [s 176(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+- (a) [sections 240 to 242](#DLM6783638) (how number of failures is counted):
+- (b) [sections 252 to 256](#DLM6783658) (procedure for imposing sanctions).
+
+(2) The express modifications referred to in subsection (1) are as follows:
+
+- (a) the words “24 months” in [section 242(1)](#DLM6783641) must be read as “12 months”:
+- (b) the words “24-month period” in [section 242(3)](#DLM6783641) must be read as “12-month period”.
+
+<details><summary>Amendment history</summary>
+
+- Section 287: replaced, on 26 May 2025, by [section 43](../2025/25-social-security-amendment-act-2025.md#LMS1014378) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
+
+<a id="LMS1444779"></a>
+
+#### 287A Procedure for imposing sanctions under section 276(2) or 278(2)
+
+(1) This section applies to a young person who is subject to a sanction—
+
+- (a) under any of [sections 233](#DLM6783618) and [236 to 239](#DLM6783630); and
+- (b) for a failure that [section 276(2)(a) or (b)](#DLM6783725) or [278(2)(a) or (b)](#DLM6959008) requires to be treated as having occurred.
+
+(2) [Section 242](#DLM6783641) applies to the young person—
+
+- (a) with any necessary modifications; and
+- (b) subject to the express modifications set out in subsection (3).
+
+(3) The express modifications referred to in subsection (2)(b) are as follows:
+
+- (a) the words “24 months” in [section 242(1)](#DLM6783641) must be read as “12 months”:
+- (b) the words “24-month period” in [section 242(3)](#DLM6783641) must be read as “12-month period”.
+
+<details><summary>Amendment history</summary>
+
+- Section 287A: inserted, on 26 May 2025, by [section 43](../2025/25-social-security-amendment-act-2025.md#LMS1014378) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
 
 ### Incentive payments
 
@@ -5463,6 +6396,7 @@ This Part contains provisions on the following matters:
 
 (2) Subsection (1) is subject to—
 
+- (aaa) [sections 183A to 183D](#LMS1444236) (requirement to complete jobseeker profile):
 - (a) [section 299](#DLM6783767) (inquiry: exception during epidemic):
 - (b) [section 303](#DLM6783772) (grant: after death of applicant):
 - (c) regulations made under [section 432(1) and (3)(e)](#DLM6784003) (pre-benefit activities: consequences of non-compliance by applicant).
@@ -5478,6 +6412,12 @@ This Part contains provisions on the following matters:
 - (b) [subpart 3](#DLM6783773) (review of entitlement to, or rate of, benefit granted).
 
 1964 No 136 [s 12(1), (1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 298(2)(aaa): inserted, on 26 May 2025, by [section 44](../2025/25-social-security-amendment-act-2025.md#LMS1014379) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
 
 <a id="DLM6783767"></a>
 
@@ -5872,21 +6812,28 @@ The winter energy payment commences in accordance with [section 74](#LMS4446).
 
 1964 No 136 [s 61FI](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
-### Restoration of entitlement after suspension, reduction, cancellation, or non-entitlement
+### Restoration of entitlement after suspension, reduction, non-financial sanction, cancellation, or non-entitlement
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 26 May 2025, by [section 45](../2025/25-social-security-amendment-act-2025.md#LMS1014380) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
 
 <a id="DLM6783793"></a>
 
 #### 320 Effect of no longer being subject to work-test or young person obligations
 
-(1) This section applies to a person whose benefit has been suspended or reduced, or who is subject to a 13-week period of non-entitlement to a main benefit, under [section 225](#DLM6783595), [236](#DLM6783630), [237](#DLM6783632), [270](#DLM6783715), or [280](#DLM6783728), if the person—
+(1) This section applies to a person whose benefit has been suspended, or whose rate of benefit has been reduced (by half or to zero), or who is subject to a non-financial sanction, or who is subject to a 13-week period of non-entitlement to a main benefit, under [section 225](#DLM6783595), [236](#DLM6783630), [236A](#LMS1444297), [236B](#LMS1444299), [237](#DLM6783632), [270](#DLM6783715), or [280](#DLM6783728), if the person—
 
-- (a) ceases to be a work-tested beneficiary (other than because of the imposition of that suspension, reduction, or 13-week period); or
-- (b) ceases to be a beneficiary who is required to comply with obligations under [section 162](#DLM6783420), [164](#DLM6783433), [166](#DLM6783439), or [167](#DLM6783441) (other than because of the imposition of that suspension, reduction, or 13-week period); or
+- (a) ceases to be a work-tested beneficiary (other than because of the imposition of that suspension, reduction, non-financial sanction, or 13-week period); or
+- (b) ceases to be a beneficiary who is required to comply with obligations under [section 162](#DLM6783420), [164](#DLM6783433), [166](#DLM6783439), or [167](#DLM6783441) (other than because of the imposition of that suspension, reduction, non-financial sanction, or 13-week period); or
 - (c) obtains, under [section 158](#DLM6783415), an exemption from the work test or from obligations under [section 162](#DLM6783420), [164](#DLM6783433), [166](#DLM6783439), or [167](#DLM6783441).
 
 (2) From the date on which MSD decides it is satisfied that this section applies to a person,—
 
-- (a) the period of suspension or reduction of the benefit ends; or
+- (a) the period of suspension of the benefit or reduction (by half or to zero) of the rate of benefit ends; or
+- (aa) the non-financial sanction ceases to have effect in respect of the person; or
 - (b) the person is no longer subject to the 13-week period and that period lapses.
 
 (3) If a person to whom subsection (2)(b) applies wishes to again become entitled to a main benefit under this Act, the person must apply for the benefit and establish the person's eligibility to receive it.
@@ -5895,18 +6842,35 @@ The winter energy payment commences in accordance with [section 74](#LMS4446).
 
 1964 No 136 [s 123(1), (2), (3), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 320(1): amended, on 26 May 2025, by [section 46(1)](../2025/25-social-security-amendment-act-2025.md#LMS1014381) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 320(1): amended, on 26 May 2025, by [section 46(2)](../2025/25-social-security-amendment-act-2025.md#LMS1014381) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 320(1)(a): amended, on 26 May 2025, by [section 46(4)](../2025/25-social-security-amendment-act-2025.md#LMS1014381) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 320(1)(b): amended, on 26 May 2025, by [section 46(4)](../2025/25-social-security-amendment-act-2025.md#LMS1014381) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 320(2)(a): amended, on 26 May 2025, by [section 46(5)](../2025/25-social-security-amendment-act-2025.md#LMS1014381) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 320(2)(aa): inserted, on 26 May 2025, by [section 46(6)](../2025/25-social-security-amendment-act-2025.md#LMS1014381) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
+
 <a id="DLM6783795"></a>
 
 #### 321 Effect of no longer being subject to dependent children obligations
 
 (1) This section applies to a sanction imposed on a person—
 
-- (a) under [section 236](#DLM6783630), [237](#DLM6783632), or [238](#DLM6783634) (as applied by [section 136](#DLM6783372)); and
+- (a) under [section 236](#DLM6783630), [236A](#LMS1444297), [236B](#LMS1444299), [237](#DLM6783632), or [238](#DLM6783634) (as applied by [section 136](#DLM6783372)); and
 - (b) in respect of an obligation that the person had under any of [sections 131 to 135](#DLM6783366).
 
 (2) The sanction ceases to apply to the person on the person ceasing to have that obligation.
 
 1964 No 136 [s 123(3A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 321(1)(a): amended, on 26 May 2025, by [section 47(1)](../2025/25-social-security-amendment-act-2025.md#LMS1014382) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
 
 <a id="DLM6783796"></a>
 
@@ -5914,14 +6878,20 @@ The winter energy payment commences in accordance with [section 74](#LMS4446).
 
 (1) This section applies to a sanction imposed on a person—
 
-- (a) under [section 236](#DLM6783630), [237](#DLM6783632), or [238](#DLM6783634) (as applied by [section 126](#DLM6783359)); and
+- (a) under [section 236](#DLM6783630), [236A](#LMS1444297), [236B](#LMS1444299), [237](#DLM6783632), or [238](#DLM6783634) (as applied by [section 126](#DLM6783359)); and
 - (b) in respect of—
   - (i) a general obligation of the person under [section 124](#DLM6783357); or
-  - (ii) an obligation of the person under [section 123](#DLM6783356) or [125](#DLM6783358) to comply with a requirement under [section 125](#DLM6783358).
+  - (ii) an obligation of the person under [section 123](#DLM6783356) or [125](#DLM6783358) to comply with a requirement under section 125.
 
 (2) The sanction ceases to apply to the person on the person ceasing to have that obligation.
 
 1964 No 136 [s 123(3B)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 322(1)(a): amended, on 26 May 2025, by [section 48(1)](../2025/25-social-security-amendment-act-2025.md#LMS1014383) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
 
 <a id="DLM6783797"></a>
 
@@ -6179,9 +7149,15 @@ How benefits are paid is, in general, provided for by regulations made under [se
 
 (5) A main benefit under this Act and the winter energy payment are payable in respect of a 7-day week.
 
-(6) This section is subject to [section 74](#LMS4446) (winter energy payment: instalments, rates, and payment) and [section 341](#DLM6783826) (required manner of payment: money management for certain payments to young people).
+(6) This section is subject to [section 74](#LMS4446) (winter energy payment: instalments, rates, and payment) and [section 341](#DLM6783826) (required manner of payment: youth money management for certain payments to young people).
 
 1964 No 136 [ss 82(1), (2A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [179(2), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 338(6): amended, on 26 May 2025, by [section 61](../2025/25-social-security-amendment-act-2025.md#LMS1014401) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
 
 <a id="DLM6783824"></a>
 
@@ -6198,11 +7174,19 @@ How benefits are paid is, in general, provided for by regulations made under [se
 (2) Subsection (1) is subject to contrary provisions in, or in regulations made under, this Act (for example,—
 
 - (a) exceptions provided for in regulations made under [section 442](#DLM6784014); and
-- (b) [sections 341](#DLM6783826) and [344](#DLM6783831), on when certain payments to a young person are or may be subject to money management; and
+- (aa) [section 340A](#LMS1444966), on the manner of payment of certain payments to people subject to a sanction for a first failure; and
+- (b) [sections 341](#DLM6783826) and [344](#DLM6783831), on when certain payments to a young person are or may be subject to youth money management; and
 - (c) [section 351](#DLM6783844), which requires an amount for tax paid under [section 350(2)](#DLM6783843) by MSD to the Commissioner of Inland Revenue to be considered to be a payment of a benefit made on account of, and received by, the beneficiary; and
 - (d) [sections 368 to 370](#DLM6783876), on when MSD must pay a disability allowance, special assistance granted under a programme approved under [section 100](#DLM6783310) or [101](#DLM6783311), or an advance payment, to a preferred supplier of goods or services).
 
 1964 No 136 [ss 82(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [179(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 339(2)(aa): inserted, on 26 May 2025, by [section 52](../2025/25-social-security-amendment-act-2025.md#LMS1014389) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 339(2)(b): amended, on 26 May 2025, by [section 61](../2025/25-social-security-amendment-act-2025.md#LMS1014401) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
 
 <a id="DLM6783825"></a>
 
@@ -6218,6 +7202,7 @@ An instalment of jobseeker support must be paid by electronic transfer of funds 
 
 (2) Subsection (1) is subject to contrary provisions in, or in regulations made under, this Act (for example,—
 
+- (aaa) [section 340A](#LMS1444966), on the manner of payment of certain payments to people subject to a sanction for a first failure; and
 - (a) [section 341](#DLM6783826), on the manner of payment of specified youth support payments; and
 - (b) default determinations, and exceptions, provided for in regulations made under [section 442](#DLM6784014)).
 
@@ -6228,15 +7213,85 @@ An instalment of jobseeker support must be paid by electronic transfer of funds 
 
 1964 No 136 [ss 82(4), (7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [179(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 340(2)(aaa): inserted, on 26 May 2025, by [section 53](../2025/25-social-security-amendment-act-2025.md#LMS1014390) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
+
+<a id="LMS1444966"></a>
+
+#### 340A Required manner of payment: money management for certain payments to people subject to sanction for first failure
+
+(1) Regulations made under [section 418(1)(jb)](#DLM6783988) for the purposes of this section may prescribe the required manner of payment for money management for certain payments to a person (**P**)—
+
+- (a) who is subject to a sanction for a first failure; and
+- (b) to whom [section 236A](#LMS1444297) applies; and
+- (c) while money management imposed on P has effect.
+
+(2) Those regulations may, without limitation,—
+
+- (a) require, while money management imposed on P has effect, that the prescribed proportion of an instalment of P’s main benefit that is an instalment payable to P (*see* regulations made under [section 418(1)(ia)](#DLM6783988)) must be paid to P by crediting an amount to a payment card for a prescribed period to enable P to obtain goods or services—
+  - (i) that MSD considers are essential; and
+  - (ii) from participating suppliers:
+- (b) define participating suppliers:
+- (c) provide for how specified arrears that MSD must pay, and that are arrears that relate to a period while money management imposed on P has effect, are credited or paid (for example, by providing that—
+  - (i) the prescribed proportion of the specified arrears is credited to P’s payment card; and
+  - (ii) the rest of the specified arrears is paid to P personally under [section 339(1)](#DLM6783824)):
+- (d) provide for how specified debt that MSD must recover, and that is debt that relates to a period while money management imposed on P has effect, is recovered (for example, by providing that the specified debt is recovered—
+  - (i) from P personally; and
+  - (ii) not from, or from amounts to be credited to, P’s payment card):
+- (e) require, if P dies while money management imposed on P has effect, that the prescribed proportion of an instalment of P’s main benefit that is an instalment payable to P, or specified arrears that MSD must pay, and that are arrears that relate to a period while money management imposed on P has effect, and that are arrears that relate to a suspension unrelated to a sanction for failure to comply with P’s obligations under [section 233](#DLM6783618), must be paid under—
+  - (i) [section 346](#DLM6783832) (required manner of payment: payment on death of beneficiary); or
+  - (ii) any applicable regulations made under [section 442](#DLM6784014) for the purposes of [section 337](#DLM6783822) (how benefits are paid).
+
+<details><summary>Amendment history</summary>
+
+- Section 340A: inserted, on 26 May 2025, by [section 54](../2025/25-social-security-amendment-act-2025.md#LMS1014395) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
+
+<a id="LMS1445461"></a>
+
+#### 340B Credit on payment card at end of money management
+
+(1) This section applies to a person to whom [section 236A](#LMS1444297) applies (**P**) if—
+
+- (a) money management—
+  - (i) is imposed on P, and has effect, when P dies; or
+  - (ii) was, but is no longer, imposed on P (whether or not P has died); and
+- (b) under the prescribed required manner of payment for money management for certain payments to P (*see* [section 340A](#LMS1444966) and regulations made under [section 418(1)(jb)](#DLM6783988)), P has a payment card to which 1 or more amounts payable to P have been credited for the purchase of goods or services; and
+- (c) the amounts on the card have not been fully spent.
+
+(2) An application to MSD to have MSD pay the amount standing to the credit of P on the card to, or on account of, P under [section 339](#DLM6783824) may be made by,—
+
+- (a) if P is alive, P or a person acting on P’s behalf; or
+- (b) if P has died and has a surviving spouse or partner, P’s surviving spouse or partner; or
+- (c) if P has died and has no surviving spouse or partner but has a surviving dependent child, the person who has the care of the child; or
+- (d) if P has died and has no surviving spouse, partner, or dependent child, P’s personal representative.
+
+(3) An application made under this section may be made—
+
+- (a) orally or in writing; and
+- (b) in any form, and using any wording, that is reasonable for the purpose.
+
+(4) On an application made under this section, MSD may pay the amount standing to the credit of P on the card to, or on account of, P under [section 339](#DLM6783824).
+
+<details><summary>Amendment history</summary>
+
+- Section 340B: inserted, on 26 May 2025, by [section 54](../2025/25-social-security-amendment-act-2025.md#LMS1014395) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
+
 <a id="DLM6783826"></a>
 
-#### 341 Required manner of payment: money management for certain payments to young people
+#### 341 Required manner of payment: youth money management for certain payments to young people
 
-(1) Regulations made under [section 418(1)(k)](#DLM6783988) for the purposes of this section may prescribe a manner of payment designed to assist certain young people to manage their money effectively (a **money management manner of payment**).
+(1) Regulations made under [section 418(1)(k)](#DLM6783988) for the purposes of this section may prescribe a manner of payment designed to assist certain young people to manage their money effectively (a **youth money management manner of payment**).
 
-(2) A money management manner of payment may (but need not) include crediting an amount to a payment card, voucher, or device, that enables a young person to obtain goods or services from a particular supplier and enables the supplier to obtain payment from MSD for the goods or services.
+(2) A youth money management manner of payment may (but need not) include crediting an amount to a payment card, voucher, or device, that enables a young person to obtain goods or services from a particular supplier and enables the supplier to obtain payment from MSD for the goods or services.
 
-(3) The following must be paid in a money management manner of payment:
+(3) The following must be paid in a youth money management manner of payment:
 
 - (a) any youth support payment (including the in-hand allowance up to the maximum amount set out in [clause 7](#DLM6784914) in Part 6 of Schedule 4):
 - (b) any WFF tax credit payable to a young person by MSD:
@@ -6250,9 +7305,18 @@ An instalment of jobseeker support must be paid by electronic transfer of funds 
 
 1964 No 136 [s 179(4)(a), (5), (6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 341 heading: amended, on 26 May 2025, by [section 61](../2025/25-social-security-amendment-act-2025.md#LMS1014401) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 341(1) **youth money management manner of payment** (previously **money management manner of payment**): amended, on 26 May 2025, by [section 61](../2025/25-social-security-amendment-act-2025.md#LMS1014401) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 341(2): amended, on 26 May 2025, by [section 61](../2025/25-social-security-amendment-act-2025.md#LMS1014401) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 341(3): amended, on 26 May 2025, by [section 61](../2025/25-social-security-amendment-act-2025.md#LMS1014401) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
+
 <a id="DLM6783829"></a>
 
-#### 342 Money management for certain payments to young people: exception if young person meets prescribed criteria for managing own payments
+#### 342 Youth money management for certain payments to young people: exception if young person meets prescribed criteria for managing own payments
 
 (1) This section applies to a young person only if MSD considers the young person has met the criteria—
 
@@ -6263,6 +7327,12 @@ An instalment of jobseeker support must be paid by electronic transfer of funds 
 
 1964 No 136 [s 179(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 342 heading: amended, on 26 May 2025, by [section 61](../2025/25-social-security-amendment-act-2025.md#LMS1014401) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
+
 <a id="DLM6783830"></a>
 
 #### 343 Review and appeal of specified determinations made by MSD under regulations
@@ -6270,15 +7340,15 @@ An instalment of jobseeker support must be paid by electronic transfer of funds 
 A determination by MSD under regulations made under [section 418(1)(k)](#DLM6783988) for the purposes of [section 342(1)(b)](#DLM6783829)—
 
 - (a) may be reviewed under [subpart 3](#DLM6783773) of this Part; but
-- (b) cannot be reviewed, or appealed against, under Part 7.
+- (b) cannot be reviewed, or appealed against, under [Part 7](#DLM6783925).
 
 1964 No 136 s 179(8)
 
 <a id="DLM6783831"></a>
 
-#### 344 Young person beneficiaries may elect money management
+#### 344 Young person beneficiaries may elect youth money management
 
-(1) A young person to whom [section 166](#DLM6783439) or [167](#DLM6783441) applies may elect to have all or any amounts stated in subsection (3) payable to the young person paid in a money management manner of payment.
+(1) A young person to whom [section 166](#DLM6783439) or [167](#DLM6783441) applies may elect to have all or any amounts stated in subsection (3) payable to the young person paid in a youth money management manner of payment.
 
 (2) However, the election may be made by the young person only—
 
@@ -6297,13 +7367,20 @@ A determination by MSD under regulations made under [section 418(1)(k)](#DLM6783
 
 1964 No 136 [s 180](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 344 heading: amended, on 26 May 2025, by [section 61](../2025/25-social-security-amendment-act-2025.md#LMS1014401) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 344(1): amended, on 26 May 2025, by [section 61](../2025/25-social-security-amendment-act-2025.md#LMS1014401) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
+
 <a id="DLM6959009"></a>
 
-#### 345 Credit on payment card, etc, at end of money management
+#### 345 Credit on payment card, etc, at end of youth money management
 
 (1) This section applies to a young person if—
 
-- (a) the young person ceases to be subject to a money management manner of payment; and
+- (a) the young person ceases to be subject to a youth money management manner of payment; and
 - (b) the young person has a payment card, voucher, or device to which an amount or amounts payable to the young person have been credited for the purchase of goods or services; and
 - (c) the amount on the card, voucher, or device has not been fully spent.
 
@@ -6314,17 +7391,35 @@ A determination by MSD under regulations made under [section 418(1)(k)](#DLM6783
 
 1964 No 136 [s 179(12), (13)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 345 heading: amended, on 26 May 2025, by [section 61](../2025/25-social-security-amendment-act-2025.md#LMS1014401) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 345(1)(a): amended, on 26 May 2025, by [section 61](../2025/25-social-security-amendment-act-2025.md#LMS1014401) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
+
 <a id="DLM6783832"></a>
 
 #### 346 Required manner of payment: payment on death of beneficiary
 
-If an instalment of a benefit is payable after the beneficiary’s death, that instalment may be paid,—
+If an instalment of a benefit is payable after the beneficiary’s death, the instalment may be paid,—
 
 - (a) on application by the surviving spouse or partner of the beneficiary, to that spouse or partner; or
 - (b) if the beneficiary has no surviving spouse or partner but has a surviving dependent child, on application by the person who has the care of the child, to that person (or to another person appointed by MSD for the purpose) for the benefit of that child and any other surviving dependent children of the beneficiary; or
-- (c) in any other case, in the manner in which that instalment would have been paid if the beneficiary had not died.
+- (ba) if the instalment and the beneficiary were subject to money management, in the manner in which the instalment would have been paid if—
+  - (i) the beneficiary had not died; and
+  - (ii) the instalment and the beneficiary had not been subject to money management; or
+- (c) in any other case, in the manner in which the instalment would have been paid if the beneficiary had not died.
 
 1964 No 136 [ss 82(3A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [132](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md); SR 2007/229 [r 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/229-social-security-monetary-benefits-regulations-2007.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 346: amended, on 26 May 2025, by [section 55(1)](../2025/25-social-security-amendment-act-2025.md#LMS1436708) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 346(ba): inserted, on 26 May 2025, by [section 55(2)](../2025/25-social-security-amendment-act-2025.md#LMS1436708) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 346(c): amended, on 26 May 2025, by [section 55(1)](../2025/25-social-security-amendment-act-2025.md#LMS1436708) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
 
 <a id="DLM6783833"></a>
 
@@ -6637,11 +7732,12 @@ Recovery under [section 362](#DLM6783865) of a debt is not prevented by the foll
 
 <a id="LMS867399"></a>
 
-### Subpart 5A Use of automated electronic systems in respect of information share child support payments
+### Subpart 5A Use of automated electronic systems
 
 <details><summary>Amendment history</summary>
 
 - Subpart 5A: inserted, on 1 July 2023, by [section 34](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825327) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Subpart 5A heading: amended, on 26 May 2025, by [section 56](../2025/25-social-security-amendment-act-2025.md#LMS1014396) of the Social Security Amendment Act 2025 (2025 No 25).
 
 </details>
 
@@ -6664,12 +7760,15 @@ Recovery under [section 362](#DLM6783865) of a debt is not prevented by the foll
 
 **specified provision** has the same meaning as in [clause 11](#DLM6784827) of Schedule 3.
 
-**Specified provision must be about effect of child support income**
+**What specified provision must be about**
 
-(3) The specified provision must be about how an information share child support payment is or affects any person’s assets, income, or other means of any kind (however described), for the purposes of, or for any purpose related to,—
+(3) The specified provision must be about—
 
-- (a) a benefit; or
-- (b) any other assistance under this Act.
+- (a) how an information share child support payment is or affects any person’s assets, income, or other means of any kind (however described), for the purposes of, or for any purpose related to,—
+  - (i) a benefit; or
+  - (ii) any other assistance under this Act; or
+- (b) sanctions for breach of obligations other than young person or young parent obligations; or
+- (c) sanctions for breach of young person or young parent obligations.
 
 **Requirements for approval**
 
@@ -6702,6 +7801,8 @@ Recovery under [section 362](#DLM6783865) of a debt is not prevented by the foll
 <details><summary>Amendment history</summary>
 
 - Section 363A: inserted, on 1 July 2023, by [section 34](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825327) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Section 363A(3) heading: replaced, on 26 May 2025, by [section 57(1)](../2025/25-social-security-amendment-act-2025.md#LMS1014397) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 363A(3): replaced, on 26 May 2025, by [section 57(2)](../2025/25-social-security-amendment-act-2025.md#LMS1014397) of the Social Security Amendment Act 2025 (2025 No 25).
 
 </details>
 
@@ -6764,7 +7865,7 @@ Recovery under [section 362](#DLM6783865) of a debt is not prevented by the foll
 
 **Review under subpart 3 of Part 6 of information share child support payments**
 
-(2) However, this section is subject to [sections 304(1A)](#DLM6783774) and [304A](#LMS867384) (under which MSD may review under subpart 3 of Part 6 whether a person’s information share child support payment is or was all or any of their weekly income under [Part 3A](#LMS867964) of Schedule 3, but only on all or any of the review grounds specified in [section 304A(1)(a) to (g)](#LMS867384)).
+(2) However, this section is subject to [sections 304(1A)](#DLM6783774) and [304A](#LMS867384) (under which MSD may review under subpart 3 of Part 6 whether a person’s information share child support payment is or was all or any of their weekly income under [Part 3A](#LMS867964) of Schedule 3, but only on all or any of the review grounds specified in section 304A(1)(a) to (g)).
 
 **Review grounds include any additional grounds prescribed by regulations**
 
@@ -7921,6 +9022,10 @@ This Part contains provisions on the following matters:
 - (g) [section 152](#DLM6783394), definition of pass, paragraphs (a) and (b):
 - (h) [section 152](#DLM6783394), definition of screening drug test, paragraph (c)(iii):
 - (i) *\[Repealed\]*
+- (ia) [section 236A(4)(a)](#LMS1444297) (money management: prescribed proportion of an instalment of P’s main benefit that is an instalment payable to P that is paid by the required manner of payment for money management (prescribed by regulations made under paragraph (jb) of this subsection)):
+- (ib) [section 236A(5) and (6)(b)](#LMS1444297) (money management: prescribed period starting when the sanction takes effect under section 236A(6)(a) within which P must recomply and until the end of which money management has effect):
+- (ic) [sections 236B(4)](#LMS1444299) and [236C](#LMS1444300) (community work experience: prescribed search period starting when the sanction takes effect under section 236B(5)(a) for finding 1 or more positions that comply with section 236B(4)(a)):
+- (id) [sections 236B(4)](#LMS1444299) and [236C](#LMS1444300) (community work experience: prescribed minimum number of hours per week for prescribed minimum number of weeks (that start as specified in section 236B(4)(b)(ii))):
 
 **Part 5—Enforcement: sanctions and offences**
 
@@ -7929,8 +9034,9 @@ This Part contains provisions on the following matters:
 **Part 6—Administration**
 
 - (ja) [section 304A(1)(g)](#LMS867384) (additional grounds for review of whether person’s information share child support payment is or was all or any of their weekly income):
+- (jb) [section 340A](#LMS1444966) (required manner of payment: money management for certain payments to people subject to sanction for first failure):
 - (k) [sections 341(1) and (3)(d)](#DLM6783826) and [342(1)(b)](#DLM6783829) (which relate to youth support payments):
-- (l) [section 344(2)](#DLM6783831) (young person beneficiaries may elect money management):
+- (l) [section 344(2)](#DLM6783831) (young person beneficiaries may elect youth money management):
 - (m) [section 373(1)(a)(ii) and (b)](#DLM6783883) (administration service providers: contracts):
 - (n) [section 374(1)(c)](#DLM6783885) (administration service providers: contents and form of contracts):
 
@@ -7962,7 +9068,13 @@ This Part contains provisions on the following matters:
 <details><summary>Amendment history</summary>
 
 - Section 418(1)(i): repealed, on 1 April 2020, by [section 7](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206292) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
+- Section 418(1)(ia): inserted, on 26 May 2025, by [section 59(1)](../2025/25-social-security-amendment-act-2025.md#LMS1014399) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 418(1)(ib): inserted, on 26 May 2025, by [section 59(1)](../2025/25-social-security-amendment-act-2025.md#LMS1014399) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 418(1)(ic): inserted, on 26 May 2025, by [section 59(1)](../2025/25-social-security-amendment-act-2025.md#LMS1014399) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 418(1)(id): inserted, on 26 May 2025, by [section 59(1)](../2025/25-social-security-amendment-act-2025.md#LMS1014399) of the Social Security Amendment Act 2025 (2025 No 25).
 - Subpart 418(1)(ja): inserted, on 1 July 2023, by [section 35(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825329) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Section 418(1)(jb): inserted, on 26 May 2025, by [section 59(3)](../2025/25-social-security-amendment-act-2025.md#LMS1014399) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 418(1)(l): amended, on 26 May 2025, by [section 61](../2025/25-social-security-amendment-act-2025.md#LMS1014401) of the Social Security Amendment Act 2025 (2025 No 25).
 - Subpart 418(1)(na): inserted, on 1 July 2023, by [section 35(2)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825329) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Section 418(1)(p): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 418(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
@@ -9316,7 +10428,7 @@ A power in this Part to make any Orders in Council is not limited by any power o
 
 (2) Subsection (1) applies to the following provisions:
 
-- (a) [section 85(2)(c)(ii)](#DLM6783280) and Part 3 of [Schedule 5](#DLM6784890) (disability allowance):
+- (a) [section 85(2)(c)(ii)](#DLM6783280) and [Part 3](#DLM6784895) of Schedule 5 (disability allowance):
 - (b) [section 423(3)(a) and (b)](#DLM6783993) (cash assets treated as income for required income-based reductions to the assessed base rate amount of accommodation supplement):
 - (c) [Schedule 2](#DLM6784375), definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4:
 - (d) [Part 1](#DLM6784850) of Schedule 4 (rates of jobseeker support):
@@ -9514,7 +10626,7 @@ Orders made under section 19 of the Social Welfare (Reciprocity Agreements, and 
 
 (2) Subsection (1) does not limit—
 
-- (a) [section 31](../1955/93-adoption-act-1955.md#LMS139556) (references to Child Welfare Officer to be read as references to social workers, etc) of the [Adoption Act 1955](../1955/93-adoption-act-1955.md#DLM292660) (as inserted by [Schedule 10](#DLM6784972) of this Act); or
+- (a) [section 31](../1955/93-adoption-act-1955.md#LMS139556) (references to Child Welfare Officer to be read as references to social workers, etc) of the Adoption Act 1955 (as inserted by [Schedule 10](#DLM6784972) of this Act); or
 - (b) [clause 57](#DLM6784362) (references to Child Welfare Officers to be read as references to social workers) of [Schedule 1](#DLM6784291) of this Act.
 
 2018-11-26
@@ -9581,7 +10693,7 @@ In this schedule,—
 
 #### 2 Ministerial directions
 
-(1) Directions given under section 5 (alone, or with 1 or more related provisions) of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) are saved as if given under [section 7](#DLM6783125) (alone, or with 1 or more corresponding related provisions) of this Act.
+(1) Directions given under [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) (alone, or with 1 or more related provisions) of the Social Security Act 1964 are saved as if given under [section 7](#DLM6783125) (alone, or with 1 or more corresponding related provisions) of this Act.
 
 (2) Subclause (1) is subject to subclauses (3) to (5).
 
@@ -9803,7 +10915,7 @@ Regulations made under [section 132AB](https://github.com/joshmcarthur/nz-legisl
 
 (2) The special benefit continues to be payable under that section (as saved by this clause).
 
-(3) This clause overrides [section 455(1)](#DLM6784033) ([Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) repealed).
+(3) This clause overrides [section 455(1)](#DLM6784033) (Social Security Act 1964 repealed).
 
 <a id="DLM6784320"></a>
 
@@ -9827,7 +10939,7 @@ Regulations made under [section 132AB](https://github.com/joshmcarthur/nz-legisl
 
 #### 22 Attendance of dependent child at recognised early childhood education programme regulations
 
-(1) This clause applies to the [Social Security (Social Obligations—Attendance at Recognised Early Childhood Education Programme) Regulations 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/252-social-security-social-obligationsattendance-at-recognised-early-childhood.md) made under [sections 60RA(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [60RAB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), and [132](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 for the purposes of [section 60RA(3)(a)(ii) and (b)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act.
+(1) This clause applies to the [Social Security (Social Obligations—Attendance at Recognised Early Childhood Education Programme) Regulations 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/252-social-security-social-obligationsattendance-at-recognised-early-childhood.md) made under [sections 60RA(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [60RAB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), and [132](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 for the purposes of section 60RA(3)(a)(ii) and (b)(i) of that Act.
 
 (2) Those regulations are saved as if they were made under [sections 137(2)](#DLM6783374) and [430(1)(b)](#DLM6784001) for the purposes of [sections 131(1)(b)](#DLM6783366) and [132(1)(a)](#DLM6783367).
 
@@ -9843,7 +10955,7 @@ Regulations made under [section 132AB](https://github.com/joshmcarthur/nz-legisl
 
 #### 24 Maximum reimbursement amounts of costs of drug test regulations
 
-(1) This clause applies to the [Social Security (Work Test Obligations—Drug Testing Obligations) Regulations 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/253-social-security-work-test-obligationsdrug-testing-obligations-regulations-2013.md) made under [section 132](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) (read in the light of [section 102C(3) and (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)) of the Social Security Act 1964, so far as they prescribe maximum reimbursement amounts for the purposes of [section 102C(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act.
+(1) This clause applies to the [Social Security (Work Test Obligations—Drug Testing Obligations) Regulations 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/253-social-security-work-test-obligationsdrug-testing-obligations-regulations-2013.md) made under [section 132](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) (read in the light of [section 102C(3) and (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)) of the Social Security Act 1964, so far as they prescribe maximum reimbursement amounts for the purposes of section 102C(3) of that Act.
 
 (2) Those regulations are saved as if they were made under [section 431(1)(c)](#DLM6784002) for the purposes of [section 151](#DLM6783393).
 
@@ -9877,7 +10989,7 @@ Regulations made under [section 123D](https://github.com/joshmcarthur/nz-legisla
 
 (2) The young person is not subject to the obligations specified in [section 166](#DLM6783439) of this Act.
 
-(3) This clause applies despite [section 166](#DLM6783439) of this Act, and does not affect the operation, before the changeover, of clause 26(3) and (4) of [Schedule 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964.
+(3) This clause applies despite [section 166](#DLM6783439) of this Act, and does not affect the operation, before the changeover, of [clause 26(3) and (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of Schedule 32 of the Social Security Act 1964.
 
 ### Factors affecting benefits (Part 4)
 
@@ -9911,7 +11023,7 @@ Regulations made under [section 123D](https://github.com/joshmcarthur/nz-legisla
 - (a) a person (**P**) mentioned in [section 198(1)(a)](#DLM6783521) is entitled to receive, and is receiving, a specified benefit as defined in section 198(3); and
 - (b) P was immediately before 1 July 1999 receiving a benefit under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) that is the same as, or that corresponds to, the specified benefit, and is identified in [section 71A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act as an income-tested benefit to which section 71A of that Act applies; and
 - (c) P was immediately before 1 July 1999 receiving compensation for loss of earnings or loss of potential earning capacity under the Accident Rehabilitation and Compensation Insurance Act 1992; and
-- (d) section 71A(2) of the Social Security Act 1964 (as that section was before it was repealed and substituted by the Accident Insurance Act 1998) required the compensation payments to be brought to charge as income in the assessment of P’s income-tested benefit under that Act.
+- (d) [section 71A(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 (as that section was before it was repealed and substituted by the Accident Insurance Act 1998) required the compensation payments to be brought to charge as income in the assessment of P’s income-tested benefit under that Act.
 
 1964 No 136 [s 71A(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
@@ -10014,7 +11126,7 @@ Approvals of activities, if given under [section 123B](https://github.com/joshmc
 
 (6) The [Social Security (Advance Payment of Benefit) Regulations 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/261-social-security-advance-payment-of-benefit-regulations-2010.md), so far as they were made under [section 132K(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964, are saved as if made under [section 446](#DLM6784019) for the purposes of [section 347](#DLM6783833).
 
-(7) Decisions made under [section 82(6AA) to (6AC)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 to make an advance payment of a benefit to a preferred supplier of goods or services (including nominations given under [section 82(6AB)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act—*see* [clause 46(4)](#DLM6784348)) are saved as if they were made under [section 368](#DLM6783876).
+(7) Decisions made under [section 82(6AA) to (6AC)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 to make an advance payment of a benefit to a preferred supplier of goods or services (including nominations given under section 82(6AB) of that Act—*see* [clause 46(4)](#DLM6784348)) are saved as if they were made under [section 368](#DLM6783876).
 
 (8) Redirection arrangements made under [section 82(6F) and (6G)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 are saved as if they were payments authorised by regulations made under [section 442(2)(c)](#DLM6784014).
 
@@ -10109,7 +11221,7 @@ Approvals of activities, if given under [section 123B](https://github.com/joshmc
 
 #### 49 Family Proceedings Act 1980 maintenance payable to the Crown
 
-[Section 61CA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964, as in force at the changeover, continues in force (as if it had not been repealed) for the purposes of the recovery by the beneficiary, or the chief executive, on behalf of the Crown, and the payment to the Crown, of any maintenance debt (as defined in [section 61CA (1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act).
+[Section 61CA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964, as in force at the changeover, continues in force (as if it had not been repealed) for the purposes of the recovery by the beneficiary, or the chief executive, on behalf of the Crown, and the payment to the Crown, of any maintenance debt (as defined in section 61CA (1) of that Act).
 
 ### Reviews and appeals (Part 7)
 
@@ -10254,7 +11366,7 @@ Regulations made under [section 132A](https://github.com/joshmcarthur/nz-legisla
 (3) This clause does not limit the operation of [section 30(a) to (c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/60-department-of-social-welfare-act-1971.md) of the Department of Social Welfare Act 1971 (which related to references to the Minister of Social Security, to the Social Security Department or to the Child Welfare Division of the Department of Education, or to the Superintendent or Deputy Superintendent of Child Welfare) at any time or times—
 
 - (a) on or after 1 April 1972; and
-- (b) before their repeal, on 1 October 1999, by section 14(a) of the Department of Child, Youth and Family Services Act 1999.
+- (b) before their repeal, on 1 October 1999, by [section 14(a)](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31417) of the Department of Child, Youth and Family Services Act 1999.
 
 1971 No 60 [s 30(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/60-department-of-social-welfare-act-1971.md)
 
@@ -10269,7 +11381,7 @@ Regulations made under [section 132A](https://github.com/joshmcarthur/nz-legisla
 - (a) in [Schedule 2](#DLM6784375), the definition of mortgage security (a definition for the purposes of [subpart 10](#DLM6783241) of Part 2 and [Part 7](#DLM6784877) of Schedule 4 (accommodation supplement)), paragraph (b); and
 - (b) to [subpart 6](../2017/30-land-transfer-act-2017.md#DLM6731274) of Part 3 of the Land Transfer Act 2017.
 
-(2) Until the commencement of the item in [Part 1](../2017/30-land-transfer-act-2017.md#DLM6962709) of Schedule 2 of the Land Transfer Act 2017 relating to the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [section 61E(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), definition of owner, paragraph (c), the reference to which this clause applies must be read as a reference to [Part 7A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952.
+(2) Until the commencement of the item in [Part 1](../2017/30-land-transfer-act-2017.md#DLM6962709) of Schedule 2 of the Land Transfer Act 2017 relating to the Social Security Act 1964, [section 61E(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), definition of owner, paragraph (c), the reference to which this clause applies must be read as a reference to [Part 7A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952.
 
 <a id="DLM6784364"></a>
 
@@ -10323,13 +11435,13 @@ The repeal, by [section 455(1)](#DLM6784033) of this Act, of [Schedule 32](https
 
 **Examples**
 
-The transfers effected by clauses 2, 4, 7, 8, 21, and 24 of Schedule 32 of the Social Security Act 1964.
+The transfers effected by [clauses 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), and [24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of Schedule 32 of the Social Security Act 1964.
 
-The validations effected by clauses 21 to 23 of Schedule 32 of the Social Security Act 1964.
+The validations effected by [clauses 21 to 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of Schedule 32 of the Social Security Act 1964.
 
-A saving of failures and sanctions provided for by clause 15 of Schedule 32 of the Social Security Act 1964.
+A saving of failures and sanctions provided for by [clause 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of Schedule 32 of the Social Security Act 1964.
 
-A saving (of an information-sharing agreement made under section 123F of the Social Security Act 1964, and made before 8 July 2016 (the date on which section 18(1) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 came into force)) provided for by clause 25 of Schedule 32 of the Social Security Act 1964.
+A saving (of an information-sharing agreement made under [section 123F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964, and made before 8 July 2016 (the date on which [section 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 came into force)) provided for by [clause 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of Schedule 32 of the Social Security Act 1964.
 
 <a id="DLM6784370"></a>
 
@@ -10349,10 +11461,10 @@ The repeal, by [section 455(1)](#DLM6784033) of this Act, of the [Social Securit
 
 (1) This clause applies to regulations (for provision of financial assistance to financially disadvantaged persons)—
 
-- (a) made under clause 21 of [Schedule 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964; and
+- (a) made under [clause 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of Schedule 32 of the Social Security Act 1964; and
 - (b) in force at the changeover.
 
-(2) Those regulations continue in force with all necessary modifications for the purposes of the corresponding provisions of this Act, and may be amended, revoked, or replaced, as if clause 21 of [Schedule 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act had not been repealed by [section 455(1)](#DLM6784033).
+(2) Those regulations continue in force with all necessary modifications for the purposes of the corresponding provisions of this Act, and may be amended, revoked, or replaced, as if [clause 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of Schedule 32 of that Act had not been repealed by [section 455(1)](#DLM6784033).
 
 ### Regulations
 
@@ -10481,9 +11593,9 @@ In [section 169](#DLM6783446), replace “167” with “168”.
 
 #### 76 Schedule 6 amended
 
-(1) In [Schedule 6](#DLM6784897), clause 16(1), after “section 365(1)(a)”, insert “or assessing young people’s risk of long-term welfare dependency (as that risk is defined in Schedule 2)”.
+(1) In Schedule 6, [clause 16(1)](#DLM6784932), after “section 365(1)(a)”, insert “or assessing young people’s risk of long-term welfare dependency (as that risk is defined in Schedule 2)”.
 
-(2) In [Schedule 6](#DLM6784897), replace clause 16(2)(a) with:
+(2) In Schedule 6, replace [clause 16(2)(a)](#DLM6784932) with:
 
 > - (a) may provide to MSD any information to which subclause (1) applies and that the chief executive of the Ministry of Education considers—
 >   - (i) may facilitate the provision by MSD of services of a kind described in section 365(1)(a); or
@@ -10589,7 +11701,7 @@ A purported winter energy payment made for the winter period for the 2018 calend
 
 (2) In [Schedule 2](#DLM6784375), repeal the definitions of **COVID-19 income relief payment** and **COVID-19 Income Relief Payment Programme**.
 
-(3) In Schedule 3, [clause 8(a)](#DLM6784823), delete “(but *see* [clause 8A](#LMS353678))”.
+(3) In Schedule 3, [clause 8(a)](#DLM6784823), delete “(but *see* clause 8A)”.
 
 (4) In Schedule 3, repeal [clause 8A](#LMS353678).
 
@@ -10638,7 +11750,7 @@ The repeal or amendment, by [clause 80](#LMS353711), of any provisions does not 
 
 [Section 189(3)](#DLM6783504), as inserted by the [New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242765), does not apply in relation to a person who is qualified to receive (subject to the appropriate income test)—
 
-- (a) New Zealand superannuation at a rate specified in clause 1 of Part 2 of [Schedule 1](../2001/84-new-zealand-superannuation-act-2001.md#DLM115004) of the New Zealand Superannuation and Retirement Income Act 2001; or
+- (a) New Zealand superannuation at a rate specified in clause 1 of [Part 2](../2001/84-new-zealand-superannuation-act-2001.md#LMS424819) of Schedule 1 of the New Zealand Superannuation and Retirement Income Act 2001; or
 - (b) a veteran’s pension at the relationship (partner not receiving superannuation or pension) rate specified in regulations referred to in [section 169](../2014/56-veterans-support-act-2014.md#DLM5538031) of the Veterans’ Support Act 2014.
 
 <details><summary>Amendment history</summary>
@@ -11093,6 +12205,182 @@ The amendments apply, after the commencement, only to—
 
 </details>
 
+<a id="LMS1445161"></a>
+
+## Part 10 Provisions relating to Social Security Amendment Act 2025
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 10: inserted, on 26 May 2025, by [section 62(a)](../2025/25-social-security-amendment-act-2025.md#LMS1014402) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
+
+<a id="LMS1445154"></a>
+
+#### 99 Definitions for this Part
+
+In this Part, unless the context otherwise requires,—
+
+**amendment Act** means the [Social Security Amendment Act 2025](../2025/25-social-security-amendment-act-2025.md#LMS1014274)
+
+**commencement** means—
+
+- (a) the start of 26 May 2025, for an amendment that commences under [section 2(1)](../2025/25-social-security-amendment-act-2025.md#LMS1014297) of the amendment Act; or
+- (b) the start of 20 October 2025, for an amendment that commences under [section 2(4)](../2025/25-social-security-amendment-act-2025.md#LMS1014297) of the amendment Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 99: inserted, on 26 May 2025, by [section 62(a)](../2025/25-social-security-amendment-act-2025.md#LMS1014402) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
+
+<a id="LMS1445156"></a>
+
+#### 100 Application of requirement to have completed jobseeker profile
+
+[Sections 183A to 183D](#LMS1444236) (as inserted by the amendment Act) apply to a person (**P**) specified in section 183A(1), and to P’s spouse or partner specified in section 183A(3) (if any), only if—
+
+- (a) MSD is contacted by P (or by some other person acting on P’s behalf) after commencement requesting financial assistance under this Act for P; and
+- (b) the request for financial assistance for P is not one—
+  - (i) described in [section 183A(1)(b)](#LMS1444236); and
+  - (ii) for the regrant under [section 336](#DLM6783819) of a specified benefit.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 100: inserted, on 26 May 2025, by [section 62(a)](../2025/25-social-security-amendment-act-2025.md#LMS1014402) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
+
+<a id="LMS1445158"></a>
+
+#### 101 Application of amendments relating to obligations failures
+
+**Amendments relating to obligations failures that cannot be counted**
+
+(1) The following sections of this Act as amended or inserted by the amendment Act apply only to an obligation failure that occurred, in whole, after commencement:
+
+- (a) [section 235](#DLM6783621), definition of failure, paragraph (b), references to [sections 242(1) and (3)](#DLM6783641), [287](#DLM6783742), and [287A](#LMS1444779):
+- (b) [section 242(1) and (3)](#DLM6783641):
+- (c) [section 287](#DLM6783742):
+- (d) [section 287A](#LMS1444779).
+
+**Other amendments relating to obligations failures**
+
+(2) Any other amendments made to this Act by the amendment Act and relating to an obligation failure apply only to an obligation failure that is—
+
+- (a) an obligation failure that occurred, in whole, after commencement; or
+- (b) an obligation failure by a person (**P**) that—
+  - (i) occurred, in whole or in part, before commencement; and
+  - (ii) is active at commencement (*see* subclause (3)).
+
+(3) An obligation failure by P is active at commencement under subclause (2)(b)(ii) only if, at commencement, one or both of the following applied to it:
+
+- (a) a section 252 notice had been given to P:
+- (b) P had not yet recomplied.
+
+(4) Subclause (3) applies whether or not, at commencement, any of the following had effect:
+
+- (a) a reduction (by half or to zero) of the rate of P’s main benefit:
+- (b) a suspension or cancellation of P’s main benefit:
+- (c) a suspension of P’s in-hand allowance and any incentive payments (if P is receiving a youth payment or young parent payment):
+- (d) a suspension or cancellation of P’s youth payment and any incentive payments:
+- (e) a suspension or cancellation of P’s young parent payment and any incentive payments.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 101: inserted, on 26 May 2025, by [section 62(a)](../2025/25-social-security-amendment-act-2025.md#LMS1014402) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
+
+<a id="LMS1445159"></a>
+
+#### 102 Application of amendments about work gap eligibility for, and expiry and regrant of, jobseeker support or other specified benefits
+
+**Amendments to which clause applies**
+
+(1) The amendments made to this Act by the amendment Act on 1 July 2025 apply only to a benefit that commences or, as the case may be, last commences, on or after that date.
+
+(2) However, subclause (1) is subject to—
+
+- (a) [Part 14](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md#LMS1444536) of Schedule 1 of the Social Security Regulations 2018 (as inserted by the amendment Act); and
+- (b) the savings in subclauses (3) and (4); and
+- (c) [clause 103](#LMS1445160) (regulations for transitional and savings purposes).
+
+**Saving of section 21(3)**
+
+(3) [Section 21(3)](#DLM6783146) continues to apply, despite its repeal on 1 July 2025, to jobseeker support that, under [clause 25](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md#LMS1444535) of Schedule 1 of the Social Security Regulations 2018, remains subject to [Schedule 6](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md#LMS96989) of those regulations as in force immediately before 1 July 2025.
+
+**Saving of exemptions granted under section 334 and in force on 1 July 2025**
+
+(4) An exemption granted under [section 334](#DLM6783816) and [regulation 189](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md#LMS96728) (as that section and regulation were in force before their repeal and revocation on 1 July 2025), and that is in force on 1 July 2025, remains in force—
+
+- (a) according to the terms on which the exemption was granted; and
+- (b) as if that section and regulation were not so repealed and revoked.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 102: inserted, on 26 May 2025, by [section 62(a)](../2025/25-social-security-amendment-act-2025.md#LMS1014402) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
+
+<a id="LMS1445160"></a>
+
+#### 103 Regulations for transitional and savings purposes
+
+**Power to make regulations on recommendation of Minister**
+
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations prescribing transitional provisions, savings provisions, or both, related to amendments made by the [Social Security Amendment Act 2025](../2025/25-social-security-amendment-act-2025.md#LMS1014274) to this Act.
+
+**Regulations must be for specified transitional or savings purposes**
+
+(2) The regulations must be for either or both of the following purposes:
+
+- (a) facilitating, or ensuring the orderliness of, the transition to those amendments being brought into operation:
+- (b) ensuring that existing rights or obligations continue as part of, or despite, that transition.
+
+**Requirements for recommendation of Minister**
+
+(3) The Minister must not recommend the making of regulations made under subclause (1) unless satisfied that those regulations—
+
+- (a) are reasonably necessary for either or both of the purposes in subclause (2)(a) and (b); and
+- (b) are consistent with the purposes of the amendments made by the [Social Security Amendment Act 2025](../2025/25-social-security-amendment-act-2025.md#LMS1014274) to this Act.
+
+**Provisions prescribed may be in addition to or instead of specified clauses**
+
+(4) The transitional provisions or savings provisions prescribed by regulations made under subclause (1) may be provisions in addition to or instead of all or any of [clauses 99 to 102](#LMS1445154) of this Part as inserted by the [Social Security Amendment Act 2025](../2025/25-social-security-amendment-act-2025.md#LMS1014274).
+
+**What prescribed transitional provisions or savings provisions may do**
+
+(5) The transitional provisions or savings provisions prescribed by regulations made under subclause (1) may do all or any of the following:
+
+- (a) provide that, for a transitional period, in any circumstances, or subject to any conditions, specified in the regulations, 1 or more provisions (including definitions) of this Act do not apply, or apply with modifications or additions:
+- (b) provide that, for a transitional period, in any circumstances, or subject to any conditions, specified in the regulations, 1 or more provisions repealed, amended, or revoked by those amendments are to continue to apply, or apply with modifications or additions, as if they had not been repealed, amended, or revoked:
+- (c) provide for any other matter necessary for either or both of the purposes in subclause (2)(a) and (b).
+
+**Secondary legislation**
+
+(6) Regulations made under this clause are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Power ends at, and any regulations made are revoked at, start of 1 July 2028**
+
+(7) Regulations made under this clause cannot be made after, and are revoked by this clause at, the start of 1 July 2028.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this clause** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 103: inserted, on 26 May 2025, by [section 62(a)](../2025/25-social-security-amendment-act-2025.md#LMS1014402) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
+
 <a id="DLM6784375"></a>
 
 ## Schedule 2 Dictionary
@@ -11152,7 +12440,7 @@ In this Act, unless the context otherwise requires,—
 
 **approved period of employment** is defined in [section 323(3)](#DLM6783797) for the purposes of section 323(2)
 
-**approved training** is defined in [section 162(3)](#DLM6783420) for the purposes of [sections 162](#DLM6783420), [166](#DLM6783439), and [167](#DLM6783441)
+**approved training** is defined in section 162(3) for the purposes of [sections 162](#DLM6783420), [166](#DLM6783439), and [167](#DLM6783441)
 
 **approved weekly accommodation** is defined in [section 78(2)](#DLM6783267) for the purposes of section 78(1)
 
@@ -11222,14 +12510,14 @@ In this Act, unless the context otherwise requires,—
   - (iv) a veteran’s pension (including, without limitation, a veteran’s pension payable under a reciprocity agreement adopted by an order made under [section 380](#DLM6783894)):
   - (v) an amount for income tax that is paid under [section 350(2)](#DLM6783843), and that under [section 351(a)](#DLM6783844) must, for the purposes of this Act, be considered to be a payment of a benefit; but
 - (b) is defined in [section 229](#DLM6783601) for the purposes of [sections 225 to 229](#DLM6783595); and
-- (c) is defined in [section 310(3)](#DLM6783779) for the purposes of [section 310](#DLM6783779); and
+- (c) is defined in [section 310(3)](#DLM6783779) for the purposes of section 310; and
 - (d) is defined in [clause 13(6)](#DLM6784923) of Schedule 6 for the purposes of clause 13 of Schedule 6
 
 **capacity for work** means, in relation to a person, the person’s capacity to engage in employment, as determined having regard to any health condition, injury, or disability the person may have
 
 **cash assets**—
 
-- (a) is defined in [section 68](#DLM6783259)for the purposes of [subpart 10](#DLM6783241) of Part 2 and [Part 7](#DLM6784877) of Schedule 4 (accommodation supplement); but
+- (a) is defined in [section 68](#DLM6783259) for the purposes of [subpart 10](#DLM6783241) of Part 2 and [Part 7](#DLM6784877) of Schedule 4 (accommodation supplement); but
 - (b) may be modified, for those purposes (*see* [section 68(2)(c)](#DLM6783259)), by regulations made under [section 423(1)(b)](#DLM6783993); and
 - (c) is defined in [section 98](#DLM6783293) for the purposes of [subpart 16](#DLM6783288) of Part 2 and [section 428(2)(f)](#DLM6783998) (temporary additional support)
 
@@ -11285,6 +12573,8 @@ In this Act, unless the context otherwise requires,—
     - (A) is receiving long-term residential care in a hospital or rest home; and
     - (B) is, or is not, a resident assessed as requiring care in respect of whom a funder is paying some or all of the cost of contracted care services under [section 54](33-residential-care-and-disability-support-services-act-2018.md#LMS41641), [55](33-residential-care-and-disability-support-services-act-2018.md#LMS41642), [56](33-residential-care-and-disability-support-services-act-2018.md#LMS41647), [57](33-residential-care-and-disability-support-services-act-2018.md#LMS41648), or [58](33-residential-care-and-disability-support-services-act-2018.md#LMS41649) of the Residential Care and Disability Support Services Act 2018
 
+**community work experience** means the non-financial sanction with that name imposed under [sections 232(2)(a)](#DLM6783617) and [236B](#LMS1444299)
+
 **compensation or damages** is defined in [section 197(5)](#DLM6783518) for the purposes of section 197
 
 **competent institution** is defined in [section 382](#DLM6783897) for the purposes of [subpart 7](#DLM6783892) of Part 6
@@ -11307,9 +12597,9 @@ In this Act, unless the context otherwise requires,—
 
 **CPI** is defined in [section 453(6)](#DLM6784028) for the purposes of section 453
 
-**custody in prison** is defined in [section 217(2)](#DLM6783577) for the purposes of sections 217 and [218](#DLM6783583)
+**custody in prison** is defined in section 217(2) for the purposes of [sections 217](#DLM6783577) and [218](#DLM6783583)
 
-**custody on remand** is defined in [section 217(2)](#DLM6783577) for the purposes of sections 217 and [218](#DLM6783583)
+**custody on remand** is defined in section 217(2) for the purposes of [sections 217](#DLM6783577) and [218](#DLM6783583)
 
 **CYPFA order or agreement** means—
 
@@ -11337,6 +12627,8 @@ In this Act, unless the context otherwise requires,—
 **deemed receipt**, of an information share child support payment, has the meaning given to it in [clause 15D](#LMS867953) of Schedule 3
 
 **de facto partner** and **de facto relationship** have the same meanings as in [sections 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) and [29A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) of the Interpretation Act 1999
+
+**default amount of main benefit payable**, for a spouse or partner or sole parent, is defined in [section 244A](#LMS1444431) for the purposes of [sections 245 to 248](#DLM6783645)
 
 **dependent child**,—
 
@@ -11375,7 +12667,7 @@ In this Act, unless the context otherwise requires,—
 
 **drug test failure** is defined in [section 263(1)](#DLM6783683) for the purposes of section 263
 
-**drug-testing obligation**, in [sections 250](#DLM6783653), [261](#DLM6783679), [263](#DLM6783683), and [418(1)(j)](#DLM6783988), means an obligation under [section 146(1)(e)](#DLM6783387) (*see also* [sections 265](#DLM6783689) and [411](#DLM6783974))
+**drug-testing obligation**, in sections [236B](#LMS1444299), [250](#DLM6783653), [261](#DLM6783679), [261A](#LMS1444485), [263](#DLM6783683), and [418(1)(j)](#DLM6783988), means an obligation under [section 146(1)(e)](#DLM6783387) (*see also* [sections 265](#DLM6783689) and [411](#DLM6783974))
 
 **employee** is defined in [clause 20(5)](#DLM6784936) of Schedule 6 for the purposes of clause 20 of Schedule 6
 
@@ -11428,7 +12720,7 @@ In this Act, unless the context otherwise requires,—
 
 **former assistance**—
 
-- (a) is defined in [clause 4](#DLM6784302) of Schedule 1 for the purposes of clauses 4 and [5](#DLM6784305) of Schedule 1; and
+- (a) is defined in clause 4 of Schedule 1 for the purposes of [clauses 4](#DLM6784302) and [5](#DLM6784305) of Schedule 1; and
 - (b) is defined in [clause 6(1)(a)(i)](#DLM6784306) of Schedule 1 for the purposes of clause 6 of Schedule 1
 
 **friendly society** means a friendly society, or a friendly society’s branch, registered under the [Friendly Societies and Credit Unions Act 1982](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59731)
@@ -11448,7 +12740,7 @@ In this Act, unless the context otherwise requires,—
 
 **full-time course**—
 
-- (a) is defined in [section 162(3)](#DLM6783420) for the purposes of sections 162, [166](#DLM6783439), and [167](#DLM6783441); and
+- (a) is defined in section 162(3) for the purposes of [sections 162](#DLM6783420), [166](#DLM6783439), and [167](#DLM6783441); and
 - (b) in this schedule, has the same meaning as in [section 162(3)](#DLM6783420)
 
 **full-time education or training**, in [sections 50](#DLM6783205) and [57](#DLM6783221), means a full-time course of—
@@ -11524,16 +12816,16 @@ In this Act, unless the context otherwise requires,—
 - (b) in a civil union; or
 - (c) in a de facto relationship
 
-**in-hand allowance** means, for the purposes of [sections 270](#DLM6783715), [280](#DLM6783728), and [341](#DLM6783826), the component of a youth support payment set out in clause 7 of Part 6 of [Schedule 4](#DLM6784849)
+**in-hand allowance** means, for the purposes of [sections 270](#DLM6783715), [280](#DLM6783728), and [341](#DLM6783826), the component of a youth support payment set out in clause 7 of [Part 6](#DLM6784867) of Schedule 4
 
-**incentive payment**, for the purposes of [sections 55](#DLM6783217), [62](#DLM6783234), [166](#DLM6783439), [167](#DLM6783441), [270](#DLM6783715), [271](#DLM6783717), [276](#DLM6783725), [280 to 282](#DLM6783728), [288](#DLM6783744), [289](#DLM6783745), [418(1)(c) and (d)](#DLM6783988), [452(2)(i)](#DLM6784026), and [453(2)(f)](#DLM6784028), means a payment referred to in any of clauses 8 to 10 of Part 6 of [Schedule 4](#DLM6784849)
+**incentive payment**, for the purposes of [sections 55](#DLM6783217), [62](#DLM6783234), [166](#DLM6783439), [167](#DLM6783441), [270](#DLM6783715), [271](#DLM6783717), [276](#DLM6783725), [280 to 282](#DLM6783728), [288](#DLM6783744), [289](#DLM6783745), [418(1)(c) and (d)](#DLM6783988), [452(2)(i)](#DLM6784026), and [453(2)(f)](#DLM6784028), means a payment referred to in any of clauses 8 to 10 of [Part 6](#DLM6784867) of Schedule 4
 
 **income** has the meaning given to it by [Part 2](#DLM6784816) of Schedule 3, unless that meaning is modified by other enactments in or made under this Act (for example, the following enactments:
 
-- (a) [section 423(3)](#DLM6783993), which requires specified amounts of cash assets to be treated as specified amounts of income for the purposes of regulations made under [section 423(1)(e)](#DLM6783993), providing for required income-based reductions to the assessed base rate amount of accommodation supplement:
+- (a) [section 423(3)](#DLM6783993), which requires specified amounts of cash assets to be treated as specified amounts of income for the purposes of regulations made under section 423(1)(e), providing for required income-based reductions to the assessed base rate amount of accommodation supplement:
 - (b) regulations made under [section 424(2)(d)](#DLM6783994), defining the kinds of income, benefits, credits, and receipts to be treated as income for the purposes of [subpart 12](#DLM6783263) of Part 2 (childcare assistance):
 - (c) rules made under [clause 15](#DLM6784835) of Schedule 3, on MSD’s determining the income of people engaged in business or trade:
-- (d) [clause 16(3)](#DLM6784837) of Schedule 3, which modifies that meaning for the purposes of [clauses 16](#DLM6784837) and [17](#DLM6784842) of Schedule 3)
+- (d) clause 16(3) of Schedule 3, which modifies that meaning for the purposes of [clauses 16](#DLM6784837) and [17](#DLM6784842) of Schedule 3)
 
 **income-related insurance payment**, in relation to a person, means a payment, or the value of a credit or service, that, in MSD’s opinion, having regard to the matters specified in [clause 10](#DLM6784825) of Schedule 3, is—
 
@@ -11578,7 +12870,9 @@ In this Act, unless the context otherwise requires,—
 
 **job-search activity** means an activity undertaken by a work-tested beneficiary for the purpose of seeking or obtaining employment
 
-**lawyer** is defined in [clause 4(7)](#DLM6784905) of Schedule 6 for the purposes of clauses 4 and [9](#DLM6784917) of Schedule 6
+**jobseeker profile** is defined in [section 183A(4)](#LMS1444236) for the purposes of [sections 183A to 183D](#LMS1444236)
+
+**lawyer** is defined in clause 4(7) of Schedule 6 for the purposes of [clauses 4](#DLM6784905) and [9](#DLM6784917) of Schedule 6
 
 **liable parent** has the same meaning as in [section 2(1)](../1991/142-child-support-act-1991.md#DLM253157) of the Child Support Act 1991
 
@@ -11616,7 +12910,7 @@ In this Act, unless the context otherwise requires,—
   - (i) the UCB child or children:
   - (ii) the non-UCB child or children
 
-**money management manner of payment**, in relation to payment of a benefit, means a manner of payment, prescribed in regulations made under [section 418(1)(k)](#DLM6783988), that is designed to assist certain young people to manage their money effectively
+**money management** means the non-financial sanction with that name imposed under [sections 232(2)(a)](#DLM6783617) and [236A](#LMS1444297)
 
 **mortgage security**, for the purposes of [subpart 10](#DLM6783241)of Part 2 and [Part 7](#DLM6784877) of Schedule 4 (accommodation supplement), includes—
 
@@ -11639,7 +12933,7 @@ In this Act, unless the context otherwise requires,—
 
 **NCEA level 2**, in [sections 50](#DLM6783205), [57](#DLM6783221), [162](#DLM6783420), [166](#DLM6783439), and [167](#DLM6783441), means a level 2 National Certificate of Educational Achievement issued by the New Zealand Qualifications Authority continued by [section 430](../2020/38-education-and-training-act-2020.md#LMS172320) of the Education and Training Act 2020
 
-**necessary consents and authorisations** is defined in [section 257(3)](#DLM6783669) for the purposes of sections 257 and [258](#DLM6783673)
+**necessary consents and authorisations** is defined in section 257(3) for the purposes of [sections 257](#DLM6783669) and [258](#DLM6783673)
 
 **New Zealand superannuation** means New Zealand superannuation payable under [Part 1](../2001/84-new-zealand-superannuation-act-2001.md#DLM113985) of the New Zealand Superannuation and Retirement Income Act 2001
 
@@ -11652,6 +12946,11 @@ In this Act, unless the context otherwise requires,—
 - (c) failed to comply with the work test or a work-test obligation, or with any other obligation referred to in [section 233](#DLM6783618) (obligations that carry sanction for failure to comply); or
 - (d) failed to comply with an obligation under [section 162](#DLM6783420) (obligations of young person granted youth support payment) or [166](#DLM6783439) or [167](#DLM6783441) (obligations of young person who is spouse or partner of specified beneficiary); or
 - (e) failed to comply with an obligation under [section 164](#DLM6783433) (obligations of young person granted young parent payment)
+
+**non-financial sanction** means a sanction that is either of the following:
+
+- (a) money management:
+- (b) community work experience
 
 **nurse** is defined in [clause 1(4)](#DLM6784963) of Schedule 9 for the purposes of clause 1(3)(b) of Schedule 9
 
@@ -11743,9 +13042,9 @@ In this Act, unless the context otherwise requires,—
 
 **pre-benefit activity** means a pre-benefit activity required under [section 184](#DLM6783489) and regulations made under [section 432](#DLM6784003)
 
-**preferred supply contract** is defined in [section 368(6)](#DLM6783876) for the purposes of sections 368 and [370](#DLM6783879)
+**preferred supply contract** is defined in section 368(6) for the purposes of [sections 368](#DLM6783876) and [370](#DLM6783879)
 
-**premises** is defined in [section 66(3)](#DLM6783244) for the purposes of sections 66 and [68](#DLM6783259)
+**premises** is defined in section 66(3) for the purposes of [sections 66](#DLM6783244) and [68](#DLM6783259)
 
 **prescribed** means prescribed by or under an enactment (for example, prescribed by applicable regulations made under this Act)
 
@@ -11774,7 +13073,7 @@ In this Act, unless the context otherwise requires,—
   - (i) a residence established under the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087); or
   - (ii) any other institution in which the child is being cared for
 
-**property** is defined in [clause 16(3)](#DLM6784837) of Schedule 3 for the purposes of clauses 16 and [17](#DLM6784842) of Schedule 3
+**property** is defined in clause 16(3) of Schedule 3 for the purposes of [clauses 16](#DLM6784837) and [17](#DLM6784842) of Schedule 3
 
 **psychologist** is defined in [clause 1(7)](#DLM6784963) of Schedule 9 for the purposes of clause 1(3)(e) of Schedule 9
 
@@ -11795,7 +13094,7 @@ In this Act, unless the context otherwise requires,—
 - (a) that is undertaken by a person for no remuneration (other than any reimbursement of direct expenses) for a non-profit community organisation or other person, and that is of benefit to the community; and
 - (b) that is not an activity in the community, or work undertaken as part of a work experience or work exploration activity
 
-**record** is defined in [clause 4(4)](#DLM6784905) of Schedule 6 for the purposes of [clause 4(3)](#DLM6784905) of Schedule 6
+**record** is defined in [clause 4(4)](#DLM6784905) of Schedule 6 for the purposes of clause 4(3) of Schedule 6
 
 **registered community housing provider** is defined in [section 66](#DLM6783244) for the purposes of that section
 
@@ -11827,7 +13126,7 @@ In this Act, unless the context otherwise requires,—
 - (f) services within that home intended to provide satisfying activity to the person (including the provision of educational, social, recreational, and other activities); or
 - (g) clinical support services, including personal health services (within the meaning of the [Pae Ora (Healthy Futures) Act 2022](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399)), consultations with a medical practitioner, pharmaceuticals, incontinence aids, and other treatment costs
 
-**residential requirement** is defined in [section 16](#DLM6783138) for the purposes of Part 2
+**residential requirement** is defined in [section 16](#DLM6783138) for the purposes of [Part 2](#DLM6783135)
 
 **responsible department**, for the provisions of this Act, means—
 
@@ -11851,6 +13150,8 @@ In this Act, unless the context otherwise requires,—
 - (b) is defined in [section 268](#DLM6783696) for the purposes of [subpart 3](#DLM6783694) of Part 5
 
 **section 252 notice** has the same meaning as in [section 252](#DLM6783658) (MSD must give notice of sanction)
+
+**section 252A notice** has the same meaning as in [section 252A](#LMS1444465) (MSD must give notice of non-financial sanction)
 
 **service costs**—
 
@@ -11891,7 +13192,7 @@ In this Act, unless the context otherwise requires,—
 
 - (a) is defined in [section 198(3)](#DLM6783521) for the purposes of section 198; and
 - (aa) is defined in [section 207(4)](#DLM6783547) for the purposes of section 207; and
-- (b) is defined in [section 331](#DLM6783809) for the purposes of sections 331 to 336
+- (b) is defined in [section 331](#DLM6783809) for the purposes of [sections 331 to 336](#DLM6783809)
 
 **specified lump sum payment** is defined in [section 69(5)](#DLM6783260) for the purposes of section 69
 
@@ -11901,7 +13202,7 @@ In this Act, unless the context otherwise requires,—
 
 **specified provision**,—
 
-- (a) in relation to a source deduction payment, is defined in [section 349](#DLM6783836) for the purposes of [sections 349](#DLM6783836), [350](#DLM6783843), [351](#DLM6783844), and [352](#DLM6783845); and
+- (a) in relation to a source deduction payment, is defined in section 349 for the purposes of [sections 349](#DLM6783836), [350](#DLM6783843), [351](#DLM6783844), and [352](#DLM6783845); and
 - (b) in relation to use of automated electronic systems to make decisions, exercise powers, comply with obligations, and take related actions, is defined in [section 363A(2)](#LMS867394) for the purposes of [subpart 5A](#LMS867399) of Part 6; and
 - (c) in relation to a reference to income for a period,—
   - (i) is defined in [clause 11](#DLM6784827) of Schedule 3 for the purposes of [clauses 12 to 14](#DLM6784832) of Schedule 3; and
@@ -11919,7 +13220,7 @@ In this Act, unless the context otherwise requires,—
 
 **stand down** or **stand-down period** means a stand down, or a stand-down period, under [section 316](#DLM6783788)
 
-**standard costs** is defined in [sections 98](#DLM6783293) and [428(2)(b)](#DLM6783998) for the purposes of [subpart 16](#DLM6783288) of Part 2 and [section 428](#DLM6783998)
+**standard costs** is defined in [sections 98](#DLM6783293) and [428(2)(b)](#DLM6783998) for the purposes of [subpart 16](#DLM6783288) of Part 2 and section 428
 
 **start date** is defined in [section 264(4)](#DLM6783686) for the purposes of section 264
 
@@ -11949,7 +13250,7 @@ In this Act, unless the context otherwise requires,—
 - (a) is the principal temporary caregiver of the child; and
 - (b) is entitled to and receiving an orphan’s benefit or an unsupported child’s benefit for the child (including under [section 329(b)](#DLM6783806))
 
-**tenant** is defined in [section 66(3)](#DLM6783244) for the purposes of sections 66 and [68](#DLM6783259)
+**tenant** is defined in section 66(3) for the purposes of [sections 66](#DLM6783244) and [68](#DLM6783259)
 
 **third failure**—
 
@@ -11974,7 +13275,7 @@ In this Act, unless the context otherwise requires,—
 
 **winter period** is defined in [section 71](#LMS4443) for the purposes of [subpart 11](#LMS4449) of Part 2 (winter energy payment), [section 220](#LMS4643), and [Part 8](#LMS4728) of Schedule 4
 
-**work-based learning** is defined in [section 162(4)](#DLM6783420) for the purposes of [sections 162](#DLM6783420), [164 to 167](#DLM6783433), [200](#DLM6783530), and [clause 8](#DLM6784916) of Part 6 of Schedule 4
+**work-based learning** is defined in section 162(4) for the purposes of [sections 162](#DLM6783420), [164 to 167](#DLM6783433), [200](#DLM6783530), and [clause 8](#DLM6784916) of Part 6 of Schedule 4
 
 **work-preparation obligation** means a work-preparation obligation under [section 124](#DLM6783357) or [125](#DLM6783358)
 
@@ -11984,7 +13285,7 @@ In this Act, unless the context otherwise requires,—
 
 **Example**
 
-The person’s obligation under section 147(1) to undertake and pass a drug test which, under section 147(2), is included in, forms part of, and does not arise apart from, an obligation of the person under section 144(a), 144(c), 146(1)(d)(ii), or 146(1)(d)(iv).
+The person’s obligation under [section 147(1)](#DLM6783388) to undertake and pass a drug test which, under section 147(2), is included in, forms part of, and does not arise apart from, an obligation of the person under [section 144(a)](#DLM6783383), 144(c), [146(1)(d)(ii)](#DLM6783387), or 146(1)(d)(iv).
 
 **work-test couple rate**,—
 
@@ -12059,6 +13360,8 @@ The person’s obligation under section 147(1) to undertake and pass a drug test
 
 **young person obligation** is defined in [section 268](#DLM6783696) for the purposes of [subpart 3](#DLM6783694) of Part 5
 
+**youth money management manner of payment**, in relation to payment of a benefit, means a manner of payment, prescribed in regulations made under [section 418(1)(k)](#DLM6783988), that is designed to assist certain young people to manage their money effectively
+
 **youth payment**—
 
 - (a) means a youth payment payable under [subpart 7](#DLM6783202) of Part 2; but
@@ -12077,11 +13380,15 @@ The person’s obligation under section 147(1) to undertake and pass a drug test
 - Schedule 2 **child support year**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 2 **Commissioner of Inland Revenue**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 2 **community spouse or partner**: inserted, on 26 November 2022, by [section 8](../2022/65-social-security-accommodation-supplement-amendment-act-2022.md#LMS787972) of the Social Security (Accommodation Supplement) Amendment Act 2022 (2022 No 65).
+- Schedule 2 **community work experience**: inserted, on 26 May 2025, by [section 63(1)](../2025/25-social-security-amendment-act-2025.md#LMS1014414) of the Social Security Amendment Act 2025 (2025 No 25).
 - Schedule 2 **COVID-19 income relief payment**: repealed, on 11 February 2021, by [clause 80(2)](#LMS353711) of Schedule 1.
 - Schedule 2 **COVID-19 Income Relief Payment Programme**: repealed, on 11 February 2021, by [clause 80(2)](#LMS353711) of Schedule 1.
 - Schedule 2 **debtor’s payer** paragraph (c): replaced, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Schedule 2 **deemed receipt**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Schedule 2 **default amount of main benefit payable**: inserted, on 26 May 2025, by [section 63(1)](../2025/25-social-security-amendment-act-2025.md#LMS1014414) of the Social Security Amendment Act 2025 (2025 No 25).
 - Schedule 2 **disruption**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Schedule 2 **drug-testing obligation**: amended, on 26 May 2025, by [section 63(2)(a)](../2025/25-social-security-amendment-act-2025.md#LMS1014414) of the Social Security Amendment Act 2025 (2025 No 25).
+- Schedule 2 **drug-testing obligation**: amended, on 26 May 2025, by [section 63(2)(b)](../2025/25-social-security-amendment-act-2025.md#LMS1014414) of the Social Security Amendment Act 2025 (2025 No 25).
 - Schedule 2 **earner levies**: repealed, on 22 February 2024, by [section 7(1)](../2024/3-social-security-benefits-adjustment-and-income-tax-minimum-family-tax-credit.md#LMS937104) of the Social Security (Benefits Adjustment) and Income Tax (Minimum Family Tax Credit) Amendment Act 2024 (2024 No 3).
 - Schedule 2 **financially independent** paragraph (b)(ii): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Schedule 2 **foreign child support payment**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
@@ -12102,16 +13409,21 @@ The person’s obligation under section 147(1) to undertake and pass a drug test
 - Schedule 2 **income-tested benefit**: repealed, on 30 March 2021, by [section 142](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352696) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Schedule 2 **information-matching programme**: repealed, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Schedule 2 **information share child support payment**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Schedule 2 **jobseeker profile**: inserted, on 26 May 2025, by [section 63(1)](../2025/25-social-security-amendment-act-2025.md#LMS1014414) of the Social Security Amendment Act 2025 (2025 No 25).
 - Schedule 2 **liable parent**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 2 **main benefit under this Act** or **main benefit**: replaced, on 30 March 2021, by [section 142](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352696) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Schedule 2 **mixed child support payment**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Schedule 2 **money management**: inserted, on 26 May 2025, by [section 63(1)](../2025/25-social-security-amendment-act-2025.md#LMS1014414) of the Social Security Amendment Act 2025 (2025 No 25).
+- Schedule 2 **money management manner of payment**: repealed, on 26 May 2025, by [section 63(7)](../2025/25-social-security-amendment-act-2025.md#LMS1014414) of the Social Security Amendment Act 2025 (2025 No 25).
 - Schedule 2 **MSD** paragraph (b)(ii): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Schedule 2 **NCEA level 2**: amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Schedule 2 **non-financial sanction**: inserted, on 26 May 2025, by [section 63(1)](../2025/25-social-security-amendment-act-2025.md#LMS1014414) of the Social Security Amendment Act 2025 (2025 No 25).
 - Schedule 2 **offset child support payment**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 2 **principal temporary caregiver**: inserted, on 1 July 2021, by [section 6](../2021/25-social-security-financial-assistance-for-caregivers-amendment-act-2021.md#LMS475448) of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
 - Schedule 2 **receiving carer**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 2 **residential care services** paragraph (g): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Schedule 2 **responsible department** paragraph (b): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Schedule 2 **section 252A notice**: inserted, on 26 May 2025, by [section 63(1)](../2025/25-social-security-amendment-act-2025.md#LMS1014414) of the Social Security Amendment Act 2025 (2025 No 25).
 - Schedule 2 **specified abatement exemptions**: inserted, on 26 November 2022, by [section 8](../2022/65-social-security-accommodation-supplement-amendment-act-2022.md#LMS787972) of the Social Security (Accommodation Supplement) Amendment Act 2022 (2022 No 65).
 - Schedule 2 **specified approved information sharing agreement**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 2 **specified benefit** paragraph (aa): inserted, on 9 November 2020, by [section 42(2)](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242839) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
@@ -12123,6 +13435,7 @@ The person’s obligation under section 147(1) to undertake and pass a drug test
 - Schedule 2 **temporary OB or UCB caregiver**: inserted, on 1 July 2021, by [section 6](../2021/25-social-security-financial-assistance-for-caregivers-amendment-act-2021.md#LMS475448) of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
 - Schedule 2 **UCB beneficiary**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 2 **working day** paragraph (a)(i): amended, on 12 April 2022, by [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
+- Schedule 2 **youth money management manner of payment**: inserted, on 26 May 2025, by [section 63(1)](../2025/25-social-security-amendment-act-2025.md#LMS1014414) of the Social Security Amendment Act 2025 (2025 No 25).
 
 </details>
 
@@ -13116,7 +14429,7 @@ For a person’s in-cycle payment or out-of-cycle payment, income charging start
 |  | (c) | a strike, either by the spouse or partner, or by fellow members of the same union at the same place of employment |  |  |  |
 | 4 | A single beneficiary whose youngest dependent child is aged at least 14 years, referred to in clause 1(e), includes, without limitation, any such beneficiary who is— |  |  |  |  |
 |  | (a) | a beneficiary who (as a person with a dependent child aged under 14 years) was on 15 July 2013 transferred by [clause 2(6) and (8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of Schedule 32 of the Social Security Act 1964 to sole parent support that after 14 July 2013 and under [section 20H(1) and (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act expired, and was replaced with jobseeker support that commenced, on the date that the beneficiary's youngest dependent child turned 14 years old; or |  |  |  |
-|  | (b) | a beneficiary who (as a person without a dependent child aged under 14 years) was on 15 July 2013 transferred to jobseeker support by clause 2(9) and (11) of Schedule 32 of the Social Security Act 1964; or |  |  |  |
+|  | (b) | a beneficiary who (as a person without a dependent child aged under 14 years) was on 15 July 2013 transferred to jobseeker support by [clause 2(9) and (11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of Schedule 32 of the Social Security Act 1964; or |  |  |  |
 |  | (c) | a beneficiary whose entitlement to jobseeker support arose from applying for it, and being granted it, after 14 July 2013. |  |  |  |
 | 5 | For the purposes of clause 1(e) and of clause 1(f), MSD may disregard up to $20 a week of the beneficiary’s personal earnings used to meet the cost of childcare for any of the beneficiary’s dependent children. |  |  |  |  |
 | 6 | A person to whom [section 30(e)](#DLM6783167) (which relates to having lost the regular support of a spouse or partner who is subject to a sentence of imprisonment, etc) applies is treated as a single beneficiary for the purposes of clauses 1(e) and (f) and 4. |  |  |  |  |
@@ -13439,7 +14752,7 @@ For a person’s in-cycle payment or out-of-cycle payment, income charging start
 | 5 | To a person who has no dependent children and who is in a relationship, or a sole parent with 1 dependent child, whose accommodation costs are the sum of payments required under any mortgage security, and other payments that the chief executive is satisfied are reasonably required to be made in respect of the person's home | 70% of the amount by which an applicant's weekly accommodation costs exceeds 30% of the base rate, but not more than—<br>- (a) $235 a week, if the applicant resides in Area 1:<br>- (b) $155 a week, if the applicant resides in Area 2:<br>- (c) $105 a week, if the applicant resides in Area 3:<br>- (d) $80 a week, if the applicant resides in Area 4 |
 | 6 | To any other person whose accommodation costs are the sum of payments required under any mortgage security, and other payments that the chief executive is satisfied are reasonably required to be made in respect of the person's home | 70% of the amount by which an applicant's weekly accommodation costs exceeds 30% of the base rate, but not more than—<br>- (a) $165 a week, if the applicant resides in Area 1:<br>- (b) $105 a week, if the applicant resides in Area 2:<br>- (c) $80 a week, if the applicant resides in Area 3:<br>- (d) $70 a week, if the applicant resides in Area 4 |
 | 6A | The rate of accommodation supplement payable to a community spouse or partner (as defined in Schedule 2) is the rate in items 1 to 6 that would apply to them if they were single (and their other circumstances were unchanged). |  |
-| 7 | In this Part, **dependent child** (as defined in Schedule 2) excludes a child in respect of whom an orphan’s benefit or an unsupported child’s benefit is being paid. |  |
+| 7 | In this Part, **dependent child** (as defined in [Schedule 2](#DLM6784375)) excludes a child in respect of whom an orphan’s benefit or an unsupported child’s benefit is being paid. |  |
 | 8 | For the purposes of [subpart 10](#DLM6783241) of Part 2 and of this Part of this schedule,— |  |
 |  | **Area 1** means the following parts of New Zealand (as on 26 June 2017 defined by the Government Statistician): |  |
 |  | Arrowtown urban area |  |
@@ -15734,7 +17047,7 @@ In [section 191(5)](../2014/56-veterans-support-act-2014.md#DLM5537707), replace
 
 In [section 192(3)](../2014/56-veterans-support-act-2014.md#DLM5537720), replace “section 70 of the Social Security Act 1964” with “sections 187 to 191 of the Social Security Act 2018”.
 
-In [section 194](../2014/56-veterans-support-act-2014.md#DLM5538051), replace “assistance under the Social Security Act 1964 or under any welfare programme approved under section 124(1)(d) of that Act” with “assistance under the Social Security Act 2018 or under a programme approved under [section 100](../2014/56-veterans-support-act-2014.md#DLM5602255) or [101](../2014/56-veterans-support-act-2014.md#DLM5602256) of that Act”.
+In [section 194](../2014/56-veterans-support-act-2014.md#DLM5538051), replace “assistance under the Social Security Act 1964 or under any welfare programme approved under section 124(1)(d) of that Act” with “assistance under the Social Security Act 2018 or under a programme approved under section 100 or 101 of that Act”.
 
 In the heading to [section 195](../2014/56-veterans-support-act-2014.md#DLM5537718), replace “**Social Security Act 1964**” with “**Social Security Act 2018**”.
 
@@ -16263,7 +17576,7 @@ Note—Provisions shown as omitted have been omitted because they are spent or r
 | [20H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) | [33](#DLM6783171) |
 |  |  |
 | **Part 1C (orphans’ benefits, and unsupported child’s benefit)** |  |
-| [28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) | [43](#LMS5959), 44 |
+| [28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) | [43](#LMS5959), [44](#LMS5984) |
 | [29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) | [46](#LMS5963), [47](#LMS5986) |
 | [29A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) | [17](#DLM6783141), [Schedule 4](#DLM6784849) |
 | [31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) | [45](#LMS5961), [48](#LMS5964) |
@@ -16505,7 +17818,7 @@ Note—Provisions shown as omitted have been omitted because they are spent or r
 | [132AC](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) | [424](#DLM6783994) |
 | [132AD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) | [426](#DLM6783996) |
 | [132C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) | [419](#DLM6783989), [434](#DLM6784005) |
-| [132D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) | [Residential Care and Disability Support Services Act 2018](33-residential-care-and-disability-support-services-act-2018.md#LMS41457), [74](33-residential-care-and-disability-support-services-act-2018.md#LMS41682) |
+| [132D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) | Residential Care and Disability Support Services Act 2018, [74](33-residential-care-and-disability-support-services-act-2018.md#LMS41682) |
 | [132F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) | [429](#DLM6784000) |
 | [132G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) | [448](#DLM6784021) |
 | [132H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) | Schedule 3, [cl 15](#DLM6784835) |
@@ -16518,29 +17831,29 @@ Note—Provisions shown as omitted have been omitted because they are spent or r
 | [135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) | [9](#DLM6783127), [455](#DLM6784033), [456](#DLM6784034), [Schedule 1](#DLM6784291) |
 |  |  |
 | **Part 4 (long-term residential care in hospital or rest home)** |  |
-| [136AA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) | [Residential Care and Disability Support Services Act 2018](33-residential-care-and-disability-support-services-act-2018.md#LMS41457), [3](33-residential-care-and-disability-support-services-act-2018.md#LMS41462) |
-| [136AB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) | [Residential Care and Disability Support Services Act 2018](33-residential-care-and-disability-support-services-act-2018.md#LMS41457), [4](33-residential-care-and-disability-support-services-act-2018.md#LMS41463) |
-| [136](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) | [Residential Care and Disability Support Services Act 2018](33-residential-care-and-disability-support-services-act-2018.md#LMS41457), [5](33-residential-care-and-disability-support-services-act-2018.md#LMS41529), [24](33-residential-care-and-disability-support-services-act-2018.md#LMS41579) |
-| [137](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) | [Residential Care and Disability Support Services Act 2018](33-residential-care-and-disability-support-services-act-2018.md#LMS41457), [27–30](33-residential-care-and-disability-support-services-act-2018.md#LMS41584) |
-| [138](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) | [Residential Care and Disability Support Services Act 2018](33-residential-care-and-disability-support-services-act-2018.md#LMS41457), [30](33-residential-care-and-disability-support-services-act-2018.md#LMS41588), [32](33-residential-care-and-disability-support-services-act-2018.md#LMS41591) |
-| [139](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) | [Residential Care and Disability Support Services Act 2018](33-residential-care-and-disability-support-services-act-2018.md#LMS41457), [15–17](33-residential-care-and-disability-support-services-act-2018.md#LMS41561) |
-| [140](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) | [Residential Care and Disability Support Services Act 2018](33-residential-care-and-disability-support-services-act-2018.md#LMS41457), [18](33-residential-care-and-disability-support-services-act-2018.md#LMS41564), [19](33-residential-care-and-disability-support-services-act-2018.md#LMS41566), [56](33-residential-care-and-disability-support-services-act-2018.md#LMS41647), [58](33-residential-care-and-disability-support-services-act-2018.md#LMS41649) |
-| [141](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) | [Residential Care and Disability Support Services Act 2018](33-residential-care-and-disability-support-services-act-2018.md#LMS41457), [56](33-residential-care-and-disability-support-services-act-2018.md#LMS41647) |
-| [142](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) | [Residential Care and Disability Support Services Act 2018](33-residential-care-and-disability-support-services-act-2018.md#LMS41457), [24](33-residential-care-and-disability-support-services-act-2018.md#LMS41579), [26](33-residential-care-and-disability-support-services-act-2018.md#LMS41582), [54](33-residential-care-and-disability-support-services-act-2018.md#LMS41641), [57](33-residential-care-and-disability-support-services-act-2018.md#LMS41648) |
-| [143](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) | [Residential Care and Disability Support Services Act 2018](33-residential-care-and-disability-support-services-act-2018.md#LMS41457), [22](33-residential-care-and-disability-support-services-act-2018.md#LMS41574) |
-| [144](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) | [Residential Care and Disability Support Services Act 2018](33-residential-care-and-disability-support-services-act-2018.md#LMS41457), [32](33-residential-care-and-disability-support-services-act-2018.md#LMS41591), [33](33-residential-care-and-disability-support-services-act-2018.md#LMS41592) |
-| [145](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) | [Residential Care and Disability Support Services Act 2018](33-residential-care-and-disability-support-services-act-2018.md#LMS41457), [52](33-residential-care-and-disability-support-services-act-2018.md#LMS41636) |
-| [146](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) | [Residential Care and Disability Support Services Act 2018](33-residential-care-and-disability-support-services-act-2018.md#LMS41457), [34](33-residential-care-and-disability-support-services-act-2018.md#LMS41594), [35](33-residential-care-and-disability-support-services-act-2018.md#LMS41595) |
-| [147](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) | [Residential Care and Disability Support Services Act 2018](33-residential-care-and-disability-support-services-act-2018.md#LMS41457), [36–38](33-residential-care-and-disability-support-services-act-2018.md#LMS41597) |
-| [147A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) | [Residential Care and Disability Support Services Act 2018](33-residential-care-and-disability-support-services-act-2018.md#LMS41457), [39](33-residential-care-and-disability-support-services-act-2018.md#LMS41605), [40](33-residential-care-and-disability-support-services-act-2018.md#LMS41608) |
-| [148](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) | [Residential Care and Disability Support Services Act 2018](33-residential-care-and-disability-support-services-act-2018.md#LMS41457), [41](33-residential-care-and-disability-support-services-act-2018.md#LMS41610), [42](33-residential-care-and-disability-support-services-act-2018.md#LMS41612) |
-| [149](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) | [Residential Care and Disability Support Services Act 2018](33-residential-care-and-disability-support-services-act-2018.md#LMS41457), [43](33-residential-care-and-disability-support-services-act-2018.md#LMS41616) |
-| [150](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) | [Residential Care and Disability Support Services Act 2018](33-residential-care-and-disability-support-services-act-2018.md#LMS41457), [47–51](33-residential-care-and-disability-support-services-act-2018.md#LMS41627) |
-| [151](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) | [Residential Care and Disability Support Services Act 2018](33-residential-care-and-disability-support-services-act-2018.md#LMS41457), [45](33-residential-care-and-disability-support-services-act-2018.md#LMS41622) |
-| [152](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) | [Residential Care and Disability Support Services Act 2018](33-residential-care-and-disability-support-services-act-2018.md#LMS41457), [53](33-residential-care-and-disability-support-services-act-2018.md#LMS41638) |
-| [153](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) | [Residential Care and Disability Support Services Act 2018](33-residential-care-and-disability-support-services-act-2018.md#LMS41457), [70](33-residential-care-and-disability-support-services-act-2018.md#LMS41675) |
-| [154](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) | [Residential Care and Disability Support Services Act 2018](33-residential-care-and-disability-support-services-act-2018.md#LMS41457), [71](33-residential-care-and-disability-support-services-act-2018.md#LMS41676) |
-| [155](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) | [Residential Care and Disability Support Services Act 2018](33-residential-care-and-disability-support-services-act-2018.md#LMS41457), [74–76](33-residential-care-and-disability-support-services-act-2018.md#LMS41682) |
+| [136AA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) | Residential Care and Disability Support Services Act 2018, [3](33-residential-care-and-disability-support-services-act-2018.md#LMS41462) |
+| [136AB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) | Residential Care and Disability Support Services Act 2018, [4](33-residential-care-and-disability-support-services-act-2018.md#LMS41463) |
+| [136](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) | Residential Care and Disability Support Services Act 2018, [5](33-residential-care-and-disability-support-services-act-2018.md#LMS41529), [24](33-residential-care-and-disability-support-services-act-2018.md#LMS41579) |
+| [137](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) | Residential Care and Disability Support Services Act 2018, [27–30](33-residential-care-and-disability-support-services-act-2018.md#LMS41584) |
+| [138](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) | Residential Care and Disability Support Services Act 2018, [30](33-residential-care-and-disability-support-services-act-2018.md#LMS41588), [32](33-residential-care-and-disability-support-services-act-2018.md#LMS41591) |
+| [139](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) | Residential Care and Disability Support Services Act 2018, [15–17](33-residential-care-and-disability-support-services-act-2018.md#LMS41561) |
+| [140](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) | Residential Care and Disability Support Services Act 2018, [18](33-residential-care-and-disability-support-services-act-2018.md#LMS41564), [19](33-residential-care-and-disability-support-services-act-2018.md#LMS41566), [56](33-residential-care-and-disability-support-services-act-2018.md#LMS41647), [58](33-residential-care-and-disability-support-services-act-2018.md#LMS41649) |
+| [141](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) | Residential Care and Disability Support Services Act 2018, [56](33-residential-care-and-disability-support-services-act-2018.md#LMS41647) |
+| [142](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) | Residential Care and Disability Support Services Act 2018, [24](33-residential-care-and-disability-support-services-act-2018.md#LMS41579), [26](33-residential-care-and-disability-support-services-act-2018.md#LMS41582), [54](33-residential-care-and-disability-support-services-act-2018.md#LMS41641), [57](33-residential-care-and-disability-support-services-act-2018.md#LMS41648) |
+| [143](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) | Residential Care and Disability Support Services Act 2018, [22](33-residential-care-and-disability-support-services-act-2018.md#LMS41574) |
+| [144](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) | Residential Care and Disability Support Services Act 2018, [32](33-residential-care-and-disability-support-services-act-2018.md#LMS41591), [33](33-residential-care-and-disability-support-services-act-2018.md#LMS41592) |
+| [145](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) | Residential Care and Disability Support Services Act 2018, [52](33-residential-care-and-disability-support-services-act-2018.md#LMS41636) |
+| [146](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) | Residential Care and Disability Support Services Act 2018, [34](33-residential-care-and-disability-support-services-act-2018.md#LMS41594), [35](33-residential-care-and-disability-support-services-act-2018.md#LMS41595) |
+| [147](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) | Residential Care and Disability Support Services Act 2018, [36–38](33-residential-care-and-disability-support-services-act-2018.md#LMS41597) |
+| [147A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) | Residential Care and Disability Support Services Act 2018, [39](33-residential-care-and-disability-support-services-act-2018.md#LMS41605), [40](33-residential-care-and-disability-support-services-act-2018.md#LMS41608) |
+| [148](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) | Residential Care and Disability Support Services Act 2018, [41](33-residential-care-and-disability-support-services-act-2018.md#LMS41610), [42](33-residential-care-and-disability-support-services-act-2018.md#LMS41612) |
+| [149](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) | Residential Care and Disability Support Services Act 2018, [43](33-residential-care-and-disability-support-services-act-2018.md#LMS41616) |
+| [150](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) | Residential Care and Disability Support Services Act 2018, [47–51](33-residential-care-and-disability-support-services-act-2018.md#LMS41627) |
+| [151](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) | Residential Care and Disability Support Services Act 2018, [45](33-residential-care-and-disability-support-services-act-2018.md#LMS41622) |
+| [152](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) | Residential Care and Disability Support Services Act 2018, [53](33-residential-care-and-disability-support-services-act-2018.md#LMS41638) |
+| [153](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) | Residential Care and Disability Support Services Act 2018, [70](33-residential-care-and-disability-support-services-act-2018.md#LMS41675) |
+| [154](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) | Residential Care and Disability Support Services Act 2018, [71](33-residential-care-and-disability-support-services-act-2018.md#LMS41676) |
+| [155](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) | Residential Care and Disability Support Services Act 2018, [74–76](33-residential-care-and-disability-support-services-act-2018.md#LMS41682) |
 |  |  |
 | **Part 5 (financial support for young people)** |  |
 | [156](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) | Omitted |
@@ -16587,9 +17900,9 @@ Note—Provisions shown as omitted have been omitted because they are spent or r
 | **[Schedule 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)** (child disability allowance and disability allowance) | Schedule 4, Part 9 (child disability allowance and disability allowance) |
 | **[Schedule 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)** (long-term hospital patients) | Schedule 4, [Part 12](#DLM6784888) (long-term hospital patients) |
 | **[Schedule 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)** (youth payment, young parent payment, incentive payments) | Schedule 4, [Part 6](#DLM6784867) (youth payment, young parent payment, incentive payments) |
-| **[Schedule 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)** (means assessment for long-term residential care) | [Residential Care and Disability Support Services Act 2018](33-residential-care-and-disability-support-services-act-2018.md#LMS41457), [Schedule 2](33-residential-care-and-disability-support-services-act-2018.md#LMS41722) (means assessment for long-term residential care) |
+| **[Schedule 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)** (means assessment for long-term residential care) | Residential Care and Disability Support Services Act 2018, [Schedule 2](33-residential-care-and-disability-support-services-act-2018.md#LMS41722) (means assessment for long-term residential care) |
 | **[Schedule 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)** (period of benefit stand down) | [440](#DLM6784012) |
-| **[Schedule 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)** (means assessment for home-based disability support services) | [Residential Care and Disability Support Services Act 2018](33-residential-care-and-disability-support-services-act-2018.md#LMS41457), [Schedule 3](33-residential-care-and-disability-support-services-act-2018.md#LMS41730) (means assessment for home-based disability support services) |
+| **[Schedule 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)** (means assessment for home-based disability support services) | Residential Care and Disability Support Services Act 2018, [Schedule 3](33-residential-care-and-disability-support-services-act-2018.md#LMS41730) (means assessment for home-based disability support services) |
 | **[Schedule 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)** (asset and income limits) | [Schedule 5](#DLM6784890) (asset and income limits) |
 | **[Schedule 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)** (transitional, savings, and related provisions) | [9](#DLM6783127), [Schedule 1](#DLM6784291) (transitional, savings, and related provisions) |
 
@@ -17225,6 +18538,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Social Security Amendment Act 2025 (2025 No 25): [Part 1](../2025/25-social-security-amendment-act-2025.md#LMS1014415)
 
 [Social Security (Rates of Benefits and Allowances) Order 2025](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/9-social-security-rates-of-benefits-and-allowances-order-2025.md) (SL 2025/9)
 
