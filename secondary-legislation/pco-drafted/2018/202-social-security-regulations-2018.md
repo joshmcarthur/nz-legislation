@@ -10,9 +10,9 @@ gazetted: "2018-10-18"
 
 # Social Security Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2025-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2025-05-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2025
+**Version as at:** 26 May 2025
 
 Patsy Reddy, Governor-General
 
@@ -3778,7 +3778,47 @@ SR 2013/249 [r 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 [Part 5](#LMS96670)—
 
 - (a) deals with sanctions and offences; and
+- (aa) prescribes a proportion and a period for the non-financial sanction called money management; and
+- (ab) prescribes a search period, and a minimum number of hours per week for a minimum number of weeks, for the non-financial sanction called community work experience; and
 - (b) prescribes a ground on which a beneficiary may have a good and sufficient reason for failures to comply with the drug-testing regime.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 163(aa): inserted, on 26 May 2025, by [section 65(1)](../../../act/public/2025/25-social-security-amendment-act-2025.md#LMS1014417) of the Social Security Amendment Act 2025 (2025 No 25).
+- Regulation 163(ab): inserted, on 26 May 2025, by [section 65(1)](../../../act/public/2025/25-social-security-amendment-act-2025.md#LMS1014417) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
+
+<a id="LMS1444193"></a>
+
+#### 163A Money management: prescribed proportion and prescribed period
+
+(1) For the purposes of [section 236A(4)(a)](../../../act/public/2018/32-social-security-act-2018.md#LMS1444297) of the Act, the prescribed proportion of an instalment of P’s main benefit is half.
+
+(2) For the purposes of [section 236A(5) and (6)(b)](../../../act/public/2018/32-social-security-act-2018.md#LMS1444297) of the Act, the prescribed period (starting when the sanction takes effect under section 236A(6)(a) of the Act) within which P must recomply and until the end of which money management has effect is 4 weeks.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 163A: inserted, on 26 May 2025, by [section 66](../../../act/public/2025/25-social-security-amendment-act-2025.md#LMS1014420) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
+
+<a id="LMS1444543"></a>
+
+#### 163B Community work experience: prescribed search period and prescribed minimum number of hours per week for prescribed minimum number of weeks
+
+(1) For the purposes of [sections 236B(4)](../../../act/public/2018/32-social-security-act-2018.md#LMS1444299) and [236C](../../../act/public/2018/32-social-security-act-2018.md#LMS1444300) of the Act, the prescribed search period (starting when the sanction takes effect under section 236B(5)(a) of the Act) for finding 1 or more positions that comply with section 236B(4)(a) of the Act is 2 weeks.
+
+(2) For the purposes of [sections 236B(4)](../../../act/public/2018/32-social-security-act-2018.md#LMS1444299) and [236C](../../../act/public/2018/32-social-security-act-2018.md#LMS1444300) of the Act,—
+
+- (a) the prescribed minimum number of hours per week is 5; and
+- (b) the prescribed minimum number of weeks (that start as specified in [section 236B(4)(b)(ii)](../../../act/public/2018/32-social-security-act-2018.md#LMS1444299) of the Act) is 4.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 163B: inserted, on 26 May 2025, by [section 66](../../../act/public/2025/25-social-security-amendment-act-2025.md#LMS1014420) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
 
 <a id="LMS96669"></a>
 
@@ -3822,7 +3862,8 @@ SR 2013/253, [rr 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide
 - (b) [subpart 2](#LMS96723) ([regulations 177 to 185](#LMS96694)) deals with exemptions from, and the period of, stand down:
 - (c) [subpart 3](#LMS96730) ([regulations 186 to 190](#LMS96724)) deals with expiry and regrant of benefits:
 - (d) [subpart 4](#LMS96734) ([regulations 191](#LMS96732) and [192](#LMS96733)) deals with apportionment and payments on the death of a beneficiary:
-- (e) [subpart 5](#LMS96746) ([regulations 193 to 200](#LMS96736)) deals with money management:
+- (da) [subpart 4A](#LMS1444483) ([regulation 192A](#LMS1444489)) deals with money management:
+- (e) [subpart 5](#LMS96746) ([regulations 193 to 200](#LMS96736)) deals with youth money management:
 - (f) [subpart 6](#LMS96759) ([regulations 201 to 204](#LMS96755)) deals with advance payment of benefits:
 - (g) [subpart 7](#LMS96761) ([regulation 205](#LMS96760)) deals with the appropriate number of weeks for calculating weekly income:
 - (h) [subpart 8](#LMS96763) ([regulation 206](#LMS96762)) deals with debts:
@@ -3832,6 +3873,13 @@ SR 2013/253, [rr 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide
 - (l) [subpart 12](#LMS96852) ([regulation 238](#LMS96851)) deals with ways MSD or a person can meet a requirement to give notices or other documents:
 - (m) [subpart 13](#LMS96854) ([regulation 239](#LMS96853)) deals with medical services and rates and conditions of employment and payment of prescribed health practitioners:
 - (n) [subpart 14](#LMS96863) ([regulations 240 to 244](#LMS96855)) deals with requirements and process for reciprocity agreements.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 165(da): inserted, on 26 May 2025, by [section 69](../../../act/public/2025/25-social-security-amendment-act-2025.md#LMS1014422) of the Social Security Amendment Act 2025 (2025 No 25).
+- Regulation 165(e): amended, on 26 May 2025, by [section 75](../../../act/public/2025/25-social-security-amendment-act-2025.md#LMS1014455) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
 
 <a id="LMS96692"></a>
 
@@ -4444,13 +4492,93 @@ SR 2013/251 [r 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 1964 No 136 [s 82(3A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md); SR 2007/229 [r 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/229-social-security-monetary-benefits-regulations-2007.md)
 
+<a id="LMS1444483"></a>
+
+### Subpart 4A Money management
+
+<details><summary>Amendment history</summary>
+
+- Subpart 4A: inserted, on 26 May 2025, by [section 73](../../../act/public/2025/25-social-security-amendment-act-2025.md#LMS1014453) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
+
+<a id="LMS1444489"></a>
+
+#### 192A Required manner of payment: money management for certain payments to people subject to sanction for first failure
+
+**Application**
+
+(1) This regulation applies—
+
+- (a) to a main benefit of a person to whom [section 236A](../../../act/public/2018/32-social-security-act-2018.md#LMS1444297) applies (**P**); and
+- (b) while money management imposed on P has effect.
+
+(2) In particular, this regulation applies to P’s main benefit (without limiting the generality of subclause (1)) while both of the following apply:
+
+- (a) P’s main benefit is suspended for reasons unrelated to a sanction for failure to comply with 1 or more obligations under the Act that are specified in [section 233](../../../act/public/2018/32-social-security-act-2018.md#DLM6783618) of the Act:
+- (b) money management imposed on P has effect.
+
+**General rule**
+
+(3) The prescribed proportion of an instalment of P’s main benefit, and that is an instalment payable to P (*see* [regulation 163A(1)](#LMS1444193)), must be paid by crediting that amount to a payment card for 4 weeks to enable P to obtain goods or services—
+
+- (a) that MSD considers are essential; and
+- (b) from participating suppliers.
+
+(4) A **participating supplier**, for the purposes of this section, means a supplier who has agreed with MSD to supply goods or services—
+
+- (a) that MSD considers are essential; and
+- (b) to a person on whom money management has been imposed; and
+- (c) on the person’s presentation of the payment card.
+
+**Exceptions: arrears that MSD must pay, or debt that MSD must recover**
+
+(5) Arrears that MSD must pay to P, and that are arrears that relate to a period while money management imposed on P has effect (even if the arrears are unrelated to P’s main benefit, but excluding arrears relating to a suspension to which subclause (2) applies), are—
+
+- (a) paid to, or on account of, P personally under [section 339(1)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783824) of the Act; and
+- (b) not credited to P’s payment card.
+
+(6) Arrears that MSD must pay to P, and that are arrears that relate to a period while money management imposed on P has effect (even if the arrears are unrelated to P’s main benefit), and that are arrears relating to a suspension to which subclause (2) applies, are paid as follows:
+
+- (a) the prescribed proportion of them is credited to P’s payment card:
+- (b) the rest of them is paid to, or on account of, P personally under [section 339(1)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783824) of the Act.
+
+(7) However, if P dies while money management imposed on P has effect, arrears to which subclause (6) applies must (despite that subclause) be paid under—
+
+- (a) [section 346](../../../act/public/2018/32-social-security-act-2018.md#DLM6783832) of the Act (required manner of payment: payment on death of beneficiary); or
+- (b) [regulation 192](#LMS96733) (payment on death of beneficiary).
+
+(8) Debt that MSD must recover from P, and that is debt that relates to a period while money management imposed on P has effect (even if the debt is unrelated to P’s main benefit, and even if it is debt relating to a suspension to which subclause (2) applies), is recovered—
+
+- (a) from, or on account of, P personally; and
+- (b) not from, or from amounts to be credited to, P’s payment card.
+
+**Exception: if P dies while money management has effect**
+
+(9) However, if P dies while money management imposed on P has effect, the prescribed proportion of an instalment of P’s main benefit that is an instalment payable to P must (despite the rest of this regulation) be paid under—
+
+- (a) [section 346](../../../act/public/2018/32-social-security-act-2018.md#DLM6783832) of the Act (required manner of payment: payment on death of beneficiary); or
+- (b) [regulation 192](#LMS96733) (payment on death of beneficiary).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 192A: inserted, on 26 May 2025, by [section 73](../../../act/public/2025/25-social-security-amendment-act-2025.md#LMS1014453) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
+
 <a id="LMS96746"></a>
 
-### Subpart 5 Money management
+### Subpart 5 Youth money management
+
+<details><summary>Amendment history</summary>
+
+- Subpart 5 heading: amended, on 26 May 2025, by [section 75](../../../act/public/2025/25-social-security-amendment-act-2025.md#LMS1014455) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
 
 <a id="LMS96736"></a>
 
-#### 193 When money management applies
+#### 193 When youth money management applies
 
 (1) [Regulation 194](#LMS96739) applies to a young person (subject to subclause (2)) if—
 
@@ -4474,6 +4602,12 @@ SR 2013/251 [r 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
   - (v) the amount of any winter energy payment payable to the young person.
 
 SR 2012/207 [rr 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/207-social-security-criteria-for-incentive-payments-and-money-management.md), [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/207-social-security-criteria-for-incentive-payments-and-money-management.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 193 heading: amended, on 26 May 2025, by [section 75](../../../act/public/2025/25-social-security-amendment-act-2025.md#LMS1014455) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
 
 <a id="LMS96739"></a>
 
@@ -4516,23 +4650,33 @@ SR 2012/207 [r 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 <a id="LMS96741"></a>
 
-#### 196 When young person may opt out of money management
+#### 196 When young person may opt out of youth money management
 
-(1) A young person receiving a youth payment may opt out of money management if—
+(1) A young person receiving a youth payment may opt out of youth money management if—
 
 - (a) the young person is 18 years or older; and
 - (b) the payment is being continued under [section 54(3)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783215) of the Act.
 
-(2) A young person receiving a young parent payment may opt out of money management if—
+(2) A young person receiving a young parent payment may opt out of youth money management if—
 
 - (a) the young person is 20 years or older; and
 - (b) the payment is being continued under [section 61(3)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783232) of the Act.
 
-(3) A young person opts out of money management by giving MSD written notice that the young person opts out of money management.
+(3) A young person opts out of youth money management by giving MSD written notice that the young person opts out of youth money management.
 
-(4) [Regulation 194](#LMS96739) does not apply to a young person who has opted out of money management under this regulation.
+(4) [Regulation 194](#LMS96739) does not apply to a young person who has opted out of youth money management under this regulation.
 
 SR 2012/207 [r 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/207-social-security-criteria-for-incentive-payments-and-money-management.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 196 heading: amended, on 26 May 2025, by [section 75](../../../act/public/2025/25-social-security-amendment-act-2025.md#LMS1014455) of the Social Security Amendment Act 2025 (2025 No 25).
+- Regulation 196(1): amended, on 26 May 2025, by [section 75](../../../act/public/2025/25-social-security-amendment-act-2025.md#LMS1014455) of the Social Security Amendment Act 2025 (2025 No 25).
+- Regulation 196(2): amended, on 26 May 2025, by [section 75](../../../act/public/2025/25-social-security-amendment-act-2025.md#LMS1014455) of the Social Security Amendment Act 2025 (2025 No 25).
+- Regulation 196(3): amended, on 26 May 2025, by [section 75](../../../act/public/2025/25-social-security-amendment-act-2025.md#LMS1014455) of the Social Security Amendment Act 2025 (2025 No 25).
+- Regulation 196(4): amended, on 26 May 2025, by [section 75](../../../act/public/2025/25-social-security-amendment-act-2025.md#LMS1014455) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
 
 <a id="LMS96742"></a>
 
@@ -4547,9 +4691,9 @@ SR 2012/207 [r 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 <a id="LMS96743"></a>
 
-#### 198 Young person who opts out of money management or meets criteria for managing own payments may request payments redirected
+#### 198 Young person who opts out of youth money management or meets criteria for managing own payments may request payments redirected
 
-(1) MSD, on the request of a young person who has opted out of money management under [regulation 196](#LMS96741) or has met the criteria set out in [regulation 197](#LMS96742) for managing the young person’s own payments, may pay all or part of a specified payment payable to the young person directly towards—
+(1) MSD, on the request of a young person who has opted out of youth money management under [regulation 196](#LMS96741) or has met the criteria set out in [regulation 197](#LMS96742) for managing the young person’s own payments, may pay all or part of a specified payment payable to the young person directly towards—
 
 - (a) the young person’s accommodation and service costs:
 - (b) the young person’s lawful debts or other liabilities (including any reduction or deduction required or authorised under the Act).
@@ -4562,25 +4706,46 @@ SR 2012/207 [r 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 SR 2012/207 [r 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/207-social-security-criteria-for-incentive-payments-and-money-management.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 198 heading: amended, on 26 May 2025, by [section 75](../../../act/public/2025/25-social-security-amendment-act-2025.md#LMS1014455) of the Social Security Amendment Act 2025 (2025 No 25).
+- Regulation 198(1): amended, on 26 May 2025, by [section 75](../../../act/public/2025/25-social-security-amendment-act-2025.md#LMS1014455) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
+
 <a id="LMS96744"></a>
 
-#### 199 Electing money management
+#### 199 Electing youth money management
 
-A young person to whom [section 166](../../../act/public/2018/32-social-security-act-2018.md#DLM6783439) or [167](../../../act/public/2018/32-social-security-act-2018.md#DLM6783441) of the Act applies for the time being may elect money management by giving MSD written notice that the young person elects money management.
+A young person to whom [section 166](../../../act/public/2018/32-social-security-act-2018.md#DLM6783439) or [167](../../../act/public/2018/32-social-security-act-2018.md#DLM6783441) of the Act applies for the time being may elect youth money management by giving MSD written notice that the young person elects youth money management.
 
 SR 2012/207 [r 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/207-social-security-criteria-for-incentive-payments-and-money-management.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 199 heading: amended, on 26 May 2025, by [section 75](../../../act/public/2025/25-social-security-amendment-act-2025.md#LMS1014455) of the Social Security Amendment Act 2025 (2025 No 25).
+- Regulation 199: amended, on 26 May 2025, by [section 75](../../../act/public/2025/25-social-security-amendment-act-2025.md#LMS1014455) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
+
 <a id="LMS96745"></a>
 
-#### 200 Payment of specified payments if young person has elected money management
+#### 200 Payment of specified payments if young person has elected youth money management
 
-MSD must pay each instalment of a specified payment payable to a young person who has elected money management under [regulation 199](#LMS96744) in the following order and manner:
+MSD must pay each instalment of a specified payment payable to a young person who has elected youth money management under [regulation 199](#LMS96744) in the following order and manner:
 
 - (a) first, by paying such amount as MSD thinks reasonable in the circumstances of the young person directly towards the young person’s accommodation costs and service costs:
 - (b) secondly, by paying such amount as MSD thinks reasonable in the circumstances of the young person directly towards the young person’s debts or other liabilities (including any reduction or deduction required or authorised under the Act):
 - (c) thirdly, by paying the balance (if any, after payments under paragraphs (a) and (b)) to or on account of the young person.
 
 SR 2012/207 [r 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/207-social-security-criteria-for-incentive-payments-and-money-management.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 200 heading: amended, on 26 May 2025, by [section 75](../../../act/public/2025/25-social-security-amendment-act-2025.md#LMS1014455) of the Social Security Amendment Act 2025 (2025 No 25).
+- Regulation 200: amended, on 26 May 2025, by [section 75](../../../act/public/2025/25-social-security-amendment-act-2025.md#LMS1014455) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
 
 <a id="LMS96759"></a>
 
@@ -6010,7 +6175,7 @@ The following services, which are services of the kind referred to in [section 3
 
 - (a) services relating to assisting young people to apply for any benefit or financial assistance under the Act and, as the case requires, providing recommendations to MSD in respect of any application for any benefit or financial assistance under the Act:
 - (b) services relating to conducting assessments to inform decisions as to a young person’s eligibility for youth support payments:
-- (c) services relating to identifying and quantifying a young person’s accommodation costs, service costs, and lawful debts and liabilities, and recommending that the young person’s payments be paid in a money management manner of payment under [section 341(3)(d)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783826) of the Act and [regulation 194(1)(a) and (b)](#LMS96739):
+- (c) services relating to identifying and quantifying a young person’s accommodation costs, service costs, and lawful debts and liabilities, and recommending that the young person’s payments be paid in a youth money management manner of payment under [section 341(3)(d)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783826) of the Act and [regulation 194(1)(a) and (b)](#LMS96739):
 - (d) services relating to recommending to MSD amounts for the purposes of [regulation 194(1)(c) and (d)](#LMS96739):
 - (e) services relating to assisting young people to develop money management skills and the monitoring of a young person’s expenditure and reporting to MSD:
 - (f) services relating to assessing the needs of young people and, where applicable, the needs of their dependent children for services or interventions:
@@ -6024,6 +6189,12 @@ The following services, which are services of the kind referred to in [section 3
 - (n) services relating to acting as MSD’s agent to receive notifications of a young person’s change of circumstances affecting eligibility for, or the rate of, any benefit.
 
 SR 2012/210 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/210-social-security-youth-supportcontracts-and-information-sharing-with-service.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 266(c): amended, on 26 May 2025, by [section 75](../../../act/public/2025/25-social-security-amendment-act-2025.md#LMS1014455) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
 
 ### Contracts for services for people other than young people
 
@@ -7263,6 +7434,146 @@ The following continue to be subject to these regulations (as in force immediate
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 21: inserted, on 26 August 2024, by [regulation 6(a)](../2024/137-social-security-emergency-housing-amendment-regulations-2024.md#LMS973603) of the Social Security (Emergency Housing) Amendment Regulations 2024 (SL 2024/137).
+
+</details>
+
+<a id="LMS1444536"></a>
+
+## Part 14 Provisions relating to Social Security Amendment Act 2025
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 14: inserted, on 26 May 2025, by [section 76(a)](../../../act/public/2025/25-social-security-amendment-act-2025.md#LMS1014456) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
+
+<a id="LMS1444528"></a>
+
+#### 22 Definitions for this Part
+
+In this Part, unless the context otherwise requires,—
+
+**amendment Act** means the [Social Security Amendment Act 2025](../../../act/public/2025/25-social-security-amendment-act-2025.md#LMS1014274).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 22: inserted, on 26 May 2025, by [section 76(a)](../../../act/public/2025/25-social-security-amendment-act-2025.md#LMS1014456) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
+
+<a id="LMS1444531"></a>
+
+#### 23 Amendments related to expiry date for jobseeker support
+
+**Benefits to which amendments apply**
+
+(1) The amendments made to [regulation 187](#LMS96725) by the amendment Act (the **amendments**) apply, on and after 1 July 2025, only to the following jobseeker support, and apply subject to subclauses (2) to (6):
+
+- (a) jobseeker support that commences or, as the case may be, last commences, on or after 1 July 2025; and
+- (b) jobseeker support that commences or, as the case may be, last commences,—
+  - (i) on or after 4 February 2025; but
+  - (ii) before 1 July 2025; and
+- (c) jobseeker support that commences or, as the case may be, last commences, before 4 February 2025; and
+- (d) jobseeker support specified in [clause 25(1)(b)](#LMS1444535).
+
+(2) Jobseeker support specified in subclause (1)(a), (b), or (c) excludes jobseeker support if, immediately before 1 July 2025, the weekly income (other than any information share child support payment) of the person receiving that jobseeker support is calculated over 52 weeks under—
+
+- (a) [clauses 11](../../../act/public/2018/32-social-security-act-2018.md#DLM6784827) and [13](../../../act/public/2018/32-social-security-act-2018.md#DLM6784833) of Part 3 of Schedule 3 of the Act; and
+- (b) [regulation 205(1)](#LMS96760) of these regulations; and
+- (c) the appropriate number of weeks specified for that benefit in item 1 of [Schedule 6](#LMS96989) of these regulations.
+
+**Example of jobseeker support specified in subclause (1)(a), (b), (c), or (d)**
+
+(3) Jobseeker support specified in subclause (1)(a), (b), (c), or (d) includes, without limitation, jobseeker support that under section 33—
+
+- (a) commences on the date that the youngest dependent child in a person’s (**P’s**) care turns 14 years old; and
+- (b) replaces P’s sole parent support that expires on that date; and
+- (c) is taken to be granted to P as if P had applied for it.
+
+**How amendments apply to jobseeker support specified in subclause (1)(a)**
+
+(4) The amendments apply to jobseeker support specified in subclause (1)(a) only from the time that benefit commences or, as the case may be, last commences.
+
+**How amendments apply to jobseeker support specified in subclause (1)(b)**
+
+(5) The amendments apply to jobseeker support specified in subclause (1)(b) as if its first expiry date under [regulation 187](#LMS96725) on and after 1 July 2025 is the date that is 26 weeks after that jobseeker support commences or, as the case may be, last commences.
+
+**How amendments apply to jobseeker support specified in subclause (1)(c)**
+
+(6) The amendments apply to jobseeker support specified in subclause (1)(c) as follows:
+
+- (a) it remains subject to [regulation 187](#LMS96725) as in force immediately before 4 February 2025; but
+- (b) on its expiry date under that [regulation 187](#LMS96725), it ceases to be subject to that regulation 187, and instead becomes subject to regulation 187 as in force on and after 1 July 2025.
+
+**How amendments apply to jobseeker support specified in subclause (1)(d)**
+
+(7) The amendments apply to jobseeker support specified in subclause (1)(d) as follows:
+
+- (a) it remains subject to [regulation 187](#LMS96725) as in force immediately before 1 July 2025 until the end of the 52 weeks specified in [clause 25(1)(b)](#LMS1444535); but
+- (b) at the end of those 52 weeks, it ceases to be subject to that [regulation 187](#LMS96725), and instead becomes subject to regulation 187 as in force on and after 1 July 2025.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 23: inserted, on 26 May 2025, by [section 76(a)](../../../act/public/2025/25-social-security-amendment-act-2025.md#LMS1014456) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
+
+<a id="LMS1444532"></a>
+
+#### 24 Saving of old regulation 190 for reapplications in progress
+
+(1) This clause applies to a beneficiary—
+
+- (a) granted jobseeker support before 1 July 2025; and
+- (b) notified or advised under [section 335](../../../act/public/2018/32-social-security-act-2018.md#DLM6783818) of the Act that their entitlement to that benefit will cease unless the beneficiary reapplies for that benefit and it is regranted; and
+- (c) whose reapplication for regrant of jobseeker support was, on 1 July 2025, neither withdrawn nor finally determined.
+
+(2) The reapplication remains subject to [regulation 190](#LMS96729) as in force immediately before 1 July 2025.
+
+(3) Any jobseeker support regranted—
+
+- (a) commences or, as the case may be, last commences, on or after 1 July 2025; and therefore
+- (b) is under [clause 23(1)(a)](#LMS1444531) subject to the amendments made to [regulation 187](#LMS96725).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 24: inserted, on 26 May 2025, by [section 76(a)](../../../act/public/2025/25-social-security-amendment-act-2025.md#LMS1014456) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
+
+<a id="LMS1444535"></a>
+
+#### 25 Amendment relating to how person’s weekly income (other than any information share child support payment) is calculated
+
+**Jobseeker support to which amendment applies**
+
+(1) The amendment made to [Schedule 6](#LMS96989) by the amendment Act (the **amendment**) applies only to the following jobseeker support, and applies subject to subclauses (2) to (4):
+
+- (a) jobseeker support that commences or, as the case may be, last commences, on or after 1 July 2025:
+- (b) jobseeker support that commences or, as the case may be, last commences, before 1 July 2025, if, and only if, immediately before 1 July 2025, the weekly income (other than any information share child support payment) of the person receiving that jobseeker support is calculated over 52 weeks under—
+  - (i) [clauses 11](../../../act/public/2018/32-social-security-act-2018.md#DLM6784827) and [13](../../../act/public/2018/32-social-security-act-2018.md#DLM6784833) of Part 3 of Schedule 3 of the Act; and
+  - (ii) [regulation 205(1)](#LMS96760) of these regulations; and
+  - (iii) the appropriate number of weeks specified for that benefit in item 1 of [Schedule 6](#LMS96989) of these regulations.
+
+**Example of jobseeker support specified in subclause (1)(a) or (b)**
+
+(2) Jobseeker support specified in subclause (1)(a) or (b) includes, without limitation, jobseeker support that under section 33—
+
+- (a) commences on the date that the youngest dependent child in a person’s (**P’s**) care turns 14 years old; and
+- (b) replaces P’s sole parent support that expires on that date; and
+- (c) is taken to be granted to P as if P had applied for it.
+
+**When amendment applies to jobseeker support specified in subclause (1)(a)**
+
+(3) The amendment applies to jobseeker support specified in subclause (1)(a) only from the time that benefit commences or last commences.
+
+**When amendment applies to jobseeker support specified in subclause (1)(b)**
+
+(4) The amendment applies to jobseeker support specified in subclause (1)(b) only from the end of the 52 weeks specified in subclause (1)(b).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 25: inserted, on 26 May 2025, by [section 76(a)](../../../act/public/2025/25-social-security-amendment-act-2025.md#LMS1014456) of the Social Security Amendment Act 2025 (2025 No 25).
 
 </details>
 
@@ -9015,6 +9326,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Social Security Amendment Act 2025 (2025 No 25): [Part 2](../../../act/public/2025/25-social-security-amendment-act-2025.md#LMS1014458)
 
 [Social Security Amendment Regulations 2025](../2025/10-social-security-amendment-regulations-2025.md#LMS1025912) (SL 2025/10)
 
