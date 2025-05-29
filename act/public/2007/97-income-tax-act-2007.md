@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2025-04-05B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2025-05-29B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 April 2025
+**Version as at:** 29 May 2025
 
 **Assent:** 1 November 2007
 
@@ -3107,6 +3107,62 @@ amount, income, person
 <details><summary>Amendment history</summary>
 
 - Section CC 14: inserted (with effect on 1 January 2019), on 30 March 2021, by [section 14(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352594) (and see [section 14(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352594) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+
+</details>
+
+### New investment assets: change of use
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted (with effect on 22 May 2025), on 29 May 2025, by [section 4](../2025/26-taxation-budget-measures-act-2025.md#LMS1441490) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
+
+</details>
+
+<a id="LMS1446135"></a>
+
+#### CC 15 New investment assets: change of use
+
+**When this section applies**
+
+(1) This section applies if a person that has deducted an amount for a new investment asset under [section DI 5](#LMS1446084) (New investment asset deduction) subsequently changes the use of the asset such that the percentage of deductible use of the asset under [subpart DA](#DLM1513554) (General rules) would change, applying apportionment to the permissions and limitations applicable for section DI 5.
+
+**When this section does not apply: less than 25% change in deductible use**
+
+(2) This section does not apply if, for the asset, the amount given by the following formula, expressed as a percentage, is less than 25%:
+
+1 − (new use ÷ previous use).
+
+**Income**
+
+(3) The person has, for the asset, an amount of income equal to the amount calculated by the following formula:
+
+DI 5 deduction − (new use ÷ previous use × DI 5 deduction).
+
+**Definition of items in formulas in subsections (2) and (3)**
+
+(4) In the formulas in subsections (2) and (3),—
+
+- (a) **new use** is the new percentage of deductible use under [subpart DA](#DLM1513554) for the asset, applying apportionment to the permissions and limitations applicable for [section DI 5](#LMS1446084), expressed as a decimal:
+- (b) **previous use** is the previous percentage of deductible use under [subpart DA](#DLM1513554) for the asset, applying apportionment to the permissions and limitations applicable for [section DI 5](#LMS1446084), expressed as a decimal:
+- (c) **DI 5 deduction** is—
+  - (i) the amount of the deduction under [section DI 5](#LMS1446084) for the previous use, if subparagraph (ii) does not apply:
+  - (ii) the amount given by the terms in the round brackets in the formula in subsection (3) the previous time this section applied to the asset, if this section previously applied to the asset.
+
+**Relationship with subject matter**
+
+(5) For an item that is depreciable property, the amount of income under subsection (3) increases the item’s adjusted tax value for the purposes of [section EE 48(1)(a)](#DLM1514660) (Effect of disposal or event).
+
+**Example**
+
+**Example**
+
+Thomas buys a new yacht for $100,000 that he begins using in the 2025–26 income year. He reduces the base used for determining depreciation by $20,000. He determines that 90% business use is a reasonable basis for apportionment. He claims $18,000 as a deduction, which is 90% of $20,000. In the 2026–27 income year, he only uses the yacht 40% of the time for business. This is a reduction in business use from 90% to 40%. Had Thomas taken the Investment Boost deduction using the apportionment in the 2026–27 income year, he would have been entitled to claim just $8,000. Thomas must return income of $10,000 ($18,000 − $8,000) in the 2026–27 income year. The asset’s adjusted tax value is increased by $10,000 accordingly.
+
+adjusted tax value, amount, deduction, depreciable property, income, new investment asset
+
+<details><summary>Amendment history</summary>
+
+- Section CC 15: inserted (with effect on 22 May 2025), on 29 May 2025, by [section 4](../2025/26-taxation-budget-measures-act-2025.md#LMS1441490) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
 
 </details>
 
@@ -23025,6 +23081,187 @@ amount, asset, company, debt value, income year, interest expenditure, private u
 
 *\[Repealed\]*
 
+<a id="LMS1446087"></a>
+
+### Subpart DI New investment assets
+
+<details><summary>Amendment history</summary>
+
+- Subpart DI: inserted (with effect on 22 May 2025), on 29 May 2025, by [section 5](../2025/26-taxation-budget-measures-act-2025.md#LMS1441507) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
+
+</details>
+
+<a id="LMS1446073"></a>
+
+#### DI 1 New investment assets
+
+**Purpose**
+
+(1) The main purpose of this subpart is to allow a person a deduction in relation to expenditure on a new investment asset, effectively accelerating depreciation or amortisation, as applicable, for that asset.
+
+**Outline**
+
+(2) In this subpart,—
+
+- (a) [section DI 2](#LMS1446075) provides rules for when this subpart applies and does not apply:
+- (b) [section DI 3](#LMS1446078) provides the meaning of **new asset transferee**:
+- (c) [section DI 4](#LMS1446081) provides the meaning of **new investment asset**:
+- (d) [section DI 5](#LMS1446084) allows deductions for expenditure on new investment assets:
+- (e) [section DI 6](#LMS1446086) provides relationships between this subpart and other provisions of the Act for a person allowed a deduction for a new investment asset and also for certain other people, for example, new asset transferees. [Section DI 6](#LMS1446086) removes, where appropriate, the amount of a deduction for a new investment asset from the calculation of other deductions, tax cost bases, and associated calculations for the asset under relevant depreciation and amortisation provisions, so as to ensure that those other deductions are calculated post-new investment asset deduction. Section DI 6 contains examples of its application.
+
+deduction, new asset transferee, new investment asset
+
+<details><summary>Amendment history</summary>
+
+- Section DI 1: inserted (with effect on 22 May 2025), on 29 May 2025, by [section 5](../2025/26-taxation-budget-measures-act-2025.md#LMS1441507) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
+
+</details>
+
+<a id="LMS1446075"></a>
+
+#### DI 2 When this subpart applies and does not apply
+
+**When this subpart applies**
+
+(1) This subpart applies for a person,—
+
+- (a) for an asset acquired by them that is depreciable property, if—
+  - (i) the asset first becomes available for use in New Zealand by the person on or after 22 May 2025, other than as trading stock; and
+  - (ii) the asset has never previously been used or available for use in New Zealand for any purpose, other than as trading stock; and
+  - (iii) the person has chosen to apply this subpart to the asset in a return of income for the income year:
+- (b) for an asset acquired by them that is not depreciable property, if—
+  - (i) the person incurs the expenditure in relation to the asset on or after 22 May 2025; and
+  - (ii) the person has chosen to apply this subpart to the asset in a return of income for the income year.
+
+**When this subpart does not apply**
+
+(2) This subpart does not apply to expenditure the person incurs before 22 May 2025 in relation to an asset that is not depreciable property.
+
+depreciable property, income year, New Zealand, return of income, trading stock
+
+<details><summary>Amendment history</summary>
+
+- Section DI 2: inserted (with effect on 22 May 2025), on 29 May 2025, by [section 5](../2025/26-taxation-budget-measures-act-2025.md#LMS1441507) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
+
+</details>
+
+<a id="LMS1446078"></a>
+
+#### DI 3 Meaning of new asset transferee
+
+**New asset transferee** means one of the following persons that acquires an asset to which another person (**person A**) previously chose to apply this subpart:
+
+- (a) an associate of person A:
+- (b) a company amalgamating with person A:
+- (c) a person who is a party to a relationship agreement with person A or who is associated with a person who is a party to a relationship agreement with person A:
+- (d) a person who is a transferee of person A’s estate in the circumstances described in [section FC 1(1)(a) or (b)](#DLM1516374) (Disposals to which this subpart applies).
+
+associated person, company, relationship agreement
+
+<details><summary>Amendment history</summary>
+
+- Section DI 3: inserted (with effect on 22 May 2025), on 29 May 2025, by [section 5](../2025/26-taxation-budget-measures-act-2025.md#LMS1441507) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
+
+</details>
+
+<a id="LMS1446081"></a>
+
+#### DI 4 Meaning of new investment asset
+
+**New investment asset**—
+
+- (a) means, for a person, an asset they acquire and own if the asset is—
+  - (i) depreciable property for which the person has a depreciation loss, including a zero amount of depreciation loss (for example, some commercial buildings):
+  - (ii) an improvement for which the person is allowed a deduction under [section DO 4](#DLM1513921) (Improvements to farm land):
+  - (iii) a planting for which the person is allowed a deduction under [section DO 5](#DLM1513926) (Expenditure on land: planting of listed horticultural plants):
+  - (iv) an improvement for which the person is allowed a deduction under [section DO 12](#DLM1513968) (Improvements to aquacultural business):
+  - (v) an improvement for which the person is allowed a deduction under [section DP 3](#DLM1513980) (Improvements to forestry land):
+  - (vi) an asset that is acquired with petroleum development expenditure:
+  - (vii) an asset that is acquired with mining development expenditure:
+  - (viii) an improvement to an asset of the type in subparagraph (i):
+- (b) does not include an asset if and to the extent to which it is—
+  - (i) a dwelling:
+  - (ii) fixed life intangible property:
+  - (iii) a petroleum privilege or a petroleum permit:
+  - (iv) a mining right or a mining permit.
+
+commercial building, depreciable property, depreciation loss, dwelling, fixed life intangible property, improvement, mining development expenditure, mining permit, petroleum development expenditure, petroleum permit
+
+<details><summary>Amendment history</summary>
+
+- Section DI 4: inserted (with effect on 22 May 2025), on 29 May 2025, by [section 5](../2025/26-taxation-budget-measures-act-2025.md#LMS1441507) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
+
+</details>
+
+<a id="LMS1446084"></a>
+
+#### DI 5 New investment asset deduction
+
+**Deduction**
+
+(1) For the income year in which an asset becomes a new investment asset, a person is allowed a deduction equal to the amount calculated by the following formula:
+
+0.2 × (expenditure − contribution).
+
+**Definition of items in formula**
+
+(2) In the formula,—
+
+- (a) **expenditure** is the amount of expenditure the person incurs in acquiring the asset, excluding expenditure to which this subpart does not apply (*see* [section DI 2(2)](#LMS1446075)):
+- (b) **contribution** is the total amount of the following:
+  - (i) capital contributions for the asset if [section DB 64](#DLM3019326) (Capital contributions) applies:
+  - (ii) the payment amount that [section DF 1(3)](#DLM1513884) (Government grants to businesses) applies to, for the asset.
+
+**Link with subject matter**
+
+(3) The person is allowed the deduction under this section despite [section DF 1(2)](#DLM1513884).
+
+**Link with subpart DA**
+
+(4) Subsection (1) overrides the capital limitation. The general permission must still be satisfied and the other general limitations still apply.
+
+amount, capital contribution, capital limitation, deduction, general limitation, general permission, income year, new investment asset
+
+<details><summary>Amendment history</summary>
+
+- Section DI 5: inserted (with effect on 22 May 2025), on 29 May 2025, by [section 5](../2025/26-taxation-budget-measures-act-2025.md#LMS1441507) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
+
+</details>
+
+<a id="LMS1446086"></a>
+
+#### DI 6 Relationship to cost, calculations, etc, in other provisions
+
+For a person (**person A**) allowed a deduction under [section DI 5](#LMS1446084) for a new investment asset, and for a person that is a new asset transferee in relation to person A and the asset,—
+
+- (a) the asset’s adjusted tax value, base value, cost, or value, as applicable, is reduced by the amount of person A’s deduction for the purposes of quantifying the amount of depreciation loss under [subpart EE](#DLM1514489) (Depreciation) for the asset:
+- (b) the relevant diminished value, expenditure, cost, value, or consideration, as applicable, is reduced by the amount of person A’s deduction for the purposes of quantifying the amount of a deduction under [subparts DO](#DLM1513913) (Farming and aquacultural business expenditure), [DP](#DLM1513975) (Forestry expenditure), [DT](#DLM1514037) (Petroleum mining expenditure), and [DU](#DLM1514091) (Mineral mining expenditure) for the asset.
+
+**Example**
+
+**Example 1**
+
+ABC company purchases a new investment asset for $10,000 on 1 October 2025 (**Asset A**). Asset A is depreciable property and has a DV rate of 10%. Asset A is used for 6 months in the income year ended 31 March 2026. The amount ABC company can deduct in the 2025–26 income year is the total of:
+
+- 20% × $10,000 expenditure (section DI 5) = $2,000
+- 10% × 6/12 × ($10,000 − $2,000) (section DI 6(a)) = $400.
+
+The total deduction for Asset A in the 2025–26 income year is $2,400.
+
+**Example**
+
+**Example 2**
+
+ABC company transfers Asset A to an associate (**associate B**) at the end of the 2025–26 income year. Under a provision of this Act, associate B steps into the shoes of ABC company (for example, section FM 15(2)). The original acquisition cost of $10,000 is reduced for associate B, for depreciation purposes, to $9,600 by operation of section DI 6. Depreciation deductions of $400 are effectively transferred (*see* section FM 15(7)). Section DI 6(a) in effect also transfers the $2,000 new investment asset deduction claimed by ABC company to associate B for the purposes of the item **new investment asset amount** in section EE 48(1B) and (1C). When associate B disposes of Asset A for $9,600, associate B has clawback income of $2,000 under section EE 48.
+
+adjusted tax value, amount, deduction, depreciation loss, diminished value, new asset transferee, new investment asset
+
+<details><summary>Amendment history</summary>
+
+- Section DI 6: inserted (with effect on 22 May 2025), on 29 May 2025, by [section 5](../2025/26-taxation-budget-measures-act-2025.md#LMS1441507) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
+
+</details>
+
 <a id="DLM1513892"></a>
 
 ### Subpart DN Attributed losses from foreign equity
@@ -33598,7 +33835,7 @@ aircraft engine, aircraft engine overhaul, amount, assessable income, business, 
 
 (1B) The amount for the purposes of subsection (1)(b) is given by the following formula:
 
-item depreciation loss + CZ 11 item amount + DB 64 item amount.
+item depreciation loss + CZ 11 item amount + DB 64 item amount + new investment asset amount.
 
 **Definition of items in formula**
 
@@ -33608,7 +33845,8 @@ item depreciation loss + CZ 11 item amount + DB 64 item amount.
   - (i) depreciation loss for which the person has been allowed deductions for the item; and
   - (ii) if the item is a building, the total amount of deductions allowed under [sections DB 65](#DLM3683702), as in force before its repeal by [section 4](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327178) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020, and [DB 65B](#LMS959607) (which deal with allowances for commercial buildings):
 - (b) **CZ 11 item amount** is the amount of any deduction allowed for the acquisition of the item, for the person, if the item is one to which [section CZ 11](#DLM1513526) (Recovery of deductions for software acquired before 1 April 1993) applies:
-- (c) **DB 64 item amount** is the amount of the capital contribution for the item, for the person, if the item is one to which [section DB 64](#DLM3019326) (Capital contributions) applies.
+- (c) **DB 64 item amount** is the amount of the capital contribution for the item, for the person, if the item is one to which [section DB 64](#DLM3019326) (Capital contributions) applies:
+- (d) **new investment asset amount** is the amount of the reduction for the item under [section DI 6](#LMS1446086) (Relationship to cost, calculations, etc, in other provisions) for the person, if the item is a new investment asset.
 
 **Amount of depreciation loss**
 
@@ -33628,7 +33866,7 @@ item depreciation loss + CZ 11 item amount + DB 64 item amount.
   - (i) by a natural event not under the control of the person, an agent of the person, or an associated person; and
   - (ii) other than as a result of the action or failure to act of the person, an agent of the person, or an associated person.
 
-acquire, adjusted tax value, amount, building, capital contribution, consideration, deduction, depreciation loss, depreciation recovery income, dispose, income, income year
+acquire, adjusted tax value, amount, building, capital contribution, consideration, deduction, depreciation loss, depreciation recovery income, dispose, income, income year, new investment asset
 
 2004 No 35 s [EE 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -33638,9 +33876,11 @@ acquire, adjusted tax value, amount, building, capital contribution, considerati
 - Section EE 48(1)(b): substituted (with effect on 20 May 2010), on 28 May 2010, by [section 80(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981152) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section EE 48(1B) heading: inserted (with effect on 20 May 2010), on 28 May 2010, by [section 80(2)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981152) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section EE 48(1B): inserted (with effect on 20 May 2010), on 28 May 2010, by [section 80(2)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981152) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section EE 48(1B) formula: amended (with effect on 22 May 2025), on 29 May 2025, by [section 6(1)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441508) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
 - Section EE 48(1C) heading: inserted (with effect on 20 May 2010), on 28 May 2010, by [section 80(2)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981152) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section EE 48(1C): inserted (with effect on 20 May 2010), on 28 May 2010, by [section 80(2)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981152) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section EE 48(1C)(a): replaced, on 1 April 2024, by [section 58(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945294) (and see [section 58(2)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945294) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section EE 48(1C)(d): inserted (with effect on 22 May 2025), on 29 May 2025, by [section 6(2)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441508) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
 - Section EE 48(2): amended (with effect on 4 September 2010), on 29 August 2011, by [section 27(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3945114) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section EE 48(2B) heading: inserted (with effect on 4 September 2010), on 29 August 2011, by [section 27(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3945114) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section EE 48(2B): inserted (with effect on 4 September 2010), on 29 August 2011, by [section 27(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3945114) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -33651,6 +33891,7 @@ acquire, adjusted tax value, amount, building, capital contribution, considerati
 - Section EE 48(3)(c): substituted (with effect on 4 September 2010), on 29 August 2011, by [section 27(7)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3945114) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section EE 48 list of defined terms **building**: inserted (with effect on 30 July 2009), on 28 May 2010, by [section 84](../2010/27-taxation-budget-measures-act-2010.md#DLM2981164) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section EE 48 list of defined terms **capital contribution**: inserted (with effect on 20 May 2010), on 28 May 2010, by [section 80(3)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981152) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section EE 48 list of defined terms **new investment asset**: inserted (with effect on 22 May 2025), on 29 May 2025, by [section 6(3)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441508) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
 
 </details>
 
@@ -117418,6 +117659,8 @@ In this Act, unless the context requires otherwise,—
 
 **new asset** is defined in [section EZ 24](#DLM1516069) (Meaning of new asset)
 
+**new asset transferee** is defined in [section DI 3](#LMS1446078) (Meaning of new asset transferee)
+
 **new build land**
 
 **new business** is defined in [section EY 29](#DLM1515880) (Shareholder base other profit: profit participation policies that are new business) for the purposes of that section
@@ -117427,6 +117670,8 @@ In this Act, unless the context requires otherwise,—
 - (a) means a person who uses a 28% basic tax rate for the 2011–12 income year or later income years:
 - (b) includes, for the purposes of [subpart OZ](#DLM1519709) (Terminating provisions), a multi-rate PIE:
 - (c) does not include, for the purposes of [subpart RZ](#DLM1520547) (Terminating provisions), a multi-rate PIE
+
+**new investment asset** is defined in [section DI 4](#LMS1446081) (Meaning of new investment asset)
 
 **new personal tax rate person** means a person whose basic rate of income tax is calculated under schedule 1, part A, [clause 1](#DLM1523194) for the 2010–11 income year or a later income year
 
@@ -120870,9 +121115,11 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **net loss**: amended (with effect on 1 April 2015), on 24 February 2016, by [section 235(34)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **net mining loss**: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 118(14)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 **net mining loss**: amended, on 1 April 2014, by [section 127(36)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section YA 1 **new asset transferee**: inserted (with effect on 22 May 2025), on 29 May 2025, by [section 14(3)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441526) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
 - Section YA 1 **new build land**: repealed, on 1 April 2025, by [section 118(2)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844368) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section YA 1 **new business**: inserted, on 1 July 2010, by [section 557(124)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **new company tax rate person**: inserted, on 1 October 2010, by [section 30(2)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981054) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section YA 1 **new investment asset**: inserted (with effect on 22 May 2025), on 29 May 2025, by [section 14(4)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441526) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
 - Section YA 1 **new personal tax rate person**: substituted, on 1 October 2010, by [section 30(2)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981054) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section YA 1 **new reporting standard**: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 118(15)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 **new start grant**: repealed (with effect on 1 April 2015), on 24 February 2016, by [section 235(35)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
@@ -126808,11 +127055,18 @@ expenditure related to the acquisition of land
 
 </details>
 
-- 1 Depreciation loss for an item of depreciable property to the extent to which the depreciable property is used in performing a research and development activity.
-- 2 Expenditure or loss, including amounts deductible under [sections DB 49](#DLM1513726) and [DB 50](#DLM1513728), that is not for employees and is incurred in acquiring goods and services that are not depreciable property, to the extent to which—
+- 1 Depreciation loss and amounts deductible under [section DI 5](#LMS1446084) for an item of depreciable property to the extent to which the depreciable property is used in performing a research and development activity.
+- 2 Expenditure or loss, including amounts deductible under [sections DB 49](#DLM1513726), [DB 50](#DLM1513728), and [DI 5](#LMS1446084), that is not for employees and is incurred in acquiring goods and services that are not depreciable property, to the extent to which—
   - (a) the goods and services relate to performing a research and development activity; and
   - (b) the expenditure or loss is not an unexpired amount under [section CH 1](#DLM1512846) or [CH 2](#DLM1512848) (which relate to end of year adjustments).
 - 3 Amounts for employees, to the extent to which the employee’s employment relates to performing a research and development activity.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 21B Part A clause 1: amended (with effect on 22 May 2025), on 29 May 2025, by [section 15(1)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441527) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
+- Schedule 21B Part A clause 2: amended (with effect on 22 May 2025), on 29 May 2025, by [section 15(2)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441527) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
+
+</details>
 
 <a id="LMS199579"></a>
 
@@ -144647,6 +144901,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Taxation (Budget Measures) Act 2025 (2025 No 26): [Part 1](../2025/26-taxation-budget-measures-act-2025.md#LMS1441530)
 
 Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9): [Part 2](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS963811)
 
