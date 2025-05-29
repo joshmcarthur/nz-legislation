@@ -9,7 +9,7 @@ assent: "2025-05-29"
 
 # Taxation (Budget Measures) Act 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/26-taxation-budget-measures-act-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/26-taxation-budget-measures-act-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/26-taxation-budget-measures-act-2025.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/26/en/2025-05-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/26-taxation-budget-measures-act-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/26-taxation-budget-measures-act-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/26-taxation-budget-measures-act-2025.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/26/en/2025-05-29B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 29 May 2025
 
@@ -27,7 +27,7 @@ This Act is the Taxation (Budget Measures) Act 2025.
 
 #### 2 Commencement
 
-(1) This Act comes into force on the day after the date on which it receives the Royal assent, except as provided in this section.
+(1) This Act comes into force on 30 May 2025, except as provided in this section.
 
 (2) [Sections 4](#LMS1441490), [5](#LMS1441507), [6](#LMS1441508), [14(3) and (4)](#LMS1441526), and [15](#LMS1441527) come into force on 22 May 2025.
 
@@ -38,6 +38,12 @@ This Act is the Taxation (Budget Measures) Act 2025.
 (5) [Sections 7](#LMS1441509), [8](#LMS1441510), [16](#LMS1441529), [20(1)](#LMS1441537), [21](#LMS1441538), [22(1)](#LMS1441539), [29](#LMS1441563), and [30](#LMS1441564) come into force on 1 April 2026.
 
 (6) [Sections 20(2) and (4)](#LMS1441537), [22(2)](#LMS1441539), and [24](#LMS1441555) come into force on 1 April 2028.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1): editorial change made by the PCO, on 23 June 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(m)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="LMS1441530"></a>
 
