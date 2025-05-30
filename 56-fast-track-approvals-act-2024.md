@@ -9,9 +9,9 @@ assent: "2024-12-23"
 
 # Fast-track Approvals Act 2024
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/56-fast-track-approvals-act-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2024/56-fast-track-approvals-act-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2024/56-fast-track-approvals-act-2024.md) · [Official version](https://www.legislation.govt.nz/act/public/2024/56/en/2025-04-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/56-fast-track-approvals-act-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2024/56-fast-track-approvals-act-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2024/56-fast-track-approvals-act-2024.md) · [Official version](https://www.legislation.govt.nz/act/public/2024/56/en/2025-05-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 April 2025
+**Version as at:** 30 May 2025
 
 **Assent:** 23 December 2024
 
@@ -609,7 +609,7 @@ This Act binds the Crown.
   - (ii) an approval described in [section 42(4)(b)](#LMS981887) (change or cancellation of resource consent condition), the information specified in [clause 3](#LMS1002366) of Schedule 5:
   - (iii) an approval described in [section 42(4)(c)](#LMS981887) (certificate of compliance), the information specified in [clause 4](#LMS990207) of Schedule 5:
   - (iv) an approval described in [section 42(4)(e)](#LMS981887) (concession), the information specified in [clause 2](#LMS1003208) of Schedule 6:
-  - (v) an approval described in [section 42(4)(f)](#LMS981887) (land exchange), the information specified in [clause 23](#LMS988760) of Schedule 6:
+  - (v) an approval described in [section 42(4)(f)](#LMS981887) (land exchange), the information specified in [clause 23](#LMS984831) of Schedule 6:
   - (vi) an approval described in [section 42(4)(a) or (d)](#LMS981887) where the project includes a standard freshwater fisheries activity, or an approval described in [section 42(4)(j)](#LMS981887) (complex freshwater fisheries activity approval), the information specified in [clause 2](#LMS1003371) of Schedule 9:
   - (vii) an approval described in [section 42(4)(k)](#LMS981887) (marine consent), the information specified in [clause 2](#LMS943490) of Schedule 10:
   - (viii) an approval described in [section 42(4)(l) or (m)](#LMS981887) (access arrangement), the information specified in [clause 2](#LMS1003335) of Schedule 11:
@@ -660,7 +660,7 @@ If the Minister receives a referral application from the responsible agency unde
 
 - (a) consider the application; and
 - (b) comply with [section 16](#LMS978263); and
-- (c) comply with [sections 17](#LMS943292) to [19](#LMS978270) unless, before doing so, the Minister decides to decline the application in accordance with [section 25](#LMS983268); and
+- (c) comply with [sections 17 to 19](#LMS943292) unless, before doing so, the Minister decides to decline the application in accordance with [section 25](#LMS983268); and
 - (d) make a decision on the application in accordance with [section 21](#LMS983062).
 
 <a id="LMS978263"></a>
@@ -1143,7 +1143,7 @@ If the Minister receives a referral application from the responsible agency unde
 
 #### 32 Sections 33 to 36 apply to land exchange
 
-[Sections 33](#LMS970112) to [36](#LMS1001165) apply if a substantive application for a listed project or a referred project is to seek an approval described in [section 42(4)(f)](#LMS981887) (land exchange).
+[Sections 33 to 36](#LMS970112) apply if a substantive application for a listed project or a referred project is to seek an approval described in [section 42(4)(f)](#LMS981887) (land exchange).
 
 <a id="LMS970112"></a>
 
@@ -1161,7 +1161,7 @@ If the Minister receives a referral application from the responsible agency unde
 
 (3) The information must not be lodged unless any fee, charge, or levy payable under regulations in respect of the land exchange application is paid.
 
-(4) If there is more than 1 authorised person for a project, any 1 of the authorised persons may comply with subsection (1) on behalf of all of them (and, if that occurs, each reference in [sections 34](#LMS1008289) to [36](#LMS1001165) to the applicant must be read as a reference to that authorised person).
+(4) If there is more than 1 authorised person for a project, any 1 of the authorised persons may comply with subsection (1) on behalf of all of them (and, if that occurs, each reference in [sections 34 to 36](#LMS1008289) to the applicant must be read as a reference to that authorised person).
 
 <details><summary>Amendment history</summary>
 
@@ -1359,7 +1359,7 @@ If a substantive application seeks an approval under this Act,—
 
 #### 41 Application of panel process to land exchange
 
-[Sections 53](#LMS969156) to [55](#LMS1000546) do not apply in relation to the part of a substantive application that relates to a land exchange.
+[Sections 53 to 55](#LMS969156) do not apply in relation to the part of a substantive application that relates to a land exchange.
 
 ### Substantive application
 
@@ -1390,7 +1390,7 @@ If a substantive application seeks an approval under this Act,—
 - (d) a designation or an alteration to an existing designation for which a notice of requirement would otherwise be lodged under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264):
 - (e) a concession as defined in [clause 1](#LMS982233) of Schedule 6:
 - (f) a land exchange (but *see* subsection (8)):
-- (g) an amendment to or revocation of a conservation covenant as defined in [clause 41](#LMS985328) of Schedule 6:
+- (g) an amendment to or revocation of a conservation covenant as defined in [clause 41](#LMS985160) of Schedule 6:
 - (h) a wildlife approval as defined in [clause 1](#LMS1001176) of Schedule 7:
 - (i) an archaeological authority described in [section 44(a) or (b)](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005562) of the Heritage New Zealand Pouhere Taonga Act 2014 that would otherwise be applied for under that Act (but *see* subsection (9)):
 - (j) an approval or a dispensation that would otherwise be applied for under [regulation 42](../../../secondary-legislation/pco-drafted/1983/277-freshwater-fisheries-regulations-1983.md#DLM93261) or [43](../../../secondary-legislation/pco-drafted/1983/277-freshwater-fisheries-regulations-1983.md#DLM93262) of the Freshwater Fisheries Regulations 1983 in respect of a complex freshwater fisheries activity:
@@ -1607,7 +1607,7 @@ Information required by [section 43](#LMS965483) must be specified in sufficient
   - (ii) that authorised person does hold a coastal permit of that kind but it has conditions specified under [section 186H(3)](../1996/88-fisheries-act-1996.md#DLM398301) of the Fisheries Act 1996; and
 - (c) for an approval described in [section 42(4)(b)](#LMS981887) in relation to a coastal permit to occupy the relevant area of the coastal marine area for aquaculture activities, the coastal permit has conditions specified under [section 186H(3)](../1996/88-fisheries-act-1996.md#DLM398301) of the Fisheries Act 1996.
 
-(2) When the EPA provides the substantive application to the panel convener, the EPA must request that the relevant chief executive make a recommendation, in accordance with [clauses 14](#LMS1000563) to [16](#LMS985261) of Schedule 5, on the aquaculture decision to be made under [section 80](#LMS985132).
+(2) When the EPA provides the substantive application to the panel convener, the EPA must request that the relevant chief executive make a recommendation, in accordance with [clauses 14 to 16](#LMS1000563) of Schedule 5, on the aquaculture decision to be made under [section 80](#LMS985132).
 
 (3) If the EPA sends 2 or more requests to the relevant chief executive at the same time, the EPA must indicate to the relevant chief executive the time at which the respective applications were received.
 
@@ -2196,7 +2196,7 @@ Sections [74 to 78](#LMS1015670) apply to an approval described in [section 42(4
 - (d) a relevant administering agency:
 - (e) any person or group invited to provide comments under [section 35](#LMS969695) or [53](#LMS969156).
 
-(6) For the purposes of subsections (3) and (4), [sections 69](#LMS1012706), [70](#LMS985134), [72](#LMS1003746), [81](#LMS978159) to [89](#LMS969628), [99](#LMS943301), and [100](#LMS943303) and [Schedules 6](#LMS943454) and [11](#LMS943514) apply with any necessary modifications and, unless the context otherwise requires, as if—
+(6) For the purposes of subsections (3) and (4), [sections 69](#LMS1012706), [70](#LMS985134), [72](#LMS1003746), [81 to 89](#LMS978159), [99](#LMS943301), and [100](#LMS943303) and [Schedules 6](#LMS943454) and [11](#LMS943514) apply with any necessary modifications and, unless the context otherwise requires, as if—
 
 - (a) a reference in those sections and schedules to a panel were a reference to the appropriate Minister; and
 - (b) [section 81(2)(a)](#LMS978159) also referred to subsection (5) of this section.
@@ -2274,13 +2274,13 @@ Before a panel makes a decision under [section 81](#LMS978159) on an approval re
 
 (3) For the purposes of subsection (2)(b), the clauses are as follows:
 
-- (a) for an approval described in [section 42(4)(a)](#LMS981887) (resource consent), [clauses 17](#LMS985262) to [22](#LMS991652) of Schedule 5:
-- (b) for an approval described in [section 42(4)(b)](#LMS981887) (change or cancellation of resource consent condition), in relation to a condition of a coastal permit specified under [section 186H(3)](../1996/88-fisheries-act-1996.md#DLM398301) of the Fisheries Act 1996, [clauses 20](#LMS985270) to [22](#LMS979047) of Schedule 5:
+- (a) for an approval described in [section 42(4)(a)](#LMS981887) (resource consent), [clauses 17 to 22](#LMS985262) of Schedule 5:
+- (b) for an approval described in [section 42(4)(b)](#LMS981887) (change or cancellation of resource consent condition), in relation to a condition of a coastal permit specified under [section 186H(3)](../1996/88-fisheries-act-1996.md#DLM398301) of the Fisheries Act 1996, [clauses 20 to 22](#LMS985270) of Schedule 5:
 - (c) for any other approval described in [section 42(4)(b)](#LMS981887) (change or cancellation of resource consent condition), [clause 23](#LMS1002371) of Schedule 5:
 - (d) for an approval described in [section 42(4)(c)](#LMS981887) (certificate of compliance), [clause 27](#LMS990209) of Schedule 5:
 - (e) for an approval described in [section 42(4)(d)](#LMS981887) (designation), [clauses 24](#LMS990210) and [25](#LMS990211) of Schedule 5:
-- (f) for an approval described in [section 42(4)(e)](#LMS981887) (concession), [clauses 7](#LMS974100) to [9](#LMS1001208) of Schedule 6:
-- (g) for an approval described in [section 42(4)(f)](#LMS981887) (land exchange), [clauses 29](#LMS984910) to [33](#LMS1014260) of Schedule 6:
+- (f) for an approval described in [section 42(4)(e)](#LMS981887) (concession), [clauses 7 to 9](#LMS974100) of Schedule 6:
+- (g) for an approval described in [section 42(4)(f)](#LMS981887) (land exchange), [clauses 29 to 33](#LMS984910) of Schedule 6:
 - (h) for an approval described in [section 42(4)(g)](#LMS981887) (conservation covenant), [clauses 45](#LMS1000567) and [46](#LMS985168) of Schedule 6:
 - (i) for an approval described in [section 42(4)(h)](#LMS981887) (wildlife approval), [clauses 5](#LMS973144) and [6](#LMS978162) of Schedule 7:
 - (j) for an approval described in [section 42(4)(i)](#LMS981887) (archaeological authority), [clauses 4](#LMS973148) and [5](#LMS1008975) of Schedule 8:
@@ -2288,7 +2288,7 @@ Before a panel makes a decision under [section 81](#LMS978159) on an approval re
 - (l) for an approval described in [section 42(4)(k)](#LMS981887) (marine consent), [clauses 6](#LMS973153) and [7](#LMS978163) of Schedule 10:
 - (m) for an approval described in [section 42(4)(l)](#LMS981887) (access arrangement), [clauses 7](#LMS973165), [9](#LMS978164), and [10](#LMS1003340) of Schedule 11:
 - (n) for an approval described in [section 42(4)(m)](#LMS981887) (access arrangement), [clauses 8](#LMS975089), [9](#LMS978164), and [10](#LMS1003340) of Schedule 11:
-- (o) for an approval described in [section 42(4)(n)](#LMS981887) (mining permit), [clauses 19](#LMS1015683) to [21](#LMS1015684) of Schedule 11.
+- (o) for an approval described in [section 42(4)(n)](#LMS981887) (mining permit), [clauses 19 to 21](#LMS1015683) of Schedule 11.
 
 (4) When taking the purpose of this Act into account under a clause referred to in subsection (3), the panel must consider the extent of the project's regional or national benefits.
 
@@ -2554,9 +2554,9 @@ Despite [section 90](#LMS1015671), if information sensitive to an iwi or a hapū
 
 (2) For the purposes of subsection (1), the following apply:
 
-- (a) for an approval described in [section 42(4)(a), (b), (c), or (d)](#LMS981887) (resource consent, change or cancellation of resource consent condition, certificate of compliance, or designation), [clauses 31](#LMS985276) to [36](#LMS987295) of Schedule 5:
-- (b) for an approval described in [section 42(4)(e)](#LMS981887) (concession), [clauses 14](#LMS982154) to [20](#LMS1001981) of Schedule 6:
-- (c) for an approval described in [section 42(4)(f)](#LMS981887) (land exchange), [clauses 36](#LMS985004) to [40](#LMS983325) of Schedule 6:
+- (a) for an approval described in [section 42(4)(a), (b), (c), or (d)](#LMS981887) (resource consent, change or cancellation of resource consent condition, certificate of compliance, or designation), [clauses 31 to 36](#LMS985276) of Schedule 5:
+- (b) for an approval described in [section 42(4)(e)](#LMS981887) (concession), [clauses 14 to 20](#LMS982154) of Schedule 6:
+- (c) for an approval described in [section 42(4)(f)](#LMS981887) (land exchange), [clauses 36 to 40](#LMS985004) of Schedule 6:
 - (d) for an approval described in [section 42(4)(h)](#LMS981887) (wildlife approval), [clauses 7](#LMS983877) and [8](#LMS1003459) of Schedule 7:
 - (e) for an approval described in [section 42(4)(i)](#LMS981887) (archaeological authority), [clause 9](#LMS985333) of Schedule 8:
 - (f) for an approval described in [section 42(4)(j)](#LMS981887) (complex freshwater fisheries activity approval), [clause 7](#LMS1003419) of Schedule 9:
@@ -2760,7 +2760,7 @@ In [subpart 2](#LMS970111) and [sections 104 to 112](#LMS1015675), unless the co
 - (a) the EPA may recover from the person the actual and reasonable costs incurred by the EPA and any other agency in performing or exercising their functions, duties, or powers under this Act in relation to the application; and
 - (b) the Minister may recover from the person the actual and reasonable costs incurred in relation to a panel and a panel convener in performing or exercising their functions, powers, and duties under this Act in relation to the application.
 
-(3) The following applies in relation to the recovery of costs incurred in respect of the preliminary steps set out in [sections 29](#LMS1015660) to [31](#LMS1015663) and [37](#LMS1015665) to [39](#LMS1005726):
+(3) The following applies in relation to the recovery of costs incurred in respect of the preliminary steps set out in [sections 29 to 31](#LMS1015660) and [37 to 39](#LMS1015665):
 
 - (a) if a substantive application is not lodged,—
   - (i) an agency may recover from the authorised person the actual and reasonable costs incurred by the agency in performing or exercising its functions, duties, or powers; and
@@ -2991,7 +2991,7 @@ In [subpart 2](#LMS970111) and [sections 104 to 112](#LMS1015675), unless the co
 
 #### 115 Schedules 5 to 12 have effect
 
-[Schedules 5](#LMS985229) to [12](#LMS943522) have effect according to their terms.
+[Schedules 5 to 12](#LMS985229) have effect according to their terms.
 
 ### Secondary legislation
 
@@ -3218,7 +3218,7 @@ The following may not be lodged before 7 February 2025:
 | Genesis Energy Limited | Tekapo Power Scheme—Applications for Replacement Resource Consents | Continue to use, operate, and maintain the power scheme comprising Tekapo A Power Station and substation, Tekapo B Power Station and substation, and the canal system, and connect and supply electricity to the national grid | Between Lake Tekapo (higher elevation), to the northeast near Tekapo, and Lake Pukaki (lower elevation) to the southwest near Twizel |
 | Gibbston Valley Station, High Definition Development, LLC | Gibbston Village | Develop approximately 900 residential dwellings, an approximately 2.4 hectare commercial area, and enable the potential development of a school | 1976 Gibbston Highway (State Highway 6) and 16 Resta Road, Gibbston, Queenstown |
 | Gisborne District Council | Tokomaru Bay Legacy Landfill Contaminated Land Remediation | Remove and remediate the historic contaminated landfill and site to return the site to its original floodplain state | Refuse Transfer Station site at the end of Paikea St, 31 Paikea Street, Tokomaru Bay, and abutting the true left bank of a meander in the Mangahauini River |
-| Golden Ridge Farm Limited, Golden Ridge Park Limited, Industre Property Rua Limited, Southern Park Agri Development Limited, Theodoor Bongers, Limited | Southern Links 1 | Subdivide land and develop approximately 1035 residential allotments across approximately 48 hectares, and land for industrial activity across approximately 66 hectares | 3 to 4 kilometres southwest of Hamilton City Centre, Waipa District, partially bound by State Highway 3 to the southeast, the North Island Main Trunk Rail to the northeast, and the Hamilton Southern Links designation to the west |
+| Golden Ridge Farm Limited, Golden Ridge Park Limited, Industre Property Rua Limited, Southpark Agri Development Limited, Theodoor Bongers Limited, Hamilton City Council | Southern Links 1 | Subdivide land and develop approximately 1035 residential allotments across approximately 48 hectares, and land for industrial activity across approximately 66 hectares | 3 to 4 kilometres southwest of Hamilton City Centre, Waipa District, partially bound by State Highway 3 to the southeast, the North Island Main Trunk Rail to the northeast, and the Hamilton Southern Links designation to the west |
 | Grassmere Estates Limited | Grassmere Residential Development | Develop approximately 528 residential dwellings | 17 hectares at 45, 57, 59, 63, and 69 Grassmere Street, Papanui, Christchurch |
 | Harmony Energy NZ #5 Limited | Bunnythorpe Solar Farm | Construct and operate a solar farm of approximately 660,000 solar panels, and connect and supply electricity to the national grid | 433 hectares at Bunnythorpe, Manawatū-Whanganui |
 | Harmony Energy NZ #6 Limited | Hinuera Solar Farm | Construct and operate a solar farm of approximately 180,000 solar panels, and connect and supply electricity to the national grid | 152 hectares at Hinuera, Waikato |
@@ -3251,7 +3251,7 @@ The following may not be lodged before 7 February 2025:
 | Mercury NZ Limited | Puketoi Wind Farm | Construct and operate a wind farm comprising approximately 53 wind turbines, and connect and supply electricity to the national grid | Puketoi Range, approximately 25 minutes east of Pahiatua, from Towai Road to Pongaroa Road |
 | Mid Canterbury Water Storage Limited | Klondyke Storage | Construct storage for up to approximately 53 million cubic metres of water for irrigation to improve reliability of existing MHV Water Limited and Ashburton Lyndhurst Irrigation Limited community irrigation schemes, including realigning part of the Rangitata Diversion Race to facilitate the diversion and take of water into storage | 917 and 986 Shepherds Bush Road, Ruapuna, Canterbury, adjacent to the Rangitata River, approximately 38 kilometres from Ashburton |
 | Ministry of Business, Innovation and Employment | Shipyard and Drydock Facility | Develop and operate a marine maintenance operations facility, including an approximately 250 metre floating drydock and associated dredging and reclamation | Northport, Marsden Point, Whangarei |
-| Ministry of Housing and Urban Development, Marutūāha Rōpū Tuarua Limited Partnership, Ngāti Whātua Rōpū Limited Partnership, Waiohua-Tāmaki Alliance Limited Partnership | Carrington Residential Development | Develop approximately 4,000 to 4,500 residential dwellings of mixed typologies | 40 hectares at 1A to 139 Carrington Road, Mt Albert, Auckland |
+| Ministry of Housing and Urban Development, Marutūāhu Rōpū Tuarua Limited Partnership, Ngāti Whātua Rōpū Limited Partnership, Waiohua-Tāmaki Alliance Limited Partnership | Carrington Residential Development | Develop approximately 4,000 to 4,500 residential dwellings of mixed typologies | 40 hectares at 1A to 139 Carrington Road, Mt Albert, Auckland |
 | Ministry of Justice | Papakura District Courthouse (New) Project | Construct and operate a court and tribunal to replace the existing courthouse, including associated land designation | 40 Elliot Street, Papakura |
 | Mt Iron Junction Limited | Mt Iron Junction Housing Scheme | Develop approximately 263 high-density residential dwellings, a childcare centre, a retail building, a restaurant, a service station, and parks | 237 Wānaka to Luggate Highway, Wānaka |
 | Napier City Council | Taradale and Awatoto Borefields/Water Treatment Plants | Increase capacity at existing bore field sites, including drilling new bores (up to 3 at each site), decommissioning existing bores, and water treatment plant improvements | Taradale bore field, 294 Guppy Road, Taradale, Napier, and Awatoto bore field, 94 Awatoto Road, Meeanee, Napier |
@@ -3336,7 +3336,9 @@ The following may not be lodged before 7 February 2025:
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 Carrington Residential Development: amended, on 30 May 2025, by [clause 4(2)](../../../secondary-legislation/pco-drafted/2025/118-fast-track-approvals-southpark-agri-development-limited-and-others-order-2025.md#LMS1439992) of the Fast-track Approvals (Southpark Agri Development Limited and Others) Order 2025 (SL 2025/118).
 - Schedule 2 Mt Welcome, Pukerua Bay, Porirua: amended, on 4 April 2025, by [clause 4](../../../secondary-legislation/pco-drafted/2025/56-fast-track-approvals-pukerua-property-group-limited-partnership-order-2025.md#LMS1033023) of the Fast-track Approvals (Pukerua Property Group Limited Partnership) Order 2025 (SL 2025/56).
+- Schedule 2 Southern Links 1: amended, on 30 May 2025, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2025/118-fast-track-approvals-southpark-agri-development-limited-and-others-order-2025.md#LMS1439992) of the Fast-track Approvals (Southpark Agri Development Limited and Others) Order 2025 (SL 2025/118).
 
 </details>
 
@@ -3689,7 +3691,7 @@ The information required to be provided under [section 13(4)(y)(iii)](#LMS943280
 - (c) confirmation that the consent application complies with [section 46(2)(a), (b), and (d)](#LMS969148); and
 - (d) the full name and address of—
   - (i) each owner of the site and of land adjacent to the site; and
-  - (ii) each occupier of the site and of land adjacent to the site whom the applicant is unable to identify after reasonable inquiry; and
+  - (ii) each occupier of the site and of land adjacent to the site whom the applicant is able to identify after reasonable inquiry; and
 - (e) a description of any other activities that are part of the proposal to which the consent application relates; and
 - (f) a description of any other resource consents, notices of requirement for designations, or alterations to designations required for the project to which the consent application relates; and
 - (g) an assessment of the activity against [sections 5](../1991/69-resource-management-act-1991.md#DLM231905), [6](../1991/69-resource-management-act-1991.md#DLM231907), and [7](../1991/69-resource-management-act-1991.md#DLM231910) of the Resource Management Act 1991; and
@@ -3735,6 +3737,12 @@ The information required to be provided under [section 13(4)(y)(iii)](#LMS943280
 (7) If the substantive application is to be lodged by more than 1 authorised person, the references to the applicant in subclauses (1)(d), (k), (l) and (6) must be read as references to the authorised person who is to be identified in the application as the proposed holder of the resource consent.
 
 2020 No 35 Schedule 6 [cl 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 5(1)(d)(ii): editorial change made by the PCO, on 17 July 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(i)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="LMS985252"></a>
 
@@ -5838,5 +5846,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Fast-track Approvals (Southpark Agri Development Limited and Others) Order 2025](../../../secondary-legislation/pco-drafted/2025/118-fast-track-approvals-southpark-agri-development-limited-and-others-order-2025.md#LMS1439986) (SL 2025/118)
 
 [Fast-track Approvals (Pukerua Property Group Limited Partnership) Order 2025](../../../secondary-legislation/pco-drafted/2025/56-fast-track-approvals-pukerua-property-group-limited-partnership-order-2025.md#LMS1033017) (SL 2025/56)
