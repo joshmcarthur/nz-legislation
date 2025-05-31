@@ -10,7 +10,7 @@ gazetted: "2025-06-05"
 
 # New Zealand General Service Medal (Korea) Amendment Regulations 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/131-new-zealand-general-service-medal-korea-amendment-regulations-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2025/131-new-zealand-general-service-medal-korea-amendment-regulations-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2025/131-new-zealand-general-service-medal-korea-amendment-regulations-2025.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2025/131/en/2025-05-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/131-new-zealand-general-service-medal-korea-amendment-regulations-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2025/131-new-zealand-general-service-medal-korea-amendment-regulations-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2025/131-new-zealand-general-service-medal-korea-amendment-regulations-2025.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2025/131/en/2025-05-31B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 Cindy Kiro, Governor-General
 
@@ -30,7 +30,13 @@ These regulations are the New Zealand General Service Medal (Korea) Amendment Re
 
 #### 2 Commencement
 
-These regulations come into force on the 28th day after they are notified in the Gazette.
+These regulations come into force on 3 July 2025.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 2: editorial change made by the PCO, on 11 July 2025, under [sections 86(1)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298378) and [87(m)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="LMS1003545"></a>
 
