@@ -10,9 +10,9 @@ gazetted: "2011-06-30"
 
 # Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/225-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/225-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/225-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/225/en/2024-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/225-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/225-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/225-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/225/en/2025-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 June 2024
+**Version as at:** 1 June 2025
 
 Anand Satyanand, Governor-General
 
@@ -308,6 +308,20 @@ For the purposes of [section 22(1)(e)](../../../act/public/2009/35-anti-money-la
 <details><summary>Amendment history</summary>
 
 - Regulation 12AB: inserted, on 1 June 2024, by [regulation 9](../2023/161-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#LMS861850) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2023 (SL 2023/161).
+
+</details>
+
+<a id="LMS1446351"></a>
+
+#### 12AC Further requirement relating to risk-rating new customer
+
+(1) A reporting entity must risk-rate a new customer when conducting customer due diligence in the circumstances described in [sections 14](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140852) and [22](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2333613) of the Act.
+
+(2) The reporting entity must keep a record of the customer’s risk rating and review the customer’s risk rating, as appropriate, in accordance with [section 31](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140875) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 12AC: inserted, on 1 June 2025, by [regulation 12](../2023/161-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#LMS861875) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2023 (SL 2023/161).
 
 </details>
 
@@ -765,8 +779,8 @@ The following enactments are prescribed for the purposes of [section 140](../../
 
 A reporting entity must—
 
-- (a) complete its annual report for any annual period ending on or before 30 June 2018 in the form set out in [Schedule 2](#DLM5314936)(as it was before the commencement of [regulation 10](../2017/302-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#DLM7502111) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2017); but
-- (b) in relation to any subsequent annual report, complete it in the form (as appropriate) set out in either [Schedule 2](#DLM5314936) or 2A(as inserted by [regulation 10](../2017/302-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#DLM7502111) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2017).
+- (a) complete its annual report for any annual period ending on or before 30 June 2018 in the form set out in [Schedule 2](#DLM5314936) (as it was before the commencement of [regulation 10](../2017/302-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#DLM7502111) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2017); but
+- (b) in relation to any subsequent annual report, complete it in the form (as appropriate) set out in either [Schedule 2](#DLM5314936) or [2A](#LMS62293) (as inserted by [regulation 10](../2017/302-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#DLM7502111) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2017).
 
 <a id="DLM3832216"></a>
 
