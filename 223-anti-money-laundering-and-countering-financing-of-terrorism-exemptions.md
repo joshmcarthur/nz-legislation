@@ -10,9 +10,9 @@ gazetted: "2011-06-30"
 
 # Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/223-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/223-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/223-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/223/en/2024-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/223-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/223-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/223-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/223/en/2025-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 June 2024
+**Version as at:** 1 June 2025
 
 Anand Satyanand, Governor-General
 
@@ -229,6 +229,33 @@ An occasional transaction is exempt from [sections 16](../../../act/public/2009/
 
 - Regulation 9(1): replaced, on 31 July 2023, by [regulation 7](../2023/159-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#LMS859608) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2023 (SL 2023/159).
 - Regulation 9(2)(b): amended, on 1 July 2018, by [regulation 6](../2017/303-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#DLM7498404) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2017 (LI 2017/303).
+
+</details>
+
+<a id="LMS1446364"></a>
+
+#### 9A Certain transactions with online marketplace
+
+(1) This regulation applies to 1 or more transactions—
+
+- (a) that take place in any consecutive 12–month period between a person who is the provider of an online marketplace and a person who is a buyer or a seller; and
+- (b) that in total do not exceed $10,000 (whether carried out in a single operation or several operations that appear to be linked).
+
+(2) A transaction (or transactions) to which this regulation applies is exempt from the provisions of the Act, except—
+
+- (a) [subpart 2](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140891) of Part 2; and
+- (b) if the transaction is relevant to a suspicious activity report, [section 49](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140904); and
+- (c) [sections 92 to 100](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140973).
+
+(3) In this regulation,—
+
+**non-financial service** means a service that is not, and does not include, a relevant service
+
+**online marketplace** means a process that is operated online to enable members of the public to conclude contracts for the sale and purchase of goods or the provision and acquisition of non-financial services.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9A: inserted, on 1 June 2025, by [regulation 18](../2023/159-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#LMS859643) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2023 (SL 2023/159).
 
 </details>
 
