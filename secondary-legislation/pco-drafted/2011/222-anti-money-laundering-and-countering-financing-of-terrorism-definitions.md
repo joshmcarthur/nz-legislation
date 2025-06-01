@@ -10,9 +10,9 @@ gazetted: "2011-06-30"
 
 # Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/222/en/2024-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/222/en/2025-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 June 2024
+**Version as at:** 1 June 2025
 
 Anand Satyanand, Governor-General
 
@@ -874,28 +874,13 @@ Entain New Zealand Limited is declared to be a reporting entity for the purposes
 
 #### 21A Exclusion: providers of Internet auctions
 
-(1) *\[Revoked\]*
-
-(2) It is declared that a person is not a reporting entity, for the purposes of the Act, by reason only that the person provides relevant services in the ordinary course of the person's business as a provider of Internet auctions.
-
-(3) In this regulation,—
-
-**auction** means a process in which property of any kind (including goods, services, and interests in land) is offered for sale by an auctioneer on behalf of a vendor, and—
-
-- (a) bids for the property are placed with the auctioneer in real time, whether in person, by telephone, via the Internet, or by any other means; and
-- (b) the property is sold when the auctioneer so indicates
-
-**Internet auction** means a process, not being an auction as defined by this subclause, that is operated online to enable members of the public to conclude contracts for the sale and purchase of goods or the provision and acquisition of non-financial services
-
-**non-financial service** means a service that is not, or does not include, a relevant service.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 21A: replaced, on 27 July 2016, by [regulation 6](../2016/132-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM6864826) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2016 (LI 2016/132).
-- Regulation 21A heading: amended, on 1 January 2019, by [regulation 5(1)](../2018/125-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#LMS69018) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2018 (LI 2018/125).
-- Regulation 21A(1): revoked, on 1 January 2019, by [regulation 5(2)](../2018/125-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#LMS69018) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2018 (LI 2018/125).
+- Regulation 21A: revoked, on 1 June 2025, by [regulation 21](../2023/158-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#LMS859419) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations (No 2) 2023 (SL 2023/158).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS237704"></a>
 
