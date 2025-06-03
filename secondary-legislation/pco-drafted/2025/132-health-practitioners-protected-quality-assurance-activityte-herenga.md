@@ -10,7 +10,7 @@ gazetted: "2025-06-09"
 
 # Health Practitioners (Protected Quality Assurance Activity—Te Herenga Waka—Victoria University of Wellington) Notice 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/132-health-practitioners-protected-quality-assurance-activityte-herenga.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2025/132-health-practitioners-protected-quality-assurance-activityte-herenga.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2025/132-health-practitioners-protected-quality-assurance-activityte-herenga.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2025/132/en/2025-06-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/132-health-practitioners-protected-quality-assurance-activityte-herenga.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2025/132-health-practitioners-protected-quality-assurance-activityte-herenga.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2025/132-health-practitioners-protected-quality-assurance-activityte-herenga.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2025/132/en/2025-06-03B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 This notice is made by the Minister of Health under [section 54(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203852) of the [Health Practitioners Competence Assurance Act 2003](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203311) on being satisfied of the matters set out in that subsection.
 
@@ -26,7 +26,13 @@ This notice is the Health Practitioners (Protected Quality Assurance Activity—
 
 #### 2 Commencement
 
-This notice comes into force on the 28th day after it is notified in the *Gazette*.
+This notice comes into force on 7 July 2025.
+
+<details><summary>Amendment history</summary>
+
+- Clause 2: editorial change made by the PCO, on 11 July 2025, under [sections 86(1)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298378) and [87(m)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="LMS1441223"></a>
 
