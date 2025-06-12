@@ -10,7 +10,15 @@ gazetted: "2024-08-21"
 
 # Financial Markets Conduct (Restricted Schemes—Custodian Assurance Engagement) Exemption Notice 2024
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/168-financial-markets-conduct-restricted-schemescustodian-assurance-engagement.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2024/168-financial-markets-conduct-restricted-schemescustodian-assurance-engagement.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2024/168-financial-markets-conduct-restricted-schemescustodian-assurance-engagement.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2024/168/en/2024-08-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/168-financial-markets-conduct-restricted-schemescustodian-assurance-engagement.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2024/168-financial-markets-conduct-restricted-schemescustodian-assurance-engagement.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2024/168-financial-markets-conduct-restricted-schemescustodian-assurance-engagement.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2024/168/en/2025-06-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 12 June 2025
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This notice is administered by the Financial Markets Authority.
 
 This exemption is granted by the Financial Markets Authority under [section 556](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091821) of the [Financial Markets Conduct Act 2013](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090503) after being satisfied of the matters set out in [section 557](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091822) of that Act.
 
@@ -32,11 +40,17 @@ This notice comes into force on 30 September 2024.
 
 #### 3 Revocation
 
-This notice is revoked on the close of 29 September 2029.
+This notice is revoked on the close of 30 November 2025.
 
-2029-09-30
+2025-12-01
 
 [Financial Markets Conduct (Restricted Schemes—Custodian Assurance Engagement) Exemption Notice 2024](#LMS983923)
+
+<details><summary>Amendment history</summary>
+
+- Clause 3: amended, on 12 June 2025, by [clause 4](../2025/130-financial-markets-conduct-revocation-of-exemptions-notice-2025.md#LMS1442113) of the Financial Markets Conduct (Revocation of Exemptions) Notice 2025 (SL 2025/130).
+
+</details>
 
 <a id="LMS983950"></a>
 
@@ -102,8 +116,14 @@ A custodian of a restricted scheme is exempted from [regulation 87(1) to (2)](..
 
 - (a) the period ended—
   - (i) on or after 30 September 2024; and
-  - (ii) before 1 April 2029; and
+  - (ii) before 12 June 2025; and
 - (b) the restricted scheme was an eligible scheme throughout the period.
+
+<details><summary>Amendment history</summary>
+
+- Clause 5(a)(ii): amended, on 12 June 2025, by [clause 5](../2025/130-financial-markets-conduct-revocation-of-exemptions-notice-2025.md#LMS1442114) of the Financial Markets Conduct (Revocation of Exemptions) Notice 2025 (SL 2025/130).
+
+</details>
 
 <a id="LMS983952"></a>
 
@@ -178,6 +198,10 @@ Liam Mason,<br>General Counsel,<br>Financial Markets Authority.
 
 ## Statement of reasons
 
+**Note: The following statement of reasons should be read in conjunction with the statement(s) of reasons appended to the:**
+
+- **Financial Markets Conduct (Revocation of Exemptions) Notice 2025**
+
 This notice comes into force on 30 September 2024 and is revoked on 29 September 2029. It will replace, on substantially the same terms, the [Financial Markets Conduct (Restricted Schemes—Custodian Assurance Engagement) Exemption Notice 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/45-financial-markets-conduct-restricted-schemescustodian-assurance-engagement.md), which is revoked on the close of 30 March 2025.
 
 The notice exempts certain custodians of eligible restricted schemes from the requirement in [regulation 87](../2014/326-financial-markets-conduct-regulations-2014.md#DLM6293250) of the Financial Markets Conduct Regulations 2014 (the **Regulations**) to obtain an assurance engagement from an auditor that covers the assurance engagement matters specified in [regulation 88](../2014/326-financial-markets-conduct-regulations-2014.md#DLM6293252) of the Regulations.
@@ -208,8 +232,30 @@ The FMA, after satisfying itself as to the matters set out in [section 557](../.
 - as such, the FMA is satisfied that the granting of the exemption is desirable in order to promote the purposes of the Act. Specifically, it will ensure that appropriate governance arrangements apply to financial products that allow for effective monitoring and reduce governance risks, while avoiding unnecessary compliance costs; and
 - given that the exemption is only available in relation to a class of restricted schemes for which the benefits of obtaining a custodian assurance engagement are outweighed by its costs, the FMA is satisfied that the exemption is not broader than is reasonably necessary to address the matters that gave rise to it.
 
+**Note: The preceding statement of reasons should be read in conjunction with the statement(s) of reasons appended to the:**
+
+- **Financial Markets Conduct (Revocation of Exemptions) Notice 2025**
+
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 21 August 2024.
 
-This notice is administered by the Financial Markets Authority.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Financial Markets Conduct (Restricted Schemes—Custodian Assurance Engagement) Exemption Notice 2024 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Financial Markets Conduct (Revocation of Exemptions) Notice 2025 (SL 2025/130): [clauses 4](../2025/130-financial-markets-conduct-revocation-of-exemptions-notice-2025.md#LMS1442113), [5](../2025/130-financial-markets-conduct-revocation-of-exemptions-notice-2025.md#LMS1442114)
