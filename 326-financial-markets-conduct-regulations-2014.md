@@ -10,9 +10,9 @@ gazetted: "2014-11-04"
 
 # Financial Markets Conduct Regulations 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/326/en/2025-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/326/en/2025-06-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 March 2025
+**Version as at:** 12 June 2025
 
 Jerry Mateparae, Governor-General
 
@@ -435,6 +435,8 @@ Schedule 1 clause 17(1) ceases to apply on the close of 30 November 2015, by sub
 
 **supervisor** includes a representative of the supervisor
 
+**trading expense** has the meaning set out in [clause 2(1)](#DLM6294178) of Schedule 4 (but *see* [clause 37](#DLM6294927) of Schedule 21)
+
 **unconditional guarantor**, in relation to an offer of debt securities, means a person that—
 
 - (a) is unconditionally liable (whether or not jointly or severally with the issuer or any other person) to repay the securities; or
@@ -539,6 +541,7 @@ Schedule 1 clause 17(1) ceases to apply on the close of 30 November 2015, by sub
 - Regulation 5(1) **specified life cycle stage**: amended, on 9 August 2017, by [regulation 4(3)](../2017/181-financial-markets-conduct-amendment-regulations-2017.md#DLM7383608) of the Financial Markets Conduct Amendment Regulations 2017 (LI 2017/181).
 - Regulation 5(1) **specified multi-fund investment option**: inserted, on 17 December 2015, by [regulation 4(6)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649013) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 - Regulation 5(1) **specified multi-fund investment option**: amended, on 9 August 2017, by [regulation 4(3)](../2017/181-financial-markets-conduct-amendment-regulations-2017.md#DLM7383608) of the Financial Markets Conduct Amendment Regulations 2017 (LI 2017/181).
+- Regulation 5(1) **trading expense**: inserted, on 12 June 2025, by [regulation 4](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435153) of the Financial Markets Conduct Amendment Regulations 2025 (SL 2025/86).
 - Regulation 5(1) **unique identifying information** paragraph (ba): inserted, on 1 June 2016, by [regulation 4(4)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649013) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 - Regulation 5(1) **unique identifying information** paragraph (d): replaced, on 1 June 2016, by [regulation 4(5)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649013) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 - Regulation 5(5A): inserted, on 1 December 2015, by [regulation 4(8)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649013) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
@@ -1974,6 +1977,8 @@ For the purposes of [section 96](../../../act/public/2013/69-financial-markets-c
 - (a) for the purposes of the open section, make the fund update for the fund, option, or stage publicly available in accordance with subclause (1); and
 - (b) for the purposes of the closed section, make the fund update for the fund, option, or stage publicly available in accordance with subclause (2)(b).
 
+(2C) This regulation does not apply to a registered scheme referred to in [regulation 63AA(1)](#LMS1447261).
+
 (3) This regulation and [regulations 57 to 61](#DLM6293186) apply for the purposes of [section 97](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091067) of the Act.
 
 (4) *See* [regulation 5(3)](#DLM6292909) (which defines publicly available).
@@ -2004,6 +2009,7 @@ For the purposes of [section 96](../../../act/public/2013/69-financial-markets-c
 - Regulation 56(2): replaced, on 28 October 2016, by [regulation 9(1)](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984861) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
 - Regulation 56(2A): inserted, on 17 December 2015, by [regulation 18(3)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649017) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 - Regulation 56(2B): inserted, on 28 October 2016, by [regulation 9(2)](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984861) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
+- Regulation 56(2C): inserted, on 12 June 2025, by [regulation 5](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435154) of the Financial Markets Conduct Amendment Regulations 2025 (SL 2025/86).
 - Regulation 56(5): replaced, on 28 October 2016, by [regulation 9(3)](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984861) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
 - Regulation 56(5) **working day** paragraph (a): amended, on 12 April 2022, by [wehenga 7](../../../act/public/2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../../../act/public/2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 
@@ -2326,6 +2332,44 @@ Every annual report under [regulation 62](#DLM6293193) must contain,—
 - (a) in the case of a managed fund, all of the information specified in [Part 5](#DLM6294323) of Schedule 4 that is applicable:
 - (b) in the case of any other scheme, all of the information specified in [Part 4](#DLM6294456) of Schedule 5 that is applicable.
 
+<a id="LMS1447261"></a>
+
+#### 63AA Additional information for certain defined benefit schemes
+
+(1) This regulation applies to a restricted scheme in respect of a period if—
+
+- (a) the scheme is a defined benefit scheme; and
+- (b) contributions are allocated on a defined basis to any member; and
+- (c) the scheme has either or both of the following characteristics:
+  - (i) it provides for members to receive an interest-based withdrawal benefit:
+  - (ii) it provides for members to have voluntary contribution accounts; and
+- (d) at any time during the period, 1 or more members of the scheme are entitled to receive an interest-based withdrawal benefit or have a voluntary contribution account.
+
+(2) If, as at the end of the period, 1 or more members of the scheme are entitled to receive an interest-based withdrawal benefit or have a voluntary contribution account, the manager must—
+
+- (a) include a statement in or with the annual report to the effect that—
+  - (i) the manager is not required to provide a fund update under [regulation 56(2)(b)](#DLM6293184); and
+  - (ii) the manager will instead supply alternative information to each member who is entitled to receive an interest-based withdrawal benefit or has a voluntary contribution account; and
+- (b) include the following additional information in or with the annual report that is sent to each of those members:
+  - (i) the annual net return credited to the member’s account for the accounting period to which the annual report relates; and
+  - (ii) a pie graph or table showing, as at the balance date of that accounting period, the target asset mix of the scheme according to the asset categories specified in [clause 1(4)](#DLM6294145) of Schedule 4.
+
+(3) This regulation applies for the purposes of [section 96](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091065) of the Act.
+
+(4) In this regulation,—
+
+**annual report** means the annual report required by [regulation 62](#DLM6293193)
+
+**net return** means the rate of interest actually allocated to the member’s account after deductions for fund charges, trading expenses, and accrued tax
+
+**period** means a 12-month period ending on the last day of a disclosure year or the balance date of the scheme.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 63AA: inserted, on 12 June 2025, by [regulation 6](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435162) of the Financial Markets Conduct Amendment Regulations 2025 (SL 2025/86).
+
+</details>
+
 ### Passport funds
 
 <details><summary>Amendment history</summary>
@@ -2403,13 +2447,24 @@ After becoming registered as a passport fund, ABC Fund has completed the entry p
 
 #### 64 Annual report for issuer of equity securities must compare prospective financial information with actual results
 
-(1) This regulation applies to an issuer of equity securities that includes in a PDS for an offer of the securities prospective financial information in a table under [clause 35](#DLM6294106) of Schedule 3.
+(1) This regulation applies to an issuer of equity securities that includes in a PDS for an offer of the securities prospective financial information under [clause 35](#DLM6294106) or [39A](#LMS1447633) of Schedule 3.
 
-(2) For the purposes of [section 96](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091065) of the Act, the issuer must include, in its annual report that is made available to its shareholders for a relevant period (if any), a table that restates the prospective financial information referred to in subclause (1) for the relevant period together with a comparison with the corresponding actual financial information for that period.
+(2) For the purposes of [section 96](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091065) of the Act, the issuer must include, in its annual report that is made available to its shareholders for a relevant period (if any), a restatement of the prospective financial information referred to in subclause (1) for the relevant period together with a comparison with the corresponding actual financial information for that period.
 
-(3) The information must be stated in the same form as is required for the table under [clause 35](#DLM6294106) of Schedule 3 and must comply with the requirements that apply to the information that is included under that clause.
+(3) In the case of prospective financial information included under [clause 35](#DLM6294106) of Schedule 3, the actual financial information must be stated in the same form as is required for the table under that clause and must comply with the requirements that apply to the information that is included under that clause.
+
+(3A) In the case of prospective financial information included under [clause 39A](#LMS1447633) of Schedule 3, the actual financial information must be prepared on the same basis as, and presented in a comparable form to, the prospective financial information included under that clause.
 
 (4) In this regulation, **relevant period** means a period in respect of which prospective financial information is included in the PDS referred to in subclause (1).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 64(1): amended, on 12 June 2025, by [regulation 7(1)](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435163) of the Financial Markets Conduct Amendment Regulations 2025 (SL 2025/86).
+- Regulation 64(2): amended, on 12 June 2025, by [regulation 7(2)](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435163) of the Financial Markets Conduct Amendment Regulations 2025 (SL 2025/86).
+- Regulation 64(3): replaced, on 12 June 2025, by [regulation 7(3)](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435163) of the Financial Markets Conduct Amendment Regulations 2025 (SL 2025/86).
+- Regulation 64(3A): inserted, on 12 June 2025, by [regulation 7(3)](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435163) of the Financial Markets Conduct Amendment Regulations 2025 (SL 2025/86).
+
+</details>
 
 ### KiwiSaver fees information
 
@@ -2501,7 +2556,7 @@ For the purposes of [section 97](../../../act/public/2013/69-financial-markets-c
 (1) The confirmation information must be provided to the product holder—
 
 - (a) by making it available through an electronic facility on a substantially continuous basis (but only if the product holder has agreed to this method); or
-- (b) by giving it to the product holder or delivering or sending it to the product holder’s address not later than 10 working days after the last day of each reporting period in each year (but only if the products were issued under a continuous issue PDS and the product holder has agreed to this method); or
+- (b) by giving it to the product holder or delivering or sending it to the product holder’s address not later than 20 working days after the last day of each reporting period in each year (but only if the products were issued under a continuous issue PDS and the product holder has agreed to this method); or
 - (c) by giving it to the product holder or delivering or sending it to the product holder’s address not later than 5 working days after a financial product is issued or transferred or redeemed.
 
 (2) In the case of a transfer from one investor (**A**) to another investor (**B**), **product holder** means—
@@ -2525,6 +2580,7 @@ For the purposes of [section 97](../../../act/public/2013/69-financial-markets-c
 <details><summary>Amendment history</summary>
 
 - Regulation 68(1)(a): amended, on 1 December 2015, by [regulation 23(1)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650027) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Regulation 68(1)(b): amended, on 12 June 2025, by [regulation 8](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435164) of the Financial Markets Conduct Amendment Regulations 2025 (SL 2025/86).
 - Regulation 68(4)(d): replaced, on 1 December 2015, by [regulation 23(2)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650027) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 - Regulation 68(4A): inserted, on 1 December 2015, by [regulation 23(3)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650027) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 
@@ -2626,16 +2682,41 @@ For the purposes of [section 97](../../../act/public/2013/69-financial-markets-c
 
 #### 70B Confirmation information for superannuation schemes and workplace savings schemes
 
-(1) This regulation applies to superannuation schemes and workplace savings schemes.
+(1) Subclause (2) applies to superannuation schemes and workplace savings schemes other than defined benefit schemes that are restricted schemes.
 
 (2) The confirmation information that must be provided is, in relation to the accounting period that has expired and a particular scheme participant (**A**),—
 
 - (a) A’s balance in the scheme at the start and at the end of the period; and
 - (b) the amount of each type of contribution received by the manager in respect of A during the period.
 
+(3) Subclause (4) applies to superannuation schemes and workplace savings schemes that are both of the following:
+
+- (a) a defined benefit scheme:
+- (b) a restricted scheme.
+
+(4) The confirmation information that must be provided is, in relation to the accounting period that has expired and a particular member (**A**), the following to the extent that it is applicable:
+
+- (a) A’s voluntary contribution account balance at the start and at the end of the period:
+- (b) the amount of contributions credited to that account during the period:
+- (c) if A has not yet reached the retirement benefit qualification age, A’s interest-based withdrawal benefit as at the end of the period as calculated under the governing document for the scheme:
+- (d) if A has reached the retirement benefit qualification age but is not receiving a retirement benefit, A’s retirement benefit as at the end of the accounting period as calculated under the governing document for the scheme:
+- (e) if A is receiving a retirement benefit,—
+  - (i) the total retirement benefit payments made to A during the accounting period; and
+  - (ii) A’s retirement benefit entitlement for each payment period as at the end of the accounting period.
+
+(5) In this regulation,—
+
+**interest-based withdrawal benefit** means an interest-based withdrawal benefit that a member receives on leaving the service of an employer before the member reaches the retirement benefit qualification age
+
+**retirement benefit qualification age** means the age at which a member would ordinarily be entitled to receive a retirement benefit under a restricted scheme if they retired from service.
+
 <details><summary>Amendment history</summary>
 
 - Regulation 70B: inserted, on 21 April 2017, by [regulation 6](../2017/77-financial-markets-conduct-kiwisaver-amendment-regulations-2017.md#DLM7213286) of the Financial Markets Conduct (KiwiSaver) Amendment Regulations 2017 (LI 2017/77).
+- Regulation 70B(1): replaced, on 12 June 2025, by [regulation 9(1)](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435170) of the Financial Markets Conduct Amendment Regulations 2025 (SL 2025/86).
+- Regulation 70B(3): inserted, on 12 June 2025, by [regulation 9(2)](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435170) of the Financial Markets Conduct Amendment Regulations 2025 (SL 2025/86).
+- Regulation 70B(4): inserted, on 12 June 2025, by [regulation 9(2)](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435170) of the Financial Markets Conduct Amendment Regulations 2025 (SL 2025/86).
+- Regulation 70B(5): inserted, on 12 June 2025, by [regulation 9(2)](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435170) of the Financial Markets Conduct Amendment Regulations 2025 (SL 2025/86).
 
 </details>
 
@@ -2643,14 +2724,17 @@ For the purposes of [section 97](../../../act/public/2013/69-financial-markets-c
 
 #### 71 How confirmation information for KiwiSaver schemes, superannuation schemes, and workplace savings schemes is provided
 
-The confirmation information must, not later than 3 months after the expiry of the scheme’s accounting period, be provided to the scheme participant (**A**)—
+(1) The confirmation information must, not later than 3 months after the expiry of the scheme’s accounting period, be provided to the scheme participant (**A**)—
 
 - (a) by making it available through an electronic facility (but only if A has agreed to this method); or
 - (b) by giving it to A or delivering or sending it to A’s address.
 
+(2) However, if the scheme is a restricted scheme, the confirmation information must be provided in accordance with subclause (1) no later than 4 months after the expiry of the scheme’s accounting period.
+
 <details><summary>Amendment history</summary>
 
-- Regulation 71(a): amended, on 1 December 2015, by [regulation 24](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650030) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Regulation 71(1)(a): amended, on 1 December 2015, by [regulation 24](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650030) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Regulation 71(2): inserted, on 12 June 2025, by [regulation 10](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435171) of the Financial Markets Conduct Amendment Regulations 2025 (SL 2025/86).
 
 </details>
 
@@ -3190,6 +3274,8 @@ A passport fund is prescribed as a type of registered scheme.
 
 (2) The custodian must, within 20 working days after obtaining an assurance report, provide a copy of the assurance report to each of the relevant persons.
 
+(2A) But *see* [regulation 88B](#LMS1447368) (which provides for a circumstance where subclauses (1) to (2) do not apply).
+
 (3) This regulation does not apply to a sub-custodian (**A**) if the custodian that appointed A has complied with this regulation in respect of the scheme property held by A.
 
 (4) In this regulation and [regulation 88](#DLM6293252),—
@@ -3220,6 +3306,7 @@ A passport fund is prescribed as a type of registered scheme.
 - Regulation 87(1): amended, on 30 March 2025, by [section 106(2)](../../../act/public/2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS676715) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 - Regulation 87(1A): inserted, on 15 March 2021, by [regulation 14](../2020/315-financial-markets-conduct-amendment-regulations-2020.md#LMS350860) of the Financial Markets Conduct Amendment Regulations 2020 (LI 2020/315).
 - Regulation 87(2): replaced, on 1 December 2015, by [regulation 26(1)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650044) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Regulation 87(2A): inserted, on 12 June 2025, by [regulation 11](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435172) of the Financial Markets Conduct Amendment Regulations 2025 (SL 2025/86).
 - Regulation 87(4): inserted, on 1 December 2015, by [regulation 26(2)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650044) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 - Regulation 87(5): inserted, on 1 December 2015, by [regulation 26(2)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650044) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 
@@ -3260,6 +3347,152 @@ A passport fund is prescribed as a type of registered scheme.
 - Regulation 88(1)(a): amended, on 1 December 2015, by [regulation 27(1)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650050) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 - Regulation 88(1)(b): amended, on 1 December 2015, by [regulation 27(2)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650050) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 - Regulation 88(4): inserted, on 1 December 2015, by [regulation 27(3)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650050) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
+
+<a id="LMS1447357"></a>
+
+#### 88A Definitions in regulations 88A to 88D
+
+(1) In this regulation and [regulations 88B to 88D](#LMS1447368),—
+
+**administration period**, in relation to a restricted scheme, means a relevant period, or a part of a relevant period, for which—
+
+- (a) all administration of the scheme with respect to holding scheme property is contracted to an administration manager under [section 146](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091139) of the Act; and
+- (b) all keeping of scheme property records under [section 158(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091153) of the Act is also contracted to that administration manager
+
+**eligible scheme** has the meaning set out in subclause (2)
+
+**relevant date** has the same meaning as in [regulation 87(4)](#DLM6293250)
+
+**relevant period** has the same meaning as in [regulation 88(4)](#DLM6293252)
+
+**relevant persons** has the same meaning as in [regulation 87(4)](#DLM6293250)
+
+**scheme bank account**, in relation to an eligible scheme, means a bank account of the scheme other than an investment account
+
+**standard asset** means—
+
+- (a) a call debt security issued by a registered bank; or
+- (b) a term deposit held at a registered bank; or
+- (c) an interest in a registered scheme; or
+- (d) an interest in a registered scheme within the meaning of section 9 of the Corporations Act 2001 (Aust); or
+- (e) an interest in a wholesale managed investment scheme the custodian of which—
+  - (i) is resident or incorporated in, or established under the laws of, New Zealand or Australia; and
+  - (ii) has a place of business in New Zealand or Australia; or
+- (f) a New Zealand Government bond; or
+- (g) an interest in a UCITS fund
+
+**UCITS fund** means an investment fund—
+
+- (a) established in a member state of the European Union or another member state of the European Economic Area; and
+- (b) authorised in that state under legislation implementing Directive 2009/65/EC of the European Parliament and of the Council of the European Union
+
+**wholesale managed investment scheme** means a managed investment scheme in which interests are offered to wholesale investors only.
+
+(2) In this regulation and [regulation 88B to 88D](#LMS1447368), a restricted scheme is an **eligible scheme** if—
+
+- (a) all of the scheme property is held directly by a single custodian that is a body corporate and that—
+  - (i) is a trustee of the scheme; or
+  - (ii) has, as its directors, only persons who are trustees of the scheme; and
+- (b) all administration of the scheme with respect to holding scheme property is contracted to a single administration manager under [section 146](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091139) of the Act; and
+- (c) all keeping of scheme property records under [section 158(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091153) of the Act is also contracted to that administration manager; and
+- (d) the administration manager—
+  - (i) is resident or incorporated in, or established under the laws of, New Zealand; and
+  - (ii) has a place of business in New Zealand; and
+- (e) no more than 5% of the scheme property, as valued in accordance with generally accepted accounting practice, consists of investments other than direct investments in standard assets.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 88A: inserted, on 12 June 2025, by [regulation 12](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435200) of the Financial Markets Conduct Amendment Regulations 2025 (SL 2025/86).
+
+</details>
+
+<a id="LMS1447368"></a>
+
+#### 88B Exception to assurance engagement requirement
+
+[Regulation 87(1) to (2)](#DLM6293250) does not apply to a custodian of a restricted scheme in relation to a relevant period if—
+
+- (a) the restricted scheme was an eligible scheme throughout the period; and
+- (b) both conditions in [regulations 88C and 88D](#LMS1447369) are met.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 88B: inserted, on 12 June 2025, by [regulation 12](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435200) of the Financial Markets Conduct Amendment Regulations 2025 (SL 2025/86).
+
+</details>
+
+<a id="LMS1447369"></a>
+
+#### 88C Condition that administration manager provided reports, obtains assurance engagement, and prepares certificate
+
+(1) This regulation applies for the purposes of [regulation 88B(b)](#LMS1447368).
+
+(2) It is a condition that, for each administration period within the relevant period,—
+
+- (a) the administration manager who administered the eligible scheme with respect to holding scheme property provided the custodian with quarterly or more frequent reports (together covering the whole of the administration period) on—
+  - (i) scheme contributions, withdrawals, and other transactions during the administration period; and
+  - (ii) changes made to scheme records during the administration period; and
+- (b) the administration manager—
+  - (i) obtains an assurance engagement in accordance with subclause (3); and
+  - (ii) prepares a certificate in accordance with subclauses (4) to (6); and
+- (c) copies of the assurance report and certificate are provided to the custodian within 4 months of the relevant date; and
+- (d) within 20 working days after the custodian receives the copies,—
+  - (i) the custodian advises the FMA in writing that the custodian is relying on the report and certificate in connection with the exception in [regulation 88B](#LMS1447368); and
+  - (ii) copies of the report and certificate are provided to the relevant persons.
+
+(3) An assurance engagement referred to in subclause (2)(b)(i) must—
+
+- (a) be with a qualified auditor; and
+- (b) be done in accordance with applicable auditing and assurance standards; and
+- (c) expressly cover the administration period and the scheme property; and
+- (d) determine whether, in the auditor’s opinion, there is reasonable assurance that throughout the administration period the administration manager’s processes, procedures, and controls—
+  - (i) were suitably designed to meet the objectives in [regulation 88(3)](#DLM6293252); and
+  - (ii) operated effectively.
+
+(4) A certificate referred to in subclause (2)(b)(ii) must specify the dates of the administration period and certify that throughout that period—
+
+- (a) all administration of the scheme with respect to holding scheme property, in addition to all keeping of scheme property records under [section 158(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091153) of the Act, was contracted to the administration manager; and
+- (b) all contributions made to the scheme were paid into, and all benefits paid from the scheme were paid from, a scheme bank account; and
+- (c) no one other than the administration manager—
+  - (i) was authorised by the custodian to operate a scheme bank account; or
+  - (ii) operated a scheme bank account; and
+- (d) the scheme property was invested in compliance with [regulation 88A(2)(e)](#LMS1447357).
+
+(5) The certificate must also certify that the administration manager provided the custodian with the reports referred to in subclause (2)(a).
+
+(6) The certificate must be in writing and addressed to the FMA.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 88C: inserted, on 12 June 2025, by [regulation 12](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435200) of the Financial Markets Conduct Amendment Regulations 2025 (SL 2025/86).
+
+</details>
+
+<a id="LMS1447374"></a>
+
+#### 88D Condition regarding previous assurance reports
+
+(1) This regulation applies for the purposes of [regulation 88B(b)](#LMS1447368).
+
+(2) It is a condition that—
+
+- (a) no previous assurance report in relation to the restricted scheme was qualified; or
+- (b) if a previous assurance report obtained by an administration manager in relation to the scheme was qualified,—
+  - (i) the FMA was notified in writing of the steps taken by the administration manager to resolve the reasons for the qualification, and the auditor who prepared the report confirmed in writing to the FMA that those steps were satisfactory; or
+  - (ii) the custodian complied with [regulation 87(1) to (2)](#DLM6293250) in relation to the scheme for a subsequent relevant period.
+
+(3) In this regulation,—
+
+- (a) **previous assurance report** means an assurance report referred to in [regulation 88C(2)(c)](#LMS1447369), [clause 6(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/168-financial-markets-conduct-restricted-schemescustodian-assurance-engagement.md) of the Financial Markets Conduct (Restricted Schemes—Custodian Assurance Engagement) Exemption Notice 2024 (the **2024 notice**), or [clause 6(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/45-financial-markets-conduct-restricted-schemescustodian-assurance-engagement.md) of the Financial Markets Conduct (Restricted Schemes—Custodian Assurance Engagement) Exemption Notice 2020 (the **2020 notice**) that—
+  - (i) relates to a previous administration period; and
+  - (ii) was relied on by the custodian in connection with the exception in [regulation 88B](#LMS1447368) or the exemption in [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/168-financial-markets-conduct-restricted-schemescustodian-assurance-engagement.md) of the 2024 notice or [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/45-financial-markets-conduct-restricted-schemescustodian-assurance-engagement.md) of the 2020 notice:
+- (b) an assurance report is **qualified** if it does not state that, in the opinion of the auditor who prepared it, there is reasonable assurance as mentioned in [regulation 88C(3)(d)](#LMS1447369), [clause 7(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/168-financial-markets-conduct-restricted-schemescustodian-assurance-engagement.md) of the 2024 notice, or [clause 7(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/45-financial-markets-conduct-restricted-schemescustodian-assurance-engagement.md) of the 2020 notice.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 88D: inserted, on 12 June 2025, by [regulation 12](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435200) of the Financial Markets Conduct Amendment Regulations 2025 (SL 2025/86).
 
 </details>
 
@@ -3332,17 +3565,61 @@ A passport fund is prescribed as a type of registered scheme.
 
 (3) A registered scheme (other than a scheme to which [clause 22(1)(a)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702402) of Schedule 4 of the Act applies) that is closed-ended does not have to hold its first annual meeting in the calendar year of its registration under [subpart 2](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091105) of Part 4 of the Act, but must hold that meeting within 18 months of that registration.
 
-(4) However,—
+(4) However, *see* [regulation 92A](#LMS1447573) (when manager is not required to call meeting of closed-ended scheme).
 
-- (a) the manager is not required to call a meeting to be held in a calendar year if, before the date that a meeting in the calendar year would otherwise be required to be held, the scheme participants, by a written unanimous resolution, agree that an annual meeting need not be called; and
-- (b) if a resolution under paragraph (a) is passed, an annual meeting must be treated as having been held on the date of the resolution for the purposes of subclause (1)(b).
+(5) *\[Revoked\]*
 
-(5) A written resolution under subclause (4)(a) may consist of 1 or more documents in similar form (including letters, electronic mail, or other similar means of communication) each signed by or on behalf of the scheme participants.
-
-(6) A scheme is **closed-ended** unless—
+(6) In this regulation and [regulation 92A](#LMS1447573), a scheme is **closed-ended** unless—
 
 - (a) the managed investment products in the scheme were offered on the basis that, in the ordinary course of business, the products would be continuously offered and redeemed on a basis calculated wholly or mainly on the value of the scheme property; or
 - (b) the scheme is a KiwiSaver scheme, a superannuation scheme, or a workplace savings scheme.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 92(4): replaced, on 12 June 2025, by [regulation 13(1)](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435201) of the Financial Markets Conduct Amendment Regulations 2025 (SL 2025/86).
+- Regulation 92(5): revoked, on 12 June 2025, by [regulation 13(2)](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435201) of the Financial Markets Conduct Amendment Regulations 2025 (SL 2025/86).
+- Regulation 92(6): amended, on 12 June 2025, by [regulation 13(3)](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435201) of the Financial Markets Conduct Amendment Regulations 2025 (SL 2025/86).
+
+</details>
+
+<a id="LMS1447573"></a>
+
+#### 92A When manager is not required to call annual meeting of closed-ended scheme
+
+(1) Despite [regulation 92](#DLM6293260), the manager of a registered scheme that is closed-ended is not required to call a meeting to be held in a calendar year if, before the date that a meeting in the calendar year would otherwise be required to be held,—
+
+- (a) the scheme participants, by a written unanimous resolution, agree that an annual meeting need not be called; or
+- (b) the manager seeks the supervisor’s consent to not call the annual meeting and the supervisor consents.
+
+(2) A written resolution under subclause (1)(a) may consist of 1 or more documents in similar form (including letters, electronic mail, or other similar means of communication) each signed by or on behalf of the scheme participants.
+
+(3) The manager may seek the supervisor’s consent under subclause (1)(b) if—
+
+- (a) the manager is reasonably satisfied that—
+  - (i) the meeting is not needed; and
+  - (ii) it is consistent with the interests of the scheme to not have the meeting; and
+- (b) the manager has sent a notice to every scheme participant that—
+  - (i) notifies of the manager’s proposal to seek the supervisor’s consent to not call a meeting and the reasons for the proposal; and
+  - (ii) invites comments on the proposal; and
+  - (iii) specifies a date by which any comments must be provided, which must not be earlier than 15 working days after the date of the notice.
+
+(4) If the manager seeks the supervisor’s consent to not call the annual meeting, the manager must provide to the supervisor—
+
+- (a) the reasons why the manager is reasonably satisfied of the matters referred to in subclause (3)(a)(i) and (ii); and
+- (b) a summary of any objections raised by scheme participants to not calling an annual meeting that are received by the date specified in accordance with subclause (3)(b)(iii).
+
+(5) After subclauses (3) and (4) have been complied with, the supervisor may consent to the manger not calling an annual meeting if—
+
+- (a) the supervisor is reasonably satisfied of the matters referred to in subclause (3)(a)(i) and (ii); and
+- (b) at least 28 days have passed since the manager sent scheme participants the documents referred to in [regulation 62(1)(b)](#DLM6293193) for the period to which the meeting relates.
+
+(6) If a resolution under subclause (1)(a) is passed or the supervisor gives consent under subclause (1)(b), an annual meeting must be treated as having been held on the date of the resolution or consent for the purposes of [regulation 92(1)(b)](#DLM6293260).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 92A: inserted, on 12 June 2025, by [regulation 14](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435203) of the Financial Markets Conduct Amendment Regulations 2025 (SL 2025/86).
+
+</details>
 
 ### When statement of investment policy and objectives or change does not need to be lodged
 
@@ -3387,16 +3664,44 @@ A passport fund is prescribed as a type of registered scheme.
 
 <a id="DLM6293266"></a>
 
-#### 95 Manager must provide quarterly reports to supervisor (or FMA) about limit breaks
+#### 95 Manager must provide quarterly reports to supervisor about limit breaks
 
-(1) For the purposes of [section 147](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091140) of the Act, the manager of a registered scheme must provide to the supervisor (or, in the case of a restricted scheme, the FMA) a report in accordance with this regulation and [regulation 96](#DLM6293267) within 10 working days after the expiry of each quarter of each year.
+(1) For the purposes of [section 147](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091140) of the Act, the manager of a registered scheme other than a restricted scheme must provide to the supervisor a report in accordance with this regulation and [regulation 96](#DLM6293267) within 10 working days after the expiry of each quarter of each year.
 
 (2) The report must—
 
 - (a) state whether there have been any limit breaks in the previous quarter to which [section 167](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091163) of the Act applies; and
 - (b) if so, contain the information specified in [regulation 96](#DLM6293267).
 
-(3) The report may be combined with any other report that is provided by the manager to the supervisor (or, in the case of a restricted scheme, the FMA).
+(3) The report may be combined with any other report that is provided by the manager to the supervisor.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 95 heading: amended, on 12 June 2025, by [regulation 15(1)](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435204) of the Financial Markets Conduct Amendment Regulations 2025 (SL 2025/86).
+- Regulation 95(1): amended, on 12 June 2025, by [regulation 15(2)](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435204) of the Financial Markets Conduct Amendment Regulations 2025 (SL 2025/86).
+- Regulation 95(1): amended, on 12 June 2025, by [regulation 15(3)](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435204) of the Financial Markets Conduct Amendment Regulations 2025 (SL 2025/86).
+- Regulation 95(3): amended, on 12 June 2025, by [regulation 15(4)](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435204) of the Financial Markets Conduct Amendment Regulations 2025 (SL 2025/86).
+
+</details>
+
+<a id="LMS1447581"></a>
+
+#### 95A Manager of restricted scheme must provide reports to FMA about limit breaks
+
+(1) For the purposes of [section 147](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091140) of the Act, the manager of a restricted scheme must provide to the FMA,—
+
+- (a) if there have been any limit breaks in a quarter, a report that contains the information specified in [regulation 96](#DLM6293267) within 15 working days after the expiry of the quarter; and
+- (b) a report within 15 working days after each balance date of the scheme that—
+  - (i) states whether there have been any limit breaks during the accounting period ending on that date; and
+  - (ii) if so, contains the information specified in [regulation 96](#DLM6293267).
+
+(2) A report under this regulation may be combined with any other report that is provided by the manager to the FMA.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 95A: inserted, on 12 June 2025, by [regulation 16](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435206) of the Financial Markets Conduct Amendment Regulations 2025 (SL 2025/86).
+
+</details>
 
 <a id="DLM6293267"></a>
 
@@ -3405,7 +3710,9 @@ A passport fund is prescribed as a type of registered scheme.
 (1) This regulation applies to—
 
 - (a) a report under [regulation 94](#DLM6293265):
-- (b) a report under [regulation 95](#DLM6293266) if regulation 95(2)(b) applies.
+- (b) a report under [regulation 95](#DLM6293266) if regulation 95(2)(b) applies:
+- (c) a report under [regulation 95A(1)(a)](#LMS1447581):
+- (d) a report under [regulation 95A(1)(b)](#LMS1447581) if regulation 95A(1)(b)(ii) applies.
 
 (2) The report must disclose—
 
@@ -3424,11 +3731,19 @@ A passport fund is prescribed as a type of registered scheme.
 - (a) the report is not required to include that information; but
 - (b) the manager must make a further report containing that information to the supervisor (or, if there is no supervisor, to the FMA) as soon as is reasonably practicable after the information becomes reasonably ascertainable.
 
-(4) A quarterly report under [regulation 95](#DLM6293266) is not required to include any information referred to in subclause (2)(d) to (i) if—
+(4) A report under [regulation 95](#DLM6293266) or [95A(1)(b)](#LMS1447581) (**report A**) is not required to include any information referred to in subclause (2)(d) to (i) if—
 
-- (a) the information has previously been provided to the supervisor (or, in the case of a restricted scheme, the FMA) in a report provided under [regulation 94](#DLM6293265) or in any other report that the manager is required to provide to the supervisor (or, in the case of a restricted scheme, the FMA); and
-- (b) the quarterly report states the date of the report in which the information was previously provided; and
-- (c) as at the date of the quarterly report, the information remains correct.
+- (a) the information has previously been provided to the supervisor (or, in the case of a restricted scheme, the FMA) in a report provided under [regulation 94](#DLM6293265) or [95A](#LMS1447581) or in any other report that the manager is required to provide to the supervisor (or, in the case of a restricted scheme, the FMA); and
+- (b) report A states the date of the report in which the information was previously provided; and
+- (c) as at the date of report A, the information remains correct.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 96(1)(c): inserted, on 12 June 2025, by [regulation 17(1)](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435208) of the Financial Markets Conduct Amendment Regulations 2025 (SL 2025/86).
+- Regulation 96(1)(d): inserted, on 12 June 2025, by [regulation 17(1)](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435208) of the Financial Markets Conduct Amendment Regulations 2025 (SL 2025/86).
+- Regulation 96(4): replaced, on 12 June 2025, by [regulation 17(2)](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435208) of the Financial Markets Conduct Amendment Regulations 2025 (SL 2025/86).
+
+</details>
 
 ### Pricing error or failure to comply with pricing methodologies
 
@@ -3494,13 +3809,49 @@ A passport fund is prescribed as a type of registered scheme.
 
 <a id="DLM6293279"></a>
 
-#### 100 Manager must provide quarterly report to supervisor (or FMA) on related party transaction certificates
+#### 100 Manager must provide quarterly report to supervisor on related party transaction certificates
 
-(1) For the purposes of [section 147](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091140) of the Act, the manager of a registered scheme must provide to the supervisor (or, in the case of a restricted scheme, the FMA) a report in accordance with this regulation within 10 working days after the expiry of each quarter of each year.
+(1) For the purposes of [section 147](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091140) of the Act, the manager of a registered scheme other than a restricted scheme must provide to the supervisor a report in accordance with this regulation within 10 working days after the expiry of each quarter of each year.
 
 (2) The report must state whether any certificates have been given under [section 173(2)(b) or (4)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091175) of the Act in the previous quarter and, if so, include a copy of those certificates.
 
-(3) The report may be combined with any other report that is provided by the manager to the supervisor (or, in the case of a restricted scheme, the FMA).
+(3) The report may be combined with any other report that is provided by the manager to the supervisor.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 100 heading: amended, on 12 June 2025, by [regulation 18(1)](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435209) of the Financial Markets Conduct Amendment Regulations 2025 (SL 2025/86).
+- Regulation 100(1): amended, on 12 June 2025, by [regulation 18(2)](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435209) of the Financial Markets Conduct Amendment Regulations 2025 (SL 2025/86).
+- Regulation 100(1): amended, on 12 June 2025, by [regulation 18(3)](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435209) of the Financial Markets Conduct Amendment Regulations 2025 (SL 2025/86).
+- Regulation 100(3): amended, on 12 June 2025, by [regulation 18(4)](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435209) of the Financial Markets Conduct Amendment Regulations 2025 (SL 2025/86).
+
+</details>
+
+<a id="LMS1447594"></a>
+
+#### 100A Manager of restricted scheme must provide reports to FMA on related party transaction certificates
+
+(1) For the purposes of [section 147](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091140) of the Act, the manager of a restricted scheme must provide to the FMA,—
+
+- (a) if a certificate is given under [section 173(4)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091175) of the Act, a report within 15 working days after the expiry of the quarter in which the certificate was given that—
+  - (i) states that a certificate was given; and
+  - (ii) includes a copy of the certificate; and
+- (b) a report (**report A**) within 15 working days after each balance date of the scheme that—
+  - (i) states whether any certificates have been given under [section 173(4)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091175) of the Act during the accounting period ending on that date; and
+  - (ii) includes a copy of those certificates (if any).
+
+(2) Report A is not required to include a copy of a certificate given under [section 173(4)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091175) of the Act if—
+
+- (a) a copy of the certificate has previously been provided to the FMA in a report that the manager is required to provide to the FMA; and
+- (b) report A states the date of the report in which a copy of the certificate was previously provided; and
+- (c) as at the date of report A, the information in the certificate remains correct.
+
+(3) A report under this regulation may be combined with any other report that is provided by the manager to the FMA.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 100A: inserted, on 12 June 2025, by [regulation 19](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435212) of the Financial Markets Conduct Amendment Regulations 2025 (SL 2025/86).
+
+</details>
 
 <a id="DLM6293280"></a>
 
@@ -9694,6 +10045,100 @@ Clause 98 of Schedule 4 of the Act allows incentives regulations to apply to exi
 
 </details>
 
+<a id="LMS1447604"></a>
+
+## Part 11 Provisions relating to Financial Markets Conduct Amendment Regulations 2025
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 11: inserted, on 12 June 2025, by [regulation 20(a)](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435213) of the Financial Markets Conduct Amendment Regulations 2025 (SL 2025/86).
+
+</details>
+
+<a id="LMS1447598"></a>
+
+#### 55 Definition for this Part
+
+In this Part, **amendment** means an amendment made by the [Financial Markets Conduct Amendment Regulations 2025](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435145).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 55: inserted, on 12 June 2025, by [regulation 20(a)](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435213) of the Financial Markets Conduct Amendment Regulations 2025 (SL 2025/86).
+
+</details>
+
+<a id="LMS1447599"></a>
+
+#### 56 Amendments relating to fund updates for certain restricted schemes
+
+(1) The amendment to [regulation 56](#DLM6293184) and [regulation 63AA](#LMS1447261) apply in respect of periods (as defined in regulation 63AA(4)) ending on or after 12 June 2025.
+
+(2) However, if the period commenced before 12 June 2025,—
+
+- (a) the manager is not required to comply with [regulation 63AA](#LMS1447261); but
+- (b) if the manager chooses not to comply with [regulation 63AA](#LMS1447261), the manager must instead comply with [regulation 56](#DLM6293184) as in force immediately before 12 June 2025.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 56: inserted, on 12 June 2025, by [regulation 20(a)](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435213) of the Financial Markets Conduct Amendment Regulations 2025 (SL 2025/86).
+
+</details>
+
+<a id="LMS1447600"></a>
+
+#### 57 Amendments relating to when confirmation information must be provided
+
+(1) The amendment to [regulation 68](#DLM6293207) applies to confirmation information in respect of reporting periods ending on or after 28 May 2025.
+
+(2) The amendment to [regulation 71](#DLM6293215) applies to confirmation information in respect of accounting periods ending on or after 12 March 2025.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 57: inserted, on 12 June 2025, by [regulation 20(a)](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435213) of the Financial Markets Conduct Amendment Regulations 2025 (SL 2025/86).
+
+</details>
+
+<a id="LMS1447601"></a>
+
+#### 58 Amendments relating to confirmation information for certain restricted schemes
+
+(1) The amendments to [regulation 70B](#DLM7242872) apply to confirmation information in respect of accounting periods ending on or after 12 June 2025.
+
+(2) However, if the accounting period commenced before 12 June 2025,—
+
+- (a) the manager is not required to comply with [regulation 70B(4)](#DLM7242872); but
+- (b) if the manager chooses not to comply with [regulation 70B(4)](#DLM7242872), the manager must instead comply with regulation 70B as in force immediately before 12 June 2025.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 58: inserted, on 12 June 2025, by [regulation 20(a)](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435213) of the Financial Markets Conduct Amendment Regulations 2025 (SL 2025/86).
+
+</details>
+
+<a id="LMS1447602"></a>
+
+#### 59 Amendments relating to custodian assurance engagement for restricted schemes
+
+[Regulations 88A to 88D](#LMS1447357) apply in respect of relevant periods (as defined in [regulation 88(4)](#DLM6293252)) ending on or after 12 June 2025.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 59: inserted, on 12 June 2025, by [regulation 20(a)](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435213) of the Financial Markets Conduct Amendment Regulations 2025 (SL 2025/86).
+
+</details>
+
+<a id="LMS1447603"></a>
+
+#### 60 Amendments relating to reporting requirements for restricted schemes
+
+[Regulations 95A](#LMS1447581) and [100A](#LMS1447594) and the amendments to [regulations 95](#DLM6293266), [96](#DLM6293267), and [100](#DLM6293279) apply to reporting in respect of a quarter ending on or after 12 June 2025 or a balance date occurring on or after 12 June 2025 (as the case may be).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 60: inserted, on 12 June 2025, by [regulation 20(a)](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435213) of the Financial Markets Conduct Amendment Regulations 2025 (SL 2025/86).
+
+</details>
+
 <a id="DLM6293903"></a>
 
 ## Schedule 2 Debt securities
@@ -11268,17 +11713,24 @@ If the issuer is an NBDT, the register entry must also contain the following:
 - (a) means each of P<sub>-2</sub>, P<sub>-1</sub>, and the most recent period (unless no member of the issuing group was in operation during that period); and
 - (b) includes, if the most recent period ended more than 9 months before the date of the PDS, an interim accounting period from the balance date of the most recent period and ending on a stated date (being an interim accounting period that is not less than 6 months); and
 - (c) includes, if there is no relevant period under paragraph (a) or (b) but a member of the issuing group has commenced business and has acquired an asset or has incurred a debt on or before the date of the PDS, the period from the date of commencement of business and ending on a stated date that is not more than 4 months before the date of the PDS; and
-- (d) includes P<sub>+1</sub> and P<sub>+2</sub> (but *see* [clause 39(b) and (c)](#DLM6294115))
+- (d) includes P<sub>+1</sub> and P<sub>+2</sub> (but *see* [clauses 39(b) and (c)](#DLM6294115) and [39A](#LMS1447633))
 
 **specified period** means the period starting at the beginning of accounting period P<sub>-2</sub> and ending on the date of the PDS
 
 **table 1** means the table or tables relating to selected financial information prepared under [clause 35](#DLM6294106)
 
-**table 2** means the table or tables relating to capitalisation of the issuer prepared under [clause 36](#DLM6294109)
+**table 2** means the table or tables relating to capitalisation of the issuer prepared under [clause 36](#DLM6294109).
 
-**table 3** means the table or tables relating to key investment metrics for the offer prepared under [clause 38](#DLM6294114).
+**table 3**
 
 (2) In this schedule, a reference to the **issue** or **sale** means the issue or sale of the equity securities that are being offered under the PDS.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 1(1) **relevant period** paragraph (d): amended, on 12 June 2025, by [regulation 21](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435214) of the Financial Markets Conduct Amendment Regulations 2025 (SL 2025/86).
+- Schedule 3 clause 1(1) **table 3**: revoked, on 12 June 2025, by [regulation 21](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435214) of the Financial Markets Conduct Amendment Regulations 2025 (SL 2025/86).
+
+</details>
 
 <a id="DLM6294046"></a>
 
@@ -11532,7 +11984,13 @@ The financial position and performance of \[*name of issuing group*\] are essent
 | --- |
 | \*If no financial information is required to be provided under section 7 of the PDS, replace this sentence with a statement to that effect and a statement of the reason why no financial information is required (in which case the words “**Where you can find**” may be omitted from the heading of this section of the KIS). |
 
-(2) The KIS may include 1 or more items of financial information that may be included in the PDS under [clauses 35 to 39](#DLM6294106) (in which case the words “**Where you can find**” may be omitted from the heading of this section of the KIS).
+(2) The KIS may include 1 or more items of financial information that may be included in the PDS under [clauses 35 to 39A](#DLM6294106) (in which case the words “**Where you can find**” may be omitted from the heading of this section of the KIS).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 13(2): amended, on 12 June 2025, by [regulation 21](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435214) of the Financial Markets Conduct Amendment Regulations 2025 (SL 2025/86).
+
+</details>
 
 <a id="DLM6294072"></a>
 
@@ -12041,51 +12499,26 @@ Implied enterprise value (**EV**) is a measure of the total value of the busines
 
 #### 38 Key investment metrics for the offer (table 3)
 
-(1) This clause applies if—
-
-- (a) the PDS states or implies that the issuer intends to quote the equity securities, or have the equity securities approved for trading, on a financial product market (whether in New Zealand or elsewhere); and
-- (b) the issuer does not currently have any equity securities quoted, or approved for trading, on that market; and
-- (c) the price of, or other consideration for, the equity securities is fixed or the PDS states a (fixed or indicative) range within which that price or consideration may be fixed; and
-- (d) the equity securities are not co-operative shares.
-
-(2) The PDS must include a table headed “**Key investment metrics for the offer**” that contains, at a minimum, the following information for each of P<sub>+1</sub> and P<sub>+2</sub>:
-
-- (a) dividends per equity security:
-- (b) earnings per equity security as determined in accordance with GAAP:
-- (c) price/earnings per equity security (where earnings is as determined in accordance with GAAP):
-- (d) implied enterprise value/EBITDA:
-- (e) implied dividend yield-cash (being the dividend per equity security divided by its price):
-- (f) implied dividend yield-gross (being the implied dividend yield-cash adjusted for imputation credits, and other tax credits, expected to be attached to the dividend).
-
-(3) For the purposes of subclause (2)(c), (e), and (f),—
-
-- (a) if the price of, or other consideration for, the equity securities is fixed, the price used in the calculation is that fixed amount:
-- (b) if the PDS states a (fixed or indicative) range within which that price or consideration may be fixed, the calculation must be disclosed both on the basis of the minimum price or consideration and the maximum price or consideration.
-
-(4) For the purposes of subclause (2)(d),—
-
-- (a) the implied enterprise value must be calculated in accordance with [clause 36](#DLM6294109) (applied with all necessary modifications):
-- (b) EBITDA is net profit after tax plus interest, tax, depreciation, and amortisation as each of those items is determined in accordance with GAAP:
-- (c) if, in accordance with [clause 39(f) or (g)](#DLM6294115), other financial information is substituted for EBITDA in table 1, financial information of that kind must be used (rather than EBITDA).
-
 <details><summary>Amendment history</summary>
 
-- Schedule 3 clause 38(2)(f): amended, on 1 December 2015, by [regulation 40(7)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649032) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Schedule 3 clause 38: revoked, on 12 June 2025, by [regulation 21](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435214) of the Financial Markets Conduct Amendment Regulations 2025 (SL 2025/86).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM6294115"></a>
 
 #### 39 Miscellaneous rules relating to financial information
 
-The following rules apply to information that is prepared under [clauses 35](#DLM6294106), [36](#DLM6294109), and [38](#DLM6294114):
+The following rules apply to information that is prepared under [clauses 35](#DLM6294106) and [36](#DLM6294109):
 
 - (a) the information must be prepared in accordance with an applicable framework or methodology (if any):
-- (b) in table 1 and table 3,—
+- (b) in table 1,—
   - (i) prospective financial information must be provided for P<sub>+1</sub> and P<sub>+2</sub> only in the case of a first regulated offer of the equity securities of the issuer (and that information is not required if any equity securities of the issuer have previously been offered to the public in New Zealand under the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)); and
   - (ii) if prospective financial information for P<sub>+1</sub> and P<sub>+2</sub> is not required as a result of subparagraph (i), that information may be included if the issuer thinks fit; and
   - (iii) prospective financial information may also be provided for any subsequent accounting period:
-- (c) the prospective financial information for table 1 is not required in relation to a period or any part of a period, and the prospective financial information for table 3 is not required in relation to a period, if—
+- (c) the prospective financial information for table 1 is not required in relation to a period or any part of a period if—
   - (i) the issuer considers, after having made reasonable endeavours to obtain all relevant information, that prospective financial information for that period or part of a period would be likely to deceive or mislead with regard to any particular that is material to the offer of the equity securities (for example, because it is not practicable to formulate reasonable assumptions on which to base the prospective financial information); and
   - (ii) the PDS contains a statement to that effect together with a statement of the issuer’s reasons for that opinion:
 - (d) the PDS must—
@@ -12094,10 +12527,7 @@ The following rules apply to information that is prepared under [clauses 35](#DL
 - (e) other financial measures and non-financial information may be added to a table if the issuer reasonably considers that the added information is likely to be useful for investors:
 - (f) another GAAP financial measure or non-GAAP financial measure may be substituted for EBITDA or debt if the issuer reasonably considers that the other financial measure is likely to be more useful to investors than EBITDA or debt:
 - (g) in the case of an offer of co-operative shares, other financial measures of earnings or distributions may be substituted for EBITDA, net profit, or dividends if the issuer reasonably considers that the other financial measures are likely to be more useful to investors:
-- (h) in the case of paragraph (f) or (g), the substituted information must—
-  - (i) be included in the same place in the table as the information that is replaced and any description and note in the table must be consequentially modified; and
-  - (ii) be used, in the case of a substitute for dividends, for the purposes of [clause 38(2)(a)](#DLM6294114); and
-  - (iii) be used, in the case of a substitute for EBITDA, for the purposes of [clause 38(2)(d)](#DLM6294114):
+- (h) in the case of paragraph (f) or (g), the substituted information must be included in the same place in the table as the information that is replaced and any description and note in the table must be consequentially modified:
 - (i) in the case of paragraphs (e) to (g), the PDS must—
   - (i) identify any information derived from financial statements or other information that has not been prepared in accordance with GAAP; and
   - (ii) refer to where reconciliations to information prepared in accordance with GAAP can be obtained on the offer register:
@@ -12118,8 +12548,37 @@ The following rules apply to information that is prepared under [clauses 35](#DL
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3 clause 39: amended, on 12 June 2025, by [regulation 21](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435214) of the Financial Markets Conduct Amendment Regulations 2025 (SL 2025/86).
+- Schedule 3 clause 39(b): amended, on 12 June 2025, by [regulation 21](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435214) of the Financial Markets Conduct Amendment Regulations 2025 (SL 2025/86).
+- Schedule 3 clause 39(c): amended, on 12 June 2025, by [regulation 21](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435214) of the Financial Markets Conduct Amendment Regulations 2025 (SL 2025/86).
+- Schedule 3 clause 39(h): replaced, on 12 June 2025, by [regulation 21](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435214) of the Financial Markets Conduct Amendment Regulations 2025 (SL 2025/86).
 - Schedule 3 clause 39(ka): inserted, on 28 October 2016, by [regulation 15(8)](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984869) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
 - Schedule 3 clause 39(n): inserted, on 1 December 2015, by [regulation 40(8)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649032) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
+
+<a id="LMS1447633"></a>
+
+#### 39A Prospective financial information for initial public offerings
+
+(1) [Clause 39](#DLM6294115) does not apply in respect of prospective financial information if—
+
+- (a) the PDS states or implies that the issuer intends to quote the equity securities, or have the equity securities approved for trading, on a financial product market (whether in New Zealand or elsewhere); and
+- (b) the issuer does not currently have any equity securities quoted, or approved for trading, on that market.
+
+(2) Instead, the following rules apply in respect of prospective financial information:
+
+- (a) prospective financial information for P<sub>+1</sub> and P<sub>+2</sub> is not required to be included in the PDS:
+- (b) the PDS may include prospective financial information for P<sub>+1</sub> (and any subsequent accounting periods) if the issuer thinks fit:
+- (c) if the PDS does not include prospective financial information under paragraph (b), the PDS must state that prospective information is not provided and give reasons for this:
+- (d) if the PDS includes prospective financial information under paragraph (b), the issuer may prepare the information on any basis (whether in accordance with GAAP or not) and present it in any form (for example, a table or a narrative description), but the PDS must—
+  - (i) identify the basis on which the prospective financial information in the PDS has been prepared; and
+  - (ii) briefly summarise the principal assumptions on which the prospective financial information in the PDS is based; and
+  - (iii) refer to where information about those assumptions can be obtained on the offer register.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 39A: inserted, on 12 June 2025, by [regulation 21](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435214) of the Financial Markets Conduct Amendment Regulations 2025 (SL 2025/86).
 
 </details>
 
@@ -12132,7 +12591,13 @@ If the PDS is a continuous issue PDS, the following apply:
 - (a) the information in table 1 may be incorporated by reference:
 - (b) the information in table 1 must be included in the offer register if the information is incorporated by reference under paragraph (a):
 - (c) prospective financial information in table 1 is not required:
-- (d) table 2 and table 3 are not required.
+- (d) table 2 is not required.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 40(d): replaced, on 12 June 2025, by [regulation 21](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435214) of the Financial Markets Conduct Amendment Regulations 2025 (SL 2025/86).
+
+</details>
 
 ### Risks to \[*name of issuing group*\]'s business and plans
 
@@ -12401,10 +12866,13 @@ In the section headed “Key features of \[*name of financial products*\]” (*s
 
 - (a) group financial statements for the issuing group for each relevant period for which financial information is required under [clause 35](#DLM6294106) (other than P<sub>+1</sub> and P<sub>+2</sub>) together with any auditor’s report on those statements (*see* subclause (2)):
 - (b) if a table prepared under [clause 35](#DLM6294106) includes financial information under clause 35(2) and (3) for a business, subsidiary, or body corporate, the financial statements from which that information is taken or derived, together with any auditor’s report on those statements:
-- (c) if a table prepared under any of [clauses 35 to 38](#DLM6294106) includes prospective financial information, prospective financial statements prepared in accordance with FRS-42:
-- (d) if a table prepared under any of [clauses 35 to 38](#DLM6294106) includes interim financial information derived from interim financial statements, those interim financial statements:
-- (e) if a table prepared under any of [clauses 35 to 38](#DLM6294106) includes pro forma financial information, a description of the principal assumptions on which the pro forma financial information contained in the PDS is based:
-- (f) in the case of [clauses 2(1)(b)](#DLM6294046) and [39(i)(ii) and (m)(iv)](#DLM6294115), a reconciliation for the purposes of that provision.
+- (c) if a table prepared under any of [clauses 35 to 37](#DLM6294106) includes prospective financial information, prospective financial statements prepared in accordance with FRS-42:
+- (d) if a table prepared under any of [clauses 35 to 37](#DLM6294106) includes interim financial information derived from interim financial statements, those interim financial statements:
+- (e) if a table prepared under any of [clauses 35 to 37](#DLM6294106) includes pro forma financial information, a description of the principal assumptions on which the pro forma financial information contained in the PDS is based:
+- (f) in the case of [clauses 2(1)(b)](#DLM6294046) and [39(i)(ii) and (m)(iv)](#DLM6294115), a reconciliation for the purposes of that provision:
+- (g) if prospective financial information is included under [clause 39A](#LMS1447633),—
+  - (i) any key information on which the prospective financial information is based (for example, financial statements if the prospective financial information is based on these); and
+  - (ii) a description of the principal assumptions, and any other significant assumptions, on which the prospective financial information is based.
 
 (2) For the purposes of subclause (1)(a),—
 
@@ -12440,6 +12908,10 @@ In the section headed “Key features of \[*name of financial products*\]” (*s
 <details><summary>Amendment history</summary>
 
 - Schedule 3 clause 53(1)(b): replaced, on 1 December 2015, by [regulation 40(13)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649032) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Schedule 3 clause 53(1)(c): amended, on 12 June 2025, by [regulation 21](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435214) of the Financial Markets Conduct Amendment Regulations 2025 (SL 2025/86).
+- Schedule 3 clause 53(1)(d): amended, on 12 June 2025, by [regulation 21](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435214) of the Financial Markets Conduct Amendment Regulations 2025 (SL 2025/86).
+- Schedule 3 clause 53(1)(e): amended, on 12 June 2025, by [regulation 21](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435214) of the Financial Markets Conduct Amendment Regulations 2025 (SL 2025/86).
+- Schedule 3 clause 53(1)(g): inserted, on 12 June 2025, by [regulation 21](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435214) of the Financial Markets Conduct Amendment Regulations 2025 (SL 2025/86).
 - Schedule 3 clause 53(2)(b): amended, on 30 March 2025, by [section 106(2)](../../../act/public/2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS676715) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 - Schedule 3 clause 53(4): revoked, on 1 December 2015, by [regulation 40(14)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649032) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 - Schedule 3 clause 53(5): amended, on 1 December 2015, by [regulation 40(15)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649032) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
@@ -12568,6 +13040,8 @@ In the section headed “Key features of \[*name of financial products*\]” (*s
 
 (1) In this schedule,—
 
+**appropriate market index** has the meaning set out in [clause 61(3)](#DLM6294296)
+
 **closed scheme** means a superannuation scheme, or workplace savings scheme, that—
 
 - (a) was closed to new members on its registration as a registered scheme; and
@@ -12602,6 +13076,8 @@ In the section headed “Key features of \[*name of financial products*\]” (*s
 
 **proxy voting policies** means policies relating to the exercise of proxy voting rights in relation to a fund's assets
 
+**relevant assets** means assets for which there is no appropriate market index
+
 **relevant date** means,—
 
 - (a) in relation to information under [clause 53(1)](#DLM6294273) that is provided for the purposes of [regulations 37](#DLM6293136) and [40](#DLM6293139) (content of register entries when PDS is lodged), the last day of the most recent quarter before the date of the PDS; and
@@ -12616,6 +13092,8 @@ Regulations 37 and 40 require the register entry to contain the information in c
 Each fund update must also contain information specified under clause 57. But in this case, the relevant date under clause 57 is the last day of the quarter or disclosure year or the balance date as at which the fund update is prepared.
 
 In addition, the information on the register entry must be updated as at the relevant date of the fund update. This updating is achieved by lodging the information with the Registrar when the fund update is lodged (*see* clause 54(1)(a)).
+
+**relevant fund** means a fund that invests, directly or indirectly, in whole or in part, in relevant assets
 
 **scheme** means the managed fund to which the managed investment products relate
 
@@ -12676,6 +13154,7 @@ If the fund is valued on a monthly basis, each month is a valuation period.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4 clause 1(1) **appropriate market index**: inserted, on 12 June 2025, by [regulation 22](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435215) of the Financial Markets Conduct Amendment Regulations 2025 (SL 2025/86).
 - Schedule 4 clause 1(1) **closed scheme**: inserted, on 28 October 2016, by [regulation 16(1)](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984857) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
 - Schedule 4 clause 1(1) **closed section**: inserted, on 28 October 2016, by [regulation 16(1)](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984857) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
 - Schedule 4 clause 1(1) **investment option**: amended, on 17 December 2015, by [regulation 41(1)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649021) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
@@ -12684,6 +13163,8 @@ If the fund is valued on a monthly basis, each month is a valuation period.
 - Schedule 4 clause 1(1) **multi-fund investment option**: inserted, on 17 December 2015, by [regulation 41(4)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649021) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 - Schedule 4 clause 1(1) **non-fund investment option**: revoked, on 17 December 2015, by [regulation 41(4)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649021) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 - Schedule 4 clause 1(1) **open section**: inserted, on 28 October 2016, by [regulation 16(1)](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984857) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
+- Schedule 4 clause 1(1) **relevant assets**: inserted, on 12 June 2025, by [regulation 22](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435215) of the Financial Markets Conduct Amendment Regulations 2025 (SL 2025/86).
+- Schedule 4 clause 1(1) **relevant fund**: inserted, on 12 June 2025, by [regulation 22](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435215) of the Financial Markets Conduct Amendment Regulations 2025 (SL 2025/86).
 - Schedule 4 clause 1(5A): inserted, on 28 October 2016, by [regulation 16(2)](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984857) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
 
 </details>
@@ -12769,7 +13250,15 @@ Calculations of returns, of the value of assets, and of other amounts that are u
 
 #### 4 Application
 
-[Clauses 5 to 8](#DLM6294203) apply when a provision of this schedule requires a risk indicator diagram to be contained in a PDS, fund update, or register entry.
+(1) [Clauses 5 to 8](#DLM6294203) apply when a provision of this schedule requires a risk indicator diagram to be contained in a PDS, fund update, or register entry.
+
+(2) [Clause 8AA](#LMS1447670) applies when a provision of this schedule requires a risk indicator diagram to be contained in a replacement PDS.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 4(2): inserted, on 12 June 2025, by [regulation 22](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435215) of the Financial Markets Conduct Amendment Regulations 2025 (SL 2025/86).
+
+</details>
 
 <a id="DLM6294203"></a>
 
@@ -12809,6 +13298,8 @@ A risk indicator diagram—
 - (a) the returns on the market index as determined under [clause 61](#DLM6294296) for that part of the 5-year period during which the investment policy was significantly different from the current investment policy or during which the fund is not in existence; and
 - (b) the available returns data for the fund for the rest of the 5-year period not covered under paragraph (a).
 
+(2A) However, subclause (2) does not apply to a relevant fund if the conditions set out in [Part 7](#LMS1447713) are met.
+
 (3) For the purposes of this clause,—
 
 - (a) **return**, in relation to a fund and a period,—
@@ -12816,11 +13307,17 @@ A risk indicator diagram—
   - (ii) must be calculated on the basis of the assumptions that a single investment is made at the beginning of the period and that all distributions are reinvested (a time-weighted return); and
 - (b) all returns disclosed or used must be pre-tax, net of trading expenses, net of all fund charges, and otherwise calculated in accordance with an applicable framework or methodology.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 6(2A): inserted, on 12 June 2025, by [regulation 22](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435215) of the Financial Markets Conduct Amendment Regulations 2025 (SL 2025/86).
+
+</details>
+
 <a id="DLM6294207"></a>
 
 #### 7 Risk indicator based on market index returns
 
-If a risk indicator is calculated and filled in in accordance with [clause 6(2)](#DLM6294204), the PDS or fund update (as the case may be) must include—
+(1) If a risk indicator is calculated and filled in in accordance with [clause 6(2)](#DLM6294204), the PDS or fund update (as the case may be) must include—
 
 - (a) a note indicator beside the risk indicator; and
 - (b) an explanatory note—
@@ -12828,6 +13325,14 @@ If a risk indicator is calculated and filled in in accordance with [clause 6(2)]
   - (ii) briefly explaining the reason why those returns have been used; and
   - (iii) briefly explaining that, as a result of those returns being used, the risk indicator may provide a less reliable indicator of the potential future volatility of the fund; and
   - (iv) stating the period for which the market index returns have been used.
+
+(2) However, subclause (1)(b) does not apply to a relevant fund if the conditions set out in [Part 7](#LMS1447713) are met.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 7(2): inserted, on 12 June 2025, by [regulation 22](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435215) of the Financial Markets Conduct Amendment Regulations 2025 (SL 2025/86).
+
+</details>
 
 <a id="DLM6294208"></a>
 
@@ -12839,6 +13344,25 @@ If a risk indicator is calculated and filled in in accordance with [clause 6(2)]
 
 - (a) an applicable framework or methodology; or
 - (b) if there is no applicable framework or methodology, a method that the manager reasonably considers will allow the risk indicator to reflect the potential future volatility of the fund.
+
+<a id="LMS1447670"></a>
+
+#### 8AA Risk indicator in replacement PDS
+
+(1) This clause applies in respect of a replacement PDS if—
+
+- (a) the replacement PDS is for an offer of managed investment products in a managed fund to which [regulation 56(1) or (2)](#DLM6293184) applies; and
+- (b) the replacement PDS is lodged—
+  - (i) within 20 working days after the last day of a quarter (if [regulation 56(1)](#DLM6293184) applies); or
+  - (ii) within 3 months after the last day of a disclosure year or the balance date of the scheme (if [regulation 56(2)](#DLM6293184) applies).
+
+(2) A requirement in this schedule for a risk indicator for a fund to be contained in a replacement PDS may be satisfied by using the risk indicator from the fund update most recently made publicly available for the fund.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 8AA: inserted, on 12 June 2025, by [regulation 22](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435215) of the Financial Markets Conduct Amendment Regulations 2025 (SL 2025/86).
+
+</details>
 
 ### PDS supplemented by fund updates
 
@@ -13060,7 +13584,7 @@ This is a managed investment scheme. Your money will be pooled with other invest
 
 - (c) the risk indicator for the fund, which must be—
   - (i) labelled “Risk indicator”; and
-  - (ii) presented, calculated, and filled in in accordance with clauses 5 to 8:
+  - (ii) presented, calculated, and filled in in accordance with [clauses 5 to 8AA](#DLM6294203):
 - (d) a fees table for the fund, which must include the following:
   - (i) a reference to the fund charges and an estimate of those charges calculated in accordance with [clause 32](#DLM6294239):
   - (ii) if a performance-based fee is applicable, an affirmative indication that there is a performance-based fee and a reference to the part of the PDS that contains information about that fee:
@@ -13110,6 +13634,7 @@ The fees table would refer to administration and member fees of $250 per annum p
 <details><summary>Amendment history</summary>
 
 - Schedule 4 clause 12(1)(b): replaced, on 17 December 2015, by [regulation 41(6)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649021) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Schedule 4 clause 12(2)(c)(ii): amended, on 12 June 2025, by [regulation 22](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435215) of the Financial Markets Conduct Amendment Regulations 2025 (SL 2025/86).
 
 </details>
 
@@ -13261,7 +13786,7 @@ After the KIS, the PDS must include a table of contents showing the number of ea
 - (a) the name of the fund:
 - (b) a summary of the investment objectives and investment strategy for the fund (including a diagram or other description summarising its target investment mix):
 - (c) either—
-  - (i) the risk indicator for the fund (which must be labelled “Risk indicator” and presented, calculated, and filled in in accordance with clauses 5 to 8); or
+  - (i) the risk indicator for the fund (which must be labelled “Risk indicator” and presented, calculated, and filled in in accordance with [clauses 5 to 8AA](#DLM6294203)); or
   - (ii) a statement of the risk category to which the fund is allocated (as referred to in clause 6):
 - (d) the minimum suggested time frame for holding the investment (determined in accordance with an applicable framework or methodology (if any)).
 
@@ -13276,6 +13801,12 @@ After the KIS, the PDS must include a table of contents showing the number of ea
 - (b) a statement in the following form:
 
   Further information about the assets in the fund can be found in the fund updates at \[*specify Internet site address*\].
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 23(1)(c)(i): amended, on 12 June 2025, by [regulation 22](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435215) of the Financial Markets Conduct Amendment Regulations 2025 (SL 2025/86).
+
+</details>
 
 <a id="DLM6294229"></a>
 
@@ -13429,6 +13960,14 @@ You will be charged fees for investing in \[*name of scheme or funds*\]. Fees ar
 (3) If there is no hurdle rate of return that must be achieved before a performance-based fee applies, the PDS must include a statement to the effect that no minimum return must be achieved before a performance-based fee applies.
 
 (4) If a performance-based fee may be paid even if the fund does not achieve (after fees but before tax) the return of the market index that is used for the purposes of [clause 61](#DLM6294296), the PDS must include a statement to that effect.
+
+(5) However, subclause (4) does not apply to a relevant fund if the conditions set out in [Part 7](#LMS1447713) are met.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 33(5): inserted, on 12 June 2025, by [regulation 22](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435215) of the Financial Markets Conduct Amendment Regulations 2025 (SL 2025/86).
+
+</details>
 
 <a id="DLM6294243"></a>
 
@@ -13772,7 +14311,10 @@ The PDS—
 - (a) all of the key terms of the contract (including the terms that are material information) are summarised or otherwise disclosed in the PDS; or
 - (b) it is entered into in the ordinary course of business of the manager.
 
-(3) If a fund was not in existence at the end of the most recent quarter before the date of the PDS, the register entry is not required to contain the information in subclause (1)(b).
+(3) Subclause (1)(b) does not apply—
+
+- (a) if a fund was not in existence at the end of the most recent quarter before the date of the PDS; or
+- (b) to a relevant fund if the conditions set out in [Part 7](#LMS1447713) are met.
 
 (4) The following apply for the purposes of subclause (1)(c):
 
@@ -13798,6 +14340,12 @@ A manager intends to invest scheme property in 1 or more related underlying fund
 - (b) a senior manager of the manager; or
 - (c) an employee of the manager who has a significant impact on the investment decisions that are made in respect of the managed fund; or
 - (d) an associated person of the manager (or a director or senior manager of that associated person).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 52(3): replaced, on 12 June 2025, by [regulation 22](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435215) of the Financial Markets Conduct Amendment Regulations 2025 (SL 2025/86).
+
+</details>
 
 <a id="DLM6294273"></a>
 
@@ -13834,6 +14382,16 @@ A manager intends to invest scheme property in 1 or more related underlying fund
   - (iii) if applicable, a security identification number, ticker symbol, or exchange code used to identify the asset:
 - (k) the weekly returns of the fund (or, if weekly returns are not otherwise calculated by the manager, monthly returns of the fund) since the date on which the fund started accepting contributions and ending on the relevant date (where **returns** has the same meaning, and must be disclosed, as in [clause 6(3)](#DLM6294204)):
 - (l) a copy of each trade allocation policy, trade execution policy, proxy voting policy, or valuation and pricing methodology that is applied to the fund as at the relevant date (if any).
+
+(1A) However,—
+
+- (a) subclause (1)(c)(iii) and (iv) does not apply to a relevant fund if the conditions set out in [Part 7](#LMS1447713) are met; and
+- (b) the information in subclause (1)(c) to (k) does not need to be updated when lodging a replacement PDS if—
+  - (i) the replacement PDS is for an offer of managed investment products in a managed fund to which [regulation 56(1) or (2)](#DLM6293184) applies; and
+  - (ii) the replacement PDS is lodged—
+    - (A) within 20 working days after the last day of a quarter (if [regulation 56(1)](#DLM6293184) applies); or
+    - (B) within 3 months after the last day of a disclosure year or the balance date of the scheme (if [regulation 56(2)](#DLM6293184) applies); and
+  - (iii) the information is subsequently provided in accordance with [clause 54](#DLM6294280).
 
 (2) For the purposes of subclause (1)(c)(iv), (vi), or (vii), if a bar graph, pie graph, or table referred to in that subparagraph is not prepared, the numbers must be the numbers that would have been used to generate the bar graph, pie graph, or table had it been prepared.
 
@@ -13918,6 +14476,7 @@ where—
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4 clause 53(1A): inserted, on 12 June 2025, by [regulation 22](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435215) of the Financial Markets Conduct Amendment Regulations 2025 (SL 2025/86).
 - Schedule 4 clause 53(8)(a): replaced, on 28 October 2016, by [regulation 16(7)](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984857) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
 - Schedule 4 clause 53(8)(ab): inserted, on 28 October 2016, by [regulation 16(7)](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984857) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
 - Schedule 4 clause 53(9)(a): replaced, on 28 October 2016, by [regulation 16(8)](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984857) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
@@ -13936,11 +14495,12 @@ where—
 
 (2) For the purposes of subclause (1)(a), [clause 53(1)(d)](#DLM6294273) applies as if the scheme were a fund for which a fund update that complies with [clause 63](#DLM6294302) is required.
 
-(3) In this clause, **limited information scheme** means a defined benefit scheme to which [regulation 56(1) and (2)](#DLM6294285) does not apply because of regulation 56(2A).
+(3) In this clause, **limited information scheme** means a defined benefit scheme to which [regulation 56(1) and (2)](#DLM6294285) does not apply because of regulation 56(2A) or (2C).
 
 <details><summary>Amendment history</summary>
 
 - Schedule 4 clause 53AA: inserted, on 9 August 2017, by [regulation 10(8)](../2017/181-financial-markets-conduct-amendment-regulations-2017.md#DLM7383649) of the Financial Markets Conduct Amendment Regulations 2017 (LI 2017/181).
+- Schedule 4 clause 53AA(3): amended, on 12 June 2025, by [regulation 22](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435215) of the Financial Markets Conduct Amendment Regulations 2025 (SL 2025/86).
 
 </details>
 
@@ -13968,7 +14528,7 @@ where—
 
 (1) The information to be lodged with the Registrar under [regulation 51](#DLM6293163) is as follows:
 
-- (a) in respect of each fund update made publicly available under [regulation 56](#DLM6293184), the information required by—
+- (a) in respect of each fund update made publicly available under [regulation 56](#DLM6293184), the information referred to in—
   - (i) [clause 53(1)(c) to (i)](#DLM6294273) as at the relevant date of the fund update or for a period or periods ending on that date or for the most recent scheme year (as the case may be):
   - (ii) [clause 53(1)(k)](#DLM6294273) for the period since the date on which the fund started accepting contributions and ending on the relevant date of the fund update:
 - (b) if trade allocation policies, trade execution policies, proxy voting policies, or a valuation and pricing methodology is applied to a fund, a statement that—
@@ -13976,6 +14536,8 @@ where—
   - (ii) describes, in the case of a material change to a valuation and pricing methodology, the effect of the changes on the fund’s net asset value and the value of investors’ accounts:
 - (c) a statement that specifies any material changes to the conflicts of interest described in the register entry during the relevant period:
 - (d) the information referred to in [clause 53(1)(j)](#DLM6294273) (complete list of individual assets of the fund) as at 31 March or 30 September (whichever is more recent).
+
+(1A) Subclause (1)(a)(i) does not apply to a relevant fund if the conditions set out in [Part 7](#LMS1447713) are met.
 
 (2) Subclause (1)(a)(ii) and (d) does not apply to—
 
@@ -14006,9 +14568,11 @@ where—
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4 clause 54(1)(a): amended, on 12 June 2025, by [regulation 22](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435215) of the Financial Markets Conduct Amendment Regulations 2025 (SL 2025/86).
 - Schedule 4 clause 54(1)(a)(ii): amended, on 28 October 2016, by [regulation 16(9)](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984857) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
 - Schedule 4 clause 54(1)(b)(i): amended, on 28 October 2016, by [regulation 16(10)](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984857) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
 - Schedule 4 clause 54(1)(c): amended, on 28 October 2016, by [regulation 16(10)](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984857) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
+- Schedule 4 clause 54(1A): inserted, on 12 June 2025, by [regulation 22](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435215) of the Financial Markets Conduct Amendment Regulations 2025 (SL 2025/86).
 - Schedule 4 clause 54(2): replaced, on 28 October 2016, by [regulation 16(11)](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984857) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
 - Schedule 4 clause 54(2A): inserted, on 28 October 2016, by [regulation 16(11)](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984857) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
 - Schedule 4 clause 54(2B): inserted, on 9 August 2017, by [regulation 10(9)](../2017/181-financial-markets-conduct-amendment-regulations-2017.md#DLM7383649) of the Financial Markets Conduct Amendment Regulations 2017 (LI 2017/181).
@@ -14180,10 +14744,13 @@ This document tells you how \[*name of specified fund*\] has performed and what 
 - (b) if the market index has changed since the last fund update, a statement to that effect and of the reasons for the change; and
 - (c) a statement that additional information about the market index is available on the offer register.
 
+(7) However, subclauses (1)(c), (3), (4)(b), and (6) do not apply to a relevant fund if the conditions set out in [Part 7](#LMS1447713) are met.
+
 <details><summary>Amendment history</summary>
 
 - Schedule 4 clause 59(1)(a)(i): amended, on 17 December 2015, by [regulation 41(23)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649021) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 - Schedule 4 clause 59(1)(a)(ii): amended, on 17 December 2015, by [regulation 41(23)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649021) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Schedule 4 clause 59(7): inserted, on 12 June 2025, by [regulation 22](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435215) of the Financial Markets Conduct Amendment Regulations 2025 (SL 2025/86).
 
 </details>
 
@@ -14237,7 +14804,9 @@ For the purposes of providing the information required under [clauses 59](#DLM62
 - (a) in the case of a fund that is a PIE, net of fund charges, trading expenses, and accrued tax for a New Zealand resident individual paying tax at the highest prescribed investor rate that applied throughout the period to which the return relates; and
 - (b) in the case of a fund that is not a PIE, net of fund charges, trading expenses, and accrued tax.
 
-(3) The information under subclause (1) must also be provided for the market index used for the purposes of clause 61 (and the bars relating to the market index must be clearly identified).
+(3) The information under subclause (1) must also be provided for the market index used for the purposes of [clause 61](#DLM6294296) (and the bars relating to the market index must be clearly identified).
+
+(3A) However, subclause (3) does not apply to a relevant fund if the conditions set out in [Part 7](#LMS1447713) are met.
 
 (4) The fund update must include a statement below the bar graph in the following form:
 
@@ -14264,6 +14833,7 @@ This shows the return after fund charges and tax for each year ending 31 March s
 - Schedule 4 clause 62(1)(b): amended, on 17 December 2015, by [regulation 41(24)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649021) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 - Schedule 4 clause 62(2)(a): amended, on 17 December 2015, by [regulation 41(25)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649021) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 - Schedule 4 clause 62(2)(b): amended, on 17 December 2015, by [regulation 41(25)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649021) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Schedule 4 clause 62(3A): inserted, on 12 June 2025, by [regulation 22](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435215) of the Financial Markets Conduct Amendment Regulations 2025 (SL 2025/86).
 - Schedule 4 clause 62(4): amended, on 17 December 2015, by [regulation 41(26)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649021) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 
 </details>
@@ -14933,6 +15503,304 @@ The PDS is not required to have a summary under [clause 23(3)(a)](#DLM6294228).
 <details><summary>Amendment history</summary>
 
 - Schedule 4 clause 93: inserted, on 14 June 2019, by [regulation 16](../2019/101-financial-markets-conduct-asia-region-funds-passport-amendment-regulations-2019.md#LMS118614) of the Financial Markets Conduct (Asia Region Funds Passport) Amendment Regulations 2019 (LI 2019/101).
+
+</details>
+
+<a id="LMS1447713"></a>
+
+## Part 7 Conditions for relevant fund
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 Part 7: inserted, on 12 June 2025, by [regulation 22](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435215) of the Financial Markets Conduct Amendment Regulations 2025 (SL 2025/86).
+
+</details>
+
+<a id="LMS1447692"></a>
+
+#### 94 Overview of Part
+
+This Part sets out the conditions that must be met in order to rely on [clauses 6(2A)](#DLM6294204), [7(2)](#DLM6294207), [33(5)](#DLM6294241), [52(3)(b)](#DLM6294268), [53(1A)(a)](#DLM6294273), [54(1A)](#DLM6294280), [59(7)](#DLM6294291), and [62(3A)](#DLM6294299).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 94: inserted, on 12 June 2025, by [regulation 22](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435215) of the Financial Markets Conduct Amendment Regulations 2025 (SL 2025/86).
+
+</details>
+
+<a id="LMS1447704"></a>
+
+#### 95 Interpretation
+
+(1) In this Part, unless the context otherwise requires,—
+
+**composite index** means a composite used in accordance with [clause 97(3)(e)(ii) or (iii)](#LMS1447708)
+
+**cryptocurrency or commodity index or benchmark** means an index or a price benchmark that is—
+
+- (a) either or both of the following:
+  - (i) widely recognised and widely used in the financial markets:
+  - (ii) administered by a person who is not a person specified in [clause 61(4)](#DLM6294296); and
+- (b) appropriate in terms of assessing movements in the market in relation to the returns from the cryptocurrencies and commodities in which the relevant fund directly or indirectly invests
+
+**peer group index** means an index that—
+
+- (a) is based on the performance of a group of funds that invest in a particular sector or particular sectors; and
+- (b) is either or both of the following:
+  - (i) widely recognised and widely used in the financial markets:
+  - (ii) administered by a person who is not a person specified in [clause 61(4)](#DLM6294296); and
+- (c) is likely to be useful to investors when assessing the performance of the relevant assets (other than relevant assets that are cryptocurrencies or commodities) and the relevant fund as a whole for all relevant periods
+
+**relevant index or benchmark** means,—
+
+- (a) in the case of a relevant asset that is a cryptocurrency or commodity, a cryptocurrency or commodity index or benchmark; and
+- (b) in the case of any other relevant asset, a peer group index
+
+**relevant periods** has the same meaning as in [clause 59(2)](#DLM6294291).
+
+(2) In this Part, a **return**, in relation to a peer group index, cryptocurrency or commodity index or benchmark, or composite index and a period, is the percentage change in the index or benchmark over the period.
+
+(3) However, for the purposes of subclause (2), the peer group index, cryptocurrency or commodity index or benchmark, or composite index must be adjusted to take account of reasonable assumptions (to the extent that the index or benchmark does not already take account of these assumptions) that reflect the operation of the relevant fund.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 95: inserted, on 12 June 2025, by [regulation 22](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435215) of the Financial Markets Conduct Amendment Regulations 2025 (SL 2025/86).
+
+</details>
+
+<a id="LMS1447705"></a>
+
+#### 96 Condition relating to identifying relevant index or benchmark
+
+It is a condition that the manager of the relevant fund must use reasonable endeavours to identify—
+
+- (a) a cryptocurrency or commodity index or benchmark for each relevant asset that is a cryptocurrency or commodity; and
+- (b) a peer group index for each other relevant asset.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 96: inserted, on 12 June 2025, by [regulation 22](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435215) of the Financial Markets Conduct Amendment Regulations 2025 (SL 2025/86).
+
+</details>
+
+<a id="LMS1447708"></a>
+
+#### 97 Conditions if relevant index or benchmark is identified
+
+(1) This clause applies if the manager identifies a relevant index or benchmark for 1 or more of the relevant assets.
+
+(2) However, this clause does not apply if the manager of the relevant fund reasonably considers that disclosure of a relevant index or benchmark or composite index annual return as required by subclause (3)(e) is not likely to be useful to investors when assessing the performance of the relevant fund as a whole.
+
+(3) The following conditions apply:
+
+**Risk indicator**
+
+- (a) if, but for [clause 6(2A)](#DLM6294204), clause 6(2) would otherwise apply, the risk indicator for the relevant fund must be calculated and filled in using—
+  - (i) the returns on the relevant index or benchmark, or the composite index, for the part of the 5-year period during which the investment policy of the relevant fund was significantly different from the current investment policy or during which the relevant fund was not in existence; and
+  - (ii) the available returns data for the fund for the rest of the 5-year period not covered by subparagraph (i); and
+
+**Performance-based fee**
+
+- (b) if a performance-based fee may be paid even if the relevant fund does not achieve (after fees but before tax) the return on the relevant index or benchmark or the composite index, section 5 of the PDS for the offer of interests in the relevant fund must contain a statement to that effect; and
+
+**Register entry**
+
+- (c) the register entry for the offer of interests in the relevant fund must contain, in respect of each fund update, at the same time as or before each fund update is lodged with the Registrar, the following information as at the relevant date of the fund update or for the period or periods ending on that date or for the most recent scheme year (as the case may be):
+  - (i) the information referred to in paragraph (e):
+  - (ii) the numbers used to generate the bar graph under paragraph (g):
+  - (iii) the numbers used to generate a bar graph under [clause 62](#DLM6294299) (but disregarding clause 62(3)):
+  - (iv) the information referred to in [clause 53(1)(c)(ii)](#DLM6294273) (but with the risk indicator presented, calculated, and filled in in accordance with paragraph (a), if it applies):
+  - (v) the information referred to in [clause 53(1)(c)(v) to (xi) and (d) to (i)](#DLM6294273); and
+- (d) the register entry for the offer of interests in the relevant fund must contain, in respect of each fund update, at the same time as or before each fund update is lodged with the Registrar, the following information:
+  - (i) a description of the relevant index or benchmark that has been used to calculate the relevant index or benchmark annual return published in the fund update or, if a composite index has been used, a description of the appropriate market index (if any) and each relevant index or benchmark that has been used to calculate the composite index annual return published in the fund update:
+  - (ii) a statement on where more information can be obtained about—
+    - (A) each relevant index or benchmark; and
+    - (B) the appropriate market index (if a composite index has been used in accordance with paragraph (e)(ii)):
+  - (iii) if a relevant index or benchmark cannot be identified for some of the relevant assets of the relevant fund, a statement to that effect:
+  - (iv) an explanation of why the relevant index or benchmark or indices or benchmarks are likely to be useful to investors when assessing the performance of the relevant assets and the relevant fund as a whole; and
+
+**Fund update**
+
+- (e) each fund update for the relevant fund must, in a table in the format set out in subclause (5) and otherwise in accordance with [clauses 59(4) and (5)](#DLM6294291) and [60](#DLM6294294), disclose for each of the relevant periods the information required by clause 59(1)(a) and (b) and the return on one of the following:
+  - (i) the relevant index or benchmark, if there is only 1 relevant index or benchmark identified under [clause 96](#LMS1447705) for any of the relevant assets and there are no assets in the relevant fund that are not relevant assets:
+  - (ii) a composite that reflects—
+    - (A) the relevant indices or benchmarks for the relevant assets in respect of which a relevant index or benchmark has been identified under [clause 96](#LMS1447705); and
+    - (B) an appropriate market index for the assets (if any) that are not relevant assets (and [clause 61](#DLM6294296) applies for that purpose):
+  - (iii) a composite that reflects the relevant indices or benchmarks for the relevant assets in respect of which a relevant index or benchmark has been identified under [clause 96](#LMS1447705), if there are different relevant indices or benchmarks for different relevant assets and there are no assets that are not relevant assets; and
+- (f) each fund update for the relevant fund must include an explanatory note that—
+  - (i) explains that the annual return on a relevant index or benchmark, or a composite index, has been used in the following ways because there is no appropriate market index for the relevant fund as a whole:
+    - (A) in the table relating to how the relevant fund has performed as required under paragraph (e):
+    - (B) in the bar graph required by [clause 62](#DLM6294299):
+    - (C) to calculate and fill in the risk indicator (if paragraph (a) applies); and
+  - (ii) explains that a relevant index or benchmark, or a composite index, may be a less reliable indicator of performance than an appropriate market index; and
+  - (iii) if the relevant fund has relevant assets that have no identified relevant index or benchmark, explains that the annual return on the relevant index or benchmark, or composite index, used in the fund update is not directly relevant for all of the relevant assets of the relevant fund; and
+  - (iv) if paragraph (a) applies,—
+    - (A) explains that the risk indicator may provide a less reliable indicator of the potential future volatility of the relevant fund because a relevant index or benchmark, or a composite index, has been used; and
+    - (B) states the period for which the returns on a relevant index or benchmark, or a composite index, have been used; and
+  - (v) if a relevant index or benchmark, or composite index, has changed since the last fund update, explains the reasons for the change; and
+  - (vi) states whether the return for the relevant index or benchmark reflected in the table and the bar graph is net of fund charges, trading expenses, and tax; and
+  - (vii) states that additional information about the relevant index or benchmark is available on the offer register; and
+  - (viii) if a composite index has been used in accordance with paragraph (e)(ii), states that additional information about the appropriate market index is available on the offer register; and
+- (g) the information provided in each fund update for the relevant fund under [clause 62(1)](#DLM6294299) must be provided for the relevant index or benchmark or composite index used for the purposes of paragraph (e) (and the bars relating to the relevant index or benchmark or composite index must be clearly identified).
+
+(4) Subclause (3)(a) does not apply if the risk indicator calculated and filled in in accordance with that paragraph would be likely to deceive or mislead with regard to any particular that is material to the offer of the managed investment products because of the nature of the fund, and, in that case, the risk indicator must be calculated and filled in in accordance with [clause 8(2)](#DLM6294208).
+
+(5) The table under subclause (3)(e) must be in the following format:
+
+|  | **Average over past 5 years** | **Past year** |
+| --- | --- | --- |
+| **Annual return** (after deductions for charges and tax) | \[*specify*\] | \[*specify*\] |
+| **Annual return** (after deductions for charges but before tax) | \[*specify*\] | \[*specify*\] |
+| \***Relevant index or benchmark annual return** (after deductions for charges but before tax/reflects no deduction for charges and tax†)<br>*or* | \[*specify*\] | \[*specify*\] |
+| \***Composite of market index annual return** (reflects no deduction for charges and tax) **and annual return for relevant \[specify index, benchmark, indices, or benchmarks (as applicable)\]** (*see* the note below this table about deductions for charges and tax)<br>*or* | \[*specify*\] | \[*specify*\] |
+| \***Composite annual return for relevant \[specify index, benchmark, indices, or benchmarks (as applicable)\]** (*see* the note below this table about deductions for charges and tax) | \[*specify*\] | \[*specify*\] |
+
+|  |
+| --- |
+| \*Select one. |
+| †If the relevant index or benchmark is a peer group index, select “after deductions for charges but before tax”. If the relevant index or benchmark is a cryptocurrency or commodity index or benchmark, select “reflects no deduction for charges and tax”. |
+
+(6) If the table under subclause (3)(e) includes a return for a composite index, a note must be included below the table that briefly explains the extent (if any) to which the return for a relevant index or benchmark is—
+
+- (a) before or after deductions for charges; and
+- (b) before or after deductions for tax.
+
+**Example**
+
+**Example**
+
+The table includes a return for a composite of a peer group index and a cryptocurrency or commodity index or benchmark.
+
+The brief explanation is: “The composite annual return is before tax. The return on the peer group index part of the composite is after deductions for charges. However, the cryptocurrency or commodity index or benchmark part of the composite reflects no deduction for charges.”
+
+(7) For the purposes of subclause (3)(e), if the relevant fund has not been in existence for the whole of the 12-month period up to the relevant date, the rows in the table relating to the returns for the relevant fund must state “Not applicable” (but the information for the relevant index or benchmark or composite index must still be included in the table).
+
+(8) If the manager cannot, under [clause 96](#LMS1447705), identify a relevant index or benchmark for a particular relevant asset, an index or a benchmark need not be disclosed under this clause in respect of that asset.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 97: inserted, on 12 June 2025, by [regulation 22](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435215) of the Financial Markets Conduct Amendment Regulations 2025 (SL 2025/86).
+
+</details>
+
+<a id="LMS1447710"></a>
+
+#### 98 Conditions if relevant index or benchmark is not identified but appropriate market index is likely to be useful
+
+(1) This clause applies if—
+
+- (a) the manager of a relevant fund—
+  - (i) determines, under [clause 96](#LMS1447705), that none of the relevant assets have a relevant index or benchmark; or
+  - (ii) considers that [clause 97(2)](#LMS1447708) applies; and
+- (b) there are assets of the relevant fund that are not relevant assets; and
+- (c) the manager considers that the appropriate market index for the assets that are not relevant assets is likely to be useful to investors when assessing the performance of the relevant fund as a whole for all relevant periods.
+
+(2) The following conditions apply:
+
+**Risk indicator**
+
+- (a) if, but for [clause 6(2A)](#DLM6294204), clause 6(2) would otherwise apply, the risk indicator for the relevant fund must be calculated and filled in using—
+  - (i) the returns on the appropriate market index for those assets of the relevant fund that are not relevant assets for the part of the 5-year period during which the investment policy of the relevant fund was significantly different from the current investment policy or during which the relevant fund was not in existence; and
+  - (ii) the available returns data for the fund for the rest of the 5-year period not covered by subparagraph (i); and
+
+**Performance-based fee**
+
+- (b) if a performance-based fee may be paid even if the relevant fund does not achieve (after fees but before tax) the return on the appropriate market index used for the assets of the relevant fund that are not relevant assets, section 5 of the PDS for the offer of interests in the relevant fund must contain a statement to that effect; and
+
+**Register entry**
+
+- (c) the register entry for the offer of interests in the relevant fund must contain, in respect of each fund update, at the same time as or before each fund update is lodged with the Registrar, the following information as at the relevant date of the fund update or for the period or periods ending on that date or for the most recent scheme year (as the case may be):
+  - (i) the information referred to in [clause 59(1)(a) and (b) and (6)(a)](#DLM6294291), and the return on the market index for assets that are not relevant assets, for each of the relevant periods:
+  - (ii) the numbers used to generate the bar graph under paragraph (h):
+  - (iii) the numbers used to generate a bar graph under [clause 62](#DLM6294299) (but disregarding clause 62(3)):
+  - (iv) the information referred to in [clause 53(1)(c)(ii)](#DLM6294273) (but with the risk indicator presented, calculated, and filled in in accordance with paragraph (a), if it applies):
+  - (v) the information referred to in [clause 53(1)(c)(v) to (xi) and (d) to (i)](#DLM6294273); and
+- (d) the register entry for the offer of interests in the relevant fund must contain, in respect of each fund update, at the same time as or before each fund update is lodged with the Registrar, the following information:
+  - (i) a description of the appropriate market index that has been used to calculate the market index annual return published in the fund update:
+  - (ii) a statement on where more information on the appropriate market index can be obtained:
+  - (iii) an explanation of why neither a market index nor a relevant index or benchmark has been used to calculate the return on relevant assets of the relevant fund:
+  - (iv) an explanation of why the appropriate market index used to calculate the market index annual return is likely to be useful to investors when assessing the performance of the relevant fund as a whole; and
+
+**Fund update**
+
+- (e) each fund update for the relevant fund must, in a table in the format set out in subclause (4) and otherwise in accordance with [clauses 59(4) and (5)](#DLM6294291), [60](#DLM6294294), and [61](#DLM6294296), disclose for each of the relevant periods the information required by clause 59(1)(a) and (b) and the return on the appropriate market index for those assets of the relevant fund that are not relevant assets; and
+- (f) each fund update for the relevant fund must, under the table, contain the information specified in [clause 59(6)](#DLM6294291) in respect of those assets of the relevant fund that are not relevant assets; and
+- (g) each fund update for the relevant fund must include an explanatory note that—
+  - (i) explains that, because there is no appropriate market index for all of the assets of the relevant fund, the annual return on a market index that has been used in the following ways has been calculated based on the appropriate market index for some, but not all, of the assets of the relevant fund:
+    - (A) in the table relating to how the relevant fund has performed as required under paragraph (e):
+    - (B) in the bar graph required by [clause 62](#DLM6294299):
+    - (C) to calculate and fill in the risk indicator (if paragraph (a) applies); and
+  - (ii) explains that, as a result, the annual return on the market index used may be a less reliable indicator of performance of the fund as a whole than in circumstances where the market index used is appropriate for all of the assets of the fund; and
+  - (iii) if paragraph (a) applies,—
+    - (A) explains that the risk indicator may provide a less reliable indicator of the potential future volatility of the relevant fund than in circumstances where the market index used is appropriate for all of the assets of a fund; and
+    - (B) states the period for which the market index return has been used; and
+- (h) the information provided in each fund update for the relevant fund under [clause 62(1)](#DLM6294299) must also be provided for the market index used for the purposes of [clause 61](#DLM6294296) in respect of those assets of the relevant fund that are not relevant assets (and the bars relating to the market index must be clearly identified).
+
+(3) Subclause (2)(a) does not apply if the risk indicator calculated and filled in in accordance with that paragraph would be likely to deceive or mislead with regard to any particular that is material to the offer of the managed investment products because of the nature of the fund, and, in that case, the risk indicator must be calculated and filled in in accordance with [clause 8(2)](#DLM6294208).
+
+(4) The table under subclause (2)(e) must be in the following format:
+
+|  | **Average over past 5 years** | **Past year** |
+| --- | --- | --- |
+| **Annual return** (after deductions for charges and tax) | \[*specify*\] | \[*specify*\] |
+| **Annual return** (after deductions for charges but before tax) | \[*specify*\] | \[*specify*\] |
+| **Market index annual return** (reflects no deduction for charges and tax) | \[*specify*\] | \[*specify*\] |
+
+(5) For the purposes of subclause (2)(e), if the relevant fund has not been in existence for the whole of the 12-month period up to the relevant date, the rows in the table relating to the returns for the relevant fund must state “Not applicable” (but the information for the market index must still be included in the table).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 98: inserted, on 12 June 2025, by [regulation 22](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435215) of the Financial Markets Conduct Amendment Regulations 2025 (SL 2025/86).
+
+</details>
+
+<a id="LMS1447712"></a>
+
+#### 99 Conditions if there is neither market index nor relevant index or benchmark for any assets of relevant fund
+
+(1) This clause applies if—
+
+- (a) the manager of a relevant fund—
+  - (i) determines, under [clause 96](#LMS1447705), that none of the relevant assets have a relevant index or benchmark; or
+  - (ii) considers that [clause 97(2)](#LMS1447708) applies; and
+- (b) [clause 98](#LMS1447710) does not apply.
+
+(2) The following conditions apply:
+
+**Risk indicator**
+
+- (a) the risk indicator for the relevant fund must be calculated and filled in in accordance with [clause 8(2)](#DLM6294208); and
+
+**Performance-based fee**
+
+- (b) if a performance-based fee may be paid even though there is no market index and no relevant index or benchmark against which to measure performance, section 5 of the PDS for the offer of interests in the relevant fund must contain a statement to that effect; and
+
+**Register entry**
+
+- (c) the register entry for the offer of interests in the relevant fund must contain, in respect of each fund update, at the same time as or before each fund update is lodged with the Registrar, the following information as at the relevant date of the fund update or for the period or periods ending on that date or for the most recent scheme year (as the case may be):
+  - (i) the information referred to in [clause 59(1)(a) and (b)](#DLM6294291):
+  - (ii) the information referred to in [clause 53(1)(c)(ii)](#DLM6294273) presented, calculated, and filled in in accordance with paragraph (a):
+  - (iii) the information referred to in [clause 53(1)(c)(v) to (xi) and (d) to (i)](#DLM6294273):
+  - (iv) the numbers used to generate a bar graph under [clause 62(1), (2), and (4) to (6)](#DLM6294299); and
+- (d) the register entry for the offer of interests in the relevant fund must contain, in respect of each fund update, at the same time as or before each fund update is lodged with the Registrar, a document that explains why there is no appropriate market index and no suitable relevant index or benchmark for the relevant fund; and
+
+**Fund update**
+
+- (e) each fund update for the relevant fund must, in a table in the format set out in subclause (3) and otherwise in accordance with [clause 59(4) and (5)](#DLM6294291), disclose for each of the relevant periods the information required by clause 59(1)(a) and (b); and
+- (f) each fund update for the relevant fund must include an explanatory note that explains that there is no appropriate market index and no suitable index or benchmark for the relevant fund against which to assess either movements in the market in relation to the returns from the assets in which the relevant fund invests or the performance of the relevant fund as a whole.
+
+(3) The table under subclause (2)(e) must be in the following format:
+
+|  | **Average over past 5 years** | **Past year** |
+| --- | --- | --- |
+| **Annual return** (after deductions for charges and tax) | \[*specify*\] | \[*specify*\] |
+| **Annual return** (after deductions for charges but before tax) | \[*specify*\] | \[*specify*\] |
+
+(4) For the purposes of subclause (2)(e), the requirement for information for the market index in [clause 59(4)(b)](#DLM6294291) must be disregarded.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 99: inserted, on 12 June 2025, by [regulation 22](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435215) of the Financial Markets Conduct Amendment Regulations 2025 (SL 2025/86).
 
 </details>
 
@@ -17173,7 +18041,26 @@ In this Part,—
 
 (1) [Clauses 4](#DLM6294584) and [5](#DLM6294585) apply to a person (**A**) who offers financial products to another person (**B**) in reliance upon [clause 3](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4092370) of Schedule 1 of the Act on the basis that B is a wholesale investor under clause 3(3)(b)(i) or (ii) of that schedule.
 
-(2) However, [clauses 4](#DLM6294584) and [5](#DLM6294585) do not apply in relation to an offer if B is a wholesale investor under [clause 3(2) or (3)(a) or (b)(iii)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4092370) of Schedule 1 of the Act.
+(2) However, [clauses 4](#LMS210877) and [5](#LMS210878) do not apply in relation to an offer if—
+
+- (a) B is a wholesale investor under [clause 3(2) or (3)(a) or (b)(iii)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4092370) of Schedule 1 of the Act; or
+- (b) the offer is of Kauri bonds.
+
+(3) In this clause,—
+
+**Kauri bond** means an unsubordinated debt security that—
+
+- (a) is denominated in New Zealand dollars and recorded in a financial products register kept under [subpart 4](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091238) of Part 4 of the Act; and
+- (b) is issued by an issuer that is incorporated, formed, or established outside New Zealand
+
+**unsubordinated debt security** means a debt security that is not, under its terms, subordinated to any of the issuer’s other debts to unsecured creditors.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 3(2): replaced, on 12 June 2025, by [regulation 23(1)](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435220) of the Financial Markets Conduct Amendment Regulations 2025 (SL 2025/86).
+- Schedule 8 clause 3(3): inserted, on 12 June 2025, by [regulation 23(2)](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435220) of the Financial Markets Conduct Amendment Regulations 2025 (SL 2025/86).
+
+</details>
 
 <a id="DLM6294584"></a>
 
@@ -20737,7 +21624,7 @@ For a derivative relevant interest, also—
 
 - (a) type of derivative: \[*eg, option or swap agreement*\]
 - (b) details of derivative: \[*specify details required by the instructions to this form*\]
-- (c) parties to the derivative:
+- (c) *\[Revoked\]*
 - (d) if the substantial product holder is not a party to the derivative, the nature of the relevant interest in the derivative:
 
 ###### Details of transactions and events giving rise to substantial holding
@@ -20904,7 +21791,7 @@ For each of those transactions or events, or for on-market trades that may be ag
 
 - the date of the transaction or event (or the date of the beginning and end of the period of aggregated on-market trades):
 - the nature of the transaction or event. This is the means by which the relevant interest was acquired (for example, “exercise of options”, “entry into pre-bid agreement”):
-- the name of any other party or parties to the transaction or event (if known and if not an on-market trade):
+- the name of any other party or parties to the transaction or event (if known, not an on-market trade, and not relating to a derivative relevant interest):
 - the consideration, expressed in New Zealand dollars, paid for the acquisition of the relevant interest (or the total consideration paid for aggregated on-market trades). If the consideration was not in cash, and cannot readily be converted into a cash value, describe that consideration:
 - the number of financial products to which the transaction or event related (or the total number of financial products to which the aggregated on-market trades related).
 
@@ -20917,6 +21804,13 @@ The disclosure relating to the **nature of connection between substantial produc
 ###### Certification
 
 Under [section 512](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702280) of the Financial Markets Conduct Act 2013, it is an offence if a person makes, or authorises the making of, a materially false or misleading statement in this form knowing it to be false or misleading.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 14 Default form 1: amended, on 12 June 2025, by [regulation 24(1)](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435221) of the Financial Markets Conduct Amendment Regulations 2025 (SL 2025/86).
+- Schedule 14 Default form 1: amended, on 12 June 2025, by [regulation 24(2)](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435221) of the Financial Markets Conduct Amendment Regulations 2025 (SL 2025/86).
+
+</details>
 
 <a id="DLM6294825"></a>
 
@@ -20983,7 +21877,7 @@ For a derivative relevant interest, also—
 
 - (a) type of derivative: \[*eg, option or swap agreement*\]
 - (b) details of derivative: \[*specify details required by instructions to this form*\]
-- (c) parties to the derivative: \[*full names*\]
+- (c) *\[Revoked\]*
 - (d) if the substantial product holder is not a party to the derivative, the nature of the relevant interest in the derivative:
 
 ###### Additional information
@@ -21082,7 +21976,7 @@ For each of those transactions or events, or for on-market trades that may be ag
 
 - the date of the transaction or event (or the date of the beginning and end of the period of aggregated on-market trades):
 - the nature of the transaction or event. This is the means by which the relevant interest was acquired, disposed of, or changed in nature (for example, “exercise of options”, “entry into pre-bid agreement”):
-- the name of any other party or parties to the transaction or event (if known and if not an on-market trade):
+- the name of any other party or parties to the transaction or event (if known, not an on-market trade, and not relating to a derivative relevant interest):
 - the consideration, expressed in New Zealand dollars, paid or received for the acquisition, disposal, or change in nature of the relevant interest (or the total consideration paid or received for aggregated on-market trades). If the consideration was not in cash, and cannot readily be converted into a cash value, describe that consideration:
 - the number of financial products to which the transaction or event related (or the total number of financial products to which the aggregated on-market trades related).
 
@@ -21130,6 +22024,13 @@ The disclosure relating to the **nature of connection between substantial produc
 ###### Certification
 
 Under [section 512](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702280) of the Financial Markets Conduct Act 2013, it is an offence if a person makes, or authorises the making of, a materially false or misleading statement in this form knowing it to be false or misleading.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 14 Default form 2: amended, on 12 June 2025, by [regulation 24(3)](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435221) of the Financial Markets Conduct Amendment Regulations 2025 (SL 2025/86).
+- Schedule 14 Default form 2: amended, on 12 June 2025, by [regulation 24(4)](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435221) of the Financial Markets Conduct Amendment Regulations 2025 (SL 2025/86).
+
+</details>
 
 <a id="DLM6294826"></a>
 
@@ -21268,7 +22169,7 @@ For each of those transactions or events, or for on-market trades that may be ag
 
 - the date of the transaction or event (or the date of the beginning and end of the period of aggregated on-market trades):
 - the nature of the transaction or event. This is the means by which the relevant interest was acquired, disposed of, or changed in nature (for example, “exercise of options”, “entry into pre-bid agreement”):
-- the name of any other party or parties to the transaction or event (if known and if not an on-market trade):
+- the name of any other party or parties to the transaction or event (if known, not an on-market trade, and not relating to a derivative relevant interest):
 - the consideration, expressed in New Zealand dollars, received for the disposal of the relevant interest (or the total consideration received for aggregated on-market trades). If the consideration was not in cash, and cannot readily be converted into a cash value, describe that consideration:
 - the number of financial products to which the transaction or event related (or the total number of financial products to which the aggregated on-market trades related).
 
@@ -21281,6 +22182,12 @@ The disclosure relating to the **nature of connection between substantial produc
 ###### Certification
 
 Under [section 512](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702280) of the Financial Markets Conduct Act 2013, it is an offence if a person makes, or authorises the making of, a materially false or misleading statement in this form knowing it to be false or misleading.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 14 Default form 3: amended, on 12 June 2025, by [regulation 24(5)](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435221) of the Financial Markets Conduct Amendment Regulations 2025 (SL 2025/86).
+
+</details>
 
 <a id="DLM6294827"></a>
 
@@ -22723,7 +23630,7 @@ For the purposes of providing the information required under [clauses 30 to 33](
 
 (1) [Clauses 38 to 42](#DLM6294936) apply to section 3 of the investment proposal (fees and costs).
 
-(2) In [clauses 38 to 42](#DLM6294936),—
+(2) In this clause and [clauses 38 to 42](#DLM6294936),—
 
 **individual action fees** means fees charged to an investor on an individual basis for investor-specific decisions or actions
 
@@ -22750,6 +23657,7 @@ For the purposes of providing the information required under [clauses 30 to 33](
 
 <details><summary>Amendment history</summary>
 
+- Schedule 21 clause 37(2): amended, on 12 June 2025, by [regulation 25](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435222) of the Financial Markets Conduct Amendment Regulations 2025 (SL 2025/86).
 - Schedule 21 clause 37(2) **percentage-based charges** paragraph (c): amended, on 17 December 2015, by [regulation 46(3)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649025) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 
 </details>
@@ -25037,6 +25945,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Financial Markets Conduct Amendment Regulations 2025](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435145) (SL 2025/86)
 
 Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11): [section 106(2)](../../../act/public/2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS676715)
 
