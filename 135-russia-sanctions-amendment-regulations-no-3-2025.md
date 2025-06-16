@@ -10,7 +10,7 @@ gazetted: "2025-06-18"
 
 # Russia Sanctions Amendment Regulations (No 3) 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/135-russia-sanctions-amendment-regulations-no-3-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2025/135-russia-sanctions-amendment-regulations-no-3-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2025/135-russia-sanctions-amendment-regulations-no-3-2025.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2025/135/en/2025-06-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/135-russia-sanctions-amendment-regulations-no-3-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2025/135-russia-sanctions-amendment-regulations-no-3-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2025/135-russia-sanctions-amendment-regulations-no-3-2025.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2025/135/en/2025-06-16B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 Cindy Kiro, Governor-General
 
@@ -116,6 +116,12 @@ After [Schedule 5](../2022/74-russia-sanctions-regulations-2022.md#LMS778099), i
 
 [rr 7](#LMS1445253), [8](#LMS1445254)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1: editorial correction made by the PCO, on 11 July 2025, under [sections 86(1)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298378) and [87(1)(i)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
+
 <a id="LMS1445258"></a>
 
 ### Part 1 Further entities that are sanctioned
@@ -127,7 +133,6 @@ After [Schedule 5](../2022/74-russia-sanctions-regulations-2022.md#LMS778099), i
 > | Joint Stock Company Kalashnikov Concern | rr 8, 9, 10, 10A, 11 |
 > | Joint Stock Company Legmash Plant | rr 8, 9, 10, 10A, 11 |
 > | Limited Liability Company Aeroscan | rr 8, 9, 10, 10A, 11 |
-> | Limited Liability Company Zala Aero | rr 8, 9, 10, 10A, 11 |
 > | Public Joint Stock Company Yakovlev | rr 8, 9, 10, 10A, 11 |
 > | UAVHeli | rr 8, 9, 10, 10A, 11 |
 
