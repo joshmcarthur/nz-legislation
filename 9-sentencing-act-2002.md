@@ -9,9 +9,9 @@ assent: "2002-05-05"
 
 # Sentencing Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/9-sentencing-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/9-sentencing-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/9-sentencing-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/9/en/2025-03-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/9-sentencing-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/9-sentencing-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/9-sentencing-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/9/en/2025-06-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 March 2025
+**Version as at:** 17 June 2025
 
 **Assent:** 5 May 2002
 
@@ -174,13 +174,15 @@ The purposes of this Act are—
 
 **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
 
-**minimum period of imprisonment** means the period of imprisonment that the court has, under [section 86](#DLM136450), [89](#DLM136461), or [103](#DLM136499), ordered that an offender must serve before he or she can be released under [subpart 2](10-parole-act-2002.md#DLM138435) of Part 1 of the Parole Act 2002
+**minimum period of imprisonment** means the period of imprisonment that the court has, under [section 86](#DLM136450), [86P(2)](#LMS1448080), [86S(2)](#LMS1448083), [89](#DLM136461), or [103](#DLM136499), ordered that an offender must serve before he or she can be released under [subpart 2](10-parole-act-2002.md#DLM138435) of Part 1 of the Parole Act 2002
 
 **non-release day** means a Saturday, a Sunday, Christmas Day, Boxing Day, New Year's Day, the second day of January, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, Te Rā Aro ki a Matariki/Matariki Observance Day, Labour Day, and, in respect of a particular place where an offender is serving a sentence of community detention or home detention, the anniversary day of the region in which that place is situated
 
 **nurse** means a health practitioner who is, or is deemed to be, registered with the Nursing Council of New Zealand continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of nursing whose scope of practice permits the performance of general nursing functions
 
 **offender** includes a person who is dealt with or is liable to be dealt with for non-payment of a sum of money, disobedience of a court order, or contempt of court
+
+**permanent court record** has the same meaning as in [section 5](../2011/81-criminal-procedure-act-2011.md#DLM3359970) of the Criminal Procedure Act 2011
 
 **post-detention conditions** means any standard post-detention conditions and special post-detention conditions imposed under [section 80N](#DLM136414) on an offender sentenced to home detention
 
@@ -277,11 +279,13 @@ The purposes of this Act are—
 - Section 4(1) **medical laboratory technologist**: inserted, on 15 May 2017, by [section 4](../2016/85-sentencing-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017210) of the Sentencing (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 85).
 - Section 4(1) **medical officer**: inserted, on 15 May 2017, by [section 4](../2016/85-sentencing-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017210) of the Sentencing (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 85).
 - Section 4(1) **medical practitioner**: inserted, on 15 May 2017, by [section 4](../2016/85-sentencing-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017210) of the Sentencing (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 85).
+- Section 4(1) **minimum period of imprisonment**: amended, on 17 June 2025, by [section 4(1)](../2024/54-sentencing-reinstating-three-strikes-amendment-act-2024.md#LMS970129) of the Sentencing (Reinstating Three Strikes) Amendment Act 2024 (2024 No 54).
 - Section 4(1) **minimum period of imprisonment**: amended, on 16 August 2022, by [section 4](../2022/40-three-strikes-legislation-repeal-act-2022.md#LMS559995) of the Three Strikes Legislation Repeal Act 2022 (2022 No 40).
 - Section 4(1) **non-release day**: inserted, on 1 October 2007, by [section 4(3)](../2007/27-sentencing-amendment-act-2007.md#DLM410235) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 4(1) **non-release day**: amended, on 12 April 2022, by [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 - Section 4(1) **nurse**: inserted, on 15 May 2017, by [section 4](../2016/85-sentencing-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017210) of the Sentencing (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 85).
 - Section 4(1) **penal institution**: repealed, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
+- Section 4(1) **permanent court record**: inserted, on 17 June 2025, by [section 4(2)](../2024/54-sentencing-reinstating-three-strikes-amendment-act-2024.md#LMS970129) of the Sentencing (Reinstating Three Strikes) Amendment Act 2024 (2024 No 54).
 - Section 4(1) **post-detention conditions**: inserted, on 1 October 2007, by [section 4(3)](../2007/27-sentencing-amendment-act-2007.md#DLM410235) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 4(1) **post-imprisonment condition**: inserted, on 15 May 2017, by [section 4](../2016/85-sentencing-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017210) of the Sentencing (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 85).
 - Section 4(1) **prison**: inserted, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
@@ -371,7 +375,7 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 
 #### 8 Principles of sentencing or otherwise dealing with offenders
 
-In sentencing or otherwise dealing with an offender the court—
+(1) In sentencing or otherwise dealing with an offender the court—
 
 - (a) must take into account the gravity of the offending in the particular case, including the degree of culpability of the offender; and
 - (b) must take into account the seriousness of the type of offence in comparison with other types of offences, as indicated by the maximum penalties prescribed for the offences; and
@@ -384,9 +388,21 @@ In sentencing or otherwise dealing with an offender the court—
 - (i) must take into account the offender's personal, family, whanau, community, and cultural background in imposing a sentence or other means of dealing with the offender with a partly or wholly rehabilitative purpose; and
 - (j) must take into account any outcomes of restorative justice processes that have occurred, or that the court is satisfied are likely to occur, in relation to the particular case (including, without limitation, anything referred to in [section 10](#DLM135548)).
 
+(2) In addition, in sentencing an offender for a stage-2 offence or a stage-3 offence, the court must, if a manifestly unjust exception applies, nevertheless regard the offence as worthy of a stern sentencing response.
+
+(3) In this section,—
+
+**manifestly unjust exception** means an exception set out in [section 86O(2)](#LMS1448079), [86P(2)](#LMS1448080), [86R(2), (3), or (6)](#LMS1448082), or [86S(2)](#LMS1448083)
+
+**stage-2 offence** has the same meaning as in [section 86J](#LMS1448073)
+
+**stage-3 offence** has the same meaning as in [section 86J](#LMS1448073).
+
 <details><summary>Amendment history</summary>
 
-- Section 8(g): amended, on 1 October 2007, by [section 6(2)](../2007/27-sentencing-amendment-act-2007.md#DLM410260) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 8(1)(g): amended, on 1 October 2007, by [section 6(2)](../2007/27-sentencing-amendment-act-2007.md#DLM410260) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 8(2): inserted, on 17 June 2025, by [section 5](../2024/54-sentencing-reinstating-three-strikes-amendment-act-2024.md#LMS970136) of the Sentencing (Reinstating Three Strikes) Amendment Act 2024 (2024 No 54).
+- Section 8(3): inserted, on 17 June 2025, by [section 5](../2024/54-sentencing-reinstating-three-strikes-amendment-act-2024.md#LMS970136) of the Sentencing (Reinstating Three Strikes) Amendment Act 2024 (2024 No 54).
 
 </details>
 
@@ -4745,6 +4761,20 @@ In determining the length of any sentence of imprisonment to be imposed, the cou
 
 1985 No 120 [s 81(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
 
+<a id="LMS1448030"></a>
+
+#### 82A Additional consequences for certain repeated offending must not be taken into account in determining length of sentence
+
+(1) In determining the length of a sentence of imprisonment to be imposed on an offender for a stage-3 offence that is murder, a stage-2 offence, or a stage-1 offence, the court must not take into account the consequences that the offender may face under [sections 86K to 86T](#LMS1448074).
+
+(2) In this section, **stage-1 offence**, **stage-2 offence**, and **stage-3 offence** have the same meanings as in [section 86J](#LMS1448073).
+
+<details><summary>Amendment history</summary>
+
+- Section 82A: inserted, on 17 June 2025, by [section 6](../2024/54-sentencing-reinstating-three-strikes-amendment-act-2024.md#LMS970141) of the Sentencing (Reinstating Three Strikes) Amendment Act 2024 (2024 No 54).
+
+</details>
+
 <a id="DLM136445"></a>
 
 #### 83 Cumulative and concurrent sentences of imprisonment
@@ -4958,6 +4988,470 @@ Subsection (4)(b) of this section expires and repeals on the commencement of s 4
 
 *\[Repealed\]*
 
+### Additional consequences for certain repeated offending
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 17 June 2025, by [section 7](../2024/54-sentencing-reinstating-three-strikes-amendment-act-2024.md#LMS970172) of the Sentencing (Reinstating Three Strikes) Amendment Act 2024 (2024 No 54).
+
+</details>
+
+<a id="LMS1448073"></a>
+
+#### 86J Interpretation
+
+In this section and in [sections 86K to 86X](#LMS1448074), unless the context otherwise requires,—
+
+**qualifying offence** means an offence against any of the provisions of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) listed in [Schedule 1AB](#LMS1448163)
+
+**qualifying sentence** means,—
+
+- (a) for a stage-1 offence, a sentence that is—
+  - (i) a determinate sentence of imprisonment of more than 12 months; or
+  - (ii) an indeterminate sentence of imprisonment:
+- (b) for a stage-2 offence or stage-3 offence, a sentence that is—
+  - (i) a determinate sentence of imprisonment of more than 24 months; or
+  - (ii) an indeterminate sentence of imprisonment
+
+**record of first warning**, in relation to an offender, means a record of a warning that the offender has under [section 86K(4)](#LMS1448074) or [86KA(4)](#LMS1448075) (including, without limitation, a relevant reactivated warning under [clause 21](#LMS1448146) of Schedule 1AA)
+
+**record of subsequent warning**, in relation to an offender, means a record of a warning that the offender has under [section 86L(4)](#LMS1448076) (including, without limitation, a relevant reactivated warning under [clause 21](#LMS1448146) of Schedule 1AA)
+
+**stage-1 offence** means a qualifying offence committed by an offender when the offender—
+
+- (a) did not have a record of first warning; and
+- (b) was at least 18 years old
+
+**stage-2 offence** means a qualifying offence committed by an offender when the offender—
+
+- (a) had a record of first warning (in relation to 1 or more offences); but
+- (b) did not have a record of subsequent warning
+
+**stage-3 offence** means a qualifying offence committed by an offender when the offender had a record of subsequent warning (in relation to 1 or more offences).
+
+<details><summary>Amendment history</summary>
+
+- Section 86J: inserted, on 17 June 2025, by [section 7](../2024/54-sentencing-reinstating-three-strikes-amendment-act-2024.md#LMS970172) of the Sentencing (Reinstating Three Strikes) Amendment Act 2024 (2024 No 54).
+
+</details>
+
+<a id="LMS1448074"></a>
+
+#### 86K Warnings: first warning to be given if qualifying sentence imposed for stage-1 offence
+
+(1) This section applies if—
+
+- (a) a court imposes a qualifying sentence on an offender for a stage-1 offence (including on an appeal, but only if the offender does not have a record of first warning in relation to the offence); and
+- (b) the offender is before the court when it imposes the sentence.
+
+(2) This section also applies if an offender appears before a court under [section 86M(2) or (6)](#LMS1448077) in relation to a stage-1 offence.
+
+(3) The court must—
+
+- (a) warn the offender of the possible consequences if the offender receives a further qualifying sentence for any qualifying offence committed after that warning (whether or not that further qualifying offence is different in kind from any qualifying offence for which a sentence of imprisonment is being, or has been, imposed on the offender); and
+- (b) make an entry in the permanent court record, in relation to the stage-1 offence, to the effect that the offender has been warned under paragraph (a).
+
+(4) On and after the making of the entry under subsection (3)(b), the offender has, in relation to the stage-1 offence, a record of first warning (subject to [section 86U(2)](#LMS1448086)).
+
+<details><summary>Amendment history</summary>
+
+- Section 86K: inserted, on 17 June 2025, by [section 7](../2024/54-sentencing-reinstating-three-strikes-amendment-act-2024.md#LMS970172) of the Sentencing (Reinstating Three Strikes) Amendment Act 2024 (2024 No 54).
+
+</details>
+
+<a id="LMS1448075"></a>
+
+#### 86KA Warnings: first warning to be given if sentence of imprisonment of between 12 and 24 months imposed for stage-2 offence
+
+(1) This section applies if—
+
+- (a) a court imposes a determinate sentence of imprisonment of more than 12 months but not more than 24 months on an offender for a stage-2 offence (including on an appeal, but only if the offender does not have a record of first warning or a record of subsequent warning in relation to the offence); and
+- (b) the offender is before the court when it imposes the sentence.
+
+(2) This section also applies if an offender appears before a court under [section 86M(2) or (6)](#LMS1448077) in relation to a stage-2 offence for which a determinate sentence of imprisonment of more than 12 months but not more than 24 months has been imposed on the offender.
+
+(3) The court must—
+
+- (a) warn the offender of the possible consequences if the offender subsequently receives a qualifying sentence for any qualifying offence committed after that warning (whether or not that qualifying offence is different in kind from any qualifying offence for which a sentence of imprisonment is being, or has been, imposed on the offender); and
+- (b) make an entry in the permanent court record, in relation to the stage-2 offence, to the effect that the offender has been warned under paragraph (a).
+
+(4) On and after the making of the entry under subsection (3)(b), the offender has, in relation to the stage-2 offence, a record of first warning (subject to [section 86U(3)](#LMS1448086)).
+
+<details><summary>Amendment history</summary>
+
+- Section 86KA: inserted, on 17 June 2025, by [section 7](../2024/54-sentencing-reinstating-three-strikes-amendment-act-2024.md#LMS970172) of the Sentencing (Reinstating Three Strikes) Amendment Act 2024 (2024 No 54).
+
+</details>
+
+<a id="LMS1448076"></a>
+
+#### 86L Warnings: subsequent warning to be given if qualifying sentence imposed for stage-2 offence or stage-3 offence
+
+(1) This section applies if—
+
+- (a) a court imposes a qualifying sentence on an offender for a stage-2 offence or a stage-3 offence (including on an appeal, but only if the offender does not have a record of subsequent warning in relation to the offence); and
+- (b) the offender is before the court when it imposes the sentence.
+
+(2) This section also applies if an offender appears before a court under [section 86M(2) or (6)](#LMS1448077) in relation to—
+
+- (a) a stage-2 offence for which a qualifying sentence has been imposed on the offender; or
+- (b) a stage-3 offence.
+
+(3) The court must—
+
+- (a) warn the offender of the possible consequences if the offender receives a further qualifying sentence for any qualifying offence committed after that warning (whether or not that further qualifying offence is different in kind from any qualifying offence for which a sentence of imprisonment is being, or has been, imposed on the offender); and
+- (b) make an entry in the permanent court record, in relation to the stage-2 offence or the stage-3 offence, to the effect that the offender has been warned under paragraph (a).
+
+(4) On and after the making of the entry under subsection (3)(b), the offender has, in relation to the stage-2 offence or the stage-3 offence, a record of subsequent warning (subject to [section 86U(2)](#LMS1448086)).
+
+<details><summary>Amendment history</summary>
+
+- Section 86L: inserted, on 17 June 2025, by [section 7](../2024/54-sentencing-reinstating-three-strikes-amendment-act-2024.md#LMS970172) of the Sentencing (Reinstating Three Strikes) Amendment Act 2024 (2024 No 54).
+
+</details>
+
+<a id="LMS1448077"></a>
+
+#### 86M Warnings: administration
+
+(1) A warning that a court is required to give to an offender under [section 86K](#LMS1448074), [86KA](#LMS1448075), or [86L](#LMS1448076) must be given to the offender at the time of sentencing if the offender is before the court at that time.
+
+(2) However, if a court, at the time of sentencing, omits to give a warning required under [section 86K](#LMS1448074), [86KA](#LMS1448075), or [86L](#LMS1448076) to an offender who was before the court at that time, the court must,—
+
+- (a) if the court is the court that first sentenced the offender for the relevant qualifying offence,—
+  - (i) as soon as is reasonably practicable after becoming aware of the omission, issue a summons to bring the offender before the court; and
+  - (ii) if the offender fails to appear before the court in answer to the summons, as soon as is reasonably practicable after that failure, issue a warrant to arrest the offender to bring them before the court; or
+- (b) if the court is not the court that first sentenced the offender for the relevant qualifying offence, as soon as is reasonably practicable after becoming aware of the omission, remit the proceeding to the court that first sentenced the offender for the relevant qualifying offence for a warning to be given to the offender.
+
+(3) Subsection (5) applies if,—
+
+- (a) on an appeal, a court quashes or sets aside a sentence, not being a sentence for which a warning was required to be given under [section 86K](#LMS1448074), [86KA](#LMS1448075), or [86L](#LMS1448076), imposed on an offender for a qualifying offence and imposes another sentence in substitution for it; and
+- (b) the offender is not before the court at the time that it imposes the substituted sentence; and
+- (c) the substituted sentence is a sentence for which the court would have been required to give the offender a warning under [section 86K](#LMS1448074), [86KA](#LMS1448075), or [86L](#LMS1448076) if the offender had been before the court at that time.
+
+(4) Subsection (5) also applies if,—
+
+- (a) on an appeal, a court quashes or sets aside a determinate sentence of imprisonment of more than 12 months but not more than 24 months imposed on an offender for a stage-2 offence and imposes a qualifying sentence in substitution for it; and
+- (b) the offender is not before the court at the time that it imposes the substituted sentence.
+
+(5) If this subsection applies, the court that heard the appeal must remit the proceeding to the court that first sentenced the offender for the relevant offence for a warning to be given to the offender.
+
+(6) A court to which a proceeding is remitted under subsection (2) or (5) must,—
+
+- (a) as soon as is reasonably practicable after the proceeding is remitted to it, issue a summons to bring the offender before the court; and
+- (b) if the offender fails to appear before the court in answer to the summons, as soon as is reasonably practicable after that failure, issue a warrant to arrest the offender to bring them before the court.
+
+(7) If an offender appears before a court under subsection (2) or (6), the court must, despite subsection (1), when the offender so appears, give the warning and make the entry required under [section 86K](#LMS1448074), [86KA](#LMS1448075), or [86L](#LMS1448076) (whichever applies).
+
+(8) A Judge need not use a particular form of words in giving a warning required under [section 86K](#LMS1448074), [86KA](#LMS1448075), or [86L](#LMS1448076).
+
+<details><summary>Amendment history</summary>
+
+- Section 86M: inserted, on 17 June 2025, by [section 7](../2024/54-sentencing-reinstating-three-strikes-amendment-act-2024.md#LMS970172) of the Sentencing (Reinstating Three Strikes) Amendment Act 2024 (2024 No 54).
+
+</details>
+
+<a id="LMS1448078"></a>
+
+#### 86N Notice of possible consequences of receiving subsequent qualifying sentence for qualifying offence
+
+(1) A court that gives an offender a warning required under [section 86K](#LMS1448074), [86KA](#LMS1448075), or [86L](#LMS1448076) must also give the offender a written notice that sets out the possible consequences if the offender subsequently receives a qualifying sentence for any qualifying offence committed after the giving of the warning.
+
+(2) The written notice may be given at the time, or as soon as is reasonably practicable after, the warning is given.
+
+(3) Failure to give a written notice in accordance with this section does not affect the validity of—
+
+- (a) any sentence imposed, order made, or warning given by a court; or
+- (b) any record of first warning or record of subsequent warning.
+
+<details><summary>Amendment history</summary>
+
+- Section 86N: inserted, on 17 June 2025, by [section 7](../2024/54-sentencing-reinstating-three-strikes-amendment-act-2024.md#LMS970172) of the Sentencing (Reinstating Three Strikes) Amendment Act 2024 (2024 No 54).
+
+</details>
+
+<a id="LMS1448079"></a>
+
+#### 86O Stage-2 offences: loss of parole eligibility when determinate sentence of imprisonment of more than 24 months imposed for offence other than murder
+
+(1) This section applies if a court imposes a determinate sentence of imprisonment of more than 24 months on an offender for a stage-2 offence other than murder.
+
+(2) The court must order that the offender serve the sentence without parole unless the court is satisfied that, given the circumstances of the offence and the offender, it would be manifestly unjust to make the order (*see* [section 86T](#LMS1448084)).
+
+(3) If, but for the application of this section, the court would have ordered under [section 86](#DLM136450) that the offender serve a minimum period of imprisonment in relation to the sentence imposed for the stage-2 offence, the court must state, with reasons, the minimum period of imprisonment that it would have imposed.
+
+(4) If, but for the application of this section, the court would not have made an order under [section 86](#DLM136450), the court must state that it would not have made such an order.
+
+<details><summary>Amendment history</summary>
+
+- Section 86O: inserted, on 17 June 2025, by [section 7](../2024/54-sentencing-reinstating-three-strikes-amendment-act-2024.md#LMS970172) of the Sentencing (Reinstating Three Strikes) Amendment Act 2024 (2024 No 54).
+
+</details>
+
+<a id="LMS1448080"></a>
+
+#### 86P Stage-2 offences: imposition of minimum period of imprisonment when life imprisonment imposed for murder
+
+(1) This section applies if—
+
+- (a) a court imposes a sentence of imprisonment for life on an offender for a murder that is a stage-2 offence; and
+- (b) the court does not make an order under [section 103(2A)](#DLM136499) requiring the offender to serve the sentence without parole.
+
+(2) The court must, unless the court is satisfied that, given the circumstances of the offence and the offender, it would be manifestly unjust to do so (*see* [section 86T](#LMS1448084)), make an order imposing a minimum period of imprisonment of at least—
+
+- (a) 15 years, if the offender pleaded guilty to the murder and none of the circumstances set out in [section 104(1A)](#DLM136802) apply:
+- (b) 17 years, in any other case.
+
+(3) If the court makes an order under subsection (2), the court must state, with reasons, the minimum period of imprisonment that it would, but for the application of this section, have imposed.
+
+(4) If the court does not make an order under subsection (2), the court must give reasons for not doing so.
+
+<details><summary>Amendment history</summary>
+
+- Section 86P: inserted, on 17 June 2025, by [section 7](../2024/54-sentencing-reinstating-three-strikes-amendment-act-2024.md#LMS970172) of the Sentencing (Reinstating Three Strikes) Amendment Act 2024 (2024 No 54).
+
+</details>
+
+<a id="LMS1448081"></a>
+
+#### 86Q Stage-3 offences: transfer of proceedings to High Court
+
+(1) A proceeding against a defendant charged with a stage-3 offence must be transferred to the High Court when the proceeding is adjourned for trial or trial callover under [section 57](../2011/81-criminal-procedure-act-2011.md#DLM3865730) of the Criminal Procedure Act 2011 or, as the case may be, under [section 36](../2011/81-criminal-procedure-act-2011.md#DLM3865717) of that Act, and the proceeding from that point, including the trial, must be in the High Court.
+
+(2) Only the High Court, or the Court of Appeal or the Supreme Court on an appeal, and no other court, may sentence an offender for a stage-3 offence.
+
+(3) Subsections (1) and (2) override any legislation to the contrary.
+
+<details><summary>Amendment history</summary>
+
+- Section 86Q: inserted, on 17 June 2025, by [section 7](../2024/54-sentencing-reinstating-three-strikes-amendment-act-2024.md#LMS970172) of the Sentencing (Reinstating Three Strikes) Amendment Act 2024 (2024 No 54).
+
+</details>
+
+<a id="LMS1448082"></a>
+
+#### 86R Stage-3 offences: imposition of minimum sentence and loss of parole eligibility for offence other than murder
+
+**When this section applies**
+
+(1) This section applies if a court would, in the absence of this section, have imposed a qualifying sentence on an offender for a stage-3 offence other than murder.
+
+**Minimum term of imprisonment**
+
+(2) The court must, unless the court is satisfied that, given the circumstances of the offence and the offender, it would be manifestly unjust to do so (*see* [section 86T](#LMS1448084)), sentence the offender to imprisonment for—
+
+**Offence other than manslaughter**
+
+- (a) the maximum term of imprisonment prescribed for the offence, if—
+  - (i) the offence is not manslaughter; and
+  - (ii) the offender did not plead guilty to the offence:
+- (b) at least 80% of the maximum term of imprisonment prescribed for the offence, if—
+  - (i) the offence is not manslaughter; and
+  - (ii) the offender pleaded guilty to the offence:
+
+**Manslaughter**
+
+- (c) a term of at least 10 years, if—
+  - (i) the offence is manslaughter; and
+  - (ii) the offender did not plead guilty to the offence:
+- (d) a term of at least 8 years, if—
+  - (i) the offence is manslaughter; and
+  - (ii) the offender pleaded guilty to the offence.
+
+**Order to serve sentence without parole**
+
+(3) When the court sentences the offender for the offence, the court must order that the offender serve the sentence without parole unless the court is satisfied that, given the circumstances of the offence and the offender, it would be manifestly unjust to make the order (*see* [section 86T](#LMS1448084)).
+
+**Reasons: general**
+
+(4) If the court does not make an order under subsection (3), the court must give reasons for not doing so.
+
+(5) If the court sentences the offender to at least the relevant minimum term of imprisonment set out in subsection (2)(a) to (d), the court must state, with reasons, the sentence and the minimum period of imprisonment (if any) that it would, but for the application of this section, have imposed.
+
+**Preventive detention not precluded**
+
+(6) Despite subsection (2), this section does not preclude the court from imposing, under [section 87](#DLM136454), a sentence of preventive detention on the offender and, if the court imposes such a sentence on the offender,—
+
+- (a) subsections (2) to (4) do not apply; and
+- (b) the minimum period of imprisonment that the court imposes on the offender under [section 89(1)](#DLM136461) must not be less than the term of imprisonment that the court would have imposed under subsection (2), unless the court is satisfied that, given the circumstances of the offence and the offender, the imposition of that minimum period would be manifestly unjust (*see* [section 86T](#LMS1448084)).
+
+**Reasons: preventive detention**
+
+(7) If, in reliance on subsection (6)(b), the court imposes a minimum period of imprisonment that is less than the term of imprisonment that the court would have imposed under subsection (2), the court must give reasons for doing so.
+
+<details><summary>Amendment history</summary>
+
+- Section 86R: inserted, on 17 June 2025, by [section 7](../2024/54-sentencing-reinstating-three-strikes-amendment-act-2024.md#LMS970172) of the Sentencing (Reinstating Three Strikes) Amendment Act 2024 (2024 No 54).
+
+</details>
+
+<a id="LMS1448083"></a>
+
+#### 86S Stage-3 offences: imposition of minimum period of imprisonment when life imprisonment imposed for murder
+
+(1) This section applies if—
+
+- (a) a court imposes a sentence of imprisonment for life on an offender for a murder that is a stage-3 offence; and
+- (b) the court does not make an order under [section 103(2A)](#DLM136499) requiring the offender to serve the sentence without parole.
+
+(2) When the court sentences the offender for the murder, the court must, unless the court is satisfied that, given the circumstances of the offence and the offender, it would be manifestly unjust to do so (*see* [section 86T](#LMS1448084)), make an order imposing a minimum period of imprisonment of at least—
+
+- (a) 18 years, if the offender pleaded guilty to the murder:
+- (b) 20 years, in any other case.
+
+(3) If the court makes an order under subsection (2), the court must state, with reasons, the minimum period of imprisonment that it would, but for the application of this section, have imposed.
+
+(4) If the court does not make an order under subsection (2), the court must give reasons for not doing so.
+
+<details><summary>Amendment history</summary>
+
+- Section 86S: inserted, on 17 June 2025, by [section 7](../2024/54-sentencing-reinstating-three-strikes-amendment-act-2024.md#LMS970172) of the Sentencing (Reinstating Three Strikes) Amendment Act 2024 (2024 No 54).
+
+</details>
+
+<a id="LMS1448084"></a>
+
+#### 86T Guidance on application of manifestly unjust exception in certain provisions
+
+(1) This section applies to a court when determining whether it would be manifestly unjust to impose a sentence, or make an order, under [section 86O(2)](#LMS1448079), [86P(2)](#LMS1448080), [86R(2), (3), or (6)](#LMS1448082), or [86S(2)](#LMS1448083).
+
+(2) The court must give particular consideration to—
+
+- (a) denouncing the conduct in which the offender was involved; and
+- (b) deterring the offender or other persons from committing the same or a similar offence; and
+- (c) protecting the community from the offender.
+
+(3) The court must not determine that imposing the sentence or making the order would be manifestly unjust merely because—
+
+- (a) any 1 or more of the mitigating factors listed in [section 9(2)](#DLM135545) are applicable in the case; or
+- (b) it would be disproportionate, unless it would be grossly disproportionate.
+
+(4) Nothing in subsection (3) prevents the court from taking into account the mitigating factors listed in [section 9(2)](#DLM135545), to the extent that they are applicable in the case, when determining whether imposing the sentence or making the order would be manifestly unjust.
+
+<details><summary>Amendment history</summary>
+
+- Section 86T: inserted, on 17 June 2025, by [section 7](../2024/54-sentencing-reinstating-three-strikes-amendment-act-2024.md#LMS970172) of the Sentencing (Reinstating Three Strikes) Amendment Act 2024 (2024 No 54).
+
+</details>
+
+<a id="LMS1448086"></a>
+
+#### 86U Continuing effect of warnings
+
+(1) An offender continues to have a record of first warning or a record of subsequent warning in relation to an offence regardless of whether the offender has served or otherwise completed the sentence imposed on the offender for the offence to which the record relates.
+
+(2) Despite subsection (1), an offender ceases to have a record of first warning in relation to a stage-1 offence or a record of subsequent warning in relation to a stage-2 offence or a stage-3 offence if—
+
+- (a) a court, on an appeal,—
+  - (i) quashes or sets aside the conviction for the offence to which the relevant record relates; or
+  - (ii) quashes or sets aside the sentence imposed for the offence to which the relevant record relates and does not impose a qualifying sentence in substitution for it; or
+- (b) a court cancels the sentence imposed for the offence to which the relevant record relates and substitutes a sentence of home detention under [section 80K(4)](#DLM136411); or
+- (c) a court imposes a new sentence under [section 180](../2011/81-criminal-procedure-act-2011.md#DLM3360310) of the Criminal Procedure Act 2011 (which relates to the correction of erroneous sentences) for the offence to which the relevant record relates and the new sentence is not a qualifying sentence; or
+- (d) the offender is—
+  - (i) granted a free pardon for the offence to which the relevant record relates; or
+  - (ii) because of having fulfilled the conditions of a conditional pardon, not required to serve a qualifying sentence for the offence to which the relevant record relates.
+
+(3) Despite subsection (1), an offender ceases to have a record of first warning in relation to a stage-2 offence if—
+
+- (a) a court, on an appeal,—
+  - (i) quashes or sets aside the conviction for the offence to which the record relates; or
+  - (ii) quashes or sets aside the sentence imposed for the offence to which the record relates and does not impose a determinate sentence of imprisonment of more than 12 months but not more than 24 months in substitution for it; or
+- (b) a court cancels the sentence imposed for the offence to which the record relates and substitutes a sentence of home detention under [section 80K(4)](#DLM136411); or
+- (c) a court imposes a new sentence under [section 180](../2011/81-criminal-procedure-act-2011.md#DLM3360310) of the Criminal Procedure Act 2011 for the offence to which the record relates and the new sentence is not a determinate sentence of imprisonment of more than 12 months but not more than 24 months; or
+- (d) the offender is—
+  - (i) granted a free pardon for the offence to which the record relates; or
+  - (ii) because of having fulfilled the conditions of a conditional pardon, not required to serve a sentence of imprisonment of more than 12 months for the offence to which the record relates.
+
+(4) If an offender ceases to have a record of subsequent warning in relation to a stage-2 offence because subsection (2)(a)(ii) applies and the court that heard the appeal imposes a determinate sentence of imprisonment of more than 12 months but not more than 24 months in substitution for the quashed or set aside sentence, then—
+
+- (a) that court must order that the record of subsequent warning be replaced by a record of first warning; and
+- (b) the replacement record of first warning is treated as having taken effect on the date on which the record of subsequent warning took effect.
+
+(5) If an offender continues to have 1 (but not more than 1) record of subsequent warning after every record of first warning that the offender had has ceased, then—
+
+- (a) the appropriate court must order that the record of subsequent warning be replaced by a record of first warning; and
+- (b) that replacement record of first warning is treated as having taken effect on the date on which the record of subsequent warning took effect.
+
+(6) If an offender continues to have more than 1 record of subsequent warning after every record of first warning that the offender had has ceased, then—
+
+- (a) the appropriate court must order that each record of subsequent warning that took effect on the earliest date on which the offender had a record of subsequent warning be replaced by a record of first warning; and
+- (b) those replacement records of first warning are treated as having taken effect on that date.
+
+(7) In this section and in [section 86V](#LMS1448087), **appropriate court** means,—
+
+- (a) in the case of an offender who ceases, under subsection (2)(a) or (3)(a), to have a record of first warning or a record of subsequent warning in relation to an offence, the court that heard the appeal:
+- (b) in the case of an offender who ceases, under subsection (2)(b) or (3)(b), to have a record of first warning in relation to an offence, the court that cancelled the sentence and substituted a sentence of home detention:
+- (c) in the case of an offender who ceases, under subsection (2)(c) or (3)(c), to have a record of first warning or a record of subsequent warning in relation to an offence, the court that imposed the new sentence:
+- (d) in the case of an offender who ceases, under subsection (2)(d) or (3)(d), to have a record of first warning or a record of subsequent warning in relation to an offence, the court that first sentenced the offender for the offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 86U: inserted, on 17 June 2025, by [section 7](../2024/54-sentencing-reinstating-three-strikes-amendment-act-2024.md#LMS970172) of the Sentencing (Reinstating Three Strikes) Amendment Act 2024 (2024 No 54).
+
+</details>
+
+<a id="LMS1448087"></a>
+
+#### 86V How cessation of record affects later sentences
+
+(1) This section applies if,—
+
+- (a) under [section 86U](#LMS1448086), an offender ceases to have a record of first warning or a record of subsequent warning or both (the **previous record**); and
+- (b) the offender continues to be subject to a qualifying sentence that was imposed on the offender for a qualifying offence committed when the offender had the previous record (a **later qualifying sentence**).
+
+(2) If the appropriate court is the High Court, the appropriate court must—
+
+- (a) take the actions described in subsection (5) that are applicable to the case; or
+- (b) remit the matter to the court that imposed the later qualifying sentence with a direction to take those actions.
+
+(3) If the appropriate court is not the High Court, the appropriate court must, unless the later qualifying sentence was imposed by a higher court than the appropriate court,—
+
+- (a) take the actions described in subsection (5) that are applicable to the case; or
+- (b) remit the matter to the court that imposed the later qualifying sentence with a direction to take those actions.
+
+(4) If the appropriate court is the District Court and the later qualifying sentence was imposed by a higher court, the High Court must, on the application of the offender, take the actions described in subsection (5) that are applicable to the case.
+
+(5) The actions are as follows:
+
+- (a) if the later qualifying sentence would not have been imposed but for the previous record, the court must set aside the later qualifying sentence and replace it with a sentence that the court would have imposed had the offender not been subject to the previous record:
+- (b) if any order relating to the later qualifying sentence would not have been made but for the previous record, the court must cancel the order and, where appropriate, replace it with an order that the court would have made had the offender not been subject to the previous record:
+- (c) if the court considers it just to make any consequential orders, the court must make those orders.
+
+<details><summary>Amendment history</summary>
+
+- Section 86V: inserted, on 17 June 2025, by [section 7](../2024/54-sentencing-reinstating-three-strikes-amendment-act-2024.md#LMS970172) of the Sentencing (Reinstating Three Strikes) Amendment Act 2024 (2024 No 54).
+
+</details>
+
+<a id="LMS1448088"></a>
+
+#### 86W Appeal against orders relating to imprisonment
+
+For the purposes of [Part 6](../2011/81-criminal-procedure-act-2011.md#DLM3360366) of the Criminal Procedure Act 2011, an order under [section 86O(2)](#LMS1448079), [86P(2)](#LMS1448080), [86R(3)](#LMS1448082), or [86S(2)](#LMS1448083) is a sentence.
+
+<details><summary>Amendment history</summary>
+
+- Section 86W: inserted, on 17 June 2025, by [section 7](../2024/54-sentencing-reinstating-three-strikes-amendment-act-2024.md#LMS970172) of the Sentencing (Reinstating Three Strikes) Amendment Act 2024 (2024 No 54).
+
+</details>
+
+<a id="LMS1448089"></a>
+
+#### 86X Sections 86K to 86T prevail over inconsistent provisions
+
+(1) This section applies to a provision—
+
+- (a) in [sections 86K to 86T](#LMS1448074); and
+- (b) that is inconsistent with another provision in this Act or in the [Parole Act 2002](10-parole-act-2002.md#DLM137631).
+
+(2) The provision prevails over the other provision, to the extent of the inconsistency.
+
+<details><summary>Amendment history</summary>
+
+- Section 86X: inserted, on 17 June 2025, by [section 7](../2024/54-sentencing-reinstating-three-strikes-amendment-act-2024.md#LMS970172) of the Sentencing (Reinstating Three Strikes) Amendment Act 2024 (2024 No 54).
+
+</details>
+
 ### Preventive detention
 
 <a id="DLM136454"></a>
@@ -5029,12 +5523,15 @@ Subsection (4)(b) of this section expires and repeals on the commencement of s 4
 - (a) the minimum period of imprisonment required to reflect the gravity of the offence; or
 - (b) the minimum period of imprisonment required for the purposes of the safety of the community in the light of the offender's age and the risk posed by the offender to that safety at the time of sentencing.
 
+(2A) If a sentence of preventive detention is imposed for a stage-3 offence (as defined in [section 86J](#LMS1448073)), subsections (1) and (2) are subject to [section 86R(6)](#LMS1448082).
+
 (2A) *\[Repealed\]*
 
 (3) For the purposes of [Part 6](../2011/81-criminal-procedure-act-2011.md#DLM3360366) of the Criminal Procedure Act 2011, an order under subsection (1) is a sentence.
 
 <details><summary>Amendment history</summary>
 
+- Section 89(2A): inserted, on 17 June 2025, by [section 8](../2024/54-sentencing-reinstating-three-strikes-amendment-act-2024.md#LMS970173) of the Sentencing (Reinstating Three Strikes) Amendment Act 2024 (2024 No 54).
 - Section 89(2A): repealed, on 16 August 2022, by [section 6](../2022/40-three-strikes-legislation-repeal-act-2022.md#LMS559997) of the Three Strikes Legislation Repeal Act 2022 (2022 No 40).
 - Section 89(3): amended, on 1 July 2013, by [section 7](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058815) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
 
@@ -5393,7 +5890,7 @@ An offender who is subject to a post-imprisonment condition that is a drug or al
 
 (6) *\[Repealed\]*
 
-(7) Subsection (2) is subject to [section 104](#DLM136802).
+(7) Subsection (2) is subject to [sections 86P](#LMS1448080), [86S](#LMS1448083), and [104](#DLM136802).
 
 <details><summary>Amendment history</summary>
 
@@ -5406,6 +5903,7 @@ An offender who is subject to a post-imprisonment condition that is a drug or al
 - Section 103(4): repealed, on 7 July 2004, by [section 12](../2004/68-sentencing-amendment-act-2004.md#DLM304594) of the Sentencing Amendment Act 2004 (2004 No 68).
 - Section 103(5): repealed, on 7 July 2004, by [section 12](../2004/68-sentencing-amendment-act-2004.md#DLM304594) of the Sentencing Amendment Act 2004 (2004 No 68).
 - Section 103(6): repealed, on 7 July 2004, by [section 12](../2004/68-sentencing-amendment-act-2004.md#DLM304594) of the Sentencing Amendment Act 2004 (2004 No 68).
+- Section 103(7): amended, on 17 June 2025, by [section 9](../2024/54-sentencing-reinstating-three-strikes-amendment-act-2024.md#LMS970174) of the Sentencing (Reinstating Three Strikes) Amendment Act 2024 (2024 No 54).
 - Section 103(7): amended, on 1 June 2010, by [section 10(4)](../2010/33-sentencing-and-parole-reform-act-2010.md#DLM1845341) of the Sentencing and Parole Reform Act 2010 (2010 No 33).
 
 </details>
@@ -5414,27 +5912,29 @@ An offender who is subject to a post-imprisonment condition that is a drug or al
 
 #### 104 Imposition of minimum period of imprisonment of 17 years or more
 
-(1) The court must make an order under [section 103](#DLM136499) imposing a minimum period of imprisonment of at least 17 years in the following circumstances, unless it is satisfied that it would be manifestly unjust to do so:
+(1) The court must make an order under [section 103](#DLM136499) imposing a minimum period of imprisonment of at least 17 years if any 1 or more of the circumstances set out in subsection (1A) apply, unless the court is satisfied that it would be manifestly unjust to do so.
 
-- (a) if the murder was committed in an attempt to avoid the detection, prosecution, or conviction of any person for any offence or in any other way to attempt to subvert the course of justice; or
-- (b) if the murder involved calculated or lengthy planning, including making an arrangement under which money or anything of value passes (or is intended to pass) from one person to another; or
-- (c) if the murder involved the unlawful entry into, or unlawful presence in, a dwelling place; or
-- (d) if the murder was committed in the course of another serious offence; or
-- (e) if the murder was committed with a high level of brutality, cruelty, depravity, or callousness; or
-- (ea) if the murder was committed as part of a terrorist act (as defined in [section 5(1)](34-terrorism-suppression-act-2002.md#DLM152702) of the Terrorism Suppression Act 2002); or
-- (f) if the deceased was a constable or a prison officer acting in the course of his or her duty; or
-- (g) if the deceased was particularly vulnerable because of his or her age, health, or because of any other factor; or
-- (h) if the offender has been convicted of 2 or more counts of murder, whether or not arising from the same circumstances; or
-- (i) in any other exceptional circumstances.
+(1A) The circumstances are as follows:
 
-(2) This section does not apply to an offender in respect of whom an order under [section 103(2A)](#DLM136499) is made.
+- (a) the murder was committed in an attempt to avoid the detection, prosecution, or conviction of any person for any offence or in any other way to attempt to subvert the course of justice:
+- (b) the murder involved calculated or lengthy planning, including making an arrangement under which money or anything of value passes (or is intended to pass) from one person to another:
+- (c) the murder involved the unlawful entry into, or unlawful presence in, a dwelling place:
+- (d) the murder was committed in the course of another serious offence:
+- (e) the murder was committed with a high level of brutality, cruelty, depravity, or callousness:
+- (f) the murder was committed as part of a terrorist act (as defined in [section 5(1)](34-terrorism-suppression-act-2002.md#DLM152702) of the Terrorism Suppression Act 2002):
+- (g) the deceased was a constable or a prison officer acting in the course of their duty:
+- (h) the deceased was particularly vulnerable because of their age, health, or any other factor:
+- (i) the offender has been convicted of 2 or more counts of murder, whether or not arising from the same circumstances:
+- (j) any other exceptional circumstances exist.
+
+(2) This section does not apply to an offender in respect of whom an order under [section 86P(2)](#LMS1448080), [86S(2)](#LMS1448083), or [103(2A)](#DLM136499) is made.
 
 <details><summary>Amendment history</summary>
 
-- Section 104(1)(ea): inserted, on 31 October 2003, by [section 4](../2003/109-sentencing-amendment-act-2003.md#DLM220310) of the Sentencing Amendment Act 2003 (2003 No 109).
-- Section 104(1)(f): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 104(1): replaced, on 17 June 2025, by [section 10(1)](../2024/54-sentencing-reinstating-three-strikes-amendment-act-2024.md#LMS970175) of the Sentencing (Reinstating Three Strikes) Amendment Act 2024 (2024 No 54).
+- Section 104(1A): inserted, on 17 June 2025, by [section 10(1)](../2024/54-sentencing-reinstating-three-strikes-amendment-act-2024.md#LMS970175) of the Sentencing (Reinstating Three Strikes) Amendment Act 2024 (2024 No 54).
 - Section 104(2): inserted, on 1 June 2010, by [section 11](../2010/33-sentencing-and-parole-reform-act-2010.md#DLM1845342) of the Sentencing and Parole Reform Act 2010 (2010 No 33).
-- Section 104(2): amended, on 16 August 2022, by [section 9](../2022/40-three-strikes-legislation-repeal-act-2022.md#LMS560002) of the Three Strikes Legislation Repeal Act 2022 (2022 No 40).
+- Section 104(2): amended, on 17 June 2025, by [section 10(2)](../2024/54-sentencing-reinstating-three-strikes-amendment-act-2024.md#LMS970175) of the Sentencing (Reinstating Three Strikes) Amendment Act 2024 (2024 No 54).
 
 </details>
 
@@ -8603,6 +9103,18 @@ In this Part,—
 
 </details>
 
+<a id="LMS1448123"></a>
+
+#### 13AAA Interpretation
+
+In this Part, **stage-2 or stage-3 offence** means a stage-2 offence or a stage-3 offence as those terms were defined in section 86A immediately before that section was repealed, on 16 August 2022, by [section 5](../2022/40-three-strikes-legislation-repeal-act-2022.md#LMS559996) of the Three Strikes Legislation Repeal Act 2022.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 13AAA: inserted, on 17 June 2025, by [section 11(1)](../2024/54-sentencing-reinstating-three-strikes-amendment-act-2024.md#LMS970178) of the Sentencing (Reinstating Three Strikes) Amendment Act 2024 (2024 No 54).
+
+</details>
+
 <a id="LMS737136"></a>
 
 #### 13 Treatment of persons convicted and sentenced before enactment of Three Strikes Legislation Repeal Act 2022
@@ -8698,6 +9210,251 @@ In this Part,—
 - Schedule 1AA clause 17: inserted, on 21 November 2024, by [section 5(a)](../2024/37-sentencing-amendment-act-2024.md#LMS982748) of the Sentencing Amendment Act 2024 (2024 No 37).
 
 </details>
+
+<a id="LMS1448151"></a>
+
+## Part 6 Provisions relating to Sentencing (Reinstating Three Strikes) Amendment Act 2024
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 6: inserted, on 17 June 2025, by [section 11(2)(a)](../2024/54-sentencing-reinstating-three-strikes-amendment-act-2024.md#LMS970178) of the Sentencing (Reinstating Three Strikes) Amendment Act 2024 (2024 No 54).
+
+</details>
+
+<a id="LMS1448142"></a>
+
+#### 18 Interpretation
+
+In this Part,—
+
+**amendment Act** means the [Sentencing (Reinstating Three Strikes) Amendment Act 2024](../2024/54-sentencing-reinstating-three-strikes-amendment-act-2024.md#LMS970113)
+
+**commencement date** means the date on which the amendment Act, other than [sections 21(2)](../2024/54-sentencing-reinstating-three-strikes-amendment-act-2024.md#LMS970194), [23(2)](../2024/54-sentencing-reinstating-three-strikes-amendment-act-2024.md#LMS970196), and [24](../2024/54-sentencing-reinstating-three-strikes-amendment-act-2024.md#LMS970197), comes into force
+
+**current**, for a warning under the old regime, means that the record—
+
+- (a) has not ceased, or been cancelled, under [section 86F](#DLM3023019) of the old regime, when that section was in force; and
+- (b) would not have ceased, or have been cancelled, under that section if it were in force—
+  - (i) on and after 16 August 2022; and
+  - (ii) until the commencement date
+
+**new regime** means [sections 86J to 86X](#LMS1448073) (additional consequences for certain repeated offending), and related legislation, as in force on and after the commencement date
+
+**old regime** means [sections 86A to 86I](#DLM3023002) (additional consequences for repeated serious violent offending), and related legislation, as in force—
+
+- (a) on and after 1 June 2010; and
+- (b) until immediately before 16 August 2022
+
+**reactivated warning** means a warning under the old regime that under [clause 21](#LMS1448146) is taken to be the equivalent warning under the new regime
+
+**warning under the new regime**, in relation to an offender, means a record under the new regime that is—
+
+- (a) a record of first warning (as defined in [section 86J](#LMS1448073) of the new regime); or
+- (b) a record of subsequent warning (as defined in [section 86J](#LMS1448073) of the new regime)
+
+**warning under the old regime**, in relation to an offender, means a record under the old regime that, immediately before the commencement date, is current (as defined in this clause), and is—
+
+- (a) a record of first warning (as defined in [section 86A](#DLM3023002) of the old regime); or
+- (b) a record of final warning (as defined in [section 86A](#DLM3023002) of the old regime).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 18: inserted, on 17 June 2025, by [section 11(2)(a)](../2024/54-sentencing-reinstating-three-strikes-amendment-act-2024.md#LMS970178) of the Sentencing (Reinstating Three Strikes) Amendment Act 2024 (2024 No 54).
+
+</details>
+
+<a id="LMS1448143"></a>
+
+#### 19 Offences affected by amendments
+
+**General rule: new regime applies only to new offences**
+
+(1) The amendments made to this Act by the amendment Act do not apply to any offence committed, whether in whole or in part, before the commencement date.
+
+**Exception: old regime warnings reactivated under new regime**
+
+(2) However, subclause (1) is subject to [clauses 21 to 24](#LMS1448146).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 19: inserted, on 17 June 2025, by [section 11(2)(a)](../2024/54-sentencing-reinstating-three-strikes-amendment-act-2024.md#LMS970178) of the Sentencing (Reinstating Three Strikes) Amendment Act 2024 (2024 No 54).
+
+</details>
+
+<a id="LMS1448144"></a>
+
+#### 20 No entitlement to compensation
+
+A person is not entitled to compensation of any kind on account of any difference between—
+
+- (a) this Act as in force immediately before 16 August 2022; and
+- (b) this Act as in force on the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 20: inserted, on 17 June 2025, by [section 11(2)(a)](../2024/54-sentencing-reinstating-three-strikes-amendment-act-2024.md#LMS970178) of the Sentencing (Reinstating Three Strikes) Amendment Act 2024 (2024 No 54).
+
+</details>
+
+### Warnings under old regime reactivated under new regime
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 17 June 2025, by [section 11(2)(a)](../2024/54-sentencing-reinstating-three-strikes-amendment-act-2024.md#LMS970178) of the Sentencing (Reinstating Three Strikes) Amendment Act 2024 (2024 No 54).
+
+</details>
+
+<a id="LMS1448146"></a>
+
+#### 21 Warning under old regime reactivated unless exception applies
+
+**General rule**
+
+(1) A warning under the old regime is taken to be the equivalent warning under the new regime (*see* [clause 22](#LMS1448148)).
+
+**Exception: for stage-1 offence without qualifying sentence**
+
+(2) Subclause (1) does not apply if the warning under the old regime is for a stage-1 offence for which the sentence imposed is not a qualifying sentence as defined in paragraph (a) of the definition of that term in [section 86J](#LMS1448073) of the new regime.
+
+**Exception: for stage-2 offence without qualifying sentence**
+
+(3) Subclause (1) does not apply if the warning under the old regime is for a stage-2 offence for which the sentence imposed is not a qualifying sentence as defined in paragraph (b) of the definition of that term in [section 86J](#LMS1448073) of the new regime.
+
+**Exception: for stage-2 offence with qualifying sentence for stage-1 offence**
+
+(4) Subclause (3) is subject to the exception in subclause (5).
+
+(5) Subclause (1) does apply to the warning under the old regime (*see also* [clause 22(2) and (3)](#LMS1448148)) if that warning is for a stage-2 offence and the offender has both of the following warnings under the old regime:
+
+- (a) a warning for a stage-1 offence to which subclause (2) applies; and
+- (b) a warning for a stage-2 offence for which the sentence imposed is—
+  - (i) a determinate sentence of imprisonment of more than 12 months; or
+  - (ii) an indeterminate sentence of imprisonment.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 21: inserted, on 17 June 2025, by [section 11(2)(a)](../2024/54-sentencing-reinstating-three-strikes-amendment-act-2024.md#LMS970178) of the Sentencing (Reinstating Three Strikes) Amendment Act 2024 (2024 No 54).
+
+</details>
+
+<a id="LMS1448148"></a>
+
+#### 22 Equivalent warning under new regime
+
+**General rule: for stage-1 offence, or stage-2 offence, with qualifying sentence**
+
+(1) The equivalent warning under the new regime is set out in the following table:
+
+| **Item** | **Warning and sentence under old regime** | **Equivalent under new regime** |
+| --- | --- | --- |
+| 1 | Record of first warning under section 86B(3) of the old regime for a stage-1 offence for which the sentence imposed is a qualifying sentence under paragraph (a) of the definition of that term in [section 86J](#LMS1448073) of the new regime | Record of first warning under [section 86K(4)](#LMS1448074) |
+| 2 | Record of final warning under section 86C(3) or 86E(8) of the old regime for a stage-2 offence for which the sentence imposed is a qualifying sentence under paragraph (b) of the definition of that term in [section 86J](#LMS1448073) of the new regime | Record of subsequent warning under [section 86L(4)](#LMS1448076) |
+
+**Exception: for stage-2 offence with qualifying sentence for stage-1 offence**
+
+(2) Subclause (1) is subject to the exception in subclause (3).
+
+(3) A warning under the old regime that is a record of final warning is taken to be a record of first warning under [section 86K(4)](#LMS1448074) of the new regime if the offender has both of the following warnings under the old regime:
+
+- (a) a record of first warning that is not a reactivated warning under [clause 21(2)](#LMS1448146); and
+- (b) a record of final warning that is a reactivated warning under [clause 21(5)](#LMS1448146).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 22: inserted, on 17 June 2025, by [section 11(2)(a)](../2024/54-sentencing-reinstating-three-strikes-amendment-act-2024.md#LMS970178) of the Sentencing (Reinstating Three Strikes) Amendment Act 2024 (2024 No 54).
+
+</details>
+
+<a id="LMS1448149"></a>
+
+#### 23 How new regime applies to reactivated warning
+
+(1) The new regime applies, with any necessary modifications, to a reactivated warning.
+
+(2) In particular, the following sections of the new regime apply, with any necessary modifications, to a reactivated warning:
+
+- (a) [section 86U](#LMS1448086) (continuing effect of warnings); and
+- (b) [section 86V](#LMS1448087) (how cessation of record affects later sentences).
+
+(3) Subclause (2) does not limit the generality of subclause (1).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 23: inserted, on 17 June 2025, by [section 11(2)(a)](../2024/54-sentencing-reinstating-three-strikes-amendment-act-2024.md#LMS970178) of the Sentencing (Reinstating Three Strikes) Amendment Act 2024 (2024 No 54).
+
+</details>
+
+<a id="LMS1448150"></a>
+
+#### 24 Differences in giving or recording of warnings
+
+[Clauses 21 to 23](#LMS1448146) apply regardless of any difference—
+
+- (a) between the old regime and the new regime; and
+- (b) related to the giving or recording of warnings.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 24: inserted, on 17 June 2025, by [section 11(2)(a)](../2024/54-sentencing-reinstating-three-strikes-amendment-act-2024.md#LMS970178) of the Sentencing (Reinstating Three Strikes) Amendment Act 2024 (2024 No 54).
+
+</details>
+
+<a id="LMS1448163"></a>
+
+## Schedule 1AB Qualifying offences
+
+[s 86J](#LMS1448073)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AB: inserted, on 17 June 2025, by [section 12](../2024/54-sentencing-reinstating-three-strikes-amendment-act-2024.md#LMS970179) of the Sentencing (Reinstating Three Strikes) Amendment Act 2024 (2024 No 54).
+
+</details>
+
+| **Provision of Crimes Act 1961** | **Subject matter** |
+| --- | --- |
+| [s 128B](../1961/43-crimes-act-1961.md#DLM329064) | Sexual violation |
+| [s 129(1)](../1961/43-crimes-act-1961.md#DLM329070) | Attempted sexual violation |
+| [s 129(2)](../1961/43-crimes-act-1961.md#DLM329070) | Assault with intent to commit sexual violation |
+| [s 129A(1)](../1961/43-crimes-act-1961.md#DLM329075) | Sexual connection with consent induced by threat |
+| [s 131(1)](../1961/43-crimes-act-1961.md#DLM329085) | Sexual connection with dependent family member under 18 years |
+| [s 131(2)](../1961/43-crimes-act-1961.md#DLM329085) | Attempted sexual connection with dependent family member under 18 years |
+| [s 132(1)](../1961/43-crimes-act-1961.md#DLM329203) | Sexual connection with child |
+| [s 132(2)](../1961/43-crimes-act-1961.md#DLM329203) | Attempted sexual connection with child |
+| [s 132(3)](../1961/43-crimes-act-1961.md#DLM329203) | Indecent act on child |
+| [s 134(1)](../1961/43-crimes-act-1961.md#DLM329212) | Sexual connection with young person |
+| [s 134(2)](../1961/43-crimes-act-1961.md#DLM329212) | Attempted sexual connection with young person |
+| [s 134(3)](../1961/43-crimes-act-1961.md#DLM329212) | Indecent act on young person |
+| [s 135](../1961/43-crimes-act-1961.md#DLM329219) | Indecent assault |
+| [s 138(1)](../1961/43-crimes-act-1961.md#DLM329227) | Exploitative sexual connection with person with significant impairment |
+| [s 138(2)](../1961/43-crimes-act-1961.md#DLM329227) | Attempted exploitative sexual connection with person with significant impairment |
+| [s 142A](../1961/43-crimes-act-1961.md#DLM329256) | Compelling indecent act with animal |
+| [s 144A](../1961/43-crimes-act-1961.md#DLM329264) | Sexual conduct with children and young people outside New Zealand |
+| [s 172](../1961/43-crimes-act-1961.md#DLM329320) | Murder |
+| [s 173](../1961/43-crimes-act-1961.md#DLM329322) | Attempted murder |
+| [s 174](../1961/43-crimes-act-1961.md#DLM329325) | Counselling or attempting to procure murder |
+| [s 175](../1961/43-crimes-act-1961.md#DLM329326) | Conspiracy to murder |
+| [s 177](../1961/43-crimes-act-1961.md#DLM329329) | Manslaughter |
+| [s 188(1)](../1961/43-crimes-act-1961.md#DLM329371) | Wounding with intent to cause grievous bodily harm |
+| [s 188(2)](../1961/43-crimes-act-1961.md#DLM329371) | Wounding with intent to injure |
+| [s 189(1)](../1961/43-crimes-act-1961.md#DLM329374) | Injuring with intent to cause grievous bodily harm |
+| [s 189A](../1961/43-crimes-act-1961.md#LMS138999) | Strangulation or suffocation |
+| [s 191(1)](../1961/43-crimes-act-1961.md#DLM329378) | Aggravated wounding |
+| [s 191(2)](../1961/43-crimes-act-1961.md#DLM329378) | Aggravated injury |
+| [s 198(1)](../1961/43-crimes-act-1961.md#DLM329389) | Discharging firearm or doing dangerous act with intent to do grievous bodily harm |
+| [s 198(2)](../1961/43-crimes-act-1961.md#DLM329389) | Discharging firearm or doing dangerous act with intent to injure |
+| [s 198A(1)](../1961/43-crimes-act-1961.md#DLM329392) | Using firearm against law enforcement officer, etc |
+| [s 198A(2)](../1961/43-crimes-act-1961.md#DLM329392) | Using firearm with intent to resist arrest or detention |
+| [s 198B](../1961/43-crimes-act-1961.md#DLM329394) | Commission of crime with firearm |
+| [s 200(1)](../1961/43-crimes-act-1961.md#DLM329701) | Poisoning with intent to cause grievous bodily harm |
+| [s 201](../1961/43-crimes-act-1961.md#DLM329704) | Infecting with disease |
+| [s 208](../1961/43-crimes-act-1961.md#DLM329771) | Abduction for purposes of marriage or civil union or sexual connection |
+| [s 209](../1961/43-crimes-act-1961.md#DLM329775) | Kidnapping |
+| [s 232(1)](../1961/43-crimes-act-1961.md#DLM330245) | Aggravated burglary |
+| [s 234](../1961/43-crimes-act-1961.md#DLM330250) | Robbery |
+| [s 235](../1961/43-crimes-act-1961.md#DLM330254) | Aggravated robbery |
+| [s 236(1)](../1961/43-crimes-act-1961.md#DLM330259) | Causing grievous bodily harm with intent to rob, or assault with intent to rob in specified circumstances |
+| [s 236(2)](../1961/43-crimes-act-1961.md#DLM330259) | Assault with intent to rob |
 
 <a id="DLM137269"></a>
 
@@ -9217,6 +9974,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Sentencing (Reinstating Three Strikes) Amendment Act 2024 (2024 No 54): [Part 1](../2024/54-sentencing-reinstating-three-strikes-amendment-act-2024.md#LMS970180)
 
 [Sentencing Amendment Act 2024](../2024/37-sentencing-amendment-act-2024.md#LMS982741) (2024 No 37)
 
