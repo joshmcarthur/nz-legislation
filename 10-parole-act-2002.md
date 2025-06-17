@@ -9,9 +9,9 @@ assent: "2002-05-05"
 
 # Parole Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/10-parole-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/10-parole-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/10-parole-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/10/en/2024-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/10-parole-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/10-parole-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/10-parole-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/10/en/2025-06-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 December 2024
+**Version as at:** 17 June 2025
 
 **Assent:** 5 May 2002
 
@@ -1004,6 +1004,13 @@ For the purposes of [section 15](#DLM138471), a **programme** means any of the f
 
 (4) Despite anything in this section, an offender who is subject only to 1 or more short-term sentences does not have a parole eligibility date (unless the short-term sentences are cumulative and form a long-term notional single sentence, in which case subsection (1) applies to the notional single sentence and the offender will have a parole eligibility date under that subsection).
 
+(4A) An offender (**offender A**) who is subject to a sentence (**sentence A**) that he or she is required, by an order made under [section 86O(2)](9-sentencing-act-2002.md#LMS1448079) or [86R(3)](9-sentencing-act-2002.md#LMS1448082) of the Sentencing Act 2002, to serve without parole—
+
+- (a) does not have a parole eligibility date in respect of sentence A; and
+- (b) may not be released on parole in respect of sentence A.
+
+(4B) If offender A is also subject to 1 or more other sentences in respect of which no order under [section 86O(2)](9-sentencing-act-2002.md#LMS1448079) or [86R(3)](9-sentencing-act-2002.md#LMS1448082) of the Sentencing Act 2002 has been made, the full term of sentence A must be treated as the non-parole period of sentence A for the purpose of determining the parole eligibility date (if any) of each of those other sentences.
+
 (5) If an offender is required, by an order made under [section 103(2A)](9-sentencing-act-2002.md#DLM136499) of the Sentencing Act 2002, to serve a sentence of imprisonment for life without parole, the offender may not be released on parole.
 
 (5) *\[Repealed\]*
@@ -1018,6 +1025,8 @@ For the purposes of [section 15](#DLM138471), a **programme** means any of the f
 
 <details><summary>Amendment history</summary>
 
+- Section 20(4A): inserted, on 17 June 2025, by [section 21(1)](../2024/54-sentencing-reinstating-three-strikes-amendment-act-2024.md#LMS970194) of the Sentencing (Reinstating Three Strikes) Amendment Act 2024 (2024 No 54).
+- Section 20(4B): inserted, on 17 June 2025, by [section 21(1)](../2024/54-sentencing-reinstating-three-strikes-amendment-act-2024.md#LMS970194) of the Sentencing (Reinstating Three Strikes) Amendment Act 2024 (2024 No 54).
 - Section 20(5): inserted, on 18 December 2024, by [section 21(2)](../2024/54-sentencing-reinstating-three-strikes-amendment-act-2024.md#LMS970194) of the Sentencing (Reinstating Three Strikes) Amendment Act 2024 (2024 No 54).
 - Section 20(5): repealed, on 16 August 2022, by [section 18](../2022/40-three-strikes-legislation-repeal-act-2022.md#LMS560016) of the Three Strikes Legislation Repeal Act 2022 (2022 No 40).
 - Section 20(6): repealed, on 16 August 2022, by [section 18](../2022/40-three-strikes-legislation-repeal-act-2022.md#LMS560016) of the Three Strikes Legislation Repeal Act 2022 (2022 No 40).
@@ -1110,7 +1119,7 @@ An offender who is unlawfully at large on the date on which he or she is due to 
 (5) Despite subsection (4), the Board may not consider under this section an offender who is subject to any of the following orders:
 
 - (a) an order made under [section 80](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) or [section 105](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985:
-- (b) an order made under [section 86](9-sentencing-act-2002.md#DLM136450), [section 89](9-sentencing-act-2002.md#DLM136461), or [section 103](9-sentencing-act-2002.md#DLM136499) of the Sentencing Act 2002:
+- (b) an order made under [section 86](9-sentencing-act-2002.md#DLM136450), [86O(2)](9-sentencing-act-2002.md#LMS1448079), [86P(2)](9-sentencing-act-2002.md#LMS1448080), [86R(3)](9-sentencing-act-2002.md#LMS1448082), [86S(2)](9-sentencing-act-2002.md#LMS1448083), [89](9-sentencing-act-2002.md#DLM136461), or [103](9-sentencing-act-2002.md#DLM136499) of the Sentencing Act 2002:
 - (c) an order made under [section 107](#DLM139395).
 
 (6) The Board may direct the release on parole of an offender considered under this section if—
@@ -1121,6 +1130,12 @@ An offender who is unlawfully at large on the date on which he or she is due to 
 (7) An offender released on parole under this section is to be treated for all purposes as an offender released on parole under [section 28(1)](#DLM138496).
 
 1985 No 120 [ss 97(5)–(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md), [100(5)–(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 25(5)(b): amended, on 17 June 2025, by [section 22](../2024/54-sentencing-reinstating-three-strikes-amendment-act-2024.md#LMS970195) of the Sentencing (Reinstating Three Strikes) Amendment Act 2024 (2024 No 54).
+
+</details>
 
 <a id="DLM138492"></a>
 
@@ -2987,7 +3002,7 @@ The sentence expiry date of a pre-cd sentence is the date, determined under [Par
 
 (1) The non-parole period of a long-term determinate sentence is one-third of the length of the sentence, unless the sentence is one to which subsection (2) or subsection (4) applies.
 
-(2) The non-parole period of a sentence in respect of which the court has imposed a minimum term of imprisonment (whether under [section 86](9-sentencing-act-2002.md#DLM136450), [89](9-sentencing-act-2002.md#DLM136461), or [103](9-sentencing-act-2002.md#DLM136499) of the Sentencing Act 2002) is the minimum term imposed.
+(2) The non-parole period of a sentence in respect of which the court has imposed a minimum term of imprisonment (whether under [section 86](9-sentencing-act-2002.md#DLM136450), [86P(2)](9-sentencing-act-2002.md#LMS1448080), [86S(2)](9-sentencing-act-2002.md#LMS1448083), [89](9-sentencing-act-2002.md#DLM136461), or [103](9-sentencing-act-2002.md#DLM136499) of the Sentencing Act 2002) is the minimum term imposed.
 
 (3) The non-parole period of a sentence of imprisonment for life is 10 years, unless the court—
 
@@ -3008,16 +3023,19 @@ The sentence expiry date of a pre-cd sentence is the date, determined under [Par
 
 - (a) every short-term sentence (being a sentence imposed after the commencement date) within the notional single sentence must be treated as if it had a non-parole period of one-third of its length; and
 - (ab) *\[Repealed\]*
+- (ab) every sentence in respect of which an order under [section 86O(2)](9-sentencing-act-2002.md#LMS1448079) or [86R(3)](9-sentencing-act-2002.md#LMS1448082) of the Sentencing Act 2002 has been made must be treated as if it had a non-parole period equal to its full term; and
 - (b) every long-term pre-cd sentence under which the offender is eligible for parole must be treated as if it had a non-parole period of the period represented by the time between the commencement of the sentence and the close of the date on which the offender is eligible to be released on parole from that sentence under [section 89](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985; and
 - (c) every pre-cd sentence under which the offender is not eligible for parole (including every short-term pre-cd sentence) must be treated as if it had a non-parole period of the period represented by the time between the commencement date of the sentence and the close of the date on which the offender must be released from that sentence (the sentence's final release date) under [section 90](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985.
 
 <details><summary>Amendment history</summary>
 
+- Section 84(2): amended, on 17 June 2025, by [section 23(1)](../2024/54-sentencing-reinstating-three-strikes-amendment-act-2024.md#LMS970196) of the Sentencing (Reinstating Three Strikes) Amendment Act 2024 (2024 No 54).
 - Section 84(2): amended, on 16 August 2022, by [section 19(1)](../2022/40-three-strikes-legislation-repeal-act-2022.md#LMS560017) of the Three Strikes Legislation Repeal Act 2022 (2022 No 40).
 - Section 84(3): replaced, on 18 December 2024, by [section 23(2)](../2024/54-sentencing-reinstating-three-strikes-amendment-act-2024.md#LMS970196) of the Sentencing (Reinstating Three Strikes) Amendment Act 2024 (2024 No 54).
 - Section 84(3A): inserted, on 18 December 2024, by [section 23(2)](../2024/54-sentencing-reinstating-three-strikes-amendment-act-2024.md#LMS970196) of the Sentencing (Reinstating Three Strikes) Amendment Act 2024 (2024 No 54).
 - Section 84(3A): repealed, on 16 August 2022, by [section 19(3)](../2022/40-three-strikes-legislation-repeal-act-2022.md#LMS560017) of the Three Strikes Legislation Repeal Act 2022 (2022 No 40).
 - Section 84(5)(ab): repealed, on 16 August 2022, by [section 19(3)](../2022/40-three-strikes-legislation-repeal-act-2022.md#LMS560017) of the Three Strikes Legislation Repeal Act 2022 (2022 No 40).
+- Section 84(5)(ab): inserted, on 17 June 2025, by [section 23(3)](../2024/54-sentencing-reinstating-three-strikes-amendment-act-2024.md#LMS970196) of the Sentencing (Reinstating Three Strikes) Amendment Act 2024 (2024 No 54).
 
 </details>
 
