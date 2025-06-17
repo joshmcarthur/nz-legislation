@@ -10,9 +10,9 @@ gazetted: "2021-08-10"
 
 # Smokefree Environments and Regulated Products Regulations 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/204-smokefree-environments-and-regulated-products-regulations-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/204-smokefree-environments-and-regulated-products-regulations-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/204-smokefree-environments-and-regulated-products-regulations-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/204/en/2024-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/204-smokefree-environments-and-regulated-products-regulations-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/204-smokefree-environments-and-regulated-products-regulations-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/204-smokefree-environments-and-regulated-products-regulations-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/204/en/2025-06-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 December 2024
+**Version as at:** 17 June 2025
 
 Patsy Reddy, Governor-General
 
@@ -124,11 +124,7 @@ In these regulations, unless the context otherwise requires,—
 
 **reserved area** means, in relation to a surface of a package, an area no less than 32% of the total area of that surface, calculated when the package is closed
 
-**reusable vaping device** means a vaping device other than a single-use vaping device
-
 **sides**, in relation to a pack of cigarettes, means the surfaces of the pack, except the front and back faces, that are vertical when it is held so that the axis of the cigarettes within it is vertical
-
-**single-use vaping device** means a vaping device that is pre-filled with a vaping substance or heated tobacco product and that is not designed to be refilled once used
 
 **smokeless tobacco package** means a tobacco package containing a smokeless tobacco product or smokeless tobacco products
 
@@ -160,8 +156,8 @@ In these regulations, unless the context otherwise requires,—
 - Regulation 3 **NZBN**: inserted, on 21 September 2023, by [regulation 4](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878850) of the Smokefree Environments and Regulated Products Amendment Regulations 2023 (SL 2023/201).
 - Regulation 3 **refilling**: inserted, on 21 September 2023, by [regulation 4](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878850) of the Smokefree Environments and Regulated Products Amendment Regulations 2023 (SL 2023/201).
 - Regulation 3 **removable battery**: inserted, on 21 September 2023, by [regulation 4](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878850) of the Smokefree Environments and Regulated Products Amendment Regulations 2023 (SL 2023/201).
-- Regulation 3 **reusable vaping device**: inserted, on 21 September 2023, by [regulation 4](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878850) of the Smokefree Environments and Regulated Products Amendment Regulations 2023 (SL 2023/201).
-- Regulation 3 **single-use vaping device**: inserted, on 21 September 2023, by [regulation 4](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878850) of the Smokefree Environments and Regulated Products Amendment Regulations 2023 (SL 2023/201).
+- Regulation 3 **reusable vaping device**: revoked, on 17 June 2025, by [section 28](../../../act/public/2024/53-smokefree-environments-and-regulated-products-amendment-act-no-2-2024.md#LMS986740) of the Smokefree Environments and Regulated Products Amendment Act (No 2) 2024 (2024 No 53).
+- Regulation 3 **single-use vaping device**: revoked, on 17 June 2025, by [section 28](../../../act/public/2024/53-smokefree-environments-and-regulated-products-amendment-act-no-2-2024.md#LMS986740) of the Smokefree Environments and Regulated Products Amendment Act (No 2) 2024 (2024 No 53).
 
 </details>
 
@@ -1069,9 +1065,9 @@ LI 2017/123 [r 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 <a id="LMS525126"></a>
 
-#### 57 How information about tobacco products offered for Internet sale must be provided
+#### 57 How information about regulated products offered for Internet sale must be provided
 
-(1) This regulation applies to information that a person who offers tobacco products for Internet sale may, for the purpose of the exemption in [section 25(4)](../../../act/public/1990/108-smoke-free-environments-act-1990.md#LMS428438) of the Act, allow to be visible on their Internet site in response to a product request.
+(1) This regulation applies to information that a person who offers regulated products for Internet sale may, for the purpose of the exemption in [section 25(4)](../../../act/public/1990/108-smoke-free-environments-act-1990.md#LMS428438) of the Act, allow to be visible on their Internet site in response to a product request.
 
 (2) The information, which is limited by [section 25(4)(b)](../../../act/public/1990/108-smoke-free-environments-act-1990.md#LMS428438) of the Act, must—
 
@@ -1082,10 +1078,10 @@ LI 2017/123 [r 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (4) The information must be—
 
-- (a) limited to the brand of tobacco product, the variant, the amount or quantity or size, and the price; and
+- (a) limited to the brand of regulated product, the variant name, the amount or quantity or size, and the price; and
 - (b) in the form of printed or handwritten black lettering that is not larger than Helvetica typeface 16 pt.
 
-(5) At the top and bottom of each page containing the product and price information, there must be a health warning—
+(5) If the Internet site contains information about tobacco products, at the top and bottom of each page containing the product and price information, there must be a health warning—
 
 - (a) that says—
 
@@ -1096,11 +1092,21 @@ LI 2017/123 [r 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (b) the first line of which must not be smaller than Helvetica typeface 70 pt:
 - (c) the second line of which must not be smaller than Helvetica typeface 40 pt.
 
-(6) At the bottom of each page, below the health warning, there must be the following information, which must not be smaller than Helvetica typeface 22 pt:
+(6) If the Internet site contains information about tobacco products, at the bottom of each page, below the health warning, there must be the following information, which must not be smaller than Helvetica typeface 22 pt:
 
 “No sales to persons under the age of 18”.
 
 LI 2017/123 [r 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/123-smoke-free-environments-regulations-2017.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 57 heading: amended, on 17 June 2025, by [section 29(1)](../../../act/public/2024/53-smokefree-environments-and-regulated-products-amendment-act-no-2-2024.md#LMS986741) of the Smokefree Environments and Regulated Products Amendment Act (No 2) 2024 (2024 No 53).
+- Regulation 57(1): amended, on 17 June 2025, by [section 29(2)](../../../act/public/2024/53-smokefree-environments-and-regulated-products-amendment-act-no-2-2024.md#LMS986741) of the Smokefree Environments and Regulated Products Amendment Act (No 2) 2024 (2024 No 53).
+- Regulation 57(4)(a): amended, on 17 June 2025, by [section 29(3)](../../../act/public/2024/53-smokefree-environments-and-regulated-products-amendment-act-no-2-2024.md#LMS986741) of the Smokefree Environments and Regulated Products Amendment Act (No 2) 2024 (2024 No 53).
+- Regulation 57(5): amended, on 17 June 2025, by [section 29(4)](../../../act/public/2024/53-smokefree-environments-and-regulated-products-amendment-act-no-2-2024.md#LMS986741) of the Smokefree Environments and Regulated Products Amendment Act (No 2) 2024 (2024 No 53).
+- Regulation 57(6): amended, on 17 June 2025, by [section 29(5)](../../../act/public/2024/53-smokefree-environments-and-regulated-products-amendment-act-no-2-2024.md#LMS986741) of the Smokefree Environments and Regulated Products Amendment Act (No 2) 2024 (2024 No 53).
+
+</details>
 
 <a id="LMS525127"></a>
 
@@ -2529,7 +2535,7 @@ In this Part, unless the context otherwise requires,—
   - (h) for substances containing more than 3% alcohol, the words “contains alcohol”:
   - (i) for substances containing nicotine, nicotine concentration in mg/mL:
   - (j) for substances not containing nicotine, the words “non-nicotine” or “zero nicotine”.
-- (1A) Clause 1 applies to a single-use vaping device if the device is also the container, except for the requirement in clause 1(a) that a label of vaping substances contains safety of use instructions in relation to refilling.
+- (1A) *\[Revoked\]*
 
 <a id="LMS525247"></a>
 
@@ -2639,7 +2645,7 @@ In this Part, unless the context otherwise requires,—
 
 ##### Nicotine
 
-- (14) For a vaping substance that contains nicotine only in salt form and is intended for use in a reusable vaping device, the concentration of nicotine must not exceed 28.5 mg/mL.
+- (14) For a vaping substance that contains nicotine only in salt form, the concentration of nicotine must not exceed 28.5 mg/mL.
 - (15) For all other vaping substances, the concentration of nicotine must not exceed 20 mg/mL.
 - (16) The total nicotine content in a container of vaping substance sold at retail must not exceed 1,800 mg, whether it is present as free-base nicotine or nicotine salts.
 
@@ -2656,8 +2662,9 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Schedule 5 clause 1A: inserted, on 21 September 2023, by [regulation 16(1)](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878891) of the Smokefree Environments and Regulated Products Amendment Regulations 2023 (SL 2023/201).
+- Schedule 5 clause 1A: revoked, on 17 June 2025, by [section 31(1)](../../../act/public/2024/53-smokefree-environments-and-regulated-products-amendment-act-no-2-2024.md#LMS986743) of the Smokefree Environments and Regulated Products Amendment Act (No 2) 2024 (2024 No 53).
 - Schedule 5 clause 14: replaced, on 21 September 2023, by [regulation 16(2)](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878891) of the Smokefree Environments and Regulated Products Amendment Regulations 2023 (SL 2023/201).
+- Schedule 5 clause 14: amended, on 17 June 2025, by [section 31(2)](../../../act/public/2024/53-smokefree-environments-and-regulated-products-amendment-act-no-2-2024.md#LMS986743) of the Smokefree Environments and Regulated Products Amendment Act (No 2) 2024 (2024 No 53).
 - Schedule 5 clause 15: replaced, on 21 September 2023, by [regulation 16(2)](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878891) of the Smokefree Environments and Regulated Products Amendment Regulations 2023 (SL 2023/201).
 
 </details>
@@ -2669,6 +2676,7 @@ In this Part, unless the context otherwise requires,—
 - (19A) A vaping device must have—
   - (a) a child safety mechanism to prevent the vaping device from being activated or accidentally operated by a child; and
   - (b) a removable battery.
+- (19B) A child safety mechanism must not be able to be overridden or deactivated by a user.
 - (20) A vaping device must—
   - (a) be safe and fit for purpose under normal use and conditions; and
   - (b) comply with all relevant New Zealand legislation, including the [Electricity (Safety) Regulations 2010](../2010/36-electricity-safety-regulations-2010.md#DLM2763500).
@@ -2680,7 +2688,7 @@ In this Part, unless the context otherwise requires,—
   - (b) being discharged faster than the battery can sustain safely.
 - (23) A vaping device with an on-board charger must have circuitry to monitor the battery voltage and charging current, and limit these to safe levels. If multiple battery cells are in series, the cells must be monitored individually.
 - (24) A vaping device must be able to deliver a dose of nicotine at consistent levels under normal conditions of use.
-- (24A) A single-use vaping device must display overall nicotine strength on its product label in mg/mL.
+- (24A) *\[Revoked\]*
 - (25) A vaping device must have a serial or batch number that allows the device to be traced to the time and place of its manufacture.
 - (26) If a vaping device uses a wick that is silica-based,—
   - (a) its emissions must be examined to ensure that needles or other dangerous small particles are not being generated; and
@@ -2689,7 +2697,8 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Schedule 5 clause 19A: inserted, on 21 September 2023, by [regulation 16(3)](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878891) of the Smokefree Environments and Regulated Products Amendment Regulations 2023 (SL 2023/201).
-- Schedule 5 clause 24A: inserted, on 21 September 2023, by [regulation 16(4)](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878891) of the Smokefree Environments and Regulated Products Amendment Regulations 2023 (SL 2023/201).
+- Schedule 5 clause 19B: inserted, on 17 June 2025, by [section 31(3)](../../../act/public/2024/53-smokefree-environments-and-regulated-products-amendment-act-no-2-2024.md#LMS986743) of the Smokefree Environments and Regulated Products Amendment Act (No 2) 2024 (2024 No 53).
+- Schedule 5 clause 24A: revoked, on 17 June 2025, by [section 31(4)](../../../act/public/2024/53-smokefree-environments-and-regulated-products-amendment-act-no-2-2024.md#LMS986743) of the Smokefree Environments and Regulated Products Amendment Act (No 2) 2024 (2024 No 53).
 - Schedule 5 clause 25: amended, on 21 September 2023, by [regulation 16(5)](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878891) of the Smokefree Environments and Regulated Products Amendment Regulations 2023 (SL 2023/201).
 
 </details>
