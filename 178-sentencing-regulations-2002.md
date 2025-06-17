@@ -10,9 +10,9 @@ gazetted: "2002-06-20"
 
 # Sentencing Regulations 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/178/en/2022-08-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/178/en/2025-06-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 August 2022
+**Version as at:** 17 June 2025
 
 Silvia Cartwright, Governor-General
 
@@ -122,9 +122,9 @@ In these regulations, unless the context otherwise requires, **Act** means the [
 
 (1) A reference in these regulations to a numbered form is a reference to that form as set out in the [Schedule](#DLM131783).
 
-(2) [Forms 1 to 9](#DLM131784), [11](#DLM1116503), [11AA](#DLM3075512), [11A](#DLM2606132), [11B](#DLM2606133), [12](#DLM1116505), and [12F](#DLM3192229), or forms to the same effect, may be used in respect of the matters under the Act to which those forms relate.
+(2) [Forms 1 to 9](#DLM131784), [11](#DLM1116503), [11AA](#DLM3075512), [11A](#DLM2606132), [11B](#DLM2606133), [12](#DLM1116505), [12F to 12J](#DLM3192229), and [12L](#LMS1449443), or forms to the same effect, may be used in respect of the matters under the Act to which those forms relate.
 
-(3) [Forms 10](#DLM1116501), [12A](#DLM2606143), [12AB](#DLM4657717), and [13 to 27](#DLM2605605), or forms to the same effect, must be used in respect of the matters under the Act to which those forms relate.
+(3) [Forms 10](#DLM1116501), [12A](#DLM2606143), [12AB](#DLM4657717), [12K](#LMS1449442), and [13 to 27](#DLM2605605), or forms to the same effect, must be used in respect of the matters under the Act to which those forms relate.
 
 (4) A form specified in subclause (2) or (3) is used in accordance with that subclause even if the form is used with either or both of the following, so long as the form is not misleading:
 
@@ -135,9 +135,9 @@ In these regulations, unless the context otherwise requires, **Act** means the [
 
 - Regulation 5: substituted, on 1 December 2009, by [regulation 4](../2009/315-sentencing-instrument-forfeiture-orders-amendment-regulations-2009.md#DLM2438747) of the Sentencing (Instrument Forfeiture Orders) Amendment Regulations 2009 (SR 2009/315).
 - Regulation 5(2): substituted, on 1 July 2010, by [regulation 4](../2010/123-sentencing-amendment-regulations-2010.md#DLM2997624) of the Sentencing Amendment Regulations 2010 (SR 2010/123).
-- Regulation 5(2): amended, on 16 August 2022, by [section 33](../../../act/public/2022/40-three-strikes-legislation-repeal-act-2022.md#LMS687142) of the Three Strikes Legislation Repeal Act 2022 (2022 No 40).
-- Regulation 5(2): amended, on 26 August 2010, by [regulation 4](../2010/207-sentencing-amendment-regulations-no-2-2010.md#DLM3124965) of the Sentencing Amendment Regulations (No 2) 2010 (SR 2010/207).
+- Regulation 5(2): amended, on 17 June 2025, by [regulation 4(1)](../2025/79-sentencing-reinstating-three-strikes-amendment-regulations-2025.md#LMS1025486) of the Sentencing (Reinstating Three Strikes) Amendment Regulations 2025 (SL 2025/79).
 - Regulation 5(3): substituted, on 1 July 2010, by [regulation 4](../2010/123-sentencing-amendment-regulations-2010.md#DLM2997624) of the Sentencing Amendment Regulations 2010 (SR 2010/123).
+- Regulation 5(3): amended, on 17 June 2025, by [regulation 4(2)](../2025/79-sentencing-reinstating-three-strikes-amendment-regulations-2025.md#LMS1025486) of the Sentencing (Reinstating Three Strikes) Amendment Regulations 2025 (SL 2025/79).
 - Regulation 5(3): amended, on 1 August 2012, by [regulation 7](../2012/132-sentencing-amendment-regulations-2012.md#DLM4508831) of the Sentencing Amendment Regulations 2012 (SR 2012/132).
 
 </details>
@@ -603,13 +603,13 @@ Under [section 80C](../../../act/public/2002/9-sentencing-act-2002.md#DLM136403)
 
 ### 7 Order for minimum period of imprisonment within determinate sentence or sentence of imprisonment for life
 
-[Sections 86](../../../act/public/2002/9-sentencing-act-2002.md#DLM136450) and [103](../../../act/public/2002/9-sentencing-act-2002.md#DLM136499), Sentencing Act 2002
+[Sections 86](../../../act/public/2002/9-sentencing-act-2002.md#DLM136450), [86P(2)](../../../act/public/2002/9-sentencing-act-2002.md#LMS1448080), [86S(2)](../../../act/public/2002/9-sentencing-act-2002.md#LMS1448083), and [103](../../../act/public/2002/9-sentencing-act-2002.md#DLM136499), Sentencing Act 2002
 
 *Complete this form and attach it to [form 9](#DLM132900) (warrant of commitment).*
 
 ###### **To** every constable and to the Manager of the prison at \[*place*\]
 
-- (1) \[*Full name, address, occupation*\] (the offender) was, on \[*date*\], convicted of \[*offence*\] by the \[*specify*\] Court at \[*place*\] and was this day/on \[*date*\]\* sentenced to imprisonment for a term of \[*specify period*\]/imprisonment for life\*.
+- (1) \[*Full name, address, occupation*\] (the **offender**) was, on \[*date*\], convicted of \[*offence*\] by the \[*specify*\] Court at \[*place*\] and on \[*date*\] was sentenced to imprisonment for a term of \[*specify period*\]/imprisonment for life\*.
 
   |  |
   | --- |
@@ -617,22 +617,30 @@ Under [section 80C](../../../act/public/2002/9-sentencing-act-2002.md#DLM136403)
 
 - (2) *For this paragraph select the statement that applies.*
 
-  [Section 86(2)](../../../act/public/2002/9-sentencing-act-2002.md#DLM136450) of the Sentencing Act 2002 applies to the offender as I am satisfied that the period of imprisonment otherwise applicable to the offender's determinate sentence under [section 84(1)](../../../act/public/2002/10-parole-act-2002.md#DLM139336) of the Parole Act 2002 is insufficient for all or any of the following purposes:
+**Statement A**
 
+- [Section 86(2)](../../../act/public/2002/9-sentencing-act-2002.md#DLM136450) of the Sentencing Act 2002 applies to the offender as I am satisfied that the period of imprisonment otherwise applicable to the offender's determinate sentence under [section 84(1)](../../../act/public/2002/10-parole-act-2002.md#DLM139336) of the Parole Act 2002 is insufficient for all or any of the following purposes:
   - holding the offender accountable for the harm done to the victim and the community by the offending:
   - denouncing the conduct in which the offender was involved:
   - deterring the offender or other persons from committing the same or a similar offence:
   - protecting the community from the offender.
 
-  **or**
+**Statement B**
 
-  [Section 103(1)(a)(i)](../../../act/public/2002/9-sentencing-act-2002.md#DLM136499) of the Sentencing Act 2002 applies to the offender, and I consider that the minimum term of imprisonment specified below is necessary to satisfy all or any of the following purposes:
+- I am satisfied that [section 86P(2)](../../../act/public/2002/9-sentencing-act-2002.md#LMS1448080)/[86S(2)](../../../act/public/2002/9-sentencing-act-2002.md#LMS1448083)\* of the Sentencing Act 2002 applies to the offender.
 
+  |  |
+  | --- |
+  | \*Select one. |
+
+**Statement C**
+
+- [Section 103(1)(a)](../../../act/public/2002/9-sentencing-act-2002.md#DLM136499) of the Sentencing Act 2002 applies to the offender, and I consider that the minimum term of imprisonment specified below is necessary to satisfy all or any of the following purposes:
   - holding the offender accountable for the harm done to the victim and the community by the offending:
   - denouncing the conduct in which the offender was involved:
   - deterring the offender or other persons from committing the same or a similar offence:
   - protecting the community from the offender.
-- (3) The court orders, under [section 86](../../../act/public/2002/9-sentencing-act-2002.md#DLM136450)/[103](../../../act/public/2002/9-sentencing-act-2002.md#DLM136499)\* of the Sentencing Act 2002, that the offender must serve a minimum period of imprisonment of \[*specify period*\].
+- (3) The court orders, under [section 86](../../../act/public/2002/9-sentencing-act-2002.md#DLM136450)/[86P(2)](../../../act/public/2002/9-sentencing-act-2002.md#LMS1448080)/[86S(2)](../../../act/public/2002/9-sentencing-act-2002.md#LMS1448083)/[103](../../../act/public/2002/9-sentencing-act-2002.md#DLM136499)\* of the Sentencing Act 2002, that the offender must serve a minimum period of imprisonment of \[*specify period*\].
 
   |  |
   | --- |
@@ -646,10 +654,7 @@ Signature:
 
 <details><summary>Amendment history</summary>
 
-- Schedule form 7: substituted, on 26 August 2010, by [regulation 5](../2010/207-sentencing-amendment-regulations-no-2-2010.md#DLM3124909) of the Sentencing Amendment Regulations (No 2) 2010 (SR 2010/207).
-- Schedule form 7 heading: amended, on 16 August 2022, by [section 34(1)(a)](../../../act/public/2022/40-three-strikes-legislation-repeal-act-2022.md#LMS560044) of the Three Strikes Legislation Repeal Act 2022 (2022 No 40).
-- Schedule form 7 : amended, on 16 August 2022, by [section 34(1)(b)](../../../act/public/2022/40-three-strikes-legislation-repeal-act-2022.md#LMS560044) of the Three Strikes Legislation Repeal Act 2022 (2022 No 40).
-- Schedule form 7 : amended, on 16 August 2022, by [section 34(1)(c)](../../../act/public/2022/40-three-strikes-legislation-repeal-act-2022.md#LMS560044) of the Three Strikes Legislation Repeal Act 2022 (2022 No 40).
+- Schedule form 7: replaced, on 17 June 2025, by [regulation 5(1)](../2025/79-sentencing-reinstating-three-strikes-amendment-regulations-2025.md#LMS1025487) of the Sentencing (Reinstating Three Strikes) Amendment Regulations 2025 (SL 2025/79).
 
 </details>
 
@@ -671,8 +676,13 @@ Signature:
 
 - (2) *For this paragraph select the statement that applies.*
 
-  I have considered the matters referred to in [section 89(2)](../../../act/public/2002/9-sentencing-act-2002.md#DLM136461) of the Sentencing Act 2002, and consider that a minimum period of imprisonment of \[*specify period*\] is appropriate.
+**Statement A**
 
+- I have considered the matters referred to in [section 89(2)](../../../act/public/2002/9-sentencing-act-2002.md#DLM136461) of the Sentencing Act 2002 and consider that a minimum period of imprisonment of \[*specify period*\] is appropriate.
+
+**Statement B**
+
+- I am satisfied that [section 86R(6)](../../../act/public/2002/9-sentencing-act-2002.md#LMS1448082) of the Sentencing Act 2002 applies to the offender and consider that a minimum period of imprisonment of \[*specify period*\] is appropriate.
 - (3) The court orders, under [section 89](../../../act/public/2002/9-sentencing-act-2002.md#DLM136461) of the Sentencing Act 2002, that the offender serve a minimum period of imprisonment of \[*specify period*\].
 
 Dated at \[*specify*\] Court at \[*place*\] on \[*date*\]
@@ -684,7 +694,7 @@ Signature:
 <details><summary>Amendment history</summary>
 
 - Schedule form 8: substituted, on 26 August 2010, by [regulation 5](../2010/207-sentencing-amendment-regulations-no-2-2010.md#DLM3124909) of the Sentencing Amendment Regulations (No 2) 2010 (SR 2010/207).
-- Schedule form 8 : amended, on 16 August 2022, by [section 34(2)](../../../act/public/2022/40-three-strikes-legislation-repeal-act-2022.md#LMS560044) of the Three Strikes Legislation Repeal Act 2022 (2022 No 40).
+- Schedule form 8: amended, on 17 June 2025, by [regulation 5(2)](../2025/79-sentencing-reinstating-three-strikes-amendment-regulations-2025.md#LMS1025487) of the Sentencing (Reinstating Three Strikes) Amendment Regulations 2025 (SL 2025/79).
 
 </details>
 
@@ -1408,26 +1418,42 @@ Signature:
 
 ### 12F Order that offender serve full term of imprisonment
 
-[Sections 86](../../../act/public/2002/9-sentencing-act-2002.md#DLM136450) and [103](../../../act/public/2002/9-sentencing-act-2002.md#DLM136499), Sentencing Act 2002
+[Sections 86O(2)](../../../act/public/2002/9-sentencing-act-2002.md#LMS1448079), [86R(3)](../../../act/public/2002/9-sentencing-act-2002.md#LMS1448082), and [103(2A)](../../../act/public/2002/9-sentencing-act-2002.md#DLM136499), Sentencing Act 2002
 
-*Complete this form and attach it to [form 9](#DLM132900) (warrant of commitment)*
+*Complete this form and attach it to [form 9](#DLM132900) (warrant of commitment).*
 
 Case No:
 
 ###### To every constable and to the Manager of the prison at \[*place*\]
 
-- (1) \[*Full name, address, occupation*\] (the offender) was, on \[*date*\], convicted of \[*offence*\] by the \[*specify*\] court at \[*place*\] and was this day/on \[*date*\]\* sentenced to imprisonment for a term of \[*specify period*\]/imprisonment for life.
+- (1) \[*Full name, address, occupation*\] (the **offender**) was, on \[*date*\], convicted of \[*offence*\] by the \[*specify*\] Court at \[*place*\] and on \[*date*\] was sentenced to imprisonment for a term of \[*specify period*\]/imprisonment for life\*.
 
   |  |
   | --- |
   | \*Select one. |
 
-- (2) I consider that [section 103(2A)](../../../act/public/2002/9-sentencing-act-2002.md#DLM136499) applies to the offender and no minimum term of imprisonment would be sufficient to satisfy any or all of the following purposes:
-  - (•) holding the offender accountable for the harm done to the victim and the community by the offending:
-  - (•) denouncing the conduct in which the offender was involved:
-  - (•) deterring the offender or other persons from committing the same or a similar offence:
-  - (•) protecting the community from the offender.
-- (3) The court orders, under [section 103(2A)](../../../act/public/2002/9-sentencing-act-2002.md#DLM136499) of the Sentencing Act 2002, that the offender must serve the full term of imprisonment.
+- (2) *For this paragraph select the statement that applies.*
+
+**Statement A**
+
+- I am satisfied that [section 86O(2)](../../../act/public/2002/9-sentencing-act-2002.md#LMS1448079) of the Sentencing Act 2002 applies to the offender.
+
+**Statement B**
+
+- I am satisfied that [section 86R(3)](../../../act/public/2002/9-sentencing-act-2002.md#LMS1448082) of the Sentencing Act 2002 applies to the offender.
+
+**Statement C**
+
+- I consider that [section 103(2A)](../../../act/public/2002/9-sentencing-act-2002.md#DLM136499) of the Sentencing Act 2002 applies to the offender and no minimum term of imprisonment would be sufficient to satisfy any or all of the following purposes:
+  - holding the offender accountable for the harm done to the victim and the community by the offending:
+  - denouncing the conduct in which the offender was involved:
+  - deterring the offender or other persons from committing the same or a similar offence:
+  - protecting the community from the offender.
+- (3) The court orders, under [section 86O(2)](../../../act/public/2002/9-sentencing-act-2002.md#LMS1448079)/[86R(3)](../../../act/public/2002/9-sentencing-act-2002.md#LMS1448082)/[103(2A)](../../../act/public/2002/9-sentencing-act-2002.md#DLM136499)\* of the Sentencing Act 2002, that the offender must serve the full term of imprisonment.
+
+  |  |
+  | --- |
+  | \*Select one. |
 
 Dated at \[*specify*\] Court at \[*place*\] on \[*date*\]
 
@@ -1437,11 +1463,426 @@ Signature:
 
 <details><summary>Amendment history</summary>
 
-- Schedule form 12F: inserted, on 26 August 2010, by [regulation 6](../2010/207-sentencing-amendment-regulations-no-2-2010.md#DLM3124930) of the Sentencing Amendment Regulations (No 2) 2010 (SR 2010/207).
-- Schedule form 12F heading: amended, on 16 August 2022, by [section 34(4)(a)](../../../act/public/2022/40-three-strikes-legislation-repeal-act-2022.md#LMS560044) of the Three Strikes Legislation Repeal Act 2022 (2022 No 40).
-- Schedule form 12F: amended, on 16 August 2022, by [section 34(4)(b)](../../../act/public/2022/40-three-strikes-legislation-repeal-act-2022.md#LMS560044) of the Three Strikes Legislation Repeal Act 2022 (2022 No 40).
-- Schedule form 12F: amended, on 16 August 2022, by [section 34(4)(c)(i)](../../../act/public/2022/40-three-strikes-legislation-repeal-act-2022.md#LMS560044) of the Three Strikes Legislation Repeal Act 2022 (2022 No 40).
-- Schedule form 12F: amended, on 16 August 2022, by [section 34(4)(c)(ii)](../../../act/public/2022/40-three-strikes-legislation-repeal-act-2022.md#LMS560044) of the Three Strikes Legislation Repeal Act 2022 (2022 No 40).
+- Schedule form 12F: replaced, on 17 June 2025, by [regulation 5(3)](../2025/79-sentencing-reinstating-three-strikes-amendment-regulations-2025.md#LMS1025487) of the Sentencing (Reinstating Three Strikes) Amendment Regulations 2025 (SL 2025/79).
+
+</details>
+
+<a id="LMS1449438"></a>
+
+### 12G Notice of consequences of first warning
+
+[Section 86N(1)](../../../act/public/2002/9-sentencing-act-2002.md#LMS1448078), Sentencing Act 2002
+
+Case No:
+
+**Note**: In this notice, a **qualifying offence** means an offence against a provision of the [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md#DLM327381) listed in [Schedule 1AB](../../../act/public/2002/9-sentencing-act-2002.md#LMS1448163) of the Sentencing Act 2002 (a list of these offences is attached).
+
+**To** \[*full name, address, and occupation of offender*\]
+
+- (1) On \[*date*\], you were sentenced for the following qualifying offence(s): \[*list offences*\].
+- (2) *For this paragraph select the statement that applies.*
+
+**Statement A**
+
+- You have been sentenced to imprisonment for a term of \[*specify period of sentence for relevant qualifying offence(s)*\].
+
+**Statement B**
+
+- You have been sentenced to imprisonment for a term of \[*specify period of sentence for relevant qualifying offence(s)*\], cumulative on \[*specify cumulative sentences*\] for those offences.
+
+**Statement C**
+
+- You have been sentenced to \[*specify indeterminate sentence for relevant qualifying offence(s)*\].
+- (3) On \[*date*\], I gave you a first warning, in which I warned you of the possible consequences if you subsequently receive a qualifying sentence for any qualifying offence committed after that first warning.
+- (4) This notice records in writing the possible consequences that I explained to you.
+- (5) A record of the first warning will now appear in the permanent court record and in your criminal record.
+
+###### What are the possible consequences of the first warning?
+
+###### What happens if you commit another qualifying offence (other than murder)?
+
+If you are sentenced for another qualifying offence (other than murder) committed after you received the first warning and the Judge sentences you to imprisonment for more than 24 months,—
+
+- (a) you will have to serve that sentence without parole (unless it is a sentence of life imprisonment or preventive detention); and
+- (b) you will be given another warning, called a subsequent warning.
+
+The Judge may decide that it would be manifestly unjust for you to be ineligible for parole. If the Judge decides that you should be eligible for parole, they may still impose a minimum period of imprisonment.
+
+###### What happens if you commit murder?
+
+If you are sentenced for murder committed after you received the first warning,—
+
+- (a) when you are sentenced, the Judge must sentence you to imprisonment for life with a longer minimum period of imprisonment than would otherwise apply; and
+- (b) you will be given another warning, called a subsequent warning.
+
+The Judge will determine the longer minimum period of imprisonment by taking into account whether you pleaded guilty to the offence and other relevant circumstances.
+
+The Judge may decide that either life imprisonment or the longer minimum period of imprisonment would be manifestly unjust and impose a different sentence or minimum period of imprisonment. Alternatively, the Judge may order that you serve the sentence of imprisonment for life without parole.
+
+Dated at \[*specify*\] Court at \[*place*\] on \[*date*\]
+
+Signature:
+
+(Judge)
+
+<details><summary>Amendment history</summary>
+
+- Schedule form 12G: inserted, on 17 June 2025, by [regulation 5(3)](../2025/79-sentencing-reinstating-three-strikes-amendment-regulations-2025.md#LMS1025487) of the Sentencing (Reinstating Three Strikes) Amendment Regulations 2025 (SL 2025/79).
+
+</details>
+
+<a id="LMS1449439"></a>
+
+### 12H Notice of consequences of subsequent warning
+
+[Section 86N(1)](../../../act/public/2002/9-sentencing-act-2002.md#LMS1448078), Sentencing Act 2002
+
+Case No:
+
+**Note**: In this notice, a **qualifying offence** means an offence against a provision of the [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md#DLM327381) listed in [Schedule 1AB](../../../act/public/2002/9-sentencing-act-2002.md#LMS1448163) of the Sentencing Act 2002 (a list of these offences is attached).
+
+**To** \[*full name, address, and occupation of offender*\]
+
+- (1) On \[*date*\], you were sentenced for the following qualifying offence(s): \[*list offences*\].
+- (2) *For this paragraph select the statement that applies.*
+
+**Statement A**
+
+- You have been sentenced to imprisonment for a term of \[*specify period of sentence for relevant qualifying offence(s)*\].
+
+**Statement B**
+
+- You have been sentenced to imprisonment for a term of \[*specify period of sentence for relevant qualifying offence(s)*\], cumulative on \[*specify cumulative sentences*\] for those offences.
+
+**Statement C**
+
+- You have been sentenced to \[*specify indeterminate sentence for relevant qualifying offence(s)*\].
+- (3) You had a record of a first warning at the time you committed the offence(s).
+- (4) On \[*date*\], I gave you a subsequent warning, in which I warned you of the possible consequences if you receive a further qualifying sentence for any qualifying offence committed after that subsequent warning.
+- (5) This notice records in writing the possible consequences that I explained to you.
+- (6) A record of the subsequent warning will now appear in the permanent court record and in your criminal record.
+
+###### What are the possible consequences of this subsequent warning?
+
+###### What happens if you commit another qualifying offence (other than murder)?
+
+If you are sentenced for another qualifying offence (other than murder) committed after you received the subsequent warning and the Judge sentences you to imprisonment for more than 24 months,—
+
+- (a) the term of imprisonment will be the maximum term for that offence (unless the offence is manslaughter or you pleaded guilty to the offence, in which case other prescribed minimum terms apply); and
+- (b) you must serve the sentence without parole; and
+- (c) you will be given another subsequent warning.
+
+The Judge may decide that the maximum term of imprisonment or your ineligibility for parole would be manifestly unjust. If the Judge decides that you should be eligible for parole, they may still impose a minimum period of imprisonment.
+
+###### What happens if you commit murder?
+
+If you are sentenced for murder committed after you received the subsequent warning,—
+
+- (a) when you are sentenced, the Judge must sentence you to imprisonment for life with a longer minimum period of imprisonment than would otherwise apply; and
+- (b) you will be given another subsequent warning.
+
+The Judge will determine the longer minimum period of imprisonment by taking into account whether you pleaded guilty to the offence and other relevant circumstances.
+
+The Judge may decide that either life imprisonment or the longer minimum period of imprisonment would be manifestly unjust and impose a different sentence or minimum period of imprisonment. Alternatively, the Judge may order that you serve the sentence of imprisonment for life without parole.
+
+Dated at \[*specify*\] Court at \[*place*\] on \[*date*\]
+
+Signature:
+
+(Judge)
+
+<details><summary>Amendment history</summary>
+
+- Schedule form 12H: inserted, on 17 June 2025, by [regulation 5(3)](../2025/79-sentencing-reinstating-three-strikes-amendment-regulations-2025.md#LMS1025487) of the Sentencing (Reinstating Three Strikes) Amendment Regulations 2025 (SL 2025/79).
+
+</details>
+
+<a id="LMS1449440"></a>
+
+### 12I Notice of cessation of warning
+
+[Section 86U(2) and (3)](../../../act/public/2002/9-sentencing-act-2002.md#LMS1448086), Sentencing Act 2002
+
+Case No:
+
+**Note**: In this notice, a **qualifying offence** means an offence against a provision of the [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md#DLM327381) listed in [Schedule 1AB](../../../act/public/2002/9-sentencing-act-2002.md#LMS1448163) of the Sentencing Act 2002 (a list of these offences is attached).
+
+**To** \[*full name, address, and occupation of person*\]
+
+- (1) On \[*date*\], you were sentenced for the following qualifying offence(s): \[*list offences*\].
+- (2) On \[*date*\], the court gave you a first/subsequent\* warning, which warned you of the possible consequences if you were convicted of and sentenced for another qualifying offence committed after that warning.
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+- (3) *For this paragraph select the statement that applies.*
+
+**Statement A**
+
+- On \[*date*\], your appeal against your conviction(s) for the offence(s) for which you received your first/subsequent\* warning was allowed and your conviction was/convictions were\* quashed or set aside.
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+**Statement B**
+
+- On \[*date*\], your appeal against your sentence imposed for the offence(s) for which you received your first/subsequent\* warning was allowed, your sentence was quashed or set aside, and a qualifying sentence/sentence of imprisonment of more than 12 months but not more than 24 months\* was not imposed in substitution.
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+**Statement C**
+
+- On \[*date*\], your sentence imposed for the offence(s) for which you received your first/subsequent\* warning was cancelled and substituted with a sentence of home detention.
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+**Statement D**
+
+- On \[*date*\], the court imposed a new sentence under [section 180](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360310) of the Criminal Procedure Act 2011 for the offence to which the first/subsequent\* warning relates and the new sentence is not a qualifying sentence/sentence of imprisonment of more than 12 months but not more than 24 months\*.
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+**Statement E**
+
+- On \[*date*\], you were granted a free pardon for the offence to which the first/subsequent\* warning relates.
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+**Statement F**
+
+- On \[*date*\], you fulfilled the conditions of a conditional pardon and are not required to serve a qualifying sentence/sentence of imprisonment of more than 12 months\* for the offence to which the first/subsequent\* warning relates.
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+- (4) You therefore no longer have a record of a first/subsequent\* warning in relation to the offence(s) listed above.
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+Dated at \[*specify*\] Court at \[*place*\] on \[*date*\]
+
+Signature:
+
+(Judge)
+
+<details><summary>Amendment history</summary>
+
+- Schedule form 12I: inserted, on 17 June 2025, by [regulation 5(3)](../2025/79-sentencing-reinstating-three-strikes-amendment-regulations-2025.md#LMS1025487) of the Sentencing (Reinstating Three Strikes) Amendment Regulations 2025 (SL 2025/79).
+
+</details>
+
+<a id="LMS1449441"></a>
+
+### 12J Notice of replacement of subsequent warning with first warning
+
+[Section 86U(4) to (6)](../../../act/public/2002/9-sentencing-act-2002.md#LMS1448086), Sentencing Act 2002
+
+Case No:
+
+**Note**: In this notice, a **qualifying offence** means an offence against a provision of the [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md#DLM327381) listed in [Schedule 1AB](../../../act/public/2002/9-sentencing-act-2002.md#LMS1448163) of the Sentencing Act 2002 (a list of these offences is attached).
+
+**To** \[*full name, address, and occupation of offender*\]
+
+- (1) On \[*date*\], you were sentenced for the following qualifying offence(s): \[*list offences*\].
+- (2) On \[*date*\], you were given a subsequent warning because you had a record of a first warning when you committed the offence(s).
+- (3) *For this paragraph select the statement that applies.*
+
+**Statement A**
+
+- On \[*date*\], your appeal against your conviction(s) for the offence(s) for which you received your first warning was allowed and your conviction was/convictions were\* quashed or set aside.
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+**Statement B**
+
+- On \[*date*\], your appeal against your sentence imposed for the offence(s) for which you received your first warning was allowed, that sentence was quashed or set aside, and a qualifying sentence was not imposed in substitution.
+
+**Statement C**
+
+- On \[*date*\], your appeal against your sentence imposed for the stage-2 offence(s) for which you received your subsequent warning was allowed, that sentence was quashed or set aside, and a sentence of imprisonment of more than 12 months but not more than 24 months was imposed in substitution.
+
+**Statement D**
+
+- On \[*date*\], your sentence imposed for the offence(s) for which you received your first warning was cancelled and substituted with a sentence of home detention.
+
+**Statement E**
+
+- On \[*date*\], the court imposed a new sentence under [section 180](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360310) of the Criminal Procedure Act 2011 for the offence to which your first warning relates and the new sentence is not a qualifying sentence.
+
+**Statement F**
+
+- On \[*date*\], you were granted a free pardon for the offence to which your first warning relates.
+
+**Statement G**
+
+- On \[*date*\], you fulfilled the conditions of a conditional pardon and are not required to serve a qualifying sentence for the offence to which your first warning relates.
+- (4) *For this paragraph select the statement that applies.*
+
+**Statement A**
+
+- The court ordered that a first warning replace your subsequent warning. That first warning is treated as having taken effect on \[*date that the replaced subsequent warning took effect*\].
+
+**Statement B**
+
+- The court ordered that a first warning replace your earliest subsequent warning/warnings\* (being any subsequent warning that took effect on the earliest date on which you had a subsequent warning). That first warning is treated as having taken effect on \[*date on which the replaced subsequent warning(s) took effect*\].
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+- (5) This notice records in writing the possible consequences if you are convicted and sentenced for another qualifying offence committed after that first warning.
+
+###### What are the possible consequences of the first warning?
+
+###### What happens if you commit another qualifying offence (other than murder)?
+
+If you are sentenced for another qualifying offence (other than murder) committed after you received the first warning and the Judge sentences you to imprisonment for more than 24 months,—
+
+- (a) you will have to serve that sentence without parole (unless it is a sentence of life imprisonment or preventive detention); and
+- (b) you will be given another warning, called a subsequent warning.
+
+The Judge may decide that it would be manifestly unjust for you to be ineligible for parole. If the Judge decides that you should be eligible for parole, they may still impose a minimum period of imprisonment.
+
+###### What happens if you commit murder?
+
+If you are sentenced for murder committed after you received the first warning,—
+
+- (a) when you are sentenced, the Judge must sentence you to imprisonment for life with a longer minimum period of imprisonment than would otherwise apply; and
+- (b) you will be given another warning, called a subsequent warning.
+
+The Judge will determine the longer minimum period of imprisonment by taking into account whether you pleaded guilty to the offence and other relevant circumstances.
+
+The Judge may decide that either life imprisonment or the longer minimum period of imprisonment would be manifestly unjust and impose a different sentence or minimum period of imprisonment. Alternatively, the Judge may order that you serve the sentence of imprisonment for life without parole.
+
+Dated at \[*specify*\] Court at \[*place*\] on \[*date*\]
+
+Signature:
+
+(Judge)
+
+<details><summary>Amendment history</summary>
+
+- Schedule form 12J: inserted, on 17 June 2025, by [regulation 5(3)](../2025/79-sentencing-reinstating-three-strikes-amendment-regulations-2025.md#LMS1025487) of the Sentencing (Reinstating Three Strikes) Amendment Regulations 2025 (SL 2025/79).
+
+</details>
+
+<a id="LMS1449442"></a>
+
+### 12K Summons to offender to be given warning for qualifying offence
+
+[Section 86M(2)(a)(i) or (6)(a)](../../../act/public/2002/9-sentencing-act-2002.md#LMS1448077), Sentencing Act 2002
+
+Case No:
+
+**Note**: In this notice, a **qualifying offence** means an offence against a provision of the [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md#DLM327381) listed in [Schedule 1AB](../../../act/public/2002/9-sentencing-act-2002.md#LMS1448163) of the Sentencing Act 2002 (a list of these offences is attached).
+
+**To** \[*full name, address, and occupation of offender*\]
+
+- (1) On \[*date*\], you were sentenced for the following qualifying offence(s): \[*list offences*\].
+- (2) *For this paragraph select the statement that applies.*
+
+**Statement A**
+
+- On that occasion, this court omitted to give you a warning required under [section 86K](../../../act/public/2002/9-sentencing-act-2002.md#LMS1448074)/[86KA](../../../act/public/2002/9-sentencing-act-2002.md#LMS1448075)/[86L](../../../act/public/2002/9-sentencing-act-2002.md#LMS1448076)\* of the Sentencing Act 2002.
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+**Statement B**
+
+- That sentence (the **new sentence**) was imposed in substitution for a previous sentence, which was quashed or set aside on an appeal. Because you were not before the court that imposed the new sentence, the court did not give a warning under [section 86K](../../../act/public/2002/9-sentencing-act-2002.md#LMS1448074)/[86KA](../../../act/public/2002/9-sentencing-act-2002.md#LMS1448075)/[86L](../../../act/public/2002/9-sentencing-act-2002.md#LMS1448076)\* of the Sentencing Act 2002.
+
+  The court that imposed the new sentence remitted the proceeding to this court in order for you to be given that warning.
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+- (3) You are summoned to appear on \[*date and time*\] in \[*specify*\] Court at \[*place*\] to be given that warning.
+- (4) If you fail to appear before this court in answer to this summons at the above specified time and place, a warrant will be issued for your arrest.
+
+Dated at \[*specify*\] Court at \[*place*\] on \[*date*\]
+
+Signature:
+
+(Registrar/Deputy Registrar\*)
+
+|  |
+| --- |
+| \*Select one. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule form 12K: inserted, on 17 June 2025, by [regulation 5(3)](../2025/79-sentencing-reinstating-three-strikes-amendment-regulations-2025.md#LMS1025487) of the Sentencing (Reinstating Three Strikes) Amendment Regulations 2025 (SL 2025/79).
+
+</details>
+
+<a id="LMS1449443"></a>
+
+### 12L Warrant to arrest offender to be given warning for qualifying offence
+
+[Section 86M(2)(a)(ii) or (6)(b)](../../../act/public/2002/9-sentencing-act-2002.md#LMS1448077), Sentencing Act 2002
+
+Case No:
+
+**Note**: In this notice, a **qualifying offence** means an offence against a provision of the [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md#DLM327381) listed in [Schedule 1AB](../../../act/public/2002/9-sentencing-act-2002.md#LMS1448163) of the Sentencing Act 2002 (a list of these offences is attached).
+
+**To** every constable
+
+- (1) On \[*date*\], \[*full name, address, and occupation of offender*\] (the **offender**) was sentenced for the following qualifying offence(s): \[*list offences*\].
+- (2) *For this paragraph select the statement that applies.*
+
+**Statement A**
+
+- On that occasion, this court omitted to give the offender a warning required under [section 86K](../../../act/public/2002/9-sentencing-act-2002.md#LMS1448074)/[86KA](../../../act/public/2002/9-sentencing-act-2002.md#LMS1448075)/[86L](../../../act/public/2002/9-sentencing-act-2002.md#LMS1448076)\* of the Sentencing Act 2002.
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+**Statement B**
+
+- That sentence (the **new sentence**) was imposed in substitution for a previous sentence, which was quashed or set aside on an appeal. Because the offender was not before the court that imposed the new sentence, the court did not give a warning under [section 86K](../../../act/public/2002/9-sentencing-act-2002.md#LMS1448074)/[86KA](../../../act/public/2002/9-sentencing-act-2002.md#LMS1448075)/[86L](../../../act/public/2002/9-sentencing-act-2002.md#LMS1448076)\* of the Sentencing Act 2002.
+
+  The court that imposed the new sentence remitted the proceeding to this court in order for that warning to be given.
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+- (3) On \[*date*\], a summons was issued to the offender requiring the offender to appear in this court on \[*date*\] to be given a warning under [section 86K](../../../act/public/2002/9-sentencing-act-2002.md#LMS1448074)/[86KA](../../../act/public/2002/9-sentencing-act-2002.md#LMS1448075)/[86L](../../../act/public/2002/9-sentencing-act-2002.md#LMS1448076)\* of the Sentencing Act 2002, but the offender failed to appear before this court in answer to the summons.
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+- (4) I direct you to arrest the offender and bring the offender before this court as soon as possible so that the offender may be given that warning.
+
+Dated at \[*specify*\] Court at \[*place*\] on \[*date*\]
+
+Signature:
+
+(Judge)
+
+<details><summary>Amendment history</summary>
+
+- Schedule form 12L: inserted, on 17 June 2025, by [regulation 5(3)](../2025/79-sentencing-reinstating-three-strikes-amendment-regulations-2025.md#LMS1025487) of the Sentencing (Reinstating Three Strikes) Amendment Regulations 2025 (SL 2025/79).
 
 </details>
 
@@ -2187,7 +2628,9 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Three Strikes Legislation Repeal Act 2022 (2022 No 40): [sections 33](../../../act/public/2022/40-three-strikes-legislation-repeal-act-2022.md#LMS687142), [34](../../../act/public/2022/40-three-strikes-legislation-repeal-act-2022.md#LMS560044)
+[Sentencing (Reinstating Three Strikes) Amendment Regulations 2025](../2025/79-sentencing-reinstating-three-strikes-amendment-regulations-2025.md#LMS1025480) (SL 2025/79)
+
+Three Strikes Legislation Repeal Act 2022 (2022 No 40): [section 34(3)](../../../act/public/2022/40-three-strikes-legislation-repeal-act-2022.md#LMS560044)
 
 [Sentencing (Family Violence) Amendment Regulations 2019](../2019/98-sentencing-family-violence-amendment-regulations-2019.md#LMS195305) (LI 2019/98)
 
