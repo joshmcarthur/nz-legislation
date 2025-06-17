@@ -9,9 +9,9 @@ assent: "2003-10-30"
 
 # Criminal Procedure (Mentally Impaired Persons) Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/115/en/2022-12-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/115/en/2025-06-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 December 2022
+**Version as at:** 17 June 2025
 
 **Assent:** 30 October 2003
 
@@ -955,7 +955,18 @@ The Director of Mental Health may report to the Minister of Health about the con
 
 (5) No order may be made under this section in respect of an offender who is, at the time of the conviction, subject to a sentence of imprisonment.
 
+(6) No order may be made under subsection (1)(b) in respect of an offender who is convicted of a stage-2 offence, or a stage-3 offence, for which the court would, in the absence of that paragraph, have imposed a qualifying sentence.
+
+(7) In this section, **qualifying sentence**, **stage-2 offence**, and **stage-3 offence** have the same meanings as in [section 86J](../2002/9-sentencing-act-2002.md#LMS1448073) of the Sentencing Act 2002.
+
 1985 No 120 [s 118(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 34(6): inserted, on 17 June 2025, by [section 16](../2024/54-sentencing-reinstating-three-strikes-amendment-act-2024.md#LMS970188) of the Sentencing (Reinstating Three Strikes) Amendment Act 2024 (2024 No 54).
+- Section 34(7): inserted, on 17 June 2025, by [section 16](../2024/54-sentencing-reinstating-three-strikes-amendment-act-2024.md#LMS970188) of the Sentencing (Reinstating Three Strikes) Amendment Act 2024 (2024 No 54).
+
+</details>
 
 <a id="DLM224505"></a>
 
@@ -1360,6 +1371,34 @@ No proceeding under section 20 is invalid only because it was conducted under th
 
 </details>
 
+<a id="LMS1448644"></a>
+
+## Part 3 Provision relating to Sentencing (Reinstating Three Strikes) Amendment Act 2024
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 3: inserted, on 17 June 2025, by [section 17(a)](../2024/54-sentencing-reinstating-three-strikes-amendment-act-2024.md#LMS1004037) of the Sentencing (Reinstating Three Strikes) Amendment Act 2024 (2024 No 54).
+
+</details>
+
+<a id="LMS1448643"></a>
+
+#### 6 Offences affected by amendment
+
+(1) The amendment made to [section 34](#DLM224504) of this Act by [section 16](../2024/54-sentencing-reinstating-three-strikes-amendment-act-2024.md#LMS970188) of the amendment Act does not apply to any offence committed, whether in whole or in part, before the commencement date.
+
+(2) In this clause,—
+
+**amendment Act** means the [Sentencing (Reinstating Three Strikes) Amendment Act 2024](../2024/54-sentencing-reinstating-three-strikes-amendment-act-2024.md#LMS970113)
+
+**commencement date** means the date on which the amendment Act, other than [sections 21(2)](../2024/54-sentencing-reinstating-three-strikes-amendment-act-2024.md#LMS970194), [23(2)](../2024/54-sentencing-reinstating-three-strikes-amendment-act-2024.md#LMS970196), and [24](../2024/54-sentencing-reinstating-three-strikes-amendment-act-2024.md#LMS970197), comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 6: inserted, on 17 June 2025, by [section 17(a)](../2024/54-sentencing-reinstating-three-strikes-amendment-act-2024.md#LMS1004037) of the Sentencing (Reinstating Three Strikes) Amendment Act 2024 (2024 No 54).
+
+</details>
+
 <a id="DLM224535"></a>
 
 ## Schedule 1 Consequential amendments to other enactments
@@ -1503,6 +1542,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Sentencing (Reinstating Three Strikes) Amendment Act 2024 (2024 No 54): Part 2 [subpart 2](../2024/54-sentencing-reinstating-three-strikes-amendment-act-2024.md#LMS970189)
 
 Rights for Victims of Insane Offenders Act 2021 (2021 No 55): [Part 1](../2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS183012)
 
