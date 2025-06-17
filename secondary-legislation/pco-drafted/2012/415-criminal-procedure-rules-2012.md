@@ -10,9 +10,9 @@ gazetted: "2012-12-20"
 
 # Criminal Procedure Rules 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/415/en/2024-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/415/en/2025-06-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2024
+**Version as at:** 17 June 2025
 
 Jerry Mateparae, Governor-General
 
@@ -95,9 +95,20 @@ The objective of these rules is to—
 
 **electronic address** includes an email or a fax address
 
-**electronic system used by the Registry** means an electronic system that is approved by the chief executive for any particular or general purpose.
+**electronic system used by the Registry** means an electronic system that is approved by the chief executive for any particular or general purpose
+
+**qualifying offence** has the same meaning as in [section 86J](../../../act/public/2002/9-sentencing-act-2002.md#LMS1448073) of the Sentencing Act 2002
+
+**stage-1 offence**, **stage-2 offence**, and **stage-3 offence** have the same meanings as in [section 86J](../../../act/public/2002/9-sentencing-act-2002.md#LMS1448073) of the Sentencing Act 2002.
 
 (2) Unless the context otherwise requires, any term or expression that is defined in the Act and used, but not defined, in these rules has the meaning given by the Act.
+
+<details><summary>Amendment history</summary>
+
+- Rule 1.4(1) **qualifying offence**: inserted, on 17 June 2025, by [rule 4](../2025/78-criminal-procedure-amendment-rules-2025.md#LMS1433364) of the Criminal Procedure Amendment Rules 2025 (SL 2025/78).
+- Rule 1.4(1) **stage-1 offence**, **stage-2 offence**, and **stage-3 offence**: inserted, on 17 June 2025, by [rule 4](../2025/78-criminal-procedure-amendment-rules-2025.md#LMS1433364) of the Criminal Procedure Amendment Rules 2025 (SL 2025/78).
+
+</details>
 
 <a id="DLM4914742"></a>
 
@@ -318,11 +329,18 @@ The objective of these rules is to—
 - (a) an application for a warrant to arrest the defendant under [section 34](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360077) of the Act; or
 - (b) a notice of plea under [section 37](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3865718) or [38](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3865719) of the Act; or
 - (c) an application for a witness summons under [section 159](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360276) or [160](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360277) of the Act; or
-- (d) an application for a warrant to arrest a witness under [section 161](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360278) of the Act.
+- (d) an application for a warrant to arrest a witness under [section 161](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360278) of the Act; or
+- (e) a victim impact statement filed under [rule 5A.5A](#LMS1449003).
 
 (3) Any summons requiring a person to appear in court under the Act must be served on that person.
 
 (4) Service of a copy is to be treated as service of the document, unless another enactment expressly requires an original document to be served.
+
+<details><summary>Amendment history</summary>
+
+- Rule 2.4(2)(e): inserted, on 17 June 2025, by [rule 10](../2025/78-criminal-procedure-amendment-rules-2025.md#LMS1433371) of the Criminal Procedure Amendment Rules 2025 (SL 2025/78).
+
+</details>
 
 <a id="DLM4913640"></a>
 
@@ -499,6 +517,7 @@ The objective of these rules is to—
 - (m) an application under [section 366](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360582) of the Act for an order for a bond to keep the peace:
 - (n) an application under the [Evidence Act 2006](../../../act/public/2006/69-evidence-act-2006.md#DLM393462):
 - (o) an application for an order under [section 105](../../../act/public/1998/110-land-transport-act-1998.md#DLM435080) of the Land Transport Act 1998 for a limited licence:
+- (oa) an application under [section 86V(4)](../../../act/public/2002/9-sentencing-act-2002.md#LMS1448087) of the Sentencing Act 2002 for the High Court to take an action under section 86V(5) of that Act:
 - (p) an application under [section 106](../../../act/public/2002/9-sentencing-act-2002.md#DLM136807) of the Sentencing Act 2002 for a discharge without conviction.
 
 (3) Any other application may be made orally.
@@ -507,6 +526,12 @@ The objective of these rules is to—
 
 - (a) an application to which subclause (2) applies be made orally:
 - (b) an application to which subclause (3) applies be made in writing.
+
+<details><summary>Amendment history</summary>
+
+- Rule 2.12(2)(oa): inserted, on 17 June 2025, by [rule 5](../2025/78-criminal-procedure-amendment-rules-2025.md#LMS1433365) of the Criminal Procedure Amendment Rules 2025 (SL 2025/78).
+
+</details>
 
 <a id="DLM4914758"></a>
 
@@ -818,14 +843,19 @@ When a proceeding is adjourned for case review under [section 54](../../../act/p
 
 (1) In addition to the information required by [section 56(1)](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3865729) of the Act, every case management memorandum must include,—
 
+- (aaa) if the defendant is charged with a qualifying offence, a statement that the prosecutor and defendant have discussed—
+  - (i) whether the offence is a stage-1 offence, stage-2 offence, or stage-3 offence; and
+  - (ii) the possible consequences of the court entering a conviction in respect of the offence; and
 - (a) if the defendant intends to change his or her plea,—
   - (i) any agreed list of previous convictions and any agreed summary of facts; and
   - (ii) whether the defendant and the prosecutor agree to sentencing proceeding at the case review hearing; and
   - (iii) if the defendant does not agree to sentencing proceeding at the case review hearing, the dates on which the defendant and prosecutor expect to be available for sentencing or for a disputed facts hearing (if applicable); and
   - (iv) details of any outstanding charges that are not included in the case management memorandum and that the defendant and the prosecutor wish to be added for sentencing purposes, and the next hearing date for those charges; and
+  - (v) if the defendant is charged with a qualifying offence, a statement identifying whether the offence is a stage-1 offence, stage-2 offence, or stage-3 offence; and
 - (b) if the defendant requests a sentence indication,—
   - (i) the nature of the sentence indication sought, for example, the type or length (or both) of the sentence sought; and
   - (ii) any agreed list of previous convictions and any agreed summary of facts; and
+  - (iii) if the defendant is charged with a qualifying offence, a statement identifying whether the offence is a stage-1 offence, stage-2 offence, or stage-3 offence; and
 - (c) if the defendant has been remanded in custody only until the case review hearing, whether he or she agrees to a further remand in custody or intends to apply for bail; and
 - (d) if the defendant has been remanded on bail only until the case review hearing, whether the defendant intends to apply for bail or consents to being remanded in custody; and
 - (da) a summary of facts (including any dispute about the summary of facts the parties wish to raise before the court); and
@@ -848,6 +878,9 @@ When a proceeding is adjourned for case review under [section 54](../../../act/p
 
 <details><summary>Amendment history</summary>
 
+- Rule 4.8(1)(aaa): inserted, on 17 June 2025, by [rule 7(1)](../2025/78-criminal-procedure-amendment-rules-2025.md#LMS1433367) of the Criminal Procedure Amendment Rules 2025 (SL 2025/78).
+- Rule 4.8(1)(a)(v): inserted, on 17 June 2025, by [rule 7(2)](../2025/78-criminal-procedure-amendment-rules-2025.md#LMS1433367) of the Criminal Procedure Amendment Rules 2025 (SL 2025/78).
+- Rule 4.8(1)(b)(iii): inserted, on 17 June 2025, by [rule 7(3)](../2025/78-criminal-procedure-amendment-rules-2025.md#LMS1433367) of the Criminal Procedure Amendment Rules 2025 (SL 2025/78).
 - Rule 4.8(1)(da): inserted, on 15 August 2016, by [rule 5](../2016/162-criminal-procedure-amendment-rules-2016.md#DLM6880309) of the Criminal Procedure Amendment Rules 2016 (LI 2016/162).
 
 </details>
@@ -973,6 +1006,7 @@ When a proceeding is adjourned for case review under [section 54](../../../act/p
 (2) The prosecutor must file in the court hearing the proceeding a notice that—
 
 - (a) identifies the protocol offence and the class of the protocol offence:
+- (b) states whether the proceeding must be transferred to the High Court because the defendant is charged with a stage-3 offence:
 - (b) *\[Revoked\]*
 - (c) states the appropriate court for trial:
 - (d) identifies any jointly charged defendant:
@@ -992,6 +1026,7 @@ When a proceeding is adjourned for case review under [section 54](../../../act/p
 <details><summary>Amendment history</summary>
 
 - Rule 4.14: inserted, on 15 August 2016, by [rule 7](../2016/162-criminal-procedure-amendment-rules-2016.md#DLM6880311) of the Criminal Procedure Amendment Rules 2016 (LI 2016/162).
+- Rule 4.14(2)(b): inserted, on 17 June 2025, by [rule 8](../2025/78-criminal-procedure-amendment-rules-2025.md#LMS1433368) of the Criminal Procedure Amendment Rules 2025 (SL 2025/78).
 - Rule 4.14(2)(b): revoked, on 1 September 2024, by [rule 4(1)](../2024/145-criminal-procedure-amendment-rules-2024.md#LMS976726) of the Criminal Procedure Amendment Rules 2024 (SL 2024/145).
 - Rule 4.14(5): revoked, on 1 September 2024, by [rule 4(2)](../2024/145-criminal-procedure-amendment-rules-2024.md#LMS976726) of the Criminal Procedure Amendment Rules 2024 (SL 2024/145).
 
@@ -1218,6 +1253,7 @@ This subpart applies to sentencing hearings—
 (1) A sentencing memorandum filed by the prosecutor must contain the following information (to the extent applicable):
 
 - (a) the purposes and principles of sentencing of particular relevance to the proceeding:
+- (ab) if the offence is a qualifying offence, a statement to that effect and identifying whether the offence is a stage-1 offence, stage-2 offence, or stage-3 offence:
 - (b) the appropriate starting point, including a copy of any decision relied on that is not a guideline judgment:
 - (c) any aggravating factors, both in relation to the offending itself and factors personal to the defendant:
 - (d) any mitigating factors, both in relation to the offending itself and factors personal to the defendant, including what reduction should be made for any guilty plea:
@@ -1243,6 +1279,54 @@ This subpart applies to sentencing hearings—
 <details><summary>Amendment history</summary>
 
 - Rule 5A.5: inserted, on 15 August 2016, by [rule 9](../2016/162-criminal-procedure-amendment-rules-2016.md#DLM6880315) of the Criminal Procedure Amendment Rules 2016 (LI 2016/162).
+- Rule 5A.5(1)(ab): inserted, on 17 June 2025, by [rule 9](../2025/78-criminal-procedure-amendment-rules-2025.md#LMS1433369) of the Criminal Procedure Amendment Rules 2025 (SL 2025/78).
+
+</details>
+
+<a id="LMS1449004"></a>
+
+### Subpart 2A Victim impact statements
+
+<details><summary>Amendment history</summary>
+
+- Subpart 2A: inserted, on 17 June 2025, by [rule 11](../2025/78-criminal-procedure-amendment-rules-2025.md#LMS1433375) of the Criminal Procedure Amendment Rules 2025 (SL 2025/78).
+
+</details>
+
+<a id="LMS1449003"></a>
+
+#### 5A.5A Filing of victim impact statements
+
+(1) This rule applies if—
+
+- (a) a victim impact statement has been prepared under the [Victims’ Rights Act 2002](../../../act/public/2002/39-victims-rights-act-2002.md#DLM157812) (the **VRA**) in relation to offending that is subject to a sentencing hearing; and
+- (b) the victim impact statement is to be submitted to the judicial officer in accordance with [section 21](../../../act/public/2002/39-victims-rights-act-2002.md#DLM157879) of the VRA.
+
+(2) The prosecutor must use best endeavours to ensure that, at least 5 working days before the date of the sentencing hearing,—
+
+- (a) the victim impact statement is filed in court; and
+- (b) the court is advised whether—
+  - (i) the victim is intending to make a request under [section 22](../../../act/public/2002/39-victims-rights-act-2002.md#DLM157880) of the VRA to have all or any part of the victim impact statement read to the court; or
+  - (ii) the prosecutor is intending to make a request under [section 22A](../../../act/public/2002/39-victims-rights-act-2002.md#DLM6361324) of the VRA to have all or any part of the victim impact statement presented to the court in some other manner; and
+- (c) the victim impact statement is served on a lawyer (if any) representing the offender.
+
+(3) However, subclause (2)(c) is subject to—
+
+- (a) any order made by a judicial officer under [section 25](../../../act/public/2002/39-victims-rights-act-2002.md#DLM157886) of the VRA (that the offender and every lawyer, if any, representing the offender not be given or shown any part of the victim impact statement); and
+- (b) any directions given, or conditions imposed, under [section 27](../../../act/public/2002/39-victims-rights-act-2002.md#DLM157888) of the VRA (relating to the disclosure and distribution of a victim impact statement).
+
+**Example**
+
+**Guidance note**
+
+*See* [section 23](../../../act/public/2002/39-victims-rights-act-2002.md#DLM157883) of the Victims’ Rights Act 2002, which imposes restrictions on offenders having access to victim impact statements. A prosecutor, or lawyer for an offender, who has a copy of a victim impact statement relating to an offender must not—
+
+- show the victim impact statement to the offender in certain circumstances:
+- give the victim impact statement to the offender to keep.
+
+<details><summary>Amendment history</summary>
+
+- Rule 5A.5A: inserted, on 17 June 2025, by [rule 11](../2025/78-criminal-procedure-amendment-rules-2025.md#LMS1433375) of the Criminal Procedure Amendment Rules 2025 (SL 2025/78).
 
 </details>
 
@@ -1937,6 +2021,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Criminal Procedure Amendment Rules 2025](../2025/78-criminal-procedure-amendment-rules-2025.md#LMS1433351) (SL 2025/78)
 
 [Criminal Procedure Amendment Rules 2024](../2024/145-criminal-procedure-amendment-rules-2024.md#LMS976720) (SL 2024/145)
 
