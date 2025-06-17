@@ -9,9 +9,9 @@ assent: "2011-10-17"
 
 # Criminal Procedure Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/81-criminal-procedure-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/81/en/2024-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/81-criminal-procedure-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/81/en/2025-06-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 November 2024
+**Version as at:** 17 June 2025
 
 **Assent:** 17 October 2011
 
@@ -4092,17 +4092,17 @@ If a retrial or rehearing is ordered—
 
 (3) The court may, by order, remove the matter into the first appeal court described in [section 297](#DLM3360485), and that court may deal with it as if it were an appeal on a question of law under [section 296](#DLM3360484).
 
-(4) In this section, the term **sentence** includes—
+(4) In this section, **sentence** includes—
 
 - (a) an order, and references to the imposition of a sentence include references to the making of an order:
-- (b) *\[Repealed\]*
+- (b) a record of first warning and a record of subsequent warning (as those terms are defined in [section 86J](../2002/9-sentencing-act-2002.md#LMS1448073) of the Sentencing Act 2002), and references to the imposition of a sentence include references to the giving and recording of a warning of either kind.
 
 1957 No 87 [s 77](../1957/87-summary-proceedings-act-1957.md#DLM311848); 1961 No 43 [s 372](../1961/43-crimes-act-1961.md#DLM331761)
 
 <details><summary>Amendment history</summary>
 
 - Section 180(2)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
-- Section 180(4)(b): repealed, on 16 August 2022, by [section 14](../2022/40-three-strikes-legislation-repeal-act-2022.md#LMS560010) of the Three Strikes Legislation Repeal Act 2022 (2022 No 40).
+- Section 180(4): replaced, on 17 June 2025, by [section 14](../2024/54-sentencing-reinstating-three-strikes-amendment-act-2024.md#LMS970183) of the Sentencing (Reinstating Three Strikes) Amendment Act 2024 (2024 No 54).
 
 </details>
 
@@ -18086,13 +18086,13 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Sentencing (Reinstating Three Strikes) Amendment Act 2024 (2024 No 54): Part 2 [subpart 1](../2024/54-sentencing-reinstating-three-strikes-amendment-act-2024.md#LMS970184)
+
 Corrections Amendment Act 2024 (2024 No 41): [section 52](../2024/41-corrections-amendment-act-2024.md#LMS955569)
 
 Courts (Remote Participation) Amendment Act 2024 (2024 No 33): [Part 2](../2024/33-courts-remote-participation-amendment-act-2024.md#LMS942229)
 
 Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72): [sections 13–31](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782057)
-
-Three Strikes Legislation Repeal Act 2022 (2022 No 40): [section 14](../2022/40-three-strikes-legislation-repeal-act-2022.md#LMS560010)
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
