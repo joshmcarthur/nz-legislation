@@ -9,9 +9,9 @@ assent: "1990-08-28"
 
 # Smokefree Environments and Regulated Products Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/108-smoke-free-environments-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/108-smoke-free-environments-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/108-smoke-free-environments-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/108/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/108-smoke-free-environments-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/108-smoke-free-environments-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/108-smoke-free-environments-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/108/en/2025-06-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 April 2025
+**Version as at:** 17 June 2025
 
 **Former title:** Smoke-free Environments Act 1990
 
@@ -112,6 +112,12 @@ Title
 - (b) enable patients or residents who vape to vape, or to socialise with each other in a place where vaping is permitted
 
 **Director-General** means the Director-General of Health
+
+**disposable vaping device** means a vaping device that is not designed or intended to be reused, and includes a vaping device that—
+
+- (a) is not designed to be refilled by the user with a vaping substance or by using a pod, cartridge, or similar storage container; or
+- (b) is not designed to be recharged; or
+- (c) is described by both paragraphs (a) and (b)
 
 **distributor** means a person engaged in the business of selling regulated products otherwise than at retail only
 
@@ -447,6 +453,7 @@ Title
 - Section 2(1) **dedicated room**: inserted, on 11 November 2020, by [section 5(2)](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS313913) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
 - Section 2(1) **dedicated smoking room**: repealed, on 11 November 2020, by [section 5(1)](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS313913) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
 - Section 2(1) **Director**: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 2(1) **disposable vaping device**: inserted, on 17 June 2025, by [section 4](../2024/53-smokefree-environments-and-regulated-products-amendment-act-no-2-2024.md#LMS986707) of the Smokefree Environments and Regulated Products Amendment Act (No 2) 2024 (2024 No 53).
 - Section 2(1) **distributor**: replaced, on 11 November 2020, by [section 5(2)](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS313913) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
 - Section 2(1) **early childhood centre**: repealed, on 1 December 2008, by [section 60(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 - Section 2(1) **early childhood education and care centre**: inserted, on 1 December 2008, by [section 60(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
@@ -588,6 +595,8 @@ The purposes of this Act are, in general, as follows:
 
 (2) [Part 1A](#LMS629061) prohibits smoking and vaping in vehicles carrying children.
 
+(2A) [Part 1AA](#LMS1448825) prohibits the sale, manufacture, supply, and distribution of disposable vaping devices.
+
 (3) [Part 1B](#LMS809025) regulates entry into the vaping products market.
 
 (4) [Part 2](#LMS428483) regulates and controls the advertising, promotion, sale, and distribution of regulated products.
@@ -611,6 +620,7 @@ The purposes of this Act are, in general, as follows:
 <details><summary>Amendment history</summary>
 
 - Section 3AA: inserted, on 1 January 2023, by [section 6](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708196) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+- Section 3AA(2A): inserted, on 17 June 2025, by [section 6](../2024/53-smokefree-environments-and-regulated-products-amendment-act-no-2-2024.md#LMS986709) of the Smokefree Environments and Regulated Products Amendment Act (No 2) 2024 (2024 No 53).
 - Section 3AA(3): replaced, on 6 March 2024, by [section 6(1)](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939060) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
 - Section 3AA(6): replaced, on 6 March 2024, by [section 6(2)](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939060) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
 - Section 3AA(8)(b)(iii): amended, on 6 March 2024, by [section 6(3)](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939060) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
@@ -732,7 +742,7 @@ The transitional, savings, and related provisions set out in [Schedule 1](#LMS24
 
 (1) An employer may permit smoking or vaping by patients or residents of a workplace that is, or is part of, a hospital care institution, a residential disability care institution, or a rest home if—
 
-- (a) the smoking  takes place only in 1 or more dedicated rooms for smoking; and
+- (a) the smoking takes place only in 1 or more dedicated rooms for smoking; and
 - (aa) the vaping takes place only in 1 or more dedicated rooms for vaping; and
 - (b) each dedicated room is equipped with or connected to a mechanical ventilation system to which subsection (2) applies; and
 - (c) the employer has taken all reasonably practicable steps to minimise the escape of emissions from the dedicated smoking or vaping rooms into any part of the workplace that is not a dedicated room; and
@@ -1381,6 +1391,33 @@ A person commits an offence, and is liable on conviction to a fine not exceeding
 
 </details>
 
+<a id="LMS1448825"></a>
+
+## Part 1AA Prohibition of disposable vaping devices
+
+<details><summary>Amendment history</summary>
+
+- Part 1AA: inserted, on 17 June 2025, by [section 7](../2024/53-smokefree-environments-and-regulated-products-amendment-act-no-2-2024.md#LMS986712) of the Smokefree Environments and Regulated Products Amendment Act (No 2) 2024 (2024 No 53).
+
+</details>
+
+<a id="LMS1448824"></a>
+
+#### 20FA Prohibition of disposable vaping devices
+
+(1) A person must not sell, offer for sale, manufacture, supply, or distribute a disposable vaping device.
+
+(2) A person who without reasonable excuse contravenes subsection (1) commits an offence and is liable on conviction to a fine not exceeding,—
+
+- (a) for a notifier or large retailer, $400,000; and
+- (b) for any other person, $50,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 20FA: inserted, on 17 June 2025, by [section 7](../2024/53-smokefree-environments-and-regulated-products-amendment-act-no-2-2024.md#LMS986712) of the Smokefree Environments and Regulated Products Amendment Act (No 2) 2024 (2024 No 53).
+
+</details>
+
 <a id="LMS809025"></a>
 
 ## Part 1B Regulation of entry into vaping products market
@@ -1731,7 +1768,7 @@ A person commits an offence, and is liable on conviction to a fine not exceeding
   - (ii) the regulated product advertisement included in that film, video recording, or sound recording is in the form of a reference to, or a depiction of, a tobacco product trade mark that is only an incidental part of that film, video recording, or sound recording:
 - (f) a public health message issued by the Director-General for the purposes of this Act or any of its Parts that is published by a public service or an individual or organisation that is funded (whether wholly or partly and whether directly or indirectly) by a public service:
 - (g) the following activities:
-  - (i) the display, in accordance with any regulations, of vaping products that are available for sale within the retail premises or on the Internet site of the retailer; and
+  - (i) the display, in accordance with any regulations, of vaping products that are available for sale within the retail premises of a specialist vape retailer; and
   - (ii) if regulations made under [section 81(1)(5)(ii)](#LMS428791) are in force and apply to the retailer, a retailer providing within their retail premises or on their Internet site information (in any medium) relating to vaping products in accordance with regulations; and
   - (iii) until regulations made under [section 81(1)(5)(ii)](#LMS428791) are in force, a retailer providing within their retail premises or on their Internet site information about vaping being a less harmful alternative to smoking:
 - (h) any advice or message given by a suitably qualified health worker to an individual or to groups for the purpose of supporting them to switch from smoking to vaping:
@@ -1741,15 +1778,17 @@ A person commits an offence, and is liable on conviction to a fine not exceeding
 - (j) the publication of media articles, commentary, and opinion that—
   - (i) encourage people to switch to a regulated product that is significantly less harmful than smoking; and
   - (ii) are not sponsored by the manufacturer, importer, retailer, or distributor of that product:
-- (k) information provided by manufacturers and importers, in accordance with any regulations, to retailers about the use of vaping products and smokeless tobacco products:
-- (l) communications about vaping products made, in accordance with any regulations, by specialist vape retailers to their existing customers.
+- (k) information provided by manufacturers and importers, in accordance with any regulations, to retailers about the use of vaping products and smokeless tobacco products.
+- (l) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 24: inserted, on 11 November 2020, by [section 27](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS314075) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
+- Section 24(g)(i): amended, on 17 June 2025, by [section 11(1)](../2024/53-smokefree-environments-and-regulated-products-amendment-act-no-2-2024.md#LMS986716) of the Smokefree Environments and Regulated Products Amendment Act (No 2) 2024 (2024 No 53).
 - Section 24(g)(i): amended, on 1 January 2023, by [section 17](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS768088) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
 - Section 24(g)(ii): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 24(g)(iii): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 24(l): repealed, on 17 June 2025, by [section 11(2)](../2024/53-smokefree-environments-and-regulated-products-amendment-act-no-2-2024.md#LMS986716) of the Smokefree Environments and Regulated Products Amendment Act (No 2) 2024 (2024 No 53).
 
 </details>
 
@@ -1789,7 +1828,9 @@ A person commits an offence, and is liable on conviction to a fine not exceeding
 - (b) does no more than identify the regulated product and indicate its price; and
 - (c) complies with any requirements in regulations.
 
-(5) Subsections (1)(a) and (b) and (4) do not limit the exemption in [section 24(g)](#LMS428437) relating to the display of, and provision of information relating to, vaping products.
+(4A) To avoid doubt, subsection (4) does not permit publication on an Internet site of a link to a regulated product advertisement that does not comply with this Act or regulations.
+
+(5) *\[Repealed\]*
 
 (6) In this section, **reserved name** means,—
 
@@ -1809,6 +1850,8 @@ A person commits an offence, and is liable on conviction to a fine not exceeding
 - Section 25: inserted, on 11 November 2020, by [section 27](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS314075) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
 - Section 25(1)(c): replaced, on 1 January 2023, by [section 18(1)](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708225) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
 - Section 25(2): repealed, on 1 January 2023, by [section 18(2)](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708225) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+- Section 25(4A): inserted, on 17 June 2025, by [section 12(1)](../2024/53-smokefree-environments-and-regulated-products-amendment-act-no-2-2024.md#LMS986717) of the Smokefree Environments and Regulated Products Amendment Act (No 2) 2024 (2024 No 53).
+- Section 25(5): repealed, on 17 June 2025, by [section 12(2)](../2024/53-smokefree-environments-and-regulated-products-amendment-act-no-2-2024.md#LMS986717) of the Smokefree Environments and Regulated Products Amendment Act (No 2) 2024 (2024 No 53).
 - Section 25(6): inserted, on 1 January 2023, by [section 18(3)](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708225) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
 
 </details>
@@ -2036,7 +2079,7 @@ even though that person would be, but for this Act, entitled to use that trade m
 - (a) the charge for the product itself is reduced; or
 - (b) the charge for distribution or supply of the product is not reduced or purports not to be reduced, but some other item is supplied free of charge or at a reduced charge, together with the product.
 
-(4) Subsection (2) does not apply to the supply of vaping products by a specialist vape retailer from their approved vaping premises or approved Internet site.
+(4) *\[Repealed\]*
 
 (5) Subsections (1) and (2) do not apply in relation to vaping products that are distributed or supplied free of charge or at a reduced charge as part of a smoking cessation programme.
 
@@ -2057,7 +2100,7 @@ even though that person would be, but for this Act, entitled to use that trade m
 <details><summary>Amendment history</summary>
 
 - Section 33: inserted, on 11 November 2020, by [section 27](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS314075) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
-- Section 33(4): replaced, on 1 January 2023, by [section 19](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708226) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+- Section 33(4): repealed, on 17 June 2025, by [section 13](../2024/53-smokefree-environments-and-regulated-products-amendment-act-no-2-2024.md#LMS986718) of the Smokefree Environments and Regulated Products Amendment Act (No 2) 2024 (2024 No 53).
 
 </details>
 
@@ -2144,7 +2187,7 @@ even though that person would be, but for this Act, entitled to use that trade m
   - (i) by the Director-General for that purpose; or
   - (ii) by a person authorised by the Director-General for that purpose.
 
-(4) Subsection (1) does not apply to a specialist vape retailer who offers any gift or cash rebate, or the right to participate in any contest, lottery, or game in the manner described in subsection (1) with respect to vaping products.
+(4) *\[Repealed\]*
 
 (5) A person who, without reasonable excuse, contravenes subsection (1) or (2) commits an offence and is liable,—
 
@@ -2154,6 +2197,7 @@ even though that person would be, but for this Act, entitled to use that trade m
 <details><summary>Amendment history</summary>
 
 - Section 36: inserted, on 11 November 2020, by [section 27](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS314075) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
+- Section 36(4): repealed, on 17 June 2025, by [section 14](../2024/53-smokefree-environments-and-regulated-products-amendment-act-no-2-2024.md#LMS999350) of the Smokefree Environments and Regulated Products Amendment Act (No 2) 2024 (2024 No 53).
 
 </details>
 
@@ -2169,9 +2213,9 @@ even though that person would be, but for this Act, entitled to use that trade m
 
 <a id="LMS428461"></a>
 
-#### 37 Regulated product (other than vaping product) must not be visible from place of business
+#### 37 Regulated product must not be visible from place of business
 
-(1) A person who offers a regulated product other than a vaping product for sale (whether by retail or wholesale) must not allow any part of the regulated product or its package—
+(1) A person who offers a regulated product for sale (whether by retail or wholesale) must not allow any part of the regulated product or its package—
 
 - (a) to be visible from outside the person's place of business; or
 - (b) to be visible from an area inside the person's place of business to which members of the public are allowed access.
@@ -2185,13 +2229,22 @@ even though that person would be, but for this Act, entitled to use that trade m
 
 (3) Subsection (1) does not apply to a regulated product or package that is visible in a way that complies with any relevant temporary transitional exemption regulations in force under [section 81(1)(14)](#LMS428791).
 
-(4) A person who, without reasonable excuse, contravenes subsection (1) commits an offence and is liable to a fine not exceeding $10,000.
+(3A) Subsection (1) does not apply to a specialist vape retailer in relation to a vaping product.
+
+(3B) A specialist vape retailer must not display a vaping product or its packaging in a way that makes it visible from outside their place of business.
+
+(4) A person who, without reasonable excuse, contravenes subsection (1) or (3B) commits an offence and is liable to a fine not exceeding $50,000.
 
 <details><summary>Amendment history</summary>
 
 - Section 37: inserted, on 11 November 2020, by [section 27](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS314075) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
+- Section 37 heading: amended, on 17 June 2025, by [section 15(1)](../2024/53-smokefree-environments-and-regulated-products-amendment-act-no-2-2024.md#LMS986719) of the Smokefree Environments and Regulated Products Amendment Act (No 2) 2024 (2024 No 53).
+- Section 37(1): amended, on 17 June 2025, by [section 15(2)](../2024/53-smokefree-environments-and-regulated-products-amendment-act-no-2-2024.md#LMS986719) of the Smokefree Environments and Regulated Products Amendment Act (No 2) 2024 (2024 No 53).
 - Section 37(2)(b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 37(3): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 37(3A): inserted, on 17 June 2025, by [section 15(3)](../2024/53-smokefree-environments-and-regulated-products-amendment-act-no-2-2024.md#LMS986719) of the Smokefree Environments and Regulated Products Amendment Act (No 2) 2024 (2024 No 53).
+- Section 37(3B): inserted, on 17 June 2025, by [section 15(3)](../2024/53-smokefree-environments-and-regulated-products-amendment-act-no-2-2024.md#LMS986719) of the Smokefree Environments and Regulated Products Amendment Act (No 2) 2024 (2024 No 53).
+- Section 37(4): replaced, on 17 June 2025, by [section 15(4)](../2024/53-smokefree-environments-and-regulated-products-amendment-act-no-2-2024.md#LMS986719) of the Smokefree Environments and Regulated Products Amendment Act (No 2) 2024 (2024 No 53).
 
 </details>
 
@@ -2451,9 +2504,9 @@ even though that person would be, but for this Act, entitled to use that trade m
 
 <a id="LMS428479"></a>
 
-#### 46 Regulated product (other than vaping product) must not be visible from outside automatic vending machines
+#### 46 Regulated product must not be visible from outside automatic vending machines
 
-(1) A person who offers a regulated product other than a vaping product for sale by way of an automatic vending machine must not allow any part of the regulated product or its package to be visible from outside the machine.
+(1) A person who offers a regulated product for sale by way of an automatic vending machine must not allow any part of the regulated product or its package to be visible from outside the machine.
 
 (2) However, subsection (1) does not apply to a regulated product or package that is being delivered if—
 
@@ -2467,6 +2520,8 @@ even though that person would be, but for this Act, entitled to use that trade m
 <details><summary>Amendment history</summary>
 
 - Section 46: inserted, on 11 November 2020, by [section 27](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS314075) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
+- Section 46 heading: amended, on 17 June 2025, by [section 17(1)](../2024/53-smokefree-environments-and-regulated-products-amendment-act-no-2-2024.md#LMS986721) of the Smokefree Environments and Regulated Products Amendment Act (No 2) 2024 (2024 No 53).
+- Section 46(1): amended, on 17 June 2025, by [section 17(2)](../2024/53-smokefree-environments-and-regulated-products-amendment-act-no-2-2024.md#LMS986721) of the Smokefree Environments and Regulated Products Amendment Act (No 2) 2024 (2024 No 53).
 - Section 46(2)(b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 46(4): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
@@ -4995,25 +5050,29 @@ In this subpart,—
 **infringement fee**,—
 
 - (a) in relation to an infringement offence against any of [sections 38(3)](#LMS428463), [39(3)](#LMS428464), [42(2)](#LMS428473), [43(4)](#LMS428474), [44(4)](#LMS428475), [47(4)](#LMS428480), and [53(4)](#LMS428636) or [section 41(2)](#LMS428472) (to the extent that it relates to regulated products other than tobacco products), means $200; and
-- (b) in relation to an infringement offence against any of [sections 34(4)](#LMS428456), [36(5)](#LMS428459), [37(4)](#LMS428461),  [46(3),](#LMS428479) and [54(4)](#LMS428638) or [section 41(2)](#LMS428472) (to the extent that it relates to tobacco products), means—
+- (b) in relation to an infringement offence against any of [sections 34(4)](#LMS428456), [36(5)](#LMS428459), [46(3),](#LMS428479) and [54(4)](#LMS428638) or [section 41(2)](#LMS428472) (to the extent that it relates to tobacco products), means—
   - (i) $1,000, in the case of a manufacturer, an importer, or a distributor; or
   - (ii) $500; and
 - (c) in relation to an infringement offence against [section 20R(4)](#LMS809022) or [20S(4)](#LMS809023), means $500; and
+- (ca) in relation to an infringement offence against [section 20FA](#LMS1448824), [23(5)](#LMS428436), or [37(4)](#LMS428461), means $2,000; and
 - (d) in relation to an infringement offence against [section 40(2)](#LMS428470), means—
   - (i) $2,000 in the case of a manufacturer, an importer, a distributor, or a retailer; or
   - (ii) $1,000 in any other case
 
-**infringement offence** means an offence against any of [sections 20R(4)](#LMS809022), [20S(4)](#LMS809023), [34(4)](#LMS428456), [36(5)](#LMS428459), [37(4)](#LMS428461), [38(3)](#LMS428463), [39(3)](#LMS428464), [40(2)](#LMS428470), [41(2)](#LMS428472), [42(2)](#LMS428473), [43(3)](#LMS428474),, [44(4)](#LMS428475), [46(3)](#LMS428479), [47(4)](#LMS428480), [53(4)](#LMS428636), and [54(4)](#LMS428638).
+**infringement offence** means an offence against any of [sections 20FA(2)](#LMS1448824), [20R(4)](#LMS809022), [20S(4)](#LMS809023), [23(5)](#LMS428436), [34(4)](#LMS428456), [36(5)](#LMS428459), [37(4)](#LMS428461), [38(3)](#LMS428463), [39(3)](#LMS428464), [40(2)](#LMS428470), [41(2)](#LMS428472), [42(2)](#LMS428473), [43(3)](#LMS428474),, [44(4)](#LMS428475), [46(3)](#LMS428479), [47(4)](#LMS428480), [53(4)](#LMS428636), and [54(4)](#LMS428638).
 
 <details><summary>Amendment history</summary>
 
 - Section 87: inserted, on 11 November 2020, by [section 27](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS314075) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
 - Section 87 **infringement fee** paragraph (a): amended, on 1 January 2023, by [section 49(1)](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708288) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+- Section 87 **infringement fee** paragraph (b): amended, on 17 June 2025, by [section 23(1)](../2024/53-smokefree-environments-and-regulated-products-amendment-act-no-2-2024.md#LMS986733) of the Smokefree Environments and Regulated Products Amendment Act (No 2) 2024 (2024 No 53).
 - Section 87 **infringement fee** paragraph (b): amended, on 18 December 2024, by [section 23(2)](../2024/53-smokefree-environments-and-regulated-products-amendment-act-no-2-2024.md#LMS986733) of the Smokefree Environments and Regulated Products Amendment Act (No 2) 2024 (2024 No 53).
 - Section 87 **infringement fee** paragraph (b): amended, on 1 January 2023, by [section 49(2)](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708288) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
 - Section 87 **infringement fee** paragraph (c): inserted, on 1 January 2023, by [section 49(3)](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708288) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
 - Section 87 **infringement fee** paragraph (c): amended, on 18 December 2024, by [section 23(3)](../2024/53-smokefree-environments-and-regulated-products-amendment-act-no-2-2024.md#LMS986733) of the Smokefree Environments and Regulated Products Amendment Act (No 2) 2024 (2024 No 53).
+- Section 87 **infringement fee** paragraph (ca): inserted, on 17 June 2025, by [section 23(4)](../2024/53-smokefree-environments-and-regulated-products-amendment-act-no-2-2024.md#LMS986733) of the Smokefree Environments and Regulated Products Amendment Act (No 2) 2024 (2024 No 53).
 - Section 87 **infringement fee** paragraph (d): inserted, on 18 December 2024, by [section 23(5)](../2024/53-smokefree-environments-and-regulated-products-amendment-act-no-2-2024.md#LMS986733) of the Smokefree Environments and Regulated Products Amendment Act (No 2) 2024 (2024 No 53).
+- Section 87 **infringement offence**: amended, on 17 June 2025, by [section 23(6)](../2024/53-smokefree-environments-and-regulated-products-amendment-act-no-2-2024.md#LMS986733) of the Smokefree Environments and Regulated Products Amendment Act (No 2) 2024 (2024 No 53).
 - Section 87 **infringement offence**: amended, on 18 December 2024, by [section 23(7)](../2024/53-smokefree-environments-and-regulated-products-amendment-act-no-2-2024.md#LMS986733) of the Smokefree Environments and Regulated Products Amendment Act (No 2) 2024 (2024 No 53).
 - Section 87 **infringement offence**: amended, on 1 January 2023, by [section 49(4)](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708288) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
 - Section 87 **infringement offence**: amended, on 1 January 2023, by [section 49(5)](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708288) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
@@ -5095,7 +5154,7 @@ All infringement fees paid in respect of infringement offences must be paid into
 
 #### 90A Liability for action of employee
 
-(1) This section applies to an offence against [section 40(2)](#LMS428470), [43(3)](#LMS428474), [44(4)](#LMS428475), [57F(2)](#LMS809294), [57H(6)](#LMS809296), or [69B(7)](#LMS810002).
+(1) This section applies to an offence against section [20FA](#LMS1448824), [40(2)](#LMS428470), [43(3)](#LMS428474), [44(4)](#LMS428475), [57F(2)](#LMS809294), [57H(6)](#LMS809296), or [69B(7)](#LMS810002).
 
 (2) Anything done by a person (**A**) as the employee of another person (**B**) is, for the purposes of an offence, to be treated as done by B as well as by A, whether or not it was done with B’s knowledge or approval.
 
@@ -5105,6 +5164,7 @@ All infringement fees paid in respect of infringement offences must be paid into
 
 - Section 90A: inserted, on 1 January 2023, by [section 50](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708295) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
 - Section 90A(1): replaced, on 6 March 2024, by [section 18](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939072) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
+- Section 90A(1): amended, on 17 June 2025, by [section 24](../2024/53-smokefree-environments-and-regulated-products-amendment-act-no-2-2024.md#LMS986734) of the Smokefree Environments and Regulated Products Amendment Act (No 2) 2024 (2024 No 53).
 
 </details>
 
@@ -5112,7 +5172,7 @@ All infringement fees paid in respect of infringement offences must be paid into
 
 #### 90B Burden of proof of reasonable excuse
 
-In proceedings for an offence against any of [sections 17(3) to (6) and (8C)](#DLM223968), [20P(5)](#LMS809018), [20R(4)](#LMS809022), [20S(4)](#LMS809023), [23(5)](#LMS428436), [27(2)](#LMS428440), [29(2)](#LMS428447), [30(5)](#LMS428448), [31(5)](#LMS428450), [33(6)](#LMS428454), [34(4)](#LMS428456), [36(5)](#LMS428459), [37(4)](#LMS428461), [38(3)](#LMS428463), [39(3)](#LMS428464), [43(3)](#LMS428474), [44(4)](#LMS428475), [46(3)](#LMS428479), [47(4)](#LMS428480), [48(2)(b)](#LMS428481), [53(4)](#LMS428636), [54(4)](#LMS428638), [57G(4)](#LMS809295), [57H(6)](#LMS809296), [60(3)](#LMS428685), [63(2)](#LMS428688), [65(6)](#LMS428690), [66(2)](#LMS428692), [69B(7)](#LMS810002), [73(4)](#LMS428700), [75(5) and (6)](#LMS428702), and [101(6)](#LMS810890),—
+In proceedings for an offence against any of [sections 17(3) to (6) and (8C)](#DLM223968), [20FA(2)](#LMS1448824), [20P(5)](#LMS809018), [20R(4)](#LMS809022), [20S(4)](#LMS809023), [23(5)](#LMS428436), [27(2)](#LMS428440), [29(2)](#LMS428447), [30(5)](#LMS428448), [31(5)](#LMS428450), [33(6)](#LMS428454), [34(4)](#LMS428456), [36(5)](#LMS428459), [37(4)](#LMS428461), [38(3)](#LMS428463), [39(3)](#LMS428464), [43(3)](#LMS428474), [44(4)](#LMS428475), [46(3)](#LMS428479), [47(4)](#LMS428480), [48(2)(b)](#LMS428481), [53(4)](#LMS428636), [54(4)](#LMS428638), [57G(4)](#LMS809295), [57H(6)](#LMS809296), [60(3)](#LMS428685), [63(2)](#LMS428688), [65(6)](#LMS428690), [66(2)](#LMS428692), [69B(7)](#LMS810002), [73(4)](#LMS428700), [75(5) and (6)](#LMS428702), and [101(6)](#LMS810890),—
 
 - (a) the prosecutor need not assert absence of reasonable excuse in the charging document; and
 - (b) the burden of proving that the defendant had a reasonable excuse lies on the defendant.
@@ -5122,6 +5182,7 @@ In proceedings for an offence against any of [sections 17(3) to (6) and (8C)](#D
 <details><summary>Amendment history</summary>
 
 - Section 90B: inserted, on 1 January 2023, by [section 50](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708295) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+- Section 90B: amended, on 17 June 2025, by [section 25](../2024/53-smokefree-environments-and-regulated-products-amendment-act-no-2-2024.md#LMS999351) of the Smokefree Environments and Regulated Products Amendment Act (No 2) 2024 (2024 No 53).
 - Section 90B: amended, on 6 March 2024, by [section 19(1)](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939073) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
 - Section 90B: amended, on 6 March 2024, by [section 19(2)](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939073) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
 
@@ -5444,7 +5505,7 @@ A person commits an offence, and is liable on conviction to a fine not exceeding
 
 (1) If the Director-General decides to suspend or cancel a notification of a notifiable product, the notifier may appeal to the appeals committee against the decision.
 
-(2) The  notifier may lodge the appeal within 60 days after the Director-General’s decision or within any further period that the appeals committee may allow.
+(2) The notifier may lodge the appeal within 60 days after the Director-General’s decision or within any further period that the appeals committee may allow.
 
 (3) The decision being appealed against continues in force unless the appeals committee orders otherwise.
 
@@ -5476,7 +5537,7 @@ A person commits an offence, and is liable on conviction to a fine not exceeding
 
 (1) The appeals committee established under [section 79](#LMS428706) of this Act is continued.
 
-(2) The appeals committee may determine appeals against decisions of the Director-General to cancel or suspend  a product notification.
+(2) The appeals committee may determine appeals against decisions of the Director-General to cancel or suspend a product notification.
 
 (3) The appeals committee must consist of 3 members, each appointed by the Minister on any terms and conditions that the Minister thinks fit.
 
