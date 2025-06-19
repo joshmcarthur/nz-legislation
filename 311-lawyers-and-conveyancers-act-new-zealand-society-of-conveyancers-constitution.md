@@ -10,7 +10,21 @@ gazetted: "2023-07-27"
 
 # Lawyers and Conveyancers Act (New Zealand Society of Conveyancers) Constitution 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/311-lawyers-and-conveyancers-act-new-zealand-society-of-conveyancers-constitution.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/311-lawyers-and-conveyancers-act-new-zealand-society-of-conveyancers-constitution.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/311-lawyers-and-conveyancers-act-new-zealand-society-of-conveyancers-constitution.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/311/en/2016-09-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/311-lawyers-and-conveyancers-act-new-zealand-society-of-conveyancers-constitution.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/311-lawyers-and-conveyancers-act-new-zealand-society-of-conveyancers-constitution.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/311-lawyers-and-conveyancers-act-new-zealand-society-of-conveyancers-constitution.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/311/en/2025-06-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 19 June 2025
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This secondary legislation is administered by the Ministry of Justice.
+
+<details><summary>Amendment history</summary>
+
+- Lawyers and Conveyancers Act (New Zealand Society of Conveyancers) Constitution 2016: revoked (with effect on 15 April 2025), on 19 June 2025, by [clause 4(b)](../2025/137-lawyers-and-conveyancers-act-new-zealand-society-of-conveyancers-constitution.md#LMS1018338) of the Lawyers and Conveyancers Act (New Zealand Society of Conveyancers) Constitution 2025 (SL 2025/137).
+
+</details>
 
 Pursuant to [section 87](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366113) of the [Lawyers and Conveyancers Act 2006](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938), the following is the Constitution of the New Zealand Society of Conveyancers made by the New Zealand Society of Conveyancers on 17 September 2016.
 
@@ -154,7 +168,7 @@ The Board must maintain a register of all current members that includes the foll
 
 #### 9 Founding Council
 
-(1) There will be a Founding Council that will sit from l August 2008 until the second annual general meeting of the Society. At the second annual general meeting the Founding Council will be replaced by the duty elected Council.
+(1) There will be a Founding Council that will sit from 1 August 2008 until the second annual general meeting of the Society. At the second annual general meeting the Founding Council will be replaced by the duty elected Council.
 
 (2) The Founding Council consists of every person who, immediately before the date on which the Act received the Royal assent, held a licence as a landbroker under [section 229](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952 and who accepts office as a councillor.
 
@@ -293,7 +307,7 @@ The Board must maintain a register of all current members that includes the foll
 
 #### 19 Voting at Board meetings
 
-(1) Every board member has the right to vote at all meetings of the Board and has l vote, except that, if the circumstances require it, the chairperson also has a casting vote.
+(1) Every board member has the right to vote at all meetings of the Board and has 1 vote, except that, if the circumstances require it, the chairperson also has a casting vote.
 
 (2) All decisions of the Board must be made by majority vote.
 
@@ -574,10 +588,30 @@ Bobbie-Jo Butler,<br>Vice-President
 
 **This note is not part of the secondary legislation, but is intended to indicate its general effect.**
 
-This secondary legislation sets out the Constitution of the New Zealand Society of Conveyancers (the Society), reflecting amendments adopted by the Society in 2016 to the [2008 Constitution](../2008/216-lawyers-and-conveyancers-act-lawyers-constitution-2008.md#DLM1456100). Those amendments inserted a [new clause 3](#LMS873397) (purposes/aims) and a [new clause 32(7)](#LMS873431). This secondary legislation is published to comply with the publication requirements in the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104) (*see also [section 89](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366115) of the Lawyers and Conveyancers Act 2006*).
+This secondary legislation sets out the Constitution of the New Zealand Society of Conveyancers (the Society), reflecting amendments adopted by the Society in 2016 to the 2008 Constitution. Those amendments inserted a new clause 3 (purposes/aims) and a new clause 32(7). This secondary legislation is published to comply with the publication requirements in the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104) (*see also [section 89](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366115) of the Lawyers and Conveyancers Act 2006*).
 
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 27 July 2023.
 
 This secondary legislation is administered by the Ministry of Justice.
+
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Lawyers and Conveyancers Act (New Zealand Society of Conveyancers) Constitution 2016 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Lawyers and Conveyancers Act (New Zealand Society of Conveyancers) Constitution 2025 (SL 2025/137): [clause 4(b)](../2025/137-lawyers-and-conveyancers-act-new-zealand-society-of-conveyancers-constitution.md#LMS1018338)
