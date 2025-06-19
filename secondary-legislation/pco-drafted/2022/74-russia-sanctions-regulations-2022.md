@@ -10,9 +10,9 @@ gazetted: "2022-03-17"
 
 # Russia Sanctions Regulations 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/74/en/2025-04-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/74/en/2025-06-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 April 2025
+**Version as at:** 19 June 2025
 
 Cindy Kiro, Governor-General
 
@@ -235,7 +235,7 @@ These regulations are revoked at the close of 17 March 2028.
 
 #### 8 Ships not to enter ports in New Zealand
 
-(1) This regulation applies to a ship to which either of the following applies (a **restricted ship**):
+(1) This regulation applies to a ship to which 1 or more of the following applies (a **restricted ship**):
 
 - (a) the ship is—
   - (i) owned or controlled by the Government of a specified country; or
@@ -244,7 +244,8 @@ These regulations are revoked at the close of 17 March 2028.
 - (b) the ship is—
   - (i) owned or controlled by a sanctioned person; or
   - (ii) chartered or operated by or on behalf of a sanctioned person; or
-  - (iii) registered in the name of a sanctioned person.
+  - (iii) registered in the name of a sanctioned person:
+- (c) the ship is listed in [Schedule 6](#LMS1449907).
 
 (2) However, a ship is not a restricted ship if it is a New Zealand ship or a New Zealand-owned ship.
 
@@ -270,6 +271,8 @@ These regulations are revoked at the close of 17 March 2028.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 8(1): amended, on 19 June 2025, by [regulation 4(1)](../2025/135-russia-sanctions-amendment-regulations-no-3-2025.md#LMS1445250) of the Russia Sanctions Amendment Regulations (No 3) 2025 (SL 2025/135).
+- Regulation 8(1)(c): inserted, on 19 June 2025, by [regulation 4(2)](../2025/135-russia-sanctions-amendment-regulations-no-3-2025.md#LMS1445250) of the Russia Sanctions Amendment Regulations (No 3) 2025 (SL 2025/135).
 - Regulation 8(5) **sanctioned person**: amended, on 20 April 2022, by [regulation 8](114-russia-sanctions-amendment-regulations-no-2-2022.md#LMS673326) of the Russia Sanctions Amendment Regulations (No 2) 2022 (SL 2022/114).
 
 </details>
@@ -394,7 +397,9 @@ These regulations are revoked at the close of 17 March 2028.
 - (a) subclause (2)(b) does not apply to an online service that is available, free of charge, to the public:
 - (b) despite subclause (2)(b), a New Zealand person who is not a sanctioned person may use or receive a service that is also provided to, or for the benefit of, a sanctioned person:
 - (c) despite subclause (2)(c), a New Zealand person may deal with a specified service that is provided, directly or indirectly, in relation to the maritime transport of oil of Russian origin if—
-  - (i) the price of the oil in the most recent transaction before the oil passes through customs control of a country (other than Russia) does not exceed the specified unit price; or
+  - (i) both of the following apply:
+    - (A) the price of the oil in the most recent transaction before the oil passes through customs control of a country (other than Russia) does not exceed the specified unit price:
+    - (B) the ship transporting the oil is not a ship listed in [Schedule 6](#LMS1449907); or
   - (ii) the dealing is in response to an emergency situation and reasonably necessary to ensure navigational safety, to minimise danger to human life, or to minimise damage to the environment; or
   - (iii) the dealing is by an intermediary bank and relates to processing, clearing, or sending a payment.
 
@@ -414,6 +419,7 @@ These regulations are revoked at the close of 17 March 2028.
 - Regulation 11(2): replaced, on 14 April 2024, by [regulation 7(1)](../2024/9-russia-sanctions-amendment-regulations-2024.md#LMS938908) of the Russia Sanctions Amendment Regulations 2024 (SL 2024/9).
 - Regulation 11(3): inserted, on 11 May 2022, by [regulation 5(2)](128-russia-sanctions-amendment-regulations-no-4-2022.md#LMS689659) of the Russia Sanctions Amendment Regulations (No 4) 2022 (SL 2022/128).
 - Regulation 11(3)(c): inserted, on 14 April 2024, by [regulation 7(2)](../2024/9-russia-sanctions-amendment-regulations-2024.md#LMS938908) of the Russia Sanctions Amendment Regulations 2024 (SL 2024/9).
+- Regulation 11(3)(c)(i): replaced, on 19 June 2025, by [regulation 5](../2025/135-russia-sanctions-amendment-regulations-no-3-2025.md#LMS1445251) of the Russia Sanctions Amendment Regulations (No 3) 2025 (SL 2025/135).
 - Regulation 11(4): inserted, on 14 April 2024, by [regulation 7(3)](../2024/9-russia-sanctions-amendment-regulations-2024.md#LMS938908) of the Russia Sanctions Amendment Regulations 2024 (SL 2024/9).
 - Regulation 11(5): inserted, on 14 April 2024, by [regulation 7(3)](../2024/9-russia-sanctions-amendment-regulations-2024.md#LMS938908) of the Russia Sanctions Amendment Regulations 2024 (SL 2024/9).
 
@@ -1047,8 +1053,10 @@ A formal warning issued under [section 20(2)(a)](../../../act/public/2022/6-russ
 | International Union of Public Associations “Great Don Army” | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Internet Research Agency | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Interregional Social Organisation Union Of Donbas Volunteers | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Iran Aircraft Manufacturing Company | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Irkut Corporation | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Irkutsk Aviation Plant | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Islamic Republic of Iran Shipping Line Group | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Islamic Revolutionary Guard Corps Aerospace Force | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Islamic Revolutionary Guard Corps Research and Self-Sufficiency Jihad Organization | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Izhevsk Unmanned Systems Research and Production Associated Limited Liability Company | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
@@ -1062,6 +1070,8 @@ A formal warning issued under [section 20(2)(a)](../../../act/public/2022/6-russ
 | Joint Stock Company Corporation Moscow Institute of Heat Technology | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Joint Stock Company Federal Scientific and Production Center Titan Barrikady | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Joint Stock Company GTLK State Transport Leasing Company | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Joint Stock Company Kalashnikov Concern | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Joint Stock Company Legmash Plant | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Joint Stock Company Machine-Building Engineering Office Fakel Named After Akademika P. D. Grushina | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Joint Stock Company North Western Regional Center of Almaz Antey Concern Obukhovsky Plant | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Joint Stock Company Obninsk Research and Production Enterprise Technologiya named after A. G. Romashin | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
@@ -1116,6 +1126,7 @@ A formal warning issued under [section 20(2)(a)](../../../act/public/2022/6-russ
 | Kronshtadt Group | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Krylov State Research Centre | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Kurganmashzavod | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Limited Liability Company Aeroscan | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Limited Liability Company Alabuga-Fibre | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Limited Liability Company Nauchno-Proizvodstvennoye Obyedineniye Radiovolna | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Limited Liability Company Zala Aero | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
@@ -1193,6 +1204,7 @@ A formal warning issued under [section 20(2)(a)](../../../act/public/2022/6-russ
 | Public Joint Stock Company Research and Production Corporation Istok Named After A.I. Shokin | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Public Joint Stock Company Severstal | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Public Joint Stock Company Vympel Interstate Corporation | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Public Joint Stock Company Yakovlev | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Publichnoe Aktsionernoe Obschestvo Electrovipryamitel | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Radioavtomatika | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Radiological, Chemical, and Biological Defence Troops of the Russian Armed Forces | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
@@ -1256,6 +1268,7 @@ A formal warning issued under [section 20(2)(a)](../../../act/public/2022/6-russ
 | TSK Vektor OOO | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | TSMRBANK OOO | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Tupolev JSC | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| UAVHeli | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | UEC-Saturn | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | UMATEX Joint-Stock Company (UMATEX) | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | United Aircraft Corporation | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
@@ -1382,9 +1395,11 @@ A formal warning issued under [section 20(2)(a)](../../../act/public/2022/6-russ
 | Alexey Vyacheslavovich Avdeev | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Alexey Yurevich Avdeev | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Alexey Yurevich Milchakov | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Alexsandr Vyacheslavovich Zakharov | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Aleyona Anatolyevna Chuguleva | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Ali Jafarabadi | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Ali Reza Tangsiri | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Ali Shadmani | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Aliaksander Piatrovich Vetsianevich | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Aliaksandr Mikalaevich Zaitsau | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Aliaksandr Yauhenavich Shatrou | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
@@ -1604,6 +1619,8 @@ A formal warning issued under [section 20(2)(a)](../../../act/public/2022/6-russ
 | Karina Yurevna Rotenberg | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Katerina Vladimirovna Tikhonova | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Khasan Kureyshevich Tatriev | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Kim Jong-Sik | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Kim Su-Gil | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Kim Young-Bok | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Kirill Aleksandrovich Dmitriev | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Kirill Nikolayevich Shamalov | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
@@ -1674,6 +1691,7 @@ A formal warning issued under [section 20(2)(a)](../../../act/public/2022/6-russ
 | Miroslav Vladimirovich Rudenko | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Modest Alexeyevich Kolerov | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Mohammad Hossein Bagheri | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Mohammad Reza Modarres Khiabani | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Mohammad Reza Mohammadi | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Mohammad Sadegh Heidari Mousa | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Mohsen Asadi | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
@@ -1689,6 +1707,7 @@ A formal warning issued under [section 20(2)(a)](../../../act/public/2022/6-russ
 | Natalya Leonidovna Desyatova | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Natalya Petrovna Skorokhdova | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Natalya Vladislavovna Puzyrnikova | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Nikita Alexsandrovich Zakharov | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Nikolai Anatolievich Pankov | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Nikolai Grigorievich Shulginov | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Nikolai Petrovich Tokarev | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
@@ -1705,6 +1724,7 @@ A formal warning issued under [section 20(2)(a)](../../../act/public/2022/6-russ
 | Nikolay Vaselyevich Bogdanovsky | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Nikolay Vladimirovich Levichev | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Nina Viktorovna Dorokhova | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| O Yong-Ho | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Oleg Aleksandrovich Kuvshinnikov | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Oleg Aleksandrovich Terlyakov | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Oleg Alekseyevich Nikolayev | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
@@ -1737,6 +1757,7 @@ A formal warning issued under [section 20(2)(a)](../../../act/public/2022/6-russ
 | Olga Valerievna Pozdniakova | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Olga Viktorovna Shuvalova | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Olga Yurievna Golodets | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Pak Jong-Chon | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Pavel Anatolevich Popov | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Pavel Arkadyevich Rotenberg | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Pavel Evgenyevich Prigozhin | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
@@ -1911,6 +1932,7 @@ A formal warning issued under [section 20(2)(a)](../../../act/public/2022/6-russ
 | Vladimir Viktorovich Logunov | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Vladimir Viktorovich Solodov | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Vladimir Viktorovich Uyba | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Vladimir Vladimirovich Chudakov | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Vladimir Vladimirovich Kulazhin | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Vladimir Vladimirovich Mikheychik | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Vladimir Vladimirovich Vladimirov | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
@@ -1922,6 +1944,7 @@ A formal warning issued under [section 20(2)(a)](../../../act/public/2022/6-russ
 | Vladimir Yurievich Antyufeyev | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Vladislav Kuznetsov | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Vladislav Leonidovich Bruev | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Vladislav Nikolaevich Pavlenko | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Vladislav Sergeevich Govorov | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Vladislav Valeryevich Shapsha | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Vladyslav Nykolayevych Deynego | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
@@ -1990,6 +2013,8 @@ A formal warning issued under [section 20(2)(a)](../../../act/public/2022/6-russ
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2: amended, on 19 June 2025, by [regulation 7](../2025/135-russia-sanctions-amendment-regulations-no-3-2025.md#LMS1445253) of the Russia Sanctions Amendment Regulations (No 3) 2025 (SL 2025/135).
+- Schedule 2: amended, on 19 June 2025, by [regulation 8](../2025/135-russia-sanctions-amendment-regulations-no-3-2025.md#LMS1445254) of the Russia Sanctions Amendment Regulations (No 3) 2025 (SL 2025/135).
 - Schedule 2: amended, on 11 April 2025, by [regulation 4](../2025/62-russia-sanctions-amendment-regulations-no-2-2025.md#LMS1033498) of the Russia Sanctions Amendment Regulations (No 2) 2025 (SL 2025/62).
 - Schedule 2: amended, on 21 February 2025, by [regulation 5](../2025/6-russia-sanctions-amendment-regulations-2025.md#LMS1024560) of the Russia Sanctions Amendment Regulations 2025 (SL 2025/6).
 - Schedule 2: amended, on 21 February 2025, by [regulation 6](../2025/6-russia-sanctions-amendment-regulations-2025.md#LMS1024561) of the Russia Sanctions Amendment Regulations 2025 (SL 2025/6).
@@ -3013,6 +3038,48 @@ A formal warning issued under [section 20(2)(a)](../../../act/public/2022/6-russ
 | 27.13 |
 | 27.14 |
 
+<a id="LMS1449907"></a>
+
+## Schedule 6 Prohibited ships
+
+[rr 8(1)(c)](#LMS659634), [11(3)(c)(i)(B)](#LMS659645)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6: inserted, on 19 June 2025, by [regulation 9](../2025/135-russia-sanctions-amendment-regulations-no-3-2025.md#LMS1445255) of the Russia Sanctions Amendment Regulations (No 3) 2025 (SL 2025/135).
+
+</details>
+
+| **International Maritime Organization ship identification number** |
+| --- |
+| 9243148 |
+| 9281011 |
+| 9282479 |
+| 9285835 |
+| 9286657 |
+| 9288693 |
+| 9288710 |
+| 9288722 |
+| 9288746 |
+| 9288899 |
+| 9296391 |
+| 9299898 |
+| 9317949 |
+| 9318539 |
+| 9321689 |
+| 9331141 |
+| 9332781 |
+| 9332810 |
+| 9333424 |
+| 9333436 |
+| 9353096 |
+| 9411020 |
+| 9412359 |
+| 9413573 |
+| 9418494 |
+| 9610810 |
+| 9953523 |
+
 Michael Webster,<br>Clerk of the Executive Council.
 
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
@@ -3036,6 +3103,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Russia Sanctions Amendment Regulations (No 3) 2025](../2025/135-russia-sanctions-amendment-regulations-no-3-2025.md#LMS1445244) (SL 2025/135)
 
 [Russia Sanctions Amendment Regulations (No 2) 2025](../2025/62-russia-sanctions-amendment-regulations-no-2-2025.md#LMS1033492) (SL 2025/62)
 
