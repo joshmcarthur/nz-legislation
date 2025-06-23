@@ -9,9 +9,9 @@ assent: "2004-06-03"
 
 # Corrections Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/50-corrections-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/50-corrections-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/50-corrections-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/50/en/2025-01-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/50-corrections-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/50-corrections-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/50-corrections-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/50/en/2025-06-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 January 2025
+**Version as at:** 23 June 2025
 
 **Assent:** 3 June 2004
 
@@ -628,6 +628,7 @@ This Act binds the Crown.
 - (h) inquiring into any complaint made to him or her by a person under control or supervision:
 - (i) exercising all or any of the powers and functions of a prison manager:
 - (j) issuing instructions or guidelines under [section 196](#DLM297114):
+- (ja) ensuring that processes are established and maintained to inform visitors of prisoners and recipients of prisoner communications of measures that they can take if they do not want to be contacted by a prisoner:
 - (k) ensuring that processes are established and maintained to—
   - (i) identify the communities significantly affected by policies and practices in the corrections system; and
   - (ii) provide opportunities for those identified communities to give their views on those policies and practices; and
@@ -647,6 +648,7 @@ This Act binds the Crown.
 
 - Section 8(1)(c): replaced, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 8(1)(c): amended, on 17 December 2016, by [section 29](../2016/104-statutes-amendment-act-2016.md#DLM6623785) of the Statutes Amendment Act 2016 (2016 No 104).
+- Section 8(1)(ja): inserted, on 23 June 2025, by [section 4](../2024/57-corrections-victim-protection-amendment-act-2024.md#LMS936368) of the Corrections (Victim Protection) Amendment Act 2024 (2024 No 57).
 
 </details>
 
@@ -2721,6 +2723,8 @@ SR 2000/81 r 97(1)
 
 (5) The chief executive (in the case of a corrections prison) or the Commissioner of Police (in the case of a Police jail) may impose conditions on, and maintain records of, the use of telephone facilities by prisoners.
 
+(5A) In deciding what conditions (if any) to impose, the chief executive or the Commissioner of Police must take into account the interests of victims (including, in particular, being free from unwanted contact with prisoners).
+
 (6) Every prisoner who makes an outgoing telephone call may be required to—
 
 - (a) meet the cost of the call; or
@@ -2733,6 +2737,7 @@ SR 2000/81 r 107
 <details><summary>Amendment history</summary>
 
 - Section 77(4A): inserted, on 1 July 2019, by [section 51](../2018/47-family-violence-amendments-act-2018.md#LMS113542) of the Family Violence (Amendments) Act 2018 (2018 No 47).
+- Section 77(5A): inserted, on 23 June 2025, by [section 5](../2024/57-corrections-victim-protection-amendment-act-2024.md#LMS973317) of the Corrections (Victim Protection) Amendment Act 2024 (2024 No 57).
 - Section 77(6): replaced, on 29 October 2019, by [section 13](../2019/57-corrections-amendment-act-2019.md#LMS23143) of the Corrections Amendment Act 2019 (2019 No 57).
 - Section 77(7): inserted, on 29 October 2019, by [section 13](../2019/57-corrections-amendment-act-2019.md#LMS23143) of the Corrections Amendment Act 2019 (2019 No 57).
 
@@ -3820,7 +3825,7 @@ As far as practicable in the circumstances, staff members must take the followin
 - (d) the need to prevent the commission of offences:
 - (e) the need to ensure the safety of any person:
 - (f) the need to prevent the entry of unauthorised items into the prison:
-- (g) the interests of victims:
+- (g) the interests of victims (including, in particular, being free from unwanted contact with prisoners):
 - (h) the potential impacts of the written material on persons beyond the intended recipient, including the potential for the sharing and publication of the material:
 - (i) the potential for messages to be disseminated through coded references.
 
@@ -3830,6 +3835,7 @@ SR 2000/81 r 96
 
 - Section 104: amended, on 4 June 2013, by [section 25](../2013/5-corrections-amendment-act-2013.md#DLM4035968) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 104(g): inserted, on 29 October 2019, by [section 27](../2019/57-corrections-amendment-act-2019.md#LMS265436) of the Corrections Amendment Act 2019 (2019 No 57).
+- Section 104(g): amended, on 23 June 2025, by [section 6](../2024/57-corrections-victim-protection-amendment-act-2024.md#LMS973319) of the Corrections (Victim Protection) Amendment Act 2024 (2024 No 57).
 - Section 104(h): inserted, on 29 October 2019, by [section 27](../2019/57-corrections-amendment-act-2019.md#LMS265436) of the Corrections Amendment Act 2019 (2019 No 57).
 - Section 104(i): inserted, on 29 October 2019, by [section 27](../2019/57-corrections-amendment-act-2019.md#LMS265436) of the Corrections Amendment Act 2019 (2019 No 57).
 
@@ -4942,7 +4948,8 @@ An authorised intelligence person who is monitoring, collecting, or using prison
 - (o) tattoos another prisoner:
 - (p) receives a tattoo with his or her consent:
 - (q) tattoos himself or herself:
-- (r) contacts a person in breach of a court order or direction of any court.
+- (r) contacts a person in breach of a court order or direction of any court:
+- (s) contacts a person, or solicits anyone else to contact a person, who the prisoner knows or ought reasonably to know does not want to be so contacted.
 
 (2) If an allegation referred to in subsection (1)(j) is against a staff member of a prison or a security officer,—
 
@@ -4964,6 +4971,7 @@ An authorised intelligence person who is monitoring, collecting, or using prison
 - Section 128(1)(p): inserted, on 29 October 2019, by [section 32](../2019/57-corrections-amendment-act-2019.md#LMS23165) of the Corrections Amendment Act 2019 (2019 No 57).
 - Section 128(1)(q): inserted, on 29 October 2019, by [section 32](../2019/57-corrections-amendment-act-2019.md#LMS23165) of the Corrections Amendment Act 2019 (2019 No 57).
 - Section 128(1)(r): inserted, on 29 October 2019, by [section 32](../2019/57-corrections-amendment-act-2019.md#LMS23165) of the Corrections Amendment Act 2019 (2019 No 57).
+- Section 128(1)(s): inserted, on 23 June 2025, by [section 7](../2024/57-corrections-victim-protection-amendment-act-2024.md#LMS973320) of the Corrections (Victim Protection) Amendment Act 2024 (2024 No 57).
 
 </details>
 
@@ -8919,6 +8927,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Corrections (Victim Protection) Amendment Act 2024](../2024/57-corrections-victim-protection-amendment-act-2024.md#LMS936359) (2024 No 57)
 
 Corrections Amendment Act 2024 (2024 No 41): [Part 1](../2024/41-corrections-amendment-act-2024.md#LMS856504)
 
