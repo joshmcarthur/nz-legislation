@@ -10,9 +10,9 @@ gazetted: "1992-12-10"
 
 # Arms Regulations 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/346/en/2024-06-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/346/en/2025-06-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 June 2024
+**Version as at:** 24 June 2025
 
 Catherine A Tizard, Governor-General
 
@@ -4292,7 +4292,7 @@ A dealer’s licence holder must provide to the Police relevant details specifie
 - (a) within the time frame specified in [Part 5](#LMS851306) of Schedule 1B (if applicable); or
 - (b) in any other case, within 30 days after the date of the activating circumstance.
 
-(4) In the case of a dealer’s licence holder, the obligation in subclause (2) applies to an activating circumstance that occurs on or after a date determined by the Commissioner for that dealer or 24 June 2025, whichever occurs earlier, and the licence holder must provide the relevant information specified in subclause (2)—
+(4) In the case of a dealer’s licence holder, the obligation in subclause (2) applies to an activating circumstance that occurs on or after a date determined by the Commissioner for that dealer or 24 June 2027, whichever occurs earlier, and the licence holder must provide the relevant information specified in subclause (2)—
 
 - (a) within the time frame specified in [Part 5](#LMS851306) of Schedule 1B (if applicable); or
 - (b) in any other case, within 30 days after the date of the activating circumstance.
@@ -4306,6 +4306,7 @@ A dealer’s licence holder must provide to the Police relevant details specifie
 <details><summary>Amendment history</summary>
 
 - Regulation 41: inserted, on 24 June 2023, by [regulation 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/74-arms-amendment-regulations-2023.md) of the Arms Amendment Regulations 2023 (SL 2023/74).
+- Regulation 41(4): amended, on 24 June 2025, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/120-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-regulations-2025.md) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Regulations 2025 (SL 2025/120).
 
 </details>
 
@@ -5564,6 +5565,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Regulations 2025](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/120-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-regulations-2025.md) (SL 2025/120)
 
 [Arms (Shooting Clubs—Content of Annual Reports) Amendment Regulations 2024](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/127-arms-shooting-clubscontent-of-annual-reports-amendment-regulations-2024.md) (SL 2024/127)
 
