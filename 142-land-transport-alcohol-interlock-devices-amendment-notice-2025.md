@@ -10,7 +10,7 @@ gazetted: "2025-07-03"
 
 # Land Transport (Alcohol Interlock Devices) Amendment Notice 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/142-land-transport-alcohol-interlock-devices-amendment-notice-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2025/142-land-transport-alcohol-interlock-devices-amendment-notice-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2025/142-land-transport-alcohol-interlock-devices-amendment-notice-2025.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2025/142/en/2025-06-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/142-land-transport-alcohol-interlock-devices-amendment-notice-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2025/142-land-transport-alcohol-interlock-devices-amendment-notice-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2025/142-land-transport-alcohol-interlock-devices-amendment-notice-2025.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2025/142/en/2025-06-26B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 This notice is made by the Minister of Transport under [section 2](../../../act/public/1998/110-land-transport-act-1998.md#DLM433619) of the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612).
 
@@ -26,7 +26,13 @@ This notice is the Land Transport (Alcohol Interlock Devices) Amendment Notice 2
 
 #### 2 Commencement
 
-This notice comes into force on the 28th day after the date of its notification in the *Gazette*.
+This notice comes into force on 31 July 2025.
+
+<details><summary>Amendment history</summary>
+
+- Clause 2: editorial change made by the PCO, on 10 September 2025, under [sections 86(1)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298378) and [87(m)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="LMS1447014"></a>
 
