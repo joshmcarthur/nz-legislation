@@ -10,9 +10,9 @@ gazetted: "2014-12-04"
 
 # Veterans' Support Regulations 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/369/en/2025-04-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/369/en/2025-06-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 April 2025
+**Version as at:** 26 June 2025
 
 Jerry Mateparae, Governor-General
 
@@ -1608,7 +1608,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | aortic aneurysm and aortic wall disorders | 21/2021 | 22/2021 |
 | aortic stenosis | 13/2022 | 14/2022 |
 | aplastic anaemia | 58/2020 | 59/2020 |
-| arachnoid cyst | 91/2015 | 92/2015 |
+| arachnoid cyst | 11/2025 | 12/2025 |
 | asbestosis | 59/2021 | 60/2021 |
 | ascariasis | 9/2017 | 10/2017 |
 | asthma | 31/2021 | 32/2021 |
@@ -1617,7 +1617,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | Barrett’s oesophagus | 67/2016 | 68/2016 |
 | benign neoplasm of the eye and adnexa | 41/2016 | 42/2016 |
 | benign paroxysmal positional vertigo | 56/2017 | 57/2017 |
-| benign prostatic hyperplasia | 17/2016 | 18/2016 |
+| benign prostatic hyperplasia | 13/2025 | 14/2025 |
 | bipolar disorder | 53/2018 | 54/2018 |
 | blepharitis | 29/2019 | 30/2019 |
 | bronchiectasis | 30/2017 | 31/2017 |
@@ -1651,7 +1651,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | chronic solvent-induced neurocognitive disorder | 109/2021 | 110/2021 |
 | chronic venous insufficiency of the lower limb and varicose veins of the lower limb | 7/2021 | 8/2021 |
 | cirrhosis of the liver | 1/2017 | 2/2017 |
-| clonorchiasis | 47/2016 | 48/2016 |
+| clonorchiasis | 25/2025 | 26/2025 |
 | cluster headache | 57/2018 | 58/2018 |
 | coeliac disease | 29/2020 | 30/2020 |
 | colorectal adenoma | 15/2022 | 16/2022 |
@@ -1676,10 +1676,11 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | diaphragmatic hernia | 99/2022 | 100/2022 |
 | discoid lupus erythematosus | 126/2015 | 127/2015 |
 | dislocation of a joint and subluxation of a joint | 55/2019 | 56/2019 |
+| distal biceps brachii tendinopathy | 3/2025 | 4/2025 |
 | diverticular disease of the colon | 15/2016 | 16/2016 |
 | duodenal ulcer and duodenal erosion | 49/2024 | 50/2024 |
 | Dupuytren disease | 9/2019 | 10/2019 |
-| eating disorder | 13/2016 | 14/2016 |
+| eating disorder | 15/2025 | 16/2025 |
 | electrical injury | 41/2018 | 42/2018 |
 | endometriosis | 51/2021 | 52/2021 |
 | eosinophilic oesophagus | 29/2022 | 30/2022 |
@@ -1697,7 +1698,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | fibrosing interstitial lung disease | 85/2021 | 86/2021 |
 | fracture | 62/2024 | 63/2024 |
 | frostbite | 11/2018 | 12/2018 |
-| ganglion | 71/2016 | 72/2016 |
+| ganglion | 7/2025 | 8/2025 |
 | gastric ulcer and gastric erosion | 51/2024 | 52/2024 |
 | gastro-oesophageal reflux disease | 61/2021 | 62/2021 |
 | Gaucher disease | 37/2023 | 38/2023 |
@@ -1749,15 +1750,14 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | internal derangement of the knee | 7/2019 | 8/2019 |
 | irritable bowel syndrome | 65/2019 | 66/2019 |
 | irritant contact dermatitis | 3/2021 | 4/2021 |
-| ischaemic heart disease | 1/2016 | 2/2016 |
+| ischaemic heart disease | 27/2025 | 28/2025 |
 | joint instability | 57/2019 | 58/2019 |
 | Kaposi sarcoma | 1/2020 | 2/2020 |
 | knee bursitis | 65/2018 | 66/2018 |
 | labral tear | 36/2017 | 37/2017 |
 | leptospirosis | 101/2022 | 102/2022 |
 | localised sclerosis | 61/2018 | 62/2018 |
-| loss of teeth | 124/2015 | 125/2015 |
-| Lyme disease | 25/2016 | 26/2016 |
+| Lyme disease/Lyme borreliosis | 17/2025 | 18/2025 |
 | macular degeneration | 59/2018 | 60/2018 |
 | malaria | 46/2017 | 47/2017 |
 | malignant melanoma of the skin | 34/2024 | 35/2024 |
@@ -1770,7 +1770,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | malignant neoplasm of the cerebral meninges | 3/2018 | 4/2018 |
 | malignant neoplasm of the cervix | 80/2020 | 81/2020 |
 | malignant neoplasm of the colon and rectum | 19/2022 | 20/2022 |
-| malignant neoplasm of the endometrium | 11/2016 | 12/2016 |
+| malignant neoplasm of the endometrium | 31/2025 | 32/2025 |
 | malignant neoplasm of the eye | 27/2018 | 28/2018 |
 | malignant neoplasm of the gallbladder | 36/2024 | 37/2024 |
 | malignant neoplasm of the kidney | 41/2021 | 42/2021 |
@@ -1789,7 +1789,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | malignant neoplasm of the stomach | 74/2023 | 75/2023 |
 | malignant neoplasm of the testis and epididymis | 7/2024 | 8/2024 |
 | malignant neoplasm of the thyroid gland | 39/2022 | 40/2022 |
-| malignant neoplasm of the urethra | 49/2016 | 50/2016 |
+| malignant neoplasm of the urethra | 19/2025 | 20/2025 |
 | malignant neoplasm of unknown primary site | 103/2022 | 104/2022 |
 | Marfan syndrome | 51/2023 | 52/2023 |
 | mature B-cell lymphoid leukaemia and small lymphocytic lymphoma | 78/2022 | 79/2022 |
@@ -1813,7 +1813,6 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | myelodysplastic neoplasm (syndrome) | 76/2024 | 77/2024 |
 | myeloma | 95/2021 | 96/2021 |
 | myocarditis | 17/2024 | 18/2024 |
-| myopia, hypermetropia and astigmatism | 9/2016 | 10/2016 |
 | narcolepsy | 11/2022 | 12/2022 |
 | neoplasm of the pituitary gland | 70/2024 | 71/2024 |
 | neurocognitive disorder with Lewy bodies | 35/2019 | 36/2019 |
@@ -1824,7 +1823,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | obstructive and reflux nephropathy | 85/2019 | 86/2019 |
 | olecranon bursitis | 63/2018 | 64/2018 |
 | open-angle glaucoma | 49/2021 | 50/2021 |
-| opisthorchiasis | 45/2016 | 46/2016 |
+| opisthorchiasis | 21/2025 | 22/2025 |
 | optochiasmatic arachnoiditis | 57/2016 | 58/2016 |
 | osteoarthritis | 61/2017 | 62/2017 |
 | osteogenesis imperfecta | 53/2023 | 54/2023 |
@@ -1834,7 +1833,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | otitic barotrauma | 86/2020 | 87/2020 |
 | otitis externa | 25/2021 | 26/2021 |
 | otitis media | 62/2022 | 63/2022 |
-| otosclerosis | 61/2016 | 62/2016 |
+| otosclerosis | 23/2025 | 24/2025 |
 | Paget disease of bone | 62/2023 | 63/2023 |
 | panic disorder | 55/2018 | 56/2018 |
 | Parkinson’s disease and secondary parkinsonism | 55/2016 | 56/2016 |
@@ -1846,7 +1845,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | periodontitis | 27/2022 | 28/2022 |
 | peripheral artery disease | 70/2020 | 71/2020 |
 | peripheral neuropathy | 72/2023 | 73/2023 |
-| peritoneal adhesions | 3/2016 | 4/2016 |
+| peritoneal adhesions | 9/2025 | 10/2025 |
 | personality disorder | 17/2018 | 18/2018 |
 | pes planus | 67/2021 | 68/2021 |
 | photocontact dermatitis | 82/2020 | 83/2020 |
@@ -1858,7 +1857,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | poisoning from plants or fungi | 49/2019 | 50/2019 |
 | polyarteritis nodosa | 33/2020 | 34/2020 |
 | polycythaemia vera | 87/2021 | 88/2021 |
-| polymyalgia rheumatica | 19/2016 | 20/2016 |
+| polymyalgia rheumatica | 5/2025 | 6/2025 |
 | popliteal cyst | 31/2018 | 32/2018 |
 | popliteal entrapment syndrome | 54/2017 | 55/2017 |
 | porphyria cutanea tarda | 69/2021 | 70/2021 |
@@ -1870,7 +1869,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | primary myelofibrosis | 89/2021 | 90/2021 |
 | psoriasis | 13/2021 | 14/2021 |
 | psoriatic arthritis | 15/2021 | 16/2021 |
-| pterygium | 116/2015 | 117/2015 |
+| pterygium | 33/2025 | 34/2025 |
 | pulmonary barotrauma | 64/2023 | 65/2023 |
 | pulmonary thromboembolism | 37/2021 | 38/2021 |
 | pure red cell aplasia | 60/2020 | 61/2020 |
@@ -1931,10 +1930,12 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | tinea | 55/2024 | 56/2024 |
 | tinnitus | 84/2020 | 85/2020 |
 | tooth decay (dental caries) | 74/2024 | 75/2024 |
+| tooth loss | 29/2025 | 30/2025 |
 | tooth wear | 52/2017 | 53/2017 |
 | toxic retinopathy | 19/2018 | 20/2018 |
 | toxic vestibulopathy | 88/2020 | 89/2020 |
 | transverse myelitis | 71/2021 | 72/2021 |
+| traumatic brachial plexopathy | 1/2025 | 2/2025 |
 | traumatic contusion or haematoma | 43/2024 | 44/2024 |
 | trigeminal neuralgia or trigeminal neuropathy | 84/2024 | 85/2024 |
 | trigger finger | 39/2019 | 40/2019 |
@@ -1945,6 +1946,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | vaccine-induced thrombotic thrombocytopaenia | 33/2022 | 34/2022 |
 | varicocoele | 79/2019 | 80/2019 |
 | vascular neurocognitive disorder | 9/2023 | 10/2023 |
+| visual refractive error | 35/2025 | 36/2025 |
 | von Willebrand disease | 45/2023 | 46/2023 |
 | warts | 7/2023 | 8/2023 |
 | Wilson disease | 47/2023 | 48/2023 |
@@ -1952,6 +1954,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 26 June 2025, by [regulation 4](../2025/124-veterans-support-amendment-regulations-no-2-2025.md#LMS1439420) of the Veterans’ Support Amendment Regulations (No 2) 2025 (SL 2025/124).
 - Schedule 1: amended, on 10 April 2025, by [regulation 4](../2025/43-veterans-support-amendment-regulations-2025.md#LMS1028337) of the Veterans’ Support Amendment Regulations 2025 (SL 2025/43).
 - Schedule 1: amended, on 31 October 2024, by [regulation 4](../2024/213-veterans-support-amendment-regulations-no-3-2024.md#LMS989845) of the Veterans' Support Amendment Regulations (No 3) 2024 (SL 2024/213).
 - Schedule 1: amended, on 27 June 2024, by [regulation 4](../2024/91-veterans-support-amendment-regulations-no-2-2024.md#LMS958557) of the Veterans’ Support Amendment Regulations (No 2) 2024 (SL 2024/91).
@@ -2380,6 +2383,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Veterans’ Support Amendment Regulations (No 2) 2025](../2025/124-veterans-support-amendment-regulations-no-2-2025.md#LMS1439414) (SL 2025/124)
 
 [Veterans’ Support Amendment Regulations 2025](../2025/43-veterans-support-amendment-regulations-2025.md#LMS1028331) (SL 2025/43)
 
