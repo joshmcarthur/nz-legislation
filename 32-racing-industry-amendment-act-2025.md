@@ -9,7 +9,7 @@ assent: "2025-06-27"
 
 # Racing Industry Amendment Act 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/32-racing-industry-amendment-act-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/32-racing-industry-amendment-act-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/32-racing-industry-amendment-act-2025.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/32/en/2025-06-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/32-racing-industry-amendment-act-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/32-racing-industry-amendment-act-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/32-racing-industry-amendment-act-2025.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/32/en/2025-06-27C/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 27 June 2025
 
@@ -30,9 +30,18 @@ This Act is the Racing Industry Amendment Act 2025.
 (1) [Sections 17](#LMS1013000), [19](#LMS1013001), and [23](#LMS1013008) come into force on the earlier of the following:
 
 - (a) a date appointed by the Governor-General by Order in Council; and
-- (b) the date that is 2 years after the date on which this Act receives the Royal assent.
+- (b) 27 June 2027.
 
-(2) The rest of this Act comes into force on the day after Royal assent.
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Provisions commenced by Order in Council** |  |  |
+| **Provisions** | **Commencement date** | **Order in Council** |
+| [Sections 17](#LMS1013000), [19](#LMS1013001), and [23](#LMS1013008) | 30 June 2026 | [Clause 2](../../../secondary-legislation/pco-drafted/2026/181-racing-industry-amendment-act-2025-commencement-order-2026.md#LMS1622656) of the Racing Industry Amendment Act 2025 Commencement Order 2026 |
+| *This note is not part of the Act.* |  |  |
+
+(2) The rest of this Act comes into force on 28 June 2025.
 
 (3) An Order in Council made under subsection (1)(a) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
@@ -46,6 +55,13 @@ This Act is the Racing Industry Amendment Act 2025.
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
 
+<details><summary>Amendment history</summary>
+
+- Section 2(1)(b): editorial change made by the PCO, on 11 July 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(m)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 2(2): editorial change made by the PCO, on 11 July 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(m)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
+
 <a id="LMS1012983"></a>
 
 #### 3 Principal Act
@@ -58,11 +74,11 @@ This Act amends the [Racing Industry Act 2020](../2020/28-racing-industry-act-20
 
 see section 2(2)
 
-2027-06-27
+2026-06-30
 
 [Racing Industry Act 2020](../2020/28-racing-industry-act-2020.md#LMS291909)
 
-unless brought into force earlier (see section 2(1)(b)); affects sections 17 and 19
+Brought into force by SL 2026/181
 
 <a id="LMS1013002"></a>
 
