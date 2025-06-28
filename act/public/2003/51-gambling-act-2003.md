@@ -9,9 +9,9 @@ assent: "2003-09-18"
 
 # Gambling Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/51-gambling-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/51-gambling-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/51-gambling-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/51/en/2024-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/51-gambling-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/51-gambling-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/51-gambling-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/51/en/2025-06-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2024
+**Version as at:** 28 June 2025
 
 **Assent:** 18 September 2003
 
@@ -500,7 +500,7 @@ The purpose of this Act is to—
 - (b) does not include—
   - (i) gambling conducted by the Lotteries Commission; or
   - (ii) gambling authorised under the [Racing Industry Act 2020](../2020/28-racing-industry-act-2020.md#LMS291909); or
-  - (iii) gambling by a person in New Zealand conducted by a gambling operator located outside New Zealand; or
+  - (iii) subject to [section 74AAA](../2020/28-racing-industry-act-2020.md#LMS1453331) of the Racing Industry Act 2020, gambling by a person in New Zealand conducted by a gambling operator located outside New Zealand; or
   - (iv) a sales promotion scheme that is in the form of a lottery and is conducted in New Zealand; or
   - (v) class 3 gambling in the form of a lottery conducted by any gambling operator that holds a class 3 operator’s licence that allows the gambling operator to conduct a lottery
 
@@ -605,6 +605,7 @@ The purpose of this Act is to—
 - Section 4(1) **remote interactive gambling** paragraph (a): replaced, on 3 March 2015, by [section 5(13)](../2015/3-gambling-amendment-act-2015.md#DLM1170609) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 4(1) **remote interactive gambling** paragraph (b)(i): amended, on 3 March 2015, by [section 5(14)](../2015/3-gambling-amendment-act-2015.md#DLM1170609) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 4(1) **remote interactive gambling** paragraph (b)(ii): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
+- Section 4(1) **remote interactive gambling** paragraph (b)(iii): amended, on 28 June 2025, by [section 21](../2025/32-racing-industry-amendment-act-2025.md#LMS1013006) of the Racing Industry Amendment Act 2025 (2025 No 32).
 - Section 4(1) **remote interactive gambling** paragraph (b)(v): inserted, on 1 November 2024, by [section 4](../2024/44-gambling-definition-of-remote-interactive-gambling-amendment-act-2024.md#LMS986470) of the Gambling (Definition of Remote Interactive Gambling) Amendment Act 2024 (2024 No 44).
 - Section 4(1) **responsible gambling**: replaced, on 3 March 2015, by [section 5(15)](../2015/3-gambling-amendment-act-2015.md#DLM1170609) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 4(1) **sales promotion scheme**: amended, on 3 March 2015, by [section 5(16)](../2015/3-gambling-amendment-act-2015.md#DLM1170609) of the Gambling Amendment Act 2015 (2015 No 3).
@@ -993,10 +994,13 @@ A sales promotion scheme is authorised by this Act.
 - (a) in the case of an individual, to imprisonment for a term not exceeding 1 year or to a fine not exceeding $20,000:
 - (b) in the case of a body corporate, to a fine not exceeding $50,000.
 
+(4) An individual may not be convicted of an offence under subsection (1)(a) for placing a bet with an offshore betting operator (as defined in [section 105](../2020/28-racing-industry-act-2020.md#LMS292199) of the Racing Industry Act 2020) in contravention of [section 74AAA](../2020/28-racing-industry-act-2020.md#LMS1453331) of the Racing Industry Act 2020.
+
 <details><summary>Amendment history</summary>
 
 - Section 19(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 19(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 19(4): inserted, on 28 June 2025, by [section 22](../2025/32-racing-industry-amendment-act-2025.md#LMS1031823) of the Racing Industry Amendment Act 2025 (2025 No 32).
 
 </details>
 
@@ -8127,12 +8131,6 @@ Every holder of a class 4 venue licence or casino operator’s licence must,—
 
 (5) *\[Repealed\]*
 
-2026-07-01
-
-[Gambling (Problem Gambling Levy) Regulations 2025](../../../secondary-legislation/pco-drafted/2025/123-gambling-problem-gambling-levy-regulations-2025.md#LMS1435560)
-
-revoked on close of 30 June 2026 unless confirmed by an Act
-
 **Example**
 
 |  |  |  |
@@ -10915,6 +10913,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Racing Industry Amendment Act 2025 (2025 No 32): [sections 21](../2025/32-racing-industry-amendment-act-2025.md#LMS1013006), [22](../2025/32-racing-industry-amendment-act-2025.md#LMS1031823)
 
 [Gambling (Definition of Remote Interactive Gambling) Amendment Act 2024](../2024/44-gambling-definition-of-remote-interactive-gambling-amendment-act-2024.md#LMS986462) (2024 No 44)
 
