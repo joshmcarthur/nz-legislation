@@ -9,9 +9,9 @@ assent: "2020-06-30"
 
 # Racing Industry Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/28-racing-industry-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/28-racing-industry-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/28-racing-industry-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/28/en/2025-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/28-racing-industry-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/28-racing-industry-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/28-racing-industry-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/28/en/2025-06-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 March 2025
+**Version as at:** 28 June 2025
 
 **Assent:** 30 June 2020
 
@@ -1306,7 +1306,8 @@ The objectives of the Board are to promote, and ensure compliance with, high sta
 - (d) broadcasting:
 - (e) technology related to betting or gambling:
 - (f) preventing and minimising harm associated with gambling:
-- (g) business, marketing, or economics.
+- (g) business, marketing, or economics:
+- (h) monitoring of legal compliance, contractual obligations, and financial performance.
 
 (6) The Minister must notify an appointment in the *Gazette* as soon as practicable after making the appointment.
 
@@ -1324,6 +1325,12 @@ The objectives of the Board are to promote, and ensure compliance with, high sta
 (11) [Schedule 3](#LMS292316) applies to TAB NZ and its governing body.
 
 2003 No 3 [ss 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md), [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md), [22(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 55(5)(h): inserted, on 28 June 2025, by [section 4](../2025/32-racing-industry-amendment-act-2025.md#LMS1012985) of the Racing Industry Amendment Act 2025 (2025 No 32).
+
+</details>
 
 <a id="LMS346853"></a>
 
@@ -1380,6 +1387,27 @@ The objectives of TAB NZ are—
 - (b) exhibit a sense of social responsibility by having regard to the interests of the communities in which it operates.
 
 2003 No 3 [s 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md)
+
+<a id="LMS1453328"></a>
+
+#### 58A Minister and chief executive may require information from TAB NZ
+
+(1) For the purpose of overseeing the performance of TAB NZ’s functions, the Minister may, at any time, by written notice require TAB NZ to provide the Minister with any relevant information (or class of information) specified in the notice.
+
+(2) A notice under subsection (1) must specify—
+
+- (a) the nature of the information to be provided; and
+- (b) a reasonable time within which the information must be provided.
+
+(3) For the purposes of this section, the chief executive may, by written notice, require TAB NZ to provide the Department with any relevant information specified by the chief executive to enable the Department to advise the Minister about TAB NZ’s performance of its functions.
+
+(4) TAB NZ must comply with a requirement under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 58A: inserted, on 28 June 2025, by [section 5](../2025/32-racing-industry-amendment-act-2025.md#LMS1012987) of the Racing Industry Amendment Act 2025 (2025 No 32).
+
+</details>
 
 <a id="LMS292107"></a>
 
@@ -1661,9 +1689,23 @@ where—
 
 ### Subpart 1 Betting
 
+<a id="LMS1453331"></a>
+
+#### 74AAA Prohibition on offering betting to persons in New Zealand
+
+(1) No person other than TAB NZ may offer racing betting, sports betting, or other racing or sports betting (or any combination of those forms of betting) to a person in New Zealand.
+
+(2) Subsection (1) applies to a person (other than TAB NZ) regardless of where the person is resident or incorporated.
+
+<details><summary>Amendment history</summary>
+
+- Section 74AAA: inserted, on 28 June 2025, by [section 6](../2025/32-racing-industry-amendment-act-2025.md#LMS1012989) of the Racing Industry Amendment Act 2025 (2025 No 32).
+
+</details>
+
 <a id="LMS292132"></a>
 
-#### 74 TAB NZ may conduct betting
+#### 74 Conduct of betting by TAB NZ
 
 TAB NZ may conduct, either by itself or by means of racing clubs or other agents appointed by TAB NZ for the purpose,—
 
@@ -1673,6 +1715,12 @@ TAB NZ may conduct, either by itself or by means of racing clubs or other agents
 - (d) combinations of the betting referred to in paragraphs (a) to (c).
 
 2003 No 3 [s 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 74 heading: replaced, on 28 June 2025, by [section 7](../2025/32-racing-industry-amendment-act-2025.md#LMS1012990) of the Racing Industry Amendment Act 2025 (2025 No 32).
+
+</details>
 
 <a id="LMS292133"></a>
 
@@ -1716,6 +1764,8 @@ TAB NZ may conduct, either by itself or by means of racing clubs or other agents
 
 (5) However, subsection (4) does not apply if TAB NZ and a racing code or the Racing Integrity Board (as the case may be) agree otherwise in any particular case.
 
+(5A) Rules made under this section apply subject to any regulations made under [section 98A](#LMS1453355).
+
 (6) Rules under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 2003 No 3 [s 52](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md)
@@ -1735,6 +1785,7 @@ TAB NZ may conduct, either by itself or by means of racing clubs or other agents
 <details><summary>Amendment history</summary>
 
 - Section 76(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 76(5A): inserted, on 28 June 2025, by [section 8](../2025/32-racing-industry-amendment-act-2025.md#LMS1033159) of the Racing Industry Amendment Act 2025 (2025 No 32).
 - Section 76(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -1776,6 +1827,8 @@ TAB NZ may conduct, either by itself or by means of racing clubs or other agents
 
 (4) However, subsection (3) does not apply if TAB NZ and Sport and Recreation New Zealand agree otherwise in any particular case.
 
+(4A) Rules made under this section apply subject to any regulations made under [section 98A](#LMS1453355).
+
 (5) Rules under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 2003 No 3 [s 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md)
@@ -1795,6 +1848,7 @@ TAB NZ may conduct, either by itself or by means of racing clubs or other agents
 <details><summary>Amendment history</summary>
 
 - Section 78(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 78(4A): inserted, on 28 June 2025, by [section 9](../2025/32-racing-industry-amendment-act-2025.md#LMS1033160) of the Racing Industry Amendment Act 2025 (2025 No 32).
 - Section 78(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -1860,7 +1914,7 @@ TAB NZ may conduct, either by itself or by means of racing clubs or other agents
 
 #### 83 Rules relating to other racing or sports betting conducted by TAB NZ
 
-(1) TAB NZ may make rules not inconsistent with this Act for, or with respect to, the conduct and operation of other racing or sports betting it conducts.
+(1) TAB NZ may make rules not inconsistent with this Act or regulations made under this Act for, or with respect to, the conduct and operation of other racing or sports betting it conducts.
 
 (2) The rules must be approved by the Gambling Commission.
 
@@ -1884,6 +1938,7 @@ TAB NZ may conduct, either by itself or by means of racing clubs or other agents
 
 <details><summary>Amendment history</summary>
 
+- Section 83(1): amended, on 28 June 2025, by [section 10](../2025/32-racing-industry-amendment-act-2025.md#LMS1033162) of the Racing Industry Amendment Act 2025 (2025 No 32).
 - Section 83(3): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -2013,13 +2068,78 @@ Betting contracts authorised by or under this Act are enforceable at law.
 
 #### 92 Bets may be refused
 
-TAB NZ or any racing club may refuse to accept all or any part of a bet without giving any reason for doing so.
+(1) TAB NZ or any racing club may refuse to accept all or any part of a bet without giving any reason for doing so.
+
+(2) This section applies subject to any regulations made under [section 98A](#LMS1453355).
 
 2003 No 3 [s 65](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 92(2): inserted, on 28 June 2025, by [section 11](../2025/32-racing-industry-amendment-act-2025.md#LMS1439413) of the Racing Industry Amendment Act 2025 (2025 No 32).
+
+</details>
+
+<a id="LMS1453338"></a>
+
+#### 92A Department to monitor compliance
+
+(1) The Department must monitor—
+
+- (a) compliance with the prohibition set out in [section 74AAA](#LMS1453331); and
+- (b) compliance by TAB NZ with a requirement to provide information to the Minister or the Department under [section 58A](#LMS1453328).
+
+(2) TAB NZ must pay the reasonable costs that the Department incurs in carrying out the monitoring functions referred to in subsection (1).
+
+(3) The chief executive of the Department and TAB NZ must enter into an agreement relating to the recovery of the reasonable costs that the Department incurs in carrying out the monitoring functions.
+
+<details><summary>Amendment history</summary>
+
+- Section 92A: inserted, on 28 June 2025, by [section 12](../2025/32-racing-industry-amendment-act-2025.md#LMS1012994) of the Racing Industry Amendment Act 2025 (2025 No 32).
+
+</details>
+
+<a id="LMS1453341"></a>
+
+#### 92B Delegation
+
+(1) The chief executive of the Department may, in writing, delegate the Department’s monitoring functions under [section 92A](#LMS1453338) to—
+
+- (a) another department; or
+- (b) a Crown entity (as defined in [section 7](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004).
+
+(2) In deciding whether to delegate the Department’s monitoring functions, the chief executive must take into account—
+
+- (a) whether the other department or Crown entity has the knowledge of, or existing relationships with, offshore betting operators that is necessary to perform the functions or exercise the powers that the Department proposes to delegate; and
+- (b) any conflict of interest or potential conflict of interest the proposed delegation would create.
+
+(3) A delegation must not include the power to delegate under this section.
+
+(4) A department or Crown entity to whom any functions or powers have been delegated may perform or exercise them in the same manner and with the same effect as if they had been conferred on the department or Crown entity directly by this Act and not by delegation.
+
+(5) A department or Crown entity purporting to act under a delegation is, in the absence of evidence to the contrary, presumed to be acting in accordance with the terms of the delegation.
+
+(6) A delegation under this section—
+
+- (a) may be subject to any conditions that the chief executive thinks fit:
+- (b) is revocable at any time, by notice in writing:
+- (c) does not prevent the Department from performing the function or exercising the power.
+
+<details><summary>Amendment history</summary>
+
+- Section 92B: inserted, on 28 June 2025, by [section 12](../2025/32-racing-industry-amendment-act-2025.md#LMS1012994) of the Racing Industry Amendment Act 2025 (2025 No 32).
+
+</details>
+
 <a id="LMS292171"></a>
 
-### Subpart 2 TAB venues
+### Subpart 2 TAB venues and operations
+
+<details><summary>Amendment history</summary>
+
+- Subpart 2 heading: amended, on 28 June 2025, by [section 13](../2025/32-racing-industry-amendment-act-2025.md#LMS1012995) of the Racing Industry Amendment Act 2025 (2025 No 32).
+
+</details>
 
 <a id="LMS292159"></a>
 
@@ -2099,12 +2219,21 @@ A territorial authority consent is required if TAB NZ proposes to establish a TA
 
 (1) The Governor-General may, by Order in Council, make regulations for all or any of the following purposes:
 
-- (a) prescribing requirements for the design, layout, and furnishing of a TAB venue:
-- (b) prescribing the information or messages that TAB NZ must provide to persons about racing betting and sports betting at the venue:
-- (c) prescribing codes requiring the advertising of racing betting, sports betting, racecourses, and TAB venues to be responsible:
-- (d) requiring TAB NZ to provide problem gambling awareness training for employees involved in supervising racing betting and sports betting at TAB venues:
-- (e) prescribing systems or processes ancillary to racing betting and sports betting, including the availability of automatic teller machines at a TAB venue:
-- (f) prescribing any other requirements relating to harm prevention or minimisation.
+- (a) restricting or prohibiting inducements to engage in betting:
+- (b) regulating the intensity of betting using any online betting system provided by TAB NZ, including (without limitation)—
+  - (i) regulating the frequency at which successive bets may be placed:
+  - (ii) prescribing requirements for setting spending limits on bets made with TAB NZ:
+  - (iii) prescribing time restrictions on the availability of betting products generally or in relation to any specified class of persons:
+  - (iv) prescribing processes or procedures in relation to any person who has identified themselves to TAB NZ or a TAB operator as being a problem gambler:
+- (c) prescribing the information or messages that TAB NZ must provide to people about betting:
+- (d) prescribing the use of pre-commitment, player tracking, or other harm-minimisation devices, technology, or systems in or associated with betting:
+- (e) prescribing requirements relating to customer verification by TAB NZ, including the information that is to be provided to or obtained by TAB NZ for the purposes of identifying and verifying persons seeking to place bets with TAB NZ:
+- (f) requiring TAB NZ to provide problem gambling awareness training for employees involved in supervising betting, including (without limitation) at TAB venues:
+- (g) prescribing codes requiring the advertising of betting, racecourses, and TAB venues to be responsible:
+- (h) prescribing requirements for the design, layout, and furnishing of TAB venues:
+- (i) prescribing systems or processes ancillary to betting, including (without limitation) the availability of automatic teller machines at TAB venues:
+- (j) restricting any specified means of payment for a bet with TAB NZ (for example, payment by credit or debit card):
+- (k) prescribing any other requirements relating to harm prevention or minimisation in respect of betting.
 
 (2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
@@ -2122,7 +2251,47 @@ A territorial authority consent is required if TAB NZ proposes to establish a TA
 
 <details><summary>Amendment history</summary>
 
+- Section 98(1): replaced, on 28 June 2025, by [section 14](../2025/32-racing-industry-amendment-act-2025.md#LMS1012996) of the Racing Industry Amendment Act 2025 (2025 No 32).
 - Section 98(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
+<a id="LMS1453355"></a>
+
+#### 98A Regulations relating to consumer protection
+
+(1) The Governor-General may, by Order in Council, make regulations for all or any of the following purposes:
+
+- (a) prescribing processes or procedures to ensure that persons participating in betting receive adequate consumer protection:
+- (b) specifying the circumstances in which TAB NZ or a TAB operator may limit or exclude a person from participating in betting, including (without limitation) the circumstances in which TAB NZ or a TAB operator may refuse to accept all or any part of a bet, for example, if the individual seeking to make the bet—
+  - (i) has been identified as a problem gambler:
+  - (ii) has previously been convicted of a specified offence:
+  - (iii) has engaged in, or is engaging in, any behaviour that poses a threat to the safety of TAB NZ staff or is harassing, intimidating, or causing serious emotional distress to TAB NZ staff:
+- (c) requiring TAB NZ or a TAB operator to provide specified information to an individual whose bet has been refused:
+- (d) prescribing matters relating to the conduct and operation of betting by TAB NZ, including (without limitation)—
+  - (i) specifying minimum bet limits:
+  - (ii) specifying the maximum hold that TAB NZ may take from bets:
+  - (iii) prescribing requirements relating to the odds that may be offered by TAB NZ:
+  - (iv) prescribing requirements relating to the range of betting products, or services relating to betting, that may be offered by TAB NZ:
+  - (v) imposing duties on, or prescribing requirements relating to, TAB NZ honouring or cancelling bets:
+- (e) prescribing information that TAB NZ must make publicly available to consumers:
+- (f) providing for, or setting out, a complaints and disputes resolution process in relation to bets made with TAB NZ.
+
+(2) Regulations made under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 98A: inserted, on 28 June 2025, by [section 15](../2025/32-racing-industry-amendment-act-2025.md#LMS1012998) of the Racing Industry Amendment Act 2025 (2025 No 32).
 
 </details>
 
@@ -2158,15 +2327,19 @@ A territorial authority consent is required if TAB NZ proposes to establish a TA
 
 <a id="LMS292167"></a>
 
-#### 100 Regulations relating to exclusion of problem gamblers from TAB venues and racecourses
+#### 100 Regulations relating to exclusion of problem gamblers from betting
 
 (1) The Governor-General may, by Order in Council, make regulations for all or any of the following purposes:
 
-- (a) prescribing 1 or more procedures to enable a TAB operator or a racing club to identify problem gamblers:
-- (b) prescribing procedures for prohibiting identified problem gamblers from entering a TAB venue or a racecourse:
-- (c) prescribing procedures for removing a person who a TAB operator or a racing club has reasonable grounds to believe is a problem gambler:
+- (a) prescribing procedures to enable TAB NZ, TAB operators, and racing clubs to identify problem gamblers:
+- (b) prescribing procedures for prohibiting identified problem gamblers from—
+  - (i) entering TAB venues or racecourses:
+  - (ii) accessing any betting products or services provided by TAB NZ:
+- (c) prescribing procedures for removing a person who a TAB operator or a racing club has reasonable grounds to believe is a problem gambler from a TAB venue or a racecourse:
 - (d) ensuring that access to TAB venues and racecourses by identified problem gamblers is restricted:
-- (e) prescribing 1 or more procedures that must be completed by a problem gambler as a condition of re-entry to a TAB venue or a racecourse.
+- (e) prescribing procedures that must be completed by an identified problem gambler as a condition of—
+  - (i) re-entry to a TAB venue or a racecourse:
+  - (ii) resuming access to any betting products or services provided by TAB NZ.
 
 (2) Regulations made under subsection (1) must—
 
@@ -2191,6 +2364,8 @@ A territorial authority consent is required if TAB NZ proposes to establish a TA
 
 <details><summary>Amendment history</summary>
 
+- Section 100 heading: amended, on 28 June 2025, by [section 16(1)](../2025/32-racing-industry-amendment-act-2025.md#LMS1035725) of the Racing Industry Amendment Act 2025 (2025 No 32).
+- Section 100(1): replaced, on 28 June 2025, by [section 16(2)](../2025/32-racing-industry-amendment-act-2025.md#LMS1035725) of the Racing Industry Amendment Act 2025 (2025 No 32).
 - Section 100(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -3181,6 +3356,32 @@ TAB NZ must perform the duties of the Agency under [sections 13](https://github.
 
 [Section 57(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) of the former Act, as it read immediately before commencement of this clause, continues to apply until the date on which regulations made under [section 128(1)(c)](#LMS292228) come into force.
 
+<a id="LMS1453365"></a>
+
+## Part 2 Provision relating to Racing Industry Amendment Act 2025
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2: inserted, on 28 June 2025, by [section 18(a)](../2025/32-racing-industry-amendment-act-2025.md#LMS1032916) of the Racing Industry Amendment Act 2025 (2025 No 32).
+
+</details>
+
+<a id="LMS1453364"></a>
+
+#### 29 Chief executive may require offshore betting operator to provide relevant information for purpose of assessing financial viability of collecting consumption charges
+
+(1) This clause applies to an offshore betting operator who is liable to pay consumption charges to the designated authority under [section 113](#LMS292208) (as in force before the repeal of that section by the [Racing Industry Amendment Act 2025](../2025/32-racing-industry-amendment-act-2025.md#LMS1012975)).
+
+(2) On and after commencement of this clause, the chief executive may, by written notice, require the offshore betting operator to provide the Department with any relevant information the chief executive specifies for the purpose of assessing the financial viability of continuing to collect consumption charges from all offshore betting operators.
+
+(3) The offshore betting operator must comply with a requirement under subclause (2).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 29: inserted, on 28 June 2025, by [section 18(a)](../2025/32-racing-industry-amendment-act-2025.md#LMS1032916) of the Racing Industry Amendment Act 2025 (2025 No 32).
+
+</details>
+
 <a id="LMS292279"></a>
 
 ## Schedule 2 Provisions relating to adjudicative committees and appeals tribunals
@@ -3940,7 +4141,7 @@ In [regulation 15(1)(a)(iii)](../../../secondary-legislation/pco-drafted/2011/22
 
 In [regulation 15(3)](../../../secondary-legislation/pco-drafted/2011/223-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#DLM3844321), definition of **voucher**, replace “the Agency” with “TAB NZ”.
 
-In [regulation 24A(3)](../../../secondary-legislation/pco-drafted/2011/223-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#LMS6521), replace “the New Zealand Racing Board ” with “TAB NZ”.
+In [regulation 24A(3)](../../../secondary-legislation/pco-drafted/2011/223-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#LMS6521), replace “the New Zealand Racing Board” with “TAB NZ”.
 
 <a id="LMS292364"></a>
 
@@ -4013,6 +4214,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Racing Industry Amendment Act 2025 (2025 No 32): [Part 1](../2025/32-racing-industry-amendment-act-2025.md#LMS1013002)
 
 Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11): [section 40(1)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS682329)
 
