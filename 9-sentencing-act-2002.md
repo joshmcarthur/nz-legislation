@@ -9,9 +9,9 @@ assent: "2002-05-05"
 
 # Sentencing Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/9-sentencing-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/9-sentencing-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/9-sentencing-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/9/en/2025-06-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/9-sentencing-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/9-sentencing-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/9-sentencing-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/9/en/2025-06-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 June 2025
+**Version as at:** 29 June 2025
 
 **Assent:** 5 May 2002
 
@@ -84,6 +84,8 @@ The purposes of this Act are—
 - (a) a sample of the person’s blood, breath, hair, or urine; or
 - (b) any other sample of a similar kind from the person
 
+**category 3 offence** and **category 4 offence** have the meanings given to them in [section 6](../2011/81-criminal-procedure-act-2011.md#DLM3360039) of the Criminal Procedure Act 2011
+
 **commencement date** means the date specified in [section 2](#DLM135346)
 
 **community-based sentence** has the meaning given to it in [section 44](#DLM136015)
@@ -108,6 +110,8 @@ The purposes of this Act are—
 
 **determinate sentence of imprisonment** means a sentence of imprisonment for a fixed term
 
+**digital communication** has the meaning given in [section 4](../2015/63-harmful-digital-communications-act-2015.md#DLM5711818) of the Harmful Digital Communications Act 2015
+
 **District Court** includes the Youth Court
 
 **drug or alcohol condition** means a condition of a sentence of supervision, intensive supervision, or home detention, or a post-detention or post-imprisonment condition,—
@@ -127,6 +131,8 @@ The purposes of this Act are—
 **epidemic management notice** means a notice under [section 8(1)](../2006/85-epidemic-preparedness-act-2006.md#DLM404486) of the Epidemic Preparedness Act 2006 stating that the application of this Act is modified in order to deal with the practical effects of the outbreak of the disease referred to in the notice
 
 **forfeiture order** has the same meaning as in [section 5(1)](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451012) of the Criminal Proceeds (Recovery) Act 2009
+
+**guilty plea mitigating factor**, in relation to an offender, means the mitigating factor in [section 9(2)(b)](#DLM135545)
 
 **health assessor** means a health practitioner who—
 
@@ -164,6 +170,8 @@ The purposes of this Act are—
 - (b) in relation to a qualifying instrument forfeiture offence that is an offence against [section 8(1), (1A), (2A), or (2B)](34-terrorism-suppression-act-2002.md#DLM152710) of the Terrorism Suppression Act 2002, includes funds (as defined in [section 4(1)](34-terrorism-suppression-act-2002.md#DLM152400) of that Act) allocated for the purposes of committing that offence; and
 - (c) in relation to any property referred to in paragraphs (a) and (b), the proceeds of any disposition of that property or any other property into which that property is converted, after the commission of the qualifying instrument forfeiture offence, except to the extent provided otherwise by any order of a court under this Act or the [Criminal Proceeds (Recovery) Act 2009](../2009/8-criminal-proceeds-recovery-act-2009.md#BILL-SCDRAFT-7242), excluding any severable interest or granting relief
 
+**livestream** has the meaning given in [section 119A](../1993/94-films-videos-and-publications-classification-act-1993.md#LMS637513) of the Films, Videos, and Publications Classification Act 1993
+
 **medical laboratory technologist** means a health practitioner who is, or is deemed to be, registered with the Medical Sciences Council of New Zealand continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medical laboratory science
 
 **medical officer** means—
@@ -176,6 +184,11 @@ The purposes of this Act are—
 
 **minimum period of imprisonment** means the period of imprisonment that the court has, under [section 86](#DLM136450), [86P(2)](#LMS1448080), [86S(2)](#LMS1448083), [89](#DLM136461), or [103](#DLM136499), ordered that an offender must serve before he or she can be released under [subpart 2](10-parole-act-2002.md#DLM138435) of Part 1 of the Parole Act 2002
 
+**mitigating factor** means a mitigating factor in relation to the offence, a personal mitigating factor in relation to the offender, or any other mitigating factor,—
+
+- (a) in [section 9(2)](#DLM135545); or
+- (b) under [section 9(4)(a)](#DLM135545)
+
 **non-release day** means a Saturday, a Sunday, Christmas Day, Boxing Day, New Year's Day, the second day of January, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, Te Rā Aro ki a Matariki/Matariki Observance Day, Labour Day, and, in respect of a particular place where an offender is serving a sentence of community detention or home detention, the anniversary day of the region in which that place is situated
 
 **nurse** means a health practitioner who is, or is deemed to be, registered with the Nursing Council of New Zealand continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of nursing whose scope of practice permits the performance of general nursing functions
@@ -183,6 +196,19 @@ The purposes of this Act are—
 **offender** includes a person who is dealt with or is liable to be dealt with for non-payment of a sum of money, disobedience of a court order, or contempt of court
 
 **permanent court record** has the same meaning as in [section 5](../2011/81-criminal-procedure-act-2011.md#DLM3359970) of the Criminal Procedure Act 2011
+
+**personal mitigating factor**, in relation to an offender, means—
+
+- (a) a mitigating factor in [section 9(2)](#DLM135545) that is any of the following:
+  - (i) the age of the offender ([section 9(2)(a)](#DLM135545)):
+  - (ii) whether and when the offender pleaded guilty ([section 9(2)(b)](#DLM135545)):
+  - (iii) that the offender has, or had at the time the offence was committed, diminished intellectual capacity or understanding ([section 9(2)(e)](#DLM135545)):
+  - (iv) any remorse shown by the offender, except to the extent that it relates to anything described in [section 10](#DLM135548) ([section 9(2)(f)](#DLM135545)):
+  - (v) that the offender has taken steps during the proceedings (other than steps to comply with procedural requirements) to shorten the proceedings or reduce their cost ([section 9(2)(fa)](#DLM135545)):
+  - (vi) any evidence of the offender’s previous good character ([section 9(2)(g)](#DLM135545)); or
+- (b) a mitigating factor under [section 9(4)(a)](#DLM135545) that the court considers is personal to the offender
+
+**post**, in relation to a record of offending, means to upload, transfer, send, publish, share, or otherwise disseminate that record
 
 **post-detention conditions** means any standard post-detention conditions and special post-detention conditions imposed under [section 80N](#DLM136414) on an offender sentenced to home detention
 
@@ -202,6 +228,11 @@ The purposes of this Act are—
 
 - (a) means an offence punishable by a maximum term of imprisonment of 5 years or more; and
 - (b) includes an attempt to commit, conspiring to commit, or being an accessory to an offence if the maximum term of imprisonment for that attempt, conspiracy, or activity is 5 years or more
+
+**remorse mitigating factor**, in relation to an offender,—
+
+- (a) means the mitigating factor in [section 9(2)(f)](#DLM135545); but
+- (b) excludes anything described in [section 10](#DLM135548)
 
 **sentence of imprisonment**—
 
@@ -234,7 +265,9 @@ The purposes of this Act are—
   - (iv) a member of the immediate family of a person who, as a result of an offence committed by another person, dies or is incapable, unless that member is charged with the commission of, or convicted or found guilty of, or pleads guilty to, the offence concerned; and
 - (b) despite paragraph (a), if an offence is committed by a person, does not include another person charged (whether as a principal or party or accessory after the fact or otherwise) with the commission of, or convicted or found guilty of, or who pleads guilty to,—
   - (i) that offence; or
-  - (ii) an offence relating to the same incident or series of incidents as that offence.
+  - (ii) an offence relating to the same incident or series of incidents as that offence
+
+**youth mitigating factor**, in relation to an offender, means the mitigating factor in [section 9(2)(a)](#DLM135545) to the extent that it relates to the offender’s youth.
 
 (2) For the purposes of this Act,—
 
@@ -255,6 +288,7 @@ The purposes of this Act are—
 
 - Section 4(1) **biometric information**: inserted, on 22 August 2017, by [section 57](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887976) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
 - Section 4(1) **bodily sample**: inserted, on 15 May 2017, by [section 4](../2016/85-sentencing-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017210) of the Sentencing (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 85).
+- Section 4(1) **category 3 offence** and **category 4 offence**: inserted, on 29 June 2025, by [section 4](../2025/13-sentencing-reform-amendment-act-2025.md#LMS989987) of the Sentencing (Reform) Amendment Act 2025 (2025 No 13).
 - Section 4(1) **community work centre**: amended, on 1 July 2013, by [section 7](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058815) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
 - Section 4(1) **controlled drug**: inserted, on 15 May 2017, by [section 4](../2016/85-sentencing-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017210) of the Sentencing (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 85).
 - Section 4(1) **Crown organisation**: inserted, on 18 October 2002, by [section 28(1)](37-crown-organisations-criminal-liability-act-2002.md#DLM157104) of the Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
@@ -262,11 +296,13 @@ The purposes of this Act are—
 - Section 4(1) **curfew period**: inserted, on 1 October 2007, by [section 4(3)](../2007/27-sentencing-amendment-act-2007.md#DLM410235) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 4(1) **detention conditions**: inserted, on 1 October 2007, by [section 4(3)](../2007/27-sentencing-amendment-act-2007.md#DLM410235) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 4(1) **detention end date**: inserted, on 1 October 2007, by [section 4(3)](../2007/27-sentencing-amendment-act-2007.md#DLM410235) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 4(1) **digital communication**: inserted, on 29 June 2025, by [section 4](../2025/13-sentencing-reform-amendment-act-2025.md#LMS989987) of the Sentencing (Reform) Amendment Act 2025 (2025 No 13).
 - Section 4(1) **District Court**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 4(1) **drug or alcohol condition**: inserted, on 15 May 2017, by [section 4](../2016/85-sentencing-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017210) of the Sentencing (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 85).
 - Section 4(1) **drug or alcohol monitoring device**: inserted, on 15 May 2017, by [section 4](../2016/85-sentencing-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017210) of the Sentencing (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 85).
 - Section 4(1) **epidemic management notice**: inserted, on 19 December 2006, by [section 4](../2006/89-sentencing-amendment-act-no-2-2006.md#DLM404710) of the Sentencing Amendment Act (No 2) 2006 (2006 No 89).
 - Section 4(1) **forfeiture order**: inserted, on 1 December 2009, by [section 6](../2009/10-sentencing-amendment-act-2009.md#DLM1936309) of the Sentencing Amendment Act 2009 (2009 No 10).
+- Section 4(1) **guilty plea mitigating factor**: inserted, on 29 June 2025, by [section 4](../2025/13-sentencing-reform-amendment-act-2025.md#LMS989987) of the Sentencing (Reform) Amendment Act 2025 (2025 No 13).
 - Section 4(1) **health assessor**: replaced, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 4(1) **home detention**: repealed, on 1 October 2007, by [section 4(1)](../2007/27-sentencing-amendment-act-2007.md#DLM410235) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 4(1) **home detention residence**: inserted, on 1 October 2007, by [section 4(3)](../2007/27-sentencing-amendment-act-2007.md#DLM410235) of the Sentencing Amendment Act 2007 (2007 No 27).
@@ -276,16 +312,20 @@ The purposes of this Act are—
 - Section 4(1) **instrument of crime**: inserted, on 1 December 2009, by [section 6](../2009/10-sentencing-amendment-act-2009.md#DLM1936309) of the Sentencing Amendment Act 2009 (2009 No 10).
 - Section 4(1) **instrument of crime** paragraph (b): replaced, on 5 October 2021, by [section 57](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479456) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Section 4(1) **instrument of crime** paragraph (c): inserted, on 7 July 2010, by [section 4](../2010/84-sentencing-amendment-act-no-2-2010.md#DLM3044202) of the Sentencing Amendment Act (No 2) 2010 (2010 No 84).
+- Section 4(1) **livestream**: inserted, on 29 June 2025, by [section 4](../2025/13-sentencing-reform-amendment-act-2025.md#LMS989987) of the Sentencing (Reform) Amendment Act 2025 (2025 No 13).
 - Section 4(1) **medical laboratory technologist**: inserted, on 15 May 2017, by [section 4](../2016/85-sentencing-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017210) of the Sentencing (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 85).
 - Section 4(1) **medical officer**: inserted, on 15 May 2017, by [section 4](../2016/85-sentencing-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017210) of the Sentencing (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 85).
 - Section 4(1) **medical practitioner**: inserted, on 15 May 2017, by [section 4](../2016/85-sentencing-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017210) of the Sentencing (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 85).
 - Section 4(1) **minimum period of imprisonment**: amended, on 17 June 2025, by [section 4(1)](../2024/54-sentencing-reinstating-three-strikes-amendment-act-2024.md#LMS970129) of the Sentencing (Reinstating Three Strikes) Amendment Act 2024 (2024 No 54).
 - Section 4(1) **minimum period of imprisonment**: amended, on 16 August 2022, by [section 4](../2022/40-three-strikes-legislation-repeal-act-2022.md#LMS559995) of the Three Strikes Legislation Repeal Act 2022 (2022 No 40).
+- Section 4(1) **mitigating factor**: inserted, on 29 June 2025, by [section 4](../2025/13-sentencing-reform-amendment-act-2025.md#LMS989987) of the Sentencing (Reform) Amendment Act 2025 (2025 No 13).
 - Section 4(1) **non-release day**: inserted, on 1 October 2007, by [section 4(3)](../2007/27-sentencing-amendment-act-2007.md#DLM410235) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 4(1) **non-release day**: amended, on 12 April 2022, by [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 - Section 4(1) **nurse**: inserted, on 15 May 2017, by [section 4](../2016/85-sentencing-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017210) of the Sentencing (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 85).
 - Section 4(1) **penal institution**: repealed, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 4(1) **permanent court record**: inserted, on 17 June 2025, by [section 4(2)](../2024/54-sentencing-reinstating-three-strikes-amendment-act-2024.md#LMS970129) of the Sentencing (Reinstating Three Strikes) Amendment Act 2024 (2024 No 54).
+- Section 4(1) **personal mitigating factor**: inserted, on 29 June 2025, by [section 4](../2025/13-sentencing-reform-amendment-act-2025.md#LMS989987) of the Sentencing (Reform) Amendment Act 2025 (2025 No 13).
+- Section 4(1) **post**: inserted, on 29 June 2025, by [section 4](../2025/13-sentencing-reform-amendment-act-2025.md#LMS989987) of the Sentencing (Reform) Amendment Act 2025 (2025 No 13).
 - Section 4(1) **post-detention conditions**: inserted, on 1 October 2007, by [section 4(3)](../2007/27-sentencing-amendment-act-2007.md#DLM410235) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 4(1) **post-imprisonment condition**: inserted, on 15 May 2017, by [section 4](../2016/85-sentencing-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017210) of the Sentencing (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 85).
 - Section 4(1) **prison**: inserted, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
@@ -294,6 +334,7 @@ The purposes of this Act are—
 - Section 4(1) **probation officer**: amended, on 1 July 2013, by [section 7](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058815) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
 - Section 4(1) **psychoactive substance**: inserted, on 15 May 2017, by [section 4](../2016/85-sentencing-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017210) of the Sentencing (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 85).
 - Section 4(1) **qualifying instrument forfeiture offence**: inserted, on 1 December 2009, by [section 6](../2009/10-sentencing-amendment-act-2009.md#DLM1936309) of the Sentencing Amendment Act 2009 (2009 No 10).
+- Section 4(1) **remorse mitigating factor**: inserted, on 29 June 2025, by [section 4](../2025/13-sentencing-reform-amendment-act-2025.md#LMS989987) of the Sentencing (Reform) Amendment Act 2025 (2025 No 13).
 - Section 4(1) **sentence term**: inserted, on 1 October 2007, by [section 4(3)](../2007/27-sentencing-amendment-act-2007.md#DLM410235) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 4(1) **sentencing guidelines**: repealed, on 3 June 2017, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
 - Section 4(1) **short-term sentence**: inserted, on 1 October 2007, by [section 4(3)](../2007/27-sentencing-amendment-act-2007.md#DLM410235) of the Sentencing Amendment Act 2007 (2007 No 27).
@@ -305,6 +346,7 @@ The purposes of this Act are—
 - Section 4(1) **trial Judge**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 4(1) **using**: inserted, on 15 May 2017, by [section 4](../2016/85-sentencing-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017210) of the Sentencing (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 85).
 - Section 4(1) **victim** paragraph (a): replaced, on 17 December 2002, by [section 53](39-victims-rights-act-2002.md#DLM158562) of the Victims' Rights Act 2002 (2002 No 39).
+- Section 4(1) **youth mitigating factor**: inserted, on 29 June 2025, by [section 4](../2025/13-sentencing-reform-amendment-act-2025.md#LMS989987) of the Sentencing (Reform) Amendment Act 2025 (2025 No 13).
 - Section 4(2)(ab): inserted, on 1 October 2007, by [section 4(4)](../2007/27-sentencing-amendment-act-2007.md#DLM410235) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 4(2)(b): amended, on 1 October 2007, by [section 4(5)](../2007/27-sentencing-amendment-act-2007.md#DLM410235) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 4(2)(ba): inserted, on 1 October 2007, by [section 4(6)](../2007/27-sentencing-amendment-act-2007.md#DLM410235) of the Sentencing Amendment Act 2007 (2007 No 27).
@@ -382,7 +424,21 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 - (c) must impose the maximum penalty prescribed for the offence if the offending is within the most serious of cases for which that penalty is prescribed, unless circumstances relating to the offender make that inappropriate; and
 - (d) must impose a penalty near to the maximum prescribed for the offence if the offending is near to the most serious of cases for which that penalty is prescribed, unless circumstances relating to the offender make that inappropriate; and
 - (e) must take into account the general desirability of consistency with appropriate sentencing levels and other means of dealing with offenders in respect of similar offenders committing similar offences in similar circumstances; and
-- (f) must take into account any information provided to the court concerning the effect of the offending on the victim; and
+- (f) must take into account any information provided to the court—
+  - (i) to help to recognise the victim’s needs in the court’s sentencing or otherwise dealing with the offender according to law; and
+  - (ii) concerning the interests of the victim (for example, about the effects of the offending on the victim); and
+
+  **Example**
+
+  **Example**
+
+  **Information to which paragraph (f) applies**
+
+  Information in a victim impact statement (*see* [sections 17AA](39-victims-rights-act-2002.md#DLM6361317), [17AB](39-victims-rights-act-2002.md#DLM6361320), and [21](39-victims-rights-act-2002.md#DLM157879) of the Victims’ Rights Act 2002) whose purpose is to—
+
+  - enable the victim to provide information to the court about the effects of the offending on the victim; and
+  - assist the court in understanding the victim’s views about the offending; and
+  - inform the offender about the impact of the offending from the victim’s perspective.
 - (g) must impose the least restrictive outcome that is appropriate in the circumstances, in accordance with the hierarchy of sentences and orders set out in [section 10A](#DLM135550); and
 - (h) must take into account any particular circumstances of the offender that mean that a sentence or other means of dealing with the offender that would otherwise be appropriate would, in the particular instance, be disproportionately severe; and
 - (i) must take into account the offender's personal, family, whanau, community, and cultural background in imposing a sentence or other means of dealing with the offender with a partly or wholly rehabilitative purpose; and
@@ -400,15 +456,64 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 
 <details><summary>Amendment history</summary>
 
+- Section 8(1)(f): replaced, on 29 June 2025, by [section 5](../2025/13-sentencing-reform-amendment-act-2025.md#LMS989989) of the Sentencing (Reform) Amendment Act 2025 (2025 No 13).
 - Section 8(1)(g): amended, on 1 October 2007, by [section 6(2)](../2007/27-sentencing-amendment-act-2007.md#DLM410260) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 8(2): inserted, on 17 June 2025, by [section 5](../2024/54-sentencing-reinstating-three-strikes-amendment-act-2024.md#LMS970136) of the Sentencing (Reinstating Three Strikes) Amendment Act 2024 (2024 No 54).
 - Section 8(3): inserted, on 17 June 2025, by [section 5](../2024/54-sentencing-reinstating-three-strikes-amendment-act-2024.md#LMS970136) of the Sentencing (Reinstating Three Strikes) Amendment Act 2024 (2024 No 54).
 
 </details>
 
+### Aggravating and mitigating factors: overview
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 29 June 2025, by [section 6](../2025/13-sentencing-reform-amendment-act-2025.md#LMS1021692) of the Sentencing (Reform) Amendment Act 2025 (2025 No 13).
+
+</details>
+
+<a id="LMS1452300"></a>
+
+#### 8A Overview of aggravating and mitigating factors
+
+**Aggravating and mitigating factors in cases of any kind**
+
+(1) [Section 9](#DLM135545) is about aggravating and mitigating factors that the court must or may take into account in sentencing or otherwise dealing with an offender.
+
+**Aggravating and mitigating factors in some cases involving violence or neglect**
+
+(2) [Section 9A](#DLM1780002) is about aggravating and mitigating factors that the court must or may take into account in sentencing or otherwise dealing with an offender in a case involving violence against, or neglect of,—
+
+- (a) a child under the age of 14 years; or
+- (b) a young person of or over the age of 14 years but under 18 years.
+
+**Sentence reductions under personal mitigating factors in cases of any kind**
+
+(3) [Sections 9B to 9T](#LMS1452302) are about the following sentence reductions:
+
+- (a) sentence of any type reduced under youth mitigating factor ([sections 9B to 9F](#LMS1452302)):
+- (b) specified sentence reduced under guilty plea mitigating factor ([sections 9G to 9K](#LMS1452309)):
+- (c) sentence of any type reduced under remorse mitigating factor ([sections 9L to 9P](#LMS1452316)):
+- (d) sentence of imprisonment reduced under all applicable personal mitigating factors ([sections 9Q to 9S](#LMS1452322)).
+
+<details><summary>Amendment history</summary>
+
+- Section 8A: inserted, on 29 June 2025, by [section 6](../2025/13-sentencing-reform-amendment-act-2025.md#LMS1021692) of the Sentencing (Reform) Amendment Act 2025 (2025 No 13).
+
+</details>
+
+### Aggravating and mitigating factors in cases of any kind
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 29 June 2025, by [section 6](../2025/13-sentencing-reform-amendment-act-2025.md#LMS1021692) of the Sentencing (Reform) Amendment Act 2025 (2025 No 13).
+
+</details>
+
 <a id="DLM135545"></a>
 
 #### 9 Aggravating and mitigating factors
+
+**Aggravating factors**
 
 (1) In sentencing or otherwise dealing with an offender the court must take into account the following aggravating factors to the extent that they are applicable in the case:
 
@@ -418,12 +523,34 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 - (ca) that the offence was a family violence offence (as defined in [section 123A](#DLM3051159)) committed—
   - (i) while the offender was subject to a protection order (as defined in [section 8](../2018/46-family-violence-act-2018.md#LMS112963) of the Family Violence Act 2018, or that was made under [section 123B](#DLM3051172) of this Act); and
   - (ii) against a person who, in relation to the protection order, was a protected person (as so defined):
+- (cb) that the offender was aged 18 years or over when they actually committed, or were a party to (within the meaning of [section 66(1)(b), (c), or (d) or (2)](../1961/43-crimes-act-1961.md#DLM328506) of the Crimes Act 1961), the offence, and—
+  - (i) 1 or more other people also actually committed, or also were a party to (within that meaning), the offence; and
+  - (ii) they then were each, or included, a child or a young person (as both those terms are defined in [section 2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Oranga Tamariki Act 1989):
+- (cc) that the offender did 1 or more of the following in relation to the offending for which they are being sentenced, with no justification in the public interest, and that glorified the offending:
+  - (i) they livestreamed all or part of the offending on an internet site or an online application or similar:
+  - (ii) they posted all or part of a record of the offending on an internet site or an online application or similar:
+  - (iii) they distributed all or part of a record of the offending to others by means of a digital communication:
 - (d) the extent of any loss, damage, or harm resulting from the offence:
 - (e) particular cruelty in the commission of the offence:
 - (f) that the offender was abusing a position of trust or authority in relation to the victim:
 - (fa) that the victim was a constable, or a prison officer, acting in the course of his or her duty:
 - (fb) that the victim was an emergency health or fire services provider acting in the course of his or her duty at the scene of an emergency:
+- (fc) that the victim was a public transport passenger service worker acting in the course of his or her duty:
+- (fd) that either or both of the following apply to the victim:
+  - (i) the victim was working alone:
+  - (ii) the victim was working in a business that was physically joined to, or that was located next to, the dwelling place of a victim:
 - (g) that the victim was particularly vulnerable because of his or her age or health or because of any other factor known to the offender:
+
+  **Example**
+
+  **Example**
+
+  **Any other factor known to offender**
+
+  That the victim was—
+
+  - in State care (as defined in clause 17.3 of the [Schedule](../../../secondary-legislation/pco-drafted/2018/223-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md#LMS118791) of the Royal Commission of Inquiry into Historical Abuse in State Care and in the Care of Faith-based Institutions Order 2018); or
+  - in the care of faith-based institutions (as defined in clause 17.4 of that schedule).
 - (h) that the offender committed the offence partly or wholly because of hostility towards a group of persons who have an enduring common characteristic such as race, colour, nationality, religion, gender identity, sexual orientation, age, or disability; and
   - (i) the hostility is because of the common characteristic; and
   - (ii) the offender believed that the victim has that characteristic:
@@ -437,6 +564,8 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
   - (i) caused a delay in the disposition of the proceedings:
   - (ii) had an adverse effect on a victim or witness.
 
+**Mitigating factors**
+
 (2) In sentencing or otherwise dealing with an offender the court must take into account the following mitigating factors to the extent that they are applicable in the case:
 
 - (a) the age of the offender:
@@ -444,7 +573,7 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 - (c) the conduct of the victim:
 - (d) that there was a limited involvement in the offence on the offender's part:
 - (e) that the offender has, or had at the time the offence was committed, diminished intellectual capacity or understanding:
-- (f) any remorse shown by the offender, or anything as described in [section 10](#DLM135548):
+- (f) any remorse shown by the offender, or anything  described in [section 10](#DLM135548):
 - (fa) that the offender has taken steps during the proceedings (other than steps to comply with procedural requirements) to shorten the proceedings or reduce their cost:
 - (fb) any adverse effects on the offender of a delay in the disposition of the proceedings caused by a failure by the prosecutor to comply with a procedural requirement:
 - (g) any evidence of the offender's previous good character:
@@ -459,15 +588,21 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 - (c) the offender's compliance with the bail conditions during the period of bail with an EM condition; and
 - (d) any other relevant matter.
 
+**Taking into account other aggravating or mitigating factor**
+
 (4) Nothing in subsection (1) or subsection (2)—
 
 - (a) prevents the court from taking into account any other aggravating or mitigating factor that the court thinks fit; or
 - (b) implies that a factor referred to in those subsections must be given greater weight than any other factor that the court might take into account.
 
+**Definitions of terms used in this section**
+
 (4A) In subsection (1)(fb), **emergency health or fire services provider** means a person who has a legal duty (under any enactment, employment contract, other binding agreement or arrangement, or other source) to, at the scene of an emergency, provide services that are either or both—
 
 - (a) ambulance services, first aid, or medical or paramedical care:
 - (b) services provided by or on behalf of Fire and Emergency New Zealand to save life, prevent serious injury, or avoid damage to property.
+
+(4B) In subsection (1)(fc), **public transport passenger service worker** means a driver, pilot, or crew member in, or a worker who otherwise assists in any way, a service for the carriage of passengers for hire or reward by means of any mode of (air, land, sea or other water, or other) transport available to the public generally.
 
 (5) In this section, **procedural requirement** means a requirement imposed by or under—
 
@@ -479,36 +614,48 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 
 <details><summary>Amendment history</summary>
 
+- Section 9(1) heading: inserted, on 29 June 2025, by [section 7(1)](../2025/13-sentencing-reform-amendment-act-2025.md#LMS989991) of the Sentencing (Reform) Amendment Act 2025 (2025 No 13).
 - Section 9(1)(ca): inserted, on 1 July 2019, by [section 62](../2018/47-family-violence-amendments-act-2018.md#LMS113572) of the Family Violence (Amendments) Act 2018 (2018 No 47).
+- Section 9(1)(cb): inserted, on 29 June 2025, by [section 7(2)](../2025/13-sentencing-reform-amendment-act-2025.md#LMS989991) of the Sentencing (Reform) Amendment Act 2025 (2025 No 13).
+- Section 9(1)(cc): inserted, on 29 June 2025, by [section 7(2)](../2025/13-sentencing-reform-amendment-act-2025.md#LMS989991) of the Sentencing (Reform) Amendment Act 2025 (2025 No 13).
 - Section 9(1)(fa): inserted, on 18 September 2012, by [section 5(1)](../2012/74-sentencing-aggravating-factors-amendment-act-2012.md#DLM3251043) of the Sentencing (Aggravating Factors) Amendment Act 2012 (2012 No 74).
 - Section 9(1)(fb): inserted, on 18 September 2012, by [section 5(1)](../2012/74-sentencing-aggravating-factors-amendment-act-2012.md#DLM3251043) of the Sentencing (Aggravating Factors) Amendment Act 2012 (2012 No 74).
+- Section 9(1)(fc): inserted, on 29 June 2025, by [section 7(3)](../2025/13-sentencing-reform-amendment-act-2025.md#LMS989991) of the Sentencing (Reform) Amendment Act 2025 (2025 No 13).
+- Section 9(1)(fd): inserted, on 29 June 2025, by [section 7(3)](../2025/13-sentencing-reform-amendment-act-2025.md#LMS989991) of the Sentencing (Reform) Amendment Act 2025 (2025 No 13).
+- Section 9(1)(g) example: inserted, on 29 June 2025, by [section 7(4)](../2025/13-sentencing-reform-amendment-act-2025.md#LMS989991) of the Sentencing (Reform) Amendment Act 2025 (2025 No 13).
 - Section 9(1)(ha): inserted, on 31 October 2003, by [section 3](../2003/109-sentencing-amendment-act-2003.md#DLM220309) of the Sentencing Amendment Act 2003 (2003 No 109).
 - Section 9(1)(hb): replaced, on 21 November 2024, by [section 4](../2024/37-sentencing-amendment-act-2024.md#LMS982747) of the Sentencing Amendment Act 2024 (2024 No 37).
 - Section 9(1)(k): inserted, on 1 July 2013, by [section 4(1)](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058809) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
+- Section 9(2) heading: inserted, on 29 June 2025, by [section 7(5)](../2025/13-sentencing-reform-amendment-act-2025.md#LMS989991) of the Sentencing (Reform) Amendment Act 2025 (2025 No 13).
+- Section 9(2)(f): amended, on 29 June 2025, by [section 7(6)](../2025/13-sentencing-reform-amendment-act-2025.md#LMS989991) of the Sentencing (Reform) Amendment Act 2025 (2025 No 13).
 - Section 9(2)(fa): inserted, on 1 July 2013, by [section 4(2)](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058809) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
 - Section 9(2)(fb): inserted, on 1 July 2013, by [section 4(2)](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058809) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
 - Section 9(2)(g): amended, on 4 September 2013, by [section 42(2)](../2013/66-bail-amendment-act-2013.md#DLM4454302) of the Bail Amendment Act 2013 (2013 No 66).
 - Section 9(2)(h): inserted, on 4 September 2013, by [section 42(3)](../2013/66-bail-amendment-act-2013.md#DLM4454302) of the Bail Amendment Act 2013 (2013 No 66).
 - Section 9(3A): inserted, on 4 September 2013, by [section 42(4)](../2013/66-bail-amendment-act-2013.md#DLM4454302) of the Bail Amendment Act 2013 (2013 No 66).
+- Section 9(4) heading: inserted, on 29 June 2025, by [section 7(7)](../2025/13-sentencing-reform-amendment-act-2025.md#LMS989991) of the Sentencing (Reform) Amendment Act 2025 (2025 No 13).
+- Section 9(4A) heading: inserted, on 29 June 2025, by [section 7(8)](../2025/13-sentencing-reform-amendment-act-2025.md#LMS989991) of the Sentencing (Reform) Amendment Act 2025 (2025 No 13).
 - Section 9(4A): inserted, on 18 September 2012, by [section 5(2)](../2012/74-sentencing-aggravating-factors-amendment-act-2012.md#DLM3251043) of the Sentencing (Aggravating Factors) Amendment Act 2012 (2012 No 74).
 - Section 9(4A)(b): replaced, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+- Section 9(4B): inserted, on 29 June 2025, by [section 7(9)](../2025/13-sentencing-reform-amendment-act-2025.md#LMS989991) of the Sentencing (Reform) Amendment Act 2025 (2025 No 13).
 - Section 9(5): inserted, on 1 July 2013, by [section 4(3)](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058809) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
 
 </details>
 
-### Additional aggravating factors in cases involving violence against, or neglect of, child under 14 years
+### Additional aggravating factors in cases involving violence against, or neglect of, child under 14 years, or young person of or over age of 14 years but under 18 years
 
 <details><summary>Amendment history</summary>
 
 - Heading: inserted, on 17 December 2008, by [section 4](../2008/109-sentencing-offences-against-children-amendment-act-2008.md#DLM1763908) of the Sentencing (Offences Against Children) Amendment Act 2008 (2008 No 109).
+- Heading: amended, on 29 June 2025, by [section 8](../2025/13-sentencing-reform-amendment-act-2025.md#LMS1029258) of the Sentencing (Reform) Amendment Act 2025 (2025 No 13).
 
 </details>
 
 <a id="DLM1780002"></a>
 
-#### 9A Cases involving violence against, or neglect of, child under 14 years
+#### 9A Cases involving violence against, or neglect of, child under 14 years, or young person of or over age of 14 years but under 18 years
 
-(1) This section applies if the court is sentencing or otherwise dealing with an offender in a case involving violence against, or neglect of, a child under the age of 14 years.
+(1) This section applies if the court is sentencing or otherwise dealing with an offender in a case involving violence against, or neglect of, a child under the age of 14 years, or a young person of or over the age of 14 years but under 18 years.
 
 (2) The court must take into account the following aggravating factors to the extent that they are applicable in the case:
 
@@ -525,6 +672,360 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 <details><summary>Amendment history</summary>
 
 - Section 9A: inserted, on 17 December 2008, by [section 4](../2008/109-sentencing-offences-against-children-amendment-act-2008.md#DLM1763908) of the Sentencing (Offences Against Children) Amendment Act 2008 (2008 No 109).
+- Section 9A heading: amended, on 29 June 2025, by [section 9(1)](../2025/13-sentencing-reform-amendment-act-2025.md#LMS1029259) of the Sentencing (Reform) Amendment Act 2025 (2025 No 13).
+- Section 9A(1): amended, on 29 June 2025, by [section 9(2)](../2025/13-sentencing-reform-amendment-act-2025.md#LMS1029259) of the Sentencing (Reform) Amendment Act 2025 (2025 No 13).
+
+</details>
+
+### Sentence of any type reduced under youth mitigating factor
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 29 June 2025, by [section 10](../2025/13-sentencing-reform-amendment-act-2025.md#LMS990004) of the Sentencing (Reform) Amendment Act 2025 (2025 No 13).
+
+</details>
+
+<a id="LMS1452302"></a>
+
+#### 9B General rule: no reduction to sentence
+
+(1) This section applies if—
+
+- (a) offending of any kind is committed, in whole, after the commencement of this section, by an offender of or over the age of 18 years; and
+- (b) the court in a sentencing for the offending—
+  - (i) imposed a sentence of any type on the offender; and
+  - (ii) reduced that sentence under the youth mitigating factor; and
+- (c) further offending of any kind (whether of a kind that is the same as, or different from, the offending) is committed, in whole, after the sentencing for the offending, by the offender.
+
+(2) In imposing a sentence of any type on the offender for the further offending, the court must not reduce that sentence under the youth mitigating factor.
+
+(3) This section is subject to [sections 9C](#LMS1452303) and [9T](#LMS1452326).
+
+<details><summary>Amendment history</summary>
+
+- Section 9B: inserted, on 29 June 2025, by [section 10](../2025/13-sentencing-reform-amendment-act-2025.md#LMS990004) of the Sentencing (Reform) Amendment Act 2025 (2025 No 13).
+
+</details>
+
+<a id="LMS1452303"></a>
+
+#### 9C Exception: duty to avoid sentence being manifestly unjust
+
+If the application of the general rule in [section 9B](#LMS1452302) would result in a sentence that is manifestly unjust, the court must reduce the sentence under the youth mitigating factor to the extent needed to avoid the sentence being manifestly unjust.
+
+<details><summary>Amendment history</summary>
+
+- Section 9C: inserted, on 29 June 2025, by [section 10](../2025/13-sentencing-reform-amendment-act-2025.md#LMS990004) of the Sentencing (Reform) Amendment Act 2025 (2025 No 13).
+
+</details>
+
+<a id="LMS1452304"></a>
+
+#### 9D Duty to record sentence reduction
+
+If a sentence of any type for offending of any kind is reduced under the youth mitigating factor, the court must make an entry in the permanent court record, in relation to the offending, to the effect that the offender has had a sentence reduction under the youth mitigating factor.
+
+<details><summary>Amendment history</summary>
+
+- Section 9D: inserted, on 29 June 2025, by [section 10](../2025/13-sentencing-reform-amendment-act-2025.md#LMS990004) of the Sentencing (Reform) Amendment Act 2025 (2025 No 13).
+
+</details>
+
+<a id="LMS1452305"></a>
+
+#### 9E Duty to inform offender of effect of general rule
+
+If a sentence of any type for offending of any kind is reduced under the youth mitigating factor, the court must inform the offender of the effect of the general rule in [section 9B](#LMS1452302).
+
+<details><summary>Amendment history</summary>
+
+- Section 9E: inserted, on 29 June 2025, by [section 10](../2025/13-sentencing-reform-amendment-act-2025.md#LMS990004) of the Sentencing (Reform) Amendment Act 2025 (2025 No 13).
+
+</details>
+
+<a id="LMS1452306"></a>
+
+#### 9F Effect of failure to record or inform
+
+(1) A failure by the court to perform either or both of the duties in [sections 9D](#LMS1452304) and [9E](#LMS1452305) does not affect the validity of, and is not in itself grounds for an appeal against,—
+
+- (a) the sentence for the offending; or
+- (b) a sentence imposed on the offender later for any other offending.
+
+(2) A failure by the court to perform either or both of the duties in [sections 9D](#LMS1452304) and [9E](#LMS1452305) does not limit the court’s duty to comply with [section 9B](#LMS1452302).
+
+<details><summary>Amendment history</summary>
+
+- Section 9F: inserted, on 29 June 2025, by [section 10](../2025/13-sentencing-reform-amendment-act-2025.md#LMS990004) of the Sentencing (Reform) Amendment Act 2025 (2025 No 13).
+
+</details>
+
+### Specified sentence reduced under guilty plea mitigating factor
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 29 June 2025, by [section 10](../2025/13-sentencing-reform-amendment-act-2025.md#LMS990004) of the Sentencing (Reform) Amendment Act 2025 (2025 No 13).
+
+</details>
+
+<a id="LMS1452309"></a>
+
+#### 9G Specified sentence
+
+[Sections 9H to 9K](#LMS1452311) apply only to a sentence (in those sections called **the sentence**) that is—
+
+- (a) a sentence of imprisonment for offending of any kind; or
+- (b) a sentence of any other type for offending of any kind, and to which the court considers it appropriate to apply those sections.
+
+<details><summary>Amendment history</summary>
+
+- Section 9G: inserted, on 29 June 2025, by [section 10](../2025/13-sentencing-reform-amendment-act-2025.md#LMS990004) of the Sentencing (Reform) Amendment Act 2025 (2025 No 13).
+
+</details>
+
+<a id="LMS1452311"></a>
+
+#### 9H General rule: sliding scale of maximum reductions
+
+(1) A reduction to the sentence under the guilty plea mitigating factor must not exceed the applicable maximum percentage set out in the following table:
+
+| **Item** | **When defendant enters plea of guilty or communicates willingness to plead guilty** | **Maximum reduction** |
+| --- | --- | --- |
+| 1 | At the first reasonable opportunity | 25% |
+| 2 | At the case review hearing (*see* [sections 54 to 59](../2011/81-criminal-procedure-act-2011.md#DLM3865726) of the Criminal Procedure Act 2011) | 20% |
+| 3 | At or before the first trial callover (if proceedings have been adjourned for a trial callover under that Act) | 15% |
+| 4 | 20 or more working days (as defined in [section 5](../2011/81-criminal-procedure-act-2011.md#DLM3359970) of that Act) before the scheduled start date for the trial | 10% |
+| 5 | Less than 20 working days (as so defined) before the scheduled start date for the trial, or during the trial | 5% |
+
+(2) This section is subject to [sections 9I](#LMS1452312) and [9T](#LMS1452326).
+
+<details><summary>Amendment history</summary>
+
+- Section 9H: inserted, on 29 June 2025, by [section 10](../2025/13-sentencing-reform-amendment-act-2025.md#LMS990004) of the Sentencing (Reform) Amendment Act 2025 (2025 No 13).
+
+</details>
+
+<a id="LMS1452312"></a>
+
+#### 9I Exception: departing from scale up to 25% of sentence
+
+The court may, if it considers it appropriate, make a reduction to the sentence under the guilty plea mitigating factor that—
+
+- (a) exceeds the applicable maximum percentage in item 2, 3, 4, or 5 of the table in [section 9H](#LMS1452311); but
+- (b) does not exceed 25%.
+
+<details><summary>Amendment history</summary>
+
+- Section 9I: inserted, on 29 June 2025, by [section 10](../2025/13-sentencing-reform-amendment-act-2025.md#LMS990004) of the Sentencing (Reform) Amendment Act 2025 (2025 No 13).
+
+</details>
+
+<a id="LMS1452313"></a>
+
+#### 9J Duty to state certain matters
+
+If the court makes a reduction to the sentence under the guilty plea mitigating factor, the court must state (using any words that it thinks fit)—
+
+- (a) how it has applied the sliding scale in [section 9H](#LMS1452311); and
+- (b) reasons for, and the extent of, a departure under [section 9I](#LMS1452312).
+
+<details><summary>Amendment history</summary>
+
+- Section 9J: inserted, on 29 June 2025, by [section 10](../2025/13-sentencing-reform-amendment-act-2025.md#LMS990004) of the Sentencing (Reform) Amendment Act 2025 (2025 No 13).
+
+</details>
+
+<a id="LMS1452314"></a>
+
+#### 9K Matters that court may consider if applicable
+
+In making a reduction to the sentence under the guilty plea mitigating factor, the court may consider the following matters to the extent that they are applicable in the case:
+
+- (a) whether and when the defendant received information—
+  - (i) as part of criminal disclosure; and
+  - (ii) that helped enable the defendant to plead fully and fairly:
+- (b) how much the plea prevented, for victims and witnesses, any further trauma, further stress, and further inconvenience:
+- (c) how much the plea saved public resources (for example, of the court, legal aid, and the prosecution):
+- (d) any matter outside the defendant’s control that prevented the defendant from earlier entering a guilty plea or communicating a willingness to plead guilty:
+- (e) whether and when the defendant received independent legal advice:
+- (f) whether and when the defendant pleaded guilty to materially amended charges:
+- (g) whether the defendant disputed the facts of the case, and the outcome of that dispute:
+- (h) any other matter that the court thinks fit to consider in making a sentence reduction under the guilty plea mitigating factor.
+
+<details><summary>Amendment history</summary>
+
+- Section 9K: inserted, on 29 June 2025, by [section 10](../2025/13-sentencing-reform-amendment-act-2025.md#LMS990004) of the Sentencing (Reform) Amendment Act 2025 (2025 No 13).
+
+</details>
+
+### Sentence of any type reduced under remorse mitigating factor
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 29 June 2025, by [section 10](../2025/13-sentencing-reform-amendment-act-2025.md#LMS990004) of the Sentencing (Reform) Amendment Act 2025 (2025 No 13).
+
+</details>
+
+<a id="LMS1452316"></a>
+
+#### 9L General rule: no reduction to sentence
+
+(1) This section applies if—
+
+- (a) offending of any kind is committed, in whole, after the commencement of this section, by an offender; and
+- (b) the court in a sentencing for the offending—
+  - (i) imposed a sentence of any type on the offender; and
+  - (ii) reduced that sentence under the remorse mitigating factor; and
+- (c) further offending of any kind (whether of a kind that is the same as, or different from, the offending) is committed, in whole, after the sentencing for the offending, by the offender.
+
+(2) In imposing a sentence of any type on the offender for the further offending, the court must not reduce that sentence under the remorse mitigating factor.
+
+(3) This section is subject to [sections 9M](#LMS1452317) and [9T](#LMS1452326).
+
+<details><summary>Amendment history</summary>
+
+- Section 9L: inserted, on 29 June 2025, by [section 10](../2025/13-sentencing-reform-amendment-act-2025.md#LMS990004) of the Sentencing (Reform) Amendment Act 2025 (2025 No 13).
+
+</details>
+
+<a id="LMS1452317"></a>
+
+#### 9M Exception: duty to avoid sentence being manifestly unjust
+
+If the application of the general rule in [section 9L](#LMS1452316) would result in a sentence that is manifestly unjust, the court must reduce the sentence under the remorse mitigating factor to the extent needed to avoid the sentence being manifestly unjust.
+
+<details><summary>Amendment history</summary>
+
+- Section 9M: inserted, on 29 June 2025, by [section 10](../2025/13-sentencing-reform-amendment-act-2025.md#LMS990004) of the Sentencing (Reform) Amendment Act 2025 (2025 No 13).
+
+</details>
+
+<a id="LMS1452318"></a>
+
+#### 9N Duty to record sentence reduction
+
+If a sentence of any type for offending of any kind is reduced under the remorse mitigating factor, the court must make an entry in the permanent court record, in relation to the offending, to the effect that the offender has had a sentence reduction under the remorse mitigating factor.
+
+<details><summary>Amendment history</summary>
+
+- Section 9N: inserted, on 29 June 2025, by [section 10](../2025/13-sentencing-reform-amendment-act-2025.md#LMS990004) of the Sentencing (Reform) Amendment Act 2025 (2025 No 13).
+
+</details>
+
+<a id="LMS1452319"></a>
+
+#### 9O Duty to inform offender of effect of general rule
+
+If a sentence of any type for offending of any kind is reduced under the remorse mitigating factor, the court must inform the offender of the effect of the general rule in [section 9L](#LMS1452316).
+
+<details><summary>Amendment history</summary>
+
+- Section 9O: inserted, on 29 June 2025, by [section 10](../2025/13-sentencing-reform-amendment-act-2025.md#LMS990004) of the Sentencing (Reform) Amendment Act 2025 (2025 No 13).
+
+</details>
+
+<a id="LMS1452320"></a>
+
+#### 9P Effect of failure to record or inform
+
+(1) A failure by the court to perform either or both of the duties in [sections 9N](#LMS1452318) and [9O](#LMS1452319) does not affect the validity of, and is not in itself grounds for an appeal against,—
+
+- (a) the sentence for the offending; or
+- (b) a sentence imposed on the offender later for any other offending.
+
+(2) A failure by the court to perform either or both of the duties in [sections 9N](#LMS1452318) and [9O](#LMS1452319) does not limit the court’s duty to comply with [section 9L](#LMS1452316).
+
+<details><summary>Amendment history</summary>
+
+- Section 9P: inserted, on 29 June 2025, by [section 10](../2025/13-sentencing-reform-amendment-act-2025.md#LMS990004) of the Sentencing (Reform) Amendment Act 2025 (2025 No 13).
+
+</details>
+
+### Sentence of imprisonment reduced under all applicable personal mitigating factors: 40% cap
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 29 June 2025, by [section 10](../2025/13-sentencing-reform-amendment-act-2025.md#LMS990004) of the Sentencing (Reform) Amendment Act 2025 (2025 No 13).
+
+</details>
+
+<a id="LMS1452322"></a>
+
+#### 9Q General rule: total reductions must not exceed 40% of sentence
+
+(1) If a sentence of imprisonment for offending of any kind is reduced under 1 or more personal mitigating factors, total reductions under all those personal mitigating factors must not exceed 40% of the sentence.
+
+(2) This section is subject to [sections 9R](#LMS1452323) and [9T](#LMS1452326).
+
+(3) This section does not apply to the mitigating factor that the offender assisted the authorities to maintain the law in respect of an offence.
+
+**Example**
+
+**Example**
+
+**Assisting authorities to maintain law in respect of offence**
+
+The offender assisted the authorities in relation to the prevention, detection, investigation, prosecution, or punishment of an offence.
+
+(4) However, for the purposes of the 40% cap in this section, total reductions to the sentence under 1 or more personal mitigating factors—
+
+- (a) include a youth mitigating factor reduction to it only if one is available under [sections 9B to 9F](#LMS1452302):
+- (b) include a guilty plea mitigating factor reduction to it only to the extent that one is available under [sections 9G to 9K](#LMS1452309):
+- (c) include a remorse mitigating factor reduction to it only if one is available under [sections 9L to 9P](#LMS1452316).
+
+<details><summary>Amendment history</summary>
+
+- Section 9Q: inserted, on 29 June 2025, by [section 10](../2025/13-sentencing-reform-amendment-act-2025.md#LMS990004) of the Sentencing (Reform) Amendment Act 2025 (2025 No 13).
+
+</details>
+
+<a id="LMS1452323"></a>
+
+#### 9R Exception: duty to avoid sentence being manifestly unjust
+
+If the application of the general rule in [section 9Q](#LMS1452322) would result in a sentence that is manifestly unjust, the court must make total reductions to the sentence under all personal mitigating factors that exceed 40% of the sentence to the extent needed to avoid the sentence being manifestly unjust.
+
+<details><summary>Amendment history</summary>
+
+- Section 9R: inserted, on 29 June 2025, by [section 10](../2025/13-sentencing-reform-amendment-act-2025.md#LMS990004) of the Sentencing (Reform) Amendment Act 2025 (2025 No 13).
+
+</details>
+
+<a id="LMS1452324"></a>
+
+#### 9S Duty to state, with reasons, total reductions court would have made
+
+If, but for the application of the general rule in [section 9Q](#LMS1452322), the court would have made total reductions under all personal mitigating factors that exceed 40% of the sentence, the court must state, with reasons, the reductions that it would have made.
+
+<details><summary>Amendment history</summary>
+
+- Section 9S: inserted, on 29 June 2025, by [section 10](../2025/13-sentencing-reform-amendment-act-2025.md#LMS990004) of the Sentencing (Reform) Amendment Act 2025 (2025 No 13).
+
+</details>
+
+### Sentence reductions: general exceptions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 29 June 2025, by [section 10](../2025/13-sentencing-reform-amendment-act-2025.md#LMS990004) of the Sentencing (Reform) Amendment Act 2025 (2025 No 13).
+
+</details>
+
+<a id="LMS1452326"></a>
+
+#### 9T Discharge, etc, or minimum, or mandatory, sentence or order
+
+[Section 9B](#LMS1452302), [9H](#LMS1452311), [9L](#LMS1452316), or [9Q](#LMS1452322) does not apply—
+
+- (a) if the court considers that the offending would be more appropriately dealt with by—
+  - (i) discharging the offender without conviction under [section 106](#DLM136807); or
+  - (ii) convicting and discharging the offender under [section 108](#DLM136810); or
+  - (iii) convicting the offender and ordering the offender, under [section 110](#DLM136814), to come up for sentence if called on; or
+- (b) to the extent that applying that section would be inconsistent with legislation that requires any minimum, or mandatory, sentence to be imposed, or order to be made, for the offending.
+
+<details><summary>Amendment history</summary>
+
+- Section 9T: inserted, on 29 June 2025, by [section 10](../2025/13-sentencing-reform-amendment-act-2025.md#LMS990004) of the Sentencing (Reform) Amendment Act 2025 (2025 No 13).
 
 </details>
 
@@ -781,20 +1282,30 @@ Nothing in this Part limits the discretion of a court to impose a sentence of im
 
 <a id="DLM135561"></a>
 
-#### 18 Limitation on imprisonment of person under 18 years
+#### 18 Limit on imprisonment of person under 18 years
 
-(1) No court may impose a sentence of imprisonment on an offender in respect of a particular offence, other than a category 4 offence, or a category 3 offence for which the maximum penalty available is or includes imprisonment for life or for at least 14 years, if, at the time of the commission of the offence, the offender was under the age of 18 years.
+**Offender under age of 18 years when they committed particular offence**
 
-(2) *\[Repealed\]*
+(1) The general rule in subsection (2) applies to an offender who, at the time of the commission of an offence, was under the age of 18 years.
 
-1985 No 120 [s 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
+**General rule: no sentence of imprisonment in respect of offence**
+
+(2) No court may impose a sentence of imprisonment on the offender in respect of the offence.
+
+**Exception: particular offence is specified serious offence**
+
+(3) However, that general rule does not apply if the offence is—
+
+- (a) a category 3 offence for which the maximum penalty available is or includes imprisonment for life or for at least 14 years; or
+- (b) a category 4 offence.
+
+**Exception: offender is already serving sentence of imprisonment**
+
+(4) However, that general rule does not apply if the offender is already serving a sentence of imprisonment for any other offence that they committed, in whole or in part, before, with, or after the offence mentioned in subsection (1).
 
 <details><summary>Amendment history</summary>
 
-- Section 18 heading: amended, on 1 July 2019, by [section 55(1)](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158743) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
-- Section 18(1): amended, on 1 July 2019, by [section 55(2)](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158743) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
-- Section 18(1): amended, on 1 July 2013, by [section 7](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058815) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
-- Section 18(2): repealed, on 1 July 2013, by [section 7](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058815) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
+- Section 18: replaced, on 29 June 2025, by [section 11](../2025/13-sentencing-reform-amendment-act-2025.md#LMS990007) of the Sentencing (Reform) Amendment Act 2025 (2025 No 13).
 
 </details>
 
@@ -804,7 +1315,19 @@ Nothing in this Part limits the discretion of a court to impose a sentence of im
 
 #### 19 Permitted combinations of sentences
 
-(1) No court may impose a combination of sentences of different types on an offender in respect of 1 or more offences except as provided in this section.
+**Application**
+
+(1) This section applies only if the court is considering imposing a combination of sentences of different types, and imposing the combination—
+
+- (a) for 1 or more offences; and
+- (b) on an offender who is not serving a sentence of imprisonment; and
+- (c) on a single occasion.
+
+**Combination may be imposed only if permitted by this section**
+
+(1A) The combination may be imposed only if it is permitted by this section.
+
+**Permitted combinations of sentences**
 
 (2) A sentence of reparation may be imposed with any sentence.
 
@@ -825,6 +1348,11 @@ Nothing in this Part limits the discretion of a court to impose a sentence of im
 <details><summary>Amendment history</summary>
 
 - Section 19: replaced, on 1 October 2007, by [section 11](../2007/27-sentencing-amendment-act-2007.md#DLM410270) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 19(1) heading: inserted, on 29 June 2025, by [section 12](../2025/13-sentencing-reform-amendment-act-2025.md#LMS990009) of the Sentencing (Reform) Amendment Act 2025 (2025 No 13).
+- Section 19(1): replaced, on 29 June 2025, by [section 12](../2025/13-sentencing-reform-amendment-act-2025.md#LMS990009) of the Sentencing (Reform) Amendment Act 2025 (2025 No 13).
+- Section 19(1A) heading: inserted, on 29 June 2025, by [section 12](../2025/13-sentencing-reform-amendment-act-2025.md#LMS990009) of the Sentencing (Reform) Amendment Act 2025 (2025 No 13).
+- Section 19(1A): inserted, on 29 June 2025, by [section 12](../2025/13-sentencing-reform-amendment-act-2025.md#LMS990009) of the Sentencing (Reform) Amendment Act 2025 (2025 No 13).
+- Section 19(2) heading: inserted, on 29 June 2025, by [section 12](../2025/13-sentencing-reform-amendment-act-2025.md#LMS990009) of the Sentencing (Reform) Amendment Act 2025 (2025 No 13).
 
 </details>
 
@@ -1216,7 +1744,13 @@ No sentence of any kind may be imposed cumulatively on an indeterminate sentence
 
 (3) Nothing in this section limits any other provision of this or any other enactment that requires a court to give reasons.
 
-(4) The fact that a court, in giving reasons in a particular case, does not mention a particular principle in [section 8](#DLM135544) or a particular factor in [section 9](#DLM135545) or a consideration under [section 10](#DLM135548) or [section 11](#DLM135552) is not in itself grounds for an appeal against a sentence imposed or an order made in that case.
+(4) The fact that a court, in giving reasons in a particular case, does not mention a particular principle in [section 8](#DLM135544) or a particular factor in [section 9](#DLM135545) or [9A](#DLM1780002) or a consideration under [section 10](#DLM135548) or [section 11](#DLM135552) is not in itself grounds for an appeal against a sentence imposed or an order made in that case.
+
+<details><summary>Amendment history</summary>
+
+- Section 31(4): amended, on 29 June 2025, by [section 13](../2025/13-sentencing-reform-amendment-act-2025.md#LMS1021695) of the Sentencing (Reform) Amendment Act 2025 (2025 No 13).
+
+</details>
 
 <a id="DLM135593"></a>
 
@@ -3604,6 +4138,67 @@ When an offender performs any service or does any work or attends any course or 
 
 </details>
 
+<a id="LMS1452433"></a>
+
+#### 80GA Arrest without warrant if home detention residence no longer available or suitable
+
+**Power to arrest without warrant**
+
+(1) Any constable or probation officer may arrest, without warrant, an offender if the constable or officer believes on reasonable grounds that—
+
+- (a) the offender’s home detention residence is no longer available or suitable because of a change in circumstances; and
+- (b) a suitable alternative residence has not been decided under [section 80FA(1)](#DLM5887642); and
+- (c) a suitable provisional home detention residence has not been approved under [section 80FA(2) or (3)(a)](#DLM5887642); and
+- (d) subsection (2), (3), or (4) applies to the offender.
+
+**Offenders to whom section applies**
+
+(2) This subsection applies to the offender if—
+
+- (a) an application for an order under [section 80F(4)](#DLM136406) has been made in respect of the offender; and
+- (b) it is not practicable to obtain promptly a warrant to arrest the offender under [section 72(2B)](#DLM136086) (*see* [section 80F(6)](#DLM136406)) or 80F(4A); and
+- (c) a risk to any person’s safety exists because of the offender remaining at, leaving, or returning to the offender’s home detention residence that is no longer available or suitable because of a change in circumstances.
+
+(3) This subsection applies to the offender if—
+
+- (a) an application for an order under [section 80F(4)](#DLM136406) has not been made in respect of the offender; and
+- (b) it is not practicable for a probation officer to make promptly an application of that kind; and
+- (c) a risk to any person’s safety exists because of the offender remaining at, leaving, or returning to the offender’s home detention residence that is no longer available or suitable because of a change in circumstances.
+
+(4) This subsection applies to the offender if—
+
+- (a) neither subsection (2) nor subsection (3) applies to the offender; and
+- (b) a risk to any person’s safety exists because of the offender remaining at, leaving, or returning to the offender’s home detention residence that is no longer available or suitable because of a change in circumstances.
+
+**Offender to be brought before court, which may bail or remand in custody**
+
+(5) An offender arrested under this section must be brought as soon as possible before the court, which may under [section 80F(4A)(b)](#DLM136406) (if it applies) or this subsection (if section 80F(4A)(b) does not apply) bail the offender, or remand them in custody, until whichever of the following occurs first:
+
+- (a) an application for an order under [section 80F(4)](#DLM136406) in respect of the offender has been made and determined:
+- (b) a suitable alternative residence is decided under [section 80FA(1)](#DLM5887642):
+- (c) a suitable provisional home detention residence is approved under [section 80FA(2) or (3)(a)](#DLM5887642).
+
+**Offender may be released as soon as possible if suitable residence available**
+
+(6) Despite subsection (5), an offender arrested under this section need not be detained in order to be brought as soon as possible before the court, and may instead be released as soon as possible, if—
+
+- (a) a suitable residence is decided under [section 80FA(1)](#DLM5887642); or
+- (b) a suitable provisional home detention residence is approved under [section 80FA(2) or (3)(a)](#DLM5887642).
+
+**Meaning of application for order under section 80F(4)**
+
+(7) In this section, an **application for an order under section 80F(4)** means an application—
+
+- (a) made under [section 80F(1)](#DLM136406) by the offender or a probation officer; and
+- (b) based on grounds that are, or include, the grounds stated in [section 80F(1)(c)](#DLM136406) (namely, that the home detention residence is no longer available or suitable because of a change in circumstances); and
+- (c) on which the court may, if satisfied that the grounds on which it is based have been established, make an order under [section 80F(4)](#DLM136406).
+
+<details><summary>Amendment history</summary>
+
+- Section 80GA: inserted, on 29 June 2025, by [section 14](../2025/13-sentencing-reform-amendment-act-2025.md#LMS990013) of the Sentencing (Reform) Amendment Act 2025 (2025 No 13).
+
+</details>
+
 <a id="DLM136408"></a>
 
 #### 80H Alternative residence pending determination of application under section 80F
@@ -4425,6 +5020,23 @@ After considering a progress report, the Judge may order that the offender atten
 
 </details>
 
+<a id="LMS1452436"></a>
+
+#### 80ZLA Arrest of offender failing to attend judicial monitoring hearing
+
+The Judge may issue a warrant to arrest an offender and bring them before the Judge if the Judge is satisfied that—
+
+- (a) the Judge made an order under [section 80ZK](#DLM136438) that the offender attend before the Judge; and
+- (b) the order has been given to the offender, as required by [section 80ZL(1)](#DLM136439); and
+- (c) the order given to the offender was accompanied by a notice setting out the time and place of the attendance, as required by [section 80ZL(2)](#DLM136439); and
+- (d) the offender has failed to attend at that time and place.
+
+<details><summary>Amendment history</summary>
+
+- Section 80ZLA: inserted, on 29 June 2025, by [section 15](../2025/13-sentencing-reform-amendment-act-2025.md#LMS990016) of the Sentencing (Reform) Amendment Act 2025 (2025 No 13).
+
+</details>
+
 <a id="DLM136440"></a>
 
 #### 80ZM Procedure if possible grounds for variation or cancellation of sentence exist
@@ -4803,15 +5415,49 @@ In determining the length of any sentence of imprisonment to be imposed, the cou
 
 #### 84 Guidance on use of cumulative and concurrent sentences of imprisonment
 
+**Sentencing for all offences for which offender is being sentenced**
+
 (1) Cumulative sentences of imprisonment are generally appropriate if the offences for which an offender is being sentenced are different in kind, whether or not they are a connected series of offences.
 
 (2) Concurrent sentences of imprisonment are generally appropriate if the offences for which an offender is being sentenced are of a similar kind and are a connected series of offences.
 
-(3) In determining for the purpose of this section whether 2 or more offences committed by 1 offender are a connected series of offences, the court may consider—
+**Definition of further offence for purposes of this section**
+
+(3) In this section, a **further offence**, for an offender, means an offence committed while the offender was—
+
+- (a) on bail; or
+- (b) in custody under a court direction, a court order, or a sentence; or
+- (c) released on parole.
+
+**Sentencing for offences that are, or include, further offences**
+
+(4) If the offences for which an offender is being sentenced are, or include, further offences, then—
+
+- (a) subsections (1) and (2) apply to all the offences for which the offender is being sentenced; and
+- (b) subsection (5) applies to the further offences for which an offender is being sentenced.
+
+(5) It is generally appropriate for the further offences for which an offender is being sentenced to be cumulative on the sentences for the offences for which the offender is being, or has been, sentenced that are not further offences.
+
+**Considerations in determining if offences are connected series of offences**
+
+(6) In determining for the purpose of this section whether 2 or more offences (whether further offences, or offences that are not further offences) committed by 1 offender are a connected series of offences, the court may consider—
 
 - (a) the time at which they occurred; or
 - (b) the overall nature of the offending; or
 - (c) any other relationship between the offences that the court considers relevant.
+
+<details><summary>Amendment history</summary>
+
+- Section 84(1) heading: inserted, on 29 June 2025, by [section 16(1)](../2025/13-sentencing-reform-amendment-act-2025.md#LMS990019) of the Sentencing (Reform) Amendment Act 2025 (2025 No 13).
+- Section 84(3) heading: inserted, on 29 June 2025, by [section 16(2)](../2025/13-sentencing-reform-amendment-act-2025.md#LMS990019) of the Sentencing (Reform) Amendment Act 2025 (2025 No 13).
+- Section 84(3): replaced, on 29 June 2025, by [section 16(2)](../2025/13-sentencing-reform-amendment-act-2025.md#LMS990019) of the Sentencing (Reform) Amendment Act 2025 (2025 No 13).
+- Section 84(4) heading: inserted, on 29 June 2025, by [section 16(2)](../2025/13-sentencing-reform-amendment-act-2025.md#LMS990019) of the Sentencing (Reform) Amendment Act 2025 (2025 No 13).
+- Section 84(4): inserted, on 29 June 2025, by [section 16(2)](../2025/13-sentencing-reform-amendment-act-2025.md#LMS990019) of the Sentencing (Reform) Amendment Act 2025 (2025 No 13).
+- Section 84(5): inserted, on 29 June 2025, by [section 16(2)](../2025/13-sentencing-reform-amendment-act-2025.md#LMS990019) of the Sentencing (Reform) Amendment Act 2025 (2025 No 13).
+- Section 84(6) heading: inserted, on 29 June 2025, by [section 16(2)](../2025/13-sentencing-reform-amendment-act-2025.md#LMS990019) of the Sentencing (Reform) Amendment Act 2025 (2025 No 13).
+- Section 84(6): inserted, on 29 June 2025, by [section 16(2)](../2025/13-sentencing-reform-amendment-act-2025.md#LMS990019) of the Sentencing (Reform) Amendment Act 2025 (2025 No 13).
+
+</details>
 
 <a id="DLM136448"></a>
 
@@ -6129,6 +6775,8 @@ The Secretary must ensure that money is paid out of the account, and that the ac
 
 (2) A discharge under this section is deemed to be an acquittal.
 
+(2A) A court discharging an offender under this section may make a protection order under [section 123B](#DLM3051172).
+
 (3) A court discharging an offender under this section may—
 
 - (a) make an order for payment of costs or the restitution of any property; or
@@ -6152,6 +6800,7 @@ The Secretary must ensure that money is paid out of the account, and that the ac
 
 <details><summary>Amendment history</summary>
 
+- Section 106(2A): inserted, on 29 June 2025, by [section 17](../2025/13-sentencing-reform-amendment-act-2025.md#LMS990021) of the Sentencing (Reform) Amendment Act 2025 (2025 No 13).
 - Section 106(3A): replaced, on 13 February 2012, by [section 12(1)](../2011/47-sentencing-amendment-act-2011.md#DLM3558564) of the Sentencing Amendment Act 2011 (2011 No 47).
 - Section 106(4): repealed, on 13 February 2012, by [section 12(2)](../2011/47-sentencing-amendment-act-2011.md#DLM3558564) of the Sentencing Amendment Act 2011 (2011 No 47).
 - Section 106(5): replaced, on 6 December 2014, by [section 8](../2014/38-sentencing-amendment-act-2014.md#DLM6054312) of the Sentencing Amendment Act 2014 (2014 No 38).
@@ -6560,7 +7209,18 @@ In this section and [sections 123B to 123H](#DLM3051172), unless the context oth
 
 (1) This section applies if—
 
-- (a) an offender is convicted of a family violence offence; and
+- (a) an offender is convicted of, or is under [section 106](#DLM136807) discharged without conviction for, a family violence offence; and
+
+  **Example**
+
+  **Examples**
+
+  **Convicted of family violence offence**
+
+  The offender is convicted of a family violence offence and is discharged, under [section 108](#DLM136810).
+
+  The offender is convicted of a family violence offence and is ordered to appear for sentence if called on, under [section 110](#DLM136814).
+
 - (b) there is not currently in force a protection order against the offender made under the [Family Violence Act 2018](../2018/46-family-violence-act-2018.md#DLM7159300) for the protection of the victim of the offence.
 
 (2) The court may make a protection order against the offender if—
@@ -6577,7 +7237,7 @@ In this section and [sections 123B to 123H](#DLM3051172), unless the context oth
 <details><summary>Amendment history</summary>
 
 - Section 123B: inserted, on 1 July 2010, by [section 4](../2009/44-sentencing-amendment-act-no-2-2009.md#DLM2471514) of the Sentencing Amendment Act (No 2) 2009 (2009 No 44).
-- Section 123B(1)(a): amended, on 1 July 2019, by [section 64(1)](../2018/47-family-violence-amendments-act-2018.md#LMS113585) of the Family Violence (Amendments) Act 2018 (2018 No 47).
+- Section 123B(1)(a): replaced, on 29 June 2025, by [section 18](../2025/13-sentencing-reform-amendment-act-2025.md#LMS990022) of the Sentencing (Reform) Amendment Act 2025 (2025 No 13).
 - Section 123B(1)(b): amended, on 1 July 2019, by [section 64(2)](../2018/47-family-violence-amendments-act-2018.md#LMS113585) of the Family Violence (Amendments) Act 2018 (2018 No 47).
 - Section 123B(4): amended, on 1 July 2019, by [section 64(3)](../2018/47-family-violence-amendments-act-2018.md#LMS113585) of the Family Violence (Amendments) Act 2018 (2018 No 47).
 - Section 123B(5): amended, on 1 July 2019, by [section 64(4)](../2018/47-family-violence-amendments-act-2018.md#LMS113585) of the Family Violence (Amendments) Act 2018 (2018 No 47).
@@ -8294,6 +8954,33 @@ Nothing in [sections 142A to 142P](#DLM2601243) affects [sections 127 to 142](#D
 
 </details>
 
+### Forfeiture of weapons
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 29 June 2025, by [section 19](../2025/13-sentencing-reform-amendment-act-2025.md#LMS990026) of the Sentencing (Reform) Amendment Act 2025 (2025 No 13).
+
+</details>
+
+<a id="LMS1452849"></a>
+
+#### 142R Forfeiture of weapons
+
+(1) This section applies to a weapon that the court is satisfied that an offender used in committing, or in facilitating the commission of, an offence.
+
+(2) The court may order that a weapon to which this section applies—
+
+- (a) is forfeited to the Crown; or
+- (b) must be destroyed, or otherwise disposed of, as the court directs.
+
+(3) This section does not affect duties or powers of the court, or any person, under any other law, about the forfeiture, destruction, or other disposal of any weapon, or any other thing of any kind, used in committing, or in facilitating the commission of, an offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 142R: inserted, on 29 June 2025, by [section 19](../2025/13-sentencing-reform-amendment-act-2025.md#LMS990026) of the Sentencing (Reform) Amendment Act 2025 (2025 No 13).
+
+</details>
+
 <a id="DLM136873"></a>
 
 ### Subpart 6 Miscellaneous, transitional, and savings provisions
@@ -9399,6 +10086,91 @@ A person is not entitled to compensation of any kind on account of any differenc
 
 </details>
 
+<a id="LMS1452838"></a>
+
+## Part 7 Provisions relating to Sentencing (Reform) Amendment Act 2025
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 7: inserted, on 29 June 2025, by [section 20](../2025/13-sentencing-reform-amendment-act-2025.md#LMS990028) of the Sentencing (Reform) Amendment Act 2025 (2025 No 13).
+
+</details>
+
+<a id="LMS1452834"></a>
+
+#### 25 Definitions for this Part
+
+In this Part, unless the context otherwise requires,—
+
+**amendment Act** means the [Sentencing (Reform) Amendment Act 2025](../2025/13-sentencing-reform-amendment-act-2025.md#LMS989961)
+
+**commencement** means the amendment Act’s commencement.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 25: inserted, on 29 June 2025, by [section 20](../2025/13-sentencing-reform-amendment-act-2025.md#LMS990028) of the Sentencing (Reform) Amendment Act 2025 (2025 No 13).
+
+</details>
+
+<a id="LMS1452835"></a>
+
+#### 26 Application of amendments
+
+**Amendments apply only to offences committed, in whole, after commencement**
+
+(1) An amendment made to this Act by the amendment Act applies only to an offence committed, in whole, on or after commencement.
+
+**Other offences remain subject to Act as in force pre-commencement**
+
+(2) An offence committed, in whole or in part, before commencement remains subject to this Act as in force before commencement.
+
+**Exception (application of new section 18)**
+
+(3) However, this clause is subject to [clause 27](#LMS1452836).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 26: inserted, on 29 June 2025, by [section 20](../2025/13-sentencing-reform-amendment-act-2025.md#LMS990028) of the Sentencing (Reform) Amendment Act 2025 (2025 No 13).
+
+</details>
+
+<a id="LMS1452836"></a>
+
+#### 27 Application of new section 18
+
+(1) [Section 18](#DLM135561) (as inserted by the amendment Act) applies only in sentencing an offender for an offence committed, in whole, on or after commencement.
+
+(2) However, in applying subclause (1),—
+
+- (a) the other offence mentioned in [section 18(4)](#DLM135561) (as so inserted) may be one committed, in whole or in part, before, on, or after commencement; and
+- (b) the sentence of imprisonment mentioned in [section 18(4)](#DLM135561) (as so inserted) imposed for that other offence may be one imposed before, on, or after commencement.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 27: inserted, on 29 June 2025, by [section 20](../2025/13-sentencing-reform-amendment-act-2025.md#LMS990028) of the Sentencing (Reform) Amendment Act 2025 (2025 No 13).
+
+</details>
+
+<a id="LMS1452837"></a>
+
+#### 28 Validity of sentence imposed after commencement not affected, and grounds for appeal against it do not exist, just because it is subject to new law but wrongly imposed under old law
+
+(1) This clause applies to a sentence that is—
+
+- (a) imposed after commencement; and
+- (b) subject under this Part (*see* [clauses 26](#LMS1452835) and [27](#LMS1452836)) to an amendment made to this Act by the amendment Act; and
+- (c) wrongly imposed under this Act as in force before commencement, rather than under that amendment.
+
+(2) The validity of the sentence is not affected, and grounds for an appeal against it do not exist, just because it was wrongly imposed under this Act as in force before commencement.
+
+2011 No 81 [s 401](../2011/81-criminal-procedure-act-2011.md#DLM3865816)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 28: inserted, on 29 June 2025, by [section 20](../2025/13-sentencing-reform-amendment-act-2025.md#LMS990028) of the Sentencing (Reform) Amendment Act 2025 (2025 No 13).
+
+</details>
+
 <a id="LMS1448163"></a>
 
 ## Schedule 1AB Qualifying offences
@@ -9974,6 +10746,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Sentencing (Reform) Amendment Act 2025 (2025 No 13): [Part 1](../2025/13-sentencing-reform-amendment-act-2025.md#LMS990029)
 
 Sentencing (Reinstating Three Strikes) Amendment Act 2024 (2024 No 54): [Part 1](../2024/54-sentencing-reinstating-three-strikes-amendment-act-2024.md#LMS970180)
 
