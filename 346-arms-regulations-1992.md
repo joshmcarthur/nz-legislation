@@ -10,9 +10,9 @@ gazetted: "1992-12-10"
 
 # Arms Regulations 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/346/en/2025-06-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/346/en/2025-06-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 June 2025
+**Version as at:** 29 June 2025
 
 Catherine A Tizard, Governor-General
 
@@ -904,7 +904,7 @@ A dealer’s licence is issued subject to the condition that the licensed dealer
 
 - (a) employed or contracted by—
   - (i) the New Zealand Defence Force; or
-  - (ii) the Institute of Environmental Science and Research Limited; and
+  - (ii) the New Zealand Institute for Public Health and Forensic Science Limited; and
 - (b) researching the chemical makeup of certain types of prohibited ammunition.
 
 (3) A person to whom subclause (1) or (2) applies and who possesses prohibited ammunition must, as soon as is reasonably practicable, notify a member of the Police of any prohibited ammunition that the person—
@@ -913,9 +913,9 @@ A dealer’s licence is issued subject to the condition that the licensed dealer
 - (b) takes possession of after the commencement of the Order; and
 - (c) disposes of after the commencement of the Order.
 
-(4) If a person required to notify a member of the Police under subclause (4) does not wish to dispose of the ammunition,—
+(4) If a person required to notify a member of the Police under subclause (3) does not wish to dispose of the ammunition,—
 
-- (a) the person must apply to the Police for approval to continue to possess the ammunition as a bona fide collector of ammunition, director or curator of a bona fide museum, or researcher for the New Zealand Defence Force or the Institute of Environmental Science and Research Limited; and
+- (a) the person must apply to the Police for approval to continue to possess the ammunition as a bona fide collector of ammunition, director or curator of a bona fide museum, or researcher for the New Zealand Defence Force or the New Zealand Institute for Public Health and Forensic Science Limited; and
 - (b) when applying for approval, the person must hold a firearms licence and be able to demonstrate that they can securely store the prohibited ammunition in a manner approved by a member of the Police; and
 - (c) the person must not use the ammunition, unless authorised by an approval issued on an application under paragraph (a).
 
@@ -927,6 +927,8 @@ A dealer’s licence is issued subject to the condition that the licensed dealer
 <details><summary>Amendment history</summary>
 
 - Regulation 9J: inserted, on 15 December 2022, by [regulation 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+- Regulation 9J(2): editorial changes made by the PCO, on 4 August 2025, under [sections 86(1)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298378) and [87(c) and (l)(iii)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Regulation 9J(4): editorial changes made by the PCO, on 4 August 2025, under [sections 86(1)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298378) and [87(c) and (l)(iii)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 
 </details>
 
@@ -1485,8 +1487,10 @@ An application for an endorsement in respect of a prohibited firearm or prohibit
 
 (1) An endorsement made under [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act on a person’s firearms licence that permits the person to possess a pistol in the capacity specified in [section 29(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act is subject to the following conditions:
 
-- (a) the person uses the pistol only for target pistol shooting on a pistol range that has been certified under [section 38P](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act; and
-- (b) the person participates in scheduled shooting activities organised by the pistol shooting club of which the person is a member, on the pistol ranges used by that club, on at least 12 days in each year ending on 30 June; and
+- (a) the person uses the pistol only for target pistol shooting on a pistol range that has been certified under [section 38V](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act; and
+- (b) on at least 12 days in each year ending on 30 June the person actively participates in—
+  - (i) scheduled pistol shooting activities that are organised by a pistol shooting club; or
+  - (ii) international pistol shooting events; and
 - (c) the person notifies the Police within 28 days if any of the following events occur:
   - (i) the person becomes a member of another pistol shooting club:
   - (ii) the person’s membership application to another pistol shooting club is declined:
@@ -1508,6 +1512,8 @@ that endorsement shall be subject to the condition that that person shall not un
 <details><summary>Amendment history</summary>
 
 - Regulation 22(1): replaced, on 15 December 2022, by [regulation 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+- Regulation 22(1)(a): amended, on 29 June 2025, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/120-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-regulations-2025.md) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Regulations 2025 (SL 2025/120).
+- Regulation 22(1)(b): replaced, on 29 June 2025, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/120-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-regulations-2025.md) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Regulations 2025 (SL 2025/120).
 
 </details>
 
@@ -1978,7 +1984,7 @@ The Commissioner may prescribe conditions on—
 
 <details><summary>Amendment history</summary>
 
-- Part 5 heading: inserted, on 15 December 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+- Part 5: replaced, on 29 June 2025, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/120-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-regulations-2025.md) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Regulations 2025 (SL 2025/120).
 
 </details>
 
@@ -1996,17 +2002,17 @@ The Commissioner may prescribe conditions on—
 
 In this Part, unless the context otherwise requires,—
 
-**club member**, in relation to a shooting club, means a member of the club
+**club member**, in relation to a shooting club, means a member of the shooting club
 
-**committee**, in relation to a shooting club, means the governing body of the club however described (for example, a board)
+**committee**, in relation to a pistol shooting club or non-pistol shooting club, means the governing body of the club however described (for example, a board)
 
-**contact details**, for a person, means that person’s—
+**contact details**, in relation to a person, means that person’s—
 
 - (a) physical address; and
 - (b) electronic address (if any); and
 - (c) telephone number
 
-**contact person**, in relation to a shooting club, means a person—
+**contact person**, in relation to a pistol shooting club or non-pistol shooting club, means a person—
 
 - (a) who is—
   - (i) of or over the age of 18 years; and
@@ -2015,16 +2021,18 @@ In this Part, unless the context otherwise requires,—
 
 **endorsement**, in relation to a person’s firearms licence, means an endorsement made on a licence under [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act permitting the person to possess a pistol in the person’s capacity specified in [section 29(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act
 
-**officer**, in relation to a shooting club, means—
+**officer**, in relation to a pistol shooting club or non-pistol shooting club, means—
 
-- (a) an individual who is a member of the committee of the club; or
-- (b) an individual who occupies a position in the club that allows the person to exercise significant influence over the management or administration of the club (for example, a treasurer or a chief executive)
+- (a) an individual who is a member of the committee of the shooting club; or
+- (b) an individual who occupies a position in the shooting club that allows the person to exercise significant influence over the management or administration of the club (for example, a treasurer or a chief executive)
 
-**sell** includes to supply.
+**sell** includes to supply
+
+**stored**, in relation to firearms or ammunition, includes firearms or ammunition that are on the premises used by a pistol shooting club or non-pistol shooting club and are not in the physical possession of a firearms licence holder.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 28E: inserted, on 15 December 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+- Regulation 28E: replaced, on 29 June 2025, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/120-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-regulations-2025.md) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Regulations 2025 (SL 2025/120).
 
 </details>
 
@@ -2040,26 +2048,49 @@ In this Part, unless the context otherwise requires,—
 
 *\[Revoked\]*
 
-### Application for certificate of approval
+### Pistol shooting clubs
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 15 December 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+- Heading: replaced, on 29 June 2025, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/120-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-regulations-2025.md) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Regulations 2025 (SL 2025/120).
 
 </details>
 
 <a id="LMS802481"></a>
 
-#### 28F How application for approval must be made
+#### 28F How to apply for certificate approval
 
-An application for approval must be made to the Commissioner—
+(1) An application for a certificate of approval in respect of a pistol shooting club must be made to the Commissioner—
 
 - (a) in writing in hard copy form; or
 - (b) electronically (for example, by email or through an Internet site).
 
+(2) An application must state—
+
+- (a) the name and contact details of the applicant; and
+- (b) the name of the pistol shooting club; and
+- (c) the address of the premises used by the pistol shooting club, if any; and
+- (d) the name and contact details of at least 1 contact person for the pistol shooting club; and
+- (e) an electronic address for service of the club; and
+- (f) the names of the officers of the pistol shooting club; and
+- (g) the pistol shooting club’s registration number as an incorporated society; and
+- (h) the New Zealand Business Number of the pistol shooting club, if the club has a New Zealand Business Number; and
+- (i) the shooting discipline or shooting disciplines of the pistol shooting club; and
+- (j) the aims, objectives, and proposed activities of the pistol shooting club; and
+- (k) the name and address of each shooting range used by the pistol shooting club for its shooting activities; and
+- (l) whether firearms or ammunition will be stored overnight at any premises or shooting range used by the pistol shooting club; and
+- (m) any other information the Commissioner may reasonably require.
+
+(3) An application must include a declaration by the applicant that all of the information provided in the application is true and correct.
+
+(4) The applicant must—
+
+- (a) sign the application form; or
+- (b) use an electronic identity credential within the meaning of [section 8](../../../act/public/2012/123-electronic-identity-verification-act-2012.md#DLM1777862) of the Electronic Identity Verification Act 2012.
+
 <details><summary>Amendment history</summary>
 
-- Regulation 28F: inserted, on 15 December 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+- Regulation 28F: replaced, on 29 June 2025, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/120-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-regulations-2025.md) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Regulations 2025 (SL 2025/120).
 
 </details>
 
@@ -2077,33 +2108,25 @@ An application for approval must be made to the Commissioner—
 
 <a id="LMS802484"></a>
 
-#### 28G Content of application for approval: general requirements
+#### 28G Information and documents required to support application for certificate of approval
 
-(1) An application for approval made in respect of a shooting club must state—
+An application for a certificate of approval that is made in respect of a pistol shooting club must be supported by the following:
 
-- (a) the name and contact details of the applicant; and
-- (b) the name of the club; and
-- (c) the address of the premises used by the club, if any; and
-- (d) the name and contact details of at least 1 contact person for the club; and
-- (e) the names of officers of the club; and
-- (f) whether the club is an incorporated society; and
-- (g) the New Zealand Business Number of the club, if the club has a New Zealand Business Number; and
-- (h) the shooting discipline or shooting disciplines of the club; and
-- (i) the aims, objectives, and proposed activities of the club; and
-- (j) the name and address of each shooting range used by the club for its shooting activities; and
-- (k) whether firearms or ammunition will be stored at any premises used by the club or at any shooting range used by the club; and
-- (l) any other information the Commissioner may reasonably require.
-
-(2) An application must include a declaration by the applicant that all of the information provided in the application is true and correct.
-
-(3) The applicant must—
-
-- (a) sign the application form; or
-- (b) use an electronic identity credential within the meaning of [section 8](../../../act/public/2012/123-electronic-identity-verification-act-2012.md#DLM1777862) of the Electronic Identity Verification Act 2012.
+- (a) a copy of the club’s constitution or rules; and
+- (b) either—
+  - (i) a copy of the minutes of the club’s last annual general meeting, if the minutes of its last annual general meeting are available; or
+  - (ii) a copy of the minutes of the club’s inaugural meeting, if the club has not yet had an annual general meeting (because it is newly constituted) and the minutes of its inaugural meeting are available; and
+- (c) evidence that the applicant is authorised by the club to make the application on its behalf; and
+- (d) the names of all club members; and
+- (e) the firearms licence numbers of all club members who hold a firearms licence; and
+- (f) details of the process for recording club member and visitor participation in shooting activities organised by the club; and
+- (g) if firearms or ammunition (or both) are sold on behalf of the club, a financial report, approved in accordance with the club’s rules, that contains sufficient detail to provide—
+  - (i) a reconciliation of all firearms and ammunition purchased, held, and sold on behalf of the club; and
+  - (ii) evidence that the revenue will be used for the benefit of the club.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 28G: inserted, on 15 December 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+- Regulation 28G: replaced, on 29 June 2025, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/120-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-regulations-2025.md) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Regulations 2025 (SL 2025/120).
 
 </details>
 
@@ -2121,44 +2144,28 @@ An application for approval must be made to the Commissioner—
 
 <a id="LMS802487"></a>
 
-#### 28GA Supporting information and documents
+#### 28GA Publicly available information not required to be provided under regulations 28F and 28G
 
-(1) An application for a certificate of approval that is made in respect of a shooting club must be supported by the following:
-
-- (a) a copy of the club’s constitution or rules; and
-- (b) either—
-  - (i) a copy of the minutes of the club’s last annual general meeting, if the club holds annual general meetings and the minutes of its last annual general meeting are available; or
-  - (ii) a copy of the minutes of the club’s inaugural meeting, if the club has not yet had an annual general meeting (because it is newly constituted) and the minutes of its inaugural meeting are available; and
-- (c) evidence that the applicant is authorised by the club to make the application on its behalf.
-
-(2) Additionally,—
-
-- (a) an application for approval made in respect of a pistol shooting club must be supported by the following:
-  - (i) the names of all club members; and
-  - (ii) the firearms licence numbers of all club members who hold a firearms licence; and
-  - (iii) details of the process for recording club member and visitor participation in shooting activities organised by the club; and
-- (b) an application for approval made in respect of a shooting club on whose behalf firearms or ammunition (or both) are sold must also be supported by a financial report, approved in accordance with the club’s rules, that contains sufficient detail to provide—
-  - (i) a reconciliation of all firearms and ammunition purchased, held, and sold on behalf of the club; and
-  - (ii) evidence that the revenue will be used for the benefit of the club.
-
-<details><summary>Amendment history</summary>
-
-- Regulation 28GA: inserted, on 15 December 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
-
-</details>
-
-<a id="LMS802490"></a>
-
-#### 28GB Publicly available information not required to be provided under regulations 28G and 28GA
-
-Despite [regulations 28G](#LMS802484) and [28GA](#LMS802487), an applicant need not provide the information required by either of those regulations if that information is publicly available on—
+Despite [regulations 28F](#LMS802481) and [28G](#LMS802484), an applicant need not provide the information required by either of those regulations if that information is publicly available on—
 
 - (a) the register of incorporated societies established under [section 231](../../../act/public/2022/12-incorporated-societies-act-2022.md#LMS101123) of the Incorporated Societies Act 2022; or
 - (b) an electronic register kept by the Registrar of Incorporated Societies under [section 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) of the Incorporated Societies Act 1908.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 28GB: inserted, on 15 December 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+- Regulation 28GA: replaced, on 29 June 2025, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/120-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-regulations-2025.md) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Regulations 2025 (SL 2025/120).
+
+</details>
+
+<a id="LMS802490"></a>
+
+#### 28GB Certificate of approval issued subject to conditions
+
+A certificate of approval is issued to a pistol shooting club subject to the conditions set out in [regulations 28GC to 28GM](#LMS802496).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28GB: replaced, on 29 June 2025, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/120-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-regulations-2025.md) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Regulations 2025 (SL 2025/120).
 
 </details>
 
@@ -2166,7 +2173,7 @@ Despite [regulations 28G](#LMS802484) and [28GA](#LMS802487), an applicant need 
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 24 June 2023, by [regulation 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/74-arms-amendment-regulations-2023.md) of the Arms Amendment Regulations 2023 (SL 2023/74).
+- Heading: revoked, on 29 June 2025, pursuant to [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/120-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-regulations-2025.md) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Regulations 2025 (SL 2025/120).
 
 </details>
 
@@ -2174,58 +2181,45 @@ Despite [regulations 28G](#LMS802484) and [28GA](#LMS802487), an applicant need 
 
 #### 28GBA When shooting clubs may enter information in registry digitally
 
-Information required by the Act or these regulations to be provided by or on behalf of a shooting club to the Police may be entered in the registry digitally by or on behalf of the club when the Commissioner allows.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 28GBA: inserted, on 24 June 2023, by [regulation 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/74-arms-amendment-regulations-2023.md) of the Arms Amendment Regulations 2023 (SL 2023/74).
+- Regulation 28GBA: revoked, on 29 June 2025, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/120-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-regulations-2025.md) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Regulations 2025 (SL 2025/120).
 
 </details>
+
+*\[Revoked\]*
 
 ### Conditions relating to certificates of approval
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 15 December 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+- Heading: revoked, on 29 June 2025, pursuant to [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/120-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-regulations-2025.md) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Regulations 2025 (SL 2025/120).
 
 </details>
 
 <a id="LMS802496"></a>
 
-#### 28GC Certificates of approval issued subject to conditions
+#### 28GC Certificate of approval: conditions relating to status of pistol shooting club
 
-A certificate of approval issued to a shooting club is subject to the conditions set out in [regulations 28GD to 28GN](#LMS802502).
+A pistol shooting club must notify the Commissioner if the club—
+
+- (a) ceases to operate; or
+- (b) ceases to be registered as an incorporated society; or
+- (c) amalgamates with—
+  - (i) another pistol shooting club; or
+  - (ii) a non-pistol shooting club.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 28GC: inserted, on 15 December 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+- Regulation 28GC: replaced, on 29 June 2025, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/120-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-regulations-2025.md) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Regulations 2025 (SL 2025/120).
 
 </details>
 
 <a id="LMS802502"></a>
 
-#### 28GD Conditions relating to status of shooting club
+#### 28GD Certificate of approval: conditions relating to pistol shooting club membership
 
-(1) A shooting club must notify the Commissioner if the club ceases to operate or amalgamates with another shooting club.
-
-(2) A pistol shooting club must—
-
-- (a) continue to be registered as an incorporated society to hold a certificate of approval; and
-- (b) notify the Commissioner if it ceases to be registered as an incorporated society.
-
-(3) A shooting club on whose behalf firearms or ammunition (or both) are sold must notify the Commissioner if it ceases to be registered as an incorporated society.
-
-<details><summary>Amendment history</summary>
-
-- Regulation 28GD: inserted, on 15 December 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
-
-</details>
-
-<a id="LMS802505"></a>
-
-#### 28GE Conditions relating to shooting club membership
-
-(1) A shooting club must at all times maintain a list of—
+(1) A pistol shooting club must at all times maintain a list of—
 
 - (a) all current club members; and
 - (b) the firearms licence numbers of all current club members who hold a firearms licence.
@@ -2244,35 +2238,31 @@ A certificate of approval issued to a shooting club is subject to the conditions
 
 <details><summary>Amendment history</summary>
 
-- Regulation 28GE: inserted, on 15 December 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+- Regulation 28GD: replaced, on 29 June 2025, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/120-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-regulations-2025.md) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Regulations 2025 (SL 2025/120).
+
+</details>
+
+<a id="LMS802505"></a>
+
+#### 28GE Certificate of approval: conditions relating to membership of pistol shooting club committee
+
+A person must not be a member of the committee of a pistol shooting club if the person—
+
+- (a) is disqualified under [section 22H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act from holding a firearms licence; or
+- (b) has had a firearms licence revoked within the previous 5 years; or
+- (c) has had an endorsement on their firearms licence revoked within the previous 5 years.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28GE: replaced, on 29 June 2025, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/120-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-regulations-2025.md) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Regulations 2025 (SL 2025/120).
 
 </details>
 
 <a id="LMS802520"></a>
 
-#### 28GF Conditions relating to membership of shooting club committee
+#### 28GF Certificate of approval: conditions relating to notification of change of contact person
 
-(1) A person must not be a member of the committee of a shooting club if the person—
-
-- (a) is disqualified under [section 22H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act from holding a firearms licence; or
-- (b) has had a firearms licence revoked within the previous 5 years.
-
-(2) A person must not be a member of the committee of a pistol shooting club if the person—
-
-- (a) is a person described in subclause (1)(a) or (b); or
-- (b) has had an endorsement on their firearms licence revoked within the previous 5 years.
-
-<details><summary>Amendment history</summary>
-
-- Regulation 28GF: inserted, on 15 December 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
-
-</details>
-
-<a id="LMS802523"></a>
-
-#### 28GG Conditions relating to notification of change of contact person
-
-(1) A shooting club must ensure that notice is given to the Commissioner of—
+(1) A pistol shooting club must ensure that notice is given to the Commissioner of—
 
 - (a) a change in a contact person for the club:
 - (b) a change in the name or the contact details of a contact person for the club.
@@ -2281,58 +2271,105 @@ A certificate of approval issued to a shooting club is subject to the conditions
 
 <details><summary>Amendment history</summary>
 
-- Regulation 28GG: inserted, on 15 December 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+- Regulation 28GF: replaced, on 29 June 2025, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/120-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-regulations-2025.md) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Regulations 2025 (SL 2025/120).
+
+</details>
+
+<a id="LMS802523"></a>
+
+#### 28GG Certificate of approval: conditions relating to security of premises
+
+(1) This regulation applies if any firearms or ammunition, or both, are stored overnight on the premises used by a pistol shooting club.
+
+(2) The pistol shooting club must ensure that the premises—
+
+- (a) are structurally sound; and
+- (b) have strong, well-maintained exterior doors with strong locks, bolts, hinges, and other fastenings that are capable of being secured against unlawful entry in a manner approved for the time being either generally or in the particular case by a member of the Police; and
+- (c) have well-maintained windows and skylights with locks, bolts, hinges, and other fastenings that are maintained in good condition and that are capable of being secured against unlawful entry in a manner approved for the time being either generally or in the particular case by a member of the Police.
+
+(3) The pistol shooting club must ensure that when the premises are unoccupied, all reasonable steps are taken to secure the premises against unlawful entry.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28GG: replaced, on 29 June 2025, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/120-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-regulations-2025.md) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Regulations 2025 (SL 2025/120).
 
 </details>
 
 <a id="LMS802527"></a>
 
-#### 28GH Conditions relating to security of premises used by shooting club
+#### 28GH Certificate of approval: conditions relating to secure storage of firearms and ammunition
 
-(1) This regulation applies if any firearms or ammunition, or both, are stored on the premises used by the shooting club.
+(1) This regulation applies if any firearms or ammunition, or both, are stored overnight on the premises used by a pistol shooting club.
 
-(2) The shooting club must ensure that the premises—
+(2) The pistol shooting club must ensure that the premises have storage facilities that enable firearms stored on the premises to be locked up in a steel box, steel cabinet, or steel safe that is secured to the premises, or in a steel and concrete strongroom or secure storeroom, and that the box, cabinet, safe, strongroom, or storeroom is of sound construction and of a type approved for the time being either generally or in the particular case by a member of the Police.
 
-- (a) are structurally sound; and
-- (b) have strong, well-maintained exterior doors with strong locks, bolts, hinges, and other fastenings that are capable of being secured against unlawful entry in a manner approved for the time being either generally or in the particular case by a member of the Police; and
-- (c) have well-maintained windows and skylights with locks, bolts, hinges, and other fastenings maintained in good condition that are capable of being secured against unlawful entry in a manner approved for the time being either generally or in the particular case by a member of the Police.
+(3) The pistol shooting club must ensure that the premises have storage facilities for ammunition stored on the premises that are approved for the time being either generally or in the particular case by a member of the Police, and that the ammunition can be stored in—
 
-(3) The shooting club must ensure that when the premises are unoccupied, all reasonable steps are taken to secure the premises against unlawful entry.
+- (a) an area not accessible to the public in a steel cabinet or container that is soundly constructed and secured to the premises to prevent its removal; or
+- (b) a locked strongroom or storeroom.
 
-(4) In this regulation, **stored**, in relation to firearms or ammunition, includes firearms or ammunition that are on the premises used by a shooting club and not in the physical possession of a firearms licence holder.
+(4) A pistol shooting club must ensure that pistols, pistol magazines, and pistol carbine conversion kits are not stored overnight on premises used by the shooting club without the prior written consent of a member of the Police.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 28GH: inserted, on 15 December 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+- Regulation 28GH: replaced, on 29 June 2025, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/120-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-regulations-2025.md) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Regulations 2025 (SL 2025/120).
 
 </details>
 
 <a id="LMS802531"></a>
 
-#### 28GI Conditions relating to secure storage of firearms and ammunition on premises used by shooting club
+#### 28GI Certificate of approval: conditions relating to ammunition sales
 
-(1) This regulation applies if any firearms or ammunition, or both, are stored on the premises used by the shooting club.
+(1) This regulation applies if—
 
-(2) The shooting club must ensure that the premises have storage facilities to enable firearms stored on the premises to be locked up in a steel box, steel cabinet, or steel safe, that is secured to the premises, or in a steel and concrete strongroom or secure storeroom, and the box, cabinet, safe, strongroom, or storeroom is of sound construction and of a type approved for the time being either generally or in the particular case by a member of the Police.
+- (a) ammunition is sold to persons on behalf of a pistol shooting club; and
+- (b) the ammunition is—
+  - (i) not used on the day of sale at a shooting activity organised by the pistol shooting club; and
+  - (ii) is taken off the premises used by the pistol shooting club.
 
-(3) The shooting club must ensure that the premises have storage facilities for ammunition stored on the premises that are approved for the time being either generally or in the particular case by a member of the Police, and that the ammunition can be stored in—
+(2) The pistol shooting club must keep a record (in hard copy or electronically) of the following details in respect of the sale:
 
-- (a) an area not accessible to the public in a steel cabinet or container that is soundly constructed and secured to the premises to prevent its removal; or
-- (b) a locked storeroom or strongroom.
+- (a) the name of the person who sold the ammunition (the **seller**); and
+- (b) the seller’s firearms licence number; and
+- (c) the name of the person to whom the ammunition was sold (the **purchaser**); and
+- (d) the purchaser’s firearms licence number or, if the ammunition was sold to the purchaser for use under the immediate supervision of another person who holds a firearms licence, the name and firearms licence number of that other person; and
+- (e) the quantity and type of ammunition sold.
 
-(4) The shooting club must ensure that pistols, pistol magazines, and pistol carbine conversion kits are not stored overnight on premises used by the shooting club without the prior written consent of a member of the Police.
+(3) However, a pistol shooting club need not comply with subclause (2) if, in accordance with any regulations made for the purpose, the pistol shooting club provides the details specified in subclause (2) to the Police for inclusion in the registry.
 
-(5) In this regulation, **stored**, in relation to firearms or ammunition, includes firearms or ammunition that are on the premises used by a shooting club and not in the physical possession of a firearms licence holder.
+(4) A pistol shooting club that keeps its record under subclause (2) in hard copy form must retain the record for at least 5 years from the date of the last entry in the record.
+
+(5) A pistol shooting club that keeps its record under subclause (2) electronically must retain each electronic record for at least 5 years from the date on which the record is entered.
+
+(6) When a pistol shooting club’s certificate of approval is surrendered or cancelled, the pistol shooting club must, within 90 days after the suspension or cancellation, surrender to the Police all records it is required by this regulation to keep that have not been included in the registry.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 28GI: inserted, on 15 December 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+- Regulation 28GI: replaced, on 29 June 2025, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/120-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-regulations-2025.md) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Regulations 2025 (SL 2025/120).
 
 </details>
 
 <a id="LMS802534"></a>
 
-#### 28GJ Conditions relating to participation of young club members in shooting activities of pistol shooting club
+#### 28GJ Certificate of approval: conditions relating to incidents and safety breaches that occur during shooting activity
+
+(1) A pistol shooting club must maintain an up-to-date record of any incidents or safety breaches that have occurred during any shooting activity organised by the club and that did not result in injury to, or the death of, any person but had the potential to do so.
+
+(2) The record may be kept in hard copy or electronic form.
+
+(3) Each entry in the record must be kept for at least 5 years from the date on which the incident or safety breach occurred.
+
+(4) However, a pistol shooting club need not comply with this regulation if, in accordance with any regulations made for the purpose, the pistol shooting club provides information about each entry in the record to the Police for inclusion in the registry.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28GJ: replaced, on 29 June 2025, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/120-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-regulations-2025.md) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Regulations 2025 (SL 2025/120).
+
+</details>
+
+<a id="LMS802539"></a>
+
+#### 28GK Certificate of approval: conditions relating to participation of young club members in shooting activities
 
 (1) A person under the age of 17 years who is a club member (**A**) may be allowed to participate in shooting activities organised by a pistol shooting club on a certified range if, at all times when A is on the certified range participating in the shooting activities and in possession of a pistol, A is under the immediate supervision of another club member who holds a firearms licence bearing an endorsement.
 
@@ -2348,22 +2385,22 @@ A certificate of approval issued to a shooting club is subject to the conditions
 
 <details><summary>Amendment history</summary>
 
-- Regulation 28GJ: inserted, on 15 December 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+- Regulation 28GK: replaced, on 29 June 2025, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/120-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-regulations-2025.md) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Regulations 2025 (SL 2025/120).
 
 </details>
 
-<a id="LMS802539"></a>
+<a id="LMS802544"></a>
 
-#### 28GK Conditions relating to participation in shooting activities of pistol shooting club by persons aged 16 years or over who do not hold firearms licence with pistol endorsement
+#### 28GL Certificate of approval: conditions relating to participation in shooting activities by persons aged 16 years or over who do not hold firearms licence with pistol endorsement
 
 (1) Any person aged 16 years or over who is not a member of a pistol shooting club and who does not hold a firearms licence bearing an endorsement (**A**) may be allowed to participate in no more than 3 shooting activities organised by the pistol shooting club on a certified range over any 6-month period (an **initial period**) if, at all times when A is on the certified range participating in the shooting activities and in possession of a pistol, A is under the immediate supervision of a club member who holds a firearms licence bearing an endorsement.
 
-(2) A may be permitted to continue to participate in further shooting activities organised by the pistol shooting club on a certified range without a firearms licence bearing an endorsement for a period of 12 months after expiry of the initial period (a **further period**) if A—
+(2) A may be permitted to continue to participate in further shooting activities organised by the pistol shooting club on a certified range without a firearms licence bearing an endorsement for a period of 12 months after the expiry of the initial period (a **further period**) if A—
 
 - (a) becomes and remains a member of the club; and
 - (b) at all times when A is on the certified range participating in the shooting activities and in possession of a pistol, A is under the immediate supervision of a club member who holds a firearms licence bearing an endorsement.
 
-(3) A may be permitted to continue to participate in further shooting activities organised by the pistol shooting club on a certified range without a firearms licence bearing an endorsement after expiry of the further period if A—
+(3) A may be permitted to continue to participate in further shooting activities organised by the pistol shooting club on a certified range without a firearms licence bearing an endorsement after the expiry of the further period if A—
 
 - (a) remains a club member; and
 - (b) at all times when A is on the certified range participating in the shooting activities and in possession of a pistol, A is under the immediate supervision of a club member who holds a firearms licence bearing an endorsement; and
@@ -2376,91 +2413,48 @@ A certificate of approval issued to a shooting club is subject to the conditions
 
 <details><summary>Amendment history</summary>
 
-- Regulation 28GK: inserted, on 15 December 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
-
-</details>
-
-<a id="LMS802544"></a>
-
-#### 28GL Conditions relating to records of participation in activities of pistol shooting club
-
-(1) A pistol shooting club must keep a record of the shooting activities organised by the club each year.
-
-(2) The record referred to in subclause (1) must show for each shooting activity—
-
-- (a) the date of the shooting activity; and
-- (b) the names of all persons (including persons who are not club members) who participated in the shooting activity (the **participants)**; and
-- (c) the firearms licence numbers of all participants who hold a firearms licence.
-
-(3) The pistol shooting club must provide to the Police the record for each year not later than 28 days after the end of the year.
-
-(4) However, a pistol shooting club need not comply with subclauses (1) and (3) if, in accordance with any regulations made for the purpose, the club provides the details specified in subclause (2) to the Police for inclusion in the registry.
-
-(5) In this regulation, **year** means a period of 12 months commencing on 1 July and ending on 30 June.
-
-<details><summary>Amendment history</summary>
-
-- Regulation 28GL: inserted, on 15 December 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+- Regulation 28GL: replaced, on 29 June 2025, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/120-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-regulations-2025.md) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Regulations 2025 (SL 2025/120).
 
 </details>
 
 <a id="LMS802549"></a>
 
-#### 28GM Conditions relating to ammunition sales
+#### 28GM Certificate of approval: conditions relating to records of participation in activities
 
-(1) If, on behalf of a shooting club, ammunition is sold by a club member to another club member, or on the premises used by the club to any person, the shooting club must keep a record (in hard copy or electronically) of the following details in respect of the sale:
+(1) A pistol shooting club must keep a record each year of—
 
-- (a) the name of the person who sold the ammunition (the **seller**); and
-- (b) the seller’s firearms licence number; and
-- (c) the name of the person to whom the ammunition was sold (the **purchaser**); and
-- (d) the purchaser’s firearms licence number or, if the ammunition was sold to the purchaser for use under the immediate supervision of another person who holds a firearms licence, the name and firearms licence number of that other person; and
-- (e) the quantity and type of ammunition sold.
+- (a) the pistol shooting activities organised by the club during the year; and
+- (b) for each member of the club,—
+  - (i) the scheduled shooting activities organised by the club that the member participated in during the year; and
+  - (ii) any scheduled shooting activities organised by another pistol shooting club that the member participated in during the year; and
+  - (iii) any international pistol shooting events that the member participated in during the year.
 
-(2) However, a shooting club need not comply with subclause (1) if, in accordance with any regulations made for the purpose, the shooting club provides the details specified in subclause (1) to the Police for inclusion in the registry.
+(2) The record referred to in subclause (1)(a) must show, for each shooting activity,—
 
-(3) A shooting club that keeps its record under subclause (1) in hard copy form must retain the record for at least 10 years from the date of the last entry in the record.
+- (a) the type of shooting activity; and
+- (b) the date of the shooting activity; and
+- (c) the names of all persons (including persons who are not club members) who participated in the shooting activity (the **participants**); and
+- (d) the firearms licence numbers of all participants who hold a firearms licence and that are not club members.
 
-(4) A shooting club that keeps its record under subclause (1) electronically must retain each electronic record for at least 10 years from the date on which the record is entered.
+(3) The record referred to in subclause (1)(b) must show, for each club member, the dates of the shooting activities and international pistol shooting events that they participated in.
 
-(5) When a shooting club’s certificate of approval is surrendered or cancelled, the shooting club must immediately surrender to the Police all records it is required by this regulation to keep that have not been included in the registry.
+(4) The records referred to in subclause (1) must be included in the shooting club’s annual report.
+
+(5) However, a pistol shooting club need not comply with subclauses (1) and (4) if, in accordance with any regulations made for the purpose, the club provides the details specified in subclauses (2) and (3) to the Police for inclusion in the registry.
+
+(6) In this regulation, **year** means a period of 12 months commencing on 1 July and ending on 30 June.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 28GM: inserted, on 15 December 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+- Regulation 28GM: replaced, on 29 June 2025, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/120-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-regulations-2025.md) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Regulations 2025 (SL 2025/120).
 
 </details>
 
 <a id="LMS802552"></a>
 
-#### 28GN Conditions relating to incidents and safety breaches that occur during shooting activity
+#### 28GN Content of annual reports of pistol shooting club
 
-(1) A shooting club must maintain an up-to-date record of any incidents or safety breaches that have occurred during any shooting activity organised by the club and that did not result in injury to, or the death of, any person but had the potential to do so.
-
-(2) The record may be kept in hard copy or electronic form.
-
-(3) Each entry in the record must be kept for at least 5 years from the date on which the incident or safety breach occurred.
-
-(4) However, a shooting club need not comply with this regulation if, in accordance with any regulations made for the purpose, the shooting club provides information about each entry in the record to the Police for inclusion in the registry.
-
-<details><summary>Amendment history</summary>
-
-- Regulation 28GN: inserted, on 15 December 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
-
-</details>
-
-### Annual reports
-
-<details><summary>Amendment history</summary>
-
-- Heading: inserted, on 15 December 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
-
-</details>
-
-<a id="LMS802560"></a>
-
-#### 28GO Content of annual report on shooting club’s operation
-
-(1) A shooting club’s annual report must include details of any changes to the club’s officers since the later of the date on which the club applied for a certificate of approval and the date of the club’s last annual report or, if no such changes have been made since the later of those dates, a statement to that effect.
+(1) A pistol shooting club’s annual report must include details of any changes to the club’s officers since the later of the date on which the club applied for a certificate of approval and the date of the club’s last annual report or, if no such changes have been made since the later of those dates, a statement to that effect.
 
 (2) A pistol shooting club’s annual report must, additionally, include the following:
 
@@ -2469,31 +2463,284 @@ A certificate of approval issued to a shooting club is subject to the conditions
 - (c) the names of all club members; and
 - (d) the firearms licence numbers of all club members who hold a firearms licence; and
 - (e) a list of the shooting activities organised by the club that were held during the financial year and the location of those activities; and
-- (f) a list of the shooting activities organised by the club that are planned to be held in the following financial year and the location of those activities; and
-- (g) if firearms or ammunition, or both, are sold on behalf of the club, a financial report approved in accordance with the club’s rules, containing sufficient detail to provide—
+- (f) the records kept under [regulation 28GM(1)](#LMS802549); and
+- (g) a list of the shooting activities organised by the club that are planned to be held during the following financial year and the location of those activities; and
+- (h) if firearms or ammunition, or both, are sold on behalf of the club, a financial report approved in accordance with the club’s rules, containing sufficient detail to provide—
   - (i) a reconciliation of all firearms and ammunition purchased on behalf of the club with the firearms and ammunition held or sold on behalf of the club; and
   - (ii) evidence that all revenue generated by the sales was used, or is to be used, for the benefit of the club.
 
-(3) In this regulation and [regulation 28GP](#LMS802563), **annual report**, in relation to a shooting club, means the annual report the shooting club is required to provide to the Commissioner under [section 38K](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act.
+(3) In this regulation and [regulation 28GO](#LMS802560), **annual report**, in relation to a shooting club, means the annual report the shooting club is required to provide to the Commissioner under [section 38J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 28GO: replaced, on 28 June 2024, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/127-arms-shooting-clubscontent-of-annual-reports-amendment-regulations-2024.md) of the Arms (Shooting Clubs—Content of Annual Reports) Amendment Regulations 2024 (SL 2024/127).
+- Regulation 28GN: replaced, on 29 June 2025, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/120-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-regulations-2025.md) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Regulations 2025 (SL 2025/120).
 
 </details>
 
-<a id="LMS802563"></a>
+### Annual reports
 
-#### 28GP Publicly available information not required to be provided under regulation 28GO
+<details><summary>Amendment history</summary>
 
-Despite [regulation 28GO](#LMS802560), an annual report need not include the information required by that regulation if the information is publicly available on—
+- Heading: revoked, on 29 June 2025, pursuant to [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/120-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-regulations-2025.md) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Regulations 2025 (SL 2025/120).
+
+</details>
+
+<a id="LMS802560"></a>
+
+#### 28GO Publicly available information not required to be provided under regulation 28GN
+
+Despite [regulation 28GN](#LMS802552), an annual report need not include the information required by that regulation if the information is publicly available on—
 
 - (a) the register of incorporated societies established under [section 231](../../../act/public/2022/12-incorporated-societies-act-2022.md#LMS101123) of the Incorporated Societies Act 2022; or
 - (b) an electronic register kept by the Registrar of Incorporated Societies under [section 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) of the Incorporated Societies Act 1908.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 28GP: inserted, on 15 December 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+- Regulation 28GO: replaced, on 29 June 2025, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/120-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-regulations-2025.md) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Regulations 2025 (SL 2025/120).
+
+</details>
+
+<a id="LMS802563"></a>
+
+#### 28GP When pistol shooting clubs may enter information in registry digitally
+
+Information required by the Act or these regulations to be provided by or on behalf of a pistol shooting club to the Police may be entered in the registry digitally by or on behalf of the club when the Commissioner allows.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28GP: replaced, on 29 June 2025, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/120-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-regulations-2025.md) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Regulations 2025 (SL 2025/120).
+
+</details>
+
+### Non-pistol shooting clubs
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 29 June 2025, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/120-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-regulations-2025.md) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Regulations 2025 (SL 2025/120).
+
+</details>
+
+<a id="LMS802569"></a>
+
+#### 28GQ How to apply for enrolment
+
+(1) An application for enrolment in respect of a non-pistol shooting club must be made to the Commissioner—
+
+- (a) in writing in hard copy form; or
+- (b) electronically (for example, by email or through an Internet site).
+
+(2) An application must state—
+
+- (a) the name and contact details of the applicant; and
+- (b) the name of the non-pistol shooting club; and
+- (c) the address of the premises used by the non-pistol shooting club, if any; and
+- (d) the name and contact details of at least 1 contact person for the non-pistol shooting club; and
+- (e) an electronic address for service of the club; and
+- (f) the names of the officers of the non-pistol shooting club; and
+- (g) whether the non-pistol shooting club is an incorporated society and, if it is, the club’s registration number of the society; and
+- (h) the New Zealand Business Number of the non-pistol shooting club, if the club has a New Zealand Business Number; and
+- (i) the shooting discipline or shooting disciplines of the non-pistol shooting club; and
+- (j) the aims, objectives, and proposed activities of the non-pistol shooting club; and
+- (k) the name and address of each shooting range used by the non-pistol shooting club for its shooting activities; and
+- (l) whether firearms or ammunition will be stored overnight at any premises or shooting range used by the non-pistol shooting club; and
+- (m) whether the non-pistol shooting club intends to permit firearms, ammunition, or both firearms and ammunition, to be sold to persons on its behalf.
+
+(3) An application must include a declaration by the applicant that—
+
+- (a) the applicant is authorised to make the application; and
+- (b) all of the information provided in the application is true and correct.
+
+(4) The applicant must—
+
+- (a) sign the application form; or
+- (b) use an electronic identity credential within the meaning of [section 8](../../../act/public/2012/123-electronic-identity-verification-act-2012.md#DLM1777862) of the Electronic Identity Verification Act 2012.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28GQ: replaced, on 29 June 2025, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/120-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-regulations-2025.md) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Regulations 2025 (SL 2025/120).
+
+</details>
+
+### Application for certification of shooting range
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 29 June 2025, pursuant to [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/120-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-regulations-2025.md) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Regulations 2025 (SL 2025/120).
+
+</details>
+
+<a id="LMS802732"></a>
+
+#### 28GR Publicly available information not required to be provided under regulation 28GQ
+
+Despite [regulation 28GQ](#LMS802569), an applicant need not provide the information required by that regulation if that information is publicly available on—
+
+- (a) the register of incorporated societies established under [section 231](../../../act/public/2022/12-incorporated-societies-act-2022.md#LMS101123) of the Incorporated Societies Act 2022; or
+- (b) an electronic register kept by the Registrar of Incorporated Societies under [section 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) of the Incorporated Societies Act 1908.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28GR: replaced, on 29 June 2025, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/120-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-regulations-2025.md) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Regulations 2025 (SL 2025/120).
+
+</details>
+
+<a id="LMS802735"></a>
+
+#### 28GS Enrolment of non-pistol shooting club subject to conditions
+
+The enrolment of a non-pistol shooting club is subject to the conditions set out in [regulations 28GT to 28GY](#LMS802738).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28GS: replaced, on 29 June 2025, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/120-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-regulations-2025.md) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Regulations 2025 (SL 2025/120).
+
+</details>
+
+<a id="LMS802738"></a>
+
+#### 28GT Enrolment: conditions relating to status of non-pistol shooting club
+
+A non-pistol shooting club must notify the Commissioner if the club—
+
+- (a) ceases to operate; or
+- (b) amalgamates with—
+  - (i) a pistol shooting club; or
+  - (ii) another non-pistol shooting club; or
+- (c) ceases to be registered as an incorporated society but firearms or ammunition continues to be sold on behalf of the club.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28GT: replaced, on 29 June 2025, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/120-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-regulations-2025.md) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Regulations 2025 (SL 2025/120).
+
+</details>
+
+<a id="LMS802741"></a>
+
+#### 28GU Enrolment: conditions relating to notification of change in application details
+
+(1) A non-pistol shooting club must ensure that notice is given to the Commissioner of any change in the details provided under [regulation 28GQ(2)](#LMS802569).
+
+(2) The notice must be given to the Commissioner within 28 days after the change.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28GU: replaced, on 29 June 2025, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/120-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-regulations-2025.md) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Regulations 2025 (SL 2025/120).
+
+</details>
+
+<a id="LMS802744"></a>
+
+#### 28GV Enrolment: conditions relating to security of premises
+
+(1) This regulation applies if any firearms or ammunition, or both, are stored overnight on the premises used by a non-pistol shooting club.
+
+(2) The non-pistol shooting club must ensure that the premises—
+
+- (a) are structurally sound; and
+- (b) have strong, well-maintained exterior doors with strong locks, bolts, hinges, and other fastenings that are capable of being secured against unlawful entry in a manner approved for the time being either generally or in the particular case by a member of the Police; and
+- (c) have well-maintained windows and skylights with locks, bolts, hinges, and other fastenings that are maintained in good condition and that are capable of being secured against unlawful entry in a manner approved for the time being either generally or in the particular case by a member of the Police.
+
+(3) The non-pistol shooting club must ensure that when the premises are unoccupied, all reasonable steps are taken to secure the premises against unlawful entry.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28GV: replaced, on 29 June 2025, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/120-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-regulations-2025.md) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Regulations 2025 (SL 2025/120).
+
+</details>
+
+### Renewal of certification
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 29 June 2025, pursuant to [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/120-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-regulations-2025.md) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Regulations 2025 (SL 2025/120).
+
+</details>
+
+<a id="LMS802807"></a>
+
+#### 28GW Enrolment: conditions relating to secure storage of firearms and ammunition
+
+(1) This regulation applies if any firearms or ammunition, or both, are stored overnight on the premises used by a non-pistol shooting club.
+
+(2) The non-pistol shooting club must ensure that the premises have storage facilities that enable firearms stored on the premises to be locked up in a steel box, steel cabinet, or steel safe that is secured to the premises, or in a steel and concrete strongroom or secure storeroom, and that the box, cabinet, safe, strongroom, or storeroom is of sound construction and of a type approved for the time being either generally or in the particular case by a member of the Police.
+
+(3) The non-pistol shooting club must ensure that the premises have storage facilities for ammunition stored on the premises that are approved for the time being either generally or in the particular case by a member of the Police, and that the ammunition can be stored in—
+
+- (a) an area not accessible to the public in a steel cabinet or container that is soundly constructed and secured to the premises to prevent its removal; or
+- (b) a locked strongroom or storeroom.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28GW: replaced, on 29 June 2025, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/120-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-regulations-2025.md) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Regulations 2025 (SL 2025/120).
+
+</details>
+
+<a id="LMS802808"></a>
+
+#### 28GX Enrolment: conditions relating to ammunition sales
+
+(1) This regulation applies if—
+
+- (a) ammunition is sold to persons on behalf of a non-pistol shooting club; and
+- (b) the ammunition is—
+  - (i) not used on the day of sale at a shooting activity organised by the non-pistol shooting club; and
+  - (ii) is taken off the premises used by the non-pistol shooting club.
+
+(2) The non-pistol shooting club must keep a record (in hard copy or electronically) of the following details in respect of the sale:
+
+- (a) the name of the person to whom the ammunition was sold (the **purchaser**); and
+- (b) the purchaser’s firearms licence number or, if the ammunition was sold to the purchaser for use under the immediate supervision of another person who holds a firearms licence, the name and firearms licence number of that other person; and
+- (c) the quantity and type of ammunition sold.
+
+(3) However, a non-pistol shooting club need not comply with subclause (2) if, in accordance with any regulations made for the purpose, the non-pistol shooting club provides the details specified in subclause (2) to the Police for inclusion in the registry.
+
+(4) A non-pistol shooting club that keeps its record under subclause (2) in hard copy form must retain the record for at least 5 years from the date of the last entry in the record.
+
+(5) A non-pistol shooting club that keeps its record under subclause (2) electronically must retain each electronic record for at least 5 years from the date on which the record is entered.
+
+(6) When a non-pistol shooting club’s enrolment is cancelled, the non-pistol shooting club must, within 90 days after the cancellation, surrender to the Police all records it is required by this regulation to keep that have not been included in the registry.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28GX: replaced, on 29 June 2025, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/120-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-regulations-2025.md) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Regulations 2025 (SL 2025/120).
+
+</details>
+
+<a id="LMS802811"></a>
+
+#### 28GY Enrolment: conditions relating to incidents and safety breaches that occur during shooting activity
+
+(1) A non-pistol shooting club must maintain an up-to-date record of any incidents or safety breaches that have occurred during any shooting activity organised by the club and that did not result in injury to, or the death of, any person but had the potential to do so.
+
+(2) The record may be kept in hard copy or electronic form.
+
+(3) Each entry in the record must be kept for at least 5 years from the date on which the incident or safety breach occurred.
+
+(4) However, a non-pistol shooting club need not comply with this regulation if, in accordance with any regulations made for the purpose, the shooting club provides information about each entry in the record to the Police for inclusion in the registry.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28GY: replaced, on 29 June 2025, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/120-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-regulations-2025.md) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Regulations 2025 (SL 2025/120).
+
+</details>
+
+### Conditions relating to certifications
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 29 June 2025, pursuant to [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/120-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-regulations-2025.md) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Regulations 2025 (SL 2025/120).
+
+</details>
+
+<a id="LMS802821"></a>
+
+#### 28GZ When non-pistol shooting clubs may enter information in registry digitally
+
+Information required by the Act or these regulations to be provided by or on behalf of a non-pistol shooting club to the Police may be entered in the registry digitally by or on behalf of the club when the Commissioner allows.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28GZ: replaced, on 29 June 2025, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/120-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-regulations-2025.md) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Regulations 2025 (SL 2025/120).
 
 </details>
 
@@ -2501,21 +2748,24 @@ Despite [regulation 28GO](#LMS802560), an annual report need not include the inf
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 15 December 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+- Heading: inserted, on 29 June 2025, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/120-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-regulations-2025.md) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Regulations 2025 (SL 2025/120).
 
 </details>
 
-<a id="LMS802569"></a>
+<a id="LMS802824"></a>
 
-#### 28GQ Compliance activities
+#### 28GZA Compliance activities
 
-(1) A shooting club must pay the annual compliance activities fee prescribed in [Schedule 1A](#LMS801541).
+(1) The annual compliance activities fee prescribed in [Schedule 1A](#LMS801541) must be paid by—
+
+- (a) a pistol shooting club:
+- (b) a non-pistol shooting club.
 
 (2) The compliance activities fee must be paid no later than 30 June in each year.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 28GQ: inserted, on 15 December 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+- Regulation 28GZA: replaced, on 29 June 2025, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/120-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-regulations-2025.md) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Regulations 2025 (SL 2025/120).
 
 </details>
 
@@ -2525,350 +2775,264 @@ Despite [regulation 28GO](#LMS802560), an annual report need not include the inf
 
 <details><summary>Amendment history</summary>
 
-- Part 6: inserted, on 15 December 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+- Part 6: replaced, on 29 June 2025, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/120-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-regulations-2025.md) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Regulations 2025 (SL 2025/120).
 
 </details>
 
-### Application for certification of shooting range
+<a id="LMS802827"></a>
 
-<details><summary>Amendment history</summary>
-
-- Heading: inserted, on 15 December 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
-
-</details>
-
-<a id="LMS802732"></a>
-
-#### 28GR Interpretation
+#### 28GZB Interpretation
 
 In this Part and [Schedule 1A](#LMS801541), unless the context otherwise requires,—
 
-**contact details**, for a person, means that person’s—
+**contact details**, in relation to a person, means that person’s—
 
 - (a) physical address; and
 - (b) electronic address (if any); and
 - (c) telephone number
 
-**contact person**, in relation to a shooting range, means a person—
+**contact person**, in relation to a pistol shooting range or non-pistol shooting range, means a person—
 
 - (a) who is—
   - (i) of or over the age of 18 years; and
   - (ii) ordinarily resident in New Zealand; and
 - (b) whom a member of the Police is able to contact, when needed, about the affairs of the shooting range
 
-**one-time-use shooting range** means a shooting range that is used on 1 occasion only for a period of no more than several days
-
-**range operator** means the person who is operating, or proposing to operate, the shooting range
-
-**range standing orders**, in relation to a shooting range, means a document that—
+**range standing orders**, in relation to a pistol shooting range or non-pistol shooting range, means a document that—
 
 - (a) describes the design of the shooting range; and
 - (b) sets out the operational detail, and conditions of use, of the shooting range
 
-**significant changes to the circumstances of a certified shooting range**, in relation to a shooting range, means any changes to the design, construction, or operation of the shooting range that have, or may have, a material impact on the safety or ballistic characteristics of the shooting range.
+**significant changes to the circumstances of a certified pistol shooting range**, in relation to a pistol shooting range, means any changes to the design, construction, or operation of the shooting range that have, or may have, a material impact on the safety or ballistic characteristics of the shooting range
+
+**stored**, in relation to firearms or ammunition, includes firearms or ammunition that are on the premises of a pistol shooting range or non-pistol shooting range and are not in the physical possession of a firearms licence holder.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 28GR: inserted, on 15 December 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+- Regulation 28GZB: replaced, on 29 June 2025, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/120-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-regulations-2025.md) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Regulations 2025 (SL 2025/120).
 
 </details>
 
-<a id="LMS802735"></a>
-
-#### 28GS How application for certification must be made
-
-An application for certification of a shooting range must be made to the Commissioner—
-
-- (a) in writing in hard copy form; or
-- (b) electronically (for example, by email or through an Internet site).
+### Pistol shooting ranges
 
 <details><summary>Amendment history</summary>
 
-- Regulation 28GS: inserted, on 15 December 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
-
-</details>
-
-<a id="LMS802738"></a>
-
-#### 28GT Content of application
-
-(1) An application for certification made in respect of a shooting range must state—
-
-- (a) the name and contact details of the applicant; and
-- (b) the name and contact details of the range operator, if the range operator is not the applicant; and
-- (c) the name of the shooting range; and
-- (d) the address of the shooting range; and
-- (e) the New Zealand topographical map number and co-ordinates on that map of the shooting range; and
-- (f) the name and contact details of at least 1 contact person for the shooting range; and
-- (g) the New Zealand Business Number of the range operator, if the range operator has a New Zealand Business Number; and
-- (h) the firearms licence number of the range operator, if the range operator is an individual; and
-- (i) the types of firearms and the maximum calibre to be used at the shooting range; and
-- (j) the date or dates on which the shooting range is proposed to be used, if the shooting range is a one-time-use shooting range; and
-- (k) any other information the Commissioner may reasonably require.
-
-(2) An application must include a declaration by the applicant that—
-
-- (a) all necessary territorial authority and regional council consents in respect of the shooting range have been obtained; and
-- (b) all landowners affected, or likely to be affected, by the operation of the shooting range have consented to its operation; and
-- (c) all of the information provided in the application is true and correct.
-
-(3) The applicant must—
-
-- (a) sign the application form; or
-- (b) use an electronic identity credential within the meaning of [section 8](../../../act/public/2012/123-electronic-identity-verification-act-2012.md#DLM1777862) of the Electronic Identity Verification Act 2012.
-
-<details><summary>Amendment history</summary>
-
-- Regulation 28GT: inserted, on 15 December 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
-
-</details>
-
-<a id="LMS802741"></a>
-
-#### 28GU Supporting information and documents
-
-An application for certification must be supported by the following:
-
-- (a) a copy of the range standing orders for the shooting range; and
-- (b) a copy of an inspection report undertaken in respect of the shooting range by a shooting range inspector recognised by the Commissioner; and
-- (c) evidence that the applicant is authorised to make the application, if the applicant is a person authorised to make the application and makes the application under [section 38M(1)(b) or (c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act.
-
-<details><summary>Amendment history</summary>
-
-- Regulation 28GU: inserted, on 15 December 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
-
-</details>
-
-<a id="LMS802744"></a>
-
-#### 28GV Application for certification of multiple shooting ranges operated by same range operator
-
-(1) An application may be made under [regulation 28GT](#LMS802738) for the certification of multiple shooting ranges that are—
-
-- (a) on the same site; and
-- (b) operated by the same range operator.
-
-(2) [Regulations 28GT](#LMS802738) and [28GU](#LMS802741) apply to an application for the certification of multiple shooting ranges with the modifications set out in subclause (3).
-
-(3) The application must—
-
-- (a) contain in respect of each shooting range the information required by [regulation 28GT(1)(c), (e), (i), and (j)](#LMS802738); and
-- (b) include for each shooting range a declaration of the kind required by [regulation 28GT(2)(a) and (b)](#LMS802738); and
-- (c) be supported by a copy of—
-  - (i) the range standing orders for each shooting range; and
-  - (ii) an inspection report undertaken in respect of each shooting range of the kind required by [regulation 28GU(b)](#LMS802741).
-
-<details><summary>Amendment history</summary>
-
-- Regulation 28GV: inserted, on 15 December 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
-
-</details>
-
-### Renewal of certification
-
-<details><summary>Amendment history</summary>
-
-- Heading: inserted, on 15 December 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
-
-</details>
-
-<a id="LMS802807"></a>
-
-#### 28GW Renewal of certification of shooting range if significant change to circumstances
-
-If there have been any significant changes to the circumstances of a certified shooting range in the previous 5 years, an application for renewal of certification may be made in accordance with [regulations 28GS to 28GV](#LMS802735).
-
-<a id="LMS802808"></a>
-
-#### 28GX Renewal of certification of shooting range if no significant change to circumstances
-
-(1) If there has been no significant change to the circumstances of a certified shooting range in the previous 5 years, an application may be made for the renewal of the shooting range’s certification in the form approved for the purpose by the Commissioner stating—
-
-- (a) the name and contact details of the applicant; and
-- (b) the name and contact details of the range operator, if the range operator is not the applicant; and
-- (c) the name of the shooting range; and
-- (d) the address of the shooting range; and
-- (e) the New Zealand topographical map number and co-ordinates on that map of the shooting range; and
-- (f) the name and contact details of at least 1 contact person for the shooting range who is of or over the age of 18 years and ordinarily resident in New Zealand; and
-- (g) the New Zealand Business Number of the range operator, if the range operator has a New Zealand Business Number; and
-- (h) the firearms licence number of the range operator, if the range operator is an individual; and
-- (i) the details of any changes to the circumstances of the shooting range in the previous 5 years, if any; and
-- (j) any other information the Commissioner may reasonably require.
-
-(2) An application must be supported by—
-
-- (a) a copy of an inspection report undertaken in respect of the shooting range by a shooting range inspector recognised by the Commissioner; and
-- (b) evidence that the applicant is authorised to make the application, if the applicant is a person authorised to make the application and makes the application under [section 38M(1)(b) or (c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act.
-
-(3) The applicant must—
-
-- (a) sign the application form; or
-- (b) use an electronic identity credential within the meaning of [section 8](../../../act/public/2012/123-electronic-identity-verification-act-2012.md#DLM1777862) of the Electronic Identity Verification Act 2012.
-
-<details><summary>Amendment history</summary>
-
-- Regulation 28GX: inserted, on 15 December 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
-
-</details>
-
-<a id="LMS802811"></a>
-
-#### 28GY Renewal of certifications of multiple shooting ranges operated by same range operator if no significant change to circumstances
-
-(1) An application may be made for the renewal of the certification of multiple shooting ranges that are—
-
-- (a) on the same site; and
-- (b) operated by the same range operator.
-
-(2) [Regulation 28GX](#LMS802808) applies to an application for the certification of multiple shooting ranges with the modifications set out in subclause (3).
-
-(3) The application must—
-
-- (a) contain in respect of each shooting range the information required by [regulation 28GX(1)(c), (e), and (i)](#LMS802808); and
-- (b) be supported by a copy of an inspection report undertaken in respect of each shooting range of the kind required by [regulation 28GX(2)(a)](#LMS802808).
-
-<details><summary>Amendment history</summary>
-
-- Regulation 28GY: inserted, on 15 December 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
-
-</details>
-
-### Conditions relating to certifications
-
-<details><summary>Amendment history</summary>
-
-- Heading: inserted, on 15 December 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
-
-</details>
-
-<a id="LMS802821"></a>
-
-#### 28GZ Certifications granted in respect of shooting ranges subject to conditions
-
-A certification granted in respect of a shooting range is subject to the conditions set out in [regulations 28GZA to 28GZF](#LMS802824).
-
-<details><summary>Amendment history</summary>
-
-- Regulation 28GZ: inserted, on 15 December 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
-
-</details>
-
-<a id="LMS802824"></a>
-
-#### 28GZA Conditions relating to notification of change of contact person
-
-(1) The range operator must ensure that notice is given to the Commissioner of—
-
-- (a) a change in a contact person for the shooting range:
-- (b) a change in the name or the contact details of a contact person for the shooting range.
-
-(2) The notice must be given to the Commissioner within 28 days after the change.
-
-<details><summary>Amendment history</summary>
-
-- Regulation 28GZA: inserted, on 15 December 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
-
-</details>
-
-<a id="LMS802827"></a>
-
-#### 28GZB Conditions relating to duty officers
-
-(1) The range operator of a certified shooting range must maintain for each year ending on 30 June a record of the officers who—
-
-- (a) are on duty at the shooting range from time to time during the year; and
-- (b) satisfy the requirements in [section 38Q(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act.
-
-(2) The record must state—
-
-- (a) the name of the officer; and
-- (b) the firearms licence number of the officer; and
-- (c) the training that the officer has had in shooting range safety management.
-
-(3) The record for each year must be retained for a period of 2 years from the end of the year to which the record relates.
-
-<details><summary>Amendment history</summary>
-
-- Regulation 28GZB: inserted, on 15 December 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+- Heading: inserted, on 29 June 2025, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/120-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-regulations-2025.md) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Regulations 2025 (SL 2025/120).
 
 </details>
 
 <a id="LMS802846"></a>
 
-#### 28GZC Conditions relating to range standing orders
+#### 28GZC How to apply for certification
 
-(1) The range operator of a certified shooting range must maintain range standing orders for the shooting range that include all information required by the Police.
+(1) An application for the certification in respect of a pistol shooting range must be made to the Commissioner—
 
-(2) The range standing orders for a shooting range must be approved by the Police.
+- (a) in writing in hard copy form; or
+- (b) electronically (for example, by email or through an Internet site).
 
-(3) The range operator of a certified shooting range must, at all times while operating the shooting range, comply with the range standing orders for the shooting range approved by the Police.
+(2) An application must state—
+
+- (a) the name and contact details of the applicant; and
+- (b) the name and contact details of the pistol shooting range operator, if the range operator is not the applicant; and
+- (c) the name of the pistol shooting range; and
+- (d) the address of the pistol shooting range; and
+- (e) an electronic address for service of the pistol shooting range; and
+- (f) the New Zealand topographical map number and co-ordinates on that map of the pistol shooting range; and
+- (g) the name and contact details of at least 1 contact person for the pistol shooting range; and
+- (h) the New Zealand Business Number of the pistol shooting range officer, if the range officer has a New Zealand Business Number; and
+- (i) the firearms licence number of the pistol shooting range operator, if the range operator is an individual; and
+- (j) the types of firearms and the maximum calibre to be used at the pistol shooting range; and
+- (k) any other information the Commissioner may reasonably require.
+
+(3) An application must include a declaration by the applicant that—
+
+- (a) all necessary territorial authority and regional council consents in respect of the pistol shooting range have been obtained; and
+- (b) all landowners affected, or likely to be affected, by the operation of the pistol shooting range have consented to its operation; and
+- (c) all of the information provided in the application is true and correct.
+
+(4) The applicant must—
+
+- (a) sign the application form; or
+- (b) use an electronic identity credential within the meaning of [section 8](../../../act/public/2012/123-electronic-identity-verification-act-2012.md#DLM1777862) of the Electronic Identity Verification Act 2012.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28GZC: replaced, on 29 June 2025, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/120-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-regulations-2025.md) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Regulations 2025 (SL 2025/120).
+
+</details>
+
+<a id="LMS802851"></a>
+
+#### 28GZD Information and documents required to support application for certification
+
+An application for the certification of a pistol shooting range must be supported by the following:
+
+- (a) a copy of the range standing orders for the shooting range; and
+- (b) a copy of an inspection report undertaken in respect of the shooting range by a shooting range inspector recognised by the Commissioner; and
+- (c) evidence that the applicant is authorised to make the application, if the applicant is a person authorised to make the application under [section 38S(1)(b) or (c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28GZD: replaced, on 29 June 2025, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/120-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-regulations-2025.md) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Regulations 2025 (SL 2025/120).
+
+</details>
+
+<a id="LMS802859"></a>
+
+#### 28GZE Application in respect of multiple pistol shooting ranges operated by same range operator
+
+(1) An application may be made under [regulation 28GZC](#LMS802846) for the certification of multiple pistol shooting ranges that are—
+
+- (a) on the same site; and
+- (b) operated by the same range operator.
+
+(2) [Regulations 28GZC](#LMS802846) and [28GZD](#LMS802851) apply to an application for the certification of multiple pistol shooting ranges with the modifications set out in subclause (3).
+
+(3) The application must—
+
+- (a) contain, in respect of each pistol shooting range, the information required by [regulation 28GZC(2)(c), (e), (g), (j), and (k)](#LMS802846); and
+- (b) include for each pistol shooting range a declaration of the kind required by [regulation 28GZC(3)](#LMS802846); and
+- (c) be supported by a copy of the range standing orders that apply in respect of each pistol shooting range; and
+- (d) be supported by a copy of an inspection report undertaken in respect of each shooting range of the kind required by [regulation 28GZD(b)](#LMS802851).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28GZE: replaced, on 29 June 2025, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/120-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-regulations-2025.md) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Regulations 2025 (SL 2025/120).
+
+</details>
+
+<a id="LMS802862"></a>
+
+#### 28GZF Certification subject to conditions
+
+The certification of a pistol shooting range is subject to the conditions set out in [regulations 28GZG to 28GZL](#LMS851182).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28GZF: replaced, on 29 June 2025, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/120-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-regulations-2025.md) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Regulations 2025 (SL 2025/120).
+
+</details>
+
+### Information for registry
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 29 June 2025, pursuant to [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/120-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-regulations-2025.md) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Regulations 2025 (SL 2025/120).
+
+</details>
+
+<a id="LMS851182"></a>
+
+#### 28GZG Certification: conditions relating to notification of change of contact person
+
+(1) The range operator of a certified pistol shooting range must ensure that notice is given to the Commissioner of—
+
+- (a) a change in a contact person for the pistol shooting range:
+- (b) a change in the name or the contact details of a contact person for the pistol shooting range.
+
+(2) The notice must be given to the Commissioner within 28 days after the change.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28GZG: replaced, on 29 June 2025, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/120-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-regulations-2025.md) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Regulations 2025 (SL 2025/120).
+
+</details>
+
+<a id="LMS1452583"></a>
+
+#### 28GZH Certification: conditions relating to duty officers
+
+(1) The range operator of a certified pistol shooting range must maintain, for each year ending on 30 June, a record of the officers who—
+
+- (a) are on duty at the pistol shooting range from time to time during the year; and
+- (b) satisfy the requirements in [section 38W(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act.
+
+(2) The record must state—
+
+- (a) the name of the officer; and
+- (b) the firearms licence number of the officer; and
+- (c) the training that the officer has had in pistol shooting range safety management.
+
+(3) The record for each year must be retained for a period of 2 years from the end of the year to which the record relates.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28GZH: inserted, on 29 June 2025, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/120-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-regulations-2025.md) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Regulations 2025 (SL 2025/120).
+
+</details>
+
+<a id="LMS1452586"></a>
+
+#### 28GZI Certification: conditions relating to range standing orders
+
+(1) The range operator of a certified pistol shooting range must maintain range standing orders for the pistol shooting range that include all information required by the Police.
+
+(2) The range standing orders for a certified pistol shooting range must be approved by the Police.
+
+(3) The range operator of a certified pistol shooting range must, at all times while operating the pistol shooting range, comply with the range standing orders for the pistol shooting range approved by the Police.
 
 (4) Any change to approved range standing orders may only be made with the prior approval of the Police if the change will, or may, affect—
 
-- (a) the ballistic characteristics of the shooting range; or
-- (b) the operation or safety of the shooting range.
+- (a) the ballistic characteristics of the pistol shooting range; or
+- (b) the operation or safety of the pistol shooting range.
 
-(5) The range operator of a certified shooting range must take all reasonable and practicable steps to ensure that all persons using the shooting range—
+(5) The range operator of a certified pistol shooting range must take all reasonable and practicable steps to ensure that all persons using the pistol shooting range—
 
 - (a) have access to the current version of the range standing orders, whether in hard copy or electronic form; and
 - (b) are advised of any change that is made to the range standing orders.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 28GZC: inserted, on 15 December 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+- Regulation 28GZI: inserted, on 29 June 2025, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/120-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-regulations-2025.md) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Regulations 2025 (SL 2025/120).
 
 </details>
 
-<a id="LMS802851"></a>
+<a id="LMS1452589"></a>
 
-#### 28GZD Conditions relating to security of shooting range premises
+#### 28GZJ Certification: conditions relating to security of premises
 
-(1) This regulation applies if any firearms or ammunition, or both, are stored on the premises of a shooting range.
+(1) This regulation applies if any firearms or ammunition, or both, are stored overnight on the premises of a pistol shooting range.
 
 (2) The range operator must ensure that the premises—
 
 - (a) are structurally sound; and
-- (b) have strong, well-maintained exterior doors with strong locks, bolts, hinges, and other fastenings that are capable of being secured against unlawful entry, in a manner approved for the time being either generally or in the particular case by a member of the Police; and
-- (c) have well-maintained windows and skylights with locks, bolts, hinges, and other fastenings maintained in good condition that are capable of being secured against unlawful entry, in a manner approved for the time being either generally or in the particular case by a member of the Police.
+- (b) have strong, well-maintained exterior doors with strong locks, bolts, hinges, and other fastenings that are capable of being secured against unlawful entry in a manner approved for the time being either generally or in the particular case by a member of the Police; and
+- (c) have well-maintained windows and skylights with locks, bolts, hinges, and other fastenings that are maintained in good condition and that are capable of being secured against unlawful entry in a manner approved for the time being either generally or in the particular case by a member of the Police.
 
 (3) The range operator must ensure that when the premises are unoccupied, all reasonable steps are taken to secure the premises against unlawful entry.
 
-(4) In this regulation, **stored**, in relation to firearms or ammunition, includes firearms or ammunition that are on the premises of a shooting range and not in the physical possession of a firearms licence holder.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 28GZD: inserted, on 15 December 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+- Regulation 28GZJ: inserted, on 29 June 2025, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/120-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-regulations-2025.md) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Regulations 2025 (SL 2025/120).
 
 </details>
 
-<a id="LMS802859"></a>
+<a id="LMS1452592"></a>
 
-#### 28GZE Conditions relating to secure storage of firearms and ammunition on premises of shooting range
+#### 28GZK Certification: conditions relating to secure storage of firearms and ammunition
 
-(1) This regulation applies if any firearms or ammunition, or both, are stored on the premises of a shooting range.
+(1) This regulation applies if any firearms or ammunition, or both, are stored overnight on the premises of a pistol shooting range.
 
-(2) The range operator must ensure that the premises have storage facilities to enable firearms stored on the premises to be locked up in a steel box, steel cabinet, or steel safe, that is secured to the premises, or in a steel and concrete strongroom or secure storeroom, and the box, cabinet, safe, or strongroom is of sound construction and of a type approved for the time being either generally or in the particular case by a member of the Police.
+(2) The range operator must ensure that the premises have storage facilities that enable firearms stored on the premises to be locked up in a steel box, steel cabinet, or steel safe that is secured to the premises, or in a steel and concrete strongroom or secure storeroom, and that the box, cabinet, safe, or strongroom is of sound construction and of a type approved for the time being either generally or in the particular case by a member of the Police.
 
 (3) The range operator must ensure that the premises have storage facilities for ammunition stored on the premises that are approved for the time being either generally or in the particular case by a member of the Police and that the ammunition can be stored in—
 
 - (a) an area that is not accessible to the public in a steel cabinet or container that is soundly constructed and secured to the premises to prevent its removal; or
-- (b) a locked storeroom or strongroom.
+- (b) a locked strongroom or storeroom.
 
-(4) The range operator must ensure that pistols, pistol magazines, and pistol carbine conversion kits are not stored overnight on the premises of the shooting range without the prior written consent of a member of the Police.
-
-(5) In this regulation, **stored**, in relation to firearms or ammunition, includes firearms or ammunition that are on the premises of the shooting range and not in the physical possession of a firearms licence holder.
+(4) The range operator of a certified shooting range must ensure that pistols, pistol magazines, and pistol carbine conversion kits are not stored overnight on the premises of the shooting range without the prior written consent of a member of the Police.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 28GZE: inserted, on 15 December 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+- Regulation 28GZK: inserted, on 29 June 2025, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/120-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-regulations-2025.md) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Regulations 2025 (SL 2025/120).
 
 </details>
 
-<a id="LMS802862"></a>
+<a id="LMS1452595"></a>
 
-#### 28GZF Conditions relating to incidents and safety breaches that occur on shooting range
+#### 28GZL Certification: conditions relating to incidents and safety breaches that occur on shooting range
 
-(1) A range operator must maintain an up-to-date record of any incidents or safety breaches that have occurred on any shooting range operated by the range operator and that did not result in injury to, or the death of, any person but had the potential to do so.
+(1) A range operator of a pistol shooting range must maintain an up-to-date record of any incidents or safety breaches that have occurred on any shooting range operated by the range operator and that did not result in injury to, or the death of, any person but had the potential to do so.
 
 (2) The record may be kept in hard copy or electronic form.
 
@@ -2878,27 +3042,440 @@ A certification granted in respect of a shooting range is subject to the conditi
 
 <details><summary>Amendment history</summary>
 
-- Regulation 28GZF: inserted, on 15 December 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) of the Arms Amendment Regulations 2022 (SL 2022/291).
+- Regulation 28GZL: inserted, on 29 June 2025, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/120-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-regulations-2025.md) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Regulations 2025 (SL 2025/120).
 
 </details>
 
-### Information for registry
+<a id="LMS1452598"></a>
+
+#### 28GZM Renewal of certification of pistol shooting range if significant change to circumstances
+
+If there have been any significant changes to the circumstances of a certified pistol shooting range in the previous 5 years, an application for renewal of certification may be made in accordance with [regulations 28GZC to 28GZE](#LMS802846).
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 24 June 2023, by [regulation 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/74-arms-amendment-regulations-2023.md) of the Arms Amendment Regulations 2023 (SL 2023/74).
+- Regulation 28GZM: inserted, on 29 June 2025, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/120-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-regulations-2025.md) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Regulations 2025 (SL 2025/120).
 
 </details>
 
-<a id="LMS851182"></a>
+<a id="LMS1452601"></a>
 
-#### 28GZG When shooting ranges may enter information in registry digitally
+#### 28GZN Renewal of certification of pistol shooting range if no significant change to circumstances
 
-Information required by the Act or these regulations to be provided by or on behalf of a shooting range operator to the Police may be entered in the registry digitally by or on behalf of the shooting range operator when the Commissioner allows.
+(1) If there has been no significant change to the circumstances of a certified pistol shooting range in the previous 5 years, an application may be made for the renewal of the shooting range’s certification in the form approved for the purpose by the Commissioner that contains—
+
+- (a) the name and contact details of the applicant; and
+- (b) the name and contact details of the range operator, if the range operator is not the applicant; and
+- (c) the name of the pistol shooting range; and
+- (d) the address of the pistol shooting range; and
+- (e) the New Zealand topographical map number and co-ordinates on that map of the pistol shooting range; and
+- (f) the name and contact details of at least 1 contact person for the shooting range; and
+- (g) the New Zealand Business Number of the range operator, if the range operator has a New Zealand Business Number; and
+- (h) the firearms licence number of the range operator, if the range operator is an individual; and
+- (i) the details of any changes to the circumstances of the pistol shooting range in the previous 5 years, if any; and
+- (j) any other information the Commissioner may reasonably require.
+
+(2) An application must be supported by—
+
+- (a) a copy of an inspection report undertaken in respect of the pistol shooting range by a shooting range inspector recognised by the Commissioner; and
+- (b) evidence that the applicant is authorised to make the application, if the applicant is a person authorised to make the application under [section 38XE(1)(b) or (c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act.
+
+(3) The applicant must—
+
+- (a) sign the application form; or
+- (b) use an electronic identity credential within the meaning of [section 8](../../../act/public/2012/123-electronic-identity-verification-act-2012.md#DLM1777862) of the Electronic Identity Verification Act 2012.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 28GZG: inserted, on 24 June 2023, by [regulation 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/74-arms-amendment-regulations-2023.md) of the Arms Amendment Regulations 2023 (SL 2023/74).
+- Regulation 28GZN: inserted, on 29 June 2025, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/120-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-regulations-2025.md) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Regulations 2025 (SL 2025/120).
+
+</details>
+
+<a id="LMS1452604"></a>
+
+#### 28GZO Renewal of certifications of multiple pistol shooting ranges operated by same range operator if no significant change to circumstances
+
+(1) An application may be made for the renewal of the certification of multiple pistol shooting ranges that are—
+
+- (a) on the same site; and
+- (b) operated by the same range operator.
+
+(2) [Regulation 28GZN](#LMS1452601) applies to an application for the certification of multiple pistol shooting ranges with the modifications set out in subclause (3).
+
+(3) The application must—
+
+- (a) contain, in respect of each shooting range, the information required by [regulation 28GZN(1)(c), (e), and (i)](#LMS1452601); and
+- (b) be supported by a copy of an inspection report undertaken in respect of each pistol shooting range of the kind required by [regulation 28GZN(2)(a)](#LMS1452601).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28GZO: inserted, on 29 June 2025, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/120-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-regulations-2025.md) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Regulations 2025 (SL 2025/120).
+
+</details>
+
+<a id="LMS1452607"></a>
+
+#### 28GZP When pistol shooting ranges may enter information in registry digitally
+
+Information required by the Act or these regulations to be provided by or on behalf of a pistol shooting range operator to the Police may be entered in the registry digitally by or on behalf of the shooting range operator when the Commissioner allows.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28GZP: inserted, on 29 June 2025, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/120-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-regulations-2025.md) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Regulations 2025 (SL 2025/120).
+
+</details>
+
+### Non-pistol shooting ranges
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 29 June 2025, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/120-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-regulations-2025.md) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Regulations 2025 (SL 2025/120).
+
+</details>
+
+<a id="LMS1452613"></a>
+
+#### 28GZQ How to apply for enrolment
+
+(1) An application for the enrolment of a non-pistol shooting range must be made to the Commissioner—
+
+- (a) in writing in hard copy form; or
+- (b) electronically (for example, by email or through an Internet site).
+
+(2) An application must state—
+
+- (a) the name and contact details of the applicant; and
+- (b) the name and contact details of the non-pistol shooting range operator, if the range operator is not the applicant; and
+- (c) the name of the non-pistol shooting range; and
+- (d) the location of the non-pistol shooting range; and
+- (e) an electronic address for service of the non-pistol shooting range; and
+- (f) the New Zealand topographical map number and co-ordinates on that map of the non-pistol shooting range; and
+- (g) the name and contact details of at least 1 contact person for the non-pistol shooting range; and
+- (h) the New Zealand Business Number of the non-pistol shooting range operator, if the range operator has a New Zealand Business Number; and
+- (i) the association that the non-pistol shooting range is affiliated with, if any; and
+- (j) the discipline of the non-pistol shooting range; and
+- (k) the firearms licence number of the non-pistol shooting range operator, if the range operator is an individual; and
+- (l) the types of firearms and the maximum calibre to be used at the non-pistol shooting range.
+
+(3) An application must include a declaration by the applicant declaring—
+
+- (a) the matters specified in [section 38XE(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act; and
+- (b) that all landowners affected, or likely to be affected, by the operation of the non-pistol shooting range have consented to its operation; and
+- (c) that all of the information provided in the application is true and correct.
+
+(4) The applicant must—
+
+- (a) sign the application form; or
+- (b) use an electronic identity credential within the meaning of [section 8](../../../act/public/2012/123-electronic-identity-verification-act-2012.md#DLM1777862) of the Electronic Identity Verification Act 2012.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28GZQ: inserted, on 29 June 2025, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/120-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-regulations-2025.md) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Regulations 2025 (SL 2025/120).
+
+</details>
+
+<a id="LMS1452616"></a>
+
+#### 28GZR Information and documents required to support application for enrolment
+
+An application for the enrolment of a non-pistol shooting range must be supported by the following:
+
+- (a) evidence that the applicant is authorised to make the application, if the applicant is a person authorised to make the application under [section 38XE(1)(b) or (c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act (if applicable); and
+- (b) a copy of the range standing orders for the non-pistol shooting range; and
+- (c) evidence that the range standing orders have been approved by—
+  - (i) the association that the non-pistol shooting range is affiliated with (being an association that, under [regulation 28GZZD](#LMS1452658), may approve the range standing orders of the non-pistol shooting range); or
+  - (ii) the Police; and
+- (d) a copy of an inspection report undertaken in respect of the shooting range by a shooting range inspector recognised by the Commissioner.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28GZR: inserted, on 29 June 2025, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/120-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-regulations-2025.md) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Regulations 2025 (SL 2025/120).
+
+</details>
+
+<a id="LMS1452619"></a>
+
+#### 28GZS Application in respect of multiple non-pistol shooting ranges operated by same range operator
+
+(1) An application may be made under [regulation 28GZQ](#LMS1452613) for the enrolment of multiple non-pistol shooting ranges that are—
+
+- (a) on the same site; and
+- (b) operated by the same range operator.
+
+(2) [Regulations 28GZQ](#LMS1452613) and [28GZR](#LMS1452616) apply to an application for the enrolment of multiple non-pistol shooting ranges with the modifications set out in subclause (3).
+
+(3) The application must—
+
+- (a) contain, in respect of each non-pistol shooting range, the information required by [regulation 28GZQ(2)(c), (e), (f), (j), and (l)](#LMS1452613); and
+- (b) include for each non-pistol shooting range a declaration of the kind required by [regulation 28GZQ(3)](#LMS1452613); and
+- (c) be supported by—
+  - (i) a copy of the range standing orders for each non-pistol shooting range; and
+  - (ii) evidence that the range standing orders have been approved by—
+    - (A) the association that the non-pistol shooting range is affiliated with (being an association that, under [regulation 28GZZD](#LMS1452658), may approve the range standing orders of the non-pistol shooting range); or
+    - (B) the Police; and
+  - (iii) a copy of an inspection report undertaken in respect of each non-pistol shooting range of the kind required by [regulation 28GZR(d)](#LMS1452616).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28GZS: inserted, on 29 June 2025, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/120-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-regulations-2025.md) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Regulations 2025 (SL 2025/120).
+
+</details>
+
+<a id="LMS1452622"></a>
+
+#### 28GZT Enrolment subject to conditions
+
+The enrolment of a non-pistol shooting range is subject to the conditions set out in [regulations 28GZU to 28GZZ](#LMS1452625).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28GZT: inserted, on 29 June 2025, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/120-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-regulations-2025.md) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Regulations 2025 (SL 2025/120).
+
+</details>
+
+<a id="LMS1452625"></a>
+
+#### 28GZU Enrolment: conditions relating to notification of change of contact person
+
+(1) The range operator of an enrolled non-pistol shooting range must ensure that notice is given to the Commissioner of—
+
+- (a) a change in a contact person for the shooting range:
+- (b) a change in the name or the contact details of a contact person for the shooting range.
+
+(2) The notice must be given to the Commissioner within 28 days after the change.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28GZU: inserted, on 29 June 2025, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/120-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-regulations-2025.md) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Regulations 2025 (SL 2025/120).
+
+</details>
+
+<a id="LMS1452628"></a>
+
+#### 28GZV Enrolment: conditions relating to duty officers
+
+(1) At all times while the enrolled non-pistol shooting range is in use, an officer must be on duty who—
+
+- (a) holds a firearms licence; and
+- (b) is appropriately trained in non-pistol shooting range safety management.
+
+(2) The range operator of an enrolled non-pistol shooting range must maintain, for each year ending on 30 June, a record of the officers who—
+
+- (a) are on duty at the non-pistol shooting range from time to time during the year; and
+- (b) satisfy the requirements in subclause (1).
+
+(3) The record must state—
+
+- (a) the name of the officer; and
+- (b) the firearms licence number of the officer; and
+- (c) the training that the officer has had in non-pistol shooting range safety management.
+
+(4) The record for each year must be retained for a period of 2 years from the end of the year to which the record relates.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28GZV: inserted, on 29 June 2025, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/120-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-regulations-2025.md) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Regulations 2025 (SL 2025/120).
+
+</details>
+
+<a id="LMS1452631"></a>
+
+#### 28GZW Enrolment: conditions relating to range standing orders
+
+(1) The range operator of an enrolled non-pistol shooting range must maintain range standing orders for the non-pistol shooting range.
+
+(2) The range operator of an enrolled non-pistol shooting range must, at all times while operating the shooting range, comply with the range standing orders for the non-pistol shooting range.
+
+(3) The range operator of an enrolled non-pistol shooting range must take all reasonable and practicable steps to ensure that all persons using the non-pistol shooting range—
+
+- (a) have access to the current version of the range standing orders, whether in hard copy or electronic form; and
+- (b) are advised of any change that is made to the range standing orders.
+
+(4) Any change to range standing orders for an enrolled non-pistol shooting range may only be made with the prior approval of the association that the non-pistol shooting range is affiliated with (that, under [regulation 28GZZD](#LMS1452658), may approve the range standing orders of the non-pistol shooting range) or the Police if the change will, or may, affect—
+
+- (a) the ballistic characteristics of the non-pistol shooting range; or
+- (b) the operation or safety of the non-pistol shooting range.
+
+(5) The range operator of an enrolled non-pistol shooting range must ensure that notice is given to the Commissioner of any change to the range standing orders for the shooting range, including those made with the prior approval of—
+
+- (a) the association that the non-pistol shooting range is affiliated with (that, under [regulation 28GZZD](#LMS1452658), may approve the range standing orders of the non-pistol shooting range); or
+- (b) the Police.
+
+(6) The notice under subclause (5) must be given to the Commissioner within 28 days after the change.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28GZW: inserted, on 29 June 2025, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/120-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-regulations-2025.md) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Regulations 2025 (SL 2025/120).
+
+</details>
+
+<a id="LMS1452634"></a>
+
+#### 28GZX Enrolment: conditions relating to security of premises
+
+(1) This regulation applies if any firearms or ammunition, or both, are stored overnight on the premises of a non-pistol shooting range.
+
+(2) The range operator must ensure that the premises—
+
+- (a) are structurally sound; and
+- (b) have strong, well-maintained exterior doors with strong locks, bolts, hinges, and other fastenings that are capable of being secured against unlawful entry in a manner approved for the time being either generally or in the particular case by a member of the Police; and
+- (c) have well-maintained windows and skylights with locks, bolts, hinges, and other fastenings that are maintained in good condition and that are capable of being secured against unlawful entry in a manner approved for the time being either generally or in the particular case by a member of the Police.
+
+(3) The range operator must ensure that when the premises are unoccupied, all reasonable steps are taken to secure the premises against unlawful entry.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28GZX: inserted, on 29 June 2025, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/120-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-regulations-2025.md) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Regulations 2025 (SL 2025/120).
+
+</details>
+
+<a id="LMS1452637"></a>
+
+#### 28GZY Enrolment: conditions relating to secure storage of firearms and ammunition
+
+(1) This regulation applies if any firearms or ammunition, or both, are stored overnight on the premises of a non-pistol shooting range.
+
+(2) The range operator must ensure that the premises have storage facilities that enable firearms stored on the premises to be locked up in a steel box, steel cabinet, or steel safe that is secured to the premises, or in a steel and concrete strongroom or secure storeroom, and that the box, cabinet, safe, or strongroom is of sound construction and of a type approved for the time being either generally or in the particular case by a member of the Police.
+
+(3) The range operator must ensure that the premises have storage facilities for ammunition stored on the premises that are approved for the time being either generally or in the particular case by a member of the Police and that the ammunition can be stored in—
+
+- (a) an area that is not accessible to the public in a steel cabinet or container that is soundly constructed and secured to the premises to prevent its removal; or
+- (b) a locked strongroom or storeroom.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28GZY: inserted, on 29 June 2025, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/120-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-regulations-2025.md) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Regulations 2025 (SL 2025/120).
+
+</details>
+
+<a id="LMS1452640"></a>
+
+#### 28GZZ Enrolment: conditions relating to incidents and safety breaches
+
+(1) A range operator of a non-pistol shooting range must maintain an up-to-date record of any incidents or safety breaches that have occurred on any shooting range operated by the range operator and that did not result in injury to, or the death of, any person but had the potential to do so.
+
+(2) The record may be kept in hard copy or electronic form.
+
+(3) Each entry in the record must be kept for at least 5 years from the date on which the incident or safety breach occurred.
+
+(4) However, a range operator need not comply with this regulation if, in accordance with any regulations made for the purpose, the range operator provides information about each entry in the record to the Police for inclusion in the registry.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28GZZ: inserted, on 29 June 2025, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/120-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-regulations-2025.md) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Regulations 2025 (SL 2025/120).
+
+</details>
+
+<a id="LMS1452643"></a>
+
+#### 28GZZA When non-pistol shooting ranges may enter information in registry digitally
+
+Information required by the Act or these regulations to be provided by or on behalf of a non-pistol shooting range operator to the Police may be entered in the registry digitally by or on behalf of the shooting range operator when the Commissioner allows.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28GZZA: inserted, on 29 June 2025, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/120-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-regulations-2025.md) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Regulations 2025 (SL 2025/120).
+
+</details>
+
+### Temporary non-pistol shooting ranges
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 29 June 2025, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/120-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-regulations-2025.md) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Regulations 2025 (SL 2025/120).
+
+</details>
+
+<a id="LMS1452649"></a>
+
+#### 28GZZB Notice of temporary non-pistol shooting ranges
+
+(1) Notice to the Commissioner, under [section 38XD(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act, of a temporary non-pistol shooting range must be given by the operator at least 1 week prior to the beginning of the shooting event for which the temporary non-pistol shooting range is to be set up.
+
+(2) The notice must be given—
+
+- (a) in writing in hard copy form; or
+- (b) electronically (for example, by email or through an Internet site).
+
+(3) The notice must state—
+
+- (a) the name and contact details of the temporary non-pistol range operator; and
+- (b) the firearms licence number of the temporary non-pistol shooting range operator, if the range operator is an individual; and
+- (c) the location of the temporary non-pistol shooting range; and
+- (d) the date of the shooting event; and
+- (e) the discipline of the temporary non-pistol shooting range; and
+- (f) the types of firearms and the maximum calibre to be used at the temporary non-pistol shooting range.
+
+(4) The operator of the temporary non-pistol shooting range must—
+
+- (a) sign the notice; or
+- (b) use an electronic identity credential within the meaning of [section 8](../../../act/public/2012/123-electronic-identity-verification-act-2012.md#DLM1777862) of the Electronic Identity Verification Act 2012.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28GZZB: inserted, on 29 June 2025, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/120-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-regulations-2025.md) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Regulations 2025 (SL 2025/120).
+
+</details>
+
+<a id="LMS1452652"></a>
+
+#### 28GZZC Information and documents required to support notice
+
+A notice referred to in [regulation 28GZZB](#LMS1452649) must be supported by the following:
+
+- (a) a copy of the range standing orders being used for the temporary non-pistol shooting range; and
+- (b) evidence that the range standing orders have been approved by—
+  - (i) the association that the non-pistol shooting range is affiliated with (being an association that, under [regulation 28GZZD](#LMS1452658), may approve the range standing orders of the non-pistol shooting range); or
+  - (ii) the Police.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28GZZC: inserted, on 29 June 2025, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/120-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-regulations-2025.md) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Regulations 2025 (SL 2025/120).
+
+</details>
+
+### Associations
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 29 June 2025, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/120-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-regulations-2025.md) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Regulations 2025 (SL 2025/120).
+
+</details>
+
+<a id="LMS1452658"></a>
+
+#### 28GZZD Associations that may approve range standing orders of non-pistol shooting ranges
+
+An association that a non-pistol shooting range is affiliated with may approve the range standing orders of the non-pistol shooting range only if the association—
+
+- (a) is an incorporated society; and
+- (b) is representative of a group of non-pistol shooting clubs across a region or nationally; and
+- (c) specialises in the discipline of the non-pistol shooting range or in the shooting activities carried out by the non-pistol shooting range; and
+- (d) has oversight of, and the ability to set rules for, at least 1 other non-pistol shooting range.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28GZZD: inserted, on 29 June 2025, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/120-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-regulations-2025.md) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Regulations 2025 (SL 2025/120).
+
+</details>
+
+<a id="LMS1452661"></a>
+
+#### 28GZZE Standards used by associations to approve range standing orders of non-pistol shooting ranges
+
+(1) The standards used by an association to assess whether to approve the range standing orders of a non-pistol shooting range must be—
+
+- (a) developed by the association; or
+- (b) published by the Commissioner.
+
+(2) If the standards used by an association to assess whether to approve the range standing orders of a non-pistol shooting range are developed by the association, the association must—
+
+- (a) make the standards available for inspection by any person on request; and
+- (b) review and update the standards at regular intervals.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28GZZE: inserted, on 29 June 2025, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/120-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-regulations-2025.md) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Regulations 2025 (SL 2025/120).
 
 </details>
 
@@ -4516,17 +5093,19 @@ For the purposes of this Part,—
 
 **amendment regulations** means the [Arms (Shooting Clubs—Content of Annual Reports) Amendment Regulations 2024](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/127-arms-shooting-clubscontent-of-annual-reports-amendment-regulations-2024.md)
 
-**annual report** means an annual report that a shooting club is required to provide to the Commissioner under [section 38K](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act
+**annual report** means an annual report that a shooting club is required to provide to the Commissioner under [section 38J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act
 
 **commencement date** means the date on which the amendment regulations come into force
 
-**due date**, in relation to an annual report, means the date by which the annual report is required to be provided to the Commissioner under [section 38K](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act
+**due date**, in relation to an annual report, means the date by which the annual report is required to be provided to the Commissioner under [section 38J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act
 
 **old regulation** means [regulation 28GO](#LMS802560) as in force immediately before the commencement date.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1AA clause 4: inserted, on 28 June 2024, by [regulation 5(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/127-arms-shooting-clubscontent-of-annual-reports-amendment-regulations-2024.md) of the Arms (Shooting Clubs—Content of Annual Reports) Amendment Regulations 2024 (SL 2024/127).
+- Schedule 1AA clause 4(3) **annual report**: amended, on 29 June 2025, by [regulation 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/120-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-regulations-2025.md) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Regulations 2025 (SL 2025/120).
+- Schedule 1AA clause 4(3) **due date**: amended, on 29 June 2025, by [regulation 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/120-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-regulations-2025.md) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Regulations 2025 (SL 2025/120).
 
 </details>
 
@@ -4580,20 +5159,34 @@ For the purposes of this Part,—
 | --- | --- | --- |
 | *Shooting clubs* |  |  |
 | 1 | Application for certificate of approval | 140 |
+| 1A | Application for enrolment | Nil |
 | 2 | Compliance activities in relation to shooting club on whose behalf firearms or ammunition (or both) are sold | 40 per year |
 | 3 | Compliance activities in relation to shooting club on whose behalf firearms or ammunition (or both) are not sold | 30 per year |
 | *Shooting ranges* |  |  |
-| 4 | Application for certification of— |  |
+| 4 | Application for certification or enrolment of— |  |
 |  | - (a) a single shooting range (excluding clay target): | 400 |
 |  | - (b) multiple shooting ranges on the same site operated by the same range operator: | 400, plus an additional fee of $45 for each additional range, up to a maximum total fee of 625 |
-|  | - (c) a clay target shooting range (skeet, trap, sporting): | 400 |
-|  | - (d) a one-time-use shooting range | 250 |
+|  | - (c) a clay target shooting range (skeet, trap, sporting). | 400 |
+|  | - (d) *\[Revoked\]* |  |
 | 5 | Application for renewal of certification of the following if significant change to circumstances of shooting range in previous 5 years: |  |
 |  | - (a) a single shooting range (excluding clay target): | 400 |
 |  | - (b) multiple shooting ranges on the same site operated by the same range operator: | 400, plus an additional fee of $45 for each additional range, up to a maximum total fee of 625 |
-|  | - (c) a clay target shooting range (skeet, trap, sporting): | 400 |
-|  | - (d) a one-time-use shooting range | 250 |
+|  | - (c) a clay target shooting range (skeet, trap, sporting). | 400 |
+|  | - (d) *\[Revoked\]* |  |
 | 6 | Application for renewal of certification if no significant change to circumstances of shooting range in previous 5 years | 200 |
+| **Notifications** |  |  |
+| 7 | Notice of temporary non-pistol shooting range | Nil |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A item 1A: inserted, on 29 June 2025, by [regulation 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/120-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-regulations-2025.md) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Regulations 2025 (SL 2025/120).
+- Schedule 1A item 4: amended, on 29 June 2025, by [regulation 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/120-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-regulations-2025.md) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Regulations 2025 (SL 2025/120).
+- Schedule 1A item 4(d): revoked, on 29 June 2025, by [regulation 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/120-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-regulations-2025.md) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Regulations 2025 (SL 2025/120).
+- Schedule 1A item 5(d): revoked, on 29 June 2025, by [regulation 8(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/120-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-regulations-2025.md) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Regulations 2025 (SL 2025/120).
+- Schedule 1A item 7 heading: inserted, on 29 June 2025, by [regulation 8(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/120-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-regulations-2025.md) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Regulations 2025 (SL 2025/120).
+- Schedule 1A item 7: inserted, on 29 June 2025, by [regulation 8(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/120-arms-shooting-clubs-shooting-ranges-and-other-matters-amendment-regulations-2025.md) of the Arms (Shooting Clubs, Shooting Ranges, and Other Matters) Amendment Regulations 2025 (SL 2025/120).
+
+</details>
 
 <a id="LMS851297"></a>
 
@@ -5257,7 +5850,7 @@ The Commissioner must publish online at http://www.police.govt.nz the indicators
 
 (7) The amount of compensation payable to a licensed dealer under this clause is determined by the Commissioner, but in the case of an application for compensation referred to in subclause (2)(a) or (3)(a) may not exceed the amount of compensation payable in respect of a similar item or part specified in a compensation schedule.
 
-(8) If the Commissioner is not satisfied that a licensed dealer has taken all reasonable steps to mitigate their losses as required by clause 13, the Commissioner may determine that—
+(8) If the Commissioner is not satisfied that a licensed dealer has taken all reasonable steps to mitigate their losses as required by [clause 13](#LMS452450), the Commissioner may determine that—
 
 - (a) no compensation is payable to the dealer under this clause; or
 - (b) a reduced amount of compensation is payable to the dealer under this clause.
