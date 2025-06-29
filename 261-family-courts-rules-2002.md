@@ -10,9 +10,9 @@ gazetted: "2002-09-19"
 
 # Family Court Rules 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/261/en/2024-10-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/261/en/2025-06-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 October 2024
+**Version as at:** 29 June 2025
 
 **Former title:** Family Courts Rules 2002
 
@@ -11352,7 +11352,7 @@ During the second access period—
 
 (1) This rule applies where—
 
-- (a) a court convicts an offender of a family violence offence; and
+- (a) a court convicts an offender of, or under [section 106](../../../act/public/2002/9-sentencing-act-2002.md#DLM136807) of the Sentencing Act 2002 discharges an offender without conviction for, a family violence offence; and
 - (b) the victim of the offence does not object to the court making, for his or her protection, a protection order against the offender under [section 123B(2)](../../../act/public/2002/9-sentencing-act-2002.md#DLM3051172) of the Sentencing Act 2002.
 
 (2) A Registrar of the court may request a Registrar of the Family Court to confirm whether there is currently in force a protection order against the offender made under the [Family Violence Act 2018](../../../act/public/2018/46-family-violence-act-2018.md#DLM7159300) for the protection of the victim of the offence.
@@ -11364,6 +11364,7 @@ During the second access period—
 <details><summary>Amendment history</summary>
 
 - Rule 431B: inserted, on 1 July 2010, by [rule 6](../2010/122-family-courts-amendment-rules-no-2-2010.md#DLM2976776) of the Family Courts Amendment Rules (No 2) 2010 (SR 2010/122).
+- Rule 431B(1)(a): amended, on 29 June 2025, by [section 22](../../../act/public/2025/13-sentencing-reform-amendment-act-2025.md#LMS990032) of the Sentencing (Reform) Amendment Act 2025 (2025 No 13).
 - Rule 431B(1)(a): amended, on 1 July 2019, by [rule 42(1)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194061) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 431B(2): amended, on 1 July 2019, by [rule 42(2)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194061) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 431B(2): amended, on 1 July 2019, by [rule 72](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194134) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
@@ -23386,6 +23387,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Sentencing (Reform) Amendment Act 2025 (2025 No 13):[Part 2](../../../act/public/2025/13-sentencing-reform-amendment-act-2025.md#LMS990033)
 
 [Family Court Amendment Rules (No 2) 2024](../2024/187-family-court-amendment-rules-no-2-2024.md#LMS984860) (SL 2024/187)
 
