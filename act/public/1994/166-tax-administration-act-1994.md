@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2025-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2025-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2025
+**Version as at:** 1 July 2025
 
 **Assent:** 20 December 1994
 
@@ -96,7 +96,7 @@ An Act to reorganise and consolidate the law relating to the Inland Revenue Depa
 - (b) is included in an affected class; and
 - (c) as a result of an emergency event, is affected by—
   - (i) damage that meets the requirements of [section EE 47(4)](../2007/97-income-tax-act-2007.md#DLM1514658) of the Income Tax Act 2007; or
-  - (ii) a disposal and reacquisition under section FP 14 of that Act
+  - (ii) a disposal and reacquisition under [section FP 14](../2007/97-income-tax-act-2007.md#LMS1432199) of that Act
 
 **affected improvement to land** means an improvement to land subject to [section DO 4](../2007/97-income-tax-act-2007.md#DLM1513921) or [DO 5](../2007/97-income-tax-act-2007.md#DLM1513926) of the Income Tax Act 2007 that has been damaged or destroyed in an emergency event
 
@@ -254,7 +254,7 @@ as the context requires
 **compensation** means—
 
 - (a) insurance or another amount in recognition of loss:
-- (b) for affected revenue property, an amount that a person derives from insurance, a government or local authority buy-out, or other amount in recognition of loss, or a combination of these, that would be income of the person under [section CB 6](../2007/97-income-tax-act-2007.md#DLM1512414), [CB 7](../2007/97-income-tax-act-2007.md#DLM1512416), [CB 12](../2007/97-income-tax-act-2007.md#DLM1512433), [CB 13](../2007/97-income-tax-act-2007.md#DLM1512435), or [CG 6](../2007/97-income-tax-act-2007.md#DLM1512840) of the Income Tax Act 2007 in the absence of subpart FP of that Act
+- (b) for affected revenue property, an amount that a person derives from insurance, a government or local authority buy-out, or other amount in recognition of loss, or a combination of these, that would be income of the person under [section CB 6](../2007/97-income-tax-act-2007.md#DLM1512414), [CB 7](../2007/97-income-tax-act-2007.md#DLM1512416), [CB 12](../2007/97-income-tax-act-2007.md#DLM1512433), [CB 13](../2007/97-income-tax-act-2007.md#DLM1512435), or [CG 6](../2007/97-income-tax-act-2007.md#DLM1512840) of the Income Tax Act 2007 in the absence of [subpart FP](../2007/97-income-tax-act-2007.md#LMS1432235) of that Act
 
 **competent authority**—
 
@@ -895,9 +895,9 @@ for the purposes of 1 or more return periods; and, where the context permits, an
 
 **suspended recovery income**—
 
-- (a) is defined in section FP 6 of the Income Tax Act 2007 for the purposes of affected revenue property:
-- (b) is defined in section FP 9 of that Act for the purposes of an affected class of depreciable property:
-- (c) is defined in section FP 12(3) of that Act for the purposes of affected improvements to land
+- (a) is defined in [section FP 6](../2007/97-income-tax-act-2007.md#LMS1432177) of the Income Tax Act 2007 for the purposes of affected revenue property:
+- (b) is defined in [section FP 9](../2007/97-income-tax-act-2007.md#LMS1432184) of that Act for the purposes of an affected class of depreciable property:
+- (c) is defined in [section FP 12(3)](../2007/97-income-tax-act-2007.md#LMS1432192) of that Act for the purposes of affected improvements to land
 
 **tax**—
 
@@ -2287,10 +2287,10 @@ For the purposes of this subpart, **obvious error** means an error of a type tha
 
 (3) Regulations made under this section may be retrospective only to the extent provided for in subsection (2).
 
-(4) If regulations made under subsection (1) specify that section FP 22 applies, the time limit imposed by section FP 22(3) may be extended by Order in Council made—
+(4) If regulations made under subsection (1) specify that [section FP 22](../2007/97-income-tax-act-2007.md#LMS1432220) applies, the time limit imposed by section FP 22(3) may be extended by Order in Council made—
 
 - (a) on the recommendation of the Minister of Revenue; and
-- (b) before the expiry of the relevant time limit in section FP 22(3) that applies immediately before the Order in Council comes into force.
+- (b) before the expiry of the relevant time limit in [section FP 22(3)](../2007/97-income-tax-act-2007.md#LMS1432220) that applies immediately before the Order in Council comes into force.
 
 (5) Regulations made under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
@@ -10503,7 +10503,7 @@ A company or person apportioning its interest expenditure under [section FE 6B](
   - (i) 30 June of the member credit year; or
   - (ii) the day in the member credit year that is before the person ceases to be a member of the fund provider's fund or scheme due to permitted withdrawals other than transfers; and
 - (b) is reasonably satisfied of the number of days in the member credit year on which the person resides mainly in New Zealand; and
-- (c) has no knowledge that the person does not meet the requirements of [section MK 2(1)(a) to (c), and (d)(i) and (ii)](../2007/97-income-tax-act-2007.md#DLM1518602) of that Act for any part of the member credit year.
+- (c) has no knowledge that the person does not meet the requirements of [section MK 2(1)(a) to (c), (cc), and (d)(i) and (ii)](../2007/97-income-tax-act-2007.md#DLM1518602) of that Act for any part of the member credit year.
 
 (3) The fund provider must claim a tax credit for the person for the member credit year by furnishing to the Commissioner a member credit claim in relation to the person, in the form prescribed by the Commissioner. The member credit claim must—
 
@@ -10517,6 +10517,7 @@ A company or person apportioning its interest expenditure under [section FE 6B](
 - Section 68C: inserted, on 1 July 2007, by [section 56](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408508) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section 68C(2): amended (with effect on 1 April 2008), on 6 October 2009, by [section 630(1)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401632) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 68C(2)(b): amended (with effect on 1 April 2008), on 6 October 2009, by [section 630(1)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401632) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 68C(2)(c): amended, on 1 July 2025, by [section 28(1)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441562) (and see [section 28(2)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441562) for application) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
 - Section 68C(2)(c): amended (with effect on 1 April 2008), on 6 October 2009, by [section 630(1)(c)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401632) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 68C(3)(a): amended (with effect on 1 July 2007), on 19 December 2007, by [section 18(1)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107181) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 68C(3)(b): repealed, on 6 October 2009, by [section 630(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401632) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -27764,30 +27765,30 @@ The information in [section 185I(1)(a) and (b)](#DLM6191605) must be provided to
 
 **Affected revenue property**
 
-(1) A person who chooses to suspend the recognition of suspended recovery income for affected revenue property for a current year under section FP 5 of the Income Tax Act 2007 must notify the Commissioner. The notice must—
+(1) A person who chooses to suspend the recognition of suspended recovery income for affected revenue property for a current year under [section FP 5](../2007/97-income-tax-act-2007.md#LMS1432174) of the Income Tax Act 2007 must notify the Commissioner. The notice must—
 
 - (a) describe the affected revenue property; and
 - (b) give details of replacement property acquired in the current year to replace, in full or in part, the affected revenue property; and
-- (c) provide the replacement cost of that replacement property and the amount of the replacement cost adjustment under section FP 7 of that Act for the purposes of [section DB 23](../2007/97-income-tax-act-2007.md#DLM1513625) of that Act; and
+- (c) provide the replacement cost of that replacement property and the amount of the replacement cost adjustment under [section FP 7](../2007/97-income-tax-act-2007.md#LMS1432179) of that Act for the purposes of [section DB 23](../2007/97-income-tax-act-2007.md#DLM1513625) of that Act; and
 - (d) provide the amount, for the affected revenue property, of the suspended recovery income at the end of the current year.
 
 **Affected depreciable property**
 
-(2) A person who chooses to suspend the recognition of suspended recovery income for affected depreciable property for a current year under section FP 8 of the Income Tax Act 2007 must notify the Commissioner. The notice must—
+(2) A person who chooses to suspend the recognition of suspended recovery income for affected depreciable property for a current year under [section FP 8](../2007/97-income-tax-act-2007.md#LMS1432182) of the Income Tax Act 2007 must notify the Commissioner. The notice must—
 
 - (a) describe the items of affected depreciable property; and
 - (b) indicate in which affected class each item of affected depreciable property is included; and
 - (c) give details of each item of replacement property acquired in the current year and the affected class to which the person is linking the item; and
-- (d) provide the amount of the replacement cost of each replacement item and the amount of the replacement reduction under section FP 11 of that Act from that replacement cost for the purposes of determining adjusted tax value or depreciation loss; and
+- (d) provide the amount of the replacement cost of each replacement item and the amount of the replacement reduction under [section FP 11](../2007/97-income-tax-act-2007.md#LMS1432189) of that Act from that replacement cost for the purposes of determining adjusted tax value or depreciation loss; and
 - (e) provide the amount, for each affected class, of the suspended recovery income at the end of the current year.
 
 **Affected improvements to land**
 
-(3) A person who chooses to suspend the recognition of suspended recovery income for affected improvements to land for a current year under section FP 12 of the Income Tax Act 2007 must notify the Commissioner. The notice must—
+(3) A person who chooses to suspend the recognition of suspended recovery income for affected improvements to land for a current year under [section FP 12](../2007/97-income-tax-act-2007.md#LMS1432192) of the Income Tax Act 2007 must notify the Commissioner. The notice must—
 
 - (a) describe the affected improvements to land; and
 - (b) give details of replacement property acquired in the current year to replace, in full or in part, the affected improvements to land; and
-- (c) give the replacement cost of the replacement property and the value attributed to that cost under section FP 12(5) for the purposes of [section DO 4](../2007/97-income-tax-act-2007.md#DLM1513921), [DO 5](../2007/97-income-tax-act-2007.md#DLM1513926), or [DO 11](../2007/97-income-tax-act-2007.md#DLM1513965) of that Act, as applicable; and
+- (c) give the replacement cost of the replacement property and the value attributed to that cost under [section FP 12(5)](../2007/97-income-tax-act-2007.md#LMS1432192) for the purposes of [section DO 4](../2007/97-income-tax-act-2007.md#DLM1513921), [DO 5](../2007/97-income-tax-act-2007.md#DLM1513926), or [DO 11](../2007/97-income-tax-act-2007.md#DLM1513965) of that Act, as applicable; and
 - (d) give the amount, for the affected improvements to land, of the suspended recovery income at the end of the current year.
 
 **Due dates for providing notice**
@@ -27817,11 +27818,11 @@ The information in [section 185I(1)(a) and (b)](#DLM6191605) must be provided to
 
 **Group assets**
 
-(1) A person who chooses to include an amount of the compensation in the value of the total group assets of the person’s New Zealand group for an income year under section FP 19 of the Income Tax Act 2007 must notify the Commissioner of the following:
+(1) A person who chooses to include an amount of the compensation in the value of the total group assets of the person’s New Zealand group for an income year under [section FP 19](../2007/97-income-tax-act-2007.md#LMS1432212) of the Income Tax Act 2007 must notify the Commissioner of the following:
 
 - (a) that the person has made the election for the income year; and
-- (b) a reasonable estimate of the amount of income that would arise under [section CH 9](../2007/97-income-tax-act-2007.md#DLM1512867) of that Act for the income year in the absence of section FP 19; and
-- (c) the amount of income that arises under [section CH 9](../2007/97-income-tax-act-2007.md#DLM1512867) for the income year after the application of section FP 19; and
+- (b) a reasonable estimate of the amount of income that would arise under [section CH 9](../2007/97-income-tax-act-2007.md#DLM1512867) of that Act for the income year in the absence of [section FP 19](../2007/97-income-tax-act-2007.md#LMS1432212); and
+- (c) the amount of income that arises under [section CH 9](../2007/97-income-tax-act-2007.md#DLM1512867) for the income year after the application of [section FP 19](../2007/97-income-tax-act-2007.md#LMS1432212); and
 - (d) any further information required by the Commissioner.
 
 **Form and timing of notice**
@@ -31196,6 +31197,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Taxation (Budget Measures) Act 2025 (2025 No 26): [section 28](../2025/26-taxation-budget-measures-act-2025.md#LMS1441562)
 
 Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9): [Part 3](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS963814)
 
