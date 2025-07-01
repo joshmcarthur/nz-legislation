@@ -10,9 +10,9 @@ gazetted: "2003-12-04"
 
 # Prostitution (Operator Certificate) Regulations 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/340-prostitution-operator-certificate-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/340-prostitution-operator-certificate-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/340-prostitution-operator-certificate-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/340/en/2024-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/340-prostitution-operator-certificate-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/340-prostitution-operator-certificate-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/340-prostitution-operator-certificate-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/340/en/2025-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2024
+**Version as at:** 1 July 2025
 
 Silvia Cartwright, Governor-General
 
@@ -307,13 +307,13 @@ The certificate that I am applying for is the certificate that must be held by e
 
 | **$** |  |  |
 | --- | --- | --- |
-| 1 | On an application, under [section 35](../../../act/public/2003/28-prostitution-reform-act-2003.md#DLM197891) of the Act, for the issue of an operator certificate | 325 |
-| 2 | On an application, under [section 38(4)](../../../act/public/2003/28-prostitution-reform-act-2003.md#DLM197895) of the Act, for the issue of a replacement certificate | 39 |
+| 1 | On an application, under [section 35](../../../act/public/2003/28-prostitution-reform-act-2003.md#DLM197891) of the Act, for the issue of an operator certificate | 337 |
+| 2 | On an application, under [section 38(4)](../../../act/public/2003/28-prostitution-reform-act-2003.md#DLM197895) of the Act, for the issue of a replacement certificate | 40 |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 item 1: amended, on 1 July 2024, by [regulation 4(1)](../2024/94-prostitution-operator-certificate-amendment-regulations-2024.md#LMS961443) of the Prostitution (Operator Certificate) Amendment Regulations 2024 (SL 2024/94).
-- Schedule 2 item 2: amended, on 1 July 2024, by [regulation 4(2)](../2024/94-prostitution-operator-certificate-amendment-regulations-2024.md#LMS961443) of the Prostitution (Operator Certificate) Amendment Regulations 2024 (SL 2024/94).
+- Schedule 2 item 1: amended, on 1 July 2025, by [regulation 4(1)](../2025/107-prostitution-operator-certificate-amendment-regulations-2025.md#LMS1437122) of the Prostitution (Operator Certificate) Amendment Regulations 2025 (SL 2025/107).
+- Schedule 2 item 2: amended, on 1 July 2025, by [regulation 4(2)](../2025/107-prostitution-operator-certificate-amendment-regulations-2025.md#LMS1437122) of the Prostitution (Operator Certificate) Amendment Regulations 2025 (SL 2025/107).
 
 </details>
 
@@ -341,6 +341,6 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-[Prostitution (Operator Certificate) Amendment Regulations 2024](../2024/94-prostitution-operator-certificate-amendment-regulations-2024.md#LMS961437) (SL 2024/94)
+[Prostitution (Operator Certificate) Amendment Regulations 2025](../2025/107-prostitution-operator-certificate-amendment-regulations-2025.md#LMS1437116) (SL 2025/107)
 
 Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349)
