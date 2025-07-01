@@ -10,9 +10,9 @@ gazetted: "2008-07-03"
 
 # Lawyers and Conveyancers Act (Legal Complaints Review Officer) Form and Fee Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/185-lawyers-and-conveyancers-act-legal-complaints-review-officer-form-and-fee.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/185-lawyers-and-conveyancers-act-legal-complaints-review-officer-form-and-fee.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/185-lawyers-and-conveyancers-act-legal-complaints-review-officer-form-and-fee.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/185/en/2024-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/185-lawyers-and-conveyancers-act-legal-complaints-review-officer-form-and-fee.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/185-lawyers-and-conveyancers-act-legal-complaints-review-officer-form-and-fee.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/185-lawyers-and-conveyancers-act-legal-complaints-review-officer-form-and-fee.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/185/en/2025-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2024
+**Version as at:** 1 July 2025
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -63,11 +63,11 @@ These regulations come into force on 1 August 2008.
 
 #### 4 Fee for application for review
 
-The fee required by [section 198(c)](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366745) of the Lawyers and Conveyancers Act 2006 to accompany an application for a review is $65 inclusive of goods and services tax.
+The fee required by [section 198(c)](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366745) of the Lawyers and Conveyancers Act 2006 to accompany an application for a review is $67 inclusive of goods and services tax.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 4: amended, on 1 July 2024, by [regulation 4](../2024/103-lawyers-and-conveyancers-act-legal-complaints-review-officer-form-and-fee.md#LMS961904) of the Lawyers and Conveyancers Act (Legal Complaints Review Officer) Form and Fee Amendment Regulations 2024 (SL 2024/103).
+- Regulation 4: amended, on 1 July 2025, by [regulation 4](../2025/105-lawyers-and-conveyancers-act-legal-complaints-review-officer-form-and-fee.md#LMS1437181) of the Lawyers and Conveyancers Act (Legal Complaints Review Officer) Form and Fee Amendment Regulations 2025 (SL 2025/105).
 
 </details>
 
@@ -119,6 +119,6 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-[Lawyers and Conveyancers Act (Legal Complaints Review Officer) Form and Fee Amendment Regulations 2024](../2024/103-lawyers-and-conveyancers-act-legal-complaints-review-officer-form-and-fee.md#LMS961898) (SL 2024/103)
+[Lawyers and Conveyancers Act (Legal Complaints Review Officer) Form and Fee Amendment Regulations 2025](../2025/105-lawyers-and-conveyancers-act-legal-complaints-review-officer-form-and-fee.md#LMS1437175) (SL 2025/105)
 
 Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725)
