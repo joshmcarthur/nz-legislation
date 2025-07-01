@@ -9,9 +9,9 @@ assent: "2019-10-28"
 
 # Legislation Act 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/58-legislation-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/58-legislation-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/58-legislation-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/58/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/58-legislation-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/58-legislation-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/58-legislation-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/58/en/2025-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 April 2025
+**Version as at:** 1 July 2025
 
 **Assent:** 28 October 2019
 
@@ -3617,6 +3617,9 @@ A failure to comply with this schedule does not invalidate secondary legislation
 | **Health and Safety at Work Act 2015** |  |  |  |
 | [Section 7(5)](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976671) |  |  | Exemption applies |
 | [Section 8(2)](../2015/70-health-and-safety-at-work-act-2015.md#DLM6544104) |  |  | Exemption applies |
+| **Local Government (Water Services Preliminary Arrangements) Act 2024** |  |  |  |
+| [Section 42](../2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS964494) |  | Exemption applies | Exemption applies |
+| [Section 46](../2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS973098) |  | Exemption applies | Exemption applies |
 | **Members of Parliament (Remuneration and Services) Act 2013** |  |  |  |
 | [Section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) |  | Exemption applies | Exemption applies |
 | [Section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) |  | Exemption applies | Exemption applies |
@@ -3676,9 +3679,11 @@ A failure to comply with this schedule does not invalidate secondary legislation
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3: amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
-- Schedule 3: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
-- Schedule 3: amended, on 6 April 2023, by [section 163(2)](../2023/14-organic-products-and-production-act-2023.md#LMS538135) of the Organic Products and Production Act 2023 (2023 No 14).
+- Schedule 3 Civil Aviation Act 1990: repealed, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
+- Schedule 3 Civil Aviation Act 2023: inserted, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
+- Schedule 3 Local Government (Water Services Preliminary Arrangements) Act 2024: inserted, on 1 July 2025, by [section 117](../2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS975443) of the Local Government (Water Services Preliminary Arrangements) Act 2024 (2024 No 31).
+- Schedule 3 Natural and Built Environment Act 2023: repealed, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Schedule 3 Organic Products and Production Act 2023: inserted, on 6 April 2023, by [section 163(2)](../2023/14-organic-products-and-production-act-2023.md#LMS538135) of the Organic Products and Production Act 2023 (2023 No 14).
 
 </details>
 
@@ -3793,6 +3798,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Local Government (Water Services Preliminary Arrangements) Act 2024 (2024 No 31): [section 117](../2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS975443)
 
 Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25): [section 20](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963745)
 
