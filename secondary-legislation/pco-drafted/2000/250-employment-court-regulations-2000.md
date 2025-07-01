@@ -10,9 +10,9 @@ gazetted: "2000-11-23"
 
 # Employment Court Regulations 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/250/en/2024-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/250/en/2025-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2024
+**Version as at:** 1 July 2025
 
 Michael Hardie Boys, Governor-General
 
@@ -88,7 +88,7 @@ SR 1991/226 r 2
 
 <details><summary>Amendment history</summary>
 
-- Regulation 3(1)  **address for service**: amended, on 11 October 2013, by [regulation 4](../2013/346-employment-court-trans-tasman-proceedings-act-2010-amendment-regulations-2013.md#DLM5498808) of the Employment Court (Trans-Tasman Proceedings Act 2010) Amendment Regulations 2013 (SR 2013/346).
+- Regulation 3(1) **address for service**: amended, on 11 October 2013, by [regulation 4](../2013/346-employment-court-trans-tasman-proceedings-act-2010-amendment-regulations-2013.md#DLM5498808) of the Employment Court (Trans-Tasman Proceedings Act 2010) Amendment Regulations 2013 (SR 2013/346).
 - Regulation 3(1) **overseas company**: inserted, on 10 December 2004, by [regulation 3](../2004/422-employment-court-amendment-regulations-2004.md#DLM301298) of the Employment Court Amendment Regulations 2004 (SR 2004/422).
 - Regulation 3(1) **overseas party**: inserted, on 10 December 2004, by [regulation 3](../2004/422-employment-court-amendment-regulations-2004.md#DLM301298) of the Employment Court Amendment Regulations 2004 (SR 2004/422).
 - Regulation 3(2)(a): replaced, on 20 December 2023, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/65-fair-pay-agreements-act-repeal-act-2023.md) of the Fair Pay Agreements Act Repeal Act 2023 (2023 No 65).
@@ -3307,21 +3307,21 @@ The dismissal of a charge for want of prosecution does not operate as a bar to a
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3: replaced, on 1 July 2024, [by regulation 4](../2024/116-employment-court-amendment-regulations-2024.md#LMS961477) of the Employment Court Amendment Regulations 2024 (SL 2024/116).
+- Schedule 3: replaced, on 1 July 2025, by [regulation 4](../2025/101-employment-court-amendment-regulations-2025.md#LMS1436828) of the Employment Court Amendment Regulations 2025 (SL 2025/101).
 
 </details>
 
 | **Item** | **Matter for which fee is payable** | **$ (exclusive of GST)** |
 | --- | --- | --- |
-| 1AA | Filing statement of claim in [form 1AA](#DLM3662907) | 195.65 |
-| 1 | Filing statement of claim in [form 1](#DLM2034854) | 195.65 |
-| 2 | Filing statement of claim in [form 2](#DLM2034856) | 293.04 |
-| 2A | Filing application for leave to serve statement of claim on overseas party | 195.65 |
-| 3 | Filing application for special leave to remove proceedings to Employment Court | 195.65 |
-| 4 | Filing application for rehearing | 293.04 |
-| 5 | Filing challenge to objection to disclosure | 97.39 |
-| 6 | Filing application for verification order | 97.39 |
-| 7 | Hearing fee, for each half-day or part thereof after the first day | 239.13 |
+| 1AA | Filing statement of claim in [form 1AA](#DLM3662907) | 202.61 |
+| 1 | Filing statement of claim in [form 1](#DLM2034854) | 202.61 |
+| 2 | Filing statement of claim in [form 2](#DLM2034856) | 303.48 |
+| 2A | Filing application for leave to serve statement of claim on overseas party | 202.61 |
+| 3 | Filing application for special leave to remove proceedings to Employment Court | 202.61 |
+| 4 | Filing application for rehearing | 303.48 |
+| 5 | Filing challenge to objection to disclosure | 100.87 |
+| 6 | Filing application for verification order | 100.87 |
+| 7 | Hearing fee, for each half-day or part thereof after the first day | 247.83 |
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
@@ -3347,7 +3347,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-[Employment Court Amendment Regulations 2024](../2024/116-employment-court-amendment-regulations-2024.md#LMS961471) (SL 2024/116)
+[Employment Court Amendment Regulations 2025](../2025/101-employment-court-amendment-regulations-2025.md#LMS1436822) (SL 2025/101)
 
 Fair Pay Agreements Act Repeal Act 2023 (2023 No 65): [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/65-fair-pay-agreements-act-repeal-act-2023.md)
 
