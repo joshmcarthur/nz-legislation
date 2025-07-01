@@ -10,9 +10,9 @@ gazetted: "2001-06-28"
 
 # Local Electoral Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/145/en/2025-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/145/en/2025-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2025
+**Version as at:** 1 July 2025
 
 Silvia Cartwright, Governor-General
 
@@ -784,6 +784,50 @@ If a declaration or list is marked under [regulation 40](#DLM55606) or [regulati
 <details><summary>Amendment history</summary>
 
 - Regulation 45: substituted, on 1 January 2004, by [regulation 6](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237917) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
+
+</details>
+
+<a id="LMS1456498"></a>
+
+#### 45A Telephone dictation of vote by disabled special voter
+
+(1) This regulation applies to any elector who considers that, for one of the following reasons, it will not be possible or practicable for them to vote at an election or a poll by casting an ordinary vote without incurring hardship or undue inconvenience:
+
+- (a) the person is blind:
+- (b) the person has a vision impairment and is unable to mark the voting document without assistance:
+- (c) the person has another physical disability and is unable to mark the voting document without assistance.
+
+(2) An elector to whom this regulation applies may request to vote at the election or poll by dictation as a special voter.
+
+(3) A request under subclause (2) must be made—
+
+- (a) to the electoral officer; and
+- (b) during the period—
+  - (i) beginning with the day after public notice of the election or poll is given under [section 52(1)](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94326) of the Act; and
+  - (ii) ending at the close of the day before polling day.
+
+(4) On receipt of the request made in accordance with subclause (3), the electoral officer must—
+
+- (a) grant the request if satisfied that, for one of the reasons listed in subclause (1)(a) to (c), it will not be possible or practicable for the elector to vote by casting an ordinary vote without incurring hardship or undue inconvenience:
+- (b) refuse the request in any other case.
+
+(5) The electoral officer for each local authority must make any arrangements that the electoral officer considers necessary for the issue and receipt of special votes by dictation, including—
+
+- (a) arrangements for votes to be made by telephone on the days and at the times that the electoral officer decides; and
+- (b) arrangements to protect the secrecy of the vote, to the extent possible; and
+- (c) arrangements to ensure that votes are accurately recorded on voting documents; and
+- (d) arrangements for the envelopes containing special votes recorded under this regulation to be marked with the electoral officer’s official mark and then to be placed in a box or receptacle that is specially provided for the votes of special voters.
+
+(6) To avoid doubt, an elector who is voting by dictation when the voting closes on polling day is entitled to finish dictating their vote.
+
+(7) The application of [regulations 35 to 45](#DLM55601) (which relate to special voting) is modified as follows in relation to special votes by dictation:
+
+- (a) [regulations 36(1)(e) and (f) and (2)](#DLM55602), [37](#DLM55603), [38(2) and (3)](#DLM55604), and [39](#DLM55605) do not apply:
+- (b) the other provisions of [regulations 35 to 45](#DLM55601) apply with all necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 45A: inserted, on 1 July 2025, by [regulation 6](../2023/236-local-electoral-amendment-regulations-2023.md#LMS884097) of the Local Electoral Amendment Regulations 2023 (SL 2023/236).
 
 </details>
 
