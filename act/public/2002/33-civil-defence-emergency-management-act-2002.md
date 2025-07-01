@@ -9,9 +9,9 @@ assent: "2002-10-17"
 
 # Civil Defence Emergency Management Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/33/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/33/en/2025-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 April 2025
+**Version as at:** 1 July 2025
 
 **Assent:** 17 October 2002
 
@@ -270,7 +270,7 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 
 This Act binds the Crown.
 
-1983 No 46 s 3
+1983 No 46 [s 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/46-civil-defence-act-1983.md)
 
 <a id="DLM150586"></a>
 
@@ -278,7 +278,7 @@ This Act binds the Crown.
 
 Unless this Act otherwise provides, this Act does not limit, is not in substitution for, and does not affect the functions, duties, or powers of any person under the provisions of any enactment or any rule of law.
 
-1983 No 46 s 4
+1983 No 46 [s 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/46-civil-defence-act-1983.md)
 
 <a id="DLM150587"></a>
 
@@ -311,7 +311,7 @@ All persons exercising functions in relation to the development and implementati
 
 (3) The Director also has any other functions that are conferred or imposed on the Director by or under this Act or any other enactment.
 
-1983 No 46 ss 7, 8(1), (2)
+1983 No 46 [ss 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/46-civil-defence-act-1983.md), [8(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/46-civil-defence-act-1983.md)
 
 <details><summary>Amendment history</summary>
 
@@ -348,7 +348,7 @@ All persons exercising functions in relation to the development and implementati
 (3) Without limiting the generality of subsection (1), the Director may issue guidelines, codes, or technical standards to any person or organisation with responsibilities under this Act, including guidelines, codes, or technical standards for—
 
 - (a) the establishment and operation of Civil Defence Emergency Management Groups and Co-ordinating Executive Groups:
-- (b) the development of Civil Defence Emergency Management Group plans and operational plans for  the response to, and recovery from, specific emergencies:
+- (b) the development of Civil Defence Emergency Management Group plans and operational plans for the response to, and recovery from, specific emergencies:
 - (ba) the development of strategic recovery planning for emergencies:
 - (c) the development of Civil Defence Emergency Management plans by the Crown, local government agencies, emergency services, and lifeline utilities:
 - (d) the operational role of controllers, Recovery Managers, and other persons with responsibilities under this Act:
@@ -356,7 +356,7 @@ All persons exercising functions in relation to the development and implementati
   - (i) the Director considers necessary; and
   - (ii) are consistent with the purposes of this Act.
 
-1983 No 46 s 8
+1983 No 46 [s 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/46-civil-defence-act-1983.md)
 
 <details><summary>Amendment history</summary>
 
@@ -601,7 +601,7 @@ Each member of a Civil Defence Emergency Management Group—
 - (e) provide communications, equipment, accommodation, and facilities for the exercise of its functions and powers during an emergency:
 - (f) exercise any other powers that are necessary to give effect to any civil defence emergency management plan.
 
-1983 No 46 s 32
+1983 No 46 [s 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/46-civil-defence-act-1983.md)
 
 <a id="DLM150709"></a>
 
@@ -770,7 +770,7 @@ Each member of a Civil Defence Emergency Management Group—
 - (a) delegate the authority to replace the Group Controller during a state of emergency with a person appointed under subsection (2) to 1 or more of the representatives who are authorised under [section 25(1)](#DLM150719) to declare a state of emergency for that group area; and
 - (b) impose limitations on the circumstances in which the authority delegated under paragraph (a) may be used.
 
-1983 No 46 ss 30, 40
+1983 No 46 [ss 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/46-civil-defence-act-1983.md), [40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/46-civil-defence-act-1983.md)
 
 <details><summary>Amendment history</summary>
 
@@ -1378,7 +1378,7 @@ Every department must—
 - (a) ensure that it is able to function to the fullest possible extent, even though this may be at a reduced level, during and after an emergency:
 - (b) make available to the Director in writing, on request, its plan for functioning during and after an emergency.
 
-1983 No 46 s 43
+1983 No 46 [s 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/46-civil-defence-act-1983.md)
 
 <details><summary>Amendment history</summary>
 
@@ -1392,7 +1392,7 @@ Every department must—
 
 Every department, Civil Defence Emergency Management Group, local authority, emergency service, and lifeline utility, and any other person required by this Act or any regulations made under this Act, or any civil defence emergency management plan, to undertake civil defence emergency management or to perform any functions or duties, must take all necessary steps to undertake civil defence emergency management or to perform those functions and duties.
 
-1983 No 46 s 44
+1983 No 46 [s 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/46-civil-defence-act-1983.md)
 
 ### Duties of lifeline utilities
 
@@ -1471,7 +1471,7 @@ Emergency services must—
 
 (2) A local authority must ensure that it is able to function to the fullest possible extent, even though this may be at a reduced level, during and after an emergency.
 
-1983 No 46 s 43
+1983 No 46 [s 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/46-civil-defence-act-1983.md)
 
 ### General duty to consider alternatives, etc
 
@@ -1521,7 +1521,7 @@ Emergency services must—
 
 (5) Subsection (4) is repealed when the [COVID-19 Public Health Response Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) is repealed.
 
-1983 No 46 ss 46, 50
+1983 No 46 [ss 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/46-civil-defence-act-1983.md), [50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/46-civil-defence-act-1983.md)
 
 <details><summary>Amendment history</summary>
 
@@ -1558,7 +1558,7 @@ Emergency services must—
 - (a) the Speaker of the House of Representatives must, as soon as practicable, by notice in the *Gazette*, appoint a day and time for the House of Representatives to meet, being a day not later than 7 days after the date of the making of the declaration; and
 - (b) the House of Representatives must meet and sit at the time and on the day specified in the notice.
 
-1983 No 46 s 49
+1983 No 46 [s 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/46-civil-defence-act-1983.md)
 
 ### Declaration of state of local emergency
 
@@ -1587,7 +1587,7 @@ Emergency services must—
 
 (8) Subsections (6) and (7) are repealed when the [COVID-19 Public Health Response Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) is repealed.
 
-1983 No 46 ss 51, 52
+1983 No 46 [ss 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/46-civil-defence-act-1983.md), [52](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/46-civil-defence-act-1983.md)
 
 <details><summary>Amendment history</summary>
 
@@ -1695,7 +1695,7 @@ If a state of emergency came into force at 9.35 am on 1 January, it would expire
 
 (3) In addition, a state of local emergency is terminated when a notice of a local transition period given by the Minister under [section 94B(3)](#DLM7053570) comes into force.
 
-1983 No 46 s 56
+1983 No 46 [s 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/46-civil-defence-act-1983.md)
 
 <details><summary>Amendment history</summary>
 
@@ -1714,7 +1714,7 @@ If a state of emergency came into force at 9.35 am on 1 January, it would expire
 
 (3) A person who makes a declaration in accordance with subsection (1) must immediately give notice to the public of the declaration by any means of communication that are reasonably practicable in the circumstances of the case, and must ensure that the declaration is published in the *Gazette* as soon as practicable.
 
-1983 No 46 s 57
+1983 No 46 [s 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/46-civil-defence-act-1983.md)
 
 <a id="LMS824167"></a>
 
@@ -1960,7 +1960,7 @@ A warrant issued under [section 78](#DLM150791) must—
 
 (3) If, under this section, the Minister directs any Civil Defence Emergency Management Group or person to perform any function or duty or exercise any power, the Minister may direct that the function, duty, or power must be performed or exercised under the control and to the satisfaction of the Director.
 
-1983 No 46 s 73
+1983 No 46 [s 73](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/46-civil-defence-act-1983.md)
 
 <details><summary>Amendment history</summary>
 
@@ -1992,7 +1992,7 @@ A warrant issued under [section 78](#DLM150791) must—
 
 (2) A Civil Defence Emergency Management Group must not act inconsistently with any directions given by the Minister or the Director.
 
-1983 No 46 s 58(5)
+1983 No 46 [s 58(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/46-civil-defence-act-1983.md)
 
 <a id="DLM150799"></a>
 
@@ -2003,7 +2003,7 @@ If a state of emergency is in force and, in the opinion of a Controller or any c
 - (a) the evacuation of any premises or place, including any public place; or
 - (b) the exclusion of persons or vehicles from any premises or place, including any public place.
 
-1983 No 46 s 60(1)
+1983 No 46 [s 60(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/46-civil-defence-act-1983.md)
 
 <details><summary>Amendment history</summary>
 
@@ -2021,7 +2021,7 @@ If a state of emergency is in force in any area, a Controller or a constable, or
 - (a) saving life, preventing injury, or rescuing and removing injured or endangered persons; or
 - (b) permitting or facilitating the carrying out of any urgent measure for the relief of suffering or distress.
 
-1983 No 46 s 61
+1983 No 46 [s 61](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/46-civil-defence-act-1983.md)
 
 <details><summary>Amendment history</summary>
 
@@ -2035,7 +2035,7 @@ If a state of emergency is in force in any area, a Controller or a constable, or
 
 If a state of emergency is in force, a Controller or a constable, or any person acting under the authority of a Controller or constable, or any person so authorised in a relevant civil defence emergency management plan, may, in order to prevent or limit the extent of the emergency, totally or partially prohibit or restrict public access, with or without vehicles, to any road or public place within the area or district in respect of which the state of emergency is in force.
 
-1983 No 46 s 62(1)
+1983 No 46 [s 62(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/46-civil-defence-act-1983.md)
 
 <details><summary>Amendment history</summary>
 
@@ -2052,7 +2052,7 @@ If a state of emergency is in force, a Controller or a constable, or any other p
 - (a) remove from any place within the area or district in respect of which the state of emergency is in force, any aircraft, hovercraft, ship or ferry or other vessel, train, or vehicle impeding civil defence emergency management; and
 - (b) if reasonably necessary for that purpose, use force or break into the aircraft, hovercraft, ship or ferry or other vessel, train, or vehicle.
 
-1983 No 46 s 63
+1983 No 46 [s 63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/46-civil-defence-act-1983.md)
 
 <details><summary>Amendment history</summary>
 
@@ -2079,7 +2079,7 @@ If a state of emergency is in force, a Controller or a constable, or any other p
 
 (6) The owner or person in control of any property immediately before it is requisitioned under this section must provide the person exercising the power under this section with any assistance that the person may reasonably require for the effective and safe use of that property.
 
-1983 No 46 s 64(1)–(4)
+1983 No 46 [s 64(1)–(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/46-civil-defence-act-1983.md)
 
 <details><summary>Amendment history</summary>
 
@@ -2186,7 +2186,7 @@ A person exercising a power conferred on him or her by this Part must—
 - (a) have with him or her, and produce if requested to do so, evidence of his or her identity; and
 - (b) if requested to do so, produce evidence of or give a general explanation of the authority under which he or she is acting and the power or powers he or she is exercising.
 
-1983 No 46 s 59
+1983 No 46 [s 59](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/46-civil-defence-act-1983.md)
 
 <a id="DLM151408"></a>
 
@@ -2201,7 +2201,7 @@ A person exercising a power conferred on him or her by this Part must—
 
 (2) A person who exercises the power conferred on him or her by this section must report the full circumstances of its exercise to the Civil Defence Emergency Management Group at its next ordinary meeting or, if that is not practicable, at its next succeeding ordinary meeting.
 
-1983 No 46 s 68
+1983 No 46 [s 68](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/46-civil-defence-act-1983.md)
 
 <a id="DLM7053568"></a>
 
@@ -2765,7 +2765,7 @@ A person who intentionally discloses or uses information in breach of [section 8
 
 A person commits an offence who, during a state of emergency or transition period, threatens, assaults, or intentionally obstructs or hinders any person in that person's exercise or performance of a function, power, or duty under this Act.
 
-1983 No 46 s 77(a)
+1983 No 46 [s 77(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/46-civil-defence-act-1983.md)
 
 <details><summary>Amendment history</summary>
 
@@ -2781,7 +2781,7 @@ A person commits an offence who, during a state of emergency or transition perio
 
 (2) It is a defence to any proceedings for an offence against this section if the court is satisfied that the Controller, Recovery Manager, or constable did not have reasonable grounds for believing that in all the circumstances of the case the requirement was necessary for the preservation of human life.
 
-1983 No 46 s 60(2), (3)
+1983 No 46 [s 60(2), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/46-civil-defence-act-1983.md)
 
 <details><summary>Amendment history</summary>
 
@@ -2797,7 +2797,7 @@ A person commits an offence who, during a state of emergency or transition perio
 
 A person commits an offence who intentionally fails to comply with any prohibition or restriction imposed under [section 88](#DLM151401) or [94M](#DLM7053590).
 
-1983 No 46 s 62(2)
+1983 No 46 [s 62(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/46-civil-defence-act-1983.md)
 
 <details><summary>Amendment history</summary>
 
@@ -2818,7 +2818,7 @@ A person commits an offence who intentionally fails to comply with any prohibiti
 
 (3) It is a defence in any proceedings for an offence against subsection (1)(b) if the court is satisfied that the person had reasonable grounds for not providing assistance.
 
-1983 No 46 s 64(5), (6)
+1983 No 46 [s 64(5), (6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/46-civil-defence-act-1983.md)
 
 <details><summary>Amendment history</summary>
 
@@ -2844,7 +2844,7 @@ A person commits an offence who intentionally fails to comply with a direction g
 
 A person commits an offence who intentionally personates or falsely represents himself or herself to be the Director, a Controller, a Recovery Manager, a member of a Civil Defence Emergency Management Group, or a person acting under the authority of any of those persons, or any person duly authorised or employed for carrying out any provision of this Act or any civil defence emergency management plan.
 
-1983 No 46 s 77(b)
+1983 No 46 [s 77(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/46-civil-defence-act-1983.md)
 
 <details><summary>Amendment history</summary>
 
@@ -2861,7 +2861,7 @@ A person who commits an offence against this Act is liable on conviction,—
 - (a) in the case of an individual, to imprisonment for a term not exceeding 3 months or to a fine not exceeding $5,000, or both:
 - (b) in the case of a body corporate, to a fine not exceeding $50,000.
 
-1983 No 46 s 78
+1983 No 46 [s 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/46-civil-defence-act-1983.md)
 
 <details><summary>Amendment history</summary>
 
@@ -2891,7 +2891,7 @@ A person who commits an offence against this Act is liable on conviction,—
 
 (7) Nothing in this section limits [section 10](#DLM150593) or [section 11](#DLM150594).
 
-1983 No 46 s 9
+1983 No 46 [s 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/46-civil-defence-act-1983.md)
 
 <a id="DLM151422"></a>
 
@@ -2936,7 +2936,7 @@ A person who commits an offence against this Act is liable on conviction,—
 
 (6) If there is any dispute as to the entitlement of any person to compensation under this section, or as to the amount of the compensation, or as to the liability of the Crown or any Civil Defence Emergency Management Group or other person to pay the compensation, the matter may be determined by a court of competent jurisdiction.
 
-1983 No 46 s 65
+1983 No 46 [s 65](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/46-civil-defence-act-1983.md)
 
 <details><summary>Amendment history</summary>
 
@@ -2974,7 +2974,7 @@ A person who commits an offence against this Act is liable on conviction,—
 
 (8) Despite anything to the contrary in the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102), nothing in this section may be construed as to in any way limit or affect the entitlement of any person to any benefit under that Act.
 
-1983 No 46 s 75
+1983 No 46 [s 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/46-civil-defence-act-1983.md)
 
 <details><summary>Amendment history</summary>
 
@@ -3058,7 +3058,7 @@ A person who commits an offence against this Act is liable on conviction,—
 
 (3) No person is exempted from liability under subsection (1) for any act or omission to act that constitutes bad faith or gross negligence on the part of that person.
 
-1983 No 46 s 66
+1983 No 46 [s 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/46-civil-defence-act-1983.md)
 
 <details><summary>Amendment history</summary>
 
@@ -3090,7 +3090,7 @@ If a state of emergency is declared, or notice of a transition period is given, 
 
 (3) Nothing in this section is to be construed as imposing on the employer of any person any obligation to pay to him or her any remuneration in respect of any period of absence from his or her employment on civil defence emergency management duties.
 
-1983 No 46 s 74
+1983 No 46 [s 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/46-civil-defence-act-1983.md)
 
 <a id="DLM151433"></a>
 
@@ -3098,7 +3098,7 @@ If a state of emergency is declared, or notice of a transition period is given, 
 
 Subject to any agreement entered into between them, if a Civil Defence Emergency Management Group agrees to undertake civil defence emergency management at the request of another Civil Defence Emergency Management Group under [section 17(1)(f)](#DLM150705), it may recover as a debt due to it from that other Group all actual and reasonable costs and expenses incurred for that civil defence emergency management.
 
-1983 No 46 s 76(5)
+1983 No 46 [s 76(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/46-civil-defence-act-1983.md)
 
 <a id="DLM151434"></a>
 
@@ -3138,7 +3138,7 @@ Subject to any agreement entered into between them, if a Civil Defence Emergency
 
 (2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
-1983 No 46 s 80
+1983 No 46 [s 80](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/46-civil-defence-act-1983.md)
 
 **Example**
 
@@ -3160,7 +3160,7 @@ Subject to any agreement entered into between them, if a Civil Defence Emergency
 
 #### 115A Permanent legislative authority for payment of certain expenses
 
-The Crown may, without further appropriation than this section, incur expenses to reimburse a local authority for, or to pay public money for the purpose of meeting, expenses incurred by a local authority in connection with an emergency if the expenses—
+The Crown may, without further appropriation than this section, incur expenses to reimburse a local authority or Watercare Services Limited for, or to pay public money for the purpose of meeting, expenses incurred by a local authority or Watercare Services Limited in connection with an emergency if the expenses—
 
 - (a) are incurred in respect of civil defence emergency management activities; and
 - (b) meet the criteria for being reimbursed or paid in a Government policy that was in force before the emergency occurred.
@@ -3168,6 +3168,7 @@ The Crown may, without further appropriation than this section, incur expenses t
 <details><summary>Amendment history</summary>
 
 - Section 115A: inserted, at 9.59 pm on 29 November 2016, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Section 115A: amended, on 1 July 2025, by [section 117](../2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS975443) of the Local Government (Water Services Preliminary Arrangements) Act 2024 (2024 No 31).
 
 </details>
 
@@ -3769,6 +3770,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Local Government (Water Services Preliminary Arrangements) Act 2024 (2024 No 31): [section 117](../2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS975443)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
