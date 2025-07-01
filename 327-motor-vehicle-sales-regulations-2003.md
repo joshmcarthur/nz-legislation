@@ -10,9 +10,9 @@ gazetted: "2003-11-20"
 
 # Motor Vehicle Sales Regulations 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/327-motor-vehicle-sales-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/327-motor-vehicle-sales-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/327-motor-vehicle-sales-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/327/en/2024-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/327-motor-vehicle-sales-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/327-motor-vehicle-sales-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/327-motor-vehicle-sales-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/327/en/2025-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2024
+**Version as at:** 1 July 2025
 
 Silvia Cartwright, Governor-General
 
@@ -219,14 +219,14 @@ Without limiting [section 73](../../../act/public/2003/12-motor-vehicle-sales-ac
 - (d) for a company applying for renewal of registration as a motor vehicle trader under [section 39](../../../act/public/2003/12-motor-vehicle-sales-act-2003.md#DLM188592) of the Act, $802:
 - (e) for a certified copy of information contained in the register, $22.22 per document:
 - (f) for a manual search of the register, $8.89:
-- (g) for applying to commence proceedings before a Motor Vehicle Disputes Tribunal under [clause 4](../../../act/public/2003/12-motor-vehicle-sales-act-2003.md#DLM188982) of Schedule 1 of the Act, $73.04.
+- (g) for applying to commence proceedings before a Motor Vehicle Disputes Tribunal under [clause 4](../../../act/public/2003/12-motor-vehicle-sales-act-2003.md#DLM188982) of Schedule 1 of the Act, $75.65.
 
 (2) The fees prescribed by subclause (1) are exclusive of goods and services tax.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 13: replaced, on 1 August 2022, by [regulation 5](../2022/189-motor-vehicle-sales-amendment-regulations-2022.md#LMS697045) of the Motor Vehicle Sales Amendment Regulations 2022 (SL 2022/189).
-- Regulation 13(1)(g): amended, on 1 July 2024, by [regulation 4](../2024/114-motor-vehicle-sales-amendment-regulations-2024.md#LMS961513) of the Motor Vehicle Sales Amendment Regulations 2024 (SL 2024/114).
+- Regulation 13(1)(g): amended, on 1 July 2025, by [regulation 4](../2025/106-motor-vehicle-sales-amendment-regulations-2025.md#LMS1437078) of the Motor Vehicle Sales Amendment Regulations 2025 (SL 2025/106).
 
 </details>
 
@@ -443,10 +443,10 @@ I, \[*full name and address of applicant*\], apply under [section 28](../../../a
 |  |  |  |
 | --- | --- | --- |
 | **Section** | **Description of offence** | **Infringement fee payable** |
-| [102](../../../act/public/2003/12-motor-vehicle-sales-act-2003.md#DLM188886) | Failing to take reasonable steps to ensure that a consumer complies with section 14(2) | $ |
+| [102](../../../act/public/2003/12-motor-vehicle-sales-act-2003.md#DLM188886) | Failing to take reasonable steps to ensure that a consumer complies with [section 14(2)](../../../act/public/2003/12-motor-vehicle-sales-act-2003.md#DLM188554) | $ |
 | [105(1)(a)](../../../act/public/2003/12-motor-vehicle-sales-act-2003.md#DLM188890) | Entering any false information into a record of contracts for sale | $ |
 | [105(1)(b)](../../../act/public/2003/12-motor-vehicle-sales-act-2003.md#DLM188890) | Falsifying any matter recorded in a record of contracts for sale | $ |
-| [105(1)(c)](../../../act/public/2003/12-motor-vehicle-sales-act-2003.md#DLM188890) | Failing to comply with the requirements of section 21 (motor vehicle trader must keep record of contracts for sale) | $ |
+| [105(1)(c)](../../../act/public/2003/12-motor-vehicle-sales-act-2003.md#DLM188890) | Failing to comply with the requirements of [section 21](../../../act/public/2003/12-motor-vehicle-sales-act-2003.md#DLM188564) (motor vehicle trader must keep record of contracts for sale) | $ |
 | [106](../../../act/public/2003/12-motor-vehicle-sales-act-2003.md#DLM188891) | Failing to produce a certificate of registration, or a copy of the certificate, when requested to do so | $ |
 | [108](../../../act/public/2003/12-motor-vehicle-sales-act-2003.md#DLM188894) | Failing to notify the Registrar of any change in circumstances in accordance with section 40 | $ |
 | [109(1)(a)](../../../act/public/2003/12-motor-vehicle-sales-act-2003.md#DLM188896) | Resisting or obstructing an inspection by the Registrar, or any person authorised by the Registrar, or deceiving or attempting to deceive that person | $ |
@@ -537,7 +537,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-[Motor Vehicle Sales Amendment Regulations 2024](../2024/114-motor-vehicle-sales-amendment-regulations-2024.md#LMS961507) (SL 2024/114)
+[Motor Vehicle Sales Amendment Regulations 2025](../2025/106-motor-vehicle-sales-amendment-regulations-2025.md#LMS1437072) (SL 2025/106)
 
 [Motor Vehicle Sales Amendment Regulations 2022](../2022/189-motor-vehicle-sales-amendment-regulations-2022.md#LMS697037) (SL 2022/189)
 
