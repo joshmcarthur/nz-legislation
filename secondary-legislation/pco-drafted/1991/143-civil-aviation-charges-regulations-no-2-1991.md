@@ -10,9 +10,9 @@ gazetted: "1991-08-01"
 
 # Civil Aviation Charges Regulations (No 2) 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/143-civil-aviation-charges-regulations-no-2-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1991/143-civil-aviation-charges-regulations-no-2-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1991/143-civil-aviation-charges-regulations-no-2-1991.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1991/143/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/143-civil-aviation-charges-regulations-no-2-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1991/143-civil-aviation-charges-regulations-no-2-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1991/143-civil-aviation-charges-regulations-no-2-1991.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1991/143/en/2025-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 April 2025
+**Version as at:** 1 July 2025
 
 Catherine A Tizard, Governor-General
 
@@ -260,13 +260,15 @@ Where a candidate applies to sit or undergo a practical test or flight test and 
 
 #### 10A Airport identity card
 
-(1) The fee for an application to the Director for the issue or approval of an airport identity card under rule 19.357(a), Part 19 of the Civil Aviation Rules is $62.45.
+(1) The fee for an application to the Director for the issue or approval of an airport identity card under rule 139.209(a), Part 139 of the Civil Aviation Rules is $62.45.
 
-(2) The fee for an application to the Director for the issue of a temporary airport identity card referred to in rule 19.357(h), Part 19 of the Civil Aviation Rules is $7.95.
+(2) The fee for an application to the Director for the issue of a temporary airport identity card referred to in rule 139.209(h), Part 139 of the Civil Aviation Rules is $7.95.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 10A: inserted, on 1 April 2014, by [regulation 4](../2014/25-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2014.md#DLM5935808) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2014 (LI 2014/25).
+- Regulation 10A(1): amended, on 1 July 2025, by [regulation 4(1)](../2025/91-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2025.md#LMS1437399) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2025 (SL 2025/91).
+- Regulation 10A(2): amended, on 1 July 2025, by [regulation 4(2)](../2025/91-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2025.md#LMS1437399) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2025 (SL 2025/91).
 
 </details>
 
@@ -451,14 +453,13 @@ Where, in relation to any matter for which a fee or charge is payable under thes
 - (b) a charge in respect of the travelling time of that employee or person, being an amount calculated—
   - (i) at the per person hour rate (if any) applicable under these regulations to the work in respect of which the travel is undertaken; or
   - (ii) in any other case,—
-    - (A) for the period from 1 November 2012 to 30 June 2013, at the rate of $208 per person hour:
-    - (B) for the period from 1 July 2013 to 30 June 2014, at the rate of $244 per person hour:
-    - (C) from 1 July 2014, at the rate of $284 per person hour.
+    - (A) for the period from 1 July 2014 to 30 June 2025, at the rate of $284 per person hour:
+    - (B) from 1 July 2025, at the rate of $312.40 per person hour.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 21: amended, on 12 August 1992, by regulation 5 of the Civil Aviation Charges Regulations (No 2) 1991, Amendment No 1 (SR 1992/221).
-- Regulation 21(b)(ii): replaced, on 1 November 2012, by [regulation 15](../2012/305-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2012.md#DLM4771251) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2012 (SR 2012/305).
+- Regulation 21(b)(ii): replaced, on 1 July 2025, by[regulation 5](../2025/91-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2025.md#LMS1437400) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2025 (SL 2025/91).
 
 </details>
 
@@ -482,9 +483,8 @@ Where, in relation to any matter for which a fee or charge is payable under thes
 
 - (a) a charge calculated at the per person hour rate (if any) applicable to the grant of that document or approval, or to the carrying out of that monitoring; or
 - (b) in any other case,—
-  - (i) for the period from 1 November 2012 to 30 June 2013, a charge calculated at the rate of $208 per person hour:
-  - (ii) for the period from 1 July 2013 to 30 June 2014, a charge calculated at the rate of $244 per person hour:
-  - (iii) from 1 July 2014, a charge calculated at the rate of $284 per person hour.
+  - (i) for the period from 1 July 2014 to 30 June 2025, a charge calculated at the rate of $284 per person hour:
+  - (ii) from 1 July 2025, a charge calculated at the rate of $312.40 per person hour.
 
 (1A) A charge payable under subclause (1) for advice or consultation in relation to a document, an approval, or monitoring is payable irrespective of whether the document or approval is granted or the monitoring is carried out.
 
@@ -494,7 +494,7 @@ Where, in relation to any matter for which a fee or charge is payable under thes
 
 - Regulation 23(1): amended, on 12 August 1992, by regulation 11(1) of the Civil Aviation Charges Regulations (No 2) 1991, Amendment No 1 (SR 1992/221).
 - Regulation 23(1): amended, on 12 August 1992, by regulation 11(2) of the Civil Aviation Charges Regulations (No 2) 1991, Amendment No 1 (SR 1992/221).
-- Regulation 23(1)(b): replaced, on 1 November 2012, by [regulation 17(1)](../2012/305-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2012.md#DLM4771253) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2012 (SR 2012/305).
+- Regulation 23(1)(b): replaced, on 1 July 2025, by [regulation 6](../2025/91-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2025.md#LMS1437401) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2025 (SL 2025/91).
 - Regulation 23(1A): inserted, on 1 November 2012, by [regulation 17(2)](../2012/305-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2012.md#DLM4771253) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2012 (SR 2012/305).
 - Regulation 23(2): revoked, on 1 November 2012, by [regulation 17(3)](../2012/305-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2012.md#DLM4771253) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2012 (SR 2012/305).
 
@@ -683,12 +683,13 @@ Any monitoring activity that was subject to be charged for under these regulatio
 
   **non-routine monitoring** means any inspections or monitoring that ensues from the identification, as a result of general inspections or monitoring carried out under the Act, of a civil aviation safety or security issue relating to an aviation participant
 
-  **standard rate** means $284 per person hour.
+  **standard rate** means $312.40 per person hour.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 1: replaced, on 1 July 2017, by [regulation 5(1)](../2017/107-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2017.md#DLM7265110) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2017 (LI 2017/107).
 - Schedule 1 clause 1 **non-routine monitoring**: replaced, on 5 April 2025, by [regulation 486](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
+- Schedule 1 clause 1 **standard rate**: amended, on 1 July 2025, by [regulation 7(1)](../2025/91-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2025.md#LMS1437404) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2025 (SL 2025/91).
 
 </details>
 
@@ -696,63 +697,65 @@ Any monitoring activity that was subject to be charged for under these regulatio
 
 ### Part 1 Fees for personnel licensing
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1: replaced, on 1 July 2025, by [regulation 7(2)](../2025/91-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2025.md#LMS1437404) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2025 (SL 2025/91).
+
+</details>
+
 - (2) The following fees are payable in respect of personnel licensing:
 
   |  | **($)** |
   | --- | --- |
   | *Training, examining, flight testing, and conducting organisation* |  |
-  | Issue of certificate of approval | Standard rate |
-  | A minimum fee equal to 1 hour at the standard rate is payable on application for issue of certificate of approval |  |
+  | Issue of certificate of approval (a minimum fee of $133 is payable on application) | Standard rate |
   | Renewal of, or amendment to, certificate of approval | Standard rate |
   | Monitoring of, or carrying out checks in relation to, certificate of approval holder | Standard rate |
-  | *Air traffic service personnel licences and ratings (Part 65 of Civil Aviation Rules)* |  |
-  | Air traffic trainee licence | 197 |
-  | Air traffic controller licence | 197 |
-  | Flight service trainee licence | 197 |
-  | Flight service operator licence | 197 |
-  | Air traffic service instructor rating | 131 |
-  | Air traffic service examiner rating | 131 |
-  | *Aircraft maintenance personnel licences and ratings (Part 66 of Civil Aviation Rules)* |  |
-  | Aircraft maintenance engineer licence (includes issue plus 1 category) | 299 |
-  | Aircraft maintenance engineer licence—additional category | 200 |
-  | Aircraft maintenance engineer licence—rating | 200 |
-  | Aircraft maintenance engineer licence—maintenance approval | 266 |
-  | Aircraft maintenance engineer licence—certificate of inspection authorisation | 266 |
-  | Exchange aircraft maintenance engineer licence (old type to lifetime equivalent) | 197 |
-  | *Flight crew licensing (Part 61 of Civil Aviation Rules)* |  |
-  | Recreational pilot licence | 230 |
-  | Private pilot licence | 230 |
-  | Commercial pilot licence | 230 |
-  | Airline transport pilot licence | 230 |
-  | Instrument rating | 131 |
-  | Flight instructor rating—A category | 131 |
-  | Flight instructor rating—B category | 131 |
-  | Flight instructor rating—C category | 131 |
-  | Flight instructor rating—D category | 131 |
-  | Flight instructor rating—E category | 131 |
-  | Flight examiner rating | 197 |
-  | Validation of foreign pilot licence | 197 |
-  | Replacement of licence, certificate, or rating | 99 |
-  | Amendment to face of document | 131 |
+  | *Air traffic service personnel licences and ratings* |  |
+  | Air traffic trainee licence | 216.69 |
+  | Flight service trainee licence | 216.69 |
+  | Air traffic controller licence | 216.69 |
+  | Flight service operator licence | 216.69 |
+  | Air traffic service instructor rating | 144.10 |
+  | Air traffic service examiner rating | 144.10 |
+  | *Aircraft maintenance personnel licences and ratings* |  |
+  | Aircraft maintenance engineer licence (includes issue plus 1 category) | 328.90 |
+  | Aircraft maintenance engineer licence—additional category | 220.00 |
+  | Aircraft maintenance engineer licence—rating | 220.00 |
+  | Aircraft maintenance engineer licence—maintenance approval | 292.59 |
+  | Aircraft maintenance engineer licence—certificate of inspection authorisation | 292.59 |
+  | Exchange aircraft maintenance engineer licence (old type to lifetime equivalent) | 216.69 |
+  | *Flight crew licensing* |  |
+  | Private pilot licence | 253.00 |
+  | Commercial pilot licence | 253.00 |
+  | Airline transport pilot licence | 253.00 |
+  | Instrument rating | 144.10 |
+  | Flight instructor rating—A category | 144.10 |
+  | Flight instructor rating—B category | 144.10 |
+  | Flight instructor rating—C category | 144.10 |
+  | Flight instructor rating—D category | 144.10 |
+  | Flight instructor rating—E category | 144.10 |
+  | Flight examiner rating | 216.69 |
+  | Validation of foreign pilot licence | 216.69 |
+  | Replacement of licence, certificate, or rating | 108.90 |
+  | Amendment to face of document (all personnel licences) | 144.10 |
   | *Flight testing* |  |
-  | Airline transport pilot licence (aeroplane)—issue flight test | 2,759 |
-  | Airline transport pilot licence (helicopter)—issue flight test | 2,759 |
+  | Airline transport pilot licence (aeroplane)—issue flight test | 3,034.90 |
+  | Airline transport pilot licence (helicopter)—issue flight test | 3,034.90 |
+  | *Airline flight examiner rating* |  |
   | Airline flight examiner rating—issue and renewal test | Standard rate |
-  | General aviation flight examiner rating |  |
-  | – issue | Standard rate |
-  | – renewal | 1,379 |
-  | Flight tests for which a fee is not otherwise prescribed | Standard rate |
+  | *General aviation flight examiner rating* |  |
+  | General aviation flight examiner rating—issue | Standard rate |
+  | General aviation flight examiner rating—renewal | 1,516.90 |
   | *Medical* |  |
-  | Medical certificate application | 120.75 |
-  | For any time over 2 person hours required to reach an accredited medical conclusion, within the meaning of [clause 1(1)](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS143428) of Schedule 2 of the Act, as it relates to a medical certificate application (in addition to the fee for a medical certificate application) | Standard rate |
+  | Accredited medical conclusions (more than 2 hours) | Standard rate |
+  | Medical certificate application | 132.83 |
   | *Trans-Tasman Mutual Recognition Agreement* |  |
-  | Registration of licensees recognised under the Trans-Tasman Mutual Recognition Agreement | 197 |
+  | Registration of licensees recognised under the Trans-Tasman Mutual Recognition Agreement | 216.69 |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 2: amended, on 5 April 2025, by [regulation 486](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
-- Schedule 1 clause 2: amended, on 1 July 2017, by [regulation 5(2)](../2017/107-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2017.md#DLM7265110) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2017 (LI 2017/107).
-- Schedule 1 clause 2: amended, on 1 July 2017, by [regulation 5(3)](../2017/107-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2017.md#DLM7265110) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2017 (LI 2017/107).
+- Schedule 1 clause 2: replaced, on 1 July 2025, by [regulation 7(2)](../2025/91-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2025.md#LMS1437404) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2025 (SL 2025/91).
 
 </details>
 
@@ -764,17 +767,16 @@ Any monitoring activity that was subject to be charged for under these regulatio
 
   |  | **($)** |
   | --- | --- |
-  | Initial registration | 296 |
-  | Annual fee for maintenance of the Register | 99 |
-  | Change of registration | 394 |
-  | Change of ownership | 263 |
-  | Allocation of a particular registration mark | 197 |
-  | Reservation of a particular registration mark | 197 |
-  | Registration of irrevocable deregistration and export request authorisation (“Cape Town registration”) | 279 |
+  | Initial registration | 325.60 |
+  | Annual fee for maintenance of the Register | 108.90 |
+  | Change of registration | 433.40 |
+  | Change of ownership | 289.31 |
+  | Reservation or allocation of a particular registration mark | 216.69 |
+  | Cape Town Convention: deregistration request and removal request | 306.90 |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 3: amended, on 1 July 2017, by [regulation 5(4)](../2017/107-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2017.md#DLM7265110) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2017 (LI 2017/107).
+- Schedule 1 clause 3: replaced, on 1 July 2025, by [regulation 7(3)](../2025/91-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2025.md#LMS1437404) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2025 (SL 2025/91).
 
 </details>
 
@@ -1002,6 +1004,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2025](../2025/91-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2025.md#LMS1437393) (SL 2025/91)
 
 Civil Aviation Act 2023 (2023 No 10): [section 486](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS50163)
 
