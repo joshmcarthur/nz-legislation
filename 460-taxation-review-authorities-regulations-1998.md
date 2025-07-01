@@ -10,9 +10,9 @@ gazetted: "1998-12-22"
 
 # Taxation Review Authorities Regulations 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/460-taxation-review-authorities-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/460-taxation-review-authorities-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/460-taxation-review-authorities-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/460/en/2024-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/460-taxation-review-authorities-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/460-taxation-review-authorities-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/460-taxation-review-authorities-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/460/en/2025-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2024
+**Version as at:** 1 July 2025
 
 Michael Hardie Boys, Governor-General
 
@@ -206,14 +206,14 @@ A disputant must file 3 copies of a notice of claim with the Registrar of the Au
 
 #### 10 Filing fee
 
-(1) The disputant must pay a filing fee of $533 to the Registrar at the time of filing a notice of claim.
+(1) The disputant must pay a filing fee of $552 to the Registrar at the time of filing a notice of claim.
 
 (2) The fee prescribed in subclause (1) includes goods and services tax; however, for a supply that is zero-rated under the [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md#DLM81034), the amount of the prescribed fee is reduced by an amount equal to the tax fraction of the fee under that Act.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 10: replaced, on 1 July 2013, by [regulation 4](../2013/224-taxation-review-authorities-fee-amendment-regulations-2013.md#DLM5186815) of the Taxation Review Authorities (Fee) Amendment Regulations 2013 (SR 2013/224).
-- Regulation 10(1): amended, on 1 July 2024, by [regulation 4](../2024/111-taxation-review-authorities-amendment-regulations-2024.md#LMS961531) of the Taxation Review Authorities Amendment Regulations 2024 (SL 2024/111).
+- Regulation 10(1): amended, on 1 July 2025, by [regulation 4](../2025/114-taxation-review-authorities-amendment-regulations-2025.md#LMS1436906) of the Taxation Review Authorities Amendment Regulations 2025 (SL 2025/114).
 
 </details>
 
@@ -818,7 +818,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-[Taxation Review Authorities Amendment Regulations 2024](../2024/111-taxation-review-authorities-amendment-regulations-2024.md#LMS961525) (SL 2024/111)
+[Taxation Review Authorities Amendment Regulations 2025](../2025/114-taxation-review-authorities-amendment-regulations-2025.md#LMS1436900) (SL 2025/114)
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../../../act/public/2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../../../act/public/2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
