@@ -10,9 +10,9 @@ gazetted: "2011-07-21"
 
 # Copyright (Infringing File Sharing) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/252-copyright-infringing-file-sharing-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/252-copyright-infringing-file-sharing-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/252-copyright-infringing-file-sharing-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/252/en/2024-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/252-copyright-infringing-file-sharing-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/252-copyright-infringing-file-sharing-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/252-copyright-infringing-file-sharing-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/252/en/2025-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2024
+**Version as at:** 1 July 2025
 
 Anand Satyanand, Governor-General
 
@@ -143,11 +143,11 @@ The maximum amount that an IPAP may charge a rights owner for performing the fun
 
 #### 8 Application fees
 
-The fee payable in respect of an application for an order under [section 122O](../../../act/public/1994/143-copyright-act-1994.md#DLM3976096) of the Act is $231.30.
+The fee payable in respect of an application for an order under [section 122O](../../../act/public/1994/143-copyright-act-1994.md#DLM3976096) of the Act is $240.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 8: amended, on 1 July 2024, by [regulation 4](../2024/113-copyright-infringing-file-sharing-amendment-regulations-2024.md#LMS961592) of the Copyright (Infringing File Sharing) Amendment Regulations 2024 (SL 2024/113).
+- Regulation 8: amended, on 1 July 2025, by [regulation 4](../2025/98-copyright-infringing-file-sharing-amendment-regulations-2025.md#LMS1437248) of the Copyright (Infringing File Sharing) Amendment Regulations 2025 (SL 2025/98).
 
 </details>
 
@@ -283,6 +283,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Copyright (Infringing File Sharing) Amendment Regulations 2025](../2025/98-copyright-infringing-file-sharing-amendment-regulations-2025.md#LMS1437242) (SL 2025/98)
 
 [Copyright (Infringing File Sharing) Amendment Regulations 2024](../2024/113-copyright-infringing-file-sharing-amendment-regulations-2024.md#LMS961586) (SL 2024/113)
 
