@@ -10,9 +10,9 @@ gazetted: "2010-10-07"
 
 # Immigration and Protection Tribunal Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/355-immigration-and-protection-tribunal-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/355-immigration-and-protection-tribunal-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/355-immigration-and-protection-tribunal-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/355/en/2024-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/355-immigration-and-protection-tribunal-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/355-immigration-and-protection-tribunal-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/355-immigration-and-protection-tribunal-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/355/en/2025-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2024
+**Version as at:** 1 July 2025
 
 Rt Hon Sir Peter Blanchard, Administrator of the Government
 
@@ -263,7 +263,7 @@ An appellant or applicant may, at any time, withdraw any appeal or matter lodged
 
 #### 15 Fees
 
-(1) A fee of $910 is payable to the Tribunal for—
+(1) A fee of $943 is payable to the Tribunal for—
 
 - (a) an appeal under [section 187](../../../act/public/2009/51-immigration-act-2009.md#DLM1440895) of the Act against a decision concerning a residence class visa:
 - (b) an appeal under [section 201](../../../act/public/2009/51-immigration-act-2009.md#DLM1440914) or [206](../../../act/public/2009/51-immigration-act-2009.md#DLM1440920) of the Act against liability for deportation.
@@ -281,7 +281,7 @@ An appellant or applicant may, at any time, withdraw any appeal or matter lodged
 
 <details><summary>Amendment history</summary>
 
-- Regulation 15(1): amended, on 1 July 2024, by [regulation 4](../2024/109-immigration-and-protection-tribunal-amendment-regulations-2024.md#LMS961874) of the Immigration and Protection Tribunal Amendment Regulations 2024 (SL 2024/109).
+- Regulation 15(1): amended, on 1 July 2025, by [regulation 4](../2025/117-immigration-and-protection-tribunal-amendment-regulations-2025.md#LMS1437096) of the Immigration and Protection Tribunal Amendment Regulations 2025 (SL 2025/117).
 
 </details>
 
@@ -405,7 +405,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-[Immigration and Protection Tribunal Amendment Regulations 2024](../2024/109-immigration-and-protection-tribunal-amendment-regulations-2024.md#LMS961868) (SL 2024/109)
+[Immigration and Protection Tribunal Amendment Regulations 2025](../2025/117-immigration-and-protection-tribunal-amendment-regulations-2025.md#LMS1437090) (SL 2025/117)
 
 [Immigration and Protection Tribunal Amendment Regulations 2019](../2019/228-immigration-and-protection-tribunal-amendment-regulations-2019.md#LMS256007) (LI 2019/228)
 
