@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Companies Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2025-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 April 2025
+**Version as at:** 1 July 2025
 
 **Assent:** 28 September 1993
 
@@ -11652,7 +11652,8 @@ is entitled to rely on having so acted as a defence to a claim in relation to an
 - (f) if the liquidator is a qualified statutory accountant (within the meaning of [section 5(1)](../2013/101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013), a member of the governing body of the association of accountants of which the qualified statutory accountant is a member:
 - (g) if the liquidator is a barrister and solicitor or a solicitor, the President of the New Zealand Law Society:
 - (h) an Official Assignee:
-- (i) the Registrar.
+- (i) the Registrar:
+- (j) the Reserve Bank of New Zealand if the failure to comply concerns [section 257](../2023/35-deposit-takers-act-2023.md#LMS704386) of the Deposit Takers Act 2023.
 
 (2) No application may be made to a court by a person other than a liquidator in relation to a failure to comply unless notice of the failure to comply has been served on the liquidator not less than 5 working days before the date of the application and, as at the date of the application, there is a continuing failure to comply.
 
@@ -11700,6 +11701,7 @@ is, in the absence of special reasons to the contrary, evidence of persistent fa
 
 - Section 286(1)(f): replaced, on 1 July 2015, by [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335) of the Financial Reporting Amendment Act 2014 (2014 No 64).
 - Section 286(1)(i): inserted, on 1 September 2020, by [section 52(1)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM2921219) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 286(1)(j): inserted, on 1 July 2025, by [section 495(1)](../2023/35-deposit-takers-act-2023.md#LMS469483) of the Deposit Takers Act 2023 (2023 No 35).
 - Section 286(3): replaced, on 1 September 2020, by [section 52(2)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM2921219) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
 - Section 286(4): replaced, on 1 September 2020, by [section 52(2)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM2921219) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
 - Section 286(5): replaced, on 1 September 2020, by [section 52(2)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM2921219) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
@@ -19000,6 +19002,8 @@ Companies (Maximum Priority Amount) Order 2024 (SL 2024/176): [clause 3](../../.
 [Companies (Directors’ Duties) Amendment Act 2023](../2023/43-companies-directors-duties-amendment-act-2023.md#LMS554174) (2023 No 43)
 
 Worker Protection (Migrant and Other Employees) Act 2023 (2023 No 36): [section 24](../2023/36-worker-protection-migrant-and-other-employees-act-2023.md#LMS761203)
+
+Deposit Takers Act 2023 (2023 No 35): [section 495(1)](../2023/35-deposit-takers-act-2023.md#LMS469483)
 
 Civil Aviation Act 2023 (2023 No 10): [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163)
 
