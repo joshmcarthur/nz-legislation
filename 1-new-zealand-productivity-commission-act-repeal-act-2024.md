@@ -9,11 +9,25 @@ assent: "2024-02-05"
 
 # New Zealand Productivity Commission Act Repeal Act 2024
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/1-new-zealand-productivity-commission-act-repeal-act-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2024/1-new-zealand-productivity-commission-act-repeal-act-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2024/1-new-zealand-productivity-commission-act-repeal-act-2024.md) · [Official version](https://www.legislation.govt.nz/act/public/2024/1/en/2024-02-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/1-new-zealand-productivity-commission-act-repeal-act-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2024/1-new-zealand-productivity-commission-act-repeal-act-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2024/1-new-zealand-productivity-commission-act-repeal-act-2024.md) · [Official version](https://www.legislation.govt.nz/act/public/2024/1/en/2025-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2025
 
 **Assent:** 5 February 2024
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Treasury.
+
+<details><summary>Amendment history</summary>
+
+- New Zealand Productivity Commission Act Repeal Act 2024: repealed, on the close of 30 June 2025, by [section 7](#LMS935941).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -206,16 +220,22 @@ In Schedule 1, [Part 3](../2004/115-crown-entities-act-2004.md#DLM331121), repea
 
 In Schedule 1, [Part 2](../1975/9-ombudsmen-act-1975.md#DLM431296), repeal the item relating to the New Zealand Productivity Commission.
 
-**Legislative history**
+**Notes**
 
-2024-01-25 Introduction (Bill 9–1)
+### 1 General
 
-2024-01-30 First reading, second reading
+This is a consolidation of the New Zealand Productivity Commission Act Repeal Act 2024 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2024-01-31 Committee of the whole House
+### 2 Legal status
 
-2024-02-01 Third reading
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-2024-02-05 Royal assent
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-This Act is administered by the Treasury.
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+New Zealand Productivity Commission Act Repeal Act 2024 (2024 No 1): [section 7](#LMS935941)
