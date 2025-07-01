@@ -10,9 +10,9 @@ gazetted: "2013-11-21"
 
 # Sale and Supply of Alcohol (Fees) Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/452-sale-and-supply-of-alcohol-fees-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/452-sale-and-supply-of-alcohol-fees-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/452-sale-and-supply-of-alcohol-fees-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/452/en/2024-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/452-sale-and-supply-of-alcohol-fees-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/452-sale-and-supply-of-alcohol-fees-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/452-sale-and-supply-of-alcohol-fees-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/452/en/2025-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2024
+**Version as at:** 1 July 2025
 
 Jerry Mateparae, Governor-General
 
@@ -289,19 +289,19 @@ The following amounts, taken from each application fee and each annual fee payab
 
 **Appeals**
 
-(1) The fee for an appeal to ARLA under [section 154](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339636) of the Act (against a decision of a licensing committee) is $584.35.
+(1) The fee for an appeal to ARLA under [section 154](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339636) of the Act (against a decision of a licensing committee) is $606.09.
 
 (2) *\[Revoked\]*
 
 **Extract from register**
 
-(3) The fee payable under [section 65(2)](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339547) of the Act for an extract from a register is $65.11.
+(3) The fee payable under [section 65(2)](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339547) of the Act for an extract from a register is $67.83.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 13(1): amended, on 1 July 2024, by [regulation 4(1)](../2024/105-sale-and-supply-of-alcohol-fees-amendment-regulations-2024.md#LMS961961) of the Sale and Supply of Alcohol (Fees) Amendment Regulations 2024 (SL 2024/105).
+- Regulation 13(1): amended, on 1 July 2025, by [regulation 4(1)](../2025/111-sale-and-supply-of-alcohol-fees-amendment-regulations-2025.md#LMS1437209) of the Sale and Supply of Alcohol (Fees) Amendment Regulations 2025 (SL 2025/111).
 - Regulation 13(2): revoked, on 1 July 2024, by [regulation 4(2)](../2024/105-sale-and-supply-of-alcohol-fees-amendment-regulations-2024.md#LMS961961) of the Sale and Supply of Alcohol (Fees) Amendment Regulations 2024 (SL 2024/105).
-- Regulation 13(3): amended, on 1 July 2024, by [regulation 4(3)](../2024/105-sale-and-supply-of-alcohol-fees-amendment-regulations-2024.md#LMS961961) of the Sale and Supply of Alcohol (Fees) Amendment Regulations 2024 (SL 2024/105).
+- Regulation 13(3): amended, on 1 July 2025, by [regulation 4(2)](../2025/111-sale-and-supply-of-alcohol-fees-amendment-regulations-2025.md#LMS1437209) of the Sale and Supply of Alcohol (Fees) Amendment Regulations 2025 (SL 2025/111).
 
 </details>
 
@@ -394,5 +394,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Sale and Supply of Alcohol (Fees) Amendment Regulations 2025](../2025/111-sale-and-supply-of-alcohol-fees-amendment-regulations-2025.md#LMS1437203) (SL 2025/111)
 
 [Sale and Supply of Alcohol (Fees) Amendment Regulations 2024](../2024/105-sale-and-supply-of-alcohol-fees-amendment-regulations-2024.md#LMS961955) (SL 2024/105)
