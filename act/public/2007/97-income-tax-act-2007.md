@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2025-05-29B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2025-07-01B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 May 2025
+**Version as at:** 1 July 2025
 
 **Assent:** 1 November 2007
 
@@ -91416,7 +91416,7 @@ abatement amount, amount, FamilyBoost tax credit, tax credit income, tax credit 
 
 **Tax credits for members paid to fund providers**
 
-(1) A fund provider of a person's KiwiSaver scheme or a complying superannuation fund has a tax credit equal to an amount calculated under [section MK 4](#DLM1518607) for a member credit contribution to the scheme or fund. [Section MK 2](#DLM1518602) imposes some eligibility requirements for the year described in subsection (3) in relation to the person.
+(1) A fund provider of a person's KiwiSaver scheme or a complying superannuation fund has a tax credit for a tax credit year equal to an amount calculated under [section MK 4](#DLM1518607) for a member credit contribution to the scheme or fund. [Section MK 2](#DLM1518602) imposes some eligibility requirements for the tax credit year in relation to the person.
 
 **Tax credits for employers**
 
@@ -91424,24 +91424,41 @@ abatement amount, amount, FamilyBoost tax credit, tax credit income, tax credit 
 
 **Calculations: fund providers**
 
-(3) A tax credit referred to in subsection (1) is calculated for a year that begins on 1 July and ends on 30 June.
+(3) *\[Repealed\]*
 
 **Calculations: employers**
 
 (4) *\[Repealed\]*
 
-amount, complying superannuation fund, employee, employer, employer contribution, fund provider, KiwiSaver scheme, member credit contribution, pay, tax credit, tax year
+**Meaning of tax credit year**
+
+(5) In this subpart, **tax credit year** is a year that begins on 1 July and ends on 30 June for which a tax credit referred to in subsection (1) is calculated.
+
+amount, complying superannuation fund, fund provider, KiwiSaver scheme, member credit contribution, tax credit, tax credit year, year
 
 2004 No 35 ss [KJ 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [KJ 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) “member credit year”
 
 <details><summary>Amendment history</summary>
 
 - Section MK 1: substituted, on 1 April 2008, by [section 125](110-taxation-kiwisaver-act-2007.md#DLM1107392) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section MK 1(1): amended, on 1 July 2025, by [section 9(1)(a)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441511) (and see [section 9(5)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441511) for application) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
+- Section MK 1(1): amended, on 1 July 2025, by [section 9(1)(b)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441511) (and see [section 9(5)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441511) for application) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
 - Section MK 1(1): amended (with effect on 1 April 2008), on 6 October 2009, by [section 366](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400905) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section MK 1(2) heading: repealed, on 1 April 2009, pursuant to [section 53](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1765006) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section MK 1(2): repealed, on 1 April 2009, by [section 53](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1765006) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section MK 1(3) heading: repealed, on 1 July 2025, pursuant to [section 9(2)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441511) (and see [section 9(5)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441511) for application) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
+- Section MK 1(3): repealed, on 1 July 2025, by [section 9(2)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441511) (and see [section 9(5)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441511) for application) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
 - Section MK 1(4) heading: repealed, on 1 April 2009, pursuant to [section 53](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1765006) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section MK 1(4): repealed, on 1 April 2009, by [section 53](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1765006) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section MK 1(5) heading: inserted, on 1 July 2025, by [section 9(3)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441511) (and see [section 9(5)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441511) for application) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
+- Section MK 1(5): inserted, on 1 July 2025, by [section 9(3)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441511) (and see [section 9(5)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441511) for application) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
+- Section MK 1 list of defined terms **employee**: repealed, on 1 July 2025, by [section 9(4)(a)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441511) (and see [section 9(5)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441511) for application) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
+- Section MK 1 list of defined terms **employer**: repealed, on 1 July 2025, by [section 9(4)(a)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441511) (and see [section 9(5)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441511) for application) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
+- Section MK 1 list of defined terms **employer contribution**: repealed, on 1 July 2025, by [section 9(4)(a)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441511) (and see [section 9(5)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441511) for application) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
+- Section MK 1 list of defined terms **pay**: repealed, on 1 July 2025, by [section 9(4)(a)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441511) (and see [section 9(5)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441511) for application) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
+- Section MK 1 list of defined terms **tax credit year**: inserted, on 1 July 2025, by [section 9(4)(b)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441511) (and see [section 9(5)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441511) for application) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
+- Section MK 1 list of defined terms **tax year**: repealed, on 1 July 2025, by [section 9(4)(c)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441511) (and see [section 9(5)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441511) for application) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
+- Section MK 1 list of defined terms **year**: inserted, on 1 July 2025, by [section 9(4)(c)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441511) (and see [section 9(5)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441511) for application) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
 
 </details>
 
@@ -91459,12 +91476,13 @@ amount, complying superannuation fund, employee, employer, employer contribution
 
 **Requirements for person**
 
-(1) For the purposes of [section MK 1(1)](#DLM1518600), the requirements for the person for the year described in section MK 1(3) are the following:
+(1) For the purposes of [section MK 1(1)](#DLM1518600), the requirements for the person for the tax credit year are the following:
 
-- (a) they must be 18 years or older; and
+- (a) they must be 16 years or older; and
 - (b) they must have a creditable membership of a complying superannuation fund or a KiwiSaver scheme; and
 - (c) they must not be entitled under schedule 1, [clause 4](../2006/40-kiwisaver-act-2006.md#DLM379491) of the KiwiSaver Act 2006 or an equivalent provision to withdraw an amount from the scheme or fund; and
 - (cb) they must not have made a withdrawal under [clause 12B](../2006/40-kiwisaver-act-2006.md#LMS333528) of the KiwiSaver scheme rules (which relates to life-shortening congenital condition withdrawals); and
+- (cc) their taxable income, as determined under [section MK 2B](#LMS1454133), must be $180,000 or less; and
 - (d) they must reside mainly in New Zealand, or otherwise they must—
   - (i) be an employee of the State services under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) serving outside New Zealand; or
   - (ii) work overseas as a volunteer or for token payment for a charity (within the meaning of [section 4(1)](../2011/62-student-loan-scheme-act-2011.md#DLM3179936) of the Student Loan Scheme Act 2011) and the work meets 1 or more of the requirements in schedule 1, [clause 2(1)](../2011/62-student-loan-scheme-act-2011.md#DLM3180453) of that Act.
@@ -91473,22 +91491,52 @@ amount, complying superannuation fund, employee, employer, employer contribution
 
 (2) For the purposes of subsection (1)(d)(i) and (ii), the person must give the fund provider written evidence that they meet the requirements, and of the period in which they meet the requirements.
 
-amount, complying superannuation fund, creditable membership, employee, KiwiSaver scheme, New Zealand, tax credit
+amount, complying superannuation fund, creditable membership, employee, fund provider, KiwiSaver scheme, New Zealand, tax credit, tax credit year
 
 2004 No 35 s [KJ 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
 - Section MK 2(1) heading: substituted, on 1 April 2008, by [section 127(1)](110-taxation-kiwisaver-act-2007.md#DLM1107396) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section MK 2(1): amended, on 1 July 2025, by [section 10(1)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441512) (and see [section 10(5)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441512) for application) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
 - Section MK 2(1): amended (with effect on 1 April 2008), on 6 October 2009, by [section 367](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400906) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section MK 2(1): amended, on 1 April 2008, by [section 127(1)](110-taxation-kiwisaver-act-2007.md#DLM1107396) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section MK 2(1)(a): amended, on 1 July 2025, by [section 10(2)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441512) (and see [section 10(5)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441512) for application) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
 - Section MK 2(1)(b): substituted, on 1 April 2008, by [section 127(2)](110-taxation-kiwisaver-act-2007.md#DLM1107396) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section MK 2(1)(c): amended, on 1 July 2019, by [section 242](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145165) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section MK 2(1)(cb): inserted, on 1 April 2020, by [section 167](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS259315) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section MK 2(1)(cc): inserted, on 1 July 2025, by [section 10(3)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441512) (and see [section 10(5)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441512) for application) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
 - Section MK 2(1)(d)(i): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section MK 2(1)(d)(ii): replaced, on 14 May 2016, by [section 45](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656230) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section MK 2 list of defined terms **creditable membership**: inserted, on 1 April 2008, by [section 127(3)](110-taxation-kiwisaver-act-2007.md#DLM1107396) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section MK 2 list of defined terms **fund provider**: inserted, on 1 July 2025, by [section 10(4)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441512) (and see [section 10(5)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441512) for application) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
 - Section MK 2 list of defined terms **resident in New Zealand**: repealed (with effect on 1 April 2008), on 28 March 2024, by [section 107](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844321) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section MK 2 list of defined terms **tax credit year**: inserted, on 1 July 2025, by [section 10(4)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441512) (and see [section 10(5)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441512) for application) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
+
+</details>
+
+<a id="LMS1454133"></a>
+
+#### MK 2B Taxable income
+
+**Taxable income**
+
+(1) For the purposes of [section MK 2(1)(cc)](#DLM1518602), a person’s taxable income for the tax credit year is their taxable income for the corresponding tax year.
+
+**Meaning of corresponding tax year**
+
+(2) In this section, **corresponding tax year** means—
+
+- (a) the tax year (the **current year**) that ends during the tax credit year if the person—
+  - (i) has filed their return of income for that tax year on or before the end of the tax credit year; or
+  - (ii) is not required to file a return of income for that tax year under [section 33](../1994/166-tax-administration-act-1994.md#DLM351027) of the Tax Administration Act 1994; or
+- (b) in any other case, the tax year preceding the current year.
+
+corresponding tax year, return of income, tax credit year, tax year, taxable income
+
+<details><summary>Amendment history</summary>
+
+- Section MK 2B: inserted, on 1 July 2025, by [section 11(1)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441515) (and see [section 11(2)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441515) for application) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
 
 </details>
 
@@ -91498,11 +91546,14 @@ amount, complying superannuation fund, creditable membership, employee, KiwiSave
 
 **When this section applies**
 
-(1) This section applies when a member credit contribution is made to a KiwiSaver scheme or a complying superannuation fund.
+(1) This section applies—
+
+- (a) when a member credit contribution is made to a KiwiSaver scheme or a complying superannuation fund by a person; and
+- (b) the fund provider of the scheme or fund files a claim form under [section 68C(3) or (4)](../1994/166-tax-administration-act-1994.md#DLM351856) of the Tax Administration Act 1994 for the person.
 
 **Payment**
 
-(2) The Commissioner must pay a tax credit to the trustees of the scheme or fund (the **fund provider**) to which the person has contributed. The amount of the tax credit is calculated under [section MK 4](#DLM1518607). Subsection (5) overrides this subsection.
+(2) Within 30 working days of the Commissioner being satisfied that the person meets the requirement in [section MK 2(1)(cc)](#DLM1518602), the Commissioner must pay a tax credit to the fund provider of the scheme or fund to which the person has contributed. The amount of the tax credit is calculated under [section MK 4](#DLM1518607). Subsection (5) overrides this subsection.
 
 **Full amount paid**
 
@@ -91510,7 +91561,7 @@ amount, complying superannuation fund, creditable membership, employee, KiwiSave
 
 **Payment**
 
-(4) The Commissioner must pay the amount of the tax credit to the fund provider within 30 working days of the provider filing a claim form under [section 68C(3)](../1994/166-tax-administration-act-1994.md#DLM351856) or (4) of the Tax Administration Act 1994.
+(4) *\[Repealed\]*
 
 **Exception: payment to person or another provider**
 
@@ -91519,24 +91570,28 @@ amount, complying superannuation fund, creditable membership, employee, KiwiSave
 - (a) to the person, if it would be impossible or impractical to pay it to the person's fund provider because either the person has no fund provider, or because the person has died or has suffered a serious illness as defined in schedule 1, [clause 12(3)](../2006/40-kiwisaver-act-2006.md#DLM379705) of the KiwiSaver Act 2006; or
 - (b) to a fund provider (**provider B**) other than the fund provider referred to in subsections (2) and (3), if the person is transferring or has transferred to provider B.
 
-amount, Commissioner, complying superannuation fund, employer contribution, employer’s superannuation contribution, fund provider, KiwiSaver scheme, member credit contribution, pay, tax credit, trustee
+amount, Commissioner, complying superannuation fund, fund provider, KiwiSaver scheme, member credit contribution, pay, tax credit, working day
 
 2004 No 35 ss [KJ 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [KJ 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) “member credit contributions”
 
 <details><summary>Amendment history</summary>
 
 - Section MK 3(1) heading: substituted, on 1 April 2008, by [section 128(1)](110-taxation-kiwisaver-act-2007.md#DLM1107397) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section MK 3(1): substituted, on 1 April 2008, by [section 128(1)](110-taxation-kiwisaver-act-2007.md#DLM1107397) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section MK 3(1): replaced, on 1 July 2025, by [section 12(1)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441516) (and see [section 12(5)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441516) for application) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
+- Section MK 3(2): amended, on 1 July 2025, by [section 12(2)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441516) (and see [section 12(5)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441516) for application) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
 - Section MK 3(2): amended, on 1 April 2008, by [section 128(2)](110-taxation-kiwisaver-act-2007.md#DLM1107397) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section MK 3(3): amended, on 1 April 2008, by [section 128(3)](110-taxation-kiwisaver-act-2007.md#DLM1107397) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section MK 3(4) heading: substituted, on 1 April 2008, by [section 128(4)](110-taxation-kiwisaver-act-2007.md#DLM1107397) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section MK 3(4): substituted, on 1 April 2008, by [section 128(4)](110-taxation-kiwisaver-act-2007.md#DLM1107397) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section MK 3(4) heading: repealed, on 1 July 2025, pursuant to [section 12(3)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441516) (and see [section 12(5)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441516) for application) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
+- Section MK 3(4): repealed, on 1 July 2025, by [section 12(3)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441516) (and see [section 12(5)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441516) for application) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
 - Section MK 3(5) heading: added, on 1 April 2008, by [section 128(4)](110-taxation-kiwisaver-act-2007.md#DLM1107397) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section MK 3(5): added, on 1 April 2008, by [section 128(4)](110-taxation-kiwisaver-act-2007.md#DLM1107397) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section MK 3(5)(b): amended, on 29 August 2011, by [section 111](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388850) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section MK 3 list of defined terms **employer contribution**: inserted, on 1 April 2008, by [section 128(5)(a)](110-taxation-kiwisaver-act-2007.md#DLM1107397) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section MK 3 list of defined terms **employer contribution**: repealed, on 1 July 2025, by [section 12(4)(b)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441516) (and see [section 12(5)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441516) for application) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
+- Section MK 3 list of defined terms **employer’s superannuation contribution**: repealed, on 1 July 2025, by [section 12(4)(b)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441516) (and see [section 12(5)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441516) for application) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
 - Section MK 3 list of defined terms **member credit contribution**: inserted, on 1 April 2008, by [section 128(5)(a)](110-taxation-kiwisaver-act-2007.md#DLM1107397) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section MK 3 list of defined terms **superannuation contribution**: repealed, on 1 April 2008, by [section 128(5)(b)](110-taxation-kiwisaver-act-2007.md#DLM1107397) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section MK 3 list of defined terms **trustee**: repealed, on 1 July 2025, by [section 12(4)(b)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441516) (and see [section 12(5)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441516) for application) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
+- Section MK 3 list of defined terms **working day**: inserted, on 1 July 2025, by [section 12(4)(a)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441516) (and see [section 12(5)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441516) for application) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
 
 </details>
 
@@ -91546,45 +91601,61 @@ amount, Commissioner, complying superannuation fund, employer contribution, empl
 
 **What this section does**
 
-(1) This section sets out how to calculate the amount of a tax credit paid to a fund provider under [section MK 3(2)](#DLM1518604) for a year described in [section MK 1(3)](#DLM1518600).
+(1) This section sets out how to calculate the amount of a tax credit paid to a fund provider under [section MK 3(2)](#DLM1518604) for a tax credit year.
 
 **Amount of credit for year**
 
-(2) The amount of the tax credit is an amount equal to half of a person's total member credit contributions for the year for all of their complying superannuation funds and KiwiSaver schemes up to a maximum amount of $521.43.
+(2) The amount of the tax credit is an amount equal to quarter of a person's total member credit contributions for the tax credit year for all of their complying superannuation funds and KiwiSaver schemes up to a maximum amount of $260.72.
 
 **Part-year equivalents: amount of tax credit**
 
-(3) Despite subsection (2), if the person meets the requirements of [section MK 2](#DLM1518602) for only part of the year, the amount of the tax credit is,—
+(3) Despite subsection (2), if the person meets the requirements of [section MK 2](#DLM1518602) for only part of the tax credit year, the amount of the tax credit is,—
 
-- (a) equal to half of their total member credit contributions for the year, if that amount is equal to or less than the part-year maximum amount calculated under subsection (4); or
-- (b) equal to the part-year maximum amount calculated under subsection (4), if half of their total member credit contributions for the year is greater than the part-year maximum amount calculated under subsection (4).
+- (a) equal to quarter of their total member credit contributions for the tax credit year, if that amount is equal to or less than the part-year maximum amount calculated under subsection (4); or
+- (b) equal to the part-year maximum amount calculated under subsection (4), if quarter of their total member credit contributions for the tax credit year is greater than the part-year maximum amount calculated under subsection (4).
 
 **Part-year equivalents: maximum amount**
 
 (4) The part-year maximum amount referred to in subsection (3) is calculated using the formula—
 
-$521.43 × days ÷ 365.
+$260.72 × days ÷ 365.
 
 **Definition of item in formula**
 
-(5) In the formula, **days** is the number of days in the year in which the person meets the requirements of [section MK 2](#DLM1518602).
+(5) In the formula, **days** is the number of days in the tax credit year in which the person meets the requirements of [section MK 2](#DLM1518602).
 
 **Parts of years**
 
-(6) In subsection (3), a part of the year may include 1 or more periods of the year in which the person meets the relevant requirements and, if there are several periods, for the purposes of the item **days** in the formula, the days in those periods are added together.
+(6) In subsection (3), a part of the tax credit year may include 1 or more periods of the tax credit year in which the person meets the relevant requirements and, if there are several periods, for the purposes of the item **days** in the formula, the days in those periods are added together.
 
-amount, employee, employer contribution, first payment period, fund provider, member credit contribution, salary or wages, second payment period, tax credit
+amount, fund provider, member credit contribution, pay, tax credit, tax credit year
 
 2004 No 35 ss [KJ 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) “member credit year”
 
 <details><summary>Amendment history</summary>
 
 - Section MK 4: substituted, on 1 April 2008, by [section 129](110-taxation-kiwisaver-act-2007.md#DLM1107398) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section MK 4(1): amended, on 1 July 2025, by [section 13(1)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441517) (and see [section 13(7)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441517) for application) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
+- Section MK 4(2): amended, on 1 July 2025, by [section 13(2)(a)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441517) (and see [section 13(7)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441517) for application) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
+- Section MK 4(2): amended, on 1 July 2025, by [section 13(2)(b)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441517) (and see [section 13(7)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441517) for application) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
+- Section MK 4(2): amended, on 1 July 2025, by [section 13(5)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441517) (and see [section 13(7)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441517) for application) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
 - Section MK 4(2): amended, on 1 July 2011 (applying for calculating a tax credit for the year starting on 1 July 2011 and later years), by [section 7(1)(a)](../2011/23-taxation-annual-rates-and-budget-measures-act-2011.md#DLM3741013) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
-- Section MK 4(2): amended, on 1 July 2011 (applying for calculating a tax credit for the year starting on 1 July 2011 and later years), by [section 7(1)(b)](../2011/23-taxation-annual-rates-and-budget-measures-act-2011.md#DLM3741013) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
 - Section MK 4(3)(a): substituted, on 1 July 2011 (applying for calculating a tax credit for the year starting on 1 July 2011 and later years), by [section 7(2)](../2011/23-taxation-annual-rates-and-budget-measures-act-2011.md#DLM3741013) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
+- Section MK 4(3)(a): amended, on 1 July 2025, by [section 13(3)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441517) (and see [section 13(7)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441517) for application) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
+- Section MK 4(3)(a): amended, on 1 July 2025, by [section 13(5)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441517) (and see [section 13(7)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441517) for application) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
 - Section MK 4(3)(b): substituted, on 1 July 2011 (applying for calculating a tax credit for the year starting on 1 July 2011 and later years), by [section 7(2)](../2011/23-taxation-annual-rates-and-budget-measures-act-2011.md#DLM3741013) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
-- Section MK 4(4) formula: amended, on 1 July 2011 (applying for calculating a tax credit for the year starting on 1 July 2011 and later years), by [section 7(3)](../2011/23-taxation-annual-rates-and-budget-measures-act-2011.md#DLM3741013) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
+- Section MK 4(3)(b): amended, on 1 July 2025, by [section 13(3)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441517) (and see [section 13(7)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441517) for application) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
+- Section MK 4(3)(b): amended, on 1 July 2025, by [section 13(5)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441517) (and see [section 13(7)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441517) for application) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
+- Section MK 4(4) formula: amended, on 1 July 2025, by [section 13(4)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441517) (and see [section 13(7)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441517) for application) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
+- Section MK 4(5): amended, on 1 July 2025, by [section 13(5)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441517) (and see [section 13(7)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441517) for application) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
+- Section MK 4(6): amended, on 1 July 2025, by [section 13(5)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441517) (and see [section 13(7)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441517) for application) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
+- Section MK 4 list of defined terms **employee**: repealed, on 1 July 2025, by [section 13(6)(b)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441517) (and see [section 13(7)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441517) for application) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
+- Section MK 4 list of defined terms **employer contribution**: repealed, on 1 July 2025, by [section 13(6)(b)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441517) (and see [section 13(7)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441517) for application) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
+- Section MK 4 list of defined terms **first payment period**: repealed, on 1 July 2025, by [section 13(6)(b)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441517) (and see [section 13(7)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441517) for application) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
+- Section MK 4 list of defined terms **pay**: inserted, on 1 July 2025, by [section 13(6)(a)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441517) (and see [section 13(7)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441517) for application) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
+- Section MK 4 list of defined terms **salary or wages**: repealed, on 1 July 2025, by [section 13(6)(b)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441517) (and see [section 13(7)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441517) for application) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
+- Section MK 4 list of defined terms **second payment period**: repealed, on 1 July 2025, by [section 13(6)(b)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441517) (and see [section 13(7)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441517) for application) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
+- Section MK 4 list of defined terms **tax credit year**: inserted, on 1 July 2025, by [section 13(6)(a)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441517) (and see [section 13(7)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441517) for application) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
 
 </details>
 
@@ -115095,6 +115166,8 @@ In this Act, unless the context requires otherwise,—
 
 **corresponding income year**, for a tax year, means an income year that ends in the period starting on 1 October in the tax year and ending on 30 September immediately after the tax year
 
+**corresponding tax year** is defined in [section MK 2B(2)](#LMS1454133) (Taxable income) for the purposes of that section
+
 **cost**,—
 
 - (a) in [subpart EB](#DLM1514280) (Valuation of trading stock (including dealer’s livestock)), for trading stock, means costs incurred in the ordinary course of business to bring trading stock to its present location and condition, including acquisition costs and costs of production, calculated under [sections EB 6 to EB 8](#DLM1514298) (which relate to costs for standard valuations), [EB 15 to EB 18](#DLM1514318) (which relate to costs for low-turnover traders), and [EB 22](#DLM1514332) (Valuing closing stock consistently for low-turnover traders):
@@ -119705,6 +119778,8 @@ In this Act, unless the context requires otherwise,—
 
 **tax credit quarter** is defined in [section MH 2](#LMS976039) (Some definitions) for the purposes of [subpart MH](#LMS976046) (FamilyBoost tax credits)
 
+**tax credit year** is defined in [section MK 1(5)](#DLM1518600) (Tax credits for superannuation contributions) for the purposes of [subpart MK](#DLM1518599) (Tax credits for KiwiSaver schemes and complying superannuation funds)
+
 **tax file number** means an identification number that the Commissioner has allocated to a person—
 
 - (a) generally for the purposes of this Act; or
@@ -120447,6 +120522,7 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **core research and development activity**: inserted, on 1 April 2019, by [section 21(6)](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110327) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
 - Section YA 1 **core technology**: inserted (with effect on 1 April 2015), on 24 February 2016, by [section 235(7)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **corpus**: replaced (with effect on 4 September 2010), on 27 February 2014, by [section 127(6)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section YA 1 **corresponding tax year**: inserted, on 1 July 2025, by [section 14(2)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441526) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
 - Section YA 1 **cost** paragraph (a): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 242(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391965) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **cost deductions**: inserted, on 1 April 2025, by [section 134(23)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS963810) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section YA 1 **cost of timber**: substituted (with effect on 1 April 2008), on 7 December 2009, by [section 118(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
@@ -121662,6 +121738,7 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **tax charity**: replaced, on 1 April 2019, by [section 278(39)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55630) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section YA 1 **tax credit income**: inserted, on 1 July 2024, by [section 16(7)](../2024/19-taxation-budget-measures-act-2024.md#LMS964778) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
 - Section YA 1 **tax credit quarter**: inserted (with effect on 1 July 2024), on 29 March 2025, by [section 134(60)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS963810) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section YA 1 **tax credit year**: inserted, on 1 July 2025, by [section 14(5)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441526) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
 - Section YA 1 **tax file number** paragraph (b): replaced, on 1 April 2020, by [section 243(83)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **tax loss**: substituted (with effect on 1 April 2008), on 7 December 2009, by [section 118(31)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 **tax pooling account**: substituted (with effect on 1 April 2009), on 6 October 2009, by [section 557(209)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
