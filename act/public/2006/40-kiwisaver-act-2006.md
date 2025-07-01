@@ -9,9 +9,9 @@ assent: "2006-09-06"
 
 # KiwiSaver Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2025-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2025-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2025
+**Version as at:** 1 July 2025
 
 **Assent:** 6 September 2006
 
@@ -181,7 +181,7 @@ This Act is the KiwiSaver Act 2006.
   - (ii) management of the member’s funds in the KiwiSaver scheme:
   - (ii) the transfer of the member’s account or the member’s funds in the KiwiSaver scheme to different sections of the KiwiSaver scheme or to a different KiwiSaver scheme; and
 - (c) includes any other fee or charge prescribed to be a fee for the purposes of this Act; but
-- (d) does not include a fee referred to in [section 67](../2013/69-financial-markets-conduct-act-2013.md#DLM4091015) of the Financial Markets Authority Act 2011 or charged under regulations made under [section 228(1)(a)](#DLM379479) except in the context of those provisions
+- (d) does not include a fee referred to in [section 67](../2011/5-financial-markets-authority-act-2011.md#DLM3637804) of the Financial Markets Authority Act 2011 or charged under regulations made under [section 228(1)(a)](#DLM379479) except in the context of those provisions
 
 **FMA** means the Financial Markets Authority established under [Part 2](../2011/5-financial-markets-authority-act-2011.md#DLM3231062) of the Financial Markets Authority Act 2011
 
@@ -1057,7 +1057,7 @@ A person may opt in at any time provided—
 
 (4) That information must be given no later than the time that the employer is next required to deliver employment income information in relation to the person to the Commissioner under [section RD 22](../2007/97-income-tax-act-2007.md#DLM1519988) of the Income Tax Act 2007 and [sections 23E to 23H](../1994/166-tax-administration-act-1994.md#LMS191839) and [23J](../1994/166-tax-administration-act-1994.md#LMS191844) of the Tax Administration Act 1994.
 
-(5) For the purposes of [sections 34 to 37](#DLM378873), a PAYE intermediary (within the meaning of [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007) acting under [sections RP 2](../2007/97-income-tax-act-2007.md#DLM1520503) and[RP 6 to RP 16](../2007/97-income-tax-act-2007.md#DLM1520511) of that Act is treated as an employer.
+(5) For the purposes of [sections 34 to 37](#DLM378873), a PAYE intermediary (within the meaning of [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007) acting under [sections RP 2](../2007/97-income-tax-act-2007.md#DLM1520503) and [RP 6 to RP 16](../2007/97-income-tax-act-2007.md#DLM1520511) of that Act is treated as an employer.
 
 <details><summary>Amendment history</summary>
 
@@ -1079,7 +1079,7 @@ A person may opt in at any time provided—
 
 (1) A person who is less than 18 years may only opt in in accordance with this section.
 
-(2) A person who is less than 16 years may opt in if all their guardians contract directly with a provider, in the name of the person. If the provider accepts the person, then the person is treated as—
+(2) A person who is less than 16 years may opt in if a guardian contracts directly with a provider, in the name of the person. If the provider accepts the person, then the person is treated as—
 
 - (a) contracting directly with the provider; and
 - (b) 18 years for the purposes of [subpart 6](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844186) of Part 2 of the Contract and Commercial Law Act 2017; and
@@ -1108,6 +1108,7 @@ A person may opt in at any time provided—
 
 - Section 35(1): substituted, on 7 September 2010, by [section 182](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546437) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 35(2): substituted, on 7 September 2010, by [section 182](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546437) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 35(2): amended, on 1 July 2025, by [section 243](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS974460) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section 35(2)(b): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
 - Section 35(3): replaced, on 27 August 2019, by [section 5(1)](../2019/45-kiwisaver-oranga-tamariki-guardians-amendment-act-2019.md#LMS31323) of the KiwiSaver (Oranga Tamariki Guardians) Amendment Act 2019 (2019 No 45).
 - Section 35(4): added, on 7 September 2010, by [section 182](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546437) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
@@ -2139,7 +2140,7 @@ The employer must make deductions of contributions from each payment of the empl
 
 (3) However, the following do not apply to any amount required to be deducted under this subpart:
 
-- (a) [sections BC 1](../2007/97-income-tax-act-2007.md#DLM1512331), [LA 6](../2007/97-income-tax-act-2007.md#DLM1517903),[RA 2](../2007/97-income-tax-act-2007.md#DLM1519728), [RD 9](../2007/97-income-tax-act-2007.md#DLM1519959), [RD 10](../2007/97-income-tax-act-2007.md#DLM1519961), [RD 10B](../2007/97-income-tax-act-2007.md#DLM7273014), [RD 13](../2007/97-income-tax-act-2007.md#DLM1519968), [RD 16](../2007/97-income-tax-act-2007.md#DLM1519974), [RD 17](../2007/97-income-tax-act-2007.md#DLM1519976), and [RD 18](../2007/97-income-tax-act-2007.md#DLM1519978) of the Income Tax Act 2007 and [subpart 3D](../1994/166-tax-administration-act-1994.md#LMS191855) and [schedule 5](../1994/166-tax-administration-act-1994.md#LMS195590) of the Tax Administration Act 1994; and
+- (a) [sections BC 1](../2007/97-income-tax-act-2007.md#DLM1512331), [LA 6](../2007/97-income-tax-act-2007.md#DLM1517903), [RA 2](../2007/97-income-tax-act-2007.md#DLM1519728), [RD 9](../2007/97-income-tax-act-2007.md#DLM1519959), [RD 10](../2007/97-income-tax-act-2007.md#DLM1519961), [RD 10B](../2007/97-income-tax-act-2007.md#DLM7273014), [RD 13](../2007/97-income-tax-act-2007.md#DLM1519968), [RD 16](../2007/97-income-tax-act-2007.md#DLM1519974), [RD 17](../2007/97-income-tax-act-2007.md#DLM1519976), and [RD 18](../2007/97-income-tax-act-2007.md#DLM1519978) of the Income Tax Act 2007 and [subpart 3D](../1994/166-tax-administration-act-1994.md#LMS191855) and [schedule 5](../1994/166-tax-administration-act-1994.md#LMS195590) of the Tax Administration Act 1994; and
 - (b) [sections 139C](../1994/166-tax-administration-act-1994.md#DLM356158), [140 to 140DB](../1994/166-tax-administration-act-1994.md#DLM356176), [141FD](../1994/166-tax-administration-act-1994.md#DLM356602), [141JA](../1994/166-tax-administration-act-1994.md#DLM356619), [142E](../1994/166-tax-administration-act-1994.md#DLM356676), [144](../1994/166-tax-administration-act-1994.md#DLM356913), and [150B](../1994/166-tax-administration-act-1994.md#DLM356945) of the Tax Administration Act 1994.
 
 (4) Any deduction made under this subpart is not part of or included in any amount of tax withheld under the PAYE rules on account of income tax.
@@ -6631,6 +6632,21 @@ Non-compliance with an enactment related to securities is ignored if the non-com
 
 </details>
 
+<a id="LMS1454013"></a>
+
+#### 244 Protection for non-compliance: Taxation (Budget Measures) Act 2025
+
+Non-compliance with financial markets legislation, as defined in [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013, or the [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438) is ignored if the non-compliance results from the enactment of [sections 9 to 13](../2025/26-taxation-budget-measures-act-2025.md#LMS1441511), [14(2) and (5)](../2025/26-taxation-budget-measures-act-2025.md#LMS1441526), [18 to 24](../2025/26-taxation-budget-measures-act-2025.md#LMS1441535), [26](../2025/26-taxation-budget-measures-act-2025.md#LMS1441559), and [28](../2025/26-taxation-budget-measures-act-2025.md#LMS1441562) of the Taxation (Budget Measures) Act 2025 and—
+
+- (a) the non-compliance does not continue on or after 1 November 2025; or
+- (b) the non-compliance relates to a product disclosure statement or other disclosure document, as defined in [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013, and does not continue on or after 1 January 2026.
+
+<details><summary>Amendment history</summary>
+
+- Section 244: inserted, on 1 July 2025, by [section 25](../2025/26-taxation-budget-measures-act-2025.md#LMS1441557) of the Taxation (Budget Measures) Act 2025 (2025 No 26).
+
+</details>
+
 <a id="LMS827616"></a>
 
 ## Schedule 1AA Transitional, savings, and related provisions
@@ -7634,6 +7650,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Taxation (Budget Measures) Act 2025 (2025 No 26): [sections 18–26](../2025/26-taxation-budget-measures-act-2025.md#LMS1441535)
 
 Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9): [sections 242–245](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS980706)
 
