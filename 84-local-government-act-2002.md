@@ -9,9 +9,9 @@ assent: "2002-12-24"
 
 # Local Government Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2025-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 April 2025
+**Version as at:** 1 July 2025
 
 **Assent:** 24 December 2002
 
@@ -4218,7 +4218,7 @@ If a local authority carries out consultation in relation to an amendment to a l
 
 (2) A local authority must not make a decision to which this section relates unless—
 
-- (a) the decision is explicitly provided for in its long-term  plan; and
+- (a) the decision is explicitly provided for in its long-term plan; and
 - (b) the proposal to provide for the decision was included in a consultation document in accordance with [section 93E](#DLM6236842).
 
 (3) Nothing in this section applies to a decision of a local authority—
@@ -4986,7 +4986,10 @@ Nothing in [sections 117 to 119](#DLM172900) affects the ability of any person t
 
 #### 121 The Crown not liable for debts
 
-(1) The Crown is not liable to contribute to the payment of any debts or liabilities of any local authority.
+(1) The Crown is not liable to contribute to the payment of any debts or liabilities of—
+
+- (a) any local authority; or
+- (b) Watercare Services Limited.
 
 (2) Subsection (1) does not apply in relation to liability for any sum of a kind described in [section 49](../1989/44-public-finance-act-1989.md#DLM162737) of the Public Finance Act 1989.
 
@@ -4994,6 +4997,7 @@ Nothing in [sections 117 to 119](#DLM172900) affects the ability of any person t
 
 <details><summary>Amendment history</summary>
 
+- Section 121(1): replaced, on 1 July 2025, by [section 98](../2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS964573) of the Local Government (Water Services Preliminary Arrangements) Act 2024 (2024 No 31).
 - Section 121(2): amended, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
 
 </details>
@@ -5002,17 +5006,19 @@ Nothing in [sections 117 to 119](#DLM172900) affects the ability of any person t
 
 #### 122 Disclosure document and loan documents to contain statement that the Crown does not guarantee financial products or loan
 
-(1) If a local authority is named as the issuer, or is otherwise named with its consent, in a disclosure document, that disclosure document must, unless the financial products being offered under the disclosure document are expressly guaranteed by the Crown under the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808), contain a statement that the financial products being offered under the disclosure document are not guaranteed by the Crown.
+(1) If a local authority or Watercare Services Limited is named as the issuer, or is otherwise named with its consent, in a disclosure document, that disclosure document must, unless the financial products being offered under the disclosure document are expressly guaranteed by the Crown under the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808), contain a statement that the financial products being offered under the disclosure document are not guaranteed by the Crown.
 
 (2) In subsection (1), **disclosure document** means a product disclosure statement (within the meaning of [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013) or a disclosure document under [clause 26](../2013/69-financial-markets-conduct-act-2013.md#DLM4092435) of Schedule 1 of that Act.
 
-(3) If a local authority enters into any loan agreement or incidental arrangement, that agreement or arrangement must include a statement that the loan or other liability under the incidental arrangement is not guaranteed by the Crown.
+(3) If a local authority or Watercare Services Limited enters into any loan agreement or incidental arrangement, that agreement or arrangement must include a statement that the loan or other liability under the incidental arrangement is not guaranteed by the Crown.
 
 (4) Subsection (3) does not apply in relation to liability for any sum of a kind described in [section 49](../1989/44-public-finance-act-1989.md#DLM162737) of the Public Finance Act 1989.
 
 <details><summary>Amendment history</summary>
 
 - Section 122: replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 122(1): amended, on 1 July 2025, by [section 99](../2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS964574) of the Local Government (Water Services Preliminary Arrangements) Act 2024 (2024 No 31).
+- Section 122(3): amended, on 1 July 2025, by [section 99](../2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS964574) of the Local Government (Water Services Preliminary Arrangements) Act 2024 (2024 No 31).
 
 </details>
 
@@ -5062,6 +5068,8 @@ In this Part,—
   - (i) means an assessment of wastewater services and other sanitary services available to communities in the district of the territorial authority; but
   - (ii) does not include assessments in relation to individual properties
 
+**Auckland** has the meaning set out in [section 4(1)](../2009/32-local-government-auckland-council-act-2009.md#DLM2044916) of the Local Government (Auckland Council) Act 2009
+
 **domestic self-supplier** has the meaning given in [section 10](../2021/36-water-services-act-2021.md#LMS374671) of the Water Services Act 2021
 
 **drinking water** has the meaning given in [section 6](../2021/36-water-services-act-2021.md#LMS374659) of the Water Services Act 2021
@@ -5078,11 +5086,15 @@ In this Part,—
 
 **Taumata Arowai** means Taumata Arowai–the Water Services Regulator established under [section 8](../2020/52-taumata-arowaithe-water-services-regulator-act-2020.md#LMS294381) of the Taumata Arowai–the Water Services Regulator Act 2020
 
-**wastewater services** means sewerage, treatment and disposal of sewage, and stormwater drainage.
+**wastewater services** means sewerage, treatment and disposal of sewage, and stormwater drainage
+
+**Watercare** means Watercare Services Limited, and includes any subsidiary of Watercare Services Limited.
 
 <details><summary>Amendment history</summary>
 
 - Section 124: replaced, on 15 November 2021, by [section 208](../2021/36-water-services-act-2021.md#LMS374982) of the Water Services Act 2021 (2021 No 36).
+- Section 124 **Auckland**: inserted, on 1 July 2025, by [section 100](../2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS964579) of the Local Government (Water Services Preliminary Arrangements) Act 2024 (2024 No 31).
+- Section 124 **Watercare**: inserted, on 1 July 2025, by [section 100](../2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS964579) of the Local Government (Water Services Preliminary Arrangements) Act 2024 (2024 No 31).
 
 </details>
 
@@ -5187,6 +5199,7 @@ In this Part,—
   - (i) a drinking water supplier has persistently failed to comply with legislative requirements; or
   - (ii) there is a serious risk to public health relating to the drinking water services provided by a drinking water supplier; or
   - (iii) a drinking water supplier has ceased to operate a drinking water service, or is, in Taumata Arowai’s opinion, at significant risk of ceasing to operate a service:
+- (aa) a **territorial authority** (despite the definition of that term in [section 5(1)](#DLM170881)) includes Watercare:
 - (b) if a territorial authority is obliged to ensure access to drinking water, the territorial authority may consider a range of options to fulfil its obligation, including—
   - (i) taking over the management and operations of the drinking water service, on a temporary or permanent basis:
   - (ii) ensuring drinking water continues to be provided through alternative supply arrangements:
@@ -5205,6 +5218,7 @@ In this Part,—
 <details><summary>Amendment history</summary>
 
 - Section 127: inserted, on 15 November 2021, by [section 208](../2021/36-water-services-act-2021.md#LMS374982) of the Water Services Act 2021 (2021 No 36).
+- Section 127(3)(aa): inserted, on 1 July 2025, by [section 101](../2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS964581) of the Local Government (Water Services Preliminary Arrangements) Act 2024 (2024 No 31).
 
 </details>
 
@@ -5274,7 +5288,7 @@ In this Part,—
 
 <a id="DLM172933"></a>
 
-#### 130 Obligation to maintain water services
+#### 130 Obligation to maintain water services: general
 
 (1) This subpart applies to a local government organisation that provides water services to communities within its district or region—
 
@@ -5297,9 +5311,44 @@ In this Part,—
 - (a) does not prevent a local government organisation from transferring a water service to another local government organisation; and
 - (b) does not override [sections 131 to 137](#DLM172935).
 
+(5) In this section, **local government organisation** has the meaning given in [section 124](#DLM172912), except it—
+
+- (a) includes Auckland Council only in relation to its provision of water services in Auckland that are not water supply and wastewater services; and
+- (b) excludes Watercare.
+
+(6) For the purpose of subsection (5)(a), **water supply and wastewater services** has the same meaning as in [section 4(1)](../2009/32-local-government-auckland-council-act-2009.md#DLM2044916) of the Local Government (Auckland Council) Act 2009.
+
 <details><summary>Amendment history</summary>
 
+- Section 130 heading: amended, on 1 July 2025, by [section 102(1)](../2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS964583) of the Local Government (Water Services Preliminary Arrangements) Act 2024 (2024 No 31).
 - Section 130(3)(d)(ii): amended, on 15 November 2021, by [section 209](../2021/36-water-services-act-2021.md#LMS506243) of the Water Services Act 2021 (2021 No 36).
+- Section 130(5): inserted, on 1 July 2025, by [section 102(2)](../2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS964583) of the Local Government (Water Services Preliminary Arrangements) Act 2024
+- Section 130(6): inserted, on 1 July 2025, by [section 102(2)](../2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS964583) of the Local Government (Water Services Preliminary Arrangements) Act 2024
+
+</details>
+
+<a id="LMS1456073"></a>
+
+#### 130A Obligation to maintain water services: Watercare
+
+(1) Watercare must continue to provide water services in Auckland and maintain its capacity to meet its obligations under this subpart.
+
+(2) In order to fulfil the obligations under this subpart, Watercare must—
+
+- (a) not use assets of its water services as security for any purpose:
+- (b) not divest its ownership or other interest in a water service:
+- (c) not lose control of, sell, or otherwise dispose of the significant infrastructure necessary for providing water services in Auckland, unless, in doing so, it retains its capacity to meet its obligations:
+- (d) not, in relation to a property to which it supplies water,—
+  - (i) restrict the water supply unless [section 193](#DLM173490) applies; or
+  - (ii) stop the water supply unless [section 25](../2021/36-water-services-act-2021.md#LMS374697) of the Water Services Act 2021 applies.
+
+(3) This section does not override [sections 131 to 137](#DLM172935).
+
+(4) In this section, **water services** has the meaning given to water supply and wastewater services in [section 4(1)](../2009/32-local-government-auckland-council-act-2009.md#DLM2044916) of the Local Government (Auckland Council) Act 2009.
+
+<details><summary>Amendment history</summary>
+
+- Section 130A: inserted, on 1 July 2025, by [section 103](../2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS964586) of the Local Government (Water Services Preliminary Arrangements) Act 2024 (2024 No 31).
 
 </details>
 
@@ -8273,7 +8322,7 @@ In [sections 215 to 221](#DLM173891) and [Schedule 14](#DLM176093), unless the c
 <details><summary>Amendment history</summary>
 
 - Section 212 **applicant**: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 212  **court**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 212 **court**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 212 **plan**: inserted, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 212 **plan**: repealed, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 212 **proposed plan**: inserted, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
@@ -9199,12 +9248,14 @@ Money payable by a person to the local authority for works, material, or things 
 
 This Part confers powers on the Minister to—
 
-- (a) assist local authorities in certain situations; and
-- (b) intervene in the affairs of local authorities in certain situations.
+- (a) assist local authorities or Watercare in certain situations; and
+- (b) intervene in the affairs of local authorities or Watercare in certain situations.
 
 <details><summary>Amendment history</summary>
 
 - Section 253: replaced, on 5 December 2012, by [section 31](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499246) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+- Section 253(a): amended, on 1 July 2025, by [section 104](../2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS964587) of the Local Government (Water Services Preliminary Arrangements) Act 2024 (2024 No 31).
+- Section 253(b): amended, on 1 July 2025, by [section 104](../2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS964587) of the Local Government (Water Services Preliminary Arrangements) Act 2024 (2024 No 31).
 
 </details>
 
@@ -9214,13 +9265,13 @@ This Part confers powers on the Minister to—
 
 (1) This section is a guide to the overall scheme and effect of this Part. It does not affect the interpretation or application of the other provisions of this Part.
 
-(2) [Subpart 1](#DLM4926103) of this Part provides the Minister with a range of options in relation to a local authority that has a problem. The options are available only in relation to the local authority itself, and not to any entity that the local authority may control or have an interest in.
+(2) [Subpart 1](#DLM4926103) provides the Minister with a range of options in relation to a local authority or Watercare if they have a problem. The options are available only in relation to the local authority or Watercare itself, and not to any entity that the local authority or Watercare may control or have an interest in.
 
 (3) The options vary according to the nature and scale of assistance or intervention required to address the problem.
 
-(4) The options are not a hierarchy of actions that the Minister must employ sequentially in relation to a local authority.
+(4) The options are not a hierarchy of actions that the Minister must employ sequentially in relation to a local authority or Watercare.
 
-(5) Accordingly, the Minister may exercise an option in relation to a local authority without having previously exercised 1 or more of the other options.
+(5) Accordingly, the Minister may exercise an option in relation to a local authority or Watercare without having previously exercised 1 or more of the other options.
 
 (6) [Subpart 2](#DLM4925986) of this Part sets out general provisions applying to all the options the Minister may exercise under [subpart 1](#DLM4926103).
 
@@ -9229,6 +9280,9 @@ This Part confers powers on the Minister to—
 <details><summary>Amendment history</summary>
 
 - Section 254: replaced, on 5 December 2012, by [section 31](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499246) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+- Section 254(2): replaced, on 1 July 2025, by [section 105(1)](../2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS964588) of the Local Government (Water Services Preliminary Arrangements) Act 2024 (2024 No 31).
+- Section 254(4): amended, on 1 July 2025, by [section 105(2)](../2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS964588) of the Local Government (Water Services Preliminary Arrangements) Act 2024 (2024 No 31).
+- Section 254(5): amended, on 1 July 2025, by [section 105(2)](../2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS964588) of the Local Government (Water Services Preliminary Arrangements) Act 2024 (2024 No 31).
 
 </details>
 
@@ -9240,10 +9294,13 @@ This Part confers powers on the Minister to—
 
 (2) However, the Minister may exercise the powers in this Part in relation to a local board and, for that purpose, this Part applies, with any necessary modifications, as if a local board were a local authority.
 
+(3) Despite subsection (1), the Minister may exercise the powers in [section 257 to 258E](#DLM4925965) in relation to Watercare and, for that purpose, [sections 256 to 258E](#DLM174078), [258N to 258Q](#DLM4925987), and [258S to 258ZA](#DLM4925992) apply as if Watercare were a local authority.
+
 <details><summary>Amendment history</summary>
 
 - Section 255: replaced, on 5 December 2012, by [section 31](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499246) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 - Section 255(2): inserted, on 8 August 2014, by [section 66](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707300) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 255(3): inserted, on 1 July 2025, by [section 106](../2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS964589) of the Local Government (Water Services Preliminary Arrangements) Act 2024 (2024 No 31).
 
 </details>
 
@@ -10332,7 +10389,7 @@ Financial reporting standards incorporated by reference in regulations made unde
 
 #### 259I Application of Legislation Act 2019 to standards incorporated by reference
 
-[Subpart 1](../2019/58-legislation-act-2019.md#DLM7298344) of Part 3 and section 114 of the Legislation Act 2019 do not apply to financial reporting standards that are incorporated by reference in regulations made under [section 259(1)(dc)](#DLM174083) of this Act merely because they are incorporated.
+[Subpart 1](../2019/58-legislation-act-2019.md#DLM7298344) of Part 3 and [section 114](../2019/58-legislation-act-2019.md#DLM7298429) of the Legislation Act 2019 do not apply to financial reporting standards that are incorporated by reference in regulations made under [section 259(1)(dc)](#DLM174083) of this Act merely because they are incorporated.
 
 <details><summary>Amendment history</summary>
 
@@ -12163,7 +12220,7 @@ Despite [section 125(3)](#DLM172925), every territorial authority must complete 
 
 (3) For the purposes of subclause (1)(b), the Governor-General may, by Order in Council made on the recommendation of the Minister, authorise an authority to defer adopting its 2024–2034 long-term plan in accordance with this clause and [clauses 49 to 53](#LMS938222).
 
-(4) An order made under this clause is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104) for publication requirements).
+(4) An order made under this clause is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 **Example**
 
@@ -23439,6 +23496,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9): [section 268](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979104)
+
+Local Government (Water Services Preliminary Arrangements) Act 2024 (2024 No 31): [sections 98–106](../2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS964573)
 
 Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9): [sections 10–13](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS936494)
 
