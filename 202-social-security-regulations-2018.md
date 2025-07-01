@@ -10,9 +10,9 @@ gazetted: "2018-10-18"
 
 # Social Security Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2025-05-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2025-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 May 2025
+**Version as at:** 1 July 2025
 
 Patsy Reddy, Governor-General
 
@@ -3860,7 +3860,7 @@ SR 2013/253, [rr 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide
 
 - (a) [subpart 1](#LMS96692) ([regulations 166 to 176](#LMS96673)) deals with the application process for benefits, including an applicant’s or beneficiary’s travelling expenses and allowances:
 - (b) [subpart 2](#LMS96723) ([regulations 177 to 185](#LMS96694)) deals with exemptions from, and the period of, stand down:
-- (c) [subpart 3](#LMS96730) ([regulations 186 to 190](#LMS96724)) deals with expiry and regrant of benefits:
+- (c) [subpart 3](#LMS96730) ([regulations 186 to 190P](#LMS96724)) deals with expiry and regrant of benefits:
 - (d) [subpart 4](#LMS96734) ([regulations 191](#LMS96732) and [192](#LMS96733)) deals with apportionment and payments on the death of a beneficiary:
 - (da) [subpart 4A](#LMS1444483) ([regulation 192A](#LMS1444489)) deals with money management:
 - (e) [subpart 5](#LMS96746) ([regulations 193 to 200](#LMS96736)) deals with youth money management:
@@ -3876,6 +3876,7 @@ SR 2013/253, [rr 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide
 
 <details><summary>Amendment history</summary>
 
+- Regulation 165(c): amended, on 1 July 2025, by [section 68](../../../act/public/2025/25-social-security-amendment-act-2025.md#LMS1014421) of the Social Security Amendment Act 2025 (2025 No 25).
 - Regulation 165(da): inserted, on 26 May 2025, by [section 69](../../../act/public/2025/25-social-security-amendment-act-2025.md#LMS1014422) of the Social Security Amendment Act 2025 (2025 No 25).
 - Regulation 165(e): amended, on 26 May 2025, by [section 75](../../../act/public/2025/25-social-security-amendment-act-2025.md#LMS1014455) of the Social Security Amendment Act 2025 (2025 No 25).
 
@@ -4339,32 +4340,43 @@ SR 2013/251 [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 #### 187 Expiry date for jobseeker support
 
-**General rule: 12-month anniversary of date benefit commenced or last commenced**
+**General rule: 26 weeks after date benefit commenced or last commenced**
 
-(1) The expiry date for jobseeker support for the purposes of [sections 331 to 336](../../../act/public/2018/32-social-security-act-2018.md#DLM6783809) of the Act is (subject to subclauses (2) to (6)) the 12-month anniversary of the date on which the person’s jobseeker support commenced or, as the case may be, last commenced.
+(1) The expiry date for jobseeker support for the purposes of [sections 331 to 336](../../../act/public/2018/32-social-security-act-2018.md#DLM6783809) of the Act is (subject to subclauses (2) and (3)) the date that is 26 weeks after the date on which the person’s jobseeker support commenced or, as the case may be, last commenced.
 
 **Exception: if sole parent support replaced with jobseeker support**
 
-(2) For a beneficiary whose sole parent support is replaced with jobseeker support under [section 33](../../../act/public/2018/32-social-security-act-2018.md#DLM6783171) of the Act when the beneficiary’s youngest dependent child turns 14 years old, that expiry date is the 12-month anniversary of the date on which the beneficiary’s original benefit commenced or, as the case may be, last commenced.
+(2) For a beneficiary whose sole parent support is replaced with jobseeker support under [section 33](../../../act/public/2018/32-social-security-act-2018.md#DLM6783171) of the Act when the beneficiary’s youngest dependent child turns 14 years old, that expiry date is the earlier of—
+
+- (a) the 12-month anniversary of the date on which the beneficiary’s original benefit commenced or, as the case may be, last commenced; and
+- (b) the date that is 26 weeks after the beneficiary’s jobseeker support commenced.
 
 (3) For the purpose of subclause (2), the original benefit is,—
 
 - (a) for a beneficiary who transferred to sole parent support on 15 July 2013 under [clause 2(6) to (8) or (9) and (11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of Schedule 32 of the Social Security Act 1964, either a domestic purposes benefit under [section 27B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act or a widow’s benefit under [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act, as the case may be; and
 - (b) for any other beneficiary, sole parent support.
 
-**Exception: if transferred from unemployment benefit on 15 July 2013**
+(4) *\[Revoked\]*
 
-(4) For a beneficiary who was, on 15 July 2013, transferred to jobseeker support from receipt of an unemployment benefit by [clause 7(6) to (8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of Schedule 32 of the Social Security Act 1964, that expiry date is the 12-month anniversary of the date on which the person’s unemployment benefit commenced, or as the case may be, last commenced.
+(5) *\[Revoked\]*
 
-**Exception: if transferred from sickness benefit on 15 July 2013**
-
-(5) For a beneficiary who was, on 15 July 2013, transferred to jobseeker support from receipt of a sickness benefit by [clause 8(5) to (7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of Schedule 32 of the Social Security Act 1964, that expiry date is the 12-month anniversary of the date on which the person’s sickness benefit commenced, or as the case may be, last commenced.
-
-**Exception: if transferred from DPB for women alone on 15 July 2013**
-
-(6) For a beneficiary who was, on 15 July 2013, transferred to jobseeker support from receipt of domestic purposes benefit for women alone by [clause 10(6) to (8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of Schedule 32 of the Social Security Act 1964, that expiry date is the 12-month anniversary of the date on which the person’s domestic purposes benefit for women alone commenced, or as the case may be, last commenced.
+(6) *\[Revoked\]*
 
 SR 2013/251 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/251-social-security-expiry-and-re-grant-of-specified-benefits-regulations-2013.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 187(1) heading: amended, on 1 July 2025, by [section 70(1)](../../../act/public/2025/25-social-security-amendment-act-2025.md#LMS1014423) of the Social Security Amendment Act 2025 (2025 No 25).
+- Regulation 187(1): amended, on 1 July 2025, by [section 70(2)](../../../act/public/2025/25-social-security-amendment-act-2025.md#LMS1014423) of the Social Security Amendment Act 2025 (2025 No 25).
+- Regulation 187(2): replaced, on 1 July 2025, by [section 70(3)](../../../act/public/2025/25-social-security-amendment-act-2025.md#LMS1014423) of the Social Security Amendment Act 2025 (2025 No 25).
+- Regulation 187(4) heading: revoked, on 1 July 2025, pursuant to [section 70(4)](../../../act/public/2025/25-social-security-amendment-act-2025.md#LMS1014423) of the Social Security Amendment Act 2025 (2025 No 25).
+- Regulation 187(4): revoked, on 1 July 2025, by [section 70(4)](../../../act/public/2025/25-social-security-amendment-act-2025.md#LMS1014423) of the Social Security Amendment Act 2025 (2025 No 25).
+- Regulation 187(5) heading: revoked, on 1 July 2025, pursuant to [section 70(4)](../../../act/public/2025/25-social-security-amendment-act-2025.md#LMS1014423) of the Social Security Amendment Act 2025 (2025 No 25).
+- Regulation 187(5): revoked, on 1 July 2025, by [section 70(4)](../../../act/public/2025/25-social-security-amendment-act-2025.md#LMS1014423) of the Social Security Amendment Act 2025 (2025 No 25).
+- Regulation 187(6) heading: revoked, on 1 July 2025, pursuant to [section 70(4)](../../../act/public/2025/25-social-security-amendment-act-2025.md#LMS1014423) of the Social Security Amendment Act 2025 (2025 No 25).
+- Regulation 187(6): revoked, on 1 July 2025, by [section 70(4)](../../../act/public/2025/25-social-security-amendment-act-2025.md#LMS1014423) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
 
 <a id="LMS96727"></a>
 
@@ -4384,70 +4396,444 @@ SR 2013/251 [r 5A](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 <a id="LMS96728"></a>
 
-#### 189 Exemptions from expiry
+#### 189 Circumstances in which under section 334 of Act specified benefit does not expire under section 332 of Act
 
-MSD may, under [section 334](../../../act/public/2018/32-social-security-act-2018.md#DLM6783816) of the Act, consider an exemption from expiry under [section 332](../../../act/public/2018/32-social-security-act-2018.md#DLM6783814) of the Act in any of following circumstances:
+Each of the following paragraphs prescribes circumstances in which under [section 334](../../../act/public/2018/32-social-security-act-2018.md#DLM6783816) of the Act a specified benefit does not expire under [section 332](../../../act/public/2018/32-social-security-act-2018.md#DLM6783814) of the Act:
 
 - (a) the beneficiary is a patient in hospital care within the meaning of [section 4(1)](../../../act/public/2001/93-health-and-disability-services-safety-act-2001.md#DLM119982) of the Health and Disability Services (Safety) Act 2001:
-- (b) the beneficiary is in residential disability care or rest home care within the meaning of that section:
+- (b) the beneficiary is in residential disability care or rest home care within the meaning of [section 4(1)](../../../act/public/2001/93-health-and-disability-services-safety-act-2001.md#DLM119982) of the Health and Disability Services (Safety) Act 2001:
 - (c) the beneficiary resides in, or is present in and cannot reasonably leave, an area in respect of which a state of local emergency or state of national emergency is in force under [Part 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002:
 - (d) the beneficiary resides in, or is present in and cannot reasonably leave, an area that is or may be affected by an outbreak of a quarantinable disease in respect of which an epidemic notice has been given, and is in force, under [section 5(1)](../../../act/public/2006/85-epidemic-preparedness-act-2006.md#DLM404483) of the Epidemic Preparedness Act 2006:
-- (e) the beneficiary resides in, or is present in and cannot reasonably leave, an area that is or may be affected by any exceptional circumstances other than those prescribed by paragraphs (c) and (d):
-- (f) *\[Revoked\]*
-
-SR 2013/251 [r 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/251-social-security-expiry-and-re-grant-of-specified-benefits-regulations-2013.md)
+- (e) the beneficiary resides in, or is present in and cannot reasonably leave, an area that is or may be affected by any exceptional circumstances other than those prescribed by paragraphs (c) and (d).
 
 <details><summary>Amendment history</summary>
 
-- Regulation 189(d): inserted, on 30 March 2020, by [regulation 5](../2020/53-social-security-covid-19temporary-additional-support-and-expiry-and-regrant-of.md#LMS328722) of the Social Security (COVID-19—Temporary Additional Support and Expiry and Regrant of Benefits) Amendment Regulations 2020 (LI 2020/53).
-- Regulation 189(e): inserted, on 30 March 2020, by [regulation 5](../2020/53-social-security-covid-19temporary-additional-support-and-expiry-and-regrant-of.md#LMS328722) of the Social Security (COVID-19—Temporary Additional Support and Expiry and Regrant of Benefits) Amendment Regulations 2020 (LI 2020/53).
-- Regulation 189(f): revoked, on 30 March 2021, by [regulation 7](../2020/179-social-security-covid-19-recoveryexemption-from-stand-down-and-expiry-and.md#LMS379819) of the Social Security (COVID-19 Recovery—Exemption from Stand Down, and Expiry and Regrant of Benefits) Amendment Regulations 2020 (LI 2020/179).
+- Regulation 189: replaced, on 1 July 2025, by [section 71](../../../act/public/2025/25-social-security-amendment-act-2025.md#LMS1014425) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
+
+### Requirements for regrant: specified benefits other than jobseeker support
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2025, by [section 72](../../../act/public/2025/25-social-security-amendment-act-2025.md#LMS1014448) of the Social Security Amendment Act 2025 (2025 No 25).
 
 </details>
 
 <a id="LMS96729"></a>
 
-#### 190 Requirements for regrant of specified benefits
+#### 190 Specified benefits to which regulations 190A to 190G apply
 
-(1) No specified benefit may be regranted under this regulation to a person to whom [section 336](../../../act/public/2018/32-social-security-act-2018.md#DLM6783819) of the Act applies unless—
+(1) [Regulations 190A to 190G](#LMS1454728) apply only to specified benefits other than jobseeker support.
+
+(2) A reference in [regulations 190A to 190G](#LMS1454728) to a specified benefit therefore excludes jobseeker support (*see* [regulations 190H to 190P](#LMS1454755)).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 190: replaced, on 1 July 2025, by [section 72](../../../act/public/2025/25-social-security-amendment-act-2025.md#LMS1014448) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
+
+<a id="LMS1454728"></a>
+
+#### 190A Requirements for reapplication form, supporting evidence, etc
+
+(1) A specified benefit must not be regranted to a person to whom [section 336](../../../act/public/2018/32-social-security-act-2018.md#DLM6783819) of the Act applies unless—
 
 - (a) MSD has received—
-  - (i) a reapplication form (provided by MSD for the purpose) completed by or on behalf of the beneficiary and the beneficiary’s spouse or partner (if any) to MSD’s satisfaction; and
+  - (i) a reapplication form (provided by MSD for the purpose) completed to MSD’s satisfaction by or on behalf of the beneficiary and the beneficiary’s spouse or partner who is included in the beneficiary’s specified benefit (if any) (in this regulation, and in [regulations 190B](#LMS1454747) to [190G](#LMS1454753), called any **included spouse or partner**); and
   - (ii) any supporting evidence reasonably required by MSD; and
-- (b) the beneficiary and the beneficiary’s work-tested spouse or partner (if any) have participated, to the satisfaction of MSD, in a comprehensive work assessment of a kind specified by MSD.
+- (b) the beneficiary and the beneficiary’s work-tested spouse or partner (if they are an included spouse or partner) have participated, to the satisfaction of MSD, in a comprehensive work assessment of a kind specified by MSD.
 
-(2) Subclause (1)(b) is subject to subclause (8).
+(2) Subclause (1) is subject to subclause (3) and to [regulations 190B](#LMS1454747) to [190G](#LMS1454753).
 
-(3) If, in relation to a person, the requirements of subclause (1) are completed on or before the expiry date (as defined in [section 331(1)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783809) of the Act) for the person’s specified benefit,—
+(3) For the purposes of this regulation, a failure of a beneficiary’s work-tested spouse or partner to participate in a comprehensive work assessment in accordance with subclause (1)(b)—
 
-- (a) MSD must regrant the person’s specified benefit if MSD is satisfied that the person meets or continues to meet the eligibility criteria for that benefit; and
-- (b) if regranted, that benefit commences on that expiry date.
-
-(4) If, in relation to each person, the requirements of subclause (1) are completed after, but within 20 working days after, the expiry date for the person’s specified benefit, and MSD is satisfied that there were exceptional circumstances that prevented those requirements from being completed on or before that expiry date,—
-
-- (a) MSD must regrant the person’s specified benefit if MSD is satisfied that—
-  - (i) the person meets the eligibility criteria (for example, the requirements in [section 20](../../../act/public/2018/32-social-security-act-2018.md#DLM6783145) or [29](../../../act/public/2018/32-social-security-act-2018.md#DLM6783166) of the Act) for that benefit set out in [Part 2](../../../act/public/2018/32-social-security-act-2018.md#DLM6783135) of the Act; and
-  - (ii) after that expiry date, and unless exceptional circumstances prevented the person from doing so, the person continued to meet the eligibility criteria for that benefit; and
-- (b) if regranted, that benefit commences on that expiry date.
-
-(5) If a person intending to reapply for the specified benefit contacts MSD on or before the expiry date for the person’s specified benefit,—
-
-- (a) MSD may set a time (being a time within 10 working days after that expiry date) before which the requirements of subclause (1) are to be completed; and
-- (b) if those requirements are completed before that time, MSD may regrant that benefit under subclause (4).
-
-(6) Subclauses (1) to (5) apply for the purposes of [section 297](../../../act/public/2018/32-social-security-act-2018.md#DLM6783764) of the Act.
-
-(7) The specified benefit must not be regranted under this regulation to a person, and any reapplication form received from or on behalf of that person must be treated as an application form for the purposes of [section 297(1)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783764) of the Act and [regulation 166](#LMS96673), if the requirements of subclause (1)—
-
-- (a) are not completed within 20 working days after the expiry date for the person’s specified benefit; or
-- (b) were completed within that time but after that expiry date, and MSD is satisfied that there were no exceptional circumstances that prevented those requirements from being completed on or before that expiry date.
-
-(8) For the purposes of this regulation, a failure of a beneficiary’s work-tested spouse or partner to participate in a comprehensive work assessment in accordance with subclause (1)(b)—
-
-- (a) must not be treated as a failure to complete the requirements of subclause (1); but
+- (a) must not be treated as a failure to complete the requirements of subclause (1)(a) and (b); but
 - (b) must be treated as a failure by that spouse or partner to comply with that spouse’s or partner’s work-test obligations.
 
-1964 No 136 [s 80BF](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+<details><summary>Amendment history</summary>
+
+- Regulation 190A: inserted, on 1 July 2025, by [section 72](../../../act/public/2025/25-social-security-amendment-act-2025.md#LMS1014448) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
+
+<a id="LMS1454747"></a>
+
+#### 190B Requirements completed before expiry date
+
+(1) This regulation applies only if, in relation to a person, the requirements of [regulation 190A(1)(a) and (b)](#LMS1454728) are completed (by the person and by any included spouse or partner) before the expiry date (as defined in [section 331(1)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783809) of the Act) for the person’s specified benefit.
+
+(2) MSD must regrant the person’s specified benefit if MSD is satisfied that the person meets or continues to meet the eligibility criteria for that benefit.
+
+(3) If regranted, that benefit commences on that expiry date.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 190B: inserted, on 1 July 2025, by [section 72](../../../act/public/2025/25-social-security-amendment-act-2025.md#LMS1014448) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
+
+<a id="LMS1454748"></a>
+
+#### 190C Requirements completed in 20 working days starting on expiry date
+
+(1) This regulation applies if, in relation to a person and any included spouse or partner,—
+
+- (a) the requirements of [regulation 190A(1)(a) and (b)](#LMS1454728) are completed (by the person and by any included spouse or partner) within 20 working days starting on the expiry date for the person’s specified benefit; and
+- (b) MSD is satisfied that, at any time or times when or after MSD did the following, exceptional circumstances existed that prevented those requirements from being completed before that expiry date:
+  - (i) gave the beneficiary a notice stating the matters set out in [section 335(1)(a) to (c)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783818) of the Act, as required by [section 335(1)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783818) of the Act; or
+  - (ii) took reasonable steps to advise the beneficiary of those matters, as required by [section 335(2) and (3)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783818) of the Act.
+
+(2) MSD must regrant the person’s specified benefit if MSD is satisfied that—
+
+- (a) the person meets the eligibility criteria (including, without limitation, the requirements in [section 29](../../../act/public/2018/32-social-security-act-2018.md#DLM6783166) of the Act) for that benefit set out in [Part 2](../../../act/public/2018/32-social-security-act-2018.md#DLM6783135) of the Act; and
+- (b) on and after that expiry date, and unless exceptional circumstances prevented the person from doing so, the person continued to meet the eligibility criteria for that benefit.
+
+(3) If regranted, that benefit commences on that expiry date.
+
+(4) If regranted, that benefit is not payable to the person for the relevant period as well as the conditional payment to the person for the relevant period of the following that are payable under [regulation 190E](#LMS1454751):
+
+- (a) the specified benefit; and
+- (b) the other assistance specified in [regulation 190E(3)(b)](#LMS1454751).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 190C: inserted, on 1 July 2025, by [section 72](../../../act/public/2025/25-social-security-amendment-act-2025.md#LMS1014448) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
+
+<a id="LMS1454749"></a>
+
+#### 190D Person intending to reapply contacts MSD before expiry date
+
+(1) This regulation applies if a person intending to reapply for a specified benefit, or any included spouse or partner, contacts MSD before the expiry date for the person’s specified benefit.
+
+(2) MSD may set a time (being a time within 10 working days starting on that expiry date) before which the requirements of [regulation 190A(1)(a) and (b)](#LMS1454728) are to be completed (by the person and by any included spouse or partner).
+
+(3) If those requirements are completed (by the person and by any included spouse or partner) before that time, MSD may regrant that benefit if MSD is satisfied that—
+
+- (a) the person meets the eligibility criteria (including, without limitation, the requirements in [section 29](../../../act/public/2018/32-social-security-act-2018.md#DLM6783166) of the Act) for that benefit set out in [Part 2](../../../act/public/2018/32-social-security-act-2018.md#DLM6783135) of the Act; and
+- (b) on and after that expiry date, and unless exceptional circumstances prevented the person from doing so, the person continued to meet the eligibility criteria for that benefit.
+
+(4) If regranted, that benefit commences on that expiry date.
+
+(5) If regranted, that benefit is not payable to the person for the relevant period as well as the conditional payment to the person for the relevant period of the following that are payable under [regulation 190E](#LMS1454751):
+
+- (a) the specified benefit; and
+- (b) the other assistance specified in [regulation 190E(3)(b)](#LMS1454751).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 190D: inserted, on 1 July 2025, by [section 72](../../../act/public/2025/25-social-security-amendment-act-2025.md#LMS1014448) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
+
+<a id="LMS1454751"></a>
+
+#### 190E Conditional payment of specified benefit and other assistance
+
+(1) This regulation applies only if, in relation to a person,—
+
+- (a) the requirements of [regulation 190A(1)(a) and (b)](#LMS1454728) are not completed (by the person and by any included spouse or partner) before the expiry date (as defined in [section 331(1)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783809) of the Act); and
+- (b) the person’s specified benefit is not regranted, and does not commence on that expiry date, under [regulation 190B(2) and (3)](#LMS1454747); and
+- (c) those requirements may be completed in the relevant period.
+
+(2) The **relevant period**, for the purposes of this regulation, is—
+
+- (a) the 20-working-day period mentioned in [regulation 190C](#LMS1454748); or
+- (b) if [regulation 190D](#LMS1454749) applies, the period that—
+  - (i) starts when the person, or any included spouse or partner, contacts MSD; and
+  - (ii) ends at the time MSD sets under [regulation 190D](#LMS1454749) before which the requirements of [regulation 190A(1)(a) and (b)](#LMS1454728) are to be completed.
+
+(3) MSD must, for the relevant period, grant and pay the person—
+
+- (a) the specified benefit; and
+- (b) all other assistance under this Act—
+  - (i) payable to the person immediately before the expiry date for the specified benefit; and
+  - (ii) that would have continued to be payable to the person had their specified benefit not expired.
+
+(4) Subclause (3) does not limit any review under [section 304](../../../act/public/2018/32-social-security-act-2018.md#DLM6783774) of the Act.
+
+(5) Payment of a benefit and assistance granted under this regulation is subject to the condition that the person is liable to repay the whole of any amount paid for the relevant period if the person’s specified benefit is not regranted under [regulation 190C](#LMS1454748) or [190D](#LMS1454749).
+
+(6) Any amount the person is liable to repay under this regulation is a debt due to the Crown and subject to recovery under [section 362(1)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783865) of the Act (MSD’s duty to recover debts) by MSD from the person.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 190E: inserted, on 1 July 2025, by [section 72](../../../act/public/2025/25-social-security-amendment-act-2025.md#LMS1014448) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
+
+<a id="LMS1454752"></a>
+
+#### 190F When reapplication form meets application form requirements
+
+[Regulations 190A to 190D](#LMS1454728) apply for the purposes of [section 297](../../../act/public/2018/32-social-security-act-2018.md#DLM6783764) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 190F: inserted, on 1 July 2025, by [section 72](../../../act/public/2025/25-social-security-amendment-act-2025.md#LMS1014448) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
+
+<a id="LMS1454753"></a>
+
+#### 190G When reapplication form treated as new application form
+
+(1) This regulation applies to a person if the requirements of [regulation 190A(1)(a) and (b)](#LMS1454728)—
+
+- (a) are not completed (by the person and by any included spouse or partner) within 20 working days starting on the expiry date for the person’s specified benefit; or
+- (b) were completed (by the person and by any included spouse or partner) within that 20-working-day period, and MSD is satisfied that there were no exceptional circumstances that prevented those requirements from being completed (by the person and by any included spouse or partner) before that expiry date.
+
+(2) The specified benefit must not be regranted to the person.
+
+(3) Any reapplication form received from or on behalf of that person must be treated as an application form for the purposes of [section 297(1)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783764) of the Act and [regulation 166](#LMS96673).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 190G: inserted, on 1 July 2025, by [section 72](../../../act/public/2025/25-social-security-amendment-act-2025.md#LMS1014448) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
+
+### Requirements for regrant: specified benefits that are jobseeker support
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2025, by [section 72](../../../act/public/2025/25-social-security-amendment-act-2025.md#LMS1014448) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
+
+<a id="LMS1454755"></a>
+
+#### 190H Specified benefits to which regulations 190J to 190P apply
+
+[Regulations 190J to 190P](#LMS1454759) apply only to jobseeker support.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 190H: inserted, on 1 July 2025, by [section 72](../../../act/public/2025/25-social-security-amendment-act-2025.md#LMS1014448) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
+
+<a id="LMS1454757"></a>
+
+#### 190I Meaning of period allowed to complete requirements
+
+**Definition**
+
+(1) In [regulations 190J to 190P](#LMS1454759), the **period allowed to complete the requirements**, for a person and any included spouse or partner referred to in [regulation 190J(1)(a)(i)](#LMS1454759), means—
+
+- (a) for the purposes of the person and any included spouse or partner completing requirements in [regulation 190J(1)(a) and (b)](#LMS1454759), the period specified in subclause (2); and
+- (b) for the purposes of the person and any included spouse or partner completing requirements in [regulation 190J(1)(c)](#LMS1454759), the period specified in subclause (3).
+
+**Period for requirements in regulation 190J(1)(a) and (b)**
+
+(2) The period for requirements in [regulation 190J(1)(a) and (b)](#LMS1454759)—
+
+- (a) starts when MSD gives the person notice of the matters set out in [section 335(1)(a) to (c)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783818) of the Act, as required by [section 335(1)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783818) of the Act, or when MSD takes reasonable steps to advise the person of those matters, as required by [section 335(2) and (3)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783818) of the Act; and
+- (b) ends at the close of the day before the expiry date (as defined in [section 331(1)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783809) of the Act) for the person’s jobseeker support.
+
+**Period for requirements in regulation 190J(1)(c)**
+
+(3) The period for requirements in [regulation 190J(1)(c)](#LMS1454759) is the 13-week period that—
+
+- (a) starts on the day that is 13 weeks before the expiry date (as defined in [section 331(1)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783809) of the Act) for the person’s jobseeker support; and
+- (b) ends at the close of the day before the expiry date (as defined in [section 331(1)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783809) of the Act) for the person’s jobseeker support.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 190I: inserted, on 1 July 2025, by [section 72](../../../act/public/2025/25-social-security-amendment-act-2025.md#LMS1014448) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
+
+<a id="LMS1454759"></a>
+
+#### 190J Requirements for reapplication form, supporting evidence, etc
+
+**Requirements**
+
+(1) Jobseeker support must not be regranted to a person unless—
+
+- (a) MSD receives within the period allowed to complete the requirements—
+  - (i) a reapplication form (provided by MSD for the purpose) completed to MSD’s satisfaction by the person, and by the person’s spouse or partner who is included in the person’s jobseeker support (if any) (in [regulation 190I](#LMS1454757), in this regulation, and in [regulations 190K to 190P](#LMS1454760), called any **included spouse or partner**); and
+  - (ii) any supporting evidence reasonably required by MSD; and
+- (b) the person and any included spouse or partner have confirmed to MSD within the period allowed to complete the requirements that they will continue to meet their obligations under [Part 3](../../../act/public/2018/32-social-security-act-2018.md#DLM6783316) of the Act; and
+- (c) MSD is satisfied within the period allowed to complete the requirements that—
+  - (i) information provided by or on behalf of the person and any included spouse or partner shows that the person meets the requirements in [section 20(a) and (c) to (e)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783145) of the Act; and
+  - (ii) the person is available for work (within the meaning of [sections 20(b)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783145) and [22](../../../act/public/2018/32-social-security-act-2018.md#DLM6783149) of the Act) and has participated, to the satisfaction of MSD, in an engagement that MSD considers suitable for improving their work readiness or prospects for employment; and
+  - (iii) any work-tested spouse or partner (if they are an included spouse or partner) has participated, to MSD’s satisfaction, in an engagement that MSD considers suitable for improving their work readiness or prospects for employment.
+
+**Requirements subject to subclauses (3) to (5) and to regulations 190K to 190P**
+
+(2) Subclause (1) is subject to—
+
+- (a) subclauses (3) to (5); and
+- (b) [regulations 190K to 190P](#LMS1454760).
+
+**Exception to requirements in subclause (1)(a) to (c)**
+
+(3) Any included spouse or partner is not required to complete the requirements in subclause (1)(a) to (c) if the spouse or partner is in any of the specific circumstances described in [regulation 189](#LMS96728).
+
+**Exception to requirements in subclause (1)(c)(ii)**
+
+(4) The requirements in subclause (1)(c)(ii) do not apply to—
+
+- (a) a person who holds an exemption granted under [section 158(1)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783415) of the Act from all of the person’s—
+  - (i) work-preparation obligations; and
+  - (ii) work-test obligations; or
+- (b) a person who is receiving jobseeker support on the ground of a health condition, injury, or disability, and who has—
+  - (i) a job to return to; and
+  - (ii) a confirmed return-to-work date.
+
+**How MSD may be satisfied requirements in subclause (1)(a) to (c) completed**
+
+(5) Requirements in subclause (1)(a) to (c) may be completed at different times within the period allowed to complete the requirements, and MSD may be satisfied that those requirements are completed based on information—
+
+- (a) available to MSD during that period; and
+- (b) related to the circumstances of the person and any included spouse or partner, and to their entitlement to assistance under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 190J: inserted, on 1 July 2025, by [section 72](../../../act/public/2025/25-social-security-amendment-act-2025.md#LMS1014448) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
+
+<a id="LMS1454760"></a>
+
+#### 190K Requirements completed before expiry date
+
+(1) This regulation applies only if, in relation to a person, the requirements of [regulation 190J(1)(a) to (c)](#LMS1454759) are completed (by the person and by any included spouse or partner) within the period allowed to complete the requirements.
+
+(2) MSD must regrant the person’s jobseeker support.
+
+(3) If regranted, that benefit commences on that expiry date.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 190K: inserted, on 1 July 2025, by [section 72](../../../act/public/2025/25-social-security-amendment-act-2025.md#LMS1014448) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
+
+<a id="LMS1454761"></a>
+
+#### 190L Requirements completed in 20 working days starting on expiry date
+
+(1) This regulation applies if, in relation to the person and any included spouse or partner,—
+
+- (a) the requirements of [regulation 190J(1)(a) to (c)](#LMS1454759) are completed (by the person and by any included spouse or partner) within 20 working days starting on the expiry date for the person’s jobseeker support; and
+- (b) MSD is satisfied that, at any time or times within the period allowed to complete the requirements, exceptional circumstances existed that prevented those requirements from being completed within that period.
+
+(2) MSD must regrant the person’s jobseeker support if MSD is satisfied that—
+
+- (a) the person meets the eligibility criteria for that benefit in [section 20](../../../act/public/2018/32-social-security-act-2018.md#DLM6783145) of the Act; and
+- (b) on and after that expiry date, and unless exceptional circumstances prevented the person from doing so, the person continued to meet the eligibility criteria for that benefit in [section 20](../../../act/public/2018/32-social-security-act-2018.md#DLM6783145) of the Act.
+
+(3) If regranted, that benefit commences on that expiry date.
+
+(4) If regranted, that benefit is not payable to the person for the relevant period as well as the conditional payment to the person for the relevant period of the following that are payable under [regulation 190N](#LMS1454764):
+
+- (a) jobseeker support; and
+- (b) the other assistance specified in [regulation 190N(3)(b)](#LMS1454764).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 190L: inserted, on 1 July 2025, by [section 72](../../../act/public/2025/25-social-security-amendment-act-2025.md#LMS1014448) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
+
+<a id="LMS1454762"></a>
+
+#### 190M Person intending to reapply contacts MSD before expiry date
+
+(1) This regulation applies if a person intending to reapply for jobseeker support, or any included spouse or partner, contacts MSD before the expiry date for the person’s jobseeker support.
+
+(2) MSD may set a time (being a time within 10 working days starting on that expiry date) before which the requirements of [regulation 190J(1)(a) to (c)](#LMS1454759) are to be completed (by the person and by any included spouse or partner).
+
+(3) If those requirements are completed (by the person and by any included spouse or partner) before that time, MSD may regrant the person’s jobseeker support if MSD is satisfied that—
+
+- (a) the person meets the eligibility criteria for that benefit in [section 20](../../../act/public/2018/32-social-security-act-2018.md#DLM6783145) of the Act; and
+- (b) on and after that expiry date, and unless exceptional circumstances prevented the person from doing so, the person continued to meet the eligibility criteria for that benefit in [section 20](../../../act/public/2018/32-social-security-act-2018.md#DLM6783145) of the Act.
+
+(4) If regranted, that benefit commences on that expiry date.
+
+(5) If regranted, that benefit is not payable to the person for the relevant period as well as the conditional payment to the person for the relevant period of the following that are payable under [regulation 190N](#LMS1454764):
+
+- (a) jobseeker support; and
+- (b) the other assistance specified in [regulation 190N(3)(b)](#LMS1454764).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 190M: inserted, on 1 July 2025, by [section 72](../../../act/public/2025/25-social-security-amendment-act-2025.md#LMS1014448) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
+
+<a id="LMS1454764"></a>
+
+#### 190N Conditional payment of jobseeker support and other assistance
+
+(1) This regulation applies only if, in relation to a person,—
+
+- (a) the requirements of [regulation 190J(1)(a) to (c)](#LMS1454759) are not completed (by the person and by any included spouse or partner) within the period allowed to complete the requirements; and
+- (b) the person’s jobseeker support is not regranted, and does not commence on that expiry date, under [regulation 190K(2) and (3)](#LMS1454760); and
+- (c) those requirements may be completed in the relevant period.
+
+(2) The **relevant period**, for the purposes of this regulation, is—
+
+- (a) the 20-working-day period mentioned in [regulation 190L](#LMS1454761); or
+- (b) if [regulation 190M](#LMS1454762) applies, the period that—
+  - (i) starts when the person, or any included spouse or partner, contacts MSD; and
+  - (ii) ends at the time MSD sets under [regulation 190M](#LMS1454762) before which the requirements of [regulation 190J(1)(a) to (c)](#LMS1454759) are to be completed.
+
+(3) MSD must, for the relevant period, grant and pay the person—
+
+- (a) jobseeker support; and
+- (b) all other assistance under this Act—
+  - (i) payable to the person immediately before the expiry date for the person’s jobseeker support; and
+  - (ii) that would have continued to be payable to the person had their jobseeker support not expired.
+
+(4) Subclause (3) does not limit any review under [section 304](../../../act/public/2018/32-social-security-act-2018.md#DLM6783774) of the Act.
+
+(5) Payment of jobseeker support and assistance granted under this regulation is subject to the condition that the person is liable to repay the whole of any amount paid for the relevant period if the person’s jobseeker support is not regranted under [regulation 190L](#LMS1454761) or [190M](#LMS1454762).
+
+(6) Any amount the person is liable to repay under this regulation is a debt due to the Crown and subject to recovery under [section 362(1)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783865) of the Act (MSD’s duty to recover debts) by MSD from the person.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 190N: inserted, on 1 July 2025, by [section 72](../../../act/public/2025/25-social-security-amendment-act-2025.md#LMS1014448) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
+
+<a id="LMS1454765"></a>
+
+#### 190O When reapplication form meets application form requirements
+
+[Regulations 190J to 190M](#LMS1454759) apply for the purposes of [section 297](../../../act/public/2018/32-social-security-act-2018.md#DLM6783764) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 190O: inserted, on 1 July 2025, by [section 72](../../../act/public/2025/25-social-security-amendment-act-2025.md#LMS1014448) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
+
+<a id="LMS1454766"></a>
+
+#### 190P When reapplication form treated as new application form
+
+(1) This regulation applies to a person if the requirements of [regulation 190J(1)(a) to (c)](#LMS1454759)—
+
+- (a) are not completed (by the person and by any included spouse or partner) within 20 working days starting on the expiry date for the person’s jobseeker support; or
+- (b) were completed (by the person and by any included spouse or partner) within that 20-working-day period, and MSD is satisfied that there were no exceptional circumstances that prevented those requirements from being completed (by the person and by any included spouse or partner) within the period allowed to complete the requirements.
+
+(2) Jobseeker support must not be regranted to the person.
+
+(3) Any reapplication form received from or on behalf of the person is treated as an application form for the purposes of [section 297(1)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783764) of the Act and [regulation 166](#LMS96673).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 190P: inserted, on 1 July 2025, by [section 72](../../../act/public/2025/25-social-security-amendment-act-2025.md#LMS1014448) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
 
 <a id="LMS96734"></a>
 
@@ -4872,6 +5258,10 @@ The following sums are debts due to the Crown:
 
   An amount recoverable under [regulation 185](#LMS96722) (seasonal workers made redundant after benefit commences).
 
+  An amount recoverable under [regulation 190E(6)](#LMS1454751) (conditional payment of specified benefit and other assistance).
+
+  An amount recoverable under [regulation 190N(6)](#LMS1454764) (conditional payment of jobseeker support and other assistance).
+
   An amount the person participating in approved activities is liable to repay under [section 324](../../../act/public/2018/32-social-security-act-2018.md#DLM6783799) of the Act (effect of participation in certain activities on non-entitlement period).
 
   An amount repayable under clause 8 of [Part 4](../../../act/public/2018/32-social-security-act-2018.md#DLM6784865) or [5](../../../act/public/2018/32-social-security-act-2018.md#LMS6013) of Schedule 4 of the Act (holiday allowance paid before 25 December to a person not entitled to it on 25 December).
@@ -4914,6 +5304,7 @@ The following sums are debts due to the Crown:
 
 <details><summary>Amendment history</summary>
 
+- Regulation 206(b) example: amended, on 1 July 2025, by [section 74](../../../act/public/2025/25-social-security-amendment-act-2025.md#LMS1014454) of the Social Security Amendment Act 2025 (2025 No 25).
 - Regulation 206(b) example: amended, on 1 July 2021, by [section 11](../../../act/public/2021/25-social-security-financial-assistance-for-caregivers-amendment-act-2021.md#LMS486260) of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
 - Regulation 206(g): amended, on 1 October 2019, by [section 33](../../../act/public/2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
@@ -6496,7 +6887,7 @@ In this subpart, unless the context otherwise requires,—
 
 **community services card** means—
 
-- (a) a card issued under regulation 4 of the Health Entitlement Cards Regulations 1993; or
+- (a) a card issued under [regulation 4](../1993/169-health-entitlement-cards-regulations-1993.md#DLM176691) of the Health Entitlement Cards Regulations 1993; or
 - (b) a corresponding card issued under corresponding regulations made or deemed to have been made under either or both of [section 92(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 and [section 437](../../../act/public/2018/32-social-security-act-2018.md#DLM6784009) of the Social Security Act 2018
 
 **dependent child** has the meaning given to it by [Schedule 2](../../../act/public/2018/32-social-security-act-2018.md#DLM6784375) of the Act, but does not include a child for whom an orphan’s benefit or an unsupported child’s benefit is paid under the Act
@@ -6507,9 +6898,17 @@ In this subpart, unless the context otherwise requires,—
 
 **SuperGold Card** means an entitlement card issued under [regulation 283(1)](#LMS96952)
 
+**territorial authority** has the same meaning as in [section 5(1)](../../../act/public/2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002
+
 **valid**, in relation to a SuperGold Card, means signed by the person to whom it was issued.
 
 SR 2007/209 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/209-social-security-supergold-card-regulations-2007.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 282 **territorial authority**: inserted, on 1 July 2025, by [regulation 4](../2025/121-social-security-amendment-regulations-no-2-2025.md#LMS1441643) of the Social Security Amendment Regulations (No 2) 2025 (SL 2025/121).
+
+</details>
 
 <a id="LMS96952"></a>
 
@@ -6651,6 +7050,7 @@ SR 2007/209 [r 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 - (a) to provide evidence that the cardholder is eligible for a SuperGold Card:
 - (b) to provide evidence to MSD that the cardholder has been issued with it and has been assigned the identifying number endorsed on it:
+- (ba) to provide evidence to a territorial authority that the cardholder is eligible for the increased income abatement threshold for rates rebates that is available to cardholders:
 - (c) to provide evidence of the cardholder’s class of eligibility for it:
 - (d) if it bears a code indicating the cardholder is eligible for a community services card, to provide evidence to a pharmacist that the cardholder is entitled to a community services card and has been assigned the identifying number the SuperGold Card bears:
 - (e) if the card bears a code indicating the cardholder is eligible for a community services card, to provide evidence to any of the persons referred to in subclause (2) that the cardholder is eligible for a community services card, and that the cardholder and the cardholder’s dependent children (if any) are eligible for—
@@ -6676,6 +7076,7 @@ SR 2007/209 [r 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 <details><summary>Amendment history</summary>
 
+- Regulation 290(1)(ba): inserted, on 1 July 2025, by [regulation 5](../2025/121-social-security-amendment-regulations-no-2-2025.md#LMS1441644) of the Social Security Amendment Regulations (No 2) 2025 (SL 2025/121).
 - Regulation 290(1)(ea): inserted, on 10 October 2022, by [regulation 5](../2022/251-social-security-amendment-regulations-no-2-2022.md#LMS741996) of the Social Security Amendment Regulations (No 2) 2022 (SL 2022/251).
 - Regulation 290(2)(d): amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
@@ -6700,6 +7101,8 @@ SR 2007/209 [r 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (4) Only an employee of MSD is entitled to demand or request a SuperGold Card as evidence that the cardholder is eligible for it.
 
+(4A) Only the chief executive of a territorial authority or any other officer of the territorial authority that the chief executive has authorised for the purpose is entitled to demand or request a SuperGold Card as evidence that the cardholder is eligible for the increased income abatement threshold for rates rebates that is available to cardholders.
+
 (5) Only the following persons are entitled to demand or request a SuperGold Card as evidence that the cardholder is eligible for a community services card:
 
 - (a) a person described in [regulation 290(1)(ea)](#LMS96960):
@@ -6718,6 +7121,7 @@ SR 2007/209 [r 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 <details><summary>Amendment history</summary>
 
+- Regulation 291(4A): inserted, on 1 July 2025, by [regulation 6](../2025/121-social-security-amendment-regulations-no-2-2025.md#LMS1441645) of the Social Security Amendment Regulations (No 2) 2025 (SL 2025/121).
 - Regulation 291(5): replaced, on 10 October 2022, by [regulation 6](../2022/251-social-security-amendment-regulations-no-2-2022.md#LMS741997) of the Social Security Amendment Regulations (No 2) 2022 (SL 2022/251).
 
 </details>
@@ -7666,11 +8070,12 @@ In this Part, unless the context otherwise requires,—
 
 | **Item** | **Benefit** | **Weeks over which income to be determined** |
 | --- | --- | --- |
-| 1 | Supported living payment<br>Sole parent support<br>Jobseeker support paid at the rate in clause 1(c), (e), or (f) of [Part 1](../../../act/public/2018/32-social-security-act-2018.md#DLM6784850) of Schedule 4 of the Act<br>New Zealand superannuation, in respect of any rate set out in clause 1 of [Part 2](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#LMS424862) of Schedule 1 of the New Zealand Superannuation and Retirement Income Act 2001<br>Veteran’s pension, in respect of the relationship (partner not receiving superannuation or pension) rate specified in regulations referred to in [section 169](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5538031) of the Veterans’ Support Act 2014 | in each case, 52 weeks |
+| 1 | Supported living payment<br>Sole parent support<br>New Zealand superannuation, in respect of any rate set out in clause 1 of [Part 2](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#LMS424862) of Schedule 1 of the New Zealand Superannuation and Retirement Income Act 2001<br>Veteran’s pension, in respect of the relationship (partner not receiving superannuation or pension) rate specified in regulations referred to in [section 169](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5538031) of the Veterans’ Support Act 2014 | in each case, 52 weeks |
 | 2 | Any other benefit | 1 week |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 6 item 1: amended, on 1 July 2025, by [section 77](../../../act/public/2025/25-social-security-amendment-act-2025.md#LMS1014457) of the Social Security Amendment Act 2025 (2025 No 25).
 - Schedule 6 item 1: amended, on 9 November 2020, by [section 54](../../../act/public/2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS288458) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 
 </details>
@@ -9326,6 +9731,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Social Security Amendment Regulations (No 2) 2025](../2025/121-social-security-amendment-regulations-no-2-2025.md#LMS1441635) (SL 2025/121)
 
 Social Security Amendment Act 2025 (2025 No 25): [Part 2](../../../act/public/2025/25-social-security-amendment-act-2025.md#LMS1014458)
 
