@@ -9,9 +9,9 @@ assent: "1987-07-17"
 
 # Local Government Official Information and Meetings Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/174/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/174/en/2025-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 April 2025
+**Version as at:** 1 July 2025
 
 **Assent:** 17 July 1987
 
@@ -38,6 +38,8 @@ An Act to make official information held by local authorities more freely availa
 #### 2 Interpretation
 
 (1) In this Act, unless the context otherwise requires,—
+
+**climate change** has the meaning given in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
 
 **department** means a government department named in [Part 1](../1975/9-ombudsmen-act-1975.md#DLM431205) of Schedule 1 of the Ombudsmen Act 1975 (other than the Parliamentary Counsel Office)
 
@@ -70,6 +72,8 @@ and, in both cases, includes—
 
 **member**, in relation to a local authority, means any person elected or appointed to that local authority or to any committee or subcommittee of that local authority, and includes the presiding member of that local authority or of any committee or subcommittee of that local authority
 
+**natural hazard** has the meaning given in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
+
 **official information**—
 
 - (a) means any information held by a local authority; but
@@ -101,10 +105,16 @@ and, in both cases, includes—
   - (i) 1 daily newspaper circulating in the region or district of the local authority; or
   - (ii) 1 or more other newspapers that have a combined circulation in that region or district at least equivalent to that of a daily newspaper circulating in that region or district
 
+**regional council** has the meaning given in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002
+
+**regulations** means regulations made under [section 55](#DLM123612)
+
 **statutory officer** means a person—
 
 - (a) holding or performing the duties of an office established by an enactment; or
 - (b) performing duties expressly conferred on that person by virtue of that person's office by an enactment
+
+**territorial authority** has the meaning given in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002
 
 **working day** means any day of the week other than—
 
@@ -125,12 +135,17 @@ and, in both cases, includes—
 
 <details><summary>Amendment history</summary>
 
+- Section 2(1) **climate change**: inserted, on 1 July 2025, by [section 4](../2023/41-local-government-official-information-and-meetings-amendment-act-2023.md#LMS748469) of the Local Government Official Information and Meetings Amendment Act 2023 (2023 No 41).
 - Section 2(1) **enactment** paragraph (a)(ii): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) **Internet site**: inserted, on 21 March 2019, by [section 29(1)](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS49085) of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
+- Section 2(1) **natural hazard**: inserted, on 1 July 2025, by [section 4](../2023/41-local-government-official-information-and-meetings-amendment-act-2023.md#LMS748469) of the Local Government Official Information and Meetings Amendment Act 2023 (2023 No 41).
 - Section 2(1) **official information** paragraph (b): amended, on 1 July 1993, by [section 2(1)](../1993/37-local-government-official-information-and-meetings-amendment-act-1993.md#DLM300503) of the Local Government Official Information and Meetings Amendment Act 1993 (1993 No 37).
 - Section 2(1) **official information** paragraph (c): added, on 1 July 1993, by [section 2(2)](../1993/37-local-government-official-information-and-meetings-amendment-act-1993.md#DLM300503) of the Local Government Official Information and Meetings Amendment Act 1993 (1993 No 37).
 - Section 2(1) **official information** paragraph (c): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 2(1) **publicly notified**: replaced, on 21 March 2019, by [section 29(2)](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS49085) of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
+- Section 2(1) **regional council**: inserted, on 1 July 2025, by [section 4](../2023/41-local-government-official-information-and-meetings-amendment-act-2023.md#LMS748469) of the Local Government Official Information and Meetings Amendment Act 2023 (2023 No 41).
+- Section 2(1) **regulations**: inserted, on 1 July 2025, by [section 4](../2023/41-local-government-official-information-and-meetings-amendment-act-2023.md#LMS748469) of the Local Government Official Information and Meetings Amendment Act 2023 (2023 No 41).
+- Section 2(1) **territorial authority**: inserted, on 1 July 2025, by [section 4](../2023/41-local-government-official-information-and-meetings-amendment-act-2023.md#LMS748469) of the Local Government Official Information and Meetings Amendment Act 2023 (2023 No 41).
 - Section 2(1) **working day** paragraph (a): replaced, on 12 April 2022, by [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 - Section 2(1) **working day** paragraph (ab): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section 2(1) **working day** paragraph (b): replaced, on 21 March 2019, by [section 29(3)](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS49085) of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
@@ -179,13 +194,15 @@ The purposes of this Act are—
   and thereby to enhance respect for the law and to promote good local government in New Zealand:
 
 - (b) to provide for proper access by each person to official information relating to that person:
-- (c) to protect official information and the deliberations of local authorities to the extent consistent with the public interest and the preservation of personal privacy.
+- (c) to protect official information and the deliberations of local authorities to the extent consistent with the public interest and the preservation of personal privacy:
+- (d) to provide for the issue of land information memoranda.
 
 1982 No 156 [s 4](../1982/156-official-information-act-1982.md#DLM65364)
 
 <details><summary>Amendment history</summary>
 
 - Section 4(a): amended, on 26 March 2015, by [section 5](../2015/23-local-government-official-information-and-meetings-amendment-act-2015.md#DLM6403821) of the Local Government Official Information and Meetings Amendment Act 2015 (2015 No 23).
+- Section 4(d): inserted, on 1 July 2025, by [section 5](../2023/41-local-government-official-information-and-meetings-amendment-act-2023.md#LMS748470) of the Local Government Official Information and Meetings Amendment Act 2023 (2023 No 41).
 
 </details>
 
@@ -979,7 +996,7 @@ The Ombudsman who investigates a complaint made for the purposes of [section 27(
 
 #### 37 Restriction on application for review
 
-Where any person makes a request under this Act that official information be made available to that person and a decision to which [section 27(1)](#DLM123034) or section 27(2) applies is made in relation to that request, that person—
+Where any person makes a request under this Act that official information be made available to that person and a decision to which [section 27(1)](#DLM123034) or [section 27(2)](#DLM123034) applies is made in relation to that request, that person—
 
 - (a) shall not make an application under [section 8](../2016/50-judicial-review-procedure-act-2016.md#DLM6942138) of the Judicial Review Procedure Act 2016 for the review of that decision; and
 - (b) shall not commence any proceedings in which that decision is sought to be challenged, quashed, or called in question in any court,—
@@ -1127,11 +1144,21 @@ Except as expressly provided in this Act, nothing in this Act shall derogate fro
 
 1982 No 156 [s 52](../1982/156-official-information-act-1982.md#DLM65917); 1987 No 8 [s 22](8-official-information-amendment-act-1987.md#DLM101349)
 
+<a id="LMS1456086"></a>
+
+## Part 6A Land information memoranda
+
+<details><summary>Amendment history</summary>
+
+- Part 6A: inserted, on 1 July 2025, by [section 6](../2023/41-local-government-official-information-and-meetings-amendment-act-2023.md#LMS748475) of the Local Government Official Information and Meetings Amendment Act 2023 (2023 No 41).
+
+</details>
+
 ### Land information memoranda
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 1 December 1992, by section 2 of the Local Government Official Information and Meetings Amendment Act (No 2) 1991 (1991 No 151).
+- Heading: repealed, on 1 July 2025, by [section 6](../2023/41-local-government-official-information-and-meetings-amendment-act-2023.md#LMS748475) of the Local Government Official Information and Meetings Amendment Act 2023 (2023 No 41).
 
 </details>
 
@@ -1143,9 +1170,10 @@ Except as expressly provided in this Act, nothing in this Act shall derogate fro
 
 (2) The matters which shall be included in that memorandum are—
 
-- (a) information identifying each (if any) special feature or characteristic of the land concerned, including but not limited to potential erosion, avulsion, falling debris, subsidence, slippage, alluvion, or inundation, or likely presence of hazardous contaminants, being a feature or characteristic that—
+- (a) the information about natural hazards that is required by [section 44B](#LMS1456109):
+- (aa) information about other special features or characteristics of the land concerned, including information about the likely presence of hazardous contaminants, that—
   - (i) is known to the territorial authority; but
-  - (ii) is not apparent from the district scheme under the Town and Country Planning Act 1977 or a district plan under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264):
+  - (ii) is not apparent from a district plan under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264):
 - (b) information on private and public stormwater and sewerage drains as shown in the territorial authority's records:
 - (ba) *\[Repealed\]*
 - (bb) information on—
@@ -1181,6 +1209,8 @@ Except as expressly provided in this Act, nothing in this Act shall derogate fro
 <details><summary>Amendment history</summary>
 
 - Section 44A: inserted, on 1 December 1992, by section 2 of the Local Government Official Information and Meetings Amendment Act (No 2) 1991 (1991 No 151).
+- Section 44A(2)(a): replaced, on 1 July 2025, by [section 7](../2023/41-local-government-official-information-and-meetings-amendment-act-2023.md#LMS748476) of the Local Government Official Information and Meetings Amendment Act 2023 (2023 No 41).
+- Section 44A(2)(aa): inserted, on 1 July 2025, by [section 7](../2023/41-local-government-official-information-and-meetings-amendment-act-2023.md#LMS748476) of the Local Government Official Information and Meetings Amendment Act 2023 (2023 No 41).
 - Section 44A(2)(ba): repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 - Section 44A(2)(bb): inserted, on 1 July 2008, by [section 18](../2007/92-health-drinking-water-amendment-act-2007.md#DLM970056) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
 - Section 44A(2)(bb)(i): amended, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
@@ -1193,6 +1223,66 @@ Except as expressly provided in this Act, nothing in this Act shall derogate fro
 - Section 44A(2)(e): amended, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
 - Section 44A(2)(ea): inserted, on 1 April 2007, by [section 127(5)](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM404184) of the Weathertight Homes Resolution Services Act 2006 (2006 No 84).
 - Section 44A(2)(h): amended, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
+
+</details>
+
+<a id="LMS1456109"></a>
+
+#### 44B Natural hazard information to be included in land information memoranda
+
+(1) The purpose of this section is to ensure that land information memoranda contain understandable information about the following in relation to land:
+
+- (a) natural hazards:
+- (b) impacts of climate change that exacerbate natural hazards.
+
+(2) A land information memorandum must include—
+
+- (a) information that identifies the following, to the extent that the information is known to the territorial authority:
+  - (i) each natural hazard, and each impact of climate change that exacerbates natural hazards, that affects the land concerned:
+  - (ii) each potential natural hazard, and each potential impact of climate change that exacerbates natural hazards, to the extent that the territorial authority is satisfied that there is a reasonable possibility that the hazard or impact may affect the land concerned (whether now or in the future):
+  - (iii) the cumulative or combined effects of the hazards and impacts referred to in subparagraphs (i) and (ii) on the land concerned; and
+- (b) any further information required by the regulations to make the information provided under paragraph (a) more understandable.
+
+(3) The information must be summarised and presented in the land information memorandum in the form required by the regulations (if any).
+
+<details><summary>Amendment history</summary>
+
+- Section 44B: inserted, on 1 July 2025, by [section 8](../2023/41-local-government-official-information-and-meetings-amendment-act-2023.md#LMS748481) of the Local Government Official Information and Meetings Amendment Act 2023 (2023 No 41).
+
+</details>
+
+<a id="LMS1456112"></a>
+
+#### 44C Regional council must provide territorial authority with natural hazard information
+
+(1) A regional council must, as soon as is reasonably practicable in the circumstances, provide to a territorial authority within or partly within its region—
+
+- (a) information that identifies the following, to the extent that the information is known to the regional council:
+  - (i) each natural hazard, and each impact of climate change that exacerbates natural hazards, that affects land in the territorial authority’s district:
+  - (ii) each potential natural hazard, and each potential impact of climate change that exacerbates natural hazards, to the extent that the regional council is satisfied that there is a reasonable possibility that the hazard or impact may affect land in the territorial authority’s district (whether now or in the future):
+  - (iii) the cumulative or combined effects of the hazards and impacts referred to in subparagraphs (i) and (ii) on land in the territorial authority’s district; and
+- (b) any further information required by the regulations to make the information provided under paragraph (a) more understandable.
+
+(2) The information must be summarised and presented in the form required by the regulations (if any).
+
+<details><summary>Amendment history</summary>
+
+- Section 44C: inserted, on 1 July 2025, by [section 8](../2023/41-local-government-official-information-and-meetings-amendment-act-2023.md#LMS748481) of the Local Government Official Information and Meetings Amendment Act 2023 (2023 No 41).
+
+</details>
+
+<a id="LMS1456113"></a>
+
+#### 44D Territorial authority and regional council protected against certain actions when providing information in good faith
+
+A territorial authority or regional council is not liable in civil or criminal proceedings for making available in good faith,—
+
+- (a) in the case of a territorial authority, information in a land information memorandum under [section 44A(2)(a)](#DLM123065); or
+- (b) in the case of a regional council, information to a territorial authority under [section 44C](#LMS1456112).
+
+<details><summary>Amendment history</summary>
+
+- Section 44D: inserted, on 1 July 2025, by [section 8](../2023/41-local-government-official-information-and-meetings-amendment-act-2023.md#LMS748481) of the Local Government Official Information and Meetings Amendment Act 2023 (2023 No 41).
 
 </details>
 
@@ -1578,6 +1668,13 @@ Any provisions in any enactment in relation to attendance by the public at any m
 - (b) prescribing reasonable charges or scales of reasonable charges for the purposes of this Act:
 - (c) providing for such matters as are contemplated by or necessary for giving full effect to this Act and for its due administration.
 
+(1A) The Minister must not recommend that regulations be made for the purposes of [Part 6A](#LMS1456086) unless they have consulted—
+
+- (a) each regional council and territorial authority that the Minister considers may be affected by the proposed regulations; and
+- (b) the persons and organisations that the Minister considers appropriate to consult.
+
+(1B) However, the Minister is not required to consult the entities set out in subsection (1A)(a) if satisfied that a proposed amendment to regulations has no more than a minor effect, corrects errors, or makes similar technical alterations.
+
 (2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 1982 No 156 [s 47](../1982/156-official-information-act-1982.md#DLM65910)
@@ -1594,6 +1691,8 @@ Any provisions in any enactment in relation to attendance by the public at any m
 
 <details><summary>Amendment history</summary>
 
+- Section 55(1A): inserted, on 1 July 2025, by [section 9](../2023/41-local-government-official-information-and-meetings-amendment-act-2023.md#LMS750290) of the Local Government Official Information and Meetings Amendment Act 2023 (2023 No 41).
+- Section 55(1B): inserted, on 1 July 2025, by [section 9](../2023/41-local-government-official-information-and-meetings-amendment-act-2023.md#LMS750290) of the Local Government Official Information and Meetings Amendment Act 2023 (2023 No 41).
 - Section 55(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -1690,10 +1789,11 @@ Public reserves special boards, trusts, or trust boards
 
 Regional councils
 
-Territorial authorities within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)
+Territorial authorities
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Part 1: amended, on 1 July 2025, by [section 10](../2023/41-local-government-official-information-and-meetings-amendment-act-2023.md#LMS748487) of the Local Government Official Information and Meetings Amendment Act 2023 (2023 No 41).
 - Schedule 1 Part 1: amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Schedule 1 Part 1: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Schedule 1 Part 1: amended, on 1 July 2020, by [section 109](../2020/30-resource-management-amendment-act-2020.md#LMS259278) of the Resource Management Amendment Act 2020 (2020 No 30).
@@ -2148,7 +2248,7 @@ Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://gi
 
 Education and Training Amendment Act 2023 (2023 No 45): [section 45](../2023/45-education-and-training-amendment-act-2023.md#LMS823980)
 
-Local Government Official Information and Meetings Amendment Act 2023 (2023 No 41): [Part 2](../2023/41-local-government-official-information-and-meetings-amendment-act-2023.md#LMS748489)
+[Local Government Official Information and Meetings Amendment Act 2023](../2023/41-local-government-official-information-and-meetings-amendment-act-2023.md#LMS748451) (2023 No 41) (as amended by [Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927927) (2023 No 68))
 
 Civil Aviation Act 2023 (2023 No 10): [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163)
 
