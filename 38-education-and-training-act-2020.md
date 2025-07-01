@@ -9,9 +9,9 @@ assent: "2020-07-31"
 
 # Education and Training Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/38-education-and-training-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/38-education-and-training-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/38-education-and-training-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/38/en/2024-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/38-education-and-training-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/38-education-and-training-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/38-education-and-training-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/38/en/2025-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2024
+**Version as at:** 1 July 2025
 
 **Assent:** 31 July 2020
 
@@ -17017,7 +17017,7 @@ Except as otherwise provided in this subpart, the [Employment Relations Act 2000
 - (a) the Public Service Commissioner has the same rights, duties, and obligations under the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316) as the Commissioner would have if the Commissioner were the employer; and
 - (b) employees in the education service are to be treated as if they were all employees of the Commissioner.
 
-(3) Unless otherwise directed in writing by the Public Service Commissioner, an employer in the education service may not lock out employees or suspend striking employees in relation to negotiations by the Commissioner for a collective agreement applicable to those employees.
+(3) Unless otherwise directed in writing by the Public Service Commissioner, an employer in the education service may not lock out employees or suspend, or make specified pay deductions in respect of, striking employees in relation to negotiations by the Commissioner for a collective agreement applicable to those employees.
 
 (4) The Public Service Commissioner must conduct the negotiations—
 
@@ -17044,6 +17044,7 @@ Except as otherwise provided in this subpart, the [Employment Relations Act 2000
 
 - Section 586(1): amended, on 7 August 2020, by [section 135](40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 586(2)(a): amended, on 7 August 2020, by [section 135](40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 586(3): amended, on 1 July 2025, by [section 16](../2025/35-employment-relations-pay-deductions-for-partial-strikes-amendment-act-2025.md#LMS1003898) of the Employment Relations (Pay Deductions for Partial Strikes) Amendment Act 2025 (2025 No 35).
 - Section 586(3): amended, on 7 August 2020, by [section 135](40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 586(4): amended, on 7 August 2020, by [section 135](40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 586(5)(a): amended, on 7 August 2020, by [section 135](40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
@@ -17057,7 +17058,11 @@ Except as otherwise provided in this subpart, the [Employment Relations Act 2000
 
 (1) During the negotiations for a collective agreement that is to bind any employees of a board, the Public Service Commissioner has, for the purpose of those negotiations, all the rights, duties, and powers of an employer under the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316) in respect of those employees.
 
-(2) To avoid doubt and without limiting subsection (1), the powers referred to in that subsection include the power to lock out or suspend employees.
+(2) To avoid doubt and without limiting subsection (1), the powers referred to in that subsection include the power to—
+
+- (a) lock out employees:
+- (b) suspend employees:
+- (c) make specified pay deductions.
 
 (3) Despite subsection (1), in the case of employees who are members of a union, the Public Service Commissioner may, where there is a strike, exercise the power of suspension by advising the union of the class or classes of employees who are, or are to be, suspended, and, if the union is so advised, the suspension takes effect on the date specified for the purpose in the advice, and the Commissioner need not—
 
@@ -17069,12 +17074,14 @@ Except as otherwise provided in this subpart, the [Employment Relations Act 2000
 - (a) that the employee is not to be remunerated in respect of the period of the suspension or lockout:
 - (b) that any amount paid to the employee in respect of that period be deducted from any remuneration otherwise payable to the employee.
 
-(5) Any direction under subsection (4)—
+(4A) In any case where the Public Service Commissioner intends to make a specified pay deduction, the Commissioner may give a direction that a specified pay deduction is to be made.
+
+(5) Any direction under subsection (4) or (4A)—
 
 - (a) may be given to any person responsible for effecting payments or transfers of sums of money required for the remuneration of the employee; and
 - (b) must be followed by the person.
 
-(6) The Public Service Commissioner may give any notice that, as a result of a direction under subsection (4)(b), is required to be given to an employee under [section 6(3)(b)](../1983/143-wages-protection-act-1983.md#DLM74834) of the Wages Protection Act 1983.
+(6) The Public Service Commissioner may give any notice that, as a result of a direction under subsection (4)(b) or (4A), is required to be given to an employee under [section 6(3)(b)](../1983/143-wages-protection-act-1983.md#DLM74834) of the Wages Protection Act 1983.
 
 (7) Subsection (1)—
 
@@ -17087,8 +17094,12 @@ Except as otherwise provided in this subpart, the [Employment Relations Act 2000
 
 - Section 587 heading: amended, on 7 August 2020, by [section 135](40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 587(1): amended, on 7 August 2020, by [section 135](40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 587(2): replaced, on 1 July 2025, by [section 17(1)](../2025/35-employment-relations-pay-deductions-for-partial-strikes-amendment-act-2025.md#LMS1006705) of the Employment Relations (Pay Deductions for Partial Strikes) Amendment Act 2025 (2025 No 35).
 - Section 587(3): amended, on 7 August 2020, by [section 135](40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 587(4): amended, on 7 August 2020, by [section 135](40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 587(4A): inserted, on 1 July 2025, by [section 17(2)](../2025/35-employment-relations-pay-deductions-for-partial-strikes-amendment-act-2025.md#LMS1006705) of the Employment Relations (Pay Deductions for Partial Strikes) Amendment Act 2025 (2025 No 35).
+- Section 587(5): amended, on 1 July 2025, by [section 17(3)](../2025/35-employment-relations-pay-deductions-for-partial-strikes-amendment-act-2025.md#LMS1006705) of the Employment Relations (Pay Deductions for Partial Strikes) Amendment Act 2025 (2025 No 35).
+- Section 587(6): amended, on 1 July 2025, by [section 17(4)](../2025/35-employment-relations-pay-deductions-for-partial-strikes-amendment-act-2025.md#LMS1006705) of the Employment Relations (Pay Deductions for Partial Strikes) Amendment Act 2025 (2025 No 35).
 - Section 587(6): amended, on 7 August 2020, by [section 135](40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
@@ -17122,7 +17133,9 @@ Except as otherwise provided in this subpart, the [Employment Relations Act 2000
 
 (2) The notice required by subsection (1) must state—
 
-- (a) the nature of the proposed strike, including whether or not the proposed action is to be continuous; and
+- (a) the nature of the proposed strike, including—
+  - (i) whether or not the proposed action will be continuous; and
+  - (ii) whether or not the employees will continue to perform some work for their employer while undertaking the proposed action; and
 - (b) the school or schools that are to be affected by the proposed strike; and
 - (c) the period of the proposed strike, which is to be specified by giving—
   - (i) the date on and time at which the proposed strike is to commence; and
@@ -17145,6 +17158,7 @@ Except as otherwise provided in this subpart, the [Employment Relations Act 2000
 <details><summary>Amendment history</summary>
 
 - Section 589(1): amended, on 7 August 2020, by [section 135](40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 589(2)(a): replaced, on 1 July 2025, by [section 18](../2025/35-employment-relations-pay-deductions-for-partial-strikes-amendment-act-2025.md#LMS1032063) of the Employment Relations (Pay Deductions for Partial Strikes) Amendment Act 2025 (2025 No 35).
 - Section 589(4)(c): amended, on 7 August 2020, by [section 135](40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 589(5): amended, on 7 August 2020, by [section 135](40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
@@ -31639,6 +31653,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Employment Relations (Pay Deductions for Partial Strikes) Amendment Act 2025 (2025 No 35): [sections 16–18](../2025/35-employment-relations-pay-deductions-for-partial-strikes-amendment-act-2025.md#LMS1003898)
 
 [Education and Training Amendment Act 2024](../2024/40-education-and-training-amendment-act-2024.md#LMS965256) (2024 No 40)
 
