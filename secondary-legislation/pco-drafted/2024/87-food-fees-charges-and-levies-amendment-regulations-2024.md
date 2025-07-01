@@ -10,9 +10,9 @@ gazetted: "2024-05-30"
 
 # Food (Fees, Charges, and Levies) Amendment Regulations 2024
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/87-food-fees-charges-and-levies-amendment-regulations-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2024/87-food-fees-charges-and-levies-amendment-regulations-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2024/87-food-fees-charges-and-levies-amendment-regulations-2024.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2024/87/en/2024-12-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/87-food-fees-charges-and-levies-amendment-regulations-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2024/87-food-fees-charges-and-levies-amendment-regulations-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2024/87-food-fees-charges-and-levies-amendment-regulations-2024.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2024/87/en/2025-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 December 2024
+**Version as at:** 1 July 2025
 
 Cindy Kiro, Governor-General
 
@@ -133,31 +133,51 @@ After [regulation 3](../2015/96-food-fees-and-charges-regulations-2015.md#DLM646
 
 #### 8 Regulation 3A amended (Levy payable by registered importer)
 
-Revoke regulation 3A(4).
+Revoke [regulation 3A(4)](../2015/96-food-fees-and-charges-regulations-2015.md#LMS978824).
 
 <a id="LMS963349"></a>
 
 #### 9 New regulations 3B to 3E inserted
 
-After regulation 3A, insert:
+After [regulation 3A](../2015/96-food-fees-and-charges-regulations-2015.md#LMS978824), insert:
 
-> #### 3B Levy payable by operator of food business operating under food control plan
+> #### 3B Levy payable by operator of food business registering food control plan
 >
-> (1) A person who is registered as an operator of a food business that is required to operate under a food control plan must pay the levy in item 1 of Part 2 of Schedule 2 each levy year.
+> (1) This regulation applies to—
 >
-> (2) The levy is payable for each place in which the food business trades in food—
+> - (a) the operator of a food business that is required to register a food control plan; and
+> - (b) the operator of a food business that is required to be registered as a food business subject to a national programme who instead chooses to register a food control plan.
 >
-> - (a) upon registration; and
-> - (b) if the person is already registered, annually within 20 working days following receipt of an invoice.
+> (2) The operator must pay the levy in item 1 of Part 2 of Schedule 2 each levy year.
 >
-> #### 3C Levy payable by operator of food business subject to national programme
+> (3) The levy is payable by the operator described in subclause (1)(a) for each place in which the food business trades in food—
 >
-> (1) A person who is registered as an operator of a food business subject to a national programme must pay the levy in item 2 of Part 2 of Schedule 2 each levy year.
+> - (a) upon registration of the food control plan; and
+> - (b) if the food control plan is already registered, annually within 20 working days following receipt of an invoice.
 >
-> (2) The levy is payable for each food business operated by the person—
+> (4) The levy is payable by the operator described in subclause (1)(b) for each food business—
 >
-> - (a) upon registration; and
-> - (b) if the person is already registered, annually within 20 working days following receipt of an invoice.
+> - (a) upon registration of the food control plan; and
+> - (b) if the food control plan is already registered, annually within 20 working days following receipt of an invoice.
+>
+> (5) This regulation does not apply—
+>
+> - (a) to the registration of an amended food control plan if the levy for the food control plan for that levy year has already been paid; or
+> - (b) to the registration of the food control plan with an appropriate registration authority if the levy for that levy year has already been paid for the registration of the food control plan with another appropriate registration authority.
+>
+> #### 3C Levy payable by operator of food business registered as subject to national programme
+>
+> (1) An operator of a food business that is required to be registered as a food business subject to a national programme must pay the levy in item 2 of Part 2 of Schedule 2 each levy year.
+>
+> (2) The levy is payable for each food business—
+>
+> - (a) upon registration of the food business as a food business that is subject to a national programme; and
+> - (b) if the food business is already registered as a food business that is subject to a national programme, annually within 20 working days following receipt of an invoice.
+>
+> (3) This regulation does not apply—
+>
+> - (a) to the registration of a food business as a food business that is subject to a national programme with an appropriate registration authority if the levy for that levy year has already been paid for the registration of the food business as a food business that is subject to a national programme with another appropriate registration authority; or
+> - (b) if the operator chooses to register a food control plan instead of registering the food business as a food business that is subject to a national programme.
 >
 > #### 3D Collection agent
 >
@@ -165,12 +185,23 @@ After regulation 3A, insert:
 >
 > (2) The territorial authority—
 >
-> - (a) may recover the costs of collecting the levies at a rate not exceeding $11 per collection; and
+> - (a) may recover the costs of collecting the levies at a rate not exceeding $11 (exclusive of goods and services tax) per collection; and
 > - (b) must forward any amount collected (other than the costs of collection) to the Ministry.
 >
 > #### 3E Levies exclusive of goods and services tax
 >
 > The levies in regulations 3A, 3B, and 3C are exclusive of goods and services tax.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9: amended, on 1 July 2025, by [regulation 8(1)](../2025/129-food-fees-charges-and-levies-amendment-regulations-2025.md#LMS1440983) of the Food (Fees, Charges, and Levies) Amendment Regulations 2025 (SL 2025/129).
+- Regulation 9: amended, on 1 July 2025, by [regulation 8(2)](../2025/129-food-fees-charges-and-levies-amendment-regulations-2025.md#LMS1440983) of the Food (Fees, Charges, and Levies) Amendment Regulations 2025 (SL 2025/129).
+- Regulation 9: amended, on 1 July 2025, by [regulation 8(3)(a)](../2025/129-food-fees-charges-and-levies-amendment-regulations-2025.md#LMS1440983) of the Food (Fees, Charges, and Levies) Amendment Regulations 2025 (SL 2025/129).
+- Regulation 9: amended, on 1 July 2025, by [regulation 8(3)(b)](../2025/129-food-fees-charges-and-levies-amendment-regulations-2025.md#LMS1440983) of the Food (Fees, Charges, and Levies) Amendment Regulations 2025 (SL 2025/129).
+- Regulation 9: amended, on 1 July 2025, by [regulation 8(4)](../2025/129-food-fees-charges-and-levies-amendment-regulations-2025.md#LMS1440983) of the Food (Fees, Charges, and Levies) Amendment Regulations 2025 (SL 2025/129).
+- Regulation 9: amended, on 1 July 2025, by [regulation 8(5)](../2025/129-food-fees-charges-and-levies-amendment-regulations-2025.md#LMS1440983) of the Food (Fees, Charges, and Levies) Amendment Regulations 2025 (SL 2025/129).
+
+</details>
 
 <a id="LMS963352"></a>
 
@@ -228,17 +259,17 @@ After the [Schedule](../2015/96-food-fees-and-charges-regulations-2015.md#DLM646
 
 #### 13 Schedule 2 amended
 
-(1) In the Schedule 2 heading, replace “r 3A” with “rr 3A–3C”.
+(1) In the [Schedule 2](../2015/96-food-fees-and-charges-regulations-2015.md#LMS978833) heading, replace “r 3A” with “rr 3A–3C”.
 
-(2) In Schedule 2, after Part 1, insert the Part 2 set out in [Schedule 2](#LMS963364) of these regulations.
+(2) In [Schedule 2](../2015/96-food-fees-and-charges-regulations-2015.md#LMS978833), after Part 1, insert the Part 2 set out in [Schedule 2](#LMS963364) of these regulations.
 
 <a id="LMS963356"></a>
 
 #### 14 Schedule 2 further amended
 
-(1) In Schedule 2, Part 2, replace “\$57.50” with “\$86.25” in each place.
+(1) In [Schedule 2](../2015/96-food-fees-and-charges-regulations-2015.md#LMS978833), Part 2, replace “\$57.50” with “\$86.25” in each place.
 
-(2) In Schedule 2, Part 2, replace “\$86.25” with “\$115” in each place.
+(2) In [Schedule 2](../2015/96-food-fees-and-charges-regulations-2015.md#LMS978833), Part 2, replace “\$86.25” with “\$115” in each place.
 
 <a id="LMS963361"></a>
 
@@ -272,33 +303,6 @@ After the [Schedule](../2015/96-food-fees-and-charges-regulations-2015.md#DLM646
 
 Nicola Purvis,<br>Acting Clerk of the Executive Council.
 
-<a id="LMS963366"></a>
-
-## Explanatory note
-
-**This note is not part of the regulations but is intended to indicate their general effect.**
-
-These regulations amend the regulations that were previously called the [Food (Fees and Charges) Regulations 2015](../2015/96-food-fees-and-charges-regulations-2015.md#DLM6464400) (the **principal regulations**). They come into force on 1 July 2024, except for *[regulations 8](#LMS963344), [9](#LMS963349), and [13](#LMS963355)*, which come into force on 1 July 2025, and *[regulation 14(1) and (2)](#LMS963356)*, which come into force on 1 July 2026 and 1 July 2027, respectively.
-
-The regulations provide for—
-
-- new levies to be imposed on food importers and operators of food businesses required to operate under a food control plan or subject to a national programme; and
-- the levies to be collected by territorial authorities as collection agents in specified circumstances and for the territorial authorities to recover the costs of collecting those levies; and
-- the chief executive of the Ministry for Primary Industries to exempt, waive, or refund fees, charges, or levies under specified circumstances; and
-- territorial authorities to exempt, waive, or refund fees under specified circumstances; and
-- fees to be charged for food of high regulatory interest.
-
-These regulations must be confirmed by an Act before the close of 30 June 2025. If they are not confirmed, the regulations will be revoked on the close of that date. *See* [subpart 3](../../../act/public/2019/58-legislation-act-2019.md#DLM7298438) of Part 5 of the Legislation Act 2019.
-
-**Cost recovery impact statement**
-
-The Ministry for Primary Industries produced a cost recovery impact statement on 4 April 2024 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of this cost recovery impact statement can be found at—
-
-- https://www.mpi.govt.nz/legal/regulatory-impact-statements/
-- https://treasury.govt.nz/publications/informationreleases/ris
-
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 30 May 2024.
@@ -320,5 +324,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Food (Fees, Charges, and Levies) Amendment Regulations 2025 (SL 2025/129): [regulation 8](../2025/129-food-fees-charges-and-levies-amendment-regulations-2025.md#LMS1440983)
 
 Secondary Legislation Confirmation Act 2024 (2024 No 58): [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/58-secondary-legislation-confirmation-act-2024.md)
