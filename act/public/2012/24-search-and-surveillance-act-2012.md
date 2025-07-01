@@ -9,9 +9,9 @@ assent: "2012-04-05"
 
 # Search and Surveillance Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2025-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 April 2025
+**Version as at:** 1 July 2025
 
 **Assent:** 5 April 2012
 
@@ -7492,7 +7492,6 @@ Until the commencement date (within the meaning of [section 394](../2011/81-crim
 |  |  | [119(1) and (2)](../1998/110-land-transport-act-1998.md#DLM435114) |  | Enforcement officer may enter any premises if he or she is in fresh pursuit of driver suspected of committing certain offences against [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612), or of driver who has failed to provide certain information |  | All (except [subpart 3](#DLM2136781)) |
 |  |  | [119(3)](../1998/110-land-transport-act-1998.md#DLM435114) |  | Enforcement officer may enter premises without warrant, in exigent circumstances, to seize and impound vehicle liable to impoundment under various provisions of [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612) |  | All (except [subpart 3](#DLM2136781)) |
 |  |  | [119(5)](../1998/110-land-transport-act-1998.md#DLM435114) |  | Enforcement officer may obtain and execute warrant to enter premises and seize and impound vehicle liable to impoundment under various provisions of [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612) |  | All |
-| [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229) |  | [65ZH](../2003/118-land-transport-management-act-2003.md#LMS56398) |  | Enforcement officer may obtain and execute warrant to search for evidence of offences against [section 65ZI](../2003/118-land-transport-management-act-2003.md#LMS56400) of Land Transport Management Act 2003 |  | All |
 | [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872) |  | [165](../2002/84-local-government-act-2002.md#DLM173427) |  | Enforcement officer may obtain and execute warrant to enter private land involved in commission of offence and seize and impound property |  | All (except [sections 118](#DLM2136813) and [119](#DLM2136815)) |
 |  |  | [172](../2002/84-local-government-act-2002.md#DLM173447) |  | Warranted enforcement officer may enter land for purpose of detecting breach of bylaw or commission of offence against [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872), if officer has reasonable grounds for suspecting such breach or offence has occurred, or is occurring, on the land (note: warrant must be obtained before this power can be exercised in respect of dwellinghouse) |  | All (except that [sections 118](#DLM2136813) and [119](#DLM2136815) apply to constables only) |
 |  |  | [173(1)](../2002/84-local-government-act-2002.md#DLM173448) |  | Local authority, for purposes of doing anything it is authorised to do under [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872), may enter property without giving prior notice in certain circumstances involving sudden emergency or if there is danger to any works or to adjoining property |  | All (except [subparts 2](#DLM4355336) and [3](#DLM2136781) and [sections 118](#DLM2136813) and [119](#DLM2136815)) |
@@ -7580,6 +7579,7 @@ Until the commencement date (within the meaning of [section 394](../2011/81-crim
 
 <details><summary>Amendment history</summary>
 
+- Schedule: amended, on 1 July 2025, by [section 14](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS934111) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 - Schedule: amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Schedule: amended, on 1 July 2024, by [section 163](../2023/1-natural-hazards-insurance-act-2023.md#LMS544756) of the Natural Hazards Insurance Act 2023 (2023 No 1).
 - Schedule: amended, on 1 May 2024, by [section 87](../2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS922759) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
@@ -7651,6 +7651,8 @@ Gangs Act 2024 (2024 No 36): [section 39](../2024/36-gangs-act-2024.md#LMS939430
 Firearms Prohibition Orders Legislation Amendment Act 2024 (2024 No 34): Part 2 [subpart 2](../2024/34-firearms-prohibition-orders-legislation-amendment-act-2024.md#LMS939531)
 
 European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10): [section 87](../2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS922759)
+
+Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9): [section 14](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS934111)
 
 Water Services Acts Repeal Act 2024 (2024 No 2): [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md)
 
