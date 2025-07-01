@@ -9,9 +9,9 @@ assent: "1985-12-03"
 
 # Goods and Services Tax Act 1985
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2025-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 April 2025
+**Version as at:** 1 July 2025
 
 **Assent:** 3 December 1985
 
@@ -361,8 +361,6 @@ whether of New Zealand or any other country, but does not include a collector's 
 
 **refiner of fine metal** means any person who satisfies the Commissioner that, in the regular course of business, that person converts or refines any fine metal
 
-**regional fuel tax** has the same meaning as in [section 65A](../2003/118-land-transport-management-act-2003.md#LMS56340) of the Land Transport Management Act 2003
-
 **registered person** means a person who is registered or is liable to be registered under this Act
 
 **registration number**, in relation to any registered person, means the number allocated to that registered person for the purposes of this Act
@@ -624,7 +622,7 @@ where—
 - Section 2(1) **recipient details**: inserted, on 1 April 2023, by [section 5(4)(b)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS543991) (and see [section 5(5)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS543991) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 2(1) **redeliverer**: inserted, on 1 December 2019, by [section 5(5)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136880) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 2(1) **refiner of fine metal**: inserted (with effect on 3 December 1985), on 8 August 1986, by section 2(9) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 2(1) **regional fuel tax**: inserted, on 27 June 2018, by [section 7(2)](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24692) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+- Section 2(1) **regional fuel tax**: repealed, on 1 July 2025, by [section 14](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS934111) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 - Section 2(1) **remote services**: inserted, on 1 October 2016, by [section 52(9)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656267) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 2(1) **request**: inserted, on 2 June 2016, by [section 182](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786824) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 2(1) **resale royalty**: inserted (with effect on 1 December 2024), on 29 March 2025, by [section 203(11)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS979222) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
@@ -1080,10 +1078,7 @@ provided that a supply of services shall, in respect of any such contract, be de
 
 (6B) For the purposes of this Act, any amount of road user charges paid pursuant to the [Road User Charges Act 2012](../2012/1-road-user-charges-act-2012.md#DLM3394800) is deemed to be a consideration for a supply of services in the course or furtherance of a taxable activity carried on by the New Zealand Transport Agency.
 
-(6BB) For the purposes of this Act,—
-
-- (a) any amount of regional fuel tax (**RFT**) that is paid is treated as being consideration for a supply of services in the course or furtherance of a taxable activity carried on by the New Zealand Transport Agency, as agent for and on behalf of the local authority responsible for the RFT scheme under which the RFT is paid:
-- (b) any amount of RFT rebate paid under [section 65ZC](../2003/118-land-transport-management-act-2003.md#LMS56390) of the Land Transport Management Act 2003 to a registered person is treated as being consideration for a supply of services in the course or furtherance of the registered person’s taxable activity to the extent to which the RFT rebate relates to fuel used by the person for, or available for use by the person in, making taxable supplies.
+(6BB) *\[Repealed\]*
 
 (6C) For the purposes of this Act, the amount of any deposit specified in, and paid under, [section 127A](../1993/87-electoral-act-1993.md#DLM309440) or [section 144](../1993/87-electoral-act-1993.md#DLM309498) or [section 146F](../1993/87-electoral-act-1993.md#DLM309617) of the Electoral Act 1993 is deemed to be consideration (inclusive of tax) for a supply of services by the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518) in the course or furtherance of a taxable activity, and that supply is deemed to take place when and if the deposit is forfeited under section 127A(3) or section 144(3) or section 146F(3) of that Act.
 
@@ -1372,7 +1367,7 @@ the amount recovered is deemed to be consideration received for a supply of serv
 - Section 5(6AB): amended, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Section 5(6AC): inserted (with effect on 1 July 2009), on 8 December 2009, by [section 147](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226671) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section 5(6B): replaced, on 1 August 2012, by [section 94](../2012/1-road-user-charges-act-2012.md#DLM3395080) of the Road User Charges Act 2012 (2012 No 1).
-- Section 5(6BB): inserted, on 27 June 2018, by [section 7(3)](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24692) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+- Section 5(6BB): repealed, on 1 July 2025, by [section 14](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS934111) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 - Section 5(6C): substituted, on 28 February 2002, by [section 102(1)](../2002/1-electoral-amendment-act-2002.md#DLM131139) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 5(6CA): inserted, on 28 February 2002, by [section 102(1)](../2002/1-electoral-amendment-act-2002.md#DLM131139) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 5(6D): inserted (with effect on 1 October 1986), on 28 June 1991, by [section 2(1)](../1991/48-goods-and-services-tax-amendment-act-no-3-1991.md#DLM229837) of the Goods and Services Tax Amendment Act (No 3) 1991 (1991 No 48).
@@ -4090,8 +4085,8 @@ Despite [sections 19K to 19N](#LMS849294), in relation to a supply of listed ser
   - (ii) input tax paid pursuant to [section 12](#DLM83048) during that taxable period:
   - (iii) input tax in relation to the supply of goods and services made during that taxable period to that registered person, not being a supply of goods and services to which subparagraph (i) applies:
   - (iv) any amount calculated in accordance with any one of [sections 25(2)(b)](#DLM83995), 25(5), [25AA(2)(b)](#DLM84314) or 25AA(3)(b), to the extent that a payment has been made in respect of that amount; and
-- (bb) in the case of a registered person, an amount equal to the tax fraction of an amount of regional fuel tax rebate the person pays under [section 65ZC](../2003/118-land-transport-management-act-2003.md#LMS56390) of the Land Transport Management Act 2003, except to the extent to which the amount is otherwise deducted under this section as input tax for the person; and
-- (bc) an amount equal to the tax fraction of a regional fuel tax rebate that the New Zealand Transport Agency pays to an unregistered person under the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229), except to the extent to which the amount is otherwise deducted under this section as input tax for the New Zealand Transport Agency; and
+- (bb) *\[Repealed\]*
+- (bc) *\[Repealed\]*
 - (c) *\[Repealed\]*
 - (d) an amount equal to the tax fraction of any payment made during the taxable period by that registered person to another person pursuant to any contract of insurance:
 
@@ -4306,8 +4301,8 @@ full input tax deduction × percentage intended use.
 - Section 20(3)(b)(iii): amended, on 25 November 2003, by [section 154(4)(d)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232941) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 20(3)(b)(iii): amended (with effect on 3 December 1985), on 8 August 1986, by section 17(7) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 20(3)(b)(iv): substituted, on 25 November 2003, by [section 154(4)(e)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232941) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 20(3)(bb): inserted (with effect on 1 July 2018), on 18 March 2019, by [section 301(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145201) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
-- Section 20(3)(bc): inserted (with effect on 1 July 2018), on 18 March 2019, by [section 301(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145201) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 20(3)(bb): repealed, on 1 July 2025, by [section 14](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS934111) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
+- Section 20(3)(bc): repealed, on 1 July 2025, by [section 14](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS934111) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 - Section 20(3)(c): repealed (with effect on 3 December 1985), on 8 August 1986, by section 17(9)(a) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 20(3)(d): amended, on 10 October 2000 (applying on and after 10 October 2000), by [section 99(2)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71220) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 20(3)(d) proviso subparagraph (i): amended (with effect on 3 December 1985), on 8 August 1986, by section 17(9)(b) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
@@ -4917,7 +4912,7 @@ full input tax deduction × new intended use percentage − previous net deducti
 
 #### 21G Definitions and requirements for apportioned supplies and adjustment periods
 
-(1) For the purposes of this section and [sections 8(4B)(b)](#DLM82299), [9(2)(h)](#DLM82419), [20(3H) and (3JC)](#DLM83479),  [21 to 21F](#DLM83898), and [21H](#DLM83952),—
+(1) For the purposes of this section and [sections 8(4B)(b)](#DLM82299), [9(2)(h)](#DLM82419), [20(3H) and (3JC)](#DLM83479), [21 to 21F](#DLM83898), and [21H](#DLM83952),—
 
 - (a) **percentage actual use**, for a registered person and an adjustment period,—
   - (i) means the extent to which the goods or services are actually used by the person for making taxable supplies; and
@@ -6251,7 +6246,7 @@ may apply to the Commissioner in the prescribed form for registration under this
 
 (1) Subject to this Act, every registered person who carries on any taxable activity shall cease to be liable to be registered where at any time the Commissioner is satisfied that the value of that person's taxable supplies in the period of 12 months then beginning will be not more than the amount specified for the purposes of [section 51(1)](#DLM84824).
 
-(2) Every person who, by virtue of subsection (1), ceases to be liable to be registered may request the Commissioner  to cancel that person's registration, and if the Commissioner is at any time satisfied, as mentioned in subsection (1), the Commissioner shall cancel that person's registration with effect from the last day of the taxable period during which the Commissioner was so satisfied, or from such other date as may be determined by the Commissioner, and shall notify that person of the date on which the cancellation of the registration takes effect.
+(2) Every person who, by virtue of subsection (1), ceases to be liable to be registered may request the Commissioner to cancel that person's registration, and if the Commissioner is at any time satisfied, as mentioned in subsection (1), the Commissioner shall cancel that person's registration with effect from the last day of the taxable period during which the Commissioner was so satisfied, or from such other date as may be determined by the Commissioner, and shall notify that person of the date on which the cancellation of the registration takes effect.
 
 (3) Every registered person who ceases to carry on all taxable activities shall inform the Commissioner of that fact within 21 days of the date of cessation and the Commissioner shall cancel the registration of any such person with effect from the last day of the taxable period during which all such taxable activities ceased, or from such other date as may be determined by the Commissioner:
 
@@ -8778,7 +8773,7 @@ This schedule sets out the charges, including fees and levies, that, under [sect
 
 (2) A resale royalty paid to the right holder in respect of the resale of an original visual artwork under [section 18](../2023/59-resale-right-for-visual-artists-act-2023.md#LMS813927) of the Resale Right for Visual Artists Act 2023.
 
-(3) *See*  [section 26B](#LMS1366850), which requires a registered person who receives a resale royalty in relation to or in respect of their taxable activity to pay tax equal to the tax fraction of the resale royalty if they are notified by the collection agency that the sale of the artwork that gave rise to the resale royalty was not charged with tax under [section 8](#DLM82299).
+(3) *See* [section 26B](#LMS1366850), which requires a registered person who receives a resale royalty in relation to or in respect of their taxable activity to pay tax equal to the tax fraction of the resale royalty if they are notified by the collection agency that the sale of the artwork that gave rise to the resale royalty was not charged with tax under [section 8](#DLM82299).
 
 <details><summary>Amendment history</summary>
 
@@ -9717,6 +9712,8 @@ Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures)
 
 Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11): [sections 163–168](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844407)
 
+Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9): [section 14](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS934111)
+
 Water Services Acts Repeal Act 2024 (2024 No 2): [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
@@ -9752,8 +9749,6 @@ Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Re
 Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5): [sections 295–306](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55644)
 
 New Plymouth District Council (Waitara Lands) Act 2018 (2018 No 2 (L)): [section 66](../../local/2018/2-new-plymouth-district-council-waitara-lands-act-2018.md#LMS136101)
-
-Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15): [section 7](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24692)
 
 Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5): [sections 396–402](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175855)
 
