@@ -9,9 +9,9 @@ assent: "1989-07-26"
 
 # Public Finance Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2025-05-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2025-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 May 2025
+**Version as at:** 1 July 2025
 
 **Assent:** 26 July 1989
 
@@ -871,11 +871,12 @@ A multi-category appropriation described in [section 7A(1)(g)](#DLM6183316)—
 The authority to incur expenses or capital expenditure provided by an appropriation under an Appropriation Act—
 
 - (a) is limited to the amount specified for the appropriation by or under that Act; and
-- (b) may not be exceeded (except as provided for in [section 25](#DLM161646) or [section 26A](#DLM161651) or [section 26B](#DLM161654)).
+- (b) may not be exceeded (except as provided for in [section 25](#DLM161646) or [section 25C](#LMS1456255) or [section 26A](#DLM161651) or [section 26B](#DLM161654)).
 
 <details><summary>Amendment history</summary>
 
 - Section 8: substituted, on 25 January 2005, by [section 7](../2004/113-public-finance-amendment-act-2004.md#DLM328140) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 8(b): amended, on 1 July 2025, by [section 490](../2023/35-deposit-takers-act-2023.md#LMS706993) of the Deposit Takers Act 2023 (2023 No 35).
 
 </details>
 
@@ -1682,6 +1683,51 @@ Section 19BA is repealed at the close of 30 June 2021
 <details><summary>Amendment history</summary>
 
 - Section 25A: inserted, on 1 July 2014, by [section 73](../2013/50-public-finance-amendment-act-2013.md#DLM5328615) of the Public Finance Amendment Act 2013 (2013 No 50).
+
+</details>
+
+<a id="LMS1456254"></a>
+
+#### 25B When Minister may exercise certain powers in connection with financial institution in serious financial difficulties
+
+(1) The Minister may exercise a power under [section 25C](#LMS1456255) only if—
+
+- (a) the Reserve Bank of New Zealand has advised the Minister that 1 or more regulated entities are, or are likely to be, insolvent or otherwise in serious financial difficulties (the **situation**); and
+- (b) the Minister is satisfied of the matters set out in subsection (2) on reasonable grounds.
+
+(2) The matters that the Minister must be satisfied of are as follows:
+
+- (a) that incurring expenses or capital expenditure under [section 25C](#LMS1456255) in relation to the situation is necessary or desirable to do either or both of the following:
+  - (i) maintain the stability of the financial system:
+  - (ii) maintain the continuity of systemically important activities undertaken by 1 or more regulated entities; and
+- (b) that there is no reasonable prospect of the situation being adequately dealt with to the Minister’s satisfaction in a timely and orderly way other than through exercising the power under [section 25C](#LMS1456255).
+
+(3) In this section, **regulated entity** has the same meaning as in [section 5(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS287012) of the Reserve Bank of New Zealand Act 2021.
+
+<details><summary>Amendment history</summary>
+
+- Section 25B: inserted, on 1 July 2025, by [section 491](../2023/35-deposit-takers-act-2023.md#LMS706889) of the Deposit Takers Act 2023 (2023 No 35).
+
+</details>
+
+<a id="LMS1456255"></a>
+
+#### 25C Expenses or capital expenditure in connection with financial institution in serious financial difficulties
+
+(1) The Minister may approve the incurring of expenses or capital expenditure in relation to the situation referred to in [section 25B(1)(a)](#LMS1456254) and, whether or not there is an appropriation by Parliament available for the purpose and despite [sections 4](#DLM161256), [8](#DLM161271), and [9](#DLM161275), the expenses or capital expenditure may be incurred accordingly.
+
+(2) Public money may be spent, without further authority than this section, for the purpose of meeting expenses or capital expenditure incurred in accordance with subsection (1) that have not been appropriated.
+
+(3) A statement about any expenses and capital expenditure incurred under this section in any financial year that have not been appropriated must be included in—
+
+- (a) the annual financial statements of the Government; and
+- (b) an Appropriation Bill for confirmation by Parliament.
+
+(4) Subsection (3) does not limit the validity of any expenses or capital expenditure incurred under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 25C: inserted, on 1 July 2025, by [section 491](../2023/35-deposit-takers-act-2023.md#LMS706889) of the Deposit Takers Act 2023 (2023 No 35).
 
 </details>
 
@@ -2614,6 +2660,7 @@ The Minister may arrange for the following to be published in advance of their b
   - (i) a statement of borrowings that reflects the borrowing activities for that year, including budgeted figures for that year and comparative actual figures for the previous financial year:
   - (ii) a statement of unappropriated expenses and capital expenditure and unauthorised capital injections (excluding any capital injection to an intelligence and security department):
   - (iii) a statement of emergency expenses and capital expenditure incurred under [section 25](#DLM161646) and emergency capital injections (excluding any capital injection to an intelligence and security department) made under [section 25A](#DLM6184504):
+  - (iiia) a statement of expenses and capital expenditure incurred under [section 25C](#LMS1456255):
   - (iv) a statement of trust money administered by departments and Offices of Parliament:
   - (v) any additional information and explanations needed to fairly reflect the consolidated financial operations of the Government reporting entity for the financial year and its consolidated financial position at the end of that year.
 
@@ -2636,6 +2683,7 @@ The Minister may arrange for the following to be published in advance of their b
 - Section 27: substituted, on 25 January 2005, by [section 9](../2004/113-public-finance-amendment-act-2004.md#DLM328407) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 27(2)(c)(ii): replaced, on 1 July 2014, by [section 78](../2013/50-public-finance-amendment-act-2013.md#DLM5328623) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 27(2)(c)(iii): replaced, on 1 July 2014, by [section 78](../2013/50-public-finance-amendment-act-2013.md#DLM5328623) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 27(2)(c)(iiia): inserted, on 1 July 2025, by [section 492](../2023/35-deposit-takers-act-2023.md#LMS706998) of the Deposit Takers Act 2023 (2023 No 35).
 - Section 27(3)(ab): inserted, on 18 July 2013, by [section 16](../2013/50-public-finance-amendment-act-2013.md#DLM5326065) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 27(3)(b): replaced, on 18 July 2013, by [section 16](../2013/50-public-finance-amendment-act-2013.md#DLM5326065) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 27(3)(ba): inserted, on 30 June 2012, by [section 8](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538221) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
@@ -6893,6 +6941,8 @@ Te Ture Whakatupua mō Te Kāhui Tupua 2025/Taranaki Maunga Collective Redress A
 [Public Finance (Pacific Co-operation Foundation) Order 2024](../../../secondary-legislation/pco-drafted/2024/195-public-finance-pacific-co-operation-foundation-order-2024.md#LMS989817) (SL 2024/195)
 
 [Public Finance (Fines Collection Costs—Budget Measures) Amendment Act 2024](../2024/20-public-finance-fines-collection-costsbudget-measures-amendment-act-2024.md#LMS964266) (2024 No 20)
+
+Deposit Takers Act 2023 (2023 No 35): [sections 490–492](../2023/35-deposit-takers-act-2023.md#LMS706993)
 
 [Public Finance (Schedule 4A) Amendment Order 2023](../../../secondary-legislation/pco-drafted/2023/153-public-finance-schedule-4a-amendment-order-2023.md#LMS848956) (SL 2023/153)
 
