@@ -9,9 +9,9 @@ assent: "2021-08-16"
 
 # Reserve Bank of New Zealand Act 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/31-reserve-bank-of-new-zealand-act-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2021/31-reserve-bank-of-new-zealand-act-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2021/31-reserve-bank-of-new-zealand-act-2021.md) · [Official version](https://www.legislation.govt.nz/act/public/2021/31/en/2025-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/31-reserve-bank-of-new-zealand-act-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2021/31-reserve-bank-of-new-zealand-act-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2021/31-reserve-bank-of-new-zealand-act-2021.md) · [Official version](https://www.legislation.govt.nz/act/public/2021/31/en/2025-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2025
+**Version as at:** 1 July 2025
 
 **Assent:** 16 August 2021
 
@@ -3918,6 +3918,7 @@ Before the start of each financial year, the Bank must prepare a statement of pe
 - (l) information about how the board has complied with [section 49](#LMS361391) (which requires the board to have regard to the financial policy remit when acting in relation to the Bank’s prudential strategic intentions and prudential standards); and
 - (m) a statement as to whether, in the board’s opinion, the MPC and the members of the MPC have adequately discharged their respective responsibilities during the financial year (*see* [section 99](#LMS295156)); and
 - (n) a description of how the board has assessed the matter under paragraph (m); and
+- (na) the financial statements of the depositor compensation fund, and the statement of responsibility and audit report for those statements, required under [subpart 9](../2023/35-deposit-takers-act-2023.md#LMS504945) of Part 6 of the Deposit Takers Act 2023; and
 - (o) any matters that relate to or affect the Bank’s operations that the Bank is otherwise required, or has undertaken, or wishes to report on in its annual report.
 
 (2) The annual report must provide the information that is necessary to enable an informed assessment to be made of the Bank’s operations and performance for that financial year, including an assessment of the Bank’s progress in relation to its strategic intentions as set out in the most recent statement of intent.
@@ -3925,6 +3926,12 @@ Before the start of each financial year, the Bank must prepare a statement of pe
 (3) An annual report must be in writing, be dated, and be signed on behalf of the board by 2 members.
 
 1989 No 157 [s 53A(1A)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM200052); 2004 No 115 [s 15](../2004/115-crown-entities-act-2004.md#DLM329929)
+
+<details><summary>Amendment history</summary>
+
+- Section 240(1)(na): inserted, on 1 July 2025, by [section 484](../2023/35-deposit-takers-act-2023.md#LMS505011) of the Deposit Takers Act 2023 (2023 No 35).
+
+</details>
 
 <a id="LMS342939"></a>
 
@@ -4046,6 +4053,8 @@ The statement of responsibility must—
 - (a) must be read as if it required a statement or report to include consolidated information in respect of the Bank group, rather than information in respect of the Bank only; and
 - (b) otherwise applies with any necessary modifications.
 
+(2A) This section is subject to [section 256](../2023/35-deposit-takers-act-2023.md#LMS682593) of the Deposit Takers Act 2023, which provides for consolidation of financial information about the Depositor Compensation Fund only if consolidation is required by applicable financial reporting standards.
+
 (3) In this section,—
 
 **relevant time**, in relation to a statement or report, means—
@@ -4065,6 +4074,12 @@ The statement of responsibility must—
 **subsidiary** means a subsidiary within the meaning of paragraph (b) or (c) of the definition of Bank group in [section 215(1)](#LMS287254).
 
 2004 No 115 [s 156A](../2004/115-crown-entities-act-2004.md#DLM6178683)
+
+<details><summary>Amendment history</summary>
+
+- Section 248(2A): inserted, on 1 July 2025, by [section 495(1)](../2023/35-deposit-takers-act-2023.md#LMS469483) of the Deposit Takers Act 2023 (2023 No 35).
+
+</details>
 
 <a id="LMS287306"></a>
 
@@ -7057,7 +7072,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 [Reserve Bank of New Zealand (Economic Objective) Amendment Act 2023](../2023/64-reserve-bank-of-new-zealand-economic-objective-amendment-act-2023.md#LMS926928) (2023 No 64)
 
-Deposit Takers Act 2023 (2023 No 35): [sections 479(3)](../2023/35-deposit-takers-act-2023.md#LMS489275), [495(1)](../2023/35-deposit-takers-act-2023.md#LMS469483)
+Deposit Takers Act 2023 (2023 No 35): [sections 479(3)](../2023/35-deposit-takers-act-2023.md#LMS489275), [484](../2023/35-deposit-takers-act-2023.md#LMS505011), [495(1)](../2023/35-deposit-takers-act-2023.md#LMS469483)
 
 Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
 
