@@ -9,9 +9,9 @@ assent: "2000-08-19"
 
 # Employment Relations Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2025-05-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2025-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 May 2025
+**Version as at:** 1 July 2025
 
 **Assent:** 19 August 2000
 
@@ -358,8 +358,8 @@ In this Act, unless the context otherwise requires,—
 - Section 5 **employment standards** paragraph (ba): repealed, on 20 December 2023, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/65-fair-pay-agreements-act-repeal-act-2023.md) of the Fair Pay Agreements Act Repeal Act 2023 (2023 No 65).
 - Section 5 **homeworker** paragraph (b): amended, on 1 December 2004, by [section 7(3)](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM315920) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
 - Section 5 **intended agreement**: inserted, on 1 April 2011, by [section 4](../2010/125-employment-relations-amendment-act-2010.md#DLM3172514) of the Employment Relations Amendment Act 2010 (2010 No 125).
-- Section 5  **Judge**: amended, on 1 March 2017, by [section 4(1)](../2016/62-employment-relations-amendment-act-no-2-2016.md#DLM6944129) of the Employment Relations Amendment Act (No 2) 2016 (2016 No 62).
-- Section 5  **lawyer**: inserted, on 1 March 2017, by [section 4(2)](../2016/62-employment-relations-amendment-act-no-2-2016.md#DLM6944129) of the Employment Relations Amendment Act (No 2) 2016 (2016 No 62).
+- Section 5 **Judge**: amended, on 1 March 2017, by [section 4(1)](../2016/62-employment-relations-amendment-act-no-2-2016.md#DLM6944129) of the Employment Relations Amendment Act (No 2) 2016 (2016 No 62).
+- Section 5 **lawyer**: inserted, on 1 March 2017, by [section 4(2)](../2016/62-employment-relations-amendment-act-no-2-2016.md#DLM6944129) of the Employment Relations Amendment Act (No 2) 2016 (2016 No 62).
 - Section 5 **minimum entitlement provisions**: inserted, on 1 April 2016, by [section 6(2)](../2016/9-employment-relations-amendment-act-2016.md#DLM6774114) of the Employment Relations Amendment Act 2016 (2016 No 9).
 - Section 5 **minimum entitlement provisions** paragraph (aaa): repealed, on 20 December 2023, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/65-fair-pay-agreements-act-repeal-act-2023.md) of the Fair Pay Agreements Act Repeal Act 2023 (2023 No 65).
 - Section 5 **minimum entitlements**: repealed, on 1 April 2016, by [section 6(2)](../2016/9-employment-relations-amendment-act-2016.md#DLM6774114) of the Employment Relations Amendment Act 2016 (2016 No 9).
@@ -5200,12 +5200,14 @@ The object of this Part is—
 - (a) to recognise that the requirement that a union and an employer must deal with each other in good faith does not preclude certain strikes and lockouts being lawful (as defined in this Part); and
 - (b) to define lawful and unlawful strikes and lockouts; and
 - (ba) to provide notice requirements for all strikes and lockouts; and
+- (bb) to provide for specified pay deductions, including how the amount of such deductions must be calculated; and
 - (bb) *\[Repealed\]*
 - (c) to ensure that where a strike or lockout is threatened in an essential service, there is an opportunity for a mediated solution to the problem.
 
 <details><summary>Amendment history</summary>
 
 - Section 80(ba): inserted, on 6 March 2015, by [section 53](../2014/61-employment-relations-amendment-act-2014.md#DLM5160301) of the Employment Relations Amendment Act 2014 (2014 No 61).
+- Section 80(bb): inserted, on 1 July 2025, by [section 4](../2025/35-employment-relations-pay-deductions-for-partial-strikes-amendment-act-2025.md#LMS1001270) of the Employment Relations (Pay Deductions for Partial Strikes) Amendment Act 2025 (2025 No 35).
 - Section 80(bb): repealed, on 12 December 2018, by [section 27](../2018/53-employment-relations-amendment-act-2018.md#LMS8151) of the Employment Relations Amendment Act 2018 (2018 No 53).
 
 </details>
@@ -5260,6 +5262,32 @@ The object of this Part is—
 (2) In this Act, **to lock out** means to become a party to a lockout.
 
 1991 No 22 s 62
+
+<a id="LMS1455407"></a>
+
+#### 82AA Meaning of partial strike and specified pay deduction
+
+In this Act,—
+
+**partial strike** means a strike in which the employees who are party to the strike do one or both of the following:
+
+- (a) continue to perform some work for their employer or employers during the strike instead of wholly discontinuing their employment during the strike, and includes, without limitation,—
+  - (i) a partial discontinuance of work through a refusal or failure to accept engagement for work that forms part of the employees’ normal duties:
+  - (ii) a reduction in the employees’ normal performance of work, normal output, or normal rate of work:
+- (b) break their employment agreement, whether or not the act involves any reduction in the employees’ normal duties, normal performance of work, normal output, or normal rate of work
+
+**specified pay deduction** means a deduction—
+
+- (a) made, or to be made, from an employee’s salary or wages in accordance with [section 95A](#DLM6408433); and
+- (b) calculated—
+  - (i) in accordance with [section 95C(1) and (2)](#DLM6406652); or
+  - (ii) by imposing a flat rate of 10% under [section 95C(3)](#DLM6406652).
+
+<details><summary>Amendment history</summary>
+
+- Section 82AA: inserted, on 1 July 2025, by [section 5](../2025/35-employment-relations-pay-deductions-for-partial-strikes-amendment-act-2025.md#LMS1011907) of the Employment Relations (Pay Deductions for Partial Strikes) Amendment Act 2025 (2025 No 35).
+
+</details>
 
 ### Lawfulness of strikes and lockouts
 
@@ -5417,7 +5445,9 @@ Participation in a strike or lockout is lawful if the employees who strike have,
 - (a) be in writing; and
 - (b) specify the following information:
   - (i) the period of notice given; and
-  - (ii) the nature of the proposed strike, including whether or not it will be continuous; and
+  - (ii) the nature of the proposed strike, including—
+    - (A) whether or not the proposed action will be continuous; and
+    - (B) whether or not the employees will continue to perform some work for their employer while undertaking the proposed action; and
   - (iii) the place or places where the proposed strike will occur; and
   - (iv) the date and time on which the strike will begin; and
   - (v) the date and time on which, or an event on the occurrence of which, the strike will end.
@@ -5441,6 +5471,7 @@ Participation in a strike or lockout is lawful if the employees who strike have,
 <details><summary>Amendment history</summary>
 
 - Section 86A: inserted, on 6 March 2015, by [section 55](../2014/61-employment-relations-amendment-act-2014.md#DLM5160303) of the Employment Relations Amendment Act 2014 (2014 No 61).
+- Section 86A(2)(b)(ii): replaced, on 1 July 2025, by [section 6](../2025/35-employment-relations-pay-deductions-for-partial-strikes-amendment-act-2025.md#LMS1032012) of the Employment Relations (Pay Deductions for Partial Strikes) Amendment Act 2025 (2025 No 35).
 - Section 86A(3A): inserted, on 12 December 2018, by [section 28](../2018/53-employment-relations-amendment-act-2018.md#LMS70151) of the Employment Relations Amendment Act 2018 (2018 No 53).
 - Section 86A(4)(c): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 
@@ -5548,7 +5579,9 @@ Where an employer suspends an employee under [section 87](#DLM59980) or [section
 - (a) the period of notice, being a period that is—
   - (i) no less than 14 days in the case of an essential service described in [Part A](#DLM61703) of Schedule 1; and
   - (ii) no less than 3 days in the case of an essential service described in [Part B](#DLM61721) of Schedule 1; and
-- (b) the nature of the proposed strike, including whether or not the proposed action will be continuous; and
+- (b) the nature of the proposed strike, including—
+  - (i) whether or not the proposed action will be continuous; and
+  - (ii) whether or not the employees will continue to perform some work for their employer while undertaking the proposed action; and
 - (c) the place or places where the proposed strike will occur; and
 - (d) the date and time on which the strike will begin; and
 - (e) the date and time on which, or an event on the occurrence of which, the strike will end.
@@ -5566,6 +5599,7 @@ Where an employer suspends an employee under [section 87](#DLM59980) or [section
 <details><summary>Amendment history</summary>
 
 - Section 90(1)(b)(ii): replaced, on 6 March 2015, by [section 56(1)](../2014/61-employment-relations-amendment-act-2014.md#DLM5160307) of the Employment Relations Amendment Act 2014 (2014 No 61).
+- Section 90(3)(b): replaced, on 1 July 2025, by [section 7](../2025/35-employment-relations-pay-deductions-for-partial-strikes-amendment-act-2025.md#LMS1032060) of the Employment Relations (Pay Deductions for Partial Strikes) Amendment Act 2025 (2025 No 35).
 - Section 90(3)(d): replaced, on 6 March 2015, by [section 56(2)](../2014/61-employment-relations-amendment-act-2014.md#DLM5160307) of the Employment Relations Amendment Act 2014 (2014 No 61).
 - Section 90(3)(e): inserted, on 6 March 2015, by [section 56(2)](../2014/61-employment-relations-amendment-act-2014.md#DLM5160307) of the Employment Relations Amendment Act 2014 (2014 No 61).
 
@@ -5630,7 +5664,9 @@ Where the chief executive receives a notice of intention to strike or lock out u
 (2) The notice required by subsection (1) must specify—
 
 - (a) the period of notice, being a period of not less than 24 hours; and
-- (b) the nature of the proposed strike, including whether or not the proposed action will be continuous; and
+- (b) the nature of the proposed strike, including—
+  - (i) whether or not the proposed action will be continuous; and
+  - (ii) whether or not the employees will continue to perform some work for their employer while undertaking the proposed action; and
 - (c) the particular passenger road service or passenger rail service that will be affected by the strike; and
 - (d) the date and time on which the strike will begin; and
 - (e) the date and time on which, or an event on the occurrence of which, the strike will end.
@@ -5649,6 +5685,7 @@ Where the chief executive receives a notice of intention to strike or lock out u
 
 <details><summary>Amendment history</summary>
 
+- Section 93(2)(b): replaced, on 1 July 2025, by [section 8](../2025/35-employment-relations-pay-deductions-for-partial-strikes-amendment-act-2025.md#LMS1032062) of the Employment Relations (Pay Deductions for Partial Strikes) Amendment Act 2025 (2025 No 35).
 - Section 93(2)(d): replaced, on 6 March 2015, by [section 58](../2014/61-employment-relations-amendment-act-2014.md#DLM5160309) of the Employment Relations Amendment Act 2014 (2014 No 61).
 - Section 93(2)(e): inserted, on 6 March 2015, by [section 58](../2014/61-employment-relations-amendment-act-2014.md#DLM5160309) of the Employment Relations Amendment Act 2014 (2014 No 61).
 - Section 93(5): substituted, on 1 October 2007, by [section 95(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
@@ -5723,6 +5760,204 @@ Where the chief executive receives a notice of intention to strike or lock out u
 <details><summary>Amendment history</summary>
 
 - Section 95AA: inserted, on 6 March 2015, by [section 61](../2014/61-employment-relations-amendment-act-2014.md#DLM5160313) of the Employment Relations Amendment Act 2014 (2014 No 61).
+
+</details>
+
+### Specified pay deductions in relation to partial strike
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2025, by [section 9](../2025/35-employment-relations-pay-deductions-for-partial-strikes-amendment-act-2025.md#LMS1001273) of the Employment Relations (Pay Deductions for Partial Strikes) Amendment Act 2025 (2025 No 35).
+
+</details>
+
+<a id="LMS1455431"></a>
+
+#### 95A Employer may make specified pay deductions in relation to partial strike
+
+(1) If there is a partial strike, the employer may make a specified pay deduction from the salary or wages of an employee who is a party to the strike.
+
+(2) However, the employer must not make a specified pay deduction—
+
+- (a) if the partial strike is lawful on the grounds referred to in [section 84](#DLM59975) (which relates to lawful strikes on the grounds of safety or health); or
+- (b) if—
+  - (i) the employee is paid by piece work; and
+  - (ii) the partial strike results in the employee reducing their normal output; or
+- (c) in respect of any period of the partial strike that involves—
+  - (i) a refusal to work overtime; or
+  - (ii) a refusal to perform call-out work if the employee would otherwise receive a special payment for performing that work.
+
+(3) Before making any deduction, the employer must comply with the notice requirements in [section 95B](#DLM6406644).
+
+(4) The amount of the deduction must be calculated in accordance with [section 95C](#DLM6406652).
+
+(5) To avoid doubt, a deduction under this section—
+
+- (a) may relate only to the employee’s salary or wages that are payable for the day of the partial strike or the period of the partial strike (whichever applies under [section 95C](#DLM6406652)):
+- (b) does not require an employer to have suspended or locked out the employee.
+
+<details><summary>Amendment history</summary>
+
+- Section 95A: inserted, on 1 July 2025, by [section 9](../2025/35-employment-relations-pay-deductions-for-partial-strikes-amendment-act-2025.md#LMS1001273) of the Employment Relations (Pay Deductions for Partial Strikes) Amendment Act 2025 (2025 No 35).
+
+</details>
+
+<a id="LMS1455433"></a>
+
+#### 95B Notice of specified pay deduction
+
+(1) If an employer intends to make specified pay deductions in relation to a partial strike, the employer must give notice to each employee who is, or will be, party to the strike that the employer will make those deductions.
+
+(2) A notice under subsection (1) may be given only if the employer has received notice of the partial strike in accordance with this Part or [section 589](../2020/38-education-and-training-act-2020.md#LMS267836) of the Education and Training Act 2020 (whichever applies).
+
+(3) A notice under subsection (1) must—
+
+- (a) be in writing; and
+- (b) specify the relevant pay period or relevant pay periods in respect of which the employer will make a deduction; and
+- (c) be given—
+  - (i) as soon as is reasonably practicable; and
+  - (ii) before the first deduction is made or the end of the first relevant pay period specified under paragraph (b) (whichever comes first).
+
+(4) If 2 or more of the employer’s employees are parties to a partial strike, the employer may, instead of giving notice to each of those employees, give notice under this section by—
+
+- (a) providing a single notice to all those employees or their union; or
+- (b) providing a notice to each of those employees, with the same wording in each notice.
+
+(5) To avoid doubt,—
+
+- (a) an employer may choose the method of giving notice under this section:
+- (b) the validity of a notice is not affected merely because it is also given to employees who are not subject to the specified pay deduction (for example, non-striking employees):
+- (c) if the partial strike continues over more than 1 pay period, the employer is not required to give notice more than once:
+- (d) a notice under this section is not required to specify the amount or proportion of a specified pay deduction:
+- (e) the validity of a notice is not affected if the employer recovers a specified pay deduction as an overpayment under [section 6](../1983/143-wages-protection-act-1983.md#DLM74834) of the Wages Protection Act 1983.
+
+(6) In this section, **relevant pay period** means a pay period within which an employee will, in the normal course of events, be paid for a period within which a partial strike, or part of a partial strike, occurred.
+
+<details><summary>Amendment history</summary>
+
+- Section 95B: inserted, on 1 July 2025, by [section 9](../2025/35-employment-relations-pay-deductions-for-partial-strikes-amendment-act-2025.md#LMS1001273) of the Employment Relations (Pay Deductions for Partial Strikes) Amendment Act 2025 (2025 No 35).
+
+</details>
+
+<a id="LMS1455434"></a>
+
+#### 95C Calculation of specified pay deduction
+
+(1) An employer must calculate the amount of a specified pay deduction by—
+
+- (a) ascertaining, for the employee or group of employees, the usual hours of work for the day of the partial strike (which may be by reference to information contained in the wages and time record, the employment agreement, or a roster or any other document or record used in the normal course of the employee’s employment); and
+- (b) identifying the work that the employee or employees will not be performing because of that strike (which must be by reference to the information contained in the relevant strike notice); and
+- (c) estimating how much time the employee or employees would, but for the strike, have spent performing the work referred to in paragraph (b) on the day of the strike; and
+- (d) calculating the time referred to in paragraph (c) as a percentage of the employee’s or employees’ usual hours of work (as ascertained for the purposes of paragraph (a)).
+
+(2) The percentage referred to in subsection (1)(d) is the percentage of the employee’s or employees’ salary or wages that may be deducted.
+
+(3) However, despite subsections (1) and (2), an employer may, instead of calculating and applying a deduction in accordance with those provisions, impose a 10% deduction on the salary or wages that are payable to the employee or employees for the period of the partial strike (which must be ascertained by reference to the information contained in the relevant strike notice), regardless of whether the amount of deduction calculated in accordance with subsection (1) would have been more or less than 10%.
+
+(4) An employer may calculate and apply a specified pay deduction in respect of a group of employees only if each member of the group performs work of the same, or a similar, nature.
+
+<details><summary>Amendment history</summary>
+
+- Section 95C: inserted, on 1 July 2025, by [section 9](../2025/35-employment-relations-pay-deductions-for-partial-strikes-amendment-act-2025.md#LMS1001273) of the Employment Relations (Pay Deductions for Partial Strikes) Amendment Act 2025 (2025 No 35).
+
+</details>
+
+<a id="LMS1455435"></a>
+
+#### 95D Relationship between specified pay deduction and minimum wage
+
+(1) [Section 6](../1983/115-minimum-wage-act-1983.md#DLM74418) of the Minimum Wage Act 1983 does not apply to an employee who receives payment at less than the applicable minimum rate of wages prescribed under [section 4](../1983/115-minimum-wage-act-1983.md#DLM74414), [4A](../1983/115-minimum-wage-act-1983.md#DLM5174301), or [4B](../1983/115-minimum-wage-act-1983.md#DLM5174309) of that Act if the payment—
+
+- (a) is the result of a specified pay deduction; or
+- (b) is, in the case of an employee who is paid by piece work, the result of—
+  - (i) the employee being party to a partial strike; and
+  - (ii) the employee’s normal output being reduced because of the employee being party to that partial strike.
+
+(2) Subsection (1)(a) applies only in relation to a period during which deductions may be made under [sections 95A to 95C](#DLM6408433).
+
+<details><summary>Amendment history</summary>
+
+- Section 95D: inserted, on 1 July 2025, by [section 9](../2025/35-employment-relations-pay-deductions-for-partial-strikes-amendment-act-2025.md#LMS1001273) of the Employment Relations (Pay Deductions for Partial Strikes) Amendment Act 2025 (2025 No 35).
+
+</details>
+
+### Rights of union in relation to specified pay deductions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2025, by [section 9](../2025/35-employment-relations-pay-deductions-for-partial-strikes-amendment-act-2025.md#LMS1001273) of the Employment Relations (Pay Deductions for Partial Strikes) Amendment Act 2025 (2025 No 35).
+
+</details>
+
+<a id="LMS1455437"></a>
+
+#### 95E Union may request information about application or calculation of specified pay deduction
+
+(1) This section applies if an employee or a group of employees considers that the employer has incorrectly applied or calculated a specified pay deduction in relation to that employee or those employees.
+
+(2) The union representing that employee or those employees may request that the employer provide the union with the information relied on to apply or calculate the specified pay deduction under [section 95A](#DLM6408433).
+
+(3) A request under subsection (2) must—
+
+- (a) be in writing; and
+- (b) be made as soon as is reasonably practicable after the pay day on which the deduction was first made.
+
+(4) To avoid doubt, this section does not permit an employee, or a group of employees, to request the information from the employee’s, or employees’, employer.
+
+<details><summary>Amendment history</summary>
+
+- Section 95E: inserted, on 1 July 2025, by [section 9](../2025/35-employment-relations-pay-deductions-for-partial-strikes-amendment-act-2025.md#LMS1001273) of the Employment Relations (Pay Deductions for Partial Strikes) Amendment Act 2025 (2025 No 35).
+
+</details>
+
+<a id="LMS1455438"></a>
+
+#### 95F Employer must respond to request for information about application or calculation of specified pay deduction
+
+(1) If an employer has received a request under [section 95E](#DLM6408440), the employer must provide the union with—
+
+- (a) all information relied on by the employer to apply or calculate the specified pay deduction under [section 95A](#DLM6408433); and
+- (b) an explanation of how the calculation under [section 95C(1) and (2)](#DLM6406652), or the 10% deduction under section 95C(3), was applied to make the deduction from the employee’s or employees’ salary or wages under [section 95A](#DLM6408433).
+
+(2) The employer must provide the information and explanation—
+
+- (a) in writing; and
+- (b) as soon as is reasonably practicable after the employer receives the request.
+
+<details><summary>Amendment history</summary>
+
+- Section 95F: inserted, on 1 July 2025, by [section 9](../2025/35-employment-relations-pay-deductions-for-partial-strikes-amendment-act-2025.md#LMS1001273) of the Employment Relations (Pay Deductions for Partial Strikes) Amendment Act 2025 (2025 No 35).
+
+</details>
+
+<a id="LMS1455439"></a>
+
+#### 95G Resolution of problem relating to specified pay deduction
+
+(1) This section applies if an employee or group of employees considers that the employer has—
+
+- (a) incorrectly applied, notified, calculated, or recovered a specified pay deduction in relation to that employee or those employees (including incorrectly notified recovery of an overpayment):
+- (b) failed to comply with [section 95F](#DLM6406666).
+
+(2) The union, on behalf of that employee or those employees, must give the employer notice of that fact, and the matter must be dealt with as an employment relationship problem.
+
+(3) However, if the notice concerns the application or calculation of the specified pay deduction, the notice may be given only if—
+
+- (a) the union has complied with [section 95E](#DLM6408440); and
+- (b) either—
+  - (i) the employer has failed to comply with [section 95F](#DLM6406666); or
+  - (ii) the employer has complied with [section 95F](#DLM6406666) and the employee or group of employees has considered the information and explanation provided.
+
+(4) The union must provide the notice—
+
+- (a) in writing; and
+- (b) as soon as is reasonably practicable after the union becomes aware that the employee or group of employees considers that the employer has incorrectly applied, notified, calculated, or recovered a specified pay deduction or failed to comply with [section 95F](#DLM6406666).
+
+(5) If the employer and the union are unable to resolve the problem (including by way of mediation), the union may lodge an application with the Authority in accordance with [section 158](#DLM60935).
+
+<details><summary>Amendment history</summary>
+
+- Section 95G: inserted, on 1 July 2025, by [section 9](../2025/35-employment-relations-pay-deductions-for-partial-strikes-amendment-act-2025.md#LMS1001273) of the Employment Relations (Pay Deductions for Partial Strikes) Amendment Act 2025 (2025 No 35).
 
 </details>
 
@@ -5927,18 +6162,31 @@ If a strike or lockout occurs, the employer of the employees participating in th
 
 - (a) to stop a strike or lockout that is occurring or to prevent a threatened strike or lockout; or
 - (b) to stop any picketing related to a strike or lockout or to prevent any threatened picketing related to a strike or lockout; or
+- (c) to stop a specified pay deduction that is being, or is to be, made.
 - (c) *\[Repealed\]*
 
 (2) No other court has jurisdiction to hear and determine any action or proceedings seeking the grant of an injunction—
 
 - (a) to stop a strike or lockout that is occurring or to prevent a threatened strike or lockout; or
 - (b) to stop any picketing related to a strike or lockout or to prevent any threatened picketing related to a strike or lockout; or
+- (c) to stop a specified pay deduction that is being, or is to be, made.
 - (c) *\[Repealed\]*
 
 (3) Where any action or proceedings seeking the grant of an injunction to stop a strike or lockout or to prevent a threatened strike or lockout are commenced in the court, and the court is satisfied that participation in the strike or lockout is lawful under [section 83](#DLM59974) or [section 84](#DLM59975),—
 
 - (a) the court must dismiss that action or those proceedings; and
 - (b) no proceedings seeking the grant of an injunction to stop that strike or lockout or to prevent that threatened strike or lockout may be commenced in the District Court or the High Court.
+
+(4) Subsection (5) applies if any action or proceedings seeking the grant of an injunction to stop a specified pay deduction that is being, or is to be, made are commenced in the court, and the court is satisfied that—
+
+- (a) the employer is entitled to make a deduction under [section 95A](#LMS1455431); and
+- (b) notice has been given in accordance with [section 95B](#LMS1455433); and
+- (c) the deduction has been correctly calculated in accordance with [section 95C](#LMS1455434).
+
+(5) If the court is satisfied of the matters specified in subsection (4)(a) to (c),—
+
+- (a) the court must dismiss that action or those proceedings; and
+- (b) no proceedings seeking the grant of an injunction to stop that specified pay deduction may be commenced in the District Court or the High Court.
 
 (4) *\[Repealed\]*
 
@@ -5949,10 +6197,14 @@ If a strike or lockout occurs, the employer of the employees participating in th
 <details><summary>Amendment history</summary>
 
 - Section 100(1)(b): amended, on 6 March 2015, by [section 63(1)](../2014/61-employment-relations-amendment-act-2014.md#DLM5160332) of the Employment Relations Amendment Act 2014 (2014 No 61).
+- Section 100(1)(c): inserted, on 1 July 2025, by [section 10(1)](../2025/35-employment-relations-pay-deductions-for-partial-strikes-amendment-act-2025.md#LMS1001293) of the Employment Relations (Pay Deductions for Partial Strikes) Amendment Act 2025 (2025 No 35).
 - Section 100(1)(c): repealed, on 12 December 2018, by [section 30(1)](../2018/53-employment-relations-amendment-act-2018.md#LMS8153) of the Employment Relations Amendment Act 2018 (2018 No 53).
 - Section 100(2)(b): amended, on 6 March 2015, by [section 63(3)](../2014/61-employment-relations-amendment-act-2014.md#DLM5160332) of the Employment Relations Amendment Act 2014 (2014 No 61).
+- Section 100(2)(c): inserted, on 1 July 2025, by [section 10(2)](../2025/35-employment-relations-pay-deductions-for-partial-strikes-amendment-act-2025.md#LMS1001293) of the Employment Relations (Pay Deductions for Partial Strikes) Amendment Act 2025 (2025 No 35).
 - Section 100(2)(c): repealed, on 12 December 2018, by [section 30(1)](../2018/53-employment-relations-amendment-act-2018.md#LMS8153) of the Employment Relations Amendment Act 2018 (2018 No 53).
+- Section 100(4): inserted, on 1 July 2025, by [section 10(3)](../2025/35-employment-relations-pay-deductions-for-partial-strikes-amendment-act-2025.md#LMS1001293) of the Employment Relations (Pay Deductions for Partial Strikes) Amendment Act 2025 (2025 No 35).
 - Section 100(4): repealed, on 12 December 2018, by [section 30(2)](../2018/53-employment-relations-amendment-act-2018.md#LMS8153) of the Employment Relations Amendment Act 2018 (2018 No 53).
+- Section 100(5): inserted, on 1 July 2025, by [section 10(3)](../2025/35-employment-relations-pay-deductions-for-partial-strikes-amendment-act-2025.md#LMS1001293) of the Employment Relations (Pay Deductions for Partial Strikes) Amendment Act 2025 (2025 No 35).
 - Section 100(5): repealed, on 12 December 2018, by [section 30(2)](../2018/53-employment-relations-amendment-act-2018.md#LMS8153) of the Employment Relations Amendment Act 2018 (2018 No 53).
 
 </details>
@@ -8664,6 +8916,7 @@ If a matter before the Authority relates principally to an alleged breach of emp
 - (j) matters about whether a person is entitled to be a member of a union:
 - (k) matters related to a failure by a union to comply with its rules:
 - (l) any proceedings related to a strike or lockout (other than those founded on tort or seeking an injunction):
+- (la) any proceedings related to a partial strike (other than those founded on tort or seeking an injunction):
 - (la) *\[Repealed\]*
 - (m) actions for the recovery of penalties—
   - (i) under this Act for a breach of an employment agreement:
@@ -8722,6 +8975,7 @@ If a matter before the Authority relates principally to an alleged breach of emp
 - Section 161(1)(da): amended, on 14 September 2006, by [section 10](../2006/41-employment-relations-amendment-act-2006.md#DLM380664) of the Employment Relations Amendment Act 2006 (2006 No 41).
 - Section 161(1)(ea): inserted, on 27 June 2020, by [section 10](../2019/36-employment-relations-triangular-employment-amendment-act-2019.md#LMS121832) of the Employment Relations (Triangular Employment) Amendment Act 2019 (2019 No 36).
 - Section 161(1)(ga): inserted, on 6 March 2015, by [section 66(2)](../2014/61-employment-relations-amendment-act-2014.md#DLM5160335) of the Employment Relations Amendment Act 2014 (2014 No 61).
+- Section 161(1)(la): inserted, on 1 July 2025, by [section 11](../2025/35-employment-relations-pay-deductions-for-partial-strikes-amendment-act-2025.md#LMS1447770) of the Employment Relations (Pay Deductions for Partial Strikes) Amendment Act 2025 (2025 No 35).
 - Section 161(1)(la): repealed, on 12 December 2018, by [section 35(1)](../2018/53-employment-relations-amendment-act-2018.md#LMS8163) of the Employment Relations Amendment Act 2018 (2018 No 53).
 - Section 161(1)(m)(iia): inserted, on 1 July 2017, by [section 20(3)](../2017/24-care-and-support-workers-pay-equity-settlement-act-2017.md#DLM7269172) of the Care and Support Workers (Pay Equity) Settlement Act 2017 (2017 No 24).
 - Section 161(1)(m)(iia): amended, on 7 August 2020, by [section 23(2)(b)](../2020/50-support-workers-pay-equity-settlements-amendment-act-2020.md#LMS178725) of the Support Workers (Pay Equity) Settlements Amendment Act 2020 (2020 No 50).
@@ -10989,13 +11243,14 @@ may issue a warrant authorising a Labour Inspector named in it to enter that dwe
 - (d) the Ministry for Primary Industries:
 - (e) the New Zealand Police:
 - (f) the Registrar of Companies:
-- (g) WorkSafe New Zealand and any agency designated under [section 28B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Health and Safety in Employment Act 1992:
+- (g) WorkSafe New Zealand and any agency designated under [section 191](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977182) of the Health and Safety at Work Act 2015:
 - (h) any other department of State, person, or organisation defined in regulations as a regulatory agency for the purposes of this section.
 
 <details><summary>Amendment history</summary>
 
 - Section 233B: inserted, on 1 April 2016, by [section 34](../2016/9-employment-relations-amendment-act-2016.md#DLM6774223) of the Employment Relations Amendment Act 2016 (2016 No 9).
 - Section 233B(4): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Section 233B(6)(g): editorial change made by the PCO, on 18 July 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(iii) and (iv)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 
 </details>
 
@@ -12190,6 +12445,33 @@ In this Part,—
 <details><summary>Amendment history</summary>
 
 - Schedule 1AA clause 22: inserted, on 6 January 2024, by [section 22](../2023/36-worker-protection-migrant-and-other-employees-act-2023.md#LMS761200) of the Worker Protection (Migrant and Other Employees) Act 2023 (2023 No 36).
+
+</details>
+
+<a id="LMS1455479"></a>
+
+## Part 7 Provisions relating to Employment Relations (Pay Deductions for Partial Strikes) Amendment Act 2025
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 7: inserted, on 1 July 2025, by [section 12(a)](../2025/35-employment-relations-pay-deductions-for-partial-strikes-amendment-act-2025.md#LMS1001265) of the Employment Relations (Pay Deductions for Partial Strikes) Amendment Act 2025 (2025 No 35).
+
+</details>
+
+<a id="LMS1455478"></a>
+
+#### 23 Employer may not make specified pay deductions for partial strikes that occurred before commencement
+
+(1) In this Part, **2025 amendment Act** means the [Employment Relations (Pay Deductions for Partial Strikes) Amendment Act 2025](../2025/35-employment-relations-pay-deductions-for-partial-strikes-amendment-act-2025.md#LMS1001257).
+
+(2) [Section 95A](#DLM6408433) of this Act (as inserted by the 2025 amendment Act) does not apply in relation to—
+
+- (a) a partial strike that ended before the commencement of the 2025 amendment Act; or
+- (b) any period of a partial strike that occurred before the commencement of the 2025 amendment Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 23: inserted, on 1 July 2025, by [section 12(a)](../2025/35-employment-relations-pay-deductions-for-partial-strikes-amendment-act-2025.md#LMS1001265) of the Employment Relations (Pay Deductions for Partial Strikes) Amendment Act 2025 (2025 No 35).
 
 </details>
 
@@ -13488,7 +13770,7 @@ In any proceedings the court may, if it thinks fit, dispense with any evidence o
 
 #### 13 Discovery
 
-(1) The court may, in relation to discovery that relates to proceedings brought or intended to be brought in the court, or intended to be brought in the Authority, make any order that the District Court may make under [section 105](../2016/49-district-court-act-2016.md#DLM6942409) or [106](../2016/49-district-court-act-2016.md#DLM6942412)  of the District Court Act 2016; and those sections apply accordingly with all necessary modifications.
+(1) The court may, in relation to discovery that relates to proceedings brought or intended to be brought in the court, or intended to be brought in the Authority, make any order that the District Court may make under [section 105](../2016/49-district-court-act-2016.md#DLM6942409) or [106](../2016/49-district-court-act-2016.md#DLM6942412) of the District Court Act 2016; and those sections apply accordingly with all necessary modifications.
 
 (2) Every application for an order under [section 105](../2016/49-district-court-act-2016.md#DLM6942409) or [106](../2016/49-district-court-act-2016.md#DLM6942412) of the District Court Act 2016 (as applied by subclause (1)) is to be dealt with in accordance with regulations made under this Act.
 
@@ -14509,6 +14791,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Employment Relations (Pay Deductions for Partial Strikes) Amendment Act 2025 (2025 No 35): [Part 1](../2025/35-employment-relations-pay-deductions-for-partial-strikes-amendment-act-2025.md#LMS1003471)
 
 Equal Pay Amendment Act 2025 (2025 No 21): [sections 51](../2025/21-equal-pay-amendment-act-2025.md#LMS1436472), [52](../2025/21-equal-pay-amendment-act-2025.md#LMS1436473)
 
