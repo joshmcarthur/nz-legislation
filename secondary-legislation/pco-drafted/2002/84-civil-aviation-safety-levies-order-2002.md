@@ -10,9 +10,9 @@ gazetted: "2002-03-28"
 
 # Civil Aviation (Safety and Security) Levies Order 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/84-civil-aviation-safety-levies-order-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/84-civil-aviation-safety-levies-order-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/84-civil-aviation-safety-levies-order-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/84/en/2025-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/84-civil-aviation-safety-levies-order-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/84-civil-aviation-safety-levies-order-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/84-civil-aviation-safety-levies-order-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/84/en/2025-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2025
+**Version as at:** 1 July 2025
 
 **Former title:** Civil Aviation (Safety) Levies Order 2002
 
@@ -169,13 +169,13 @@ Nothing in this order applies to the carriage of persons in aircraft operated by
 
 #### 5 Domestic air passenger operators must pay domestic passenger levy
 
-(1) A domestic air passenger operator must pay to the Authority a levy calculated at the rate of $1.60 per passenger carried by the operator on each domestic sector of a regular air transport passenger service flight.
+(1) A domestic air passenger operator must pay to the Authority a levy calculated at the rate of $3.92 per passenger carried by the operator on each domestic sector of a regular air transport passenger service flight.
 
 (2) Despite subclause (1), if the number of passengers actually carried by a domestic air passenger operator in the immediately preceding 12-month period of operation is smaller than 15 000, then, as at the commencement of the next 12-month period, the operator must be regarded as an aviation operator for the purposes of [clause 10](#DLM119522) and is liable to pay the participation levy instead of the domestic passenger levy.
 
 <details><summary>Amendment history</summary>
 
-- Clause 5(1): amended, on 1 July 2017, by [clause 6](../2017/108-civil-aviation-safety-levies-amendment-order-2017.md#DLM7263115) of the Civil Aviation (Safety) Levies Amendment Order 2017 (LI 2017/108).
+- Clause 5(1): amended, on 1 July 2025, by [clause 4](../2025/92-civil-aviation-safety-and-security-levies-amendment-order-no-2-2025.md#LMS1437435) of the Civil Aviation (Safety and Security) Levies Amendment Order (No 2) 2025 (SL 2025/92).
 
 </details>
 
@@ -192,7 +192,7 @@ Nothing in this order applies to the carriage of persons in aircraft operated by
   - (i) has carried more than 20 000 passengers in the previous 12 months; or
   - (ii) if the operator is a new operator, intends to carry more than 20 000 passengers in the next 12 months.
 
-(2) The operator must pay to the Authority a levy calculated at the rate of $1.57 per passenger carried by the operator on each domestic sector of a regular air transport passenger service flight.
+(2) The operator must pay to the Authority a levy calculated at the rate of $3.85 per passenger carried by the operator on each domestic sector of a regular air transport passenger service flight.
 
 (3) To avoid doubt, an operator who is liable to pay a levy under this clause is not required to pay a levy under [clause 5](#DLM119512).
 
@@ -200,7 +200,7 @@ Nothing in this order applies to the carriage of persons in aircraft operated by
 
 - Clause 5A: inserted, on 4 December 2009, by [clause 5](../2009/341-civil-aviation-safety-levies-amendment-order-2009.md#DLM2504721) of the Civil Aviation (Safety) Levies Amendment Order 2009 (SR 2009/341).
 - Clause 5A(1)(c): amended, on 5 April 2025, by [section 486](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
-- Clause 5A(2): amended, on 1 July 2017, by [clause 7](../2017/108-civil-aviation-safety-levies-amendment-order-2017.md#DLM7263116) of the Civil Aviation (Safety) Levies Amendment Order 2017 (LI 2017/108).
+- Clause 5A(2): amended, on 1 July 2025, by [clause 5](../2025/92-civil-aviation-safety-and-security-levies-amendment-order-no-2-2025.md#LMS1437436) of the Civil Aviation (Safety and Security) Levies Amendment Order (No 2) 2025 (SL 2025/92).
 
 </details>
 
@@ -266,7 +266,7 @@ For each regular air transport passenger service flight, a domestic passenger le
 
 #### 9 International operators must pay departing international passenger levy
 
-(1) An international operator must pay to the Authority a levy calculated at the rate of $1.60 for each international civil air passenger departing from New Zealand on an aircraft operated by that operator.
+(1) An international operator must pay to the Authority a levy calculated at the rate of $3.92 for each international civil air passenger departing from New Zealand on an aircraft operated by that operator.
 
 (2) The levy imposed by subclause (1) is not payable for—
 
@@ -299,7 +299,7 @@ For each regular air transport passenger service flight, a domestic passenger le
 
 - Clause 9 heading: amended, on 1 October 2005, by [clause 4(1)](../2005/157-civil-aviation-safety-levies-amendment-order-2005.md#DLM333470) of the Civil Aviation (Safety) Levies Amendment Order 2005 (SR 2005/157).
 - Clause 9(1): substituted, on 1 October 2005, by [clause 4(2)](../2005/157-civil-aviation-safety-levies-amendment-order-2005.md#DLM333470) of the Civil Aviation (Safety) Levies Amendment Order 2005 (SR 2005/157).
-- Clause 9(1): amended, on 1 July 2017, by [clause 8](../2017/108-civil-aviation-safety-levies-amendment-order-2017.md#DLM7263117) of the Civil Aviation (Safety) Levies Amendment Order 2017 (LI 2017/108).
+- Clause 9(1): amended, on 1 July 2025, by [clause 6](../2025/92-civil-aviation-safety-and-security-levies-amendment-order-no-2-2025.md#LMS1437437) of the Civil Aviation (Safety and Security) Levies Amendment Order (No 2) 2025 (SL 2025/92).
 - Clause 9(2)(e)(i): amended, on 1 October 2005, by [clause 4(4)](../2005/157-civil-aviation-safety-levies-amendment-order-2005.md#DLM333470) of the Civil Aviation (Safety) Levies Amendment Order 2005 (SR 2005/157).
 - Clause 9(3): amended, on 1 October 2005, by [clause 4(3)](../2005/157-civil-aviation-safety-levies-amendment-order-2005.md#DLM333470) of the Civil Aviation (Safety) Levies Amendment Order 2005 (SR 2005/157).
 - Clause 9(4): amended, on 1 October 2005, by [clause 4(3)](../2005/157-civil-aviation-safety-levies-amendment-order-2005.md#DLM333470) of the Civil Aviation (Safety) Levies Amendment Order 2005 (SR 2005/157).
@@ -533,11 +533,8 @@ where—
 
 | **Date of carriage of passenger** | **Domestic passenger security levy** |
 | --- | --- |
-| On or after 1 July 2019 but before 1 July 2020 | $6.23 |
-| On or after 1 July 2020 but before 1 July 2021 | $6.42 |
-| On or after 1 July 2021 but before 1 November 2021 | $6.57 |
-| On or after 1 November 2021 but before 30 June 2022 | $6.42 |
-| On or after 1 July 2022 | $6.57 |
+| On or after 1 July 2022 but before 1 July 2025 | $6.57 |
+| On or after 1 July 2025 | $10.91 |
 
 (5) However, the levy imposed by this clause is not payable in respect of the following:
 
@@ -551,7 +548,7 @@ where—
 
 - Clause 10E: inserted, on 1 July 2019, by [clause 6](../2019/108-civil-aviation-safety-and-security-levies-amendment-order-2019.md#LMS181686) of the Civil Aviation (Safety and Security) Levies Amendment Order 2019 (LI 2019/108).
 - Clause 10E(1): amended, on 5 April 2025, by [section 486](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
-- Clause 10E(4): replaced, on 1 November 2021, by [clause 4](../2021/339-civil-aviation-safety-and-security-levies-amendment-order-2021.md#LMS553677) of the Civil Aviation (Safety and Security) Levies Amendment Order 2021 (LI 2021/339).
+- Clause 10E(4): replaced, on 1 July 2025, by [clause 7](../2025/92-civil-aviation-safety-and-security-levies-amendment-order-no-2-2025.md#LMS1437439) of the Civil Aviation (Safety and Security) Levies Amendment Order (No 2) 2025 (SL 2025/92).
 
 </details>
 
@@ -598,11 +595,8 @@ where—
 
 | **Date of passenger departure or date passenger is in transit** | **International passenger security levy** |
 | --- | --- |
-| On or after 1 July 2019 but before 1 July 2020 | $11.98 |
-| On or after 1 July 2020 but before 1 July 2021 | $12.59 |
-| On or after 1 July 2021 but before 1 November 2021 | $13.12 |
-| On or after 1 November 2021 but before 30 June 2022 | $12.59 |
-| On or after 1 July 2022 | $13.12 |
+| On or after 1 July 2022 but before 1 July 2025 | $13.12 |
+| On or after 1 July 2025 | $22.30 |
 
 (4) The persons are—
 
@@ -633,7 +627,7 @@ where—
 
 - Clause 10G: inserted, on 1 July 2019, by [clause 6](../2019/108-civil-aviation-safety-and-security-levies-amendment-order-2019.md#LMS181686) of the Civil Aviation (Safety and Security) Levies Amendment Order 2019 (LI 2019/108).
 - Clause 10G(1): amended, on 5 April 2025, by [section 486](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
-- Clause 10G(3): replaced, on 1 November 2021, by [clause 5](../2021/339-civil-aviation-safety-and-security-levies-amendment-order-2021.md#LMS553679) of the Civil Aviation (Safety and Security) Levies Amendment Order 2021 (LI 2021/339).
+- Clause 10G(3): replaced, on 1 July 2025, by [clause 8](../2025/92-civil-aviation-safety-and-security-levies-amendment-order-no-2-2025.md#LMS1437441) of the Civil Aviation (Safety and Security) Levies Amendment Order (No 2) 2025 (SL 2025/92).
 - Clause 10G(5)(f): revoked, on 1 May 2025, by [clause 4](../2025/48-civil-aviation-safety-and-security-levies-amendment-order-2025.md#LMS1029108) of the Civil Aviation (Safety and Security) Levies Amendment Order 2025 (SL 2025/48).
 
 </details>
@@ -773,22 +767,22 @@ Every reference in any enactment and in any document to the Civil Aviation (Safe
 
 ## Schedule 1 Participation levies
 
-[cl 10(1)](#DLM119522)
+[cl 10(5)](#DLM119522)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1: replaced, on 1 November 2012, by [clause 9](../2012/306-civil-aviation-safety-levies-amendment-order-2012.md#DLM4765819) of the Civil Aviation (Safety) Levies Amendment Order 2012 (SR 2012/306).
+- Schedule 1: replaced, on 1 July 2025, by [clause 9](../2025/92-civil-aviation-safety-and-security-levies-amendment-order-no-2-2025.md#LMS1437442) of the Civil Aviation (Safety and Security) Levies Amendment Order (No 2) 2025 (SL 2025/92).
 
 </details>
 
-| **Category (MCTOW)** | **Annual levy per aircraft**<br>**($)** |
+| **Category (MCTOW)** | **Annual levy per aircraft ($)** |
 | --- | --- |
-| Heavy (exceeding 100 000 kg) | 11,900 |
-| Medium heavy (exceeding 13 600 kg but not exceeding 100 000 kg) | 2,900 |
-| Medium (exceeding 5 700 kg but not exceeding 13 600 kg) | 1,200 |
-| Medium light (exceeding 2 730 kg but not exceeding 5 700 kg) | 480 |
-| Light (exceeding 1 000 kg but not exceeding 2 730 kg) | 100 |
-| Very light (not exceeding 1 000 kg) | 70 |
+| Heavy (exceeding 100,000 kg) | 13,090 |
+| Medium heavy (exceeding 13,600 kg but not exceeding 100,000 kg) | 3,190 |
+| Medium (exceeding 5,700 kg but not exceeding 13,600 kg) | 1,320 |
+| Medium light (exceeding 2,730 kg but not exceeding 5,700 kg) | 528 |
+| Light (exceeding 1,000 kg but not exceeding 2,730 kg) | 110 |
+| Very light (not exceeding 1,000 kg) | 77 |
 
 <a id="DLM7344546"></a>
 
@@ -798,108 +792,30 @@ Every reference in any enactment and in any document to the Civil Aviation (Safe
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2: inserted, on 1 July 2017, by [clause 13](../2017/108-civil-aviation-safety-levies-amendment-order-2017.md#DLM7263142) of the Civil Aviation (Safety) Levies Amendment Order 2017 (LI 2017/108).
+- Schedule 2: replaced, on 1 July 2025, by [clause 10](../2025/92-civil-aviation-safety-and-security-levies-amendment-order-no-2-2025.md#LMS1437443) of the Civil Aviation (Safety and Security) Levies Amendment Order (No 2) 2025 (SL 2025/92).
 
 </details>
 
-| **Operations category** |  | **Subcategory** |  | **Levies for any period beginning on or after 1 July 2017 and ending not later than 30 June 2018** |  | **Levies for any period beginning on or after 1 July 2018** |
+| **Operations category** |  | **Subcategory** |  | **Levies for any period beginning on or after 1 July 2018 and ending not later than 30 June 2025** |  | **Levies for any period beginning on or after 1 July 2025** |
 | --- | --- | --- | --- | --- | --- | --- |
-| Category A: Operations conducted under a certificate issued under Part 115 (adventure aviation) effecting a tandem parachute descent, a tandem hang glider flight, or a tandem paraglider flight |  |  |  | For each descent or flight of the total descents or flights—$0.80 |  | For each descent or flight of the total descents or flights—$1.60 |
-| Category B: Operations conducted under a certificate issued under Part 115 (adventure aviation) but not in category A, excluding parachute-drop aircraft operations |  | Using a very light aircraft (not more than 1 000 kg MCTOW) |  | For each hour of the total hours flown—$1.75 |  | For each hour of the total hours flown—$3.50 |
-|  | Using a light aircraft (more than 1 000 kg but not more than 2 730 kg MCTOW) |  | For each hour of the total hours flown—$2.75 |  | For each hour of the total hours flown—$5.50 |  |
-|  | Using a medium light or heavier aircraft (more than 2 730 kg MCTOW) |  | For each hour of the total hours flown—$4.25 |  | For each hour of the total hours flown—$8.50 |  |
-| Category C: Operations conducted under a certificate issued under Part 137 (agricultural) dispensing agricultural product |  | More than 0 tonnes but not more than 10 000 tonnes dispensed under the certificate in the relevant financial year |  | For each tonne of the total tonnes of agricultural product dispensed—$0.44 |  | For each tonne of the total tonnes of agricultural product dispensed—$0.87 |
-|  | More than 10 000 tonnes but not more than 50 000 tonnes dispensed under the certificate in the relevant financial year |  | For each tonne of the total tonnes of agricultural product dispensed—$0.37 |  | For each tonne of the total tonnes of agricultural product dispensed—$0.73 |  |
-|  | More than 50 000 tonnes dispensed under the certificate in the relevant financial year |  | For each tonne of the total tonnes of agricultural product dispensed—$0.33 |  | For each tonne of the total tonnes of agricultural product dispensed—$0.65 |  |
-| Category D: Freight-only flight operations conducted under a certificate issued under Part 119 or Part 129 (foreign) |  | More than 0 tonnes but not more than 10 000 tonnes of freight carried under the certificate in the relevant financial year |  | For each tonne of the total tonnes of freight on board at departure—$1.50 |  | For each tonne of the total tonnes of freight on board at departure—$3.00 |
-|  | More than 10 000 tonnes but not more than 50 000 tonnes of freight carried under the certificate in the relevant financial year |  | For each tonne of the total tonnes of freight on board at departure—$1.30 |  | For each tonne of the total tonnes of freight on board at departure—$2.60 |  |
-|  | More than 50 000 tonnes of freight carried under the certificate in the relevant financial year |  | For each tonne of the total tonnes of freight on board at departure—$1.00 |  | For each tonne of the total tonnes of freight on board at departure—$2.00 |  |
-| Category E: Operations conducted under a certificate issued under Part 119 but not in category D |  | Using aircraft to which Part 135 applies (helicopters or small aeroplanes) |  | For each hour of the total hours flown—$3.25 |  | For each hour of the total hours flown—$6.50 |
-|  | Using aircraft to which Part 121 (large aeroplanes) or Part 125 (medium aeroplanes or small aeroplanes operating SEIFR) applies |  | For each hour of the total hours flown—$2.75 |  | For each hour of the total hours flown—$5.50 |  |
+| Category A: Operations conducted under a certificate issued under Part 115 (adventure aviation) effecting a tandem parachute descent, a tandem hang glider flight, or a tandem paraglider flight |  |  |  | For each descent or flight of the total descents or flights—$1.60 |  | For each descent or flight of the total descents or flights—$1.76 |
+| Category B: Operations conducted under a certificate issued under Part 115 (adventure aviation) but not in category A, excluding parachute-drop aircraft operations |  | Using a very light aircraft (not more than 1,000 kg MCTOW) |  | For each hour of the total hours flown—$3.50 |  | For each hour of the total hours flown—$3.85 |
+|  | Using a light aircraft (more than 1,000 kg but not more than 2,730 kg MCTOW) |  | For each hour of the total hours flown—$5.50 |  | For each hour of the total hours flown—$6.05 |  |
+|  | Using a medium light or heavier aircraft (more than 2,730 kg MCTOW) |  | For each hour of the total hours flown—$8.50 |  | For each hour of the total hours flown—$9.35 |  |
+| Category C: Operations conducted under a certificate issued under Part 137 (agricultural) dispensing agricultural product |  | More than 0 tonnes but not more than 10,000 tonnes dispensed under the certificate in the relevant financial year |  | For each tonne of the total tonnes of agricultural product dispensed—$0.87 |  | For each tonne of the total tonnes of agricultural product dispensed—$0.96 |
+|  | More than 10,000 tonnes but not more than 50,000 tonnes dispensed under the certificate in the relevant financial year |  | For each tonne of the total tonnes of agricultural product dispensed—$0.73 |  | For each tonne of the total tonnes of agricultural product dispensed—$0.80 |  |
+|  | More than 50,000 tonnes dispensed under the certificate in the relevant financial year |  | For each tonne of the total tonnes of agricultural product dispensed—$0.65 |  | For each tonne of the total tonnes of agricultural product dispensed—$0.72 |  |
+| Category D: Freight-only flight operations conducted under a certificate issued under Part 119 (air operator certification) or Part 129 (foreign) |  | More than 0 tonnes but not more than 10,000 tonnes of freight carried under the certificate in the relevant financial year |  | For each tonne of the total tonnes of freight on board at departure—$3.00 |  | For each tonne of the total tonnes of freight on board at departure—$3.30 |
+|  | More than 10,000 tonnes but not more than 50,000 tonnes of freight carried under the certificate in the relevant financial year |  | For each tonne of the total tonnes of freight on board at departure—$2.60 |  | For each tonne of the total tonnes of freight on board at departure—$2.86 |  |
+|  | More than 50,000 tonnes of freight carried under the certificate in the relevant financial year |  | For each tonne of the total tonnes of freight on board at departure—$2.00 |  | For each tonne of the total tonnes of freight on board at departure—$2.20 |  |
+| Category E: Operations conducted under a certificate issued under Part 119 (air operator certification) but not in category D |  | Using aircraft to which Part 135 (helicopters and small aeroplanes) applies |  | For each hour of the total hours flown—$6.50 |  | For each hour of the total hours flown—$7.15 |
+|  | Using aircraft to which Part 121 (large aeroplanes) or Part 125 (medium aeroplanes and small aeroplanes operating SEIFR) applies |  | For each hour of the total hours flown—$5.50 |  | For each hour of the total hours flown—$6.05 |  |
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 28 March 2002.
-
-**Civil Aviation (Safety) Levies Amendment Order 2012**
-
-Jerry Mateparae, Governor-General
-
-**Order in Council**
-
-At Wellington this 1st day of October 2012
-
-Present:<br>His Excellency the Governor-General in Council
-
-Pursuant to section 42A of the Civil Aviation Act 1990, His Excellency the Governor-General makes the following order, acting—
-
-- (a) on the advice and with the consent of the Executive Council; and
-- (b) on the recommendation of the Minister of Transport made—
-  - (i) at the request and with the concurrence of the Civil Aviation Authority; and
-  - (ii) after being satisfied about the matters specified in subsection (3) of that section.
-
-**Order**
-
-<a id="DLM4856576"></a>
-
-#### 1 Title
-
-This order is the [Civil Aviation (Safety) Levies Amendment Order 2012](../2012/306-civil-aviation-safety-levies-amendment-order-2012.md#DLM4765800).
-
-<a id="DLM4856577"></a>
-
-#### 2 Commencement
-
-This order comes into force on 1 November 2012.
-
-<details><summary>Amendment history</summary>
-
-- Order: confirmed, on 18 December 2013, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/142-subordinate-legislation-confirmation-and-validation-act-2013.md) of the Subordinate Legislation (Confirmation and Validation) Act 2013 (2013 No 142).
-
-</details>
-
-<a id="DLM4856578"></a>
-
-#### 3 Principal order
-
-This order amends the Civil Aviation (Safety) Levies Order 2002 (the **principal order**).
-
-<a id="DLM4856582"></a>
-
-#### 10 Transitional provision
-
-(1) Despite clause 8, an annual participation levy determined in accordance with this clause is payable by every aviation operator that—
-
-- (a) was liable to pay an annual participation levy on 1 July 2012; or
-- (b) became liable to pay an annual participation levy after 1 July 2012 and before 1 November 2012.
-
-(2) The levy is payable—
-
-- (a) in respect of the financial year ending on 30 June 2013; and
-- (b) on or before 30 November 2012.
-
-(3) The levy must be determined in accordance with the following formula:
-
-|  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- |
-|  | (a × b) |  | + | (c × 8) | = | d |
-| 12 |  | 12 |  |  |  |  |
-
-where—
-
-*a* is the annual participation levy that applied prior to the commencement of this order
-
-*b* is the number of whole months between the date on which the aviation operator becomes liable to pay an annual participation levy and 31 October 2012
-
-*c* is the annual participation levy that applies from the commencement of this order
-
-*d* is the levy payable on or before 30 November 2012.
-
-Michael Webster,<br>for Clerk of the Executive Council.
-
-Date of notification in *Gazette*: 4 October 2012.
 
 **Notes**
 
@@ -919,11 +835,11 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+[Civil Aviation (Safety and Security) Levies Amendment Order (No 2) 2025](../2025/92-civil-aviation-safety-and-security-levies-amendment-order-no-2-2025.md#LMS1437429) (SL 2025/92)
+
 [Civil Aviation (Safety and Security) Levies Amendment Order 2025](../2025/48-civil-aviation-safety-and-security-levies-amendment-order-2025.md#LMS1029102) (SL 2025/48)
 
 Civil Aviation Act 2023 (2023 No 10): [section 486](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS50163)
-
-[Civil Aviation (Safety and Security) Levies Amendment Order 2021](../2021/339-civil-aviation-safety-and-security-levies-amendment-order-2021.md#LMS553670) (LI 2021/339)
 
 [Civil Aviation (Safety and Security) Levies Amendment Order 2019](../2019/108-civil-aviation-safety-and-security-levies-amendment-order-2019.md#LMS181667) (LI 2019/108)
 
