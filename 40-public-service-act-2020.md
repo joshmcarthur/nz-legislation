@@ -9,9 +9,9 @@ assent: "2020-08-06"
 
 # Public Service Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/40-public-service-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/40-public-service-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/40-public-service-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/40/en/2025-06-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/40-public-service-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/40-public-service-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/40-public-service-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/40/en/2025-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 June 2025
+**Version as at:** 1 July 2025
 
 **Assent:** 6 August 2020
 
@@ -3350,13 +3350,12 @@ A request to the Commissioner under [clause 17](#LMS231164) must contain suffici
 |  |  |
 | --- | --- |
 | **Functional chief executive** | **Host department** |
-| Chief Executive, Cyclone Recovery | Department of the Prime Minister and Cabinet |
 | Chief Executive for the Government’s Response to the Royal Commission’s Report into Historical Abuse in Care | Public Service Commission |
 | Chief Executive for School Property | Ministry of Education |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 5 Chief Executive, Cyclone Recovery: inserted, on 16 March 2023, by [clause 5(2)](../../../secondary-legislation/pco-drafted/2023/25-public-service-chief-executive-cyclone-recovery-order-2023.md#LMS821774) of the Public Service (Chief Executive, Cyclone Recovery) Order 2023 (SL 2023/25).
+- Schedule 5 Chief Executive, Cyclone Recovery: repealed, on 1 July 2025, by [clause 4](../../../secondary-legislation/pco-drafted/2025/80-public-service-disestablishment-of-chief-executive-cyclone-recovery-order-2025.md#LMS1435316) of the Public Service (Disestablishment of Chief Executive, Cyclone Recovery) Order 2025 (SL 2025/80).
 - Schedule 5 Chief Executive for the Government’s Response to the Royal Commission’s Report into Historical Abuse in Care: inserted, on 14 October 2024, by [clause 5](../../../secondary-legislation/pco-drafted/2024/194-public-service-chief-executive-for-the-governments-response-to-the-royal.md#LMS988740) of the Public Service (Chief Executive for the Government’s Response to the Royal Commission’s Report into Historical Abuse in Care) Order 2024 (SL 2024/194).
 - Schedule 5 Chief Executive for School Property: inserted, on 16 December 2024, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/226-public-service-chief-executive-for-school-property-order-2024.md) of the Public Service (Chief Executive for School Property) Order 2024 (SL 2024/226).
 - Schedule 5 No functional chief executive roles have been established as at the date of enactment: repealed, on 16 March 2023, by [clause 5(1)](../../../secondary-legislation/pco-drafted/2023/25-public-service-chief-executive-cyclone-recovery-order-2023.md#LMS821774) of the Public Service (Chief Executive, Cyclone Recovery) Order 2023 (SL 2023/25).
@@ -4145,6 +4144,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 Equal Pay Amendment Act 2025 (2025 No 21): [sections 54](../2025/21-equal-pay-amendment-act-2025.md#LMS1436476), [55](../2025/21-equal-pay-amendment-act-2025.md#LMS1436477)
 
 [Public Service (Office of Treaty Settlements and Takutai Moana—Te Tari Whakatau) Order 2025](../../../secondary-legislation/pco-drafted/2025/81-public-service-office-of-treaty-settlements-and-takutai-moanate-tari-whakatau.md#LMS1433291) (SL 2025/81)
+
+[Public Service (Disestablishment of Chief Executive, Cyclone Recovery) Order 2025](../../../secondary-legislation/pco-drafted/2025/80-public-service-disestablishment-of-chief-executive-cyclone-recovery-order-2025.md#LMS1435310) (SL 2025/80)
 
 Public Service (Chief Executive for School Property) Order 2024 (SL 2024/226): [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/226-public-service-chief-executive-for-school-property-order-2024.md)
 
