@@ -9,9 +9,9 @@ assent: "1998-12-08"
 
 # Land Transport Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2025-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 April 2025
+**Version as at:** 1 July 2025
 
 **Assent:** 8 December 1998
 
@@ -311,10 +311,6 @@ An Act—
 - (ca) a toll offence:
 - (d) any other offence against this Act or any other enactment that is specified as an infringement offence against this Act (other than an offence that carries a penalty of imprisonment or mandatory disqualification from holding or obtaining a driver licence)
 
-**large passenger service** means a passenger service provided in a large passenger service vehicle
-
-**large passenger service licence** means a licence granted or deemed to be granted under [subpart 3](#DLM434601) of Part 4A that authorises its holder to carry on a large passenger service
-
 **land transport** means transport on land by any means and the infrastructure facilitating such transport; and includes rail, surface-effect vehicles, and harbour ferries
 
 **land transport Act** means—
@@ -336,6 +332,10 @@ An Act—
 
 - (a) registers kept under this Act, the [Railways Act 2005](../2005/37-railways-act-2005.md#DLM341567), or the [Road User Charges Act 2012](../2012/1-road-user-charges-act-2012.md#DLM3394800); and
 - (b) other information and records relating to vehicle and operator licensing kept by the Agency
+
+**large passenger service** means a passenger service provided in a large passenger service vehicle
+
+**large passenger service licence** means a licence granted or deemed to be granted under [subpart 3](#DLM434601) of Part 4A that authorises its holder to carry on a large passenger service
 
 **large passenger service vehicle** means any passenger service vehicle that is designed or adapted to carry more than 12 persons (including the driver)
 
@@ -1739,7 +1739,7 @@ If an enforcement officer, acting in the course of his or her official duties, b
 
 **transport station** has the same meaning as in [section 591(6)](../1974/66-local-government-act-1974.md#DLM422372) of the Local Government Act 1974.
 
-(7) Bylaws and resolutions made under this section are secondary legislation for the purposes of the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104), but section 161A of the Local Government Act 2002 applies to all bylaws and resolutions made under this section as if they were made by a local authority.
+(7) Bylaws and resolutions made under this section are secondary legislation for the purposes of the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104), but [section 161A](../2002/84-local-government-act-2002.md#LMS599195) of the Local Government Act 2002 applies to all bylaws and resolutions made under this section as if they were made by a local authority.
 
 <details><summary>Amendment history</summary>
 
@@ -3130,7 +3130,7 @@ Nothing in this Part applies in relation to—
 
 (4) Before approving an alternative fatigue management scheme under subsection (1)(c), the Director must be satisfied that the applicant has consulted any representatives of the drivers covered by the relevant transport licence (including, but not limited to, unions).
 
-1962 No 135 [s 70B(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), (5)
+1962 No 135 [s 70B(4), (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
 <details><summary>Amendment history</summary>
 
@@ -9575,7 +9575,7 @@ must release the vehicle to that person immediately.
 - (a) determining whether or not a power conferred on an enforcement officer by [section 68](#DLM434827), [69](#DLM434828), or [71A](#DLM2507824) should be exercised in respect of that person:
 - (b) exercising or completing the exercise of any such power in respect of that person (as if the person were in a motor vehicle on a road).
 
-(2A) The provisions of [Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770)of the Search and Surveillance Act 2012 (except [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781)) apply in respect of the power in subsection (2).
+(2A) The provisions of [Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770) of the Search and Surveillance Act 2012 (except [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781)) apply in respect of the power in subsection (2).
 
 (3) An enforcement officer may, without warrant, enter, by force if necessary, a building or place where a vehicle to which [section 96](#DLM435033), [96AAA](#LMS941145), [96AAB](#LMS941170), [96A](#DLM435045), or [123](#DLM435118) applies is being stored or kept, and seize and impound the vehicle,—
 
@@ -12255,6 +12255,70 @@ is, in the absence of evidence to the contrary, sufficient evidence of the rule 
 
 </details>
 
+<a id="LMS1455630"></a>
+
+#### 167BA Regulations relating to cost recovery for administering Part 13 (clean vehicle standard)
+
+(1) Regulations may be made under [section 167(1)(j)](#DLM435407) for the purpose of prescribing, or providing for the fixing of, fees and charges payable by a person specified in subsection (2) to meet, or assist in meeting, the costs and expenses incurred by the Agency in exercising functions or powers, performing duties, or providing services under—
+
+- (a) [Part 13](#LMS649463); or
+- (b) regulations relating to [Part 13](#LMS649463) made under [section 167](#DLM435407) or [167C](#LMS649475).
+
+(2) The persons are—
+
+- (a) a vehicle importer; and
+- (b) an applicant for registration of a Type A vehicle or a Type B vehicle under [Part 17](#DLM2214226) if the vehicle has not previously been registered.
+
+(3) Different rates of fees or charges, or both, may be prescribed or fixed in respect of different classes of vehicles or on any other differential basis.
+
+(4) Regulations made under [section 167(1)(j)](#DLM435407) for the purpose specified in subsection (1) may—
+
+- (a) do any of the things specified in [section 168(4)(aa), (ab), (d), (e), and (f)](#DLM435411):
+- (b) specify the persons to whom any fees or charges, or both, are payable:
+- (c) provide for unpaid fees or charges to be recoverable as a debt due to the Crown.
+
+(5) The Director may, at any time, reduce or waive a penalty for late payment if the Director considers that it is just to do so.
+
+(6) This section does not limit the generality of [section 167(1)(j)](#DLM435407).
+
+(7) In this section and [section 167BB](#LMS1455634), **Type A vehicle**, **Type B vehicle**, and **vehicle importer** have the meanings given in [section 172(1)](#LMS649413).
+
+<details><summary>Amendment history</summary>
+
+- Section 167BA: inserted, on 1 July 2025, by [section 5](../2024/26-land-transport-clean-vehicle-standard-amendment-act-2024.md#LMS965074) of the Land Transport (Clean Vehicle Standard) Amendment Act 2024 (2024 No 26).
+
+</details>
+
+<a id="LMS1455634"></a>
+
+#### 167BB Regulations relating to power of Registrar and Director if fee or charge unpaid
+
+(1) The Governor-General may, by Order in Council, make regulations authorising the Registrar or the Director to decline to process a person’s registration application until the person has paid a specified fee or charge for which they are liable under regulations made in accordance with [section 167BA](#LMS1455630) (regulations relating to cost recovery for administering [Part 13](#LMS649463) (clean vehicle standard)).
+
+(2) In this section,—
+
+**Registrar** has the meaning given in [section 233(1)](#DLM2214228)
+
+**registration application** means an application for registration under [Part 17](#DLM2214226) of a Type A vehicle or a Type B vehicle that has not previously been registered.
+
+(3) Regulations made under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 167BB: inserted, on 1 July 2025, by [section 5](../2024/26-land-transport-clean-vehicle-standard-amendment-act-2024.md#LMS965074) of the Land Transport (Clean Vehicle Standard) Amendment Act 2024 (2024 No 26).
+
+</details>
+
 <a id="LMS649475"></a>
 
 #### 167C Regulations for purposes of Part 13 (clean vehicle standard)
@@ -14510,7 +14574,7 @@ Once a land transport record is created, the Registrar must notify the person th
 
 - (a) an enforcement officer for the purposes of—
   - (i) any of [Parts 4A](#DLM434587), [4B](#DLM434620), [6A](#DLM434857), [6B](#DLM434871), and [13](#LMS649463), including any rules or regulations made in relation to transport services, or [sections 22B](#DLM434546), [22C](#DLM434549), [36B](#DLM434655), [113(2)(f)](#DLM435099), [113A](#DLM435104), [115](#DLM435107), [118(6)](#DLM435112), [124](#DLM435124), [128A](#DLM435129), [128B](#DLM435130), [135(1A)](#DLM435149), [138](#DLM435154), and [139](#DLM435155):
-  - (ia) [subpart 3](../2003/118-land-transport-management-act-2003.md#LMS56407) of Part 2 of the Land Transport Management Act 2003:
+  - (ia) *\[Repealed\]*
   - (ii) [Part 5](../2003/118-land-transport-management-act-2003.md#DLM5285410) of the Land Transport Management Act 2003:
   - (iii) any provision in the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229) relating to tolls; or
 - (b) a dangerous goods enforcement officer.
@@ -14535,7 +14599,7 @@ Once a land transport record is created, the Registrar must notify the person th
 - Section 208(3): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 208(3)(a): substituted, on 1 January 2009, by [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) of the Public Transport Management Act 2008 (2008 No 87).
 - Section 208(3)(a)(i): amended, on 23 February 2022, by [section 11](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536378) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
-- Section 208(3)(a)(ia): inserted, on 27 June 2018, by [section 8(2)](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24694) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+- Section 208(3)(a)(ia): repealed, on 1 July 2025, by [section 14](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS934111) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 - Section 208(3)(a)(ii): replaced, on 13 June 2013, by [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 208(3)(a)(iii): inserted, on 13 June 2013, by [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 208(4): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
@@ -14975,7 +15039,7 @@ All rules made under Part 2 of the Land Transport Act 1993 and in force immediat
   - (i) the administration of motor vehicle registration and licensing under [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of the Transport (Vehicle and Driver Registration and Licensing) Act 1986 or the administration of driver licensing under [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of that Act or under this Act:
   - (ii) the administration or enforcement of road user charges under the [Road User Charges Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md) or [Part 2](../2003/118-land-transport-management-act-2003.md#DLM227127) of the Land Transport Management Act 2003:
   - (iii) the administration of fuel excise duty refunds under [Part 5](../1989/75-transit-new-zealand-act-1989.md#DLM175479) of the Government Roading Powers Act 1989:
-  - (iv) the collection of revenue under the [Road User Charges Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md), [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of the Transport (Vehicle and Driver Registration and Licensing) Act 1986, or Part 5 of the Government Roading Powers Act 1989; and
+  - (iv) the collection of revenue under the [Road User Charges Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md), [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of the Transport (Vehicle and Driver Registration and Licensing) Act 1986, or [Part 5](../1989/75-transit-new-zealand-act-1989.md#DLM175479) of the Government Roading Powers Act 1989; and
 - (b) becomes or is offered the opportunity to become an employee or director of—
   - (i) any department or other part of the State services (as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988); or
   - (ii) any company, partnership, or person—
@@ -15294,7 +15358,7 @@ The purposes of the register are to facilitate—
 
 (3) The person who receives the application must make and keep, in the form provided by the Registrar for the purpose, a record of the application and of the information supplied.
 
-1986 No 6 [s 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), (2)
+1986 No 6 [s 19(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md)
 
 <details><summary>Amendment history</summary>
 
@@ -15482,7 +15546,7 @@ The purposes of the register are to facilitate—
 
 (4) A motor vehicle that is a registered motor vehicle under the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) or any corresponding former Act immediately before the commencement of this Part is to be treated as if it were registered under this Part.
 
-1986 No 6 [s 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), (1A), (5)
+1986 No 6 [s 5(1), (1A), (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md)
 
 <details><summary>Amendment history</summary>
 
@@ -15522,7 +15586,7 @@ The purposes of the register are to facilitate—
 - (a) the person registered as the owner of the vehicle immediately before the commencement of this section is to be treated as being registered in respect of the vehicle under this Part; and
 - (b) if there is more than 1 such person, each of them is to be treated as being so registered (accordingly, subsection (3) does not apply until there is to be a change of registered person).
 
-1986 No 6 [ss 6A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), [7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), (1A), (2), (3), (4), [8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), [22(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md)
+1986 No 6 [ss 6A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), [7(1), (1A), (2), (3), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), [8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), [22(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md)
 
 <details><summary>Amendment history</summary>
 
@@ -15746,7 +15810,7 @@ Personal property (other than property attached to or used in connection with th
 
 (4) If approval is given under subsection (3) for the disposal of a motor vehicle, the storage provider becomes the owner of the motor vehicle for all purposes.
 
-(5) A storage provider that is a local authority may dispose of a motor vehicle under subsection (2) in accordance with [section 356A(7)](../1974/66-local-government-act-1974.md#DLM420710), (8), and (9) of the Local Government Act 1974.
+(5) A storage provider that is a local authority may dispose of a motor vehicle under subsection (2) in accordance with [section 356A(7), (8), and (9)](../1974/66-local-government-act-1974.md#DLM420710) of the Local Government Act 1974.
 
 (6) However, before disposing of a motor vehicle under subsection (3) or (5), a storage provider must—
 
@@ -15882,7 +15946,7 @@ The Registrar may cancel the registration of a registered motor vehicle in accor
 
 (5) If no contract is in force under this section in respect of particular letters or numbers or combinations of both, the Registrar is the person entitled to sell or dispose of the exclusive right to those letters or numbers or combinations of both for use on personalised plates.
 
-1986 No 6 [s 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), (5)
+1986 No 6 [s 9(2), (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md)
 
 <details><summary>Amendment history</summary>
 
@@ -16218,12 +16282,6 @@ An enforcement authority may, in relation to infringement offences against regul
 (7) Any regulations that prescribe fees or charges that are identified as land transport revenue for the purposes of the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229) in accordance with subsection (1)(r) must be confirmed by an Act (*see* [subpart 3](../2019/58-legislation-act-2019.md#DLM7298438) of Part 5 of the Legislation Act 2019).
 
 1986 No 6 [s 35A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md)
-
-2026-01-01
-
-[Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations (No 2) 2024](../../../secondary-legislation/pco-drafted/2024/211-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#LMS991656)
-
-These regulations deemed revoked on close of 31 December 2025 unless confirmed prior to that date. (See section 269(7) above. The regulations’ explanatory note states that they are a confirmable instrument, and the RIS makes it clear that the fees are being increased to collect more revenue for land transport.)
 
 **Example**
 
@@ -17523,6 +17581,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 [Land Transport (Clean Vehicle Standard) Amendment Act 2024](../2024/26-land-transport-clean-vehicle-standard-amendment-act-2024.md#LMS965054) (2024 No 26)
 
+Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9): [section 14](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS934111)
+
 Land Transport (Clean Vehicle Discount Scheme Repeal) Amendment Act 2023 (2023 No 66): [Part 1](../2023/66-land-transport-clean-vehicle-discount-scheme-repeal-amendment-act-2023.md#LMS927089)
 
 Land Transport (Road Safety) Amendment Act 2023 (2023 No 62): [Part 1](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS812663)
@@ -17564,8 +17624,6 @@ Legislation (Repeals and Amendments) Act 2019 (2019 No 59): [section 4](../2019/
 Local Government Act 2002 Amendment Act 2019 (2019 No 54): [section 38](../2019/54-local-government-act-2002-amendment-act-2019.md#LMS230337)
 
 Courts Matters Act 2018 (2018 No 50): Part 4 [subpart 9](../2018/50-courts-matters-act-2018.md#DLM7371864)
-
-Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15): [section 8](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24694)
 
 Land Transport (Facilitated Cost-sharing Arrangement Maximum Reimbursement) Notice 2017 (LI 2017/274): [clause 3](../../../secondary-legislation/pco-drafted/2017/274-land-transport-facilitated-cost-sharing-arrangement-maximum-reimbursement.md#DLM7445906)
 
