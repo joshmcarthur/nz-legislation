@@ -9,9 +9,9 @@ assent: "1973-06-13"
 
 # Rates Rebate Act 1973
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/5-rates-rebate-act-1973.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1973/5-rates-rebate-act-1973.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1973/5-rates-rebate-act-1973.md) · [Official version](https://www.legislation.govt.nz/act/public/1973/5/en/2024-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/5-rates-rebate-act-1973.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1973/5-rates-rebate-act-1973.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1973/5-rates-rebate-act-1973.md) · [Official version](https://www.legislation.govt.nz/act/public/1973/5/en/2025-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2024
+**Version as at:** 1 July 2025
 
 **Assent:** 13 June 1973
 
@@ -38,6 +38,8 @@ An Act to make provision for the granting of rebates of rates payable in respect
 #### 2 Interpretation
 
 (1) In this Act, unless the context otherwise requires,—
+
+**cardholder** has the meaning given in [regulation 282](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md#LMS96951) of the Social Security Regulations 2018
 
 **child** means a person under the age of 18 years who is not married or in a civil union or a de facto relationship
 
@@ -110,6 +112,8 @@ An Act to make provision for the granting of rebates of rates payable in respect
 
 **spouse**, in relation to any ratepayer, means the wife or husband of the ratepayer, being a wife or husband who, at the commencement of the rating year in respect of which an application for a rebate under this Act is made, ordinarily resides on the property in respect of which the rates are payable
 
+**SuperGold Card** has the meaning given in [regulation 282](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md#LMS96951) of the Social Security Regulations 2018
+
 **territorial authority** means a territorial authority within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872).
 
 (2) For the purposes of paragraph (c) of the definition of the term **income** in subsection (1), any income of any person allowed by any provision of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) to be spread back or forward or allowed to be apportioned to a financial year earlier or later than that in which it was derived shall be included in the income of that person for the financial year in which it was derived.
@@ -121,6 +125,7 @@ An Act to make provision for the granting of rebates of rates payable in respect
 
 <details><summary>Amendment history</summary>
 
+- Section 2(1) **cardholder**: inserted, on 1 July 2025, by [section 4](../2025/31-rates-rebate-amendment-act-2025.md#LMS1441895) of the Rates Rebate Amendment Act 2025 (2025 No 31).
 - Section 2(1) **child**: replaced, on 1 July 2006, by [section 5(1)](../2005/3-relationships-statutory-references-act-2005.md#DLM333781) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 2(1) **dependant**: replaced, on 1 July 1994, by [section 2(1)](../1994/58-rates-rebate-amendment-act-1994.md#DLM332317) of the Rates Rebate Amendment Act 1994 (1994 No 58).
 - Section 2(1) **dependant** paragraph (a)(i): amended, on 1 July 2006, by [section 5(2)](../2005/3-relationships-statutory-references-act-2005.md#DLM333781) of the Relationships (Statutory References) Act 2005 (2005 No 3).
@@ -165,9 +170,22 @@ An Act to make provision for the granting of rebates of rates payable in respect
 - Section 2(1) **residential unit**: inserted (with effect from 1 July 2018), on 3 February 2018, by [section 4(2)](../2018/1-rates-rebate-retirement-village-residents-amendment-act-2018.md#DLM6836009) of the Rates Rebate (Retirement Village Residents) Amendment Act 2018 (2018 No 1).
 - Section 2(1) **retirement village**: inserted (with effect from 1 July 2018), on 3 February 2018, by [section 4(2)](../2018/1-rates-rebate-retirement-village-residents-amendment-act-2018.md#DLM6836009) of the Rates Rebate (Retirement Village Residents) Amendment Act 2018 (2018 No 1).
 - Section 2(1) **spouse**: replaced, on 1 July 2006, by [section 5(5)](../2005/3-relationships-statutory-references-act-2005.md#DLM333781) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 2(1) **SuperGold Card**: inserted, on 1 July 2025, by [section 4](../2025/31-rates-rebate-amendment-act-2025.md#LMS1441895) of the Rates Rebate Amendment Act 2025 (2025 No 31).
 - Section 2(1) **territorial authority**: replaced, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 2(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 2(3): replaced (with effect on 16 December 1989), on 30 March 1990, by section 40(2) of the Local Government Reform (Transitional Provisions) Act 1990 (1990 No 27).
+
+</details>
+
+<a id="LMS1453855"></a>
+
+#### 2A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1](#LMS1453870) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 2A: inserted, on 1 July 2025, by [section 7](../2025/31-rates-rebate-amendment-act-2025.md#LMS1441901) of the Rates Rebate Amendment Act 2025 (2025 No 31).
 
 </details>
 
@@ -179,14 +197,19 @@ An Act to make provision for the granting of rebates of rates payable in respect
 
 - (a) so much of the rates payable for that rating year in respect of the property as represents—
   - (i) two-thirds of the amount by which those rates exceed $160, reduced by—
-  - (ii) $1 for each $8 by which the ratepayer's income for the preceding tax year exceeded $31,510, that last-mentioned amount being increased by $500 in respect of each person who was a dependant of the ratepayer at the commencement of the rating year in respect of which the application is made; or
-- (b) $790,—
+  - (ii) $1 for each $8 by which the ratepayer's income for the preceding tax year exceeded the ratepayer’s income abatement threshold, the amount of that threshold being increased by $500 in respect of each person who was a dependant of the ratepayer at the commencement of the rating year in respect of which the application is made; or
+- (b) $805,—
 
 whichever amount is smaller.
 
+(1AA) For the purposes of subsection (1)(a)(ii), a ratepayer’s **income abatement threshold** is—
+
+- (a) $45,000 for a ratepayer who, at the time the ratepayer applies for the rebate, is a SuperGold Card cardholder; or
+- (b) $32,210 for any other ratepayer.
+
 (1A) A ratepayer who, at the commencement of a rating year, was the ratepayer of a residential property, and later during that year becomes the ratepayer of another residential property, is entitled to a rates rebate under subsection (1). The amount of the rebate must be apportioned according to the amount of time the ratepayer was the ratepayer of each residential property during the rating year.
 
-(2) The Governor-General may from time to time, by Order in Council, amend the provisions of subsection (1) by substituting any amount for any amount specified in that subsection.
+(2) The Governor-General may from time to time, by Order in Council, amend the provisions of subsection (1) or (1AA) by substituting any amount for any amount specified in that subsection.
 
 (3) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
@@ -205,12 +228,14 @@ whichever amount is smaller.
 - Section 3(1): replaced, on 1 April 1979, by [section 3(1)](../1978/35-rates-rebate-amendment-act-1978.md#DLM21213) of the Rates Rebate Amendment Act 1978 (1978 No 35).
 - Section 3(1): amended, on 1 July 2003, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
 - Section 3(1)(a)(i): amended, on 6 May 1982, by [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1982/100-rates-rebate-order-1982.md) of the Rates Rebate Order 1982 (SR 1982/100).
-- Section 3(1)(a)(ii): amended, on 1 July 2024, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/43-rates-rebate-specified-amounts-order-2024.md) (and see [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/43-rates-rebate-specified-amounts-order-2024.md) for saving provision) of the Rates Rebate (Specified Amounts) Order 2024 (SL 2024/43).
+- Section 3(1)(a)(ii): amended, on 1 July 2025 (immediately after being amended by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/63-rates-rebate-specified-amounts-order-2025.md) of the Rates Rebate (Specified Amounts) Order 2025), by [section 5(1)](../2025/31-rates-rebate-amendment-act-2025.md#LMS1441897) of the Rates Rebate Amendment Act 2025 (2025 No 31).
 - Section 3(1)(a)(ii): amended, on 1 July 2006, by [clause 3(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/60-rates-rebate-order-2006.md) of the Rates Rebate Order 2006 (SR 2006/60).
 - Section 3(1)(a)(ii): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 3(1)(a)(ii): amended, on 1 July 1994, by [section 3](../1994/58-rates-rebate-amendment-act-1994.md#DLM332318) of the Rates Rebate Amendment Act 1994 (1994 No 58).
-- Section 3(1)(b): amended, on 1 July 2024, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/43-rates-rebate-specified-amounts-order-2024.md) (and see [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/43-rates-rebate-specified-amounts-order-2024.md) for saving provision) of the Rates Rebate (Specified Amounts) Order 2024 (SL 2024/43).
+- Section 3(1)(b): amended, on 1 July 2025, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/63-rates-rebate-specified-amounts-order-2025.md) (and see [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/63-rates-rebate-specified-amounts-order-2025.md) for saving provision) of the Rates Rebate (Specified Amounts) Order 2025 (SL 2025/63).
+- Section 3(1AA): inserted, on 1 July 2025, by [section 5(2)](../2025/31-rates-rebate-amendment-act-2025.md#LMS1441897) of the Rates Rebate Amendment Act 2025 (2025 No 31).
 - Section 3(1A): replaced, on 1 July 2003, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 3(2): amended, on 1 July 2025, by [section 5(3)](../2025/31-rates-rebate-amendment-act-2025.md#LMS1441897) of the Rates Rebate Amendment Act 2025 (2025 No 31).
 - Section 3(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -250,7 +275,12 @@ whichever amount is smaller.
 
 provided that the amount of a penalty added under [section 57](../2002/6-local-government-rating-act-2002.md#DLM132713) of the Local Government (Rating) Act 2002 must be calculated as if the rebate had not been granted.
 
-(6) The chief executive of the territorial authority or other authorised officer shall not be under any obligation to verify the accuracy of any statement as to his income or the income of any other person or as to the occupancy of the property made by any ratepayer in his application for a rebate.
+(6) The chief executive of the territorial authority or other authorised officer is not required to verify a statement about any of the following matters made by a ratepayer in their application for a rebate:
+
+- (a) the ratepayer’s income:
+- (b) the income of any other person:
+- (c) the occupancy of the property:
+- (d) the ratepayer’s status as a SuperGold Card cardholder.
 
 <details><summary>Amendment history</summary>
 
@@ -260,7 +290,7 @@ provided that the amount of a penalty added under [section 57](../2002/6-local-g
 - Section 5(5): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 5(5) proviso: amended, on 1 July 2003, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
 - Section 5(5) proviso: amended, on 29 June 1988, by section 208(1) of the Rating Powers Act 1988 (1988 No 97).
-- Section 5(6): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 5(6): replaced, on 1 July 2025, by [section 6](../2025/31-rates-rebate-amendment-act-2025.md#LMS1441898) of the Rates Rebate Amendment Act 2025 (2025 No 31).
 
 </details>
 
@@ -537,6 +567,40 @@ An application that is required to be verified in writing for the purposes of th
 
 </details>
 
+<a id="LMS1453870"></a>
+
+## Schedule 1 Transitional, savings, and related provisions
+
+[s 2A](#LMS1453855)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: inserted, on 1 July 2025, by [section 8](../2025/31-rates-rebate-amendment-act-2025.md#LMS1441902) of the Rates Rebate Amendment Act 2025 (2025 No 31).
+
+</details>
+
+<a id="LMS1453869"></a>
+
+## Part 1 Provisions relating to Rates Rebate Amendment Act 2025
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1: inserted, on 1 July 2025, by [section 8](../2025/31-rates-rebate-amendment-act-2025.md#LMS1441902) of the Rates Rebate Amendment Act 2025 (2025 No 31).
+
+</details>
+
+<a id="LMS1453868"></a>
+
+#### 1 Saving
+
+A ratepayer’s entitlement to a rebate for a rating year ending before 1 July 2025, and the amount (if any) of that rebate, must be determined as if the [Rates Rebate Amendment Act 2025](../2025/31-rates-rebate-amendment-act-2025.md#LMS1441881) had not been enacted.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 1: inserted, on 1 July 2025, by [section 8](../2025/31-rates-rebate-amendment-act-2025.md#LMS1441902) of the Rates Rebate Amendment Act 2025 (2025 No 31).
+
+</details>
+
 **Notes**
 
 ### 1 General
@@ -555,7 +619,9 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-[Rates Rebate (Specified Amounts) Order 2024](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/43-rates-rebate-specified-amounts-order-2024.md) (SL 2024/43)
+[Rates Rebate Amendment Act 2025](../2025/31-rates-rebate-amendment-act-2025.md#LMS1441881) (2025 No 31)
+
+[Rates Rebate (Specified Amounts) Order 2025](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/63-rates-rebate-specified-amounts-order-2025.md) (SL 2025/63)
 
 Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12): [section 83](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS290617)
 
