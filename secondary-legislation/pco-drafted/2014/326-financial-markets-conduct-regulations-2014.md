@@ -10,9 +10,9 @@ gazetted: "2014-11-04"
 
 # Financial Markets Conduct Regulations 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/326/en/2025-06-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/326/en/2025-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 June 2025
+**Version as at:** 1 July 2025
 
 Jerry Mateparae, Governor-General
 
@@ -216,6 +216,8 @@ Schedule 1 clause 17(1) ceases to apply on the close of 30 November 2015, by sub
 
 **date of the PDS** means the date on which the board of the issuer consents to the lodgement of the PDS with the Registrar (being no more than 5 working days before that lodgement)
 
+**depositor compensation scheme** has the same meaning as in [section 6](../../../act/public/2023/35-deposit-takers-act-2023.md#LMS469462) of the Deposit Takers Act 2023
+
 **disclosure year** means,—
 
 - (a) in the case of a managed investment product (other than a product referred to in paragraph (ab)), a period starting on 1 April in a year and ending on 31 March in the following year:
@@ -348,6 +350,8 @@ Schedule 1 clause 17(1) ceases to apply on the close of 30 November 2015, by sub
 **proposed director**, in relation to an issuer, means a person who has consented to act as a director of the issuer
 
 **proposed senior manager**, in relation to an issuer, means a person who has been appointed as a senior manager of the issuer
+
+**protected deposit** has the same meaning as in [section 192](../../../act/public/2023/35-deposit-takers-act-2023.md#LMS501489) of the Deposit Takers Act 2023
 
 **public security** means any security issued under [section 63](../../../act/public/1989/44-public-finance-act-1989.md#DLM162787) of the Public Finance Act 1989, and includes any loan or credit agreement, guarantee, indemnity, bond, note, debenture, bill of exchange, Treasury bill, Government stock, and any other security representing part of the public debt of New Zealand
 
@@ -509,6 +513,7 @@ Schedule 1 clause 17(1) ceases to apply on the close of 30 November 2015, by sub
 - Regulation 5(1) **credit union fixed term deposit product**: inserted, on 15 March 2021, by [regulation 5(2)](../2020/315-financial-markets-conduct-amendment-regulations-2020.md#LMS314212) of the Financial Markets Conduct Amendment Regulations 2020 (LI 2020/315).
 - Regulation 5(1) **credit union savings account product**: inserted, on 15 March 2021, by [regulation 5(2)](../2020/315-financial-markets-conduct-amendment-regulations-2020.md#LMS314212) of the Financial Markets Conduct Amendment Regulations 2020 (LI 2020/315).
 - Regulation 5(1) **Crown-related entity**: inserted, on 15 March 2021, by [regulation 5(2)](../2020/315-financial-markets-conduct-amendment-regulations-2020.md#LMS314212) of the Financial Markets Conduct Amendment Regulations 2020 (LI 2020/315).
+- Regulation 5(1) **depositor compensation scheme**: inserted, on 1 July 2025, by [regulation 4](../2025/136-financial-markets-conduct-depositor-compensation-scheme-amendment-regulations.md#LMS1445308) of the Financial Markets Conduct (Depositor Compensation Scheme) Amendment Regulations 2025 (SL 2025/136).
 - Regulation 5(1) **DIMS**: revoked, on 15 March 2021, by [regulation 5(1)](../2020/315-financial-markets-conduct-amendment-regulations-2020.md#LMS314212) of the Financial Markets Conduct Amendment Regulations 2020 (LI 2020/315).
 - Regulation 5(1) **disclosure year** paragraph (a): replaced, on 1 December 2015, by [regulation 4(2)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649013) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 - Regulation 5(1) **disclosure year** paragraph (ab): inserted, on 1 December 2015, by [regulation 4(2)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649013) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
@@ -530,6 +535,7 @@ Schedule 1 clause 17(1) ceases to apply on the close of 30 November 2015, by sub
 - Regulation 5(1) **personalised DIMS**: revoked, on 15 March 2021, by [regulation 5(1)](../2020/315-financial-markets-conduct-amendment-regulations-2020.md#LMS314212) of the Financial Markets Conduct Amendment Regulations 2020 (LI 2020/315).
 - Regulation 5(1) **PIE call fund unit**: inserted, on 15 March 2021, by [regulation 5(2)](../2020/315-financial-markets-conduct-amendment-regulations-2020.md#LMS314212) of the Financial Markets Conduct Amendment Regulations 2020 (LI 2020/315).
 - Regulation 5(1) **PIE term fund unit**: inserted, on 15 March 2021, by [regulation 5(2)](../2020/315-financial-markets-conduct-amendment-regulations-2020.md#LMS314212) of the Financial Markets Conduct Amendment Regulations 2020 (LI 2020/315).
+- Regulation 5(1) **protected deposit**: inserted, on 1 July 2025, by [regulation 4](../2025/136-financial-markets-conduct-depositor-compensation-scheme-amendment-regulations.md#LMS1445308) of the Financial Markets Conduct (Depositor Compensation Scheme) Amendment Regulations 2025 (SL 2025/136).
 - Regulation 5(1) **quarter**: replaced, on 1 December 2015, by [regulation 4(3)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649013) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 - Regulation 5(1) **quarter** paragraph (b): amended, on 28 October 2016, by [regulation 4](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984953) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
 - Regulation 5(1) **retail investor**: inserted, on 1 December 2015, by [regulation 4(1)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649013) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
@@ -1162,7 +1168,8 @@ Blank pages must be disregarded when determining whether the KIS or PDS complies
 **required or permitted information** means the information that is required or permitted to be contained in the PDS by—
 
 - (a) the Act, these regulations, or an exemption; or
-- (b) any other Act.
+- (b) any other Act; or
+- (c) standards made under [section 88](../../../act/public/2023/35-deposit-takers-act-2023.md#LMS579796) of the Deposit Takers Act 2023.
 
 <details><summary>Amendment history</summary>
 
@@ -1170,6 +1177,7 @@ Blank pages must be disregarded when determining whether the KIS or PDS complies
 - Regulation 34(4) **relevant section** paragraph (a): amended, on 1 December 2015, by [regulation 10(2)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649760) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 - Regulation 34(4) **relevant section** paragraph (f): amended, on 15 March 2021, by [regulation 12](../2020/315-financial-markets-conduct-amendment-regulations-2020.md#LMS314219) of the Financial Markets Conduct Amendment Regulations 2020 (LI 2020/315).
 - Regulation 34(4) **relevant section** paragraph (g): inserted, on 1 December 2015, by [regulation 10(3)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649760) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Regulation 34(4) **required or permitted information** paragraph (c): inserted, on 1 July 2025, by [section 495(2)](../../../act/public/2023/35-deposit-takers-act-2023.md#LMS469483) of the Deposit Takers Act 2023 (2023 No 35).
 
 </details>
 
@@ -1284,6 +1292,26 @@ Every register entry for an offer of derivatives must contain all of the informa
 <details><summary>Amendment history</summary>
 
 - Regulation 42B: inserted, on 28 October 2016, by [regulation 5](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984855) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
+
+</details>
+
+<a id="LMS1455922"></a>
+
+#### 42C Requirement to include all material information does not apply to information about depositor compensation scheme
+
+(1) [Section 57(1)(b)(ii)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090996) of the Act does not apply to information about the depositor compensation scheme.
+
+(2) This regulation is revoked on 1 July 2026.
+
+2026-07-01
+
+[Financial Markets Conduct Regulations 2014](#DLM6292900)
+
+refer to section 42C(2). Regulation 42C revoked on 1 July 2026
+
+<details><summary>Amendment history</summary>
+
+- Regulation 42C: inserted, on 1 July 2025, by [regulation 5](../2025/136-financial-markets-conduct-depositor-compensation-scheme-amendment-regulations.md#LMS1445310) of the Financial Markets Conduct (Depositor Compensation Scheme) Amendment Regulations 2025 (SL 2025/136).
 
 </details>
 
@@ -10139,6 +10167,32 @@ In this Part, **amendment** means an amendment made by the [Financial Markets Co
 
 </details>
 
+<a id="LMS1455926"></a>
+
+## Part 12 Provisions relating to Financial Markets Conduct (Depositor Compensation Scheme) Amendment Regulations 2025
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 12: inserted, on 1 July 2025, by [regulation 6(a)](../2025/136-financial-markets-conduct-depositor-compensation-scheme-amendment-regulations.md#LMS1445311) of the Financial Markets Conduct (Depositor Compensation Scheme) Amendment Regulations 2025 (SL 2025/136).
+
+</details>
+
+<a id="LMS1455925"></a>
+
+#### 61 Transition period for requirements relating to depositor compensation scheme
+
+(1) This clause applies until the close of 30 June 2026.
+
+(2) An issuer is not required to comply with [clause 16A](#LMS1456034) of Schedule 2 and include in the KIS a section headed “Protection under depositor compensation scheme” but may choose to do so.
+
+(3) An issuer is not required to comply with [clause 3(5)](#DLM6294539) of Schedule 7 but may choose to do so.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 61: inserted, on 1 July 2025, by [regulation 6(a)](../2025/136-financial-markets-conduct-depositor-compensation-scheme-amendment-regulations.md#LMS1445311) of the Financial Markets Conduct (Depositor Compensation Scheme) Amendment Regulations 2025 (SL 2025/136).
+
+</details>
+
 <a id="DLM6293903"></a>
 
 ## Schedule 2 Debt securities
@@ -10225,6 +10279,25 @@ In this Part, **amendment** means an amendment made by the [Financial Markets Co
 
 (3) The information may be included in the PDS in any section that contains information about the members of the issuing group.
 
+<a id="LMS1456004"></a>
+
+#### 3A Application of schedule to depositor compensation scheme
+
+The following clauses do not require any disclosure in relation to the depositor compensation scheme:
+
+- (a) [clause 10](#DLM6293931):
+- (b) [clause 33](#DLM6293961):
+- (c) [clause 38](#DLM6293968):
+- (d) [clause 63(1)(a)(iv) and (ba)(iv)](#DLM6294011):
+- (e) [clause 65(1)(a)](#DLM6294013):
+- (f) [clause 68(1)(a) and (b)](#DLM6294019).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 3A: inserted, on 1 July 2025, by [regulation 7(1)](../2025/136-financial-markets-conduct-depositor-compensation-scheme-amendment-regulations.md#LMS1445314) of the Financial Markets Conduct (Depositor Compensation Scheme) Amendment Regulations 2025 (SL 2025/136).
+
+</details>
+
 <a id="DLM6293922"></a>
 
 ## Part 1 PDS for debt securities
@@ -10291,6 +10364,8 @@ Key risks affecting this investment
 
 What is \[*name of issuer*\]’s credit rating?/What is \[*name of issuer’s holding company*\]’s credit rating?/What is \[*name of financial product*\]’s credit rating?/No credit rating\*
 
+Protection under depositor compensation scheme
+
 |  |
 | --- |
 | \*Select one. |
@@ -10299,9 +10374,19 @@ What is \[*name of issuer*\]’s credit rating?/What is \[*name of issuer’s ho
 
 (3) If the issuer is an NBDT, the section heading relating to financial information must be “Where you can find \[*name of issuer*\]’s financial information”.
 
+(3A) If the PDS is for an offer of debt securities that are not protected deposits, the KIS is not required to have a section headed “Protection under depositor compensation scheme”.
+
 (4) The section heading relating to financial information may be amended in accordance with [clause 14](#DLM6293935).
 
-(5) [Clauses 6 to 16](#DLM6293927) specify the information that must be contained in the KIS under each of the headings in subclause (1).
+(5) [Clauses 6 to 16A](#DLM6293927) specify the information that must be contained in the KIS under each of the headings in subclause (1).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 5(1): amended, on 1 July 2025, by [regulation 7(2)](../2025/136-financial-markets-conduct-depositor-compensation-scheme-amendment-regulations.md#LMS1445314) of the Financial Markets Conduct (Depositor Compensation Scheme) Amendment Regulations 2025 (SL 2025/136).
+- Schedule 2 clause 5(3A): inserted, on 1 July 2025, by [regulation 7(3)](../2025/136-financial-markets-conduct-depositor-compensation-scheme-amendment-regulations.md#LMS1445314) of the Financial Markets Conduct (Depositor Compensation Scheme) Amendment Regulations 2025 (SL 2025/136).
+- Schedule 2 clause 5(5): amended, on 1 July 2025, by [regulation 7(4)](../2025/136-financial-markets-conduct-depositor-compensation-scheme-amendment-regulations.md#LMS1445314) of the Financial Markets Conduct (Depositor Compensation Scheme) Amendment Regulations 2025 (SL 2025/136).
+
+</details>
 
 <a id="DLM6293927"></a>
 
@@ -10537,6 +10622,20 @@ A credit rating is an independent opinion of the capability and willingness of a
 \[*Name of issuer*\] is exempt from the requirement to have its creditworthiness assessed by an approved rating agency. This is because \[*briefly state the reason for the exemption*\]. This means that \[*name of issuer*\] has not received an independent opinion of its capability and willingness to repay its debts from an approved source.
 
 (7) Subclause (5) does not apply if the debt securities have been given a credit rating by an approved rating agency.
+
+<a id="LMS1456034"></a>
+
+#### 16A Protection under depositor compensation scheme
+
+If the debt securities are protected deposits, the KIS must contain a statement in the following form:
+
+“\[*Name of financial products*\] are protected deposits under the depositor compensation scheme, which protects up to $100,000 per eligible depositor per deposit taker. For more information about the scheme, please refer to the Reserve Bank of New Zealand’s internet site at www.rbnz.govt.nz/dcs”.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 16A: inserted, on 1 July 2025, by [regulation 7(5)](../2025/136-financial-markets-conduct-depositor-compensation-scheme-amendment-regulations.md#LMS1445314) of the Financial Markets Conduct (Depositor Compensation Scheme) Amendment Regulations 2025 (SL 2025/136).
+
+</details>
 
 <a id="DLM6293939"></a>
 
@@ -17496,6 +17595,16 @@ The register entry must contain—
 - (b) a description of the ranking of the debt securities on a liquidation of the issuer:
 - (c) a description of any provision for repayment of the debt securities to occur before the end of their term.
 
+(5) If the PDS is for an offer of debt securities that are protected deposits, the PDS must contain a statement in the following form:
+
+“\[*Name of financial products*\] are protected deposits under the depositor compensation scheme, which protects up to $100,000 per eligible depositor per deposit taker. For more information about the scheme, please refer to the Reserve Bank of New Zealand’s internet site at www.rbnz.govt.nz/dcs”.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 3(5): inserted, on 1 July 2025, by [regulation 8(1)](../2025/136-financial-markets-conduct-depositor-compensation-scheme-amendment-regulations.md#LMS1445315) of the Financial Markets Conduct (Depositor Compensation Scheme) Amendment Regulations 2025 (SL 2025/136).
+
+</details>
+
 ### \[*Name of borrowing group*\] and what it does
 
 <a id="DLM6294541"></a>
@@ -17692,6 +17801,14 @@ If the PDS is a continuous issue PDS, the following apply:
   - (ii) pay all other liabilities that a security interest over the property secures and that rank in priority to, or equally with, the guarantee; or
 - (b) a statement that the security interest is insufficient to repay the liability of the guarantee; or
 - (c) a statement that there is a real risk that the security interest is insufficient to repay the liability of the guarantee.
+
+(3) This clause does not require any disclosure in relation to the depositor compensation scheme.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 12(3): inserted, on 1 July 2025, by [regulation 8(2)](../2025/136-financial-markets-conduct-depositor-compensation-scheme-amendment-regulations.md#LMS1445315) of the Financial Markets Conduct (Depositor Compensation Scheme) Amendment Regulations 2025 (SL 2025/136).
+
+</details>
 
 ### Specific risks of investing
 
@@ -25946,6 +26063,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+[Financial Markets Conduct (Depositor Compensation Scheme) Amendment Regulations 2025](../2025/136-financial-markets-conduct-depositor-compensation-scheme-amendment-regulations.md#LMS1445298) (SL 2025/136)
+
 [Financial Markets Conduct Amendment Regulations 2025](../2025/86-financial-markets-conduct-amendment-regulations-2025.md#LMS1435145) (SL 2025/86)
 
 Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11): [section 106(2)](../../../act/public/2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS676715)
@@ -25953,6 +26072,8 @@ Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11): [sect
 Financial Markets Conduct (Climate-related Disclosures and Fees) Amendment Regulations 2023 (SL 2023/281): [Part 1](../2023/281-financial-markets-conduct-climate-related-disclosures-and-fees-amendment.md#LMS912355)
 
 [Financial Markets Conduct (Climate-related Disclosures) Amendment Regulations 2023](../2023/222-financial-markets-conduct-climate-related-disclosures-amendment-regulations-2023.md#LMS880941) (SL 2023/222)
+
+Deposit Takers Act 2023 (2023 No 5): [section 495(2)](../../../act/public/2023/35-deposit-takers-act-2023.md#LMS469483)
 
 [Financial Markets Conduct (Conduct of Institutions) Amendment Regulations 2023](../2023/123-financial-markets-conduct-conduct-of-institutions-amendment-regulations-2023.md#LMS759049) (SL 2023/123)
 
