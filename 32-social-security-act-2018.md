@@ -9,9 +9,9 @@ assent: "2018-09-28"
 
 # Social Security Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/32-social-security-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/32-social-security-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/32-social-security-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/32/en/2025-05-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/32-social-security-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/32-social-security-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/32-social-security-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/32/en/2025-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 May 2025
+**Version as at:** 1 July 2025
 
 **Assent:** 28 September 2018
 
@@ -508,13 +508,15 @@ A person is entitled to jobseeker support if the person—
 
 (2) For the purposes of subsection (1)(b), P may treat as a loss of P’s earnings a payment made to any other person who acts as P’s substitute during the period of P’s health condition or injury.
 
-(3) Despite subsection (1)(a), P still has a work gap if—
-
-- (a) P is receiving jobseeker support at the rate in clause 1(c), (e), or (f) of [Part 1](#DLM6784850) of Schedule 4; and
-- (b) during a temporary period, P engages in full-time employment; and
-- (c) the income from that employment and P’s other income (if any) when calculated over a 52-week period is less than the amount that would, under the appropriate income test, reduce the applicable rate of jobseeker support to zero.
+(3) *\[Repealed\]*
 
 1964 No 136 [s 88B(1), (6), (7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 21(3): repealed, on 1 July 2025, by [section 5](../2025/25-social-security-amendment-act-2025.md#LMS1014300) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
 
 <a id="DLM6783149"></a>
 
@@ -6952,9 +6954,20 @@ The winter energy payment commences in accordance with [section 74](#LMS4446).
 - (a) not earlier than the pay day before the date on which the person’s entitlement ceases; and
 - (b) not later than the pay day after the date on which the person’s entitlement ceases.
 
-(2) This section is subject to [sections 326 to 330](#DLM6783803).
+(2) This section is subject to [sections 326 to 330](#DLM6783803), and to regulations made under [section 441(1), (2)(d), and (4A)](#DLM6784013), which require conditional payments of—
+
+- (a) the specified benefit; and
+- (b) all other assistance under this Act—
+  - (i) that is payable to the person immediately before the expiry date for the specified benefit; and
+  - (ii) that would have continued to be payable to the person had their specified benefit not expired.
 
 1964 No 136 [s 80BD(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 325(2): replaced, on 1 July 2025, by [section 49](../2025/25-social-security-amendment-act-2025.md#LMS1014384) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
 
 <a id="DLM6783803"></a>
 
@@ -7053,9 +7066,20 @@ If a child’s entitlement to an orphan’s benefit or an unsupported child’s 
 
 (1) A beneficiary’s entitlement to a specified benefit ceases not later than, and the specified benefit expires on, the expiry date for that specified benefit.
 
-(2) This section is subject to [sections 334](#DLM6783816) and [336](#DLM6783819).
+(2) This section is subject to [sections 334](#DLM6783816) and [336](#DLM6783819), and to regulations made under [section 441(1), (2)(d), and (4A)](#DLM6784013), which require conditional payments of—
+
+- (a) the specified benefit; and
+- (b) all other assistance under this Act—
+  - (i) that is payable to the person immediately before the expiry date for the specified benefit; and
+  - (ii) that would have continued to be payable to the person had their specified benefit not expired.
 
 1964 No 136 [s 80BE(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 332(2): replaced, on 1 July 2025, by [section 50](../2025/25-social-security-amendment-act-2025.md#LMS1014385) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
 
 <a id="DLM6783815"></a>
 
@@ -7071,23 +7095,35 @@ If a child’s entitlement to an orphan’s benefit or an unsupported child’s 
 
 <a id="DLM6783816"></a>
 
-#### 334 Exemptions
+#### 334 Exceptions for specified benefit based on prescribed circumstances
 
-(1) MSD may in any prescribed circumstances exempt from expiry under [section 332](#DLM6783814) all or any specified benefits of—
+(1) This section applies to a specified benefit if 1 or more of the prescribed circumstances apply to the beneficiary at any time or times, or at all times, on or after the date on which—
 
-- (a) an identified beneficiary; or
-- (b) all beneficiaries who fall within an identified class or description.
+- (a) MSD gives the beneficiary a notice stating the matters set out in [section 335(1)(a) to (c)](#DLM6783818), as required by section 335(1); or
+- (b) MSD takes reasonable steps to advise the beneficiary of those matters, as required by [section 335(2) and (3)](#DLM6783818).
 
-(2) The exemption must be until an identified event or situation or time, and may be on any identified conditions.
+(2) In particular, this section applies (without limiting the generality of subsection (1)) to a specified benefit if 1 or more of the prescribed circumstances apply to the beneficiary at any time or times, or at all times,—
 
-(3) MSD’s exemption power is exercisable only by notice in writing copied as soon as practicable to every beneficiary concerned.
+- (a) on or after the expiry date for that benefit; and
+- (b) within any period regulations made under [section 441](#DLM6784013) provide for completing requirements for regrant of that benefit.
 
-(4) In subsection (1), **prescribed circumstances** means any circumstances that are—
+(3) The specified benefit—
 
-- (a) circumstances in which an exemption from expiry may be considered; and
+- (a) does not expire under [section 332](#DLM6783814); and
+- (b) must continue to be paid until the date that would be the expiry date for it if it had expired and were reapplied for and was regranted.
+
+(4) This section overrides [sections 325](#DLM6783802) and [332](#DLM6783814), but does not limit any review under [section 304](#DLM6783774).
+
+(5) In this section, **prescribed circumstances** means any circumstances that are—
+
+- (a) circumstances in which under this section a specified benefit does not expire under [section 332](#DLM6783814); and
 - (b) prescribed for the purposes of this section by regulations made under [section 441(1)](#DLM6784013).
 
-1964 No 136 [s 80BE(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+<details><summary>Amendment history</summary>
+
+- Section 334: replaced, on 1 July 2025, by [section 51](../2025/25-social-security-amendment-act-2025.md#LMS1014388) of the Social Security Amendment Act 2025 (2025 No 25).
+
+</details>
 
 <a id="DLM6783818"></a>
 
@@ -7768,7 +7804,8 @@ Recovery under [section 362](#DLM6783865) of a debt is not prevented by the foll
   - (i) a benefit; or
   - (ii) any other assistance under this Act; or
 - (b) sanctions for breach of obligations other than young person or young parent obligations; or
-- (c) sanctions for breach of young person or young parent obligations.
+- (c) sanctions for breach of young person or young parent obligations; or
+- (d) expiry and regrant of specified benefits.
 
 **Requirements for approval**
 
@@ -7803,6 +7840,7 @@ Recovery under [section 362](#DLM6783865) of a debt is not prevented by the foll
 - Section 363A: inserted, on 1 July 2023, by [section 34](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825327) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Section 363A(3) heading: replaced, on 26 May 2025, by [section 57(1)](../2025/25-social-security-amendment-act-2025.md#LMS1014397) of the Social Security Amendment Act 2025 (2025 No 25).
 - Section 363A(3): replaced, on 26 May 2025, by [section 57(2)](../2025/25-social-security-amendment-act-2025.md#LMS1014397) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 363A(3)(d): inserted, on 1 July 2025, by [section 58](../2025/25-social-security-amendment-act-2025.md#LMS1014398) of the Social Security Amendment Act 2025 (2025 No 25).
 
 </details>
 
@@ -9986,8 +10024,11 @@ A power in this Part to make any Orders in Council is not limited by any power o
 
 - (a) prescribe the expiry date or expiry dates for every benefit that is a specified benefit for the purposes of [sections 331 to 336](#DLM6783809):
 - (b) declare a benefit that is sole parent support, supported living payment, or emergency benefit, not to be a specified benefit for the purposes of [sections 331 to 336](#DLM6783809):
-- (c) specify circumstances in which MSD may consider an exemption under [section 334(1)](#DLM6783816) from expiry under [section 332](#DLM6783814):
-- (d) specify, for [section 336(2)](#DLM6783819), requirements (not inconsistent with this Act) for the regrant of a specified benefit.
+- (c) specify circumstances for the exception under [section 334(1)](#DLM6783816) from expiry under [section 332](#DLM6783814):
+- (d) specify, for [section 336(2)](#DLM6783819), requirements—
+  - (i) for the regrant of a specified benefit; and
+  - (ii) that may override [sections 325 to 332](#DLM6783802) in the way specified in subsection (4A); but
+  - (iii) that must otherwise be not inconsistent with this Act.
 
 (3) Subsection (2)(a) authorises (without limitation) the regulations to prescribe the same expiry date, or 2 or more different expiry dates, for all or any combination of the following:
 
@@ -9999,6 +10040,18 @@ A power in this Part to make any Orders in Council is not limited by any power o
 
 - (a) that benefit as granted on only 1 or more specified available eligibility grounds:
 - (b) that benefit as granted to only 1 or more specified categories, classes, or kinds of beneficiaries.
+
+(4A) Subsection (2)(d) authorises (without limitation) the regulations to require granting and payment to a person of conditional payments of—
+
+- (a) the specified benefit; and
+- (b) all other assistance under this Act—
+  - (i) that is payable to the person immediately before the expiry date for the specified benefit; and
+  - (ii) that would have continued to be payable to the person had their specified benefit not expired.
+
+(4B) Conditional payments mentioned in subsection (4A) are—
+
+- (a) for the relevant period, on and after that expiry date, in which the requirements for regrant of the specified benefit must be completed; and
+- (b) subject to the condition that the person is liable to repay the whole of any amount paid for that relevant period if the person’s specified benefit is not regranted.
 
 (5) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
@@ -10016,6 +10069,10 @@ A power in this Part to make any Orders in Council is not limited by any power o
 
 <details><summary>Amendment history</summary>
 
+- Section 441(2)(c): replaced, on 1 July 2025, by [section 60(1)](../2025/25-social-security-amendment-act-2025.md#LMS1014400) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 441(2)(d): replaced, on 1 July 2025, by [section 60(1)](../2025/25-social-security-amendment-act-2025.md#LMS1014400) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 441(4A): inserted, on 1 July 2025, by [section 60(2)](../2025/25-social-security-amendment-act-2025.md#LMS1014400) of the Social Security Amendment Act 2025 (2025 No 25).
+- Section 441(4B): inserted, on 1 July 2025, by [section 60(2)](../2025/25-social-security-amendment-act-2025.md#LMS1014400) of the Social Security Amendment Act 2025 (2025 No 25).
 - Section 441(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -13048,7 +13105,7 @@ In this Act, unless the context otherwise requires,—
 
 **prescribed** means prescribed by or under an enactment (for example, prescribed by applicable regulations made under this Act)
 
-**prescribed circumstances** is defined in [section 334(4)](#DLM6783816) for the purposes of section 334(1)
+**prescribed circumstances** is defined in [section 334(5)](#DLM6783816) for the purposes of section 334
 
 **prescribed health practitioner**, for a provision, means a health practitioner—
 
@@ -13419,6 +13476,7 @@ The person’s obligation under [section 147(1)](#DLM6783388) to undertake and p
 - Schedule 2 **NCEA level 2**: amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Schedule 2 **non-financial sanction**: inserted, on 26 May 2025, by [section 63(1)](../2025/25-social-security-amendment-act-2025.md#LMS1014414) of the Social Security Amendment Act 2025 (2025 No 25).
 - Schedule 2 **offset child support payment**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Schedule 2 **prescribed circumstances**: replaced, on 1 July 2025, by [section 63(8)](../2025/25-social-security-amendment-act-2025.md#LMS1014414) of the Social Security Amendment Act 2025 (2025 No 25).
 - Schedule 2 **principal temporary caregiver**: inserted, on 1 July 2021, by [section 6](../2021/25-social-security-financial-assistance-for-caregivers-amendment-act-2021.md#LMS475448) of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
 - Schedule 2 **receiving carer**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 2 **residential care services** paragraph (g): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
@@ -14394,7 +14452,7 @@ For a person’s in-cycle payment or out-of-cycle payment, income charging start
 
 ## Schedule 4 Rates of benefits
 
-[ss 17](#DLM6783141), [21](#DLM6783146), [38](#DLM6783182), [55](#DLM6783217), [62](#DLM6783234), [89](#DLM6783285), [165–168](#DLM6783435), [206](#DLM6783545), [282](#DLM6783732), [341](#DLM6783826), [370](#DLM6783879), [423](#DLM6783993), [442](#DLM6784014), [452](#DLM6784026),  [453](#DLM6784028), [Schedules 1](#DLM6784291), [2](#DLM6784375)
+[ss 17](#DLM6783141), [21](#DLM6783146), [38](#DLM6783182), [55](#DLM6783217), [62](#DLM6783234), [89](#DLM6783285), [165–168](#DLM6783435), [206](#DLM6783545), [282](#DLM6783732), [341](#DLM6783826), [370](#DLM6783879), [423](#DLM6783993), [442](#DLM6784014), [452](#DLM6784026), [453](#DLM6784028), [Schedules 1](#DLM6784291), [2](#DLM6784375)
 
 <details><summary>Amendment history</summary>
 
