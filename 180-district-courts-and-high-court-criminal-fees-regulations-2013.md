@@ -10,9 +10,9 @@ gazetted: "2013-05-23"
 
 # District Courts and High Court (Criminal Fees) Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/180-district-courts-and-high-court-criminal-fees-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/180-district-courts-and-high-court-criminal-fees-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/180-district-courts-and-high-court-criminal-fees-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/180/en/2024-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/180-district-courts-and-high-court-criminal-fees-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/180-district-courts-and-high-court-criminal-fees-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/180-district-courts-and-high-court-criminal-fees-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/180/en/2025-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2024
+**Version as at:** 1 July 2025
 
 Jerry Mateparae, Governor-General
 
@@ -125,17 +125,17 @@ The [Criminal Proceedings (Search Fees) Regulations 2009](https://github.com/jos
 
 | **Item** | **Matters specified** | **Fee ($)** |
 | --- | --- | --- |
-| 1 | Filing a charging document under [section 14](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360057) of the Act | 33 |
-| 2 | Seeking to file a charging document under [section 26(1)](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3865715) of the Act | 33 |
-| 3 | Hearing a charge under the Act | 110 |
-| 4 | Applying to reduce a disqualification or disqualifications, or for partial exemption from a disqualification or disqualifications, under the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612) | 165 |
+| 1 | Filing a charging document under [section 14](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360057) of the Act | 34 |
+| 2 | Seeking to file a charging document under [section 26(1)](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3865715) of the Act | 34 |
+| 3 | Hearing a charge under the Act | 114 |
+| 4 | Applying to reduce a disqualification or disqualifications, or for partial exemption from a disqualification or disqualifications, under the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612) | 171 |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 item 1: amended, on 1 July 2024, by [regulation 4(1)](../2024/96-district-courts-and-high-court-criminal-fees-amendment-regulations-2024.md#LMS961734) of the District Courts and High Court (Criminal Fees) Amendment Regulations 2024 (SL 2024/96).
-- Schedule 1 item 2: amended, on 1 July 2024, by [regulation 4(2)](../2024/96-district-courts-and-high-court-criminal-fees-amendment-regulations-2024.md#LMS961734) of the District Courts and High Court (Criminal Fees) Amendment Regulations 2024 (SL 2024/96).
-- Schedule 1 item 3: amended, on 1 July 2024, by [regulation 4(3)](../2024/96-district-courts-and-high-court-criminal-fees-amendment-regulations-2024.md#LMS961734) of the District Courts and High Court (Criminal Fees) Amendment Regulations 2024 (SL 2024/96).
-- Schedule 1 item 4: amended, on 1 July 2024, by [regulation 4(4)](../2024/96-district-courts-and-high-court-criminal-fees-amendment-regulations-2024.md#LMS961734) of the District Courts and High Court (Criminal Fees) Amendment Regulations 2024 (SL 2024/96).
+- Schedule 1 item 1: amended, on 1 July 2025, by [regulation 4(1)](../2025/96-district-courts-and-high-court-criminal-fees-amendment-regulations-2025.md#LMS1437347) of the District Courts and High Court (Criminal Fees) Amendment Regulations 2025 (SL 2025/96).
+- Schedule 1 item 2: amended, on 1 July 2025, by [regulation 4(2)](../2025/96-district-courts-and-high-court-criminal-fees-amendment-regulations-2025.md#LMS1437347) of the District Courts and High Court (Criminal Fees) Amendment Regulations 2025 (SL 2025/96).
+- Schedule 1 item 3: amended, on 1 July 2025, by [regulation 4(3)](../2025/96-district-courts-and-high-court-criminal-fees-amendment-regulations-2025.md#LMS1437347) of the District Courts and High Court (Criminal Fees) Amendment Regulations 2025 (SL 2025/96).
+- Schedule 1 item 4: amended, on 1 July 2025, by [regulation 4(4)](../2025/96-district-courts-and-high-court-criminal-fees-amendment-regulations-2025.md#LMS1437347) of the District Courts and High Court (Criminal Fees) Amendment Regulations 2025 (SL 2025/96).
 - Schedule 1 item 4: amended, on 4 October 2013, by [regulation 4](412-district-courts-and-high-court-criminal-fees-amendment-regulations-2013.md#DLM5642312) of the District Courts and High Court (Criminal Fees) Amendment Regulations 2013 (SR 2013/412).
 
 </details>
@@ -148,10 +148,10 @@ The [Criminal Proceedings (Search Fees) Regulations 2009](https://github.com/jos
 
 | **Item** | **Matters specified** | **Fee ($)** |
 | --- | --- | --- |
-| 1 | Requesting access to the permanent court record, the court file, or 1 or more documents, relating to a criminal proceeding | 33.00 |
-| 2 | Issuing a certified copy of any document relating to a criminal proceeding | 55.00 |
-| 3 | Issuing a certificate as to any matter in the records of the court relating to a criminal proceeding | 55.00 |
-| 4 | Copying a judgment relating to a criminal proceeding | 33.00 |
+| 1 | Requesting access to the permanent court record, the court file, or 1 or more documents, relating to a criminal proceeding | 34.00 |
+| 2 | Issuing a certified copy of any document relating to a criminal proceeding | 57.00 |
+| 3 | Issuing a certificate as to any matter in the records of the court relating to a criminal proceeding | 57.00 |
+| 4 | Copying a judgment relating to a criminal proceeding | 34.00 |
 | 5 | Copying a document (other than a judgment) relating to a criminal proceeding— |  |
 |  | - (a) for each black and white page | 0.20 |
 |  | - (b) for each colour page | 0.40 |
@@ -159,10 +159,10 @@ The [Criminal Proceedings (Search Fees) Regulations 2009](https://github.com/jos
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 item 1: amended, on 1 July 2024, by [regulation 5(1)](../2024/96-district-courts-and-high-court-criminal-fees-amendment-regulations-2024.md#LMS961735) of the District Courts and High Court (Criminal Fees) Amendment Regulations 2024 (SL 2024/96).
-- Schedule 2 item 2: amended, on 1 July 2024, by [regulation 5(2)](../2024/96-district-courts-and-high-court-criminal-fees-amendment-regulations-2024.md#LMS961735) of the District Courts and High Court (Criminal Fees) Amendment Regulations 2024 (SL 2024/96).
-- Schedule 2 item 3: amended, on 1 July 2024, by [regulation 5(3)](../2024/96-district-courts-and-high-court-criminal-fees-amendment-regulations-2024.md#LMS961735) of the District Courts and High Court (Criminal Fees) Amendment Regulations 2024 (SL 2024/96).
-- Schedule 2 item 4: amended, on 1 July 2024, by [regulation 5(4)](../2024/96-district-courts-and-high-court-criminal-fees-amendment-regulations-2024.md#LMS961735) of the District Courts and High Court (Criminal Fees) Amendment Regulations 2024 (SL 2024/96).
+- Schedule 2 item 1: amended, on 1 July 2025, by [regulation 5(1)](../2025/96-district-courts-and-high-court-criminal-fees-amendment-regulations-2025.md#LMS1437348) of the District Courts and High Court (Criminal Fees) Amendment Regulations 2025 (SL 2025/96).
+- Schedule 2 item 2: amended, on 1 July 2025, by [regulation 5(2)](../2025/96-district-courts-and-high-court-criminal-fees-amendment-regulations-2025.md#LMS1437348) of the District Courts and High Court (Criminal Fees) Amendment Regulations 2025 (SL 2025/96).
+- Schedule 2 item 3: amended, on 1 July 2025, by [regulation 5(3)](../2025/96-district-courts-and-high-court-criminal-fees-amendment-regulations-2025.md#LMS1437348) of the District Courts and High Court (Criminal Fees) Amendment Regulations 2025 (SL 2025/96).
+- Schedule 2 item 4: amended, on 1 July 2025, by [regulation 5(4)](../2025/96-district-courts-and-high-court-criminal-fees-amendment-regulations-2025.md#LMS1437348) of the District Courts and High Court (Criminal Fees) Amendment Regulations 2025 (SL 2025/96).
 
 </details>
 
@@ -190,6 +190,6 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-[District Courts and High Court (Criminal Fees) Amendment Regulations 2024](../2024/96-district-courts-and-high-court-criminal-fees-amendment-regulations-2024.md#LMS961728) (SL 2024/96)
+[District Courts and High Court (Criminal Fees) Amendment Regulations 2025](../2025/96-district-courts-and-high-court-criminal-fees-amendment-regulations-2025.md#LMS1437341) (SL 2025/96)
 
 [District Courts and High Court (Criminal Fees) Amendment Regulations 2013](412-district-courts-and-high-court-criminal-fees-amendment-regulations-2013.md#DLM5642305) (SR 2013/412)
