@@ -9,9 +9,9 @@ assent: "2010-09-07"
 
 # Insurance (Prudential Supervision) Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/111-insurance-prudential-supervision-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/111-insurance-prudential-supervision-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/111-insurance-prudential-supervision-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/111/en/2024-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/111-insurance-prudential-supervision-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/111-insurance-prudential-supervision-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/111-insurance-prudential-supervision-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/111/en/2025-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2024
+**Version as at:** 1 July 2025
 
 **Assent:** 7 September 2010
 
@@ -444,7 +444,8 @@ In achieving the purposes of this Act, the Bank must take into account the follo
 (2) A person does not carry on insurance business in New Zealand for the purposes of this Act if the person is—
 
 - (a) a Crown entity within the meaning of [section 7(1)](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004 (for example, the Accident Compensation Corporation or Toka Tū Ake – Natural Hazards Commission); or
-- (b) an entity named in [Part 1](../1975/9-ombudsmen-act-1975.md#DLM431205) of Schedule 1 of the Ombudsmen Act 1975; or
+- (aa) the Bank or a subsidiary of the Bank; or
+- (b) the Crown, or an entity named in [Part 1](../1975/9-ombudsmen-act-1975.md#DLM431205) of Schedule 1 of the Ombudsmen Act 1975; or
 - (c) the National Provident Fund Board (as continued in existence under [section 12](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM225877) of the National Provident Fund Restructuring Act 1990) or a subsidiary of the Board; or
 - (d) a public entity (within the meaning of [section 5(1)](../2001/10-public-audit-act-2001.md#DLM88578) of the Public Audit Act 2001) that is declared by regulations to be an entity to which this paragraph applies; or
 - (e) an incorporated society or other association of persons that satisfies the criteria specified in subsection (3); or
@@ -482,6 +483,8 @@ In achieving the purposes of this Act, the Bank must take into account the follo
 
 - Section 8(2)(a): amended, on 1 July 2024, by [section 163](../2023/1-natural-hazards-insurance-act-2023.md#LMS544756) of the Natural Hazards Insurance Act 2023 (2023 No 1).
 - Section 8(2)(a): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 8(2)(aa): inserted, on 1 July 2025, by [section 494(1)](../2023/35-deposit-takers-act-2023.md#LMS507795) of the Deposit Takers Act 2023 (2023 No 35).
+- Section 8(2)(b): amended, on 1 July 2025, by [section 494(2)](../2023/35-deposit-takers-act-2023.md#LMS507795) of the Deposit Takers Act 2023 (2023 No 35).
 
 </details>
 
@@ -3165,7 +3168,7 @@ A direction given under [section 145](#DLM2478490) may require an associated per
   - (ii) in the case of the removal, replacement, or appointment of a director, the Registrar of Companies; and
 - (b) give notice in writing of the exercise of that power to the licensed insurer or associated person.
 
-(4) A notice given under subsection (3)(a)(ii) is sufficient compliance with [section 159](#DLM2478512) of the Companies Act 1993 as long as, in the case of an appointment, the notice is accompanied by the form of consent and certificate required under [section 152](../1993/105-companies-act-1993.md#DLM320694) of that Act.
+(4) A notice given under subsection (3)(a)(ii) is sufficient compliance with [section 159](../1993/105-companies-act-1993.md#DLM320802) of the Companies Act 1993 as long as, in the case of an appointment, the notice is accompanied by the form of consent and certificate required under [section 152](../1993/105-companies-act-1993.md#DLM320694) of that Act.
 
 (5) This section does not apply in respect of a director of an overseas person.
 
@@ -5662,7 +5665,7 @@ New section 12A: insert after [section 12](../1977/14-insurance-law-reform-act-1
 
 #### Life Insurance Act 1908 (1908 No 105)
 
-[Section 64](../1908/105-life-insurance-act-1908.md#DLM170336): omit “ in the answer of such company given to the tenth question of Schedule 7 hereto”.
+[Section 64](../1908/105-life-insurance-act-1908.md#DLM170336): omit “in the answer of such company given to the tenth question of Schedule 7 hereto”.
 
 <a id="DLM2478678"></a>
 
@@ -5727,6 +5730,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Deposit Takers Act 2023 (2023 No 35): [section 494](../2023/35-deposit-takers-act-2023.md#LMS507795)
 
 Natural Hazards Insurance Act 2023 (2023 No 1): [section 163](../2023/1-natural-hazards-insurance-act-2023.md#LMS544756)
 
