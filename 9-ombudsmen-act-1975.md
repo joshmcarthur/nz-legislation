@@ -9,9 +9,9 @@ assent: "1975-06-26"
 
 # Ombudsmen Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2025-06-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2025-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 June 2025
+**Version as at:** 1 July 2025
 
 **Assent:** 26 June 1975
 
@@ -1415,6 +1415,8 @@ Crown entities within the meaning of [section 7](../2004/115-crown-entities-act-
 
 Crown Irrigation Investments Limited
 
+Crown monitor appointed under [section 72](../2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS964538) of the Local Government (Water Services Preliminary Arrangements) Act 2024
+
 Crown Research Institutes
 
 Dispute resolution panels established under [subpart 9](../2020/38-education-and-training-act-2020.md#LMS171838) of Part 3 of the Education and Training Act 2020
@@ -1466,6 +1468,8 @@ Inspector-General of Defence
 Institutions established under [subpart 3](../2020/38-education-and-training-act-2020.md#LMS202419) of Part 4 of the Education and Training Act 2020
 
 Integrity Sport and Recreation Commission
+
+Invest New Zealand
 
 Kāinga Ora–Homes and Communities
 
@@ -1721,6 +1725,7 @@ WorkSafe New Zealand
 - Schedule 1 Part 2 Crown health enterprises: repealed, on 1 July 1998, by section 5(4) of the Health and Disability Services Amendment Act 1998 (1998 No 74).
 - Schedule 1 Part 2 Crown Health Financing Agency: repealed, on 1 July 2012, by [section 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md) of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 - Schedule 1 Part 2 Crown Irrigation Investments Limited: inserted, on 8 August 2013, by [clause 3](../../../secondary-legislation/pco-drafted/2013/291-ombudsmen-act-schedule-1crown-irrigation-investments-limited-order-2013.md#DLM5314406) of the Ombudsmen Act (Schedule 1—Crown Irrigation Investments Limited) Order 2013 (SR 2013/291).
+- Schedule 1 Part 2 Crown monitor appointed under section 72 of the Local Government (Water Services Preliminary Arrangements) Act 2024: inserted, on 1 July 2025, by [section 117](../2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS975443) of the Local Government (Water Services Preliminary Arrangements) Act 2024 (2024 No 31).
 - Schedule 1 Part 2 Crown Research Institutes: inserted, on 1 July 1992, by [section 46(1)](../1992/47-crown-research-institutes-act-1992.md#DLM265666) of the Crown Research Institutes Act 1992 (1992 No 47).
 - Schedule 1 Part 2 Decimal Currency Board: repealed, on 1 January 2003, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171048) of the Ombudsmen (Schedule 1) Order 2002 (SR 2002/385).
 - Schedule 1 Part 2 Dispute resolution panels established under subpart 9 of Part 3 of the Education and Training Act 2020: inserted, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
@@ -1791,6 +1796,7 @@ WorkSafe New Zealand
 - Schedule 1 Part 2 Institutions established under Part 14 of the Education Act 1989: repealed, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Schedule 1 Part 2 Institutions established under subpart 3 of Part 4 of the Education and Training Act 2020: inserted, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Schedule 1 Part 2 Integrity Sport and Recreation Commission: inserted, on 1 July 2024, by [section 71](../2023/48-integrity-sport-and-recreation-act-2023.md#LMS787154) of the Integrity Sport and Recreation Act 2023 (2023 No 48).
+- Schedule 1 Part 2 Invest New Zealand: inserted, on 1 July 2025, by [section 18](../2025/33-invest-new-zealand-act-2025.md#LMS1441838) of the Invest New Zealand Act 2025 (2025 No 33).
 - Schedule 1 Part 2 Kāinga Ora–Homes and Communities: inserted, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Schedule 1 Part 2 KiwiRail Holdings Limited: inserted, on 31 December 2012, by [clause 4](../../../secondary-legislation/pco-drafted/2012/346-state-owned-enterprises-kiwirail-holdings-limited-order-2012.md#DLM4898507) of the State-Owned Enterprises (KiwiRail Holdings Limited) Order 2012 (SR 2012/346).
 - Schedule 1 Part 2 Kordia Group Limited: inserted, on 22 March 2007, by [clause 4(2)(b)](../../../secondary-legislation/pco-drafted/2007/17-state-owned-enterprises-kordia-group-limited-order-2007.md#DLM426135) of the State-Owned Enterprises (Kordia Group Limited) Order 2007 (SR 2007/17).
@@ -2307,11 +2313,15 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Invest New Zealand Act 2025 (2025 No 33): [section 18](../2025/33-invest-new-zealand-act-2025.md#LMS1441838)
+
 [Ombudsmen (Office of Treaty Settlements and Takutai Moana—Te Tari Whakatau) Order 2025](../../../secondary-legislation/pco-drafted/2025/82-ombudsmen-office-of-treaty-settlements-and-takutai-moanate-tari-whakatau-order.md#LMS1433311) (SL 2025/82)
 
 [Ombudsmen (Ministry of Disabled People) Order 2024](../../../secondary-legislation/pco-drafted/2024/210-ombudsmen-ministry-of-disabled-people-order-2024.md#LMS990883) (SL 2024/210)
 
 Education and Training Amendment Act 2024 (2024 No 40): [section 72](../2024/40-education-and-training-amendment-act-2024.md#LMS965396)
+
+Local Government (Water Services Preliminary Arrangements) Act 2024 (2024 No 31): [section 117](../2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS975443)
 
 New Zealand Superannuation and Retirement Income (Controlling Interests) Amendment Act 2024 (2024 No 16): [section 11](../2024/16-new-zealand-superannuation-and-retirement-income-controlling-interests.md#LMS755350)
 
@@ -2579,11 +2589,11 @@ Building Act 2004 (2004 No 72): [section 414](../2004/72-building-act-2004.md#DL
 
 Local Government (Auckland) Amendment Act 2004 (2004 No 57): [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/57-local-government-auckland-amendment-act-2004.md)
 
+State-Owned Enterprises (AgriQuality Limited) Order 2004 (SR 2004/87): [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/87-state-owned-enterprises-agriquality-limited-order-2004.md)
+
 New Zealand Symphony Orchestra Act 2004 (2004 No 20): [section 36](../2004/20-new-zealand-symphony-orchestra-act-2004.md#DLM243147)
 
 Education (Disestablishment of Early Childhood Development Board) Amendment Act 2004 (2004 No 14): [section 7(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/14-education-disestablishment-of-early-childhood-development-board-amendment-act.md)
-
-State-Owned Enterprises (AgriQuality Limited) Order 2004 (SR 2004/87): [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/87-state-owned-enterprises-agriquality-limited-order-2004.md)
 
 Children's Commissioner Act 2003 (2003 No 121): [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/121-childrens-commissioner-act-2003.md)
 
