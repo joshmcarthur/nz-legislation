@@ -9,9 +9,9 @@ assent: "2005-06-21"
 
 # Overseas Investment Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/82-overseas-investment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/82-overseas-investment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/82-overseas-investment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/82/en/2025-02-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/82-overseas-investment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/82-overseas-investment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/82-overseas-investment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/82/en/2025-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 February 2025
+**Version as at:** 1 July 2025
 
 **Assent:** 21 June 2005
 
@@ -5124,6 +5124,7 @@ The Minister may only make a disposal order or a recommendation that a person be
 - (b) the Department of Internal Affairs:
 - (c) the Department of the Prime Minister and Cabinet:
 - (d) the Inland Revenue Department:
+- (da) Invest New Zealand:
 - (e) Land Information New Zealand:
 - (f) the Ministry of Business, Innovation, and Employment:
 - (g) the Ministry of Defence:
@@ -5176,6 +5177,7 @@ The Minister may only make a disposal order or a recommendation that a person be
 <details><summary>Amendment history</summary>
 
 - Section 126: inserted, on 16 June 2020, by [section 52](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342559) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 126(2)(da): inserted, on 1 July 2025, by [section 18](../2025/33-invest-new-zealand-act-2025.md#LMS1441838) of the Invest New Zealand Act 2025 (2025 No 33).
 - Section 126(3): replaced, on 5 July 2021, by [section 30(1)](../2021/17-overseas-investment-amendment-act-2021.md#LMS438126) of the Overseas Investment Amendment Act 2021 (2021 No 17).
 - Section 126(9): inserted, on 5 July 2021, by [section 30(2)](../2021/17-overseas-investment-amendment-act-2021.md#LMS438126) of the Overseas Investment Amendment Act 2021 (2021 No 17).
 - Section 126(10): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
@@ -8019,6 +8021,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Invest New Zealand Act 2025 (2025 No 33): [section 18](../2025/33-invest-new-zealand-act-2025.md#LMS1441838)
 
 Overseas Investment (Build-to-rent and Similar Rental Developments) Amendment Act 2025 (2025 No 4): [Part 1](../2025/4-overseas-investment-build-to-rent-and-similar-rental-developments-amendment-act.md#LMS967551)
 
