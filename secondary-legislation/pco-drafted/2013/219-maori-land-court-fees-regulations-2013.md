@@ -10,9 +10,9 @@ gazetted: "2013-05-23"
 
 # Māori Land Court Fees Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/219-maori-land-court-fees-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/219-maori-land-court-fees-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/219-maori-land-court-fees-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/219/en/2024-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/219-maori-land-court-fees-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/219-maori-land-court-fees-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/219-maori-land-court-fees-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/219/en/2025-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2024
+**Version as at:** 1 July 2025
 
 Jerry Mateparae, Governor-General
 
@@ -125,13 +125,13 @@ The [Maori Land Court Fees Regulations 1993](https://github.com/joshmcarthur/nz-
 |  |  |  | **Section of Te Ture Whenua Maori Act 1993** | **Fee ($)** |
 | --- | --- | --- | --- | --- |
 | 1 | Filing an application in respect of the following: |  |  |  |
-|  | (a) | hearing and determining any claim to recover damages from trespass or any other injury to Māori freehold land | [18(1)(c)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290548) | 220 |
-|  | (b) | hearing and determining any proceeding founded on contract or tort where debt, demand, or damage relates to Māori freehold land | [18(1)(d)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290548) | 220 |
-|  | (c) | any other determination under [section 18](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290548) of Te Ture Whenua Maori Act 1993 | [18(1)(a), (b), (e) to (i)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290548) | 66 |
-|  | (d) | hearing and determining any proceeding for recovery of Māori freehold land | [20](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290551) | 220 |
-|  | (e) | exercise of powers under the [Property Law Act 2007](../../../act/public/2007/91-property-law-act-2007.md#DLM968961) in relation to Māori freehold land | [21](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290552), [22](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290553), [23](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290556), [24](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290557) | 220 |
-|  | (f) | exercise of powers under the [Fencing Act 1978](../../../act/public/1978/50-fencing-act-1978.md#DLM21806) in relation to Māori freehold land | [26](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290564) | 220 |
-|  | (g) | directing the holding of a conference | [67(1)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290955) | 66 |
+|  | (a) | hearing and determining any claim to recover damages from trespass or any other injury to Māori freehold land | [18(1)(c)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290548) | 228 |
+|  | (b) | hearing and determining any proceeding founded on contract or tort where debt, demand, or damage relates to Māori freehold land | [18(1)(d)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290548) | 228 |
+|  | (c) | any other determination under [section 18](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290548) of Te Ture Whenua Maori Act 1993 | [18(1)(a), (b), (e) to (i)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290548) | 68 |
+|  | (d) | hearing and determining any proceeding for recovery of Māori freehold land | [20](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290551) | 228 |
+|  | (e) | exercise of powers under the [Property Law Act 2007](../../../act/public/2007/91-property-law-act-2007.md#DLM968961) in relation to Māori freehold land | [21](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290552), [22](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290553), [23](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290556), [24](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290557) | 228 |
+|  | (f) | exercise of powers under the [Fencing Act 1978](../../../act/public/1978/50-fencing-act-1978.md#DLM21806) in relation to Māori freehold land | [26](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290564) | 228 |
+|  | (g) | directing the holding of a conference | [67(1)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290955) | 68 |
 
 <a id="DLM5188896"></a>
 
@@ -139,12 +139,12 @@ The [Maori Land Court Fees Regulations 1993](https://github.com/joshmcarthur/nz-
 
 |  |  |  | **Section of Te Ture Whenua Maori Act 1993** | **Fee ($)** |
 | --- | --- | --- | --- | --- |
-| 2 | Filing an application in respect of the following: |  |  | 220 |
+| 2 | Filing an application in respect of the following: |  |  | 228 |
 |  | (a) | advice on disputes referred under the [Maori Fisheries Act 2004](../../../act/public/2004/78-maori-fisheries-act-2004.md#DLM311463) | [26B](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290587) |  |
 |  | (b) | hearing and determining disputes referred under the [Maori Fisheries Act 2004](../../../act/public/2004/78-maori-fisheries-act-2004.md#DLM311463) | [26C](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290589) |  |
 |  | (c) | advice on disputes referred under the [Maori Commercial Aquaculture Claims Settlement Act 2004](../../../act/public/2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md#DLM324348) | [26P](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290724) |  |
-| 3 | Lodging an objection to proposed taiapure-local fishery under [section 180(1)](../../../act/public/1996/88-fisheries-act-1996.md#DLM397964) of the Fisheries Act 1996 |  | – | 220 |
-| 4 | Filing an application for referral of dispute under [section 54](../../../act/public/2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md#DLM324566) of the Māori Commercial Aquaculture Claims Settlement Act 2004 |  | – | 220 |
+| 3 | Lodging an objection to proposed taiapure-local fishery under [section 180(1)](../../../act/public/1996/88-fisheries-act-1996.md#DLM397964) of the Fisheries Act 1996 |  | – | 228 |
+| 4 | Filing an application for referral of dispute under [section 54](../../../act/public/2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md#DLM324566) of the Māori Commercial Aquaculture Claims Settlement Act 2004 |  | – | 228 |
 
 <a id="DLM5188898"></a>
 
@@ -153,7 +153,7 @@ The [Maori Land Court Fees Regulations 1993](https://github.com/joshmcarthur/nz-
 |  |  |  | **Section of Te Ture Whenua Maori Act 1993** | **Fee ($)** |
 | --- | --- | --- | --- | --- |
 | *Administration of estates* |  |  |  |  |
-| 5 | Filing an application in respect of the following: |  |  | 66 |
+| 5 | Filing an application in respect of the following: |  |  | 68 |
 |  | (a) | succession to an occupation order | [109A](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291246) |  |
 |  | (b) | interests in General land of deceased Māori | [111](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291249) |  |
 |  | (c) | transmission of Māori land to administrator | [112](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291250) |  |
@@ -166,7 +166,7 @@ The [Maori Land Court Fees Regulations 1993](https://github.com/joshmcarthur/nz-
 |  | (j) | vesting of occupation order | [119A](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291265) |  |
 |  | (k) | determination of legal entitlement to shares in Māori incorporation | [121(2)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291268) |  |
 | *Other applications relating to succession* |  |  |  |  |
-| 6 | Filing an application in respect of the following: |  |  | 22 |
+| 6 | Filing an application in respect of the following: |  |  | 23 |
 |  | (a) | succession to Titi Islands interests under the [Maori Purposes Act 1983](../../../act/public/1983/146-maori-purposes-act-1983.md#DLM74869) | – |  |
 |  | (b) | any application brought under the Maori Affairs Amendment Act 1967 or the Maori Affairs Act 1953 | [100(2)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291222) |  |
 |  | (c) | vesting of Māori freehold land if [Part 4](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291209) of Te Ture Whenua Maori Act 1993 does not apply | [100(2)(e)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291222) |  |
@@ -181,19 +181,19 @@ The [Maori Land Court Fees Regulations 1993](https://github.com/joshmcarthur/nz-
 |  |  |  | **Section of Te Ture Whenua Maori Act 1993** | **Fee ($)** |
 | --- | --- | --- | --- | --- |
 | 7 | Filing an application in respect of the following: |  |  |  |
-|  | (a) | alienation by trustees | [150A](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291531) | 22 |
-|  | (b) | alienation by Māori incorporation | [150B](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291533) | 22 |
-|  | (c) | alienation by other owners | [150C](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291535) | 22 |
-|  | (d) | certificate of confirmation of alienation issued by Registrar | [160](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291565) | 22 |
-|  | (e) | confirmation of alienation by court | [151](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291541) | 220 |
-|  | (f) | restoration of effect of lost instrument of alienation | [25](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290560) | 220 |
+|  | (a) | alienation by trustees | [150A](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291531) | 23 |
+|  | (b) | alienation by Māori incorporation | [150B](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291533) | 23 |
+|  | (c) | alienation by other owners | [150C](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291535) | 23 |
+|  | (d) | certificate of confirmation of alienation issued by Registrar | [160](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291565) | 23 |
+|  | (e) | confirmation of alienation by court | [151](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291541) | 228 |
+|  | (f) | restoration of effect of lost instrument of alienation | [25](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290560) | 228 |
 | *Vesting orders* |  |  |  |  |
 | 8 | Filing an application in respect of the following: |  |  |  |
-|  | (a) | vesting land on change of ownership and declaring that land as Māori freehold land | [134](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291297) | 220 |
-|  | (b) | exemption from providing special valuation of Māori freehold land | [158](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291560) | 22 |
-|  | (c) | vesting order for transfer of Māori freehold land or any interest in Māori freehold land | [164](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291580) | 66 |
-|  | (d) | revesting of land vested in Māori Trustee under [section 70(1)](../../../act/public/1954/60-maori-vested-lands-administration-act-1954.md#DLM288303) of the Maori Vested Lands Administration Act 1954 | – | 66 |
-|  | (e) | vesting of township land in owners under [section 87(1)](../../../act/public/1955/38-maori-reserved-land-act-1955.md#DLM290459) of the Maori Reserved Land Act 1955 | – | 66 |
+|  | (a) | vesting land on change of ownership and declaring that land as Māori freehold land | [134](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291297) | 228 |
+|  | (b) | exemption from providing special valuation of Māori freehold land | [158](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291560) | 23 |
+|  | (c) | vesting order for transfer of Māori freehold land or any interest in Māori freehold land | [164](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291580) | 68 |
+|  | (d) | revesting of land vested in Māori Trustee under [section 70(1)](../../../act/public/1954/60-maori-vested-lands-administration-act-1954.md#DLM288303) of the Maori Vested Lands Administration Act 1954 | – | 68 |
+|  | (e) | vesting of township land in owners under [section 87(1)](../../../act/public/1955/38-maori-reserved-land-act-1955.md#DLM290459) of the Maori Reserved Land Act 1955 | – | 68 |
 
 <a id="DLM5189202"></a>
 
@@ -202,14 +202,14 @@ The [Maori Land Court Fees Regulations 1993](https://github.com/joshmcarthur/nz-
 |  |  |  | **Section of Te Ture Whenua Maori Act 1993** | **Fee ($)** |
 | --- | --- | --- | --- | --- |
 | 9 | Filing an application in respect of the following: |  |  |  |
-|  | (a) | calling a meeting of owners | [173](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291595) | 220 |
-|  | (b) | confirmation of resolution passed at informal family gathering | [176](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291598) | 220 |
-|  | (c) | review of meeting of assembled owners | [178](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291800) | 220 |
-|  | (d) | notice to owners of Māori land served on Registrar | [181](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291805) | 220 |
-|  | (e) | appointment of agent | [183](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291807), [185](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291810) | 66 |
-|  | (f) | call for account from agent | [189](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291815) | 66 |
-|  | (g) | calling for meeting of assembled owners to consider execution of renewal of lease | [196(3)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291834) | 220 |
-|  | (h) | termination of appointment of agent | [191(1A)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291817) | 66 |
+|  | (a) | calling a meeting of owners | [173](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291595) | 228 |
+|  | (b) | confirmation of resolution passed at informal family gathering | [176](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291598) | 228 |
+|  | (c) | review of meeting of assembled owners | [178](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291800) | 228 |
+|  | (d) | notice to owners of Māori land served on Registrar | [181](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291805) | 228 |
+|  | (e) | appointment of agent | [183](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291807), [185](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291810) | 68 |
+|  | (f) | call for account from agent | [189](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291815) | 68 |
+|  | (g) | calling for meeting of assembled owners to consider execution of renewal of lease | [196(3)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291834) | 228 |
+|  | (h) | termination of appointment of agent | [191(1A)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291817) | 68 |
 
 <a id="DLM5189204"></a>
 
@@ -219,31 +219,31 @@ The [Maori Land Court Fees Regulations 1993](https://github.com/joshmcarthur/nz-
 | --- | --- | --- | --- | --- |
 | *Constitution of trusts* |  |  |  |  |
 | 10 | Filing an application in respect of the following: |  |  |  |
-|  | (a) | constituting a trust (putea, whānau, ahu whenua, or whenua topu) | [212](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291884), [214 to 216](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291886) | 66 |
-|  | (b) | constituting a kai tiaki trust | [217](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291891) | 22 |
-|  | (c) | empowering whānau or ahu whenua trust to apply trust income for Māori community purposes | [214(4)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291886), [215(6)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291887) | 22 |
-|  | (d) | specifying the Māori community purposes for which land, money, and other assets of whenua topu trusts are to be held | [216(5)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291889) | 22 |
-|  | (e) | order deeming specified interests vested in whenua topu trustees to be held for persons named in order | [216(7)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291889) | 66 |
-|  | (f) | vesting of land and assets in trustees | [220](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291895) | 66 |
-|  | (g) | amalgamation of trusts | [221](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291898) | 66 |
-| 11 | Registration of land in the name of a trust or tipuna |  | [220A(6)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291896) | 22 |
+|  | (a) | constituting a trust (putea, whānau, ahu whenua, or whenua topu) | [212](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291884), [214 to 216](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291886) | 68 |
+|  | (b) | constituting a kai tiaki trust | [217](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291891) | 23 |
+|  | (c) | empowering whānau or ahu whenua trust to apply trust income for Māori community purposes | [214(4)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291886), [215(6)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291887) | 23 |
+|  | (d) | specifying the Māori community purposes for which land, money, and other assets of whenua topu trusts are to be held | [216(5)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291889) | 23 |
+|  | (e) | order deeming specified interests vested in whenua topu trustees to be held for persons named in order | [216(7)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291889) | 68 |
+|  | (f) | vesting of land and assets in trustees | [220](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291895) | 68 |
+|  | (g) | amalgamation of trusts | [221](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291898) | 68 |
+| 11 | Registration of land in the name of a trust or tipuna |  | [220A(6)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291896) | 23 |
 | *Other applications relating to trusts* |  |  |  |  |
 | 12 | Filing an application in respect of the following: |  |  |  |
-|  | (a) | directions on appointment of advisory trustees | [224](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292104) | 66 |
-|  | (b) | directions on jurisdiction in respect of custodian trusteeship | [225](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292106) | 66 |
-|  | (c) | authorisation of new ventures of trust | [229](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292117) | 66 |
-|  | (d) | review of trust | [231](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292119) | 66 |
-|  | (e) | review of kai tiaki trust | [234](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292123) | 22 |
-|  | (f) | enforcement of obligations of trust | [238(2)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292129) | 66 |
-|  | (g) | addition, reduction, or replacement of trustees | [239](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292130) | 66 |
-|  | (h) | removal of trustee | [240](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292133) | 66 |
-|  | (i) | termination of trust | [241](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292135) | 66 |
-|  | (j) | order for payment of money held in trust | [242](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292137) | 22 |
-|  | (k) | order declaring land acquired by trustees to form corpus of trust | [243](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292138) | 66 |
-|  | (l) | variation of trust | [244](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292141) | 66 |
-|  | (m) | approval to apply trust income for charitable purposes | [245](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292144) | 22 |
-|  | (n) | review of trust constituted under section 438 of the Maori Affairs Act 1953 | [351](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM293009) | 22 |
-|  | (o) | any application under the [Trusts Act 2019](../../../act/public/2019/38-trusts-act-2019.md#DLM7382802) | – | 66 |
+|  | (a) | directions on appointment of advisory trustees | [224](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292104) | 68 |
+|  | (b) | directions on jurisdiction in respect of custodian trusteeship | [225](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292106) | 68 |
+|  | (c) | authorisation of new ventures of trust | [229](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292117) | 68 |
+|  | (d) | review of trust | [231](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292119) | 68 |
+|  | (e) | review of kai tiaki trust | [234](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292123) | 23 |
+|  | (f) | enforcement of obligations of trust | [238(2)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292129) | 68 |
+|  | (g) | addition, reduction, or replacement of trustees | [239](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292130) | 68 |
+|  | (h) | removal of trustee | [240](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292133) | 68 |
+|  | (i) | termination of trust | [241](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292135) | 68 |
+|  | (j) | order for payment of money held in trust | [242](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292137) | 23 |
+|  | (k) | order declaring land acquired by trustees to form corpus of trust | [243](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292138) | 68 |
+|  | (l) | variation of trust | [244](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292141) | 68 |
+|  | (m) | approval to apply trust income for charitable purposes | [245](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292144) | 23 |
+|  | (n) | review of trust constituted under section 438 of the Maori Affairs Act 1953 | [351](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM293009) | 23 |
+|  | (o) | any application under the [Trusts Act 2019](../../../act/public/2019/38-trusts-act-2019.md#DLM7382802) | – | 68 |
 
 <a id="DLM5189206"></a>
 
@@ -252,19 +252,19 @@ The [Maori Land Court Fees Regulations 1993](https://github.com/joshmcarthur/nz-
 |  |  |  | **Section of Te Ture Whenua Maori Act 1993** | **Fee ($)** |
 | --- | --- | --- | --- | --- |
 | 13 | Filing an application in respect of the following: |  |  |  |
-|  | (a) | order incorporating owners of Māori freehold land as Māori incorporation | [247](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292155) | 220 |
-|  | (b) | inclusion of owners of additional Māori land in incorporation | [251](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292160) | 220 |
-|  | (c) | amalgamation of incorporations | [252](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292161) | 220 |
-|  | (d) | acquisition of land by incorporation | [256(2)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292175) | 66 |
-|  | (e) | determination relating to land held as an investment | [256(4)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292175) | 66 |
-|  | (f) | removal of member of committee of management | [269(4)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292500) | 220 |
-|  | (g) | investigation of conduct of election of member of committee of management | [269(6)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292500) | 220 |
-|  | (h) | order directing special general meeting of shareholders | [275(2)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292509) | 220 |
-|  | (i) | appointment of persons to investigate incorporation's affairs | [280](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292528) | 220 |
-|  | (j) | requiring officers to explain non-compliance with statutory requirements | [281](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292532) | 220 |
-|  | (k) | winding up of incorporation | [282](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292537) | 220 |
-|  | (l) | directions for liquidator in relation to winding up | [282(6)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292537) | 66 |
-|  | (m) | leave to grant lease of land vested in incorporation | [283(2)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292538) | 66 |
+|  | (a) | order incorporating owners of Māori freehold land as Māori incorporation | [247](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292155) | 228 |
+|  | (b) | inclusion of owners of additional Māori land in incorporation | [251](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292160) | 228 |
+|  | (c) | amalgamation of incorporations | [252](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292161) | 228 |
+|  | (d) | acquisition of land by incorporation | [256(2)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292175) | 68 |
+|  | (e) | determination relating to land held as an investment | [256(4)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292175) | 68 |
+|  | (f) | removal of member of committee of management | [269(4)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292500) | 228 |
+|  | (g) | investigation of conduct of election of member of committee of management | [269(6)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292500) | 228 |
+|  | (h) | order directing special general meeting of shareholders | [275(2)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292509) | 228 |
+|  | (i) | appointment of persons to investigate incorporation's affairs | [280](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292528) | 228 |
+|  | (j) | requiring officers to explain non-compliance with statutory requirements | [281](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292532) | 228 |
+|  | (k) | winding up of incorporation | [282](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292537) | 228 |
+|  | (l) | directions for liquidator in relation to winding up | [282(6)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292537) | 68 |
+|  | (m) | leave to grant lease of land vested in incorporation | [283(2)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292538) | 68 |
 
 <a id="DLM5189208"></a>
 
@@ -274,18 +274,18 @@ The [Maori Land Court Fees Regulations 1993](https://github.com/joshmcarthur/nz-
 | --- | --- | --- | --- | --- |
 | *Partitions* |  |  |  |  |
 | 14 | Filing an application in respect of the following: |  |  |  |
-|  | (a) | partition order | [289](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292551) | 220 |
-|  | (b) | apportionment of rights and obligations upon partition | [295](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292557) | 66 |
-|  | (c) | dwelling site on Māori freehold land | [296](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292558) | 66 |
-|  | (d) | partition of combined areas of land | [298](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292565) | 220 |
-|  | (e) | cancellation of partition order | [306](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292592) | 220 |
+|  | (a) | partition order | [289](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292551) | 228 |
+|  | (b) | apportionment of rights and obligations upon partition | [295](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292557) | 68 |
+|  | (c) | dwelling site on Māori freehold land | [296](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292558) | 68 |
+|  | (d) | partition of combined areas of land | [298](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292565) | 228 |
+|  | (e) | cancellation of partition order | [306](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292592) | 228 |
 | *Amalgamation, aggregation, and exchange orders* |  |  |  |  |
-| 15 | Filing an application in respect of the following: |  |  | 220 |
+| 15 | Filing an application in respect of the following: |  |  | 228 |
 |  | (a) | amalgamation order | [307](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292594) |  |
 |  | (b) | aggregation order | [308](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292596) |  |
 |  | (c) | exchange order | [310](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292802) |  |
 | *Easements and roadways, landlocked land* |  |  |  |  |
-| 16 | Filing an application in respect of the following: |  |  | 220 |
+| 16 | Filing an application in respect of the following: |  |  | 228 |
 |  | (a) | creation, cancellation, or variation of easement | [315](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292808), [315A](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292809) |  |
 |  | (b) | order laying out a roadway | [316](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292811) |  |
 |  | (c) | compensation in respect of roadway | [319](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292816) |  |
@@ -297,13 +297,13 @@ The [Maori Land Court Fees Regulations 1993](https://github.com/joshmcarthur/nz-
 |  | (i) | granting reasonable access to landlocked Māori land | [326B](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292851) |  |
 | *Other applications relating to titles* |  |  |  |  |
 | 17 | Filing an application in respect of the following: |  |  |  |
-|  | (a) | order amending name given to land | [125A](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291279) | 66 |
-|  | (b) | amendment of existing title to include additional land | [138](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291503) | 66 |
-|  | (c) | occupation order | [328](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292863) | 66 |
-|  | (d) | amendment or cancellation of occupation order | [330](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292869) | 66 |
-|  | (e) | review of occupation order | [330A](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292870) | 66 |
-|  | (f) | order requiring a survey | [332](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292874) | 22 |
-|  | (g) | charging order for costs of survey | [333](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292875), [336](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292878) | 66 |
+|  | (a) | order amending name given to land | [125A](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291279) | 68 |
+|  | (b) | amendment of existing title to include additional land | [138](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291503) | 68 |
+|  | (c) | occupation order | [328](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292863) | 68 |
+|  | (d) | amendment or cancellation of occupation order | [330](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292869) | 68 |
+|  | (e) | review of occupation order | [330A](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292870) | 68 |
+|  | (f) | order requiring a survey | [332](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292874) | 23 |
+|  | (g) | charging order for costs of survey | [333](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292875), [336](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292878) | 68 |
 
 <a id="DLM5189210"></a>
 
@@ -311,7 +311,7 @@ The [Maori Land Court Fees Regulations 1993](https://github.com/joshmcarthur/nz-
 
 |  |  |  | **Section of Te Ture Whenua Maori Act 1993** | **Fee ($)** |
 | --- | --- | --- | --- | --- |
-| 18 | Filing an application in respect of the following: |  |  | 66 |
+| 18 | Filing an application in respect of the following: |  |  | 68 |
 |  | (a) | recommendation that land be set aside as Māori reservation | [338](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292881), [339](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292889) |  |
 |  | (b) | power of trustees to make application to the court for directions under [regulation 8(c)](../1994/57-maori-reservations-regulations-1994.md#DLM188293) of the Maori Reservations Regulations 1994 | – |  |
 |  | (c) | inquiry into the administration of a reservation under [regulation 21](../1994/57-maori-reservations-regulations-1994.md#DLM189006) of the Maori Reservations Regulations 1994 | – |  |
@@ -323,7 +323,7 @@ The [Maori Land Court Fees Regulations 1993](https://github.com/joshmcarthur/nz-
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
 |  |  |  | **Provision of Māori Land Court Rules 2011** | **Fee ($)** |
-| 19 | Filing an application in respect of the following: |  |  | 22 |
+| 19 | Filing an application in respect of the following: |  |  | 23 |
 |  | (a) | directions in case of doubt | [rule 2.3(1)](../2011/374-maori-land-court-rules-2011.md#DLM4072728) |  |
 |  | (b) | review of Registrar's decision to refuse to accept an application for filing | [rule 4.10(3)](../2011/374-maori-land-court-rules-2011.md#DLM4072917) |  |
 |  | (c) | directions from the court as to any aspect of notice or service | [rule 4.16(1)](../2011/374-maori-land-court-rules-2011.md#DLM4072922) |  |
@@ -334,7 +334,7 @@ The [Maori Land Court Fees Regulations 1993](https://github.com/joshmcarthur/nz-
 |  | (h) | review of Registrar's decision in respect of access to the permanent record | [rule 7.21(6)](../2011/374-maori-land-court-rules-2011.md#DLM4073000) |  |
 |  | (i) | leave to adduce further evidence | [rule 8.18(3)](../2011/374-maori-land-court-rules-2011.md#DLM4073023) |  |
 |  | (j) | search by Registrar of beneficial interests of a deceased person in Māori freehold land | [rule 10.1](../2011/374-maori-land-court-rules-2011.md#DLM4072160) |  |
-| 20 | Filing an application in respect of the following: |  |  | 66 |
+| 20 | Filing an application in respect of the following: |  |  | 68 |
 |  | (a) | cancelling an injunction | [rule 9.9(1)](../2011/374-maori-land-court-rules-2011.md#DLM4073042) |  |
 |  | (b) | leave to appeal out of time | [rule 8.14](../2011/374-maori-land-court-rules-2011.md#DLM4073019) |  |
 
@@ -346,11 +346,11 @@ The [Maori Land Court Fees Regulations 1993](https://github.com/joshmcarthur/nz-
 | --- | --- | --- | --- | --- |
 |  |  |  | **Section of Local Government (Rating) Act 2002** | **Fee ($)** |
 | 21 | Filing an application in respect of the following: |  |  |  |
-|  | (a) | charging order for unpaid rates | [99](../../../act/public/2002/6-local-government-rating-act-2002.md#DLM132787) | 220 |
-|  | (b) | charging order in favour of owner paying rates | [103](../../../act/public/2002/6-local-government-rating-act-2002.md#DLM132791) | 66 |
-|  | (c) | enforcement of charging order that remains unsatisfied for 6 months | [108](../../../act/public/2002/6-local-government-rating-act-2002.md#DLM132799) | 66 |
-|  | (d) | order for payment of unpaid rates by Māori Trustee or other person entitled to money from land | [111](../../../act/public/2002/6-local-government-rating-act-2002.md#DLM133102) | 66 |
-|  | (e) | recommendation that Māori freehold land be exempt from some or all liability for rates | [116](../../../act/public/2002/6-local-government-rating-act-2002.md#DLM133111) | 66 |
+|  | (a) | charging order for unpaid rates | [99](../../../act/public/2002/6-local-government-rating-act-2002.md#DLM132787) | 228 |
+|  | (b) | charging order in favour of owner paying rates | [103](../../../act/public/2002/6-local-government-rating-act-2002.md#DLM132791) | 68 |
+|  | (c) | enforcement of charging order that remains unsatisfied for 6 months | [108](../../../act/public/2002/6-local-government-rating-act-2002.md#DLM132799) | 68 |
+|  | (d) | order for payment of unpaid rates by Māori Trustee or other person entitled to money from land | [111](../../../act/public/2002/6-local-government-rating-act-2002.md#DLM133102) | 68 |
+|  | (e) | recommendation that Māori freehold land be exempt from some or all liability for rates | [116](../../../act/public/2002/6-local-government-rating-act-2002.md#DLM133111) | 68 |
 
 <a id="DLM5189216"></a>
 
@@ -360,11 +360,11 @@ The [Maori Land Court Fees Regulations 1993](https://github.com/joshmcarthur/nz-
 | --- | --- | --- | --- | --- |
 | *Applications to Chief Judge* |  |  |  |  |
 | 22 | Filing an application in respect of the following: |  |  |  |
-|  | (a) | advice on or determination of appropriate representatives of Māori groups | [30](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290757) | 220 |
-|  | (b) | correction by Chief Judge of mistake or omission | [45](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290914) | 220 |
-|  | (c) | transmission of injunction to High Court | [85](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290981) | 66 |
+|  | (a) | advice on or determination of appropriate representatives of Māori groups | [30](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290757) | 228 |
+|  | (b) | correction by Chief Judge of mistake or omission | [45](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290914) | 228 |
+|  | (c) | transmission of injunction to High Court | [85](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290981) | 68 |
 | *Noting of records and other documents made under Acts* |  |  |  |  |
-| 23 | Filing an application in respect of the noting of any record, certificate, declaration, Order in Council, instrument, permit, consent, or notice under the— |  |  | 22 |
+| 23 | Filing an application in respect of the noting of any record, certificate, declaration, Order in Council, instrument, permit, consent, or notice under the— |  |  | 23 |
 |  | (a) | [Forests Act 1949](../../../act/public/1949/19-forests-act-1949.md#DLM255625) | – |  |
 |  | (b) | [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) | – |  |
 |  | (c) | [Government Roading Powers Act 1989](../../../act/public/1989/75-transit-new-zealand-act-1989.md#DLM173368) | – |  |
@@ -380,38 +380,38 @@ The [Maori Land Court Fees Regulations 1993](https://github.com/joshmcarthur/nz-
 |  | (b) | [Law Reform (Testamentary Promises) Act 1949](../../../act/public/1949/33-law-reform-testamentary-promises-act-1949.md#DLM258703) | – | 0 |
 | *Payment of money* |  |  |  |  |
 | 24 | Filing an application in respect of the following: |  |  |  |
-|  | (a) | transmission of order for payment of money to a District Court | [81](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290974) | 66 |
-|  | (b) | charging order for enforcing court order for payment of money | [82](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290975) | 66 |
-|  | (c) | appointment of receiver to enforce charges | [83](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290978) | 66 |
+|  | (a) | transmission of order for payment of money to a District Court | [81](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290974) | 68 |
+|  | (b) | charging order for enforcing court order for payment of money | [82](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290975) | 68 |
+|  | (c) | appointment of receiver to enforce charges | [83](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290978) | 68 |
 | *Other* |  |  |  |  |
 | 25 | Filing an application in respect of the following: |  |  |  |
 |  | (aa) | referral of a disputed issue to a mediator | [98L](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#LMS450333) or [98R](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#LMS450340) | 0 |
-|  | (a) | determination of status of land | [131](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291292) | 22 |
-|  | (b) | order declaring General land to be Māori freehold land | [133](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291294) | 22 |
-|  | (c) | amendment of order, warrant, record, or other document to give effect to true intention of court | [86](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290983) | 22 |
-|  | (d) | amendment of names of land owners in court records and titles | [87](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290984) | 22 |
-|  | (e) | investigation of title to Māori customary land | [132](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291293) | 220 |
-|  | (f) | investigation of conduct and result of election under [section 53A](../../../act/public/1955/37-maori-trust-boards-act-1955.md#DLM289703) of the Maori Trust Boards Act 1955 | – | 220 |
-|  | (g) | injunction order | [19](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290549) | 220 |
-|  | (h) | ordering a rehearing | [43](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290907) | 66 |
-|  | (i) | establishing ownership of taonga tūturu under [Part 2](../../../act/public/1975/41-antiquities-act-1975.md#DLM432420) of the Protected Objects Act 1975 | – | 220 |
-|  | (j) | notice of appeal to Māori Appellate Court | [58](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290939) | 385 |
-|  | (k) | appeal against provisional or preliminary determination of Māori Land Court | [59](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290944) | 385 |
-|  | (l) | enforcement of obligations of trust under [section 80(2)](../../../act/public/2012/52-maraeroa-a-and-b-blocks-claims-settlement-act-2012.md#DLM4329185) of the Maraeroa A and B Blocks Claims Settlement Act 2012 | – | 66 |
-|  | (m) | order for name to be included in roll of beneficiaries under [section 13(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/122-orakei-act-1991.md) of the Orakei Act 1991 | – | 66 |
-|  | (n) | order vesting land (or interest in land) acquired by Māori Trustee in persons or body corporate beneficially interested under [section 39(5)](../../../act/public/1953/95-maori-trustee-act-1953.md#DLM282906) of the Māori Trustee Act 1953 | – | 66 |
-|  | (o) | determination of use of audio-visual links in civil proceeding under [section 7](../../../act/public/2010/94-courts-remote-participation-act-2010.md#DLM2600759) of the Courts (Remote Participation) Act 2010 | – | 22 |
-|  | (p) | determination whether rating units were previously part of the same block of Māori freehold land | [128A](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#LMS486038) | 66 |
-| 26 | Filing an application in relation to the Wi Pere Trust under the [Māori Purposes (Wi Pere Trust) Act 1991](../../../act/public/1991/38-maori-purposes-act-1991.md#DLM229597) |  | – | 22 |
-| 27 | Filing an application under any section of [Te Ture Whenua Maori Act 1993](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM289881) not specifically mentioned in this schedule |  | – | 66 |
-| 28 | Filing an application under any legislative provision (not being [Te Ture Whenua Maori Act 1993](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM289881)) not specifically mentioned in this schedule |  | – | 220 |
+|  | (a) | determination of status of land | [131](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291292) | 23 |
+|  | (b) | order declaring General land to be Māori freehold land | [133](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291294) | 23 |
+|  | (c) | amendment of order, warrant, record, or other document to give effect to true intention of court | [86](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290983) | 23 |
+|  | (d) | amendment of names of land owners in court records and titles | [87](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290984) | 23 |
+|  | (e) | investigation of title to Māori customary land | [132](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291293) | 228 |
+|  | (f) | investigation of conduct and result of election under [section 53A](../../../act/public/1955/37-maori-trust-boards-act-1955.md#DLM289703) of the Maori Trust Boards Act 1955 | – | 228 |
+|  | (g) | injunction order | [19](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290549) | 228 |
+|  | (h) | ordering a rehearing | [43](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290907) | 68 |
+|  | (i) | establishing ownership of taonga tūturu under [Part 2](../../../act/public/1975/41-antiquities-act-1975.md#DLM432420) of the Protected Objects Act 1975 | – | 228 |
+|  | (j) | notice of appeal to Māori Appellate Court | [58](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290939) | 399 |
+|  | (k) | appeal against provisional or preliminary determination of Māori Land Court | [59](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290944) | 399 |
+|  | (l) | enforcement of obligations of trust under [section 80(2)](../../../act/public/2012/52-maraeroa-a-and-b-blocks-claims-settlement-act-2012.md#DLM4329185) of the Maraeroa A and B Blocks Claims Settlement Act 2012 | – | 68 |
+|  | (m) | order for name to be included in roll of beneficiaries under [section 13(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/122-orakei-act-1991.md) of the Orakei Act 1991 | – | 68 |
+|  | (n) | order vesting land (or interest in land) acquired by Māori Trustee in persons or body corporate beneficially interested under [section 39(5)](../../../act/public/1953/95-maori-trustee-act-1953.md#DLM282906) of the Māori Trustee Act 1953 | – | 68 |
+|  | (o) | determination of use of audio-visual links in civil proceeding under [section 7](../../../act/public/2010/94-courts-remote-participation-act-2010.md#DLM2600759) of the Courts (Remote Participation) Act 2010 | – | 23 |
+|  | (p) | determination whether rating units were previously part of the same block of Māori freehold land | [128A](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#LMS486038) | 68 |
+| 26 | Filing an application in relation to the Wi Pere Trust under the [Māori Purposes (Wi Pere Trust) Act 1991](../../../act/public/1991/38-maori-purposes-act-1991.md#DLM229597) |  | – | 23 |
+| 27 | Filing an application under any section of [Te Ture Whenua Maori Act 1993](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM289881) not specifically mentioned in this schedule |  | – | 68 |
+| 28 | Filing an application under any legislative provision (not being [Te Ture Whenua Maori Act 1993](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM289881)) not specifically mentioned in this schedule |  | – | 228 |
 | 29 | Copying any document in the permanent record of the court— |  |  |  |
 |  | (a) | for each black and white page | – | 0.20 |
 |  | (b) | for each colour page | – | 0.40 |
 
 <details><summary>Amendment history</summary>
 
-- Schedule: amended, on 1 July 2024, by [regulation 4](../2024/117-maori-land-court-fees-amendment-regulations-2024.md#LMS961947) of the Māori Land Court Fees Amendment Regulations 2024 (SL 2024/117).
+- Schedule: amended, on 1 July 2025, by [regulation 4](../2025/116-maori-land-court-fees-amendment-regulations-2025.md#LMS1437134) of the Māori Land Court Fees Amendment Regulations 2025 (SL 2025/116).
 - Schedule: amended, on 23 December 2023, by [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Schedule: amended, on 13 April 2021, by [section 103](../../../act/public/2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS306232) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
 - Schedule: amended, on 6 February 2021, by [section 105](../../../act/public/2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS313355) of the Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
@@ -445,7 +445,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-[Māori Land Court Fees Amendment Regulations 2024](../2024/117-maori-land-court-fees-amendment-regulations-2024.md#LMS961941) (SL 2024/117)
+[Māori Land Court Fees Amendment Regulations 2025](../2025/116-maori-land-court-fees-amendment-regulations-2025.md#LMS1437128) (SL 2025/116)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
