@@ -10,9 +10,9 @@ gazetted: "2003-12-11"
 
 # Supreme Court Fees Regulations 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/359-supreme-court-fees-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/359-supreme-court-fees-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/359-supreme-court-fees-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/359/en/2024-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/359-supreme-court-fees-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/359-supreme-court-fees-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/359-supreme-court-fees-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/359/en/2025-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2024
+**Version as at:** 1 July 2025
 
 Silvia Cartwright, Governor-General
 
@@ -204,25 +204,31 @@ In respect of proceedings commenced before 1 July 2013,—
 
 | **Category** |  | **Item** | **Matter for which fee is payable** |  | **Fee ($)** |
 | --- | --- | --- | --- | --- | --- |
-| *Filing fees* |  | 1 | Filing an application for leave to appeal |  | 1,430 |
+| *Filing fees* |  | 1 | Filing an application for leave to appeal |  | 1,482 |
 |  | 2 |  | Filing an interlocutory application,— |  |  |
 |  |  |  | - (a) in the case of an application for a review of a Registrar's decision |  | no fee |
-|  |  |  | - (b) in any other case |  | 520 |
+|  |  |  | - (b) in any other case |  | 539 |
 |  |  |  |  |  |  |
-| *Scheduling* |  | 3 | Scheduling the hearing date for an appeal and hearing an appeal for the first day |  | 1,300 |
+| *Scheduling* |  | 3 | Scheduling the hearing date for an appeal and hearing an appeal for the first day |  | 1,347 |
 |  |  |  |  |  |  |
-| *Hearings* |  | 4 | Hearing an appeal, for each half-day or part of a half-day after the first day |  | 650 |
+| *Hearings* |  | 4 | Hearing an appeal, for each half-day or part of a half-day after the first day |  | 674 |
 |  |  |  |  |  |  |
-| *Administrative fees* |  | 5 | Sealing an order or a judgment and providing, at the same time, any duplicate or certified copy of that order or judgment |  | 65 |
+| *Administrative fees* |  | 5 | Sealing an order or a judgment and providing, at the same time, any duplicate or certified copy of that order or judgment |  | 67 |
 |  | 6 |  | Copying a judgment,— |  |  |
 |  |  |  | - (a) for the first copy that is provided to a party to the proceeding or that party's counsel |  | no fee |
-|  |  |  | - (b) where paragraph (a) does not apply |  | 39 |
+|  |  |  | - (b) where paragraph (a) does not apply |  | 40 |
 |  | 7 |  | Copying any document (other than a judgment),— |  |  |
 |  |  |  | - (a) for the first copy of any part or parts of the court file, or any document relating to the appeal, that is provided to a party to the proceeding or that party's counsel |  | no fee |
 |  |  |  | - (b) where paragraph (a) does not apply,— |  |  |
 |  |  |  |  | - (i) for each black and white page | 0.30 |
 |  |  |  |  | - (ii) for each colour page | 0.50 |
 |  |  |  |  | - (iii) for documents in electronic form | actual and reasonable costs |
+
+<details><summary>Amendment history</summary>
+
+- Schedule: amended, on 1 July 2025, by [section 4](../2025/113-supreme-court-fees-amendment-regulations-2025.md#LMS1436886) of the Supreme Court Fees Amendment Regulations 2025 (2025/113).
+
+</details>
 
 Diane Morcom,<br>Clerk of the Executive Council.
 
@@ -247,6 +253,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Supreme Court Fees Amendment Regulations 2025](../2025/113-supreme-court-fees-amendment-regulations-2025.md#LMS1436880) (SL 2025/113)
 
 [Supreme Court Fees Amendment Regulations 2024](../2024/99-supreme-court-fees-amendment-regulations-2024.md#LMS961452) (SL 2024/99)
 
