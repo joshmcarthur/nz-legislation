@@ -9,9 +9,9 @@ assent: "2009-09-22"
 
 # Local Government (Auckland Council) Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/32-local-government-auckland-council-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/32-local-government-auckland-council-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/32-local-government-auckland-council-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/32/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/32-local-government-auckland-council-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/32-local-government-auckland-council-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/32-local-government-auckland-council-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/32/en/2025-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 1 July 2025
 
 **Assent:** 22 September 2009
 
@@ -82,12 +82,7 @@ The purpose of this Act is—
 
 **Auckland Transport** means the entity established by [section 38](#DLM2044961)
 
-**Auckland water organisation**,—
-
-- (a) until 1 July 2015, means Watercare Services Limited; and
-- (b) on and after 1 July 2015, means—
-  - (i) the Auckland Council (except in [section 61](#DLM3338636)); and
-  - (ii) a council-controlled organisation of the Auckland Council that provides water supply or wastewater services, or both, in Auckland
+**Auckland water organisation** means Watercare Services Limited, and includes any subsidiary of Watercare Services Limited
 
 **governing body** means the entity comprising the members of the Auckland Council (being the persons referred to in [section 8(1)](#DLM2044936))
 
@@ -148,7 +143,7 @@ and **water supply or wastewater services**, **water supply services**, and **wa
 <details><summary>Amendment history</summary>
 
 - Section 4(1) **Auckland Transport**: inserted, on 15 June 2010, by [section 7](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016025) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
-- Section 4(1) **Auckland water organisation**: inserted, on 15 June 2010, by [section 7](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016025) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 4(1) **Auckland water organisation**: replaced, on 1 July 2025, by [section 108](../2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS964595) of the Local Government (Water Services Preliminary Arrangements) Act 2024 (2024 No 31).
 - Section 4(1) **local board plan**: inserted, on 15 June 2010, by [section 7](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016025) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
 - Section 4(1) **LTCCP**: repealed, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 4(1) **LTP**: inserted, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
@@ -1400,11 +1395,11 @@ The functions of Auckland Transport are to—
 (3) Subsection (4) applies if—
 
 - (a) Auckland Transport, acting under [section 47](#DLM3338615) of this Act, decides to acquire or take land, which is required for a project or work, in accordance with [section 186](../1991/69-resource-management-act-1991.md#DLM236702) of the Resource Management Act 1991; or
-- (b) by operation of [sections 185(5)](../1991/69-resource-management-act-1991.md#DLM236297) and (6) and [186](../1991/69-resource-management-act-1991.md#DLM236702) of the Resource Management Act 1991, the Minister of Lands is deemed to have entered into an agreement on behalf of Auckland Transport to acquire or lease land subject to a designation or requirement.
+- (b) by operation of [sections 185(5) and (6)](../1991/69-resource-management-act-1991.md#DLM236297) and [186](../1991/69-resource-management-act-1991.md#DLM236702) of the Resource Management Act 1991, the Minister of Lands is deemed to have entered into an agreement on behalf of Auckland Transport to acquire or lease land subject to a designation or requirement.
 
 (4) Auckland Transport must inform the Auckland Council, in writing, of its decision to apply for the compulsory acquisition of the land, or the deemed agreement, as the case may be, and any land taken or acquired as a result vests in the Auckland Council.
 
-(5) Subsection (4) prevails over [sections 185](../1991/69-resource-management-act-1991.md#DLM236297) and [186(2)](../1991/69-resource-management-act-1991.md#DLM236702) and (4) of the Resource Management Act 1991.
+(5) Subsection (4) prevails over [sections 185](../1991/69-resource-management-act-1991.md#DLM236297) and [186(2) and (4)](../1991/69-resource-management-act-1991.md#DLM236702) of the Resource Management Act 1991.
 
 <details><summary>Amendment history</summary>
 
@@ -1591,6 +1586,93 @@ Auckland Transport must not borrow any funds without the written agreement of th
 
 </details>
 
+### Auckland Council
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2025, by [section 109](../2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS964611) of the Local Government (Water Services Preliminary Arrangements) Act 2024 (2024 No 31).
+
+</details>
+
+<a id="LMS1456384"></a>
+
+#### 56A Limits on Auckland Council
+
+(1) The Auckland Council—
+
+- (a) has no right, title, or interest (legal or equitable) in the assets, security, debts, or liabilities of an Auckland water organisation; and
+- (b) must not receive any equity return, directly or indirectly, from an Auckland water organisation; and
+- (c) must not give an Auckland water organisation any financial support or capital; and
+- (d) must not lend money or provide credit to an Auckland water organisation; and
+- (e) must not give any person any guarantee, indemnity, or security in relation to the performance of any obligation by an Auckland water organisation; and
+- (f) must not direct an Auckland water organisation in relation to any borrowing of any sort by that organisation.
+
+(2) To avoid doubt, nothing in this section precludes the Auckland Council and an Auckland water organisation entering into a contract for shared services.
+
+(3) In this section,—
+
+**borrowing**—
+
+- (a) means the incurring by any means of debt to raise money; and
+- (b) includes the incurring of debt—
+  - (i) under any contract or arrangement for hire purchase, deferred payment, instalment payment, sale and lease-back or buy-back, financial lease, loan, overdraft, or other arrangement for obtaining debt finance; or
+  - (ii) by the drawing, acceptance, making, endorsement, issue, or sale of bills of exchange, promissory notes, and other negotiable instruments and debt securities; or
+  - (iii) by the use, for any purpose, of funds received or invested by the Auckland water organisation for any other purpose if the Auckland water organisation has resolved to repay, with or without interest, the funds used; or
+  - (iv) under any contract for services; but
+- (c) does not include debt incurred in connection with the hire purchase of goods, the deferred purchase of goods or services, or the giving of credit for the purchase of goods or services if—
+  - (i) the period for which the indebtedness is outstanding is less than 91 days and the indebtedness is not incurred again promptly after payment; or
+  - (ii) the goods or services are obtained in the ordinary course of the Auckland water organisation’s performance of its lawful responsibilities, on terms and conditions available generally to parties of equivalent creditworthiness, for amounts not exceeding in aggregate an amount—
+    - (A) determined by resolution of the Auckland water organisation as not being so significant as to require specific authorisation; or
+    - (B) recorded for the purposes of this subsubparagraph in the then current borrowing management policy of the Auckland water organisation; and
+- (d) does not include a contract for services that is entered into (or that was entered into before this section came into force)—
+  - (i) in the ordinary course of the Auckland Council’s or an Auckland water organisation’s performance of its lawful responsibilities; and
+  - (ii) on terms and conditions generally available to other parties of equivalent creditworthiness
+
+**capital** includes uncalled capital
+
+**equity return** means—
+
+- (a) profits of an Auckland water organisation; or
+- (b) distributions from an Auckland water organisation; or
+- (c) any benefit derived, directly or indirectly, from an Auckland water organisation that represents, is calculated by reference to, or is determined by—
+  - (i) a share in or proportion of an Auckland water organisation’s capital; or
+  - (ii) an Auckland water organisation’s surplus or residual economic value (after satisfying prior contractual claims); or
+  - (iii) an Auckland water organisation’s profitability or any other indicator of its success
+
+**give financial support or capital** does not include to enter into any contract for services to sell or supply goods or services on credit—
+
+- (a) in the ordinary course of the Auckland Council’s, or an Auckland water organisation’s, performance of its lawful responsibilities; and
+- (b) on terms and conditions generally available to other parties of equivalent creditworthiness
+
+**lend money or provide credit**—
+
+- (a) includes, without limiting the generality of that expression,—
+  - (i) to defer payment for any goods or services supplied or works constructed for any person, organisation, or government; and
+  - (ii) to enter into hire purchase agreements or agreements that are of the same or a substantially similar nature; and
+  - (iii) to enter into finance lease arrangements or arrangements that are of the same or a substantially similar nature; and
+  - (iv) to subscribe for any debt securities or uncalled capital; but
+- (b) does not include to enter into any contract for services to sell or supply goods or services on credit—
+  - (i) in the ordinary course of the Auckland Council’s, or an Auckland water organisation’s, performance of its lawful responsibilities; and
+  - (ii) on terms and conditions generally available to other parties of equivalent creditworthiness
+
+**security** has the meaning set out in [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013.
+
+2022 No 77 [s 171](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/77-water-services-entities-act-2022.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 56A: inserted, on 1 July 2025, by [section 109](../2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS964611) of the Local Government (Water Services Preliminary Arrangements) Act 2024 (2024 No 31).
+
+</details>
+
+### Auckland water organisations
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2025, by [section 109](../2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS964611) of the Local Government (Water Services Preliminary Arrangements) Act 2024 (2024 No 31).
+
+</details>
+
 <a id="DLM3338630"></a>
 
 #### 57 Obligations of Auckland water organisation
@@ -1617,6 +1699,43 @@ Auckland Transport must not borrow any funds without the written agreement of th
 
 </details>
 
+<a id="LMS1456259"></a>
+
+#### 57A Auckland water organisation must repay debt to Auckland Council
+
+(1) If, on the date on which this section comes into force, an Auckland water organisation owes a debt to the Auckland Council in respect of water services infrastructure, the Auckland water organisation must repay that debt, including any interest payable.
+
+(2) An Auckland water organisation must repay a debt under subsection (1) despite anything in [section 56A](#LMS1456384).
+
+(3) The repayment—
+
+- (a) may be made by instalments; but
+- (b) must be paid in full no later than the close of the day that is 5 years after this section comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Section 57A: inserted, on 1 July 2025, by [section 110](../2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS964614) of the Local Government (Water Services Preliminary Arrangements) Act 2024 (2024 No 31).
+
+</details>
+
+<a id="LMS1456386"></a>
+
+#### 57B Repeal of section 57A
+
+This section and [section 57A](#LMS1456259) are repealed on the date that is 5 years after this section comes into force.
+
+2030-07-01
+
+[Local Government (Auckland Council) Act 2009](#DLM2044900)
+
+Sections 57A and 57B repealed
+
+<details><summary>Amendment history</summary>
+
+- Section 57B: inserted, on 1 July 2025, by [section 110](../2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS964614) of the Local Government (Water Services Preliminary Arrangements) Act 2024 (2024 No 31).
+
+</details>
+
 <a id="DLM3338631"></a>
 
 #### 58 Auckland water organisation must give effect to LTP and act consistently with other specified plans and strategies of Council
@@ -1627,11 +1746,17 @@ Auckland Transport must not borrow any funds without the written agreement of th
 
 (3) However, nothing in this section or [section 92](#DLM3338676) authorises non-compliance with [section 57](#DLM3338630) by an Auckland water organisation.
 
+(4) This section is subject to—
+
+- (a) [section 84(2)](../2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS964552) (effect of charter) of the Local Government (Water Services Preliminary Arrangements) Act 2024; and
+- (b) [section 56A](#LMS1456384) (limits on Auckland Council) of this Act.
+
 <details><summary>Amendment history</summary>
 
 - Section 58: added, on 1 November 2010, by [section 31](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016073) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
 - Section 58 heading: amended, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 58(1): amended, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 58(4): inserted, on 1 July 2025, by [section 111](../2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS964615) of the Local Government (Water Services Preliminary Arrangements) Act 2024 (2024 No 31).
 
 </details>
 
@@ -1664,6 +1789,38 @@ For the purposes of the [Public Works Act 1981](../1981/35-public-works-act-1981
 <details><summary>Amendment history</summary>
 
 - Section 60: added, on 1 November 2010, by [section 31](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016073) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+
+</details>
+
+<a id="LMS1456293"></a>
+
+#### 60A Charges as security
+
+(1) This section applies if—
+
+- (a) an Auckland water organisation has granted a security interest over a charge or charging regime revenue as security for a loan or the performance of any obligations under an incidental arrangement; and
+- (b) a receiver has been appointed under [section 40A](../1993/122-receiverships-act-1993.md#DLM327777) or [40B](../1993/122-receiverships-act-1993.md#DLM327779) of the Receiverships Act 1993 in respect of that loan or arrangement; and
+- (c) the Crown monitor has been informed of the appointment.
+
+(2) The receiver may, without further authority than this section, assess and collect in each financial year a charge under this section to recover sufficient funds to meet—
+
+- (a) the payment of the Auckland water organisation’s commitments in respect of the loan or incidental arrangement during that year; and
+- (b) the reasonable costs of administering, assessing, and collecting the charge.
+
+(3) However, a receiver may not create, or receive, any interest or security in water services infrastructure.
+
+(4) A charge under this section must be assessed as a uniform charge in the dollar on the water services charges of a property—
+
+- (a) in Auckland; or
+- (b) if the Auckland water organisation resolved that, at the time when the loan was being raised or the incidental arrangement was being entered into, it was for the benefit of only a specified area, that area.
+
+(5) A charge under this section over any 1 or more of the assets of an Auckland water organisation is subject to [section 40D(5) and (6)](../1993/122-receiverships-act-1993.md#DLM327783) of the Receiverships Act 1993.
+
+(6) In this section, **Crown monitor** means a Crown monitor appointed under [section 72](../2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS964538) of the Local Government (Water Services Preliminary Arrangements) Act 2024.
+
+<details><summary>Amendment history</summary>
+
+- Section 60A: inserted, on 1 July 2025, by [section 112](../2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS964618) of the Local Government (Water Services Preliminary Arrangements) Act 2024 (2024 No 31).
 
 </details>
 
@@ -2423,11 +2580,17 @@ This Part establishes a board whose purpose is to assist the Auckland Council to
 
 (2) Each substantive council-controlled organisation must act consistently with the relevant aspects of any other plan (including a local board plan) or strategy of the Council to the extent specified in writing by the governing body of the Council.
 
+(3) This section is subject to—
+
+- (a) [section 84(2)](../2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS964552) (effect of charter) of the Local Government (Water Services Preliminary Arrangements) Act 2024; and
+- (b) [section 56A](#LMS1456384) (limits on Auckland Council) of this Act.
+
 <details><summary>Amendment history</summary>
 
 - Section 92: added, on 1 November 2010, by [section 31](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016073) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
 - Section 92 heading: amended, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 92(1): amended, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 92(3): inserted, on 1 July 2025, by [section 113](../2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS964619) of the Local Government (Water Services Preliminary Arrangements) Act 2024 (2024 No 31).
 
 </details>
 
@@ -3467,6 +3630,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Local Government (Water Services Preliminary Arrangements) Act 2024 (2024 No 31): [sections 108–113](../2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS964595)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
