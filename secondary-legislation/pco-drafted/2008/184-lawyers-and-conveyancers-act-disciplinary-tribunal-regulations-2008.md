@@ -10,9 +10,9 @@ gazetted: "2008-07-03"
 
 # Lawyers and Conveyancers Act (Disciplinary Tribunal) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/184-lawyers-and-conveyancers-act-disciplinary-tribunal-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/184-lawyers-and-conveyancers-act-disciplinary-tribunal-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/184-lawyers-and-conveyancers-act-disciplinary-tribunal-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/184/en/2024-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/184-lawyers-and-conveyancers-act-disciplinary-tribunal-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/184-lawyers-and-conveyancers-act-disciplinary-tribunal-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/184-lawyers-and-conveyancers-act-disciplinary-tribunal-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/184/en/2025-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2024
+**Version as at:** 1 July 2025
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -50,7 +50,7 @@ These regulations come into force on 1 August 2008.
 
 (1) In these regulations, unless the context otherwise requires,—
 
-**Act** means the Lawyers and Conveyancers Act 2006
+**Act** means the [Lawyers and Conveyancers Act 2006](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938)
 
 **case officer** means an employee of the Ministry of Justice who provides administrative support services to the Disciplinary Tribunal under the direction of the chairperson or the Tribunal
 
@@ -609,7 +609,7 @@ SR 1984/224 [r 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 37 Fees
 
-A fee of $416 (inclusive of goods and services tax) is payable to the Disciplinary Tribunal for—
+A fee of $431 (inclusive of goods and services tax) is payable to the Disciplinary Tribunal for—
 
 - (a) an appeal to the Disciplinary Tribunal under [section 42](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM365755) of the Act:
 - (b) an application by a person for restoration of his or her name to the roll under [section 246(1)](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM367301) of the Act:
@@ -619,7 +619,7 @@ A fee of $416 (inclusive of goods and services tax) is payable to the Disciplina
 
 <details><summary>Amendment history</summary>
 
-- Regulation 37: amended, on 1 July 2024, by [regulation 4](../2024/102-lawyers-and-conveyancers-act-disciplinary-tribunal-amendment-regulations-2024.md#LMS961930) of the Lawyers and Conveyancers Act (Disciplinary Tribunal) Amendment Regulations 2024 (SL 2024/102).
+- Regulation 37: amended, on 1 July 2025, by [regulation 4](../2025/104-lawyers-and-conveyancers-act-disciplinary-tribunal-amendment-regulations-2025.md#LMS1442158) of the Lawyers and Conveyancers Act (Disciplinary Tribunal) Amendment Regulations 2025 (SL 2025/104).
 - Regulation 37: amended, on 1 July 2011, by [regulation 4](../2011/165-lawyers-and-conveyancers-act-disciplinary-tribunal-fees-amendment-regulations.md#DLM3736872) of the Lawyers and Conveyancers Act (Disciplinary Tribunal) (Fees) Amendment Regulations 2011 (SR 2011/165).
 
 </details>
@@ -744,7 +744,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-[Lawyers and Conveyancers Act (Disciplinary Tribunal) Amendment Regulations 2024](../2024/102-lawyers-and-conveyancers-act-disciplinary-tribunal-amendment-regulations-2024.md#LMS961924) (SL 2024/102)
+[Lawyers and Conveyancers Act (Disciplinary Tribunal) Amendment Regulations 2025](../2025/104-lawyers-and-conveyancers-act-disciplinary-tribunal-amendment-regulations-2025.md#LMS1442152) (SL 2025/104)
 
 [Lawyers and Conveyancers Act (Disciplinary Tribunal) Amendment Regulations 2019](../2019/229-lawyers-and-conveyancers-act-disciplinary-tribunal-amendment-regulations-2019.md#LMS255017) (LI 2019/229)
 
