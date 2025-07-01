@@ -10,9 +10,9 @@ gazetted: "2010-06-03"
 
 # Biosecurity (Costs) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/135-biosecurity-costs-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/135-biosecurity-costs-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/135-biosecurity-costs-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/135/en/2024-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/135-biosecurity-costs-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/135-biosecurity-costs-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/135-biosecurity-costs-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/135/en/2025-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2024
+**Version as at:** 1 July 2025
 
 Anand Satyanand, Governor-General
 
@@ -251,9 +251,9 @@ Costs payable under these regulations are exclusive of goods and services tax.
 
 (4A) The hourly rates for travel costs for a veterinary inspector are—
 
-- (a) $186.30 for a veterinary inspector working at 1 times his or her hourly rate:
-- (b) $198.89 for a veterinary inspector working at 1.5 times his or her hourly rate:
-- (c) $236.67 for a veterinary inspector working at 2 times his or her hourly rate.
+- (a) $216.84 for a veterinary inspector working at 1 times his or her hourly rate:
+- (b) $222.69 for a veterinary inspector working at 1.5 times his or her hourly rate:
+- (c) $263.62 for a veterinary inspector working at 2 times his or her hourly rate.
 
 (5) Travel costs are payable—
 
@@ -273,8 +273,9 @@ Costs payable under these regulations are exclusive of goods and services tax.
 - Regulation 8(4): replaced, on 1 July 2015, by [regulation 7(6)](../2015/90-biosecurity-costs-amendment-regulations-2015.md#DLM6467214) of the Biosecurity (Costs) Amendment Regulations 2015 (LI 2015/90).
 - Regulation 8(4): amended, on 1 July 2023, by [regulation 4(5)](../2023/99-biosecurity-costs-amendment-regulations-2023.md#LMS841076) of the Biosecurity (Costs) Amendment Regulations 2023 (SL 2023/99).
 - Regulation 8(4A): inserted, on 1 July 2015, by [regulation 7(6)](../2015/90-biosecurity-costs-amendment-regulations-2015.md#DLM6467214) of the Biosecurity (Costs) Amendment Regulations 2015 (LI 2015/90).
-- Regulation 8(4A)(b): amended, on 1 July 2024, by [regulation 6(1)](../2024/90-biosecurity-costs-amendment-regulations-2024.md#LMS963047) of the Biosecurity (Costs) Amendment Regulations 2024 (SL 2024/90).
-- Regulation 8(4A)(c): amended, on 1 July 2024, by [regulation 6(2)](../2024/90-biosecurity-costs-amendment-regulations-2024.md#LMS963047) of the Biosecurity (Costs) Amendment Regulations 2024 (SL 2024/90).
+- Regulation 8(4A)(a): amended, on 1 July 2025, by [regulation 4(1)](../2025/126-biosecurity-costs-amendment-regulations-2025.md#LMS1441091) of the Biosecurity (Costs) Amendment Regulations 2025 (SL 2025/126).
+- Regulation 8(4A)(b): amended, on 1 July 2025, by [regulation 4(2)](../2025/126-biosecurity-costs-amendment-regulations-2025.md#LMS1441091) of the Biosecurity (Costs) Amendment Regulations 2025 (SL 2025/126).
+- Regulation 8(4A)(c): amended, on 1 July 2025, by [regulation 4(3)](../2025/126-biosecurity-costs-amendment-regulations-2025.md#LMS1441091) of the Biosecurity (Costs) Amendment Regulations 2025 (SL 2025/126).
 
 </details>
 
@@ -295,7 +296,7 @@ Costs payable under these regulations are exclusive of goods and services tax.
 (3) The hourly rates for waiting-time costs are—
 
 - (a) $155.50 for a general inspector or a biosecurity adviser:
-- (b) $186.30 for a veterinary inspector.
+- (b) $216.84 for a veterinary inspector.
 
 (4) Waiting-time costs are payable—
 
@@ -306,6 +307,7 @@ Costs payable under these regulations are exclusive of goods and services tax.
 
 - Regulation 9(3): replaced, on 1 July 2015, by [regulation 8](../2015/90-biosecurity-costs-amendment-regulations-2015.md#DLM6467215) of the Biosecurity (Costs) Amendment Regulations 2015 (LI 2015/90).
 - Regulation 9(3)(a): amended, on 1 July 2023, by [regulation 5](../2023/99-biosecurity-costs-amendment-regulations-2023.md#LMS841077) of the Biosecurity (Costs) Amendment Regulations 2023 (SL 2023/99).
+- Regulation 9(3)(b): amended, on 1 July 2025, by [regulation 5](../2025/126-biosecurity-costs-amendment-regulations-2025.md#LMS1441092) of the Biosecurity (Costs) Amendment Regulations 2025 (SL 2025/126).
 
 </details>
 
@@ -330,16 +332,18 @@ Costs payable under these regulations are exclusive of goods and services tax.
 
 (4) The hourly rates for call-out costs for a veterinary inspector are—
 
-- (a) $198.89 for a veterinary inspector working at 1.5 times his or her hourly rate:
-- (b) $236.67 for a veterinary inspector working at 2 times his or her hourly rate:
-- (c) $161.11 for a veterinary inspector working on a public holiday or Ministry holiday.
+- (a) $222.69 for a veterinary inspector working at 1.5 times his or her hourly rate:
+- (b) $263.62 for a veterinary inspector working at 2 times his or her hourly rate:
+- (c) $181.76 for a veterinary inspector working on a public holiday or Ministry holiday.
 
 (4A) The daily rates for call-out costs on a public holiday or Ministry holiday are—
 
 - (a) $442.90 per day, in addition to the applicable hourly rate in subclause (3), for a general inspector or a biosecurity adviser:
-- (b) $604.44 per day, in addition to the applicable hourly rate in subclause (4), for a veterinary inspector.
+- (b) $654.88 per day, in addition to the applicable hourly rate in subclause (4), for a veterinary inspector.
 
-(4B) If veterinary inspectors employed or engaged by the Ministry undertake specialist functions and activities necessary for the import of live animals or germplasm, a minimum charge of 3 hours is payable at the applicable hourly rate set out in subclause (4), plus the daily rate in subclause (4A), if applicable.
+(4B) Subclause (4C) applies if veterinary inspectors employed or engaged by the Ministry undertake specialist functions and activities, other than on public holidays or Ministry holidays, necessary for the import of live animals or germplasm.
+
+(4C) A minimum charge of 3 hours is payable at the applicable hourly rate set out in subclause (4)(a) and (b).
 
 (5) On-call charges and call-out costs are payable—
 
@@ -357,11 +361,13 @@ Costs payable under these regulations are exclusive of goods and services tax.
 - Regulation 10(3)(b): amended, on 1 July 2024, by [regulation 7(3)](../2024/90-biosecurity-costs-amendment-regulations-2024.md#LMS963048) of the Biosecurity (Costs) Amendment Regulations 2024 (SL 2024/90).
 - Regulation 10(3)(c): inserted, on 1 July 2024, by [regulation 7(4)](../2024/90-biosecurity-costs-amendment-regulations-2024.md#LMS963048) of the Biosecurity (Costs) Amendment Regulations 2024 (SL 2024/90).
 - Regulation 10(4): replaced, on 1 July 2015, by [regulation 9](../2015/90-biosecurity-costs-amendment-regulations-2015.md#DLM6467216) of the Biosecurity (Costs) Amendment Regulations 2015 (LI 2015/90).
-- Regulation 10(4)(a): amended, on 1 July 2024, by [regulation 7(5)](../2024/90-biosecurity-costs-amendment-regulations-2024.md#LMS963048) of the Biosecurity (Costs) Amendment Regulations 2024 (SL 2024/90).
-- Regulation 10(4)(b): amended, on 1 July 2024, by [regulation 7(6)](../2024/90-biosecurity-costs-amendment-regulations-2024.md#LMS963048) of the Biosecurity (Costs) Amendment Regulations 2024 (SL 2024/90).
-- Regulation 10(4)(c): inserted, on 1 July 2024, by [regulation 7(7)](../2024/90-biosecurity-costs-amendment-regulations-2024.md#LMS963048) of the Biosecurity (Costs) Amendment Regulations 2024 (SL 2024/90).
+- Regulation 10(4)(a): amended, on 1 July 2025, by [regulation 6(1)](../2025/126-biosecurity-costs-amendment-regulations-2025.md#LMS1441093) of the Biosecurity (Costs) Amendment Regulations 2025 (SL 2025/126).
+- Regulation 10(4)(b): amended, on 1 July 2025, by [regulation 6(2)](../2025/126-biosecurity-costs-amendment-regulations-2025.md#LMS1441093) of the Biosecurity (Costs) Amendment Regulations 2025 (SL 2025/126).
+- Regulation 10(4)(c): amended, on 1 July 2025, by [regulation 6(3)](../2025/126-biosecurity-costs-amendment-regulations-2025.md#LMS1441093) of the Biosecurity (Costs) Amendment Regulations 2025 (SL 2025/126).
 - Regulation 10(4A): replaced, on 1 July 2024, by [regulation 7(8)](../2024/90-biosecurity-costs-amendment-regulations-2024.md#LMS963048) of the Biosecurity (Costs) Amendment Regulations 2024 (SL 2024/90).
-- Regulation 10(4B): inserted, on 1 October 2023, by [regulation 5(3)](../2023/225-biosecurity-costs-amendment-regulations-no-2-2023.md#LMS879876) of the Biosecurity (Costs) Amendment Regulations (No 2) 2023 (SL 2023/225).
+- Regulation 10(4A)(b): amended, on 1 July 2025, by [regulation 6(4)](../2025/126-biosecurity-costs-amendment-regulations-2025.md#LMS1441093) of the Biosecurity (Costs) Amendment Regulations 2025 (SL 2025/126).
+- Regulation 10(4B): replaced, on 1 July 2025, by [regulation 6(5)](../2025/126-biosecurity-costs-amendment-regulations-2025.md#LMS1441093) of the Biosecurity (Costs) Amendment Regulations 2025 (SL 2025/126).
+- Regulation 10(4C): inserted, on 1 July 2025, by [regulation 6(5)](../2025/126-biosecurity-costs-amendment-regulations-2025.md#LMS1441093) of the Biosecurity (Costs) Amendment Regulations 2025 (SL 2025/126).
 - Regulation 10(5): amended, on 1 October 2023, by [regulation 5(4)](../2023/225-biosecurity-costs-amendment-regulations-no-2-2023.md#LMS879876) of the Biosecurity (Costs) Amendment Regulations (No 2) 2023 (SL 2023/225).
 
 </details>
@@ -394,16 +400,16 @@ The Director-General may require payment of the Ministry’s actual and reasonab
 
 (3) The hourly rates for the work or travel costs are—
 
-- (a) $198.89 for a veterinary inspector working at 1.5 times his or her hourly rate:
-- (b) $236.67 for a veterinary inspector working at 2 times his or her hourly rate.
+- (a) $222.69 for a veterinary inspector working at 1.5 times his or her hourly rate:
+- (b) $263.62 for a veterinary inspector working at 2 times his or her hourly rate.
 
 (4) However, this regulation does not apply to any costs to which [regulation 10](#DLM3000559) applies.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 10B: inserted, on 1 July 2015, by [regulation 10](../2015/90-biosecurity-costs-amendment-regulations-2015.md#DLM6467217) of the Biosecurity (Costs) Amendment Regulations 2015 (LI 2015/90).
-- Regulation 10B(3)(a): amended, on 1 July 2024, by [regulation 8(1)](../2024/90-biosecurity-costs-amendment-regulations-2024.md#LMS963049) of the Biosecurity (Costs) Amendment Regulations 2024 (SL 2024/90).
-- Regulation 10B(3)(b): amended, on 1 July 2024, by [regulation 8(2)](../2024/90-biosecurity-costs-amendment-regulations-2024.md#LMS963049) of the Biosecurity (Costs) Amendment Regulations 2024 (SL 2024/90).
+- Regulation 10B(3)(a): amended, on 1 July 2025, by [regulation 7(1)](../2025/126-biosecurity-costs-amendment-regulations-2025.md#LMS1441094) of the Biosecurity (Costs) Amendment Regulations 2025 (SL 2025/126).
+- Regulation 10B(3)(b): amended, on 1 July 2025, by [regulation 7(2)](../2025/126-biosecurity-costs-amendment-regulations-2025.md#LMS1441094) of the Biosecurity (Costs) Amendment Regulations 2025 (SL 2025/126).
 
 </details>
 
@@ -433,9 +439,9 @@ The Director-General may require payment of the Ministry’s actual and reasonab
 
 (3) The hourly rates for penal costs are—
 
-- (a) $50.37 for penal time worked at penal rate 0.5:
-- (b) $100.74 for penal time worked at penal rate 1.0:
-- (c) $201.48 for penal time worked at penal rate 2.0.
+- (a) $58.47 for penal time worked at penal rate 0.5:
+- (b) $116.94 for penal time worked at penal rate 1.0:
+- (c) $233.88 for penal time worked at penal rate 2.0.
 
 (4) The penal costs are payable—
 
@@ -469,6 +475,9 @@ The Director-General may require payment of the Ministry’s actual and reasonab
 <details><summary>Amendment history</summary>
 
 - Regulation 10D: inserted, on 1 July 2024, by [regulation 9](../2024/90-biosecurity-costs-amendment-regulations-2024.md#LMS963061) of the Biosecurity (Costs) Amendment Regulations 2024 (SL 2024/90).
+- Regulation 10D(3)(a): amended, on 1 July 2025, by [regulation 8(1)](../2025/126-biosecurity-costs-amendment-regulations-2025.md#LMS1441095) of the Biosecurity (Costs) Amendment Regulations 2025 (SL 2025/126).
+- Regulation 10D(3)(b): amended, on 1 July 2025, by [regulation 8(2)](../2025/126-biosecurity-costs-amendment-regulations-2025.md#LMS1441095) of the Biosecurity (Costs) Amendment Regulations 2025 (SL 2025/126).
+- Regulation 10D(3)(c): amended, on 1 July 2025, by [regulation 8(3)](../2025/126-biosecurity-costs-amendment-regulations-2025.md#LMS1441095) of the Biosecurity (Costs) Amendment Regulations 2025 (SL 2025/126).
 
 </details>
 
@@ -476,7 +485,7 @@ The Director-General may require payment of the Ministry’s actual and reasonab
 
 #### 10E Missed appointment costs
 
-(1) A missed appointment charge of $46.575 is payable for failing to make use of a scheduled booking with a veterinary inspector without contacting the Ministry beforehand to cancel it, unless waiting-time costs are payable in relation to the booking under [regulation 9](#DLM3000558).
+(1) A missed appointment charge of $54.21 is payable for failing to make use of a scheduled booking with a veterinary inspector without contacting the Ministry beforehand to cancel it, unless waiting-time costs are payable in relation to the booking under [regulation 9](#DLM3000558).
 
 (2) A charge payable under subclause (1) is payable—
 
@@ -486,6 +495,7 @@ The Director-General may require payment of the Ministry’s actual and reasonab
 <details><summary>Amendment history</summary>
 
 - Regulation 10E: inserted, on 1 July 2024, by [regulation 9](../2024/90-biosecurity-costs-amendment-regulations-2024.md#LMS963061) of the Biosecurity (Costs) Amendment Regulations 2024 (SL 2024/90).
+- Regulation 10E(1): amended, on 1 July 2025, by [regulation 9](../2025/126-biosecurity-costs-amendment-regulations-2025.md#LMS1441096) of the Biosecurity (Costs) Amendment Regulations 2025 (SL 2025/126).
 
 </details>
 
@@ -556,9 +566,9 @@ The [Biosecurity (Costs) Regulations 2006](https://github.com/joshmcarthur/nz-le
 | **Item** | **Function, power, or duty for which costs are payable** |  | **Costs** | **Costs payable by** |
 | --- | --- | --- | --- | --- |
 | *Inspection of goods generally* |  |  |  |  |
-| 1 | Inspection of goods (except goods imported for the personal use of the importer) for the purpose of ascertaining whether those goods should be cleared |  | $155.50 per hour for each general inspector involved and $186.30 per hour for each veterinary inspector involved | Importer |
+| 1 | Inspection of goods (except goods imported for the personal use of the importer) for the purpose of ascertaining whether those goods should be cleared |  | $155.50 per hour for each general inspector involved and $216.84 per hour for each veterinary inspector involved | Importer |
 | *Tests, examinations, and treatment of goods that harbour or may harbour organisms* |  |  |  |  |
-| 2 | Tests, examinations, and treatments of imported goods, that harbour, or may harbour, an organism, that are—<br>- (a) carried out by the Ministry; and<br>- (b) necessary to identify the organism, so as to enable an inspector to decide whether the goods should—<br>- (i) be cleared; or<br>- (ii) be moved from a transitional facility to a containment facility; or<br>- (iii) continue to be held in a transitional or containment facility (as the case may be) |  | $155.50 per hour for each general inspector involved and $186.30 per hour for each veterinary inspector involved; and actual and reasonable costs of the tests, examinations, and treatments | Importer |
+| 2 | Tests, examinations, and treatments of imported goods, that harbour, or may harbour, an organism, that are—<br>- (a) carried out by the Ministry; and<br>- (b) necessary to identify the organism, so as to enable an inspector to decide whether the goods should—<br>- (i) be cleared; or<br>- (ii) be moved from a transitional facility to a containment facility; or<br>- (iii) continue to be held in a transitional or containment facility (as the case may be) |  | $155.50 per hour for each general inspector involved and $216.84 per hour for each veterinary inspector involved; and actual and reasonable costs of the tests, examinations, and treatments | Importer |
 | *Inspection of motor cycles, mopeds, and motor vehicles at ports approved as places of first arrival* |  |  |  |  |
 | 3 | Inspection, and each re-inspection after treatment, of a consignment of a single used motor cycle or moped carried out at ports approved as places of first arrival under [section 37](../../../act/public/1993/95-biosecurity-act-1993.md#DLM315317) of the Act for the purpose of ascertaining whether the consignment should be cleared |  | $27.49 per motor cycle or moped | Importer |
 | 4 | Inspection, and each re-inspection after treatment, of a consignment of a single used motor vehicle having a gross laden weight not exceeding 3 500 kg (other than a motor cycle or moped) carried out at ports approved as places of first arrival under [section 37](../../../act/public/1993/95-biosecurity-act-1993.md#DLM315317) of the Act for the purpose of ascertaining whether the consignment should be cleared |  | $75.31 per motor vehicle | Importer |
@@ -572,20 +582,20 @@ The [Biosecurity (Costs) Regulations 2006](https://github.com/joshmcarthur/nz-le
 |  |  |  | $279.89 for 29 to 36 items |  |
 |  |  |  | $38.88 for each block or part block of 8 items exceeding 36 items |  |
 | *Inspection of goods not prescribed elsewhere in Schedule* |  |  |  |  |
-| 7 | Inspection, and each re-inspection after treatment of any goods (except accompanied goods imported for the personal use of the importer) that are required to be inspected under the Act for the purpose of ascertaining whether the goods should be cleared, and for which costs are not prescribed elsewhere in this Schedule |  | $155.50 per hour for each general inspector involved and $186.30 per hour for each veterinary inspector involved | Importer |
+| 7 | Inspection, and each re-inspection after treatment of any goods (except accompanied goods imported for the personal use of the importer) that are required to be inspected under the Act for the purpose of ascertaining whether the goods should be cleared, and for which costs are not prescribed elsewhere in this Schedule |  | $155.50 per hour for each general inspector involved and $216.84 per hour for each veterinary inspector involved | Importer |
 | *Monitoring controls on new organisms and inspection of animals, animal material, or plants* |  |  |  |  |
 | 8 | Monitoring controls on new organisms in containment facilities |  | $155.50 per hour for each general inspector involved | Person holding an approval (issued under the [Hazardous Substances and New Organisms Act 1996](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221)) to import the organism into containment, or to hold the organism in containment; or (where there is no approval) the importer or owner of the organism or the goods that harbour the organism |
-|  |  | $186.30 per hour for each veterinary inspector involved |  |  |
+|  |  | $216.84 per hour for each veterinary inspector involved |  |  |
 |  |  |  |  |  |
-| 9 | Inspection of an animal after arrival for the purpose of ascertaining whether the animal should—<br>- (a) be cleared; or<br>- (b) be directed to be held in a transitional or containment facility for inspection and monitoring (*see* item 11) |  | $155.50 per hour for each general inspector involved or $186.30 per hour for each veterinary inspector involved (unless another rate applies under this item) | Importer |
-|  |  | $279.45 for a first cat or dog and $93.15 for each additional cat or dog inspected at the same time, plus $186.30 per hour for each veterinary inspector for inspection time in excess of 90 minutes for the first cat or dog or in excess of 30 minutes for an additional cat or dog |  |  |
+| 9 | Inspection of an animal after arrival for the purpose of ascertaining whether the animal should—<br>- (a) be cleared; or<br>- (b) be directed to be held in a transitional or containment facility for inspection and monitoring (*see* item 11) |  | $155.50 per hour for each general inspector involved or $216.84 per hour for each veterinary inspector involved (unless another rate applies under this item) | Importer |
+|  |  | $325.26 for a first cat or dog and $108.42 for each additional cat or dog inspected at the same time, plus $216.84 per hour for each veterinary inspector for inspection time in excess of 90 minutes for the first cat or dog or in excess of 30 minutes for an additional cat or dog |  |  |
 |  |  | No costs apply in relation to an assistance animal if the animal is accompanying a person who requires animal assistance |  |  |
-| 10 | Inspection of an animal that—<br>- (a) is on board a craft within New Zealand territory; and<br>- (b) is not intended to be cleared |  | $155.50 per hour for each general inspector involved and $186.30 per hour for each veterinary inspector involved | Operator of craft |
+| 10 | Inspection of an animal that—<br>- (a) is on board a craft within New Zealand territory; and<br>- (b) is not intended to be cleared |  | $155.50 per hour for each general inspector involved and $216.84 per hour for each veterinary inspector involved | Operator of craft |
 | 11 | Inspection and monitoring of an animal or plant held in a transitional or containment facility for the purpose of ascertaining whether the animal or plant should—<br>- (a) be cleared; or<br>- (b) be moved from a transitional facility to a containment facility; or<br>- (c) continue to be held in a transitional or containment facility, as the case may be |  | $155.50 per hour for each general inspector involved | Importer |
-|  |  | $186.30 per hour for each veterinary inspector involved |  |  |
+|  |  | $216.84 per hour for each veterinary inspector involved |  |  |
 |  |  |  |  |  |
 | 12 | Inspection of a consignment of animal material (other than fish meal) for the purpose of ascertaining whether it should be cleared |  | $155.50 per hour for each general inspector involved | Importer |
-|  |  | $186.30 per hour for each veterinary inspector involved |  |  |
+|  |  | $216.84 per hour for each veterinary inspector involved |  |  |
 | *Treatment, destruction, or disposal of risk goods* |  |  |  |  |
 | 13 | Treatment, before being cleared, of risk goods imported—<br>- (a) in a person's baggage (whether or not the baggage is accompanied); or<br>- (b) through the mail; or<br>- (c) among personal effects |  | Actual and reasonable costs of treatment; and any costs of packaging, storing, forwarding, and returning the goods before and after treatment | Importer |
 | 14 | Treatment of imported risk goods, other than risk goods specified in item 13 |  | Actual and reasonable costs of treatment; and any costs of packaging, storing, forwarding, and returning the goods before and after treatment | Importer |
@@ -595,35 +605,45 @@ The [Biosecurity (Costs) Regulations 2006](https://github.com/joshmcarthur/nz-le
 | 17 | Processing an application for a permit, or amendment to a permit, under import health standards |  | $233.25 for each application processed, plus $155.50 per hour for each biosecurity adviser for processing beyond the first 1.5 hours. | Applicant |
 | *Transitional and containment facilities* |  |  |  |  |
 | 18 | Processing an application for approval of a transitional or containment facility, or a facility operator |  | $1,244.00 for each application processed, plus $155.50 per hour for each general inspector or biosecurity adviser for processing beyond the first 8 hours | Applicant |
-| 18A | Processing an application under item 18 for which a veterinary inspector’s expertise is required. |  | $931.50 for each application processed, plus $186.30 per hour for each veterinary inspector for processing beyond the first 5 hours | Applicant |
-| 19 | Inspection and compliance auditing of a transitional or containment facility, to ascertain whether it should be approved, or continue to be approved, under [section 39](../../../act/public/1993/95-biosecurity-act-1993.md#DLM315329) of the Act |  | $155.50 per hour for each general inspector or biosecurity adviser involved, and $186.30 per hour for each veterinary inspector involved | Applicant or facility operator (as the case may be) |
-| 20 | Investigation and compliance auditing of a facility operator, or proposed operator, to ascertain whether the operator or proposed operator should be approved, or continue to be approved, under [section 40](../../../act/public/1993/95-biosecurity-act-1993.md#DLM315334) of the Act |  | $155.50 per hour for each general inspector or biosecurity adviser involved, and $186.30 per hour for each veterinary inspector involved | Applicant or facility operator (as the case may be) |
+| 18A | Processing an application under item 18 for which a veterinary inspector’s expertise is required. |  | $1,084.20 for each application processed, plus $216.84 per hour for each veterinary inspector for processing beyond the first 5 hours | Applicant |
+| 19 | Inspection and compliance auditing of a transitional or containment facility, to ascertain whether it should be approved, or continue to be approved, under [section 39](../../../act/public/1993/95-biosecurity-act-1993.md#DLM315329) of the Act |  | $155.50 per hour for each general inspector or biosecurity adviser involved, and $216.84 per hour for each veterinary inspector involved | Applicant or facility operator (as the case may be) |
+| 20 | Investigation and compliance auditing of a facility operator, or proposed operator, to ascertain whether the operator or proposed operator should be approved, or continue to be approved, under [section 40](../../../act/public/1993/95-biosecurity-act-1993.md#DLM315334) of the Act |  | $155.50 per hour for each general inspector or biosecurity adviser involved, and $216.84 per hour for each veterinary inspector involved | Applicant or facility operator (as the case may be) |
 | 21 | Assessing results obtained from inspection and compliance auditing of a transitional or containment facility, determining whether to confirm that the facility can continue to be approved under [section 39](../../../act/public/1993/95-biosecurity-act-1993.md#DLM315329) of the Act and, if appropriate, issuing confirmation documentation<br>Development and maintenance of facility and operator administrative systems and processes, including legal and finance (invoicing) systems<br>Development and maintenance of databases and registers<br>Dealing with general and technical enquiries, including time spent in sourcing requested information and undertaking required research |  | $453.18 per annum for each registered facility | Facility operator |
 | *Auditing a ruminant protein control programme* |  |  |  |  |
-| 22 | Investigation and compliance auditing of a ruminant protein control programme under [regulation 7A](../1999/410-biosecurity-ruminant-protein-regulations-1999.md#DLM3858814) of the Biosecurity (Ruminant Protein) Regulations 1999 |  | $186.30 per hour for each inspector or authorised person involved who is employed under the [Public Service Act 2020](../../../act/public/2020/40-public-service-act-2020.md#LMS106157) or who is an agent of, or contracted to, the Ministry | Operator |
+| 22 | Investigation and compliance auditing of a ruminant protein control programme under [regulation 7A](../1999/410-biosecurity-ruminant-protein-regulations-1999.md#DLM3858814) of the Biosecurity (Ruminant Protein) Regulations 1999 |  | $216.84 per hour for each inspector or authorised person involved who is employed under the [Public Service Act 2020](../../../act/public/2020/40-public-service-act-2020.md#LMS106157) or who is an agent of, or contracted to, the Ministry | Operator |
 | *Functions, powers, and duties not prescribed elsewhere in Schedule* |  |  |  |  |
-| 23 | Performing or exercising a function, power, or duty—<br>- (a) required to be undertaken under the Act or regulations made under the Act; and<br>- (b) not prescribed elsewhere in this schedule |  | \$155.50 per hour for each general inspector or biosecurity adviser involved<br>\$186.30 per hour for each veterinary inspector involved | Person whose actions result in the function, power, or duty being required |
+| 23 | Performing or exercising a function, power, or duty—<br>- (a) required to be undertaken under the Act or regulations made under the Act; and<br>- (b) not prescribed elsewhere in this schedule |  | \$155.50 per hour for each general inspector or biosecurity adviser involved<br>\$216.84 per hour for each veterinary inspector involved | Person whose actions result in the function, power, or duty being required |
 | 24 | Carrying out an activity relating to equivalences or Chief Technical Officer directions due to an individual or company’s non-compliance with import health standards or other import regulations, or providing advice, beyond an initial 15-minute period, to an importer in relation to the importation of goods |  | $155.50 per hour for each biosecurity adviser involved | Importer |
 | 25 | Technical staff providing support for the delivery of specialist services |  | $135.00 per hour, in 15-minute increments, plus actual and reasonable costs incurred | Person whose actions result in the function being required |
 
 <details><summary>Amendment history</summary>
 
+- Schedule item 1: amended, on 1 July 2025, by [regulation 10(1)](../2025/126-biosecurity-costs-amendment-regulations-2025.md#LMS1441097) of the Biosecurity (Costs) Amendment Regulations 2025 (SL 2025/126).
 - Schedule item 1: amended, on 1 July 2023, by [regulation 7(1)](../2023/99-biosecurity-costs-amendment-regulations-2023.md#LMS841081)of the Biosecurity (Costs) Amendment Regulations 2023 (SL 2023/99).
+- Schedule item 2: amended, on 1 July 2025, by [regulation 10(1)](../2025/126-biosecurity-costs-amendment-regulations-2025.md#LMS1441097) of the Biosecurity (Costs) Amendment Regulations 2025 (SL 2025/126).
 - Schedule item 2: amended, on 1 July 2023, by [regulation 7(2)](../2023/99-biosecurity-costs-amendment-regulations-2023.md#LMS841081) of the Biosecurity (Costs) Amendment Regulations 2023 (SL 2023/99).
 - Schedule item 3: amended, on 1 July 2023, by [regulation 7(3)](../2023/99-biosecurity-costs-amendment-regulations-2023.md#LMS841081) of the Biosecurity (Costs) Amendment Regulations 2023 (SL 2023/99).
 - Schedule item 4: amended, on 1 July 2023, by [regulation 7(4)](../2023/99-biosecurity-costs-amendment-regulations-2023.md#LMS841081) of the Biosecurity (Costs) Amendment Regulations 2023 (SL 2023/99).
 - Schedule item 5: amended, on 1 July 2023, by [regulation 7(5)](../2023/99-biosecurity-costs-amendment-regulations-2023.md#LMS841081) of the Biosecurity (Costs) Amendment Regulations 2023 (SL 2023/99).
 - Schedule item 6: replaced, on 1 July 2023, by [regulation 7(6)](../2023/99-biosecurity-costs-amendment-regulations-2023.md#LMS841081) of the Biosecurity (Costs) Amendment Regulations 2023 (SL 2023/99).
+- Schedule item 7: amended, on 1 July 2025, by [regulation 10(1)](../2025/126-biosecurity-costs-amendment-regulations-2025.md#LMS1441097) of the Biosecurity (Costs) Amendment Regulations 2025 (SL 2025/126).
 - Schedule item 7: amended, on 1 July 2023, by [regulation 7(7)](../2023/99-biosecurity-costs-amendment-regulations-2023.md#LMS841081) of the Biosecurity (Costs) Amendment Regulations 2023 (SL 2023/99).
 - Schedule item 8: replaced, on 1 July 2018, by [regulation 4(1)](../2018/90-biosecurity-costs-amendment-regulations-2018.md#LMS44433) of the Biosecurity (Costs) Amendment Regulations 2018 (LI 2018/90).
+- Schedule item 8: amended, on 1 July 2025, by [regulation 10(1)](../2025/126-biosecurity-costs-amendment-regulations-2025.md#LMS1441097) of the Biosecurity (Costs) Amendment Regulations 2025 (SL 2025/126).
 - Schedule item 8: amended, on 1 July 2023, by [regulation 7(8)](../2023/99-biosecurity-costs-amendment-regulations-2023.md#LMS841081) of the Biosecurity (Costs) Amendment Regulations 2023 (SL 2023/99).
 - Schedule item 9: replaced, on 1 July 2018, by [regulation 4(2)](../2018/90-biosecurity-costs-amendment-regulations-2018.md#LMS44433) of the Biosecurity (Costs) Amendment Regulations 2018 (LI 2018/90).
+- Schedule item 9: amended, on 1 July 2025, by [regulation 10(2)(a)](../2025/126-biosecurity-costs-amendment-regulations-2025.md#LMS1441097) of the Biosecurity (Costs) Amendment Regulations 2025 (SL 2025/126).
+- Schedule item 9: amended, on 1 July 2025, by [regulation 10(2)(b)](../2025/126-biosecurity-costs-amendment-regulations-2025.md#LMS1441097) of the Biosecurity (Costs) Amendment Regulations 2025 (SL 2025/126).
+- Schedule item 9: amended, on 1 July 2025, by [regulation 10(2)(c)](../2025/126-biosecurity-costs-amendment-regulations-2025.md#LMS1441097) of the Biosecurity (Costs) Amendment Regulations 2025 (SL 2025/126).
 - Schedule item 9: amended, on 1 July 2024, by [regulation 10](../2024/90-biosecurity-costs-amendment-regulations-2024.md#LMS963062) of the Biosecurity (Costs) Amendment Regulations 2024 (SL 2024/90).
 - Schedule item 9: amended, on 1 July 2023, by [regulation 7(9)](../2023/99-biosecurity-costs-amendment-regulations-2023.md#LMS841081) of the Biosecurity (Costs) Amendment Regulations 2023 (SL 2023/99).
+- Schedule item 10: amended, on 1 July 2025, by [regulation 10(1)](../2025/126-biosecurity-costs-amendment-regulations-2025.md#LMS1441097) of the Biosecurity (Costs) Amendment Regulations 2025 (SL 2025/126).
 - Schedule item 10: amended, on 1 July 2023, by [regulation 7(10)](../2023/99-biosecurity-costs-amendment-regulations-2023.md#LMS841081) of the Biosecurity (Costs) Amendment Regulations 2023 (SL 2023/99).
 - Schedule item 11: replaced, on 1 July 2018, by [regulation 4(3)](../2018/90-biosecurity-costs-amendment-regulations-2018.md#LMS44433) of the Biosecurity (Costs) Amendment Regulations 2018 (LI 2018/90).
+- Schedule item 11: amended, on 1 July 2025, by [regulation 10(1)](../2025/126-biosecurity-costs-amendment-regulations-2025.md#LMS1441097) of the Biosecurity (Costs) Amendment Regulations 2025 (SL 2025/126).
 - Schedule item 11: amended, on 1 July 2023, by [regulation 7(11)](../2023/99-biosecurity-costs-amendment-regulations-2023.md#LMS841081) of the Biosecurity (Costs) Amendment Regulations 2023 (SL 2023/99).
 - Schedule item 12: replaced, on 1 July 2018, by [regulation 4(4)](../2018/90-biosecurity-costs-amendment-regulations-2018.md#LMS44433) of the Biosecurity (Costs) Amendment Regulations 2018 (LI 2018/90).
+- Schedule item 12: amended, on 1 July 2025, by [regulation 10(1)](../2025/126-biosecurity-costs-amendment-regulations-2025.md#LMS1441097) of the Biosecurity (Costs) Amendment Regulations 2025 (SL 2025/126).
 - Schedule item 12: amended, on 1 July 2023, by [regulation 7(12)](../2023/99-biosecurity-costs-amendment-regulations-2023.md#LMS841081) of the Biosecurity (Costs) Amendment Regulations 2023 (SL 2023/99).
 - Schedule item 16: amended, on 1 July 2023, by [regulation 7(13)](../2023/99-biosecurity-costs-amendment-regulations-2023.md#LMS841081) of the Biosecurity (Costs) Amendment Regulations 2023 (SL 2023/99).
 - Schedule item 17: amended, on 1 July 2023, by [regulation 7(14)(a)](../2023/99-biosecurity-costs-amendment-regulations-2023.md#LMS841081) of the Biosecurity (Costs) Amendment Regulations 2023 (SL 2023/99).
@@ -631,12 +651,18 @@ The [Biosecurity (Costs) Regulations 2006](https://github.com/joshmcarthur/nz-le
 - Schedule item 18: replaced, on 1 July 2023, by [regulation 7(15)](../2023/99-biosecurity-costs-amendment-regulations-2023.md#LMS841081) of the Biosecurity (Costs) Amendment Regulations 2023 (SL 2023/99).
 - Schedule item 18: amended, on 1 October 2023, by [regulation 6(1)](../2023/225-biosecurity-costs-amendment-regulations-no-2-2023.md#LMS879878) of the Biosecurity (Costs) Amendment Regulations (No 2) 2023 (SL 2023/225).
 - Schedule item 18A: inserted, on 1 October 2023, by [regulation 6(2)](../2023/225-biosecurity-costs-amendment-regulations-no-2-2023.md#LMS879878) of the Biosecurity (Costs) Amendment Regulations (No 2) 2023 (SL 2023/225).
+- Schedule item 18A: amended, on 1 July 2025, by [regulation 10(3)(a)](../2025/126-biosecurity-costs-amendment-regulations-2025.md#LMS1441097) of the Biosecurity (Costs) Amendment Regulations 2025 (SL 2025/126).
+- Schedule item 18A: amended, on 1 July 2025, by [regulation 10(3)(b)](../2025/126-biosecurity-costs-amendment-regulations-2025.md#LMS1441097) of the Biosecurity (Costs) Amendment Regulations 2025 (SL 2025/126).
+- Schedule item 19: amended, on 1 July 2025, by [regulation 10(1)](../2025/126-biosecurity-costs-amendment-regulations-2025.md#LMS1441097) of the Biosecurity (Costs) Amendment Regulations 2025 (SL 2025/126).
 - Schedule item 19: amended, on 1 October 2023, by [regulation 6(3)](../2023/225-biosecurity-costs-amendment-regulations-no-2-2023.md#LMS879878) of the Biosecurity (Costs) Amendment Regulations (No 2) 2023 (SL 2023/225).
 - Schedule item 19: amended, on 1 July 2023, by [regulation 7(16)](../2023/99-biosecurity-costs-amendment-regulations-2023.md#LMS841081) of the Biosecurity (Costs) Amendment Regulations 2023 (SL 2023/99).
+- Schedule item 20: amended, on 1 July 2025, by [regulation 10(1)](../2025/126-biosecurity-costs-amendment-regulations-2025.md#LMS1441097) of the Biosecurity (Costs) Amendment Regulations 2025 (SL 2025/126).
 - Schedule item 20: amended, on 1 October 2023, by [regulation 6(4)](../2023/225-biosecurity-costs-amendment-regulations-no-2-2023.md#LMS879878) of the Biosecurity (Costs) Amendment Regulations (No 2) 2023 (SL 2023/225).
 - Schedule item 20: amended, on 1 July 2023, by [regulation 7(17)](../2023/99-biosecurity-costs-amendment-regulations-2023.md#LMS841081) of the Biosecurity (Costs) Amendment Regulations 2023 (SL 2023/99).
 - Schedule item 21: amended, on 1 July 2023, by [regulation 7(18)](../2023/99-biosecurity-costs-amendment-regulations-2023.md#LMS841081) of the Biosecurity (Costs) Amendment Regulations 2023 (SL 2023/99).
+- Schedule item 22: amended, on 1 July 2025, by [regulation 10(1)](../2025/126-biosecurity-costs-amendment-regulations-2025.md#LMS1441097) of the Biosecurity (Costs) Amendment Regulations 2025 (SL 2025/126).
 - Schedule item 22: amended, on 7 August 2020, by [section 135](../../../act/public/2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Schedule item 23: amended, on 1 July 2025, by [regulation 10(1)](../2025/126-biosecurity-costs-amendment-regulations-2025.md#LMS1441097) of the Biosecurity (Costs) Amendment Regulations 2025 (SL 2025/126).
 - Schedule item 23: amended, on 1 July 2023, by [regulation 7(19)](../2023/99-biosecurity-costs-amendment-regulations-2023.md#LMS841081) of the Biosecurity (Costs) Amendment Regulations 2023 (SL 2023/99).
 - Schedule item 24: amended, on 1 July 2023, by [regulation 7(20)](../2023/99-biosecurity-costs-amendment-regulations-2023.md#LMS841081) of the Biosecurity (Costs) Amendment Regulations 2023 (SL 2023/99).
 - Schedule item 25: amended, on 1 July 2023, by [regulation 7(21)](../2023/99-biosecurity-costs-amendment-regulations-2023.md#LMS841081) of the Biosecurity (Costs) Amendment Regulations 2023 (SL 2023/99).
@@ -666,6 +692,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Biosecurity (Costs) Amendment Regulations 2025](../2025/126-biosecurity-costs-amendment-regulations-2025.md#LMS1441085) (SL 2025/126)
 
 [Biosecurity (Costs) Amendment Regulations 2024](../2024/90-biosecurity-costs-amendment-regulations-2024.md#LMS963034) (SL 2024/90)
 
