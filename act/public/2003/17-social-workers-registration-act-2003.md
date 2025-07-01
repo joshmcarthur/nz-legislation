@@ -9,9 +9,9 @@ assent: "2003-04-09"
 
 # Social Workers Registration Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/17-social-workers-registration-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/17-social-workers-registration-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/17-social-workers-registration-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/17/en/2025-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/17-social-workers-registration-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/17-social-workers-registration-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/17-social-workers-registration-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/17/en/2025-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 March 2025
+**Version as at:** 1 July 2025
 
 **Assent:** 9 April 2003
 
@@ -4448,27 +4448,29 @@ Nothing in this Act requires the Board to make available to any person any infor
 
 #### 147A Power to obtain information
 
-(1) The chief executive may, if the chief executive has reasonable cause to believe that an offence against [section 148(2) to (5)](#DLM190653) has been committed, by written notice require a person—
+(1) The Board may, if it has reasonable cause to believe that an offence against [section 148(2) to (5)](#DLM190653) has been committed, by written notice require a person—
 
-- (a) to give the department the information specified in the notice; or
-- (b) to give the department a document in or under that person’s custody or control and to allow the department to make copies of or take extracts from that document; or
-- (c) to give the department copies of or extracts from a document in or under that person’s custody or control.
+- (a) to give the Board the information specified in the notice; or
+- (b) to give the Board a document in or under that person’s custody or control and to allow the Board to make copies of or take extracts from that document; or
+- (c) to give the Board copies of or extracts from a document in or under that person’s custody or control.
 
 (2) A person who receives a notice under this section must comply with it within the period and in the manner stated in the notice and must do so without charge.
 
-(3) Before issuing a notice, the chief executive must first ask the person in writing to provide the information unless doing so would prejudice the maintenance of the law.
+(3) Before issuing a notice, the Board must first make a written request to the person to whom the information relates to provide the information unless doing so would prejudice the maintenance of the law.
 
 (4) This section is subject to [section 147B](#LMS457838) (relating to privilege).
 
-(5) In this section and [section 147B](#LMS457838),—
-
-**chief executive** means the chief executive of the department responsible for administering this Act
-
-**department** means the department responsible for administering this Act, and includes an employee who is named in a notice given under this section.
+(5) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 147A: inserted, on 27 February 2021, by [section 140](../2019/3-social-workers-registration-legislation-act-2019.md#LMS70864) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 147A(1): amended, on 1 July 2025, by [section 18(1)](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968626) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+- Section 147A(1)(a): amended, on 1 July 2025, by [section 18(2)](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968626) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+- Section 147A(1)(b): amended, on 1 July 2025, by [section 18(2)](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968626) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+- Section 147A(1)(c): amended, on 1 July 2025, by [section 18(2)](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968626) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+- Section 147A(3): amended, on 1 July 2025, by [section 18(3)](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968626) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+- Section 147A(5): repealed, on 1 July 2025, by [section 18(4)](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968626) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 
 </details>
 
@@ -4476,18 +4478,20 @@ Nothing in this Act requires the Board to make available to any person any infor
 
 #### 147B Privilege
 
-(1) [Section 147A](#LMS457836) does not require a person to give the department information or a document that—
+(1) [Section 147A](#LMS457836) does not require a person to give the Board information or a document that—
 
 - (a) would be privileged in a court of law:
 - (b) is subject to legal professional privilege.
 
-(2) If a person refuses to give the department information or a document on the ground that it is privileged, the department or that person or another person to whom the information or document relates may apply to a District Court Judge for an order determining whether the claim of privilege is valid.
+(2) If a person refuses to give the Board information or a document on the ground that it is privileged, the Board or that person or another person to whom the information or document relates may apply to a District Court Judge for an order determining whether the claim of privilege is valid.
 
 (3) The Judge may, for the purposes of determining the application, require the information or document to be produced to the court.
 
 <details><summary>Amendment history</summary>
 
 - Section 147B: inserted, on 27 February 2021, by [section 140](../2019/3-social-workers-registration-legislation-act-2019.md#LMS70864) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 147B(1): amended, on 1 July 2025, by [section 19](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968627) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+- Section 147B(2): amended, on 1 July 2025, by [section 19](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968627) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 
 </details>
 
