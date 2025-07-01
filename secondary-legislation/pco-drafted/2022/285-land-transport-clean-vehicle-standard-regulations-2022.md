@@ -10,9 +10,9 @@ gazetted: "2022-11-01"
 
 # Land Transport (Clean Vehicle Standard) Regulations 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/285-land-transport-clean-vehicle-standard-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/285-land-transport-clean-vehicle-standard-regulations-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/285-land-transport-clean-vehicle-standard-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/285/en/2025-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/285-land-transport-clean-vehicle-standard-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/285-land-transport-clean-vehicle-standard-regulations-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/285-land-transport-clean-vehicle-standard-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/285/en/2025-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2025
+**Version as at:** 1 July 2025
 
 Cindy Kiro, Governor-General
 
@@ -846,6 +846,52 @@ The Director may recover any unpaid charges under [section 177](../../../act/pub
 
 </details>
 
+### Clean vehicle standard cost recovery fee
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2025, by [regulation 4](../2025/87-land-transport-clean-vehicle-standard-amendment-regulations-2025.md#LMS1436759) of the Land Transport (Clean Vehicle Standard) Amendment Regulations 2025 (SL 2025/87).
+
+</details>
+
+<a id="LMS1454077"></a>
+
+#### 32 Clean vehicle standard cost recovery fee
+
+(1) An applicant for registration under [Part 17](../../../act/public/1998/110-land-transport-act-1998.md#DLM2214226) of the Act of either of the following types of vehicle that has not previously been registered must pay to the Agency a clean vehicle standard cost recovery fee of $19.53 (excluding goods and services tax):
+
+- (a) a Type A vehicle:
+- (b) a Type B vehicle.
+
+(2) The applicant must pay the clean vehicle standard cost recovery fee when they pay the fee for registration of the vehicle.
+
+(3) The Agency may impose an additional reasonable charge on the applicant in connection with the administration of payment of the clean vehicle standard cost recovery fee.
+
+(4) The Director may waive or refund the clean vehicle standard cost recovery fee, in whole or in part, if the Director is satisfied in a particular case that—
+
+- (a) a person has paid the fee in error; or
+- (b) there are special circumstances applicable to the case.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 32: inserted, on 1 July 2025, by [regulation 4](../2025/87-land-transport-clean-vehicle-standard-amendment-regulations-2025.md#LMS1436759) of the Land Transport (Clean Vehicle Standard) Amendment Regulations 2025 (SL 2025/87).
+
+</details>
+
+<a id="LMS1454078"></a>
+
+#### 33 Unpaid clean vehicle standard cost recovery fees
+
+(1) The Director may decline to process a person’s registration application until the person has paid a clean vehicle standard cost recovery fee and any associated administration charge for which they are liable under [regulation 32](#LMS1454077).
+
+(2) The Director may recover an unpaid clean vehicle standard cost recovery fee and any associated administration charge as a debt due to the Crown.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 33: inserted, on 1 July 2025, by [regulation 4](../2025/87-land-transport-clean-vehicle-standard-amendment-regulations-2025.md#LMS1436759) of the Land Transport (Clean Vehicle Standard) Amendment Regulations 2025 (SL 2025/87).
+
+</details>
+
 <a id="LMS773962"></a>
 
 ## Schedule 1 Transitional, savings, and related provisions
@@ -881,6 +927,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Land Transport (Clean Vehicle Standard) Amendment Regulations 2025](../2025/87-land-transport-clean-vehicle-standard-amendment-regulations-2025.md#LMS1436750) (SL 2025/87)
 
 [Land Transport (Clean Vehicle Standard) Amendment Regulations 2024](../2024/184-land-transport-clean-vehicle-standard-amendment-regulations-2024.md#LMS984791) (SL 2024/184)
 
