@@ -9,9 +9,9 @@ assent: "1987-07-10"
 
 # Parental Leave and Employment Protection Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/129/en/2025-01-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/129/en/2025-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 January 2025
+**Version as at:** 1 July 2025
 
 **Assent:** 10 July 1987
 
@@ -413,9 +413,15 @@ An employee's entitlement to rights and benefits in respect of parental leave mu
   - (i) the expected date of delivery of the child (in the case of a child to be born to the self-employed person or his or her spouse or partner); or
   - (ii) the first date on which the self-employed person, or his or her spouse or partner becomes the primary carer in respect of the child (in any other case).
 
+(5) [Section 72A](#DLM121773) applies to the parental leave payment threshold test if it is necessary to ascertain whether the employee meets the requirements of the duration of employment specified in subsection (4)(a).
+
+(6) [Section 71CB](#DLM121542) applies to the parental leave payment threshold test if it is necessary to ascertain whether the self-employed person meets the requirements of the duration of self-employment specified in subsection (4)(b).
+
 <details><summary>Amendment history</summary>
 
 - Section 2BA: inserted, on 1 April 2016, by [section 12](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553763) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
+- Section 2BA(5): inserted, on 1 July 2025, by [section 48](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS963995) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
+- Section 2BA(6): inserted, on 1 July 2025, by [section 48](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS963995) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
 
 </details>
 
@@ -628,6 +634,8 @@ the female employee shall be entitled to take at least 20 weeks of her primary c
 
 (3) A period of primary carer leave in excess of 26 weeks taken by a female employee under subsection (2) is to be treated as primary carer leave for the purposes of this Act, but must not be taken into account in assessing under [section 26](#DLM120649) any period of extended leave to which the female employee or her spouse or partner may be entitled under this Act.
 
+(4) Any week in relation to which a preterm baby payment is made to a person is in addition to, and must not be counted when determining, the duration of primary carer leave under this section.
+
 1980 No 162 s 8
 
 <details><summary>Amendment history</summary>
@@ -643,6 +651,7 @@ the female employee shall be entitled to take at least 20 weeks of her primary c
 - Section 9(3): amended, on 1 July 2020, by [section 18(1)](../2017/45-parental-leave-and-employment-protection-amendment-act-2017.md#DLM7480830) of the Parental Leave and Employment Protection Amendment Act 2017 (2017 No 45).
 - Section 9(3): amended, on 1 April 2016, by [section 17(4)](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553775) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section 9(3): amended, on 26 April 2005, by [section 8](../2005/18-parental-leave-and-employment-protection-amendment-act-2005.md#DLM336382) of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
+- Section 9(4): inserted, on 1 July 2025, by [section 49](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS963996) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
 
 </details>
 
@@ -1002,6 +1011,8 @@ Partner’s leave may, by agreement between the employee and his or her employer
 
 (5) If an employee takes a period of partner’s leave, the period of extended leave to which the employee and his or her spouse or partner are entitled in accordance with this Act is not reduced.
 
+(5A) Any week in relation to which a preterm baby payment is made to a person is in addition to, and must not be counted when determining, the duration of extended leave under this section.
+
 (6) The period of extended leave to which an employee and his or her spouse or partner are entitled is not increased by the number of hours worked by the employee or his or her spouse or partner on a keeping-in-touch day in accordance with [section 71CE(2)](#DLM6809288) or [71DB(2)](#DLM6810663).
 
 (7) This section is subject to the other provisions of this Act.
@@ -1010,6 +1021,7 @@ Partner’s leave may, by agreement between the employee and his or her employer
 
 - Section 26: replaced, on 1 April 2016, by [section 33](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553797) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section 26(3): amended, on 1 July 2020, by [section 19](../2017/45-parental-leave-and-employment-protection-amendment-act-2017.md#DLM7480831) of the Parental Leave and Employment Protection Amendment Act 2017 (2017 No 45).
+- Section 26(5A): inserted, on 1 July 2025, by [section 50](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS963997) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
 
 </details>
 
@@ -2918,12 +2930,15 @@ In this Part, a self-employed person is not to be treated as having returned to 
 
 (2A) Subsection (2) does not apply to a person who is a primary carer under [section 7(1)(b)(iii)](#DLM120458).
 
+(2B) Despite subsection (1), a person who is the primary carer under [section 7(1)(c)](#DLM120458) is entitled to a parental leave payment under this Part if the person stops working as an eligible employee or an eligible self-employed person within a reasonable period after becoming the primary carer.
+
 (3) This section is subject to [sections 71F to 71IA](#DLM121568) (restrictions on parental leave payments and making an application for payment).
 
 <details><summary>Amendment history</summary>
 
 - Section 71D: replaced, on 1 April 2016, by [section 58](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553861) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section 71D(2A): inserted, on 13 January 2020, by [section 20](../2019/63-regulatory-systems-workforce-amendment-act-2019.md#LMS83701) of the Regulatory Systems (Workforce) Amendment Act 2019 (2019 No 63).
+- Section 71D(2B): inserted, on 1 July 2025, by [section 51](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS963998) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
 
 </details>
 
@@ -3202,6 +3217,8 @@ A person is not entitled to a parental leave payment in respect of a child if—
 
 (2) This section is subject to [section 71DA(5)(b)](#DLM121555) (which applies to a person who becomes entitled to a preterm baby payment while receiving a parental leave payment).
 
+(3) Any week in relation to which a preterm baby payment is made to a person is in addition to, and must not be counted when determining, the duration of parental leave payment under this section.
+
 <details><summary>Amendment history</summary>
 
 - Section 71J: inserted, on 1 July 2002, by [section 4(2)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134357) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
@@ -3210,6 +3227,7 @@ A person is not entitled to a parental leave payment in respect of a child if—
 - Section 71J(1)(b): amended, on 1 April 2016, by [section 65(1)](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553872) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section 71J(1)(b): amended, on 1 July 2006, by [section 32](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373295) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 - Section 71J(2): inserted, on 1 April 2016, by [section 65(2)](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553872) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
+- Section 71J(3): inserted, on 1 July 2025, by [section 52](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS963999) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
 
 </details>
 
@@ -3224,27 +3242,24 @@ A person is not entitled to a parental leave payment in respect of a child if—
   - (ii) the date of confinement; and
 - (b) in any other case, on the date on which the person becomes the primary carer in respect of the child.
 
-(2) Despite subsection (1),—
+(2) However,—
 
-- (a) an employee who takes a period of paid leave at the start of his or her parental leave period may elect to start his or her parental leave payment period on the day after the date on which that period of paid leave ends:
-- (b) if a person becomes entitled to a preterm baby payment under [section 71DA(1)](#DLM121555) and that person’s parental leave payment period has not begun, subsection (3) applies instead of subsection (1).
+- (a) if a person becomes entitled to a preterm baby payment under [section 71DA(1)](#DLM121555) before their parental leave payment period has begun, the period in relation to which the parental leave payment is payable to the person in respect of the child begins on the earlier of—
+  - (i) the date on which the person commences parental leave:
+  - (ii) the original expected date of delivery had the child not been born prematurely:
+- (b) if a person is a primary carer under [section 7(1)(b)(iii)](#DLM120458), the parental leave payment period begins on the date that the person designates, which must be, or be within a reasonable period after, the date on which the person becomes the primary carer in respect of the child:
+- (c) if a person is the primary carer under [section 7(1)(c)](#DLM120458), the parental leave payment period begins on the day after the date on which the person stops working as an eligible employee or an eligible self-employed person, which must be, or be within a reasonable period after, the date on which the person becomes the primary carer in respect of the child.
 
-(3) If this subsection applies, the period in relation to which a parental leave payment is payable to the person in respect of the child does not begin until the earlier of—
+(3) Despite subsections (1) and (2), an employee who takes a period of paid leave at the start of his or her parental leave period may elect to start his or her parental leave payment period on the day after the date on which that period of paid leave ends.
 
-- (a) the date the person commences parental leave; and
-- (b) the original expected date of delivery, had the child not been born prematurely.
-
-(4) Despite subsections (1) to (3), in the case of a person who is a primary carer under [section 7(1)(b)(iii)](#DLM120458), the parental leave payment period begins,—
-
-- (a) if the person is an employee who takes a period of paid leave at the start of his or her parental leave period, on the day after the date on which that period of paid leave ends, if the person so elects; and
-- (b) otherwise, on the date that the person designates, which must be on, or within a reasonable period after, the date on which the person becomes the primary carer in respect of the child.
+(4) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 71K: replaced, on 1 April 2016, by [section 66](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553873) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
-- Section 71K(2): replaced, on 1 June 2017, by [section 10](../2017/13-regulatory-systems-workplace-relations-amendment-act-2017.md#DLM6972018) of the Regulatory Systems (Workplace Relations) Amendment Act 2017 (2017 No 13).
-- Section 71K(3): inserted, on 1 June 2017, by [section 10](../2017/13-regulatory-systems-workplace-relations-amendment-act-2017.md#DLM6972018) of the Regulatory Systems (Workplace Relations) Amendment Act 2017 (2017 No 13).
-- Section 71K(4): inserted, on 13 January 2020, by [section 22](../2019/63-regulatory-systems-workforce-amendment-act-2019.md#LMS83703) of the Regulatory Systems (Workforce) Amendment Act 2019 (2019 No 63).
+- Section 71K(2): replaced, on 1 July 2025, by [section 53](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS964000) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
+- Section 71K(3): replaced, on 1 July 2025, by [section 53](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS964000) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
+- Section 71K(4): repealed, on 1 July 2025, by [section 53](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS964000) of the Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10).
 
 </details>
 
@@ -3299,19 +3314,19 @@ A person is not entitled to a parental leave payment in respect of a child if—
 
 (1) The rate of parental leave payment payable to any eligible employee is the lesser of—
 
-- (a) $754.87 per week (or any adjusted amount set under [section 71N(1)](#DLM121724) or any other amount set under [section 71O](#DLM121728)); and
+- (a) $788.66 per week (or any adjusted amount set under [section 71N(1)](#DLM121724) or any other amount set under [section 71O](#DLM121728)); and
 - (b) the greater of—
   - (i) 100% of the employee's ordinary weekly pay before the commencement of the parental leave payments; and
   - (ii) 100% of the employee's average weekly income from work.
 
 (1A) The rate of parental leave payment payable to any eligible self-employed person is the lesser of—
 
-- (a) $754.87 per week (or any adjusted amount set under [section 71N(1)](#DLM121724) or any other amount set under [section 71O](#DLM121728)); and
+- (a) $788.66 per week (or any adjusted amount set under [section 71N(1)](#DLM121724) or any other amount set under [section 71O](#DLM121728)); and
 - (b) the greater of—
   - (i) 100% of the self-employed person's average weekly income from work; and
   - (ii) the minimum amount of parental leave payment for a self-employed person set under [section 71N(4)](#DLM121724).
 
-(1B) The rate of parental leave payment payable to a person who is eligible for a parental leave payment as an employee and also as a self-employed person may not exceed $754.87 per week (or any adjusted amount set under [section 71N(1)](#DLM121724) or any other amount set under [section 71O](#DLM121728)), despite subsections (1) and (1A).
+(1B) The rate of parental leave payment payable to a person who is eligible for a parental leave payment as an employee and also as a self-employed person may not exceed $788.66 per week (or any adjusted amount set under [section 71N(1)](#DLM121724) or any other amount set under [section 71O](#DLM121728)), despite subsections (1) and (1A).
 
 (2) *\[Repealed\]*
 
@@ -3319,7 +3334,7 @@ A person is not entitled to a parental leave payment in respect of a child if—
 
 - Section 71M: inserted, on 1 July 2002, by [section 4(2)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134357) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 71M(1): amended, on 1 April 2016, by [section 69(1)](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553878) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
-- Section 71M(1)(a): $754.87 is the adjusted amount for the purposes of section 71M(1)(a), on 1 July 2024, pursuant to [section 71N(5)](#DLM121724). Adjustments to the rate of parental leave payment payable to any eligible employee are published and maintained by the Ministry of Business, Innovation, and Employment.
+- Section 71M(1)(a): $788.66 is the adjusted amount for the purposes of section 71M(1)(a), on 1 July 2025, pursuant to [section 71N(5)](#DLM121724). Adjustments to the rate of parental leave payment payable to any eligible employee are published and maintained by the Ministry of Business, Innovation, and Employment.
 - Section 71M(1)(a): amended, on 1 April 2016, by [section 69(3)](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553878) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section 71M(1)(a): amended, on 1 July 2006, by [section 36(1)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373500) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 - Section 71M(1)(b)(i): amended, on 1 April 2016, by [section 69(4)](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553878) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
@@ -3328,12 +3343,12 @@ A person is not entitled to a parental leave payment in respect of a child if—
 - Section 71M(1)(b)(ii): amended, on 1 April 2016, by [section 69(5)](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553878) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section 71M(1A): inserted, on 1 July 2006, by [section 36(3)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373500) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 - Section 71M(1A): amended, on 1 April 2016, by [section 69(7)](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553878) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
-- Section 71M(1A)(a): $754.87 is the adjusted amount for the purposes of section 71M(1A)(a), on 1 July 2024, pursuant to [section 71N(5)](#DLM121724). Adjustments to the rate of parental leave payment payable to any eligible self-employed person are published and maintained by the Ministry of Business, Innovation, and Employment.
+- Section 71M(1A)(a): $788.66 is the adjusted amount for the purposes of section 71M(1A)(a), on 1 July 2025, pursuant to [section 71N(5)](#DLM121724). Adjustments to the rate of parental leave payment payable to any eligible self-employed person are published and maintained by the Ministry of Business, Innovation, and Employment.
 - Section 71M(1A)(a): amended, on 1 April 2016, by [section 69(8)](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553878) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section 71M(1A)(b)(i): amended, on 1 April 2016, by [section 69(9)](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553878) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section 71M(1A)(b)(ii): amended, on 1 April 2016, by [section 69(10)](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553878) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section 71M(1B): inserted, on 1 July 2006, by [section 36(3)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373500) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
-- Section 71M(1B): $754.87 is the adjusted amount for the purposes of section 71M(1B), on 1 July 2024, pursuant to [section 71N(5)](#DLM121724). Adjustments to the rate of parental leave payment payable to any person who is eligible for a parental leave payment as an employee and also as a self-employed person are published and maintained by the Ministry of Business, Innovation, and Employment.
+- Section 71M(1B): $788.66 is the adjusted amount for the purposes of section 71M(1B), on 1 July 2025, pursuant to [section 71N(5)](#DLM121724). Adjustments to the rate of parental leave payment payable to any person who is eligible for a parental leave payment as an employee and also as a self-employed person are published and maintained by the Ministry of Business, Innovation, and Employment.
 - Section 71M(1B): amended, on 1 April 2016, by [section 69(12)](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553878) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section 71M(2): repealed, on 1 July 2006, by [section 36(4)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373500) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 
@@ -3902,7 +3917,7 @@ The Maternity Leave and Employment Protection Act 1980 is hereby repealed.
 
 #### 76 Transitional provisions
 
-(1) Notwithstanding any provision to the contrary in this Act, nothing in [section 7](#DLM120458) or [section 17](#DLM120487) or [section 23](#DLM120639)  shall entitle an employee to take any parental leave under this Act in respect of a child the expected date of delivery of whom is before 1 January 1988.
+(1) Notwithstanding any provision to the contrary in this Act, nothing in [section 7](#DLM120458) or [section 17](#DLM120487) or [section 23](#DLM120639) shall entitle an employee to take any parental leave under this Act in respect of a child the expected date of delivery of whom is before 1 January 1988.
 
 (2) Notwithstanding any provision to the contrary in this Act, nothing in [section 8](#DLM120461) or [section 18](#DLM120494) or [section 24](#DLM120642) shall entitle an employee to take any parental leave under this Act in respect of a child of whom the employee assumed care before 1 January 1988 with a view to adoption by that employee or by that employee and that employee's spouse jointly.
 
@@ -4349,6 +4364,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Immigration and Workforce) Amendment Act 2025 (2025 No 10): [Part 7](../2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md#LMS964001)
 
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
