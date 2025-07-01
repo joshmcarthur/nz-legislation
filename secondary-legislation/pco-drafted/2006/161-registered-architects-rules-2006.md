@@ -10,9 +10,9 @@ gazetted: "2006-06-29"
 
 # Registered Architects Rules 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/161-registered-architects-rules-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/161-registered-architects-rules-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/161-registered-architects-rules-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/161/en/2022-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/161-registered-architects-rules-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/161-registered-architects-rules-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/161-registered-architects-rules-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/161/en/2025-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 April 2022
+**Version as at:** 1 July 2025
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -2103,11 +2103,21 @@ An assessment form for an applicant for registration or candidate for continued 
 
 | **Service** | **Amount (incl GST) ($)** |
 | --- | --- |
-| Application for initial registration, if it is the applicant's first application and there is an interactive assessment | 1,200.60 |
-| Application for initial registration, if it is not the applicant's first application and there is an interactive assessment | 600.30 |
-| Application for initial registration, if there is no interactive assessment | 632.50 |
-| Application for initial registration, if the applicant was previously registered as a registered architect or as an architect under the Act or the Architects Act 1963 | 632.50 |
-| Equivalency assessment | 517.50 |
+| Application for initial registration, if it is the applicant's first application and there is an interactive assessment | 1,750.00 |
+| Application for initial registration, if it is not the applicant's first application and there is an interactive assessment | 875.00 |
+| Application for initial registration, if there is no interactive assessment | 1,750.00 |
+| Application for initial registration, if the applicant was previously registered as a registered architect or as an architect under the Act or the Architects Act 1963 | 1,250.00 |
+| Equivalency assessment | 700.00 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2: amended, on 1 July 2025, by [rule 4(1)(a)](../2025/61-registered-architects-amendment-rules-2025.md#LMS1033255) of the Registered Architects Amendment Rules 2025 (SL 2025/61).
+- Schedule 2: amended, on 1 July 2025, by [rule 4(1)(b)](../2025/61-registered-architects-amendment-rules-2025.md#LMS1033255) of the Registered Architects Amendment Rules 2025 (SL 2025/61).
+- Schedule 2: amended, on 1 July 2025, by [rule 4(1)(c)](../2025/61-registered-architects-amendment-rules-2025.md#LMS1033255) of the Registered Architects Amendment Rules 2025 (SL 2025/61).
+- Schedule 2: amended, on 1 July 2025, by [rule 4(1)(d)](../2025/61-registered-architects-amendment-rules-2025.md#LMS1033255) of the Registered Architects Amendment Rules 2025 (SL 2025/61).
+- Schedule 2: amended, on 1 July 2025, by [rule 4(1)(e)](../2025/61-registered-architects-amendment-rules-2025.md#LMS1033255) of the Registered Architects Amendment Rules 2025 (SL 2025/61).
+
+</details>
 
 <a id="LMS393"></a>
 
@@ -2115,8 +2125,16 @@ An assessment form for an applicant for registration or candidate for continued 
 
 | **Service** | **Amount (incl GST) ($)** |
 | --- | --- |
-| Certificate of registration issued for a period of 11 months or less on initial registration or after period of suspension | 60.38 (per month or part of a month) |
-| Certificate of registration (all other cases) | 724.50 |
+| Certificate of registration issued for a period of 11 months or less on initial registration or after period of suspension | 79.17 (per month or part of a month) |
+| Certificate of registration (all other cases) | 950.00 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2: amended, on 1 July 2025, by [rule 4(2)(a)](../2025/61-registered-architects-amendment-rules-2025.md#LMS1033255) of the Registered Architects Amendment Rules 2025 (SL 2025/61).
+- Schedule 2: amended, on 1 July 2025, by [rule 4(2)(b)](../2025/61-registered-architects-amendment-rules-2025.md#LMS1033255) of the Registered Architects Amendment Rules 2025 (SL 2025/61).
+- Schedule 2: amended, on 1 July 2020, by [rule 4(a)](../2020/38-registered-architects-amendment-rules-2020.md#LMS320792) of the Registered Architects Amendment Rules 2020 (LI 2020/38).
+
+</details>
 
 <a id="LMS395"></a>
 
@@ -2125,13 +2143,6 @@ An assessment form for an applicant for registration or candidate for continued 
 | **Service** | **Amount (incl GST) ($)** |
 | --- | --- |
 | Review of registration assessment procedures | 500.20 |
-
-<details><summary>Amendment history</summary>
-
-- Schedule 2: amended, on 1 July 2020, by [rule 4(a)](../2020/38-registered-architects-amendment-rules-2020.md#LMS320792) of the Registered Architects Amendment Rules 2020 (LI 2020/38).
-- Schedule 2: amended, on 1 July 2020, by [rule 4(b)](../2020/38-registered-architects-amendment-rules-2020.md#LMS320792) of the Registered Architects Amendment Rules 2020 (LI 2020/38).
-
-</details>
 
 Dated at Wellington this 23rd day of June 2006.
 
@@ -2160,6 +2171,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Registered Architects Amendment Rules 2025](../2025/61-registered-architects-amendment-rules-2025.md#LMS1033249) (SL 2025/61)
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../../../act/public/2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../../../act/public/2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
