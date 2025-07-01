@@ -9,9 +9,9 @@ assent: "2018-09-28"
 
 # Residential Care and Disability Support Services Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/33-residential-care-and-disability-support-services-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/33-residential-care-and-disability-support-services-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/33-residential-care-and-disability-support-services-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/33/en/2024-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/33-residential-care-and-disability-support-services-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/33-residential-care-and-disability-support-services-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/33-residential-care-and-disability-support-services-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/33/en/2025-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2024
+**Version as at:** 1 July 2025
 
 **Assent:** 28 September 2018
 
@@ -151,7 +151,7 @@ In this Act and in [Schedules 1 to 3](#LMS41699), unless the context otherwise r
 **rest home** means premises used to provide rest home care—
 
 - (a) within the meaning of [section 6](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120532)of the Health and Disability Services (Safety) Act 2001; and
-- (b) that is therefore health care services required by that Act to be provided in accordance with section 9 of that Act
+- (b) that is therefore health care services required by that Act to be provided in accordance with [section 9](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120538) of that Act
 
 **section 94 notice** means a notice—
 
@@ -601,7 +601,7 @@ An income assessment is required if an assets assessment has determined that a p
 
 An income assessment must be conducted in accordance with [Part 3](#LMS41721) of Schedule 2.
 
-1964 No 136 s 147(1)
+1964 No 136 [s 147(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
 <a id="LMS41601"></a>
 
@@ -1403,7 +1403,7 @@ Reviews by the chief executive begun under [section 150](https://github.com/josh
 
 #### 7 Elections under Schedule 27 of 1964 Act
 
-A resident's (**R’s**) election under [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of Schedule 27 of the Social Security Act 1964 (as in force before its repeal) to have Column A of the table in [clause 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that schedule (as in force before its repeal) apply to R is, after that repeal, treated as if it were an election (under [clause 2](#LMS41704) of Schedule 2) to have Threshold A in [clause 1](#LMS41702) of Schedule 2 apply to R.
+A resident's (**R’s**) election under clause 2 of Schedule 27 of the Social Security Act 1964 (as in force before its repeal) to have Column A of the table in clause 1 of that schedule (as in force before its repeal) apply to R is, after that repeal, treated as if it were an election (under [clause 2](#LMS41704) of Schedule 2) to have Threshold A in [clause 1](#LMS41702) of Schedule 2 apply to R.
 
 <a id="LMS41696"></a>
 
@@ -1444,21 +1444,21 @@ Regulations made under [section 132D](https://github.com/joshmcarthur/nz-legisla
 - (a) the year 1 July 2018 to 30 June 2019; and
 - (b) all later years beginning on 1 July.
 
-(2) Threshold A is $284,636 and applies to every qualifying person or special case person (**P**)—
+(2) Threshold A is $291,825 and applies to every qualifying person or special case person (**P**)—
 
 - (a) who has no spouse or partner; or
 - (b) whose spouse or partner is also a qualifying person or special case person; or
 - (c) whose spouse or partner is not a qualifying person or special case person but who has elected, under [clause 2](#LMS41704), to have Threshold A apply to P rather than Threshold B.
 
-(3) Threshold B is $155,873 and applies to every qualifying person or special case person (**P**)—
+(3) Threshold B is $159,810 and applies to every qualifying person or special case person (**P**)—
 
 - (a) whose spouse or partner is not a qualifying person or special case person; and
 - (b) who has not elected, under [clause 2](#LMS41704), to have Threshold A apply to R.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 clause 1(2): amended, on 1 July 2024, by [regulation 4(1)](../../../secondary-legislation/pco-drafted/2024/78-residential-care-and-disability-support-services-annual-adjustment-of.md#LMS961674) of the Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2024 (SL 2024/78).
-- Schedule 2 clause 1(3): amended, on 1 July 2024, by [regulation 4(2)](../../../secondary-legislation/pco-drafted/2024/78-residential-care-and-disability-support-services-annual-adjustment-of.md#LMS961674) of the Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2024 (SL 2024/78).
+- Schedule 2 clause 1(2): amended, on 1 July 2025, by [regulation 4(1)](../../../secondary-legislation/pco-drafted/2025/122-residential-care-and-disability-support-services-annual-adjustment-of.md#LMS1439942) of the Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2025 (2025/122).
+- Schedule 2 clause 1(3): amended, on 1 July 2025, by [regulation 4(2)](../../../secondary-legislation/pco-drafted/2025/122-residential-care-and-disability-support-services-annual-adjustment-of.md#LMS1439942) of the Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2025 (2025/122).
 
 </details>
 
@@ -1532,15 +1532,15 @@ but does not include the following:
 
 **income-from-assets exemption** means the amount of income derived from assets each year not exceeding the following (or any other amount or amounts as may be prescribed by regulations made under [section 74](#LMS41682)):
 
-- (a) $1,236, if the person is single; or
-- (b) $2,472, if the person's spouse or partner is a resident assessed as requiring care; or
-- (c) $3,707 if the person's spouse or partner is not a resident assessed as requiring care.
+- (a) $1,267, if the person is single; or
+- (b) $2,534, if the person's spouse or partner is a resident assessed as requiring care; or
+- (c) $3,801 if the person's spouse or partner is not a resident assessed as requiring care.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 clause 5 **income-from-assets exemption** paragraph (a): amended, on 1 July 2024, by [regulation 4(3)(a)](../../../secondary-legislation/pco-drafted/2024/78-residential-care-and-disability-support-services-annual-adjustment-of.md#LMS961674) of the Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2024 (SL 2024/78).
-- Schedule 2 clause 5 **income-from-assets exemption** paragraph (b): amended, on 1 July 2024, by [regulation 4(3)(b)](../../../secondary-legislation/pco-drafted/2024/78-residential-care-and-disability-support-services-annual-adjustment-of.md#LMS961674) of the Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2024 (SL 2024/78).
-- Schedule 2 clause 5 **income-from-assets exemption** paragraph (c): amended, on 1 July 2024, by [regulation 4(3)(c)](../../../secondary-legislation/pco-drafted/2024/78-residential-care-and-disability-support-services-annual-adjustment-of.md#LMS961674) of the Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2024 (SL 2024/78).
+- Schedule 2 clause 5 **income-from-assets exemption** paragraph (a): amended, on 1 July 2025, by [regulation 4(3)(a)](../../../secondary-legislation/pco-drafted/2025/122-residential-care-and-disability-support-services-annual-adjustment-of.md#LMS1439942) of the Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2025 (2025/122).
+- Schedule 2 clause 5 **income-from-assets exemption** paragraph (b): amended, on 1 July 2025, by [regulation 4(3)(b)](../../../secondary-legislation/pco-drafted/2025/122-residential-care-and-disability-support-services-annual-adjustment-of.md#LMS1439942) of the Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2025 (2025/122).
+- Schedule 2 clause 5 **income-from-assets exemption** paragraph (c): amended, on 1 July 2025, by [regulation 4(3)(c)](../../../secondary-legislation/pco-drafted/2025/122-residential-care-and-disability-support-services-annual-adjustment-of.md#LMS1439942) of the Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2025 (2025/122).
 
 </details>
 
@@ -1634,7 +1634,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-[Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2024](../../../secondary-legislation/pco-drafted/2024/78-residential-care-and-disability-support-services-annual-adjustment-of.md#LMS961667) (SL 2024/78)
+[Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2025](../../../secondary-legislation/pco-drafted/2025/122-residential-care-and-disability-support-services-annual-adjustment-of.md#LMS1439935) (SL 2025/122)
 
 Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
 
