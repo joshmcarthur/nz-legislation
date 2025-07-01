@@ -9,9 +9,9 @@ assent: "2013-09-13"
 
 # Financial Markets Conduct Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/69-financial-markets-conduct-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/69/en/2025-04-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/69-financial-markets-conduct-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/69/en/2025-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 April 2025
+**Version as at:** 1 July 2025
 
 **Assent:** 13 September 2013
 
@@ -1376,10 +1376,16 @@ A person must not, in trade, in connection with any dealing in financial product
 - (e) that a person has any sponsorship, approval, endorsement, or affiliation; or
 - (f) with respect to the price of the products or services; or
 - (g) concerning the need for the products or services; or
-- (h) concerning the existence, exclusion, or effect of any condition, warranty, guarantee, right, or remedy, including (to avoid doubt) in relation to any guarantee, right, or remedy available under the [Consumer Guarantees Act 1993](../1993/91-consumer-guarantees-act-1993.md#DLM311052); or
+- (h) concerning the existence, exclusion, or effect of any condition, warranty, guarantee, right, or remedy, including (to avoid doubt) in relation to any guarantee, right, or remedy available under the [Consumer Guarantees Act 1993](../1993/91-consumer-guarantees-act-1993.md#DLM311052) or [Part 6](../2023/35-deposit-takers-act-2023.md#LMS469480) of the Deposit Takers Act 2023; or
 - (i) concerning the place of origin of the products or services.
 
 1986 No 121 [s 13](../1986/121-fair-trading-act-1986.md#DLM96908)
+
+<details><summary>Amendment history</summary>
+
+- Section 22(h): amended, on 1 July 2025, by [section 487](../2023/35-deposit-takers-act-2023.md#LMS510200) of the Deposit Takers Act 2023 (2023 No 35).
+
+</details>
 
 <a id="DLM5155241"></a>
 
@@ -2167,7 +2173,7 @@ Corporations Act 2001 s 719(3), (5) (Aust)
 
 (3) [Section 65](#DLM4091013) does not apply to the lodgement of a supplementary document or replacement PDS.
 
-1978 No 103 [s 43C(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), (3)
+1978 No 103 [s 43C(1), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)
 
 <a id="DLM4091023"></a>
 
@@ -2654,7 +2660,7 @@ In any proceeding against a person (**A**) for a contravention of [section 89](#
 
 (6) The offence in this section is an infringement offence (*see* [subpart 5](#DLM4091742) of Part 8).
 
-1978 No 103 [s 54(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), (4)
+1978 No 103 [s 54(1), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)
 
 <a id="DLM4091071"></a>
 
@@ -3872,7 +3878,7 @@ The manager of a registered scheme must ensure that the supervisor—
 - (c) may be heard at any meeting of scheme participants on any part of the business of the meeting that concerns the supervisor's functions or the scheme participants for whom the supervisor is acting; and
 - (d) may appoint the chairperson of any meeting of scheme participants.
 
-1960 No 99 [s 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md); SR 2009/230 Schedule 17 [cl 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md), (2)
+1960 No 99 [s 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md); SR 2009/230 Schedule 17 [cl 2(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md)
 
 <a id="DLM4091158"></a>
 
@@ -13548,16 +13554,16 @@ The FMA must pay all infringement fees received into a Crown Bank Account.
 (1) The court may, on application by an entitled person, make a banning order against a person (**A**) if—
 
 - (a) a pecuniary penalty order has been made against A under this Act; or
-- (b) A has been convicted of an offence under any Act referred to in Part 1 of [Schedule 1](../2011/5-financial-markets-authority-act-2011.md#DLM3232235) of the Financial Markets Authority Act 2011; or
-- (c) A has been convicted of an offence under any Act referred to in Part 2 of [Schedule 1](../2011/5-financial-markets-authority-act-2011.md#DLM3232235) of the Financial Markets Authority Act 2011 (where A is, or has been, a financial markets participant); or
+- (b) A has been convicted of an offence under any Act referred to in [Part 1](../2011/5-financial-markets-authority-act-2011.md#DLM6330252) of Schedule 1 of the Financial Markets Authority Act 2011; or
+- (c) A has been convicted of an offence under any Act referred to in [Part 2](../2011/5-financial-markets-authority-act-2011.md#DLM3232237) of Schedule 1 of the Financial Markets Authority Act 2011 (where A is, or has been, a financial markets participant); or
 - (d) A has, while a director of an entity,—
-  - (i) persistently contravened, or been involved in the contravention of, any Act specified in Part 1 of [Schedule 1](../2011/5-financial-markets-authority-act-2011.md#DLM3232235) of the Financial Markets Authority Act 2011; or
-  - (ii) persistently contravened, or been involved in the contravention of, any Act specified in Part 2 of [Schedule 1](../2011/5-financial-markets-authority-act-2011.md#DLM3232235) of the Financial Markets Authority Act 2011 (where A is, or has been, a financial markets participant); or
+  - (i) persistently contravened, or been involved in the contravention of, any Act specified in [Part 1](../2011/5-financial-markets-authority-act-2011.md#DLM6330252) of Schedule 1 of the Financial Markets Authority Act 2011; or
+  - (ii) persistently contravened, or been involved in the contravention of, any Act specified in [Part 2](../2011/5-financial-markets-authority-act-2011.md#DLM3232237) of Schedule 1 of the Financial Markets Authority Act 2011 (where A is, or has been, a financial markets participant); or
   - (iii) if the entity has persistently contravened any of the Acts referred to in subparagraph (i) or (ii), persistently failed to take all reasonable steps to obtain compliance with those Acts; or
 - (e) A has been convicted of a crime involving dishonesty as defined in [section 2(1)](../1961/43-crimes-act-1961.md#DLM327394) of the Crimes Act 1961 (where A is, or has been, a financial markets participant); or
 - (f) A has been prohibited in an overseas jurisdiction from carrying on activities that the court is satisfied are substantially similar to any of the activities referred to in [section 518](#DLM4091752) in connection with a contravention of any law relating to the offering or trading of financial products or the supply of financial services.
 
-(2) Subsection (1)(d)(iii) applies in respect of the Acts specified in Part 2 of [Schedule 1](../2011/5-financial-markets-authority-act-2011.md#DLM3232235) of the Financial Markets Authority Act 2011 only if the entity is, or has been, a financial markets participant.
+(2) Subsection (1)(d)(iii) applies in respect of the Acts specified in [Part 2](../2011/5-financial-markets-authority-act-2011.md#DLM3232237) of Schedule 1 of the Financial Markets Authority Act 2011 only if the entity is, or has been, a financial markets participant.
 
 (3) An **entitled person** is—
 
@@ -13644,15 +13650,15 @@ If conduct by a person constitutes grounds for making an order under any 1 or mo
 (1) This section applies if—
 
 - (a) an investigation is being carried out under the [Financial Markets Authority Act 2011](../2011/5-financial-markets-authority-act-2011.md#DLM3231004) in relation to an act or omission by a person that—
-  - (i) constitutes or may constitute a contravention, or involvement in a contravention, of any Act specified in Part 1 of [Schedule 1](../2011/5-financial-markets-authority-act-2011.md#DLM3232235) of the Financial Markets Authority Act 2011; or
-  - (ii) constitutes or may constitute a contravention, or involvement in a contravention, of any Act specified in Part 2 of [Schedule 1](../2011/5-financial-markets-authority-act-2011.md#DLM3232235) of the Financial Markets Authority Act 2011 (where the person is, or has been, a financial markets participant); or
+  - (i) constitutes or may constitute a contravention, or involvement in a contravention, of any Act specified in [Part 1](../2011/5-financial-markets-authority-act-2011.md#DLM6330252) of Schedule 1 of the Financial Markets Authority Act 2011; or
+  - (ii) constitutes or may constitute a contravention, or involvement in a contravention, of any Act specified in [Part 2](../2011/5-financial-markets-authority-act-2011.md#DLM3232237) of Schedule 1 of the Financial Markets Authority Act 2011 (where the person is, or has been, a financial markets participant); or
   - (iii) may result in a prosecution or civil proceedings of the kind referred to in any of paragraphs (b) to (d) being begun against the person; or
 - (b) a prosecution has begun against a person for an offence under—
-  - (i) any Act specified in Part 1 of [Schedule 1](../2011/5-financial-markets-authority-act-2011.md#DLM3232235) of the Financial Markets Authority Act 2011; or
-  - (ii) any Act specified in Part 2 of [Schedule 1](../2011/5-financial-markets-authority-act-2011.md#DLM3232235) of the Financial Markets Authority Act 2011 (where the person is, or has been, a financial markets participant); or
+  - (i) any Act specified in [Part 1](../2011/5-financial-markets-authority-act-2011.md#DLM6330252) of Schedule 1 of the Financial Markets Authority Act 2011; or
+  - (ii) any Act specified in [Part 2](../2011/5-financial-markets-authority-act-2011.md#DLM3232237) of Schedule 1 of the Financial Markets Authority Act 2011 (where the person is, or has been, a financial markets participant); or
 - (c) civil proceedings have begun against a person under, or in respect of,—
-  - (i) any Act specified in Part 1 of [Schedule 1](../2011/5-financial-markets-authority-act-2011.md#DLM3232235) of the Financial Markets Authority Act 2011; or
-  - (ii) any Act specified in Part 2 of [Schedule 1](../2011/5-financial-markets-authority-act-2011.md#DLM3232235) of the Financial Markets Authority Act 2011 (where the person is, or has been, a financial markets participant); or
+  - (i) any Act specified in [Part 1](../2011/5-financial-markets-authority-act-2011.md#DLM6330252) of Schedule 1 of the Financial Markets Authority Act 2011; or
+  - (ii) any Act specified in [Part 2](../2011/5-financial-markets-authority-act-2011.md#DLM3232237) of Schedule 1 of the Financial Markets Authority Act 2011 (where the person is, or has been, a financial markets participant); or
 - (d) civil proceedings have begun against a person that, in connection with the offer, issue, transfer, supply, or use of financial products or financial services, seek damages or other relief for a contravention, involvement in a contravention, fraud, negligence, breach of duty, or other misconduct.
 
 (2) The court may, on application by the FMA or by an aggrieved person, make 1 or more of the orders listed in [section 523](#DLM4091768) if the court considers it necessary or desirable to do so for the purpose of protecting the interests of an aggrieved person.
@@ -16468,7 +16474,7 @@ A person to whom [clause 26](#DLM4092435) applies is an FMC reporting entity in 
 
 **original holder** means the person to whom the financial products were issued.
 
-1978 No 103 [s 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), (2AA); Corporations Act 2001 s 707(3), (4) (Aust)
+1978 No 103 [s 6(2), (2AA)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md); Corporations Act 2001 s 707(3), (4) (Aust)
 
 <a id="DLM4092447"></a>
 
@@ -16639,7 +16645,7 @@ A person is a **wholesale investor**,—
 A **government agency** is any of the following:
 
 - (a) a public service agency as defined in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020:
-- (b) a Crown entity under [section 7](../2004/115-crown-entities-act-2004.md#DLM331140) of the Crown Entities Act 2004:
+- (b) a Crown entity under [section 7](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004:
 - (c) a local authority:
 - (d) a State enterprise (within the meaning of [section 2](../1986/124-state-owned-enterprises-act-1986.md#DLM97382) of the State-Owned Enterprises Act 1986):
 - (e) the Reserve Bank:
@@ -17052,7 +17058,7 @@ Each register established under this schedule (the **register**) must be kept by
 
 (3) The certificate must, in the case of a PDS, specify an offer number for the regulated offer.
 
-1978 No 103 [s 42(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), (4)
+1978 No 103 [s 42(3), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)
 
 <a id="DLM4092518"></a>
 
@@ -20809,6 +20815,8 @@ Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11): [Part
 Contracts of Insurance (Repeals and Amendments) Act 2024 (2024 No 47): [sections 14(1) and (2)](../2024/47-contracts-of-insurance-repeals-and-amendments-act-2024.md#LMS1000764), [17–19](../2024/47-contracts-of-insurance-repeals-and-amendments-act-2024.md#LMS1000771)
 
 Water Services Acts Repeal Act 2024 (2024 No 2): [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md)
+
+Deposit Takers Act 2023 (2023 No 35): [section 487](../2023/35-deposit-takers-act-2023.md#LMS510200)
 
 Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36): [Part 1](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262955)
 
