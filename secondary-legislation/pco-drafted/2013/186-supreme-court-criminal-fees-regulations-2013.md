@@ -10,9 +10,9 @@ gazetted: "2013-05-23"
 
 # Supreme Court (Criminal Fees) Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/186-supreme-court-criminal-fees-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/186-supreme-court-criminal-fees-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/186-supreme-court-criminal-fees-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/186/en/2024-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/186-supreme-court-criminal-fees-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/186-supreme-court-criminal-fees-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/186-supreme-court-criminal-fees-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/186/en/2025-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2024
+**Version as at:** 1 July 2025
 
 Jerry Mateparae, Governor-General
 
@@ -113,7 +113,7 @@ The Registrar must ensure that a person who makes a payment of any amount in or 
 | --- | --- | --- |
 | **Item** | **Matters specified** | **Fee ($)** |
 | 1 | \[*Revoked*\] |  |
-| 2 | Copying a judgment relating to a criminal appeal | 33.00 |
+| 2 | Copying a judgment relating to a criminal appeal | 34.00 |
 | 3 | Copying a document (other than a judgment) relating to a criminal appeal— |  |
 |  | - (a) for each black and white page | 0.20 |
 |  | - (b) for each colour page | 0.40 |
@@ -122,7 +122,7 @@ The Registrar must ensure that a person who makes a payment of any amount in or 
 <details><summary>Amendment history</summary>
 
 - Schedule item 1: revoked, on 4 October 2013, by [regulation 6](417-supreme-court-criminal-fees-amendment-regulations-2013.md#DLM5648819) of the Supreme Court (Criminal Fees) Amendment Regulations 2013 (SR 2013/417).
-- Schedule item 2: amended, on 1 July 2024, by [regulation 4](../2024/100-supreme-court-criminal-fees-amendment-regulations-2024.md#LMS961887) of the Supreme Court (Criminal Fees) Amendment Regulations 2024 (SL 2024/100).
+- Schedule item 2: amended, on 1 July 2025, by [regulation 4](../2025/112-supreme-court-criminal-fees-amendment-regulations-2025.md#LMS1436870) of the Supreme Court (Criminal Fees) Amendment Regulations 2025 (SL 2025/112).
 
 </details>
 
@@ -150,6 +150,6 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-[Supreme Court (Criminal Fees) Amendment Regulations 2024](../2024/100-supreme-court-criminal-fees-amendment-regulations-2024.md#LMS961881) (SL 2024/100)
+[Supreme Court (Criminal Fees) Amendment Regulations 2025](../2025/112-supreme-court-criminal-fees-amendment-regulations-2025.md#LMS1436864) (SL 2025/112)
 
 [Supreme Court (Criminal Fees) Amendment Regulations 2013](417-supreme-court-criminal-fees-amendment-regulations-2013.md#DLM5648809) (SR 2013/417)
