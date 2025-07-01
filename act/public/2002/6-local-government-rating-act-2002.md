@@ -9,9 +9,9 @@ assent: "2002-03-30"
 
 # Local Government (Rating) Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/6-local-government-rating-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/6-local-government-rating-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/6-local-government-rating-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/6/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/6-local-government-rating-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/6-local-government-rating-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/6-local-government-rating-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/6/en/2025-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 April 2025
+**Version as at:** 1 July 2025
 
 **Assent:** 30 March 2002
 
@@ -569,11 +569,17 @@ For the purposes of [section 16(3)(b) and (4)(b)](#DLM132224), categories of rat
 - (a) as a fixed charge per unit of water consumed or supplied; or
 - (b) according to a scale of charges.
 
+(3) Subsection (1) does not apply to Auckland Council.
+
+(4) In subsection (3), **Auckland Council** means the local authority established by [section 6(1)](../2009/32-local-government-auckland-council-act-2009.md#DLM2044934) of the Local Government (Auckland Council) Act 2009.
+
 1988 No 97 s 27
 
 <details><summary>Amendment history</summary>
 
 - Section 19(1): amended, on 1 July 2003, by [section 262](84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 19(3): inserted, on 1 July 2025, by [section 117](../2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS975443) of the Local Government (Water Services Preliminary Arrangements) Act 2024 (2024 No 31).
+- Section 19(4): inserted, on 1 July 2025, by [section 117](../2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS975443) of the Local Government (Water Services Preliminary Arrangements) Act 2024 (2024 No 31).
 
 </details>
 
@@ -5790,7 +5796,7 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 #### 12 Transitional provision in relation to amended rates assessments for errors in rating information database or rates record
 
-The amendments made by [sections 6](../2006/28-local-government-rating-amendment-act-2006.md#DLM374309) and [8](../2006/28-local-government-rating-amendment-act-2006.md#DLM374311) of this Act do not apply to any objection under [section 29](#DLM132264) of the principal Act made before the commencement of this Act.
+The amendments made by sections 6 and 8 of this Act do not apply to any objection under section 29 of the principal Act made before the commencement of this Act.
 
 <a id="DLM1758633"></a>
 
@@ -5798,8 +5804,8 @@ The amendments made by [sections 6](../2006/28-local-government-rating-amendment
 
 Any amendments made by this Act that have the effect of requiring an amendment to a long-term council community plan (to ensure that it complies with the requirements of the principal Act, as amended by this Act)—
 
-- (a) do not apply to a long-term council community plan to which [section 280](84-local-government-act-2002.md#DLM174208) of the Local Government Act 2002 applies, whether it is adopted before or after the commencement of this Act; but
-- (b) do apply to any amendment made to a long-term council community plan to which [section 280](84-local-government-act-2002.md#DLM174208) of the Local Government Act 2002 applies adopted after the commencement of this Act.
+- (a) do not apply to a long-term council community plan to which section 280 of the Local Government Act 2002 applies, whether it is adopted before or after the commencement of this Act; but
+- (b) do apply to any amendment made to a long-term council community plan to which section 280 of the Local Government Act 2002 applies adopted after the commencement of this Act.
 
 **Notes**
 
@@ -5820,6 +5826,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 Education and Training Amendment Act 2024 (2024 No 40): [section 70](../2024/40-education-and-training-amendment-act-2024.md#LMS983144)
+
+Local Government (Water Services Preliminary Arrangements) Act 2024 (2024 No 31): [section 117](../2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS975443)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
