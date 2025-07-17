@@ -10,9 +10,9 @@ gazetted: "2022-03-17"
 
 # Russia Sanctions Regulations 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/74/en/2025-06-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/74/en/2025-07-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 June 2025
+**Version as at:** 17 July 2025
 
 Cindy Kiro, Governor-General
 
@@ -446,7 +446,12 @@ These regulations are revoked at the close of 17 March 2028.
 (7) A New Zealand person may deal with a restricted asset or a restricted service,—
 
 - (a) if the sanctioned person is an individual, for the purpose of providing the sanctioned person or their dependants with an asset or service that is reasonably necessary for personal or household purposes (such as food and clothing); or
-- (b) if the New Zealand person is a lawyer, for the purpose of providing legal services in connection with the Act or these regulations; or
+- (b) if the New Zealand person is a lawyer, for the purpose of providing legal services—
+  - (i) in connection with the Act or these regulations; or
+  - (ii) in relation to a proceeding before a New Zealand court or tribunal (whether the proceeding has commenced or is reasonably in contemplation); or
+  - (iii) in relation to the conduct of a mediation, conciliation, or arbitration in New Zealand; or
+- (ba) if the New Zealand person is authorised to practise as a member of the legal profession in a jurisdiction outside New Zealand, for the purpose of providing services that correspond with those specified in paragraph (b) in that jurisdiction; or
+- (bb) if the New Zealand person is suitably qualified to act as a mediator, conciliator, or arbitrator in New Zealand or outside New Zealand, for the purpose of acting in that role in the jurisdiction in which they are qualified to act; or
 - (c) for the purpose of preserving, or maintaining the value of, a restricted asset; or
 - (d) for the purpose of, or in connection with, the enforcement or intended enforcement of the Act; or
 - (e) for the purpose of facilitating the normal performance of the functions of—
@@ -481,6 +486,9 @@ For humanitarian organisations, *see* [regulation 18](#LMS681196).
 - Regulation 12(1): amended, on 20 April 2022, by [regulation 12(1)](114-russia-sanctions-amendment-regulations-no-2-2022.md#LMS673330) of the Russia Sanctions Amendment Regulations (No 2) 2022 (SL 2022/114).
 - Regulation 12(7): amended, on 20 April 2022, by [regulation 12(2)](114-russia-sanctions-amendment-regulations-no-2-2022.md#LMS673330) of the Russia Sanctions Amendment Regulations (No 2) 2022 (SL 2022/114).
 - Regulation 12(7)(a): amended, on 8 July 2022, by [regulation 5(1)](210-russia-sanctions-amendment-regulations-no-7-2022.md#LMS714325) of the Russia Sanctions Amendment Regulations (No 7) 2022 (SL 2022/210).
+- Regulation 12(7)(b): replaced, on 17 July 2025, by [regulation 6](../2025/135-russia-sanctions-amendment-regulations-no-3-2025.md#LMS1445252) of the Russia Sanctions Amendment Regulations (No 3) 2025 (SL 2025/135).
+- Regulation 12(7)(ba): inserted, on 17 July 2025, by [regulation 6](../2025/135-russia-sanctions-amendment-regulations-no-3-2025.md#LMS1445252) of the Russia Sanctions Amendment Regulations (No 3) 2025 (SL 2025/135).
+- Regulation 12(7)(bb): inserted, on 17 July 2025, by [regulation 6](../2025/135-russia-sanctions-amendment-regulations-no-3-2025.md#LMS1445252) of the Russia Sanctions Amendment Regulations (No 3) 2025 (SL 2025/135).
 - Regulation 12(7)(e): inserted, on 5 April 2022, by [regulation 4](90-russia-sanctions-amendment-regulations-2022.md#LMS673049) of the Russia Sanctions Amendment Regulations 2022 (SL 2022/90).
 - Regulation 12(7)(f): inserted, on 8 July 2022, by [regulation 5(2)](210-russia-sanctions-amendment-regulations-no-7-2022.md#LMS714325) of the Russia Sanctions Amendment Regulations (No 7) 2022 (SL 2022/210).
 - Regulation 12(7)(g): inserted, on 21 July 2023, by [regulation 4](../2023/174-russia-sanctions-amendment-regulations-no-6-2023.md#LMS870013) of the Russia Sanctions Amendment Regulations (No 6) 2023 (SL 2023/174).
