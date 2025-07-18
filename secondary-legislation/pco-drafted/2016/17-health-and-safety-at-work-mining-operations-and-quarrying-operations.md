@@ -10,9 +10,9 @@ gazetted: "2016-02-18"
 
 # Health and Safety at Work (Mining Operations and Quarrying Operations) Regulations 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/17-health-and-safety-at-work-mining-operations-and-quarrying-operations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/17-health-and-safety-at-work-mining-operations-and-quarrying-operations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/17-health-and-safety-at-work-mining-operations-and-quarrying-operations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/17/en/2025-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/17-health-and-safety-at-work-mining-operations-and-quarrying-operations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/17-health-and-safety-at-work-mining-operations-and-quarrying-operations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/17-health-and-safety-at-work-mining-operations-and-quarrying-operations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/17/en/2025-07-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 March 2025
+**Version as at:** 18 July 2025
 
 Jerry Mateparae, Governor-General
 
@@ -252,7 +252,7 @@ and **explosion** has a corresponding meaning
 - (b) in relation to a quarrying operation, the quarry operator:
 - (c) in relation to an alluvial mining operation, the alluvial mine operator
 
-**responsible person**  means,—
+**responsible person** means,—
 
 - (a) in relation to a tourist mining operation, a mining operation that is suspended, or a coal exploration operation, the mine operator:
 - (b) in relation to a quarrying operation, the quarry operator:
@@ -434,8 +434,8 @@ SR 2013/483 [r 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
   - (ii) if not more than 5 mine workers ordinarily work underground at the underground coal mining operation at any one time, a coal mine underviewer:
 - (b) if appointed for an underground metalliferous mining operation, the site senior executive must hold a current certificate of competence as—
   - (i) a first-class mine manager; or
-  - (ii) if at least 3 but not more than 10 mine workers ordinarily work underground at the underground metalliferous mining operation at any one time, an A-grade tunnel manager or an A-grade metalliferous mine manager; or
-  - (iii) if fewer than 3 mine workers ordinarily work underground at the underground metalliferous mining operation at any one time, an A-grade tunnel manager, an A-grade metalliferous mine manager, or a B-grade tunnel manager:
+  - (ii) if at least 3 but not more than 10 mine workers ordinarily work underground at the underground metalliferous mining operation at any one time, an A-grade metalliferous mine manager; or
+  - (iii) if fewer than 3 mine workers ordinarily work underground at the underground metalliferous mining operation at any one time, an A-grade metalliferous mine manager or a B-grade metalliferous mine manager:
 - (c) if appointed for a tunnelling operation, the site senior executive must have successfully completed any additional competencies prescribed in accordance with [regulation 34(2)(c)](#DLM6728155) for a site senior executive of a tunnelling operation.
 
 (3) Subclause (2)(a) or (b) does not apply during any period where the only activities at the mining operation are those described in [regulation 16(2)](#DLM6728157).
@@ -456,8 +456,8 @@ SR 2013/483 [r 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - Regulation 8(1): replaced, on 18 July 2022, by [regulation 6](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698873) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
 - Regulation 8(1)(a): amended, on 18 July 2023, by [regulation 131(1)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699042) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
 - Regulation 8(1A): inserted, on 18 July 2022, by [regulation 6](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698873) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
-- Regulation 8(2)(b)(ii): amended, on 18 July 2023, by [regulation 131(2)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699042) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
-- Regulation 8(2)(b)(iii): amended, on 18 July 2023, by [regulation 131(3)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699042) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 8(2)(b)(ii): replaced, on 18 July 2025, by [regulation 210](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699168) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 8(2)(b)(iii): replaced, on 18 July 2025, by [regulation 210](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699168) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
 - Regulation 8(2)(c): amended, on 18 July 2023, by [regulation 131(4)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699042) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
 
 </details>
@@ -659,12 +659,12 @@ SR 2013/483 [r 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (1) Subject to subclauses (2) to (5), a manager appointed to a metalliferous mining operation must hold a certificate of competence as a first-class mine manager.
 
-(2) A manager appointed to an underground metalliferous mining operation in which more than 3 but not more than 10 mine workers ordinarily work underground at any one time may hold a certificate of competence as an A-grade tunnel manager or an A-grade metalliferous mine manager.
+(2) A manager appointed to an underground metalliferous mining operation in which more than 3 but not more than 10 mine workers ordinarily work underground at any one time may hold a certificate of competence as an A-grade metalliferous mine manager.
 
 (3) A manager appointed to an underground metalliferous mining operation in which not more than 3 mine workers ordinarily work underground at any one time may hold—
 
-- (a) a certificate of competence as an A-grade tunnel manager or an A-grade metalliferous mine manager; or
-- (b) a certificate of competence as a B-grade tunnel manager or a B-grade metalliferous mine manager.
+- (a) a certificate of competence as an A-grade metalliferous mine manager; or
+- (b) a certificate of competence as a B-grade metalliferous mine manager.
 
 (4) A manager appointed to an opencast metalliferous mining operation in which more than 4 mine workers ordinarily work at any one time may hold a certificate of competence as an A-grade quarry manager.
 
@@ -679,9 +679,10 @@ SR 2013/483 [r 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 <details><summary>Amendment history</summary>
 
+- Regulation 17(2): amended, on 18 July 2025, by [regulation 211(1)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699169) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
 - Regulation 17(2): amended, on 18 July 2023, by [regulation 132(1)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699043) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
-- Regulation 17(3)(a): amended, on 18 July 2023, by [regulation 132(1)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699043) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
-- Regulation 17(3)(b): amended, on 18 July 2023, by [regulation 132(2)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699043) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 17(3)(a): replaced, on 18 July 2025, by [regulation 211(2)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699169) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 17(3)(b): replaced, on 18 July 2025, by [regulation 211(2)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699169) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
 - Regulation 17(6): inserted, on 18 July 2023, by [regulation 132(3)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699043) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
 
 </details>
@@ -1036,7 +1037,7 @@ SR 2013/483 [r 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (a) appoint at least 1 supervisor for the operation; and
 - (b) ensure that a supervisor is present for each shift at the operation that involves production, significant maintenance, or development work.
 
-(2) The responsible person and a person appointed as a supervisor of an underground metalliferous mining operation must ensure that the person holds a certificate of competence as a B-grade metalliferous mine manager, an A-grade metalliferous mine manager, a B-grade tunnel manager, an A-grade tunnel manager, or a first-class mine manager.
+(2) The responsible person and the person appointed as a supervisor of an underground metalliferous mining operation must ensure that the person holds a certificate of competence as a B-grade metalliferous mine manager, an A-grade metalliferous mine manager, or a first-class mine manager.
 
 (3) The responsible person and a person appointed as a supervisor of a tunnelling operation must ensure that the person holds a current certificate of competence as a B-grade tunnel manager or an A-grade tunnel manager.
 
@@ -1060,9 +1061,7 @@ SR 2013/483 [r 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 <details><summary>Amendment history</summary>
 
 - Regulation 31(1): replaced, on 18 July 2022, by [regulation 19(1)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698888) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
-- Regulation 31(2): amended, on 18 July 2023, by [regulation 143(1)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699056) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
-- Regulation 31(2): amended, on 18 July 2022, by [regulation 19(2)(a)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698888) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
-- Regulation 31(2): amended, on 18 July 2022, by [regulation 19(2)(b)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698888) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 31(2): replaced, on 18 July 2025, by [regulation 212](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699170) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
 - Regulation 31(3): amended, on 18 July 2022, by [regulation 19(2)(a)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698888) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
 - Regulation 31(3): amended, on 18 July 2022, by [regulation 19(2)(b)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698888) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
 - Regulation 31(4): amended, on 18 July 2022, by [regulation 19(2)(a)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698888) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
@@ -5912,10 +5911,10 @@ SR 2013/483 [r 210](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 **commencement** means,—
 
-- (a) in relation to a mining operation, starting 1 or more of the activities specified in clause 2(a) and (b) of [Schedule 3](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977418) of the Act; or
-- (b) in relation to a quarrying operation, starting 1 or more of the activities specified in clause 3(1)(a) of [Schedule 3](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977418) of the Act; or
+- (a) in relation to a mining operation, starting 1 or more of the activities specified in [clause 2(a) and (b)](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977451) of Schedule 3 of the Act; or
+- (b) in relation to a quarrying operation, starting 1 or more of the activities specified in [clause 3(1)(a)](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977453) of Schedule 3 of the Act; or
 - (c) in relation to a tunnelling operation, starting to extract material with the purpose of creating, enlarging, or extending any tunnel or shaft; or
-- (d) in relation to an alluvial mining operation, starting 1 or more of the activities specified in paragraphs (a) and (b) of the definition of alluvial mining operation in clause 1 of [Schedule 3](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977418) of the Act
+- (d) in relation to an alluvial mining operation, starting 1 or more of the activities specified in paragraphs (a) and (b) of the definition of alluvial mining operation in [clause 1](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977420) of Schedule 3 of the Act
 
 **recommencement** means, in relation to a mining operation, quarrying operation, tunnelling operation, or alluvial mining operation (as applicable), restarting any of the relevant activities specified for that operation in the definition of commencement.
 
@@ -6252,7 +6251,7 @@ SR 2013/483 [r 217](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - (a) for an individual, to a fine not exceeding $10,000:
 - (b) for any other person, to a fine not exceeding $50,000.
 
-SR 2013/483 [r 218](#DLM6732026)
+SR 2013/483 [r 218](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
 
 <details><summary>Amendment history</summary>
 
@@ -6410,7 +6409,7 @@ SR 2013/483 [r 222](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - (a) for an individual, to a fine not exceeding $10,000:
 - (b) for any other person, to a fine not exceeding $50,000.
 
-SR 2013/483 [r 223](#DLM6732048)
+SR 2013/483 [r 223](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
 
 <a id="DLM6732050"></a>
 
@@ -6426,7 +6425,7 @@ SR 2013/483 [r 223](#DLM6732048)
 - (a) for an individual, to a fine not exceeding $10,000:
 - (b) for any other person, to a fine not exceeding $50,000.
 
-SR 2013/483 [r 224](#DLM6732050)
+SR 2013/483 [r 224](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
 
 ### Notifiable events
 
@@ -6536,7 +6535,7 @@ SR 2013/483 [r 228](#DLM6730689)
 - (a) for an individual, to a fine not exceeding $10,000:
 - (b) for any other person, to a fine not exceeding $50,000.
 
-SR 2013/483 [r 229](#DLM6729012)
+SR 2013/483 [r 229](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
 
 ### Other reporting obligations
 
@@ -7361,7 +7360,7 @@ Each winder rope used at a mining operation must be recapped at least once every
 
 #### 38
 
-When recapping is done as required by clause 10, the capping location must be moved at least 150 millimetres along the rope towards the standing end of the rope.
+When recapping is done as required by [clause 10](#DLM6733224), the capping location must be moved at least 150 millimetres along the rope towards the standing end of the rope.
 
 <a id="DLM6733258"></a>
 
@@ -7834,7 +7833,7 @@ The total number of notifiable events (as defined in [sections 23](../../../act/
 
 #### 6 Number of lost-time injuries
 
-The total number of events referred to in clause 5 that resulted in an injury or illness that caused the affected worker to be unable to work for 1 day or more (not including the day of the event) during the reporting period (whether the worker was rostered on that day or not).
+The total number of events referred to in [clause 5](#LMS726319) that resulted in an injury or illness that caused the affected worker to be unable to work for 1 day or more (not including the day of the event) during the reporting period (whether the worker was rostered on that day or not).
 
 <details><summary>Amendment history</summary>
 
@@ -7846,7 +7845,7 @@ The total number of events referred to in clause 5 that resulted in an injury or
 
 #### 7 Number of days lost from work
 
-(1) The total number of days (not including the day of the event) lost from work by workers as a result of events referred to in clause 5 during the reporting period.
+(1) The total number of days (not including the day of the event) lost from work by workers as a result of events referred to in [clause 5](#LMS726319) during the reporting period.
 
 (2) The total number of days provided under subclause (1) should include any lost days in the reporting period as a result of an event that occurred in a previous reporting period or the current reporting period.
 
