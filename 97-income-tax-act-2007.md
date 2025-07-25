@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2025-07-01B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2025-07-25B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2025
+**Version as at:** 25 July 2025
 
 **Assent:** 1 November 2007
 
@@ -47943,9 +47943,9 @@ amount, attributing interest, calculation method, deemed rate of return method, 
 
 <details><summary>Amendment history</summary>
 
-- Section EX 55(4)(b): 8.63% is the deemed rate applying for the 2023–24 income year, on 6 June 2024, by [clause 3](../../../secondary-legislation/pco-drafted/2024/119-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md#LMS963896) of the Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2023–24 Income Year) Order 2024 (SL 2024/119).
+- Section EX 55(4)(b): 8.04% is the deemed rate applying for the 2024–25 income year, on 25 July 2025, by [clause 3](../../../secondary-legislation/pco-drafted/2025/150-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md#LMS1457060) of the Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2024–25 Income Year) Order 2025 (SL 2025/150).
 - Section EX 55(4)(b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
-- Section EX 55(6)(c): 8.63% is the deemed rate applying for the 2023–24 income year, on 6 June 2024, by [clause 3](../../../secondary-legislation/pco-drafted/2024/119-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md#LMS963896) of the Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2023–24 Income Year) Order 2024 (SL 2024/119).
+- Section EX 55(6)(c): 8.04% is the deemed rate applying for the 2024–25 income year, on 25 July 2025, by [clause 3](../../../secondary-legislation/pco-drafted/2025/150-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md#LMS1457060) of the Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2024–25 Income Year) Order 2025 (SL 2025/150).
 - Section EX 55(6)(c): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section EX 55(8)(e): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 140(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819752) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section EX 55(15) heading: inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
@@ -114722,7 +114722,7 @@ In this Act, unless the context requires otherwise,—
 
 **business contacts** is defined in [section DD 11](#DLM1513831) (Some definitions) for the purposes of [subpart DD](#DLM1513808) (Entertainment expenditure)
 
-**business premises**, for [subparts DD](#DLM1513808) (Entertainment expenditure) and [DH](#LMS675478) and [sections CB 6 to CB 13](#DLM1512414) (which relate to disposals of land),—
+**business premises**, for [subpart DD](#DLM1513808) (Entertainment expenditure) and [sections CB 6 to CB 13](#DLM1512414) (which relate to disposals of land),—
 
 - (a) means the normal business premises or a temporary workplace of the person (or an associate):
 - (b) does not include premises or a workplace established mainly for the purpose of enjoying entertainment
@@ -120417,6 +120417,7 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **building**: repealed, on 1 April 2020, by [section 29(2)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327215) (and see [section 29(10)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327215) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
 - Section YA 1 **bus service**: inserted, on 1 April 2023, by [section 114(4)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749816) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section YA 1 **business premises**: replaced (with effect on 27 March 2021), on 31 March 2023, by [section 114(5)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749816) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section YA 1 **business premises**: editorial change made by the PCO, on 30 July 2025 under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(iv)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section YA 1 **business premises**: amended, on 30 March 2025, by [section 134(16)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS963810) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section YA 1 **business premises**: amended, on 1 July 2024, by [section 127](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945321) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section YA 1 **business use**: amended (with effect on 1 April 2008), on 29 March 2025, by [section 134(17)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS963810) (and see [section 134(67)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS963810) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
@@ -144979,6 +144980,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+[Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2024–25 Income Year) Order 2025](../../../secondary-legislation/pco-drafted/2025/150-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md#LMS1457055) (SL 2025/150)
+
 Taxation (Budget Measures) Act 2025 (2025 No 26): [Part 1](../2025/26-taxation-budget-measures-act-2025.md#LMS1441530)
 
 Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9): [Part 2](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS963811)
@@ -144988,8 +144991,6 @@ Te Ture Whakatupua mō Te Kāhui Tupua 2025/Taranaki Maunga Collective Redress A
 Taxation (Budget Measures) Act 2024 (2024 No 19): [Parts 1](../2024/19-taxation-budget-measures-act-2024.md#LMS964728), [4](../2024/19-taxation-budget-measures-act-2024.md#LMS964812), [sections 9–16](../2024/19-taxation-budget-measures-act-2024.md#LMS964734), [26–29](../2024/19-taxation-budget-measures-act-2024.md#LMS964793)
 
 New Zealand Superannuation and Retirement Income (Controlling Interests) Amendment Act 2024 (2024 No 16): [sections 13–17](../2024/16-new-zealand-superannuation-and-retirement-income-controlling-interests.md#LMS777032)
-
-[Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2023–24 Income Year) Order 2024](../../../secondary-legislation/pco-drafted/2024/119-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md#LMS963891) (SL 2024/119)
 
 Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11): [Part 2](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844378)
 
