@@ -9,7 +9,7 @@ assent: "2025-07-25"
 
 # United Arab Emirates Comprehensive Economic Partnership Agreement Legislation Amendment Act 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/37-united-arab-emirates-comprehensive-economic-partnership-agreement-legislation.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/37-united-arab-emirates-comprehensive-economic-partnership-agreement-legislation.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/37-united-arab-emirates-comprehensive-economic-partnership-agreement-legislation.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/37/en/2025-07-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/37-united-arab-emirates-comprehensive-economic-partnership-agreement-legislation.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/37-united-arab-emirates-comprehensive-economic-partnership-agreement-legislation.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/37-united-arab-emirates-comprehensive-economic-partnership-agreement-legislation.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/37/en/2025-07-25B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 25 July 2025
 
@@ -28,6 +28,16 @@ This Act is the United Arab Emirates Comprehensive Economic Partnership Agreemen
 #### 2 Commencement
 
 (1) This Act comes into force on a single date set by Order in Council.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Provisions commenced by Order in Council** |  |  |
+| **Provisions** | **Commencement date** | **Order in Council** |
+| This Act | 28 August 2025 | [Clause 2](../../../secondary-legislation/pco-drafted/2025/179-united-arab-emirates-comprehensive-economic-partnership-agreement-legislation.md#LMS1486768) of the United Arab Emirates Comprehensive Economic Partnership Agreement Legislation Amendment Act Commencement Order 2025 |
+|  |  |  |
+| *This note is not part of the Act.* |  |  |
 
 (2) An Order in Council made under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
@@ -55,11 +65,9 @@ This Act is the United Arab Emirates Comprehensive Economic Partnership Agreemen
 
 This subpart amends the [Overseas Investment Act 2005](../2005/82-overseas-investment-act-2005.md#DLM356880).
 
-OIC SL 2025/179 2025-08-28
+2025-08-28
 
 [Overseas Investment Act 2005](../2005/82-overseas-investment-act-2005.md#DLM356880)
-
-date to be decided by Order in Council. When commencement order comes in, commencement table to be inserted
 
 <a id="LMS1028129"></a>
 
@@ -79,11 +87,9 @@ After [section 61A(1)(j)](../2005/82-overseas-investment-act-2005.md#LMS152218),
 
 This subpart amends the [Overseas Investment Regulations 2005](../../../secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md#DLM341365).
 
-OIC SL 2025/179 2025-08-28
+2025-08-28
 
 [Overseas Investment Regulations 2005](../../../secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md#DLM341365)
-
-date to be decided by Order in Council.
 
 <a id="LMS1028133"></a>
 
@@ -232,11 +238,9 @@ In [Schedule 1AA](../../../secondary-legislation/pco-drafted/2005/220-overseas-i
 
 This subpart amends the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920).
 
-OIC SL 2025/179 2025-08-28
+2025-08-28
 
 [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920)
-
-date to be decided by Order in Council.
 
 <a id="LMS1028168"></a>
 
@@ -308,11 +312,9 @@ In the Tariff, in each footnote, after “AAN,”, insert “AE,”.
 
 This subpart amends the [Customs and Excise Regulations 1996](../../../secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md#DLM220030).
 
-OIC SL 2025/179 2025-08-28
+2025-08-28
 
 [Customs and Excise Regulations 1996](../../../secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md#DLM220030)
-
-date to be decided by Order in Council.
 
 <a id="LMS1028187"></a>
 
