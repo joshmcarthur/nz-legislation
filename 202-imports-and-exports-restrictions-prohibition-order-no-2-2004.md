@@ -10,9 +10,9 @@ gazetted: "2004-07-01"
 
 # Imports and Exports (Restrictions) Prohibition Order (No 2) 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/202/en/2025-03-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/202/en/2025-07-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 March 2025
+**Version as at:** 25 July 2025
 
 Dame Sian Elias, Administrator of the Government
 
@@ -26,7 +26,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-This order is administered by the Ministry of Business, Innovation, and Employment.
+This order is administered by the Ministry for the Environment.
 
 Pursuant to [sections 3(1)](../../../act/public/1988/157-import-control-act-1988.md#DLM137920) and [3A(1)](../../../act/public/1988/157-import-control-act-1988.md#DLM137924) of the [Imports and Exports (Restrictions) Act 1988](../../../act/public/1988/157-import-control-act-1988.md#DLM137587), Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, makes the following order.
 
@@ -76,6 +76,17 @@ In this order, unless the context otherwise requires,—
 
 **Basel Party** means a Party to the Basel Convention
 
+**electrical and electronic waste**—
+
+- (a) means any of the following waste (whether or not it is hazardous waste):
+  - (i) waste that consists of electrical and electronic equipment:
+  - (ii) waste that consists of components of electrical and electronic equipment:
+  - (iii) waste arising from processing the waste referred to in subparagraph (i) or (ii); but
+- (b) does not include any of the waste referred to in paragraph (a)(ii) or (iii) that is—
+  - (i) plastic waste; or
+  - (ii) household waste; or
+  - (iii) covered by an entry in Annex IX to the Basel Convention
+
 **exportation** has the meaning set out in [clause 5](#DLM271749)
 
 **hazardous waste**—
@@ -94,11 +105,11 @@ In this order, unless the context otherwise requires,—
 
 **non-Rotterdam Party** means a State or regional economic integration organization that is not a Rotterdam Party
 
-**OECD Decision**—
+**OECD decision**—
 
-- (a) means Decision C(2001)107/FINAL concerning the Control of Transboundary Movements of Wastes Destined for Recovery Operations, made on 14 June 2001 by the Council of the Organisation for Economic Co-operation and Development; and
-- (b) includes the appendices to the decision; and
-- (c) includes any amendments to, or substitutions of, those documents that are or will become binding on New Zealand
+- (a) means OECD, *Decision of the Council on the Control of Transboundary Movements of Wastes Destined for Recovery Operations*, OECD/LEGAL/0266; and
+- (b) includes the appendices to the document referred to in paragraph (a); and
+- (c) includes any amendments to, or substitutions of, the documents referred to in paragraphs (a) and (b) that are or will become binding on New Zealand
 
 **OECD member country** means a Party to the Convention on the Organisation for Economic Co-operation and Development, done at Paris on 14 December 1960
 
@@ -136,10 +147,11 @@ In this order, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Clause 4 **Act**: inserted, on 1 July 2011, by [section 54](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616290) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Clause 4 **electrical and electronic waste**: inserted, on 25 July 2025, by [clause 4(1)](../2025/153-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order-no.md#LMS1456948) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order (No 2) 2025 (SL 2025/153).
 - Clause 4 **hazardous waste**: replaced, on 16 August 2013, by [clause 4(1)](../2013/315-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md#DLM5477608) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2013 (SR 2013/315).
 - Clause 4 **Minister**: revoked, on 1 July 2011, by [section 54](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616290) of the Environmental Protection Authority Act 2011 (2011 No 14).
 - Clause 4 **non-Rotterdam Party**: inserted, on 18 December 2018, by [clause 4](../2018/257-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md#LMS133873) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2018 (LI 2018/257).
-- Clause 4 **OECD Decision**: inserted, on 16 August 2013, by [clause 4(2)](../2013/315-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md#DLM5477608) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2013 (SR 2013/315).
+- Clause 4 **OECD decision**: replaced, on 25 July 2025, by [clause 4(2)](../2025/153-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order-no.md#LMS1456948) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order (No 2) 2025 (SL 2025/153).
 - Clause 4 **OECD member country**: inserted, on 16 August 2013, by [clause 4(2)](../2013/315-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md#DLM5477608) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2013 (SR 2013/315).
 - Clause 4 **plastic waste**: inserted, on 1 January 2021, by [clause 4](../2020/295-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order-no.md#LMS428314) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order (No 2) 2020 (LI 2020/295).
 
@@ -163,7 +175,12 @@ In this order, unless the context otherwise requires,—
 
 #### 6 Exportation of certain chemicals and waste prohibited
 
-(1) The exportation of Stockholm chemicals, Rotterdam chemicals, banned chemicals, severely restricted chemicals, hazardous waste, plastic waste, and household waste is prohibited, except as provided in [clauses 7 to 11](#DLM271754).
+(1) The exportation of each of the following is prohibited, except as provided in [clauses 7 to 11](#DLM271754) and [14](#LMS1461022):
+
+- (a) Stockholm chemicals (*see* exceptions in [clauses 7](#DLM271754), [8](#DLM271755), and [11](#DLM271758)):
+- (b) Rotterdam chemicals (*see* exception in [clause 9](#DLM271756)):
+- (c) banned chemicals and severely restricted chemicals (*see* exception in [clause 10](#DLM271757)):
+- (d) hazardous waste, electrical and electronic waste, plastic waste, and household waste (*see* exceptions in [clauses 11](#DLM271758) and [14](#LMS1461022)).
 
 (2) However, it is outright prohibited to export hazardous waste or other waste to—
 
@@ -173,7 +190,7 @@ In this order, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Clause 6: replaced, on 16 August 2013, by [clause 5](../2013/315-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md#DLM5477616) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2013 (SR 2013/315).
-- Clause 6(1): amended, on 1 January 2021, by [clause 5](../2020/295-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order-no.md#LMS428315) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order (No 2) 2020 (LI 2020/295).
+- Clause 6(1): replaced, on 25 July 2025, by [clause 5](../2025/153-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order-no.md#LMS1456949) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order (No 2) 2025 (SL 2025/153).
 
 </details>
 
@@ -270,11 +287,11 @@ The prohibition in [clause 6](#DLM271753) does not apply to the exportation of q
 
 <a id="DLM271758"></a>
 
-#### 11 When hazardous waste, plastic waste, or household waste may be exported
+#### 11 When hazardous waste, electrical and electronic waste, plastic waste, or household waste may be exported
 
-(1) A person may export hazardous waste, plastic waste, or household waste (including waste that is or contains a Stockholm chemical) from New Zealand if the EPA grants the person a permit authorising the exportation of the waste.
+(1) A person may export hazardous waste, electrical and electronic waste, plastic waste, or household waste (including waste that is or contains a Stockholm chemical) from New Zealand if the EPA grants the person a permit authorising the exportation of the waste under this clause or [clause 14](#LMS1461022).
 
-(2) The EPA must grant a permit—
+(2) The EPA must grant a permit under this clause—
 
 - (a) for exportation to a Basel Party, other than exportation to which paragraph (b) applies, if the requirements of subclause (3) are met; or
 - (b) for exportation to an OECD member country of waste intended for diversion if the requirements of subclause (4) are met.
@@ -292,7 +309,7 @@ The prohibition in [clause 6](#DLM271753) does not apply to the exportation of q
 - (b) the importing State has not prohibited the importation of the waste as described in [clause 6(2)(a) or (b)](#DLM271753); and
 - (c) the exportation of the waste is otherwise in conformity with New Zealand’s obligations under the Basel Convention, the OECD Decision, and, if relevant, the Waigani Convention.
 
-(5) Despite subclause (2), the EPA may refuse to grant a permit if [section 3BC](../../../act/public/1988/157-import-control-act-1988.md#DLM3861143) of the Act applies.
+(5) Despite subclause (2), the EPA may refuse to grant a permit under this clause if [section 3BC](../../../act/public/1988/157-import-control-act-1988.md#DLM3861143) of the Act applies.
 
 (6) In this clause,—
 
@@ -309,9 +326,12 @@ The prohibition in [clause 6](#DLM271753) does not apply to the exportation of q
 
 <details><summary>Amendment history</summary>
 
-- Clause 11 heading: amended, on 1 January 2021, by [clause 6(1)](../2020/295-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order-no.md#LMS428316) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order (No 2) 2020 (LI 2020/295).
 - Clause 11: replaced, on 16 August 2013, by [clause 6](../2013/315-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md#DLM5477618) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2013 (SR 2013/315).
-- Clause 11(1): amended, on 1 January 2021, by [clause 6(2)](../2020/295-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order-no.md#LMS428316) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order (No 2) 2020 (LI 2020/295).
+- Clause 11 heading: amended, on 25 July 2025, by [clause 6(1)](../2025/153-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order-no.md#LMS1456950) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order (No 2) 2025 (SL 2025/153).
+- Clause 11 heading: amended, on 1 January 2021, by [clause 6(1)](../2020/295-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order-no.md#LMS428316) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order (No 2) 2020 (LI 2020/295).
+- Clause 11(1): replaced, on 25 July 2025, by [clause 6(2)](../2025/153-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order-no.md#LMS1456950) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order (No 2) 2025 (SL 2025/153).
+- Clause 11(2): amended, on 25 July 2025, by [clause 6(3)](../2025/153-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order-no.md#LMS1456950) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order (No 2) 2025 (SL 2025/153).
+- Clause 11(5): amended, on 25 July 2025, by [clause 6(4)](../2025/153-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order-no.md#LMS1456950) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order (No 2) 2025 (SL 2025/153).
 
 </details>
 
@@ -321,22 +341,21 @@ The prohibition in [clause 6](#DLM271753) does not apply to the exportation of q
 
 #### 12 Importation of certain waste prohibited
 
-The importation of hazardous waste, plastic waste, and household waste is prohibited, except as provided in [clause 13](#DLM271762).
+The importation of hazardous waste, electrical and electronic waste, plastic waste, and household waste is prohibited, except as provided in [clauses 13](#DLM271762) and [14](#LMS1461022).
 
 <details><summary>Amendment history</summary>
 
-- Clause 12: replaced, on 16 August 2013, by [clause 7](../2013/315-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md#DLM5477624) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2013 (SR 2013/315).
-- Clause 12: amended, on 1 January 2021, by [clause 7](../2020/295-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order-no.md#LMS428317) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order (No 2) 2020 (LI 2020/295).
+- Clause 12: replaced, on 25 July 2025, by [clause 7](../2025/153-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order-no.md#LMS1456952) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order (No 2) 2025 (SL 2025/153).
 
 </details>
 
 <a id="DLM271762"></a>
 
-#### 13 When hazardous waste, plastic waste, or household waste may be imported
+#### 13 When hazardous waste, electrical and electronic waste, plastic waste, or household waste may be imported
 
-(1) A person may import hazardous waste, plastic waste, or household waste if the EPA grants the person a permit authorising the importation of the waste.
+(1) A person may import hazardous waste, electrical and electronic waste, plastic waste, or household waste into New Zealand if the EPA grants the person a permit authorising the importation of the waste under this clause or [clause 14](#LMS1461022).
 
-(2) The EPA must grant a permit—
+(2) The EPA must grant a permit under this clause—
 
 - (a) for importation from a Basel Party or Waigani Party, other than importation to which paragraph (b) applies, if the requirements of subclause (3) are met; or
 - (b) for importation from an OECD member country of waste intended for diversion if the requirements of subclause (4) are met.
@@ -351,7 +370,7 @@ The importation of hazardous waste, plastic waste, and household waste is prohib
 - (a) the common requirements are met; and
 - (b) the importation of the waste is otherwise in conformity with New Zealand’s obligations under the Basel Convention, the OECD Decision, and, if relevant, the Waigani Convention.
 
-(5) Despite subclause (2), the EPA may refuse to grant a permit if [section 3BC](../../../act/public/1988/157-import-control-act-1988.md#DLM3861143) of the Act applies.
+(5) Despite subclause (2), the EPA may refuse to grant a permit under this clause if [section 3BC](../../../act/public/1988/157-import-control-act-1988.md#DLM3861143) of the Act applies.
 
 (6) In this clause,—
 
@@ -367,9 +386,50 @@ The importation of hazardous waste, plastic waste, and household waste is prohib
 
 <details><summary>Amendment history</summary>
 
-- Clause 13 heading: amended, on 1 January 2021, by [clause 8(1)](../2020/295-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order-no.md#LMS428318) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order (No 2) 2020 (LI 2020/295).
 - Clause 13: replaced, on 16 August 2013, by [clause 8](../2013/315-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md#DLM5477626) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2013 (SR 2013/315).
-- Clause 13(1): amended, on 1 January 2021, by [clause 8(2)](../2020/295-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order-no.md#LMS428318) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order (No 2) 2020 (LI 2020/295).
+- Clause 13 heading: amended, on 25 July 2025, by [clause 8(1)](../2025/153-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order-no.md#LMS1456953) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order (No 2) 2025 (SL 2025/153).
+- Clause 13 heading: amended, on 1 January 2021, by [clause 8(1)](../2020/295-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order-no.md#LMS428318) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order (No 2) 2020 (LI 2020/295).
+- Clause 13(1): replaced, on 25 July 2025, by [clause 8(2)](../2025/153-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order-no.md#LMS1456953) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order (No 2) 2025 (SL 2025/153).
+- Clause 13(2): amended, on 25 July 2025, by [clause 8(3)](../2025/153-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order-no.md#LMS1456953) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order (No 2) 2025 (SL 2025/153).
+- Clause 13(5): amended, on 25 July 2025, by [clause 8(4)](../2025/153-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order-no.md#LMS1456953) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order (No 2) 2025 (SL 2025/153).
+
+</details>
+
+### Permission to import and export wastes transiting through New Zealand
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 25 July 2025, by [clause 9](../2025/153-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order-no.md#LMS1456956) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order (No 2) 2025 (SL 2025/153).
+
+</details>
+
+<a id="LMS1461022"></a>
+
+#### 14 Hazardous waste, electrical and electronic waste, plastic waste, or household waste transiting through New Zealand
+
+(1) A person may import hazardous waste, electrical and electronic waste, plastic waste, or household waste into New Zealand, and subsequently export the same waste from New Zealand, if—
+
+- (a) the waste is transported to New Zealand in transit only; and
+- (b) the EPA grants the person a permit under this clause authorising the importation and subsequent exportation of the waste.
+
+(2) The EPA must grant a permit under this clause if the importation, transit through New Zealand, and subsequent exportation of the waste is otherwise in conformity with New Zealand’s obligations under the Basel Convention, the OECD Decision, and, if relevant, the Waigani Convention.
+
+(3) However, the EPA may refuse to grant a permit under this clause if [section 3BC](../../../act/public/1988/157-import-control-act-1988.md#DLM3861143) of the Act applies.
+
+(4) It is a condition of a permit granted under this clause that—
+
+- (a) none of the waste is disposed of in New Zealand; and
+- (b) all of the waste is exported from New Zealand within 20 working days after the date on which it first arrives in New Zealand.
+
+**Example**
+
+**Guidance note**
+
+Subclause (4) applies in addition to any conditions that the EPA may impose on a permit under [section 3BB](../../../act/public/1988/157-import-control-act-1988.md#DLM3861142) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 14: inserted, on 25 July 2025, by [clause 9](../2025/153-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order-no.md#LMS1456956) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order (No 2) 2025 (SL 2025/153).
 
 </details>
 
@@ -1022,6 +1082,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this reprint
+
+[Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order (No 2) 2025](../2025/153-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order-no.md#LMS1456937) (SL 2025/153)
 
 [Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2025](../2025/45-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md#LMS1028293) (SL 2025/45)
 
