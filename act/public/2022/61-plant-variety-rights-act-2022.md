@@ -9,9 +9,9 @@ assent: "2022-11-18"
 
 # Plant Variety Rights Act 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/61-plant-variety-rights-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/61-plant-variety-rights-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/61-plant-variety-rights-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/61/en/2023-01-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/61-plant-variety-rights-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/61-plant-variety-rights-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/61-plant-variety-rights-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/61/en/2025-07-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 January 2023
+**Version as at:** 29 July 2025
 
 **Assent:** 18 November 2022
 
@@ -2700,6 +2700,16 @@ The Plant Variety Rights Act 2022 (other than those provisions already in force 
 
 [s 13](#LMS352253)
 
+<a id="LMS1461793"></a>
+
+## Part 1 Provisions relating to this Act as enacted
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1 heading: inserted, on 29 July 2025, by [section 160(1)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS936462) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
+
 <a id="LMS451422"></a>
 
 #### 1 Grants applied for or made before commencement of this clause
@@ -2730,7 +2740,13 @@ Person A and person B do not have rights in respect of varieties that are essent
 
 (5) This clause is subject to [clause 7](#LMS464268) and does not prevent any applications made under that clause.
 
-(6) This clause is also subject to [clause 8](#LMS464269).
+(6) This clause is also subject to [clauses 8](#LMS464269) and [10](#LMS1461800).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 1(6): amended, on 29 July 2025, by [section 160(2)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS936462) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
 
 <a id="LMS451475"></a>
 
@@ -2840,6 +2856,35 @@ For a plant variety right referred to in [clause 1(2)(a)](#LMS451422), the next 
 
 - (a) a plant variety right granted under the [Plant Variety Rights Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/5-plant-variety-rights-act-1987.md); or
 - (b) a PVR application made under [Part 4](#LMS352264) before [subpart 3](#LMS459018) of Part 5 comes into force.
+
+<a id="LMS1461801"></a>
+
+## Part 2 Provisions relating to Regulatory Systems (Economic Development) Amendment Act 2025
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2: inserted, on 29 July 2025, by [section 160(3)(a)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS936462) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
+
+<a id="LMS1461800"></a>
+
+#### 10 Renewal fees for certain rights granted after commencement
+
+(1) This clause applies to a plant variety if—
+
+- (a) an application for the grant of a plant variety right for that variety was made before the commencement of [Part 4](#LMS352264) of this Act; and
+- (b) the application was granted after the commencement of [Part 4](#LMS352264) of this Act.
+
+(2) For a plant variety to which this clause applies, any renewal fee payable after this clause comes into force in respect of a plant variety right for that variety must be paid in accordance with this Act.
+
+(3) However, subclause (2) does not apply in respect of a renewal fee payable in the calendar year in which this clause comes into force, unless the anniversary of the date on which the plant variety right was granted for that year is after the date on which this clause comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 10: inserted, on 29 July 2025, by [section 160(3)(a)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS936462) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
 
 <a id="LMS582358"></a>
 
@@ -2952,5 +2997,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11): [Part 19](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS936295)
 
 [Plant Variety Rights Act 2022 Commencement Order 2022](../../../secondary-legislation/pco-drafted/2022/345-plant-variety-rights-act-2022-commencement-order-2022.md#LMS795816) (SL 2022/345)
