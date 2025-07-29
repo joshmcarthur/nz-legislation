@@ -10,9 +10,9 @@ gazetted: "2017-08-24"
 
 # Outer Space and High-altitude Activities (Licences and Permits) Regulations 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/250-outer-space-and-high-altitude-activities-licences-and-permits-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/250-outer-space-and-high-altitude-activities-licences-and-permits-regulations-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/250-outer-space-and-high-altitude-activities-licences-and-permits-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/250/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/250-outer-space-and-high-altitude-activities-licences-and-permits-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/250-outer-space-and-high-altitude-activities-licences-and-permits-regulations-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/250-outer-space-and-high-altitude-activities-licences-and-permits-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/250/en/2025-07-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 April 2025
+**Version as at:** 29 July 2025
 
 Patsy Reddy, Governor-General
 
@@ -75,12 +75,6 @@ These regulations come into force on 21 December 2017.
 - (a) in relation to a body corporate or other entity, the board of directors (or other persons or body exercising powers of management, however described) of the body corporate or other entity; or
 - (b) if there is no board or other persons or body as described in paragraph (a), the partners of the entity (if the entity is a partnership) or the members of the entity
 
-**protective security arrangements** means measures and polices to counter security threats in relation to activities under a licence or permit, including—
-
-- (a) personnel security (for example, security clearance assessments); and
-- (b) information security (for example, information assurance and cybersecurity activities); and
-- (c) physical security (for example, making premises secure and protecting classified information)
-
 **security**—
 
 - (a) means any interest or right to participate in any capital, assets, earnings, royalties, or other property of any person; and
@@ -99,6 +93,12 @@ These regulations come into force on 21 December 2017.
 - (a) a beneficial entitlement to, or a beneficial interest in, 10% or more of the applicant’s securities; or
 - (b) the power to control the composition of 10% or more of the governing body of the applicant; or
 - (c) the right to exercise or control the exercise of 10% or more of the voting power at a meeting of the applicant.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3(1) **protective security arrangements**: revoked, on 29 July 2025, by [section 27](../../../act/public/2025/38-outer-space-and-high-altitude-activities-amendment-act-2025.md#LMS1444952) of the Outer Space and High-altitude Activities Amendment Act 2025 (2025 No 38).
+
+</details>
 
 <a id="DLM7364117"></a>
 
@@ -1173,5 +1173,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Outer Space and High-altitude Activities Amendment Act 2025 (2025 No 38): [Part 2](../../../act/public/2025/38-outer-space-and-high-altitude-activities-amendment-act-2025.md#LMS1438430)
 
 Civil Aviation Act 2023 (2023 No 10): [section 486](../../../act/public/2023/10-civil-aviation-act-2023.md#LMS50163)
