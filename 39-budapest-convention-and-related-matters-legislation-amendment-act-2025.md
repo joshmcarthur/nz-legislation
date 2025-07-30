@@ -9,7 +9,7 @@ assent: "2025-07-30"
 
 # Budapest Convention and Related Matters Legislation Amendment Act 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/39/en/2025-07-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/39/en/2025-07-30B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 30 July 2025
 
@@ -31,7 +31,7 @@ This Act is the Budapest Convention and Related Matters Legislation Amendment Ac
 
 (2) Any part of this Act that has not come into force by 1 October 2025 comes into force then.
 
-(3) However, the following provisions come into force on the day after Royal assent:
+(3) However, the following provisions come into force on 31 July 2025:
 
 - (a) [section 5](#LMS991075):
 - (b) [sections 10](#LMS991083) and [21](#LMS991242):
@@ -51,6 +51,12 @@ This Act is the Budapest Convention and Related Matters Legislation Amendment Ac
 | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 2(3): editorial change made by the PCO, on 22 September 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(m)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="LMS991399"></a>
 
