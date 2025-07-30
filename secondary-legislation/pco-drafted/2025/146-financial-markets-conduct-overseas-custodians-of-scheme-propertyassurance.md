@@ -10,7 +10,15 @@ gazetted: "2025-07-10"
 
 # Financial Markets Conduct (Overseas Custodians of Scheme Property—Assurance Engagement) Exemption Notice 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/146-financial-markets-conduct-overseas-custodians-of-scheme-propertyassurance.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2025/146-financial-markets-conduct-overseas-custodians-of-scheme-propertyassurance.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2025/146-financial-markets-conduct-overseas-custodians-of-scheme-propertyassurance.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2025/146/en/2025-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/146-financial-markets-conduct-overseas-custodians-of-scheme-propertyassurance.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2025/146-financial-markets-conduct-overseas-custodians-of-scheme-propertyassurance.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2025/146-financial-markets-conduct-overseas-custodians-of-scheme-propertyassurance.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2025/146/en/2025-07-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 30 July 2025
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This notice is administered by the Financial Markets Authority.
 
 This exemption is granted by the Financial Markets Authority under [section 556](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091821) of the [Financial Markets Conduct Act 2013](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090503) after being satisfied of the matters set out in [section 557](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091822) of that Act.
 
@@ -110,6 +118,8 @@ Commonwealth of Australia
 
 France
 
+Luxembourg
+
 Switzerland
 
 The Netherlands
@@ -118,6 +128,12 @@ United Kingdom
 
 United States of America
 
+<details><summary>Amendment history</summary>
+
+- Schedule: amended, on 30 July 2025, by [clause 4](154-financial-markets-conduct-overseas-custodians-of-scheme-propertyassurance.md#LMS1459595) of the Financial Markets Conduct (Overseas Custodians of Scheme Property—Assurance Engagement) Exemption Amendment Notice 2025 (SL 2025/154).
+
+</details>
+
 Dated at Auckland this 7th day of July 2025.
 
 Liam Mason,<br>General Counsel,<br>Financial Markets Authority.
@@ -125,6 +141,10 @@ Liam Mason,<br>General Counsel,<br>Financial Markets Authority.
 <a id="LMS1451360"></a>
 
 ## Statement of reasons
+
+**Note: The following statement of reasons should be read in conjunction with the statement(s) of reasons appended to the:**
+
+- Financial Markets Conduct (Overseas Custodians of Scheme Property—Assurance Engagement) Exemption Amendment Notice 2025
 
 This notice, which comes into force on 31 July 2025 and is revoked on the close of 13 March 2030, exempts certain overseas custodians of scheme property from the requirement in [regulation 87](../2014/326-financial-markets-conduct-regulations-2014.md#DLM6293250) of the Financial Markets Conduct Regulations 2014 (the **Regulations**). That is a requirement to obtain an assurance engagement from a New Zealand auditor that covers the New Zealand assurance engagement matters specified in [regulation 88](../2014/326-financial-markets-conduct-regulations-2014.md#DLM6293252) of the Regulations.
 
@@ -143,8 +163,30 @@ The Financial Markets Authority (the **FMA**), after satisfying itself as to the
 - the FMA is satisfied that granting the exemption is desirable in order to promote a number of purposes of the Act. Specifically, it will ensure appropriate governance arrangements that allow for effective monitoring, avoid unnecessary compliance costs, and promote flexibility in financial markets:
 - the exemption is limited to overseas custodians obtaining assurance engagements from overseas auditors who are subject to audit oversight that is broadly equivalent to that in New Zealand. The FMA is therefore satisfied that the exemption is not broader than is reasonably necessary to address the matters that give rise to it.
 
+**Note: The preceding statement of reasons should be read in conjunction with the statement(s) of reasons appended to the:**
+
+- Financial Markets Conduct (Overseas Custodians of Scheme Property—Assurance Engagement) Exemption Amendment Notice 2025
+
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 10 July 2025.
 
-This notice is administered by the Financial Markets Authority.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Financial Markets Conduct (Overseas Custodians of Scheme Property—Assurance Engagement) Exemption Notice 2025 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+[Financial Markets Conduct (Overseas Custodians of Scheme Property—Assurance Engagement) Exemption Amendment Notice 2025](154-financial-markets-conduct-overseas-custodians-of-scheme-propertyassurance.md#LMS1459589) (SL 2025/154)
