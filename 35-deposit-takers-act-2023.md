@@ -9,9 +9,9 @@ assent: "2023-07-06"
 
 # Deposit Takers Act 2023
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/35-deposit-takers-act-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2023/35-deposit-takers-act-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2023/35-deposit-takers-act-2023.md) · [Official version](https://www.legislation.govt.nz/act/public/2023/35/en/2024-02-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/35-deposit-takers-act-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2023/35-deposit-takers-act-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2023/35-deposit-takers-act-2023.md) · [Official version](https://www.legislation.govt.nz/act/public/2023/35/en/2025-07-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 February 2024
+**Version as at:** 31 July 2025
 
 **Assent:** 6 July 2023
 
@@ -9555,9 +9555,9 @@ Repeal [section 31(3)(o) and (t)](../2022/6-russia-sanctions-act-2022.md#LMS6546
 
 #### Search and Surveillance Act 2012 (2012 No 24)
 
-In the [Schedule](../2012/24-search-and-surveillance-act-2012.md#DLM4356950), repeal the items relating to the Banking (Prudential Supervision) Act 1989 and the Non-bank Deposit Takers Act 2013.
+In [Schedule 2](../2012/24-search-and-surveillance-act-2012.md#DLM4356950), repeal the items relating to the Banking (Prudential Supervision) Act 1989 and the Non-bank Deposit Takers Act 2013.
 
-In the [Schedule](../2012/24-search-and-surveillance-act-2012.md#DLM4356950), insert in its appropriate alphabetical order:
+In [Schedule 2](../2012/24-search-and-surveillance-act-2012.md#DLM4356950), insert in its appropriate alphabetical order:
 
 > |  |  |  |  |
 > | --- | --- | --- | --- |
@@ -9638,6 +9638,7 @@ In [section 4(1)](../../private/2011/1-westpac-new-zealand-act-2011.md#DLM338921
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3 Part 1: amended, on 31 July 2025, by [section 27(2)](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991253) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
 - Schedule 3 Part 1: amended, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
 
 </details>
@@ -9792,5 +9793,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39): [section 27(1)](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991253)
 
 Water Services Acts Repeal Act 2024 (2024 No 2): [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md)
