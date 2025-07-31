@@ -10,7 +10,13 @@ gazetted: "2025-06-26"
 
 # Local Government Elected Members (2025/26) Determination 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/140-local-government-elected-members-2025-26-determination-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2025/140-local-government-elected-members-2025-26-determination-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2025/140-local-government-elected-members-2025-26-determination-2025.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2025/140/en/2025-06-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/140-local-government-elected-members-2025-26-determination-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2025/140-local-government-elected-members-2025-26-determination-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2025/140-local-government-elected-members-2025-26-determination-2025.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2025/140/en/2025-07-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 31 July 2025
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This determination is made by the Remuneration Authority under the [Remuneration Authority Act 1977](../../../act/public/1977/110-higher-salaries-commission-act-1977.md#DLM15636) and [clauses 6](../../../act/public/2002/84-local-government-act-2002.md#DLM175653) and [7A](../../../act/public/2002/84-local-government-act-2002.md#DLM4929927) of [Schedule 7](../../../act/public/2002/84-local-government-act-2002.md#DLM175643) of the [Local Government Act 2002](../../../act/public/2002/84-local-government-act-2002.md#DLM170872), after having regard to the matters specified in [clause 7](../../../act/public/2002/84-local-government-act-2002.md#DLM175654) of that schedule.
 
@@ -118,12 +124,20 @@ The transitional, savings, and related provisions set out in [Schedule 1](#LMS14
 
 (3) If a member of a territorial authority is also elected or appointed to a board, the member is entitled only to the remuneration that is payable to the member as a member of the territorial authority.
 
+(3A) No member of a local authority or a board may receive remuneration for more than 1 office at any one time under any of the provisions of [Schedules 2](#LMS1450657) and [3](#LMS1451080) and, if a member holds 2 or more offices, the remuneration payable to that member is that payable for the office for which the highest annual remuneration is payable.
+
 **Allowances and hearing fees**
 
 (4) A member of a local authority or a board may also be entitled to—
 
 - (a) the applicable allowances payable under [clauses 11 to 15](#LMS1450219):
 - (b) the applicable hearing fees payable under [clause 16](#LMS1450227).
+
+<details><summary>Amendment history</summary>
+
+- Clause 8(3A): inserted (with effect on 1 July 2025), on 31 July 2025, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/161-local-government-elected-members-2025-26-amendment-determination-2025.md) of the Local Government Elected Members (2025/26) Amendment Determination 2025 (SL 2025/161).
+
+</details>
 
 <a id="LMS1450206"></a>
 
@@ -360,6 +374,14 @@ where—
 - (c) a member of the governing body of the Auckland Council, the Christchurch City Council, or the Wellington City Council; or
 - (d) a chairperson of a local board of the Auckland Council.
 
+(5) Despite subclause (4), this clause applies to the Mayor of the Chatham Islands Council.
+
+<details><summary>Amendment history</summary>
+
+- Clause 16(5): inserted (with effect on 1 July 2025), on 31 July 2025, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/161-local-government-elected-members-2025-26-amendment-determination-2025.md) of the Local Government Elected Members (2025/26) Amendment Determination 2025 (SL 2025/161).
+
+</details>
+
 ### Revocation
 
 <a id="LMS1450229"></a>
@@ -388,7 +410,7 @@ The [Local Government Members (2024/25) Determination 2024](https://github.com/j
 
 (1) Despite the revocation of the [Local Government Members (2024/25) Determination 2024](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/124-local-government-members-2024-25-determination-2024.md), [clause 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/124-local-government-members-2024-25-determination-2024.md) of that determination continues to apply instead of [clause 12(1)](#LMS1450220) of this determination until the close of the day on which the official result of the 2025 local election is declared under [section 86](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94704) of the Local Electoral Act 2001 in relation to a local authority.
 
-(2) [Clauses 15](#LMS1450225) and [16(4)(c) and (d)](#LMS1450227) of this determination apply on and from the day after the date on which the official result of the 2025 election is declared under section 86 of the Local Electoral Act 2001 in relation to a local authority.
+(2) [Clauses 15](#LMS1450225) and [16(4)(c) and (d)](#LMS1450227) of this determination apply on and from the day after the date on which the official result of the 2025 election is declared under [section 86](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94704) of the Local Electoral Act 2001 in relation to a local authority.
 
 <a id="LMS1450232"></a>
 
@@ -518,9 +540,9 @@ The governance remuneration pool for the Northland Regional Council is $625,339.
 | --- | --- |
 | Regional Council Chairperson | 164,562 |
 | Regional Council Deputy Chairperson | 98,355 |
-| Co-Chair Regional Leadership Committee (2) | 76,963 |
-| Co-Chair Safety and Resilience Committee (2) | 76,963 |
-| Co-Chair Environmental Implementation Committee | 76,963 |
+| Co-Chair Community and Partnerships Committee (2) | 76,963 |
+| Co-Chair Science and Resilience Committee (2) | 76,963 |
+| Co-Chair Environmental Delivery Committee | 76,963 |
 | Co-Chair Public and Active Transport Committee (2) | 76,963 |
 | Co-Chair Finance Committee (2) | 76,963 |
 | Councillor (minimum allowable remuneration) | 54,717 |
@@ -638,6 +660,14 @@ The governance remuneration pool for the Wellington Regional Council is $1,019,5
 **Guidance note**
 
 The governance remuneration pool for the West Coast Regional Council is $355,214. *See* the explanatory note to this determination for further information about the Remuneration Authority’s methodology when fixing members’ remuneration.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 1 Otago Regional Council: amended (with effect on 1 July 2025), on 31 July 2025, by [clause 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/161-local-government-elected-members-2025-26-amendment-determination-2025.md) of the Local Government Elected Members (2025/26) Amendment Determination 2025 (SL 2025/161).
+- Schedule 2 Part 1 Otago Regional Council: amended (with effect on 1 July 2025), on 31 July 2025, by [clause 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/161-local-government-elected-members-2025-26-amendment-determination-2025.md) of the Local Government Elected Members (2025/26) Amendment Determination 2025 (SL 2025/161).
+- Schedule 2 Part 1 Otago Regional Council: amended (with effect on 1 July 2025), on 31 July 2025, by [clause 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/161-local-government-elected-members-2025-26-amendment-determination-2025.md) of the Local Government Elected Members (2025/26) Amendment Determination 2025 (SL 2025/161).
+
+</details>
 
 <a id="LMS1450656"></a>
 
@@ -935,8 +965,8 @@ The governance remuneration pool for the Buller District Council is $349,085. *S
 | **Office** | **Annual remuneration ($)** |
 | --- | --- |
 | Mayor | 108,034 |
-| Deputy Mayor | 53,815 |
-| Councillor with no additional responsibilities | 27,182 |
+| Deputy Mayor | 57,696 |
+| Councillor with no additional responsibilities | 31,066 |
 | Councillor (minimum allowable remuneration) | 20,855 |
 
 **Example**
@@ -1435,9 +1465,9 @@ The governance remuneration pool for the Horowhenua District Council is $554,169
 | **Office** | **Annual remuneration ($)** |
 | --- | --- |
 | Mayor | 121,782 |
-| Deputy Mayor | 41,786 |
-| Committee Chairs (3) | 35,816 |
-| Councillor with no additional responsibilities | 29,848 |
+| Deputy Mayor | 44,785 |
+| Standing Committee Chair (3) | 39,035 |
+| Councillor with no additional responsibilities | 33,286 |
 | Councillor (minimum allowable remuneration) | 26,694 |
 
 **Example**
@@ -3129,6 +3159,14 @@ The governance remuneration pool for the Whanganui District Council is $620,076.
 **Guidance note**
 
 The governance remuneration pool for the Whangarei District Council is $966,717. *See* the explanatory note to this determination for further information about the Remuneration Authority’s methodology when fixing members’ remuneration.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 2 Carterton District Council: amended (with effect on 1 July 2025), on 31 July 2025, by [clause 8(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/161-local-government-elected-members-2025-26-amendment-determination-2025.md) of the Local Government Elected Members (2025/26) Amendment Determination 2025 (SL 2025/161).
+- Schedule 2 Part 2 Carterton District Council: amended (with effect on 1 July 2025), on 31 July 2025, by [clause 8(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/161-local-government-elected-members-2025-26-amendment-determination-2025.md) of the Local Government Elected Members (2025/26) Amendment Determination 2025 (SL 2025/161).
+- Schedule 2 Part 2 Hurunui District Council: amended (with effect on 1 July 2025), on 31 July 2025, by [clause 8(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/161-local-government-elected-members-2025-26-amendment-determination-2025.md) of the Local Government Elected Members (2025/26) Amendment Determination 2025 (SL 2025/161).
+
+</details>
 
 <a id="LMS1451080"></a>
 
@@ -5535,6 +5573,10 @@ Dallas Welch,<br>Member.
 
 ## Explanatory memorandum
 
+**Note: The following explanatory memorandum should be read in conjunction with the explanatory memorandum(s) appended to the:**
+
+- **Local Government Elected Members (2025/26) Amendment Determination 2025**
+
 **This memorandum is not part of the determination but is intended to indicate its general effect.**
 
 This determination comes into force on 1 July 2025 and expires at the close of 30 June 2026.
@@ -5557,7 +5599,7 @@ The size index is also used to assign a governance remuneration pool to each cou
 
 The governance remuneration pools are included in the guidance notes in the schedules for each council.
 
-*Schedule 2* sets out the remuneration for each position to apply from 1 July 2025 until the close of the day on which the official result of the 2025 election is declared, and *Schedule 3* sets out the remuneration for each position that will apply on and after the day on which the official result of the 2025 local election of members for an individual council is declared.
+*[Schedule 2](#LMS1450657)* sets out the remuneration for each position to apply from 1 July 2025 until the close of the day on which the official result of the 2025 election is declared, and *[Schedule 3](#LMS1451080)* sets out the remuneration for each position that will apply on and after the day on which the official result of the 2025 local election of members for an individual council is declared.
 
 #### Community boards
 
@@ -5567,7 +5609,7 @@ The Authority has decided to continue with its existing practice for determining
 
 #### Motor vehicles for mayors and regional council chairpersons (*clause 10*)
 
-*Clause 10* provides that a local authority may provide a motor vehicle to the mayor or regional council chairperson for restricted private use, partial private use, or full private use. If the vehicle is provided for partial private use or full private use, an adjustment must be made to the remuneration of the mayor or regional council chairperson.
+*[Clause 10](#LMS1450217)* provides that a local authority may provide a motor vehicle to the mayor or regional council chairperson for restricted private use, partial private use, or full private use. If the vehicle is provided for partial private use or full private use, an adjustment must be made to the remuneration of the mayor or regional council chairperson.
 
 The maximum purchase price that may be paid for a petrol or diesel vehicle purchased by a local authority for its mayor or regional council chairperson has been increased to $60,000 (including goods and services tax and on-road costs), and the maximum purchase price that may be paid for an electric or a petrol hybrid vehicle has been increased to $70,500 (including goods and services tax and on-road costs). This new rate is based on an assessment of the current motor vehicle market rates and takes into account the vehicle being fit for purpose, the safety of the driver and passengers, and fairness to ratepayers.
 
@@ -5579,7 +5621,7 @@ This determination also makes changes to the level and conditions of some allowa
 
 The travel-time allowance has been increased from $40.00 to $41.30 for each hour of eligible travel time after the first hour of time travelled in a day.
 
-The Authority has also reviewed the entitlements for the payment of the travel-time allowance and has decided to, in addition to a mayor or a regional council chair, exclude the members of the governing bodies of Auckland Council, Christchurch City Council, and Wellington City Council, plus the chairpersons of Auckland Council local boards, from this entitlement because these are deemed to be full-time roles. This change will apply on and from the day after the date on which the official result of the 2025 election is declared under section 86 of the Local Electoral Act 2001 in relation to a local authority.
+The Authority has also reviewed the entitlements for the payment of the travel-time allowance and has decided to, in addition to a mayor or a regional council chair, exclude the members of the governing bodies of Auckland Council, Christchurch City Council, and Wellington City Council, plus the chairpersons of Auckland Council local boards, from this entitlement because these are deemed to be full-time roles. This change will apply on and from the day after the date on which the official result of the 2025 election is declared under [section 86](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94704) of the Local Electoral Act 2001 in relation to a local authority.
 
 #### Vehicle-kilometre and ICT allowances (*clauses 11 and 13*)
 
@@ -5595,18 +5637,42 @@ This year, the Authority has introduced a new home security system allowance as 
 
 The Authority has based this reimbursement allowance on a similar provision for members of Parliament.
 
-Councils may reimburse their elected members for installation, monitoring, call-outs, and repairs subject to the criteria set out under *clause 15* of this determination.
+Councils may reimburse their elected members for installation, monitoring, call-outs, and repairs subject to the criteria set out under *[clause 15](#LMS1450225)* of this determination.
 
-*Clause 15* will apply on and from the day after the date on which the official result of the 2025 election is declared under [section 86](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94704) of the Local Electoral Act 2001 in relation to a local authority (or, in the case of Tauranga City Council, on and from 12 October 2025).
+*[Clause 15](#LMS1450225)* will apply on and from the day after the date on which the official result of the 2025 election is declared under [section 86](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94704) of the Local Electoral Act 2001 in relation to a local authority (or, in the case of Tauranga City Council, on and from 12 October 2025).
 
 ### Hearing fees
 
-The fee paid to a chairperson of a hearing has been increased from $116 to $130 per hour, and the fee paid to a member of a hearing has been increased from $93 to $104 per hour (*see clause 16*).
+The fee paid to a chairperson of a hearing has been increased from $116 to $130 per hour, and the fee paid to a member of a hearing has been increased from $93 to $104 per hour (*see [clause 16](#LMS1450227)*).
 
 The Authority has also reviewed the entitlements for the payment of hearing fees and has decided to exclude, in addition to a mayor or a regional council chair, the members of the governing bodies of Auckland Council, Christchurch City Council, and Wellington City Council, plus the chairpersons of Auckland Council local boards, from this entitlement because these are deemed to be full-time roles. This change will apply on and from the day after the date on which the official result of the 2025 election is declared under [section 86](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94704) of the Local Electoral Act 2001 in relation to a local authority.
 
 In making this determination for the remuneration of elected members of local authorities, local boards, and community boards listed in [clause 6](../../../act/public/2002/84-local-government-act-2002.md#DLM175653) of Schedule 7 of the Local Government Act 2002, the Authority had regard to the mandatory criteria listed in [clause 7](../../../act/public/2002/84-local-government-act-2002.md#DLM175654) of that schedule and the applicable criteria listed in [sections 18](../../../act/public/1977/110-higher-salaries-commission-act-1977.md#DLM16163) and [18A](../../../act/public/1977/110-higher-salaries-commission-act-1977.md#DLM2645400) of the Remuneration Authority Act 1977.
 
+**Note: The preceding explanatory memorandum should be read in conjunction with the explanatory memorandum(s) appended to the:**
+
+- **Local Government Elected Members (2025/26) Amendment Determination 2025**
+
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 26 June 2025.
+
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Local Government Elected Members (2025/26) Determination 2025 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+[Local Government Elected Members (2025/26) Amendment Determination 2025](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/161-local-government-elected-members-2025-26-amendment-determination-2025.md) (SL 2025/161)
