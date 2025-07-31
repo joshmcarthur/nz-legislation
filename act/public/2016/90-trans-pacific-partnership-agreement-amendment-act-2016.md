@@ -9,9 +9,9 @@ assent: "2016-11-21"
 
 # Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/90/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/90/en/2025-07-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 31 July 2025
 
 **Former title:** Trans-Pacific Partnership Agreement Amendment Act 2016
 
@@ -1251,7 +1251,7 @@ Replace [sections 226C to 226J](../1994/143-copyright-act-1994.md#DLM1705882) an
 >
 > #### 226M Relationship with Crimes Act 1961
 >
-> Nothing in sections 226E to 226L or 226O, or in regulations made under section 234(1)(qa) or (qb), confers an authorisation on a person for the purposes of sections 248 to 252 of the Crimes Act 1961.
+> Nothing in sections 226E to 226L or 226O, or in regulations made under section 234(1)(qa) or (qb), confers an authorisation on a person for the purposes of sections 248 to 250, 252, and 254 of the Crimes Act 1961.
 >
 > #### 226N Sections 226F to 226K apply subject to prescribed modifications
 >
@@ -1440,6 +1440,12 @@ Replace [sections 226C to 226J](../1994/143-copyright-act-1994.md#DLM1705882) an
 > (3) A person who contravenes section 226X commits an offence and is liable on conviction to a fine not exceeding $5,000.
 >
 > ### Fraudulently receiving programmes and unauthorised reception of transmissions
+
+<details><summary>Amendment history</summary>
+
+- Section 41: amended, on 31 July 2025, by [section 67](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS1459667) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
 
 <a id="DLM6838232"></a>
 
@@ -2412,7 +2418,7 @@ In Part 3, after [subpart 10](../2013/68-patents-act-2013.md#DLM1419342), insert
 >
 > #### 111F What is unreasonable curtailment
 >
-> (1) In sections 111D to 111I, there is an **unreasonable curtailment**  of the effective patent term as a result of the marketing approval process if—
+> (1) In sections 111D to 111I, there is an **unreasonable curtailment** of the effective patent term as a result of the marketing approval process if—
 >
 > - (a) the marketing approval is obtained after the date on which the patent is granted; and
 > - (b) period A exceeds 5 years in the case of a biologic and 3 years in the case of any other pharmaceutical substance, where **period A** is the period between the date on which the marketing approval application is made and the date on which the marketing approval is notified in the *Gazette* minus the periods that must be disregarded under subsection (2).
@@ -3156,6 +3162,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39): [section 67](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS1459667)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
