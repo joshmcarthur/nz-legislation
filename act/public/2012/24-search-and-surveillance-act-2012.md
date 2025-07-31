@@ -9,9 +9,9 @@ assent: "2012-04-05"
 
 # Search and Surveillance Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2025-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2025-07-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2025
+**Version as at:** 31 July 2025
 
 **Assent:** 5 April 2012
 
@@ -136,7 +136,7 @@ The rest of this Act brought into force. (section 302 and the item in the Schedu
 **enforcement officer** means—
 
 - (a) a constable; or
-- (b) any person authorised by an enactment specified in column 2 of the [Schedule](#DLM4356950), or by any other enactment that expressly applies any provision in [Part 4](#DLM2136770), to exercise a power of entry, search, inspection, examination, or seizure
+- (b) any person authorised by an enactment specified in column 2 of [Schedule 2](#DLM4356950), or by any other enactment that expressly applies any provision in [Part 4](#DLM2136770), to exercise a power of entry, search, inspection, examination, or seizure
 
 **equipment** includes fingerprint powder and any chemical or other substance used for law enforcement purposes
 
@@ -209,8 +209,8 @@ The rest of this Act brought into force. (section 302 and the item in the Schedu
 
 **search power**, in relation to any provision in this Act, means—
 
-- (a) every search warrant issued under this Act or an enactment set out in column 2 of the [Schedule](#DLM4356950) to which that provision is applied; and
-- (b) every power, conferred under this Act or an enactment set out in column 2 of the [Schedule](#DLM4356950) to which that provision is applied, to enter and search, or enter and inspect or examine (without warrant) any place, vehicle, or other thing, or to search a person
+- (a) every search warrant issued under this Act or an enactment set out in column 2 of [Schedule 2](#DLM4356950) to which that provision is applied; and
+- (b) every power, conferred under this Act or an enactment set out in column 2 of [Schedule 2](#DLM4356950) to which that provision is applied, to enter and search, or enter and inspect or examine (without warrant) any place, vehicle, or other thing, or to search a person
 
 **strip search** means a search where the person conducting the search may require the person being searched to undress, or to remove, raise, lower, or open any item or items of clothing so that the genitals, buttocks, or (in the case of a female) breasts are—
 
@@ -269,7 +269,24 @@ The rest of this Act brought into force. (section 302 and the item in the Schedu
 - Section 3(1) **arms**: replaced, on 15 November 2022, by [section 18](../2022/41-firearms-prohibition-orders-legislation-act-2022.md#LMS618398) of the Firearms Prohibition Orders Legislation Act 2022 (2022 No 41).
 - Section 3(1) **Customs officer**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 3(1) **District Court Judge**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 3(1) **enforcement officer** paragraph (b): amended, on 31 July 2025, by [section 27(1)](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991253) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+- Section 3(1) **search power** paragraph (a): amended, on 31 July 2025, by [section 27(1)](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991253) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+- Section 3(1) **search power** paragraph (b): amended, on 31 July 2025, by [section 27(1)](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991253) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
 - Section 3(1) **unlawfully at large** paragraph (g): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
+
+<a id="LMS1464215"></a>
+
+#### 3A Transitional, savings, and related provisions
+
+(1) The transitional, savings, and related provisions set out in [Schedule 1](#LMS1464880) have effect according to their terms.
+
+(2) *See* [sections 343 to 356](#DLM2137163) for transitional provisions relating to this Act as enacted.
+
+<details><summary>Amendment history</summary>
+
+- Section 3A: inserted, on 31 July 2025, by [section 5](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991075) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
 
 </details>
 
@@ -1402,9 +1419,15 @@ Nothing in this Part affects the common law defence of necessity as it applies t
 The conditions for issuing a surveillance device warrant are that—
 
 - (a) there are reasonable grounds—
-  - (i) to suspect that an offence has been committed, or is being committed, or will be committed in respect of which this Act or any enactment specified in column 2 of the [Schedule](#DLM4356950) authorises the enforcement officer to apply for a warrant to enter premises for the purpose of obtaining evidence about the suspected offence; and
+  - (i) to suspect that an offence has been committed, or is being committed, or will be committed in respect of which this Act or any enactment specified in column 2 of [Schedule 2](#DLM4356950) authorises the enforcement officer to apply for a warrant to enter premises for the purpose of obtaining evidence about the suspected offence; and
   - (ii) to believe that the proposed use of the surveillance device will obtain information that is evidential material in respect of the offence; and
 - (b) the restrictions in [section 45](#DLM3330212) do not prevent the issuing of a surveillance device warrant in the circumstances.
+
+<details><summary>Amendment history</summary>
+
+- Section 51(a)(i): amended, on 31 July 2025, by [section 27(1)](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991253) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
 
 <a id="DLM2136705"></a>
 
@@ -1642,6 +1665,29 @@ A surveillance device warrant allows the following persons to carry out the acti
 
 A law enforcement agency must ensure that any raw surveillance data, excerpts from raw surveillance data, and information obtained from it that is not itself raw surveillance data, and that is not retained in accordance with [section 63](#DLM3330218) or as part of a court record, is deleted or erased.
 
+<a id="LMS1464217"></a>
+
+#### 64A Record of information obtained, made, or generated by assistant
+
+(1) This section applies if, as a consequence of assisting an enforcement officer to whom a surveillance device warrant is directed, a person obtains, makes, or generates any record of information.
+
+(2) The person must ensure that, as soon as is reasonably practicable after the warrant expires, that record—
+
+- (a) is destroyed; or
+- (b) is given to the law enforcement agency that employed or engaged the enforcement officer (if the record has not been given to that agency already).
+
+**Example**
+
+**Guidance note**
+
+*See also* [section 179](#DLM2136895), which makes it an offence for a person who acquires information as a consequence of the exercise of a search or surveillance power to knowingly disclose that information, except in the performance of the person’s duties, functions, or powers.
+
+<details><summary>Amendment history</summary>
+
+- Section 64A: inserted, on 31 July 2025, by [section 10](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991083) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
+
 ###
 
 ### Declaratory orders
@@ -1746,10 +1792,16 @@ In this subpart,—
 
 The conditions for making a production order are that there are reasonable grounds—
 
-- (a) to suspect that an offence has been committed, or is being committed, or will be committed (being an offence in respect of which this Act or any enactment specified in column 2 of the [Schedule](#DLM4356950) authorises an enforcement officer to apply for a search warrant); and
+- (a) to suspect that an offence has been committed, or is being committed, or will be committed (being an offence in respect of which this Act or any enactment specified in column 2 of [Schedule 2](#DLM4356950) authorises an enforcement officer to apply for a search warrant); and
 - (b) to believe that the documents sought by the proposed order—
   - (i) constitute evidential material in respect of the offence; and
   - (ii) are in the possession or under the control of the person against whom the order is sought, or will come into his or her possession or under his or her control while the order is in force.
+
+<details><summary>Amendment history</summary>
+
+- Section 72(a): amended, on 31 July 2025, by [section 27(1)](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991253) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
 
 <a id="DLM2136748"></a>
 
@@ -1959,16 +2011,24 @@ A rub-down search may include a visual examination (whether or not facilitated b
 
 (2) This Part also applies in respect of powers conferred by—
 
-- (a) the enactments listed in column 2 of the [Schedule](#DLM4356950), to the extent identified in column 4 of the Schedule:
+- (a) the enactments listed in column 2 of [Schedule 2](#DLM4356950), to the extent identified in column 4 of Schedule 2:
 - (b) any other enactment, to the extent that the other enactment expressly applies any provisions in this Part.
 
-(3) To the extent of any inconsistency between the [Schedule](#DLM4356950) and any other enactment, the other enactment prevails.
+(3) To the extent of any inconsistency between [Schedule 2](#DLM4356950) and any other enactment, the other enactment prevails.
 
-(4) Column 3 of the [Schedule](#DLM4356950) does not limit, or affect the interpretation of, any enactment described in that column.
+(4) Column 3 of [Schedule 2](#DLM4356950) does not limit, or affect the interpretation of, any enactment described in that column.
 
 (5) If any provision in this Part applies (because of subsection (2)) in respect of any warrant or any power that authorises entry and inspection, or entry and examination, every reference in that provision to a search must, in relation to that warrant and its execution, or in relation to that power and its exercise, be read instead, as the case requires, as a reference to an inspection, or a power of inspection, or an examination, or a power of examination.
 
 (6) If any provision in this Part applies (because of subsection (2)) in respect of any warrant that may be issued, or any power of entry, search, inspection, or examination that may be exercised, by reason of a contravention other than an offence, every reference in that provision to an offence must, in relation to the warrant and its execution, or to the power and its exercise, be read instead as a reference to such a contravention.
+
+<details><summary>Amendment history</summary>
+
+- Section 89(2)(a): replaced, on 31 July 2025, by [section 27(1)](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991253) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+- Section 89(3): amended, on 31 July 2025, by [section 27(1)](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991253) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+- Section 89(4): amended, on 31 July 2025, by [section 27(1)](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991253) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
 
 <a id="DLM2136773"></a>
 
@@ -2054,9 +2114,15 @@ In this subpart, unless the context otherwise requires,—
 **applicant**, in relation to any provision in this subpart, means any of the following persons:
 
 - (a) a constable:
-- (b) any other person authorised to apply for a search warrant by this Act or any enactment specified in column 2 of the [Schedule](#DLM4356950) to which that provision applies
+- (b) any other person authorised to apply for a search warrant by this Act or any enactment specified in column 2 of [Schedule 2](#DLM4356950) to which that provision applies
 
 **thing** includes an intangible thing (for example, an email address or access information to an Internet data storage facility).
+
+<details><summary>Amendment history</summary>
+
+- Section 97 **applicant** paragraph (b): amended, on 31 July 2025, by [section 27(1)](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991253) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
 
 ### Application for search warrant
 
@@ -2197,13 +2263,19 @@ An issuing officer must not issue a warrant to seize any thing held by a lawyer 
 - (l) an explanation of the availability of relevant privileges and an outline of how any of those privileges may be claimed (where applicable):
 - (m) a statement that,—
   - (i) in the case of a search under a search warrant issued in relation to offences under the [Misuse of Drugs Act 1975](../1975/116-misuse-of-drugs-act-1975.md#DLM436100), any person found in the place or vehicle to be searched may also be searched; or
-  - (ii) in the case of any other search authorised by this Act or any enactment specified in column 2 of the [Schedule](#DLM4356950) to which [section 119](#DLM2136815) applies, any person found in the place or vehicle to be searched may be searched if there are reasonable grounds to believe that an item being searched for is on that person.
+  - (ii) in the case of any other search authorised by this Act or any enactment specified in column 2 of [Schedule 2](#DLM4356950) to which [section 119](#DLM2136815) applies, any person found in the place or vehicle to be searched may be searched if there are reasonable grounds to believe that an item being searched for is on that person.
 
 (5) A search warrant may authorise the search of more than 1 place, vehicle, or thing.
 
 (6) An issuing officer may not issue a search warrant authorising the remote access search of a thing unless he or she is satisfied that the thing is not located at a physical address that a person can enter and search.
 
 (7) A person is not required, as a consequence of a condition imposed under subsection (3)(b)(ii), to give any information tending to incriminate the person.
+
+<details><summary>Amendment history</summary>
+
+- Section 103(4)(m)(ii): amended, on 31 July 2025, by [section 27(1)](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991253) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
 
 <a id="DLM2136796"></a>
 
@@ -2252,10 +2324,16 @@ A search warrant is executed when the person executing the warrant and any perso
 
 (1) A search warrant is invalid—
 
-- (a) if, having regard to the information contained in the application, the grounds or conditions for lawful issue of a warrant set out in [section 6](#DLM2136635) or, if applicable, the relevant enactment specified in column 2 of the [Schedule](#DLM4356950) to which this section applies were not satisfied at the time the search warrant was issued:
+- (a) if, having regard to the information contained in the application, the grounds or conditions for lawful issue of a warrant set out in [section 6](#DLM2136635) or, if applicable, the relevant enactment specified in column 2 of [Schedule 2](#DLM4356950) to which this section applies were not satisfied at the time the search warrant was issued:
 - (b) if the warrant contains a defect, irregularity, omission, or want of form that is likely to mislead anyone executing or affected by the warrant as to its purpose or scope.
 
 (2) If a warrant is invalid under this section, neither [section 204](../1957/87-summary-proceedings-act-1957.md#DLM314078) of the Summary Proceedings Act 1957 nor [section 379](../2011/81-criminal-procedure-act-2011.md#DLM3360596) of the Criminal Procedure Act 2011 applies to that warrant.
+
+<details><summary>Amendment history</summary>
+
+- Section 107(1)(a): amended, on 31 July 2025, by [section 27(1)](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991253) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
 
 <a id="DLM2136800"></a>
 
@@ -2469,15 +2547,22 @@ Every person called on to assist a person executing a search warrant authorising
 
 #### 121 Stopping vehicles with or without warrant for purposes of search
 
-(1) An enforcement officer may stop a vehicle to conduct a search under a power to search without a warrant conferred on that officer by this Act or any enactment specified in column 2 of the [Schedule](#DLM4356950) to which this section applies if he or she is satisfied that he or she has grounds to search the vehicle.
+(1) An enforcement officer may stop a vehicle to conduct a search under a power to search without a warrant conferred on that officer by this Act or any enactment specified in column 2 of [Schedule 2](#DLM4356950) to which this section applies if he or she is satisfied that he or she has grounds to search the vehicle.
 
-(2) An enforcement officer may stop a vehicle to conduct a search under a power to search with a warrant issued under this Act or any enactment specified in column 2 of the [Schedule](#DLM4356950) to which this section applies if he or she is satisfied that the warrant has been issued and is in force.
+(2) An enforcement officer may stop a vehicle to conduct a search under a power to search with a warrant issued under this Act or any enactment specified in column 2 of [Schedule 2](#DLM4356950) to which this section applies if he or she is satisfied that the warrant has been issued and is in force.
 
 (3) A person who exercises a power under this section must, on the request of any person affected by the exercise of the power,—
 
 - (a) identify himself or herself either by name or by unique identifier; and
 - (b) state the name of the enactment under which the search is taking place and the reason for the search under that enactment unless it is impracticable to do so in the circumstances; and
 - (c) if not in Police uniform, produce evidence of his or her identity.
+
+<details><summary>Amendment history</summary>
+
+- Section 121(1): amended, on 31 July 2025, by [section 27(1)](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991253) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+- Section 121(2): amended, on 31 July 2025, by [section 27(1)](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991253) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
 
 ### Moving vehicle for safekeeping and other purposes
 
@@ -3169,7 +3254,7 @@ Any person who wishes to claim privilege in respect of any thing seized or sough
 
 #### 149 Disposal of things seized or produced
 
-(1) If any thing is produced under a production order or is seized under a search warrant or under a search power conferred by this Act or an enactment specified in column 2 of the [Schedule](#DLM4356950) to which this section applies, it must be dealt with in accordance with this subpart.
+(1) If any thing is produced under a production order or is seized under a search warrant or under a search power conferred by this Act or an enactment specified in column 2 of [Schedule 2](#DLM4356950) to which this section applies, it must be dealt with in accordance with this subpart.
 
 (2) However, this subpart is subject to—
 
@@ -3181,6 +3266,7 @@ Any person who wishes to claim privilege in respect of any thing seized or sough
 
 <details><summary>Amendment history</summary>
 
+- Section 149(1): amended, on 31 July 2025, by [section 27(1)](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991253) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
 - Section 149(3): inserted, on 5 April 2023, by [section 35](../2023/7-criminal-activity-intervention-legislation-act-2023.md#LMS754109) of the Criminal Activity Intervention Legislation Act 2023 (2023 No 7).
 
 </details>
@@ -3418,7 +3504,13 @@ If a photograph or a copy of a seized or produced thing will be adequate for inv
 
 (1) Any thing made or generated by a person exercising a search or surveillance power (for example, photographs or audio or video recordings or copies of things) may be retained as part of the permanent records of the employer of the person who exercises the search or surveillance power.
 
-(2) Subsection (1) is subject to [sections 63](#DLM3330218) and [136](#DLM2136844), and any other enactment or rule of law.
+(2) Subsection (1) is subject to [sections 63](#DLM3330218), [64A](#LMS1464217), and [136](#DLM2136844), and any other enactment or rule of law.
+
+<details><summary>Amendment history</summary>
+
+- Section 162(2): amended, on 31 July 2025, by [section 21](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991242) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
 
 <a id="DLM2136876"></a>
 
@@ -3505,7 +3597,7 @@ If there is any inconsistency between any of [sections 164 to 167](#DLM2136878) 
 
 (1) Any constable who exercises a warrantless entry power, search power, or surveillance power conferred by [Part 2](#DLM2136632) or [3](#DLM2136693) of this Act must provide a written report on the exercise of that power to the Commissioner or a Police employee designated to receive reports of that kind by the Commissioner as soon as practicable after the exercise of the power.
 
-(2) Any person (other than a constable) who exercises a warrantless entry power, search power, or surveillance power conferred by this Act or by an enactment specified in column 2 of the [Schedule](#DLM4356950) must provide a written report on the exercise of that power to an employee designated to receive reports of that kind by the chief executive of the law enforcement agency concerned as soon as is practicable after the exercise of the power.
+(2) Any person (other than a constable) who exercises a warrantless entry power, search power, or surveillance power conferred by this Act or by an enactment specified in column 2 of [Schedule 2](#DLM4356950) must provide a written report on the exercise of that power to an employee designated to receive reports of that kind by the chief executive of the law enforcement agency concerned as soon as is practicable after the exercise of the power.
 
 (3) A report referred to in subsection (1) or (2) must—
 
@@ -3519,6 +3611,12 @@ If there is any inconsistency between any of [sections 164 to 167](#DLM2136878) 
 - (b) any search of a person in lawful custody carried out under [section 11](../2004/50-corrections-act-2004.md#DLM295408) or under the [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848):
 - (c) the exercise of any power of entry that does not also confer a power of search:
 - (d) a search undertaken by consent.
+
+<details><summary>Amendment history</summary>
+
+- Section 169(2): amended, on 31 July 2025, by [section 27(1)](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991253) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
 
 <a id="DLM3330254"></a>
 
@@ -3561,7 +3659,7 @@ If there is any inconsistency between any of [sections 164 to 167](#DLM2136878) 
 
 #### 171 Annual reporting of search and surveillance powers by agencies other than Police
 
-(1) The chief executive of a law enforcement agency (other than the Police) that employs or engages persons who may exercise an entry power, a search power, or a surveillance power conferred by this Act or by an enactment specified in column 2 of the [Schedule](#DLM4356950) must include in every annual report prepared by the chief executive for the purposes of [section 43](../1989/44-public-finance-act-1989.md#DLM162464) of the Public Finance Act 1989, or any other applicable enactment requiring an annual report to Parliament,—
+(1) The chief executive of a law enforcement agency (other than the Police) that employs or engages persons who may exercise an entry power, a search power, or a surveillance power conferred by this Act or by an enactment specified in column 2 of [Schedule 2](#DLM4356950) must include in every annual report prepared by the chief executive for the purposes of [section 43](../1989/44-public-finance-act-1989.md#DLM162464) of the Public Finance Act 1989, or any other applicable enactment requiring an annual report to Parliament,—
 
 - (a) the number of occasions on which entry or search powers were exercised without a warrant in the period covered by the report:
 - (b) the number of occasions on which warrantless surveillance powers were exercised in the period covered by the report that involved the use of a surveillance device:
@@ -3581,6 +3679,7 @@ If there is any inconsistency between any of [sections 164 to 167](#DLM2136878) 
 
 <details><summary>Amendment history</summary>
 
+- Section 171(1): amended, on 31 July 2025, by [section 27(1)](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991253) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
 - Section 171(1): amended, on 1 July 2014, by [section 104](../2013/50-public-finance-amendment-act-2013.md#DLM5328665) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
@@ -3724,9 +3823,9 @@ Every person commits an offence and is liable on conviction to imprisonment for 
 
 (1) This section applies when any proceeding has been commenced in any court in respect of—
 
-- (a) the exercise of any power conferred by this Act or any enactment specified in column 2 of the [Schedule](#DLM4356950); or
-- (b) the discharge of any duty imposed by this Act or any enactment specified in column 2 of the [Schedule](#DLM4356950); or
-- (c) the use for investigative purposes of any evidential material obtained from the execution of a power or discharge of a duty imposed by this Act or any enactment specified in column 2 of the [Schedule](#DLM4356950).
+- (a) the exercise of any power conferred by this Act or any enactment specified in column 2 of [Schedule 2](#DLM4356950); or
+- (b) the discharge of any duty imposed by this Act or any enactment specified in column 2 of [Schedule 2](#DLM4356950); or
+- (c) the use for investigative purposes of any evidential material obtained from the execution of a power or discharge of a duty imposed by this Act or any enactment specified in column 2 of [Schedule 2](#DLM4356950).
 
 (2) Until a final decision in relation to the proceeding is given, unless an interim order made under subsection (3) is in force,—
 
@@ -3752,6 +3851,14 @@ Every person commits an offence and is liable on conviction to imprisonment for 
   - (i) a date specified in that order; or
   - (ii) any date subsequently specified by the High Court on being satisfied that paragraphs (a) to (d) of subsection (3) continue to apply; and
 - (b) may be extended or renewed (whether before, on, or after its expiry) by the High Court, but only if the High Court is satisfied that paragraphs (a) to (d) of subsection (3) continue to apply.
+
+<details><summary>Amendment history</summary>
+
+- Section 180(1)(a): amended, on 31 July 2025, by [section 27(1)](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991253) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+- Section 180(1)(b): amended, on 31 July 2025, by [section 27(1)](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991253) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+- Section 180(1)(c): amended, on 31 July 2025, by [section 27(1)](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991253) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
 
 <a id="DLM2136898"></a>
 
@@ -7102,7 +7209,13 @@ OIC SR 2012/229 2012-10-01
 
 </details>
 
-### Transitional provisions
+### Transitional provisions relating to this Act as enacted
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 31 July 2025, by [section 24](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991249) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
 
 <a id="DLM2137163"></a>
 
@@ -7321,11 +7434,67 @@ Until the commencement date (within the meaning of [section 394](../2011/81-crim
 
 (3) The Minister of Justice must present a copy of the report provided under this section to the House of Representatives as soon as practicable after receiving it.
 
+<a id="LMS1464880"></a>
+
+## Schedule 1 Transitional, savings, and related provisions
+
+[s 3A](#LMS1464215)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: inserted, on 31 July 2025, by [section 25](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991250) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
+
+<a id="LMS1464879"></a>
+
+## Part 1 Provisions relating to Budapest Convention and Related Matters Legislation Amendment Act 2025
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1: inserted, on 31 July 2025, by [section 25](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991250) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
+
+<a id="LMS1464870"></a>
+
+#### 1 Interpretation
+
+(1) In this Part, **amendment Act** means the [Budapest Convention and Related Matters Legislation Amendment Act 2025](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991042).
+
+(2) In this Part, a reference to a new provision is a reference to the provision as inserted or replaced by the amendment Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 1: inserted, on 31 July 2025, by [section 25](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991250) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
+
+<a id="LMS1464872"></a>
+
+#### 3 Record of information obtained, made, or generated by person when assisting in executing surveillance device warrant
+
+(1) New [section 64A](#LMS1464217) extends to a person who, before that section commences, obtains, makes, or generates any record of information as a consequence of assisting an enforcement officer to whom a surveillance device warrant is directed.
+
+(2) However, that section extends to the person only if the warrant expires on or after the date on which that section commences.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 3: inserted, on 31 July 2025, by [section 25](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991250) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
+
 <a id="DLM4356950"></a>
 
-## Schedule Powers in other enactments to which all or part of Part 4 of Search and Surveillance Act 2012 applies
+## Schedule 2 Powers in other enactments to which all or part of Part 4 of Search and Surveillance Act 2012 applies
 
 [s 89](#DLM4355328)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 schedule number: replaced, on 31 July 2025, by [section 26(1)](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991252) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
 
 | **Column 1**<br>**Act** |  | **Column 2**<br>**Section** |  | **Column 3**<br>**Brief description of power** |  | **Column 4**<br>**Which provisions in Part 4 apply** |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7374,7 +7543,7 @@ Until the commencement date (within the meaning of [section 394](../2011/81-crim
 |  |  | [71](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451211) |  | Court may declare nature, extent, and value of person's interest in property specified in instrument forfeiture order, and give directions |  | All (except [subpart 6](#DLM2136860)) |
 |  |  | [101(1)](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451289) |  | Member of Police may obtain and execute warrant to search any place or thing for instrument of crime or evidence of nature of person's interest in or control over instrument of crime |  | [Subpart 3](#DLM2136781) |
 |  |  | [102(1)](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451292) |  | Commissioner of Police may obtain and execute warrant to search any place or thing for tainted property or evidence of person's interest in tainted property or property that is subject of restraining order |  | [Subpart 3](#DLM2136781) |
-|  |  | [104(1)](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451298) |  | The Commissioner of Police may apply to a Judge for a production order if the Commissioner has reason to believe that a person has possession or control of documents that are relevant to an investigation by the Commissioner under this Act or to any proceedings under this Act. |  | [Sections 99](#DLM2136790) and [100](#DLM2136791) |
+|  |  | [104(1)](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451298) |  | The Commissioner of Police may apply to a Judge for a production order if the Commissioner has reason to believe that a person has possession or control of documents that are relevant to an investigation by the Commissioner under the [Criminal Proceeds (Recovery) Act 2009](../2009/8-criminal-proceeds-recovery-act-2009.md#BILL-SCDRAFT-7242) or to any proceedings under that Act. |  | [Sections 99](#DLM2136790) and [100](#DLM2136791) |
 |  |  | [106(1)](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451300) |  | The Commissioner of Police may apply to a Judge for an examination order. |  | [Sections 99](#DLM2136790) and [100](#DLM2136791) |
 |  |  | [108(1)](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451304) |  | Commissioner of Police may obtain and execute warrant to search any thing or place for documents or information required to be produced or supplied under Act |  | [Subpart 3](#DLM2136781) |
 |  |  | [110(1)](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451307) |  | Official Assignee may obtain and execute warrant to search any place or thing for property that is or is likely to be subject of restraining order or that is subject of forfeiture order |  | [Subpart 3](#DLM2136781) |
@@ -7579,52 +7748,53 @@ Until the commencement date (within the meaning of [section 394](../2011/81-crim
 
 <details><summary>Amendment history</summary>
 
-- Schedule: amended, on 1 July 2025, by [section 14](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS934111) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
-- Schedule: amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
-- Schedule: amended, on 1 July 2024, by [section 163](../2023/1-natural-hazards-insurance-act-2023.md#LMS544756) of the Natural Hazards Insurance Act 2023 (2023 No 1).
-- Schedule: amended, on 1 May 2024, by [section 87](../2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS922759) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
-- Schedule: amended, on 1 March 2024, by [section 163(1)](../2021/13-financial-market-infrastructures-act-2021.md#LMS103180) of the Financial Market Infrastructures Act 2021 (2021 No 13).
-- Schedule: amended, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
-- Schedule: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
-- Schedule: amended, on 5 October 2023, by [section 17](../2023/12-construction-contracts-retention-money-amendment-act-2023.md#LMS697245) of the Construction Contracts (Retention Money) Amendment Act 2023 (2023 No 12).
-- Schedule: amended, on 6 April 2023, by [section 165(2)](../2023/14-organic-products-and-production-act-2023.md#LMS456122) of the Organic Products and Production Act 2023 (2023 No 14).
-- Schedule: amended, on 7 September 2022, by [section 101](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS310563) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
-- Schedule: amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
-- Schedule: amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
-- Schedule: amended, on 21 May 2022, by [section 59](../2022/23-maritime-powers-act-2022.md#LMS424647) of the Maritime Powers Act 2022 (2022 No 23).
-- Schedule: amended, on 2 December 2021, by [section 29](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508750) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
-- Schedule: amended, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
-- Schedule: amended, on 11 November 2020, by [section 30](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS314081) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
-- Schedule: amended (with effect on 18 March 2019), on 23 March 2020, by [section 276](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296229) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
-- Schedule: amended, on 17 December 2019, by [section 34](../2019/27-building-amendment-act-2019.md#LMS73775) of the Building Amendment Act 2019 (2019 No 27).
-- Schedule: amended, on 14 December 2019, by [section 27](../2019/74-national-animal-identification-and-tracing-amendment-act-2019.md#LMS231015) of the National Animal Identification and Tracing Amendment Act 2019 (2019 No 74).
-- Schedule: amended (with effect on 18 March 2019), on 26 June 2019, by [section 129(a)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS184159) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
-- Schedule: amended (with effect on 18 March 2019), on 26 June 2019, by [section 129(b)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS184159) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
-- Schedule: amended, on 1 October 2018, by [section 18](../2018/38-maritime-powers-extension-act-2018.md#LMS55054) of the Maritime Powers Extension Act 2018 (2018 No 38).
-- Schedule: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
-- Schedule: amended, on 27 June 2018, by [section 11(2)](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24707) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
-- Schedule: amended, on 27 May 2018, by [section 24](../2017/49-maritime-crimes-amendment-act-2017.md#DLM6831210) of the Maritime Crimes Amendment Act 2017 (2017 No 49).
-- Schedule: amended, on 14 March 2018, by [section 22(2)](../2016/43-smoke-free-environments-tobacco-standardised-packaging-amendment-act-2016.md#DLM5821055) of the Smoke-free Environments (Tobacco Standardised Packaging) Amendment Act 2016 (2016 No 43).
-- Schedule: amended, on 2 March 2018, by [section 256(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
-- Schedule: amended, on 21 December 2017, by [section 90(2)](../2017/29-outer-space-and-high-altitude-activities-act-2017.md#DLM6966564) of the Outer Space and High-altitude Activities Act 2017 (2017 No 29).
-- Schedule: amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
-- Schedule: amended, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
-- Schedule: amended, on 1 April 2017, by [section 11](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856733) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
-- Schedule: amended, on 13 March 2017, by [section 13(2)](../2017/2-wildlife-powers-amendment-act-2017.md#DLM6667631) of the Wildlife (Powers) Amendment Act 2017 (2017 No 2).
-- Schedule: amended, on 7 March 2017, by [section 99](../2016/6-radiation-safety-act-2016.md#DLM6339763) of the Radiation Safety Act 2016 (2016 No 6).
-- Schedule: amended, on 21 July 2016, by [section 75](../2016/29-coroners-amendment-act-2016.md#DLM6223542) of the Coroners Amendment Act 2016 (2016 No 29).
-- Schedule: amended, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
-- Schedule: amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
-- Schedule: amended, on 7 May 2015, by [section 114(2)](../2015/48-immigration-amendment-act-2015.md#DLM5655201) of the Immigration Amendment Act 2015 (2015 No 48).
-- Schedule: amended, on 26 March 2015, by [section 8(2)](../2015/17-land-transport-amendment-act-2015.md#DLM6402936) of the Land Transport Amendment Act 2015 (2015 No 17).
-- Schedule: amended, on 17 June 2014, by [section 41(2)](../2013/143-fair-trading-amendment-act-2013.md#DLM3673107) of the Fair Trading Amendment Act 2013 (2013 No 143).
-- Schedule: amended, on 1 May 2014, by [section 92(2)](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3919128) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
-- Schedule: amended, on 23 April 2014, by [section 16](../2014/23-road-user-charges-amendment-act-2014.md#DLM6040526) of the Road User Charges Amendment Act 2014 (2014 No 23).
-- Schedule: amended, on 18 December 2013, by [section 417(1)](120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
-- Schedule: amended, on 1 September 2013, by [section 164](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166179) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
-- Schedule: amended, on 18 July 2013, by [section 110(1)](../2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
-- Schedule: amended, on 28 June 2013, by [section 177](72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM4670824) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72).
-- Schedule: amended, on 24 May 2013, by [section 65](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081570) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Schedule 2: amended, on 31 July 2025, by [section 26(2)](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991252) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+- Schedule 2: amended, on 1 July 2025, by [section 14](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS934111) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
+- Schedule 2: amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
+- Schedule 2: amended, on 1 July 2024, by [section 163](../2023/1-natural-hazards-insurance-act-2023.md#LMS544756) of the Natural Hazards Insurance Act 2023 (2023 No 1).
+- Schedule 2: amended, on 1 May 2024, by [section 87](../2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS922759) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
+- Schedule 2: amended, on 1 March 2024, by [section 163(1)](../2021/13-financial-market-infrastructures-act-2021.md#LMS103180) of the Financial Market Infrastructures Act 2021 (2021 No 13).
+- Schedule 2: amended, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
+- Schedule 2: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Schedule 2: amended, on 5 October 2023, by [section 17](../2023/12-construction-contracts-retention-money-amendment-act-2023.md#LMS697245) of the Construction Contracts (Retention Money) Amendment Act 2023 (2023 No 12).
+- Schedule 2: amended, on 6 April 2023, by [section 165(2)](../2023/14-organic-products-and-production-act-2023.md#LMS456122) of the Organic Products and Production Act 2023 (2023 No 14).
+- Schedule 2: amended, on 7 September 2022, by [section 101](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS310563) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
+- Schedule 2: amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
+- Schedule 2: amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+- Schedule 2: amended, on 21 May 2022, by [section 59](../2022/23-maritime-powers-act-2022.md#LMS424647) of the Maritime Powers Act 2022 (2022 No 23).
+- Schedule 2: amended, on 2 December 2021, by [section 29](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508750) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
+- Schedule 2: amended, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
+- Schedule 2: amended, on 11 November 2020, by [section 30](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS314081) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
+- Schedule 2: amended (with effect on 18 March 2019), on 23 March 2020, by [section 276](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296229) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Schedule 2: amended, on 17 December 2019, by [section 34](../2019/27-building-amendment-act-2019.md#LMS73775) of the Building Amendment Act 2019 (2019 No 27).
+- Schedule 2: amended, on 14 December 2019, by [section 27](../2019/74-national-animal-identification-and-tracing-amendment-act-2019.md#LMS231015) of the National Animal Identification and Tracing Amendment Act 2019 (2019 No 74).
+- Schedule 2: amended (with effect on 18 March 2019), on 26 June 2019, by [section 129(a)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS184159) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Schedule 2: amended (with effect on 18 March 2019), on 26 June 2019, by [section 129(b)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS184159) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Schedule 2: amended, on 1 October 2018, by [section 18](../2018/38-maritime-powers-extension-act-2018.md#LMS55054) of the Maritime Powers Extension Act 2018 (2018 No 38).
+- Schedule 2: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Schedule 2: amended, on 27 June 2018, by [section 11(2)](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24707) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+- Schedule 2: amended, on 27 May 2018, by [section 24](../2017/49-maritime-crimes-amendment-act-2017.md#DLM6831210) of the Maritime Crimes Amendment Act 2017 (2017 No 49).
+- Schedule 2: amended, on 14 March 2018, by [section 22(2)](../2016/43-smoke-free-environments-tobacco-standardised-packaging-amendment-act-2016.md#DLM5821055) of the Smoke-free Environments (Tobacco Standardised Packaging) Amendment Act 2016 (2016 No 43).
+- Schedule 2: amended, on 2 March 2018, by [section 256(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Schedule 2: amended, on 21 December 2017, by [section 90(2)](../2017/29-outer-space-and-high-altitude-activities-act-2017.md#DLM6966564) of the Outer Space and High-altitude Activities Act 2017 (2017 No 29).
+- Schedule 2: amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Schedule 2: amended, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+- Schedule 2: amended, on 1 April 2017, by [section 11](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856733) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
+- Schedule 2: amended, on 13 March 2017, by [section 13(2)](../2017/2-wildlife-powers-amendment-act-2017.md#DLM6667631) of the Wildlife (Powers) Amendment Act 2017 (2017 No 2).
+- Schedule 2: amended, on 7 March 2017, by [section 99](../2016/6-radiation-safety-act-2016.md#DLM6339763) of the Radiation Safety Act 2016 (2016 No 6).
+- Schedule 2: amended, on 21 July 2016, by [section 75](../2016/29-coroners-amendment-act-2016.md#DLM6223542) of the Coroners Amendment Act 2016 (2016 No 29).
+- Schedule 2: amended, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Schedule 2: amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
+- Schedule 2: amended, on 7 May 2015, by [section 114(2)](../2015/48-immigration-amendment-act-2015.md#DLM5655201) of the Immigration Amendment Act 2015 (2015 No 48).
+- Schedule 2: amended, on 26 March 2015, by [section 8(2)](../2015/17-land-transport-amendment-act-2015.md#DLM6402936) of the Land Transport Amendment Act 2015 (2015 No 17).
+- Schedule 2: amended, on 17 June 2014, by [section 41(2)](../2013/143-fair-trading-amendment-act-2013.md#DLM3673107) of the Fair Trading Amendment Act 2013 (2013 No 143).
+- Schedule 2: amended, on 1 May 2014, by [section 92(2)](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3919128) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
+- Schedule 2: amended, on 23 April 2014, by [section 16](../2014/23-road-user-charges-amendment-act-2014.md#DLM6040526) of the Road User Charges Amendment Act 2014 (2014 No 23).
+- Schedule 2: amended, on 18 December 2013, by [section 417(1)](120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
+- Schedule 2: amended, on 1 September 2013, by [section 164](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166179) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Schedule 2: amended, on 18 July 2013, by [section 110(1)](../2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
+- Schedule 2: amended, on 28 June 2013, by [section 177](72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM4670824) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72).
+- Schedule 2: amended, on 24 May 2013, by [section 65](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081570) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 
 </details>
 
@@ -7645,6 +7815,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39): Part 1 [subpart 1](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991254)
 
 Gangs Act 2024 (2024 No 36): [section 39](../2024/36-gangs-act-2024.md#LMS939430)
 
