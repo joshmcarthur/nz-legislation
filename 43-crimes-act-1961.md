@@ -9,9 +9,9 @@ assent: "1961-11-01"
 
 # Crimes Act 1961
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2025-07-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 April 2025
+**Version as at:** 31 July 2025
 
 **Assent:** 1 November 1961
 
@@ -5273,10 +5273,7 @@ A person who claims in good faith a right to the possession of a young person un
 
 (6) Information obtained under subsection (5) must be destroyed immediately if it is no longer needed for the purpose of maintaining the Internet or other communication service.
 
-(7) Any information held by any person that was obtained while assisting with the execution of a surveillance device warrant issued under the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500) must, upon expiry of the warrant, be—
-
-- (a) destroyed immediately; or
-- (b) given to the agency executing the warrant.
+(7) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
@@ -5295,8 +5292,7 @@ A person who claims in good faith a right to the possession of a young person un
 - Section 216B(4): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 216B(5): inserted, on 1 October 2003, by [section 10(6)](../2003/39-crimes-amendment-act-2003.md#DLM199793) of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 216B(6): inserted, on 1 October 2003, by [section 10(6)](../2003/39-crimes-amendment-act-2003.md#DLM199793) of the Crimes Amendment Act 2003 (2003 No 39).
-- Section 216B(7): inserted, on 1 October 2003, by [section 10(6)](../2003/39-crimes-amendment-act-2003.md#DLM199793) of the Crimes Amendment Act 2003 (2003 No 39).
-- Section 216B(7): amended, on 18 April 2012, by [section 325(13)](../2012/24-search-and-surveillance-act-2012.md#DLM2137120) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 216B(7): repealed, on 31 July 2025, by [section 59](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991401) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
 
 </details>
 
@@ -5916,42 +5912,6 @@ Every one is liable to imprisonment for a term not exceeding 1 year who, without
 
 </details>
 
-<a id="DLM6650936"></a>
-
-#### 228A Designing, manufacturing, or adapting goods with intent to facilitate commission of crimes involving dishonesty
-
-Every person is liable to imprisonment for a term not exceeding 3 years who designs, manufactures, or adapts goods with intent to facilitate the commission of a crime involving dishonesty.
-
-<details><summary>Amendment history</summary>
-
-- Section 228A: inserted, on 7 November 2015, by [section 11](../2015/95-crimes-amendment-act-2015.md#DLM6602024) of the Crimes Amendment Act 2015 (2015 No 95).
-
-</details>
-
-<a id="DLM6650937"></a>
-
-#### 228B Possessing, selling, or disposing of goods designed, manufactured, or adapted with intent to facilitate commission of crimes involving dishonesty
-
-Every person is liable to imprisonment for a term not exceeding 3 years who, without lawful authority or excuse, possesses, sells, or disposes of any goods designed, manufactured, or adapted to facilitate the commission of a crime involving dishonesty, with intent to use, or to enable another person to use, the goods to facilitate the commission of a crime involving dishonesty.
-
-<details><summary>Amendment history</summary>
-
-- Section 228B: inserted, on 7 November 2015, by [section 11](../2015/95-crimes-amendment-act-2015.md#DLM6602024) of the Crimes Amendment Act 2015 (2015 No 95).
-
-</details>
-
-<a id="DLM6650938"></a>
-
-#### 228C Possessing goods capable of being used to facilitate crimes involving dishonesty with intent to facilitate commission of those offences
-
-Every person is liable to imprisonment for a term not exceeding 3 years who, without lawful authority or excuse, possesses any goods capable of being used to facilitate the commission of a crime involving dishonesty (other than those specified in [sections 227](#DLM330218), [233](#DLM330247), and [264](#DLM330479)) with intent to use the goods to facilitate the commission of that offence.
-
-<details><summary>Amendment history</summary>
-
-- Section 228C: inserted, on 7 November 2015, by [section 11](../2015/95-crimes-amendment-act-2015.md#DLM6602024) of the Crimes Amendment Act 2015 (2015 No 95).
-
-</details>
-
 <a id="DLM330233"></a>
 
 #### 229 Criminal breach of trust
@@ -6198,6 +6158,55 @@ Every one who commits blackmail is liable to imprisonment for a term not exceedi
 <details><summary>Amendment history</summary>
 
 - Section 239: replaced, on 1 October 2003, by [section 15](../2003/39-crimes-amendment-act-2003.md#DLM200200) of the Crimes Amendment Act 2003 (2003 No 39).
+
+</details>
+
+### Goods that facilitate commission of crimes involving dishonesty
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 31 July 2025, by [section 61](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991404) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
+
+<a id="DLM6650936"></a>
+
+#### 239A Designing, manufacturing, or adapting goods with intent to facilitate commission of crimes involving dishonesty
+
+Every person is liable to imprisonment for a term not exceeding 3 years who designs, manufactures, or adapts goods with intent to facilitate the commission of a crime involving dishonesty.
+
+<details><summary>Amendment history</summary>
+
+- Section 239A: inserted, as section 228A, on 7 November 2015, by [section 11](../2015/95-crimes-amendment-act-2015.md#DLM6602024) of the Crimes Amendment Act 2015 (2015 No 95).
+- Section 239A: renumbered, on 31 July 2025, by [section 60](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991402) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
+
+<a id="DLM6650937"></a>
+
+#### 239B Possessing, selling, disposing of, or procuring goods designed, manufactured, or adapted with intent to facilitate commission of crimes involving dishonesty
+
+Every person is liable to imprisonment for a term not exceeding 3 years who, without lawful authority or excuse, possesses, sells, disposes of, or procures any goods designed, manufactured, or adapted to facilitate the commission of a crime involving dishonesty, with intent to use, or to enable another person to use, the goods to facilitate the commission of a crime involving dishonesty.
+
+<details><summary>Amendment history</summary>
+
+- Section 239B: inserted, as section 228B, on 7 November 2015, by [section 11](../2015/95-crimes-amendment-act-2015.md#DLM6602024) of the Crimes Amendment Act 2015 (2015 No 95).
+- Section 239B: renumbered, on 31 July 2025, by [section 62(3)](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991405) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+- Section 239B heading: amended, on 31 July 2025, by [section 62(1)](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991405) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+- Section 239B: amended, on 31 July 2025, by [section 62(2)](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991405) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
+
+<a id="DLM6650938"></a>
+
+#### 239C Possessing goods capable of being used to facilitate crimes involving dishonesty with intent to facilitate commission of those offences
+
+Every person is liable to imprisonment for a term not exceeding 3 years who, without lawful authority or excuse, possesses any goods capable of being used to facilitate the commission of a crime involving dishonesty (other than those specified in [sections 227](#DLM330218), [233](#DLM330247), and [264](#DLM330479)) with intent to use the goods to facilitate the commission of that offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 239C: inserted, as section 228C, on 7 November 2015, by [section 11](../2015/95-crimes-amendment-act-2015.md#DLM6602024) of the Crimes Amendment Act 2015 (2015 No 95).
+- Section 239C: renumbered, on 31 July 2025, by [section 63](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991406) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
 
 </details>
 
@@ -6517,7 +6526,7 @@ Every person who is guilty of receiving is liable as follows:
 
 #### 248 Interpretation
 
-For the purposes of this section and [sections 249 to 252](#DLM330422),—
+For the purposes of this section and [sections 249 to 254](#DLM330422),—
 
 **access**, in relation to any computer system, means instruct, communicate with, store data in, receive data from, or otherwise make use of any of the resources of the computer system
 
@@ -6535,7 +6544,7 @@ For the purposes of this section and [sections 249 to 252](#DLM330422),—
 <details><summary>Amendment history</summary>
 
 - Section 248: replaced, on 1 October 2003, by [section 15](../2003/39-crimes-amendment-act-2003.md#DLM200200) of the Crimes Amendment Act 2003 (2003 No 39).
-- Section 248: amended, on 13 July 2011, by [section 4(1)](../2011/29-crimes-amendment-act-2011.md#DLM3840009) of the Crimes Amendment Act 2011 (2011 No 29).
+- Section 248: amended, on 31 July 2025, by [section 64](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991407) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
 - Section 248 **authorisation**: inserted, on 13 July 2011, by [section 4(2)](../2011/29-crimes-amendment-act-2011.md#DLM3840009) of the Crimes Amendment Act 2011 (2011 No 29).
 
 </details>
@@ -6586,26 +6595,13 @@ For the purposes of this section and [sections 249 to 252](#DLM330422),—
 
 #### 251 Making, selling, or distributing or possessing software for committing crime
 
-(1) Every one is liable to imprisonment for a term not exceeding 2 years who invites any other person to acquire from him or her, or offers or exposes for sale or supply to any other person, or agrees to sell or supply or sells or supplies to any other person, or has in his or her possession for the purpose of sale or supply to any other person, any software or other information that would enable another person to access a computer system without authorisation—
-
-- (a) the sole or principal use of which he or she knows to be the commission of an offence; or
-- (b) that he or she promotes as being useful for the commission of an offence (whether or not he or she also promotes it as being useful for any other purpose), knowing or being reckless as to whether it will be used for the commission of an offence.
-
-(2) Every one is liable to imprisonment for a term not exceeding 2 years who—
-
-- (a) has in his or her possession any software or other information that would enable him or her to access a computer system without authorisation; and
-- (b) intends to use that software or other information to commit an offence.
-
-1961 No 43 [ss 216D(1)](#DLM329838), [229](#DLM330233), [244](#DLM330403)
-
 <details><summary>Amendment history</summary>
 
-- Section 251: replaced, on 1 October 2003, by [section 15](../2003/39-crimes-amendment-act-2003.md#DLM200200) of the Crimes Amendment Act 2003 (2003 No 39).
-- Section 251(1)(a): amended, on 1 July 2013, by [section 7](../2013/27-crimes-amendment-act-2013.md#DLM5189023) of the Crimes Amendment Act 2013 (2013 No 27).
-- Section 251(1)(b): amended, on 1 July 2013, by [section 7](../2013/27-crimes-amendment-act-2013.md#DLM5189023) of the Crimes Amendment Act 2013 (2013 No 27).
-- Section 251(2)(b): amended, on 1 July 2013, by [section 7](../2013/27-crimes-amendment-act-2013.md#DLM5189023) of the Crimes Amendment Act 2013 (2013 No 27).
+- Section 251: repealed, on 31 July 2025, by [section 65](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991408) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM330430"></a>
 
@@ -6621,6 +6617,63 @@ For the purposes of this section and [sections 249 to 252](#DLM330422),—
 
 - Section 252: replaced, on 1 October 2003, by [section 15](../2003/39-crimes-amendment-act-2003.md#DLM200200) of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 252(3): repealed, on 13 July 2011, by [section 5](../2011/29-crimes-amendment-act-2011.md#DLM3840012) of the Crimes Amendment Act 2011 (2011 No 29).
+
+</details>
+
+<a id="LMS1463229"></a>
+
+#### 253 Designing, writing, or adapting software for committing certain crimes
+
+(1) A person who designs, writes, or adapts software commits an offence if—
+
+- (a) the resulting software would enable a person to commit an offence against [section 249](#DLM330422), [250](#DLM330425), or [252](#DLM330430); and
+- (b) the person intends to use the resulting software (or intends any other person to use it) to commit an offence against [section 249](#DLM330422), [250](#DLM330425), or [252](#DLM330430).
+
+(2) A person who commits an offence against this section is liable to imprisonment for a term not exceeding 2 years.
+
+<details><summary>Amendment history</summary>
+
+- Section 253: inserted, on 31 July 2025, by [section 66](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991412) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
+
+<a id="LMS1464181"></a>
+
+#### 254 Dealing in or possessing software or other information for committing crime
+
+**Offence: dealing in software or other information**
+
+(1) A person who deals in software or other information commits an offence if the software or other information would enable another person to access a computer system without authorisation and at least 1 of the following applies:
+
+- (a) the person—
+  - (i) promotes the software or other information as being useful for committing an offence (whether or not they also promote it as being useful for any other purpose); and
+  - (ii) knows or is reckless as to whether it will be used to commit an offence:
+- (b) the person intends the software or other information to be used by any other person to commit an offence:
+- (c) the person knows that the sole or main use of the software or other information is to commit an offence.
+
+(2) A person **deals in software or other information** if the person—
+
+- (a) invites any other person to acquire it from the person; or
+- (b) offers or exposes it for sale or supply to any other person; or
+- (c) agrees to sell or supply it to any other person; or
+- (d) sells or supplies it to any other person; or
+- (e) possesses it for the purpose of sale or supply to any other person; or
+- (f) procures it for use by any other person.
+
+**Offence: possessing software or other information**
+
+(3) A person commits an offence if the person—
+
+- (a) possesses any software or other information that would enable the person to access a computer system without authorisation; and
+- (b) intends to use that software or other information to commit an offence.
+
+**Penalty**
+
+(4) A person who commits an offence against this section is liable on conviction to imprisonment for a term not exceeding 2 years.
+
+<details><summary>Amendment history</summary>
+
+- Section 254: inserted, on 31 July 2025, by [section 66](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991412) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
 
 </details>
 
@@ -10678,6 +10731,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39): [Part 2](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991413)
 
 [Crimes (Theft by Employer) Amendment Act 2025](../2025/8-crimes-theft-by-employer-amendment-act-2025.md#LMS830251) (2025 No 8)
 
