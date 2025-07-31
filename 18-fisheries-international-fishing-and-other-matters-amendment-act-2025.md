@@ -9,11 +9,19 @@ assent: "2025-03-29"
 
 # Fisheries (International Fishing and Other Matters) Amendment Act 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/18/en/2025-03-29B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/18/en/2025-07-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 31 July 2025
 
 **Assent:** 29 March 2025
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Ministry for Primary Industries.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -1117,15 +1125,22 @@ In [Schedule 10](../1996/88-fisheries-act-1996.md#DLM402067), repeal Part D.
 
 <a id="LMS822806"></a>
 
-#### 63 Schedule amended
+#### 63 Schedule 2 amended
 
-In the [Schedule](../2012/24-search-and-surveillance-act-2012.md#DLM4356950), before the item relating to section 199(1) of the Fisheries Act 1996, insert:
+In [Schedule 2](../2012/24-search-and-surveillance-act-2012.md#DLM4356950), before the item relating to section 199(1) of the Fisheries Act 1996, insert:
 
 > |  |  |  |
 > | --- | --- | --- |
 > | 113UB | High seas fishery inspector may inspect vessel that is detained at a port under section 113UA(2) of Fisheries Act 1996 | All (except subparts 2 and 3 and sections 118 to 120, 173, and 174) |
 > | 113UC | High seas fishery inspector may enter living quarters or conduct remote access search under power conferred by section 113UB of Fisheries Act 1996 if authorised to do so by issuing officer | Subparts 1, 3, 7, 9, and 10 |
 > | 113UD | High seas fishery inspector may question and require documents from master and crew members of vessel detained at a port under section 113UA(2) of Fisheries Act 1996 | Subpart 5 |
+
+<details><summary>Amendment history</summary>
+
+- Section 63 heading: replaced, on 31 July 2025, by [section 27(2)](39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991253) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+- Section 63: amended, on 31 July 2025, by [section 27(2)](39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991253) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
 
 <a id="LMS822804"></a>
 
@@ -1297,16 +1312,22 @@ In [regulation 7(1)(b)(i)](../../../secondary-legislation/pco-drafted/2003/347-f
 >
 > The High Seas Permit Register, as it is immediately before commencement, continues as the International Fishing Permit Register.
 
-**Legislative history**
+**Notes**
 
-2023-08-03 Introduction (Bill 263–1)
+### 1 General
 
-2024-03-28 First reading and referral to Primary Production Committee
+This is a consolidation of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2024-09-26 Reported from Primary Production Committee (Bill 263–2)
+### 2 Legal status
 
-2025-03-25 Second reading, committee of the whole House, third reading
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-2025-03-29 Royal assent
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-This Act is administered by the Ministry for Primary Industries.
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39): [section 27(2)](39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991253)
