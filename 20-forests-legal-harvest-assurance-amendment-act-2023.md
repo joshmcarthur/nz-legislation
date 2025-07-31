@@ -9,9 +9,9 @@ assent: "2023-05-19"
 
 # Forests (Legal Harvest Assurance) Amendment Act 2023
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/20-forests-legal-harvest-assurance-amendment-act-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2023/20-forests-legal-harvest-assurance-amendment-act-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2023/20-forests-legal-harvest-assurance-amendment-act-2023.md) · [Official version](https://www.legislation.govt.nz/act/public/2023/20/en/2024-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/20-forests-legal-harvest-assurance-amendment-act-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2023/20-forests-legal-harvest-assurance-amendment-act-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2023/20-forests-legal-harvest-assurance-amendment-act-2023.md) · [Official version](https://www.legislation.govt.nz/act/public/2023/20/en/2025-07-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 June 2024
+**Version as at:** 31 July 2025
 
 **Assent:** 19 May 2023
 
@@ -2868,7 +2868,7 @@ In [Schedule 3](../2019/58-legislation-act-2019.md#DLM7298606) of the Legislatio
 
 #### Search and Surveillance Act 2012 (2012 No 24)
 
-In the [Schedule](../2012/24-search-and-surveillance-act-2012.md#DLM4356950), after the item relating to [section 71B(1)](../1949/19-forests-act-1949.md#DLM257401) of the Forests Act 1949, insert:
+In [Schedule 2](../2012/24-search-and-surveillance-act-2012.md#DLM4356950), after the item relating to [section 71B(1)](../1949/19-forests-act-1949.md#DLM257401) of the Forests Act 1949, insert:
 
 > |  |  |  |
 > | --- | --- | --- |
@@ -2885,6 +2885,7 @@ In [section 2(1)](../1957/87-summary-proceedings-act-1957.md#DLM310749), definit
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2: amended, on 31 July 2025, by [section 27(2)](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991253) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
 - Schedule 2: amended, on 30 June 2024, by [section 17](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963740) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
 </details>
@@ -2906,5 +2907,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39): [section 27(2)](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991253)
 
 Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25): Part 2 [subpart 1](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963741)
