@@ -9,9 +9,9 @@ assent: "2004-06-03"
 
 # Corrections Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/50-corrections-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/50-corrections-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/50-corrections-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/50/en/2025-06-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/50-corrections-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/50-corrections-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/50-corrections-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/50/en/2025-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 June 2025
+**Version as at:** 1 August 2025
 
 **Assent:** 3 June 2004
 
@@ -268,7 +268,7 @@ This Act is the Corrections Act 2004.
 - (d) a Visiting Justice; or
 - (da) the Inspector-General of Intelligence and Security; or
 - (e) an Ombudsman; or
-- (f) the Commissioner for Children; or
+- (f) the Children’s Commissioner; or
 - (g) the Health and Disability Commissioner; or
 - (ga) an advocate within the meaning of [section 2(1)](../1994/88-health-and-disability-commissioner-act-1994.md#DLM333589) of the Health and Disability Commissioner Act 1994; or
 - (h) the Human Rights Commission; or
@@ -474,6 +474,7 @@ This Act is the Corrections Act 2004.
 - Section 3(1) **officer** paragraph (a)(v): amended, on 3 April 2009, by [section 4(3)](../2009/3-corrections-amendment-act-2009.md#DLM1098314) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 3(1) **officer** paragraph (a)(vi): inserted, on 3 April 2009, by [section 4(3)](../2009/3-corrections-amendment-act-2009.md#DLM1098314) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 3(1) **official agency** paragraph (da): inserted, on 28 September 2017, by [section 251](../2017/10-intelligence-and-security-act-2017.md#DLM7119060) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 3(1) **official agency** paragraph (f): amended, on 1 August 2025, by [section 25](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002891) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
 - Section 3(1) **official agency** paragraph (ga): inserted, on 1 October 2024, by [regulation 4(2)](../2024/41-corrections-amendment-act-2024.md#LMS856358) of the Corrections Amendment Act 2024 (2024 No 41).
 - Section 3(1) **official agency** paragraph (i): amended, on 29 November 2007, by [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
 - Section 3(1) **official agency** paragraph (j): amended, on 3 April 2009, by [section 4(4)](../2009/3-corrections-amendment-act-2009.md#DLM1098314) of the Corrections Amendment Act 2009 (2009 No 3).
@@ -7067,7 +7068,7 @@ If a prison manager believes on reasonable grounds that an unauthorised electron
   - (i) statistical information about the disposition of complaints made by persons under control or supervision during that period:
   - (ii) comment on issues arising out of complaints or visits during that period; and
 - (c) describe the processes and systems in place during the year to which the report relates to supervise and control the monitoring of prisoner calls or other prisoner communications and information sources under this Act; and
-- (d) state, as an approximate proportion of the prisoner calls monitored (otherwise than merely by being recorded) during the year to which the report relates, the number of calls disclosed  to any person other than an employee of the chief executive or a contractor; and
+- (d) state, as an approximate proportion of the prisoner calls monitored (otherwise than merely by being recorded) during the year to which the report relates, the number of calls disclosed to any person other than an employee of the chief executive or a contractor; and
 - (e) state,—
   - (i) as an approximate proportion of the prisoner calls monitored (otherwise than merely by being recorded) during the year to which the report relates, the number of calls disclosed under [section 127N](#LMS996603) to an employee of a chief executive or a contractor; and
   - (ii) as an approximate proportion of those prisoner calls disclosed, the number of proceedings against a prisoner for a disciplinary offence in which a recording of any of those calls was used in evidence; and
@@ -8927,6 +8928,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34): [section 25](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002891)
 
 [Corrections (Victim Protection) Amendment Act 2024](../2024/57-corrections-victim-protection-amendment-act-2024.md#LMS936359) (2024 No 57)
 
