@@ -9,9 +9,9 @@ assent: "2014-12-11"
 
 # Public Safety (Public Protection Orders) Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/68-public-safety-public-protection-orders-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/68-public-safety-public-protection-orders-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/68-public-safety-public-protection-orders-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/68/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/68-public-safety-public-protection-orders-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/68-public-safety-public-protection-orders-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/68-public-safety-public-protection-orders-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/68/en/2025-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 1 August 2025
 
 **Assent:** 11 December 2014
 
@@ -447,7 +447,7 @@ A resident must comply with every lawful direction given to him or her by—
 
 - (a) the residence manager; or
 - (b) a staff member of the residence; or
-- (c) a corrections officer or Police employee acting under section 73(1).
+- (c) a corrections officer or Police employee acting under [section 73(1)](#DLM4751198).
 
 2004 No 50 [s 40](../2004/50-corrections-act-2004.md#DLM295447)
 
@@ -554,7 +554,7 @@ A resident may be transferred, on the direction of the chief executive given aft
 - (a) in the residence, with the approval of the manager; or
 - (b) in the prison in which the residence is physically located, with the approval of the manager of that prison and the manager of the residence.
 
-(2) A resident to whom subsection (1) applies may retain any money earned from that work, subject to section 40.
+(2) A resident to whom subsection (1) applies may retain any money earned from that work, subject to [section 40](#DLM4751134).
 
 <a id="DLM4751123"></a>
 
@@ -927,7 +927,7 @@ In this section and in [sections 51 to 61](#DLM4751173), unless the context othe
   - (iv) the Privacy Commissioner; or
   - (v) a member of the Human Rights Commission continued by [section 4](../1993/82-human-rights-act-1993.md#DLM304269) of the Human Rights Act 1993, or an employee of the Commission; or
   - (vi) a member of the Independent Police Conduct Authority; or
-  - (vii) a board member of the Children and Young People’s Commission; or
+  - (vii) the Children’s Commissioner; or
   - (viii) a Justice of the Peace; or
 - (d) a call between a resident and a person acting, in his or her official capacity, on behalf of the International Criminal Court; or
 - (e) a call between a resident and a person (other than a resident) who—
@@ -951,7 +951,7 @@ In this section and in [sections 51 to 61](#DLM4751173), unless the context othe
 
 <details><summary>Amendment history</summary>
 
-- Section 53(2)(c)(vii): amended, on 1 July 2023, by [section 41](../2022/44-children-and-young-peoples-commission-act-2022.md#LMS733241) of the Children and Young People's Commission Act 2022 (2022 No 44).
+- Section 53(2)(c)(vii): replaced, on 1 August 2025, by [section 25](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002891) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
 - Section 53(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -1037,7 +1037,7 @@ The chief executive must take all practicable steps to ensure that,—
 
 (4) A person who, under [section 56(2)](#DLM4751179), has heard a resident call or a recording of a resident call, or read a transcript of a resident call, must not knowingly disclose the call except to an authorised person.
 
-2004 No 50 s 118
+2004 No 50 [s 118](../2004/50-corrections-act-2004.md#DLM296090)
 
 <details><summary>Amendment history</summary>
 
@@ -1466,7 +1466,7 @@ If, under [section 68](#DLM4751190), a resident submits to a test, the manager m
 
 (3) If, after investigating the complaint, the inspector is satisfied that the complaint has substance, the inspector must, as soon as is reasonable in the circumstances,—
 
-- (a) conduct an inquiry under section 83 into the complaint; or
+- (a) conduct an inquiry under [section 83](#DLM4751207) into the complaint; or
 - (b) report the matter, together with any recommendations, to the manager.
 
 (4) The inspector must send a copy of any report prepared under subsection (3)(b) to the chief executive.
@@ -1477,7 +1477,7 @@ If, under [section 68](#DLM4751190), a resident submits to a test, the manager m
 
 #### 82 Resident to be informed of outcome of investigation
 
-(1) On receiving a report on an investigation under section 81(3)(b), the manager must report in writing the outcome of the investigation to—
+(1) On receiving a report on an investigation under [section 81(3)(b)](#DLM4751205), the manager must report in writing the outcome of the investigation to—
 
 - (a) the resident whose rights were in issue in the investigation; and
 - (b) any person who complained on behalf of the resident.
@@ -2154,7 +2154,7 @@ The court may determine whether to hold any hearing related to a public protecti
 
 (2) The court may make an order under subsection (1) only if the court is satisfied that publication would be likely to—
 
-- (a) cause undue hardship to any victim (within the general sense of that term and not merely as defined in section 3) of a person subject to an order under this Act or against whom such an order is sought; or
+- (a) cause undue hardship to any victim (within the general sense of that term and not merely as defined in [section 3](#DLM4751022)) of a person subject to an order under this Act or against whom such an order is sought; or
 - (b) endanger the safety of any person; or
 - (c) lead to the identification of a person whose name is suppressed by order or by law; or
 - (d) prejudice the maintenance of the law, including the prevention, investigation, and detection of offences; or
@@ -2804,13 +2804,13 @@ In [section 16](../1989/106-crimes-of-torture-act-1989.md#DLM192871), definition
 
 In [section 45(1)](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263090), definition of **institution**, paragraph (b), after “1966”, insert “; and”.
 
-In [section 45(1](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263090)), definition of **institution**, after paragraph (b), insert:
+In [section 45(1)](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263090), definition of **institution**, after paragraph (b), insert:
 
 > - (c) a residence established under section 114 of the Public Safety (Public Protection Orders) Act 2014
 
 In [section 45(1)](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263090), definition of **superintendent**, paragraph (b), after “that institution”, insert “; and”.
 
-In [section 45(1](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263090)), definition of **superintendent**, after paragraph (b), insert:
+In [section 45(1)](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263090), definition of **superintendent**, after paragraph (b), insert:
 
 > - (c) in relation to a residence established under section 114 of the Public Safety (Public Protection Orders) Act 2014, means the residence manager within the meaning of that Act.
 
@@ -2818,7 +2818,7 @@ In [section 46](../1992/46-mental-health-compulsory-assessment-and-treatment-act
 
 In [section 47(1)](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263409), replace “prison” with “prison or, as the case requires, a residence established under section 114 of the Public Safety (Public Protection Orders) Act 2014”.
 
-In [section 47(2) and (4](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263409)), after “prison”, insert “or, as the case requires, a residence established under section 114 of the Public Safety (Public Protection Orders) Act 2014”.
+In [section 47(2) and (4)](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263409), after “prison”, insert “or, as the case requires, a residence established under section 114 of the Public Safety (Public Protection Orders) Act 2014”.
 
 In [section 47(3)](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263409), after “prison”, insert “or, as the case requires, the residence established under section 114 of the Public Safety (Public Protection Orders) Act 2014”.
 
@@ -2844,9 +2844,9 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
+Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34): [section 25](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002891)
 
-Children and Young People's Commission Act 2022 (2022 No 44): [section 41](../2022/44-children-and-young-peoples-commission-act-2022.md#LMS733241)
+Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
