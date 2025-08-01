@@ -9,9 +9,9 @@ assent: "2003-04-09"
 
 # Social Workers Registration Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/17-social-workers-registration-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/17-social-workers-registration-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/17-social-workers-registration-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/17/en/2025-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/17-social-workers-registration-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/17-social-workers-registration-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/17-social-workers-registration-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/17/en/2025-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2025
+**Version as at:** 1 August 2025
 
 **Assent:** 9 April 2003
 
@@ -2203,7 +2203,7 @@ When the Registrar receives a report under [section 51](#DLM190228),—
 (3) A complaint may be made by—
 
 - (a) the Minister; or
-- (b) the Commissioner for Children; or
+- (b) the Children’s Commissioner; or
 - (c) any other person in the service of the Crown acting in an official capacity; or
 - (d) any member of the Board or the Tribunal.
 
@@ -2213,6 +2213,7 @@ When the Registrar receives a report under [section 51](#DLM190228),—
 
 - Section 59 heading: amended, on 28 February 2019, by [section 144(1)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 59(1): amended, on 28 February 2019, by [section 144(1)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396714) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 59(3)(b): amended, on 1 August 2025, by [section 25](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002891) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
 
 </details>
 
@@ -2539,7 +2540,7 @@ As soon as is practicable after a complaint about, or a notice of conviction of,
 
 - (a) may undertake or arrange for any investigations it thinks necessary; and
 - (b) in the case of a complaint, may have regard to—
-  - (i) any investigations or considerations of the subject matter of the complaint already carried out (whether by the Commissioner for Children, an employer or former employer of the social worker, or any other person, body, court, or tribunal); and
+  - (i) any investigations or considerations of the subject matter of the complaint already carried out (whether by the Children’s Commissioner, an employer or former employer of the social worker, or any other person, body, court, or tribunal); and
   - (ii) the consequences (if any) of any investigation or consideration carried out.
 
 (3) Before making a determination,—
@@ -2575,6 +2576,7 @@ As soon as is practicable after a complaint about, or a notice of conviction of,
 - Section 71(1)(ab): inserted, on 27 February 2021, by [section 97](../2019/3-social-workers-registration-legislation-act-2019.md#LMS110919) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 71(1)(b): replaced, on 28 February 2019, by [section 96(2)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396695) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 71(2): amended, on 30 March 2025, by [section 12(2)](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968619) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
+- Section 71(2)(b)(i): amended, on 1 August 2025, by [section 25](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002891) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
 - Section 71(3): amended, on 30 March 2025, by [section 12(2)](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968619) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
 - Section 71(3)(a)(ii): editorial change made by the PCO, on 7 May 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(ii) and (iv)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 71(3)(a)(ii): amended, on 30 March 2025, by [section 23](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968632) of the Social Workers Registration Amendment Act 2025 (2025 No 17).
@@ -5974,6 +5976,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34): [section 25](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002891)
 
 [Social Workers Registration Amendment Act 2025](../2025/17-social-workers-registration-amendment-act-2025.md#LMS968602) (2025 No 17)
 
