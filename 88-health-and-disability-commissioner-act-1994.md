@@ -9,9 +9,9 @@ assent: "1994-10-20"
 
 # Health and Disability Commissioner Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/88-health-and-disability-commissioner-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/88-health-and-disability-commissioner-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/88-health-and-disability-commissioner-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/88/en/2024-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/88-health-and-disability-commissioner-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/88-health-and-disability-commissioner-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/88-health-and-disability-commissioner-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/88/en/2025-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 June 2024
+**Version as at:** 1 August 2025
 
 **Assent:** 20 October 1994
 
@@ -434,7 +434,7 @@ In exercising or performing any power or function under this Act, every person m
 - (a) establish and maintain effective links with—
   - (i) representatives of health consumers, disability services consumers, health care providers, and disability services providers:
   - (ii) other bodies and organisations (including community groups) concerned with health matters or matters relating to disabilities:
-- (b) consult and co-operate with other agencies concerned with personal rights, including the Ombudsmen, the Human Rights Commission, the Children and Young People’s Commission, the Privacy Commissioner, and the Director of Mental Health.
+- (b) consult and co-operate with other agencies concerned with personal rights, including the Ombudsmen, the Human Rights Commission, the Children’s Commissioner, the Privacy Commissioner, and the Director of Mental Health.
 
 (2A) Except as expressly provided otherwise in this or another Act, the Commissioner must act independently in performing his or her statutory functions and duties, and exercising his or her statutory powers, under—
 
@@ -452,7 +452,7 @@ In exercising or performing any power or function under this Act, every person m
 - Section 14(1)(ma): repealed, on 9 February 2021, by [section 18](../2020/32-mental-health-and-wellbeing-commission-act-2020.md#LMS281195) of the Mental Health and Wellbeing Commission Act 2020 (2020 No 32).
 - Section 14(1)(n): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 14(1)(o): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 14(2)(b): amended, on 1 July 2023, by [section 41](../2022/44-children-and-young-peoples-commission-act-2022.md#LMS733241) of the Children and Young People’s Commission Act 2022 (2022 No 44).
+- Section 14(2)(b): amended, on 1 August 2025, by [section 25](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002891) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
 - Section 14(2)(b): amended, on 26 November 2003, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/121-childrens-commissioner-act-2003.md) of the Children’s Commissioner Act 2003 (2003 No 121).
 - Section 14(2)(b): amended, on 1 January 2002, by [section 71(1)](../2001/96-human-rights-amendment-act-2001.md#DLM122581) of the Human Rights Amendment Act 2001 (2001 No 96).
 - Section 14(2A): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
@@ -591,13 +591,13 @@ review the Code, or any part of the Code, and make recommendations to the Minist
 Without limiting [section 14(2)](#DLM333915), the Commissioner shall, in carrying out the requirements of [sections 19](#DLM333933) and [21](#DLM333935), consult with, and invite submissions from, such persons, bodies, organisations, and agencies, including—
 
 - (a) representatives of health consumers, disability services consumers, health care providers, and disability services providers; and
-- (b) the Ombudsmen, the Human Rights Commission, the Privacy Commissioner, the Children and Young People’s Commission, the Mental Health and Wellbeing Commission, and the Director of Mental Health,—
+- (b) the Ombudsmen, the Human Rights Commission, the Privacy Commissioner, the Children’s Commissioner, the Mental Health and Wellbeing Commission, and the Director of Mental Health,—
 
 as the Commissioner considers necessary to ensure that a wide range of views is available to the Commissioner to assist in the preparation and review of the Code of Health and Disability Services Consumers’ Rights.
 
 <details><summary>Amendment history</summary>
 
-- Section 23(b): amended, on 1 July 2023, by [section 41](../2022/44-children-and-young-peoples-commission-act-2022.md#LMS733241) of the Children and Young People’s Commission Act 2022 (2022 No 44).
+- Section 23(b): amended, on 1 August 2025, by [section 25](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002891) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
 - Section 23(b): amended, on 9 February 2021, by [section 18](../2020/32-mental-health-and-wellbeing-commission-act-2020.md#LMS281195) of the Mental Health and Wellbeing Commission Act 2020 (2020 No 32).
 - Section 23(b): amended, on 26 November 2003, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/121-childrens-commissioner-act-2003.md) of the Children’s Commissioner Act 2003 (2003 No 121).
 - Section 23(b): amended, on 1 January 2002, by [section 71(1)](../2001/96-human-rights-amendment-act-2001.md#DLM122581) of the Human Rights Amendment Act 2001 (2001 No 96).
@@ -2124,9 +2124,9 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5): [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877)
+Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34): [section 25](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002891)
 
-Children and Young People's Commission Act 2022 (2022 No 44): [section 41](../2022/44-children-and-young-peoples-commission-act-2022.md#LMS733241)
+Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5): [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877)
 
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
