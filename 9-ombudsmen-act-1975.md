@@ -9,9 +9,9 @@ assent: "1975-06-26"
 
 # Ombudsmen Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2025-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2025-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2025
+**Version as at:** 1 August 2025
 
 **Assent:** 26 June 1975
 
@@ -1288,7 +1288,6 @@ Treasury
 
 | **Departmental agency** | **Host department** |
 | --- | --- |
-| Aroturuki Tamariki—Independent Children’s Monitor | Education Review Office |
 | Cancer Control Agency | Ministry of Health |
 | Charter School Agency | Ministry of Education |
 | Ministry for Ethnic Communities | Department of Internal Affairs |
@@ -1297,7 +1296,7 @@ Treasury
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 Part 1A Aroturuki Tamariki—Independent Children’s Monitor: inserted, on 1 May 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/33-ombudsmen-aroturuki-tamarikiindependent-childrens-monitor-order-2023.md) of the Ombudsmen (Aroturuki Tamariki—Independent Children’s Monitor) Order 2023 (SL 2023/33).
+- Schedule 1 Part 1A Aroturuki Tamariki—Independent Children’s Monitor: repealed, on 1 August 2025, by [section 14](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002866) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
 - Schedule 1 Part 1A Charter School Agency: inserted, on 1 July 2024, by [clause 4](../../../secondary-legislation/pco-drafted/2024/72-ombudsmen-charter-school-agency-order-2024.md#LMS961258) of the Ombudsmen (Charter School Agency) Order 2024 (SL 2024/72).
 - Schedule 1 Part 1A Health New Zealand: repealed, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Schedule 1 Part 1A Māori Health Authority: repealed, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
@@ -1397,7 +1396,7 @@ Charter Schools Authorisation Board established under [section 212A](../2020/38-
 
 Chartered Professional Engineers Council and every subsidiary of the Chartered Professional Engineers Council
 
-Children and Young People’s Commission
+Children’s Commissioner
 
 Civil Aviation Authority of New Zealand
 
@@ -1462,6 +1461,8 @@ Health Research Council of New Zealand
 Heritage New Zealand Pouhere Taonga
 
 Human Rights Commission
+
+Independent Monitor of the Oranga Tamariki System
 
 Inspector-General of Defence
 
@@ -1704,8 +1705,8 @@ WorkSafe New Zealand
 - Schedule 1 Part 2 Charities Commission: repealed, on 1 July 2012, by [section 16(2)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
 - Schedule 1 Part 2 Charter Schools Authorisation Board established under section 212A of the Education and Training Act 2020: inserted, on 1 October 2024, by [section 72](../2024/40-education-and-training-amendment-act-2024.md#LMS965396) of the Education and Training Amendment Act 2024 (2024 No 40).
 - Schedule 1 Part 2 Chartered Professional Engineers Council and every subsidiary of the Chartered Professional Engineers Council: inserted, on 1 July 2002, by [section 69(1)](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM145116) of the Chartered Professional Engineers of New Zealand Act 2002 (2002 No 17).
-- Schedule 1 Part 2 Children and Young People’s Commission: inserted, on 1 July 2023, by [section 41](../2022/44-children-and-young-peoples-commission-act-2022.md#LMS733241) of the Children and Young People’s Commission Act 2022 (2022 No 44).
-- Schedule 1 Part 2 Children's Commissioner: repealed, on 1 July 2023, by [section 41](../2022/44-children-and-young-peoples-commission-act-2022.md#LMS733241) of the Children and Young People’s Commission Act 2022 (2022 No 44).
+- Schedule 1 Part 2 Children and Young People’s Commission: repealed, on 1 August 2025, by [section 25](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002891) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+- Schedule 1 Part 2 Children’s Commissioner: inserted, on 1 August 2025, by [section 25](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002891) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
 - Schedule 1 Part 2 Children's Health Camps Board: repealed, on 1 April 2000, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/141-childrens-health-camps-board-dissolution-act-1999.md) of the Children's Health Camps Board Dissolution Act 1999 (1999 No 141).
 - Schedule 1 Part 2 Civil Aviation Authority of New Zealand: inserted, on 10 August 1992, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 - Schedule 1 Part 2 Climate Change Commission: inserted, on 14 November 2019, by [section 12](../2019/61-climate-change-response-zero-carbon-amendment-act-2019.md#LMS183854) of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).
@@ -1791,6 +1792,7 @@ WorkSafe New Zealand
 - Schedule 1 Part 2 Housing New Zealand Limited: repealed, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Schedule 1 Part 2 Human Rights Commission: inserted, on 1 February 1994, by [section 145](../1993/82-human-rights-act-1993.md#DLM305710) of the Human Rights Act 1993 (1993 No 82).
 - Schedule 1 Part 2 Hydro Energy Limited: repealed, on 16 April 1999, by [clause 3](../../../secondary-legislation/pco-drafted/1999/101-state-owned-enterprises-meridian-energy-limited-order-1999.md#DLM282624) of the State-Owned Enterprises (Meridian Energy Limited) Order 1999 (SR 1999/101).
+- Schedule 1 Part 2 Independent Monitor of the Oranga Tamariki System: inserted, on 1 August 2025, by [section 14](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002866) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
 - Schedule 1 Part 2 Industry New Zealand: repealed, on 1 July 2003, by [section 84](../2003/27-new-zealand-trade-and-enterprise-act-2003.md#DLM197801) of the New Zealand Trade and Enterprise Act 2003 (2003 No 27).
 - Schedule 1 Part 2 Inspector-General of Defence: inserted, on 26 January 2025, by [section 56](../2023/42-inspector-general-of-defence-act-2023.md#LMS717728) of the Inspector-General of Defence Act 2023 (2023 No 42).
 - Schedule 1 Part 2 Institutions established under Part 14 of the Education Act 1989: repealed, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
@@ -2313,6 +2315,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34): [sections 14](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002866), [25](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002891)
+
 Invest New Zealand Act 2025 (2025 No 33): [section 18](../2025/33-invest-new-zealand-act-2025.md#LMS1441838)
 
 [Ombudsmen (Office of Treaty Settlements and Takutai Moana—Te Tari Whakatau) Order 2025](../../../secondary-legislation/pco-drafted/2025/82-ombudsmen-office-of-treaty-settlements-and-takutai-moanate-tari-whakatau-order.md#LMS1433311) (SL 2025/82)
@@ -2351,15 +2355,11 @@ Inspector-General of Defence Act 2023 (2023 No 42): [section 56](../2023/42-insp
 
 Civil Aviation Act 2023 (2023 No 10): [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163)
 
-[Ombudsmen (Aroturuki Tamariki—Independent Children’s Monitor) Order 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/33-ombudsmen-aroturuki-tamarikiindependent-childrens-monitor-order-2023.md) (SL 2023/33)
-
 Natural Hazards Insurance Act 2023 (2023 No 1): [section 163](../2023/1-natural-hazards-insurance-act-2023.md#LMS544756)
 
 [Ombudsmen (Auckland Light Rail Limited) Order 2022](../../../secondary-legislation/pco-drafted/2022/272-ombudsmen-auckland-light-rail-limited-order-2022.md#LMS758097) (SL 2022/272)
 
 Electricity Industry Amendment Act 2022 (2022 No 46): [section 55](../2022/46-electricity-industry-amendment-act-2022.md#LMS543488)
-
-Children and Young People’s Commission Act 2022 (2022 No 44): [section 41](../2022/44-children-and-young-peoples-commission-act-2022.md#LMS733241)
 
 Oversight of Oranga Tamariki System Act 2022 (2022 No 43): [sections 62](../2022/43-oversight-of-oranga-tamariki-system-act-2022.md#LMS591542), [63](../2022/43-oversight-of-oranga-tamariki-system-act-2022.md#LMS591543)
 
