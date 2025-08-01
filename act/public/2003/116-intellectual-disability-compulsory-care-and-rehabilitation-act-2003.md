@@ -9,9 +9,9 @@ assent: "2003-10-30"
 
 # Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/116/en/2022-12-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/116/en/2025-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 December 2022
+**Version as at:** 1 August 2025
 
 **Assent:** 30 October 2003
 
@@ -1090,7 +1090,7 @@ Every care recipient is entitled to medical treatment and other health care appr
 - (d) the Privacy Commissioner:
 - (e) the Health and Disability Commissioner:
 - (f) a Human Rights Commissioner:
-- (g) in the case of a care recipient who is a child or young person, the Commissioner for Children:
+- (g) in the case of a care recipient who is a child or young person, the Children’s Commissioner:
 - (h) the Director-General of Health:
 - (i) a district inspector:
 - (j) the care manager:
@@ -1098,6 +1098,12 @@ Every care recipient is entitled to medical treatment and other health care appr
 - (l) a specialist assessor from whom the care recipient has sought a second opinion about the care recipient's condition.
 
 1992 No 46 [s 123(3)](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM264226)
+
+<details><summary>Amendment history</summary>
+
+- Section 58(3)(g): amended, on 1 August 2025, by [section 25](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002891) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+
+</details>
 
 <a id="DLM225474"></a>
 
@@ -2973,6 +2979,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34): [section 25](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002891)
 
 Rights for Victims of Insane Offenders Act 2021 (2021 No 55): [Part 3](../2021/55-rights-for-victims-of-insane-offenders-act-2021.md#LMS183023)
 
