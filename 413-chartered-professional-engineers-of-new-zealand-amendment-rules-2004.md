@@ -2,6 +2,7 @@
 title: "Chartered Professional Engineers of New Zealand Amendment Rules 2004"
 work: "secondary-legislation/pco-drafted/2004/413"
 number: "SR 2004/413"
+made: "2004-11-30"
 gazetted: "2004-12-02"
 ---
 
@@ -9,11 +10,21 @@ gazetted: "2004-12-02"
 
 # Chartered Professional Engineers of New Zealand Amendment Rules 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/413-chartered-professional-engineers-of-new-zealand-amendment-rules-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/413-chartered-professional-engineers-of-new-zealand-amendment-rules-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/413-chartered-professional-engineers-of-new-zealand-amendment-rules-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/413/en/2007-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/413-chartered-professional-engineers-of-new-zealand-amendment-rules-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/413-chartered-professional-engineers-of-new-zealand-amendment-rules-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/413-chartered-professional-engineers-of-new-zealand-amendment-rules-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/413/en/2025-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 August 2025
+
+Changes authorised by [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
 
 These rules are administered by the Institution of Professional Engineers of New Zealand Incorporated.
 
-Pursuant to section [40(2)](../../../act/public/2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144872) and [(3)](../../../act/public/2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144387) of the [Chartered Professional Engineers of New Zealand Act 2002](../../../act/public/2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144380), the Institution of Professional Engineers New Zealand Incorporated, after complying with rule [86](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) of the [Chartered Professional Engineers of New Zealand Rules (No 2) 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md), makes the following rules.
+<details><summary>Amendment history</summary>
+
+- Chartered Professional Engineers of New Zealand Amendment Rules 2004: revoked, on 1 August 2025, pursuant to rule 93 of the Chartered Professional Engineers of New Zealand Rules 2025.
+
+</details>
+
+Pursuant to section [40(2) and (3)](../../../act/public/2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144872) of the [Chartered Professional Engineers of New Zealand Act 2002](../../../act/public/2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144380), the Institution of Professional Engineers New Zealand Incorporated, after complying with rule [86](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) of the [Chartered Professional Engineers of New Zealand Rules (No 2) 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md), makes the following rules.
 
 <a id="DLM301253"></a>
 
@@ -33,17 +44,15 @@ These rules come into force on 1 January 2005.
 
 #### 3 Information that must be provided to support application
 
-(1) Rule [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) of the principal rules is amended by inserting, after paragraph [(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md), the following paragraph:
+(1) Rule [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) of the principal rules is amended by inserting, after paragraph (b), the following paragraph:
 
 > - (ba) a statement of self-review reflecting on the applicant's competence and development as a professional engineer; and
-
-.
 
 (2) Rule [9(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) of the principal rules is amended by omitting the words “a statement of self-review reflecting on development as a professional engineer and”.
 
 <a id="DLM301257"></a>
 
-#### 4 New rule [9A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) inserted
+#### 4 New rule 9A inserted
 
 The principal rules are amended by inserting, after rule [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md), the following rule:
 
@@ -64,7 +73,7 @@ The principal rules are amended by inserting, after rule [9](https://github.com/
 
 (1) Rule [11(1)(c)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) of the principal rules is amended by inserting, after the word “further”, the word “independent”.
 
-(2) Rule [11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) of the principal rules is amended by revoking paragraph [(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md).
+(2) Rule [11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) of the principal rules is amended by revoking paragraph (f).
 
 (3) Rule [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) of the principal rules is amended by adding the following subclause:
 
@@ -80,7 +89,7 @@ Rule [13(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary
 
 #### 7 Information that must be provided to demonstrate current competence
 
-(1) Rule [23(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) of the principal rules is amended by inserting, after paragraph [(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md), the following paragraph:
+(1) Rule [23(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) of the principal rules is amended by inserting, after paragraph (b), the following paragraph:
 
 > - (ba) a statement of self-review reflecting on the candidate's competence and development as a professional engineer; and.
 
@@ -92,7 +101,7 @@ Rule [13(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary
 
 (1) Rule [25(1)(c)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) of the principal rules is amended by inserting, after the word “further”, the word “independent”.
 
-(2) Rule [25(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) of the principal rules is amended by revoking paragraph [(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md).
+(2) Rule [25(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) of the principal rules is amended by revoking paragraph (f).
 
 (3) Rule [25](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) of the principal rules is amended by adding the following subclause:
 
@@ -116,7 +125,7 @@ Rule [35(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary
 
 (1) The heading to rule [42](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) of the principal rules is amended by omitting the words “and disposal”.
 
-(2) Rule [42](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) of the principal rules is amended by revoking subclause [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md), and substituting the following subclause:
+(2) Rule [42](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) of the principal rules is amended by revoking subclause (2), and substituting the following subclause:
 
 > (2) The Registration Authority may continue to hold 1 copy of the information after the dates in subclause (1) provided that it holds that information in compliance with the Privacy Act 1993.
 
@@ -124,21 +133,17 @@ Rule [35(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary
 
 #### 12 Registration Authority may inquire into matters on own motion
 
-Rule [55(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) of the principal rules is amended by revoking paragraph [(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md), and substituting the following paragraph:
+Rule [55(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) of the principal rules is amended by revoking paragraph (a), and substituting the following paragraph:
 
 > - (a) carry out an initial investigation of the matter in accordance with rules 58 and 59 (other than notifying the complainant under rule 59(a)) as if it were a complaint; or
-
-.
 
 <a id="DLM301267"></a>
 
 #### 13 Grounds for not referring complaint to investigating committee
 
-Rule [57](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) of the principal rules is amended by inserting, after paragraph [(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md), the following paragraph:
+Rule [57](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) of the principal rules is amended by inserting, after paragraph (b), the following paragraph:
 
 > - (ba) the alleged misconduct is insufficiently grave to warrant further investigation; or
-
-.
 
 <a id="DLM301268"></a>
 
@@ -162,17 +167,15 @@ Rule [71(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary
 
 #### 17 General provisions about appointments, revocations of appointments, and resignations under this Part
 
-Rule [74(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) of the principal rules is amended by inserting, after paragraph [(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md), the following paragraph:
+Rule [74(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) of the principal rules is amended by inserting, after paragraph (a), the following paragraph:
 
 > - (ab) require a person appointed to a role under this Part not to participate in a matter if the Registration Authority considers that, due to a material conflict of interest or otherwise, it would be inappropriate for that person to participate in his or her role in respect of that matter:
-
-.
 
 <a id="DLM301272"></a>
 
 #### 18 Chairpersons and alternate chairpersons of investigating and disciplinary committees
 
-(1) Rule [83](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) of the principal rules is amended by inserting, after subclause [(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md), the following subclause:
+(1) Rule [83](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) of the principal rules is amended by inserting, after subclause (1), the following subclause:
 
 > (1A) The Registration Authority may appoint more than 1—
 >
@@ -191,7 +194,7 @@ Rule [84(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/second
 
 #### 20 Disciplinary committee
 
-Rule [85](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) of the principal rules is amended by revoking subclause [(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md), and substituting the following subclauses:
+Rule [85](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) of the principal rules is amended by revoking subclause (1), and substituting the following subclauses:
 
 > (1) The Registration Authority may appoint, for a particular case or class of cases, a disciplinary committee consisting of—
 >
@@ -212,18 +215,18 @@ Rule [85](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-le
 
 <a id="DLM301275"></a>
 
-#### 21 Schedule [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) amended
+#### 21 Schedule 1 amended
 
 Schedule [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) of the principal rules is amended by—
 
-- (a) adding to paragraph [(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) the words “and the fields of engineering within which the practice area lies” ; and
-- (b) inserting in paragraph [(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md), after the expression “2”, the word “independent” ; and
-- (c) revoking paragraph [(g)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md), and substituting the following paragraph:
+- (a) adding to paragraph (e) the words “and the fields of engineering within which the practice area lies” ; and
+- (b) inserting in paragraph (f), after the expression “2”, the word “independent” ; and
+- (c) revoking paragraph (g), and substituting the following paragraph:
   > - (g) details of any convictions of the person by any court in New Zealand or elsewhere for an offence punishable by imprisonment for a term of 6 months or more.
 
 <a id="DLM301276"></a>
 
-#### 22 Schedule [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) amended
+#### 22 Schedule 2 amended
 
 (1) Schedule [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) of the principal rules is amended by omitting the word “eqivalence”, and substituting the words “equivalence through assessment by the Registration Authority”.
 
@@ -237,7 +240,7 @@ Schedule [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary
 
 (2) Every application for continued registration under rule [23](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) of the principal rules that has, immediately before the commencement of these rules, been made, must be considered and determined as if these rules had not been made.
 
-(3) Rule [9A(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) and [(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) of the principal rules (as inserted by these rules) only applies to a request made (under subclause [(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) of that rule) on or after 1 January 2005.
+(3) Rule [9A(2) and (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) of the principal rules (as inserted by these rules) only applies to a request made (under subclause [(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) of that rule) on or after 1 January 2005.
 
 (4) All inquiries, investigations, hearings, and disciplinary proceedings under the principal rules that have been commenced before the commencement of these rules and that have not been completed before that commencement are to be continued and completed as if these rules had not been made.
 
@@ -281,6 +284,20 @@ Rule [74(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary
 
 Transitional provisions included in these rules specify how and when the various amendments are to apply.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 2 December 2004.
+
+**Consolidation notes**
+
+### 1 General
+
+This is a consolidation of the Chartered Professional Engineers of New Zealand Amendment Rules 2004 that incorporates all the amendments to those rules as at the date of the last amendment to them.
+
+### 2 About this consolidation
+
+This consolidation is not an official version of the legislation under [section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
+
+### 3 Amendments incorporated in this consolidation
+
+Chartered Professional Engineers of New Zealand Rules 2025: rule 93
