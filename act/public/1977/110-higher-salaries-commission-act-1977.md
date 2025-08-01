@@ -9,9 +9,9 @@ assent: "1977-12-23"
 
 # Remuneration Authority Act 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/110-higher-salaries-commission-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/110/en/2025-01-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/110-higher-salaries-commission-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/110/en/2025-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 January 2025
+**Version as at:** 1 August 2025
 
 **Former title:** Higher Salaries Commission Act 1977
 
@@ -1279,11 +1279,13 @@ Any determination of the salaries and allowances of members of Parliament that i
 
 The adjudicator of the Motor Vehicle Disputes Tribunal appointed under [section 83](../2003/12-motor-vehicle-sales-act-2003.md#DLM188858) of the Motor Vehicle Sales Act 2003
 
-The board members of the Children and Young People’s Commission
+The board members of the Independent Monitor of the Oranga Tamariki System
 
 The chair of the tribunal under the [Weathertight Homes Resolution Services Act 2006](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM403529)
 
 The Chairperson and Deputy Chairpersons of the Human Rights Review Tribunal
+
+The Children’s Commissioner and the Deputy Children’s Commissioner
 
 The Chief of Air Force
 
@@ -1381,6 +1383,8 @@ The Solicitor-General
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4: amended, on 1 August 2025, by [section 14](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002866) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+- Schedule 4: amended, on 1 August 2025, by [section 25](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002891) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
 - Schedule 4: amended, on 26 January 2025, by [section 56](../2023/42-inspector-general-of-defence-act-2023.md#LMS717728) of the Inspector-General of Defence Act 2023 (2023 No 42).
 - Schedule 4: amended, on 1 July 2024, by [section 71](../2023/48-integrity-sport-and-recreation-act-2023.md#LMS787154) of the Integrity Sport and Recreation Act 2023 (2023 No 48).
 - Schedule 4: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
@@ -1572,6 +1576,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34): [sections 14](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002866), [25](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002891)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
