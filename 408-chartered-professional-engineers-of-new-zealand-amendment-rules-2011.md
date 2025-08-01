@@ -10,9 +10,23 @@ gazetted: "2011-11-10"
 
 # Chartered Professional Engineers of New Zealand Amendment Rules 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/408-chartered-professional-engineers-of-new-zealand-amendment-rules-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/408-chartered-professional-engineers-of-new-zealand-amendment-rules-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/408-chartered-professional-engineers-of-new-zealand-amendment-rules-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/408/en/2011-10-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/408-chartered-professional-engineers-of-new-zealand-amendment-rules-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/408-chartered-professional-engineers-of-new-zealand-amendment-rules-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/408-chartered-professional-engineers-of-new-zealand-amendment-rules-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/408/en/2025-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-Pursuant to [section 40(2)](../../../act/public/2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144872) of the Chartered Professional Engineers of New Zealand Act 2002, the Institution of Professional Engineers of New Zealand Incorporated, after complying with [rule 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) of the Chartered Professional Engineers of New Zealand Rules (No 2) 2002, makes the following rules.
+**Version as at:** 1 August 2025
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These rules are administered by the Institution of Professional Engineers New Zealand Incorporated.
+
+<details><summary>Amendment history</summary>
+
+- Chartered Professional Engineers of New Zealand Amendment Rules 2011: revoked, on 1 August 2025, pursuant to rule 93 of the Chartered Professional Engineers of New Zealand Rules 2025.
+
+</details>
+
+Pursuant to [section 40(2)](../../../act/public/2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144872) of the [Chartered Professional Engineers of New Zealand Act 2002](../../../act/public/2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144380), the Institution of Professional Engineers of New Zealand Incorporated, after complying with [rule 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) of the [Chartered Professional Engineers of New Zealand Rules (No 2) 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md), makes the following rules.
 
 **Rules**
 
@@ -53,8 +67,6 @@ These rules come into force 1 January 2012 (except for rule 20 which comes into 
 > - (a) have demonstrated competence at least equivalent to the minimum standard for registration under these rules; and
 > - (b) be bound by a code of ethical conduct that is substantially equivalent to the code of ethical conduct under these rules
 
-.
-
 <a id="DLM4048092"></a>
 
 #### 5 How to apply for registration
@@ -62,8 +74,6 @@ These rules come into force 1 January 2012 (except for rule 20 which comes into 
 (1) [Rule 8(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) is amended by adding the following subparagraph:
 
 > - (iii) consent from the applicant for the applicant's name to be published on the Registration Authority's Internet site for a period not exceeding 21 days, along with an invitation to the public to provide evidence about whether the applicant meets the minimum standard for registration; and
-
-.
 
 (2) [Rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) is amended by revoking subclause (3) and substituting the following subclause:
 
@@ -78,8 +88,6 @@ These rules come into force 1 January 2012 (except for rule 20 which comes into 
 > - (ba) any evidence provided by the public in response to the invitation described in rule 8(2)(c)(iii), along with any statement by the applicant in reply; and
 > - (bb) a statement of self-review explaining how the applicant meets the minimum standard for registration; and
 > - (bc) work samples from recent engineering activities with annotations explaining how the samples demonstrate that the applicant meets the minimum standard for registration; and
-
-.
 
 (2) [Rule 9(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) is amended by omitting “(which may include work samples from recent professional engineering activities); and” and substituting “.”.
 
@@ -108,8 +116,6 @@ These rules come into force 1 January 2012 (except for rule 20 which comes into 
 >   - (i) other information:
 >   - (ii) the applicant's information in another form:
 >   - (iii) the contact details of up to 2 further independent referees; and
-
-.
 
 (2) [Rule 11(1)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) is amended by omitting “; and”.
 
@@ -140,8 +146,6 @@ These rules come into force 1 January 2012 (except for rule 20 which comes into 
 > - (ba) any evidence provided by the public in response to the invitation described in subclause (1)(d), along with any statement by the candidate in reply; and
 > - (bb) 2 or more work samples from recent engineering activities with annotations explaining how the samples demonstrate that the candidate meets the minimum standard for continued registration; and
 
-.
-
 (4) [Rule 23(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) is amended by omitting “(which may include work samples from recent professional engineering activities); and” and substituting “.”.
 
 (5) [Rule 23(2)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) is revoked.
@@ -164,8 +168,6 @@ These rules come into force 1 January 2012 (except for rule 20 which comes into 
 
 > - (aa) conduct an interactive assessment with the candidate by any meeting method; and
 
-.
-
 (2) [Rule 25(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) is amended by omitting “an interactive” and substituting “a further interactive”.
 
 (3) [Rule 25(1)(b)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) is amended by—
@@ -180,13 +182,9 @@ These rules come into force 1 January 2012 (except for rule 20 which comes into 
 >   - (ii) the candidate's information in another form:
 >   - (iii) the contact details of up to 2 further independent referees; and
 
-.
-
 (5) [Rule 25(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) is amended by revoking paragraph (d) and substituting the following paragraph:
 
 > - (d) evaluate the information provided and any relevant information that the Registration Authority has about the candidate; and
-
-.
 
 (6) [Rule 25(1)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) is amended by omitting “; and”.
 
@@ -227,8 +225,6 @@ These rules come into force 1 January 2012 (except for rule 20 which comes into 
 
 > - (a) on the Registration Authority's Internet site:
 
-.
-
 <a id="DLM4048072"></a>
 
 #### 19 New Schedule 2 substituted
@@ -255,9 +251,9 @@ see section 2(1). Section 20 comes into force on 1 January 2013.
 
 (2) Every application for continued registration under [rule 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) of the principal rules that has been made before the commencement of these rules must be considered and determined as if these rules had not been made.
 
-(3) All inquiries, investigations, hearings, and disciplinary proceedings under the [principal rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) that have been commenced before the commencement of these rules and that have not been completed before that commencement are to be continued and completed as if these rules had not been made.
+(3) All inquiries, investigations, hearings, and disciplinary proceedings under the principal rules that have been commenced before the commencement of these rules and that have not been completed before that commencement are to be continued and completed as if these rules had not been made.
 
-(4) The [principal rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md), as amended by these rules, apply to any inquiry or complaint commenced or made on or after 1 January 2012, regardless of whether the matter that is the subject of the inquiry or complaint occurred before or after that date.
+(4) The principal rules, as amended by these rules, apply to any inquiry or complaint commenced or made on or after 1 January 2012, regardless of whether the matter that is the subject of the inquiry or complaint occurred before or after that date.
 
 <a id="DLM4048069"></a>
 
@@ -340,8 +336,26 @@ The main changes made in these rules are—
 - to change the application fee and the fee for extended assessment for continued registration to better match the costs involved; and
 - to change the annual registration fees to match the ongoing costs and recover start-up costs that have been borne until now by IPENZ members.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 10 November 2011.
 
-These rules are administered by the Institution of Professional Engineers New Zealand Incorporated.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Chartered Professional Engineers of New Zealand Amendment Rules 2011 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Chartered Professional Engineers of New Zealand Rules 2025: rule 93
