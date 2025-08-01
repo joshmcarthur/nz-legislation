@@ -10,9 +10,9 @@ gazetted: "2018-10-18"
 
 # Residential Care and Disability Support Services Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/203/en/2025-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/203/en/2025-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2025
+**Version as at:** 1 August 2025
 
 Patsy Reddy, Governor-General
 
@@ -512,7 +512,7 @@ The following are exempt assets (*see* [regulation 16](#LMS95902)):
 | 5 | Second World War compensation or *ex gratia* payments to which [clause 4](#LMS95931) applies | Exempt assets of the person or the person’s spouse or partner |  |
 | 6 | Personal injury from hepatitis C infection contracted through New Zealand blood supply payments to which [clause 6](#LMS95938) applies | Exempt assets of the person or the person’s spouse or partner | Only for the first 12 months after the payment is made |
 | 7 | Viet Nam veterans *ex gratia* payments to which [clause 8](#LMS95943) applies | Exempt assets of the person or the person’s spouse or partner |  |
-| 8 | Lake Alice compensation or *ex gratia* payments to which [clause 9](#LMS95945) applies | Exempt assets of the person or the person’s spouse or partner | Only for the first 12 months after the payment is made |
+| 8 | Lake Alice compensation or *ex gratia* payments to which [clause 9](#LMS95945) applies | Exempt assets of the person or the person’s spouse or partner |  |
 | 9 | Superannuation scheme items to which [clause 11](#LMS95967) applies | Exempt assets of the person or the person’s spouse or partner |  |
 | 10 | Viet Nam Veterans and Their Families Trust payments and income to which [clause 13](#LMS95976) applies | Exempt assets of the person or the person’s spouse or partner | Only for the first 12 months after the payment is made |
 | 11 | *Ex gratia* and compensation payments made by the Crown or a specified other entity and to which [clause 15](#LMS95987) applies | Exempt assets of the person or the person’s spouse or partner |  |
@@ -536,6 +536,7 @@ SR 2005/183 [r 10(1), (1A)](https://github.com/joshmcarthur/nz-legislation/blob/
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3 clause 1 table: amended, on 1 August 2025, by [regulation 4(1)](../2025/156-residential-care-and-disability-support-services-exempt-assetslake-alice.md#LMS1455366) of the Residential Care and Disability Support Services (Exempt Assets—Lake Alice Compensation or Ex Gratia Payments) Amendment Regulations 2025 (SL 2025/156).
 - Schedule 3 clause 1 table: amended, on 1 October 2024, by [regulation 4(1)](../2024/164-residential-care-and-disability-support-services-exempt-assetsfamilyboost.md#LMS981073) of the Residential Care and Disability Support Services (Exempt Assets—FamilyBoost) Amendment Regulations 2024 (SL 2024/164).
 - Schedule 3 clause 1 table: amended, on 6 November 2023, by [regulation 4(1)](../2023/275-residential-care-and-disability-support-services-exempt-assetssevere-weather.md#LMS913203) of the Residential Care and Disability Support Services (Exempt Assets—Severe Weather Events) Amendment Regulations 2023 (SL 2023/275).
 - Schedule 3 clause 1 table: amended, on 11 June 2021, by [regulation 5(1)](../2021/139-residential-care-and-disability-support-services-income-and-cash-assets.md#LMS501400) of the Residential Care and Disability Support Services (Income and Cash Assets Exemption) Amendment Regulations 2021 (LI 2021/139).
@@ -691,9 +692,17 @@ SR 2005/183 [r 10(1)(g)](https://github.com/joshmcarthur/nz-legislation/blob/gui
 This clause applies to any compensation payment or *ex gratia* payment—
 
 - (a) made to the person, on or after 26 October 2007, by or on behalf of the Crown; and
-- (b) made because the person is a former patient of the Lake Alice Psychiatric Hospital.
+- (b) made because the person is a former patient of the Lake Alice Psychiatric Hospital; and
+- (c) made before 1 August 2025 and on and after that date retained (in whole or in part) by the person, or made on or after 1 August 2025.
 
 SR 2005/183 [r 10(1)(h)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 9(b): replaced, on 1 August 2025, by [regulation 4(2)](../2025/156-residential-care-and-disability-support-services-exempt-assetslake-alice.md#LMS1455366) of the Residential Care and Disability Support Services (Exempt Assets—Lake Alice Compensation or Ex Gratia Payments) Amendment Regulations 2025 (SL 2025/156).
+- Schedule 3 clause 9(c): inserted, on 1 August 2025, by [regulation 4(2)](../2025/156-residential-care-and-disability-support-services-exempt-assetslake-alice.md#LMS1455366) of the Residential Care and Disability Support Services (Exempt Assets—Lake Alice Compensation or Ex Gratia Payments) Amendment Regulations 2025 (SL 2025/156).
+
+</details>
 
 <a id="LMS95968"></a>
 
@@ -1485,6 +1494,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Residential Care and Disability Support Services (Exempt Assets—Lake Alice Compensation or Ex Gratia Payments) Amendment Regulations 2025](../2025/156-residential-care-and-disability-support-services-exempt-assetslake-alice.md#LMS1455360) (SL 2025/156)
 
 [Residential Care and Disability Support Services Amendment Regulations 2025](../2025/12-residential-care-and-disability-support-services-amendment-regulations-2025.md#LMS1025983) (SL 2025/12)
 
