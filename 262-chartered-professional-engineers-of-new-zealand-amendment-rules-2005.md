@@ -2,6 +2,7 @@
 title: "Chartered Professional Engineers of New Zealand Amendment Rules 2005"
 work: "secondary-legislation/pco-drafted/2005/262"
 number: "SR 2005/262"
+made: "2005-08-31"
 gazetted: "2005-09-08"
 ---
 
@@ -9,11 +10,21 @@ gazetted: "2005-09-08"
 
 # Chartered Professional Engineers of New Zealand Amendment Rules 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/262-chartered-professional-engineers-of-new-zealand-amendment-rules-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/262-chartered-professional-engineers-of-new-zealand-amendment-rules-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/262-chartered-professional-engineers-of-new-zealand-amendment-rules-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/262/en/2007-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/262-chartered-professional-engineers-of-new-zealand-amendment-rules-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/262-chartered-professional-engineers-of-new-zealand-amendment-rules-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/262-chartered-professional-engineers-of-new-zealand-amendment-rules-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/262/en/2025-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 August 2025
+
+Changes authorised by [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
 
 These rules are administered by the Institution of Professional Engineers of New Zealand Incorporated.
 
-Pursuant to section [40(2)](../../../act/public/2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144872) of the [Chartered Professional Engineers of New Zealand Act 2002](../../../act/public/2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144380), the Institution of Professional Engineers of New Zealand Incorporated, after complying with rule [86](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) of the [Chartered Professional Engineers of New Zealand Rules (No 2) 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md), makes the following rules.
+<details><summary>Amendment history</summary>
+
+- Chartered Professional Engineers of New Zealand Amendment Rules 2005: revoked, on 1 August 2025, pursuant to rule 93 of the Chartered Professional Engineers of New Zealand Rules 2025.
+
+</details>
+
+Pursuant to [section 40(2)](../../../act/public/2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144872) of the [Chartered Professional Engineers of New Zealand Act 2002](../../../act/public/2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144380), the Institution of Professional Engineers of New Zealand Incorporated, after complying with [rule 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) of the [Chartered Professional Engineers of New Zealand Rules (No 2) 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md), makes the following rules.
 
 <a id="DLM349262"></a>
 
@@ -33,26 +44,24 @@ These rules come into force on 1 January 2006.
 
 #### 3 Way in which assessment panel must evaluate application
 
-Rule [11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) of the principal rules is amended by revoking paragraph [(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md), and substituting the following paragraph:
+[Rule 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) of the principal rules is amended by revoking paragraph (b), and substituting the following paragraph:
 
 > - (b) do all of the following, unless the panel thinks it unnecessary (in which case, it may carry out one or more, or none, of the following):
 >   - (i) carry out an interactive assessment with the applicant by any meeting method; and
 >   - (ii) require the applicant to carry out a written assignment; and
 >   - (iii) carry out an assessment of the applicant's engineering knowledge by any method the panel considers appropriate; and
 
-.
-
 <a id="DLM349266"></a>
 
 #### 4 New Schedule 2 substituted
 
-The principal rules are amended by revoking Schedule [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md), and substituting the Schedule 2 set out in the [Schedule](#DLM349267) of these rules.
+The principal rules are amended by revoking [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md), and substituting the Schedule 2 set out in the [Schedule](#DLM349267) of these rules.
 
 <a id="DLM349267"></a>
 
 ## Schedule New Schedule 2 substituted in principal rules
 
-r [4](#DLM349266)
+[r 4](#DLM349266)
 
 > ## Schedule 2 Charges
 >
@@ -123,6 +132,20 @@ These rules, which come into force on 1 January 2006, amend the [Chartered Profe
 
 The main change is to the amounts of the fees for initial and continued registration. New fee amounts are set out in a new Schedule 2. In addition, these rules create a new way in which an assessment panel can evaluate an application to be registered as a chartered professional engineer.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 8 September 2005.
+
+**Consolidation notes**
+
+### 1 General
+
+This is a consolidation of the Chartered Professional Engineers of New Zealand Amendment Rules 2005 that incorporates all the amendments to those rules as at the date of the last amendment to them.
+
+### 2 About this consolidation
+
+This consolidation is not an official version of the legislation under [section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
+
+### 3 Amendments incorporated in this consolidation
+
+Chartered Professional Engineers of New Zealand Rules 2025: rule 93
