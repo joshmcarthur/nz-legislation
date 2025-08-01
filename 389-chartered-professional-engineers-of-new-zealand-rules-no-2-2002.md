@@ -10,15 +10,21 @@ gazetted: "2002-12-05"
 
 # Chartered Professional Engineers of New Zealand Rules (No 2) 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/389/en/2025-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/389/en/2025-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2025
+**Version as at:** 1 August 2025
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
 These rules are administered by the Institution of Professional Engineers New Zealand Incorporated.
+
+<details><summary>Amendment history</summary>
+
+- Chartered Professional Engineers of New Zealand Rules (No 2) 2002: revoked, on 1 August 2025, by rule 93 of the Chartered Professional Engineers of New Zealand Rules 2025.
+
+</details>
 
 Pursuant to [section 40](../../../act/public/2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144872) of the [Chartered Professional Engineers of New Zealand Act 2002](../../../act/public/2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144380), the Institution of Professional Engineers New Zealand Incorporated makes the following rules (which, in the case of the rules containing CPEng standards, have been prepared, and approved by the Chartered Professional Engineers Council, in accordance with [section 41](../../../act/public/2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144877) of that Act).
 
@@ -1958,6 +1964,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Chartered Professional Engineers of New Zealand Rules 2025: rule 93
 
 [Chartered Professional Engineers of New Zealand Amendment Rules 2024](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/183-chartered-professional-engineers-of-new-zealand-amendment-rules-2024.md) (SL 2024/183)
 
