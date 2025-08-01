@@ -9,9 +9,9 @@ assent: "2020-08-06"
 
 # Public Service Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/40-public-service-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/40-public-service-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/40-public-service-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/40/en/2025-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/40-public-service-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/40-public-service-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/40-public-service-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/40/en/2025-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2025
+**Version as at:** 1 August 2025
 
 **Assent:** 6 August 2020
 
@@ -2792,7 +2792,6 @@ The Treasury
 
 | **Departmental agency** | **Host department** | **Chief executive may operate outside strategic and policy framework of host department**<br>**(see [section 24(2)(a)](#LMS356884))** | **Chief executive may manage assets and liabilities**<br>**(see [section 24(2)(b)](#LMS356884))** |
 | --- | --- | --- | --- |
-| Aroturuki Tamariki—Independent Children’s Monitor | Education Review Office | ✓ |  |
 | Cancer Control Agency | Ministry of Health |  |  |
 | Charter School Agency | Ministry of Education |  | ✓ |
 | Ministry for Ethnic Communities | Department of Internal Affairs |  |  |
@@ -2801,7 +2800,7 @@ The Treasury
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 Part 2 Aroturuki Tamariki—Independent Children’s Monitor: inserted, on 1 May 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/32-public-service-aroturuki-tamarikiindependent-childrens-monitor-order-2023.md) of the Public Service (Aroturuki Tamariki—Independent Children’s Monitor) Order 2023 (SL 2023/32).
+- Schedule 2 Part 2 Aroturuki Tamariki—Independent Children’s Monitor: repealed, on 1 August 2025, by [section 14](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002866) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
 - Schedule 2 Part 2 Charter School Agency: inserted, on 1 July 2024, by [clause 4](../../../secondary-legislation/pco-drafted/2024/71-public-service-charter-school-agency-order-2024.md#LMS961238) of the Public Service (Charter School Agency) Order 2024 (SL 2024/71).
 - Schedule 2 Part 2 Health New Zealand: repealed, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Schedule 2 Part 2 Māori Health Authority: repealed, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
@@ -4141,6 +4140,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34): [section 14](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002866)
+
 Equal Pay Amendment Act 2025 (2025 No 21): [sections 54](../2025/21-equal-pay-amendment-act-2025.md#LMS1436476), [55](../2025/21-equal-pay-amendment-act-2025.md#LMS1436477)
 
 [Public Service (Office of Treaty Settlements and Takutai Moana—Te Tari Whakatau) Order 2025](../../../secondary-legislation/pco-drafted/2025/81-public-service-office-of-treaty-settlements-and-takutai-moanate-tari-whakatau.md#LMS1433291) (SL 2025/81)
@@ -4166,8 +4167,6 @@ Public Service (Chief Executive for the Government’s Response to the Royal Com
 [Public Service (Spatial Planning Board) Order 2023](../../../secondary-legislation/pco-drafted/2023/72-public-service-spatial-planning-board-order-2023.md#LMS825880) (SL 2023/72)
 
 [Public Service (Climate Change Chief Executives Board) Order 2023](../../../secondary-legislation/pco-drafted/2023/51-public-service-climate-change-chief-executives-board-order-2023.md#LMS819855) (SL 2023/51)
-
-[Public Service (Aroturuki Tamariki—Independent Children’s Monitor) Order 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/32-public-service-aroturuki-tamarikiindependent-childrens-monitor-order-2023.md) (SL 2023/32)
 
 [Public Service (Chief Executive, Cyclone Recovery) Order 2023](../../../secondary-legislation/pco-drafted/2023/25-public-service-chief-executive-cyclone-recovery-order-2023.md#LMS821766) (SL 2023/25)
 
