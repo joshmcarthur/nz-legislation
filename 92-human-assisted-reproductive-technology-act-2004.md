@@ -9,9 +9,9 @@ assent: "2004-11-21"
 
 # Human Assisted Reproductive Technology Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/92-human-assisted-reproductive-technology-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/92-human-assisted-reproductive-technology-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/92-human-assisted-reproductive-technology-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/92/en/2023-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/92-human-assisted-reproductive-technology-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/92-human-assisted-reproductive-technology-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/92-human-assisted-reproductive-technology-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/92/en/2025-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2023
+**Version as at:** 1 August 2025
 
 **Assent:** 21 November 2004
 
@@ -891,7 +891,7 @@ The Minister must establish a committee to be known as the Advisory Committee on
 - (f) 1 or more members with expertise in relevant areas of the law; and
 - (g) 1 or more members with the ability to articulate the interests of children.
 
-(5) Any person appointed by virtue of subsection (4)(g) must at the time of his or her appointment be a board member, representative, or employee of the Children and Young People’s Commission.
+(5) Any person appointed by virtue of subsection (4)(g) must at the time of his or her appointment hold the office of Children’s Commissioner or be a representative or employee of the person who holds that office.
 
 (6) At least half the members of the advisory committee must be laypersons.
 
@@ -903,7 +903,7 @@ The Minister must establish a committee to be known as the Advisory Committee on
 
 <details><summary>Amendment history</summary>
 
-- Section 34(5): amended, on 1 July 2023, by [section 41](../2022/44-children-and-young-peoples-commission-act-2022.md#LMS733241) of the Children and Young People's Commission Act 2022 (2022 No 44).
+- Section 34(5): amended, on 1 August 2025, by [section 25](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002891) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
 
 </details>
 
@@ -2014,7 +2014,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Children and Young People's Commission Act 2022 (2022 No 44): [section 41](../2022/44-children-and-young-peoples-commission-act-2022.md#LMS733241)
+Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34): [section 25](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002891)
 
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
