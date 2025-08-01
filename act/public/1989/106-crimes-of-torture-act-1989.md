@@ -9,9 +9,9 @@ assent: "1989-11-13"
 
 # Crimes of Torture Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/106-crimes-of-torture-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/106-crimes-of-torture-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/106-crimes-of-torture-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/106/en/2023-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/106-crimes-of-torture-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/106-crimes-of-torture-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/106-crimes-of-torture-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/106/en/2025-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2023
+**Version as at:** 1 August 2025
 
 **Assent:** 13 November 1989
 
@@ -307,7 +307,7 @@ In this Part, unless the context otherwise requires,—
 
 - (a) an Ombudsman holding office under the [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983):
 - (b) the Independent Police Conduct Authority:
-- (c) the Children and Young People’s Commission:
+- (c) the Children’s Commissioner:
 - (d) the Registrar of the Court Martial of New Zealand appointed under [section 79](../2007/101-court-martial-act-2007.md#DLM1002042) of the Court Martial Act 2007:
 - (e) any other person, body or agency that is designated a National Preventive Mechanism
 
@@ -331,8 +331,8 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 16: added, on 5 December 2006, by [section 7](../2006/68-crimes-of-torture-amendment-act-2006.md#DLM393100) of the Crimes of Torture Amendment Act 2006 (2006 No 68).
-- Section 16  **National Preventive Mechanism** paragraph (b): amended, on 29 November 2007, by [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
-- Section 16 **National Preventive Mechanism** paragraph (c): amended, on 1 July 2023, by [section 41](../2022/44-children-and-young-peoples-commission-act-2022.md#LMS733241) of the Children and Young People's Commission Act 2022 (2022 No 44).
+- Section 16 **National Preventive Mechanism** paragraph (b): amended, on 29 November 2007, by [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+- Section 16 **National Preventive Mechanism** paragraph (c): amended, on 1 August 2025, by [section 25](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002891) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
 - Section 16 **National Preventive Mechanism** paragraph (d): substituted, on 1 July 2009, by [section 87](../2007/101-court-martial-act-2007.md#DLM1002056) of the Court Martial Act 2007 (2007 No 101).
 - Section 16 **place of detention** paragraph (da): inserted, on 21 February 2018, by [section 122(1)](../2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md#DLM6609286) of the Substance Addiction (Compulsory Assessment and Treatment) Act 2017 (2017 No 4).
 - Section 16 **place of detention** paragraph (f): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
@@ -1447,7 +1447,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Children and Young People's Commission Act 2022 (2022 No 44): [section 41](../2022/44-children-and-young-peoples-commission-act-2022.md#LMS733241)
+Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34): [section 25](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002891)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
