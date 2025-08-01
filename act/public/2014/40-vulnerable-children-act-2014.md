@@ -9,9 +9,9 @@ assent: "2014-06-30"
 
 # Children’s Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/40-vulnerable-children-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/40-vulnerable-children-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/40-vulnerable-children-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/40/en/2024-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/40-vulnerable-children-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/40-vulnerable-children-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/40-vulnerable-children-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/40/en/2025-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2024
+**Version as at:** 1 August 2025
 
 **Former title:** Vulnerable Children Act 2014
 
@@ -149,8 +149,6 @@ The duties of the responsible Minister set out in [sections 6D(1)(d)](#LMS150084
 - (b) a person who is under the age of 21 years and has been in care (as defined in this subsection):
 - (c) a person who is under the age of 25 years and is receiving transition support from the department under [Part 7](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154308) of the Oranga Tamariki Act 1989
 
-**Children and Young People’s Commission** means the Children and Young People’s Commission established by [section 11](../2022/44-children-and-young-peoples-commission-act-2022.md#LMS733194) of the Children and Young People’s Commission Act 2022
-
 **children’s agencies** means those departments of State or instruments of the Crown that are, with the authority of the Prime Minister, for the time being responsible (alone, or with 1 or more other departments or instruments) for the administration of all or any provisions of 1 or more of the following Acts:
 
 - (a) [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md):
@@ -160,6 +158,8 @@ The duties of the responsible Minister set out in [sections 6D(1)(d)](#LMS150084
 - (e) [Policing Act 2008](../2008/72-policing-act-2008.md#DLM1102100):
 - (f) [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102):
 - (g) any other Act or Acts for the time being prescribed under subsection (2)
+
+**Children’s Commissioner** means the Commissioner holding that office under [section 11](../2022/44-children-and-young-peoples-commission-act-2022.md#LMS733194) of the Children’s Commissioner Act 2022
 
 **children’s Ministers** means the Ministers of the Crown who for the time being—
 
@@ -196,7 +196,7 @@ The duties of the responsible Minister set out in [sections 6D(1)(d)](#LMS150084
 
 **strategy** means the strategy adopted, and from time to time changed, under this Part
 
-**UNCROC** means the United Nations Convention on the Rights of the Child (a copy of the English text of which is set out in [Schedule 2](../2022/44-children-and-young-peoples-commission-act-2022.md#LMS733333) of the Children and Young People’s Commission Act 2022)
+**UNCROC** means the United Nations Convention on the Rights of the Child (a copy of the English text of which is set out in [Schedule 2](../2022/44-children-and-young-peoples-commission-act-2022.md#LMS733333) of the Children’s Commissioner Act 2022)
 
 **UNCRPD** means the United Nations Convention on the Rights of Persons with Disabilities.
 
@@ -217,10 +217,12 @@ The duties of the responsible Minister set out in [sections 6D(1)(d)](#LMS150084
 <details><summary>Amendment history</summary>
 
 - Section 5: replaced, on 21 December 2018, by [section 8](../2018/58-childrens-amendment-act-2018.md#LMS131636) of the Children's Amendment Act 2018 (2018 No 58).
-- Section 5(1) **Children and Young People’s Commission**: inserted, on 1 July 2023, by [section 41](../2022/44-children-and-young-peoples-commission-act-2022.md#LMS733241) of the Children and Young People's Commission Act 2022 (2022 No 44).
+- Section 5(1) **Children and Young People’s Commission**: repealed, on 1 August 2025, by [section 25](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002891) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
 - Section 5(1) **children’s agencies** paragraph (b): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 5(1) **children’s agencies** paragraph (c): replaced, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 5(1) **Children’s Commissioner**: inserted, on 1 August 2025, by [section 25](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002891) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
 - Section 5(1) **Children’s Commissioner**: repealed, on 1 July 2023, by [section 41](../2022/44-children-and-young-peoples-commission-act-2022.md#LMS733241) of the Children and Young People's Commission Act 2022 (2022 No 44).
+- Section 5(1) **UNCROC**: amended, on 1 August 2025, by [section 25](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002891) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
 - Section 5(1) **UNCROC**: amended, on 1 July 2023, by [section 41](../2022/44-children-and-young-peoples-commission-act-2022.md#LMS733241) of the Children and Young People's Commission Act 2022 (2022 No 44).
 - Section 5(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
@@ -312,7 +314,7 @@ Before adopting a strategy, or changing a strategy adopted, under [section 6](#D
 (1) Before adopting a strategy, or changing a strategy adopted, under [section 6](#DLM5501640), the responsible Minister must consult, on the proposed strategy or change to the strategy,—
 
 - (a) any children, or representatives of children, that the responsible Minister considers appropriate (in order to ensure that children’s views on the proposed strategy or change are taken into account); and
-- (b) the Children and Young People’s Commission; and
+- (b) the Children’s Commissioner; and
 - (c) the Minister of the Crown who is responsible for the Ministry of Māori Development; and
 - (d) any representatives of Māori (for example, of iwi, and of Māori organisations) that the responsible Minister considers appropriate.
 
@@ -321,7 +323,7 @@ Before adopting a strategy, or changing a strategy adopted, under [section 6](#D
 <details><summary>Amendment history</summary>
 
 - Section 6D: inserted, on 21 December 2018, by [section 8](../2018/58-childrens-amendment-act-2018.md#LMS131636) of the Children's Amendment Act 2018 (2018 No 58).
-- Section 6D(1)(b): amended, on 1 July 2023, by [section 41](../2022/44-children-and-young-peoples-commission-act-2022.md#LMS733241) of the Children and Young People's Commission Act 2022 (2022 No 44).
+- Section 6D(1)(b): amended, on 1 August 2025, by [section 25](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002891) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
 
 </details>
 
@@ -1528,6 +1530,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34): [section 25](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002891)
 
 Education and Training Amendment Act 2024 (2024 No 40): [section 77](../2024/40-education-and-training-amendment-act-2024.md#LMS965405)
 
