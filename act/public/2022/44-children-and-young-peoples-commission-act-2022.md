@@ -1,5 +1,5 @@
 ---
-title: "Children and Young People's Commission Act 2022"
+title: "Children’s Commissioner Act 2022"
 work: "act/public/2022/44"
 number: "2022 No 44"
 assent: "2022-08-29"
@@ -7,11 +7,13 @@ assent: "2022-08-29"
 
 <a id="LMS733128"></a>
 
-# Children and Young People's Commission Act 2022
+# Children’s Commissioner Act 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/44-children-and-young-peoples-commission-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/44-children-and-young-peoples-commission-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/44-children-and-young-peoples-commission-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/44/en/2024-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/44-children-and-young-peoples-commission-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/44-children-and-young-peoples-commission-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/44-children-and-young-peoples-commission-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/44/en/2025-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 June 2024
+**Version as at:** 1 August 2025
+
+**Former title:** Children and Young People’s Commission Act 2022
 
 **Assent:** 29 August 2022
 
@@ -23,13 +25,25 @@ Note 4 at the end of this version provides a list of the amendments included in 
 
 This Act is administered by the Ministry of Social Development.
 
+<details><summary>Amendment history</summary>
+
+- Act title: amended, on 1 August 2025, by [section 17](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002870) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+
+</details>
+
 The Parliament of New Zealand enacts as follows:
 
 <a id="LMS733131"></a>
 
 #### 1 Title
 
-This Act is the Children and Young People’s Commission Act 2022.
+This Act is the Children’s Commissioner Act 2022.
+
+<details><summary>Amendment history</summary>
+
+- Section 1: amended, on 1 August 2025, by [section 17](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002870) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+
+</details>
 
 <a id="LMS733132"></a>
 
@@ -64,25 +78,38 @@ This Act is the Children and Young People’s Commission Act 2022.
 
 (2) This Part states the purpose of this Act, defines terms used in this Act, and contains other preliminary provisions.
 
-(3) [Part 2](#LMS733212) establishes the Children and Young People’s Commission (the **Commission**) and contains provisions relating to its governance and its functions, duties, and powers.
+(3) [Part 2](#LMS733212) establishes the Children’s Commissioner (the **Commissioner**) and contains provisions relating to the Commissioner’s governance, functions, duties, and powers.
 
-(4) [Part 3](#LMS733236) deals with the collection, use, and disclosure of information by the Commission, referrals by the Commission, and various other matters, including providing for a review of this Act no later than 3 years after its commencement.
+(4) [Part 3](#LMS733236) deals with the collection, use, and disclosure of information by the Commissioner, referrals by the Commissioner, and various other matters.
 
 (5) [Part 4](#LMS733243) repeals the [Children’s Commissioner Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/121-childrens-commissioner-act-2003.md) and consequentially amends other legislation.
 
 (6) This section is only a guide to the general scheme and effect of this Act.
 
+<details><summary>Amendment history</summary>
+
+- Section 3(3): replaced, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+- Section 3(4): replaced, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+
+</details>
+
 <a id="LMS733134"></a>
 
 #### 4 Purpose of this Act
 
-The purpose of this Act is to establish the Children and Young People’s Commission to promote and advance the rights, interests, and participation of children and young people and to improve their well-being within (without limitation) the context of their families, whānau, hapū, iwi, and communities.
+The purpose of this Act is to establish the office of the Children’s Commissioner to promote and advance the rights, interests, and participation of children and young people and to improve their well-being within (without limitation) the context of their families, whānau, hapū, iwi, and communities.
+
+<details><summary>Amendment history</summary>
+
+- Section 4: amended, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+
+</details>
 
 <a id="LMS733135"></a>
 
 #### 5 Principles
 
-The Commission must have regard to the following matters when performing or exercising its functions, duties, or powers under this Act:
+The Commissioner must have regard to the following matters when performing or exercising their functions, duties, or powers under this Act:
 
 - (a) the Children’s Convention:
 - (b) the child or young person within (without limitation) the context of their family, whānau, hapū, iwi, and communities:
@@ -92,22 +119,41 @@ The Commission must have regard to the following matters when performing or exer
 - (f) the need to hear from, and be informed by, children and young people:
 - (g) other international instruments relevant to, and that affect, children and young people.
 
+<details><summary>Amendment history</summary>
+
+- Section 5: amended, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+
+</details>
+
 <a id="LMS733136"></a>
 
 #### 6 Tiriti o Waitangi/Treaty of Waitangi
 
 In order to recognise and respect the Crown’s responsibility to give effect to [te Tiriti o Waitangi](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM430698)/[the Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834), and to improve the well-being of children and young people within (without limitation) the context of their whānau, hapū, iwi, and communities,—
 
-- (a) [section 13(1)(b)](#LMS733196) requires the Commission to have, on a collective basis, among its board members knowledge and understanding of [te Tiriti o Waitangi](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM430698)/[the Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834); and
-- (b) [section 13(2)](#LMS733196) requires that at least half of the board members have Māori knowledge and experience in, and knowledge of, tikanga Māori; and
-- (c) [section 15](#LMS733198) provides that a nominations panel convened for a vacancy on the board must include people with expertise and experience in Māori leadership; and
-- (d) [section 17(1)(a)](#LMS733200) provides that the duties of the board include building and maintaining relationships with hapū, iwi, and Māori organisations, including by—
+- (a) [section 12(2)(a)](#LMS733195) requires the Minister, when recommending a candidate for appointment as the Children’s Commissioner, to have regard to the candidate’s knowledge and understanding of [te Tiriti o Waitangi](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM430698)/[the Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834), Māori knowledge, and knowledge of, and experience in, tikanga Māori; and
+- (b) *\[Repealed\]*
+- (c) [section 14](#LMS733197) provides that a nominations panel convened for assessing candidates for appointment as the Commissioner must include people with expertise and experience in Māori leadership; and
+- (d) [section 17(1)(a)](#LMS733200) provides that the duties of the Commissioner include building and maintaining relationships with hapū, iwi, and Māori organisations, including by—
   - (i) having a strong focus on the rights, interests, and well-being of Māori children and young people within the context of their whānau, hapū, and iwi:
   - (ii) setting strategic priorities and work programmes that support improved outcomes for Māori children and young people within the context of their whānau, hapū, and iwi:
-  - (iii) promoting Māori participation and leadership and te ao Māori approaches in the performance of its functions, as appropriate; and
-- (e) [section 20(f)](#LMS733204) provides that it is a function of the Commission to undertake and promote research into any matter that relates to the rights, interests, or well-being of children and young people, while giving special attention to te ao Māori; and
-- (f) [section 31(3)(a)](#LMS733220) requires the chief executive of the Commission to make reasonable efforts to consult hapū, iwi, and Māori organisations when making information rules relating to the collection, use, and disclosure of information by the Commission; and
-- (g) [section 38(2)(b)](#LMS733235) requires a review of this Act to consider whether the Commission is working effectively with hapū, iwi, and Māori organisations.
+  - (iii) promoting Māori participation and leadership and te ao Māori approaches in the performance of their functions, as appropriate; and
+- (e) [section 20(f)](#LMS733204) provides that it is a function of the Commissioner to undertake and promote research into any matter that relates to the rights, interests, or well-being of children and young people, while giving special attention to te ao Māori; and
+- (f) [section 31(3)(a)](#LMS733220) requires the Commissioner to make reasonable efforts to consult hapū, iwi, and Māori organisations when making information rules relating to the collection, use, and disclosure of information by the Commissioner; and
+- (g) [clause 19(2)(b)](#LMS1465342) of Schedule 1 requires an independent review of this Act to consider whether the Commissioner is working effectively with hapū, iwi, and Māori organisations.
+
+<details><summary>Amendment history</summary>
+
+- Section 6(a): replaced, on 1 August 2025, by [section 18](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002871) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+- Section 6(b): repealed, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+- Section 6(c): amended, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+- Section 6(d): amended, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+- Section 6(d)(iii): amended, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+- Section 6(e): amended, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+- Section 6(f): amended, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+- Section 6(g): replaced, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+
+</details>
 
 <a id="LMS733189"></a>
 
@@ -117,21 +163,19 @@ In this Act, unless the context otherwise requires,—
 
 **agency** has the same meaning as in [section 8(1)](43-oversight-of-oranga-tamariki-system-act-2022.md#LMS591449) of the Oversight of Oranga Tamariki System Act 2022
 
-**board** means the board of the Commission
-
-**board member** means a member of the board
-
 **chief executive of Oranga Tamariki** means the Chief Executive of Oranga Tamariki—Ministry for Children
 
 **child** means a person under the age of 14 years
-
-**Children and Young People’s Commission** or **Commission** means the Children and Young People’s Commission established by [section 11](#LMS733194)
 
 **Children’s Convention** means the United Nations Convention on the Rights of the Child, a copy of the English text of which is set out in [Schedule 2](#LMS733333)
 
 **code of ethics** means the code of ethics required by [section 26](#LMS733211)
 
+**Commissioner** means the Children’s Commissioner holding office under [section 11](#LMS733194) and appointed in accordance with [sections 12](#LMS733195) and [13](#LMS733196)
+
 **department** means a department within the meaning of [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020
+
+**Deputy Commissioner** means the Deputy Children’s Commissioner appointed under [section 14](#LMS733197)
 
 **former Act** means the [Children’s Commissioner Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/121-childrens-commissioner-act-2003.md)
 
@@ -139,7 +183,7 @@ In this Act, unless the context otherwise requires,—
 
 **in care or custody**, in relation to a child or young person, means being subject to an order for custody or sole guardianship or to a care agreement, in favour of (or naming as the carer) the chief executive of Oranga Tamariki, an iwi social service, a cultural social service, or the director of a child and family support service
 
-**Independent Monitor of the Oranga Tamariki System** or **Monitor** means the person referred to in [section 12(2)](43-oversight-of-oranga-tamariki-system-act-2022.md#LMS591457) of the Oversight of Oranga Tamariki System Act 2022
+**Independent Monitor of the Oranga Tamariki System** or **Monitor** means the Monitor established by [section 12(1)](43-oversight-of-oranga-tamariki-system-act-2022.md#LMS591457) of the Oversight of Oranga Tamariki System Act 2022
 
 **inquiry** means an inquiry conducted under [section 20(i)](#LMS733204)
 
@@ -168,6 +212,17 @@ In this Act, unless the context otherwise requires,—
 - (a) a person aged 14 years or over but under 18 years; and
 - (b) a person aged 18 years or over but under 25 years if they are, or have been, in care or custody.
 
+<details><summary>Amendment history</summary>
+
+- Section 7 **board**: repealed, on 1 August 2025, by [section 19(1)](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002880) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+- Section 7 **board member**: repealed, on 1 August 2025, by [section 19(1)](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002880) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+- Section 7 **Children and Young People’s Commission** or **Commission**: repealed, on 1 August 2025, by [section 19(1)](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002880) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+- Section 7 **Commissioner**: inserted, on 1 August 2025, by [section 19(2)](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002880) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+- Section 7 **Deputy Commissioner**: inserted, on 1 August 2025, by [section 19(2)](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002880) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+- Section 7 **Independent Monitor of the Oranga Tamariki System** or **Monitor**: amended, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+
+</details>
+
 <a id="LMS733190"></a>
 
 #### 8 Children’s Convention
@@ -192,127 +247,214 @@ This Act binds the Crown.
 
 <a id="LMS733212"></a>
 
-## Part 2 Children and Young People’s Commission
+## Part 2 Children’s Commissioner
+
+<details><summary>Amendment history</summary>
+
+- Part 2 heading: replaced, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+
+</details>
 
 <a id="LMS733194"></a>
 
-#### 11 Children and Young People’s Commission established
+#### 11 Children’s Commissioner
 
-(1) This section establishes the Children and Young People’s Commission.
+(1) This section establishes the Children’s Commissioner.
 
-(2) The Commission is a Crown entity for the purposes of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
+(2) The Commissioner is—
 
-(3) The [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) applies to the Commission except to the extent that this Act expressly provides otherwise.
+- (a) a corporation sole; and
+- (b) a Crown entity for the purposes of [section 7](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004; and
+- (c) the board for the purposes of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
 
-2003 No 121 [s 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/121-childrens-commissioner-act-2003.md)
+(3) The [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) applies to the Children’s Commissioner except to the extent that this Act expressly provides otherwise.
+
+<details><summary>Amendment history</summary>
+
+- Section 11: replaced, on 1 August 2025, by [section 20](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002885) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+
+</details>
 
 <a id="LMS733195"></a>
 
-#### 12 Commission’s board
+#### 12 Recommendation and endorsement of Commissioner
 
-(1) The board consists of the following:
+(1) This section applies when the Minister is making a recommendation under [section 28(1)(b)](../2004/115-crown-entities-act-2004.md#DLM329954) of the Crown Entities Act 2004 relating to—
 
-- (a) the chairperson, to be known as the Chief Children’s Commissioner; and
-- (b) at least 2, but not more than 5, other board members.
+- (a) a candidate who has applied to be appointed as Commissioner; or
+- (b) the reappointment of a Commissioner who has had continuous service of 6 years or more.
 
-(2) Board members are the board for the purposes of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
+(2) The Minister must have regard to—
+
+- (a) the candidate’s—
+  - (i) knowledge of, and experience in, children’s and young people’s rights and issues; and
+  - (ii) knowledge and understanding of te Tiriti o Waitangi/the Treaty of Waitangi; and
+  - (iii) Māori knowledge; and
+  - (iv) knowledge of, and experience in, tikanga Māori; and
+- (b) the required skills and leadership expertise to carry out the role of Commissioner; and
+- (c) the recommendation from a nominations panel convened under [section 13](#LMS733196).
+
+(3) A candidate applying to be the Commissioner must also have the endorsement of a relevant agency specified in regulations made under [section 37(1)(a)](#LMS733234).
+
+(4) This section does not limit [sections 29](../2004/115-crown-entities-act-2004.md#DLM329955) and [30](../2004/115-crown-entities-act-2004.md#DLM329956) of the Crown Entities Act 2004.
+
+<details><summary>Amendment history</summary>
+
+- Section 12: replaced, on 1 August 2025, by [section 20](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002885) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+
+</details>
 
 <a id="LMS733196"></a>
 
-#### 13 Experience and knowledge of board members
+#### 13 Nominations panel
 
-(1) The Commission must have, on a collective basis, among its board members—
+(1) The chief executive of the Ministry must convene a nominations panel to—
 
-- (a) experience and knowledge of children’s and young people’s rights and issues; and
-- (b) knowledge and understanding of [te Tiriti o Waitangi](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM430698)/[the Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834); and
-- (c) the required skills and leadership expertise to reflect the needs of children and young people of interest to the Commission.
+- (a) assess candidates for appointment as the Children’s Commissioner or the reappointment of a Children’s Commissioner who has had continuous service of 6 years or more; and
+- (b) make a recommendation to the Minister relating to that appointment.
 
-(2) At least half of the board members must—
-
-- (a) have Māori knowledge; and
-- (b) have experience in, and knowledge of, tikanga Māori.
-
-(3) This section does not limit [sections 29](../2004/115-crown-entities-act-2004.md#DLM329955) and [30](../2004/115-crown-entities-act-2004.md#DLM329956) of the Crown Entities Act 2004.
-
-<a id="LMS733197"></a>
-
-#### 14 Recommendation and endorsement of board members
-
-(1) The Minister must have regard to recommendations from a nominations panel when recommending—
-
-- (a) the appointment of a board member under [section 28(1)(b)](../2004/115-crown-entities-act-2004.md#DLM329954) of the Crown Entities Act 2004:
-- (b) the reappointment of a board member who has had continuous service of 6 years or more.
-
-(2) A candidate applying to be a board member must have the endorsement of a relevant agency specified in regulations made under [section 37(1)(a)](#LMS733234).
-
-<a id="LMS733198"></a>
-
-#### 15 Nominations panel
-
-(1) The chief executive of the Ministry must convene a nominations panel for the purposes of assessing candidates and making recommendations to the Minister relating to appointments under [section 14(1)(a)](#LMS733197) and reappointments under section 14(1)(b).
-
-(2) A nominations panel may only recommend a candidate for appointment under [section 14(1)(a)](#LMS733197) who has been endorsed by a relevant agency under section 14(2).
+(2) A nominations panel may only recommend a candidate for appointment who has been endorsed by a relevant agency specified in regulations made under [section 37(1)(a)](#LMS733234).
 
 (3) A nominations panel must consist of persons who have, on a collective basis, the following expertise and experience:
 
 - (a) Māori leadership:
 - (b) working with children and young people:
-- (c) governance experience at a board level:
-- (d) appointment and recruitment experience.
+- (c) governance:
+- (d) appointment and recruitment.
+
+<details><summary>Amendment history</summary>
+
+- Section 13: replaced, on 1 August 2025, by [section 20](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002885) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+
+</details>
+
+<a id="LMS733197"></a>
+
+#### 14 Deputy Commissioner
+
+(1) The Governor-General may, on the recommendation of the Minister, appoint a Deputy Children’s Commissioner.
+
+(2) The Minister must consult the Commissioner before making a recommendation under subsection (1).
+
+(3) [Part 2](../2004/115-crown-entities-act-2004.md#DLM329924) of the Crown Entities Act 2004, except [section 46](../2004/115-crown-entities-act-2004.md#DLM329973), applies to the appointment and removal of a Deputy Commissioner in the same manner as it applies to the appointment and removal of the Commissioner.
+
+(4) Subject to the control of the Commissioner, the Deputy Commissioner may perform or exercise all the functions, duties, and powers of the Commissioner.
+
+(5) If there is a vacancy in the position of Commissioner or the Commissioner is absent from duty (for whatever reason), the Deputy Commissioner may perform or exercise all the functions, duties, and powers of the Commissioner.
+
+(6) The Deputy Commissioner is entitled to all the protections, privileges, and immunities of the Commissioner.
+
+1993 No 28 [s 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md); 2020 No 31 [s 14](../2020/31-privacy-act-2020.md#LMS23323)
+
+<details><summary>Amendment history</summary>
+
+- Section 14: replaced, on 1 August 2025, by [section 20](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002885) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+
+</details>
+
+<a id="LMS733198"></a>
+
+#### 15 Nominations panel
+
+<details><summary>Amendment history</summary>
+
+- Section 15: repealed, on 1 August 2025, by [section 21](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002886) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS733199"></a>
 
-#### 16 Appointment of Judge to Commission
+#### 16 Appointment of Judge as Commissioner
 
-(1) The appointment of a Judge as a board member does not affect the tenure of their judicial office or the Judge’s rank, title, status, precedence, salary, annual or other allowances, or other rights or privileges as a Judge (including those in relation to superannuation).
+(1) The appointment of a Judge as the Children’s Commissioner does not affect the tenure of their judicial office or the Judge’s rank, title, status, precedence, salary, annual or other allowances, or other rights or privileges as a Judge (including those in relation to superannuation).
 
-(2) For all purposes, the Judge’s service as a board member is taken to be service as a Judge.
+(2) For all purposes, the Judge’s service as the Children’s Commissioner is taken to be service as a Judge.
 
 1985 No 151 [s 10](../1985/151-law-commission-act-1985.md#DLM87317); 2003 No 121 [s 7(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/121-childrens-commissioner-act-2003.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 16 heading: amended, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+- Section 16(1): amended, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+- Section 16(2): amended, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+
+</details>
+
 <a id="LMS733200"></a>
 
-#### 17 Duties of board
+#### 17 Duties of Commissioner
 
-(1) The duties of the board are to—
+(1) The duties of the Commissioner are to—
 
 - (a) build and maintain relationships with hapū, iwi, Māori organisations, organisations representing children’s and young people’s issues, youth-led organisations, community organisations, departments, and other agencies, including by—
   - (i) having a strong focus on the rights, interests, and well-being of Māori children and young people within the context of their whānau, hapū, and iwi:
-  - (ii) promoting Māori participation and leadership, and te ao Māori approaches, in the performance of its functions, as appropriate:
+  - (ii) promoting Māori participation and leadership, and te ao Māori approaches, in the performance of their functions, as appropriate:
 - (b) set strategic priorities and work programmes that support improved outcomes for Māori children and young people within the context of their whānau, hapū, and iwi:
 - (c) have regard to the Children’s Convention as required by [section 5(a)](#LMS733135).
 
 (2) The duties set out in subsection (1)—
 
-- (a) apply in addition to the collective duties of the board set out in [sections 49 to 52](../2004/115-crown-entities-act-2004.md#DLM329978) of the Crown Entities Act 2004; and
-- (b) are collective duties owed to the Minister for the purposes of [section 58](../2004/115-crown-entities-act-2004.md#DLM329989) of the Crown Entities Act 2004.
+- (a) apply in addition to the duties of the Commissioner set out in [sections 49 to 52](../2004/115-crown-entities-act-2004.md#DLM329978) of the Crown Entities Act 2004; and
+- (b) are duties owed to the Minister for the purposes of [section 58](../2004/115-crown-entities-act-2004.md#DLM329989) of the Crown Entities Act 2004.
+
+<details><summary>Amendment history</summary>
+
+- Section 17 heading: amended, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+- Section 17(1): amended, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+- Section 17(1)(a)(ii): amended, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+- Section 17(2)(a): amended, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+- Section 17(2)(b): amended, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+
+</details>
 
 <a id="LMS733201"></a>
 
-#### 18 Independence of Commission
+#### 18 Independence of Commissioner
 
-Except as expressly provided otherwise in this or another Act, the Commission must act independently in performing its functions and duties and exercising powers under—
+Except as expressly provided otherwise in this or another Act, the Commissioner must act independently in performing their functions and duties and exercising powers under—
 
 - (a) this Act; and
-- (b) any other legislation that provides for the functions of the Commission (other than the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630)).
+- (b) any other legislation that provides for the functions of the Commissioner (other than the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630)).
 
 2003 No 121 [s 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/121-childrens-commissioner-act-2003.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 18 heading: amended, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+- Section 18: amended, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+- Section 18(b): amended, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+
+</details>
 
 <a id="LMS733202"></a>
 
 #### 19 Exemption from income tax
 
-The income of the Commission is exempt from income tax.
+The income of the Commissioner is exempt from income tax.
 
 2003 No 121 Schedule 1 [cl 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/121-childrens-commissioner-act-2003.md)
 
-### Commission’s functions, duties, and powers
+<details><summary>Amendment history</summary>
+
+- Section 19: amended, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+
+</details>
+
+### Commissioner’s functions, duties, and powers
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+
+</details>
 
 <a id="LMS733204"></a>
 
 #### 20 Function relating to promoting interests and well-being of children and young people
 
-A function of the Commission is to promote the interests and well-being of children and young people by—
+A function of the Commissioner is to promote the interests and well-being of children and young people by—
 
 - (a) developing and publishing reports and submissions on issues through a child- and young person-centred lens and, when appropriate, making those reports publicly available:
 - (b) advocating for children’s and young people’s well-being, and their interests collectively:
@@ -331,11 +473,17 @@ A function of the Commission is to promote the interests and well-being of child
 
 2003 No 121 [s 12(1)(g), (k), (l)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/121-childrens-commissioner-act-2003.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 20: amended, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+
+</details>
+
 <a id="LMS733205"></a>
 
 #### 21 Function relating to promoting and advancing rights of children and young people
 
-A function of the Commission is to promote and advance the rights of children and young people by—
+A function of the Commissioner is to promote and advance the rights of children and young people by—
 
 - (a) raising awareness and understanding of children’s and young people’s rights, including the rights set out in the Children’s Convention, and advocating for the advancement of the application of the Children’s Convention by the public:
 - (b) monitoring the application of the Children’s Convention by departments and other instruments of the Crown and making reports to the United Nations:
@@ -343,53 +491,88 @@ A function of the Commission is to promote and advance the rights of children an
 
 2003 No 121 [s 12(1)(d), (f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/121-childrens-commissioner-act-2003.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 21: amended, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+
+</details>
+
 <a id="LMS733206"></a>
 
 #### 22 Function relating to encouraging children’s and young people’s participation and voices
 
-A function of the Commission is to encourage children’s and young people’s participation and voices by—
+A function of the Commissioner is to encourage children’s and young people’s participation and voices by—
 
 - (a) promoting, in relation to decisions that affect the lives of children and young people,—
   - (i) the participation of children and young people in those decisions; and
   - (ii) best practice approaches to listening to the views of children and young people and taking those views into account:
-- (b) developing mechanisms and means to ensure that the Commission engages and supports children and young people to participate and express their views and be informed by those views in the performance of the Commission's functions:
-- (c) modelling and promoting best practice in children’s and young people’s participation through the Commission’s engagements with children and young people:
+- (b) developing mechanisms and means to ensure that the Commissioner engages and supports children and young people to participate and express their views and be informed by those views in the performance of the Commissioner’s functions:
+- (c) modelling and promoting best practice in children’s and young people’s participation through the Commissioner’s engagements with children and young people:
 - (d) publishing and sharing the views and voices of children and young people with the general public and relevant groups:
 - (e) providing support and advice to any person, body, or organisation carrying out engagement with children and young people to better hear their views and uphold their rights.
 
 2003 No 121 [s 12(1)(j)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/121-childrens-commissioner-act-2003.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 22: amended, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+- Section 22(b): amended, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+- Section 22(c): amended, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+
+</details>
+
 <a id="LMS733207"></a>
 
 #### 23 Additional functions, duties, or powers
 
-(1) The Commission must perform any other function or duty and may exercise any other power conferred on it by or under other legislation.
+(1) The Commissioner must perform any other function or duty and may exercise any other power conferred on them by or under other legislation.
 
-(2) *See* [section 7](43-oversight-of-oranga-tamariki-system-act-2022.md#LMS591380)of the Oversight of Oranga Tamariki System Act 2022, which sets out common duties of the Commission when it is carrying out work relating to children and young people who are receiving, or have previously received, services or support through the Oranga Tamariki system.
+(2) *See* [section 7](43-oversight-of-oranga-tamariki-system-act-2022.md#LMS591380)of the Oversight of Oranga Tamariki System Act 2022, which sets out common duties of the Commissioner when the Commissioner is carrying out work relating to children and young people who are receiving, or have previously received, services or support through the Oranga Tamariki system.
+
+<details><summary>Amendment history</summary>
+
+- Section 23(1): amended, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+- Section 23(2): amended, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+
+</details>
 
 <a id="LMS733208"></a>
 
-#### 24 Commission must have regard to rights or interests and welfare of children
+#### 24 Commissioner must have regard to rights or interests and welfare of children
 
-When performing its functions under [sections 20](#LMS733204),[21](#LMS733205), and [22](#LMS733206), or any additional functions referred to in [section 23](#LMS733207), the Commission must have regard to the question of whether the rights, interests, and well-being of 1 or more children or young people have been prejudiced.
+When performing their functions under [sections 20](#LMS733204), [21](#LMS733205), and [22](#LMS733206), or any additional functions referred to in [section 23](#LMS733207), the Commissioner must have regard to the question of whether the rights, interests, and well-being of 1 or more children or young people have been prejudiced.
 
 2003 No 121 [s 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/121-childrens-commissioner-act-2003.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 24 heading: amended, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+- Section 24: amended, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+
+</details>
+
 <a id="LMS733209"></a>
 
-#### 25 Commission must not make adverse comment unless opportunity to be heard is given
+#### 25 Commissioner must not make adverse comment unless opportunity to be heard is given
 
-Despite anything in this Act or the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630), the Commission must not, in any report or statement made under this Act, make any comment that is adverse to an individual or agency if the Commission has not given the individual or agency a reasonable opportunity to be heard.
+Despite anything in this Act or the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630), the Commissioner must not, in any report or statement made under this Act, make any comment that is adverse to an individual or agency if the Commissioner has not given the individual or agency a reasonable opportunity to be heard.
 
 2003 No 121 [s 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/121-childrens-commissioner-act-2003.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 25 heading: amended, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+- Section 25: amended, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+
+</details>
 
 ### Code of ethics
 
 <a id="LMS733211"></a>
 
-#### 26 Commission’s code of ethics
+#### 26 Commissioner’s code of ethics
 
-(1) The Commission must have a code of ethics relating to engagement with other persons carried out by board members and staff of the Commission in the performance or exercise of the Commission’s functions, duties, or powers under this Act.
+(1) The Commissioner must have a code of ethics relating to engagement with other persons carried out by board members and staff of the Commissioner in the performance or exercise of the Commissioner’s functions, duties, or powers under this Act.
 
 (2) The purposes of the code of ethics are to—
 
@@ -401,41 +584,69 @@ Despite anything in this Act or the [Crown Entities Act 2004](../2004/115-crown-
 (3) The code of ethics must—
 
 - (a) include the information prescribed in regulations made under [section 37](#LMS733234); and
-- (b) be reviewed by the Commission at intervals not exceeding 5 years or any shorter intervals prescribed by regulations made under [section 37](#LMS733234).
+- (b) be reviewed by the Commissioner at intervals not exceeding 5 years or any shorter intervals prescribed by regulations made under [section 37](#LMS733234).
 
-(4) When developing the code of ethics, or any amendments to the code of ethics, the Commission must consult the persons prescribed by regulations made under [section 37](#LMS733234).
+(4) When developing the code of ethics, or any amendments to the code of ethics, the Commissioner must consult the persons prescribed by regulations made under [section 37](#LMS733234).
 
-(5) The Commission must publish the code of ethics on an Internet site maintained by or on behalf of the Commission.
+(5) The Commissioner must publish the code of ethics on an Internet site maintained by or on behalf of the Commissioner.
+
+<details><summary>Amendment history</summary>
+
+- Section 26 heading: amended, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+- Section 26(1): amended, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+- Section 26(3)(b): amended, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+- Section 26(4): amended, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+- Section 26(5): amended, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+
+</details>
 
 <a id="LMS733236"></a>
 
 ## Part 3 Inquiries and other matters
 
-### Provisions relating to inquiries by Commission
+### Provisions relating to inquiries by *Commissioner*
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+
+</details>
 
 <a id="LMS733214"></a>
 
 #### 27 Special powers to call for information or documents
 
-(1) If the conditions stated in subsection (2) are satisfied, the Commission may, by notice in writing, require any person—
+(1) If the conditions stated in subsection (2) are satisfied, the Commissioner may, by notice in writing, require any person—
 
-- (a) to provide the Commission, or a specified employee of the Commission, with any information that the Commission requires; or
-- (b) to produce to the Commission, or to a specified employee of the Commission, any document in the custody or under the control of that person, and to allow copies of, or extracts from, the document to be made or taken; or
-- (c) to provide the Commission, or a specified employee of the Commission, with copies or extracts from documents in the custody or under the control of that person.
+- (a) to provide the Commissioner, or a specified employee of the Commissioner, with any information that the Commissioner requires; or
+- (b) to produce to the Commissioner, or to a specified employee of the Commissioner, any document in the custody or under the control of that person, and to allow copies of, or extracts from, the document to be made or taken; or
+- (c) to provide the Commissioner, or a specified employee of the Commissioner, with copies or extracts from documents in the custody or under the control of that person.
 
 (2) The conditions are that—
 
-- (a) the Commission believes, on reasonable grounds, that the exercise of the powers conferred by subsection (1) is necessary to enable it to carry out an inquiry; and
-- (b) the Commission believes, on reasonable grounds, that—
+- (a) the Commissioner believes, on reasonable grounds, that the exercise of the powers conferred by subsection (1) is necessary to enable it to carry out an inquiry; and
+- (b) the Commissioner believes, on reasonable grounds, that—
   - (i) it is not reasonably practicable to obtain the information or document from another source; or
   - (ii) for the purposes of the inquiry, it is necessary to obtain the information or document to verify or refute information obtained from another source.
 
-(3) However, the Commission must not require any personal information to be provided under this section unless that information can be provided in a form in which—
+(3) However, the Commissioner must not require any personal information to be provided under this section unless that information can be provided in a form in which—
 
 - (a) personal identifiers (for example, name or address) have been removed; and
 - (b) the individual concerned cannot otherwise reasonably be identified.
 
 2003 No 121 [s 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/121-childrens-commissioner-act-2003.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 27(1): amended, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+- Section 27(1)(a): amended, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+- Section 27(1)(b): amended, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+- Section 27(1)(c): amended, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+- Section 27(2)(a): amended, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+- Section 27(2)(b): amended, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+- Section 27(3): amended, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+
+</details>
 
 <a id="LMS733215"></a>
 
@@ -449,14 +660,14 @@ Despite anything in this Act or the [Crown Entities Act 2004](../2004/115-crown-
 
 <a id="LMS733216"></a>
 
-#### 29 Commission and staff must maintain secrecy
+#### 29 Commissioner and staff must maintain secrecy
 
-(1) The Commission and every employee of the Commission must maintain secrecy in respect of all matters that come to the knowledge of the Commission or the employee in the course of any inquiry.
+(1) The Commissioner and every employee of the Commissioner must maintain secrecy in respect of all matters that come to the knowledge of the Commissioner or the employee in the course of any inquiry.
 
-(2) Despite anything in subsection (1), the Commission or any employee of the Commission acting with the authority of the Commission may disclose any matter that, in the Commission’s opinion, ought to be disclosed for the purposes of giving effect to—
+(2) Despite anything in subsection (1), the Commissioner or any employee of the Commissioner acting with the authority of the Commissioner may disclose any matter that, in the Commissioner’s opinion, ought to be disclosed for the purposes of giving effect to—
 
 - (a) this Act; or
-- (b) the Commission’s obligations under any other legislation; or
+- (b) the Commissioner’s obligations under any other legislation; or
 - (c) information privacy principle 6 set out in [section 22](../2020/31-privacy-act-2020.md#LMS23342) of the Privacy Act 2020 (which relates to access to personal information).
 
 (3) The power conferred by subsection (2)(a) does not extend to—
@@ -466,19 +677,35 @@ Despite anything in this Act or the [Crown Entities Act 2004](../2004/115-crown-
   - (ii) any interest protected by [section 7](../1982/156-official-information-act-1982.md#DLM65368) of the Official Information Act 1982; or
   - (iii) the maintenance of the law, including the prevention, investigation, or detection of offences; or
 - (b) any matter that might involve the disclosure of the deliberations of Cabinet; or
-- (c) any information, answer, document, paper, or thing obtained by the Commission by reason only of compliance with a requirement specified in [section 27(1)](#LMS733214).
+- (c) any information, answer, document, paper, or thing obtained by the Commissioner by reason only of compliance with a requirement specified in [section 27(1)](#LMS733214).
 
 (4) The power conferred by subsection (2)(c) is subject to [sections 49 to 53](../2020/31-privacy-act-2020.md#LMS23392) of the Privacy Act 2020.
 
 2003 No 121 [s 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/121-childrens-commissioner-act-2003.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 29 heading: amended, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+- Section 29(1): amended, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+- Section 29(2): amended, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+- Section 29(2)(b): amended, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+- Section 29(3)(c): amended, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+
+</details>
+
 <a id="LMS733217"></a>
 
 #### 30 Procedure for inquiries
 
-The Commission may regulate the procedure for any inquiry under this Act in any manner, not inconsistent with this Act, that the Commission thinks fit.
+The Commissioner may regulate the procedure for any inquiry under this Act in any manner, not inconsistent with this Act, that the Commissioner thinks fit.
 
 2003 No 121 [s 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/121-childrens-commissioner-act-2003.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 30: amended, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+
+</details>
 
 ### Information rules
 
@@ -486,11 +713,11 @@ The Commission may regulate the procedure for any inquiry under this Act in any 
 
 #### 31 Information rules
 
-(1) The Commission must make rules (**information rules**) relating to the collection, use, and disclosure of information by the Commission to ensure protection of the privacy of persons to whom personal information relates, and the confidentiality of other information.
+(1) The Commissioner must make rules (**information rules**) relating to the collection, use, and disclosure of information by the Commissioner to ensure protection of the privacy of persons to whom personal information relates, and the confidentiality of other information.
 
-(2) The information rules must support the performance of the Commission’s inquiry function under [section 20(i)](#LMS733204) and protect the privacy of children, young people, their families, and whānau.
+(2) The information rules must support the performance of the Commissioner’s inquiry function under [section 20(i)](#LMS733204) and protect the privacy of children, young people, their families, and whānau.
 
-(3) When making information rules, the Commission must—
+(3) When making information rules, the Commissioner must—
 
 - (a) make reasonable efforts to consult interested or affected agencies, including hapū, iwi, and Māori organisations; and
 - (b) consult the Privacy Commissioner.
@@ -507,6 +734,14 @@ The Commission may regulate the procedure for any inquiry under this Act in any 
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
 
+<details><summary>Amendment history</summary>
+
+- Section 31(1): amended, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+- Section 31(2): amended, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+- Section 31(3): amended, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+
+</details>
+
 <a id="LMS733221"></a>
 
 #### 32 Content of information rules
@@ -516,10 +751,18 @@ Information rules made under [section 31](#LMS733220) must contain rules relatin
 - (a) the collection of information under [section 27](#LMS733214):
 - (b) the methods of collecting information:
 - (c) the use of information (for example, that information may only be used by approved staff):
-- (d) the storage and disposal of information (for example, how information is to be kept separate from other information held by the Commission):
+- (d) the storage and disposal of information (for example, how information is to be kept separate from other information held by the Commissioner):
 - (e) the accuracy and completeness of information (for example, procedures for confirming or validating information):
-- (f) the disclosure of information by the Commission:
-- (g) the operational procedures to support the exchange of information between hapū, iwi, and Māori organisations and the Commission.
+- (f) the disclosure of information by the Commissioner:
+- (g) the operational procedures to support the exchange of information between hapū, iwi, and Māori organisations and the Commissioner.
+
+<details><summary>Amendment history</summary>
+
+- Section 32(d): amended, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+- Section 32(f): amended, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+- Section 32(g): amended, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+
+</details>
 
 ### Sharing of information
 
@@ -527,44 +770,66 @@ Information rules made under [section 31](#LMS733220) must contain rules relatin
 
 #### 33 Sharing of information with Monitor and Ombudsman
 
-(1) The Commission, the Monitor, and an Ombudsman may share information with each other if the provider of the information believes either or both of the following apply:
+(1) The Commissioner, the Monitor, and an Ombudsman may share information with each other if the provider of the information believes either or both of the following apply:
 
 - (a) the sharing of the information would minimise the burden on individuals and agencies:
-- (b) the sharing of the information would assist the Commission, the Monitor, or an Ombudsman in the performance of their functions, duties, and powers.
+- (b) the sharing of the information would assist the Commissioner, the Monitor, or an Ombudsman in the performance of their functions, duties, and powers.
 
-(2) Any information received by the Commission, the Monitor, or an Ombudsman under this Act may only be used in connection with,—
+(2) Any information received by the Commissioner, the Monitor, or an Ombudsman under this Act may only be used in connection with,—
 
-- (a) in the case of the Commission, the performance or exercise of its functions, duties, or powers:
+- (a) in the case of the Commissioner, the performance or exercise of their functions, duties, or powers:
 - (b) in the case of the Monitor, the performance or exercise of the Monitor’s functions, duties, or powers under the [Oversight of Oranga Tamariki System Act 2022](43-oversight-of-oranga-tamariki-system-act-2022.md#LMS591351):
 - (c) in the case of an Ombudsman, the exercise of their jurisdiction under [subpart 2 of Part 2](43-oversight-of-oranga-tamariki-system-act-2022.md#LMS591501) of the Oversight of Oranga Tamariki System Act 2022 or the [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983).
 
 (3) Information may be provided under this section whether or not a request has been made.
 
-(4) The Commission, the Monitor, or an Ombudsman may decline a request for the sharing of information under this section.
+(4) The Commissioner, the Monitor, or an Ombudsman may decline a request for the sharing of information under this section.
 
 (5) This section overrides [section 21](../1975/9-ombudsmen-act-1975.md#DLM431157) of the Ombudsmen Act 1975.
+
+<details><summary>Amendment history</summary>
+
+- Section 33(1): amended, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+- Section 33(1)(b): amended, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+- Section 33(2): amended, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+- Section 33(2)(a): amended, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+- Section 33(4): amended, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+
+</details>
 
 ### Reports of interference or non-compliance
 
 <a id="LMS733225"></a>
 
-#### 34 Commission may report interference or non-compliance
+#### 34 Commissioner may report interference or non-compliance
 
-(1) The Commission may report to the chief executive of a department or an agency, or to any Minister responsible for the department or agency, if—
+(1) The Commissioner may report to the chief executive of a department or an agency, or to any Minister responsible for the department or agency, if—
 
-- (a) the Commission considers there has been interference with the performance of the Commission’s functions under this Act; or
-- (b) the department or agency has not complied with a requirement from the Commission to provide information under [section 27](#LMS733214), and there are no grounds on which the information could be withheld.
+- (a) the Commissioner considers there has been interference with the performance of the Commissioner’s functions under this Act; or
+- (b) the department or agency has not complied with a requirement from the Commissioner to provide information under [section 27](#LMS733214), and there are no grounds on which the information could be withheld.
 
-(2) The Commission may publicly notify the matter on an Internet site maintained by or on behalf of the Commission.
+(2) The Commissioner may publicly notify the matter on an Internet site maintained by or on behalf of the Commissioner.
 
-(3) However, the Commission must not, in any report under this section or any published report, make any comment that is adverse to any department or agency unless the department or agency has first been given a reasonable opportunity to be heard.
+(3) However, the Commissioner must not, in any report under this section or any published report, make any comment that is adverse to any department or agency unless the department or agency has first been given a reasonable opportunity to be heard.
 
 (4) If a report prepared under this section contains information that may identify an individual, the information must be redacted or withheld from publication unless—
 
 - (a) the individual concerned consents to their personal information being included in the report; or
-- (b) the Commission or the chief executive of the department or agency (as applicable) considers that the public interest in including the personal information in the report outweighs the individual’s privacy interests.
+- (b) the Commissioner or the chief executive of the department or agency (as applicable) considers that the public interest in including the personal information in the report outweighs the individual’s privacy interests.
 
 (5) However, the exception in subsection (4) may not be relied on if the information may identify any child or young person.
+
+<details><summary>Amendment history</summary>
+
+- Section 34 heading: amended, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+- Section 34(1): amended, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+- Section 34(1)(a): amended, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+- Section 34(1)(b): amended, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+- Section 34(2): amended, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+- Section 34(3): amended, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+- Section 34(4)(b): amended, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+
+</details>
 
 ### Referrals
 
@@ -572,14 +837,14 @@ Information rules made under [section 31](#LMS733220) must contain rules relatin
 
 #### 35 Referral of matters
 
-(1) If, when performing functions under this Act, the Commission considers that the subject matter relates (whether in whole or in part) to a matter that is more properly within the scope of the functions of a person or body specified in subsection (4), the Commission must, without delay, consult that person or body to determine the appropriate means of dealing with the subject matter.
+(1) If, when performing functions under this Act, the Commissioner considers that the subject matter relates (whether in whole or in part) to a matter that is more properly within the scope of the functions of a person or body specified in subsection (4), the Commissioner must, without delay, consult that person or body to determine the appropriate means of dealing with the subject matter.
 
-(2) As soon as practicable after consulting the person or body, the Commission must determine whether the subject matter should be dealt with, in whole or in part, under this Act.
+(2) As soon as practicable after consulting the person or body, the Commissioner must determine whether the subject matter should be dealt with, in whole or in part, under this Act.
 
-(3) If the Commission determines that the subject matter should be dealt with, in whole or in part, by one of the persons or bodies specified in subsection (4), the Commission must, without delay,—
+(3) If the Commissioner determines that the subject matter should be dealt with, in whole or in part, by one of the persons or bodies specified in subsection (4), the Commissioner must, without delay,—
 
 - (a) refer the subject matter, or the appropriate part of the subject matter, to that person or body; and
-- (b) give written notice of the referral to the individual who brought the matter to the Commission’s attention.
+- (b) give written notice of the referral to the individual who brought the matter to the Commissioner’s attention.
 
 (4) The persons and bodies are—
 
@@ -596,13 +861,18 @@ Information rules made under [section 31](#LMS733220) must contain rules relatin
 - (k) the Commissioner of Police:
 - (l) the Independent Police Conduct Authority:
 - (m) the Privacy Commissioner:
-- (n) any other person or body that the Commission considers appropriate.
+- (n) any other person or body that the Commissioner considers appropriate.
 
 2003 No 121 [s 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/121-childrens-commissioner-act-2003.md)
 
 <details><summary>Amendment history</summary>
 
+- Section 35(1): amended, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+- Section 35(2): amended, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+- Section 35(3): amended, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+- Section 35(3)(b): amended, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
 - Section 35(4)(g): repealed, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 35(4)(n): amended, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
 
 </details>
 
@@ -621,23 +891,33 @@ Information rules made under [section 31](#LMS733220) must contain rules relatin
 - (a) an offence against [section 78](../1961/43-crimes-act-1961.md#DLM328526), [78AA(1)](../1961/43-crimes-act-1961.md#DLM7453603), [78A(1)](../1961/43-crimes-act-1961.md#DLM328528), [105](../1961/43-crimes-act-1961.md#DLM328753), [105A](../1961/43-crimes-act-1961.md#DLM328755), or [105B](../1961/43-crimes-act-1961.md#DLM328758) of the Crimes Act 1961; or
 - (b) the offence of conspiring to commit or attempting to commit an offence against any of the provisions specified in paragraph (a).
 
-(4) Nothing in subsection (2) applies to a report made by the Commission under [section 20(j)](#LMS733204).
+(4) Nothing in subsection (2) applies to a report made by the Commissioner under [section 20(j)](#LMS733204).
 
 (5) [Sections 122 to 126](../2004/115-crown-entities-act-2004.md#DLM330374) of the Crown Entities Act 2004 apply as if the conduct for which a person may be indemnified or insured under those sections were conduct that is covered by the protection from liability in this section.
 
 (6) This section contains an exception to [section 121](../2004/115-crown-entities-act-2004.md#DLM330373) of the Crown Entities Act 2004.
 
-(7) Anything said or any information supplied by an individual or agency in the course of an inquiry by the Commission under this Act is privileged in the same manner as if the inquiry were a proceeding in a court.
+(7) Anything said or any information supplied by an individual or agency in the course of an inquiry by the Commissioner under this Act is privileged in the same manner as if the inquiry were a proceeding in a court.
 
-(8) For the purposes of [clause 3](../1992/105-defamation-act-1992.md#DLM281290) of Part 2 of Schedule 1 of the Defamation Act 1992, any report made by the Commission under this Act is to be taken to be an official report.
+(8) For the purposes of [clause 3](../1992/105-defamation-act-1992.md#DLM281290) of Part 2 of Schedule 1 of the Defamation Act 1992, any report made by the Commissioner under this Act is to be taken to be an official report.
 
 (9) In this section,—
 
-**employee** means an employee or a former employee of the Commission
+**employee** means an employee or a former employee of the Commissioner
 
-**officeholder** means a person currently holding office as a board member under this Act.
+**officeholder** means the Commissioner or the Deputy Commissioner.
 
 2003 No 121 [s 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/121-childrens-commissioner-act-2003.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 36(4): amended, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+- Section 36(7): amended, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+- Section 36(8): amended, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+- Section 36(9) **employee**: amended, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+- Section 36(9) **officeholder**: replaced, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+
+</details>
 
 <a id="LMS733234"></a>
 
@@ -647,13 +927,13 @@ Information rules made under [section 31](#LMS733220) must contain rules relatin
 
 **Relevant agencies**
 
-- (a) specifying, for the purposes of [section 14(2)](#LMS733197), the relevant agencies that may endorse a candidate applying to be a board member:
+- (a) specifying, for the purposes of [section 14(2)](#LMS733197), the relevant agencies that may endorse a candidate applying to be the Commissioner:
 
 **Code of ethics**
 
-- (b) prescribing the information that must be contained in the Commission’s code of ethics:
-- (c) prescribing, for the purposes of [section 26(3)(b)](#LMS733211), the intervals at which the Commission must review its code of ethics:
-- (d) prescribing any 1 or more persons that must be consulted when the Commission is developing its code of ethics or any amendments to the code of ethics:
+- (b) prescribing the information that must be contained in the Commissioner’s code of ethics:
+- (c) prescribing, for the purposes of [section 26(3)(b)](#LMS733211), the intervals at which the Commissioner must review their code of ethics:
+- (d) prescribing any 1 or more persons that must be consulted when the Commissioner is developing their code of ethics or any amendments to the code of ethics:
 
 **General**
 
@@ -672,24 +952,26 @@ Information rules made under [section 31](#LMS733220) must contain rules relatin
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
 
+<details><summary>Amendment history</summary>
+
+- Section 37(1)(a): amended, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+- Section 37(1)(b): amended, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+- Section 37(1)(c): amended, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+- Section 37(1)(d): amended, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+
+</details>
+
 <a id="LMS733235"></a>
 
 #### 38 Review of Act
 
-(1) The Minister must arrange for an independent review of the operation and effectiveness of this Act and the operation of the Commission under this Act.
+<details><summary>Amendment history</summary>
 
-(2) The review must consider—
+- Section 38: repealed, on 1 August 2025, by [section 22](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002887) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
 
-- (a) whether the functions, duties, and powers set out in this Act are supporting the Commission to give effect to the purpose of this Act; and
-- (b) whether the Commission is working effectively with hapū, iwi, and Māori organisations; and
-- (c) whether any amendments to this Act are necessary or desirable; and
-- (d) any other matters that the Minister considers appropriate, after consulting the Commission and other Ministers of the Crown with relevant portfolios, as necessary.
+</details>
 
-(3) The review must commence no later than 3 years after the commencement of this Act.
-
-(4) The findings of the review must be reported to the Minister.
-
-(5) The Minister must present a copy of the report on the review to the House of Representatives as soon as practicable after receiving the report.
+*\[Repealed\]*
 
 <a id="LMS733243"></a>
 
@@ -697,11 +979,15 @@ Information rules made under [section 31](#LMS733220) must contain rules relatin
 
 ### Amendment to Oranga Tamariki (Residential Care) Regulations 1996
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+
+</details>
+
 <a id="LMS733238"></a>
 
 #### 39 Principal regulations
-
-[Section 40](#LMS733239) amends the [Oranga Tamariki (Residential Care) Regulations 1996](../../../secondary-legislation/pco-drafted/1996/354-children-young-persons-and-their-families-residential-care-regulations-1996.md#DLM225696).
 
 2023-07-01
 
@@ -709,11 +995,25 @@ Information rules made under [section 31](#LMS733220) must contain rules relatin
 
 could come into force earlier by OIC. See s 2(a)
 
+<details><summary>Amendment history</summary>
+
+- Section 39: repealed, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+
+</details>
+
+*\[Repealed\]*
+
 <a id="LMS733239"></a>
 
 #### 40 Schedule amended
 
-In the [Schedule](../../../secondary-legislation/pco-drafted/1996/354-children-young-persons-and-their-families-residential-care-regulations-1996.md#DLM226492), clause 10(4), delete “the Children’s Commissioner or”.
+<details><summary>Amendment history</summary>
+
+- Section 40: repealed, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+
+</details>
+
+*\[Repealed\]*
 
 ### Consequential amendments and repeal
 
@@ -873,13 +1173,250 @@ Sums by way of subsidy or contribution may be paid into any retirement scheme (w
 
 ### References to Children’s Commissioner
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 heading: repealed, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+
+</details>
+
 <a id="LMS734332"></a>
 
 #### 10 References to Children’s Commissioner in other legislation or documents
 
-A reference to the Children’s Commissioner in any legislation enacted or made or document created or issued before commencement must, on and after commencement, be read as a reference to the Commission.
+<details><summary>Amendment history</summary>
 
-2003 No 121 [s 31(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/121-childrens-commissioner-act-2003.md)
+- Schedule 1 clause 10: repealed, on 1 August 2025, by [section 24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="LMS1465343"></a>
+
+## Part 2 Provisions relating to Oversight of Oranga Tamariki System Legislation Amendment Act 2025
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2: inserted, on 1 August 2025, by [section 23(a)](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002888) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+
+</details>
+
+<a id="LMS1465329"></a>
+
+#### 11 Interpretation
+
+In this Part, unless the context otherwise requires,—
+
+**amendment Act** means [Part 2](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002899) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025
+
+**Children and Young People’s Commission** or **Commission** means the Children and Young People’s Commission established by [section 11](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1087810) of the Act (as it read immediately before the commencement date)
+
+**Children’s Commissioner** means the Children’s Commissioner established by [section 11](#LMS733194) (as replaced by the amendment Act)
+
+**commencement date** means the date on which the amendment Act comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 11: inserted, on 1 August 2025, by [section 23(a)](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002888) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+
+</details>
+
+<a id="LMS1465330"></a>
+
+#### 12 Children and Young People’s Commission dissolved
+
+(1) The Children and Young People’s Commission is dissolved on the commencement date.
+
+(2) The board members of the Children and Young People’s Commission cease to hold office at the close of the day before the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 12: inserted, on 1 August 2025, by [section 23(a)](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002888) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+
+</details>
+
+<a id="LMS1465331"></a>
+
+#### 13 Consequences of dissolution
+
+(1) On the commencement date,—
+
+- (a) all assets belonging to the Commission vest in the Children’s Commissioner; and
+- (b) all information and documents held by the Commission are held by the Children’s Commissioner; and
+- (c) all money payable to or by the Commission becomes payable to or by the Children’s Commissioner; and
+- (d) all rights, liabilities, contracts, entitlements, undertakings, and engagements of the Commission become the rights, liabilities, contracts, entitlements, undertakings, and engagements of the Children’s Commissioner; and
+- (e) subject to [clause 14](#LMS1465333), every employee of the Commission becomes an employee of the Children’s Commissioner on the same terms and conditions as applied immediately before they became an employee of the Children’s Commissioner; and
+- (f) anything done, or omitted to be done, or that is to be done, by or in relation to the Commission is to be treated as having been done, or having been omitted to be done, or to be done, by or in relation to the Children’s Commissioner; and
+- (g) proceedings, inquiries, and investigations under any enactment that may be commenced, continued, or enforced by or against the Commission or in relation to the Commission may instead be commenced, continued, or enforced by or against or in relation to the Children’s Commissioner without amendment to the proceedings; and
+- (h) a matter or thing that could, but for this clause, have been done or completed by the Commission may be done or completed by the Children’s Commissioner.
+
+(2) The transfer of information from the Commission to the Children’s Commissioner under subclause (1) does not constitute an action that is a breach of information privacy principle 8 or 11 (as set out in [section 22](../2020/31-privacy-act-2020.md#LMS23342) of the Privacy Act 2020).
+
+(3) For the purposes of the Inland Revenue Acts (as defined in [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994), the Commission and the Children’s Commissioner are treated as the same person.
+
+(4) The dissolution of the Commission does not, by itself, affect any of the following matters:
+
+- (a) any decision made, or anything done or omitted to be done, by the Commission in relation to the performance or exercise of its functions, powers, or duties under any enactment:
+- (b) any proceedings commenced by or against the Commission:
+- (c) any other matter or thing arising out of the Commission’s performance or exercise, or purported performance or exercise, of its functions, powers, or duties under any enactment.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 13: inserted, on 1 August 2025, by [section 23(a)](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002888) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+
+</details>
+
+<a id="LMS1465333"></a>
+
+#### 14 Transfer of employees from Commission to Children’s Commissioner
+
+(1) This clause applies to a person who becomes an employee of the Children’s Commissioner under [clause 13(1)(e)](#LMS1465331) (a **transferred employee**).
+
+(2) The terms and conditions of employment of a transferred employee immediately before the commencement date continue to apply in relation to that employee until—
+
+- (a) those terms and conditions are varied by agreement between the transferred employee and the Children’s Commissioner; or
+- (b) the transferred employee accepts a subsequent appointment with the Children’s Commissioner.
+
+(3) For the purposes of all legislation, and every law, determination, contract, and agreement relating to the employment of a transferred employee,—
+
+- (a) the employment agreement of that employee is to be treated as unbroken; and
+- (b) the employee’s period of service with the Commission, and every other period of service of that employee that is recognised by the Commission as continuous service, is to be treated as a period of service with the Children’s Commissioner.
+
+(4) To avoid doubt, the employment of a transferred employee by the Children’s Commissioner does not—
+
+- (a) constitute new employment for the purposes of the [Holidays Act 2003](../2003/129-holidays-act-2003.md#DLM236386) or the [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371) or any service-related benefits (whether legislative or otherwise):
+- (b) treat the transferred employee as a new employee for the purposes of the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316).
+
+(5) A transferred employee is not entitled to receive any payment or benefit from the Commission or the Children’s Commissioner on the grounds that the person’s position in the Commission has ceased to exist or the person has ceased to be an employee of the Commission as a result of their transfer to the Children’s Commissioner.
+
+(6) This clause overrides—
+
+- (a) [Part 6A](../2000/24-employment-relations-act-2000.md#DLM59172) of the Employment Relations Act 2000; and
+- (b) any employment protection provision in any relevant employment agreement.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 14: inserted, on 1 August 2025, by [section 23(a)](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002888) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+
+</details>
+
+### Children’s Commissioner
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 heading: inserted, on 1 August 2025, by [section 23(a)](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002888) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+
+</details>
+
+<a id="LMS1465335"></a>
+
+#### 15 First Children’s Commissioner
+
+(1) On the commencement date, the person who held office as the Chief Children’s Commissioner under [section 12(1)(a)](#LMS733195) (as it read immediately before the commencement date) is to be taken to have been appointed as the first Children’s Commissioner under [section 11](#LMS733194) (as replaced by the amendment Act)—
+
+- (a) for a term starting on 1 August 2025 and ending with the close of 31 July 2026; and
+- (b) subject to the terms and conditions of appointment that applied to the person immediately before the commencement date.
+
+(2) This clause overrides [sections 11](#LMS733194) to [13](#LMS733196) (as replaced by the amendment Act).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 15: inserted, on 1 August 2025, by [section 23(a)](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002888) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+
+</details>
+
+### References to previous Title and Commission
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 heading: inserted, on 1 August 2025, by [section 23(a)](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002888) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+
+</details>
+
+<a id="LMS1465337"></a>
+
+#### 16 References to previous Title
+
+On and after the commencement date, every reference in any legislation and in any document to the Children and Young People’s Commission Act 2022 must, unless the context otherwise provides, be read as a reference to the Children’s Commissioner Act 2022.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 16: inserted, on 1 August 2025, by [section 23(a)](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002888) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+
+</details>
+
+<a id="LMS1465338"></a>
+
+#### 17 References to Commission
+
+(1) On and after the commencement date, a reference to the Children and Young People's Commission in any legislation, notice, instrument, contract, or other document must be read as a reference to the Children’s Commissioner.
+
+(2) This clause applies unless the context otherwise requires.
+
+2019 No 50 Schedule 1 [cl 7](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS178777); 2022 No 30 Schedule 1 [cl 38](30-pae-ora-healthy-futures-act-2022.md#LMS974513)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 17: inserted, on 1 August 2025, by [section 23(a)](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002888) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+
+</details>
+
+### Inquiries, reviews, and investigations by Commission
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 heading: inserted, on 1 August 2025, by [section 23(a)](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002888) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+
+</details>
+
+<a id="LMS1465340"></a>
+
+#### 18 Continuation or completion of inquiries, reviews, and investigations by Commission
+
+(1) This clause applies to any inquiry, review, or investigation started or continued by the Commission under this Act before the commencement date but not completed by the close of the day immediately before the commencement date.
+
+(2) On and after the commencement date, the inquiry, review, or investigation may be continued or completed by the Children’s Commissioner.
+
+(3) Nothing in this clause limits [clause 13(1)(g)](#LMS1465331).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 18: inserted, on 1 August 2025, by [section 23(a)](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002888) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+
+</details>
+
+### Review of amendments to Act
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 heading: inserted, on 1 August 2025, by [section 23(a)](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002888) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+
+</details>
+
+<a id="LMS1465342"></a>
+
+#### 19 Review of amendments made by amendment Act
+
+(1) The Minister must arrange for an independent review of the operation and effectiveness of this Act as amended by the amendment Act, including the operation and effectiveness of the Children’s Commissioner established by [section 11](#LMS733194) (as replaced by the amendment Act).
+
+(2) The review must consider—
+
+- (a) whether the functions, duties, and powers set out in this Act are supporting the Children’s Commissioner to give effect to the purpose of this Act; and
+- (b) whether the Children’s Commissioner is working effectively with hapū, iwi, and Māori organisations; and
+- (c) whether any amendments to this Act are necessary or desirable; and
+- (d) any other matters that the Minister considers appropriate, after consulting the Children’s Commissioner and other Ministers of the Crown with relevant portfolios, as necessary.
+
+(3) The review must begin no later than 5 years after the commencement date.
+
+(4) The findings of the review must be reported to the Minister.
+
+(5) The Minister must present a copy of the report on the review to the House of Representatives as soon as practicable after receiving the report.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 19: inserted, on 1 August 2025, by [section 23(a)](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002888) of the Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34).
+
+</details>
 
 <a id="LMS733333"></a>
 
@@ -1520,5 +2057,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34): [sections 16](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002869)–[24](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002890)
 
 Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5): [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877)
