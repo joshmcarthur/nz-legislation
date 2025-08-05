@@ -9,7 +9,7 @@ assent: "2025-08-05"
 
 # Crown Minerals Amendment Act 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/40-crown-minerals-amendment-act-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/40-crown-minerals-amendment-act-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/40-crown-minerals-amendment-act-2025.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/40/en/2025-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/40-crown-minerals-amendment-act-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/40-crown-minerals-amendment-act-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/40-crown-minerals-amendment-act-2025.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/40/en/2025-08-05B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 5 August 2025
 
@@ -27,13 +27,22 @@ This Act is the Crown Minerals Amendment Act 2025.
 
 #### 2 Commencement
 
-(1) This Act comes into force on the day after Royal assent.
+(1) This Act comes into force on 6 August 2025.
 
 (2) However, the following sections come into force on a single date set by Order in Council:
 
 - (a) [section 5(1)](#LMS993445) (so far as it relates to the definition of Tier 3 permit):
 - (b) [sections 6 to 9](#LMS993448), [11](#LMS993455), [16(2)](#LMS993465), [18](#LMS993467), [19](#LMS993469), [21](#LMS1002477), [23(1) to (4)](#LMS993474), [25](#LMS993477), [37](#LMS993487), and [65(1)](#LMS993525):
 - (c) clauses 44 and 45 of Part 6 of [Schedule 1](../1991/70-crown-minerals-act-1991.md#DLM247367) of the principal Act (as inserted by the [Schedule](#LMS993545) of this Act).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Provisions commenced by Order in Council** |  |  |
+| **Provisions** | **Commencement date** | **Order in Council** |
+| [Section 5(1)](#LMS993445) (so far as it relates to the definition of Tier 3 permit); [sections 6 to 9](#LMS993448), [11](#LMS993455), [16(2)](#LMS993465), [18](#LMS993467), [19](#LMS993469), [21](#LMS1002477), [23(1) to (4)](#LMS993474), [25](#LMS993477), [37](#LMS993487), and [65(1)](#LMS993525); clauses 44 and 45 of Part 6 of Schedule 1 of the Crown Minerals Act 1991 (as inserted by the [Schedule](#LMS993545)) | 25 September 2025 | [Clause 2](../../../secondary-legislation/pco-drafted/2025/190-crown-minerals-amendment-act-2025-tier-3-permits-commencement-order-2025.md#LMS1468855) of the Crown Minerals Amendment Act 2025 (Tier 3 Permits) Commencement Order 2025 |
+| *This note is not part of the Act.* |  |  |
 
 (3) Any part of this Act that has not come into force by 1 January 2026 comes into force then.
 
@@ -49,6 +58,12 @@ This Act is the Crown Minerals Amendment Act 2025.
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
 
+<details><summary>Amendment history</summary>
+
+- Section 2(1): editorial change made by the PCO, on 19 August 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(m)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
+
 <a id="LMS993437"></a>
 
 #### 3 Principal Act
@@ -61,11 +76,11 @@ This Act amends the [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991
 
 excludes s 5(1) definition of Tier 3 permit; ss 6 to 9, 11, 16(2), 18, 19, 21, 23(1) to (4), 25, 37, and 65(1); clauses 44 and 45 of Part 6 of Schedule 1 of the principal Act.
 
-2026-01-01
+2025-09-25
 
 [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535)
 
-s 5(1); ss 6 to 9, 11, 16(2), 18, 19, 21, 23(1) to (4), 25, 37, and 65(1); clauses 44 and 45 of Part 6 of Schedule 1 of the principal Act if not in-force by OiC before this date.
+Brought into force by SL 2025/190: s 5(1) definition of Tier 3 permit; ss 6 to 9, 11, 16(2), 18, 19, 21, 23(1) to (4), 25, 37, and 65(1); clauses 44 and 45 of Part 6 of Schedule 1 of the principal Act.
 
 <a id="LMS993462"></a>
 
