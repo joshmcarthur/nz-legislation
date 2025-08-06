@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Crown Minerals Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/70-crown-minerals-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/70-crown-minerals-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/70-crown-minerals-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/70/en/2024-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/70-crown-minerals-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/70-crown-minerals-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/70-crown-minerals-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/70/en/2025-08-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2024
+**Version as at:** 6 August 2025
 
 **Assent:** 22 July 1991
 
@@ -49,7 +49,7 @@ Title
 
 #### 1A Purpose
 
-(1) The purpose of this Act is to manage prospecting for, exploration for, and mining of Crown owned minerals for the benefit of New Zealand.
+(1) The purpose of this Act is to promote prospecting for, exploration for, and mining of Crown owned minerals for the benefit of New Zealand.
 
 (2) To this end, this Act provides for—
 
@@ -61,7 +61,7 @@ Title
 <details><summary>Amendment history</summary>
 
 - Section 1A: inserted, on 24 May 2013, by [section 6](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756123) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 1A(1): amended, on 31 August 2023, by [section 4](../2023/53-crown-minerals-amendment-act-2023.md#LMS788104) of the Crown Minerals Amendment Act 2023 (2023 No 53).
+- Section 1A(1): amended, on 6 August 2025, by [section 4](../2025/40-crown-minerals-amendment-act-2025.md#LMS993438) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 
 </details>
 
@@ -194,6 +194,8 @@ Schedule 1 contains savings and transitional provisions that affect other provis
 
 **good industry practice**, in relation to an activity, means acting in a manner that is technically competent and at a level of diligence and prudence reasonably and ordinarily exercised by experienced operators engaged in a similar activity and under similar circumstances, but (for the purposes of this Act) does not include any aspect of the activity regulated under environmental legislation
 
+**Government policy statement** or **GPS** means a Government policy statement issued under [section 12](#LMS1466007)
+
 **health and safety regulator** has the same meaning as regulator in [section 16](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976687) of the Health and Safety at Work Act 2015
 
 **in**, in relation to land, means on or under the surface of land
@@ -273,8 +275,6 @@ to the extent that it does not involve any activity that results in impacts of g
 
 **offshore** means anywhere that is the seaward side of the mean high-water mark
 
-**onshore Taranaki region** means the Taranaki Region as constituted by clause 4 of the Local Government (Taranaki Region) Reorganisation Order 1989, but excludes any part of that region that is offshore
-
 **owner** means—
 
 - (a) in relation to Crown land, the appropriate Minister within the meaning of subsection (2); and
@@ -285,7 +285,7 @@ to the extent that it does not involve any activity that results in impacts of g
 - (a) in relation to a permit, means an undivided share of the permit that is expressed as a percentage recorded on the permit:
 - (b) in relation to a licence granted under Part 1 of the Petroleum Act 1937, means an undivided share of the licence that is recorded on the licence
 
-**permit** means a prospecting permit, an exploration permit, or a mining permit to the extent that it remains current; or, if the context requires, all or any of these permits, except in [subparts 2](#LMS622158) and 3 of Part 1B
+**permit** means a prospecting permit, an exploration permit, or a mining permit to the extent that it remains current; or, if the context requires, all or any of these permits, except in [subparts 2](#LMS622158) and [3](#LMS926046) of Part 1B
 
 **permit holder** means the person who is the sole permit participant, or all of the permit participants, as the case may be
 
@@ -365,7 +365,7 @@ and, except in [sections 10](#DLM246310) and [11](#DLM246311), includes any petr
 
 **sand** does not include ironsand
 
-**serve** means serve in accordance with [section 352](69-resource-management-act-1991.md#DLM239099) or [353](69-resource-management-act-1991.md#DLM239316) of the Resource Management Act 1991
+**serve** means serve in accordance with [sections 96 to 96C](#DLM246790)
 
 **ship** has the same meaning as in [section 2(1)](../1994/104-maritime-transport-act-1994.md#DLM334667) of the Maritime Transport Act 1994
 
@@ -417,6 +417,8 @@ and, except in [sections 10](#DLM246310) and [11](#DLM246311), includes any petr
 - (c) a reference in a subsection to a paragraph is a reference to a paragraph of that subsection; and
 - (d) a reference in a section to a paragraph is a reference to a paragraph of that section.
 
+(5) For the purposes of this Act, a transfer of a participating interest in a permit or the transfer of a licence or a participating interest in a licence is effective on and after the date of the Minister’s consent to that transfer.
+
 <details><summary>Amendment history</summary>
 
 - Section 2(1) **access arrangement** and **arrangement**: substituted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
@@ -439,6 +441,7 @@ and, except in [sections 10](#DLM246310) and [11](#DLM246311), includes any petr
 - Section 2(1) **exploration permit**: amended, on 28 September 1993, by section 2(2)(a) of the Crown Minerals Amendment Act 1993 (1993 No 139).
 - Section 2(1) **gold fossicking area**: amended, on 24 May 2013, by [section 9(4)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756127) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) **good industry practice** inserted, on 24 May 2013, by [section 9(1)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756127) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 2(1) **Government policy statement** or **GPS**: inserted, on 6 August 2025, by [section 5(1)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993445) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 - Section 2(1) **health and safety regulator**: replaced, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 2(1) **industrial rocks and building stones**: amended, on 28 September 1993, by section 2(2)(b) of the Crown Minerals Amendment Act 1993 (1993 No 139).
 - Section 2(1) **internal waters**: inserted, on 24 May 2013, by [section 9(1)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756127) of the Crown Minerals Amendment Act 2013 (2013 No 14).
@@ -454,7 +457,7 @@ and, except in [sections 10](#DLM246310) and [11](#DLM246311), includes any petr
 - Section 2(1) **occupier** paragraph (a): amended, on 21 August 2003, by [section 3](../2003/45-crown-minerals-amendment-act-2003.md#DLM201721) of the Crown Minerals Amendment Act 2003 (2003 No 45).
 - Section 2(1) **occupier** paragraph (b): amended, on 24 May 2013, by [section 9(10)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756127) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) **offshore**: inserted, on 24 May 2013, by [section 9(1)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756127) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 2(1) **onshore Taranaki region**: inserted, on 13 November 2018, by [section 4](../2018/49-crown-minerals-petroleum-amendment-act-2018.md#LMS90467) of the Crown Minerals (Petroleum) Amendment Act 2018 (2018 No 49).
+- Section 2(1) **onshore Taranaki region**: repealed, on 6 August 2025, by [section 5(2)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993445) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 - Section 2(1) **owner** paragraph (b): amended, on 28 September 1993, by section 2(2)(e) of the Crown Minerals Amendment Act 1993 (1993 No 139).
 - Section 2(1) **participating interest**: replaced, on 2 December 2021, by [section 4(2)](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508556) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
 - Section 2(1) **permit**: amended, on 2 December 2021, by [section 4(3)](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508556) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
@@ -472,7 +475,7 @@ and, except in [sections 10](#DLM246310) and [11](#DLM246311), includes any petr
 - Section 2(1) **relevant minerals programme**: replaced, on 24 May 2013, by [section 9(14)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756127) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) **royalties**: inserted, on 24 May 2013, by [section 9(1)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756127) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) **Secretary**: repealed, on 24 May 2013, by [section 9(15)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756127) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 2(1) **serve**: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 2(1) **serve**: amended, on 6 August 2025, by [section 5(3)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993445) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 - Section 2(1) **ship**: inserted, on 2 December 2021, by [section 4(1)](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508556) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
 - Section 2(1) **special purpose mining activity**: inserted, on 24 May 2013, by [section 9(1)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756127) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) **specified Act**: inserted, on 24 May 2013, by [section 9(1)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756127) of the Crown Minerals Amendment Act 2013 (2013 No 14).
@@ -489,6 +492,7 @@ and, except in [sections 10](#DLM246310) and [11](#DLM246311), includes any petr
 - Section 2(1) **WorkSafe**: repealed, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 2(2): repealed, on 24 May 2013, by [section 9(16)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756127) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(3): repealed, on 24 May 2013, by [section 9(16)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756127) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 2(5): inserted, on 6 August 2025, by [section 5(4)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993445) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 
 </details>
 
@@ -602,10 +606,12 @@ All persons exercising functions and powers under this Act shall have regard to 
 
 The Minister has the following functions under this Act:
 
-- (a) to from time to time offer permits for application by public tender:
+- (a) to attract permit applications, including by way of public tender:
 - (b) to grant permits, grant changes to permits, and revoke permits:
+- (ba) to prepare Government policy statements:
 - (c) to prepare minerals programmes:
-- (ca) to make decisions on decommissioning petroleum infrastructure and wells, requirements for financial securities, payments for post-decommissioning work, and related matters:
+- (caa) to make decisions (with others) on whether to require outgoing guarantees and, if so, to determine what outgoing guarantees are appropriate:
+- (ca) to make decisions on decommissioning petroleum infrastructure and wells and impose requirements for acceptable financial security arrangements to secure the performance of decommissioning obligations under [subpart 2](#LMS622158) of Part 1B and related matters:
 - (d) to co-operate with regulatory agencies that perform functions in relation to Crown owned minerals (including under [section 90E](#DLM5231040)):
 - (e) to collect and disclose information in connection with mineral resources and mineral production in order to—
   - (i) promote informed investment decisions about mineral exploration and production; and
@@ -615,8 +621,10 @@ The Minister has the following functions under this Act:
 <details><summary>Amendment history</summary>
 
 - Section 5: replaced, on 24 May 2013, by [section 12](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756187) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 5(a): amended, on 31 August 2023, by [section 5](../2023/53-crown-minerals-amendment-act-2023.md#LMS788105) of the Crown Minerals Amendment Act 2023 (2023 No 53).
-- Section 5(ca): inserted, on 2 December 2021, by [section 7](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508559) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
+- Section 5(a): amended, on 6 August 2025, by [section 10(1)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993454) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 5(ba): inserted, on 6 August 2025, by [section 10(2)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993454) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 5(caa): inserted, on 6 August 2025, by [section 10(3)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993454) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 5(ca): replaced, on 6 August 2025, by [section 10(4)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993454) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 
 </details>
 
@@ -746,6 +754,74 @@ Notwithstanding anything to the contrary in any Act or in any Crown grant, recor
 
 </details>
 
+### Government policy statements
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 6 August 2025, by [section 12](../2025/40-crown-minerals-amendment-act-2025.md#LMS993460) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+
+</details>
+
+<a id="LMS1466007"></a>
+
+#### 12 Minister may issue GPS
+
+(1) The Minister may, at any time, issue 1 or more Government policy statements.
+
+(2) The purpose of a GPS is to state the Government’s objectives and priorities in relation to the mining of Crown owned minerals.
+
+(3) The Minister may, before issuing a GPS, consult any individuals or organisations that the Minister considers appropriate.
+
+(4) The Minister must, when issuing a GPS, be satisfied that the GPS contributes to the purpose of this Act.
+
+(5) A person who performs a function under this Act must have regard to a GPS.
+
+<details><summary>Amendment history</summary>
+
+- Section 12: inserted, on 6 August 2025, by [section 12](../2025/40-crown-minerals-amendment-act-2025.md#LMS993460) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+
+</details>
+
+<a id="LMS1466008"></a>
+
+#### 12A Content of GPS
+
+(1) A GPS may contain, without limitation, either or both of the following:
+
+- (a) the Government’s medium- to long-term objectives in relation to the mining of 1 or more types of Crown owned minerals:
+- (b) the Government’s plans and priorities in order to achieve the objectives.
+
+(2) A GPS may—
+
+- (a) cover all Crown owned minerals or only certain types of Crown owned minerals:
+- (b) differentiate between different types of Crown owned minerals, geographical areas, and activities.
+
+<details><summary>Amendment history</summary>
+
+- Section 12A: inserted, on 6 August 2025, by [section 12](../2025/40-crown-minerals-amendment-act-2025.md#LMS993460) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+
+</details>
+
+<a id="LMS1466009"></a>
+
+#### 12B Issuing and changing GPS
+
+(1) A GPS must be made publicly available, on an Internet site maintained by or on behalf of the chief executive, as soon as practicable after it is issued.
+
+(2) The Minister may amend, replace, or revoke a GPS at any time.
+
+(3) The Minister may, before amending, replacing, or revoking a GPS, consult any individuals or organisations that the Minister considers appropriate.
+
+(4) If a GPS is amended, replaced, or revoked, public notice must be given, on an Internet site maintained by or on behalf of the chief executive, as soon as practicable.
+
+(5) An amended or replacement GPS must be made publicly available, on an Internet site maintained by or on behalf of the chief executive, as soon as practicable after it is issued.
+
+<details><summary>Amendment history</summary>
+
+- Section 12B: inserted, on 6 August 2025, by [section 12](../2025/40-crown-minerals-amendment-act-2025.md#LMS993460) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+
+</details>
+
 ### Minerals programmes
 
 <details><summary>Amendment history</summary>
@@ -844,10 +920,11 @@ The Minister must, as soon as practicable, prepare a draft minerals programme fo
 
 (2) In [sections 17](#DLM246319) and [18](#DLM246320), a reference to a draft minerals programme includes a reference to a draft change to a minerals programme.
 
-(3) Nothing in section 17 or 18 applies to any change to a minerals programme if the purpose of the change is to—
+(3) Nothing in [section 17](#DLM246319) or [18](#DLM246320) applies to any change to a minerals programme if the purpose of the change is to—
 
 - (a) correct any error and the effect of the change is minor; or
-- (b) reflect and give effect to the amendments made by the [Crown Minerals Amendment Act 2023](../2023/53-crown-minerals-amendment-act-2023.md#LMS788094).
+- (b) reflect and give effect to the amendments made by the [Crown Minerals Amendment Act 2023](../2023/53-crown-minerals-amendment-act-2023.md#LMS788094); or
+- (c) reflect and give effect to the amendments made by the [Crown Minerals Amendment Act 2025](../2025/40-crown-minerals-amendment-act-2025.md#LMS993428).
 
 (4) Subsection (5) applies if the Minister decides not to proceed with a proposed change to a minerals programme and no recommendation is made to the Governor-General under [section 19(1)](#DLM246321).
 
@@ -860,6 +937,7 @@ The Minister must, as soon as practicable, prepare a draft minerals programme fo
 
 - Section 16: replaced, on 24 May 2013, by [section 18](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756195) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 16(3): replaced, on 31 August 2023, by [section 6](../2023/53-crown-minerals-amendment-act-2023.md#LMS788106) of the Crown Minerals Amendment Act 2023 (2023 No 53).
+- Section 16(3)(c): inserted, on 6 August 2025, by [section 13](../2025/40-crown-minerals-amendment-act-2025.md#LMS993461) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 
 </details>
 
@@ -1044,18 +1122,12 @@ The Minister must notify every person who made a submission on the draft program
 
 (1) Any person or persons may apply to the chief executive for a permit in respect of a mineral in land, whether or not there is a minerals programme for the mineral.
 
-(2) However,—
-
-- (a) a person may not apply under this section for an exploration permit for petroleum (but *see* [section 24(1) and (5A)](#DLM246327)):
-- (b) a person may apply under this section for a prospecting permit for petroleum, or a mining permit for petroleum, in respect of any land in the onshore Taranaki region only:
-- (c) the chief executive must not accept an application for a permit for petroleum in respect of any land outside the onshore Taranaki region:
-- (d) this subsection applies despite anything to the contrary in this Act (including [sections 25(1)(b)(i)](#DLM246328) and [32](#DLM246341)).
+(2) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 23A: inserted, on 24 May 2013, by [section 19](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081532) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 23A(2): inserted, on 13 November 2018, by [section 5](../2018/49-crown-minerals-petroleum-amendment-act-2018.md#LMS90468) of the Crown Minerals (Petroleum) Amendment Act 2018 (2018 No 49).
-- Section 23A(2)(d): amended, on 31 August 2023, by [section 7](../2023/53-crown-minerals-amendment-act-2023.md#LMS788108) of the Crown Minerals Amendment Act 2023 (2023 No 53).
+- Section 23A(2): repealed, on 6 August 2025, by [section 14](../2025/40-crown-minerals-amendment-act-2025.md#LMS993463) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 
 </details>
 
@@ -1082,12 +1154,7 @@ The Minister must notify every person who made a submission on the draft program
 
 (5) The Minister may decline to grant any permit pursuant to a tender.
 
-(5A) The following provisions apply to offers of permits for petroleum under subsection (1):
-
-- (a) an offer may be made in respect of any land in the onshore Taranaki region only:
-- (b) the Minister must not accept a tender for a permit for petroleum in respect of any land outside the onshore Taranaki region:
-- (c) a person may submit a tender for a permit for petroleum only in accordance with an offer (if any) made in accordance with this section:
-- (d) this subsection applies despite anything to the contrary in this Act.
+(5A) *\[Repealed\]*
 
 (6) A permit granted pursuant to a tender shall be subject to the relevant conditions specified in the notice, unless otherwise agreed with the applicant.
 
@@ -1097,8 +1164,7 @@ The Minister must notify every person who made a submission on the draft program
 - Section 24(2)(ca): inserted, on 24 May 2013, by [section 20A(1)](../2013/14-crown-minerals-amendment-act-2013.md#DLM5218700) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 24(2)(cb): inserted, on 24 May 2013, by [section 20A(1)](../2013/14-crown-minerals-amendment-act-2013.md#DLM5218700) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 24(4A): inserted, on 24 May 2013, by [section 20A(2)](../2013/14-crown-minerals-amendment-act-2013.md#DLM5218700) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 24(5A): inserted, on 13 November 2018, by [section 6](../2018/49-crown-minerals-petroleum-amendment-act-2018.md#LMS90469) of the Crown Minerals (Petroleum) Amendment Act 2018 (2018 No 49).
-- Section 24(5A)(d): amended, on 31 August 2023, by [section 8](../2023/53-crown-minerals-amendment-act-2023.md#LMS788109) of the Crown Minerals Amendment Act 2023 (2023 No 53).
+- Section 24(5A): repealed, on 6 August 2025, by [section 15](../2025/40-crown-minerals-amendment-act-2025.md#LMS993464) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 
 </details>
 
@@ -1119,7 +1185,7 @@ The Minister must notify every person who made a submission on the draft program
 
 (2) However, the Minister is not obliged to grant a permit to any person or persons unless expressly required to do so under [section 32](#DLM246341).
 
-(2A) The Minister must not grant a permit for petroleum in respect of any land outside the onshore Taranaki region (despite anything to the contrary in this Act).
+(2A) *\[Repealed\]*
 
 (3) Each permit granted by the Minister must specify—
 
@@ -1142,8 +1208,7 @@ The Minister must notify every person who made a submission on the draft program
 <details><summary>Amendment history</summary>
 
 - Section 25: replaced, on 24 May 2013, by [section 21](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756207) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 25(2A): inserted, on 13 November 2018, by [section 7](../2018/49-crown-minerals-petroleum-amendment-act-2018.md#LMS106965) of the Crown Minerals (Petroleum) Amendment Act 2018 (2018 No 49).
-- Section 25(2A): amended, on 31 August 2023, by [section 9](../2023/53-crown-minerals-amendment-act-2023.md#LMS788110) of the Crown Minerals Amendment Act 2023 (2023 No 53).
+- Section 25(2A): repealed, on 6 August 2025, by [section 16(1)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993465) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 
 </details>
 
@@ -1217,14 +1282,19 @@ the Minister shall not grant a prospecting permit in respect of the mineral and 
 
 <a id="DLM5227549"></a>
 
-#### 28A Declaration that permits not to be issued or extended for specified land for specified period
+#### 28A Declaration in relation to specified land for specified period
 
 (1) The Minister may declare that, during a specified period, specified kinds of permits—
 
 - (a) will not be granted in respect of specified land; and
 - (b) will not have the area of land that those permits apply to extended to include any of that specified land.
 
-(1A) For the purposes of subsection (1),—
+(1AA) The Minister may declare that, during a specified period, specified kinds of permits—
+
+- (a) will only be granted in respect of specified land by allocation by public tender under [section 24](#DLM246327); and
+- (b) will not have the area of land that those permits apply to extended to include any of that specified land.
+
+(1A) For the purposes of subsections (1) and (1AA),—
 
 - (a) the declaration may be made only if the Minister believes that the declaration is necessary to better meet the purpose of this Act:
 - (b) the declaration must be made by notice published under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104).
@@ -1262,8 +1332,11 @@ the Minister shall not grant a prospecting permit in respect of the mineral and 
 <details><summary>Amendment history</summary>
 
 - Section 28A: inserted, on 24 May 2013, by [section 23](../2013/14-crown-minerals-amendment-act-2013.md#DLM5137910) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 28A heading: replaced, on 6 August 2025, by [section 17(1)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993466) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 - Section 28A(1): replaced, on 19 February 2019, by [section 6(1)](../2019/2-crown-minerals-amendment-act-2019.md#LMS30913) of the Crown Minerals Amendment Act 2019 (2019 No 2).
+- Section 28A(1AA): inserted, on 6 August 2025, by [section 17(2)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993466) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 - Section 28A(1A): inserted, on 19 February 2019, by [section 6(1)](../2019/2-crown-minerals-amendment-act-2019.md#LMS30913) of the Crown Minerals Amendment Act 2019 (2019 No 2).
+- Section 28A(1A): amended, on 6 August 2025, by [section 17(3)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993466) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 - Section 28A(1A)(b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 28A(2): amended, on 19 February 2019, by [section 6(2)](../2019/2-crown-minerals-amendment-act-2019.md#LMS30913) of the Crown Minerals Amendment Act 2019 (2019 No 2).
 - Section 28A(2)(d)(ii): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
@@ -1319,7 +1392,7 @@ Where the Minister considers it appropriate to do so, the Minister may require t
   - (iii) any relevant information on the applicant’s failure to comply with permits or rights, or conditions in respect of those permits or rights, to prospect, explore, or mine in New Zealand or internationally; and
 - (c) that the applicant is highly likely to comply with the relevant obligations under the Act or the regulations in respect of reporting and the payment of fees and royalties; and
 - (d) in the case of a Tier 1 permit for exploration or mining, that the proposed permit operator has, or is highly likely to have, by the time the relevant work in any granted permit is undertaken, the capability and systems that are likely to be required to meet the health and safety and environmental requirements of all specified Acts for the types of activities proposed under the permit; and
-- (e) in the case of an application for a permit as defined in [section 89D](#LMS622212), that the applicant is highly likely to comply with the relevant obligations in [subparts 2](#LMS622158) and 3 of Part 1B.
+- (e) in the case of an application for a permit as defined in [section 89D](#LMS622212), that the applicant is highly likely to comply with the relevant obligations in [subparts 2](#LMS622158) and [3](#LMS926046) of Part 1B.
 
 (3) For the purposes of the Minister satisfying himself or herself of the matter in subsection (2)(d), the Minister—
 
@@ -1333,7 +1406,7 @@ Where the Minister considers it appropriate to do so, the Minister may require t
 - (a) whether the permit holder or permit operator is required to obtain any permit, consent, or other permission under any health and safety or environmental legislation:
 - (b) the granting to the permit holder or permit operator of any permit, consent, or other permission necessary under any health and safety or environmental legislation by any government agency, consent authority, or Minister responsible for the administration of that legislation.
 
-(5) This section is subject to [sections 29B](#DLM5227554) and 29C.
+(5) This section is subject to [sections 29B](#DLM5227554) and [29C](#LMS948555).
 
 <details><summary>Amendment history</summary>
 
@@ -1354,17 +1427,13 @@ Where the Minister considers it appropriate to do so, the Minister may require t
 (1) This section applies if—
 
 - (a) a Tier 1 permit for exploration is offered for allocation by public tender under [section 24(1)](#DLM246327); and
+- (ab) the offer specifies a date that is the latest acceptable reassessment date; and
 - (b) a tender made in response to the offer under [section 24(1)](#DLM246327) states that it is to be considered in accordance with this section; and
-- (c) the proposed work programme provided with the tender contains an exploration drilling committal date.
+- (c) the proposed work programme provided with the tender contains a reassessment date.
 
-(2) If this section applies, the Minister must, when considering whether to grant the permit to the tenderer, be satisfied of the matters set out in [section 29A(2)(b) and (d)](#DLM5227553) only in relation to work that will be undertaken before the exploration drilling committal date.
+(2) If this section applies, the Minister must, when considering whether to grant the permit to the tenderer, be satisfied of the matters set out in [section 29A(2)(b) and (d)](#DLM5227553) only in relation to work that will be undertaken before the reassessment date.
 
-(3) If a permit is granted in accordance with this section,—
-
-- (a) work cannot be undertaken after the exploration drilling committal date unless, before that date,—
-  - (i) the Minister has, upon application by the permit holder, satisfied himself or herself of the matters set out in [section 29A(2)(b) and (d)](#DLM5227553) in relation to that work; and
-  - (ii) the permit holder has committed, in accordance with the permit, to drilling for exploration purposes; and
-- (b) the requirements of paragraph (a) are a condition of the permit.
+(3) If a permit is granted in accordance with this section, work cannot be undertaken after the reassessment date unless, before that date, the Minister has, on application by the permit holder, satisfied themselves of the matters set out in [section 29A(2)(b) and (d)](#DLM5227553) in relation to that work.
 
 (4) For the purposes of subsection (3),—
 
@@ -1373,13 +1442,16 @@ Where the Minister considers it appropriate to do so, the Minister may require t
 
 (5) In this section,—
 
-**exploration drilling committal date** means the point in a work programme at which a permit holder must commit to drilling for exploration purposes or surrender the permit
-
 **work** means work to be undertaken under a work programme for a permit.
 
 <details><summary>Amendment history</summary>
 
 - Section 29B: inserted, on 24 May 2013, by [section 24](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756212) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 29B(1)(ab): inserted, on 6 August 2025, by [section 20(1)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993471) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 29B(1)(c): replaced, on 6 August 2025, by [section 20(2)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993471) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 29B(2): amended, on 6 August 2025, by [section 20(3)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993471) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 29B(3): replaced, on 6 August 2025, by [section 20(4)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993471) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 29B(5) **exploration drilling committal date**: repealed, on 6 August 2025, by [section 20(5)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993471) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 
 </details>
 
@@ -1457,7 +1529,7 @@ Every permit holder shall be the owner of all minerals lawfully obtained by or o
 
 (2) If an exploration permit is granted in accordance with subsection (1), and the prospecting permit in respect of which it is granted specified any condition to be included in such exploration permit, no other or additional condition which modifies or conflicts with that condition shall be included in the exploration permit without the consent of the permit holder.
 
-(3) Subject to [sections 22](#DLM246325), [27](#DLM246334), [29A](#DLM5227553), and [43](#DLM246377), and subsection (7), and unless the exploration permit expressly provides otherwise, if the holder of an exploration permit satisfies the Minister that he or she has, as a result of activities authorised by the permit, discovered a deposit or occurrence of a mineral to which the permit relates, the permit holder shall have the right, on applying under [section 23A](#DLM5227519) before the expiry of the exploration permit, to surrender the permit insofar as it relates to the land in which the deposit or occurrence exists and to be granted in exchange a mining permit for that land and mineral.
+(3) Subject to [sections 22](#DLM246325), [27](#DLM246334), [29A](#DLM5227553), and [43](#DLM246377), and subsection (7), and unless the exploration permit expressly provides otherwise, if the holder of an exploration permit satisfies the Minister that he or she has, as a result of activities authorised by the permit, discovered a deposit of a mineral to which the permit relates, the permit holder shall have the right, on applying under [section 23A](#DLM5227519) before the expiry of the exploration permit, to surrender the permit insofar as it relates to the land in which the deposit exists and to be granted in exchange a mining permit for that land and mineral.
 
 (4) A permit granted in accordance with this section may be limited to such part of the land to which the current permit relates as the Minister determines is reasonably adequate to enable the activities authorised by the subsequent permit to be carried out.
 
@@ -1474,11 +1546,14 @@ Every permit holder shall be the owner of all minerals lawfully obtained by or o
 
 (8) A permit that is the subject of an application for a subsequent permit under this section continues in force until the Minister determines the application.
 
+(9) In this section, **deposit** means a concentration or an accumulation that is capable of being mined effectively and economically.
+
 <details><summary>Amendment history</summary>
 
 - Section 32(1): amended, on 24 May 2013, by [section 25(1)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756217) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 32(1): amended, on 24 May 2013, by [section 25(2)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756217) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 32(1): amended, on 28 September 1993, by section 6(1) of the Crown Minerals Amendment Act 1993 (1993 No 139).
+- Section 32(3): amended, on 6 August 2025, by [section 22(1)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993473) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 - Section 32(3): amended, on 24 May 2013, by [section 25(1)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756217) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 32(3): amended, on 24 May 2013, by [section 25(2)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756217) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 32(3): amended, on 28 September 1993, by section 6(2) of the Crown Minerals Amendment Act 1993 (1993 No 139).
@@ -1489,6 +1564,7 @@ Every permit holder shall be the owner of all minerals lawfully obtained by or o
 - Section 32(7): added, on 28 September 1993, by section 6(4) of the Crown Minerals Amendment Act 1993 (1993 No 139).
 - Section 32(7): amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 32(8): inserted, on 24 May 2013, by [section 25(5)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756217) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 32(9): inserted, on 6 August 2025, by [section 22(2)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993473) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 
 </details>
 
@@ -1706,7 +1782,9 @@ The Minister may—
 
 (9) The Minister may, on the application of a permit holder, amend the commencement date of a permit, and subsection (1), (3), (5), or (7) applies accordingly, if the Minister is satisfied that—
 
-- (a) the permit holder has been prevented from commencing activities under the permit by delays in obtaining consents under any Act; and
+- (a) the permit holder has been prevented from commencing activities under the permit by—
+  - (i) delays in obtaining consents under any Act; or
+  - (ii) delays in obtaining access to land under this Act; and
 - (b) those delays have not been caused or contributed to by default on the part of the permit holder.
 
 (10) If the Minister amends the commencement date of a permit under subsection (9), the new commencement date must be specified in the permit.
@@ -1714,6 +1792,7 @@ The Minister may—
 <details><summary>Amendment history</summary>
 
 - Section 35: replaced, on 24 May 2013, by [section 27](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756222) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 35(9)(a): replaced, on 6 August 2025, by [section 23(5)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993474) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 
 </details>
 
@@ -1813,11 +1892,11 @@ The Minister may—
 - (c) change the minerals to which the permit relates:
 - (d) extend the duration of the permit.
 
-(2A) However, the land to which a permit for petroleum relates cannot be extended to include any land outside the onshore Taranaki region.
+(2A) *\[Repealed\]*
 
-(3) An application under subsection (1)(b) to extend the duration of an exploration permit for petroleum may only be made as provided by [section 35A](#DLM5228925) or to enable the holder of a permit relating to petroleum to complete their decommissioning obligations under [subpart 2](#LMS622158) of Part 1B, or the holder of a permit relating to minerals to complete rehabilitation work.
+(3) An application under subsection (1)(b) to extend the duration of an exploration permit for petroleum may only be made as provided by [section 35A](#DLM5228925) or to enable the holder of a permit relating to petroleum to complete their decommissioning obligations under [subpart 2](#LMS622158) of Part 1B, or the holder of a permit relating to minerals to complete mine-closure activities and rehabilitation work.
 
-(4) An application under subsection (1)(b) to extend the duration of a mining permit in accordance with this section, or to extend the duration of an exploration permit under [section 35A](#DLM5228925) or to enable the holder of a permit relating to petroleum to complete their decommissioning obligations under [subpart 2](#LMS622158) of Part 1B, or the holder of a permit relating to minerals to complete rehabilitation work, must be received by the Minister not later than 6 months before the expiry of the permit.
+(4) An application under subsection (1)(b) to extend the duration of a mining permit in accordance with this section, or to extend the duration of an exploration permit under [section 35A](#DLM5228925) or to enable the holder of a permit relating to petroleum to complete their decommissioning obligations under [subpart 2](#LMS622158) of Part 1B, or the holder of a permit relating to minerals to complete mine-closure activities and rehabilitation work, must be received by the Minister not later than 6 months before the expiry of the permit.
 
 (4A) However, if the Minister is satisfied that there are compelling reasons why a permit holder could not comply with subsection (4), the Minister may receive an application by a later date agreed by the Minister.
 
@@ -1846,7 +1925,7 @@ and any such extension shall be only for such period as the Minister considers r
 (5AA) The duration of any permit may be extended,—
 
 - (a) if the permit relates to petroleum, to enable the permit holder to complete their decommissioning obligations under [subpart 2](#LMS622158) of Part 1B:
-- (b) if the permit relates to minerals, to enable the permit holder to complete rehabilitation work.
+- (b) if the permit relates to minerals, to enable the permit holder to complete mine-closure activities and rehabilitation work.
 
 (5A) A permit that is the subject of an application for an extension of duration under this section or [section 35A](#DLM5228925) continues in force until the Minister determines the application.
 
@@ -1862,10 +1941,12 @@ and any such extension shall be only for such period as the Minister considers r
 
 - Section 36(1): replaced, on 24 May 2013, by [section 29(1)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756229) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 36(2): replaced, on 24 May 2013, by [section 29(1)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756229) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 36(2A): inserted, on 13 November 2018, by [section 8](../2018/49-crown-minerals-petroleum-amendment-act-2018.md#LMS90470) of the Crown Minerals (Petroleum) Amendment Act 2018 (2018 No 49).
+- Section 36(2A): repealed, on 6 August 2025, by [section 24(1)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993475) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 - Section 36(3): replaced, on 24 May 2013, by [section 29(1)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756229) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 36(3): amended, on 6 August 2025, by [section 24(2)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993475) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 - Section 36(3): amended, on 2 December 2021, by [section 10(1)](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS561348) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
 - Section 36(4): replaced, on 24 May 2013, by [section 29(1)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756229) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 36(4): amended, on 6 August 2025, by [section 24(3)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993475) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 - Section 36(4): amended, on 2 December 2021, by [section 10(2)](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS561348) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
 - Section 36(4A): replaced, on 24 May 2013, by [section 29(1)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756229) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 36(4B): inserted, on 24 May 2013, by [section 29(1)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756229) of the Crown Minerals Amendment Act 2013 (2013 No 14).
@@ -1874,6 +1955,7 @@ and any such extension shall be only for such period as the Minister considers r
 - Section 36(4E): inserted, on 24 May 2013, by [section 29(1)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756229) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 36(5): amended, on 2 December 2021, by [section 10(3)](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS561348) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
 - Section 36(5AA): inserted, on 2 December 2021, by [section 10(4)](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS561348) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
+- Section 36(5AA)(b): amended, on 6 August 2025, by [section 24(4)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993475) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 - Section 36(5)(a): amended, on 24 May 2013, by [section 29(2)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756229) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 36(5A): inserted, on 21 August 2003, by [section 5(3)](../2003/45-crown-minerals-amendment-act-2003.md#DLM201724) of the Crown Minerals Amendment Act 2003 (2003 No 45).
 - Section 36(5A): amended, on 24 May 2013, by [section 29(3)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756229) of the Crown Minerals Amendment Act 2013 (2013 No 14).
@@ -1953,16 +2035,14 @@ and any such extension shall be only for such period as the Minister considers r
 
 #### 39 Revocation or transfer of permit
 
-(1) The Minister may revoke a permit or transfer a permit to the Minister (in replacement for the permit holder)—
+(1) The Minister may revoke a permit or transfer a permit to the Minister (in replacement for the permit holder) if the Minister is satisfied that the permit holder has contravened—
 
-- (a) if the Minister is satisfied that a permit holder has contravened—
-  - (i) a condition of the permit; or
-  - (ii) this Act or the regulations; or
-- (b) in any case where a condition relates to payment of money to the Crown under the permit, this Act, or the regulations, payment has not been made within 90 days after the due date for the payment.
+- (a) a condition of the permit; or
+- (b) this Act or the regulations.
 
 (1A) The Minister may also revoke a permit—
 
-- (a) as referred to in [section 41A(7)](#DLM5230460); or
+- (a) as referred to in [section 41AG(8)](#LMS1466003) or [41A(6)](#DLM5230460); or
 - (b) in accordance with [section 41AF](#LMS160787) (but, in this case, subsections (2) to (4) of this section do not apply).
 
 (2) Before deciding whether to revoke or transfer a permit, the Minister must serve on the permit holder written notice of his or her intention to revoke or transfer the permit that—
@@ -1972,20 +2052,20 @@ and any such extension shall be only for such period as the Minister considers r
   - (i) remove the grounds for the revocation or transfer; or
   - (ii) provide reasons why the permit should not be revoked or transferred.
 
-(2A) In the case of an intention to revoke a permit under [section 41A(7)(b)](#DLM5230460) where the change of control has been notified in accordance with section 41A(2), the Minister may only serve a notice under subsection (2) within 3 months after the later of the following:
+(2A) In the case of an intention to revoke a permit under [section 41AG(8)(b) or (c)](#LMS1466003) or [41A(6)(b)](#DLM5230460) where the change of control has been notified in accordance with [section 41AG(1)](#LMS1466003) or [41A(1)](#DLM5230460), the Minister may only serve a notice under subsection (2) within 3 months after the later of the following:
 
-- (a) the date on which the permit participant notifies the Minister of the change of control in accordance with [section 41A(2)](#DLM5230460):
-- (b) the date by which the permit participant provides to the Minister all of the information and documents requested under [section 41A(5)](#DLM5230460) (if any).
+- (a) the date on which the permit participant notifies the Minister of the change of control in accordance with [section 41AG(1)](#LMS1466003) or [41A(1)](#DLM5230460):
+- (b) the date by which the permit participant provides to the Minister all of the information and documents requested under [section 41AG(5) or (6)](#LMS1466003) or [41A(4)](#DLM5230460), as applicable.
 
 (3) The Minister may, by serving written notice on the permit holder, revoke or transfer the permit with effect on the date that is specified in the notice if—
 
 - (a) the grounds for revocation or transfer have not been removed; or
 - (b) after having considered reasons provided in accordance with subsection (2)(b)(ii), the Minister still considers there are grounds for revoking or transferring the permit.
 
-(3A) In the case of [section 41A(7)(a)](#DLM5230460), the following applies:
+(3A) In the case of [section 41AG(8)(a)](#LMS1466003) or [41A(6)(a)](#DLM5230460), the following applies:
 
 - (a) the Minister may, by serving written notice on the permit holder, revoke the permit with effect on the date specified in the notice if the Minister is satisfied that the permit should be revoked:
-- (b) the Minister may be so satisfied even if the Minister becomes satisfied of the matter set out in [section 41A(7)(b)](#DLM5230460) (for example, the Minister may be satisfied that the permit should be revoked because there is no good reason to excuse the contravention of section 41A(2)).
+- (b) the Minister may be so satisfied even if the Minister becomes satisfied of the matter set out in [section 41AG(8)(b) or (c)](#LMS1466003) or [41A(6)(b)](#DLM5230460), as applicable (for example, the Minister may be satisfied that the permit should be revoked because there is no good reason to excuse the contravention of [section 41AG(1)](#LMS1466003) or [41A(1)](#DLM5230460)).
 
 (3B) The notice under subsection (3) or (3A) may be served only on or after the date that is 40 working days after the date on which the notice under subsection (2) is served.
 
@@ -2006,29 +2086,41 @@ and any such extension shall be only for such period as the Minister considers r
 - (a) a permit, or any condition of it, up to the date of revocation or transfer; and
 - (b) any act under the permit up to the date of revocation or transfer giving rise to a cause of action.
 
-(8) As soon as practicable after a permit (other than a permit in respect of petroleum) is revoked, the chief executive shall lodge a copy of the notice served on the permit holder under subsection (2) with the Registrar-General of Land.
+(8) As soon as practicable after a permit is revoked, the chief executive must lodge a copy of the notice served on the permit holder under subsection (3) or (3A) with—
 
-(9) Subsection (8) applies only to permits granted before 21 August 2003.
+- (a) the Registrar-General of Land, if the permit was granted before 21 August 2003 and was a permit other than in respect of petroleum:
+- (b) the Registrar of the Māori Land Court, if the permit was granted in respect of Māori land and—
+  - (i) the permit was granted before 21 August 2003 and was a permit other than in respect of petroleum; or
+  - (ii) the permit was granted on or after 21 August 2003.
+
+(9) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 39 heading: replaced, on 24 May 2013, by [section 31(1)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756233) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 39(1): replaced, on 24 May 2013, by [section 31(2)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756233) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 39(1): replaced, on 6 August 2025, by [section 26(1)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993478) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 - Section 39(1A): inserted, on 19 February 2019, by [section 7(1)](../2019/2-crown-minerals-amendment-act-2019.md#LMS30914) of the Crown Minerals Amendment Act 2019 (2019 No 2).
+- Section 39(1A)(a): amended, on 6 August 2025, by [section 26(2)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993478) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 - Section 39(2): replaced, on 24 May 2013, by [section 31(2)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756233) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 39(2A): inserted, on 19 February 2019, by [section 7(2)](../2019/2-crown-minerals-amendment-act-2019.md#LMS30914) of the Crown Minerals Amendment Act 2019 (2019 No 2).
+- Section 39(2A): amended, on 6 August 2025, by [section 26(3)(a)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993478) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 39(2A): amended, on 6 August 2025, by [section 26(3)(b)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993478) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 39(2A)(a): amended, on 6 August 2025, by [section 26(4)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993478) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 39(2A)(b): amended, on 6 August 2025, by [section 26(5)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993478) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 - Section 39(3): replaced, on 24 May 2013, by [section 31(2)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756233) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 39(3): amended, on 19 February 2019, by [section 7(3)](../2019/2-crown-minerals-amendment-act-2019.md#LMS30914) of the Crown Minerals Amendment Act 2019 (2019 No 2).
 - Section 39(3A): inserted, on 19 February 2019, by [section 7(4)](../2019/2-crown-minerals-amendment-act-2019.md#LMS30914) of the Crown Minerals Amendment Act 2019 (2019 No 2).
+- Section 39(3A): amended, on 6 August 2025, by [section 26(6)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993478) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 39(3A)(b): amended, on 6 August 2025, by [section 26(7)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993478) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 39(3A)(b): amended, on 6 August 2025, by [section 26(8)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993478) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 - Section 39(3B): inserted, on 19 February 2019, by [section 7(4)](../2019/2-crown-minerals-amendment-act-2019.md#LMS30914) of the Crown Minerals Amendment Act 2019 (2019 No 2).
 - Section 39(4): replaced, on 24 May 2013, by [section 31(2)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756233) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 39(5): replaced, on 24 May 2013, by [section 31(2)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756233) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 39(5): amended, on 19 February 2019, by [section 7(5)](../2019/2-crown-minerals-amendment-act-2019.md#LMS30914) of the Crown Minerals Amendment Act 2019 (2019 No 2).
 - Section 39(6): replaced, on 24 May 2013, by [section 31(2)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756233) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 39(6A): inserted, on 24 May 2013, by [section 31(2)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756233) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 39(8): amended, on 24 May 2013, by [section 64](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756320) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 39(9): added, on 21 August 2003, by [section 6](../2003/45-crown-minerals-amendment-act-2003.md#DLM201725) of the Crown Minerals Amendment Act 2003 (2003 No 45).
-- Section 39(9): amended, on 24 May 2013, by [section 64](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756320) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 39(8): replaced, on 6 August 2025, by [section 26(9)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993478) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 39(9): repealed, on 6 August 2025, by [section 26(10)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993478) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 
 </details>
 
@@ -2074,9 +2166,14 @@ and any such extension shall be only for such period as the Minister considers r
 
 (8) The surrender of only part of a permit shall, on acceptance, be endorsed on the permit by the chief executive.
 
-(9) The chief executive shall, on acceptance, lodge every surrender of a permit (other than a permit in respect of petroleum), whether in whole or in part, with the Registrar-General of Land.
+(9) On acceptance, the chief executive must lodge a surrender of a permit, whether in whole or in part, with—
 
-(9A) Subsection (9) applies only to permits granted before 21 August 2003.
+- (a) the Registrar-General of Land, if the permit was granted before 21 August 2003 and was a permit other than in respect of petroleum:
+- (b) the Registrar of the Māori Land Court, if the permit was granted in respect of Māori land and—
+  - (i) the permit was granted before 21 August 2003 and was a permit other than in respect of petroleum; or
+  - (ii) the permit was granted on or after 21 August 2003.
+
+(9A) *\[Repealed\]*
 
 (10) Every right, title, and interest held under a permit that has been surrendered under this section shall end in respect of the land to which the permit related, or in respect of that part of the land in relation to which the permit is surrendered, as the case may be, on the date on which the chief executive accepts the surrender.
 
@@ -2088,9 +2185,8 @@ and any such extension shall be only for such period as the Minister considers r
 - Section 40(3): replaced, on 24 May 2013, by [section 32(4)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756234) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 40(7A): inserted, on 24 May 2013, by [section 32(5)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756234) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 40(8): amended, on 24 May 2013, by [section 64](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756320) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 40(9): amended, on 24 May 2013, by [section 64](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756320) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 40(9A): inserted, on 21 August 2003, by [section 7](../2003/45-crown-minerals-amendment-act-2003.md#DLM201726) of the Crown Minerals Amendment Act 2003 (2003 No 45).
-- Section 40(9A): amended, on 24 May 2013, by [section 64](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756320) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 40(9): replaced, on 6 August 2025, by [section 27(1)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993479) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 40(9A): repealed, on 6 August 2025, by [section 27(2)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993479) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 - Section 40(10): amended, on 24 May 2013, by [section 64](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756320) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 
 </details>
@@ -2120,65 +2216,122 @@ and any such extension shall be only for such period as the Minister considers r
 (6) Before granting consent, the Minister must be satisfied that the transferee is highly likely to be able to comply with—
 
 - (a) the conditions of, and give proper effect to, the permit; and
-- (b) in the case of a permit as defined in [section 89D](#LMS622212), the relevant obligations in [subparts 2](#LMS622158) and 3 of Part 1B.
+- (b) in the case of a permit as defined in [section 89D](#LMS622212), the relevant obligations in [subparts 2](#LMS622158) and [3](#LMS926046) of Part 1B.
 
-(7) The chief executive must record the transfer of any participating interest consented to by the Minister under this section on the permit concerned and the transfer is effective, for the purposes of the permit, this Act, and the regulations from the date of the Minister's consent.
+(6A) Before granting consent, if the Ministers require an outgoing guarantee under [section 41I](#LMS1466133), an outgoing guarantee that the Minister considers to be appropriate must have been provided in accordance with that requirement.
+
+(7) The chief executive must record the transfer of any participating interest consented to by the Minister under this section on the permit concerned and the transfer is effective, for the purposes of the permit, this Act, and the regulations on the date specified in [section 2(5)](#DLM242543).
 
 <details><summary>Amendment history</summary>
 
 - Section 41: replaced, on 24 May 2013, by [section 33](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756235) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 41(6): replaced, on 31 August 2023, by [section 14](../2023/53-crown-minerals-amendment-act-2023.md#LMS788118) of the Crown Minerals Amendment Act 2023 (2023 No 53).
+- Section 41(6A): inserted, on 6 August 2025, by [section 28(1)](../2025/40-crown-minerals-amendment-act-2025.md#LMS1462659) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 41(7): amended, on 6 August 2025, by [section 28(2)](../2025/40-crown-minerals-amendment-act-2025.md#LMS1462659) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 
 </details>
 
 <a id="LMS160734"></a>
 
-#### 41AA Meaning of change of control of permit participant or guarantor
+#### 41AA Interpretation for change of control and transfer provisions
 
-(1) In [sections 41AB to 41A](#LMS160736), a corporate body undergoes a **change of control** if—
+(1) In this section, [sections 41AB to 41A](#LMS160736) and [41E to 41I](#LMS1466125), subpart 2 of this Part, and [Part 6](#LMS1466524) of Schedule 1,—
 
-- (a) a person (**person A**) obtains the power (whether directly or indirectly) to exercise, or control the exercise of, 50% or more of the voting rights in the corporate body; or
-- (b) a person (**person A**) obtains, together with 1 or more specified persons, the power (whether directly or indirectly) to exercise, or control the exercise of, 50% or more of the voting rights in the corporate body.
+**body corporate that is undergoing a change of control** means a body corporate that is a permit participant, permit operator, licence holder, or holder of a participating interest in a licence referred to in [section 41AB(1)](#LMS160736) that undergoes a change of control
 
-(2) In subsection (1)(b), a **specified person**, in relation to person A, means—
+**change of control**, in relation to a body corporate, means either of the following:
 
-- (a) a person who is acting or will act jointly or in concert with person A in respect of exercising, or controlling the exercise of, the voting rights of the permit participant; or
-- (b) a person who acts, or is accustomed to acting, in accordance with the wishes of person A.
+- (a) that a person obtains a controlling interest in the body corporate; or
+- (b) in the case of an exploration or a mining permit or licence for petroleum, that a person ceases to have a controlling interest in the body corporate
+
+**current licence holder** has the same meaning as in [section 89D](#LMS622212)
+
+**current permit holder** has the same meaning as in [section 89D](#LMS622212)
+
+**incoming person** means a person who obtains a controlling interest in a body corporate that is undergoing a change of control
+
+**licence** has the same meaning as in [section 89D](#LMS622212)
+
+**outgoing person** means any of the following:
+
+- (a) a person who ceases to have a controlling interest in a body corporate that is undergoing a change of control:
+- (b) a person who ceases to have all or part of an interest in a body corporate that is undergoing a change of control that results in another person acquiring a controlling interest in that body corporate:
+- (c) a person who transfers all or part of their participating interest in a permit or licence for petroleum, or transfers their licence for petroleum, to another person
+
+**petroleum infrastructure** has the same meaning as in [section 89F](#LMS622216)
+
+**relevant older petroleum infrastructure** has the same meaning as in [section 89H](#LMS622251)
+
+**relevant older well** has the same meaning as in [section 89I](#LMS622253)
+
+**well** has the same meaning as in [section 89D](#LMS622212).
+
+(2) A person has a **controlling interest** if they are—
+
+- (a) a person (**person A**) with the power (whether directly or indirectly) to exercise, or control the exercise of, 50% or more of the voting rights in the body corporate in question; or
+- (b) a person (**person A**) who together with 1 or more specified persons has the power (whether directly or indirectly) to exercise, or control the exercise of, 50% or more of the voting rights in the body corporate in question.
+
+(3) A person is a **specified person** in relation to person A if the person—
+
+- (a) is acting or will act jointly or in concert with person A in respect of exercising, or controlling the exercise of, the voting rights of,—
+  - (i) in the case of a permit, a permit participant:
+  - (ii) in the case of a licence, a person with a participating interest in the licence; or
+- (b) in the case of either a licence or a permit, acts, or is accustomed to acting, in accordance with the wishes of person A.
 
 <details><summary>Amendment history</summary>
 
-- Section 41AA: inserted, on 19 February 2019, by [section 8](../2019/2-crown-minerals-amendment-act-2019.md#LMS30933) of the Crown Minerals Amendment Act 2019 (2019 No 2).
+- Section 41AA: replaced, on 6 August 2025, by [section 29](../2025/40-crown-minerals-amendment-act-2025.md#LMS1462718) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 
 </details>
 
 <a id="LMS160736"></a>
 
-#### 41AB Change of control of permit operator of Tier 1 permit
+#### 41AB Change of control: certain permit operators and permit and licence participants
 
-(1) This section applies if a corporate body that is a permit operator of a Tier 1 permit undergoes a change of control.
+(1) This section and [sections 41AC to 41AE](#LMS160768) apply if a body corporate that is any of the following undergoes a change of control:
 
-(2) Every person who obtains the power referred to in [section 41AA(1)](#LMS160734) contravenes this subsection if the change of control is made without the prior consent of the Minister (*see* [sections 41AC to 41AE](#LMS160768), which relate to obtaining that consent).
+- (a) a permit participant of an exploration or a mining permit or a licence holder or holder of a participating interest in a licence for petroleum:
+- (b) a permit operator of a Tier 1 permit for minerals other than petroleum:
+- (c) a permit operator of a prospecting permit for petroleum.
 
-(3) A contravention of subsection (2) by a person may result in either or both of the following:
+(2) If this section applies,—
 
-- (a) the revocation of the permit under [section 41AF](#LMS160787):
-- (b) an offence under [section 100(2A)](#DLM246795) if, before the power referred to in [section 41AA(1)](#LMS160734) is obtained, the person knows, or ought reasonably to know, that the person will obtain the power.
+- (a) every incoming person contravenes this subsection if the change of control is made without the prior consent of the Minister (*see* [sections 41AC to 41AE](#LMS160768), which relate to obtaining consent), in a case where subsection (1)(a), (b), or (c) applies:
+- (b) every outgoing person contravenes this subsection if the change of control is made without the prior consent of the Minister (*see* [sections 41AC to 41AE](#LMS160768), which relate to obtaining consent), in the case of—
+  - (i) an exploration or mining permit for petroleum; or
+  - (ii) a licence for petroleum.
 
-(4) The permit operator must notify the Minister in accordance with subsection (6) if—
+**Example**
+
+**Guidance note**
+
+A contravention may result in the revocation of a permit under [section 41AF](#LMS160787).
+
+A contravention by an incoming person may constitute an offence under [section 100(2A)](#DLM246795) if, before the incoming person obtains the controlling interest, they know, or ought reasonably to know, that they will obtain that interest.
+
+A contravention by an outgoing person in the case of an exploration or mining permit or a licence for petroleum may result in civil pecuniary penalties under [section 89ZZV(1A)](#LMS623869).
+
+(3) The body corporate undergoing a change of control must notify the Minister in accordance with subsection (5) if—
 
 - (a) subsection (2) is contravened; and
-- (b) the permit operator knows, or ought reasonably to know, that it has undergone a change of control.
+- (b) the body corporate knows, or ought reasonably to know, that it has undergone a change of control.
 
-(5) Subsection (4) does not apply in the case of a contravention referred to in [section 41AC(3)(c)](#LMS160768).
+**Example**
 
-(6) For the purposes of subsection (4), the notification must—
+**Guidance note**
 
-- (a) be given as soon as is reasonably practicable, but in any event not later than 3 months after the permit operator becomes aware, or ought reasonably to have become aware, that it has undergone a change of control; and
+A contravention may constitute an offence under [section 100(2B)](#DLM246795).
+
+(4) Subsection (3) does not apply in the case of a contravention referred to in [section 41AC(3)(c)](#LMS160768).
+
+(5) For the purposes of subsection (3), the notification must—
+
+- (a) be given as soon as is reasonably practicable, but in any event not later than 3 months after the body corporate undergoing the change of control becomes aware, or ought reasonably to have become aware, that it has undergone a change of control; and
 - (b) be accompanied by a copy of any agreement or other document that specifies the change of control.
 
 <details><summary>Amendment history</summary>
 
-- Section 41AB: inserted, on 19 February 2019, by [section 8](../2019/2-crown-minerals-amendment-act-2019.md#LMS30933) of the Crown Minerals Amendment Act 2019 (2019 No 2).
+- Section 41AB: replaced, on 6 August 2025, by [section 29](../2025/40-crown-minerals-amendment-act-2025.md#LMS1462718) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 
 </details>
 
@@ -2194,7 +2347,7 @@ and any such extension shall be only for such period as the Minister considers r
 - (b) be made at least 3 months before the date on which the proposed change of control takes effect; and
 - (c) include the following information:
   - (i) the name of each relevant person:
-  - (ii) if a relevant person is a corporate body, the name of each director of the body and of each shareholder or member of the body referred to in subsection (4):
+  - (ii) if a relevant person is a body corporate, the name of each director of the body and of each shareholder or member of the body referred to in subsection (4):
   - (iii) particulars about how the change of control is proposed to be undertaken:
   - (iv) particulars about when the change of control is proposed to take effect; and
 - (d) be accompanied by—
@@ -2209,7 +2362,7 @@ and any such extension shall be only for such period as the Minister considers r
 - (b) if the Minister gives his or her consent, [section 41AB(2)](#LMS160736) is not contravened; but
 - (c) if the Minister declines to give his or her consent, [section 41AB(2)](#LMS160736) must be treated as being contravened from the date of the Minister’s decision.
 
-(4) For the purposes of subsection (1)(c)(ii), the shareholders or members of the corporate body that must be named are,—
+(4) For the purposes of subsection (1)(c)(ii), the shareholders or members of the body corporate that must be named are,—
 
 - (a) if the body has equity securities quoted on a stock exchange,—
   - (i) the shareholders or members who hold the 10 largest numbers of equity securities; or
@@ -2222,13 +2375,19 @@ and any such extension shall be only for such period as the Minister considers r
 
 **equity security** has the same meaning as in [section 8(2)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090911) of the Financial Markets Conduct Act 2013
 
-**relevant person** means a person referred to in [section 41AA(1)](#LMS160734) who is proposed to obtain the power referred to in that subsection
+**relevant person** means a person who is,—
+
+- (a) in the case of a prospecting permit for petroleum or a permit for minerals other than petroleum, an incoming person; or
+- (b) in the case of an exploration or mining permit for petroleum, an incoming person or an outgoing person
 
 **stock exchange** has the same meaning as in [section 2(1)](../1993/105-companies-act-1993.md#DLM319576) of the Companies Act 1993.
 
 <details><summary>Amendment history</summary>
 
 - Section 41AC: inserted, on 19 February 2019, by [section 8](../2019/2-crown-minerals-amendment-act-2019.md#LMS30933) of the Crown Minerals Amendment Act 2019 (2019 No 2).
+- Section 41AC(1)(c)(ii): amended, on 6 August 2025, by [section 30(1)](../2025/40-crown-minerals-amendment-act-2025.md#LMS1462722) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 41AC(4): amended, on 6 August 2025, by [section 30(2)](../2025/40-crown-minerals-amendment-act-2025.md#LMS1462722) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 41AC(5) **relevant person**: replaced, on 6 August 2025, by [section 30(3)](../2025/40-crown-minerals-amendment-act-2025.md#LMS1462722) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 
 </details>
 
@@ -2248,25 +2407,31 @@ and any such extension shall be only for such period as the Minister considers r
 
 <a id="LMS160785"></a>
 
-#### 41AE When Minister may consent to change of control of permit operator
+#### 41AE When Minister may consent to change of control
 
-(1) The Minister may consent to the change of control of a permit operator for the purposes of [section 41AB](#LMS160736) only if the Minister is satisfied that—
+(1) The Minister may consent to the change of control for the purposes of [section 41AB](#LMS160736) only if the Minister is satisfied that—
 
-- (a) the permit holder, given the proposed change in control,—
+- (a) the permit holder, given the proposed change of control,—
   - (i) has the financial capability to meet its obligations under the permit; and
   - (ii) is highly likely to comply with, and give proper effect to, the work programme for the permit; and
   - (iii) is highly likely to comply with the relevant obligations under this Act or the regulations in respect of reporting and the payment of fees and royalties; and
-  - (iv) in the case of a permit as defined in [section 89D](#LMS622212), is highly likely to comply with the relevant obligations in [subparts 2](#LMS622158) and 3 of Part 1B; and
-- (b) in the case of a Tier 1 permit for exploration or mining, the permit operator, after undergoing the change of control, has, or is highly likely to have by the time the relevant work in the permit is undertaken, the capability and systems that are likely to be required to meet the health and safety requirements of the [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602) for the types of activities to be carried out under the permit.
+  - (iv) in the case of a permit as defined in [section 89D](#LMS622212), is highly likely to comply with the relevant obligations in [subparts 2](#LMS622158) and [3](#LMS926046) of Part 1B; and
+- (aa) if the Ministers require an outgoing guarantee under [section 41I](#LMS1466133), an outgoing guarantee that the Minister considers to be appropriate has been provided in accordance with that requirement; and
+- (b) in the case of a Tier 1 permit for exploration or mining, the permit operator, after undergoing the change of control, has, or is highly likely to have by the time the relevant work in the permit is undertaken, the capability and systems that are likely to be required to meet the health and safety and environmental requirements of all specified Acts for the types of activities to be carried out under the permit.
 
 (2) [Section 29A(3) and (4)](#DLM5227553) applies for the purposes of subsection (1)(b), with all necessary modifications.
 
 <details><summary>Amendment history</summary>
 
 - Section 41AE: inserted, on 19 February 2019, by [section 8](../2019/2-crown-minerals-amendment-act-2019.md#LMS30933) of the Crown Minerals Amendment Act 2019 (2019 No 2).
+- Section 41AE heading: amended, on 6 August 2025, by [section 31(1)](../2025/40-crown-minerals-amendment-act-2025.md#LMS1462660) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 41AE(1): amended, on 6 August 2025, by [section 31(2)](../2025/40-crown-minerals-amendment-act-2025.md#LMS1462660) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 41AE(1)(a): amended, on 6 August 2025, by [section 31(3)](../2025/40-crown-minerals-amendment-act-2025.md#LMS1462660) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 - Section 41AE(1)(a)(ii): amended, on 2 December 2021, by [section 12(1)](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508564) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
 - Section 41AE(1)(a)(iii): amended, on 2 December 2021, by [section 12(1)](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508564) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
 - Section 41AE(1)(a)(iv): inserted, on 31 August 2023, by [section 15](../2023/53-crown-minerals-amendment-act-2023.md#LMS788119) of the Crown Minerals Amendment Act 2023 (2023 No 53).
+- Section 41AE(1)(aa): inserted, on 6 August 2025, by [section 31(4)](../2025/40-crown-minerals-amendment-act-2025.md#LMS1462660) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 41AE(1)(b): amended, on 6 August 2025, by [section 31(5)](../2025/40-crown-minerals-amendment-act-2025.md#LMS1462660) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 - Section 41AE(1)(b): amended, on 2 December 2021, by [section 12(2)](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508564) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
 
 </details>
@@ -2302,57 +2467,99 @@ and any such extension shall be only for such period as the Minister considers r
 
 </details>
 
-<a id="DLM5230460"></a>
+<a id="LMS1466003"></a>
 
-#### 41A Change of control of permit participants (other than operators of Tier 1 permits)
+#### 41AG Notification of change of control: certain permit participants
 
-(1) *\[Repealed\]*
+(1) In the case of a prospecting permit for petroleum or a permit for minerals other than petroleum, a permit participant must notify the Minister in accordance with subsection (3) if—
 
-(2) A permit participant must notify the Minister in accordance with subsection (3) if—
+- (a) either of the following applies:
+  - (i) the permit participant of a Tier 1 permit who is not the permit operator is undergoing a change of control:
+  - (ii) the permit participant of a permit that is not a Tier 1 permit is undergoing a change of control; and
+- (b) the permit participant is a body corporate; and
+- (c) the permit participant knows, or ought reasonably to know, that it has undergone a change of control.
 
-- (a) the permit participant—
-  - (i) is a corporate body; and
-  - (ii) knows, or ought reasonably to know, that it has undergone a change of control; or
-- (b) the permit participant knows, or ought reasonably to know, that a corporate body that has provided a guarantee for the permit participant’s obligations under the permit (a **guarantor**) has undergone a change of control.
+**Example**
 
-(2A) However, this section does not apply to a change of control of a permit participant who is a permit operator of a Tier 1 permit (*see* instead [sections 41AB to 41AF](#LMS160736)).
+**Guidance note**
 
-(3) The notification must be given within 3 months after the permit participant becomes aware, or ought reasonably to have become aware, of the matters referred to in subsection (2) and must be accompanied by—
+A contravention may constitute an offence under [section 100(2B)(b)](#DLM246795).
+
+(2) However, this section does not apply to a change of control to which [sections 41AB to 41AF](#LMS160736) apply.
+
+(3) The notification must be given within 3 months after the permit participant becomes aware, or ought reasonably to have become aware, of the matters referred to in subsection (1) and must be accompanied by—
 
 - (a) a copy of any agreement or document that specifies the change of control; and
 - (b) a statement from the permit participant that it has the financial capability to meet its obligations under the permit; and
-- (c) in the case of a change of control of a guarantor, a statement from the guarantor that it has the financial capability to meet its obligations under the guarantee.
+- (c) in the case of a change of control of a permit participant that is a permit operator, a statement from the permit participant that it has the technical capability to meet its obligations under the permit.
 
 (4) A statement for the purposes of subsection (3)(b) or (c) must be signed,—
+
+- (a) if the permit participant is a company, on behalf of all the directors by at least 2 directors of the company or, if the company has only 1 director, by that director; or
+- (b) if the permit participant is not a company, by a person responsible for the management of the permit participant.
+
+(5) If the Minister so requires, a permit participant must provide to the Minister information or documents relevant to the financial capability of a person A concerned (as referred to in [section 41AA(2)](#LMS160734)), which may be—
+
+- (a) general information about that person’s financial capability; or
+- (b) information specific to the matters referred to in subsection (3)(b) and (c).
+
+(6) In the case of a change of control of a permit participant who is a permit operator, and if the Minister so requires, a permit participant must provide to the Minister information or documents relevant to the technical capability of a person A concerned (as referred to in [section 41AA(2)](#LMS160734)), which may be—
+
+- (a) general information about that person’s technical capability; or
+- (b) information specific to the matter referred to in subsection (3)(c).
+
+(7) However, the permit participant must comply with subsections (5) and (6) only if the Minister requests the information or documents no later than 3 months from the date on which the permit participant notifies the Minister of the change of control in accordance with this section.
+
+(8) The Minister may revoke the permit in accordance with the procedure set out in [section 39](#DLM246358) if—
+
+- (a) subsection (1) is contravened; or
+- (b) the Minister is not satisfied that, following the change of control, the permit holder has the financial capability to meet its obligations under the permit; or
+- (c) in the case of a change of control of a permit participant that is a permit operator, the Minister is not satisfied that, following the change of control, the permit holder has the technical capability to meet its obligations under the permit.
+
+<details><summary>Amendment history</summary>
+
+- Section 41AG: inserted, on 6 August 2025, by [section 32](../2025/40-crown-minerals-amendment-act-2025.md#LMS1462663) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+
+</details>
+
+<a id="DLM5230460"></a>
+
+#### 41A Notification of change of control: guarantors
+
+(1) A permit participant must notify the Minister in accordance with subsection (2) if the permit participant knows, or ought reasonably to know, that a body corporate that has provided a guarantee for the permit participant’s obligations under the permit (other than a body corporate that has provided an outgoing guarantee for those obligations) has undergone a change of control.
+
+**Example**
+
+**Guidance note**
+
+A contravention may constitute an offence under [section 100(2B)(b)](#DLM246795).
+
+(2) The notification must be given within 3 months after the permit participant becomes aware, or ought reasonably to have become aware, of the change of control referred to in subsection (1) and must be accompanied by—
+
+- (a) a copy of any agreement or document that specifies the change of control; and
+- (b) a statement from the permit participant that it has the financial capability to meet its obligations under the permit; and
+- (c) a statement from the guarantor that it has the financial capability to meet its obligations under the guarantee.
+
+(3) A statement for the purposes of subsection (2)(b) or (c) must be signed,—
 
 - (a) if the permit participant or guarantor is a company, on behalf of all the directors by at least 2 directors of the company or, if the company has only 1 director, by that director; or
 - (b) if the permit participant or guarantor is not a company, by a person responsible for the management of the permit participant or guarantor.
 
-(5) If required to do so, a permit participant must provide to the Minister information or documents relevant to the financial capability of the person A concerned (as referred to in [section 41AA(1)](#LMS160734)), which may be—
+(4) If the Minister so requires, a permit participant must provide to the Minister information or documents relevant to the financial capability of a person A concerned (as referred to in [section 41AA(2)](#LMS160734)), which may be—
 
-- (a) general information about that person's financial capability; or
-- (b) information specific to the matters referred to in subsection (3)(b) and (c).
+- (a) general information about that person’s financial capability; or
+- (b) information specific to the matters referred to in subsection (2)(b) and (c).
 
-(6) However, the permit participant must do so only if the Minister requests the information or documents no later than 3 months from the date on which the permit participant notifies the Minister of the change of control in accordance with this section.
+(5) However, the permit participant must comply with subsection (4) only if the Minister requests the information or documents no later than 3 months from the date on which the permit participant notifies the Minister of the change of control in accordance with this section.
 
-(7) The Minister may revoke the permit in accordance with the procedure set out in [section 39](#DLM246358) if—
+(6) The Minister may revoke the permit in accordance with the procedure set out in [section 39](#DLM246358) if—
 
-- (a) subsection (2) is contravened; or
+- (a) subsection (1) is contravened; or
 - (b) the Minister is not satisfied that, following the change of control, the permit holder has the financial capability to meet its obligations under the permit.
-
-(8) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
-- Section 41A: inserted, on 24 May 2013, by [section 33](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756235) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 41A heading: amended, on 19 February 2019, by [section 9(1)](../2019/2-crown-minerals-amendment-act-2019.md#LMS30935) of the Crown Minerals Amendment Act 2019 (2019 No 2).
-- Section 41A(1): repealed, on 19 February 2019, by [section 9(2)](../2019/2-crown-minerals-amendment-act-2019.md#LMS30935) of the Crown Minerals Amendment Act 2019 (2019 No 2).
-- Section 41A(2): replaced, on 19 February 2019, by [section 9(3)](../2019/2-crown-minerals-amendment-act-2019.md#LMS30935) of the Crown Minerals Amendment Act 2019 (2019 No 2).
-- Section 41A(2A): inserted, on 19 February 2019, by [section 9(3)](../2019/2-crown-minerals-amendment-act-2019.md#LMS30935) of the Crown Minerals Amendment Act 2019 (2019 No 2).
-- Section 41A(3): amended, on 19 February 2019, by [section 9(4)](../2019/2-crown-minerals-amendment-act-2019.md#LMS30935) of the Crown Minerals Amendment Act 2019 (2019 No 2).
-- Section 41A(5): amended, on 19 February 2019, by [section 9(5)](../2019/2-crown-minerals-amendment-act-2019.md#LMS30935) of the Crown Minerals Amendment Act 2019 (2019 No 2).
-- Section 41A(7): replaced, on 19 February 2019, by [section 9(6)](../2019/2-crown-minerals-amendment-act-2019.md#LMS30935) of the Crown Minerals Amendment Act 2019 (2019 No 2).
-- Section 41A(8): repealed, on 19 February 2019, by [section 9(2)](../2019/2-crown-minerals-amendment-act-2019.md#LMS30935) of the Crown Minerals Amendment Act 2019 (2019 No 2).
+- Section 41A: replaced, on 6 August 2025, by [section 32](../2025/40-crown-minerals-amendment-act-2025.md#LMS1462663) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 
 </details>
 
@@ -2400,7 +2607,11 @@ and any such extension shall be only for such period as the Minister considers r
 - (a) if the Minister is satisfied that the permit holder, given the change in permit operator, is highly likely to—
   - (i) comply with, and give proper effect to, the work programme for the permit; and
   - (ii) comply with the relevant obligations under this Act or the regulations in respect of reporting and the payment of fees and royalties; and
-  - (iii) in the case of a permit as defined in [section 89D](#LMS622212), comply with the relevant obligations in [subparts 2](#LMS622158) and 3 of Part 1B; and
+  - (iii) in the case of a permit as defined in [section 89D](#LMS622212), comply with the relevant obligations in [subparts 2](#LMS622158) and [3](#LMS926046) of Part 1B; and
+- (aa) if the change of operator relates to a Tier 1 permit for exploration or mining, if the Minister is satisfied that the proposed permit operator has, or is highly likely to have, by the time the relevant work in the permit is undertaken, the capability and systems that are likely to be required in relation to the types of activities to be carried out under the permit to meet the environmental requirements of the following Acts:
+  - (i) [Maritime Transport Act 1994](../1994/104-maritime-transport-act-1994.md#DLM334659):
+  - (ii) [Resource Management Act 1991](69-resource-management-act-1991.md#DLM230264):
+  - (iii) [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410); and
 - (b) if the change of operator relates to a Tier 1 permit for exploration or mining, if the health and safety regulator—
   - (i) is satisfied that any requirements of the [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602), or regulations made under that Act, that the proposed operator must meet before carrying out day-to-day management of activities under the permit have been, or are highly likely to be, met; and
   - (ii) has advised the chief executive that it is so satisfied.
@@ -2410,6 +2621,7 @@ and any such extension shall be only for such period as the Minister considers r
 - Section 41C: inserted, on 24 May 2013, by [section 33](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756235) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 41C(3)(a): amended, on 2 December 2021, by [section 13](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508565) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
 - Section 41C(3)(a)(iii): inserted, on 31 August 2023, by [section 16](../2023/53-crown-minerals-amendment-act-2023.md#LMS788120) of the Crown Minerals Amendment Act 2023 (2023 No 53).
+- Section 41C(3)(aa): inserted, on 6 August 2025, by [section 33](../2025/40-crown-minerals-amendment-act-2025.md#LMS993482) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 - Section 41C(3)(b): replaced, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 41C(3)(b)(i): amended, on 2 December 2021, by [section 13](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508565) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
 
@@ -2439,6 +2651,126 @@ and any such extension shall be only for such period as the Minister considers r
 
 </details>
 
+### Outgoing guarantees: permits and licences for petroleum
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 6 August 2025, by [section 34](../2025/40-crown-minerals-amendment-act-2025.md#LMS1462675) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+
+</details>
+
+<a id="LMS1466125"></a>
+
+#### 41E Application of outgoing guarantee provisions: permits and licences for petroleum
+
+[Sections 41F to 41I](#LMS1466130) apply to all of the following cases (**relevant transactions**):
+
+- (a) a transfer of all or part of a participating interest in a permit for petroleum to which [section 41](#DLM246363) applies:
+- (b) a change of control in respect of a permit for petroleum to which [sections 41AB to 41AE](#LMS160736) apply:
+- (c) the transfer of a licence or participating interest in a licence or a change of control in respect of a licence holder or the holder of a participating interest in a licence.
+
+<details><summary>Amendment history</summary>
+
+- Section 41E: inserted, on 6 August 2025, by [section 34](../2025/40-crown-minerals-amendment-act-2025.md#LMS1462675) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+
+</details>
+
+<a id="LMS1466130"></a>
+
+#### 41F Ministers must consider outgoing guarantee: permits and licences for petroleum
+
+(1) The Minister and the Minister of Finance acting jointly (the **Ministers**) must consider whether it is necessary or desirable to require 1 or more outgoing guarantees to be provided to the Crown by 1 or more of the following persons whom the Ministers consider to be appropriate to provide an outgoing guarantee:
+
+- (a) an outgoing person:
+- (b) a related body corporate of an outgoing person.
+
+(2) However, subsection (1) does not apply in relation to an outgoing person or a related body corporate of an outgoing person if there are none of the following in existence under the permit or licence in respect of which they are an outgoing person or related body corporate:
+
+- (a) petroleum infrastructure:
+- (b) 1 or more wells:
+- (c) relevant older petroleum infrastructure:
+- (d) 1 or more relevant older wells.
+
+(3) In this Act, unless the context otherwise requires, **outgoing guarantee** means a guarantee provided to the Crown—
+
+- (a) under which a guarantor agrees to answer to the Crown for the unmet costs of any debt, default, or liability of the current permit holder or current licence holder in the event that the current permit holder or current licence holder defaults on its obligation to carry out and meet the costs of decommissioning under any of [sections 89J](#LMS622288), [89K](#LMS622290), [89R](#LMS622407), and [89S](#LMS622413); and
+- (b) that requires the guarantor to meet the total costs (or a lesser specified amount or proportion or an amount calculated in a specified manner) of decommissioning any petroleum infrastructure and wells, to the extent that—
+  - (i) the petroleum infrastructure and wells were, at the time of the relevant transaction, in place or used for the purposes of carrying out, or otherwise related to, activities authorised by the permit or licence (whenever granted), and all relevant older petroleum infrastructure and relevant older wells; and
+  - (ii) acceptable financial security arrangements (as defined in [section 89D(1)](#LMS622212)) in place are insufficient to meet the costs of that decommissioning.
+
+(4) For the purposes of this section, **related body corporate** means, in relation to a body corporate (**A**) and another body corporate (**B**), that—
+
+- (a) B is A’s holding company or subsidiary within the meaning of [section 5](../1993/105-companies-act-1993.md#DLM319999) of the Companies Act 1993; or
+- (b) more than half of A’s voting products (other than voting products that carry no right to participate beyond a specified amount in a distribution of either profits or capital) are held by B and bodies corporate that are related to B (whether directly or indirectly, but other than in a fiduciary capacity), or vice versa; or
+- (c) more than half of the voting products (other than voting products that carry no right to participate beyond a specified amount in a distribution of either profits or capital) of each of A and B are held by members of the other (whether directly or indirectly, but other than in a fiduciary capacity), or vice versa; or
+- (d) the businesses of A and B have been so carried on that the separate business of each body corporate, or a substantial part of that business, is not readily identifiable; or
+- (e) there is another body corporate to which A and B are both related.
+
+(5) In this section, **voting product** has the same meaning as in [section 6](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013.
+
+(6) Any other terms that are used, but not defined, in this section or [sections 41G](#LMS1466131) and [41I](#LMS1466133), have the same meanings as in [sections 41AA](#LMS160734) and [89D](#LMS622212).
+
+<details><summary>Amendment history</summary>
+
+- Section 41F: inserted, on 6 August 2025, by [section 34](../2025/40-crown-minerals-amendment-act-2025.md#LMS1462675) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+
+</details>
+
+<a id="LMS1466131"></a>
+
+#### 41G Considerations for deciding on outgoing guarantee
+
+When considering whether to require an outgoing guarantee, and the nature and extent of an outgoing guarantee, the Ministers may consider anything that the Ministers think relevant to the decision, including (for example) the following considerations:
+
+- (a) the permit’s or licence’s proximity in time to the date of decommissioning:
+- (b) the permit’s or licence’s current level of reserves and production forecast:
+- (c) the estimated cost of decommissioning and the extent to which existing and proposed financial security arrangements will cover the cost of decommissioning:
+- (d) the circumstances of the current, incoming, and outgoing interests in the permit or licence:
+- (e) any information relating to current or emerging risks to the permit holder’s or licence holder’s ability to meet its decommissioning obligation under this Act (including risks to the financial security arrangement or the existence of any other outgoing guarantees provided to the Crown):
+- (f) the circumstances of the outgoing person and the extent of its past interest and future interest (if any) in the permit or licence (for example, the length of time it has had an interest, how much of the permit its interest relates to, and the extent of its commercial gain from the permit or licence).
+
+<details><summary>Amendment history</summary>
+
+- Section 41G: inserted, on 6 August 2025, by [section 34](../2025/40-crown-minerals-amendment-act-2025.md#LMS1462675) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+
+</details>
+
+<a id="LMS1466132"></a>
+
+#### 41H Information for deciding on outgoing guarantee
+
+(1) The Ministers may give a notice to an incoming person or an outgoing person, or any related body corporate to an incoming person or an outgoing person, requiring the person to give the Ministers any information, to the extent that it relates to the matters in [sections 41E to 41I](#LMS1466125), that the Ministers consider will assist them in determining whether to require a guarantee and by whom the guarantee should be provided.
+
+(2) The person so required must provide to the Ministers the information or documents specified in the notice, to the extent that it relates to the matters referred to in [sections 41E to 41I](#LMS1466125).
+
+(3) The person so required must provide the information in the form and in the manner set out in the notice and within any reasonable time specified in the notice.
+
+<details><summary>Amendment history</summary>
+
+- Section 41H: inserted, on 6 August 2025, by [section 34](../2025/40-crown-minerals-amendment-act-2025.md#LMS1462675) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+
+</details>
+
+<a id="LMS1466133"></a>
+
+#### 41I Requirement to provide outgoing guarantee
+
+(1) The Ministers may require an outgoing guarantee by giving notice to an outgoing person.
+
+(2) The Ministers may specify in the notice the nature and extent of the outgoing guarantee (for example, who the guarantee must be provided by, or the amount or proportion payable under the guarantee).
+
+**Example**
+
+**Guidance note**
+
+A failure to provide an outgoing guarantee in accordance with a notice under [section 41I(2)](#LMS1466133) may result in the withholding of the Minister’s consent under [section 41](#DLM246363) or [41AE](#LMS160785).
+
+<details><summary>Amendment history</summary>
+
+- Section 41I: inserted, on 6 August 2025, by [section 34](../2025/40-crown-minerals-amendment-act-2025.md#LMS1462675) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+
+</details>
+
 ### Surveys
 
 <details><summary>Amendment history</summary>
@@ -2457,7 +2789,9 @@ It shall be a condition of every current mining permit that the Minister may at 
 
 #### 42A Authorisation of geophysical surveys on adjacent land
 
-(1) The Minister may, subject to such conditions as the Minister thinks fit to impose, grant written authorisation to a permit holder to carry out geophysical surveys on land adjacent to the land to which the permit relates if another permit is not in force in relation to that adjacent land.
+(1) The Minister may, subject to such conditions as the Minister thinks fit to impose, grant written authorisation to a permit holder to carry out geophysical surveys on land adjacent to the land to which the permit (**permit A**) relates.
+
+(1A) Subsection (1) does not apply if another permit or existing privilege (**permit B**) gives the holder of permit B the exclusive right to prospect for the same mineral in the adjacent land.
 
 (2) An authorisation granted under this section—
 
@@ -2467,6 +2801,8 @@ It shall be a condition of every current mining permit that the Minister may at 
 <details><summary>Amendment history</summary>
 
 - Section 42A: inserted, on 28 September 1993, by section 8 of the Crown Minerals Amendment Act 1993 (1993 No 139).
+- Section 42A(1): replaced, on 6 August 2025, by [section 35](../2025/40-crown-minerals-amendment-act-2025.md#LMS993485) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 42A(1A): inserted, on 6 August 2025, by [section 35](../2025/40-crown-minerals-amendment-act-2025.md#LMS993485) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 - Section 42A(2): replaced, on 19 February 2019, by [section 11](../2019/2-crown-minerals-amendment-act-2019.md#LMS30937) of the Crown Minerals Amendment Act 2019 (2019 No 2).
 
 </details>
@@ -2483,7 +2819,7 @@ It shall be a condition of every current mining permit that the Minister may at 
 
 #### 42B Field development plans to be submitted to chief executive
 
-(1) The holder of a petroleum mining permit granted under this Act or a petroleum mining licence granted under the [Petroleum Act 1937](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1937/27-petroleum-act-1937.md) (**A**) must submit a field development plan to the chief executive—
+(1) The holder of a petroleum mining permit granted under this Act or a petroleum mining licence granted under the Petroleum Act 1937 (**A**) must submit a field development plan to the chief executive—
 
 - (a) at the prescribed times (if any); and
 - (b) within a specified time of the occurrence of prescribed events (if any); and
@@ -2514,7 +2850,7 @@ It shall be a condition of every current mining permit that the Minister may at 
 
 #### 42C Notice of expected cessation and notice of cessation
 
-(1) The holder of a petroleum mining permit granted under this Act or a petroleum mining licence granted under the [Petroleum Act 1937](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1937/27-petroleum-act-1937.md) (**A**) must submit a notice of expected cessation to the chief executive—
+(1) The holder of a petroleum mining permit granted under this Act or a petroleum mining licence granted under the Petroleum Act 1937 (**A**) must submit a notice of expected cessation to the chief executive—
 
 - (a) at the prescribed times (if any); and
 - (b) within a specified time of the occurrence of prescribed events (if any); and
@@ -2715,23 +3051,13 @@ No right reserved to the Crown, by virtue of any enactment, to enter any land fo
 
 #### 50A Restricted access to Taranaki conservation land
 
-(1) No permit holder (or employee, agent, or contractor of a permit holder) may enter Taranaki conservation land for a purpose in connection with a permit for petroleum other than as set out in [sections 49](#DLM246396) and [50](#DLM246397) (carrying out a minimum impact activity).
-
-(2) Subsection (1) applies despite anything to the contrary in this Act (including sections [53 to 80](#DLM246703)).
-
-(3) However, this section does not prevent prospecting, exploration, or mining carried out below the surface of Taranaki conservation land in accordance with [section 57](#DLM246710).
-
-(4) In this section, **Taranaki conservation land** means land in the onshore Taranaki region that is held or managed—
-
-- (a) under the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609); or
-- (b) under an Act listed in [Schedule 1](../1987/65-conservation-act-1987.md#DLM107200) of that Act.
-
 <details><summary>Amendment history</summary>
 
-- Section 50A: inserted, on 13 November 2018, by [section 9](../2018/49-crown-minerals-petroleum-amendment-act-2018.md#LMS90473) of the Crown Minerals (Petroleum) Amendment Act 2018 (2018 No 49).
-- Section 50A(2): amended, on 31 August 2023, by [section 17](../2023/53-crown-minerals-amendment-act-2023.md#LMS788121) of the Crown Minerals Amendment Act 2023 (2023 No 53).
+- Section 50A: repealed, on 6 August 2025, by [section 36](../2025/40-crown-minerals-amendment-act-2025.md#LMS993486) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM246398"></a>
 
@@ -2763,9 +3089,9 @@ for the purpose of carrying out a minimum impact activity.
 - (a) the land were Maori land; and
 - (b) the Ngāti Awa governance entity were the local iwi authority of the land.
 
-(7) No person may, for the purpose of carrying out a minimum impact activity, enter on any land without the consent of the trustees of Te Rūnanga o Ngāti Whare and the trustees of Te Rūnanga o Ngāti Manawa (as those terms are defined in [section 10](../2012/28-ngati-whare-claims-settlement-act-2012.md#DLM4339919) of the Ngāti Whare Claims Settlement Act 2012 and [section 10](../2012/28-ngati-whare-claims-settlement-act-2012.md#DLM4339919) of the Ngāti Manawa Claims Settlement Act 2012), if the land is registered in the names of Wharepakau and Tangiharuru as tenants in common.
+(7) No person may, for the purpose of carrying out a minimum impact activity, enter on any land without the consent of the trustees of Te Rūnanga o Ngāti Whare and the trustees of Te Rūnanga o Ngāti Manawa (as those terms are defined in [section 10](../2012/28-ngati-whare-claims-settlement-act-2012.md#DLM4339919) of the Ngāti Whare Claims Settlement Act 2012 and [section 10](../2012/27-ngati-manawa-claims-settlement-act-2012.md#DLM3276821) of the Ngāti Manawa Claims Settlement Act 2012), if the land is registered in the names of Wharepakau and Tangiharuru as tenants in common.
 
-(8) Subsection (1)(b) applies in relation to land registered in the names of Wharepakau and Tangiharuru as tenants in common under [section 104](../2012/28-ngati-whare-claims-settlement-act-2012.md#DLM4340188) of the Ngāti Whare Claims Settlement Act 2012 and [section 88](../2012/28-ngati-whare-claims-settlement-act-2012.md#DLM4340167) of the Ngāti Manawa Claims Settlement Act 2012 as if that land were Māori land and as if the trustees of Te Rūnanga o Ngāti Whare and the trustees of Te Rūnanga o Ngāti Manawa (as those terms are defined in [section 10](../2012/28-ngati-whare-claims-settlement-act-2012.md#DLM4339919) of the Ngāti Whare Claims Settlement Act 2012 and [section 10](../2012/28-ngati-whare-claims-settlement-act-2012.md#DLM4339919) of the Ngāti Manawa Claims Settlement Act 2012) were jointly the local iwi authority of that land.
+(8) Subsection (1)(b) applies in relation to land registered in the names of Wharepakau and Tangiharuru as tenants in common under [section 104](../2012/28-ngati-whare-claims-settlement-act-2012.md#DLM4340188) of the Ngāti Whare Claims Settlement Act 2012 and [section 88](../2012/27-ngati-manawa-claims-settlement-act-2012.md#DLM3277063) of the Ngāti Manawa Claims Settlement Act 2012 as if that land were Māori land and as if the trustees of Te Rūnanga o Ngāti Whare and the trustees of Te Rūnanga o Ngāti Manawa (as those terms are defined in [section 10](../2012/28-ngati-whare-claims-settlement-act-2012.md#DLM4339919) of the Ngāti Whare Claims Settlement Act 2012 and [section 10](../2012/27-ngati-manawa-claims-settlement-act-2012.md#DLM3276821) of the Ngāti Manawa Claims Settlement Act 2012) were jointly the local iwi authority of that land.
 
 (9) No person may, for the purpose of carrying out a minimum impact activity enter on any land without the consent of the trustees of Te Rūnanga o Ngāti Whare (as defined in [section 10](../2012/28-ngati-whare-claims-settlement-act-2012.md#DLM4339919) of the Ngāti Whare Claims Settlement Act 2012), if the land is—
 
@@ -3539,9 +3865,15 @@ then in the absence of steps taken to appoint a person to represent the owner an
 
 (3) On receipt of a notice under subsection (1) and of the prescribed fee, the Registrar-General of Land must, if everything is in order, note the notice by recording it on the relevant record of title.
 
+(4) On the expiry of an access arrangement to which this section applies, the permit holder or applicant for a permit must, as soon as practicable, lodge with the Registrar-General of Land a notice stating that the access arrangement has expired.
+
+(5) On receipt of a notice under subsection (4), the Registrar-General of Land must, if everything is in order, record the expiry on the record of title.
+
 <details><summary>Amendment history</summary>
 
 - Section 83: replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 83(4): inserted, on 6 August 2025, by [section 38](../2025/40-crown-minerals-amendment-act-2025.md#LMS993488) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 83(5): inserted, on 6 August 2025, by [section 38](../2025/40-crown-minerals-amendment-act-2025.md#LMS993488) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 
 </details>
 
@@ -3633,6 +3965,25 @@ the Registrar-General of Land shall ensure, to the extent he or she is able, tha
 
 </details>
 
+<a id="LMS1466154"></a>
+
+#### 88 Notification of expiry of permit
+
+(1) A permit holder must notify the Registrar-General of Land when a permit expires if the permit was granted before 21 August 2003 and was a permit other than in respect of petroleum.
+
+(2) A permit holder must notify the Registrar of the Māori Land Court when a permit granted in respect of Māori land expires if—
+
+- (a) the permit was granted before 21 August 2003 and was a permit other than in respect of petroleum; or
+- (b) the permit was granted on or after 21 August 2003.
+
+(3) If the permit holder fails to comply with either or both of subsections (1) and (2) within a reasonable time of the expiry of the permit, the chief executive may give the required notice.
+
+<details><summary>Amendment history</summary>
+
+- Section 88: inserted, on 6 August 2025, by [section 39](../2025/40-crown-minerals-amendment-act-2025.md#LMS993490) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+
+</details>
+
 <a id="DLM246768"></a>
 
 #### 88 Recorded documents to be open for search
@@ -3649,15 +4000,24 @@ the Registrar-General of Land shall ensure, to the extent he or she is able, tha
 
 #### 89 Revision of records
 
-(1) On the receipt by the Registrar-General of Land of any notice of revocation of or surrender of a permit, the Registrar-General of Land shall, without payment of a fee, sign and seal on the notice a statement of the time and date of receipt, note the particulars on his or her record copy of the permit affected, and attach the notice to that record copy.
+(1) On the receipt by the Registrar-General of Land of any notice of revocation, surrender, or expiry of a permit, the Registrar-General of Land shall, without payment of a fee, sign and seal on the notice a statement of the time and date of receipt, note the particulars on his or her record copy of the permit affected, and attach the notice to that record copy.
 
-(2) This section applies only to permits lodged before 21 August 2003.
+(2) Subsection (1) applies only to permits lodged before 21 August 2003.
+
+(3) The Registrar of the Māori Land Court must enter in the court’s records particulars of—
+
+- (a) a notice of revocation of a permit lodged under [section 39(8)(b)](#DLM246358); or
+- (b) a surrender of a permit lodged under [section 40(9)(b)](#DLM246361); or
+- (c) a notice of expiry of a permit given under [section 88(2) or (3)](#DLM246768).
 
 <details><summary>Amendment history</summary>
 
+- Section 89(1): amended, on 6 August 2025, by [section 40(1)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993491) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 - Section 89(1): amended, on 24 May 2013, by [section 64](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756320) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 89(2): added, on 21 August 2003, by [section 17](../2003/45-crown-minerals-amendment-act-2003.md#DLM201736) of the Crown Minerals Amendment Act 2003 (2003 No 45).
+- Section 89(2): amended, on 6 August 2025, by [section 40(2)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993491) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 - Section 89(2): amended, on 24 May 2013, by [section 64](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756320) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 89(3): inserted, on 6 August 2025, by [section 40(3)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993491) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 
 </details>
 
@@ -3727,11 +4087,26 @@ This subpart applies to—
 
 (1) In this subpart, unless the context otherwise requires,—
 
+**acceptable financial security arrangement** means a financial security arrangement that the Minister is satisfied operates in an acceptable way and provides an acceptable level of security, in accordance with [sections 89ZL](#LMS622933), [89ZM](#LMS623049), and [89ZN](#LMS623074), the regulations, and the relevant minerals programme, in relation to the performance of obligations imposed on persons under this subpart
+
+**amount**, in relation to a financial security, includes an obligation that is—
+
+- (a) unlimited; or
+- (b) quantified; or
+- (c) unquantified, but expressed to cover specified costs, losses, expenses, charges, or liabilities (whenever arising)
+
 **commencement**, in relation to any provision in this subpart, means the day on which that provision commences
 
 **current licence holder** means the holder of a licence that is in force
 
 **current permit holder** means the holder of a current permit
+
+**financial security arrangement** means 1 or more financial securities to secure the obligations imposed on persons under this subpart and may—
+
+- (a) include financial securities of the same kind or different kinds:
+- (b) relate to 1 permit or licence or more than 1 permit or licence, or both:
+- (c) be held by 1 or more permit or licence holders or permit participants or other persons:
+- (d) include any other variations relating to each financial security, comprised in the financial security arrangement, or the operation of each of those financial securities
 
 **licence** means a prospecting licence or a mining licence granted under Part 1 of the Petroleum Act 1937 to prospect or mine for petroleum
 
@@ -3759,6 +4134,9 @@ This subpart applies to—
 <details><summary>Amendment history</summary>
 
 - Section 89D: inserted, on 2 December 2021, by [section 18](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508724) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
+- Section 89D(1) **acceptable financial security arrangement**: inserted, on 6 August 2025, by [section 41](../2025/40-crown-minerals-amendment-act-2025.md#LMS993497) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 89D(1) **amount**: inserted, on 6 August 2025, by [section 41](../2025/40-crown-minerals-amendment-act-2025.md#LMS993497) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 89D(1) **financial security arrangement**: inserted, on 6 August 2025, by [section 41](../2025/40-crown-minerals-amendment-act-2025.md#LMS993497) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 - Section 89D(2): inserted, on 31 August 2023, by [section 18](../2023/53-crown-minerals-amendment-act-2023.md#LMS788122) of the Crown Minerals Amendment Act 2023 (2023 No 53).
 - Section 89D(3): inserted, on 31 August 2023, by [section 18](../2023/53-crown-minerals-amendment-act-2023.md#LMS788122) of the Crown Minerals Amendment Act 2023 (2023 No 53).
 
@@ -3777,7 +4155,13 @@ This subpart applies to—
   - (iii) undertaking site restoration when production of a well ceases (for whatever reason); and
   - (iv) any other prescribed activity in relation to any petroleum infrastructure, or well drilled for the purposes of exploring or prospecting for, or mining of, petroleum.
 
-(2) However, if in relation to petroleum infrastructure, no other enactment, relevant standard, or requirement by a regulatory agency contains any requirements or standards relating to the method of decommissioning a particular item of petroleum infrastructure, that infrastructure must be decommissioned by totally removing it.
+(2) However, in relation to petroleum infrastructure, that infrastructure must be decommissioned by totally removing it, unless—
+
+- (a) an exemption has been granted under [section 89Y](#LMS622473); or
+- (b) a class exemption prescribed in regulations made under [section 105(1)(qb)](#DLM247303) applies; or
+- (c) any other legislation, relevant standard, or requirement by a regulatory agency contains any different requirements or standards relating to the method of decommissioning a particular item of petroleum infrastructure (in whole or in part).
+
+(2A) Despite subsection (2), an item of infrastructure left in place in accordance with an exemption under [section 89Y](#LMS622473), or a class exemption prescribed in regulations under [section 105(1)(qb)](#DLM247303), must be treated as having been decommissioned.
 
 (3) Despite subsection (2), an item of infrastructure left in place in accordance with a process set out in the regulations (if any) must be treated as having been decommissioned.
 
@@ -3785,6 +4169,8 @@ This subpart applies to—
 
 - Section 89E: inserted, on 2 December 2021, by [section 18](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508724) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
 - Section 89E(1)(a): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 89E(2): replaced, on 6 August 2025, by [section 42](../2025/40-crown-minerals-amendment-act-2025.md#LMS1462676) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 89E(2A): inserted, on 6 August 2025, by [section 42](../2025/40-crown-minerals-amendment-act-2025.md#LMS1462676) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 
 </details>
 
@@ -3819,7 +4205,7 @@ In this Act, unless the context otherwise requires, **petroleum infrastructure**
 (1) This section applies—
 
 - (a) if the Minister, on or after commencement, grants a permit:
-- (b) if the Minister, on or after commencement, consents to the transfer of all or part of a participating interest in a permit under [section 41](#DLM246363) of this Act or consents to the transfer of a licence or all or part of a participating interest in a licence under the [Petroleum Act 1937](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1937/27-petroleum-act-1937.md) (as preserved by [clause 12(1)(a)](#DLM5239334) of Schedule 1 of this Act), as the case requires:
+- (b) if the Minister, on or after commencement, consents to the transfer of all or part of a participating interest in a permit under [section 41](#DLM246363) of this Act or consents to the transfer of a licence or all or part of a participating interest in a licence under the Petroleum Act 1937 (as preserved by [clause 12(1)(a)](#DLM5239334) of Schedule 1 of this Act), as the case requires:
 - (c) at any time on or after commencement while a permit or licence (whenever granted) is in force.
 
 (2) The Minister may (on the grant of a permit, or on giving consent to the transfer of a licence or all or part of a participating interest in a permit or licence, or on giving consent to a change of control, or when agreeing or determining the amount or kind of financial security required, or when specifying a timetable for decommissioning, or if the permit or licence holder consents) impose or vary conditions on the permit or licence holder in relation to the decommissioning of petroleum infrastructure or a well.
@@ -3844,7 +4230,7 @@ In this Act, unless the context otherwise requires, **petroleum infrastructure**
     - (A) in a part of the permit area or licence area of any former holder’s permit or licence that was subsequently relinquished or surrendered and included on the same day in the permit area of the current permit or included on the same day in a previous permit area or licence area and then subsequently included in the permit area of the current permit; or
     - (B) anywhere outside the permit area or licence area, but used solely to facilitate activities conducted in the permit or licence area to be relinquished or surrendered:
   - (iii) in relation to a current or former licence holder, petroleum infrastructure—
-    - (A) put in place or used by a licence holder (whether the current licence holder or a different licence holder) under a licence that was exchanged for the current licence or the former licence under [section 9(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1937/27-petroleum-act-1937.md) or [sections 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1937/27-petroleum-act-1937.md) and [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1937/27-petroleum-act-1937.md), or any other relevant provisions, of the [Petroleum Act 1937](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1937/27-petroleum-act-1937.md) (as they read at the time of the exchange) or otherwise exchanged on the same day; and
+    - (A) put in place or used by a licence holder (whether the current licence holder or a different licence holder) under a licence that was exchanged for the current licence or the former licence under section 9(3) or sections 11 and 12, or any other relevant provisions, of the Petroleum Act 1937 (as they read at the time of the exchange) or otherwise exchanged on the same day; and
     - (B) that was in place at the time the exchange occurred:
   - (iv) also, in relation to a current or former licence holder, petroleum infrastructure put in place or used by a licence holder (whether the current licence holder or a different licence holder)—
     - (A) in a part of the licence area or licence area of any former licence holder that was subsequently surrendered and included on the same day in the licence area of the current licence or included on the same day in a previous licence area and then subsequently included in the licence area of the current licence; or
@@ -3877,7 +4263,7 @@ In this subpart, **relevant older well**—
     - (A) in a part of the permit area or licence area of any former holder’s permit or licence that was subsequently relinquished or surrendered and included on the same day in a permit area of the current permit or included on the same day in a previous permit area or licence area and then subsequently included in the permit area of the current permit; or
     - (B) anywhere outside the permit area or licence area, but used solely to facilitate activities conducted in the permit or licence area to be relinquished or surrendered:
   - (iii) in relation to a current or former licence holder, a well—
-    - (A) drilled or used by a licence holder (whether the current licence holder or a different licence holder) under a licence that was exchanged for the current licence under [section 9(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1937/27-petroleum-act-1937.md) or [sections 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1937/27-petroleum-act-1937.md) and [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1937/27-petroleum-act-1937.md), or any other relevant provisions, of the [Petroleum Act 1937](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1937/27-petroleum-act-1937.md) (as they read at the time of the exchange) or otherwise exchanged on the same day; and
+    - (A) drilled or used by a licence holder (whether the current licence holder or a different licence holder) under a licence that was exchanged for the current licence under section 9(3) or sections 11 and 12, or any other relevant provisions, of the Petroleum Act 1937 (as they read at the time of the exchange) or otherwise exchanged on the same day; and
     - (B) that was in place at the time the exchange occurred:
   - (iv) also, in relation to a current or former licence holder, any well put in place or used by the current licence holder or a different licence holder—
     - (A) in a part of the licence area or licence area of any former holder’s licence that was subsequently surrendered and included on the same day in the licence area of the current licence or included on the same day in a previous licence area and then subsequently included in the licence area of the current licence; or
@@ -3902,92 +4288,90 @@ In this subpart, **relevant older well**—
 
 <a id="LMS622288"></a>
 
-#### 89J Obligations of permit holders, transferors, and transferees: decommissioning of petroleum infrastructure
+#### 89J Obligations of permit holders: decommissioning of petroleum infrastructure
 
 (1) A person who holds or will hold a permit at the time the obligation to decommission is required to be completed must carry out, and meet the costs of, the decommissioning of all petroleum infrastructure—
 
 - (a) put in place or used for the purposes of carrying out, or otherwise related to, activities authorised by the current permit (whenever granted), and all relevant older petroleum infrastructure; and
 - (b) in a case where only part of the permit area is to be relinquished or surrendered, located in the area of the permit that is to be relinquished or surrendered, and all relevant older petroleum infrastructure.
 
-(2) A person with a participating interest in a permit (whenever granted) who transfers all or any part of their participating interest in the permit on or after commencement, but before decommissioning is completed, must meet the costs of decommissioning all petroleum infrastructure—
+(2) *\[Repealed\]*
 
-- (a) that is—
-  - (i) put in place or used for the purposes of carrying out, or otherwise related to, activities authorised by the current permit:
-  - (ii) relevant older petroleum infrastructure; and
-- (b) that is in place when consent to the transfer is given under [section 41](#DLM246363).
+(3) *\[Repealed\]*
 
-(3) Subsection (2) does not apply in respect of all or any part of a participating interest in a permit that is transferred to the Minister.
+(4) *\[Repealed\]*
 
-(4) A transfer of a participating interest in a permit is effective on and after the date of the Minister’s consent to that transfer under [section 41](#DLM246363).
-
-(5) Subsections (1), (2), and (4) are subject to [sections 89L](#LMS622297) and [89M](#LMS622325).
+(5) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 89J: inserted, on 2 December 2021, by [section 18](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508724) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
+- Section 89J heading: amended, on 6 August 2025, by [section 43(1)](../2025/40-crown-minerals-amendment-act-2025.md#LMS1462723) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 89J(2): repealed, on 6 August 2025, by [section 43(2)](../2025/40-crown-minerals-amendment-act-2025.md#LMS1462723) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 89J(3): repealed, on 6 August 2025, by [section 43(2)](../2025/40-crown-minerals-amendment-act-2025.md#LMS1462723) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 89J(4): repealed, on 6 August 2025, by [section 43(2)](../2025/40-crown-minerals-amendment-act-2025.md#LMS1462723) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 89J(5): repealed, on 6 August 2025, by [section 43(2)](../2025/40-crown-minerals-amendment-act-2025.md#LMS1462723) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 
 </details>
 
 <a id="LMS622290"></a>
 
-#### 89K Obligations of licence holders, transferors, and transferees: decommissioning of petroleum infrastructure
+#### 89K Obligations of licence holders: decommissioning of petroleum infrastructure
 
 (1) A person who holds or will hold a licence at the time the obligation to decommission is required to be completed must carry out, and meet the costs of, the decommissioning of all petroleum infrastructure—
 
 - (a) put in place or used for the purpose of carrying out, or otherwise related to, activities authorised by the current licence (whenever granted), and all relevant older petroleum infrastructure; and
 - (b) in a case where only part of the licence area is to be surrendered, located in the area of the licence that is to be surrendered, and all relevant older petroleum infrastructure.
 
-(2) A licence holder or any person with a participating interest in a licence who transfers the licence, or all or any part of their participating interest in the licence, on or after commencement but before decommissioning is completed must meet the costs of decommissioning all petroleum infrastructure—
+(2) *\[Repealed\]*
 
-- (a) that is—
-  - (i) put in place or used for the purposes of carrying out, or otherwise related to, activities authorised by the licence:
-  - (ii) relevant older petroleum infrastructure; and
-- (b) that is in place when consent to the transfer is given under the [Petroleum Act 1937](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1937/27-petroleum-act-1937.md) (as preserved by [clause 12(1)(a)](#DLM5239334) of Schedule 1 of this Act).
+(3) *\[Repealed\]*
 
-(3) Subsection (2) does not apply in respect of a licence, or all or any part of a participating interest in a licence, that is transferred to the Minister.
+(4) *\[Repealed\]*
 
-(4) A transfer of a licence or a participating interest in a licence is effective on settlement of the agreement to transfer the licence or the interest in the licence.
-
-(5) Subsections (1), (2), and (4) are subject to [sections 89L](#LMS622297) and [89M](#LMS622325).
+(5) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 89K: inserted, on 2 December 2021, by [section 18](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508724) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
+- Section 89K heading: amended, on 6 August 2025, by [section 44(1)](../2025/40-crown-minerals-amendment-act-2025.md#LMS1462724) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 89K(2): repealed, on 6 August 2025, by [section 44(2)](../2025/40-crown-minerals-amendment-act-2025.md#LMS1462724) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 89K(3): repealed, on 6 August 2025, by [section 44(2)](../2025/40-crown-minerals-amendment-act-2025.md#LMS1462724) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 89K(4): repealed, on 6 August 2025, by [section 44(2)](../2025/40-crown-minerals-amendment-act-2025.md#LMS1462724) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 89K(5): repealed, on 6 August 2025, by [section 44(2)](../2025/40-crown-minerals-amendment-act-2025.md#LMS1462724) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 
 </details>
 
 <a id="LMS622297"></a>
 
-#### 89L Further obligations on transferors and transferees and Minister
+#### 89L Further obligations on transferees and Minister
 
 (1) This section applies to—
 
-- (a) a person (**person A**) who, on or after commencement, intends to transfer a licence or all or any part of a participating interest in a permit or a licence; and
+- (a) *\[Repealed\]*
 - (b) a person (**person B**) who intends to acquire, on or after commencement from person A, a licence or all or any part of a participating interest in a permit or licence; and
 - (c) the Minister.
 
-(2) Person A continues (to the extent provided in [section 89M](#LMS622325)) to be liable for meeting the costs of decommissioning any petroleum infrastructure—
+(2) *\[Repealed\]*
 
-- (a) that is—
-  - (i) put in place or used for the purpose of carrying out, or otherwise related to, activities authorised by the permit or licence:
-  - (ii) relevant older petroleum infrastructure; and
-- (b) that is in place when consent to the transfer is given under [section 41](#DLM246363) of this Act or under the [Petroleum Act 1937](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1937/27-petroleum-act-1937.md) (as preserved by [clause 12(1)(a)](#DLM5239334) of Schedule 1 of this Act), as the case requires.
+(3) The Minister must, when considering whether to consent to the transfer of a licence or participating interest in a permit or a licence to person B, and before consenting to the transfer, be satisfied that an acceptable financial security arrangement (whether existing, altered, or new) is or will be in place within the time specified by the Minister and will be maintained for a time specified by the Minister if the Minister consents to the transfer.
 
-(3) The Minister, before consenting to the transfer of a licence or a participating interest in a permit or licence, must be satisfied that person B has, in accordance with the directions of the Minister,—
+(3A) The Minister may adopt any process the Minister considers appropriate for the purpose of carrying out their duties under subsection (3).
 
-- (a) entered into a financial security (with all the other persons with a participating interest in the licence or permit) that a permit holder or licence holder is required to obtain and maintain in accordance with [sections 89ZL to 89ZR](#LMS622933) and within the time specified by the Minister; or
-- (b) become a party to an existing financial security (entered into by all the other persons with a participating interest in the licence or permit) that was entered into previously in accordance with those sections, and within the time specified by the Minister.
+(4) An acceptable financial security arrangement referred to in subsection (3) may also be designed and operate to satisfy the requirements of [section 89T(3)](#LMS622415).
 
-(4) A financial security referred to in subsection (3) may also be designed and operate to satisfy the requirements of [section 89T(3)](#LMS622415).
-
-(5) If person B fails to comply with subsection (3),—
-
-- (a) to the extent provided in [section 89M](#LMS622325), person A continues to be liable to meet the costs incurred in meeting the decommissioning obligations under this subpart in relation to the licence or participating interest in the licence or permit; and
-- (b) person A must be treated as continuing to be the holder of the licence or the participating interest in the permit or licence that was the subject of the transfer.
+(5) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 89L: inserted, on 2 December 2021, by [section 18](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508724) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
+- Section 89L heading: amended, on 6 August 2025, by [section 45(1)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993498) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 89L(1)(a): repealed, on 6 August 2025, by [section 45(2)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993498) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 89L(2): repealed, on 6 August 2025, by [section 45(3)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993498) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 89L(3): replaced, on 6 August 2025, by [section 45(4)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993498) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 89L(3A): inserted, on 6 August 2025, by [section 45(4)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993498) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 89L(4): amended, on 6 August 2025, by [section 45(5)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993498) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 89L(5): repealed, on 6 August 2025, by [section 45(6)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993498) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 
 </details>
 
@@ -3995,33 +4379,25 @@ In this subpart, **relevant older well**—
 
 #### 89M Extent of liability of former permit and licence holders under sections 89J(2) and 89K(2)
 
-(1) One or more persons who are liable to meet the costs of decommissioning under [section 89J(2)](#LMS622288) or [89K(2)](#LMS622290) are only liable to meet those costs if, or to the extent that, those costs are not met by the persons referred to in section 89J(1) or 89K(1).
-
-(2) Persons who are liable to meet the costs of decommissioning that are not met by the persons referred to in [section 89J(1)](#LMS622288) or [89K(1)](#LMS622290) are liable, in the following order of priority, to meet those costs:
-
-- (a) the former licence or permit holder or person with a participating interest in a licence or permit (**person B**) who most recently transferred their licence or participating interest in the licence or permit to a person (**person A**) who is the current licence holder or a current holder of a participating interest in the permit or licence (as the case requires):
-- (b) if there are still any unpaid decommissioning costs, the person (**person C**) who most recently after person B transferred the licence or a participating interest in the licence or permit to another person (as the case requires):
-- (c) if there are still any unpaid decommissioning costs, the person (**person D**) who most recently after person C transferred the licence or a participating interest in the licence or permit to another person (as the case requires):
-- (d) if there are still any unpaid decommissioning costs, the person (**person E**) who most recently after person D transferred the licence or a participating interest in the licence or permit to another person (as the case requires):
-- (e) if there are still unpaid decommissioning costs, and there are still earlier former licence holders or former holders of a participating interest in a permit or licence, then those persons are liable, in an order of priority consistent with the formula in paragraphs (a) to (d), for the unpaid decommissioning costs.
-
 <details><summary>Amendment history</summary>
 
-- Section 89M: inserted, on 2 December 2021, by [section 18](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508724) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
+- Section 89M: repealed, on 6 August 2025, by [section 46](../2025/40-crown-minerals-amendment-act-2025.md#LMS1462677) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 
 </details>
 
+*\[Repealed\]*
+
 <a id="LMS622351"></a>
 
-#### 89N When decommissioning obligations of persons under section 89J, 89K, or 89L arise
+#### 89N When decommissioning obligations of persons under section 89J or 89K arise
 
-(1) Any person liable to carry out, or meet the costs of, decommissioning petroleum infrastructure, or both, under [section 89J](#LMS622288), [89K](#LMS622290), or [89L](#LMS622297), must carry out their obligations before the earliest of the following:
+(1) Any person liable to carry out, or meet the costs of, decommissioning petroleum infrastructure, or both, under [section 89J](#LMS622288) or [89K](#LMS622290), must carry out their obligations before the earliest of the following:
 
 - (a) in a case where production permanently ceases in the area of the current permit or licence before the permit or licence expires,—
   - (i) by a date or dates agreed with the Minister for the completion of the decommissioning and the completion of earlier milestones in the decommissioning process; or
   - (ii) if there is no such agreed date or dates, by a date that is 2 years before the expiry of the current licence or permit, by a date or dates specified by the Minister by notice in writing to the person:
 - (b) the expiry or surrender of the current permit or licence:
-- (c) in a case where only part of the current permit area or licence area is to be relinquished or surrendered, before the Minister approves the partial relinquishment or surrender of the permit under [section 35C](#DLM5228929) or [40](#DLM246361) of this Act or the partial surrender of a licence under the [Petroleum Act 1937](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1937/27-petroleum-act-1937.md) (as preserved under [clause 12(a)](#DLM5239334) of Schedule 1 of this Act):
+- (c) in a case where only part of the current permit area or licence area is to be relinquished or surrendered, before the Minister approves the partial relinquishment or surrender of the permit under [section 35C](#DLM5228929) or [40](#DLM246361) of this Act or the partial surrender of a licence under the Petroleum Act 1937 (as preserved under [clause 12(a)](#DLM5239334) of Schedule 1 of this Act):
 
 (2) However, if a permit or licence is revoked, the person who held the permit or licence immediately before it was revoked must carry out their decommissioning obligations under this subpart by a time agreed with, or specified by, the Minister.
 
@@ -4045,6 +4421,8 @@ In this subpart, **relevant older well**—
 <details><summary>Amendment history</summary>
 
 - Section 89N: inserted, on 2 December 2021, by [section 18](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508724) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
+- Section 89N heading: amended, on 6 August 2025, by [section 47(1)](../2025/40-crown-minerals-amendment-act-2025.md#LMS1462725) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 89N(1): amended, on 6 August 2025, by [section 47(2)](../2025/40-crown-minerals-amendment-act-2025.md#LMS1462725) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 
 </details>
 
@@ -4122,91 +4500,91 @@ A well is **plugged and abandoned** when—
 
 <a id="LMS622407"></a>
 
-#### 89R Obligations of permit holders, transferors, and transferees: decommissioning of wells
+#### 89R Obligations of permit holders: decommissioning of wells
 
 (1) A person who holds or will hold a permit at the time the obligation to plug and abandon 1 or more wells is required to be completed must carry out, and meet the costs of, the plugging and abandoning of all wells—
 
 - (a) drilled or used for the purposes of carrying out, or otherwise related to, activities authorised by the current permit (whenever granted), and all relevant older wells; and
 - (b) in a case where only part of the permit area is to be relinquished or surrendered, located in the area of the permit that is to be relinquished or surrendered, and all relevant older wells.
 
-(2) A person with a participating interest in a permit (whenever granted) who transfers all or any part of their interest in the permit on or after commencement, but before decommissioning is completed, must meet the costs of plugging and abandoning all wells—
+(2) *\[Repealed\]*
 
-- (a) that are—
-  - (i) drilled or used for the purposes of carrying out, or otherwise related to, activities authorised by the current permit:
-  - (ii) relevant older wells; and
-- (b) that are in place when consent to the transfer is given under section 41.
+(3) *\[Repealed\]*
 
-(3) Subsection (2) does not apply in respect of all or any part of a participating interest in a permit that is transferred to the Minister.
+(4) *\[Repealed\]*
 
-(4) A transfer of a participating interest in a permit is effective on and after the date of the Minister’s consent to that transfer under [section 41](#DLM246363).
-
-(5) Subsections (1) and (2) are subject to [sections 89T](#LMS622415) and [89U](#LMS622433).
+(5) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 89R: inserted, on 2 December 2021, by [section 18](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508724) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
+- Section 89R heading: amended, on 6 August 2025, by [section 48(1)](../2025/40-crown-minerals-amendment-act-2025.md#LMS1462726) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 89R(2): repealed, on 6 August 2025, by [section 48(2)](../2025/40-crown-minerals-amendment-act-2025.md#LMS1462726) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 89R(3): repealed, on 6 August 2025, by [section 48(2)](../2025/40-crown-minerals-amendment-act-2025.md#LMS1462726) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 89R(4): repealed, on 6 August 2025, by [section 48(2)](../2025/40-crown-minerals-amendment-act-2025.md#LMS1462726) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 89R(5): repealed, on 6 August 2025, by [section 48(2)](../2025/40-crown-minerals-amendment-act-2025.md#LMS1462726) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 
 </details>
 
 <a id="LMS622413"></a>
 
-#### 89S Obligations of licence holders, transferors, and transferees: decommissioning of wells
+#### 89S Obligations of licence holders: decommissioning of wells
 
 (1) A person who holds or will hold a licence at the time the obligation to plug and abandon 1 or more wells is required to be completed must carry out, and meet the costs of, plugging and abandoning all wells—
 
 - (a) drilled or used for the purposes of, or otherwise related to, activities authorised by the current licence, and all relevant older wells; and
 - (b) in a case where only part of the licence area is to be surrendered, located in the area of the licence that is to be surrendered, and all relevant older wells.
 
-(2) A licence holder or person with a participating interest in a licence who transfers the licence, or all or any part of their participating interest in the licence, on or after commencement but before decommissioning is completed must meet the costs of plugging and abandoning all wells—
+(2) *\[Repealed\]*
 
-- (a) that are—
-  - (i) drilled or used for the purposes of carrying out activities authorised by, or otherwise related to, the licence:
-  - (ii) relevant older wells; and
-- (b) that are in place when consent to the transfer is given under the [Petroleum Act 1937](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1937/27-petroleum-act-1937.md) (as preserved by [clause 12(1)(a)](#DLM5239334) of Schedule 1 of this Act).
+(3) *\[Repealed\]*
 
-(3) Subsection (2) does not apply in respect of any licence or all or part of a participating interest in a licence that is transferred to the Minister.
+(4) *\[Repealed\]*
 
-(4) A transfer of a licence or a participating interest in a licence is effective on settlement of the agreement to transfer the licence or the interest in the licence.
-
-(5) Subsections (1) and (2) are subject to [sections 89T](#LMS622415) and [89U](#LMS622433).
+(5) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 89S: inserted, on 2 December 2021, by [section 18](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508724) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
+- Section 89S heading: amended, on 6 August 2025, by [section 49(1)](../2025/40-crown-minerals-amendment-act-2025.md#LMS1462727) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 89S(2): repealed, on 6 August 2025, by [section 49(2)](../2025/40-crown-minerals-amendment-act-2025.md#LMS1462727) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 89S(3): repealed, on 6 August 2025, by [section 49(2)](../2025/40-crown-minerals-amendment-act-2025.md#LMS1462727) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 89S(4): repealed, on 6 August 2025, by [section 49(2)](../2025/40-crown-minerals-amendment-act-2025.md#LMS1462727) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 89S(5): repealed, on 6 August 2025, by [section 49(2)](../2025/40-crown-minerals-amendment-act-2025.md#LMS1462727) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 
 </details>
 
 <a id="LMS622415"></a>
 
-#### 89T Further obligations on transferors and transferees and Minister
+#### 89T Further obligations on transferees and Minister
 
 (1) This section applies to—
 
-- (a) a person (**person A**) who, on or after commencement, intends to transfer a licence or all or any part of a participating interest in a permit or a licence; and
-- (b) a person (**person B**) who intends to acquire, on or after commencement, from person A a licence or all or part of a participating interest in a permit or licence.
+- (a) *\[Repealed\]*
+- (b) a person (**person B**) who intends to acquire, on or after commencement, from person A a licence or all or part of a participating interest in a permit or licence; and
+- (c) the Minister.
 
-(2) Person A continues (to the extent provided in [section 89U](#LMS622433)) to be liable for meeting the costs of plugging and abandoning a well—
+(2) *\[Repealed\]*
 
-- (a) that is—
-  - (i) put in place or used for the purposes of carrying out, or otherwise related to, activities authorised by the permit or licence:
-  - (ii) a relevant older well; and
-- (b) that is in place when the transfer is consented to under [section 41](#DLM246363) of this Act or under the [Petroleum Act 1937](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1937/27-petroleum-act-1937.md) (as preserved by [clause 12(1)(a)](#DLM5239334) of Schedule 1 of this Act), as the case requires.
+(3) The Minister must, when considering whether to consent to the transfer of a licence or participating interest in a permit or licence to person B, and before consenting to the transfer, be satisfied that an acceptable financial security arrangement (whether existing, altered, or new), is or will be in place within the time specified by the Minister and will be maintained for a time specified by the Minister if the Minister consents to the transfer.
 
-(3) The Minister, before consenting to the transfer of a licence or a participating interest in a permit or licence, must be satisfied that person B has, in accordance with the directions of the Minister,—
+(3A) The Minister may adopt any process the Minister considers appropriate for the purpose of carrying out their duties under subsection (3).
 
-- (a) entered into a financial security (with all the other persons with a participating interest in the licence or permit) that a permit holder or licence holder is required to obtain and maintain in accordance with [sections 89ZL to 89ZR](#LMS622933), and within the time specified by the Minister; or
-- (b) become a party to an existing financial security (entered into by all the other persons with a participating interest in the licence or permit) that was entered into previously in accordance with those sections, and within the time specified by the Minister.
+(4) An acceptable financial security arrangement referred to in subsection (3) may also be designed and operate to satisfy the requirements of [section 89L(3)](#LMS622297).
 
-(4) A financial security referred to in subsection (3) may also be designed and operate to satisfy the requirements of [section 89L(3)](#LMS622297).
-
-(5) If person B fails to comply with subsection (3),—
-
-- (a) to the extent provided in [section 89U](#LMS622433), person A continues to be liable to meet the costs incurred in meeting the decommissioning obligations under this subpart in relation to the licence or participating interest in the licence; and
-- (b) person A must be treated as continuing to be the holder of the licence or the participating interest in the permit or licence that was the subject of the transfer.
+(5) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 89T: inserted, on 2 December 2021, by [section 18](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508724) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
+- Section 89T heading: amended, on 6 August 2025, by [section 50(1)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993500) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 89T(1)(a): repealed, on 6 August 2025, by [section 50(2)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993500) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 89T(1)(c): inserted, on 6 August 2025, by [section 50(3)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993500) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 89T(2): repealed, on 6 August 2025, by [section 50(4)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993500) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 89T(3): replaced, on 6 August 2025, by [section 50(5)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993500) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 89T(3A): inserted, on 6 August 2025, by [section 50(5)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993500) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 89T(4): amended, on 6 August 2025, by [section 50(6)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993500) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 89T(5): repealed, on 6 August 2025, by [section 50(7)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993500) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 
 </details>
 
@@ -4214,33 +4592,25 @@ A well is **plugged and abandoned** when—
 
 #### 89U Extent of liability of former permit and licence holders under sections 89R and 89S
 
-(1) One or more persons who are liable to meet the costs of plugging and abandonment under [section 89R(2)](#LMS622407) or [89S(2)](#LMS622413) are only liable to meet those costs if, or to the extent that, those costs are not met by the persons referred to in section 89R(1) or 89S(1).
-
-(2) Persons who are liable to meet the costs of decommissioning that are not met by the persons referred to in [section 89R(1)](#LMS622407) or [89S(1)](#LMS622413) are liable, in the following order of priority, to meet those costs:
-
-- (a) the former licence or permit holder or person with a participating interest in a licence or a permit (**person B**) who most recently transferred their licence or participating interest in the licence or permit to a person (**person A**) who is the current licence holder or a current holder of a participating interest in the permit or licence (as the case requires):
-- (b) if there are still any unpaid decommissioning costs, the person (**person C**) who most recently after person B transferred the licence or a participating interest in the licence or permit to another person (as the case requires):
-- (c) if there are still any unpaid decommissioning costs, the person (**person D**) who most recently after person C transferred the licence or a participating interest in the licence or permit to another person (as the case requires):
-- (d) if there are still any unpaid decommissioning costs, the person (**person E**) who most recently after person D transferred the licence or a participating interest in the licence or permit to another person (as the case requires):
-- (e) if there are still unpaid decommissioning costs, and there are still earlier former licence holders or former holders of a participating interest in a permit or licence, then those persons are liable, in an order of priority consistent with the formula in paragraphs (a) to (d), for the unpaid decommissioning costs.
-
 <details><summary>Amendment history</summary>
 
-- Section 89U: inserted, on 2 December 2021, by [section 18](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508724) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
+- Section 89U: repealed, on 6 August 2025, by [section 51](../2025/40-crown-minerals-amendment-act-2025.md#LMS1462678) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 
 </details>
 
+*\[Repealed\]*
+
 <a id="LMS622440"></a>
 
-#### 89V When decommissioning obligations of permit holders, licence holders, and other persons under section 89R, 89S, or 89T arise
+#### 89V When decommissioning obligations of permit holders, licence holders, and other persons under section 89R or 89S arise
 
-(1) A person liable to carry out, or meet costs of, plugging and abandoning wells, or both, under [section 89R](#LMS622407), [89S](#LMS622413), or [89T](#LMS622415) must carry out their obligations before the earliest of the following:
+(1) A person liable to carry out, or meet costs of, plugging and abandoning wells, or both, under [section 89R](#LMS622407) or [89S](#LMS622413) must carry out their obligations before the earliest of the following:
 
 - (a) in a case where production permanently ceases in the area of the current permit or licence before the permit or licence expires,—
   - (i) by a date or dates agreed with the Minister for the completion of the decommissioning and the date or dates of completion of earlier milestones in the decommissioning process; or
   - (ii) if there is no such agreed date by the date or dates that is 2 years before the expiry of the current licence or permit, by a date or dates specified by the Minister by notice in writing to the person:
 - (b) the expiry or surrender of the current permit or licence:
-- (c) in a case where only part of the current permit area or licence area is to be relinquished or surrendered, before the Minister approves the partial relinquishment or surrender of the permit under [section 35C](#DLM5228929) or [40](#DLM246361) of this Act or the partial surrender of a licence under the [Petroleum Act 1937](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1937/27-petroleum-act-1937.md) (as preserved under [clause 12(a)](#DLM5239334) of Schedule 1 of this Act).
+- (c) in a case where only part of the current permit area or licence area is to be relinquished or surrendered, before the Minister approves the partial relinquishment or surrender of the permit under [section 35C](#DLM5228929) or [40](#DLM246361) of this Act or the partial surrender of a licence under the Petroleum Act 1937 (as preserved under [clause 12(a)](#DLM5239334) of Schedule 1 of this Act).
 
 (2) However, if a permit or licence is revoked, the person who held the permit or licence immediately before it was revoked must carry out their decommissioning obligations under this subpart by a time agreed with, or specified by, the Minister.
 
@@ -4262,6 +4632,8 @@ A well is **plugged and abandoned** when—
 <details><summary>Amendment history</summary>
 
 - Section 89V: inserted, on 2 December 2021, by [section 18](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508724) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
+- Section 89V heading: amended, on 6 August 2025, by [section 52(1)](../2025/40-crown-minerals-amendment-act-2025.md#LMS1462728) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 89V(1): amended, on 6 August 2025, by [section 52(2)](../2025/40-crown-minerals-amendment-act-2025.md#LMS1462728) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 
 </details>
 
@@ -4317,8 +4689,8 @@ When considering under [section 89V](#LMS622440) what date or dates for decommis
 
 (1) The Minister may, on application or on their own initiative, and if they consider it appropriate,—
 
-- (a) exempt a permit holder or licence holder from the requirements of this subpart to decommission a particular item of petroleum infrastructure or to plug and abandon a particular well; or
-- (b) defer the time for complying with an obligation to decommission a particular item of petroleum infrastructure or to plug and abandon a particular well.
+- (a) exempt a permit holder or licence holder from the requirements of this subpart to decommission a particular item of petroleum infrastructure (in whole or in part) or to plug and abandon a particular well; or
+- (b) defer the time for complying with an obligation to decommission a particular item of petroleum infrastructure (in whole or in part) or to plug and abandon a particular well.
 
 (2) The Minister may—
 
@@ -4336,6 +4708,8 @@ When considering under [section 89V](#LMS622440) what date or dates for decommis
 <details><summary>Amendment history</summary>
 
 - Section 89Y: inserted, on 2 December 2021, by [section 18](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508724) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
+- Section 89Y(1)(a): amended, on 6 August 2025, by [section 53](../2025/40-crown-minerals-amendment-act-2025.md#LMS1462729) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 89Y(1)(b): amended, on 6 August 2025, by [section 53](../2025/40-crown-minerals-amendment-act-2025.md#LMS1462729) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 
 </details>
 
@@ -4636,61 +5010,73 @@ As soon as practicable after a financial capability assessment under [section 89
 
 <a id="LMS622933"></a>
 
-#### 89ZL Permit and licence holders must hold 1 or more financial securities
+#### 89ZL Permit and licence holders must put in place and maintain acceptable financial security arrangement
 
-(1) A person who holds a permit or a licence (whenever granted) must obtain and maintain 1 or more financial securities, of a kind, and in an amount, determined by the Minister under [section 89ZN(1)](#LMS623074), as security for the performance of their obligations under this subpart in the event that the permit holder or licence holder fails to carry out, or separately meet the costs of, the decommissioning.
+(1) A permit holder or licence holder (whenever the permit or licence was granted) must ensure that there is in place and maintained an acceptable financial security arrangement, determined by the Minister under [section 89ZN(1)](#LMS623074), as security for the performance of the obligations under this subpart in the event that the permit holder or licence holder fails to carry out, or separately meet the costs of, the decommissioning.
 
 (2) The Minister must, as soon as is reasonably practicable after commencement, give each permit holder or licence holder a notice requiring them—
 
-- (a) to advise the chief executive in the prescribed manner (if any), by a specified date, of the kind of security, and the proposed amount to be secured, that the permit holder or licence holder considers appropriate; and
-- (b) to provide any information specified by the Minister to enable the Minister to make decisions on those matters.
+- (a) to advise the chief executive in the prescribed manner (if any), by a specified date, of the financial security arrangement that the permit holder or licence holder considers appropriate; and
+- (b) to provide any information specified by the Minister to enable the Minister to make the decisions referred to in subsection (1).
 
-(3) However, if the permit or licence holder already maintains a financial security of the kind referred to in subsection (1) when they receive notice under subsection (2), they may propose that the Minister approve the continuation of that security (with or without modifications) as the Minister’s determination under subsection (1).
+(3) However, if the permit holder or licence holder already has in place a financial security arrangement that the holder considers appropriate when they receive notice under subsection (2), they may propose that the Minister approve the continuation of that financial security arrangement (with or without modifications) as the Minister’s determination referred to in subsection (1).
 
-(4) The permit holder must provide the information referred to in subsection (2)(b) and any proposal under subsection (3)—
+(4) The permit holder or licence holder must provide the information referred to in subsection (2)(b) and any proposal under subsection (3)—
 
 - (a) in the form and manner set out in the notice; and
 - (b) within any reasonable time set out in the notice requiring the information.
 
-(5) Any financial security referred to in this section is obtained or maintained on behalf of the Crown.
+(5) Any financial security arrangement referred to in this section and each financial security that forms part of that financial security arrangement is put in place and maintained for the benefit of the Crown.
 
 (6) To avoid doubt, information gathered under this section is subject to [section 90A](#DLM246779) (disclosure of information).
 
+**Example**
+
+**Guidance note**
+
+For the definition of **acceptable financial security arrangement**, *see* [section 89D(1)](#LMS622212).
+
+For the definition of **financial security arrangement**, *see* [section 89D(1)](#LMS622212).
+
 <details><summary>Amendment history</summary>
 
-- Section 89ZL: inserted, on 2 December 2021, by [section 18](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508724) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
+- Section 89ZL: replaced, on 6 August 2025, by [section 54](../2025/40-crown-minerals-amendment-act-2025.md#LMS993508) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 
 </details>
 
 <a id="LMS623049"></a>
 
-#### 89ZM Matters to which Minister must have regard in setting kind and amount of security
+#### 89ZM Matters Minister must take into account in determining acceptable financial security arrangement
 
-(1) The Minister must, when determining the amount to be secured and the kind of security to be obtained by a permit holder or licence holder, take into account—
+(1) The Minister must, when determining whether a financial security arrangement to be put in place and maintained by or on behalf of a permit holder or licence holder is acceptable, take into account—
 
-- (a) the information (if any) provided by the permit holder or licence holder under [section 89ZL(2)(b)](#LMS622933) and any proposal under section 89ZL(3):
-- (b) the prescribed criteria (if any) relating to particular kinds and amounts of financial security (including any prescribed hierarchy of securities and whether there is a preferred kind of security in the particular situation):
+- (a) the information (if any) provided by the permit holder or licence holder under [section 89ZL(2)(b)](#LMS622933), and any proposal under [section 89ZL(3)](#LMS622933):
+- (b) the prescribed criteria (if any) relating to acceptable financial security arrangements including, without limitation, the following:
+  - (i) particular kinds and amounts of financial security:
+  - (ii) any prescribed or preferred hierarchy of financial securities:
+  - (iii) whether there is a preferred kind of financial security in the particular situation:
+  - (iv) the permit holder or licence holder or other persons or classes of persons who may provide financial securities:
 - (c) the following:
   - (i) the estimated cost of decommissioning:
   - (ii) the extent to which the amount to be secured will cover the estimated cost of decommissioning:
-  - (iii) the extent to which the kind of security to be required will ensure that the Crown will obtain payment of the amount in the event the permit holder or licence holder fails to carry out the decommissioning or separately meet those costs:
+  - (iii) the extent to which the financial security arrangement to be put in place will ensure that the Crown will obtain payment of the amount in the event that the permit holder or licence holder fails to carry out the decommissioning or separately meet those costs:
 - (d) the circumstances of the particular permit holder or licence holder:
 - (e) the time needed for the particular permit holder or licence holder to comply with their obligations under this subpart, and the time when work will need to start in order to achieve this:
-- (f) the estimated administration costs to the particular permit holder or licence holder of meeting and maintaining the security for the required period (including the costs of maintaining any possible increase in the amount required to be secured while the security is in place):
+- (f) the estimated administration costs to the particular permit holder or licence holder or any other person of putting in place and maintaining the financial security arrangement for the required period:
 - (g) any information relating to current or emerging risks to the permit holder’s or licence holder’s ability to comply with their obligations under this subpart:
 - (h) the conclusions of the most recent financial capability assessment (if any):
 - (i) any other matters the Minister considers relevant.
 
-(2) The Minister may require a permit holder or licence holder to give the Minister any information that the Minister considers will assist them in determining what kind of financial security should be obtained and the amount to be secured.
+(2) The Minister may, by notice, require a permit holder or licence holder to give the Minister any information that the Minister considers will assist the Minister in determining what is an acceptable financial security arrangement.
 
-(3) The permit holder or licence holder must provide the information—
+(3) The permit holder or licence holder must provide the information referred to in subsection (2)—
 
-- (a) in the form and in the manner set out in the notice; and
+- (a) in the form and in the manner set out in the notice requiring the information; and
 - (b) within any reasonable time specified in the notice requiring the information.
 
 <details><summary>Amendment history</summary>
 
-- Section 89ZM: inserted, on 2 December 2021, by [section 18](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508724) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
+- Section 89ZM: replaced, on 6 August 2025, by [section 54](../2025/40-crown-minerals-amendment-act-2025.md#LMS993508) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 
 </details>
 
@@ -4700,81 +5086,84 @@ As soon as practicable after a financial capability assessment under [section 89
 
 (1) The Minister, after following the processes set out in [sections 89ZL](#LMS622933) and [89ZM](#LMS623049), must—
 
-- (a) determine—
-  - (i) the kind of security to be obtained, or entered into, by the permit holder or licence holder; and
-  - (ii) the amount to be secured; and
-- (b) impose any conditions of the financial security that the Minister considers appropriate.
+- (a) determine the acceptable financial security arrangement to be put in place and maintained by or on behalf of the permit holder or licence holder, including, without limitation,—
+  - (i) the amount, or the mechanism for determining the amount, secured by each financial security comprised in the financial security arrangement:
+  - (ii) the time by which the financial security arrangement must be in place (including, if applicable, the times when different financial securities that comprise the financial security arrangement must or may be in place):
+  - (iii) if applicable, how the financial securities that comprise the financial security arrangement are to be held and who is to hold them:
+  - (iv) the circumstances in which 1 or more parties to each financial security will be released from their obligations to maintain that financial security:
+  - (v) any other matters that the Minister considers appropriate:
+- (b) impose any conditions of the financial security arrangement that the Minister considers appropriate.
 
-(2) Before making a determination under subsection (1), the Minister must be satisfied that it complies with the prescribed criteria (if any) relating to particular kinds and amounts of financial security to be obtained and maintained.
+(2) The Minister may also direct how the financial security arrangement must operate, in accordance with the prescribed requirements (if any).
 
-(3) The Minister may also direct how the security must be held, in accordance with the prescribed requirements (if any).
+(3) If the financial security arrangement required includes a bond or a monetary deposit paid to the chief executive, then,—
 
-(4) If the security required is in the form of a bond or a cash deposit paid to the chief executive,—
+- (a) if the bond or monetary deposit relates to a participating interest in a permit, [section 97](#DLM246791) (except subsection (4)) applies:
+- (b) if the bond or monetary deposit relates to a licence or a participating interest in a licence, section 47H of the Petroleum Act 1937 (as preserved by [clause 12(1)(a)](#DLM5239334) of Schedule 1 of this Act) applies.
 
-- (a) if the security relates to a participating interest in a permit, [section 97](#DLM246791) (except subsection (4)) applies:
-- (b) if the security relates to a licence or a participating interest in a licence, section 47H of the Petroleum Act 1937 (as preserved by [clause 12(1)(a)](#DLM5239334) of Schedule 1 of this Act) applies.
+(4) If the financial security arrangement required includes a bond or a monetary deposit held either in accordance with [section 97](#DLM246791) or separately by a third party (for example, in an escrow account), the permit holder or licence holder may, with the consent of the Minister, use a part or all of those amounts to carry out the decommissioning to which that financial security arrangement relates.
 
-(5) If the security required is in the form of a bond or cash or a cash deposit held either in accordance with [section 97](#DLM246791) or separately by a third party (for example, in an escrow account), the permit holder or licence holder may, with the consent of the Minister, use a part or all of those amounts to carry out the decommissioning to which that security relates.
+(5) The Minister must give the permit holder or licence holder a notice of the Minister’s decision specifying the acceptable financial security arrangement to be put in place and maintained, including, without limitation,—
 
-(6) The Minister must give the permit holder or licence holder a notice of the Minister’s decision specifying—
+- (a) the amount, or the mechanism to be used for determining the amount, to be secured by each financial security comprised in the financial security arrangement:
+- (b) the time by which the financial security arrangement must be in place, including, if applicable, the times when different financial securities that comprise the financial security arrangement must or may be in place:
+- (c) if applicable, how the financial securities that comprise the financial security arrangement are to be held and who must hold them:
+- (d) the circumstances in which 1 or more parties to each financial security will be released from their obligation to maintain the financial security:
+- (e) any other matters the Minister considers appropriate:
+- (f) a summary of the reasons for the Minister’s decision.
 
-- (a) the kind of financial security to be obtained:
-- (b) the amount to be secured:
-- (c) the time by which it must be obtained:
-- (d) if applicable, how it is to be held:
-- (e) a summary of the reasons for the Minister’s decision.
+(6) To avoid doubt, the Minister may enter into, be a party to, or execute any financial security on behalf of the Crown.
 
 <details><summary>Amendment history</summary>
 
-- Section 89ZN: inserted, on 2 December 2021, by [section 18](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508724) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
+- Section 89ZN: replaced, on 6 August 2025, by [section 54](../2025/40-crown-minerals-amendment-act-2025.md#LMS993508) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 
 </details>
 
 <a id="LMS623078"></a>
 
-#### 89ZO Alteration of amount secured or kind of security required
+#### 89ZO Alteration of 1 or more elements of financial security arrangement
 
-(1) The Minister may, at any time,—
+(1) The Minister may, at any time, require or allow a permit holder or licence holder referred to in [section 89ZN(1)](#LMS623074) to—
 
-- (a) require a permit holder or licence holder referred to in [section 89ZL(1)](#LMS622933) to increase the amount for which security is held:
-- (b) allow a permit holder or licence holder referred to in [section 89ZL(1)](#LMS622933) to reduce the amount for which security is held:
-- (c) require the permit holder or licence holder referred to in [section 89ZL(1)](#LMS622933) to alter the kind of security that is held.
+- (a) alter the amount, or mechanism for determining the amount, secured by 1 or more of the financial securities comprised in the financial security arrangement referred to in [section 89ZN(1)](#LMS623074); or
+- (b) alter any other requirements of the financial security arrangement or any financial security comprised in that arrangement (for example, by changing the person who must hold 1 or more financial securities, or the time by which 1 or more financial securities must be in place).
 
-(2) When exercising a power conferred by subsection (1), the Minister must take into account the matters referred to in [section 89ZM(1)(b) to (j)](#LMS623049).
+(2) When exercising a power conferred by subsection (1), the Minister must take into account the matters referred to in [section 89ZM(1)(b) to (i)](#LMS623049).
 
 <details><summary>Amendment history</summary>
 
-- Section 89ZO: inserted, on 2 December 2021, by [section 18](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508724) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
+- Section 89ZO: replaced, on 6 August 2025, by [section 54](../2025/40-crown-minerals-amendment-act-2025.md#LMS993508) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 
 </details>
 
 <a id="LMS623080"></a>
 
-#### 89ZP Minister must notify required changes in kind of security or amount secured
+#### 89ZP Minister must notify required or permitted changes to financial security arrangement
 
-(1) The Minister must, after exercising a power under [section 89ZO(1)(a), (b), or (c)](#LMS623078), give the affected permit holder or licence holder written notice of the required or permitted changes to the kind of security to be obtained and maintained or the amount secured and, in a case where section 89ZO(1)(a) or (c) applies, the time by which the permit holder or licence holder must do this.
+(1) The Minister must, after exercising a power under [section 89ZO(1)(a) or (b)](#LMS623078), give the affected permit holder or licence holder written notice of the required or permitted changes to the financial security arrangement referred to in [section 89ZN(1)](#LMS623074) and the time by which the permit holder or licence holder must or may make these changes (as the case requires).
 
-(2) The notice must be accompanied by reasons for the required change.
+(2) The notice must be accompanied by reasons for the required or permitted change.
 
 <details><summary>Amendment history</summary>
 
-- Section 89ZP: inserted, on 2 December 2021, by [section 18](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508724) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
+- Section 89ZP: replaced, on 6 August 2025, by [section 54](../2025/40-crown-minerals-amendment-act-2025.md#LMS993508) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 
 </details>
 
 <a id="LMS623095"></a>
 
-#### 89ZQ Permit holder or licence holder may object to kind of security or amount set or required change to those matters
+#### 89ZQ Permit holder or licence holder may object to required financial security arrangement or required change to that arrangement
 
-(1) A permit holder or licence holder who receives written notice under [section 89ZN(4)](#LMS623074) or [89ZP(1)](#LMS623080) may within 30 working days of receiving that notice object to the required security or the required change, as the case requires, by notice in writing to the Minister.
+(1) A permit holder or licence holder who receives written notice under [section 89ZN(5) or 89ZP(1)](#LMS623074) may, within 30 working days of receiving that notice, object to the required financial security arrangement or a required change, as the case requires, by notice in writing to the Minister.
 
 (2) A notice of objection under subsection (1) must be accompanied by reasons for, and evidence or other information supporting, the objection and refer to the criteria in [section 89ZM](#LMS623049) that the objector considers relevant.
 
-(3) If a permit holder or licence holder makes an objection under subsection (1), they cannot make any subsequent objection to the required security or required change described in the notice unless there is a change in circumstances.
+(3) If a permit holder or licence holder makes an objection under subsection (1), they cannot make any subsequent objection to the required financial security arrangement or required change described in the notice unless there is a change in circumstances.
 
 <details><summary>Amendment history</summary>
 
-- Section 89ZQ: inserted, on 2 December 2021, by [section 18](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508724) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
+- Section 89ZQ: replaced, on 6 August 2025, by [section 54](../2025/40-crown-minerals-amendment-act-2025.md#LMS993508) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 
 </details>
 
@@ -4795,12 +5184,13 @@ As soon as practicable after a financial capability assessment under [section 89
 (3) Not later than 30 working days after deciding whether to uphold an objection, the Minister must send to the permit holder or licence holder—
 
 - (a) a copy of the decision, which must include the reasons for the decision; and
-- (b) written notice of any required or permitted changes to the kind of security to be obtained and maintained or the amount secured, as the case requires; and
+- (b) written notice of any required or permitted changes to the financial security arrangement to be put in place and maintained or the amount secured, as the case requires; and
 - (c) if paragraph (b) applies, and the changes are required changes, the time by which the permit holder or licence holder must comply with the changes referred to in paragraph (b).
 
 <details><summary>Amendment history</summary>
 
 - Section 89ZR: inserted, on 2 December 2021, by [section 18](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508724) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
+- Section 89ZR(3)(b): amended, on 6 August 2025, by [section 55](../2025/40-crown-minerals-amendment-act-2025.md#LMS993509) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 
 </details>
 
@@ -4887,16 +5277,20 @@ In this subpart, unless the context otherwise requires,—
 
 #### 89ZV Post-decommissioning obligations
 
-(1) Any person who is obliged under [section 89J(1)](#LMS622288), [89K(1)](#LMS622290), [89R(1)](#LMS622407), or [89S(1)](#LMS622413) to carry out and meet the costs of decommissioning must, at the direction of the Minister,—
+(1) Any person who is obliged under [section 89J(1)](#LMS622288), [89K(1)](#LMS622290), [89R(1)](#LMS622407), or [89S(1)](#LMS622413) to carry out and meet the costs of decommissioning must carry out, and meet the costs of, any post-decommissioning work required on petroleum infrastructure or, as the case requires, 1 or more wells that have been decommissioned.
 
-- (a) pay the chief executive an amount in accordance with the prescribed criteria (if any), to meet the costs of any post-decommissioning work required on petroleum infrastructure or, as the case requires, 1 or more wells that have been decommissioned:
-- (b) obtain and maintain a financial security, of a kind and in an amount determined by the Minister in accordance with the prescribed requirements, being a security of a kind and in an amount designed to meet the cost or a proportion of the cost approved by the Minister of post-decommissioning work on petroleum infrastructure or 1 or more wells for which the permit or licence holder was responsible for carrying out and meeting the costs of decommissioning.
+(2) The liability created by subsection (1) continues indefinitely.
 
-(2) Any financial security referred to in this section is obtained or maintained on behalf of the Crown.
+(3) Every person who is obliged under subsection (1) to carry out and meet the costs of post-decommissioning work must,—
+
+- (a) if the person is a body corporate, notify the chief executive as soon as practicable after—
+  - (i) any change of control of the body corporate:
+  - (ii) any change in the place where the body corporate is registered or has its head office:
+- (b) after receiving any monitoring report or documents relating to post-decommissioning remediation work, promptly send the report or documents to the Minister.
 
 <details><summary>Amendment history</summary>
 
-- Section 89ZV: inserted, on 1 December 2023, by [section 18](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508724) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
+- Section 89ZV: replaced, on 6 August 2025, by [section 56](../2025/40-crown-minerals-amendment-act-2025.md#LMS1462680) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 
 </details>
 
@@ -4904,99 +5298,49 @@ In this subpart, unless the context otherwise requires,—
 
 #### 89ZW Matters for Minister to consider
 
-In deciding under [section 89ZV](#LMS926038) whether to require a permit holder or licence holder to pay an amount or obtain and maintain a financial security, the Minister must take into account the prescribed criteria (if any), any information supplied by the permit holder or licence holder, and any proposal by that person to obtain and maintain a particular kind of security in an amount nominated by that person.
-
 <details><summary>Amendment history</summary>
 
-- Section 89ZW: inserted, on 1 December 2023, by [section 18](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508724) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
+- Section 89ZW: repealed, on 6 August 2025, by [section 56](../2025/40-crown-minerals-amendment-act-2025.md#LMS1462680) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS926040"></a>
 
 #### 89ZX Details of payment or financial security
 
-(1) The Minister must direct that a payment by a person to whom [section 89ZV(1)(a)](#LMS926038) applies—
-
-- (a) be made in 1 lump sum to the chief executive by a prescribed time; or
-- (b) be made in 2 or more instalments on prescribed dates or at prescribed intervals.
-
-(2) In deciding whether to give a direction under subsection (1)(a) or (b), the Minister must take into account—
-
-- (a) the prescribed criteria (if any):
-- (b) the most recent report (if any) available on the person’s financial capability.
-
-(3) The Minister must direct that a person to whom [section 89ZV(1)(b)](#LMS926038) applies obtain and maintain a financial security—
-
-- (a) in an amount and of a kind specified by the Minister; and
-- (b) on conditions related to the financial security or the manner in which it is held that the Minister considers appropriate; and
-- (c) by a date specified by the Minister.
-
-(4) The Minister must give written notice of the matters in subsection (1) to the person or persons from whom payment is due.
-
 <details><summary>Amendment history</summary>
 
-- Section 89ZX: inserted, on 1 December 2023, by [section 18](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508724) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
+- Section 89ZX: repealed, on 6 August 2025, by [section 56](../2025/40-crown-minerals-amendment-act-2025.md#LMS1462680) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS926041"></a>
 
 #### 89ZY Other duties of chief executive
 
-(1) The chief executive must ensure that—
-
-- (a) money received under [section 89ZV(1)(a)](#LMS926038) is paid into 1 or more accounts in accordance with [section 104](#DLM247301) and is managed in accordance with the requirements (if any) in the regulations:
-- (b) money received or made available for use under [section 89ZV](#LMS926038) is used only to undertake, or reimburse the cost of, post-decommissioning work.
-
-(2) Any money referred to in subsection (1) may be invested by the chief executive, with the prior approval of the Minister.
-
-(3) The chief executive may refund all or any part of any money referred to in subsection (1), in any circumstances where a refund is authorised by the regulations.
-
-(4) For the purposes of carrying out their duties under this subpart, the chief executive may—
-
-- (a) take account of any information supplied under [sections 89ZF](#LMS622873) and [89ZK](#LMS622929):
-- (b) require a permit holder or licence holder by written notice to supply any specified information.
-
-(5) The permit holder or licence holder must provide the information—
-
-- (a) in the form and in the manner set out in the notice; and
-- (b) within any reasonable time specified in the notice requiring the information.
-
-(6) To avoid doubt, information gathered under this section is subject to [section 90A](#DLM246779) (disclosure of information).
-
 <details><summary>Amendment history</summary>
 
-- Section 89ZY: inserted, on 1 December 2023, by [section 18](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508724) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
+- Section 89ZY: repealed, on 6 August 2025, by [section 56](../2025/40-crown-minerals-amendment-act-2025.md#LMS1462680) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS926042"></a>
 
 #### 89ZZ Other duties of Minister
 
-(1) The Minister may, in accordance with the prescribed requirements (if any), direct that money received under [section 89ZV](#LMS926038) be given to a specified person within a prescribed class of persons or organisations for use in relation to a specified project (being a project for which expenditure or reimbursement is authorised under [section 89ZY(1)(b)](#LMS926041)).
-
-(2) For the purposes of carrying out their duties under this subpart, the Minister may—
-
-- (a) take into account any information supplied under [sections 42B](#LMS622152), [42C](#LMS622156), and [sections 89ZB to 89ZK](#LMS622533), and [89ZW](#LMS926039):
-- (b) review the adequacy of the funds available for post-decommissioning work, periodically, in accordance with the prescribed requirements:
-- (c) authorise the grant of refunds to persons who have made payments or made available money for use under [section 89ZV](#LMS926038), in accordance with the prescribed requirements:
-- (d) approve any specified person or class of person to apply for funds, in the prescribed manner and in accordance with the prescribed criteria (if any), to use in post-decommissioning work:
-- (e) require a permit holder or licence holder by written notice to supply any specified information.
-
-(3) The permit holder or licence holder must provide the information—
-
-- (a) in the form and in the manner set out in the notice; and
-- (b) within any reasonable time specified in the notice requiring the information.
-
-(4) To avoid doubt, information gathered under this section is subject to [section 90A](#DLM246779) (disclosure of information).
-
 <details><summary>Amendment history</summary>
 
-- Section 89ZZ: inserted, on 1 December 2023, by [section 18](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508724) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
+- Section 89ZZ: repealed, on 6 August 2025, by [section 56](../2025/40-crown-minerals-amendment-act-2025.md#LMS1462680) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 
 </details>
+
+*\[Repealed\]*
 
 ### Exemptions
 
@@ -5010,7 +5354,7 @@ In deciding under [section 89ZV](#LMS926038) whether to require a permit holder 
 
 #### 89ZZA Exemption powers of Minister
 
-(1) The Minister may, if they consider it appropriate and if satisfied that the criteria in [section 89ZZB(1)(a) or (b)](#LMS926045) are satisfied, exempt a permit holder or a licence holder from the obligation to pay all or part of any amount the person would otherwise be required to pay under [section 89ZV(1)(a)](#LMS926038) or from the obligation to obtain and maintain a financial security under section 89ZV(1)(b).
+(1) The Minister may, if they consider it appropriate and if satisfied that the criteria in [section 89ZZB(1)](#LMS926045) are satisfied, exempt a permit holder or a licence holder from the obligation to carry out and meet the costs of any post-decommissioning work.
 
 (2) The Minister—
 
@@ -5025,6 +5369,7 @@ In deciding under [section 89ZV](#LMS926038) whether to require a permit holder 
 <details><summary>Amendment history</summary>
 
 - Section 89ZZA: inserted, on 1 December 2023, by [section 18](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508724) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
+- Section 89ZZA(1): replaced, on 6 August 2025, by [section 57](../2025/40-crown-minerals-amendment-act-2025.md#LMS1462681) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 
 </details>
 
@@ -5477,13 +5822,15 @@ A compliance notice is not invalid merely because of—
 - (a) has contravened any of the following provisions:
   - (i) [sections 89J](#LMS622288) and [89K](#LMS622290) (which require the decommissioning of petroleum infrastructure):
   - (ii) [sections 89R](#LMS622407) and [89S](#LMS622413) (which require the plugging and abandoning of wells):
-  - (iii) [section 89ZL](#LMS622933) (which requires the establishment and maintenance of an adequate financial security):
-  - (iv) section 89ZV (which requires the making of post-decommissioning payments or the taking out of a financial security):
+  - (iii) [section 89ZL](#LMS622933) (which requires the establishment and maintenance of an acceptable financial security arrangement):
+  - (iv) *\[Repealed\]*
 - (b) has attempted to contravene such a provision; or
 - (c) has aided, abetted, counselled, or procured any other person to contravene such a provision; or
 - (d) has induced, or attempted to induce, any other person, whether by threats or promises or otherwise, to contravene such a provision; or
 - (e) has been in any way, directly or indirectly, knowingly concerned in, or party to, the contravention by any other person of such a provision; or
 - (f) has conspired with any other person to contravene such a provision.
+
+(1A) A court of competent jurisdiction may, on the application of the chief executive, order an outgoing person to pay to the Crown the pecuniary penalty the court considers appropriate if the court is satisfied that the outgoing person has contravened [section 41AB](#LMS160736) (which contains requirements relating to certain changes of controls).
 
 (2) In determining an appropriate penalty under this section, the court must have regard to all relevant matters, in particular,—
 
@@ -5496,7 +5843,7 @@ A compliance notice is not invalid merely because of—
 
 - (a) in the case of an individual, $500,000; or
 - (b) in the case of a body corporate, the greater of—
-  - (i) $10 million (or, in the case of a contravention referred to in subsection (1)(a)(iv), $5 million); or
+  - (i) $10 million; or
   - (ii) either—
     - (A) if it can readily be ascertained and if the court is satisfied that the contravention resulted in a cost to the Crown or another person to remedy the effects of the contravention, 3 times the commercial gain; or
     - (B) if the commercial gain cannot be readily ascertained, 10% of the turnover of the person and all its interconnected bodies corporate (if any) in each accounting period during which the contravention occurred.
@@ -5505,11 +5852,18 @@ A compliance notice is not invalid merely because of—
 
 (5) Where conduct by any person constitutes a contravention of 2 or more provisions referred to in subsection (1)(a), proceedings may be instituted under this Act against that person in relation to the contravention of any 1 or more of the provisions; but no person is liable to more than 1 pecuniary penalty under this section in respect of the same conduct.
 
+(6) In this section, **outgoing person** has the same meaning as in [section 41AA(1)](#LMS160734).
+
 2003 No 52 [s 107A](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS301454)
 
 <details><summary>Amendment history</summary>
 
 - Section 89ZZV: inserted, on 2 December 2021, by [section 18](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508724) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
+- Section 89ZZV(1)(a)(iii): amended, on 6 August 2025, by [section 58(1)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993514) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 89ZZV(1)(a)(iv): repealed, on 6 August 2025, by [section 58(2)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993514) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 89ZZV(1A): inserted, on 6 August 2025, by [section 58(3)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993514) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 89ZZV(3)(b)(i): amended, on 6 August 2025, by [section 58(4)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993514) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 89ZZV(6): inserted, on 6 August 2025, by [section 58(5)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993514) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 
 </details>
 
@@ -5768,7 +6122,7 @@ No person may enter into a contract of insurance that indemnifies or purports to
 
 #### 90A Disclosure of information
 
-(1) The Minister, an appropriate Minister, the chief executive, or any enforcement officer must not disclose any information provided under or for the purposes of any of [sections 23A](#DLM5227519), [24](#DLM246327), [32](#DLM246341), [33A to 33D](#DLM5228911), [35](#DLM246346), [35A](#DLM5228925), [36 to 38](#DLM246348), [41 to 41C](#DLM246363), [42](#DLM246373), [42B](#LMS622152), [42C](#LMS622156), [46](#DLM246381), [61](#DLM246714), [61B](#DLM246723), [61C](#DLM5231026), [89ZC](#LMS622535), [89ZD](#LMS622867), [89ZE](#LMS622869), [89ZF](#LMS622873), [89ZL](#LMS622933), [89ZM](#LMS623049), 89ZY, 89ZZ, [89ZZH](#LMS623370), [90](#DLM246773), [99E](#DLM5237042), and [99F](#DLM5237043) unless—
+(1) The Minister, an appropriate Minister, the chief executive, or any enforcement officer must not disclose any information provided under or for the purposes of any of [sections 23A](#DLM5227519), [24](#DLM246327), [32](#DLM246341), [33A to 33D](#DLM5228911), [35](#DLM246346), [35A](#DLM5228925), [36 to 38](#DLM246348), [41 to 41C](#DLM246363), [41E to 41I](#LMS1466125),[42](#DLM246373), [42B](#LMS622152), [42C](#LMS622156), [46](#DLM246381), [61](#DLM246714), [61B](#DLM246723), [61C](#DLM5231026), [89ZC](#LMS622535), [89ZD](#LMS622867), [89ZE](#LMS622869), [89ZF](#LMS622873), [89ZL](#LMS622933), [89ZM](#LMS623049), [89ZY](#LMS926041), [89ZZ](#LMS926042), [89ZZH](#LMS623370), [90](#DLM246773), [99E](#DLM5237042), and [99F](#DLM5237043) unless—
 
 - (a) the disclosure is for the purposes of, or in connection with, the performance or exercise of any function, duty, or power conferred or imposed by or under this Act on the Minister, the chief executive, or any enforcement officer; or
 - (b) the information is publicly available; or
@@ -5786,6 +6140,7 @@ No person may enter into a contract of insurance that indemnifies or purports to
 <details><summary>Amendment history</summary>
 
 - Section 90A: replaced, on 24 May 2013, by [section 43](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081549) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 90A(1): amended, on 6 August 2025, by [section 59](../2025/40-crown-minerals-amendment-act-2025.md#LMS1462684) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 - Section 90A(1): amended, on 2 December 2021, by [section 21(1)](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508728) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
 - Section 90A(1): amended, on 2 December 2021, by [section 21(2)](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508728) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
 - Section 90A(1)(ea): inserted, on 2 December 2021, by [section 21(3)](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508728) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
@@ -6045,35 +6400,91 @@ Except as otherwise provided in this Act or in regulations, no person holding an
 
 #### 95 Address for service
 
-(1) Every permit holder shall give written notification to the chief executive of a physical address in New Zealand to which any notice required to be served on the permit holder under this Part may be sent. A permit holder may change that address to a different physical address in New Zealand at any time by giving written notification to the chief executive of the change.
+(1) Every permit holder must give written notice to the chief executive of its address for service of notices and other documents, which must be one of the addresses given to the chief executive under subsection (2)(a).
 
-(2) Without limiting [sections 352](69-resource-management-act-1991.md#DLM239099) and [353](69-resource-management-act-1991.md#DLM239316) of the Resource Management Act 1991 (as applied by [section 96](#DLM246790) of this Act), any notice which is required to be served on a permit holder under this Act may be served by sending the notice by post to the last address notified under subsection (1).
+(2) Every permit holder must give written notice to the chief executive of—
+
+- (a) their physical address in New Zealand and their email address; and
+- (b) a telephone number at which they can be contacted.
 
 (3) Every permit participant must give written notice to the chief executive of an address (which may be an email address) and telephone number at which the permit participant can be contacted.
 
-(4) A permit participant must give written notice to the chief executive of any change to the address or telephone number provided under subsection (3) as soon as reasonably practicable, but no later than 10 working days after the change takes effect.
+(4) A permit holder or permit participant must give written notice to the chief executive of any change to the information provided under subsection (2) or (3) as soon as is reasonably practicable, but no later than the tenth working day after the change takes effect.
 
 <details><summary>Amendment history</summary>
 
-- Section 95(1): amended, on 24 May 2013, by [section 47(1)](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081559) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 95(1): amended, on 24 May 2013, by [section 47(2)](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081559) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 95(1): amended, on 24 May 2013, by [section 64](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756320) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 95(2): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
-- Section 95(2): amended, on 24 May 2013, by [section 64](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756320) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 95(1): replaced, on 6 August 2025, by [section 60(1)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993515) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 95(2): replaced, on 6 August 2025, by [section 60(1)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993515) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 - Section 95(3): inserted, on 24 May 2013, by [section 47(3)](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081559) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 95(4): inserted, on 24 May 2013, by [section 47(3)](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081559) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 95(4): replaced, on 6 August 2025, by [section 60(2)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993515) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 
 </details>
 
 <a id="DLM246790"></a>
 
-#### 96 Service of documents, etc
+#### 96 Service of documents
 
-[Sections 352](69-resource-management-act-1991.md#DLM239099) and [353](69-resource-management-act-1991.md#DLM239316) of the Resource Management Act 1991, with the necessary modifications, shall apply in respect of the service of documents and of notices and consents in relation to Maori land under this Act.
+(1) If a notice or other document is to be served on a permit holder, the document is validly served if it is—
+
+- (a) sent to an email address given as the permit holder’s address for service under [section 95(1)](#DLM246789):
+- (b) delivered to a physical address given as the permit holder’s address for service under [section 95(1)](#DLM246789):
+- (c) sent by pre-paid post addressed to the permit holder at the physical address given as the permit holder’s address for service under [section 95(1)](#DLM246789).
+
+(2) If a notice or other document is to be served on a person other than a permit holder for the purposes of this Act,—
+
+- (a) if the person has given an address for service, the document must be served by delivering or sending it to that address:
+- (b) if the person has not given an address for service, the document may be served by any of the following methods:
+  - (i) delivering it personally to the person:
+  - (ii) delivering it at the usual or last known place of residence or business of the person:
+  - (iii) sending it by pre-paid post addressed to the person at the usual or last known place of residence or business of the person:
+  - (iv) sending it by pre-paid post to a PO box address used by the person:
+  - (v) leaving it at a document exchange for direction to the document exchange box number used by the person.
+
+(3) If a notice or other document is sent by post to a person in accordance with this section, it is deemed, in the absence of proof to the contrary, to be received by the person at the time at which the document would have been delivered in the ordinary course of the post.
+
+(4) This section is subject to any other provision of this Act that specifies how a document may be served or issued.
 
 <details><summary>Amendment history</summary>
 
-- Section 96: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 96: replaced, on 6 August 2025, by [section 61](../2025/40-crown-minerals-amendment-act-2025.md#LMS993520) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+
+</details>
+
+<a id="LMS1466482"></a>
+
+#### 96A Service of documents on particular persons
+
+(1) If a notice or other document is to be served on a body (whether incorporated or not), service may be effected by serving the document on an officer of the body, or sending or delivering it to the registered office of the body, in accordance with [section 96](#DLM246790).
+
+(2) If a notice or other document is to be served on a partnership, service may be effected by serving the document on any one of the partners in accordance with [section 96](#DLM246790).
+
+<details><summary>Amendment history</summary>
+
+- Section 96A: inserted, on 6 August 2025, by [section 61](../2025/40-crown-minerals-amendment-act-2025.md#LMS993520) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+
+</details>
+
+<a id="LMS1466543"></a>
+
+#### 96B Service in court or other proceedings
+
+[Sections 96](#DLM246790) and [96A](#LMS1466482) do not apply to service of a document to commence, or in the course of, court or other proceedings for which the methods of service are set out in legislation other than this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 96B: inserted, on 6 August 2025, by [section 61](../2025/40-crown-minerals-amendment-act-2025.md#LMS993520) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+
+</details>
+
+<a id="LMS1466544"></a>
+
+#### 96C Service on owners of Māori land
+
+[Part 10](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291803) of Te Ture Whenua Maori Act 1993 (except [section 185](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291810)), with any necessary modifications, applies to the service of notices and other documents under this Act on owners of Māori land, except that the period fixed for anything to be done by the owners must not be extended by more than 20 working days under [section 181(4)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291805) of that Act, unless the chief executive otherwise agrees.
+
+<details><summary>Amendment history</summary>
+
+- Section 96C: inserted, on 6 August 2025, by [section 61](../2025/40-crown-minerals-amendment-act-2025.md#LMS993520) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 
 </details>
 
@@ -6523,11 +6934,12 @@ where—
 - (d) [section 94](#DLM246788), which relates to persons administering this Act holding a pecuniary interest in a mining permit:
 - (e) [section 99F](#DLM5237043), which relates to providing certain information to the Minister, the chief executive, or an enforcement officer.
 
-(2A) Every person commits an offence against this Act who contravenes, or permits a contravention of,—
+(2A) Every incoming person commits an offence against this Act who contravenes, or permits a contravention of, [section 41AB(2)](#LMS160736) (which relates to obtaining prior consent for a change of control) if, before the power referred to in the definition of controlling interest in [section 41AA(2)](#LMS160734) is obtained, the incoming person knows or ought reasonably to know, that the incoming person will obtain the power.
 
-- (a) [section 41AB(2)](#LMS160736) (which relates to obtaining prior consent for a change of control of a permit operator of a Tier 1 permit) if, before the power referred to in [section 41AA(1)](#LMS160734) is obtained, the person knows, or ought reasonably to know, that the person will obtain the power; or
-- (b) [section 41AB(4)](#LMS160736) (which relates to notifying the Minister of a change of control of a permit operator of a Tier 1 permit); or
-- (c) [section 41A(2)](#DLM5230460) (which relates to notifying the Minister of a change of control of certain permit participants).
+(2B) Every person commits an offence against this Act who contravenes, or permits a contravention of,—
+
+- (a) [section 41AB(3)](#LMS160736) (which relates to notifying the Minister of a change of control); or
+- (b) [section 41AG(1)](#LMS1466003) or [41A(1)](#DLM5230460) (which also relates to notifying the Minister of a change of control).
 
 (3) Every person commits an offence against this Act who wilfully obstructs, hinders, resists, or deceives any person in the execution of any powers conferred on that person by or under this Act.
 
@@ -6541,14 +6953,18 @@ where—
 - (b) it comes to the notice of the regulator that the enforceable undertaking has been contravened; or
 - (c) the chief executive agreed to the withdrawal of the enforceable undertaking.
 
+(6) In this section, **incoming person** has the same meaning as in [section 41AA(1)](#LMS160734).
+
 <details><summary>Amendment history</summary>
 
 - Section 100(2)(a): amended, on 24 May 2013, by [section 53(1)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756296) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 100(2)(e): inserted, on 2 December 2021, by [section 24(1)](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508730) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
-- Section 100(2A): inserted, on 19 February 2019, by [section 18](../2019/2-crown-minerals-amendment-act-2019.md#LMS30945) of the Crown Minerals Amendment Act 2019 (2019 No 2).
+- Section 100(2A): replaced, on 6 August 2025, by [section 62(1)](../2025/40-crown-minerals-amendment-act-2025.md#LMS1462686) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 100(2B): inserted, on 6 August 2025, by [section 62(1)](../2025/40-crown-minerals-amendment-act-2025.md#LMS1462686) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 - Section 100(3A): inserted, on 24 May 2013, by [section 53(2)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756296) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 100(4): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 100(5): inserted, on 2 December 2021, by [section 24(2)](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508730) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
+- Section 100(6): inserted, on 6 August 2025, by [section 62(2)](../2025/40-crown-minerals-amendment-act-2025.md#LMS1462686) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 
 </details>
 
@@ -6560,11 +6976,12 @@ where—
 
 (2) Every person who commits an offence against [section 100(2)](#DLM246795) is liable on conviction to a fine not exceeding $20,000, and, if the offence is a continuing one, to a further fine not exceeding $2,000 for every day or part of a day during which the offence continues.
 
-(2A) Every person who commits an offence against [section 100(2A)](#DLM246795) is liable on conviction to the following:
+(2A) Every person who commits an offence against [section 100(2A)](#DLM246795) is liable on conviction to a fine not exceeding $800,000.
 
-- (a) in the case of [section 100(2A)(a)](#DLM246795), a fine not exceeding $800,000:
-- (b) in the case of [section 100(2A)(b)](#DLM246795), a fine not exceeding $200,000:
-- (c) in the case of [section 100(2A)(c)](#DLM246795), a fine not exceeding $50,000.
+(2B) Every person who commits an offence against [section 100(2B)](#DLM246795) is liable on conviction to the following:
+
+- (a) in the case of [section 100(2B)(a)](#DLM246795), a fine not exceeding $200,000:
+- (b) in the case of [section 100(2B)(b)](#DLM246795), a fine not exceeding $50,000.
 
 (3) Every person who commits an offence against [section 100(3)](#DLM246795) is liable on conviction to a fine not exceeding $3,000.
 
@@ -6584,7 +7001,8 @@ where—
 - Section 101(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 101(2): amended, on 24 May 2013, by [section 54(2)(a)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756297) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 101(2): amended, on 24 May 2013, by [section 54(2)(b)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756297) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 101(2A): inserted, on 19 February 2019, by [section 19](../2019/2-crown-minerals-amendment-act-2019.md#LMS30946) of the Crown Minerals Amendment Act 2019 (2019 No 2).
+- Section 101(2A): replaced, on 6 August 2025, by [section 63](../2025/40-crown-minerals-amendment-act-2025.md#LMS1462730) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 101(2B): inserted, on 6 August 2025, by [section 63](../2025/40-crown-minerals-amendment-act-2025.md#LMS1462730) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 - Section 101(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 101(3): amended, on 24 May 2013, by [section 54(3)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756297) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 101(3A): inserted, on 24 May 2013, by [section 54(4)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756297) of the Crown Minerals Amendment Act 2013 (2013 No 14).
@@ -6611,7 +7029,10 @@ In [sections 101B](#DLM5237809) and [101C](#DLM5237810),—
 - (b) within the exclusive economic zone; or
 - (c) on or above the continental shelf
 
-**permitted prospecting, exploration, or mining activity** means an activity authorised under a prospecting, exploration, or mining permit
+**permitted prospecting, exploration, or mining activity** means an activity authorised under—
+
+- (a) a prospecting, exploration, or mining permit; or
+- (b) an existing privilege
 
 **specified non-interference zone** means a zone specified by the chief executive in accordance with [section 101B(6) to (8)](#DLM5237809)
 
@@ -6623,6 +7044,7 @@ In [sections 101B](#DLM5237809) and [101C](#DLM5237810),—
 <details><summary>Amendment history</summary>
 
 - Section 101A: inserted, on 24 May 2013, by [section 55](../2013/14-crown-minerals-amendment-act-2013.md#DLM5137916) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 101A **permitted prospecting, exploration, or mining activity**: replaced, on 6 August 2025, by [section 64](../2025/40-crown-minerals-amendment-act-2025.md#LMS993524) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 - Section 101A **ship**: repealed, on 2 December 2021, by [section 25](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508732) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
 
 </details>
@@ -7002,14 +7424,15 @@ A person may be prosecuted or convicted of any offence referred to in the Act (r
 - (p) providing for the exemption of permit holders, either wholly or partially, and either absolutely or conditionally, from any of the conditions of their permits or from the provisions of any regulations for the time being in force under this Act:
 - (q) the prevention of the waste or loss of petroleum:
 - (qa) regulating the decommissioning of petroleum infrastructure and the plugging and abandonment of wells:
-- (qb) exempting specified classes of permit holders or licence holders from the obligation to decommission specified classes of petroleum infrastructure, or to plug and abandon specified classes of wells, or both, or deferring any or all of those obligations:
+- (qb) exempting specified classes of permit holders or licence holders from the obligation to decommission specified classes of petroleum infrastructure (in whole or in part), or to plug and abandon specified classes of wells, or both, or deferring any or all of those obligations (in whole or in part):
 - (qc) declaring petroleum infrastructure and classes or items of petroleum infrastructure to be or not to be, as the case requires, relevant older petroleum infrastructure:
 - (qd) declaring an individual well or class of wells to be, or not to be, as the case requires, to be a relevant older well or relevant older wells:
 - (qe) requiring permit holders and licence holders to notify the chief executive of the likely date on which production will cease at any well, or in any field, at specified times:
-- (qf) regulating the making of payments for post-decommissioning work, the establishment and operation of accounts into which those payments are deposited, and the use of, and accounting for, funds in those accounts:
-- (qg) exempting specified classes of permit holders or licence holders from the obligation to make post-decommissioning payments under section 89ZV (either in whole or in part):
+- (qf) *\[Repealed\]*
+- (qg) exempting specified classes of permit holders or licence holders from the obligation to carry out, and meet the costs of, post-decommissioning work under [section 89ZV](#LMS926038) (either in whole or in part):
 - (qh) prescribing requirements in relation to the ongoing monitoring of a permit or licence holder’s financial position and assessing their financial capability under [sections 89ZF to 89ZK](#LMS622873):
-- (qi) regulating the setting, obtaining and maintaining of financial securities that permit holders and licence holders may be required to obtain and maintain, which may include, without limitation,—
+- (qha) prescribing arrangements or other things that are or are not to be treated as financial securities:
+- (qi) regulating the setting, obtaining and maintaining of financial security arrangements that are required to be put in place and maintained, which may include, without limitation,—
   - (i) setting criteria that the Minister must consider under [section 89ZM(1)(b)](#LMS623049) when deciding the kinds and amounts of financial security to be required:
   - (ii) specifying matters to be considered by the Minister when determining the amounts that are required to be secured (including 1 or more formulas or other methods of calculating those amounts):
   - (iii) prescribing circumstances in which certain kinds of securities will or will not be permitted:
@@ -7020,14 +7443,8 @@ A person may be prosecuted or convicted of any offence referred to in the Act (r
   - (viii) prescribing the manner in which information is to be supplied for the purposes of [section 89ZL(2)](#LMS622933):
   - (ix) enabling the Minister to determine any other specified matter in connection with financial securities:
 - (qj) specifying the maximum amount or a scale of maximum amounts to be secured by financial securities that permit holders and licence holders may be required to obtain and maintain:
-- (qk) regulating the setting and use of post-decommissioning payments, including, without limitation,—
-  - (i) specifying criteria for calculating the amount of post-decommissioning payments that permit holders and licence holders are required to make:
-  - (ii) setting time frames for making payments in 1 lump sum or by instalments:
-  - (iii) setting criteria to be applied in determining whether post-decommissioning payments are to be made in a lump sum or by instalments:
-  - (iv) setting criteria to be applied in determining whether to grant exemptions from post-decommissioning payments:
-  - (v) providing for refunds of all or part of a post-decommissioning payment in specified circumstances:
-  - (vi) setting restrictions on the use of post-decommissioning payments or post-decommissioning payments of a specified class:
-- (ql) regulating the setting, obtaining and maintaining of financial securities that persons with post-decommissioning obligations under section 89ZV or 89ZW may be required to obtain and maintain:
+- (qk) *\[Repealed\]*
+- (ql) *\[Repealed\]*
 - (qm) prescribing matters for the purposes of [section 89ZZS](#LMS623770):
 - (r) providing for such matters as are contemplated by or necessary for giving full effect to this Act and for its due administration.
 
@@ -7073,16 +7490,21 @@ A person may be prosecuted or convicted of any offence referred to in the Act (r
 - Section 105(1)(p): amended, on 24 May 2013, by [section 57(3)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756299) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 105(1)(qa): inserted, on 2 December 2021, by [section 27(3)](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508748) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
 - Section 105(1)(qb): inserted, on 2 December 2021, by [section 27(3)](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508748) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
+- Section 105(1)(qb): amended, on 6 August 2025, by [section 65(3)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993525) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 105(1)(qb): amended, on 6 August 2025, by [section 65(4)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993525) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 - Section 105(1)(qc): inserted, on 2 December 2021, by [section 27(3)](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508748) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
 - Section 105(1)(qd): inserted, on 2 December 2021, by [section 27(3)](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508748) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
 - Section 105(1)(qe): inserted, on 2 December 2021, by [section 27(3)](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508748) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
-- Section 105(1)(qf): inserted, on 2 December 2021, by [section 27(3)](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508748) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
+- Section 105(1)(qf): repealed, on 6 August 2025, by [section 65(7)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993525) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 - Section 105(1)(qg): inserted, on 2 December 2021, by [section 27(3)](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508748) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
+- Section 105(1)(qg): amended, on 6 August 2025, by [section 65(5)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993525) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 - Section 105(1)(qh): inserted, on 2 December 2021, by [section 27(3)](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508748) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
+- Section 105(1)(qha): inserted, on 6 August 2025, by [section 65(2)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993525) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 - Section 105(1)(qi): inserted, on 2 December 2021, by [section 27(3)](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508748) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
+- Section 105(1)(qi): amended, on 6 August 2025, by [section 65(6)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993525) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 - Section 105(1)(qj): inserted, on 2 December 2021, by [section 27(3)](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508748) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
-- Section 105(1)(qk): inserted, on 2 December 2021, by [section 27(3)](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508748) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
-- Section 105(1)(ql): inserted, on 2 December 2021, by [section 27(3)](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508748) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
+- Section 105(1)(qk): repealed, on 6 August 2025, by [section 65(7)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993525) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 105(1)(ql): repealed, on 6 August 2025, by [section 65(7)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993525) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 - Section 105(1)(qm): inserted, on 2 December 2021, by [section 27(3)](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508748) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
 - Section 105(1)(r): amended, on 24 May 2013, by [section 57(3)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756299) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 105(3A): amended, on 2 December 2021, by [section 27(4)](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508748) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
@@ -8193,7 +8615,7 @@ To avoid doubt,—
 
 #### 35 Section 13 of Petroleum Act 1937 amended (Term of mining licence)
 
-[Section 13(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1937/27-petroleum-act-1937.md) of the Petroleum Act 1937 (as preserved by [clause 12(1)(a)](#DLM5239334) of Schedule 1) must be applied as if there were inserted the following paragraph:
+Section 13(3) of the Petroleum Act 1937 (as preserved by [clause 12(1)(a)](#DLM5239334) of Schedule 1) must be applied as if there were inserted the following paragraph:
 
 > - (d) may be extended under this paragraph by the Minister for such period as the Minister considers reasonable, to enable the licensee to comply with their decommissioning obligations under subpart 2 of Part 1B of the Crown Minerals Act 1991.
 
@@ -8219,9 +8641,9 @@ If [clause 35](#LMS625383) does not apply but a current licence holder has or wi
 
 #### 37 Section 34 of Petroleum Act 1937
 
-(1) [Section 34(1) to (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1937/27-petroleum-act-1937.md) of the Petroleum Act 1937 ceases to have any effect (including for transitional purposes) on the day on which the [Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508537) receives the Royal assent.
+(1) Section 34(1) to (3) of the Petroleum Act 1937 ceases to have any effect (including for transitional purposes) on the day on which the [Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508537) receives the Royal assent.
 
-(2) On and after commencement, no further consent may be given in reliance on [section 37(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1937/27-petroleum-act-1937.md) of the Petroleum Act 1937.
+(2) On and after commencement, no further consent may be given in reliance on section 37(4) of the Petroleum Act 1937.
 
 <details><summary>Amendment history</summary>
 
@@ -8300,6 +8722,206 @@ New [section 33CA](#LMS906908) applies to each existing privilege as if the exis
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 41: inserted, on 31 August 2023, by [section 20(a)](../2023/53-crown-minerals-amendment-act-2023.md#LMS788124) of the Crown Minerals Amendment Act 2023 (2023 No 53).
+
+</details>
+
+<a id="LMS1466524"></a>
+
+## Part 6 Provisions relating to Crown Minerals Amendment Act 2025
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 6: inserted, on 6 August 2025, by [section 66(a)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993526) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+
+</details>
+
+<a id="LMS1466509"></a>
+
+#### 42 Transitional application of term Minister
+
+For the purposes of applying [clauses 11 to 20](#DLM5239333) (subpart 2) of Part 1 of this schedule (which carry over some existing privileges and preserve some repealed Acts),—
+
+- (a) section 2 of the Petroleum Act 1937 (as preserved by [subpart 2](#DLM5239332) of Part 1 of this schedule) must be applied as if for the definition of Minister the following definition were substituted:
+
+  **Minister** means the Minister of the Crown who, under the authority of a warrant or with the authority of the Prime Minister, is responsible for the administration of the [Crown Minerals Act 1991](#DLM242535):
+
+- (b) [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1959/100-iron-and-steel-industry-act-1959.md) of the Iron and Steel Industry Act 1959 (as preserved by [subpart 2](#DLM5239332) of Part 1 of this schedule) must be applied as if for the definition of Minister the following definition were substituted:
+
+  **Minister** means the Minister of the Crown who, under the authority of a warrant or with the authority of the Prime Minister, is responsible for the administration of the [Crown Minerals Act 1991](#DLM242535):
+
+- (c) [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/25-mining-act-1971.md) of the Mining Act 1971 (as preserved by [subpart 2](#DLM5239332) of Part 1 of this schedule) must be applied as if for the definition of Minister the following definition were substituted:
+
+  **Minister** means the Minister of the Crown who, under the authority of a warrant or with the authority of the Prime Minister, is responsible for the administration of the [Crown Minerals Act 1991](#DLM242535):
+
+- (d) [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/21-coal-mines-act-1979.md) of the Coal Mines Act 1979 (as preserved by [subpart 2](#DLM5239332) of Part 1 of this schedule) must be applied as if for the definition of Minister the following definition were substituted:
+
+  **Minister** means the Minister of the Crown who, under the authority of a warrant or with the authority of the Prime Minister, is responsible for the administration of the [Crown Minerals Act 1991](#DLM242535):
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 42: inserted, on 6 August 2025, by [section 66(a)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993526) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+
+</details>
+
+<a id="LMS1466510"></a>
+
+#### 43 Information provided to chief executive by certain speculative prospectors
+
+For the purposes of [section 90(8)](#DLM246773), the reference in that subsection to 15 years must be read as 21 years in any case where the non-exclusive petroleum prospecting permit commenced during the period starting on 19 December 2012 and ending on 29 November 2017.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 43: inserted, on 6 August 2025, by [section 66(a)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993526) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+
+</details>
+
+### Financial securities
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 6 August 2025, by [section 66(a)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993526) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+
+</details>
+
+<a id="LMS1466516"></a>
+
+#### 46 Financial securities entered into before commencement
+
+If a permit holder or licence holder obtained 1 or more financial securities before the commencement of this clause,—
+
+- (a) the provisions of the principal Act relating to the determination of, and the kind and amount or means of calculating the amount, and conditions, of those financial securities and notification of the Minister’s decision to the permit holder or licence holder, as they read immediately before the commencement of this clause, continue to apply in respect of those financial securities; and
+- (b) the other provisions of this Act, as they read on or after the commencement of this clause, apply in respect of those financial securities with any necessary modification; and
+- (c) if any changes are proposed in relation to any financial securities entered into before the commencement of this clause, [sections 89ZL to 89ZO](#LMS622933) (as they read on and after the commencement of this clause) apply.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 46: inserted, on 6 August 2025, by [section 66(a)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993526) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+
+</details>
+
+### Ministerial consent required for certain transactions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 6 August 2025, by [section 66(a)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993526) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+
+</details>
+
+<a id="LMS1466518"></a>
+
+#### 47 Requirement for ministerial consent for certain transactions relating to existing privileges: petroleum
+
+(1) The purpose of this clause is to ensure that, in general,—
+
+- (a) ministerial consent is required for transfers of licences and participating interests in licences for petroleum and changes of control in licence holders and holders of participating interests in licences for petroleum; and
+- (b) the same rules requiring consent to changes of control and the provision of outgoing guarantees that apply to permits also apply to licences for petroleum; and
+- (c) consents to transfers and changes of control may be conditional on the provision of an outgoing guarantee.
+
+(2) The following provisions apply with necessary modifications to the transfer of a licence or participating interest in a licence, or a change of control of the holder of the licence or the holder of a participating interest in the licence for petroleum:
+
+- (a) [sections 41AA to 41AF](#LMS160734) (which relate to requirements for ministerial consent to certain changes):
+- (b) [sections 41D to 41I](#DLM5230469):
+- (c) [section 41(6A)](#DLM246363):
+- (d) subject to paragraphs (a) to (c), the provisions of the Petroleum Act 1937.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 47: inserted, on 6 August 2025, by [section 66(a)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993526) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+
+</details>
+
+<a id="LMS1466519"></a>
+
+#### 48 Certain applications for ministerial consent to transfer
+
+(1) Subclause (2) applies if an application for ministerial consent to the transfer of all or part of a participating interest in a permit or the transfer of a licence or all or part of a participating interest in a licence (**permit or licence A**) was determined after 2 December 2021 but before the commencement of this clause.
+
+(2) The provisions of this Act that applied immediately before the commencement of this clause continue to apply to the former licence or permit holder of permit or licence A or person who formerly held a participating interest in permit or licence A.
+
+(3) However, on the completion of any subsequent transfer to another person, or a change of control, after the commencement of this clause, the former permit or licence holder of permit or licence A, or the person who formerly held a participating interest in permit or licence A, ceases to be liable under [subpart 2](#LMS622158) or [3](#LMS926046) of Part 1B of this Act, in relation to permit or licence A, in respect of any matter that occurs on or after—
+
+- (a) the completion of the subsequent transfer; or
+- (b) the change of control.
+
+(4) For the purposes of this clause, a transfer or change of control is completed on the date the Minister consents to the transfer or change of control.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 48: inserted, on 6 August 2025, by [section 66(a)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993526) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+
+</details>
+
+<a id="LMS1466520"></a>
+
+#### 49 Certain undetermined applications
+
+(1) Subclause (2) applies if an application for ministerial consent to the transfer of any or all of a participating interest in a permit was made after 13 March 2025 but has not been determined before the commencement of this clause.
+
+(2) The provisions of this Act that apply on and after the commencement of this clause apply to the transfer.
+
+(3) Subclause (4) applies if an application for consent to a change of control under [section 41AC](#LMS160768) was made after 13 March 2025 and not determined before the commencement of this clause.
+
+(4) The provisions of this Act that apply on and after the commencement of this clause apply to the change of control.
+
+(5) Subclause (6) applies if an application for the Minister’s consent to the transfer of a licence or participating interest in a licence, or the change of control in a licence holder or holder of a participating interest in a licence, has been made after 13 March 2025, but has not been determined before the commencement of this clause.
+
+(6) The provisions of this Act and, subject to this Act, the Petroleum Act 1937 that apply on and after the commencement of this clause apply to the transfer or change of control.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 49: inserted, on 6 August 2025, by [section 66(a)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993526) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+
+</details>
+
+<a id="LMS1466521"></a>
+
+#### 50 Change of control before commencement
+
+(1) This clause applies if—
+
+- (a) there is a change of control (as defined in [section 41AA](#LMS160734) as it read before the commencement of this clause) of a permit participant who is not the permit operator; and
+- (b) that change of control takes effect before the commencement of this clause.
+
+(2) The provisions of this Act that applied immediately before the commencement of this clause continue to apply in respect of the change of control.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 50: inserted, on 6 August 2025, by [section 66(a)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993526) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+
+</details>
+
+### Regulations providing for transitional matters
+
+<a id="LMS1466523"></a>
+
+#### 51 Regulations providing for transitional matters
+
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations—
+
+- (a) providing transitional and savings provisions concerning the coming into force of the [Crown Minerals Amendment Act 2025](../2025/40-crown-minerals-amendment-act-2025.md#LMS993428) that may be in addition to, or in place of, the transitional and savings provisions in this Part of this schedule:
+- (b) providing that, subject to such conditions as may be specified in the regulations, during a specified transitional period,—
+  - (i) specified provisions of this Act (including definitions) do not apply:
+  - (ii) specified terms have the meanings given to them by the regulations:
+  - (iii) specified provisions repealed, amended, or revoked by the [Crown Minerals Amendment Act 2025](../2025/40-crown-minerals-amendment-act-2025.md#LMS993428) continue to apply:
+- (c) providing for any other matters necessary for facilitating or ensuring an orderly transition from the provisions of any enactments replaced by the [Crown Minerals Amendment Act 2025](../2025/40-crown-minerals-amendment-act-2025.md#LMS993428).
+
+(2) No regulations made under this section may be made, or continue in force, later than 2 years after the date of commencement of this section.
+
+(3) Regulations made under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 51: inserted, on 6 August 2025, by [section 66(a)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993526) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 
 </details>
 
@@ -8575,6 +9197,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Crown Minerals Amendment Act 2025](../2025/40-crown-minerals-amendment-act-2025.md#LMS993428) (2025 No 40)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
