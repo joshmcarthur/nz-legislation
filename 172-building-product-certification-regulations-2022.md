@@ -10,7 +10,9 @@ gazetted: "2022-06-09"
 
 # Building (Product Certification) Regulations 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/172-building-product-certification-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/172-building-product-certification-regulations-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/172-building-product-certification-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/172/en/2022-06-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/172-building-product-certification-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/172-building-product-certification-regulations-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/172-building-product-certification-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/172/en/2025-08-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 8 August 2025
 
 Rt Hon Dame Helen Winkelmann, Administrator of the Government
 
@@ -19,6 +21,12 @@ Rt Hon Dame Helen Winkelmann, Administrator of the Government
 At Wellington this 7th day of June 2022
 
 Present:<br>Her Excellency the Administrator of the Government in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
 These regulations are made under [section 402(1)](../../../act/public/2004/72-building-act-2004.md#DLM309069) of the [Building Act 2004](../../../act/public/2004/72-building-act-2004.md#DLM306035) on the advice and with the consent of the Executive Council and on the recommendation of the Minister for Building and Construction.
 
@@ -62,6 +70,16 @@ In these regulations, unless the context otherwise requires,—
 
 The transitional, savings, and related provisions set out in [Schedule 1](#LMS698329) have effect according to their terms.
 
+<a id="LMS1467433"></a>
+
+## Part 1 Product certification scheme set out in sections 261 to 272H of Act
+
+<details><summary>Amendment history</summary>
+
+- Part 1 heading: inserted, on 8 August 2025, by [regulation 4](../2025/168-building-product-certification-amendment-regulations-2025.md#LMS1460330) of the Building (Product Certification) Amendment Regulations 2025 (SL 2025/168).
+
+</details>
+
 ### Criteria and standards for accreditation as product certification body
 
 <a id="LMS698295"></a>
@@ -70,7 +88,7 @@ The transitional, savings, and related provisions set out in [Schedule 1](#LMS69
 
 To meet the criteria and standards for accreditation as a product certification body required by [section 263(1)(b)](../../../act/public/2004/72-building-act-2004.md#DLM308242) of the Act, the policies, procedures, and systems that a person has in place—
 
-- (a) must include policies, procedures, and systems that comply with regulation 6; and
+- (a) must include policies, procedures, and systems that comply with [regulation 6](#LMS698301); and
 - (b) must meet the other requirements in [regulation 7](#LMS698303).
 
 <a id="LMS698301"></a>
@@ -114,7 +132,7 @@ To meet the criteria and standards for accreditation as a product certification 
 **product certification criteria**, in relation to a building product or building method, means—
 
 - (a) the criteria and standards for certification prescribed by [regulation 12(1)](#LMS698315) that relate to that building product or building method; and
-- (b) any product certification scheme rules, made under section 272E(3) of the Act to supplement [regulation 12(1)](#LMS698315), that relate to that building product or building method.
+- (b) any product certification scheme rules, made under [section 272E(3)](../../../act/public/2004/72-building-act-2004.md#LMS752610) of the Act to supplement [regulation 12(1)](#LMS698315), that relate to that building product or building method.
 
 <a id="LMS698303"></a>
 
@@ -144,7 +162,7 @@ To meet the criteria and standards for accreditation as a product certification 
 
 - (e) be consistent with the relevant product certification scheme rules.
 
-(2) In this regulation, **relevant product certification scheme rules** means the product certification scheme rules made under section 272E of the Act (if any) that supplement any provisions of this regulation and [regulations 5](#LMS698295) and [6](#LMS698301).
+(2) In this regulation, **relevant product certification scheme rules** means the product certification scheme rules made under [section 272E](../../../act/public/2004/72-building-act-2004.md#LMS752610) of the Act (if any) that supplement any provisions of this regulation and [regulations 5](#LMS698295) and [6](#LMS698301).
 
 (3) In relation to written records, *see* [subpart 3](../../../act/public/2017/5-contract-and-commercial-law-act-2017.md#DLM6844461) of Part 4 of the Contract and Commercial Law Act 2017 (which contains provisions relating to, for example, the making of written records in electronic form).
 
@@ -154,7 +172,7 @@ To meet the criteria and standards for accreditation as a product certification 
 
 #### 8 Criteria and standards for registration
 
-To meet the criteria and standards for registration required by section 267A(1)(c) of the Act, an accredited PCB must be a fit and proper person to be registered as a product certification body, by reference to the following attributes:
+To meet the criteria and standards for registration required by [section 267A(1)(c)](../../../act/public/2004/72-building-act-2004.md#LMS752391) of the Act, an accredited PCB must be a fit and proper person to be registered as a product certification body, by reference to the following attributes:
 
 - (a) their character and integrity:
 - (b) their likely ability to maintain an appropriate degree of impartiality and independence in relation to their functions as a registered PCB:
@@ -228,7 +246,7 @@ An application for registration as a product certification body must include the
 
 #### 11 Information relating to conflicts of interest
 
-(1) An applicant for registration as a product certification body must include in their application, for the purposes of regulation 9(d)(ii),—
+(1) An applicant for registration as a product certification body must include in their application, for the purposes of [regulation 9(d)(ii)](#LMS698306),—
 
 - (a) confirmation that there are no current or reasonably foreseeable relevant conflicts of interest; or
 - (b) details of all relevant conflicts of interest that are either current or reasonably foreseeable, and confirmation that the applicant has written procedures for transparently and appropriately managing those conflicts of interest.
@@ -256,7 +274,7 @@ An application for registration as a product certification body must include the
   - (iii) all other provisions of the building code that are relevant to the intended use; and
 - (b) must be under the effective control of the person—
   - (i) who is, or has applied to be, the certificate holder in respect of the building product or building method; and
-  - (ii) who complies with regulation 13 and, if applicable, regulation 14.
+  - (ii) who complies with [regulation 13](#LMS698316) and, if applicable, [regulation 14](#LMS698317).
 
 (2) *See also* [section 269(1)(b)](../../../act/public/2004/72-building-act-2004.md#DLM308249) of the Act (which relates to compliance with supplementary scheme rules).
 
@@ -270,7 +288,7 @@ An application for registration as a product certification body must include the
 
 - (a) specify the procedures to be followed in respect of the building product or building method and the resources to be applied; and
 - (b) specify the persons responsible for following those procedures and applying those resources; and
-- (c) be consistent with any product certification scheme rules, made under section 272E of the Act to supplement this regulation or [regulation 12(1)](#LMS698315), that relate to the building product or building method.
+- (c) be consistent with any product certification scheme rules, made under [section 272E](../../../act/public/2004/72-building-act-2004.md#LMS752610) of the Act to supplement this regulation or [regulation 12(1)](#LMS698315), that relate to the building product or building method.
 
 (3) The applicant must provide an assurance that the building product or building method to be certified is in accordance with the quality plan.
 
@@ -286,7 +304,7 @@ An applicant for a product certificate in relation to a building product or buil
 
 #### 15 Content of product certificates
 
-(1) For the purposes of section 272A(1)(a)(ii) of the Act, a product certificate must include all the information referred to in [Schedule 2](#LMS698330).
+(1) For the purposes of [section 272A(1)(a)(ii)](../../../act/public/2004/72-building-act-2004.md#LMS752553) of the Act, a product certificate must include all the information referred to in [Schedule 2](#LMS698330).
 
 (2) If the product certificate relates to both a building product and a building method that are to be used together, the information must be given in respect of both the building product and the building method.
 
@@ -335,19 +353,111 @@ An applicant for a product certificate in relation to a building product or buil
 
 (2) The fees are exclusive of goods and services tax.
 
-### Revocations
+<a id="LMS1467435"></a>
+
+## Part 2 Overseas product certification schemes, etc: sections 272HA to 272HC of Act
+
+<details><summary>Amendment history</summary>
+
+- Part 2: inserted, on 8 August 2025, by [regulation 5](../2025/168-building-product-certification-amendment-regulations-2025.md#LMS1460338) of the Building (Product Certification) Amendment Regulations 2025 (SL 2025/168).
+
+</details>
+
+### Recognition of building products or building methods certified under overseas product certification scheme
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 8 August 2025, by [regulation 5](../2025/168-building-product-certification-amendment-regulations-2025.md#LMS1460338) of the Building (Product Certification) Amendment Regulations 2025 (SL 2025/168).
+
+</details>
 
 <a id="LMS698324"></a>
 
-#### 18 Revocations
+#### 18 Criteria that chief executive must be satisfied are met
 
-(1) The [Building (Product Certification) Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/360-building-product-certification-regulations-2008.md) (SR 2008/360) are revoked.
+(1) For the purposes of [section 272HA(2)(a)](../../../act/public/2004/72-building-act-2004.md#LMS1467524) of the Act, the prescribed criteria that the chief executive must be satisfied the building products or building methods meet are as follows:
 
-(2) The [Building (Product Certification) Amendment Regulations 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/218-building-product-certification-amendment-regulations-2019.md) (LI 2019/218) are revoked.
+- (a) the products or methods are certified under the overseas product certification scheme by a person other than a person whose accreditation as a product certification body is suspended or revoked under [section 264](../../../act/public/2004/72-building-act-2004.md#DLM308243) of the Act:
+- (b) the products or methods are supported by a certificate that—
+  - (i) is issued under the overseas product certification scheme and has not expired or been withdrawn; and
+  - (ii) is equivalent to a product certificate; and
+  - (iii) is available for persons using the products or methods in New Zealand (**New Zealand users**); and
+  - (iv) is in English or accurately translated into, and available for New Zealand users, in English:
+- (c) the products or methods are supported by any other information (if necessary in addition to the certificate referred to in paragraph (b)) that is sufficient to enable New Zealand users to understand how to use them and how they will perform for the purposes of the intended use:
+- (d) there is sufficient evidence to establish that the products or methods would comply with the building code if—
+  - (i) the chief executive were to recognise the products or methods under [section 272HA(1)](../../../act/public/2004/72-building-act-2004.md#LMS1467524) of the Act; and
+  - (ii) a person using the products or methods were to comply with every relevant limitation or condition that the chief executive proposes to impose on the recognition; and
+  - (iii) the person were to use the products or methods for an intended use identified in a certificate referred to in paragraph (b) (or in other information available to the chief executive) and specified in a limitation or condition that the chief executive proposes to impose on the recognition (other than any use that is excluded by any such limitation or condition):
+- (e) no warning about or ban on any of the products or methods is in force under [section 26](../../../act/public/2004/72-building-act-2004.md#DLM306354) of the Act:
+- (f) no equivalent outside New Zealand to a warning or ban under [section 26](../../../act/public/2004/72-building-act-2004.md#DLM306354) of the Act applies to any of the products or methods.
 
-2022-09-07
+(2) For the purposes of [section 272HA(2)(b)](../../../act/public/2004/72-building-act-2004.md#LMS1467524) of the Act, the prescribed criterion that the chief executive must be satisfied the overseas product certification scheme meets is that, under the scheme, any organisation that is responsible for certifying the building products or building methods concerned has the relevant features.
 
-[Building (Product Certification) Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/360-building-product-certification-regulations-2008.md) [Building (Product Certification) Amendment Regulations 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/218-building-product-certification-amendment-regulations-2019.md)
+(3) The **relevant features** are that the organisation—
+
+- (a) has been accredited as meeting appropriate standards by an accreditation body that is independent of that organisation; and
+- (b) has robust processes for each of the following:
+  - (i) evaluating and certifying the building products or building methods:
+  - (ii) monitoring and evaluating those certifications on an ongoing basis:
+  - (iii) ensuring that certifiers of the building products or building methods act impartially in certifying those products or methods:
+  - (iv) ensuring that certifiers of building products act independently from manufacturers and suppliers of those products and independently from each other:
+  - (v) ensuring that persons who manage or control the organisation carry out that role with integrity and professionalism.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 18: replaced, on 8 August 2025, by [regulation 5](../2025/168-building-product-certification-amendment-regulations-2025.md#LMS1460338) of the Building (Product Certification) Amendment Regulations 2025 (SL 2025/168).
+
+</details>
+
+### Recognition of standards issued by overseas standards organisations, and standards certification schemes
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 8 August 2025, by [regulation 5](../2025/168-building-product-certification-amendment-regulations-2025.md#LMS1460338) of the Building (Product Certification) Amendment Regulations 2025 (SL 2025/168).
+
+</details>
+
+<a id="LMS1467437"></a>
+
+#### 19 Criteria that Minister must be satisfied are met
+
+**Recognition of groups of standards issued by overseas standards organisations**
+
+(1) For the purposes of [section 272HB(2)(a)](../../../act/public/2004/72-building-act-2004.md#LMS1467526) of the Act, the prescribed criteria that the Minister must be satisfied the groups of standards or the part concerned meets are as follows:
+
+- (a) the groups of standards or the part concerned is available, or can be made available, to users in New Zealand:
+- (b) the groups of standards or the part concerned—
+  - (i) is in English; or
+  - (ii) is accurately translated into, and published by the overseas standards organisation in, English.
+
+(2) For the purposes of [section 272HB(2)(b)](../../../act/public/2004/72-building-act-2004.md#LMS1467526) of the Act, the prescribed criterion that the Minister must be satisfied the overseas standards organisation meets is that—
+
+- (a) the overseas standards organisation—
+  - (i) is the International Organization for Standardization; or
+  - (ii) is the International Electrotechnical Commission; or
+  - (iii) is a full member of the International Organization for Standardization or of the International Electrotechnical Commission; or
+- (b) the overseas standards organisation has robust and transparent processes for developing, maintaining, and publishing standards, and those processes are consistent with internationally recognised good practice relating to standards and include the following:
+  - (i) processes for ensuring that standards issued by the overseas standards organisation are informed by technical expertise and appropriate consultation with the industry concerned and consumers:
+  - (ii) processes for ensuring that any persons and organisations engaged in developing standards issued by the overseas standards organisation act impartially and independently:
+  - (iii) processes for ensuring that standards issued by the overseas standards organisation are reviewed, and updated as necessary, at appropriate and regular intervals.
+
+**Recognition of standards certification schemes**
+
+(3) For the purposes of [section 272HB(3)(b)](../../../act/public/2004/72-building-act-2004.md#LMS1467526) of the Act, the prescribed criteria that the Minister must be satisfied the standards certification organisation meets are as follows (but only if the organisation is responsible under the standards certification scheme concerned for assessing building products against standards):
+
+- (a) the standards certification organisation has been accredited as meeting appropriate standards by an accreditation body that is independent of the standards certification organisation:
+- (b) the standards certification organisation has robust processes for each of the following:
+  - (i) assessing whether the building products meet those standards:
+  - (ii) monitoring and evaluating those assessments on an ongoing basis:
+  - (iii) ensuring that persons assessing the building products act impartially:
+  - (iv) ensuring that persons assessing the building products act independently from manufacturers and suppliers of those building products and independently from each other:
+  - (v) ensuring that any persons who manage or control the organisation carry out that role with integrity and professionalism.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 19: inserted, on 8 August 2025, by [regulation 5](../2025/168-building-product-certification-amendment-regulations-2025.md#LMS1460338) of the Building (Product Certification) Amendment Regulations 2025 (SL 2025/168).
+
+</details>
 
 <a id="LMS698329"></a>
 
@@ -490,32 +600,26 @@ In accordance with [regulation 15](#LMS698319), a product certificate must inclu
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="LMS698336"></a>
-
-## Explanatory note
-
-**This note is not part of the regulations, but is intended to indicate their general effect.**
-
-These regulations, which come into force on 7 September 2022,—
-
-- set out criteria and standards for accreditation as a product certification body (*[regulations 5 to 7](#LMS698295)*):
-- set out criteria and standards and the process for registration as a product certification body (*[regulations 8 to 11](#LMS698305)*):
-- provide criteria and standards for certification of building methods and building products (*[regulations 12 to 14](#LMS698315)*):
-- provide for the content and annual review of product certificates (*[regulations 15 and 16](#LMS698319) and [Schedule 2](#LMS698330)*):
-- provide for fees for certain types of accreditation, registration, and audits of accredited bodies (*[regulation 17](#LMS698322) and [Schedule 3](#LMS698335)*):
-- set out transitional provisions for certain matters that are ongoing at the time these regulations come into force (*[Schedule 1](#LMS698329)*).
-
-**Regulatory impact statement**
-
-The Ministry of Business, Innovation, and Employment produced a regulatory impact statement on 20 October 2021 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of this regulatory impact statement can be found at—
-
-- https://www.mbie.govt.nz/dmsdocument/18114-building-system-reform-regulations-policy-proposals-to-make-regulations-under-the-building-amendment-act-2021-proactiverelease-pdf
-- https://treasury.govt.nz/publications/informationreleases/ris
-
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 9 June 2022.
 
-These regulations are administered by the Ministry of Business, Innovation, and Employment.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Building (Product Certification) Regulations 2022 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+[Building (Product Certification) Amendment Regulations 2025](../2025/168-building-product-certification-amendment-regulations-2025.md#LMS1460323) (SL 2025/168)
