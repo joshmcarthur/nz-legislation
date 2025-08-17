@@ -10,9 +10,9 @@ gazetted: "2012-12-20"
 
 # Criminal Procedure Rules 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/415/en/2025-06-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/415/en/2025-08-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 June 2025
+**Version as at:** 17 August 2025
 
 Jerry Mateparae, Governor-General
 
@@ -602,6 +602,7 @@ In addition to the information required by [sections 16](../../../act/public/201
 - (aa) the name of the court and Registry (in both English and te reo Māori) where the proceeding will be commenced (*see* [Schedule 2](#LMS496687), which sets out the name, in both languages, of each court and Registry); and
 - (a) the category of the offence; and
 - (b) the maximum penalty for the offence charged; and
+- (ba) if the offence is a qualifying offence, a statement to that effect; and
 - (c) the date on which the defendant is to appear in court; and
 - (d) the prosecutor's address for service; and
 - (e) the court in which, in accordance with [section 14(1) or (2)](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360057) of the Act, the charging document is to be filed; and
@@ -610,6 +611,7 @@ In addition to the information required by [sections 16](../../../act/public/201
 <details><summary>Amendment history</summary>
 
 - Rule 3.1(aa): inserted, on 1 April 2022, by [rule 6](../2021/87-criminal-procedure-amendment-rules-2021.md#LMS476728) of the Criminal Procedure Amendment Rules 2021 (LI 2021/87).
+- Rule 3.1(ba): inserted, on 17 August 2025, by [rule 6](../2025/78-criminal-procedure-amendment-rules-2025.md#LMS1433366) of the Criminal Procedure Amendment Rules 2025 (SL 2025/78).
 - Rule 3.1(f): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
