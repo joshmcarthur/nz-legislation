@@ -9,7 +9,7 @@ assent: "2025-08-20"
 
 # Resource Management (Consenting and Other System Changes) Amendment Act 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/41/en/2025-08-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/41/en/2025-08-20B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 20 August 2025
 
@@ -27,11 +27,19 @@ This Act is the Resource Management (Consenting and Other System Changes) Amendm
 
 #### 2 Commencement
 
-(1) This Act comes into force on the day after Royal assent, except as provided in this section.
+(1) This Act comes into force on 21 August 2025, except as provided in this section.
 
-(2) [Sections 11](#LMS1014989), [32 to 36](#LMS1015032), [41](#LMS1015051), and [89](#LMS1015139) come into force 2 months after Royal assent.
+(2) [Sections 11](#LMS1014989), [32 to 36](#LMS1015032), [41](#LMS1015051), and [89](#LMS1015139) come into force on 20 October 2025.
 
-(3) Section 342A(4), as inserted by [section 82](#LMS1015117), comes into force 2 years after Royal assent.
+(3) Section 342A(4), as inserted by [section 82](#LMS1015117), comes into force on 20 August 2027.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1): editorial change made by the PCO, on 10 September 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(m)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 2(2): editorial change made by the PCO, on 10 September 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(m) and (q)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 2(3): editorial change made by the PCO, on 10 September 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(m) and (q)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="LMS1014955"></a>
 
