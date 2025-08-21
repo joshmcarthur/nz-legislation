@@ -9,9 +9,9 @@ assent: "1987-03-31"
 
 # Conservation Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/65-conservation-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/65-conservation-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/65-conservation-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/65/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/65-conservation-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/65-conservation-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/65-conservation-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/65/en/2025-08-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 April 2025
+**Version as at:** 21 August 2025
 
 **Assent:** 31 March 1987
 
@@ -5752,9 +5752,16 @@ issue permits for hunting in the area or any specified part of it.
 
 (5) For the purposes of this section, a person shall be deemed to allow a contaminant or water containing a contaminant to enter into water if that person places or discharges or causes or permits to be placed or discharged any contaminant or water containing any contaminant, in a position where that contaminant or any other contaminant emanating as a result of a natural process from that contaminant is liable to flow, fall, or descend into, or to be washed or percolate into, or to be carried by wind, tide, or current into, any water.
 
-(6) Where any person is convicted of an offence under subsection (4) that person shall be liable to imprisonment for a term not exceeding 2 years or a fine not exceeding $100,000, or both, and to a further fine of $10,000 per day if the offence is a continuing one; but it is a defence to the charge if the defendant can show that the contaminant was discharged in terms of the conditions of a current discharge permit granted under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) or was a permitted activity in the relevant regional plan under that Act, and for this purpose it is a sufficient defence to produce a certificate to that effect from the regional council in the area for which the permit was purported to be granted or activity otherwise permitted.
+(6) A person who is convicted of an offence under subsection (4) is liable to imprisonment for a term not exceeding 2 years or a fine not exceeding $100,000, or both, and to a further fine of $10,000 per day if the offence is a continuing one, unless a defence listed in subsection (6A) applies.
 
-(6A) *\[Repealed\]*
+(6A) It is a defence to a charge under subsection (4) if the defendant can show that the discharge of the contaminant was—
+
+- (a) done in accordance with the conditions of a current discharge permit granted under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); or
+- (b) allowed by a national environmental standard as defined in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991; or
+- (c) authorised by any secondary legislation (including by way of an exemption) made under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); or
+- (d) a permitted activity in the relevant regional plan and any proposed regional plan, if there is one, under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
+
+(6B) For the purpose of a defence under subsection (6A), it is sufficient for the defendant to produce a certificate from the regional council in the area for which the permit was purported to be granted or the activity was otherwise permitted to the effect that a defence listed in subsection (6A) applies.
 
 (7) Subsection (4) shall apply in respect of any marine and coastal area administered or managed by the Department, and all freshwater in New Zealand.
 
@@ -5772,10 +5779,9 @@ issue permits for hunting in the area or any specified part of it.
 - Section 39(4): added, on 10 April 1990, by [section 22](../1990/31-conservation-law-reform-act-1990.md#DLM208726) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 39(4): amended, on 13 March 1996, by [section 34(7)](../1996/1-conservation-amendment-act-1996.md#DLM373324) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 39(5): substituted, on 13 March 1996, by [section 34(8)](../1996/1-conservation-amendment-act-1996.md#DLM373324) of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 39(6): added, on 10 April 1990, by [section 22](../1990/31-conservation-law-reform-act-1990.md#DLM208726) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 39(6): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
-- Section 39(6): amended, on 25 October 2013, by [section 5(3)](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM5469502) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
-- Section 39(6A): repealed, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 39(6): replaced, on 21 August 2025, by [section 92](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015143) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
+- Section 39(6A): inserted, on 21 August 2025, by [section 92](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015143) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
+- Section 39(6B): inserted, on 21 August 2025, by [section 92](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015143) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
 - Section 39(7): added, on 10 April 1990, by [section 22](../1990/31-conservation-law-reform-act-1990.md#DLM208726) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 39(7): amended, on 1 April 2011, by[section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 
@@ -8669,6 +8675,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41): [section 92](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015143)
 
 Te Ture Whakatupua mō Te Kāhui Tupua 2025/Taranaki Maunga Collective Redress Act 2025 (2025 No 1): [section 127](../2025/1-te-ture-whakatupua-mo-te-kahui-tupua-2025-taranaki-maunga-collective-redress.md#LMS899837)
 
