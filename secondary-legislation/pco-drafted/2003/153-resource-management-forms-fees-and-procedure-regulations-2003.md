@@ -10,9 +10,9 @@ gazetted: "2003-07-03"
 
 # Resource Management (Forms, Fees, and Procedure) Regulations 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/153-resource-management-forms-fees-and-procedure-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/153-resource-management-forms-fees-and-procedure-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/153-resource-management-forms-fees-and-procedure-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/153/en/2025-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/153-resource-management-forms-fees-and-procedure-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/153-resource-management-forms-fees-and-procedure-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/153-resource-management-forms-fees-and-procedure-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/153/en/2025-08-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2025
+**Version as at:** 21 August 2025
 
 Silvia Cartwright, Governor-General
 
@@ -2340,6 +2340,13 @@ If signing on behalf of a trust or company, please provide additional written ev
   I attach information that shows the area proposed to be reclaimed, including its location, the position of all new boundaries (if practicable), and the portion of the area (if any) to be set aside as an esplanade reserve or esplanade strip.
 
 - (14) I attach the following further information required to be included in this application by the district plan, the regional plan, the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264), or any regulations made under that Act: \[*list all further documents that you are attaching*\].
+- (15) *For this paragraph select one of the following statements, if applicable.*
+
+  I declare that I am not a natural person and that I have been the subject of the following abatement notices, enforcement orders, infringement notices, and convictions under the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264): \[*list all matters and the date of each*\]
+
+  ***or***
+
+  I declare that I am a natural person and that in the past 7 years I have been the subject of the following abatement notices, enforcement orders, infringement notices, and convictions under the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264): \[*list all matters and the date of each*\]
 
 Date:
 
@@ -2392,6 +2399,7 @@ A fast-track application may cease to be a fast-track application under [section
 - Schedule 1 form 9 paragraph 1: amended, on 18 October 2017, by [regulation 15(1)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399142) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
 - Schedule 1 form 9 paragraph 1A: inserted, on 18 October 2017, by [regulation 15(1)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399142) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
 - Schedule 1 form 9 paragraph 2A: revoked, on 23 December 2023, by [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Schedule 1 form 9 paragraph 15: inserted, on 21 August 2025, by [section 94](../../../act/public/2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1428993) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
 - Schedule 1 form 9 signature block: amended, on 18 October 2017, by [regulation 15(1)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399142) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
 - Schedule 1 form 9 contact details: amended, on 18 October 2017, by [regulation 15(1)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399142) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
 - Schedule 1 form 9 note to applicant: amended, on 18 October 2017, by [regulation 15(1)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399142) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
@@ -3630,17 +3638,33 @@ The nature of the proposed public work (*or* project or work) is:
 | --- |
 | \*Delete if there are no proposed conditions. |
 
-The effects that the public work (*or* project or work) will have on the environment, and the ways in which any adverse effects will be mitigated, are:
+The effects that the public work (or project or work) will have on the environment, are:
+
+\[*give details, including with regard to any relevant provisions of a national policy statement, a New Zealand coastal policy statement, a regional policy statement or proposed regional policy statement, and a plan or proposed plan*\].
+
+\*Alternative sites, routes, and methods have been considered to the following extent:
 
 \[*give details*\].
 
-Alternative sites, routes, and methods have been considered to the following extent:
+|  |
+| --- |
+| \*Delete if the requiring authority has an interest in the land sufficient for undertaking the work. |
+
+\*The public work (or project or work) and designation (or alteration) are reasonably necessary for achieving the objectives of the requiring authority because:
 
 \[*give details*\].
 
-The public work (*or* project or work) and designation (*or* alteration) are reasonably necessary for achieving the objectives of the requiring authority because:
+|  |
+| --- |
+| \*Delete if the requiring authority has an interest in the land sufficient for undertaking the work. |
+
+\*Possible alternative locations or methods for undertaking the \[*activity/work*\] are:
 
 \[*give details*\].
+
+|  |
+| --- |
+| \*Required if the requiring authority has an interest in the land sufficient for undertaking the work and the work is likely to result in any significant adverse effect on the environment. |
 
 \*The following resource consents are needed for the proposed activity and have (*or* have not) been applied for:
 
@@ -3677,6 +3701,10 @@ If this notice is to the Environmental Protection Authority, you may be required
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 form 18: amended, on 21 August 2025, by [section 95(1)](../../../act/public/2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1429953) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
+- Schedule 1 form 18: amended, on 21 August 2025, by [section 95(2)](../../../act/public/2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1429953) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
+- Schedule 1 form 18: amended, on 21 August 2025, by [section 95(3)](../../../act/public/2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1429953) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
+- Schedule 1 form 18: amended, on 21 August 2025, by [section 95(4)](../../../act/public/2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1429953) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
 - Schedule 1 form 18: amended, on 18 October 2017, by [regulation 15(1)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399142) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
 - Schedule 1 form 18: amended, on 1 November 2010, by [regulation 19(1)](../2010/279-resource-management-forms-fees-and-procedure-amendment-regulations-2010.md#DLM3134127) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2010 (SR 2010/279).
 
@@ -3760,17 +3788,33 @@ The nature of the proposed work is:
 | --- |
 | \*Delete if there are no proposed conditions. |
 
-The effects that the public work will have on the environment, and the ways in which any adverse effects will be mitigated, are:
+The effects that the public work (or project or work) will have on the environment, are:
+
+\[*give details, including with regard to any relevant provisions of a national policy statement, a New Zealand coastal policy statement, a regional policy statement or proposed regional policy statement, and a plan or proposed plan*\].
+
+\*Alternative sites, routes, and methods have been considered to the following extent:
 
 \[*give details*\].
 
-Alternative sites, routes, and methods have been considered to the following extent:
+|  |
+| --- |
+| \*Delete if the requiring authority has an interest in the land sufficient for undertaking the work. |
+
+\*The public work and designation (or alteration) are reasonably necessary for achieving the objectives of the territorial authority because:
 
 \[*give details*\].
 
-The public work and designation (*or* alteration) are reasonably necessary for achieving the objectives of the territorial authority because:
+|  |
+| --- |
+| \*Delete if the requiring authority has an interest in the land sufficient for undertaking the work. |
+
+\*Possible alternative locations or methods for undertaking the \[*activity/work*\] are:
 
 \[*give details*\].
+
+|  |
+| --- |
+| \*Required if the requiring authority has an interest in the land sufficient for undertaking the work and the work is likely to result in any significant adverse effect on the environment. |
 
 \*The following resource consents are needed for the proposed activity and have (*or* have not) been applied for:
 
@@ -3795,6 +3839,10 @@ The following consultation (*or* No consultation) has been undertaken with parti
 <details><summary>Amendment history</summary>
 
 - Schedule 1 form 20 heading: amended, on 1 November 2010, by [regulation 19(1)](../2010/279-resource-management-forms-fees-and-procedure-amendment-regulations-2010.md#DLM3134127) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2010 (SR 2010/279).
+- Schedule 1 form 20: amended, on 21 August 2025, by [section 96(1)](../../../act/public/2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1429954) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
+- Schedule 1 form 20: amended, on 21 August 2025, by [section 96(2)](../../../act/public/2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1429954) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
+- Schedule 1 form 20: amended, on 21 August 2025, by [section 96(3)](../../../act/public/2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1429954) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
+- Schedule 1 form 20: amended, on 21 August 2025, by [section 96(4)](../../../act/public/2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1429954) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
 - Schedule 1 form 20: amended, on 18 October 2017, by [regulation 15(1)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399142) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
 - Schedule 1 form 20: amended, on 1 November 2010, by [regulation 19(1)](../2010/279-resource-management-forms-fees-and-procedure-amendment-regulations-2010.md#DLM3134127) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2010 (SR 2010/279).
 
@@ -6026,6 +6074,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41): [sections 94–96](../../../act/public/2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1428993)
 
 [Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2025](../2025/110-resource-management-forms-fees-and-procedure-amendment-regulations-2025.md#LMS1437161) (SL 2025/110)
 
