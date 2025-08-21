@@ -10,9 +10,9 @@ gazetted: "1991-09-19"
 
 # Resource Management (Transitional, Fees, Rents, and Royalties) Regulations 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/206-resource-management-transitional-fees-rents-and-royalties-regulations-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1991/206-resource-management-transitional-fees-rents-and-royalties-regulations-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1991/206-resource-management-transitional-fees-rents-and-royalties-regulations-1991.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1991/206/en/2003-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/206-resource-management-transitional-fees-rents-and-royalties-regulations-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1991/206-resource-management-transitional-fees-rents-and-royalties-regulations-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1991/206-resource-management-transitional-fees-rents-and-royalties-regulations-1991.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1991/206/en/2025-08-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2003
+**Version as at:** 21 August 2025
 
 Catherine A Tizard, Governor-General
 
@@ -22,11 +22,11 @@ At Wellington this 16th day of September 1991
 
 Present:<br>Her Excellency the Governor-General in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
-These regulations are administered by the Ministry for the Environment.
+These regulations are administered by the Ministry for Cities, Environment, Regions, and Transport.
 
 Pursuant to the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264), Her Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
@@ -48,13 +48,19 @@ In these regulations, unless the context otherwise requires,—
 
 **the Act** means the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264)
 
-**commercial activity** means any activity on land of the Crown in the coastal marine area that has, or has the potential to have, as its sole purpose or a related purpose, the production of assessable income
+**commercial activity** means any activity in the common marine and coastal area that has, or has the potential to have, as its sole purpose or a related purpose, the production of assessable income
 
 **non-commercial activity** means any activity that is not a commercial activity
 
 **rents and royalties** means any rents or royalties or similar charges that are paid under any resource consent, licence, permit, permission, authorisation, approval, or Order in Council to which these regulations apply, whether granted or made before or after the commencement of the Act.
 
 Expressions defined in the Act have the meanings so defined.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 2 **commercial activity**: amended, on 21 August 2025, by [section 98](../../../act/public/2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015147) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
+
+</details>
 
 <a id="DLM149801"></a>
 
@@ -121,14 +127,14 @@ which provides for or prescribes the rate at which rents or royalties are to be 
 
 <a id="DLM149816"></a>
 
-#### 7A Review of charges and fees for occupation of land of the Crown in coastal marine area
+#### 7A Review of charges and fees for occupation of common marine and coastal area
 
 (1) This regulation applies to every permit, licence, or other authorisation, being—
 
 - (a) a coastal permit; or
 - (b) a licence, permit, or other authorisation issued pursuant to a bylaw referred to in [section 424(2)](../../../act/public/1991/69-resource-management-act-1991.md#DLM240647) or section 424(4) of the Act,—
 
-that enables the holder to occupy, within the meaning of [section 12(4)](../../../act/public/1991/69-resource-management-act-1991.md#DLM231949) of the Act, any land of the Crown in the coastal marine area.
+that enables the holder to occupy, within the meaning of [section 12(4)](../../../act/public/1991/69-resource-management-act-1991.md#DLM231949) of the Act, any common marine and coastal area.
 
 (2) Where any permit, licence, or other authorisation to which this regulation applies—
 
@@ -140,14 +146,16 @@ the holder of that permit, licence, or other authorisation shall, from the date 
 <details><summary>Amendment history</summary>
 
 - Regulation 7A: inserted, on 30 June 1993, by regulation 3 of the Resource Management (Transitional, Fees, Rents, and Royalties) Regulations 1991, Amendment No 2 (SR 1993/192).
+- Regulation 7A heading: amended, on 21 August 2025, by [section 99(1)](../../../act/public/2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015148) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
+- Regulation 7A(1): amended, on 21 August 2025, by [section 99(2)](../../../act/public/2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015148) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
 
 </details>
 
 <a id="DLM149818"></a>
 
-#### 7B Review of charges and fees for removal of sand, etc, from land of the Crown in coastal marine area
+#### 7B Review of charges and fees for removal of sand, etc, from common marine and coastal area
 
-(1) This regulation applies to every coastal permit that enables the holder to remove any sand, shingle, shell, or other natural material, within the meaning of [section 12(4)](../../../act/public/1991/69-resource-management-act-1991.md#DLM231949) of the Act, from any land of the Crown in the coastal marine area.
+(1) This regulation applies to every coastal permit that enables the holder to remove any sand, shingle, shell, or other natural material, within the meaning of [section 12(4)](../../../act/public/1991/69-resource-management-act-1991.md#DLM231949) of the Act, from any common marine and coastal area.
 
 (2) Where any permit to which this regulation applies—
 
@@ -159,6 +167,8 @@ the holder of that permit shall, from the date that the review takes effect, be 
 <details><summary>Amendment history</summary>
 
 - Regulation 7B: inserted, on 30 June 1993, by regulation 3 of the Resource Management (Transitional, Fees, Rents, and Royalties) Regulations 1991, Amendment No 2 (SR 1993/192).
+- Regulation 7B heading: amended, on 21 August 2025, by [section 100(1)](../../../act/public/2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015149) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
+- Regulation 7B(1): amended, on 21 August 2025, by [section 100(2)](../../../act/public/2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015149) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
 
 </details>
 
@@ -176,9 +186,9 @@ Where [regulation 7A](#DLM149816) or [regulation 7B](#DLM149818) applies in rela
 
 <a id="DLM149822"></a>
 
-#### 8 Rent for occupation of Crown land in coastal marine area
+#### 8 Rent for occupation of common marine and coastal area
 
-(1) Where, on an application made or received under any of [sections 88](../../../act/public/1991/69-resource-management-act-1991.md#DLM233858), [389](../../../act/public/1991/69-resource-management-act-1991.md#DLM239887), [393](../../../act/public/1991/69-resource-management-act-1991.md#DLM240312), or [397](../../../act/public/1991/69-resource-management-act-1991.md#DLM240336) of the Act or regulation 2 of the Resource Management (Transitional Provisions) Regulations 1991 (SR 1991/174) (as amended by [regulation 17](#DLM149843) of these regulations), a coastal permit is granted for any commercial or non-commercial activity which enables the holder to occupy, within the meaning of [section 12(4)](../../../act/public/1991/69-resource-management-act-1991.md#DLM231949) of the Act, any land of the Crown in the coastal marine area, the holder of that permit shall, from the commencement date of that permit, be liable to pay the appropriate rent specified in or determined in accordance with [Schedule 2](#DLM149859).
+(1) Where, on an application made or received under any of [sections 88](../../../act/public/1991/69-resource-management-act-1991.md#DLM233858), [389](../../../act/public/1991/69-resource-management-act-1991.md#DLM239887), [393](../../../act/public/1991/69-resource-management-act-1991.md#DLM240312), or [397](../../../act/public/1991/69-resource-management-act-1991.md#DLM240336) of the Act or regulation 2 of the Resource Management (Transitional Provisions) Regulations 1991 (SR 1991/174) (as amended by [regulation 17](#DLM149843) of these regulations), a coastal permit is granted for any commercial or non-commercial activity which enables the holder to occupy, within the meaning of [section 12(4)](../../../act/public/1991/69-resource-management-act-1991.md#DLM231949) of the Act, any common marine and coastal area, the holder of that permit shall, from the commencement date of that permit, be liable to pay the appropriate rent specified in or determined in accordance with [Schedule 2](#DLM149859).
 
 (2) The rent shall be payable in advance—
 
@@ -191,15 +201,17 @@ Where [regulation 7A](#DLM149816) or [regulation 7B](#DLM149818) applies in rela
 
 <details><summary>Amendment history</summary>
 
+- Regulation 8 heading: amended, on 21 August 2025, by [section 101(1)](../../../act/public/2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015150) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
+- Regulation 8(1): amended, on 21 August 2025, by [section 101(2)](../../../act/public/2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015150) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
 - Regulation 8(4): added, on 30 June 1992, by regulation 3 of the Resource Management (Transitional, Fees, Rents, and Royalties) Regulations 1991, Amendment No 1 (SR 1992/158).
 
 </details>
 
 <a id="DLM149825"></a>
 
-#### 9 Royalty for extraction of sand, gravel, etc, from land of the Crown in coastal marine area
+#### 9 Royalty for extraction of sand, gravel, etc, from common marine and coastal area
 
-(1) Where, on an application made or received under any of [sections 88](../../../act/public/1991/69-resource-management-act-1991.md#DLM233858), [389](../../../act/public/1991/69-resource-management-act-1991.md#DLM239887), [393](../../../act/public/1991/69-resource-management-act-1991.md#DLM240312), or [397](../../../act/public/1991/69-resource-management-act-1991.md#DLM240336) of the Act or regulation 2 of the Resource Management (Transitional Provisions) Regulations 1991 (SR 1991/174) (as amended by [regulation 17](#DLM149843) of these regulations), a coastal permit is granted which enables the holder to remove any sand, shingle, or other natural material, within the meaning of [section 12(4)](../../../act/public/1991/69-resource-management-act-1991.md#DLM231949) of the Act, from any land of the Crown in the coastal marine area, the holder of that permit shall, from the commencement date of that permit, be liable to pay a royalty of $1.70 per cubic metre of sand, shingle, or other natural material so removed.
+(1) Where, on an application made or received under any of [sections 88](../../../act/public/1991/69-resource-management-act-1991.md#DLM233858), [389](../../../act/public/1991/69-resource-management-act-1991.md#DLM239887), [393](../../../act/public/1991/69-resource-management-act-1991.md#DLM240312), or [397](../../../act/public/1991/69-resource-management-act-1991.md#DLM240336) of the Act or regulation 2 of the Resource Management (Transitional Provisions) Regulations 1991 (SR 1991/174) (as amended by [regulation 17](#DLM149843) of these regulations), a coastal permit is granted which enables the holder to remove any sand, shingle, or other natural material, within the meaning of [section 12(4)](../../../act/public/1991/69-resource-management-act-1991.md#DLM231949) of the Act, from any common marine and coastal area, the holder of that permit shall, from the commencement date of that permit, be liable to pay a royalty of $1.70 per cubic metre of sand, shingle, or other natural material so removed.
 
 (2) The royalty shall be payable in arrears—
 
@@ -212,6 +224,8 @@ Where [regulation 7A](#DLM149816) or [regulation 7B](#DLM149818) applies in rela
 
 <details><summary>Amendment history</summary>
 
+- Regulation 9 heading: amended, on 21 August 2025, by [section 102(1)](../../../act/public/2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015151) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
+- Regulation 9(1): amended, on 21 August 2025, by [section 102(2)](../../../act/public/2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015151) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
 - Regulation 9(4): added, on 30 June 1992, by regulation 4 of the Resource Management (Transitional, Fees, Rents, and Royalties) Regulations 1991, Amendment No 1 (SR 1992/158).
 
 </details>
@@ -386,7 +400,13 @@ All payments of rentals and royalties made to a consent authority under this Par
 
 <a id="DLM2711411"></a>
 
-## Part 1 Rent payable for occupation of land of the Crown for commercial activities
+## Part 1 Rent payable for occupation of common marine and coastal area for commercial activities
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 1 heading: amended, on 21 August 2025, by [section 103(1)](../../../act/public/2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015152) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
+
+</details>
 
 <a id="DLM2711412"></a>
 
@@ -402,7 +422,13 @@ The annual rent for any boat-storage facility for more than 10 boats shall be th
 
 <a id="DLM2711414"></a>
 
-## Part 2 Rent payable for occupation of land of the Crown for non-commercial activities
+## Part 2 Rent payable for occupation of common marine and coastal area for non-commercial activities
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 2 heading: amended, on 21 August 2025, by [section 103(2)](../../../act/public/2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015152) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
+
+</details>
 
 The annual rent for any structure, other than any pipeline, boat-storage facility on water (including any mooring) or whitebait jetty, in respect of any non-commercial activity, shall be as follows:
 
@@ -414,7 +440,13 @@ The annual rent for any structure, other than any pipeline, boat-storage facilit
 
 <a id="DLM2711415"></a>
 
-## Part 3 Rent payable for occupation of land of the Crown for other activities (whether commercial or non-commercial)
+## Part 3 Rent payable for occupation of common marine and coastal area for other activities (whether commercial or non-commercial)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 3 heading: amended, on 21 August 2025, by [section 103(3)(a)](../../../act/public/2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015152) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
+
+</details>
 
 <a id="DLM2711416"></a>
 
@@ -422,7 +454,13 @@ The annual rent for any structure, other than any pipeline, boat-storage facilit
 
 (1) The annual rent for any pipeline used solely for individual domestic purposes (including stormwater and water-supply purposes) shall be the sum of $60 per annum.
 
-(2) The annual rent for any pipeline (other than any pipeline used solely for individual domestic purposes) or submarine or buried cable shall be the sum of $85 per annum plus an additional sum, where the length of the pipeline or cable occupying land of the Crown in the coastal marine area is equal to or exceeds 30 metres, of $15 per annum per 30 metre length of the pipeline or cable.
+(2) The annual rent for any pipeline (other than any pipeline used solely for individual domestic purposes) or submarine or buried cable shall be the sum of $85 per annum plus an additional sum, where the length of the pipeline or cable occupying the common marine and coastal area is equal to or exceeds 30 metres, of $15 per annum per 30 metre length of the pipeline or cable.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 3 clause 1(2): amended, on 21 August 2025, by [section 103(3)(b)](../../../act/public/2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015152) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
+
+</details>
 
 <a id="DLM2711417"></a>
 
@@ -441,7 +479,7 @@ whichever is the higher sum.
 
 #### 3 Whitebait jetties
 
-(1) The rent for any whitebait jetty on any river listed in [Schedule 2](#DLM149859) of the Fisheries (West Coast Whitebait Fishing) Regulations 1985 (SR 1985/211) shall be the sum of $100 per annum.
+(1) The rent for any whitebait jetty on any river listed in Schedule 2 of the Fisheries (West Coast Whitebait Fishing) Regulations 1985 (SR 1985/211) shall be the sum of $100 per annum.
 
 (2) The rent for any whitebait jetty on any other river shall be the sum of $50 per annum.
 
@@ -457,32 +495,30 @@ whichever is the higher sum.
 
 [r 14(2)](#DLM149834)
 
-- 1 The annual royalty payable for each bore (other than bores which tap geothermal energy exclusively by means of a downhole heat exchanger or through an air lift bore) shall be calculated in accordance with the following formula:
+- (1) The annual royalty payable for each bore (other than bores which tap geothermal energy exclusively by means of a downhole heat exchanger or through an air lift bore) shall be calculated in accordance with the following formula:
 
-$12,000 + 60 (P – 100)
+  $12,000 + 60 (P – 100)
 
-|  |  |
-| --- | --- |
-| where— |  |
-| P | is the nominal wellhead pressure of the bore (in a clean condition), expressed in kPa gauge, as determined by an Inspector. |
+  where—
 
-- 2 The annual royalty under clause 1 shall be payable in respect of a bore having a diameter of 100 mm. If the diameter of the bore is more or less than 100 mm, the annual royalty shall be calculated in accordance with the following formula:
+  *P* is the nominal wellhead pressure of the bore (in a clean condition), expressed in kPa gauge, as determined by an Inspector.
 
-|  |  |
-| --- | --- |
-| r<sup>2</sup> | × annual rental under clause 1 of this schedule |
-| 2 500 |  |
+- (2) The annual royalty under clause 1 shall be payable in respect of a bore having a diameter of 100 mm. If the diameter of the bore is more or less than 100 mm, the annual royalty shall be calculated in accordance with the following formula:
 
-|  |  |
-| --- | --- |
-| where— |  |
-| r | is the radius in millimetres of the bore being assessed. |
+  |  |  |
+  | --- | --- |
+  | r<sup>2</sup> | × annual rental under clause 1 of this schedule |
+  | 2 500 |  |
 
-- 3 The annual royalty payable for each bore which taps geothermal energy exclusively by means of a downhole heat exchanger or through an air lift bore shall be $600.
+  where—
+
+  *r* is the radius in millimetres of the bore being assessed.
+
+- (3) The annual royalty payable for each bore which taps geothermal energy exclusively by means of a downhole heat exchanger or through an air lift bore shall be $600.
 
 Diane Wilderspin,<br>Acting for Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 19 September 1991.
 
@@ -490,46 +526,21 @@ Date of notification in *Gazette*: 19 September 1991.
 
 ### 1 General
 
-This is a reprint of the Resource Management (Transitional, Fees, Rents, and Royalties) Regulations 1991. The reprint incorporates all the amendments to the regulations as at 1 August 2003, as specified in the list of amendments at the end of these notes.
+This is a consolidation of the Resource Management (Transitional, Fees, Rents, and Royalties) Regulations 1991 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+### 3 Editorial and format changes
 
-### 3 How reprints are prepared
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+### 4 Amendments incorporated in this consolidation
 
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41): [sections 98–103](../../../act/public/2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015147)
 
 [Resource Management (Transitional, Fees, Rents, and Royalties) Amendment Regulations (No 2) 2003](../2003/154-resource-management-transitional-fees-rents-and-royalties-amendment-regulations.md#DLM196635) (SR 2003/154)
 
