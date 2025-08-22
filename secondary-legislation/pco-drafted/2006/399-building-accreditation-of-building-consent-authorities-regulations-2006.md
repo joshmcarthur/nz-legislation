@@ -10,9 +10,9 @@ gazetted: "2006-12-21"
 
 # Building (Accreditation of Building Consent Authorities) Regulations 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/399-building-accreditation-of-building-consent-authorities-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/399-building-accreditation-of-building-consent-authorities-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/399-building-accreditation-of-building-consent-authorities-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/399/en/2024-06-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/399-building-accreditation-of-building-consent-authorities-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/399-building-accreditation-of-building-consent-authorities-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/399-building-accreditation-of-building-consent-authorities-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/399/en/2025-08-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 June 2024
+**Version as at:** 22 August 2025
 
 Anand Satyanand, Governor-General
 
@@ -275,6 +275,18 @@ A building consent authority must record—
 <details><summary>Amendment history</summary>
 
 - Regulation 7(2)(f): replaced, on 17 June 2024, by [regulation 5](../2024/70-building-accreditation-of-building-consent-authorities-amendment-regulations.md#LMS955595) of the Building (Accreditation of Building Consent Authorities) Amendment Regulations 2024 (SL 2024/70).
+
+</details>
+
+<a id="LMS1494474"></a>
+
+#### 7A Policies and procedures for managing inspections must ensure specified performance requirement is met
+
+The policies and procedures that a building consent authority has in place for planning, performing, and managing inspections must ensure that a minimum of 80% of inspections are carried out within the period of 3 working days after the date for inspection requested by the building owner or their agent.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7A: inserted, on 22 August 2025, by [regulation 4](../2025/171-building-accreditation-of-building-consent-authorities-amendment-regulations.md#LMS1465570) of the Building (Accreditation of Building Consent Authorities) Amendment Regulations 2025 (SL 2025/171).
 
 </details>
 
@@ -570,6 +582,33 @@ A building consent authority must have a system for providing, and for ensuring 
 
 </details>
 
+<a id="LMS1494477"></a>
+
+## Part 3 Provision relating to Building (Accreditation of Building Consent Authorities) Amendment Regulations 2025
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 3: inserted, on 22 August 2025, by [regulation 5(a)](../2025/171-building-accreditation-of-building-consent-authorities-amendment-regulations.md#LMS1465571) of the Building (Accreditation of Building Consent Authorities) Amendment Regulations 2025 (SL 2025/171).
+
+</details>
+
+<a id="LMS1494476"></a>
+
+#### 3 Changes do not apply to applications made or audits started before 22 August 2025
+
+(1) This clause applies to—
+
+- (a) an application for accreditation under [section 250](../../../act/public/2004/72-building-act-2004.md#DLM308215) of the Act that is made before 22 August 2025:
+- (b) an audit under [section 249(1)(a)](../../../act/public/2004/72-building-act-2004.md#DLM308212) of the Act that is started before 22 August 2025.
+
+(2) The building consent accreditation body must determine the application, or conduct the audit, as if the [Building (Accreditation of Building Consent Authorities) Amendment Regulations 2025](../2025/171-building-accreditation-of-building-consent-authorities-amendment-regulations.md#LMS1465563) had not been made.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 3: inserted, on 22 August 2025, by [regulation 5(a)](../2025/171-building-accreditation-of-building-consent-authorities-amendment-regulations.md#LMS1465571) of the Building (Accreditation of Building Consent Authorities) Amendment Regulations 2025 (SL 2025/171).
+
+</details>
+
 <a id="DLM7325242"></a>
 
 ## Schedule 2 Fees
@@ -752,6 +791,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Building (Accreditation of Building Consent Authorities) Amendment Regulations 2025](../2025/171-building-accreditation-of-building-consent-authorities-amendment-regulations.md#LMS1465563) (SL 2025/171)
 
 [Building (Accreditation of Building Consent Authorities) Amendment Regulations 2024](../2024/70-building-accreditation-of-building-consent-authorities-amendment-regulations.md#LMS955582) (SL 2024/70)
 
