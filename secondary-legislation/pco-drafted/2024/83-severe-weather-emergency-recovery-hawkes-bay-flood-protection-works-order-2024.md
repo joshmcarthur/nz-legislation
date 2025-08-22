@@ -10,7 +10,9 @@ gazetted: "2024-05-30"
 
 # Severe Weather Emergency Recovery (Hawke's Bay Flood Protection Works) Order 2024
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/83-severe-weather-emergency-recovery-hawkes-bay-flood-protection-works-order-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2024/83-severe-weather-emergency-recovery-hawkes-bay-flood-protection-works-order-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2024/83-severe-weather-emergency-recovery-hawkes-bay-flood-protection-works-order-2024.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2024/83/en/2024-05-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/83-severe-weather-emergency-recovery-hawkes-bay-flood-protection-works-order-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2024/83-severe-weather-emergency-recovery-hawkes-bay-flood-protection-works-order-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2024/83-severe-weather-emergency-recovery-hawkes-bay-flood-protection-works-order-2024.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2024/83/en/2025-08-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 22 August 2025
 
 Cindy Kiro, Governor-General
 
@@ -19,6 +21,12 @@ Cindy Kiro, Governor-General
 At Wellington this 27th day of May 2024
 
 Present:<br>Her Excellency the Governor-General in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This order is administered by the Ministry for Cities, Environment, Regions, and Transport.
 
 This order is made under [section 7](../../../act/public/2023/17-severe-weather-emergency-recovery-legislation-act-2023.md#LMS825642) of the [Severe Weather Emergency Recovery Legislation Act 2023](../../../act/public/2023/17-severe-weather-emergency-recovery-legislation-act-2023.md#LMS825598)—
 
@@ -358,7 +366,7 @@ This order applies only in relation to—
 
 (1) Instead of complying with [section 115](../../../act/public/1991/69-resource-management-act-1991.md#DLM234861) of the RMA, the consent authority must give notice of its decision on the application under [section 114](../../../act/public/1991/69-resource-management-act-1991.md#DLM234859) of that Act within 30 working days after the date on which the application contains all the information the consent authority requires to make a decision on an application (*see* [clause 13](#LMS954750)).
 
-(2) The deadline specified in subclause (1) may not be extended, deferred, or altered in any way, including by [section 37](../../../act/public/1991/69-resource-management-act-1991.md#DLM233046),[88B](../../../act/public/1991/69-resource-management-act-1991.md#DLM233869), [88C](../../../act/public/1991/69-resource-management-act-1991.md#DLM233872), or [88E](../../../act/public/1991/69-resource-management-act-1991.md#DLM2416141) of the RMA.
+(2) The deadline specified in subclause (1) may not be extended, deferred, or altered in any way, including by [section 37](../../../act/public/1991/69-resource-management-act-1991.md#DLM233046), [88B](../../../act/public/1991/69-resource-management-act-1991.md#DLM233869), [88C](../../../act/public/1991/69-resource-management-act-1991.md#DLM233872), or [88E](../../../act/public/1991/69-resource-management-act-1991.md#DLM2416141) of the RMA.
 
 <a id="LMS954204"></a>
 
@@ -802,73 +810,147 @@ The Wairoa—Area A location is the area enclosed by a line that—
 - (20) proceeds in a southerly direction to 68 Pakowhai Road (at 38°57.871′S, 177°23.950′E); then
 - (21) proceeds in a westerly direction to the point described in paragraph (1).
 
-<a id="LMS954390"></a>
+<a id="LMS1497930"></a>
 
 ###### Description of Wairoa—Area B location
 
 The Wairoa—Area B location is the area enclosed by a line that—
 
-- (1) commences at 210 Railway Road between the Wairoa Aerodrome and the Palmerston North–Gisborne Railway Line (at 39°0.613′S, 177°23.935′E); then
-- (2) proceeds in a southerly direction to the eastern side of 78 Airport Road (at 39°1.209′S, 177°24.288′E); then
-- (3) proceeds in a southerly direction to the eastern side of Railway Road (at 39°1.323′S, 177°24.332′E); then
-- (4) proceeds in a south-easterly direction to 13 Railway Road (at 39°1.401′S, 177°24.394′E); then
-- (5) proceeds in a south-easterly direction to 45 Ormond Road (at 39°1.460′S, 177°24.520′E); then
-- (6) proceeds in an easterly direction to the north-western corner of 13A Ruataniwha Road (at 39°1.470′S, 177°24.676′E); then
-- (7) proceeds in an easterly direction to the northern boundary of 6 Ruataniwha Road (Lot 2 DP 23601) (at 39°1.468′S, 177°24.711′E); then
-- (8) proceeds in an easterly direction to the north-eastern boundary of 6 Ruataniwha Road (Lot 2 DP 23601) (at 39°1.471′S, 177°24.744′E); then
-- (9) proceeds in a southerly direction to the centre of 6 Ruataniwha Road (Taumataoteo 28C1C Block) (at 39°1.531′S, 177°24.746′E); then
-- (10) proceeds in a southerly direction to the centre of 4 Ruataniwha Road (at 39°1.556′S, 177°24.757′E); then
-- (11) proceeds in a south-easterly direction to 2 Crarer Street (at 39°1.648′S, 177°24.853′E); then
-- (12) proceeds in a south-easterly direction to the north-eastern corner of 3 Carroll Street (at 39°1.751′S, 177°24.999′E); then
-- (13) proceeds in a southerly direction to the south-eastern corner of 3 Carroll Street (at 39°1.827′S, 177°24.997′E); then
-- (14) proceeds in a south-easterly direction to the Wairoa State Highway 2 Bridge (at 39°1.926′S, 177°25.111′E); then
-- (15) proceeds in a southerly direction to the north-western corner of State Highway 2 and Marine Parade (at 39°1.971′S, 177°25.1′E); then
-- (16) proceeds in a westerly direction to Alexandra Park, on the corner of King Street and Marine Parade (at 39°1.950′S, 177°24.895′E); then
-- (17) proceeds in a north-westerly direction to the western boundary of Alexandra Park (at 39°1.895′S, 177°24.777′E); then
-- (18) proceeds in a south-westerly direction to the north-western end of Churchill Avenue (at 39°1.962′S, 177°24.655′E); then
-- (19) proceeds in a northerly direction to the true right bank of the Wairoa River next to Churchill Avenue (at 39°1.949′S, 177°24.652′E); then
-- (20) proceeds in a northerly direction to the southern end of 13 Waihirere Road (Taumataoteo 26A Block) (at 39°1.803′S, 177°24.670′E); then
-- (21) proceeds in a north-westerly direction to the centre of 13 Waihirere Road (Taumataoteo 26A Block) (at 39°1.748′S, 177°24.636′E); then
-- (22) proceeds in a north-westerly direction to the northern side of Waihirere Road (at 39°1.676′S, 177°24.569′E); then
-- (23) proceeds in a south-westerly direction along the northern side of Waihirere Road to 39°1.703′S, 177°24.520′E; then
-- (24) proceeds in a south-westerly direction to the southern boundary of 70 Waihirere Road (Taumataoteo 20A Block) (at 39°1.789′S, 177°24.364′E); then
-- (25) proceeds in a north-westerly direction to the northern boundary of 70 Waihirere Road (Part Taumataoteo 20A Block) (at 39°1.682′S, 177°24.293′E); then
-- (26) proceeds in a north-westerly direction to the north-western corner of 75 Ruataniwha Road (at 39°1.525′S, 177°24.094′E); then
-- (27) proceeds in a westerly direction to the south-western corner of 144 Ruataniwha Road (at 39°1.487′S, 177°23.676′E); then
-- (28) proceeds in a northerly direction to the centre of 144 Ruataniwha Road (Te Rato 3D3C2C2A Block) (at 39°1.378′S, 177°23.632′E); then
-- (29) proceeds in a westerly direction to the western side of 158 Ruataniwha Road (Te Rato 3B3D Block) (at 39°1.412′S, 177°23.497′E); then
-- (30) proceeds in a westerly direction to the eastern side of 198 Ruataniwha Road (Te Rato 3A2D Block) (at 39°1.503′S, 177°23.234′E); then
-- (31) proceeds in a westerly direction to the centre of 232 Ruataniwha Road (at 39°1.564′S, 177°23.067′E); then
-- (32) proceeds in a south-westerly direction to the western side of 274 Ruataniwha Road (at 39°1.715′S, 177°22.732′E); then
-- (33) proceeds in a westerly direction to the true left bank of the Wairoa River, intersecting each of the following points: 39°1.753′S, 177°22.532′E; 39°1.785′S, 177°22.362′E; then
-- (34) proceeds in a south-westerly direction to the true left bank of the Waiora River (at 39°1.911′S, 177°22.241′E); then
-- (35) proceeds in a south-easterly direction to the true left bank of the Waiora River, intersecting each of the following points: 39°2.118′S, 177°22.436′E; 39°2.161′S, 177°22.647′E; 39°2.247′S, 177°22.904′E; 39°2.335′S, 177°23.244′E; then
-- (36) proceeds in a south-easterly direction across the Waiora River to 39°2.428′S, 177°23.332′E; then
-- (37) proceeds in a southerly direction to the north-eastern corner of 287 State Highway 2 (Lot 3 DP 1484) (at 39°2.435′S, 177°23.332′E); then
-- (38) proceeds in a westerly direction to the north-eastern corner of 287 State Highway 2 (Lot 3 DP 1484) (at 39°2.434′S, 177°23.304′E); then
-- (39) proceeds in a northerly direction to the north-eastern corner of 287 State Highway 2 (Lot 3 DP 1484) (at 39°2.431′S, 177°23.304′E); then
-- (40) proceeds in a westerly direction to the southern side of State Highway 2 (at 39°2.441′S, 177°23.189′E); then
-- (41) proceeds in a north-westerly direction along the southern side of State Highway 2, intersecting each of the following points: 39°2.420′S, 177°23.125′E; 39°2.411′S, 177°23.096′E; 39°2.401′S, 177°23.064′E; 39°2.377′S, 177°22.996′E; 39°2.350′S, 177°22.915′E; 39°2.336′S, 177°22.874′E; 39°2.323′S, 177°22.833′E; 39°2.254′S, 177°22.603′E; 39°2.231′S, 177°22.535′E; 39°2.212′S, 177°22.466′E; 39°2.195′S, 177°22.420′E; 39°2.172′S, 177°22.379′E; 39°2.159′S, 177°22.336′E; 39°2.136′S, 177°22.289′E; 39°2.106′S, 177°22.253′E; 39°2.074′S, 177°22.216′E; 39°2.042′S, 177°22.184′E; 39°2.002′S, 177°22.154′E; 39°1.995′S, 177°22.147′E; 39°1.975′S, 177°22.149′E; 39°1.948′S, 177°22.143′E; 39°1.903′S, 177°22.134′E; 39°1.892′S, 177°22.132′E; 39°1.856′S, 177°22.134′E; 39°1.751′S, 177°22.091′E; 39°1.673′S, 177°22.174′E; 39°1.644′S, 177°22.241′E; 39°1.509′S, 177°22.228′E; 39°1.366′S, 177°22.247′E; then
-- (42) proceeds in a north-westerly direction to the northern boundary of 591 State Highway 2 (at 39°1.030′S, 177°21.895′E); then
-- (43) proceeds in a northerly direction to the bottom half of 103 Huramua Road West (north of the Palmerston North–Gisborne Railway Line) (at 39°0.730′S, 177°21.923′E); then
-- (44) proceeds in an easterly direction along the southern boundary of 103 Huramua Road West (at 39°0.812′S, 177°22.264′E); then
-- (45) proceeds in a north-easterly direction along the south-eastern boundary of 103 Huramua Road West (at 39°0.745′S, 177°22.415′E); then
-- (46) proceeds in a north-easterly direction to the eastern boundary of 103 Huramua Road West (at 39°0.655′S, 177°22.596′E); then
-- (47) proceeds in a north-easterly direction along the south-eastern boundary 44 Huramua Road West (at 39°0.574′S, 177°22.756′E); then
-- (48) proceeds in a north-easterly direction to the eastern boundary of 44 Huramua Road West (at 39°0.462′S, 177°22.969′E); then
-- (49) proceeds in an easterly direction to the western boundary of 194 Awamate Road (at 39°0.411′S, 177°23.164′E); then
-- (50) proceeds in a north-easterly direction to the northern boundary of 198 Awamate Road (at 39°0.265′S, 177°23.360′E); then
-- (51) proceeds in an easterly direction to the north-eastern boundary of 198 Awamate Road (at 39°0.255′S, 177°23.499′E); then
-- (52) proceeds in a south-easterly direction to the northern boundary of 177 Railway Road (at 39°0.318′S, 177°23.684′E); then
-- (53) proceeds in a south-easterly direction to the north-western boundary of 85 Airport Road (Lot 3 DP 16115) (at 39°0.538′S, 177°23.905′E); then
-- (54) proceeds in a southerly direction to the north-western boundary of 85 Airport Road (at 39°0.607′S, 177°23.948′E); then
-- (55) proceeds in a south-westerly direction to the point described in paragraph (1).
+- (1) commences in the Road Reserve of Railway Road (at 39°1.335′S, 177°24.341′E) opposite Part Lot 1 DP 8639; then
+- (2) proceeds in a south-easterly direction to 13 Railway Road (Paeroa 1E13A Block) (at 39°1.401′S, 177°24.394′E); then
+- (3) proceeds in a south-easterly direction to 45 Ormond Road (Lot 5 DP 22517) (at 39°1.460′S, 177°24.520′E); then
+- (4) proceeds in an easterly direction to Part Taumataoteo 30A Block (at 39°1.470′S, 177°24.676′E); then
+- (5) proceeds in an easterly direction to the northern boundary of Lot 2 DP 23601 (at 39°1.468′S, 177°24.711′E); then
+- (6) proceeds in an easterly direction within Lot 2 DP 23601 (at 39°1.471′S, 177°24.744′E); then
+- (7) proceeds in a southerly direction to Taumataoteo 28C1C Block (at 39°1.531′S, 177°24.746′E); then
+- (8) proceeds in a southerly direction to Taumataoteo 28G Block (at 39°1.556′S, 177°24.757′E); then
+- (9) proceeds in a south-easterly direction to 2 Crarer Street (Section 1 SO 10205) (at 39°1.648′S, 177°24.853′E); then
+- (10) proceeds in a south-easterly direction to 3 Carroll Street (Lot 1 DP 10889) (at 39°1.751′S, 177°24.999′E); then
+- (11) proceeds in a southerly direction within 3 Carroll Street (Lot 1 DP 10889) (at 39°1.827′S, 177°24.997′E); then
+- (12) proceeds in a south-easterly direction to the northern boundary of Section 21 Block II Clyde SD (at 39°1.830′S, 177°250′E); then
+- (13) proceeds in an easterly direction along the northern boundary of Section 21 Block II Clyde SD to the north-eastern corner of Section 21 Block II Clyde SD (at 39°1.832′S, 177°25.026′E); then
+- (14) proceeds in an easterly direction across Carroll Street to the south-western corner of Lot 4 DP 7656 (at 39°1.835′S, 177°25.040′E); then
+- (15) proceeds in an easterly direction along the northern road boundary of River Parade across to the eastern side of the Wairoa State Highway 2 Bridge (at 39°1.842′S, 177°25.143′E); then
+- (16) proceeds in a southerly direction along the eastern extent of the Wairoa State Highway 2 Bridge to the true right bank of the Wairoa River (at 39°1.938′S, 177°25.119′E); then
+- (17) proceeds in an easterly direction along the true right bank of the Wairoa River (at 39°1.991′S, 177°25.329′E); then
+- (18) proceeds in an easterly direction along the true right bank of the Wairoa River (at 39°2.009′S, 177°25.551′E); then
+- (19) proceeds in a southerly direction across Marine Parade to the north-western corner of 1 Delhi Street (Section 434 SO 9421) (at 39°2.034′S, 177°25.548′E); then
+- (20) proceeds in a westerly direction to the north-eastern corner of Lot 2 DP 575683 (at 39°2.011′S, 177°25.326′E); then
+- (21) proceeds in a westerly direction along the southern road boundary of Marine Parade to the north-western corner of 86 Marine Parade (Lot 1 DP 9612) (at 39°1.990′S, 177°25.117′E); then
+- (22) proceeds in a westerly direction to the Road Reserve of Paul Street (at 39°1.989′S, 177°25.103′E); then
+- (23) proceeds in a westerly direction along the southern road boundary of Marine Parade to the north-eastern boundary point of 18 Marine Parade (Lot 1 DP 12196) (at 39°1.967′S, 177°24.896′E); then
+- (24) proceeds in a north-westerly direction along the southern road boundary of Marine Parade to the north-western boundary point of 2 Marine Parade (Part Section 382 SO 9438) (at 39°1.910′S, 177°24.779′E); then
+- (25) proceeds in a westerly direction to the north-eastern corner of 15 Lockwood Point (Lot 2 DP 19636) (at 39°1.909′S, 177°24.765′E); then
+- (26) proceeds in a south-westerly direction to the north-western corner of 15 Lockwood Point (Lot 2 DP 19636) (at 39°1.922′S, 177°24.737′E); then
+- (27) proceeds in a south-westerly direction along the southern road boundary of Marine Parade to the north-western corner of 32 Churchill Avenue (Lot 30 DP 10974) (at 39°1.946′S, 177°24.700′E); then
+- (28) proceeds in a south-westerly direction to the north-westernmost boundary point of 25 Churchill Avenue (Lot 1 DP 10974) (at 39°1.973′S, 177°24.652′E); then
+- (29) proceeds in a southerly direction to the south-eastern corner of 27 Churchill Avenue (Poutaka 4A Block) (at 39°2.017′S, 177°24.663′E); then
+- (30) proceeds in a westerly direction to the south-western corner of 27 Churchill Avenue (Poutaka 4A Block) (at 39°2.019′S, 177°24.646′E); then
+- (31) proceeds in a southerly direction to the south-eastern corner of 14 Mitchell Road (Lot 3 DP 9927) (at 39°2.110′S, 177°24.668′E); then
+- (32) proceeds in a south-westerly direction to the south-eastern corner of 16 Mitchell Road (Lot 2 DP 9927) (at 39°2.114′S, 177°24.657′E); then
+- (33) proceeds in a northern direction to the north-eastern corner of 16 Mitchell Road (Lot 2 DP 9927) (at 39°2.087′S, 177°24.651′E); then
+- (34) proceeds in a westerly direction to the north-western corner of 18 Mitchell Road (Lot 1 DP 9927) (at 39°2.095′S, 177°24.630′E); then
+- (35) proceeds in a northern direction to the north-eastern corner of 20B Mitchell Road (Lot 3 DP 17179) (at 39°2.086′S, 177°24.627′E); then
+- (36) proceeds in a westerly direction to the north-western corner of 20C Mitchell Road (Lot 2 DP 17179) (at 39°2.091′S, 177°24.590′E); then
+- (37) proceeds in a westerly direction to the eastern boundary of 46 Mitchell Road (Poutaka 12B Block) (at 39°2.120′S, 177°24.496′E); then
+- (38) proceeds in a southerly direction to the south-eastern corner at 46 Mitchell Road (Poutaka 12B Block) (at 39°2.166′S, 177°24.517′E); then
+- (39) proceeds in a south-westerly direction to the south-eastern corner of 48 Mitchell Road (Poutaka 12A Block) (at 39°2.176′S, 177°24.490′E); then
+- (40) proceeds in a northern direction to the north-eastern corner of 48 Mitchell Road (Poutaka 12A Block) (at 39°2.123′S, 177°24.466′E); then
+- (41) proceeds in a westerly direction to the eastern boundary of 56 Mitchell Road (Poutaka 13A1 Block) (at 39°2.136′S, 177°24.412′E); then
+- (42) proceeds in a southerly direction to the south-eastern corner of 56 Mitchell Road (Poutaka 13A1 Block) (at 39°2.195′S, 177°24.438′E); then
+- (43) proceeds in a south-westerly direction to the south-western corner of 56 Mitchell Road (Poutaka 13A1 Block) (at 39°2.200′S, 177°24.425′E); then
+- (44) proceeds in a northern direction to the north-eastern corner of 14 Rimu Drive (Lot 4 DP 16621) (at 39°2.123′S, 177°24.391′E); then
+- (45) proceeds in a south-westerly direction to the north-western corner of 14 Rimu Drive (Lot 4 DP 16621) (at 39°2.133′S, 177°24.376′E); then
+- (46) proceeds in a south-westerly direction to the north-western corner of 8 Rimu Drive (Lot 5 DP 16621) (at 39°2.140′S, 177°24.362′E); then
+- (47) proceeds in a south-westerly direction to the north-western corner of 6 Rimu Drive (Lot 7 DP 16621) (at 39°2.149′S, 177°24.347′E); then
+- (48) proceeds in a northern direction to the north-western corner of Lot 11 DP 16621 Esplanade Reserve (RES/5955) (at 39°2.138′S, 177°24.342′E); then
+- (49) proceeds in a northern direction across the Wairoa River to the south-western corner of 79 Waihirere Road (Taumataoteo 15C3B3 Block) (at 39°2.038′S, 177°24.311′E); then
+- (50) proceeds in a north-easterly direction along the true left bank of the Wairoa River to the south-western corner of Taumataoteo Nos. 16 and 17 Road-Line Block (at 39°1.990′S, 177°24.388′E); then
+- (51) proceeds in a north-easterly direction to the south-western corner of Taumataoteo 18B Block (at 39°1.984′S, 177°24.396′E); then
+- (52) proceeds in a north-westerly direction to the north-western corner of 67 Waihirere Road at Taumataoteo 18A Block (at 39°1.853′S, 177°24.299′E); then
+- (53) proceeds in a south-westerly direction along the southern side of the Waihirere Road boundary to the northern boundary of 91 Waihirere Road (Taumataoteo 14 Block) (at 39°1.940′S, 177°24.157′E); then
+- (54) proceeds in a north-westerly direction across Waihirere Road to the southern boundary of Taumataoteo 13B Block (at 39°1.931′S, 177°24.150′E); then
+- (55) proceeds in a north-easterly direction along the northern side of the Waihirere Road boundary to the south-western corner of 70 Waihirere Road (Part Taumataoteo 20B Block) (at 39°1.851′S, 177°24.280′E); then
+- (56) proceeds in a northern direction along the western boundary of 70 Waihirere Road to the north-western corner of 70 Waihirere Road (Part Taumataoteo 20B Block) (at 39°1.738′S, 177°24.213′E); then
+- (57) proceeds in a northern direction to the south-western corner of 75 Ruataniwha Road (Lot 2 DP 17914) (at 39°1.726′S, 177°24.210′E); then
+- (58) proceeds in a northern direction along the western boundary of 75 Ruataniwha Road to the north-western corner of 75 Ruataniwha Road (Lot 2 DP 17914) (at 39°1.524′S, 177°24.091′E); then
+- (59) proceeds in a westerly direction along the southern side of the Ruataniwha Road boundary to the north-western corner of 135 Ruataniwha Road (Te Rato 3D3C2C2A Block) (at 39°1.494′S, 177°23.653′E); then
+- (60) proceeds in a northern direction across Ruataniwha Road to the southern boundary of Te Rato 3D3C2C2A Block (at 39°1.483′S, 177°23.651′E); then
+- (61) proceeds in an easterly direction along the southern boundary of Te Rato 3D3C2C2A Block (at 39°1.484′S, 177°23.675′E); then
+- (62) proceeds in a northern direction to Te Rato 3D3C2C2A Block (at 39°1.378′S, 177°23.632′E); then
+- (63) proceeds in a westerly direction to Te Rato 3B3D Block (at 39°1.412′S, 177°23.497′E); then
+- (64) proceeds in a westerly direction to Te Rato 3A2D Block (at 39°1.503′S, 177°23.234′E); then
+- (65) proceeds in a westerly direction to 232 Ruataniwha Road (Wharepu 1A Block) (at 39°1.564′S, 177°23.067′E); then
+- (66) proceeds in a south-westerly direction to Whakapau 5K2A Block (at 39°1.715′S, 177°22.732′E); then
+- (67) proceeds in a westerly direction to the true left bank of the Wairoa River (at 39°1.753′S, 177°22.532′E); then
+- (68) proceeds in a westerly direction along the true left bank of the Wairoa River (at 39°1.785′S, 177°22.362′E); then
+- (69) proceeds in a south-westerly direction along the true left bank of the Wairoa River (at 39°1.911′S, 177°22.241′E); then
+- (70) proceeds in a south-easterly direction along the true left bank of the Wairoa River (at 39°2.118′S, 177°22.436′E); then
+- (71) proceeds in an easterly direction along the true left bank of the Wairoa River (at 39°2.161′S, 177°22.647′E); then
+- (72) proceeds in a south-easterly direction along the true left bank of the Wairoa River (at 39°2.247′S, 177°22.904′E); then
+- (73) proceeds in an easterly direction along the true left bank of the Wairoa River (at 39°2.335′S, 177°23.244′E); then
+- (74) proceeds in a south-easterly direction across the Wairoa River to the true right bank of the Wairoa River (at 39°2.428′S, 177°23.332′E); then
+- (75) proceeds in a southerly direction to State Highway 2 (at 39°2.435′S, 177°23.332′E); then
+- (76) proceeds in a westerly direction across State Highway 2 (at 39°2.434′S, 177°23.304′E); then
+- (77) proceeds in a northern direction across State Highway 2 (at 39°2.431′S, 177°23.304′E); then
+- (78) proceeds in a westerly direction to the southern side of State Highway 2 (at 39°2.441′S, 177°23.189′E); then
+- (79) proceeds in a north-westerly direction along the southern side of State Highway 2, intersecting each of the following points: 39°2.420′S, 177°23.125′E; 39°2.411′S, 177°23.096′E; 39°2.401′S, 177°23.064′E; 39°2.377′S, 177°22.996′E; 39°2.350′S, 177°22.915′E; 39°2.336′S, 177°22.874′E; 39°2.323′S, 177°22.833′E; 39°2.254′S, 177°22.603′E; 39°2.231′S, 177°22.535′E; 39°2.212′S, 177°22.466′E; 39°2.195′S, 177°22.420′E; 39°2.172′S, 177°22.379′E; 39°2.159′S, 177°22.336′E; 39°2.136′S, 177°22.289′E; 39°2.106′S, 177°22.253′E; 39°2.074′S, 177°22.216′E; 39°2.042′S, 177°22.184′E; 39°2.002′S, 177°22.154′E; 39°1.995′S, 177°22.147′E; 39°1.975′S, 177°22.149′E; 39°1.948′S, 177°22.143′E; 39°1.903′S, 177°22.134′E; 39°1.892′S, 177°22.132′E; then
+- (80) proceeds in a northern direction across State Highway 2 (at 39°1.856′S, 177°22.134′E); then
+- (81) proceeds in a northern direction across 539 State Highway 2 (Lot 6 DP 315783) (at 39°1.751′S, 177°22.091′E); then
+- (82) proceeds in a north-easterly direction across 539 State Highway 2 (Lot 6 DP 315783) (at 39°1.673′S, 177°22.174′E); then
+- (83) proceeds in a north-easterly direction across 539 State Highway 2 (Lot 6 DP 315783) (at 39°1.644′S, 177°22.241′E); then
+- (84) proceeds in a northern direction to 591 State Highway 2 (Lot 3 DP 315783) (at 39°1.509′S, 177°22.228′E); then
+- (85) proceeds in a northern direction across 591 State Highway 2 (Lot 3 DP 315783) (at 39°1.366′S, 177°22.247′E); then
+- (86) proceeds in a north-westerly direction across 591 State Highway 2 to the point near the northern boundary (Lot 3 DP 315783) (at 39°1.030′S, 177°21.895′E); then
+- (87) proceeds in a northern direction across State Highway 2 and the Palmerston North–Gisborne Railway Line to a point near the south-western boundary of 103 Huramua Road West (at 39°0.730′S, 177°21.923′E); then
+- (88) proceeds in an easterly direction across 103 Huramua Road West (Lot 12 DP 8981) (at 39°0.812′S, 177°22.264′E); then
+- (89) proceeds in a north-easterly direction across 103 Huramua Road West to the point on the northern side of the Palmerston North–Gisborne Railway Line (at 39°0.745′S, 177°22.415′E); then
+- (90) proceeds in a north-easterly direction to Lot 6 DP 8981 (at 39°0.655′S, 177°22.596′E); then
+- (91) proceeds in a north-easterly direction along the south-eastern boundary of 44 Huramua Road West (Section 30 Block I Clyde SD) (at 39°0.574′S, 177°22.756′E); then
+- (92) proceeds in a north-easterly direction to a point near the east of the boundary of 44 Huramua Road West (at 39°0.462′S, 177°22.969′E); then
+- (93) proceeds in an easterly direction across the Palmerston North–Gisborne Railway Line and Awamate Road to the western boundary of 194 Awamate Road (at 39°0.411′S, 177°23.164′E); then
+- (94) proceeds in a north-easterly direction to a point near the northern boundary of 198 Awamate Road (Lot 9 DP 8981) (at 39°0.265′S, 177°23.360′E); then
+- (95) proceeds in an easterly direction across 198 Awamate Road to a point near the north-eastern boundary (Lot 9 DP 8981) (at 39°0.255′S, 177°23.499′E); then
+- (96) proceeds in a south-easterly direction across the Wairoa River to 177 Railway Road (Lot 1 DP 4680) (at 39°0.318′S, 177°23.684′E); then
+- (97) proceeds in a south-easterly direction to the north-western boundary of Lot 3 DP 16115 (at 39°0.538′S, 177°23.905′E); then
+- (98) proceeds in a south-easterly direction along the western boundary of Lot 3 DP 16115 (at 39°0.607′S, 177°23.948′E); then
+- (99) proceeds in a south-westerly direction to 210 Railway Road between the Wairoa Aerodrome and the Palmerston North–Gisborne Railway Line (at 39°0.613′S, 177°23.935′E); then
+- (100) proceeds in a southerly direction to the eastern side of 78 Airport Road (Lot 3 DP 5279) (at 39°1.209′S, 177°24.288′E); then
+- (101) proceeds in a southerly direction to the eastern boundary of Railway Road (at 39°1.308′S, 177°24.327′E); then
+- (102) proceeds in a southerly direction along the eastern boundary of Railway Road (at 39°1.334′S, 177°24.342′E); then
+- (103) proceeds in a south-westerly direction to the point described in paragraph (1).
+
+However, the Wairoa—Area B location does not include the area enclosed by a line that—
+
+- (1) commences at the north-eastern corner of 35 Waihirere Road (Taumataoteo 24C1 Block) (at 39°1.729′S, 177°24.501′E); then
+- (2) proceeds in a southerly direction to the south-eastern corner of 35 Waihirere Road (Taumataoteo 24C1 Block) (at 39°1.774′S, 177°24.527′E); then
+- (3) proceeds in an easterly direction to the north-eastern corner of Taumataoteo 24C5 Block (at 39°1.760′S, 177°24.565′E); then
+- (4) proceeds in a southerly direction to the south-eastern corner of Taumataoteo 24C5 Block (at 39°1.807′S, 177°24.593′E); then
+- (5) proceeds in an easterly direction to the north-eastern corner of Taumataoteo 35 Block (at 39°1.802′S, 177°24.609′E); then
+- (6) proceeds in a southerly direction to the south-eastern corner of Taumataoteo 35 Block (at 39°1.820′S, 177°24.620′E); then
+- (7) proceeds in a westerly direction to the north-eastern corner of Taumataoteo 22E Block (at 39°1.825′S, 177°24.606′E); then
+- (8) proceeds in a southerly direction to the south-eastern corner of Taumataoteo 22E Block (at 39°1.840′S, 177°24.615′E); then
+- (9) proceeds in a north-easterly direction along the true left bank of the Wairoa River to 19 Waihirere Road at the southernmost boundary point of Taumataoteo 25B Block (at 39°1.827′S, 177°24.639′E); then
+- (10) proceeds in a north-easterly direction along the boundary of 19 Waihirere Road to the easternmost boundary point of Taumataoteo 25B Block (at 39°1.810′S, 177°24.667′E); then
+- (11) proceeds in an easterly direction along the southern boundary of 13 Waihirere Road at Taumataoteo 26A Block (at 39°1.810′S, 177°24.669′E); then
+- (12) proceeds in a northern direction across 13 Waihirere Road (Taumataoteo 26A Block) (at 39°1.803′S, 177°24.670′E); then
+- (13) proceeds in a north-westerly direction across 13 Waihirere Road (Taumataoteo 26A Block) (at 39°1.748′S, 177°24.636′E); then
+- (14) proceeds in north-westerly direction to the northern boundary of Part Taumataoteo 25 Block (at 39°1.683′S, 177°24.576′E); then
+- (15) proceeds in a south-westerly direction along the southern boundary of Waihirere Road to the point described in paragraph (1).
+
+The Wairoa—Area B location also does not include the area enclosed by a line that—
+
+- (1) commences at the north-eastern corner of Taumataoteo 34 Block (at 39°1.823′S, 177°24.524′E); then
+- (2) proceeds in a westerly direction along the northern boundary of Taumataoteo 34 Block (at 39°1.842′S, 177°24.471′E); then
+- (3) proceeds in a southerly direction across Taumataoteo 34 Block to the western boundary of Taumataoteo 22E Block (at 39°1.881′S, 177°24.494′E); then
+- (4) proceeds in a north-easterly direction across Taumataoteo 22E Block (at 39°1.852′S, 177°24.540′E); then
+- (5) proceeds in a northern direction along the eastern boundary of Taumataoteo 34 Block to the point described in paragraph (1).
 
 **Map of Wairoa—Areas A and B locations**
 
 The following map is indicative only and, if there is any inconsistency between the map and any of the above descriptions, the above descriptions prevail.
 
-![Map of Wairoa areas](83-severe-weather-emergency-recovery-hawkes-bay-flood-protection-works-order-2024/sevweag8v1.jpg)
+![Map of Wairoa—Areas A and B locations](83-severe-weather-emergency-recovery-hawkes-bay-flood-protection-works-order-2024/sevweag8v3.jpg)
 
 <a id="LMS954751"></a>
 
@@ -942,6 +1024,13 @@ The Whirinaki location is the area enclosed by a line that—
 The following map is indicative only and, if there is any inconsistency between the map and the above description, the above description prevails.
 
 ![Map of Whirinaki area](83-severe-weather-emergency-recovery-hawkes-bay-flood-protection-works-order-2024/sevweag9v1.jpg)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 description of Wairoa—Area B location: replaced, on 22 August 2025, by [clause 4(1)](../2025/172-severe-weather-emergency-recovery-hawkes-bay-flood-protection-works-amendment.md#LMS1465495) of the Severe Weather Emergency Recovery (Hawke’s Bay Flood Protection Works) Amendment Order 2025 (SL 2025/172).
+- Schedule 1 map of Wairoa—Areas A and B locations: replaced, on 22 August 2025, by [clause 4(2)](../2025/172-severe-weather-emergency-recovery-hawkes-bay-flood-protection-works-amendment.md#LMS1465495) of the Severe Weather Emergency Recovery (Hawke’s Bay Flood Protection Works) Amendment Order 2025 (SL 2025/172).
+
+</details>
 
 <a id="LMS947222"></a>
 
@@ -1816,6 +1905,10 @@ This order, which comes into force on 7 June 2024 and is revoked on the close of
 
 **Statement of reasons**
 
+**Note: The following statement of reasons should be read in conjunction with the statement(s) of reasons appended to the:**
+
+- **Severe Weather Emergency Recovery (Hawke’s Bay Flood Protection Works) Amendment Order 2025**
+
 **This statement of the Minister’s reasons for recommending the making of this order is published in accordance with section 10 of the SWERLA.**
 
 The Minister for the Environment is the Minister responsible for the administration of this order and is also the Minister responsible for the RMA. The Minister is satisfied that the order—
@@ -1930,8 +2023,30 @@ The following preconditions for recommending the making of an order have also be
   - the effects on the environment that could occur as a result of the order; and
   - whether any adverse effects can be avoided, remedied, or mitigated.
 
+**Note: The preceding statement of reasons should be read in conjunction with the statement(s) of reasons appended to the:**
+
+- **Severe Weather Emergency Recovery (Hawke’s Bay Flood Protection Works) Amendment Order 2025**
+
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 30 May 2024.
 
-This order is administered by the Ministry for the Environment.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Severe Weather Emergency Recovery (Hawke's Bay Flood Protection Works) Order 2024 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+[Severe Weather Emergency Recovery (Hawke’s Bay Flood Protection Works) Amendment Order 2025](../2025/172-severe-weather-emergency-recovery-hawkes-bay-flood-protection-works-amendment.md#LMS1465489) (SL 2025/172)
