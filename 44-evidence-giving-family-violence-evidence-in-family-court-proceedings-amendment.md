@@ -9,7 +9,7 @@ assent: "2025-08-26"
 
 # Evidence (Giving Family Violence Evidence in Family Court Proceedings) Amendment Act 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/44-evidence-giving-family-violence-evidence-in-family-court-proceedings-amendment.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/44-evidence-giving-family-violence-evidence-in-family-court-proceedings-amendment.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/44-evidence-giving-family-violence-evidence-in-family-court-proceedings-amendment.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/44/en/2025-08-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/44-evidence-giving-family-violence-evidence-in-family-court-proceedings-amendment.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/44-evidence-giving-family-violence-evidence-in-family-court-proceedings-amendment.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/44-evidence-giving-family-violence-evidence-in-family-court-proceedings-amendment.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/44/en/2025-08-26B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 26 August 2025
 
@@ -27,7 +27,13 @@ This Act is the Evidence (Giving Family Violence Evidence in Family Court Procee
 
 #### 2 Commencement
 
-This Act comes into force 6 months after Royal assent.
+This Act comes into force on 26 February 2026.
+
+<details><summary>Amendment history</summary>
+
+- Section 2: editorial change made by the PCO, on 8 October 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(m) and (q)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="LMS1033212"></a>
 
