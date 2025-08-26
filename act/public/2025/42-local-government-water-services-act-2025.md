@@ -9,7 +9,7 @@ assent: "2025-08-26"
 
 # Local Government (Water Services) Act 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/42-local-government-water-services-act-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/42-local-government-water-services-act-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/42-local-government-water-services-act-2025.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/42/en/2025-08-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/42-local-government-water-services-act-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/42-local-government-water-services-act-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/42-local-government-water-services-act-2025.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/42/en/2025-08-26C/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 26 August 2025
 
@@ -27,7 +27,13 @@ This Act is the Local Government (Water Services) Act 2025.
 
 #### 2 Commencement
 
-This Act comes into force on the day after Royal assent.
+This Act comes into force on 27 August 2025.
+
+<details><summary>Amendment history</summary>
+
+- Section 2: editorial change made by the PCO, on 10 October 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(m)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="LMS1004281"></a>
 
@@ -648,7 +654,7 @@ All persons performing and exercising functions, duties, and powers under this A
 (4) Subsections (1) and (2) apply to the following water service providers jointly:
 
 - (a) 2 or more water service providers that enter into a joint water service provider arrangement under [section 26](#LMS1004310):
-- (b) 2 or more water service providers that provide water services in accordance with a split decision-making model under subpart 12 of [Part 4](../1986/5-commerce-act-1986.md#DLM88433) of the Commerce Act 1986.
+- (b) 2 or more water service providers that provide water services in accordance with a split decision-making model under [subpart 12](../1986/5-commerce-act-1986.md#LMS1505993) of Part 4 of the Commerce Act 1986.
 
 <a id="LMS1004299"></a>
 
@@ -1684,7 +1690,6 @@ The purposes of [sections 50 to 63](#LMS1004343) are to—
 | --- | --- | --- |
 | **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
 | **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md#LMS470228) | LA19 [s 74(1)(aa)](../2019/58-legislation-act-2019.md#LMS260122) |
 | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
