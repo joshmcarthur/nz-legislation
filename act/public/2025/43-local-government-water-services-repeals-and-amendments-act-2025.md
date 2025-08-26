@@ -9,7 +9,7 @@ assent: "2025-08-26"
 
 # Local Government (Water Services) (Repeals and Amendments) Act 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/43-local-government-water-services-repeals-and-amendments-act-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/43-local-government-water-services-repeals-and-amendments-act-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/43-local-government-water-services-repeals-and-amendments-act-2025.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/43/en/2025-08-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/43-local-government-water-services-repeals-and-amendments-act-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/43-local-government-water-services-repeals-and-amendments-act-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/43-local-government-water-services-repeals-and-amendments-act-2025.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/43/en/2025-08-26B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 26 August 2025
 
@@ -27,9 +27,15 @@ This Act is the Local Government (Water Services) (Repeals and Amendments) Act 2
 
 #### 2 Commencement
 
-(1) This Act comes into force on the day after Royal assent.
+(1) This Act comes into force on 27 August 2025.
 
 (2) However, [section 172](#LMS1463775), to the extent that it repeals [subpart 3](../2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS964517) of Part 2 of the Local Government (Water Services Preliminary Arrangements) Act 2024, comes into force on 1 July 2026.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1): editorial change made by the PCO, on 15 October 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(m)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="LMS1463246"></a>
 
@@ -1210,7 +1216,7 @@ In this Part, **income year** has the meaning set out in [section YA 1](../2007/
 >
 > **Meaning of territorial authority**
 >
-> (4) In this section, **territorial authority** has the same meaning as in section 2 of the Local Government Act 2002.
+> (4) In this section, **territorial authority** has the same meaning as in section 5(1) of the Local Government Act 2002.
 >
 > **Meaning of consumer trust**
 >
@@ -1219,6 +1225,12 @@ In this Part, **income year** has the meaning set out in [section YA 1](../2007/
 > amount, consumer trust, exempt income, income, water services, water organisation
 
 (2) Subsection (1) applies for the 2025–26 and later income years.
+
+<details><summary>Amendment history</summary>
+
+- Section 36(1): editorial change made by the PCO, on 2 October 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(iii)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="LMS1463405"></a>
 
@@ -1739,9 +1751,16 @@ This Part amends the [Receiverships Act 1993](../1993/122-receiverships-act-1993
 
 <a id="LMS1463467"></a>
 
-#### 61 Cross-heading above section 40A replaced
+#### 61 Cross-heading above section 40AAA replaced
 
-Replace the cross-heading above [section 40A](../1993/122-receiverships-act-1993.md#DLM327777) with “*Local authorities and water organisations*”.
+Replace the cross-heading above [section 40AAA](../1993/122-receiverships-act-1993.md#LMS1455670) with “*Local authorities and water organisations*”.
+
+<details><summary>Amendment history</summary>
+
+- Section 61 heading: editorial change made by the PCO, on 2 October 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(iii)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 61: editorial change made by the PCO, on 2 October 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(iii)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="LMS1463473"></a>
 
@@ -1964,13 +1983,13 @@ After [section 44A](../1991/69-resource-management-act-1991.md#DLM2413621), inse
 
 <a id="LMS1463514"></a>
 
-#### 76 New sections 58JA to 58JE and cross-headings inserted
+#### 76 New sections 58JB to 58JF and cross-headings inserted
 
-After [section 58J](../1991/69-resource-management-act-1991.md#DLM7236207), insert:
+After [section 58JA](../1991/69-resource-management-act-1991.md#LMS1494465), insert:
 
 > ### Wastewater and stormwater environmental performance standards
 >
-> #### 58JA Relationship between wastewater and stormwater environmental performance standards and other instruments
+> #### 58JB Relationship between wastewater and stormwater environmental performance standards and other instruments
 >
 > (1) A wastewater environmental performance standard or a stormwater environmental performance standard prevails over a rule.
 >
@@ -2009,7 +2028,7 @@ After [section 58J](../1991/69-resource-management-act-1991.md#DLM7236207), inse
 > - (a) the rule gives effect to Te Ture Whaimana o Te Awa o Waikato—the Vision and Strategy for the Waikato River; and
 > - (b) the rule is more stringent than the wastewater environmental performance standard or the stormwater environmental performance standard.
 >
-> #### 58JB Plan may permit effects that wastewater or stormwater environmental performance standard does not deal with
+> #### 58JC Plan may permit effects that wastewater or stormwater environmental performance standard does not deal with
 >
 > (1) Subsection (2) applies if a wastewater environmental performance standard or a stormwater environmental performance standard provides that—
 >
@@ -2022,7 +2041,7 @@ After [section 58J](../1991/69-resource-management-act-1991.md#DLM7236207), inse
 >
 > ### Infrastructure design solutions
 >
-> #### 58JC Relationship between infrastructure design solutions and other instruments
+> #### 58JD Relationship between infrastructure design solutions and other instruments
 >
 > (1) An infrastructure design solution prevails over a rule.
 >
@@ -2059,7 +2078,7 @@ After [section 58J](../1991/69-resource-management-act-1991.md#DLM7236207), inse
 > - (a) the rule gives effect to Te Ture Whaimana o Te Awa o Waikato—the Vision and Strategy for the Waikato River; and
 > - (b) the rule is more stringent than the infrastructure design solution.
 >
-> #### 58JD Plan may permit effects that infrastructure design solution does not deal with
+> #### 58JE Plan may permit effects that infrastructure design solution does not deal with
 >
 > (1) Subsection (2) applies if an infrastructure design solution provides that—
 >
@@ -2070,9 +2089,16 @@ After [section 58J](../1991/69-resource-management-act-1991.md#DLM7236207), inse
 >
 > (3) However, subsection (2) does not apply if the infrastructure design solution provides otherwise.
 >
-> #### 58JE References to infrastructure design solutions
+> #### 58JF References to infrastructure design solutions
 >
 > In this Act, each reference to an infrastructure design solution must be read, unless the context otherwise requires, as referring only to an infrastructure design solution that the relevant person has decided to rely on.
+
+<details><summary>Amendment history</summary>
+
+- Section 76 heading: editorial change made by the PCO, on 2 October 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(iii) and (q)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 76: editorial change made by the PCO, on 2 October 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(iii)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="LMS1463516"></a>
 
@@ -3614,7 +3640,7 @@ After [section 139A](../2021/36-water-services-act-2021.md#LMS914658), insert:
 
 #### 161 New subpart 7B of Part 3 inserted
 
-After [section 139A](../2021/36-water-services-act-2021.md#LMS914658), insert:
+After [Subpart 7A](../2021/36-water-services-act-2021.md#LMS914659), insert:
 
 > ### Subpart 7B Infrastructure design solutions
 >
@@ -3662,6 +3688,12 @@ After [section 139A](../2021/36-water-services-act-2021.md#LMS914658), insert:
 > - (b) section 10A:
 > - (c) section 10B:
 > - (d) section 20A(2).
+
+<details><summary>Amendment history</summary>
+
+- Section 161: editorial change made by the PCO, on 2 October 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(iii)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="LMS1463748"></a>
 
@@ -5263,7 +5295,7 @@ Replace [section 123(a)](../2002/84-local-government-act-2002.md#DLM172910) with
 
 Repeal [section 123(b)](../2002/84-local-government-act-2002.md#DLM172910).
 
-In Part 7, in the [subpart 2](../2002/84-local-government-act-2002.md#DLM172932) heading, replace “obligations to make assessments of drinking water, wastewater, and sanitary services and to ensure communities have access to safe drinking water” with “obligation to assess certain sanitary services”.
+In Part 7, in the [subpart 1](../2002/84-local-government-act-2002.md#DLM172911) heading, replace “obligations to make assessments of drinking water, wastewater, and sanitary services and to ensure communities have access to safe drinking water” with “obligation to assess certain sanitary services”.
 
 Repeal [sections 124 to 127](../2002/84-local-government-act-2002.md#DLM172912).
 
@@ -5618,6 +5650,12 @@ In [section 4](../2020/52-taumata-arowaithe-water-services-regulator-act-2020.md
 In [section 4](../2010/98-utilities-access-act-2010.md#DLM2248933), definition of **utility operator**, after paragraph (d)(ii), insert:
 
 > - (iia) a water service provider as defined in [section 4](42-local-government-water-services-act-2025.md#LMS1004278) of the Local Government (Water Services) Act 2025; or
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8: editorial change made by the PCO, on 2 October 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(iii)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="LMS1463992"></a>
 
