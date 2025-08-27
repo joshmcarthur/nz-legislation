@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2025-07-25B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2025-08-27B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 July 2025
+**Version as at:** 27 August 2025
 
 **Assent:** 1 November 2007
 
@@ -11990,7 +11990,7 @@ amount, company, exempt income, group of persons, income, income tax, local auth
 (4) Subsection (2) does not apply to an amount of income that—
 
 - (a) is derived by a local authority from—
-  - (i) a council-controlled organisation linked by ownership or control to the local authority, other than a council-controlled organisation operating a hospital as a charitable activity on behalf of the local authority; or
+  - (i) a council-controlled organisation linked by ownership or control to the local authority, other than a council-controlled organisation operating a hospital as a charitable activity on behalf of the local authority or a water organisation whose income is exempt under [section CW 55BC](#LMS1507011); or
   - (ii) an organisation linked by ownership or control to the local authority that is a port company, a subsidiary of a port company, or an energy company and that would be a council-controlled organisation in the absence of [section 6(4)](../2002/84-local-government-act-2002.md#DLM171482) of the Local Government Act 2002; and
 - (b) is neither rates nor a dividend.
 
@@ -11998,7 +11998,7 @@ amount, company, exempt income, group of persons, income, income tax, local auth
 
 (5) Subsection (2) does not apply to an amount of income derived by a local authority in its capacity as a port operator from a port-related commercial undertaking. **Port operator** and **port-related commercial undertaking** are defined in [section 38(4)](../1988/91-port-companies-act-1988.md#DLM132194) of the Port Companies Act 1988.
 
-amount, council-controlled organisation, exempt income, income, local authority, trustee
+amount, council-controlled organisation, exempt income, income, local authority, trustee, water organisation
 
 2004 No 35 s [CW 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -12008,6 +12008,8 @@ amount, council-controlled organisation, exempt income, income, local authority,
 - Section CW 39(2) heading: replaced (with effect on 1 April 2008), on 23 March 2020, by [section 99(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217811) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section CW 39(3): amended, on 30 June 2014, by [section 29](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735894) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section CW 39(4): replaced, on 1 April 2022, by [section 57(1)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544061) (and see [section 57(2)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544061) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section CW 39(4)(a)(i): replaced, on 27 August 2025, by [section 35(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463390) (and see [section 35(3)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463390) for application) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section CW 39 list of defined terms **water organisation**: inserted, on 27 August 2025, by [section 35(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463390) (and see [section 35(3)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463390) for application) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 
 </details>
 
@@ -12768,6 +12770,44 @@ absentee, beneficiary income, employer, excluded income, exempt income, income, 
 - Section CW 55BB list of defined terms **employer**: inserted (with effect on 29 May 2012), on 17 July 2013, by [section 17(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256211) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section CW 55BB list of defined terms **PAYE rules**: inserted (with effect on 29 May 2012), on 17 July 2013, by [section 17(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256211) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section CW 55BB list of defined terms **tax**: inserted (with effect on 29 May 2012), on 17 July 2013, by [section 17(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256211) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
+
+<a id="LMS1507011"></a>
+
+#### CW 55BC Water organisations
+
+(1) An amount of income derived by a water organisation is exempt income if—
+
+- (a) the water organisation provides services that are only 1 or more of the following:
+  - (i) water services:
+  - (ii) services that are related to, or necessary for, providing water services (for example, services relating to the management or maintenance of water services networks):
+- (b) the water organisation is a company incorporated under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), and the only shareholders of the company are 1 or more of the following:
+  - (i) a territorial authority:
+  - (ii) a consumer trust that derives only exempt income under 1 or both of [sections CW 41](#DLM1513269) and [CW 42](#DLM1513271):
+- (c) the water organisation is not a company incorporated under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), and any distribution it makes is to a person who derives only exempt income.
+
+**Meaning of water organisation**
+
+(2) In this section and [section CW 39](#DLM1513263), **water organisation** has the same meaning as in [section 4](../2025/42-local-government-water-services-act-2025.md#LMS1004278) of the Local Government (Water Services) Act 2025.
+
+**Meaning of water services**
+
+(3) In this section, **water services** has the same meaning as in [section 4](../2025/42-local-government-water-services-act-2025.md#LMS1004278) of the Local Government (Water Services) Act 2025.
+
+**Meaning of territorial authority**
+
+(4) In this section, **territorial authority** has the same meaning as in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002.
+
+**Meaning of consumer trust**
+
+(5) In this section, **consumer trust** has the same meaning as in [section 4](../2025/42-local-government-water-services-act-2025.md#LMS1004278) of the Local Government (Water Services) Act 2025.
+
+amount, consumer trust, exempt income, income, water services, water organisation
+
+<details><summary>Amendment history</summary>
+
+- Section CW 55BC: inserted, on 27 August 2025, by [section 36(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463396) (and see [section 36(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463396) for application) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 
 </details>
 
@@ -24135,7 +24175,7 @@ business, capital limitation, deduction, diminished value, general limitation, g
   - (iii) rock oyster farming; or
   - (iv) scallop farming; or
   - (v) sea-cage salmon farming; and
-- (c) an improvement described in any of schedule 20, [parts B to F](#DLM2904601) (Expenditure on farming, horticultural, aquacultural, and forestry improvements) is made for the purposes of the business.
+- (c) an improvement described in any of [schedule 20](#DLM1523373), parts B to F (Expenditure on farming, horticultural, aquacultural, and forestry improvements) is made for the purposes of the business.
 
 **Deduction: expenditure: owner of improvement**
 
@@ -24167,7 +24207,7 @@ schedule 20 percentage × diminished value.
 
 (5) In the formula,—
 
-- (a) **schedule 20 percentage** is the percentage set out opposite the description of the improvement in any of schedule 20, [parts B to F](#DLM2904601):
+- (a) **schedule 20 percentage** is the percentage set out opposite the description of the improvement in any of [schedule 20](#DLM1523373), parts B to F:
 - (b) **diminished value** is the diminished value of the improvement.
 
 **Link with subpart DA**
@@ -26973,40 +27013,6 @@ amount, deduction, partner, partnership
 
 </details>
 
-<a id="LMS952809"></a>
-
-#### DZ 20B Expenditure incurred while income-earning activity interrupted by North Island flooding event
-
-**When this section applies**
-
-(1) This section applies for a person and an income year (the **current year**) before the 2028–29 income year when—
-
-- (a) the person has an income-earning activity in New Zealand immediately before a North Island flooding event; and
-- (b) the activity is interrupted for a period (the **period of interruption**) as a result of the North Island flooding event; and
-- (c) in the current year, during the period of interruption, the person incurs expenditure or loss (the **interruption expenditure**) in meeting an obligation relating to the income-earning activity; and
-- (d) the interruption expenditure does not meet the requirements of the general permission for the person and the income-earning activity but would do so but for the interruption; and
-- (e) the person resumes the income-earning activity in an income year (the **resumption year**) before the 2028–29 income year.
-
-**Deduction for interruption expenditure**
-
-(2) The person is allowed a deduction for the interruption expenditure.
-
-**Timing of deduction**
-
-(3) The deduction is allocated to the resumption year.
-
-**Link with subpart DA**
-
-(4) This section supplements the general permission. The general limitations still apply.
-
-deduction, general limitation, general permission, income year, loss, New Zealand, North Island flooding events, supplement
-
-<details><summary>Amendment history</summary>
-
-- Section DZ 20B: inserted (with effect on 1 April 2022), on 28 March 2024, by [section 52(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844250) (and see [section 52(2)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844250) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
-
-</details>
-
 <a id="DLM3683704"></a>
 
 #### DV 21 Losses for QCs entering partnership regime
@@ -28230,7 +28236,7 @@ capital limitation, deduction, general limitation, general permission, geotherma
 
 (3) In the formula,—
 
-- (a) **schedule percentage** is the percentage set out opposite the description of the improvement in schedule 20, [parts B to F](#DLM2904601), column 2 (Expenditure on farming, horticultural, aquacultural, and forestry improvements):
+- (a) **schedule percentage** is the percentage set out opposite the description of the improvement in [schedule 20](#DLM1523373), parts B to F, column 2 (Expenditure on farming, horticultural, aquacultural, and forestry improvements):
 - (b) **diminished value** is the diminished value of the improvement.
 
 **Link with subpart DA**
@@ -28318,6 +28324,40 @@ deduction, general limitation, general permission, income, income year, loss
 - Section DZ 20: replaced, on 1 April 2016 (applying for the 2016–17 and later income years), by [section 44(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5747915) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section DZ 20(1): amended (with effect on 1 April 2016), on 18 March 2019, by [section 157](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145106) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section DZ 20(1)(e): amended (with effect on 1 April 2016), on 18 March 2019, by [section 157](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145106) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS952809"></a>
+
+#### DZ 20B Expenditure incurred while income-earning activity interrupted by North Island flooding event
+
+**When this section applies**
+
+(1) This section applies for a person and an income year (the **current year**) before the 2028–29 income year when—
+
+- (a) the person has an income-earning activity in New Zealand immediately before a North Island flooding event; and
+- (b) the activity is interrupted for a period (the **period of interruption**) as a result of the North Island flooding event; and
+- (c) in the current year, during the period of interruption, the person incurs expenditure or loss (the **interruption expenditure**) in meeting an obligation relating to the income-earning activity; and
+- (d) the interruption expenditure does not meet the requirements of the general permission for the person and the income-earning activity but would do so but for the interruption; and
+- (e) the person resumes the income-earning activity in an income year (the **resumption year**) before the 2028–29 income year.
+
+**Deduction for interruption expenditure**
+
+(2) The person is allowed a deduction for the interruption expenditure.
+
+**Timing of deduction**
+
+(3) The deduction is allocated to the resumption year.
+
+**Link with subpart DA**
+
+(4) This section supplements the general permission. The general limitations still apply.
+
+deduction, general limitation, general permission, income year, loss, New Zealand, North Island flooding events, supplement
+
+<details><summary>Amendment history</summary>
+
+- Section DZ 20B: inserted (with effect on 1 April 2022), on 28 March 2024, by [section 52(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844250) (and see [section 52(2)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844250) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 
 </details>
 
@@ -115035,6 +115075,8 @@ In this Act, unless the context requires otherwise,—
 
 **consolidation rules** means the provisions listed in [section FM 2(2)](#DLM1516627) (Consolidation rules)
 
+**consumer trust** is defined in [section CW 55BC](#LMS1507011) (Water organisations) for the purposes of that section
+
 **contaminant** means a contaminant as defined in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
 
 **continental shelf** is defined in the [Continental Shelf Act 1964](../1964/28-continental-shelf-act-1964.md#DLM351638)
@@ -119909,6 +119951,8 @@ In this Act, unless the context requires otherwise,—
 - (a) at the end of a period specified on the issue of the shares; or
 - (b) on the attainment of a result specified on the issue of the shares
 
+**territorial authority** is defined in [section CW 55BC](#LMS1507011) (Water organisations) for the purposes of that section
+
 **tertiary education institution** means an institution that is—
 
 - (a) established or continued under [subpart 3](../2020/38-education-and-training-act-2020.md#LMS202419) or [4](../2020/38-education-and-training-act-2020.md#LMS252012) of Part 4 or [Part 4A](../2020/38-education-and-training-act-2020.md#LMS891809) of the Education and Training Act 2020 and has not been disestablished under that Act; and
@@ -120187,6 +120231,10 @@ and **trustee** has a corresponding meaning and includes—
 - (bb) means, for a person and a limited partnership that is treated as a company under [section YB 14(4)](#DLM1523028) (Tripartite relationship) and a time, and for the purposes of [section YB 14](#DLM1523028), the partnership share the person has in a right, obligation, or other property, status, or thing of that limited partnership:
 - (bc) means, for a person and a limited partnership that is treated as a company under [section YB 16B](#LMS1427333) (Limited partnerships treated as companies) and a time, and for the purposes of [sections YB 2](#DLM1523001) and [YB 3](#DLM1523003) (which relate to associated persons) and [YC 4](#DLM1523065) (Look-through rule for corporate shareholders), the partnership share the person has in a right, obligation, or other property, status, or thing of that limited partnership:
 - (c) in [section YC 13(4) and (5)](#DLM1523097) (Corporate spin-outs), means, for a person and a company and a time, the percentage voting interest that the person is treated as holding in the company under [section YC 2](#DLM1523060) (Voting interests), as modified by section YC 13(7)
+
+**water organisation** is defined in [section CW 55BC](#LMS1507011) (Water organisations) for the purposes of that section and [section CW 39](#DLM1513263) (Local authorities)
+
+**water services** is defined in [section CW 55BC](#LMS1507011) (Water organisations) for the purposes of that section
 
 **WFF tax credit** means Working for Families tax credit and is defined in section MA 8 (Some definitions for family scheme)
 
@@ -120498,6 +120546,7 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **consideration** paragraph (b)(ii): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(11)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **consolidated BETA group**: repealed, on 1 July 2012 (applying for income years beginning on or after that date), by [section 132(12)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **consolidated FDP group**: repealed, on 1 April 2017, by [section 288(15)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YA 1 **consumer trust**: inserted, on 27 August 2025, by [section 37(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463405) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section YA 1 **contaminant**: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section YA 1 **continuity period** paragraph (a): amended (with effect on 1 April 2020), on 30 March 2021, by [section 135(12)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352689) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section YA 1 **continuity period** paragraph (c): inserted, on 1 April 2019, by [section 21(4)](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110327) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
@@ -121762,6 +121811,7 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **Te Kōwhatu Tū Moana**: inserted (with effect on 17 March 2019), on 23 March 2020, by [section 185(25)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217878) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section YA 1 **telecommunications service**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 557(211)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **temporary building** paragraph (a): repealed, on 1 April 2011 (applying for the 2011–12 and later income years), by [section 96(9)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981182) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section YA 1 **territorial authority**: inserted, on 27 August 2025, by [section 37(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463405) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section YA 1 **tertiary education institution**: inserted (with effect on 1 July 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by [section 235(63)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **tertiary education institution** paragraph (a): replaced, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section YA 1 **tertiary education institution** paragraph (a): amended, on 23 August 2023, by [section 43](../2023/45-education-and-training-amendment-act-2023.md#LMS823977) of the Education and Training Amendment Act 2023 (2023 No 45).
@@ -121841,6 +121891,8 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **voting interest** paragraph (b): amended, on 17 July 2013, by [section 172](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256435) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **voting interest** paragraph (bb): inserted (with effect on 1 April 2010), on 29 March 2025, by [section 134(64)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS963810) (and see [section 134(68) and (71)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS963810) for application) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section YA 1 **voting interest** paragraph (bc): inserted (with effect on 26 August 2024), on 29 March 2025, by [section 134(65)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS963810) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section YA 1 **water organisation**: inserted, on 27 August 2025, by [section 37(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463405) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section YA 1 **water services**: inserted, on 27 August 2025, by [section 37(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463405) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section YA 1 **WFF tax credit**: inserted, on 1 April 2008, by [section 550(68)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **wholly-owned large multinational group**: inserted, on 1 July 2018, by [section 49(30)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) (and see [section 49(31)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section YA 1 **widely-held GIF**: substituted, on 1 April 2010, by [section 557(220)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -144979,6 +145031,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43): [sections 35–37](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463390)
 
 [Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2024–25 Income Year) Order 2025](../../../secondary-legislation/pco-drafted/2025/150-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md#LMS1457055) (SL 2025/150)
 
