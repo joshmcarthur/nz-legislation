@@ -9,9 +9,9 @@ assent: "1985-12-03"
 
 # Goods and Services Tax Act 1985
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2025-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2025-08-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2025
+**Version as at:** 27 August 2025
 
 **Assent:** 3 December 1985
 
@@ -478,6 +478,10 @@ where—
 
 **warranty**, in respect of goods supplied, means an undertaking given under the supply agreement to remedy any defect in the goods that appears during a certain period of time after the goods are supplied or before a certain level of usage is reached
 
+**water organisation** has the meaning set out in [section 4](../2025/42-local-government-water-services-act-2025.md#LMS1004278) of the Local Government (Water Services) Act 2025
+
+**water services** has the meaning set out in [section 4](../2025/42-local-government-water-services-act-2025.md#LMS1004278) of the Local Government (Water Services) Act 2025
+
 **working day** means any day of the week other than—
 
 - (a) a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, Te Rā Aro ki a Matariki/Matariki Observance Day, and Labour Day; and
@@ -677,6 +681,8 @@ where—
 - Section 2(1) **unit title body corporate**: inserted (with effect on 1 October 1986), on 24 February 2016, by [section 273(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6392004) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 2(1) **unit title body corporate**: replaced (with effect on 20 June 2011), on 24 February 2016, by [section 273(3)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6392004) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 2(1) **warranty**: inserted, on 17 October 2002 (applying on and after 1 August 2002), by [section 96(1)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149764) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 2(1) **water organisation**: inserted, on 27 August 2025, by [section 28(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463381) (and see [section 28(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463381) for application) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 2(1) **water services**: inserted, on 27 August 2025, by [section 28(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463381) (and see [section 28(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463381) for application) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 2(1) **working day** paragraph (a): replaced, on 12 April 2022, by [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 - Section 2(1) **working day** paragraph (ab): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section 2(1) **zero-rating of land rules**: inserted (with effect on 1 April 2011), on 2 November 2012, by [section 207(4)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986013) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
@@ -1129,15 +1135,17 @@ For the purposes of [section 5(6ED) and (6EE](#DLM81877)), an example of a charg
 - (a) every local authority is deemed to supply goods and services to any person where any amount of rates is payable by that person to that local authority:
 - (b) the Chatham Islands Council is treated as supplying goods and services to a person if an amount of council dues, as defined in [section 2](../1995/41-chatham-islands-council-act-1995.md#DLM367671) of the Chatham Islands Council Act 1995, is payable by the person to the Chatham Islands Council.
 
-(7B) For the purposes of this Act, a local authority is treated as supplying goods and services to a person if the local authority requires a contribution from the person as—
+(7B) For the purposes of this Act, a local authority or a water organisation is treated as supplying goods and services to a person if the local authority or the water organisation requires a contribution from the person as—
 
 - (a) a financial contribution that is a condition of a resource consent under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264):
-- (b) a development contribution under the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872).
+- (b) a development contribution under the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872):
+- (c) a development contribution under the [Local Government (Water Services) Act 2025](../2025/42-local-government-water-services-act-2025.md#LMS1004207).
 
-(7C) For the purposes of this Act, a person who makes a contribution to a local authority is treated as supplying goods and services to the local authority to the extent that the contribution consists of land and is—
+(7C) For the purposes of this Act, a person who makes a contribution to a local authority or a water organisation is treated as supplying goods and services to the local authority or the water organisation to the extent that the contribution consists of land and is—
 
 - (a) a financial contribution that is a condition of a resource consent under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264):
-- (b) a development contribution under the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872).
+- (b) a development contribution under the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872):
+- (c) a development contribution under the [Local Government (Water Services) Act 2025](../2025/42-local-government-water-services-act-2025.md#LMS1004207).
 
 (7D) *\[Repealed\]*
 
@@ -1386,9 +1394,15 @@ the amount recovered is deemed to be consideration received for a supply of serv
 - Section 5(7)(a) proviso: repealed, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 5(7)(b): substituted, on 10 October 2000 (applying on and after 1 November 1995), by [section 86(3)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70879) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 5(7B): inserted, on 25 November 2003, by [section 144(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232930) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 5(7B): amended, on 27 August 2025, by [section 29(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463382) (and see [section 29(7)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463382) for application) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 5(7B): amended, on 27 August 2025, by [section 29(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463382) (and see [section 29(7)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463382) for application) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 5(7B)(a): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 5(7B)(c): inserted, on 27 August 2025, by [section 29(3)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463382) (and see [section 29(7)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463382) for application) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 5(7C): inserted, on 25 November 2003, by [section 144(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232930) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 5(7C): amended, on 27 August 2025, by [section 29(4)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463382) (and see [section 29(7)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463382) for application) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 5(7C): amended, on 27 August 2025, by [section 29(5)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463382) (and see [section 29(7)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463382) for application) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 5(7C)(a): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 5(7C)(c): inserted, on 27 August 2025, by [section 29(6)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463382) (and see [section 29(7)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463382) for application) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 5(7D): repealed, on 6 August 2010, by [section 5(2)](../2010/101-affordable-housing-enabling-territorial-authorities-act-repeal-act-2010.md#DLM2925109) of the Affordable Housing: Enabling Territorial Authorities Act Repeal Act 2010 (2010 No 101).
 - Section 5(7E): repealed, on 6 August 2010, by [section 5(2)](../2010/101-affordable-housing-enabling-territorial-authorities-act-repeal-act-2010.md#DLM2925109) of the Affordable Housing: Enabling Territorial Authorities Act Repeal Act 2010 (2010 No 101).
 - Section 5(7F): inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
@@ -1499,7 +1513,11 @@ For the purpose of the definition of output tax and [sections 8(1)](#DLM82299), 
 (1) For the purposes of this Act, the term **taxable activity** means—
 
 - (a) any activity which is carried on continuously or regularly by any person, whether or not for a pecuniary profit, and involves or is intended to involve, in whole or in part, the supply of goods and services to any other person for a consideration; and includes any such activity carried on in the form of a business, trade, manufacture, profession, vocation, association, or club:
-- (b) without limiting the generality of paragraph (a), the activities of any public authority or any local authority or public purpose Crown-controlled company.
+- (b) without limiting the generality of paragraph (a), the activities of any—
+  - (i) local authority; or
+  - (ii) public authority; or
+  - (iii) public purpose Crown-controlled company; or
+  - (iv) water organisation under the [Local Government (Water Services) Act 2025](../2025/42-local-government-water-services-act-2025.md#LMS1004207).
 
 (2) Anything done in connection with the beginning or ending, including a premature ending, of a taxable activity is treated as being carried out in the course or furtherance of the taxable activity.
 
@@ -1526,8 +1544,7 @@ For the purpose of the definition of output tax and [sections 8(1)](#DLM82299), 
 
 <details><summary>Amendment history</summary>
 
-- Section 6(1)(b): amended, on 18 March 2019, by [section 298](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55646) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
-- Section 6(1)(b): amended (with effect on 3 December 1985), on 8 August 1986, by section 6 of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 6(1)(b): replaced, on 27 August 2025, by [section 30(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463383) (and see [section 30(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463383) for application) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 6(2): substituted, on 10 October 2000 (applying on and after 10 October 2000), by [section 87(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70881) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 6(3)(a): amended (with effect on 3 December 1985), on 24 March 1988 (applying to supplies made on or after 24 March 1988), by section 5(1) of the Goods and Services Tax Amendment Act 1988 (1988 No 7).
 - Section 6(3)(aa): inserted (with effect on 3 December 1985), on 24 March 1988 (applying to supplies made on or after 24 March 1988), by section 5(2) of the Goods and Services Tax Amendment Act 1988 (1988 No 7).
@@ -1924,7 +1941,7 @@ This Act shall bind the Crown.
 
 (7) Notwithstanding anything in this section, where any public authority is deemed to have supplied goods and services pursuant to [section 5(6)](#DLM81877), the supply shall, to the extent that the supply is brought to charge as revenue from the Crown, be deemed to take place in the taxable period in which the bringing to charge applies.
 
-(8) Despite subsection (1), if a local authority makes a supply to which [section 5(7)(a)](#DLM81877) applies, the supply is treated as taking place on the earlier of the following dates:
+(8) Despite subsection (1), if a local authority makes a supply to which [section 5(7)(a)](#DLM81877) applies, or if a water organisation supplies water services, the supply is treated as taking place on the earlier of the following dates:
 
 - (a) the date on which an instalment notice is issued if the instalment notice requires payment of an instalment by a particular date:
 - (b) the date on which payment is required by the instalment notice:
@@ -1969,6 +1986,7 @@ This Act shall bind the Crown.
 - Section 9(7): added (with effect on 1 July 1989), on 26 July 1989 (applying to supplies made on or after 1 July 1989), by [section 86(1)](../1989/44-public-finance-act-1989.md#DLM163175) of the Public Finance Act 1989 (1989 No 44).
 - Section 9(7): amended, on 10 April 1995, by section 4 of the Goods and Services Tax Amendment Act 1995 (1995 No 22).
 - Section 9(8): added, on 10 October 2000 (applying on and after 10 October 2000), by [section 88(3)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70882) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 9(8): amended, on 27 August 2025, by [section 31(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463384) (and see [section 31(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463384) for application) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 9(9): added, on 6 October 2009, by [section 707](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401707) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 9(10): added, on 6 October 2009, by [section 707](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401707) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
@@ -2713,13 +2731,13 @@ amounts received from residents − prizes paid to residents.
 
 <a id="DLM83039"></a>
 
-#### 11B Zero-rating of some supplies by territorial authorities, some supplies involving contributions to local authorities
+#### 11B Zero-rating of some supplies by territorial authorities or water organisations, some supplies involving contributions to local authorities or water organisations
 
 (1) A supply of services that is chargeable with tax under [section 8](#DLM82299) must be charged at the rate of 0% if the supplier is a territorial authority and the consideration for the supply is proceeds from the local authorities petroleum tax paid to the supplier under [section 198](../1974/66-local-government-act-1974.md#DLM419409) of the Local Government Act 1974.
 
-(1B) If a supply under [section 5(7B)](#DLM81877) of goods and services by a local authority to a registered person is chargeable with tax under [section 8](#DLM82299), the supply must be charged at the rate of 0% to the extent that the contribution made by the registered person to the local authority consists of land.
+(1B) If a supply under [section 5(7B)](#DLM81877) of goods and services by a local authority or a water organisation to a registered person is chargeable with tax under [section 8](#DLM82299), the supply must be charged at the rate of 0% to the extent that the contribution made by the registered person to the local authority or the water organisation consists of land.
 
-(1C) If a supply under [section 5(7C)](#DLM81877) of goods and services by a person to a local authority is chargeable with tax under [section 8](#DLM82299), the supply must be charged at the rate of 0% if the local authority is a registered person.
+(1C) If a supply under [section 5(7C)](#DLM81877) of goods and services by a person to a local authority or a water organisation is chargeable with tax under [section 8](#DLM82299), the supply must be charged at the rate of 0% if the local authority or the water organisation is a registered person.
 
 (1D) *\[Repealed\]*
 
@@ -2734,9 +2752,15 @@ amounts received from residents − prizes paid to residents.
 <details><summary>Amendment history</summary>
 
 - Section 11B: inserted, on 10 October 2000 (applying on and after 10 October 2000), by [section 90(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70886) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 11B heading: amended, on 27 August 2025, by [section 32(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463385) (and see [section 32(7)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463385) for application) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 11B heading: amended, on 27 August 2025, by [section 32(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463385) (and see [section 32(7)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463385) for application) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 11B heading: amended, on 25 November 2003, by [section 151(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232938) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 11B(1B): inserted, on 25 November 2003 (applying to contributions that are made on or after 25 November 2003), by [section 151(2)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232938) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 11B(1B): amended, on 27 August 2025, by [section 32(3)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463385) (and see [section 32(7)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463385) for application) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 11B(1B): amended, on 27 August 2025, by [section 32(4)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463385) (and see [section 32(7)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463385) for application) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 11B(1C): inserted, on 25 November 2003 (applying to contributions that are made on or after 25 November 2003), by [section 151(2)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232938) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 11B(1C): amended, on 27 August 2025, by [section 32(5)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463385) (and see [section 32(7)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463385) for application) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 11B(1C): amended, on 27 August 2025, by [section 32(6)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463385) (and see [section 32(7)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463385) for application) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 11B(1D): repealed, on 6 August 2010, by [section 5(3)](../2010/101-affordable-housing-enabling-territorial-authorities-act-repeal-act-2010.md#DLM2925109) of the Affordable Housing: Enabling Territorial Authorities Act Repeal Act 2010 (2010 No 101).
 - Section 11B(1E): repealed, on 6 August 2010, by [section 5(3)](../2010/101-affordable-housing-enabling-territorial-authorities-act-repeal-act-2010.md#DLM2925109) of the Affordable Housing: Enabling Territorial Authorities Act Repeal Act 2010 (2010 No 101).
 - Section 11B(2) **territorial authority**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
@@ -9707,6 +9731,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43): [Part 3](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463386)
 
 Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9): [Part 4](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS968093)
 
