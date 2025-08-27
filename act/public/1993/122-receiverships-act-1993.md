@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Receiverships Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/122-receiverships-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/122-receiverships-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/122-receiverships-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/122/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/122-receiverships-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/122-receiverships-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/122-receiverships-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/122/en/2025-08-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 April 2025
+**Version as at:** 27 August 2025
 
 **Assent:** 28 September 1993
 
@@ -83,7 +83,7 @@ but does not include a receiver
 
 **new value** has the same meaning as in [section 16(1)](../1999/126-personal-property-securities-act-1999.md#DLM45928) of the Personal Property Securities Act 1999
 
-**Official Assignee** means, in relation to the estate of a bankrupt, any Official Assignee or Deputy Assignee appointed under the Insolvency Act 2006 and having charge of that estate
+**Official Assignee** means, in relation to the estate of a bankrupt, any Official Assignee or Deputy Assignee appointed under the [Insolvency Act 2006](../2006/55-insolvency-act-2006.md#DLM385298) and having charge of that estate
 
 **overseas company** means a company incorporated outside New Zealand
 
@@ -91,7 +91,7 @@ but does not include a receiver
 
 **proceeds** has the same meaning as in [section 16(1)](../1999/126-personal-property-securities-act-1999.md#DLM45928) of the Personal Property Securities Act 1999
 
-**prohibition order** means an order made under [section 37(6)](105-companies-act-1993.md#DLM320147) or under [section 239ADV(1)](105-companies-act-1993.md#DLM321634) or [286(5)](105-companies-act-1993.md#DLM321964) of the Companies Act 1993 that prohibits a person from acting as an insolvency practitioner
+**prohibition order** means an order made under [section 37(6)](#DLM327767) or under [section 239ADV(1)](105-companies-act-1993.md#DLM321634) or [286(5)](105-companies-act-1993.md#DLM321964) of the Companies Act 1993 that prohibits a person from acting as an insolvency practitioner
 
 **property** includes—
 
@@ -129,7 +129,7 @@ whether or not the person appointed is empowered to sell any of the property in 
 
 **security agreement** has the same meaning as in [section 16(1)](../1999/126-personal-property-securities-act-1999.md#DLM45928) of the Personal Property Securities Act 1999
 
-**security interest** has the same meaning as in[section 17](../1999/126-personal-property-securities-act-1999.md#DLM46187) of the Personal Property Securities Act 1999.
+**security interest** has the same meaning as in [section 17](../1999/126-personal-property-securities-act-1999.md#DLM46187) of the Personal Property Securities Act 1999.
 
 (2) In this Act, unless the context otherwise requires, a reference to a person by whom, or in whose interests, a receiver was appointed, as the case may be, includes a reference to a person to whom the rights and interests under any deed or agreement by or under which the receiver was appointed have been transferred or assigned.
 
@@ -861,7 +861,7 @@ A person to whom a report must be sent in accordance with [section 26](#DLM32773
 
 <details><summary>Amendment history</summary>
 
-- Section 30B: inserted, on 15 December 2005  (applying to any surplus referred to in this provision that has not been distributed on that date), by [section 4](../2005/112-receiverships-amendment-act-2005.md#DLM362284) of the Receiverships Amendment Act 2005 (2005 No 112).
+- Section 30B: inserted, on 15 December 2005 (applying to any surplus referred to in this provision that has not been distributed on that date), by [section 4](../2005/112-receiverships-amendment-act-2005.md#DLM362284) of the Receiverships Amendment Act 2005 (2005 No 112).
 - Section 30B(3): amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
 
 </details>
@@ -1206,11 +1206,27 @@ The court may, on making an order that removes, or has the effect of removing, a
 
 </details>
 
-### Local authorities
+### Local authorities and water organisations
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Heading: replaced, on 27 August 2025, by [section 61](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463467) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
+</details>
+
+<a id="LMS1455670"></a>
+
+#### 40AAA Meaning of water organisation and Watercare
+
+In [sections 40A to 40E](#DLM327777),—
+
+**water organisation** has the same meaning as in [section 4](../2025/42-local-government-water-services-act-2025.md#LMS1004278) of the Local Government (Water Services) Act 2025
+
+**Watercare** means Watercare Services Limited.
+
+<details><summary>Amendment history</summary>
+
+- Section 40AAA: replaced, on 27 August 2025, by [section 62](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463473) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 
 </details>
 
@@ -1218,13 +1234,15 @@ The court may, on making an order that removes, or has the effect of removing, a
 
 #### 40A Instrument may provide for appointment of receiver
 
-Subject to the [Personal Property Securities Act 1999](../1999/126-personal-property-securities-act-1999.md#DLM45599), and without limiting any other rights or remedies of the holder of a charge over any asset of a local authority, an instrument creating or evidencing the terms and conditions of the charge may provide for the appointment of a receiver of such assets in such terms as the parties may agree and the holder of that charge may exercise any such other rights or use any such other remedies.
+Subject to the [Personal Property Securities Act 1999](../1999/126-personal-property-securities-act-1999.md#DLM45599), and without limiting any other rights or remedies of the holder of a charge over any asset of a local authority, a water organisation, or Watercare, an instrument creating or evidencing the terms and conditions of the charge may provide for the appointment of a receiver of such assets in such terms as the parties may agree and the holder of that charge may exercise any such other rights or use any such other remedies.
 
-1974 No 123  [s 122ZL(1)](../1974/66-local-government-act-1974.md#DLM418722)
+1974 No 123 [s 122ZL(1)](../1974/66-local-government-act-1974.md#DLM418722)
 
 <details><summary>Amendment history</summary>
 
 - Section 40A: inserted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 40A: amended, on 27 August 2025, by [section 63](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463474) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 40A: amended, on 1 July 2025, by [section 117](../2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS975443) of the Local Government (Water Services Preliminary Arrangements) Act 2024 (2024 No 31).
 
 </details>
 
@@ -1232,11 +1250,15 @@ Subject to the [Personal Property Securities Act 1999](../1999/126-personal-prop
 
 #### 40B Power of court to appoint receiver
 
-(1) Subject to [sections 40D](#DLM327783) and [40E](#DLM327786) and to subsections (2) and (3), the High Court may, on the application of any creditor of the local authority, appoint a receiver of any asset of a local authority or appoint a receiver for the purposes of [section 115](../2002/84-local-government-act-2002.md#DLM172396) of the Local Government Act 2002.
+(1) Subject to [sections 40D](#DLM327783) and [40E](#DLM327786) and this section, the High Court may,—
 
-(2) An appointment under subsection (1) must be for such period, with such rights, powers, and duties, and on such terms and conditions, including as to security and remuneration, as the court considers appropriate in all the circumstances.
+- (a) on the application of any creditor of a local authority, appoint a receiver of any asset of the local authority or appoint a receiver for the purposes of [section 115](../2002/84-local-government-act-2002.md#DLM172396) of the Local Government Act 2002:
+- (b) on the application of any creditor of Watercare, appoint a receiver of any asset of Watercare or appoint a receiver for the purposes of [section 60A](../2009/32-local-government-auckland-council-act-2009.md#LMS1456293) of the Local Government (Auckland Council) Act 2009:
+- (c) on the application of any creditor of a water organisation, appoint a receiver of any asset of a water organisation or appoint a receiver for the purposes of [section 253](../2025/42-local-government-water-services-act-2025.md#LMS1004409) of the Local Government (Water Services) Act 2025.
 
-(3) When considering, in accordance with subsection (2), the terms and conditions upon which a receiver can be appointed by a court pursuant to subsection (1), the court must—
+(2) An appointment under subsection (1) must be for the period, and with the rights, powers, and duties, and on any terms and conditions, including as to security and remuneration, that the court considers appropriate in all the circumstances.
+
+(3) When considering, in accordance with subsection (2), the terms and conditions upon which a receiver can be appointed by a court in relation to a local authority, the court must—
 
 - (a) take account of the interests of both the secured and non-secured creditors of the local authority, as against—
   - (i) the interests of the local authority itself; and
@@ -1245,11 +1267,36 @@ Subject to the [Personal Property Securities Act 1999](../1999/126-personal-prop
   - (iv) the interests of the general public living within the area of the local authority; and
 - (b) take account of the interests of secured creditors as against the interests of non-secured creditors of the local authority.
 
-1974 No 123 [s 122ZL(2), (3)](../1974/66-local-government-act-1974.md#DLM418722)
+(4) When considering, in accordance with subsection (2), the terms and conditions upon which a receiver can be appointed by a court in relation to Watercare, the court must—
+
+- (a) take account of the interests of both the secured and non-secured creditors of Watercare, as against—
+  - (i) the interests of Watercare itself; and
+  - (ii) the requirement of Watercare to provide those services that are essential for the maintenance of public health and safety; and
+  - (iii) the interests of consumers with property in Auckland; and
+  - (iv) the interests of the general public living in Auckland; and
+- (b) take account of the interests of secured creditors as against the interests of non-secured creditors of Watercare.
+
+(4A) When considering, in accordance with subsection (2), the terms and conditions upon which a receiver can be appointed by a court in relation to a water organisation, the court must—
+
+- (a) take account of the interests of both the secured and non-secured creditors of the water organisation, as against—
+  - (i) the interests of the water organisation itself; and
+  - (ii) the requirement of the water organisation to provide those services that are essential for the maintenance of public health and safety; and
+  - (iii) the interests of consumers with property in the service area of the water organisation; and
+  - (iv) the interests of the general public living within the service area of the water organisation; and
+- (b) take account of the interests of secured creditors as against the interests of non-secured creditors of the water organisation.
+
+(5) In this section,—
+
+**Auckland** has the same meaning as in [section 4(1)](../2009/32-local-government-auckland-council-act-2009.md#DLM2044916) of the Local Government (Auckland Council) Act 2009
+
+**service area** has the same meaning as in [section 4](../2025/42-local-government-water-services-act-2025.md#LMS1004278) of the Local Government (Water Services) Act 2025.
 
 <details><summary>Amendment history</summary>
 
-- Section 40B: inserted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 40B: replaced, on 1 July 2025, by [section 117](../2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS975443) of the Local Government (Water Services Preliminary Arrangements) Act 2024 (2024 No 31).
+- Section 40B(1)(c): inserted, on 27 August 2025, by [section 64(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463479) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 40B(4A): inserted, on 27 August 2025, by [section 64(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463479) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 40B(5): replaced, on 27 August 2025, by [section 64(3)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463479) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 
 </details>
 
@@ -1257,7 +1304,7 @@ Subject to the [Personal Property Securities Act 1999](../1999/126-personal-prop
 
 #### 40C Powers and duties of receivers
 
-(1) A receiver of any asset of a local authority is, as the circumstances and the context permit, affected by the restrictions and responsibilities which by law affect a receiver of a company or of an asset or property or rights of a company as if the local authority were a company.
+(1) A receiver of any asset of a local authority or a specified water organisation is, as the circumstances and the context permit, affected by the restrictions and responsibilities which by law affect a receiver of a company or of an asset or property or rights of a company as if the local authority or the specified water organisation were a company.
 
 (2) The provisions of this Act are, in their application to a receiver of an asset of a local authority, subject to the modifications and exceptions set out in [Schedule 1](#DLM327790).
 
@@ -1266,11 +1313,19 @@ Subject to the [Personal Property Securities Act 1999](../1999/126-personal-prop
 - (a) the rates or other revenues so charged vest in the receiver; and
 - (b) all powers necessary for the recovery of rates levied under [section 115](../2002/84-local-government-act-2002.md#DLM172396) of the Local Government Act 2002 or other revenues are conferred on, and may be exercised by, the receiver.
 
+(4) If Crown commissioners—water services are or have been appointed to an entity under [section 258MC](../2002/84-local-government-act-2002.md#LMS1506519) of the Local Government Act 2002 (either before or after the appointment of a receiver in respect of some or all of the assets or rates of that entity under [section 40A](#DLM327777) or [section 40B(1)](#DLM327779)), the High Court may order that any receiver so appointed may not, until the High Court so orders, exercise any of the rights, powers, and duties of a receiver.
+
+(5) In subsection (1), **specified water organisation** means a water organisation that is exempt under an Order in Council made under [section 66](../2025/42-local-government-water-services-act-2025.md#LMS1010455) of the Local Government (Water Services) Act 2025 from the requirement that a water organisation must be a company incorporated under the [Companies Act 1993](105-companies-act-1993.md#DLM319569).
+
 1974 No 66 [s 122ZM](../1974/66-local-government-act-1974.md#DLM418725)
 
 <details><summary>Amendment history</summary>
 
 - Section 40C: inserted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 40C(1): amended, on 27 August 2025, by [section 65(1)(a)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463481) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 40C(1): amended, on 27 August 2025, by [section 65(1)(b)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463481) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 40C(4): inserted, on 27 August 2025, by [section 65(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463481) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 40C(5): inserted, on 27 August 2025, by [section 65(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463481) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 
 </details>
 
@@ -1278,7 +1333,7 @@ Subject to the [Personal Property Securities Act 1999](../1999/126-personal-prop
 
 #### 40D Constraints on receiver
 
-(1) Despite anything in this Act or in any instrument providing for or governing the appointment of a receiver, a receiver of any asset of a local authority must ensure that no action of the receiver prevents the provision of those services of the local authority that are essential for the maintenance of public health and safety requirements.
+(1) Despite anything in this Act or in any instrument providing for or governing the appointment of a receiver, a receiver of any asset of a local authority, a water organisation, or Watercare must ensure that no action of the receiver prevents the provision of those services of the local authority, the water organisation, or Watercare that are essential for the maintenance of public health and safety requirements.
 
 (2) For the purposes of this section,—
 
@@ -1295,25 +1350,37 @@ Subject to the [Personal Property Securities Act 1999](../1999/126-personal-prop
 - (d) fourth, the amounts secured by any charges over those assets in the order of priority accorded those charges, so as to preserve the respective entitlements of the holders of those charges:
 - (e) fifth, if the receiver was appointed on the application of an unsecured creditor or unsecured creditors, to those creditors or, as the court may direct, any amounts payable to them,—
 
-and any residue must be paid to, or applied for the benefit of, the local authority, as it may direct.
+and any residue must be paid to, or applied for the benefit of, the local authority, the water organisation, or Watercare, as it may direct.
 
-(4) A receiver appointed under [section 40A](#DLM327777) or [section 40B(1)](#DLM327779), in exercising any powers (including those of a manager), is not entitled to control, dispose of, or otherwise interfere with the local authority's ability to exercise or perform its rights, powers, and duties in relation to assets not charged in favour of the appointor of a receiver.
+(4) A receiver appointed under [section 40A](#DLM327777) or [section 40B(1)](#DLM327779), in exercising any powers (including those of a manager), is not entitled to control, dispose of, or otherwise interfere with the local authority's, the water organisation’s, or Watercare’s ability to exercise or perform its rights, powers, and duties in relation to assets not charged in favour of the appointor of a receiver.
 
-(5) Subject to subsection (6), if any land vested in a local authority is—
+(5) Subject to subsection (6), subsection (5A) applies to any land that is vested in a local authority, a water organisation, or Watercare and is—
 
 - (a) a reserve under the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304); or
-- (b) land over which the local authority has no power of disposition; or
-- (c) land in respect of which the local authority's power of disposition is conditional,—
+- (b) land over which the local authority, the water organisation, or Watercare has no power of disposition; or
+- (c) land in respect of which the local authority’s, the water organisation’s, or Watercare’s power of disposition is conditional.
 
-the power of disposition that a receiver of that local authority has in respect of that land is limited to a power of disposition by way of lease or licence for a term or terms not exceeding in the aggregate 9 years.
+(5A) The power of disposition that a receiver of that local authority, that water organisation, or Watercare has in respect of the land is limited to a power of disposition by way of lease or licence for a term or terms not exceeding in the aggregate 9 years.
 
-(6) The powers of disposition that a receiver has in respect of any land of the kind described in subsection (5)(c) comprise, in addition to the power specified in subsection (5), the same conditional power of disposition as the local authority.
+(6) The powers of disposition that a receiver has in respect of any land of the kind described in subsection (5)(c) comprise, in addition to the power specified in subsection (5), the same conditional power of disposition as the local authority, the water organisation, or Watercare.
 
 1974 No 123 [s 122ZN](../1974/66-local-government-act-1974.md#DLM418728)
 
 <details><summary>Amendment history</summary>
 
 - Section 40D: inserted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 40D(1): amended, on 27 August 2025, by [section 66(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463482) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 40D(1): amended, on 27 August 2025, by [section 66(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463482) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 40D(1): amended, on 1 July 2025, by [section 117](../2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS975443) of the Local Government (Water Services Preliminary Arrangements) Act 2024 (2024 No 31).
+- Section 40D(3): amended, on 27 August 2025, by [section 66(3)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463482) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 40D(3): amended, on 1 July 2025, by [section 117](../2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS975443) of the Local Government (Water Services Preliminary Arrangements) Act 2024 (2024 No 31).
+- Section 40D(4): amended, on 27 August 2025, by [section 66(4)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463482) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 40D(4): amended, on 1 July 2025, by [section 117](../2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS975443) of the Local Government (Water Services Preliminary Arrangements) Act 2024 (2024 No 31).
+- Section 40D(5): replaced, on 27 August 2025, by [section 66(5)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463482) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 40D(5A): inserted, on 1 July 2025, by [section 117](../2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS975443) of the Local Government (Water Services Preliminary Arrangements) Act 2024 (2024 No 31).
+- Section 40D(5A): amended, on 27 August 2025, by [section 66(6)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463482) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 40D(6): amended, on 27 August 2025, by [section 66(7)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463482) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 40D(6): amended, on 1 July 2025, by [section 117](../2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS975443) of the Local Government (Water Services Preliminary Arrangements) Act 2024 (2024 No 31).
 
 </details>
 
@@ -1321,16 +1388,16 @@ the power of disposition that a receiver of that local authority has in respect 
 
 #### 40E Protection for receiver
 
-(1) Subject to subsection (4), no proceedings lie against any receiver of a local authority for breach of section 40D(1)—
+(1) Subject to subsection (4), no proceedings lie against any receiver of a local authority, a water organisation, or Watercare for breach of [section 40D(1)](#DLM327783)—
 
 - (a) by the receiver; or
 - (b) by any adviser or delegate of the receiver (being an adviser or delegate who has been reasonably selected and reasonably supervised).
 
-(2) Subject to subsection (4), no proceedings lie against any adviser or delegate of any receiver of a local authority for a breach of [section 40D](#DLM327783) other than at the instance of the receiver.
+(2) Subject to subsection (4), no proceedings lie against any adviser or delegate of any receiver of a local authority, a water organisation, or Watercare for a breach of [section 40D](#DLM327783) other than at the instance of the receiver.
 
 (3) Subject to subsection (4), a receiver (and any adviser or delegate who has been reasonably selected and reasonably supervised, as the case requires), must, in respect of any liability relating to the exercise or purported exercise or omission to exercise any right or power of the receiver by the receiver or the adviser of the receiver or the delegate of the receiver, be indemnified—
 
-- (a) by the local authority, in the case of a receiver appointed by the High Court under [section 40B(1)](#DLM327779):
+- (a) by the local authority, the water organisation, or Watercare, in the case of a receiver appointed by the High Court under [section 40B(1)](#DLM327779):
 - (b) out of the assets subject to receivership, in the case of any other receiver but subject to any contrary terms of appointment.
 
 (4) No person is exempted from liability under subsection (1) or is entitled to be indemnified under subsection (3) for any act or omission to act which constitutes bad faith or gross negligence on the part of that person.
@@ -1342,6 +1409,12 @@ the power of disposition that a receiver of that local authority has in respect 
 <details><summary>Amendment history</summary>
 
 - Section 40E: inserted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 40E(1): amended, on 27 August 2025, by [section 67(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463483) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 40E(1): amended, on 1 July 2025, by [section 117](../2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS975443) of the Local Government (Water Services Preliminary Arrangements) Act 2024 (2024 No 31).
+- Section 40E(2): amended, on 27 August 2025, by [section 67(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463483) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 40E(2): amended, on 1 July 2025, by [section 117](../2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS975443) of the Local Government (Water Services Preliminary Arrangements) Act 2024 (2024 No 31).
+- Section 40E(3)(a): amended, on 27 August 2025, by [section 67(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463483) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 40E(3)(a): amended, on 1 July 2025, by [section 117](../2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS975443) of the Local Government (Water Services Preliminary Arrangements) Act 2024 (2024 No 31).
 
 </details>
 
@@ -1673,6 +1746,10 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43): [Part 7](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463484)
+
+Local Government (Water Services Preliminary Arrangements) Act 2024 (2024 No 31): [section 117](../2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS975443)
 
 Civil Aviation Act 2023 (2023 No 10): [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163)
 
