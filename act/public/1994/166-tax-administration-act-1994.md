@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2025-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2025-08-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2025
+**Version as at:** 27 August 2025
 
 **Assent:** 20 December 1994
 
@@ -2277,7 +2277,7 @@ For the purposes of this subpart, **obvious error** means an error of a type tha
 (1) If there is an emergency event, the Governor-General may, by Order in Council made on the recommendation of the Minister of Revenue, make regulations specifying—
 
 - (a) that 1 or both of the following apply:
-  - (i) any 1 or more of sections FP 5 to FP 27 of the Income Tax Act 2007:
+  - (i) any 1 or more of [sections FP 5 to FP 27](../2007/97-income-tax-act-2007.md#LMS1432174) of the Income Tax Act 2007:
   - (ii) schedule 7, part C, subpart 1, [clause 23C](#LMS1430729), if the emergency event has been declared a state of national emergency under [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002:
 - (b) the period for which a section or clause referred to in paragraph (a) applies:
 - (c) the start date of the emergency event:
@@ -7639,7 +7639,7 @@ A life insurer (the **transferor**) that transfers a life insurance policy to an
   - (i) who has met their obligation to file a return of income under the Inland Revenue Acts within the time allowed; and
   - (ii) whose annual gross income for the tax year for which they last filed a return of income is more than $2,000,000:
 - (j) a person in an accounting year who reasonably believes their annual gross income for the tax year that corresponds to the next accounting year will be more than $2,000,000:
-- (k) a person who derives in a tax year an amount that is exempt income under [sections CW 38(2)](../2007/97-income-tax-act-2007.md#DLM1513260), [CW 38B(2)](../2007/97-income-tax-act-2007.md#LMS179105), [CW 39(2)](../2007/97-income-tax-act-2007.md#DLM1513263), [CW 40 to CW 52](../2007/97-income-tax-act-2007.md#DLM1513267), and [CW 64](../2007/97-income-tax-act-2007.md#DLM1513324) of the Income Tax Act 2007 in relation to their activities in the capacity in which they derive the exempt income:
+- (k) a person who derives in a tax year an amount that is exempt income under [sections CW 38(2)](../2007/97-income-tax-act-2007.md#DLM1513260), [CW 38B(2)](../2007/97-income-tax-act-2007.md#LMS179105), [CW 39(2)](../2007/97-income-tax-act-2007.md#DLM1513263), [CW 40 to CW 52](../2007/97-income-tax-act-2007.md#DLM1513267), [CW 55BC](../2007/97-income-tax-act-2007.md#LMS1507011), and [CW 64](../2007/97-income-tax-act-2007.md#DLM1513324) of the Income Tax Act 2007 in relation to their activities in the capacity in which they derive the exempt income:
 - (kb) a board that is constituted under [subpart 5](../2020/38-education-and-training-act-2020.md#LMS171675) of Part 3 of the Education and Training Act 2020 and is not carried on for the private pecuniary profit of any individual:
 - (kc) a tertiary education institution that is established under [subpart 3](../2020/38-education-and-training-act-2020.md#LMS202419) of Part 4 or [Part 4A](../2020/38-education-and-training-act-2020.md#LMS891809) of the Education and Training Act 2020 and is not carried on for the private pecuniary profit of any individual:
 - (kd) a tertiary education subsidiary that derives exempt income under [section CW 55BA](../2007/97-income-tax-act-2007.md#DLM1777033) of the Income Tax Act 2007:
@@ -7666,6 +7666,7 @@ A life insurer (the **transferor**) that transfers a life insurance policy to an
 - Section 32E(2)(ec): inserted, on 6 October 2009, by [section 616(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401616) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 32E(2)(ed): inserted, on 6 October 2009, by [section 616(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401616) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 32E(2)(i)(ii): replaced (with effect on 1 April 2008), on 6 October 2009, by [section 616(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401616) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 32E(2)(k): amended, on 27 August 2025, by [section 113(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463585) (and see [section 113(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463585) for application) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 32E(2)(k): amended, on 18 March 2019, by [section 30](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55353) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 32E(2)(k): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 29 March 2018, by [section 293(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175738) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 32E(2)(kb): inserted, on 1 July 2008, by [section 55](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328108) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
@@ -31197,6 +31198,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43): [Part 10](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463586)
 
 Taxation (Budget Measures) Act 2025 (2025 No 26): [section 28](../2025/26-taxation-budget-measures-act-2025.md#LMS1441562)
 
