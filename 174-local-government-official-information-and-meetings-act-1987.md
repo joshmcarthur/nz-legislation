@@ -9,9 +9,9 @@ assent: "1987-07-17"
 
 # Local Government Official Information and Meetings Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/174/en/2025-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/174/en/2025-08-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2025
+**Version as at:** 27 August 2025
 
 **Assent:** 17 July 1987
 
@@ -1180,7 +1180,7 @@ Except as expressly provided in this Act, nothing in this Act shall derogate fro
   - (i) whether the land is supplied with drinking water and if so, whether the supplier is the owner of the land or a drinking water supplier:
   - (ii) if the land is supplied with drinking water by a drinking water supplier, any conditions that are applicable to that supply:
   - (iii) if the land is supplied with water by the owner of the land, any information the territorial authority has about the supply:
-  - (iv) any exemption that has been notified by Taumata Arowai to the territorial authority under [section 57](../2021/36-water-services-act-2021.md#LMS374739) of the Water Services Act 2021:
+  - (iv) any exemption that has been notified by the Water Services Authority to the territorial authority under [section 57](../2021/36-water-services-act-2021.md#LMS374739) of the Water Services Act 2021:
 - (c) information relating to any rates owing in relation to the land:
 - (ca) if the land concerned is located in a levy area that is subject to a levy order under the [Infrastructure Funding and Financing Act 2020](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS235092), information about—
   - (i) the levy period:
@@ -1216,6 +1216,7 @@ Except as expressly provided in this Act, nothing in this Act shall derogate fro
 - Section 44A(2)(bb)(i): amended, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 - Section 44A(2)(bb)(ii): amended, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 - Section 44A(2)(bb)(iv): inserted, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
+- Section 44A(2)(bb)(iv): amended, on 27 August 2025, by [section 111(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 44A(2)(ca): inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
 - Section 44A(2)(cb): inserted, on 7 August 2020, by [section 300](../2020/42-urban-development-act-2020.md#LMS291480) of the Urban Development Act 2020 (2020 No 42).
 - Section 44A(2)(d): amended, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
@@ -1273,16 +1274,23 @@ Except as expressly provided in this Act, nothing in this Act shall derogate fro
 
 <a id="LMS1456113"></a>
 
-#### 44D Territorial authority and regional council protected against certain actions when providing information in good faith
+#### 44D Territorial authority, regional council, and water organisation protected against certain actions when providing information in good faith
 
-A territorial authority or regional council is not liable in civil or criminal proceedings for making available in good faith,—
+(1) A territorial authority, regional council, or water organisation is not liable in civil or criminal proceedings for making available in good faith,—
 
 - (a) in the case of a territorial authority, information in a land information memorandum under [section 44A(2)(a)](#DLM123065); or
-- (b) in the case of a regional council, information to a territorial authority under [section 44C](#LMS1456112).
+- (b) in the case of a regional council, information to a territorial authority under [section 44C](#LMS1456112); or
+- (c) in the case of a water organisation, information provided to a territorial authority under [section 108](../2025/42-local-government-water-services-act-2025.md#LMS1446535) of the Local Government (Water Services) Act 2025.
+
+(2) In this section, **water organisation** has the meaning given in [section 4](../2025/42-local-government-water-services-act-2025.md#LMS1004278) of the Local Government (Water Services) Act 2025.
 
 <details><summary>Amendment history</summary>
 
 - Section 44D: inserted, on 1 July 2025, by [section 8](../2023/41-local-government-official-information-and-meetings-amendment-act-2023.md#LMS748481) of the Local Government Official Information and Meetings Amendment Act 2023 (2023 No 41).
+- Section 44D heading: amended, on 27 August 2025, by [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 44D(1): amended, on 27 August 2025, by [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 44D(1)(c): inserted, on 27 August 2025, by [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 44D(2): inserted, on 27 August 2025, by [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 
 </details>
 
@@ -1315,6 +1323,8 @@ A territorial authority or regional council is not liable in civil or criminal p
 - (a) the board or tribunal holds under [section 149L](../1991/69-resource-management-act-1991.md#DLM2417780) or [206](../1991/69-resource-management-act-1991.md#DLM236760) of the Resource Management Act 1991; and
 - (b) the freshwater hearings panel holds under [clause 39](../1991/69-resource-management-act-1991.md#DLM7239172) of Schedule 1 of that Act.
 
+(1B) Despite paragraph (b) of the definition of meeting in subsection (1), **meeting**, in relation to a water organisation within the meaning of the [Local Government (Water Services) Act 2025](../2025/42-local-government-water-services-act-2025.md#LMS1004207), means a meeting of the board of the organisation and does not include a meeting of a committee or subcommittee of the board.
+
 (2) For the avoidance of doubt, it is hereby declared that any meeting of a local authority or of any committee or subcommittee of a local authority, at which no resolutions or decisions are made is not a meeting for the purposes of this Part.
 
 <details><summary>Amendment history</summary>
@@ -1322,6 +1332,7 @@ A territorial authority or regional council is not liable in civil or criminal p
 - Section 45(1) **meeting**: amended, on 1 October 1991, by section 3(1) of the Local Government Official Information and Meetings Amendment Act 1991 (1991 No 54).
 - Section 45(1) **meeting** paragraph (a): substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 45(1A): replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 45(1B): inserted, on 27 August 2025, by [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 45(2): added, on 1 October 1991, by section 3(2) of the Local Government Official Information and Meetings Amendment Act 1991 (1991 No 54).
 
 </details>
@@ -1791,8 +1802,11 @@ Regional councils
 
 Territorial authorities
 
+Water organisations within the meaning of the [Local Government (Water Services) Act 2025](../2025/42-local-government-water-services-act-2025.md#LMS1004207)
+
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Part 1: amended, on 27 August 2025, by [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Schedule 1 Part 1: amended, on 1 July 2025, by [section 10](../2023/41-local-government-official-information-and-meetings-amendment-act-2023.md#LMS748487) of the Local Government Official Information and Meetings Amendment Act 2023 (2023 No 41).
 - Schedule 1 Part 1: amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Schedule 1 Part 1: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
@@ -2241,6 +2255,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43): [sections 111(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582), [172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
