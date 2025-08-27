@@ -9,9 +9,9 @@ assent: "2000-08-19"
 
 # Employment Relations Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2025-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2025-08-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2025
+**Version as at:** 27 August 2025
 
 **Assent:** 19 August 2000
 
@@ -6474,6 +6474,7 @@ An employee who believes that he or she has a personal grievance may pursue that
 - (j) that the employee’s employer has, in relation to the employee,—
   - (i) engaged in adverse conduct for a prohibited health and safety reason; or
   - (ii) contravened [section 92](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977030) of the Health and Safety at Work Act 2015 (which prohibits coercion or inducement); or
+- (ja) that the employee’s employer has, in relation to the employee, engaged in adverse conduct for a remuneration disclosure reason; or
 - (k) that the employer has retaliated, or threatened to retaliate, against the employee in breach of [section 21](../2022/20-protected-disclosures-protection-of-whistleblowers-act-2022.md#LMS301324) of the Protected Disclosures (Protection of Whistleblowers) Act 2022 (because the employee intends to make or has made a protected disclosure).
 
 (2) For the purposes of this Part, a **representative**, in relation to an employer and in relation to an alleged personal grievance, means a person—
@@ -6503,6 +6504,7 @@ An employee who believes that he or she has a personal grievance may pursue that
 - Section 103(1)(i): inserted, on 1 April 2016, by [section 10](../2016/9-employment-relations-amendment-act-2016.md#DLM6774138) of the Employment Relations Amendment Act 2016 (2016 No 9).
 - Section 103(1)(i): amended, on 17 December 2016, by [section 44](../2016/104-statutes-amendment-act-2016.md#DLM6875704) of the Statutes Amendment Act 2016 (2016 No 104).
 - Section 103(1)(j): inserted, on 4 April 2016, by [section 5](../2015/73-employment-relations-amendment-act-2015.md#DLM6565309) of the Employment Relations Amendment Act 2015 (2015 No 73).
+- Section 103(1)(ja): inserted, on 27 August 2025, by [section 4](../2025/45-employment-relations-employee-remuneration-disclosure-amendment-act-2025.md#LMS945877) of the Employment Relations (Employee Remuneration Disclosure) Amendment Act 2025 (2025 No 45).
 - Section 103(1)(k): inserted, on 1 July 2022, by [section 40](../2022/20-protected-disclosures-protection-of-whistleblowers-act-2022.md#LMS310207) of the Protected Disclosures (Protection of Whistleblowers) Act 2022 (2022 No 20).
 - Section 103(4): inserted, on 27 June 2020, by [section 5](../2019/36-employment-relations-triangular-employment-amendment-act-2019.md#LMS133075) of the Employment Relations (Triangular Employment) Amendment Act 2019 (2019 No 36).
 
@@ -6803,6 +6805,56 @@ For the purposes of [sections 103(1)(e)](#DLM60322) and [123(d)](#DLM60364), an 
 
 </details>
 
+<a id="LMS1497949"></a>
+
+#### 110AB Adverse conduct for remuneration disclosure reason
+
+(1) For the purposes of [section 103(1)(ja)](#DLM60322), an employer engages in **adverse conduct for a remuneration disclosure reason** if the employer or a representative of the employer, for a remuneration disclosure reason,—
+
+- (a) dismisses an employee; or
+- (b) refuses or omits to offer or afford to the employee the same terms of employment, conditions of work, fringe benefits, or opportunities for training, promotion, and transfer as are made available to other employees of the same or substantially similar qualifications, experience, or skills employed in the same or substantially similar circumstances; or
+- (c) subjects the employee to any detriment in circumstances in which other employees employed by the employer in work of that description are not or would not be subjected to such detriment; or
+- (d) retires the employee, or requires or causes the employee to retire or resign.
+
+(2) For the purposes of subsection (1), conduct described in that subsection is engaged in for a remuneration disclosure reason if it is engaged in because—
+
+- (a) an employee discusses their remuneration with any other person, whether or not that includes disclosing their remuneration to that person; or
+- (b) an employee inquires into the remuneration of another employee, whether or not that other employee discusses or discloses their remuneration to the employee inquiring; or
+- (c) an employee—
+  - (i) participates in a discussion with the employee referred to in paragraph (a) about that employee’s remuneration; or
+  - (ii) receives an inquiry about their remuneration from the employee referred to in paragraph (b).
+
+(3) An employer may be found to have engaged in adverse conduct for a remuneration disclosure reason only if the remuneration disclosure reason was a substantial reason for the conduct.
+
+(4) For the purposes of subsection (3), a remuneration disclosure reason is presumed to be a substantial reason for the conduct unless the employer proves, on the balance of probabilities, that the reason was not a substantial reason for the conduct.
+
+(5) To avoid doubt, an employer also engages in adverse conduct if the employer or a representative of the employer, in relation to the employee,—
+
+- (a) organises to take any action referred to in subsection (1) or threatens to organise or take that action; or
+- (b) requests, instructs, induces, encourages, authorises, or assists another person to engage in adverse conduct for a remuneration disclosure reason.
+
+(6) In this section,—
+
+**detriment** includes anything that has a detrimental effect on the employee’s employment, job performance, or job satisfaction
+
+**remuneration**—
+
+- (a) includes any of the following:
+  - (i) salary or wages (including payment for overtime and penal rates):
+  - (ii) allowances:
+  - (iii) productivity-based, bonus, or incentive payments (including commission):
+  - (iv) any employer contribution to a superannuation scheme for the benefit of the employee:
+  - (v) any other type of payment for work; but
+- (b) does not include any payment or other benefit received by the employee as an owner of the business.
+
+(7) This section does not require an employee to discuss their remuneration with, or disclose their remuneration to, any other person.
+
+<details><summary>Amendment history</summary>
+
+- Section 110AB: inserted, on 27 August 2025, by [section 5](../2025/45-employment-relations-employee-remuneration-disclosure-amendment-act-2025.md#LMS945880) of the Employment Relations (Employee Remuneration Disclosure) Amendment Act 2025 (2025 No 45).
+
+</details>
+
 <a id="LMS718372"></a>
 
 #### 110B Retaliation against whistleblower
@@ -6823,12 +6875,14 @@ For the purposes of [sections 103(1)(e)](#DLM60322) and [123(d)](#DLM60364), an 
 
 #### 111 Definitions relating to personal grievances
 
-Each of the terms **personal grievance**, **discrimination**, **sexual harassment**, **adverse treatment in employment of people affected by family violence**, **racial harassment**, **duress**, **adverse conduct for prohibited health and safety reason**, and **retaliate** have in any employment agreement the meanings given to those terms by [sections 103](#DLM60322), [104](#DLM60329), [105](#DLM60332), [106](#DLM60333), [107](#DLM60337), [108](#DLM60340), [108A](#LMS186703), [109](#DLM60341), [110](#DLM60342), [110A](#DLM1602758), and [110B](#LMS718372) unless the employment agreement gives an extended meaning to the term.
+Each of the terms **personal grievance**, **discrimination**, **sexual harassment**, **adverse treatment in employment of people affected by family violence**, **racial harassment**, **duress**, **adverse conduct for prohibited health and safety reason**, **adverse conduct for remuneration disclosure reason**, and **retaliate** have in any employment agreement the meanings given to those terms by [sections 103](#DLM60322), [104](#DLM60329), [105](#DLM60332), [106](#DLM60333), [107](#DLM60337), [108](#DLM60340), [108A](#LMS186703), [109](#DLM60341), [110](#DLM60342), [110A](#DLM1602758), [110AB](#LMS1497949), and [110B](#LMS718372) unless the employment agreement gives an extended meaning to the term.
 
 1991 No 22 s 31
 
 <details><summary>Amendment history</summary>
 
+- Section 111: amended, on 27 August 2025, by [section 6(1)](../2025/45-employment-relations-employee-remuneration-disclosure-amendment-act-2025.md#LMS945884) of the Employment Relations (Employee Remuneration Disclosure) Amendment Act 2025 (2025 No 45).
+- Section 111: amended, on 27 August 2025, by [section 6(2)](../2025/45-employment-relations-employee-remuneration-disclosure-amendment-act-2025.md#LMS945884) of the Employment Relations (Employee Remuneration Disclosure) Amendment Act 2025 (2025 No 45).
 - Section 111: amended, on 1 July 2022, by [section 40](../2022/20-protected-disclosures-protection-of-whistleblowers-act-2022.md#LMS310207) of the Protected Disclosures (Protection of Whistleblowers) Act 2022 (2022 No 20).
 - Section 111: amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 - Section 111: amended, on 1 April 2019, by [section 10(1)](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS50951) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
@@ -12475,6 +12529,44 @@ In this Part,—
 
 </details>
 
+<a id="LMS1497966"></a>
+
+## Part 8 Provisions relating to Employment Relations (Employee Remuneration Disclosure) Amendment Act 2025
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 8: inserted, on 27 August 2025, by [section 7(a)](../2025/45-employment-relations-employee-remuneration-disclosure-amendment-act-2025.md#LMS945885) of the Employment Relations (Employee Remuneration Disclosure) Amendment Act 2025 (2025 No 45).
+
+</details>
+
+<a id="LMS1497964"></a>
+
+#### 24 Interpretation
+
+In this Part,—
+
+**2025 amendment Act** means the [Employment Relations (Employee Remuneration Disclosure) Amendment Act 2025](../2025/45-employment-relations-employee-remuneration-disclosure-amendment-act-2025.md#LMS945868)
+
+**commencement date** means the commencement of the 2025 amendment Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 24: inserted, on 27 August 2025, by [section 7(a)](../2025/45-employment-relations-employee-remuneration-disclosure-amendment-act-2025.md#LMS945885) of the Employment Relations (Employee Remuneration Disclosure) Amendment Act 2025 (2025 No 45).
+
+</details>
+
+<a id="LMS1497965"></a>
+
+#### 25 Application of sections 103(1)(ja), 110AB, and 111
+
+[Sections 103(1)(ja)](#DLM60322), [110AB](#LMS1497949), and [111](#DLM60344) (as amended by the 2025 amendment Act) apply to an employer’s conduct on or after the commencement date in relation to an act by an employee described in section 110AB(2) that occurs before the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 25: inserted, on 27 August 2025, by [section 7(a)](../2025/45-employment-relations-employee-remuneration-disclosure-amendment-act-2025.md#LMS945885) of the Employment Relations (Employee Remuneration Disclosure) Amendment Act 2025 (2025 No 45).
+
+</details>
+
 <a id="DLM61702"></a>
 
 ## Schedule 1 Essential services
@@ -14791,6 +14883,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Employment Relations (Employee Remuneration Disclosure) Amendment Act 2025](../2025/45-employment-relations-employee-remuneration-disclosure-amendment-act-2025.md#LMS945868) (2025 No 45)
 
 Employment Relations (Pay Deductions for Partial Strikes) Amendment Act 2025 (2025 No 35): [Part 1](../2025/35-employment-relations-pay-deductions-for-partial-strikes-amendment-act-2025.md#LMS1003471)
 
