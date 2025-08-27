@@ -1,5 +1,5 @@
 ---
-title: "Taumata Arowai–the Water Services Regulator Act 2020"
+title: "Water Services Authority—Taumata Arowai Act 2020"
 work: "act/public/2020/52"
 number: "2020 No 52"
 assent: "2020-08-06"
@@ -7,11 +7,13 @@ assent: "2020-08-06"
 
 <a id="LMS294335"></a>
 
-# Taumata Arowai–the Water Services Regulator Act 2020
+# Water Services Authority—Taumata Arowai Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/52-taumata-arowaithe-water-services-regulator-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/52-taumata-arowaithe-water-services-regulator-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/52-taumata-arowaithe-water-services-regulator-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/52/en/2024-02-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/52-taumata-arowaithe-water-services-regulator-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/52-taumata-arowaithe-water-services-regulator-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/52-taumata-arowaithe-water-services-regulator-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/52/en/2025-08-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 February 2024
+**Version as at:** 27 August 2025
+
+**Former title:** Taumata Arowai–the Water Services Regulator Act 2020
 
 **Assent:** 6 August 2020
 
@@ -23,13 +25,25 @@ Note 4 at the end of this version provides a list of the amendments included in 
 
 This Act is administered by the Department of Internal Affairs.
 
+<details><summary>Amendment history</summary>
+
+- Act name: amended, on 27 August 2025, by [section 102](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463556) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
+</details>
+
 The Parliament of New Zealand enacts as follows:
 
 <a id="LMS294347"></a>
 
 #### 1 Title
 
-This Act is the Taumata Arowai–the Water Services Regulator Act 2020.
+This Act is the Water Services Authority—Taumata Arowai Act 2020.
+
+<details><summary>Amendment history</summary>
+
+- Section 1: amended, on 27 August 2025, by [section 102](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463556) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
+</details>
 
 <a id="LMS364067"></a>
 
@@ -70,7 +84,13 @@ This Act is the Taumata Arowai–the Water Services Regulator Act 2020.
 
 #### 3 Purpose
 
-The purpose of this Act is to establish Taumata Arowai–the Water Services Regulator and provide for its objectives, functions, and governance arrangements.
+The purpose of this Act is to establish the Water Services Authority—Taumata Arowai and provide for its objectives, functions, and governance arrangements.
+
+<details><summary>Amendment history</summary>
+
+- Section 3: amended, on 27 August 2025, by [section 111(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
+</details>
 
 <a id="LMS294376"></a>
 
@@ -78,11 +98,9 @@ The purpose of this Act is to establish Taumata Arowai–the Water Services Regu
 
 In this Act, unless the context otherwise requires,—
 
-**board** means the board of Taumata Arowai–the Water Services Regulator
+**board** means the board of the Water Services Authority—Taumata Arowai
 
 **council-controlled organisation** has the meaning given to it by [section 6](../2002/84-local-government-act-2002.md#DLM171482) of the Local Government Act 2002
-
-**domestic dwelling** has the meaning given by [section 10](../2021/36-water-services-act-2021.md#LMS374671) of the Water Services Act 2021
 
 **domestic self-supplier** has the meaning given by [section 10](../2021/36-water-services-act-2021.md#LMS374671) of the Water Services Act 2021
 
@@ -99,18 +117,26 @@ In this Act, unless the context otherwise requires,—
 
 **Māori Advisory Group** means the Māori Advisory Group established by [section 14](#LMS294390)
 
+**National Engineering Design Standards** means the NEDS under [subpart 1AA](../2021/36-water-services-act-2021.md#LMS1509373) of Part 3 of the Water Services Act 2021
+
+**National Policy Statement for Freshwater Management** means the National Policy Statement for Freshwater Management issued in 2020 under [section 52](../1991/69-resource-management-act-1991.md#DLM233367) of the Resource Management Act 1991 and any statement issued under that section that amends or replaces the 2020 statement
+
+**network infrastructure** means any infrastructure and process that is a part of a drinking water network, a stormwater network, or a wastewater network
+
 **overland flow path** means any flow path taken by stormwater on the surface of land
 
 **premises** and **residential premises** have the meanings given in [section 2](../1986/120-residential-tenancies-act-1986.md#DLM94283) of the Residential Tenancies Act 1986
 
 **responsible Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is responsible for the administration of this Act
 
+**shared domestic supplier** has the meaning given by [section 10(1)](../2021/36-water-services-act-2021.md#LMS374671) of the Water Services Act 2021
+
 **stormwater network**—
 
 - (a) means the infrastructure and processes that—
   - (i) are used to collect, treat, drain, store, reuse, or discharge stormwater in an urban area; and
   - (ii) are operated by, for, or on behalf of one of the following:
-    - (A) a local authority, council-controlled organisation, or subsidiary of a council-controlled organisation:
+    - (A) a local authority, water organisation, or subsidiary of a water organisation:
     - (B) a department:
     - (C) the New Zealand Defence Force; and
 - (b) includes—
@@ -121,17 +147,10 @@ In this Act, unless the context otherwise requires,—
 **stormwater network operator** means—
 
 - (a) each of the following entities (to the extent that a stormwater network is operated, or its operation or aspects of its operation are supervised, by, for, or on behalf of the entity):
-  - (i) a local authority, council-controlled organisation, or subsidiary of a council-controlled organisation:
+  - (i) a local authority, water organisation, or subsidiary of a water organisation:
   - (ii) a department listed in [Part 1](40-public-service-act-2020.md#LMS207452) of Schedule 2 of the Public Service Act 2020:
   - (iii) the New Zealand Defence Force; and
 - (b) any person who operates a stormwater network, or any aspect of a stormwater network, for, or on behalf of, an organisation specified in paragraph (a)
-
-**Taumata Arowai** means Taumata Arowai–the Water Services Regulator established by [section 8](#LMS294381)
-
-**Te Mana o te Wai**—
-
-- (a) has the meaning set out in the National Policy Statement for Freshwater Management issued in 2020 under [section 52](../1991/69-resource-management-act-1991.md#DLM233367) of the Resource Management Act 1991 and any statement issued under that section that amends or replaces the 2020 statement (and *see also* [sections 5](#LMS294377), [10](#LMS294383), [17](#LMS294393), and [18](#LMS294395) of this Act); and
-- (b) applies, for the purposes of this Act, to water (as that term is defined in this section)
 
 **urban area**—
 
@@ -142,14 +161,14 @@ In this Act, unless the context otherwise requires,—
 
 - (a) are used to collect, store, transmit through reticulation, treat, or discharge wastewater; and
 - (b) are operated by, for, or on behalf of one of the following:
-  - (i) a local authority, council-controlled organisation, or subsidiary of a council-controlled organisation:
+  - (i) a local authority, water organisation, or subsidiary of a water organisation:
   - (ii) a department:
   - (iii) the New Zealand Defence Force
 
 **wastewater network operator** means—
 
 - (a) each of the following entities (to the extent that a wastewater network is operated, or its operation or aspects of its operation are supervised, by, for, or on behalf of the entity):
-  - (i) a local authority, council-controlled organisation, or subsidiary of a council-controlled organisation:
+  - (i) a local authority, water organisation, or subsidiary of a water organisation:
   - (ii) a department listed in [Part 1](40-public-service-act-2020.md#LMS207452) of Schedule 2 of the Public Service Act 2020:
   - (iii) the New Zealand Defence Force; and
 - (b) any person who operates a wastewater network, or any aspect of a wastewater network, for, or on behalf of, an organisation specified in paragraph (a); and
@@ -160,28 +179,47 @@ In this Act, unless the context otherwise requires,—
 - (a) has the same meaning as in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991; but
 - (b) includes water in any form while in any pipe, tank, or cistern
 
+**water organisation** has the meaning given by [section 4](../2025/42-local-government-water-services-act-2025.md#LMS1004278) of the Local Government (Water Services) Act 2025
+
+**water service provider** has the meaning given by [section 4](../2025/42-local-government-water-services-act-2025.md#LMS1004278) of the Local Government (Water Services) Act 2025
+
 **water services** means services relating to water supply, wastewater, and stormwater
+
+**Water Services Authority** means the Water Services Authority—Taumata Arowai established by [section 8](#LMS294381)
 
 **watercourse** means a watercourse that is part of, or related to, the drainage or discharge of stormwater in an urban area.
 
 <details><summary>Amendment history</summary>
 
-- Section 4 **domestic dwelling**: replaced, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
+- Section 4 **board**: amended, on 27 August 2025, by [section 111(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 4 **domestic dwelling**: repealed, on 27 August 2025, by [section 103(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463572) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 4 **domestic self-supplier**: replaced, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 - Section 4 **drinking water**: replaced, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 - Section 4 **drinking water network**: inserted, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 - Section 4 **drinking water supplier**: replaced, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 - Section 4 **green water services infrastructure**: inserted, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
+- Section 4 **National Engineering Design Standards**: inserted, on 27 August 2025, by [section 103(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463572) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 4 **National Policy Statement for Freshwater Management**: inserted, on 27 August 2025, by [section 103(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463572) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 4 **network infrastructure**: inserted, on 27 August 2025, by [section 103(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463572) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 4 **overland flow path**: inserted, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
+- Section 4 **shared domestic supplier**: inserted, on 27 August 2025, by [section 103(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463572) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 4 **stormwater network**: replaced, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
+- Section 4 **stormwater network** paragraph (a)(ii)(A): amended, on 27 August 2025, by [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 4 **stormwater network operator**: replaced, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 - Section 4 **stormwater network operator** paragraph (a): amended, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
-- Section 4 **Te Mana o te Wai**: replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 4 **stormwater network operator** paragraph (a)(i): amended, on 27 August 2025, by [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 4 **Taumata Arowai**: repealed, on 27 August 2025, by [section 103(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463572) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 4 **Te Mana o te Wai**: repealed, on 27 August 2025, by [section 103(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463572) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 4 **wastewater network**: replaced, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
+- Section 4 **wastewater network** paragraph (b)(i): amended, on 27 August 2025, by [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 4 **wastewater network operator**: replaced, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 - Section 4 **wastewater network operator** paragraph (a): amended, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
+- Section 4 **wastewater network operator** paragraph (a)(i): amended, on 27 August 2025, by [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 4 **water**: inserted, on 23 August 2023, by [section 46(2)](../2023/44-water-services-entities-amendment-act-2023.md#LMS871550) of the Water Services Entities Amendment Act 2023 (2023 No 44).
+- Section 4 **water organisation**: inserted, on 27 August 2025, by [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 4 **water service provider**: inserted, on 27 August 2025, by [section 103(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463572) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 4 **water services**: inserted, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
+- Section 4 **Water Services Authority**: inserted, on 27 August 2025, by [section 103(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463572) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 4 **watercourse**: inserted, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
 
 </details>
@@ -192,25 +230,32 @@ In this Act, unless the context otherwise requires,—
 
 In order to recognise and respect the Crown’s responsibility to consider and provide for Māori interests,—
 
-- (a) [section 10](#LMS294383) provides that it is an objective of Taumata Arowai to give effect to Te Mana o te Wai, to the extent that Te Mana o te Wai applies to the functions and duties of Taumata Arowai:
-- (b) [section 12](#LMS294387) provides that the board must include members who, collectively, have knowledge and experience of, and capability in,—
-  - (i) the Treaty of Waitangi (Te Tiriti o Waitangi) and its principles; and
-  - (ii) perspectives of Māori and tikanga Māori:
+- (a) *\[Repealed\]*
+- (b) *\[Repealed\]*
 - (c) [section 14](#LMS294390) establishes the Māori Advisory Group:
-- (d) [section 17(1) and (2)](#LMS294393) provides that the role of the Māori Advisory Group is to advise on Māori interests and knowledge, which includes—
-  - (i) developing and maintaining a framework on how to interpret and give effect to Te Mana o te Wai; and
-  - (ii) providing advice on how to enable mātauranga Māori, tikanga Māori, and kaitiakitanga to be exercised:
-- (e) [section 17(3)](#LMS294393) requires the board to—
-  - (i) have regard to the advice of the Māori Advisory Group; and
-  - (ii) demonstrate in its annual report how it has had regard to this advice:
-- (f) [section 18](#LMS294395) provides that the operating principles of Taumata Arowai include—
-  - (i) building and maintaining credibility and integrity, so that Taumata Arowai is trusted by Māori (among others); and
-  - (ii) partnering and engaging early and meaningfully with Māori, including to inform how Taumata Arowai can—
-    - (A) give effect to Te Mana o te Wai; and
-    - (B) understand, support, and enable the exercise of mātauranga Māori and tikanga Māori and kaitiakitanga:
-- (g) [section 19](#LMS294396) requires the board to maintain systems and processes to ensure that, for the purposes of carrying out its functions under this Act, Taumata Arowai has the capability and capacity—
-  - (i) to uphold the Treaty of Waitangi (Te Tiriti o Waitangi) and its principles; and
+- (d) [section 17(1) and (2)](#LMS294393) provides that the role of the Māori Advisory Group is to advise the board and the Water Services Authority on Māori interests and knowledge, from a Māori perspective and in accordance with the group’s terms of reference:
+- (e) [section 17(3)](#LMS294393) requires the board to take the advice of the Māori Advisory Group into account:
+- (f) [section 18](#LMS294395) provides that the operating principles of the Water Services Authority include—
+  - (i) building and maintaining credibility and integrity, so that the Water Services Authority is trusted by Māori (among others); and
+  - (ii) partnering and engaging early and meaningfully with Māori, including to inform how the Water Services Authority can—
+    - (A) take into account any relevant national direction issued under [Part 5](../1991/69-resource-management-act-1991.md#DLM233301) of the Resource Management Act 1991 and any regional plans (as defined in [section 43AA](../1991/69-resource-management-act-1991.md#DLM2412743) of that Act) that relate to freshwater; and
+    - (B) understand, support, and enable the exercise of mātauranga Māori, tikanga Māori, and kaitiakitanga:
+- (g) [section 19](#LMS294396) requires the board to maintain systems and processes to ensure that, for the purposes of carrying out its functions under this Act, the Water Services Authority has the capability and capacity—
+  - (i) to uphold the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) ([Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)) and its principles; and
   - (ii) to engage with Māori and to understand perspectives of Māori.
+
+<details><summary>Amendment history</summary>
+
+- Section 5(a): repealed, on 27 August 2025, by [section 104(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463573) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 5(b): repealed, on 27 August 2025, by [section 104(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463573) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 5(d): replaced, on 27 August 2025, by [section 104(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463573) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 5(e): replaced, on 27 August 2025, by [section 104(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463573) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 5(f): amended, on 27 August 2025, by [section 111(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 5(f)(i): amended, on 27 August 2025, by [section 111(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 5(f)(ii): replaced, on 27 August 2025, by [section 104(3)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463573) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 5(g): amended, on 27 August 2025, by [section 111(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
+</details>
 
 <a id="LMS294378"></a>
 
@@ -226,51 +271,82 @@ This Act binds the Crown.
 
 <a id="LMS294398"></a>
 
-## Part 2 Establishment of Taumata Arowai–the Water Services Regulator, board, and Māori Advisory Group
+## Part 2 Establishment of the Water Services Authority—Taumata Arowai, board, and Māori Advisory Group
+
+<details><summary>Amendment history</summary>
+
+- Part 2 heading: amended, on 27 August 2025, by [section 111(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
+</details>
 
 <a id="LMS294385"></a>
 
-### Subpart 1 Establishment, objectives, and functions of Taumata Arowai
+### Subpart 1 Establishment, objectives, and functions of Water Services Authority
+
+<details><summary>Amendment history</summary>
+
+- Subpart 1 heading: amended, on 27 August 2025, by [section 111(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
+</details>
 
 <a id="LMS294381"></a>
 
-#### 8 Taumata Arowai–the Water Services Regulator established
+#### 8 Water Services Authority—Taumata Arowai established
 
-This section establishes Taumata Arowai–the Water Services Regulator.
+This section establishes the Water Services Authority—Taumata Arowai.
+
+<details><summary>Amendment history</summary>
+
+- Section 8: replaced, on 27 August 2025, by [section 111(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
+</details>
 
 <a id="LMS294382"></a>
 
-#### 9 Taumata Arowai is Crown entity
+#### 9 Water Services Authority is Crown entity
 
-(1) Taumata Arowai is a Crown entity for the purposes of [section 7](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004.
+(1) The Water Services Authority is a Crown entity for the purposes of [section 7](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004.
 
-(2) The [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) applies to Taumata Arowai except to the extent that this Act expressly provides otherwise.
+(2) The [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) applies to the Water Services Authority except to the extent that this Act expressly provides otherwise.
+
+<details><summary>Amendment history</summary>
+
+- Section 9 heading: amended, on 27 August 2025, by [section 111(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 9(1): amended, on 27 August 2025, by [section 111(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 9(2): amended, on 27 August 2025, by [section 111(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
+</details>
 
 <a id="LMS294383"></a>
 
-#### 10 Objectives of Taumata Arowai
+#### 10 Objectives of Water Services Authority
 
-Taumata Arowai’s objectives are to—
+The Water Services Authority’s objectives are to—
 
 - (a) protect and promote drinking water safety and related public health outcomes; and
 - (b) effectively administer the drinking water regulatory system; and
 - (c) build and maintain capability among drinking water suppliers and across the wider industry; and
-- (d) give effect to Te Mana o te Wai, to the extent that Te Mana o te Wai applies to the functions and duties of Taumata Arowai; and
+- (d) *\[Repealed\]*
 - (e) provide oversight of, and advice on, the regulation, management, and environmental performance of drinking water, wastewater, and stormwater networks; and
-- (f) promote public understanding of the environmental performance of drinking water, wastewater, and stormwater networks.
+- (f) promote public understanding of the environmental performance of drinking water, wastewater, and stormwater networks; and
+- (g) effectively develop and administer National Engineering Design Standards for the design, construction, and operational performance of network infrastructure used in land development.
 
 <details><summary>Amendment history</summary>
 
+- Section 10 heading: amended, on 27 August 2025, by [section 111(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 10: amended, on 27 August 2025, by [section 111(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 10(d): repealed, on 27 August 2025, by [section 105(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463574) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 10(e): amended, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 - Section 10(f): amended, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
+- Section 10(g): inserted, on 27 August 2025, by [section 105(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463574) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 
 </details>
 
 <a id="LMS294384"></a>
 
-#### 11 Functions of Taumata Arowai
+#### 11 Functions of Water Services Authority
 
-(1) Taumata Arowai’s general functions are to—
+(1) The Water Services Authority’s general functions are to—
 
 - (a) provide national-level oversight, leadership, communication, and co-ordination in relation to—
   - (i) drinking water safety and regulation, including the management of risks to sources of drinking water; and
@@ -280,38 +356,50 @@ Taumata Arowai’s objectives are to—
 - (d) provide oversight of, and information to central and local government in relation to,—
   - (i) the development, operation, and effectiveness of standards, regulations, and other statutory requirements for wastewater and stormwater; and
   - (ii) compliance with, monitoring of, and enforcement of standards, regulations, and other statutory requirements affecting wastewater networks, stormwater networks, wastewater network operators, and stormwater network operators; and
-- (e) *\[Repealed\]*
+- (e) develop and review the National Engineering Design Standards; and
 - (f) facilitate, promote, or support research, education, and training, to support drinking water safety and regulation, the management of risks to sources of drinking water, and the environmental performance, management, and regulation of drinking water, wastewater, and stormwater networks; and
+- (fa) facilitate, promote, provide, or support education and training for domestic self-suppliers and shared domestic suppliers; and
 - (g) build and maintain the capability of drinking water suppliers to fulfil their regulatory responsibilities; and
 - (h) provide guidance, advice, or information on matters that relate to drinking water safety and regulation, the management of risks to sources of drinking water, and the environmental performance, management, and regulation of drinking water, wastewater, and stormwater networks; and
 - (i) identify, prepare, or promote national guidelines and best practices that relate to—
   - (i) drinking water; and
   - (ii) wastewater networks, stormwater networks, wastewater network operators, and stormwater network operators; and
 - (j) perform or exercise the functions, duties, and powers conferred or imposed on it by this Act or any other enactment; and
-- (k) perform any other functions or activities that are consistent with its objectives and that Taumata Arowai considers are necessary or desirable to enable the achievement of those objectives, except functions or activities performed by any central government agency or another regulator; and
+- (k) perform any other functions or activities that are consistent with its objectives and that the Water Services Authority considers are necessary or desirable to enable the achievement of those objectives, except functions or activities performed by any central government agency or another regulator; and
 - (l) perform any other functions relevant to its objectives that the responsible Minister directs in accordance with [section 112](../2004/115-crown-entities-act-2004.md#DLM330360) of the Crown Entities Act 2004.
 
 (2) The chief executive’s statutorily independent functions are to—
 
-- (a) monitor and enforce compliance with relevant drinking water legislation and standards, and other regulatory requirements for which Taumata Arowai has responsibility; and
+- (a) monitor and enforce compliance with relevant drinking water legislation and standards, and other regulatory requirements for which the Water Services Authority has responsibility; and
 - (b) grant exemptions under the [Water Services Act 2021](../2021/36-water-services-act-2021.md#LMS374529); and
 - (c) if a drinking water supplier is not properly performing the supplier’s functions or duties under an enactment that relates to drinking water, appoint, or require the drinking water supplier to appoint, an alternative operator of the supplier’s drinking water supply.
 
 <details><summary>Amendment history</summary>
 
+- Section 11 heading: amended, on 27 August 2025, by [section 111(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 11(1): amended, on 27 August 2025, by [section 111(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 11(1)(a)(ii): amended, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 - Section 11(1)(b): amended, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
-- Section 11(1)(e): repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
+- Section 11(1)(e): inserted, on 27 August 2025, by [section 106(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463575) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 11(1)(f): amended, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
+- Section 11(1)(fa): inserted, on 27 August 2025, by [section 106(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463575) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 11(1)(h): amended, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 - Section 11(1)(i): amended, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
+- Section 11(1)(k): amended, on 27 August 2025, by [section 111(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 11(2): inserted, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
+- Section 11(2)(a): amended, on 27 August 2025, by [section 111(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 
 </details>
 
 <a id="LMS294394"></a>
 
-### Subpart 2 Board of Taumata Arowai, and Māori Advisory Group
+### Subpart 2 Board of Water Services Authority, and Māori Advisory Group
+
+<details><summary>Amendment history</summary>
+
+- Subpart 2 heading: amended, on 27 August 2025, by [section 111(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
+</details>
 
 ### Board
 
@@ -321,13 +409,13 @@ Taumata Arowai’s objectives are to—
 
 (1) The board consists of not fewer than 5, and not more than 7, members.
 
-(2) The responsible Minister must appoint members to the board who, collectively, have knowledge and experience of, and capability in,—
+(2) The responsible Minister must appoint only people who, in the Minister’s opinion, have the appropriate knowledge, skills, and experience to assist the board to perform its role.
 
-- (a) the compliance, monitoring, and enforcement activities of regulatory agencies; and
-- (b) public health, particularly in relation to the objectives and functions of Taumata Arowai; and
-- (c) the Treaty of Waitangi (Te Tiriti o Waitangi) and its principles; and
-- (d) perspectives of Māori and tikanga Māori; and
-- (e) performance monitoring and governance.
+<details><summary>Amendment history</summary>
+
+- Section 12(2): replaced, on 27 August 2025, by [section 107](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463576) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
+</details>
 
 <a id="LMS294388"></a>
 
@@ -343,7 +431,14 @@ The board may delegate any of its functions or powers in accordance with [sectio
 
 (1) This section establishes the Māori Advisory Group.
 
-(2) The Māori Advisory Group consists of not fewer than 5, and not more than 7, members.
+(2) The Māori Advisory Group consists of not fewer than 3, and not more than 5, members.
+
+<details><summary>Amendment history</summary>
+
+- Section 14(2): amended, on 27 August 2025, by [section 108(a)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463577) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 14(2): amended, on 27 August 2025, by [section 108(b)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463577) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
+</details>
 
 <a id="LMS294391"></a>
 
@@ -383,85 +478,132 @@ The board may delegate any of its functions or powers in accordance with [sectio
 
 #### 17 Role of Māori Advisory Group
 
-(1) The role of the Māori Advisory Group is to advise the board and Taumata Arowai on Māori interests and knowledge, as they relate to the objectives, functions, and operating principles of Taumata Arowai and the collective duties of the board.
+(1) The role of the Māori Advisory Group is to advise the board and the Water Services Authority on Māori interests and knowledge, as they relate to the objectives, functions, and operating principles of the Water Services Authority and the collective duties of the board.
 
-(2) That role includes—
+(2) The Māori Advisory Group must provide advice under subsection (1)—
 
-- (a) developing and maintaining a framework that provides advice and guidance for Taumata Arowai on how to interpret and give effect to Te Mana o te Wai; and
-- (b) providing advice on how to enable mātauranga Māori, tikanga Māori, and kaitiakitanga to be exercised; and
-- (c) any other matters requested by the board.
+- (a) from a Māori perspective; and
+- (b) within the terms of reference prepared and agreed under subsection (4)(b).
 
 (3) The board must—
 
-- (a) have regard to the advice of the Māori Advisory Group; and
-- (b) demonstrate how it has had regard to that advice in Taumata Arowai’s annual report (prepared under [section 150](../2004/115-crown-entities-act-2004.md#DLM330552) of the Crown Entities Act 2004), which must include—
-  - (i) information on the situations in which it did not act on the advice; and
-  - (ii) the reasons for that; and
-  - (iii) the alternative actions that were taken, if any; and
-- (c) provide the Māori Advisory Group with an opportunity to include commentary in Taumata Arowai’s annual report on the Māori Advisory Group’s role and the advice it provided to Taumata Arowai over the period covered by the annual report.
+- (a) take into account the advice of the Māori Advisory Group; and
+- (b) *\[Repealed\]*
+- (c) provide the Māori Advisory Group with an opportunity to include commentary in the Water Services Authority’s annual report on the Māori Advisory Group’s role and the advice it provided to the Water Services Authority over the period covered by the annual report.
 
 (4) The board and the Māori Advisory Group, acting jointly, must—
 
 - (a) prepare a memorandum of understanding, setting out how they will work together; and
 - (b) prepare and agree the terms of reference for the Māori Advisory Group.
 
-(5) Taumata Arowai must publish the memorandum of understanding and the terms of reference on Taumata Arowai’s website.
+(5) The Water Services Authority must publish the memorandum of understanding and the terms of reference on its internet site.
 
 (6) The board and the Māori Advisory Group, acting jointly, must review both the memorandum of understanding and the terms of reference at intervals of not more than 3 years.
 
+<details><summary>Amendment history</summary>
+
+- Section 17(1): amended, on 27 August 2025, by [section 111(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 17(2): replaced, on 27 August 2025, by [section 109(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463578) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 17(3)(a): amended, on 27 August 2025, by [section 109(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463578) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 17(3)(b): repealed, on 27 August 2025, by [section 109(3)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463578) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 17(3)(c): amended, on 27 August 2025, by [section 111(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 17(5): replaced, on 27 August 2025, by [section 111(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
+</details>
+
 <a id="LMS294397"></a>
 
-### Subpart 3 Operations of Taumata Arowai
+### Subpart 3 Operations of Water Services Authority
+
+<details><summary>Amendment history</summary>
+
+- Subpart 3 heading: amended, on 27 August 2025, by [section 111(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
+</details>
 
 <a id="LMS294395"></a>
 
 #### 18 Operating principles
 
-(1) Taumata Arowai must ensure that its performance and delivery of its objectives, functions, and duties are guided and informed by the operating principles set out in subsection (2).
+(1) The Water Services Authority must ensure that its performance and delivery of its objectives, functions, and duties are guided and informed by the operating principles set out in subsection (2).
 
 (2) The operating principles are—
 
-- (a) building and maintaining credibility and integrity, so that Taumata Arowai is trusted by consumers, drinking water suppliers, wastewater network operators, stormwater network operators, Māori, and government:
-- (b) ensuring that Taumata Arowai has suitable expertise to build and maintain confidence in its capability as a regulator:
-- (c) developing sector capability, by promoting collaboration, education, and training:
-- (d) partnering and engaging meaningfully with other people and organisations:
-- (e) partnering and engaging early and meaningfully with Māori, including to inform how Taumata Arowai can—
-  - (i) give effect to Te Mana o te Wai; and
-  - (ii) understand, support, and enable the exercise of mātauranga Māori and tikanga Māori and kaitiakitanga.
+- (a) building and maintaining credibility and integrity, so that the Water Services Authority is trusted by consumers, drinking water suppliers, wastewater network operators, stormwater network operators, water service providers, Māori, and government:
+- (b) ensuring that the Water Services Authority has suitable expertise to build and maintain confidence in its capability as a regulator:
+- (c) developing sector capability by promoting collaboration, education, and training:
+- (d) partnering and engaging meaningfully with other people and organisations, including working proactively with drinking water suppliers, stormwater network operators, and wastewater network operators to ensure that regulatory compliance requirements—
+  - (i) take into account the risk profiles of the suppliers or operators; and
+  - (ii) are proportionate to the abilities and capacities of the suppliers or operators:
+- (e) partnering and engaging early and meaningfully with Māori, including to inform how the Water Services Authority can—
+  - (i) take into account—
+    - (A) any relevant national directions made under [Part 5](../1991/69-resource-management-act-1991.md#DLM233301) of the Resource Management Act 1991; and
+    - (B) any regional plans prepared under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) that relate to freshwater:
+  - (ii) understand, support, and enable the exercise of mātauranga Māori, tikanga Māori, and kaitiakitanga:
+- (f) ensuring that the Water Services Authority takes costs into account, including by—
+  - (i) taking suppliers’ compliance costs into account while protecting and promoting public health outcomes relating to drinking water safety; and
+  - (ii) maintaining a regulatory framework that is proportionate to the scale, complexity, and risk profile of the relevant water services and that takes into account the costs to consumers; and
+  - (iii) considering compliance costs for mixed-use rural water schemes in the context of their circumstances, including their scale, complexity, and risk profile.
+
+(3) In this section, **mixed-use rural water scheme** has the meaning given by [section 13A](../2021/36-water-services-act-2021.md#LMS1509239) of the Water Services Act 2021.
+
+<details><summary>Amendment history</summary>
+
+- Section 18: replaced, on 27 August 2025, by [section 110](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463581) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
+</details>
 
 <a id="LMS294396"></a>
 
 #### 19 Additional collective duties of board
 
-(1) The board must ensure that Taumata Arowai—
+(1) The board must ensure that the Water Services Authority—
 
 - (a) acts in a manner consistent with the operating principles in [section 18](#LMS294395); and
-- (b) maintains systems and processes to ensure that, for the purposes of carrying out its functions under this Act, Taumata Arowai has the capability and capacity—
-  - (i) to uphold the Treaty of Waitangi (Te Tiriti o Waitangi) and its principles; and
+- (b) maintains systems and processes to ensure that, for the purposes of carrying out its functions under this Act, the Water Services Authority has the capability and capacity—
+  - (i) to uphold the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) ([Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)) and its principles; and
   - (ii) to engage with Māori and to understand perspectives of Māori.
 
 (2) The duties in subsection (1)—
 
-- (a) apply in addition to the duties of the board in sections 49 to 52 of the Crown Entities Act 2004; and
-- (b) are collective duties owed to the responsible Minister for the purposes of section 58 of the Crown Entities Act 2004.
+- (a) apply in addition to the duties of the board in [sections 49 to 52](../2004/115-crown-entities-act-2004.md#DLM329978) of the Crown Entities Act 2004; and
+- (b) are collective duties owed to the responsible Minister for the purposes of [section 58](../2004/115-crown-entities-act-2004.md#DLM329989) of the Crown Entities Act 2004.
+
+<details><summary>Amendment history</summary>
+
+- Section 19(1): amended, on 27 August 2025, by [section 111(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 19(1)(b): amended, on 27 August 2025, by [section 111(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
+</details>
 
 <a id="LMS347445"></a>
 
-#### 20 Taumata Arowai may establish technical advisory group
+#### 20 Water Services Authority may establish technical advisory group
 
-(1) Taumata Arowai may establish 1 or more technical advisory groups to provide independent advice to Taumata Arowai on any matters relating to its objectives or the performance or exercise of its functions, duties, and powers.
+(1) The Water Services Authority may establish 1 or more technical advisory groups to provide independent advice to the Water Services Authority on any matters relating to its objectives or the performance or exercise of its functions, duties, and powers.
 
-(2) The members of a technical advisory group must be appointed by Taumata Arowai, on terms and conditions that Taumata Arowai determines, by written notice to each member.
+(2) The members of a technical advisory group must be appointed by the Water Services Authority, on terms and conditions that the Water Services Authority determines, by written notice to each member.
 
-(3) A person must not be appointed as a member of a technical advisory group unless, before appointment, the person discloses to Taumata Arowai the nature and extent (including monetary value, if quantifiable) of all interests that the person has at that time, or is likely to have, in matters relating to the group.
+(3) A person must not be appointed as a member of a technical advisory group unless, before appointment, the person discloses to the Water Services Authority the nature and extent (including monetary value, if quantifiable) of all interests that the person has at that time, or is likely to have, in matters relating to the group.
 
-(4) A technical advisory group must comply with any terms of reference given by Taumata Arowai.
+(4) A technical advisory group must comply with any terms of reference given by the Water Services Authority.
 
 (5) A technical advisory group may determine its own procedures.
 
-(6) Taumata Arowai must have regard to the advice it receives from a technical advisory group.
+(6) The Water Services Authority must have regard to the advice it receives from a technical advisory group.
 
-(7) In this section, **interests** has the meaning given to it by section 62(2) and (3) of the Crown Entities Act 2004.
+(7) In this section, **interests** has the meaning given to it by [section 62(2) and (3)](../2004/115-crown-entities-act-2004.md#DLM329995) of the Crown Entities Act 2004.
+
+<details><summary>Amendment history</summary>
+
+- Section 20 heading: amended, on 27 August 2025, by [section 111(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 20(1): amended, on 27 August 2025, by [section 111(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 20(2): amended, on 27 August 2025, by [section 111(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 20(3): amended, on 27 August 2025, by [section 111(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 20(4): amended, on 27 August 2025, by [section 111(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 20(6): amended, on 27 August 2025, by [section 111(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
+</details>
 
 <a id="LMS294400"></a>
 
@@ -598,7 +740,7 @@ In Schedule 1, [Part 2](../1975/9-ombudsmen-act-1975.md#DLM431296), insert in it
 
 ### 1 General
 
-This is a consolidation of the Taumata Arowai–the Water Services Regulator Act 2020 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+This is a consolidation of the Water Services Authority—Taumata Arowai that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
@@ -612,9 +754,9 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Water Services Acts Repeal Act 2024 (2024 No 2): [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md)
+Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43): [Part 9](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463583), [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775)
 
-Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
+Water Services Acts Repeal Act 2024 (2024 No 2): [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md)
 
 Water Services Entities Amendment Act 2023 (2023 No 44): [section 46](../2023/44-water-services-entities-amendment-act-2023.md#LMS871550)
 
