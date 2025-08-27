@@ -9,9 +9,9 @@ assent: "2002-03-30"
 
 # Local Government (Rating) Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/6-local-government-rating-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/6-local-government-rating-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/6-local-government-rating-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/6/en/2025-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/6-local-government-rating-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/6-local-government-rating-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/6-local-government-rating-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/6/en/2025-08-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2025
+**Version as at:** 27 August 2025
 
 **Assent:** 30 March 2002
 
@@ -503,6 +503,8 @@ For the purposes of [section 13(2)(b)](#DLM132218), categories of rateable land 
 
 (1) A local authority may set a targeted rate for 1 or more activities or groups of activities if those activities or groups of activities are identified in its funding impact statement as the activities or groups of activities for which the targeted rate is to be set.
 
+(1A) For the purposes of subsection (1), a group of activities may include a group of water services activities under the [Local Government (Water Services) Act 2025](../2025/42-local-government-water-services-act-2025.md#LMS1004207).
+
 (2) *\[Repealed\]*
 
 (3) A targeted rate may be set in relation to—
@@ -518,6 +520,7 @@ For the purposes of [section 13(2)(b)](#DLM132218), categories of rateable land 
 <details><summary>Amendment history</summary>
 
 - Section 16(1): substituted, on 1 July 2003, by [section 262](84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 16(1A): inserted, on 27 August 2025, by [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 16(2): repealed, on 1 July 2003, by [section 262](84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 
 </details>
@@ -580,6 +583,22 @@ For the purposes of [section 16(3)(b) and (4)(b)](#DLM132224), categories of rat
 - Section 19(1): amended, on 1 July 2003, by [section 262](84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 19(3): inserted, on 1 July 2025, by [section 117](../2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS975443) of the Local Government (Water Services Preliminary Arrangements) Act 2024 (2024 No 31).
 - Section 19(4): inserted, on 1 July 2025, by [section 117](../2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS975443) of the Local Government (Water Services Preliminary Arrangements) Act 2024 (2024 No 31).
+
+</details>
+
+<a id="LMS1511200"></a>
+
+#### 19AA Targeted rate for wastewater
+
+(1) A local authority may set a targeted rate in accordance with its funding impact statement for the wastewater services provided by the local authority.
+
+(2) A targeted rate under subsection (1) may be calculated as a fixed charge per unit of wastewater.
+
+(3) In this section, **wastewater services** has the meaning given in [section 4](../2025/42-local-government-water-services-act-2025.md#LMS1004278) of the Local Government (Water Services) Act 2025.
+
+<details><summary>Amendment history</summary>
+
+- Section 19AA: inserted, on 27 August 2025, by [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 
 </details>
 
@@ -5824,6 +5843,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43): [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775)
 
 Education and Training Amendment Act 2024 (2024 No 40): [section 70](../2024/40-education-and-training-amendment-act-2024.md#LMS983144)
 
