@@ -9,9 +9,9 @@ assent: "2010-10-26"
 
 # Ngati Tuwharetoa, Raukawa, and Te Arawa River Iwi Waikato River Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/119/en/2024-12-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/119/en/2025-08-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 December 2024
+**Version as at:** 27 August 2025
 
 **Assent:** 26 October 2010
 
@@ -21,7 +21,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-This Act is administered by the Office for Māori Crown Relations—Te Arawhiti.
+This Act is administered by the Ministry of Māori Development—Te Puni Kōkiri.
 
 <a id="DLM2921822"></a>
 
@@ -334,13 +334,16 @@ The matters provided for in [sections 10 to 35](#DLM2922904) are also provided f
 
 <a id="DLM2922908"></a>
 
-#### 13 Effect of vision and strategy on Resource Management Act 1991 planning documents
+#### 13 Effect of vision and strategy on planning documents, environmental performance standards, and infrastructure design solutions
 
 (1) The vision and strategy prevails over any inconsistent provision in—
 
 - (a) a national policy statement issued under [section 52](../1991/69-resource-management-act-1991.md#DLM233367) of the Resource Management Act 1991; and
 - (b) a New Zealand coastal policy statement issued under [section 57](../1991/69-resource-management-act-1991.md#DLM233379) of the Resource Management Act 1991; and
-- (c) a national planning standard published under [section 58F](../1991/69-resource-management-act-1991.md#DLM7236201) of the Resource Management Act 1991, to the extent that it contains provisions referred to in [section 58C(1)(b)](../1991/69-resource-management-act-1991.md#DLM7235898) of that Act (which refers to matters that may be included in a national policy statement):
+- (c) a national planning standard published under [section 58F](../1991/69-resource-management-act-1991.md#DLM7236201) of the Resource Management Act 1991, to the extent that it contains provisions referred to in [section 58C(1)(b)](../1991/69-resource-management-act-1991.md#DLM7235898) of that Act (which refers to matters that may be included in a national policy statement); and
+- (d) a wastewater environmental performance standard made under [section 138](../2021/36-water-services-act-2021.md#LMS556268) of the Water Services Act 2021; and
+- (e) a stormwater environmental performance standard made under [section 139A](../2021/36-water-services-act-2021.md#LMS914658) of the Water Services Act 2021; and
+- (f) an infrastructure design solution made under [section 139C](../2021/36-water-services-act-2021.md#LMS1509571) of the Water Services Act 2021.
 
 (2) The Council must not review or amend under [section 79](../1991/69-resource-management-act-1991.md#DLM233814) of the Resource Management Act 1991 the vision and strategy inserted in the Waikato Regional Policy Statement.
 
@@ -348,15 +351,27 @@ The matters provided for in [sections 10 to 35](#DLM2922904) are also provided f
 
 (3A) A local authority must not amend under [section 58I](../1991/69-resource-management-act-1991.md#DLM7236205) of the Resource Management Act 1991 a document defined in that section, to the extent that the document contains provisions referred to in [section 58C(1)(b)](../1991/69-resource-management-act-1991.md#DLM7235898) of that Act, if the amendment would make the document inconsistent with the vision and strategy.
 
-(4) A rule included in a regional or district plan for the purpose of giving effect to the vision and strategy prevails over a national environmental standard made under [section 43](../1991/69-resource-management-act-1991.md#DLM233303) of the Resource Management Act 1991, if it is more stringent than the standard.
+(4) If a rule included in a regional or district plan for the purpose of giving effect to the vision and strategy is more stringent than a document listed in subsection (5), the rule prevails over that document.
 
-(5) A rule included in a regional or district plan for the purpose of giving effect to the vision and strategy prevails over a water conservation order made under [section 214](../1991/69-resource-management-act-1991.md#DLM236777) of the Resource Management Act 1991, if it is more stringent than the order.
+(5) The documents are—
+
+- (a) a national environmental standard made under [section 43](../1991/69-resource-management-act-1991.md#DLM233303) of the Resource Management Act 1991:
+- (b) a water conservation order made under [section 214](../1991/69-resource-management-act-1991.md#DLM236777) of the Resource Management Act 1991:
+- (c) a wastewater environmental performance standard made under [section 138](../2021/36-water-services-act-2021.md#LMS556268) of the Water Services Act 2021:
+- (d) a stormwater environmental performance standard made under [section 139A](../2021/36-water-services-act-2021.md#LMS914658) of the Water Services Act 2021:
+- (e) an infrastructure design solution made under [section 139C](../2021/36-water-services-act-2021.md#LMS1509571) of the Water Services Act 2021.
 
 <details><summary>Amendment history</summary>
 
+- Section 13 heading: amended, on 27 August 2025, by [section 118(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463593) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 13(1)(b): amended, on 19 April 2017, by [section 123](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669356) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 13(1)(c): inserted, on 19 April 2017, by [section 123](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669356) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 13(1)(d): inserted, on 27 August 2025, by [section 118(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463593) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 13(1)(e): inserted, on 27 August 2025, by [section 118(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463593) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 13(1)(f): inserted, on 27 August 2025, by [section 118(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463593) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 13(3A): inserted, on 19 April 2017, by [section 123](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669356) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 13(4): replaced, on 27 August 2025, by [section 118(3)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463593) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 13(5): replaced, on 27 August 2025, by [section 118(3)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463593) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 
 </details>
 
@@ -525,7 +540,8 @@ The matters provided for in [sections 10 to 35](#DLM2922904) are also provided f
 
 (10) The enactments are—
 
-- (a) the [Taumata Arowai–the Water Services Regulator Act 2020](../2020/52-taumata-arowaithe-water-services-regulator-act-2020.md#LMS294335); and
+- (aaa) the [Local Government (Water Services) Act 2025](../2025/42-local-government-water-services-act-2025.md#LMS1004207); and
+- (a) the [Water Services Authority—Taumata Arowai Act 2020](../2020/52-taumata-arowaithe-water-services-regulator-act-2020.md#LMS294335); and
 - (b) the [Water Services Act 2021](../2021/36-water-services-act-2021.md#LMS374529).
 
 <details><summary>Amendment history</summary>
@@ -536,6 +552,8 @@ The matters provided for in [sections 10 to 35](#DLM2922904) are also provided f
 - Section 18(8): inserted, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
 - Section 18(9): inserted, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
 - Section 18(10): inserted, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
+- Section 18(10)(aaa): inserted, on 27 August 2025, by [section 119](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463594) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 18(10)(a): replaced, on 27 August 2025, by [section 111(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 
 </details>
 
@@ -2332,6 +2350,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43): [sections 111(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582), [118–119](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463593)
 
 Fast-track Approvals Act 2024 (2024 No 56): [section 121](../2024/56-fast-track-approvals-act-2024.md#LMS943311)
 
