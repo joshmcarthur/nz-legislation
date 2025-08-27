@@ -9,9 +9,9 @@ assent: "2002-10-17"
 
 # Civil Defence Emergency Management Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/33/en/2025-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/33/en/2025-08-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2025
+**Version as at:** 27 August 2025
 
 **Assent:** 17 October 2002
 
@@ -112,7 +112,7 @@ In this Act, unless the context otherwise requires,—
 - (b) causes or may cause loss of life or injury or illness or distress or in any way endangers the safety of the public or property in New Zealand or any part of New Zealand; and
 - (c) cannot be dealt with by emergency services, or otherwise requires a significant and co-ordinated response under this Act
 
-**emergency services** means the New Zealand Police, Fire and Emergency New Zealand, Taumata Arowai, and providers of health and disability services
+**emergency services** means the New Zealand Police, Fire and Emergency New Zealand, and providers of health and disability services
 
 **Group Controller** means a person appointed as a Group Controller under [section 26](#DLM150721)
 
@@ -199,8 +199,6 @@ In this Act, unless the context otherwise requires,—
 
 **State services** has the same meaning as in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020
 
-**Taumata Arowai** means Taumata Arowai established under [section 8](../2020/52-taumata-arowaithe-water-services-regulator-act-2020.md#LMS294381) of the Taumata Arowai–the Water Services Regulator Act 2020
-
 **territorial authority** means a territorial authority within the meaning of the [Local Government Act 2002](84-local-government-act-2002.md#DLM170872)
 
 **transition period** means a national transition period or a local transition period
@@ -222,7 +220,7 @@ In this Act, unless the context otherwise requires,—
 - Section 4 **constable**: inserted, at 9.59 pm on 29 November 2016, by [section 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
 - Section 4 **department**: replaced, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 4 **district**: substituted, on 1 July 2003, by [section 262](84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
-- Section 4 **emergency services**: amended, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
+- Section 4 **emergency services**: amended, on 27 August 2025, by [section 111(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 4 **emergency services**: amended, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Section 4 **emergency services**: amended, at 9.59 pm on 29 November 2016, by [section 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
 - Section 4 **Group Recovery Manager**: inserted, at 9.59 pm on 29 November 2016, by [section 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
@@ -243,7 +241,7 @@ In this Act, unless the context otherwise requires,—
 - Section 4 **region**: substituted, on 1 July 2003, by [section 262](84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 4 **regional council**: substituted, on 1 July 2003, by [section 262](84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 4 **State services**: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
-- Section 4 **Taumata Arowai**: inserted, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
+- Section 4 **Taumata Arowai**: repealed, on 27 August 2025, by [section 111(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 4 **territorial authority**: substituted, on 1 July 2003, by [section 262](84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 4 **transition period**: inserted, at 9.59 pm on 29 November 2016, by [section 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
 - Section 4 **unitary authority**: substituted, on 1 July 2003, by [section 262](84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
@@ -3160,15 +3158,19 @@ Subject to any agreement entered into between them, if a Civil Defence Emergency
 
 #### 115A Permanent legislative authority for payment of certain expenses
 
-The Crown may, without further appropriation than this section, incur expenses to reimburse a local authority or Watercare Services Limited for, or to pay public money for the purpose of meeting, expenses incurred by a local authority or Watercare Services Limited in connection with an emergency if the expenses—
+(1) The Crown may, without further appropriation than this section, incur expenses to reimburse a local authority or a water organisation for, or to pay public money for the purpose of meeting, expenses incurred by a local authority or a water organisation in connection with an emergency if the expenses—
 
 - (a) are incurred in respect of civil defence emergency management activities; and
 - (b) meet the criteria for being reimbursed or paid in a Government policy that was in force before the emergency occurred.
 
+(2) In this section, **water organisation** has the same meaning as in [section 4](../2025/42-local-government-water-services-act-2025.md#LMS1004278) of the Local Government (Water Services) Act 2025.
+
 <details><summary>Amendment history</summary>
 
 - Section 115A: inserted, at 9.59 pm on 29 November 2016, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
-- Section 115A: amended, on 1 July 2025, by [section 117](../2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS975443) of the Local Government (Water Services Preliminary Arrangements) Act 2024 (2024 No 31).
+- Section 115A(1): amended, on 27 August 2025, by [section 4(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463240) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 115A(1): amended, on 1 July 2025, by [section 117](../2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS975443) of the Local Government (Water Services Preliminary Arrangements) Act 2024 (2024 No 31).
+- Section 115A(2): inserted, on 27 August 2025, by [section 4(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463240) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 
 </details>
 
@@ -3771,6 +3773,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43): [sections 4](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463240), [111(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582)
+
 Local Government (Water Services Preliminary Arrangements) Act 2024 (2024 No 31): [section 117](../2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS975443)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
@@ -3782,8 +3786,6 @@ Natural Hazards Insurance Act 2023 (2023 No 1): [section 163](../2023/1-natural-
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
-
-Water Services Act 2021 (2021 No 36): [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
