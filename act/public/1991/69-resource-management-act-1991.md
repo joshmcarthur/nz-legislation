@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Resource Management Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2025-08-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2025-08-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 August 2025
+**Version as at:** 27 August 2025
 
 **Assent:** 22 July 1991
 
@@ -364,6 +364,8 @@ but does not include any production land
 - (k) facilities for the loading or unloading of cargo or passengers carried by sea, including a port related commercial undertaking as defined in [section 2(1)](../1988/91-port-companies-act-1988.md#DLM131688) of the Port Companies Act 1988:
 - (l) anything described as a network utility operation in regulations made for the purposes of the definition of network utility operator in [section 166](#DLM236206)
 
+**infrastructure design solution** means an infrastructure design solution made under [section 139C](../2021/36-water-services-act-2021.md#LMS1509571) of the Water Services Act 2021
+
 **infringed boundary**, in relation to a boundary activity, has the meaning given in [section 87AAB](#DLM7471355)
 
 **intensification planning instrument** or **IPI** has the meaning set out in [section 80E(1)](#LMS634001)
@@ -675,6 +677,8 @@ and **production** has a corresponding meaning
 
 **State highway** has the same meaning as in [section 2(1)](../1989/75-transit-new-zealand-act-1989.md#DLM173374) of the Government Roading Powers Act 1989
 
+**stormwater environmental performance standard** means a stormwater environmental performance standard made under [section 139A](../2021/36-water-services-act-2021.md#LMS914658) of the Water Services Act 2021
+
 **structure** means any building, equipment, device, or other facility made by people and which is fixed to land; and includes any raft
 
 **subdivision consent** has the meaning set out in [section 87(b)](#DLM233848)
@@ -748,17 +752,19 @@ and **production** has a corresponding meaning
 
 **use**,—
 
-- (a) in [sections 9](#DLM231918), [10](#DLM231927), [10A](#DLM231936), [10B](#DLM231938), [81(2)](#DLM233822), [176(1)(b)(i)](#DLM236261), and [193(a)](#DLM236733), means—
+- (a) in [sections 9](#DLM231918), [10](#DLM231927), [10A](#DLM231936), [10B](#DLM231938), [44B](#LMS1511025), [81(2)](#DLM233822), [176(1)(b)(i)](#DLM236261), and [193(a)](#DLM236733), means—
   - (i) alter, demolish, erect, extend, place, reconstruct, remove, or use a structure or part of a structure in, on, under, or over land:
   - (ii) drill, excavate, or tunnel land or disturb land in a similar way:
   - (iii) damage, destroy, or disturb the habitats of plants or animals in, on, or under land:
   - (iv) deposit a substance in, on, or under land:
   - (v) any other use of land; and
-- (b) in [sections 9](#DLM231918), [10A](#DLM231936), [81(2)](#DLM233822), [176(1)(b)(i)](#DLM236261), and [193(a)](#DLM236733), also means to enter onto or pass across the surface of water in a lake or river
+- (b) in [sections 9](#DLM231918), [10A](#DLM231936), [44B](#LMS1511025), [81(2)](#DLM233822), [176(1)(b)(i)](#DLM236261), and [193(a)](#DLM236733), also means to enter onto or pass across the surface of water in a lake or river
 
 **variation** has the meaning given in [section 43AA](#DLM2412743)
 
 **waste or other matter** means materials and substances of any kind, form, or description
+
+**wastewater environmental performance standard** means a wastewater environmental performance standard made under [section 138](../2021/36-water-services-act-2021.md#LMS556268) of the Water Services Act 2021
 
 **water**—
 
@@ -897,6 +903,7 @@ and **production** has a corresponding meaning
 - Section 2(1) **infrastructure** paragraph (a): amended, on 1 October 2008, by [section 17](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382846) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
 - Section 2(1) **infrastructure** paragraph (i): replaced, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 2(1) **infrastructure** paragraph (j): amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
+- Section 2(1) **infrastructure design solution**: inserted, on 27 August 2025, by [section 69(3)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463494) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 2(1) **infringed boundary**: inserted, on 18 October 2017, by [section 124(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669359) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 2(1) **intensification planning instrument** or **IPI**: inserted, on 21 December 2021, by [section 4](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566093) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
 - Section 2(1) **intensification streamlined planning process** or **ISPP**: inserted, on 21 December 2021, by [section 4](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566093) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
@@ -997,6 +1004,7 @@ and **production** has a corresponding meaning
 - Section 2(1) **specified energy activity**: inserted, on 21 August 2025, by [section 4](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1014973) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
 - Section 2(1) **specified territorial authority**: inserted, on 21 December 2021, by [section 4](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566093) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
 - Section 2(2) **State highway**: amended, on 1 August 2008 , by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 2(1) **stormwater environmental performance standard**: inserted, on 27 August 2025, by [section 69(3)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463494) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 2(1) **structure**: amended, on 7 July 1993, by [section 2(18)](../1993/65-resource-management-amendment-act-1993.md#DLM302699) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 2(1) **submission**: replaced, on 1 October 2009, by [section 4(23)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 2(1) **survey plan**: replaced, on 1 October 2009, by [section 4(24)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
@@ -1013,8 +1021,11 @@ and **production** has a corresponding meaning
 - Section 2(1) **unit plan**: replaced, on 20 June 2011, by [section 233(1)](../2010/22-unit-titles-act-2010.md#DLM1160866) of the Unit Titles Act 2010 (2010 No 22).
 - Section 2(1) **unitary authority**: inserted, on 8 August 2014, by [section 78](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707315) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 2(1) **use**: inserted, on 1 October 2009, by [section 4(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 2(1) **use** paragraph (a): amended, on 27 August 2025, by [section 69(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463494) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 2(1) **use** paragraph (b): amended, on 27 August 2025, by [section 69(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463494) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 2(1) **variation**: replaced, on 1 October 2009, by [section 4(25)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 2(1) **waste or other matter**: inserted, on 1 February 1995, by [section 2(2)](../1994/105-resource-management-amendment-act-1994.md#DLM341401) of the Resource Management Amendment Act 1994 (1994 No 105).
+- Section 2(1) **wastewater environmental performance standard**: inserted, on 27 August 2025, by [section 69(3)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463494) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 2(1) **wood processing activity**: inserted, on 21 August 2025, by [section 4](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1014973) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
 - Section 2(1) **working day**: replaced, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section 2(1) **working day** paragraph (a): replaced, on 12 April 2022, by [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
@@ -1395,18 +1406,21 @@ In achieving the purpose of this Act, all persons exercising functions and power
 - (a) is expressly allowed by a resource consent; or
 - (b) is allowed by [section 10](#DLM231927); or
 - (c) is an activity allowed by [section 10A](#DLM231936); or
-- (d) is an activity allowed by [section 20A](#DLM232526).
+- (d) is an activity allowed by [section 20A](#DLM232526); or
+- (e) is an activity expressly allowed by a wastewater environmental performance standard, a stormwater environmental performance standard, or an infrastructure design solution.
 
 (2) No person may use land in a manner that contravenes a regional rule unless the use—
 
 - (a) is expressly allowed by a resource consent; or
-- (b) is an activity allowed by [section 20A](#DLM232526).
+- (b) is an activity allowed by [section 20A](#DLM232526); or
+- (c) is an activity expressly allowed by a wastewater environmental performance standard, a stormwater environmental performance standard, or an infrastructure design solution.
 
 (3) No person may use land in a manner that contravenes a district rule unless the use—
 
 - (a) is expressly allowed by a resource consent; or
 - (b) is allowed by [section 10](#DLM231927); or
-- (c) is an activity allowed by [section 10A](#DLM231936).
+- (c) is an activity allowed by [section 10A](#DLM231936); or
+- (d) is an activity expressly allowed by a wastewater environmental performance standard, a stormwater environmental performance standard, or an infrastructure design solution.
 
 (4) No person may contravene [section 176](#DLM236261), [178](#DLM236271), [193](#DLM236733), or [194](#DLM236736) unless the person obtains the prior written consent of the requiring authority or the heritage protection authority.
 
@@ -1417,6 +1431,9 @@ In achieving the purpose of this Act, all persons exercising functions and power
 <details><summary>Amendment history</summary>
 
 - Section 9: replaced, on 1 October 2009, by [section 7](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218486) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 9(1)(e): inserted, on 27 August 2025, by [section 70(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463495) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 9(2)(c): inserted, on 27 August 2025, by [section 70(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463495) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 9(3)(d): inserted, on 27 August 2025, by [section 70(3)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463495) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 
 </details>
 
@@ -1572,9 +1589,9 @@ In achieving the purpose of this Act, all persons exercising functions and power
 - (f) introduce or plant any exotic or introduced plant in, on, or under the foreshore or seabed; or
 - (g) destroy, damage, or disturb any foreshore or seabed (other than for the purpose of lawfully harvesting any plant or animal) in a manner that has or is likely to have an adverse effect on historic heritage—
 
-unless expressly allowed by a national environmental standard, a rule in a regional coastal plan as well as a rule in a proposed regional coastal plan for the same region (if there is one), or a resource consent.
+unless expressly allowed by a national environmental standard, a wastewater environmental performance standard, a stormwater environmental performance standard, an infrastructure design solution, a rule in a regional coastal plan as well as a rule in a proposed regional coastal plan for the same region (if there is one), or a resource consent.
 
-(2) No person may, unless expressly allowed by a national environmental standard, a rule in a regional coastal plan or in any proposed regional coastal plan for the same region, or a resource consent,—
+(2) No person may, unless expressly allowed by a national environmental standard, a wastewater environmental performance standard, a stormwater environmental performance standard, an infrastructure design solution, a rule in a regional coastal plan or in any proposed regional coastal plan for the same region, or a resource consent,—
 
 - (a) occupy any part of the common marine and coastal area; or
 - (b) remove any sand, shingle, shell, or other natural material from that area.
@@ -1584,12 +1601,12 @@ unless expressly allowed by a national environmental standard, a rule in a regio
 - (a) in, on, under, or over any coastal marine area; or
 - (b) in relation to any natural and physical resources contained within any coastal marine area,—
 
-in a manner that contravenes a national environmental standard, a rule in a regional coastal plan, or a rule in a proposed regional coastal plan for the same region (if there is one) unless the activity is expressly allowed by a resource consent or allowed by [section 20A](#DLM232526) (certain existing lawful activities allowed).
+in a manner that contravenes a national environmental standard, a wastewater environmental performance standard, a stormwater environmental performance standard, an infrastructure design solution, a rule in a regional coastal plan, or a rule in a proposed regional coastal plan for the same region (if there is one) unless the activity is expressly allowed by a resource consent or allowed by [section 20A](#DLM232526) (certain existing lawful activities allowed).
 
 (4) In this Act,—
 
 - (a) *\[Repealed\]*
-- (b) **remove any sand, shingle, shell, or other natural material** means to take any of that material in such quantities or in such circumstances that, but for the national environmental standard or the rule in the regional coastal plan or the holding of a resource consent, a licence or profit à prendre to do so would be necessary.
+- (b) **remove any sand, shingle, shell, or other natural material** means to take any of that material in such quantities or in such circumstances that, but for the national environmental standard, the wastewater environmental performance standard, the stormwater environmental performance standard, the infrastructure design solution, or the rule in the regional coastal plan or the holding of a resource consent, a licence or profit à prendre to do so would be necessary.
 
 (5) This section applies to overflying by aircraft only to the extent to which noise emission controls for airports within the coastal marine area have been prescribed by a national environmental standard or set by a regional council.
 
@@ -1604,12 +1621,16 @@ in a manner that contravenes a national environmental standard, a rule in a regi
 - Section 12(1): amended, on 7 July 1993, by [section 10(1)(b)](../1993/65-resource-management-amendment-act-1993.md#DLM303309) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 12(1)(f): amended, on 1 August 2003, by [section 6](../2003/23-resource-management-amendment-act-2003.md#DLM195933) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 12(1)(g): inserted, on 1 August 2003, by [section 6](../2003/23-resource-management-amendment-act-2003.md#DLM195933) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 12(1): amended, on 27 August 2025, by [section 71(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463497) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 12(2): replaced, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 12(2): amended, on 27 August 2025, by [section 71(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463497) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 12(3): amended, on 1 October 2009, by [section 12(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218494) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 12(3): amended, on 1 August 2003, by [section 95](../2003/23-resource-management-amendment-act-2003.md#DLM196396) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 12(3)(b): amended, on 27 August 2025, by [section 71(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463497) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 12(4): amended, on 17 December 1997, by [section 4(2)](../1997/104-resource-management-amendment-act-1997.md#DLM421703) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 12(4): amended, on 7 July 1993, by [section 10(3)](../1993/65-resource-management-amendment-act-1993.md#DLM303309) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 12(4)(a): repealed, on 1 January 2005, by [section 5](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323916) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
+- Section 12(4)(b) **remove any sand, shingle, shell, or other natural material**: amended, on 27 August 2025, by [section 71(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463497) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 12(4)(b): amended, on 1 October 2009, by [section 12(4)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218494) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 12(4)(b): amended, on 7 July 1993, by [section 10(5)](../1993/65-resource-management-amendment-act-1993.md#DLM303309) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 12(5): replaced, on 1 October 2009, by [section 12(5)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218494) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
@@ -1657,9 +1678,9 @@ in a manner that contravenes a national environmental standard, a rule in a regi
 - (d) deposit any substance in, on, or under the bed; or
 - (e) reclaim or drain the bed—
 
-unless expressly allowed by a national environmental standard, a rule in a regional plan as well as a rule in a proposed regional plan for the same region (if there is one), or a resource consent.
+unless expressly allowed by a national environmental standard, a wastewater environmental performance standard, a stormwater environmental performance standard, an infrastructure design solution, a rule in a regional plan as well as a rule in a proposed regional plan for the same region (if there is one), or a resource consent.
 
-(2) No person may do an activity described in subsection (2A) in a manner that contravenes a national environmental standard or a regional rule unless the activity—
+(2) No person may do an activity described in subsection (2A) in a manner that contravenes a national environmental standard, a wastewater environmental performance standard, a stormwater environmental performance standard, an infrastructure design solution, or a regional rule unless the activity—
 
 - (a) is expressly allowed by a resource consent; or
 - (b) is an activity allowed by [section 20A](#DLM232526).
@@ -1679,8 +1700,10 @@ unless expressly allowed by a national environmental standard, a rule in a regio
 
 - Section 13 heading: amended, on 7 July 1993, by [section 11](../1993/65-resource-management-amendment-act-1993.md#DLM303311) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 13(1): replaced, on 7 July 1993, by [section 11](../1993/65-resource-management-amendment-act-1993.md#DLM303311) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 13(1): amended, on 27 August 2025, by [section 72(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463498) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 13(1): amended, on 1 October 2009, by [section 13(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218495) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 13(2): replaced, on 1 October 2009, by [section 13(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218495) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 13(2): amended, on 27 August 2025, by [section 72(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463498) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 13(2A): inserted, on 1 October 2009, by [section 13(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218495) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
@@ -1691,7 +1714,7 @@ unless expressly allowed by a national environmental standard, a rule in a regio
 
 #### 14 Restrictions relating to water
 
-(1) No person may take, use, dam, or divert any open coastal water, or take or use any heat or energy from any open coastal water, in a manner that contravenes a national environmental standard or a regional rule unless the activity—
+(1) No person may take, use, dam, or divert any open coastal water, or take or use any heat or energy from any open coastal water, in a manner that contravenes a national environmental standard, a wastewater environmental performance standard, a stormwater environmental performance standard, an infrastructure design solution, or a regional rule unless the activity—
 
 - (a) is expressly allowed by a resource consent; or
 - (b) is an activity allowed by [section 20A](#DLM232526).
@@ -1704,7 +1727,7 @@ unless expressly allowed by a national environmental standard, a rule in a regio
 
 (3) A person is not prohibited by subsection (2) from taking, using, damming, or diverting any water, heat, or energy if—
 
-- (a) the taking, using, damming, or diverting is expressly allowed by a national environmental standard, a rule in a regional plan as well as a rule in a proposed regional plan for the same region (if there is one), or a resource consent; or
+- (a) the taking, using, damming, or diverting is expressly allowed by a national environmental standard, a wastewater environmental performance standard, a stormwater environmental performance standard, an infrastructure design solution, a rule in a regional plan as well as a rule in a proposed regional plan for the same region (if there is one), or a resource consent; or
 - (b) in the case of fresh water, the water, heat, or energy is required to be taken or used for—
   - (i) an individual's reasonable domestic needs; or
   - (ii) the reasonable needs of a person’s animals for drinking water,—
@@ -1718,8 +1741,10 @@ unless expressly allowed by a national environmental standard, a rule in a regio
 <details><summary>Amendment history</summary>
 
 - Section 14(1): replaced, on 1 October 2009, by [section 14(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218496) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 14(1): amended, on 27 August 2025, by [section 73(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463499) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 14(2): replaced, on 1 October 2009, by [section 14(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218496) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 14(3): amended, on 1 October 2009, by [section 14(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218496) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 14(3)(a): amended, on 27 August 2025, by [section 73(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463499) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 14(3)(a): amended, on 1 October 2009, by [section 14(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218496) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 14(3)(b)(ii): amended, on 19 April 2017, by [section 8](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669161) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 14(3)(e): amended, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
@@ -1739,9 +1764,9 @@ unless expressly allowed by a national environmental standard, a rule in a regio
 - (c) contaminant from any industrial or trade premises into air; or
 - (d) contaminant from any industrial or trade premises onto or into land—
 
-unless the discharge is expressly allowed by a national environmental standard or other regulations, a rule in a regional plan as well as a rule in a proposed regional plan for the same region (if there is one), or a resource consent.
+unless the discharge is expressly allowed by a national environmental standard or other regulations, a wastewater environmental performance standard, a stormwater environmental performance standard, an infrastructure design solution, a rule in a regional plan as well as a rule in a proposed regional plan for the same region (if there is one), or a resource consent.
 
-(2) No person may discharge a contaminant into the air, or into or onto land, from a place or any other source, whether moveable or not, in a manner that contravenes a national environmental standard unless the discharge—
+(2) No person may discharge a contaminant into the air, or into or onto land, from a place or any other source, whether moveable or not, in a manner that contravenes a national environmental standard, a wastewater environmental performance standard, a stormwater environmental performance standard, or an infrastructure design solution unless the discharge—
 
 - (a) is expressly allowed by other regulations; or
 - (b) is expressly allowed by a resource consent; or
@@ -1750,6 +1775,7 @@ unless the discharge is expressly allowed by a national environmental standard o
 (2A) No person may discharge a contaminant into the air, or into or onto land, from a place or any other source, whether moveable or not, in a manner that contravenes a regional rule unless the discharge—
 
 - (a) is expressly allowed by a national environmental standard or other regulations; or
+- (aa) is expressly allowed by a wastewater environmental performance standard, a stormwater environmental performance standard, or an infrastructure design solution; or
 - (b) is expressly allowed by a resource consent; or
 - (c) is an activity allowed by [section 20A](#DLM232526).
 
@@ -1757,9 +1783,12 @@ unless the discharge is expressly allowed by a national environmental standard o
 
 <details><summary>Amendment history</summary>
 
+- Section 15(1): amended, on 27 August 2025, by [section 74(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463500) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 15(1): amended, on 1 October 2009, by [section 15(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218497) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 15(2): replaced, on 1 October 2009, by [section 15(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218497) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 15(2): amended, on 27 August 2025, by [section 74(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463500) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 15(2A): inserted, on 1 October 2009, by [section 15(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218497) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 15(2A)(aa): inserted, on 27 August 2025, by [section 74(3)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463500) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 15(3): inserted, on 20 August 1998, by [section 5](../1994/105-resource-management-amendment-act-1994.md#DLM341404) of the Resource Management Amendment Act 1994 (1994 No 105).
 
 </details>
@@ -4604,6 +4633,57 @@ A national environmental standard for an activity that is a discharge may descri
 
 </details>
 
+### Designations
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 27 August 2025, by [section 75](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463504) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
+</details>
+
+<a id="LMS1511025"></a>
+
+#### 44B Relationship between environmental performance standards, infrastructure design solutions, and designations
+
+(1) A designation that exists when a stormwater environmental performance standard, a wastewater environmental performance standard, or an infrastructure design solution is made prevails over the environmental performance standard or the infrastructure design solution until the earlier of the following:
+
+- (a) the designation lapses:
+- (b) the designation is altered under [section 181](#DLM236282) by the alteration of conditions in it to which the environmental performance standard or infrastructure design solution is relevant.
+
+(2) If the conditions of a designation are altered as described in subsection (1)(b), the environmental performance standard or infrastructure design solution—
+
+- (a) applies to the altered conditions; and
+- (b) does not apply to the unaltered conditions.
+
+(3) Despite subsection (1), a stormwater environmental performance standard, a wastewater environmental performance standard, or an infrastructure design solution prevails over a designation that requires an outline plan if, when the environmental performance standard or infrastructure design solution is made,—
+
+- (a) the designation exists; and
+- (b) no outline plan for the designation has completed the process described in [section 176A](#DLM236267).
+
+(4) A stormwater environmental performance standard, a wastewater environmental performance standard, or an infrastructure design solution that exists when a designation is made prevails over the designation.
+
+(5) A use is not required to comply with a stormwater environmental performance standard, a wastewater environmental performance standard, or an infrastructure design solution if—
+
+- (a) the use was lawfully established by way of a designation that has been removed; and
+- (b) the effects of the use, in character, intensity, and scale, are the same as or similar to those that existed before the designation was removed; and
+- (c) the environmental performance standard or infrastructure design solution is made—
+  - (i) after the designation was made; and
+  - (ii) before or after the designation is removed.
+
+(6) Work under a designation is not required to comply with a stormwater environmental performance standard, a wastewater environmental performance standard, or an infrastructure design solution if the work has come under the designation through the following sequence of events:
+
+- (a) the work is made; and
+- (b) the environmental performance standard or infrastructure design solution is made; and
+- (c) the designation is applied to the work.
+
+(7) In this section, **conditions** includes a condition about the physical boundaries of a designation.
+
+<details><summary>Amendment history</summary>
+
+- Section 44B: inserted, on 27 August 2025, by [section 75](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463504) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
+</details>
+
 ### National policy statements
 
 <a id="DLM233344"></a>
@@ -5414,6 +5494,164 @@ On and after the commencement of this section and until 31 December 2027, the fo
 <details><summary>Amendment history</summary>
 
 - Section 58JA: inserted, on 21 August 2025, by [section 15](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1460778) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
+
+</details>
+
+### Wastewater and stormwater environmental performance standards
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 27 August 2025, by [section 76](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463514) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
+</details>
+
+<a id="LMS1525915"></a>
+
+#### 58JB Relationship between wastewater and stormwater environmental performance standards and other instruments
+
+(1) A wastewater environmental performance standard or a stormwater environmental performance standard prevails over a rule.
+
+(2) Subsection (1) applies whether the rule is more or less stringent than the wastewater environmental performance standard or the stormwater environmental performance standard.
+
+(3) If there is any conflict or duplication between a wastewater environmental performance standard or a stormwater environmental performance standard and a document listed in subsection (4), the environmental performance standard prevails.
+
+(4) The documents are—
+
+- (a) a national policy statement:
+- (b) a New Zealand coastal policy statement:
+- (c) a national environmental standard:
+- (d) a regional policy statement:
+- (e) a regional plan:
+- (f) a district plan.
+
+(5) However, if anything in a document listed in subsection (4)(d), (e), or (f) (the **relevant document**) conflicts with or duplicates anything in a wastewater environmental performance standard or a stormwater environmental performance standard, then, to the extent that the conflict or duplication results from the relevant document giving effect to Te Ture Whaimana o Te Awa o Waikato—the Vision and Strategy for the Waikato River,—
+
+- (a) subsection (3) does not apply; and
+- (b) the relevant document prevails.
+
+(6) If a local authority’s plan or proposed plan contains a rule that conflicts with or duplicates a provision in a wastewater environmental performance standard or a stormwater environmental performance standard, the local authority must amend the plan or proposed plan to remove the conflict or duplication—
+
+- (a) without using the process in Schedule 1; and
+- (b) as soon as practicable after the date on which the standard comes into force.
+
+(7) Every local authority and consent authority must—
+
+- (a) enforce the observance of stormwater environmental performance standards and wastewater environmental performance standards—
+  - (i) within the limits specified in subsections (5) and (8); and
+  - (ii) to the extent to which their powers enable them to do so; and
+- (b) observe stormwater environmental performance standards and wastewater environmental performance standards.
+
+(8) However, subsections (1), (2), and (6) do not apply if—
+
+- (a) the rule gives effect to Te Ture Whaimana o Te Awa o Waikato—the Vision and Strategy for the Waikato River; and
+- (b) the rule is more stringent than the wastewater environmental performance standard or the stormwater environmental performance standard.
+
+<details><summary>Amendment history</summary>
+
+- Section 58JB: inserted, on 27 August 2025, by [section 76](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463514) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
+</details>
+
+<a id="LMS1525916"></a>
+
+#### 58JC Plan may permit effects that wastewater or stormwater environmental performance standard does not deal with
+
+(1) Subsection (2) applies if a wastewater environmental performance standard or a stormwater environmental performance standard provides that—
+
+- (a) an activity is permitted; or
+- (b) an activity does not require a resource consent.
+
+(2) A plan may permit, and impose conditions that deal with, any effects of the activity that differ from those regulated or managed in the environmental performance standard.
+
+(3) However, subsection (2) does not apply if the environmental performance standard provides otherwise.
+
+<details><summary>Amendment history</summary>
+
+- Section 58JC: inserted, on 27 August 2025, by [section 76](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463514) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
+</details>
+
+### Infrastructure design solutions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 27 August 2025, by [section 76](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463514) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
+</details>
+
+<a id="LMS1525919"></a>
+
+#### 58JD Relationship between infrastructure design solutions and other instruments
+
+(1) An infrastructure design solution prevails over a rule.
+
+(2) Subsection (1) applies whether the rule is more or less stringent than the infrastructure design solution.
+
+(3) However, a rule prevails over the infrastructure design solution, and subsections (1) and (2) do not apply, if—
+
+- (a) the rule is included in a district plan or regional plan to give effect to Te Ture Whaimana o Te Awa o Waikato—the Vision and Strategy for the Waikato River; and
+- (b) the rule is more stringent than the infrastructure design solution.
+
+(4) If there is any conflict or duplication between an infrastructure design solution and a document listed in subsection (5), the infrastructure design solution prevails.
+
+(5) The documents are—
+
+- (a) a national policy statement:
+- (b) a New Zealand coastal policy statement:
+- (c) a national environmental standard:
+- (d) a regional policy statement:
+- (e) a regional plan:
+- (f) a district plan.
+
+(6) However, if anything in a document listed in subsection (5)(d), (e), or (f) (the **relevant document**) conflicts with or duplicates anything in an infrastructure design solution, then, to the extent that the conflict or duplication results from the relevant document giving effect to Te Ture Whaimana o Te Awa o Waikato—the Vision and Strategy for the Waikato River,—
+
+- (a) subsection (4) does not apply; and
+- (b) the relevant document prevails.
+
+(7) If a local authority’s plan or proposed plan contains a rule that conflicts with or duplicates a provision in an infrastructure design solution, the local authority must amend the plan or proposed plan to remove the inconsistency or duplication—
+
+- (a) without using the process in Schedule 1; and
+- (b) as soon as practicable after the date on which the standard comes into force.
+
+(8) However, subsection (7) does not apply if—
+
+- (a) the rule gives effect to Te Ture Whaimana o Te Awa o Waikato—the Vision and Strategy for the Waikato River; and
+- (b) the rule is more stringent than the infrastructure design solution.
+
+<details><summary>Amendment history</summary>
+
+- Section 58JD: inserted, on 27 August 2025, by [section 76](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463514) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
+</details>
+
+<a id="LMS1525920"></a>
+
+#### 58JE Plan may permit effects that infrastructure design solution does not deal with
+
+(1) Subsection (2) applies if an infrastructure design solution provides that—
+
+- (a) an activity is permitted; or
+- (b) an activity does not require a resource consent.
+
+(2) A plan may permit, and impose conditions that deal with, any effects of the activity that differ from those regulated or managed in the infrastructure design solution.
+
+(3) However, subsection (2) does not apply if the infrastructure design solution provides otherwise.
+
+<details><summary>Amendment history</summary>
+
+- Section 58JE: inserted, on 27 August 2025, by [section 76](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463514) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
+</details>
+
+<a id="LMS1525921"></a>
+
+#### 58JF References to infrastructure design solutions
+
+In this Act, each reference to an infrastructure design solution must be read, unless the context otherwise requires, as referring only to an infrastructure design solution that the relevant person has decided to rely on.
+
+<details><summary>Amendment history</summary>
+
+- Section 58JF: inserted, on 27 August 2025, by [section 76](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463514) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 
 </details>
 
@@ -8946,9 +9184,9 @@ In this Act, the term **resource consent** means any of the following:
 
 #### 87A Classes of activities
 
-(1) If an activity is described in this Act, regulations (including any national environmental standard), a plan, or a proposed plan as a permitted activity, a resource consent is not required for the activity if it complies with the requirements, conditions, and permissions, if any, specified in the Act, regulations, plan, or proposed plan.
+(1) If an activity is described in this Act, regulations, a plan, or a proposed plan as a permitted activity, a resource consent is not required for the activity if it complies with the requirements, conditions, and permissions, if any, specified in the Act, regulations, plan, or proposed plan.
 
-(2) If an activity is described in this Act, regulations (including any national environmental standard), a plan, or a proposed plan as a controlled activity, a resource consent is required for the activity and—
+(2) If an activity is described in this Act, regulations, a plan, or a proposed plan as a controlled activity, a resource consent is required for the activity and—
 
 - (a) the consent authority must grant a resource consent except if—
   - (i) [section 106](#DLM234389) or [106A](#LMS1494577) applies; or
@@ -8956,12 +9194,12 @@ In this Act, the term **resource consent** means any of the following:
 - (b) the consent authority's power to impose conditions on the resource consent is restricted to the matters over which control is reserved (whether in its plan or proposed plan, a national environmental standard, or otherwise); and
 - (c) the activity must comply with the requirements, conditions, and permissions, if any, specified in the Act, regulations, plan, or proposed plan.
 
-(3) If an activity is described in this Act, regulations (including any national environmental standard), a plan, or a proposed plan as a restricted discretionary activity, a resource consent is required for the activity and—
+(3) If an activity is described in this Act, regulations, a plan, or a proposed plan as a restricted discretionary activity, a resource consent is required for the activity and—
 
 - (a) the consent authority's power to decline a consent, or to grant a consent and to impose conditions on the consent, is restricted to the matters over which discretion is restricted (whether in its plan or proposed plan, a national environmental standard, or otherwise); and
 - (b) if granted, the activity must comply with the requirements, conditions, and permissions, if any, specified in the Act, regulations, plan, or proposed plan.
 
-(4) If an activity is described in this Act, regulations (including any national environmental standard), a plan, or a proposed plan as a discretionary activity, a resource consent is required for the activity and—
+(4) If an activity is described in this Act, regulations, a plan, or a proposed plan as a discretionary activity, a resource consent is required for the activity and—
 
 - (a) the consent authority may decline the consent or grant the consent with or without conditions; and
 - (b) if granted, the activity must comply with the requirements, conditions, and permissions, if any, specified in the Act, regulations, plan, or proposed plan.
@@ -8978,13 +9216,25 @@ In this Act, the term **resource consent** means any of the following:
 
 (7) However, subsection (6) does not apply to a concurrent application lodged under [subpart 4](#DLM4119149) of Part 7A.
 
+(8) In this section, **regulations** includes—
+
+- (a) any national environmental standard; and
+- (b) any stormwater environmental performance standard; and
+- (c) any wastewater environmental performance standard; and
+- (d) any infrastructure design solution.
+
 <details><summary>Amendment history</summary>
 
 - Section 87A: inserted, on 1 October 2009, by [section 69](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218601) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 87A(1): amended, on 27 August 2025, by [section 77(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463516) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 87A(2): amended, on 27 August 2025, by [section 77(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463516) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 87A(2)(a): replaced, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 87A(2)(a)(i): amended, on 21 August 2025, by [section 31](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015031) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
+- Section 87A(3): amended, on 27 August 2025, by [section 77(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463516) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 87A(4): amended, on 27 August 2025, by [section 77(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463516) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 87A(6): amended, on 1 October 2011, by [section 19(1)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959743) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 - Section 87A(7): inserted, on 1 October 2011, by [section 19(2)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959743) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 87A(8): inserted, on 27 August 2025, by [section 77(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463516) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 
 </details>
 
@@ -10157,7 +10407,12 @@ then the authority may hear and decide the application as if the application rel
 
 (5) The criteria for step 2 are as follows:
 
-- (a) the application is for a resource consent for 1 or more activities, and each activity is subject to a rule or national environmental standard that precludes public notification:
+- (a) the application is for a resource consent for 1 or more activities and public notification is precluded for each activity by 1 or more of the following:
+  - (i) a rule:
+  - (ii) a national environmental standard:
+  - (iii) an infrastructure design solution:
+  - (iv) a stormwater environmental performance standard:
+  - (v) a wastewater environmental performance standard:
 - (b) the application is for a resource consent for 1 or more of the following, but no other, activities:
   - (i) a controlled activity:
   - (ii) *\[Repealed\]*
@@ -10188,6 +10443,7 @@ then the authority may hear and decide the application as if the application rel
 <details><summary>Amendment history</summary>
 
 - Section 95A: replaced, on 18 October 2017, by [section 137](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669415) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 95A(5)(a): replaced, on 27 August 2025, by [section 78](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463517) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 95A(5)(b)(ii): repealed, on 30 September 2020, by [section 33(1)](../2020/30-resource-management-amendment-act-2020.md#LMS259134) of the Resource Management Amendment Act 2020 (2020 No 30).
 - Section 95A(5)(b)(iv): repealed, on 30 September 2020, by [section 33(1)](../2020/30-resource-management-amendment-act-2020.md#LMS259134) of the Resource Management Amendment Act 2020 (2020 No 30).
 - Section 95A(6): repealed, on 30 September 2020, by [section 33(2)](../2020/30-resource-management-amendment-act-2020.md#LMS259134) of the Resource Management Amendment Act 2020 (2020 No 30).
@@ -10223,7 +10479,12 @@ then the authority may hear and decide the application as if the application rel
 
 (6) The criteria for step 2 are as follows:
 
-- (a) the application is for a resource consent for 1 or more activities, and each activity is subject to a rule or national environmental standard that precludes limited notification:
+- (a) the application is for a resource consent for 1 or more activities and public notification is precluded for each activity by 1 or more of the following:
+  - (i) a rule:
+  - (ii) a national environmental standard:
+  - (iii) an infrastructure design solution:
+  - (iv) a stormwater environmental performance standard:
+  - (v) a wastewater environmental performance standard:
 - (b) the application is for a controlled activity (but no other activities) that requires a resource consent under a district plan (other than a subdivision of land).
 
 **Step 3: if not precluded by step 2, certain other affected persons must be notified**
@@ -10244,6 +10505,7 @@ then the authority may hear and decide the application as if the application rel
 <details><summary>Amendment history</summary>
 
 - Section 95B: replaced, on 18 October 2017, by [section 137](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669415) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 95B(6)(a): replaced, on 27 August 2025, by [section 79](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463518) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 95B(6)(b): replaced, on 1 July 2020, by [section 34(1)](../2020/30-resource-management-amendment-act-2020.md#LMS259135) of the Resource Management Amendment Act 2020 (2020 No 30).
 - Section 95B(7): replaced, on 1 July 2020, by [section 34(2)](../2020/30-resource-management-amendment-act-2020.md#LMS259135) of the Resource Management Amendment Act 2020 (2020 No 30).
 
@@ -10697,6 +10959,9 @@ and any consent shall be issued by the relevant consent authority accordingly.
 - (ab) any measure proposed or agreed to by the applicant for the purpose of ensuring positive effects on the environment to offset or compensate for any adverse effects on the environment that will or may result from allowing the activity; and
 - (b) any relevant provisions of—
   - (i) a national environmental standard:
+  - (ia) a wastewater environmental performance standard:
+  - (ib) a stormwater environmental performance standard:
+  - (ic) an infrastructure design solution:
   - (ii) other regulations:
   - (iii) a national policy statement:
   - (iv) a New Zealand coastal policy statement:
@@ -10712,15 +10977,33 @@ and any consent shall be issued by the relevant consent authority accordingly.
 
 (2C) Subsection (2B) applies until such time as the regional council, in the case of a consent authority that is a regional council, has completed its obligations in relation to its regional planning documents under [section 93](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3597408) of the Marine and Coastal Area (Takutai Moana) Act 2011.
 
-(2D) When considering a resource consent application that relates to a wastewater network, as defined in [section 5](../2021/36-water-services-act-2021.md#LMS374656) of the Water Services Act 2021, a consent authority—
+(2D) When considering a resource consent application that relates to a wastewater network, as defined in [section 5](../2021/36-water-services-act-2021.md#LMS374656) of the Water Services Act 2021,—
 
-- (a) must not grant the consent contrary to a wastewater environmental performance standard made under [section 138](../2021/36-water-services-act-2021.md#LMS556268) of that Act; and
-- (b) must include, as a condition of granting the consent, requirements that are no less restrictive than is necessary to give effect to the wastewater environmental performance standard.
+- (a) a consent authority must not grant the consent contrary to—
+  - (i) a wastewater environmental performance standard made under [section 138](../2021/36-water-services-act-2021.md#LMS556268) of that Act; or
+  - (ii) an infrastructure design solution; and
+- (b) a consent authority must include, as a condition of granting the consent, requirements that are no more or less restrictive than is necessary to give effect to—
+  - (i) the wastewater environmental performance standard; or
+  - (ii) the infrastructure design solution.
+
+(2DA) However, subsection (2D)—
+
+- (a) does not apply if an exception under a wastewater environmental performance standard or an infrastructure design solution applies; and
+- (b) except as expressly otherwise provided in this Act, does not prevent a consent authority from including, as a condition of granting a resource consent, a requirement that relates to any activity, effect, or other matter that a wastewater environmental standard or an infrastructure design solution does not regulate or manage.
 
 (2E) When considering a resource consent application that relates to a stormwater network, as defined in [section 5](../2021/36-water-services-act-2021.md#LMS374656) of the Water Services Act 2021, a consent authority—
 
-- (a) must not grant the consent contrary to a stormwater environmental performance standard made under [section 139A](../2021/36-water-services-act-2021.md#LMS914658) of that Act; and
-- (b) must include, as a condition of granting the consent, requirements that are no less restrictive than is necessary to give effect to the stormwater environmental performance standard.
+- (a) must not grant the consent contrary to—
+  - (i) a stormwater environmental performance standard made under [section 139A](../2021/36-water-services-act-2021.md#LMS914658) of that Act; or
+  - (ii) an infrastructure design solution; and
+- (b) must include, as a condition of granting the consent, requirements that are no more or less restrictive than is necessary to give effect to—
+  - (i) the stormwater environmental performance standard; or
+  - (ii) the infrastructure design solution.
+
+(2EAAA) However, subsection (2E)—
+
+- (a) does not apply if an exception under a stormwater environmental performance standard or an infrastructure design solution applies; and
+- (b) except as expressly otherwise provided in this Act, does not prevent a consent authority from including, as a condition of granting a resource consent, a requirement that relates to any activity, effect, or other matter that a stormwater environmental standard or an infrastructure design solution does not regulate or manage.
 
 (2EA) When considering a resource consent application, a consent authority may have regard to any previous or current abatement notices, enforcement orders, infringement notices, or convictions under this Act received by the applicant, if the applicant is not a natural person or, if the applicant is a natural person, received by the applicant within the previous 7 years.
 
@@ -10763,14 +11046,19 @@ and any consent shall be issued by the relevant consent authority accordingly.
 - Section 104(1): amended, on 21 December 2021, by [section 13](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566151) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
 - Section 104(1)(ab): inserted, on 18 October 2017, by [section 143](../2017/15-resource-legislation-amendment-act-2017.md#DLM6981201) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 104(1)(b): replaced, on 1 October 2009, by [section 83(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218654) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 104(1)(b)(ia): inserted, on 27 August 2025, by [section 80(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463519) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 104(1)(b)(ib): inserted, on 27 August 2025, by [section 80(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463519) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 104(1)(b)(ic): inserted, on 27 August 2025, by [section 80(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463519) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 104(2): amended, on 1 October 2009, by [section 83(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218654) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 104(2A): inserted, on 10 August 2005, by [section 59](../2005/87-resource-management-amendment-act-2005.md#DLM360118) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 104(2A): amended, on 1 October 2011, by [section 23(1)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959747) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 - Section 104(2B): inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 104(2B): amended, on 4 September 2013, by [section 17](../2013/63-resource-management-amendment-act-2013.md#DLM5463521) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 104(2C): inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
-- Section 104(2D): inserted, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
-- Section 104(2E): inserted, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
+- Section 104(2D): replaced, on 27 August 2025, by [section 80(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463519) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 104(2DA): inserted, on 27 August 2025, by [section 80(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463519) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 104(2E): replaced, on 27 August 2025, by [section 80(3)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463519) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 104(2EAAA): inserted, on 27 August 2025, by [section 80(3)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463519) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 104(2EA): inserted, on 21 August 2025, by [section 38(1)](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015047) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
 - Section 104(2F): inserted, on 25 October 2024, by [section 23](../2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962924) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
 - Section 104(2G): inserted, on 25 October 2024, by [section 23](../2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962924) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
@@ -10799,7 +11087,7 @@ After considering an application for a resource consent for a controlled activit
 
 - (a) must grant the resource consent, unless it has insufficient information to determine whether or not the activity is a controlled activity; and
 - (b) may impose conditions on the consent under [section 108](#DLM234810) only for those matters—
-  - (i) over which control is reserved in national environmental standards or other regulations; or
+  - (i) over which control is reserved in national environmental standards, wastewater environmental performance standards, stormwater environmental performance standards, infrastructure design solutions, or other regulations; or
   - (ii) over which it has reserved its control in its plan or proposed plan.
 
 <details><summary>Amendment history</summary>
@@ -10807,6 +11095,7 @@ After considering an application for a resource consent for a controlled activit
 - Section 104A: inserted, on 1 August 2003, by [section 44](../2003/23-resource-management-amendment-act-2003.md#DLM196317) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 104A(a): replaced, on 10 August 2005, by [section 60](../2005/87-resource-management-amendment-act-2005.md#DLM360119) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 104A(b): replaced, on 1 October 2009, by [section 84](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218655) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 104A(b)(i): amended, on 27 August 2025, by [section 81](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463520) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 
 </details>
 
@@ -10831,19 +11120,21 @@ After considering an application for a resource consent for a discretionary acti
 
 (1) When considering an application for a resource consent for a restricted discretionary activity, a consent authority must consider only those matters over which—
 
-- (a) a discretion is restricted in national environmental standards or other regulations:
+- (a) a discretion is restricted in national environmental standards, wastewater environmental performance standards, stormwater environmental performance standards, infrastructure design solutions, or other regulations:
 - (b) it has restricted the exercise of its discretion in its plan or proposed plan.
 
 (2) The consent authority may grant or refuse the application.
 
 (3) However, if it grants the application, the consent authority may impose conditions under [section 108](#DLM234810) only for those matters over which—
 
-- (a) a discretion is restricted in national environmental standards or other regulations:
+- (a) a discretion is restricted in national environmental standards, wastewater environmental performance standards, stormwater environmental performance standards, infrastructure design solutions, or other regulations:
 - (b) it has restricted the exercise of its discretion in its plan or proposed plan.
 
 <details><summary>Amendment history</summary>
 
 - Section 104C: replaced, on 1 October 2009, by [section 85](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218656) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 104C(1)(a): amended, on 27 August 2025, by [section 82](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463521) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 104C(3)(a): amended, on 27 August 2025, by [section 82](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463521) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 
 </details>
 
@@ -10867,6 +11158,33 @@ After considering an application for a resource consent for a discretionary acti
 - Section 104D(1): amended, on 18 October 2017, by [section 144](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669442) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 104D(1): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 104D(1)(a): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+
+</details>
+
+<a id="LMS1525911"></a>
+
+#### 104DA Circumstances in which consent authority may grant resource consent contrary to standards and solutions
+
+(1) Despite the provisions listed in subsection (2), a consent authority may grant a resource consent contrary to a stormwater environmental performance standard, a wastewater environmental performance standard, or an infrastructure design solution for the purpose of giving effect to—
+
+- (a) Te Ture Whaimana o Te Awa o Waikato—the Vision and Strategy for the Waikato River; or
+- (b) a provision that is included in a regional policy statement or a proposed regional policy statement to give effect to Te Ture Whaimana o Te Awa o Waikato—the Vision and Strategy for the Waikato River; or
+- (c) a provision that—
+  - (i) is included in a plan or proposed plan to give effect to Te Ture Whaimana o Te Awa o Waikato—the Vision and Strategy for the Waikato River; and
+  - (ii) is more stringent than the environmental performance standard or infrastructure design solution.
+
+(2) The provisions are—
+
+- (a) [section 87A](#DLM2414711):
+- (b) [section 104(2D) and (2E)](#DLM234355):
+- (c) [section 105(3)](#DLM234380):
+- (d) [section 107(4)](#DLM234392):
+- (e) [section 123(aa) and (ab)](#DLM235205):
+- (f) [section 128](#DLM235230).
+
+<details><summary>Amendment history</summary>
+
+- Section 104DA: inserted, on 27 August 2025, by [section 83](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463523) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 
 </details>
 
@@ -10929,9 +11247,15 @@ When considering an application for a resource consent, the consent authority mu
 
 (2) If an application is for a resource consent for a reclamation, the consent authority must, in addition to the matters in [section 104(1)](#DLM234355), consider whether an esplanade reserve or esplanade strip is appropriate and, if so, impose a condition under [section 108(2)(g)](#DLM234810) on the resource consent.
 
+(3) However, subsections (1) and (2) do not apply if an application is for an activity—
+
+- (a) that is regulated by a wastewater environmental performance standard or a stormwater environmental performance standard and the application complies with the relevant environmental performance standard; or
+- (b) that is regulated by an infrastructure design solution and the application complies with the infrastructure design solution.
+
 <details><summary>Amendment history</summary>
 
 - Section 105: replaced, on 1 August 2003, by [section 44](../2003/23-resource-management-amendment-act-2003.md#DLM196317) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 105(3): inserted, on 27 August 2025, by [section 84](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463524) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 
 </details>
 
@@ -11029,6 +11353,11 @@ and that it is consistent with the purpose of this Act to do so.
 
 (3) In addition to any other conditions imposed under this Act, a discharge permit or coastal permit may include conditions requiring the holder of the permit to undertake such works in such stages throughout the term of the permit as will ensure that upon the expiry of the permit the holder can meet the requirements of subsection (1) and of any relevant regional rules.
 
+(4) However, this section does not apply if an application is for an activity—
+
+- (a) that is regulated by a wastewater environmental performance standard or a stormwater environmental performance standard and the application complies with the relevant environmental performance standard; or
+- (b) that is regulated by an infrastructure design solution and the application complies with the design solution.
+
 <details><summary>Amendment history</summary>
 
 - Section 107(1): amended, on 25 October 2024, by [section 24(1)](../2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS983873) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
@@ -11040,6 +11369,7 @@ and that it is consistent with the purpose of this Act to do so.
 - Section 107(2): amended, on 20 August 1998, by [section 14(2)](../1994/105-resource-management-amendment-act-1994.md#DLM341415) of the Resource Management Amendment Act 1994 (1994 No 105).
 - Section 107(2A): inserted, on 25 October 2024, by [section 24(2)](../2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS983873) of the Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43).
 - Section 107(3): replaced, on 7 July 1993, by [section 57(4)](../1993/65-resource-management-amendment-act-1993.md#DLM303375) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 107(4): inserted, on 27 August 2025, by [section 85](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463525) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 
 </details>
 
@@ -11144,7 +11474,7 @@ and that it is consistent with the purpose of this Act to do so.
 
 #### 108 Conditions of resource consents
 
-(1) Except as expressly provided in this section and subject to [section 108AA](#DLM7471372) and any regulations, a resource consent may be granted on any condition that the consent authority considers appropriate, including any condition of a kind referred to in subsection (2).
+(1) Except as expressly provided in this section and subject to [section 108AA](#DLM7471372) and any wastewater environmental performance standards, any stormwater environmental performance standards, any infrastructure design solutions, and any regulations, a resource consent may be granted on any condition that the consent authority considers appropriate, including any condition of a kind referred to in subsection (2).
 
 (2) A resource consent may include any 1 or more of the following conditions:
 
@@ -11199,6 +11529,7 @@ the inclusion of that condition is the most efficient and effective means of pre
 <details><summary>Amendment history</summary>
 
 - Section 108(1): replaced, on 17 December 1997, by [section 24(1)](../1997/104-resource-management-amendment-act-1997.md#DLM421730) of the Resource Management Amendment Act 1997 (1997 No 104).
+- Section 108(1): amended, on 27 August 2025, by [section 86](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463526) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 108(1): amended, on 18 October 2017, by [section 146](../2017/15-resource-legislation-amendment-act-2017.md#DLM6911302) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 108(2): replaced, on 17 December 1997, by [section 24(1)](../1997/104-resource-management-amendment-act-1997.md#DLM421730) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 108(2)(b): replaced, on 1 August 2003, by [section 45(1)](../2003/23-resource-management-amendment-act-2003.md#DLM196325) of the Resource Management Amendment Act 2003 (2003 No 23).
@@ -11230,7 +11561,8 @@ the inclusion of that condition is the most efficient and effective means of pre
   - (i) an adverse effect of the activity on the environment:
   - (ii) an applicable district or regional rule, or a national environmental standard:
   - (iii) a wastewater environmental performance standard made under [section 138](../2021/36-water-services-act-2021.md#LMS556268) of the Water Services Act 2021:
-  - (iv) a stormwater environmental performance standard made under [section 139A](../2021/36-water-services-act-2021.md#LMS914658) of the Water Services Act 2021; or
+  - (iv) a stormwater environmental performance standard made under [section 139A](../2021/36-water-services-act-2021.md#LMS914658) of the Water Services Act 2021:
+  - (v) an infrastructure design solution; or
 - (c) the condition relates to administrative matters that are essential for the efficient implementation of the relevant resource consent.
 
 (2) Subsection (1) does not limit this Act or regulations made under it.
@@ -11246,6 +11578,7 @@ the inclusion of that condition is the most efficient and effective means of pre
 - Section 108AA: inserted, on 18 October 2017, by [section 147](../2017/15-resource-legislation-amendment-act-2017.md#DLM6981219) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 108AA(1)(b): replaced, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 - Section 108AA(1)(b)(iv): inserted, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
+- Section 108AA(1)(b)(v): inserted, on 27 August 2025, by [section 87](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463527) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 108AA(3): amended, on 21 August 2025, by [section 43](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015053) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
 
 </details>
@@ -11808,22 +12141,49 @@ no coastal permit shall be regarded as an authority for the holder to remove san
 
 </details>
 
+<a id="LMS1525957"></a>
+
+#### 122A Resource consent prevails over specified instruments
+
+(1) A resource consent that is granted before one of the following instruments is made prevails over that instrument:
+
+- (a) a stormwater environmental performance standard under [section 139A](../2021/36-water-services-act-2021.md#LMS914658) of the Water Services Act 2021:
+- (b) a wastewater environmental performance standard made under [section 138](../2021/36-water-services-act-2021.md#LMS556268) of the Water Services Act 2021.
+
+(2) However, subsection (1) ceases to apply when—
+
+- (a) the consent authority reviews the conditions of the resource consent under [section 128(1)(bc)](#DLM235230); and
+- (b) the review results in either or both of the instruments listed in subsection (1) prevailing over the resource consent.
+
+<details><summary>Amendment history</summary>
+
+- Section 122A: inserted, on 27 August 2025, by [section 88](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463529) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
+</details>
+
 ### Duration of consent
 
 <a id="DLM235205"></a>
 
 #### 123 Duration of consent
 
-Except as provided in [section 123A](#DLM4119047), [123B](#LMS1494586), [125](#DLM235211), or [127B](#LMS1494622),—
+(1) Except as provided in [section 123A](#DLM4119047), [123B](#LMS1494586), [125](#DLM235211), or [127B](#LMS1494622),—
 
 - (a) the period for which a coastal permit for a reclamation, or a land use consent in respect of a reclamation that would otherwise contravene [section 13](#DLM231970), is granted is unlimited, unless otherwise specified in the consent:
+- (aa) the period for which a resource consent for an activity that meets the requirements of a wastewater environmental performance standard or a stormwater environmental performance standard is granted is 35 years:
+- (ab) the period for which a resource consent for a wastewater treatment plant that meets the requirements of an infrastructure design solution is granted is 35 years:
 - (b) subject to paragraph (c), the period for which any other land use consent, or a subdivision consent, is granted is unlimited, unless otherwise specified in the consent:
 - (c) the period for which any other coastal permit, or any other land use consent to do something that would otherwise contravene [section 13](#DLM231970), is granted is such period, not exceeding 35 years, as is specified in the consent and if no such period is specified, is 5 years from the date of commencement of the consent under [section 116](#DLM234865):
 - (d) the period for which any other resource consent is granted is the period (not exceeding 35 years from the date of granting) specified in the consent and, if no such period is specified, is 5 years from the date of commencement of the consent under [section 116](#DLM234865).
 
+(2) Despite anything in subsection (1), the period of an extant wastewater consent (as defined in [section 139B](#LMS1525982)), may be extended as specified in [section 139C](#LMS1525983).
+
 <details><summary>Amendment history</summary>
 
-- Section 123: amended, on 21 August 2025, by [section 44](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1460827) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
+- Section 123(1): amended, on 21 August 2025, by [section 44](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1460827) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
+- Section 123(1)(aa): inserted, on 27 August 2025, by [section 89(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463530) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 123(1)(ab): inserted, on 27 August 2025, by [section 89(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463530) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 123(2): inserted, on 27 August 2025, by [section 89(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463530) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 
 </details>
 
@@ -11904,6 +12264,11 @@ Except as provided in [section 123A](#DLM4119047), [123B](#LMS1494586), [125](#D
   - (ii) ends 3 months before the expiry of the existing consent; and
 - (e) the authority, in its discretion, allows the holder to continue to operate.
 
+(2A) The holder of a resource consent for an activity that is regulated by a wastewater environmental performance standard or a stormwater environmental performance standard may, if they make an application under subsection (1) or (2), continue to operate under an expired consent—
+
+- (a) for the duration specified in the environmental performance standard; or
+- (b) if the environmental performance standard does not specify a duration, until the date determined under subsection (3).
+
 (3) The holder may continue to operate under the existing consent until—
 
 - (a) a new consent is granted and all appeals are determined; or
@@ -11914,6 +12279,7 @@ Except as provided in [section 123A](#DLM4119047), [123B](#LMS1494586), [125](#D
 <details><summary>Amendment history</summary>
 
 - Section 124: replaced, on 10 August 2005, by [section 66](../2005/87-resource-management-amendment-act-2005.md#DLM360125) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 124(2A): inserted, on 27 August 2025, by [section 90](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463531) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 124(4): inserted, on 1 October 2011, by [section 32](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3958903) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
@@ -12194,6 +12560,7 @@ In [sections 127B](#LMS1494622) and [127C](#LMS1494623),—
   - (iii) the regional council considers that it is appropriate to review the conditions of the permit or consent in order to enable the levels, flows, rates, or standards set by the rule to be met; or
 - (ba) in the case of a coastal, water, or discharge permit, or a land use consent granted by a regional council, when relevant national environmental standards or national planning standards have been made; or
 - (bb) in the case of a land use consent, in relation to a relevant regional rule; or
+- (bc) in the case of a resource consent for an activity that is regulated by a wastewater environmental performance standard or a stormwater environmental performance standard, when the environmental performance standard has been made or amended; or
 - (c) if the information made available to the consent authority by the applicant for the consent for the purposes of the application contained inaccuracies which materially influenced the decision made on the application and the effects of the exercise of the consent are such that it is necessary to apply more appropriate conditions; or
 - (d) if the review is part of a review carried out under subsection (2A).
 
@@ -12214,6 +12581,7 @@ In [sections 127B](#LMS1494622) and [127C](#LMS1494623),—
 - Section 128(1)(b): replaced, on 1 July 2020, by [section 38(1)](../2020/30-resource-management-amendment-act-2020.md#LMS259137) of the Resource Management Amendment Act 2020 (2020 No 30).
 - Section 128(1)(ba): replaced, on 19 April 2017, by [section 78](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132682) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 128(1)(bb): inserted, on 19 April 2017, by [section 78](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132682) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 128(1)(bc): inserted, on 27 August 2025, by [section 91](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463532) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 128(1)(d): inserted, on 1 July 2020, by [section 38(2)](../2020/30-resource-management-amendment-act-2020.md#LMS259137) of the Resource Management Amendment Act 2020 (2020 No 30).
 - Section 128(2): replaced, on 1 October 2009, by [section 94](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218666) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 128(2A): inserted, on 1 July 2020, by [section 38(3)](../2020/30-resource-management-amendment-act-2020.md#LMS259137) of the Resource Management Amendment Act 2020 (2020 No 30).
@@ -12693,6 +13061,109 @@ that including a condition in the permit requiring the holder to adopt the best 
 - Section 139A: inserted, on 10 August 2005, by [section 78](../2005/87-resource-management-amendment-act-2005.md#DLM360143) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 139A(9): amended, on 18 October 2017, by [section 151(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669447) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 139A(10): amended, on 18 October 2017, by [section 151(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669447) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
+### Extant wastewater consents
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 27 August 2025, by [section 92](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463545) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
+</details>
+
+<a id="LMS1525982"></a>
+
+#### 139B Definitions for purposes of extant wastewater consents
+
+In [sections 139C](#LMS1525983) and [139F](#LMS1525986), unless the context otherwise requires,—
+
+**commencement date** means the date on which this section comes into force
+
+**extant wastewater consent** means a resource consent that—
+
+- (a) is for an activity associated with constructing or operating a wastewater network, as defined in [section 5](../2021/36-water-services-act-2021.md#LMS374656) of the Water Services Act 2021; and
+- (b) is current on the commencement date; and
+- (c) is due to expire on a date that is before the date that is 3 years after the commencement date
+
+**extended expiry date** means—
+
+- (a) the date that is 3 years after the commencement date; or
+- (b) if the Minister extends the period of an extant wastewater consent under [section 139D](#LMS1525984), the date on which the extended period ends.
+
+<details><summary>Amendment history</summary>
+
+- Section 139B: inserted, on 27 August 2025, by [section 92](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463545) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
+</details>
+
+<a id="LMS1525983"></a>
+
+#### 139C Extension of extant wastewater consents
+
+(1) The expiry date of an extant wastewater consent is extended to the extended expiry date.
+
+(2) An extant wastewater consent is not able to be extended, except as specified in subsection (1) and [section 139D](#LMS1525984).
+
+(3) Any conditions applying to an extant wastewater consent continue to apply unless a change to a condition is required as a consequence of extending the duration of the extant wastewater consent under subsection (1) or [section 139D](#LMS1525984).
+
+(4) However, the extension of an extant wastewater consent under this section or [section 139D](#LMS1525984) does not affect the application of [sections 127 to 129](#DLM235220).
+
+<details><summary>Amendment history</summary>
+
+- Section 139C: inserted, on 27 August 2025, by [section 92](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463545) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
+</details>
+
+<a id="LMS1525984"></a>
+
+#### 139D Minister may extend extant wastewater consent in exceptional circumstances
+
+(1) The Minister may extend the expiry date of an extant wastewater consent to a date that is more than 3 years after the commencement date.
+
+(2) The Minister may extend the expiry date of an extant wastewater consent—
+
+- (a) only if the Minister is satisfied that exceptional circumstances exist that justify such an extension; and
+- (b) for a maximum period of 2 years.
+
+(3) The Minister may extend the expiry date of an extant wastewater consent—
+
+- (a) on receipt of an application under [section 139E](#LMS1525985); or
+- (b) on the Minister’s own volition.
+
+<details><summary>Amendment history</summary>
+
+- Section 139D: inserted, on 27 August 2025, by [section 92](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463545) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
+</details>
+
+<a id="LMS1525985"></a>
+
+#### 139E Application to extend extant wastewater consent
+
+(1) The holder of an extant wastewater consent may apply to the Minister for an extension of the expiry date of the extant wastewater consent.
+
+(2) An application must be made no later than 30 months after the commencement date.
+
+(3) For the purposes of deciding whether to grant an application, the Minister may require the applicant to provide such further information as the Minister considers necessary to enable the Minister to make the decision.
+
+(4) If the Minister receives an application and any further information required under subsection (3), the Minister must decide whether to extend the expiry date of the extant wastewater consent to no later than 35 months after the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Section 139E: inserted, on 27 August 2025, by [section 92](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463545) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
+</details>
+
+<a id="LMS1525986"></a>
+
+#### 139F Consent authority must update extant wastewater consent
+
+The consent authority for an extant wastewater consent must, no later than 6 months after the commencement date, update the extant wastewater consent to record the extended expiry date under [section 139C](#LMS1525983) and any extended expiry date under [section 139D](#LMS1525984).
+
+<details><summary>Amendment history</summary>
+
+- Section 139F: inserted, on 27 August 2025, by [section 92](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463545) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 
 </details>
 
@@ -17596,6 +18067,7 @@ and the words **network utility operation** have a corresponding meaning
 
 - (a) a Minister of the Crown; or
 - (b) a local authority; or
+- (ba) a water service provider as defined in [section 4](../2025/42-local-government-water-services-act-2025.md#LMS1004278) of the Local Government (Water Services) Act 2025; or
 - (c) a network utility operator approved as a requiring authority under [section 167](#DLM236219)
 
 **responsible infrastructure authority** has the same meaning as in [section 7](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS235113) of the Infrastructure Funding and Financing Act 2020
@@ -17624,6 +18096,7 @@ and the words **network utility operation** have a corresponding meaning
 - Section 166(1) **network utility operator** paragraph (ha): inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
 - Section 166(1) **network utility operator** paragraph (hb): inserted, on 21 August 2025, by [section 54](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015090) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
 - Section 166(1) **public work**: inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
+- Section 166(1) **requiring authority** paragraph (ba): inserted, on 27 August 2025, by [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 166(1) **responsible infrastructure authority**: inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
 - Section 166(1) **responsible SPV**: inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
 - Section 166(1) **SPV**: inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
@@ -17756,6 +18229,11 @@ the Minister shall, by notice in the *Gazette*, revoke the relevant approval giv
 
 (1AB) Subsection (1AA) applies despite any rule or national environmental standard that precludes public or limited notification of the notice of requirement.
 
+(1AC) However, a territorial authority must not publicly notify a notice of requirement under this section if—
+
+- (a) the requirement is for 1 or more activities; and
+- (b) each activity is the subject of an infrastructure design solution that precludes public notification.
+
 (1B) [Section 168](#DLM236221) applies to the notice of requirement with all necessary modifications.
 
 (2) [Sections 96](#DLM234329), [97](#DLM234332), and [99 to 103](#DLM234338) apply to the notice of requirement with all necessary modifications and as if—
@@ -17779,6 +18257,7 @@ the Minister shall, by notice in the *Gazette*, revoke the relevant approval giv
   - (i) a national policy statement:
   - (ii) a New Zealand coastal policy statement:
   - (iii) a regional policy statement or proposed regional policy statement:
+  - (iiia) an infrastructure design solution:
   - (iv) a plan or proposed plan; and
 - (b) if the requiring authority does not have an interest in the land sufficient for undertaking the work,—
   - (i) whether adequate consideration has been given to any alternative sites, routes, or methods of undertaking the work; and
@@ -17805,11 +18284,13 @@ the Minister shall, by notice in the *Gazette*, revoke the relevant approval giv
 - Section 168A(1A): replaced, on 18 October 2017, by [section 157(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132714) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 168A(1AA): inserted, on 18 October 2017, by [section 157(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132714) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 168A(1AB): inserted, on 18 October 2017, by [section 157(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132714) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 168A(1AC): inserted, on 27 August 2025, by [section 93(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463546) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 168A(1B): inserted, on 1 October 2009, by [section 102](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218725) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 168A(2): replaced, on 18 October 2017, by [section 157(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132714) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 168A(2AA): inserted, on 3 March 2015, by [section 110](../2013/63-resource-management-amendment-act-2013.md#DLM5463749) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 168A(2A): inserted, on 1 October 2009, by [section 102](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218725) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 168A(3): replaced, on 1 August 2003, by [section 61(3)](../2003/23-resource-management-amendment-act-2003.md#DLM196347) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 168A(3)(a)(iiia): inserted, on 27 August 2025, by [section 93(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463546) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 168A(3)(b): replaced, on 21 August 2025, by [section 56](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015092) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
 - Section 168A(3)(c): repealed, on 21 August 2025, by [section 56](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015092) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
 - Section 168A(3A): inserted, on 18 October 2017, by [section 157(3)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132714) of the Resource Legislation Amendment Act 2017 (2017 No 15).
@@ -17844,6 +18325,11 @@ the Minister shall, by notice in the *Gazette*, revoke the relevant approval giv
 
 (1B) Subsection (1A) applies despite any rule or national environmental standard that precludes public or limited notification of the notice of requirement.
 
+(1C) However, a territorial authority must not publicly notify a notice of requirement under this section if—
+
+- (a) the requirement is for 1 or more activities; and
+- (b) each activity is the subject of an infrastructure design solution that precludes public notification.
+
 (2) Unless the territorial authority applies [section 170](#DLM236240), [sections 92 to 92B](#DLM233884) and [96 to 103](#DLM234329) apply to the notice of requirement with all necessary modifications and as if—
 
 - (a) a reference to a resource consent were a reference to the requirement; and
@@ -17865,6 +18351,7 @@ the Minister shall, by notice in the *Gazette*, revoke the relevant approval giv
 - Section 169(1): replaced, on 18 October 2017, by [section 158(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132715) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 169(1A): inserted, on 18 October 2017, by [section 158(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132715) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 169(1B): inserted, on 18 October 2017, by [section 158(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132715) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 169(1C): inserted, on 27 August 2025, by [section 94](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463547) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 169(2): replaced, on 18 October 2017, by [section 158(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132715) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 169(3): inserted, on 3 March 2015, by [section 111(3)](../2013/63-resource-management-amendment-act-2013.md#DLM5463750) of the Resource Management Amendment Act 2013 (2013 No 63).
 
@@ -17930,6 +18417,7 @@ the Minister shall, by notice in the *Gazette*, revoke the relevant approval giv
   - (i) a national policy statement:
   - (ii) a New Zealand coastal policy statement:
   - (iii) a regional policy statement or proposed regional policy statement:
+  - (iiia) an infrastructure design solution:
   - (iv) a plan or proposed plan; and
 - (b) if the requiring authority does not have an interest in the land sufficient for undertaking the work,—
   - (i) whether adequate consideration has been given to any alternative sites, routes, or methods of undertaking the work; and
@@ -17946,6 +18434,11 @@ the Minister shall, by notice in the *Gazette*, revoke the relevant approval giv
 - (c) impose conditions:
 - (d) withdraw the requirement.
 
+(2AAA) Despite subsection (2), if a notice of requirement relates to a wastewater network or a stormwater network (as those terms are defined in [section 5](../2021/36-water-services-act-2021.md#LMS374656) of the Water Services Act 2021), and an infrastructure design solution applies and is being relied upon, the territorial authority—
+
+- (a) must not recommend any conditions that are contrary to the requirements of the relevant infrastructure design solution; and
+- (b) must recommend that conditions are imposed on the designation that are no more or less restrictive than is necessary to comply with the infrastructure design solution.
+
 (2A) However, if the requiring authority is the Minister of Education or the Minister of Defence, the territorial authority may not recommend imposing a condition requiring a financial contribution (as defined in [section 108(9)](#DLM234810)).
 
 (3) The territorial authority must give reasons for its recommendation under subsection (2).
@@ -17953,10 +18446,12 @@ the Minister shall, by notice in the *Gazette*, revoke the relevant approval giv
 <details><summary>Amendment history</summary>
 
 - Section 171: replaced, on 1 August 2003, by [section 63](../2003/23-resource-management-amendment-act-2003.md#DLM196350) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 171(1)(a)(iiia): inserted, on 27 August 2025, by [section 95(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463548) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 171(1)(b): replaced, on 21 August 2025, by [section 57](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015093) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
 - Section 171(1)(c): repealed, on 21 August 2025, by [section 57](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1015093) of the Resource Management (Consenting and Other System Changes) Amendment Act 2025 (2025 No 41).
 - Section 171(1A): inserted, on 1 October 2009, by [section 104](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218728) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 171(1B): inserted, on 18 October 2017, by [section 159](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132716) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 171(2AAA): inserted, on 27 August 2025, by [section 95(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463548) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 171(2A): inserted, on 1 July 2020, by [section 58](../2020/30-resource-management-amendment-act-2020.md#LMS259142) of the Resource Management Amendment Act 2020 (2020 No 30).
 
 </details>
@@ -18009,7 +18504,7 @@ the Minister shall, by notice in the *Gazette*, revoke the relevant approval giv
 
 (3) The appellant shall ensure that a copy of the notice of appeal is served on every person referred to in subsection (1) (other than the appellant), within 5 working days after the notice is lodged with the court.
 
-(4) In determining an appeal, the Environment Court must have regard to the matters set out in [section 171(1)](#DLM236241) and comply with section 171(1A) as if it were a territorial authority, and may—
+(4) In determining an appeal, the Environment Court must have regard to the matters set out in [section 171(1)](#DLM236241) and comply with section 171(1A) and (2AAA) as if it were a territorial authority, and may—
 
 - (a) cancel a requirement; or
 - (b) confirm a requirement; or
@@ -18023,6 +18518,7 @@ the Minister shall, by notice in the *Gazette*, revoke the relevant approval giv
 - Section 174(2)(c): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 174(3): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 174(4): replaced, on 1 October 2009, by [section 105](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2349364) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 174(4): amended, on 27 August 2025, by [section 96](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463549) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 174(5): inserted, on 1 July 2020, by [section 59](../2020/30-resource-management-amendment-act-2020.md#LMS259143) of the Resource Management Amendment Act 2020 (2020 No 30).
 
 </details>
@@ -18098,17 +18594,25 @@ the Minister shall, by notice in the *Gazette*, revoke the relevant approval giv
 - (e) the landscaping proposed; and
 - (f) any other matters to avoid, remedy, or mitigate any adverse effects on the environment.
 
-(4) Within 20 working days after receiving the outline plan, the territorial authority may request the requiring authority to make changes to the outline plan.
+(4) Within 20 working days after receiving the outline plan, the territorial authority—
+
+- (a) may request the requiring authority to make changes to the outline plan; but
+- (b) must not request a change that is inconsistent with an infrastructure design solution that the public work, project, or work relies on.
 
 (5) If the requiring authority decides not to make the changes requested under subsection (4), the territorial authority may, within 15 working days after being notified of the requiring authority's decision, appeal against the decision to the Environment Court.
 
-(6) In determining any such appeal, the Environment Court must consider whether the changes requested by the territorial authority will give effect to the purpose of this Act.
+(6) In determining any such appeal, the Environment Court must consider whether the changes requested by the territorial authority—
+
+- (a) will give effect to the purpose of this Act; and
+- (b) will give effect to any infrastructure design solution that the public work, project, or work relies on.
 
 (7) This section applies, with all necessary modifications, to public works, projects, or works to be constructed on designated land by a territorial authority.
 
 <details><summary>Amendment history</summary>
 
 - Section 176A: inserted, on 17 December 1997, by [section 38](../1997/104-resource-management-amendment-act-1997.md#DLM421746) of the Resource Management Amendment Act 1997 (1997 No 104).
+- Section 176A(4): replaced, on 27 August 2025, by [section 97(1)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463550) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 176A(6): replaced, on 27 August 2025, by [section 97(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463550) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 
 </details>
 
@@ -18393,6 +18897,13 @@ and [sections 168 to 179](#DLM236221) and [198AA to 198AD](#DLM6398659) shall no
 
 (7) The amount of compensation payable for an estate or interest in land ordered to be taken under this section shall be assessed as if the designation or requirement had not been created.
 
+(8) Subsection (9) applies if the designation or requirement to which the order relates is for a critical infrastructure project—
+
+- (a) within the meaning of [section 2](../1981/35-public-works-act-1981.md#DLM45433) of the Public Works Act 1981; and
+- (b) in relation to which the requiring authority may use [Part 2A](../1981/35-public-works-act-1981.md#LMS1498117) of that Act to acquire the owner’s land.
+
+(9) The owner must be paid compensation in recognition of the land being acquired for a critical infrastructure project and, for that purpose, must be treated as if they were an owner of land entitled to the compensation specified in [section 39AAK(2)(b)](../1981/35-public-works-act-1981.md#LMS1498110) of that Act unless the exclusion in [section 39AAL(1)](../1981/35-public-works-act-1981.md#LMS1498111) applies.
+
 <details><summary>Amendment history</summary>
 
 - Section 185 heading: amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
@@ -18401,6 +18912,8 @@ and [sections 168 to 179](#DLM236221) and [198AA to 198AD](#DLM6398659) shall no
 - Section 185(3)(b)(ii): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 185(4): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 185(5): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 185(8): inserted, on 27 August 2025, by [section 11](../2025/46-public-works-critical-infrastructure-amendment-act-2025.md#LMS1456833) of the Public Works (Critical Infrastructure) Amendment Act 2025 (2025 No 46).
+- Section 185(9): inserted, on 27 August 2025, by [section 11](../2025/46-public-works-critical-infrastructure-amendment-act-2025.md#LMS1456833) of the Public Works (Critical Infrastructure) Amendment Act 2025 (2025 No 46).
 
 </details>
 
@@ -18408,7 +18921,10 @@ and [sections 168 to 179](#DLM236221) and [198AA to 198AD](#DLM6398659) shall no
 
 #### 186 Compulsory acquisition powers
 
-(1) A network utility operator that is a requiring authority may apply to the Minister of Lands to have land required for a project or work acquired or taken under [Part 2](../1981/35-public-works-act-1981.md#DLM45772) of the Public Works Act 1981 as if the project or work were a government work within the meaning of that Act and, if the Minister of Lands agrees, that land may be taken or acquired.
+(1) A network utility operator that is a requiring authority may apply to the Minister for Land Information to have land required—
+
+- (a) for a project or work that is a critical infrastructure project within the meaning of [section 39AAB](../1981/35-public-works-act-1981.md#LMS1498084) of the Public Works Act 1981 acquired or taken under [Part 2A](../1981/35-public-works-act-1981.md#LMS1498117) of that Act, and, if the Minister for Land Information agrees, that land may be taken or acquired:
+- (b) for any other project or work acquired or taken under [Part 2](../1981/35-public-works-act-1981.md#DLM45772) of the Public Works Act 1981 as if the project or work were a Government work within the meaning of [section 2](../1981/35-public-works-act-1981.md#DLM45433) of that Act, and, if the Minister for Land Information agrees, that land may be taken or acquired.
 
 (2) The effect of any Proclamation taking land for the purposes of subsection (1) shall be to vest the land in the network utility operator instead of the Crown.
 
@@ -18416,9 +18932,9 @@ and [sections 168 to 179](#DLM236221) and [198AA to 198AD](#DLM6398659) shall no
 
 (4) Any land held under any enactment or in any other manner by the Crown or a local authority may, with the consent of the Crown or that authority and on such terms and conditions (including price) as may be agreed, be set apart for a project or work of a network utility operator in the manner provided in [sections 50](../1981/35-public-works-act-1981.md#DLM46305) and [52](../1981/35-public-works-act-1981.md#DLM46307) of the Public Works Act 1981 (with the necessary modifications), but the setting apart shall not be subject to [sections 40](../1981/35-public-works-act-1981.md#DLM46055) and [41](../1981/35-public-works-act-1981.md#DLM46068) of that Act. Any land so set apart shall vest in the network utility operator.
 
-(5) Any claim for compensation under the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426) in respect of land acquired or taken in accordance with this section shall be made against the Minister of Lands.
+(5) Any claim for compensation under the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426) in respect of land acquired or taken in accordance with this section shall be made against the Minister for Land Information.
 
-(6) All costs and expenses incurred by the Minister of Lands in respect of the acquisition or taking of land in accordance with this section (including any compensation payable by the Minister) shall be recoverable from the network utility operator as a debt due to the Crown.
+(6) All costs and expenses incurred by the Minister for Land Information in respect of the acquisition or taking of land in accordance with this section (including any compensation payable by the Minister) shall be recoverable from the network utility operator as a debt due to the Crown.
 
 (7) [Sections 40](../1981/35-public-works-act-1981.md#DLM46055) and [41](../1981/35-public-works-act-1981.md#DLM46068) of the Public Works Act 1981 shall apply to land acquired or taken in accordance with this section as if the network utility operator concerned were the Crown.
 
@@ -18431,7 +18947,9 @@ and [sections 168 to 179](#DLM236221) and [198AA to 198AD](#DLM6398659) shall no
 
 <details><summary>Amendment history</summary>
 
-- Section 186(1): replaced, on 1 August 2003, by [section 67](../2003/23-resource-management-amendment-act-2003.md#DLM196356) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 186(1): replaced, on 27 August 2025, by [section 12(1)](../2025/46-public-works-critical-infrastructure-amendment-act-2025.md#LMS1438660) of the Public Works (Critical Infrastructure) Amendment Act 2025 (2025 No 46).
+- Section 186(5): amended, on 27 August 2025, by [section 12(2)](../2025/46-public-works-critical-infrastructure-amendment-act-2025.md#LMS1438660) of the Public Works (Critical Infrastructure) Amendment Act 2025 (2025 No 46).
+- Section 186(6): amended, on 27 August 2025, by [section 12(3)](../2025/46-public-works-critical-infrastructure-amendment-act-2025.md#LMS1438660) of the Public Works (Critical Infrastructure) Amendment Act 2025 (2025 No 46).
 - Section 186(7A): inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
 
 </details>
@@ -19338,7 +19856,7 @@ the Environment Court may make an order giving the heritage protection authority
 
 (6) If considering a matter that is a notice of requirement for a designation or to alter a designation, the court—
 
-- (a) must have regard to the matters set out in [section 171(1)](#DLM236241) and comply with section 171(1A) as if it were a territorial authority; and
+- (a) must have regard to the matters set out in [section 171(1)](#DLM236241) and comply with section 171(1A) and (2AAA) as if it were a territorial authority; and
 - (b) may—
   - (i) cancel the requirement; or
   - (ii) confirm the requirement; or
@@ -19362,6 +19880,7 @@ the Environment Court may make an order giving the heritage protection authority
 - Section 198E(2)(a): amended, on 3 March 2015, by [section 117](../2013/63-resource-management-amendment-act-2013.md#DLM5463762) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 198E(4): amended, on 4 September 2013, by [section 41(2)](../2013/63-resource-management-amendment-act-2013.md#DLM5463547) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 198E(5): amended, on 4 September 2013, by [section 41(3)](../2013/63-resource-management-amendment-act-2013.md#DLM5463547) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 198E(6)(a): amended, on 27 August 2025, by [section 98](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463551) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 198E(6A): inserted, on 1 July 2020, by [section 61](../2020/30-resource-management-amendment-act-2020.md#LMS259144) of the Resource Management Amendment Act 2020 (2020 No 30).
 
 </details>
@@ -19502,7 +20021,7 @@ The territorial authority that would have dealt with the requirement had the Env
 
 (5) If considering a matter that is a notice of requirement for a designation or to alter a designation, the court—
 
-- (a) must have regard to the matters set out in [section 171(1)](#DLM236241) and comply with section 171(1A) as if it were a territorial authority; and
+- (a) must have regard to the matters set out in [section 171(1)](#DLM236241) and comply with section 171(1A) and (2AAA) as if it were a territorial authority; and
 - (b) may—
   - (i) cancel the requirement; or
   - (ii) confirm the requirement; or
@@ -19526,6 +20045,7 @@ The territorial authority that would have dealt with the requirement had the Env
 - Section 198K(1)(a): amended, on 3 March 2015, by [section 119](../2013/63-resource-management-amendment-act-2013.md#DLM5463764) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 198K(3): amended, on 4 September 2013, by [section 43(2)](../2013/63-resource-management-amendment-act-2013.md#DLM5463549) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 198K(4): amended, on 4 September 2013, by [section 43(3)](../2013/63-resource-management-amendment-act-2013.md#DLM5463549) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 198K(5)(a): amended, on 27 August 2025, by [section 99](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463552) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 198K(5A): inserted, on 1 July 2020, by [section 62](../2020/30-resource-management-amendment-act-2020.md#LMS259145) of the Resource Management Amendment Act 2020 (2020 No 30).
 
 </details>
@@ -29297,6 +29817,7 @@ Nothing in this schedule limits any relevant iwi participation legislation or ag
 - (a) the Minister for the Environment; and
 - (b) those other Ministers of the Crown who may be affected by the policy statement or plan; and
 - (c) local authorities who may be so affected; and
+- (ca) water organisations under the [Local Government (Water Services) Act 2025](../2025/42-local-government-water-services-act-2025.md#LMS1004207) who may be so affected; and
 - (d) the tangata whenua of the area who may be so affected, through iwi authorities; and
 - (e) any customary marine title group in the area.
 
@@ -29306,12 +29827,13 @@ Nothing in this schedule limits any relevant iwi participation legislation or ag
 
 - (a) the Minister of Conservation generally as to the content of the plan, and with particular respect to those activities to be described as restricted coastal activities in the proposed plan; and
 - (b) the Minister of Transport in relation to matters to do with navigation and the Minister's functions under [Parts 18 to 27](../1994/104-maritime-transport-act-1994.md#DLM336953) of the Maritime Transport Act 1994; and
-- (c) the Minister of Fisheries in relation to fisheries management, and the management of aquaculture activities.
+- (c) the Minister of Fisheries in relation to fisheries management, and the management of aquaculture activities; and
 
 (4) In consulting persons for the purposes of subclause (2), a local authority must undertake the consultation in accordance with [section 82](../2002/84-local-government-act-2002.md#DLM172327) of the Local Government Act 2002.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 clause 3(1)(ca): inserted, on 27 August 2025, by [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Schedule 1 clause 3(1)(d): amended, on 10 August 2005, by [section 129(1)](../2005/87-resource-management-amendment-act-2005.md#DLM360635) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Schedule 1 clause 3(1)(d): amended, on 17 January 2005, by [section 36(2)](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320791) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
 - Schedule 1 clause 3(1)(e): replaced, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
@@ -36628,6 +37150,54 @@ The amendments made by [sections 28(1)](../2025/41-resource-management-consentin
 
 </details>
 
+<a id="LMS1526032"></a>
+
+## Part 9 Provisions relating to Local Government (Water Services) Act 2025
+
+<details><summary>Amendment history</summary>
+
+- Schedule 12 Part 9: inserted, on 27 August 2025, by [section 100(b)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463553) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
+</details>
+
+<a id="LMS1526030"></a>
+
+#### 60 Applicant may operate under section 124
+
+(1) A holder of a consent that is operating under [section 124](#DLM235206) may—
+
+- (a) withdraw their application for a new consent; and
+- (b) prepare a new application that complies with—
+  - (i) a wastewater environmental performance standard; or
+  - (ii) a stormwater environmental performance standard; or
+  - (iii) an infrastructure design solution.
+
+(2) Despite the holder of the consent withdrawing their application under subclause (1)(a),—
+
+- (a) they may continue to operate under [section 124](#DLM235206); but
+- (b) they must submit the new application within 6 months after the date of the withdrawal.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 12 clause 60: inserted, on 27 August 2025, by [section 100(b)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463553) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
+</details>
+
+<a id="LMS1526031"></a>
+
+#### 61 Wastewater or stormwater environmental performance standard does not apply if applicant proceeds with unamended application
+
+A wastewater or stormwater environmental performance standard does not apply to an application for a resource consent for an activity associated with constructing or operating all or any part of a wastewater network or stormwater network if,—
+
+- (a) before the date on which the wastewater or stormwater environmental performance standard comes into force, the consent authority has decided under [section 95](#DLM234326) whether to give public or limited notification of the application; and
+- (b) the applicant has determined to proceed with the application without amending it to comply with the wastewater or stormwater environmental performance standard.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 12 clause 61: inserted, on 27 August 2025, by [section 100(b)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463553) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
+</details>
+
 **Resource Management Amendment Act 2003**
 
 2003-05-19
@@ -37154,6 +37724,10 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Public Works (Critical Infrastructure) Amendment Act 2025 (2025 No 46): [sections 11](../2025/46-public-works-critical-infrastructure-amendment-act-2025.md#LMS1456833), [12](../2025/46-public-works-critical-infrastructure-amendment-act-2025.md#LMS1438660)
+
+Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43): [Part 8](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463554), [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775)
 
 [Resource Management (Consenting and Other System Changes) Amendment Act 2025](../2025/41-resource-management-consenting-and-other-system-changes-amendment-act-2025.md#LMS1014935) (2025 No 41)
 
