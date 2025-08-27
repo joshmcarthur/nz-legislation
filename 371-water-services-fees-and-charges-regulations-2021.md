@@ -10,7 +10,9 @@ gazetted: "2021-11-18"
 
 # Water Services (Fees and Charges) Regulations 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/371-water-services-fees-and-charges-regulations-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/371-water-services-fees-and-charges-regulations-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/371-water-services-fees-and-charges-regulations-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/371/en/2021-11-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/371-water-services-fees-and-charges-regulations-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/371-water-services-fees-and-charges-regulations-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/371-water-services-fees-and-charges-regulations-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/371/en/2025-08-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 27 August 2025
 
 Cindy Kiro, Governor-General
 
@@ -19,6 +21,12 @@ Cindy Kiro, Governor-General
 At Wellington this 15th day of November 2021
 
 Present:<br>Her Excellency the Governor-General in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Department of Internal Affairs.
 
 These regulations are made under [section 200](../../../act/public/2021/36-water-services-act-2021.md#LMS374944) of the [Water Services Act 2021](../../../act/public/2021/36-water-services-act-2021.md#LMS374529)—
 
@@ -57,7 +65,7 @@ The transitional, savings, and related provisions (if any) set out in [Schedule 
 
 #### 5 Fees and charges payable
 
-(1) The following fees and charges are payable to Taumata Arowai in respect of the applications to which they relate:
+(1) The following fees and charges are payable to the Water Services Authority in respect of the applications to which they relate:
 
 - (a) the application fees set out in [Schedule 2](#LMS586106); and
 - (b) the assessment charges set out in [Schedule 2](#LMS586106) and determined under [regulation 7](#LMS586094); and
@@ -65,6 +73,12 @@ The transitional, savings, and related provisions (if any) set out in [Schedule 
 - (d) the incidental costs charges set out in [Schedule 2](#LMS586106) and determined under [regulation 9](#LMS586096).
 
 (2) The fees and charges are exclusive of goods and services tax.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5(1): amended, on 27 August 2025, by [section 111(3)](../../../act/public/2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
+</details>
 
 <a id="LMS586092"></a>
 
@@ -107,16 +121,23 @@ The transitional, savings, and related provisions (if any) set out in [Schedule 
 (1) This regulation applies if—
 
 - (a) [Schedule 2](#LMS586106) specifies that an expert advice charge is payable for an application; and
-- (b) the chief executive decides that, in order to assess the application, they need expert advice from a person engaged (but not employed) by Taumata Arowai.
+- (b) the chief executive decides that, in order to assess the application, they need expert advice from a person engaged (but not employed) by the Water Services Authority.
 
 (2) The amount of the charge must be determined as follows for each hour (and final part-hour) that is spent by the person on providing the advice:
 
 - (a) for each hour (excluding the final part-hour), the lesser of—
-  - (i) the amount (excluding GST) that the person charges Taumata Arowai per hour to provide the advice; and
+  - (i) the amount (excluding GST) that the person charges the Water Services Authority per hour to provide the advice; and
   - (ii) $400; and
 - (b) for each 15-minute block in the final part-hour, the lesser of—
   - (i) one-quarter of the amount referred to in paragraph (a)(i); and
   - (ii) $100.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8(1)(b): amended, on 27 August 2025, by [section 111(3)](../../../act/public/2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Regulation 8(2)(a)(i): amended, on 27 August 2025, by [section 111(3)](../../../act/public/2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
+</details>
 
 <a id="LMS586096"></a>
 
@@ -125,14 +146,21 @@ The transitional, savings, and related provisions (if any) set out in [Schedule 
 (1) This regulation applies if—
 
 - (a) [Schedule 2](#LMS586106) specifies that an incidental costs charge is payable for an application; and
-- (b) in relation to Taumata Arowai’s assessment of the application, costs are incurred for travel, accommodation, or reasonable associated expenses.
+- (b) in relation to the Water Services Authority’s assessment of the application, costs are incurred for travel, accommodation, or reasonable associated expenses.
 
-(2) It does not matter whether the person incurring the costs is employed by Taumata Arowai.
+(2) It does not matter whether the person incurring the costs is employed by the Water Services Authority.
 
 (3) The amount of the charge is the actual and reasonable amount (excluding GST) of the costs incurred, but it must not exceed the higher of—
 
 - (a) $1,000; and
 - (b) the total amount finally estimated for this charge under regulation 6 plus 10%.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9(1)(b): amended, on 27 August 2025, by [section 111(3)](../../../act/public/2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Regulation 9(2): amended, on 27 August 2025, by [section 111(3)](../../../act/public/2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
+</details>
 
 ### When fees and charges are payable
 
@@ -157,9 +185,15 @@ An application fee set out in [Schedule 2](#LMS586106) is payable—
 (2) The chief executive must issue the person with an invoice that states—
 
 - (a) the amount of each charge that the person is liable to pay; and
-- (b) the due date for payment of the charges (which may be before the person is notified of Taumata Arowai’s decision on their application).
+- (b) the due date for payment of the charges (which may be before the person is notified of the Water Services Authority’s decision on their application).
 
 (3) The charges are payable on or before the due date.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11(2)(b): amended, on 27 August 2025, by [section 111(3)](../../../act/public/2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
+</details>
 
 ### Refunds, waivers, reductions
 
@@ -244,4 +278,22 @@ Issued under the authority of the [Legislation Act 2019](../../../act/public/201
 
 Date of notification in *Gazette*: 18 November 2021.
 
-These regulations are administered by the Department of Internal Affairs.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Water Services (Fees and Charges) Regulations 2021 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43): [section 111(3)](../../../act/public/2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582)
