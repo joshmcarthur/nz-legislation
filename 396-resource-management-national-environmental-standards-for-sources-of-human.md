@@ -10,9 +10,9 @@ gazetted: "2007-12-20"
 
 # Resource Management (National Environmental Standards for Sources of Human Drinking Water) Regulations 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/396-resource-management-national-environmental-standards-for-sources-of-human.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/396-resource-management-national-environmental-standards-for-sources-of-human.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/396-resource-management-national-environmental-standards-for-sources-of-human.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/396/en/2021-11-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/396-resource-management-national-environmental-standards-for-sources-of-human.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/396-resource-management-national-environmental-standards-for-sources-of-human.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/396-resource-management-national-environmental-standards-for-sources-of-human.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/396/en/2025-08-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 November 2021
+**Version as at:** 27 August 2025
 
 Anand Satyanand, Governor-General
 
@@ -26,7 +26,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-These regulations are administered by the Ministry for the Environment.
+These regulations are administered by the Ministry for Cities, Environment, Regions, and Transport.
 
 Pursuant to [section 43](../../../act/public/1991/69-resource-management-act-1991.md#DLM233303) of the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council (given on the recommendation of the Minister for the Environment after consultation in accordance with [section 44](../../../act/public/1991/69-resource-management-act-1991.md#DLM233335) of that Act), makes the following regulations.
 
@@ -82,7 +82,7 @@ These regulations come into force 6 months after the date of their notification 
 
 **meets the health quality criteria**, in relation to drinking water, has the meaning set out in [regulation 4](#DLM1106941)
 
-**registered drinking-water supply** means a drinking water supply that is listed in the register of drinking water supplies kept and maintained by Taumata Arowai under [section 55](../../../act/public/2021/36-water-services-act-2021.md#LMS374736) of the Water Services Act 2021
+**registered drinking-water supply** means a drinking water supply that is listed in the register of drinking water supplies kept and maintained by the Water Services Authority—Taumata Arowai under [section 55](../../../act/public/2021/36-water-services-act-2021.md#LMS374736) of the Water Services Act 2021
 
 **treatment process**—
 
@@ -104,6 +104,7 @@ These regulations come into force 6 months after the date of their notification 
 
 - Regulation 3(1) **Drinking-water Standard**: replaced, on 15 November 2021, by [section 206(2)](../../../act/public/2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 - Regulation 3(1) **registered drinking-water supply**: replaced, on 15 November 2021, by [section 206(2)](../../../act/public/2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
+- Regulation 3(1) **registered drinking-water supply**: amended, on 27 August 2025, by [section 111(3)](../../../act/public/2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 
 </details>
 
@@ -297,5 +298,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43): [section 111(3)](../../../act/public/2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582)
 
 Water Services Act 2021 (2021 No 36): [section 206(2)](../../../act/public/2021/36-water-services-act-2021.md#LMS374952)
