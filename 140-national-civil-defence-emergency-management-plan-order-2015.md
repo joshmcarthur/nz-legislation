@@ -10,9 +10,9 @@ gazetted: "2015-06-04"
 
 # National Civil Defence Emergency Management Plan Order 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/140-national-civil-defence-emergency-management-plan-order-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/140-national-civil-defence-emergency-management-plan-order-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/140-national-civil-defence-emergency-management-plan-order-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/140/en/2025-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/140-national-civil-defence-emergency-management-plan-order-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/140-national-civil-defence-emergency-management-plan-order-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/140-national-civil-defence-emergency-management-plan-order-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/140/en/2025-08-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2025
+**Version as at:** 27 August 2025
 
 Jerry Mateparae, Governor-General
 
@@ -3438,10 +3438,11 @@ An exit strategy must be established that includes—
 
 <a id="DLM6486836"></a>
 
-### Part 10 Government financial support to local authorities and Watercare Services Limited
+### Part 10 Government financial support to local authorities and water organisations
 
 <details><summary>Amendment history</summary>
 
+- Schedule Part 10 heading: amended, on 27 August 2025, by [section 6(1)](../../../act/public/2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463245) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Schedule Part 10 heading: amended, on 1 July 2025, by [section 117](../../../act/public/2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS975443) of the Local Government (Water Services Preliminary Arrangements) Act 2024 (2024 No 31).
 
 </details>
@@ -3450,18 +3451,32 @@ An exit strategy must be established that includes—
 
 #### 159 Introduction
 
-(1) Arrangements for government financial support provided to local authorities and Watercare Services Limited for emergencies are determined by Cabinet.
+(1) Arrangements for government financial support provided to local authorities and water organisations for emergencies are determined by Cabinet.
 
 (2) The current arrangements are set out in *The Guide*.
 
 (3) Wherever possible, government assistance will be provided in accordance with existing policies.
 
-(4) The provisions for government financial support to local authorities and Watercare Services Limited apply whether or not a state of emergency is, or has been, in force.
+(4) The provisions for government financial support to local authorities and water organisations apply whether or not a state of emergency is, or has been, in force.
 
 <details><summary>Amendment history</summary>
 
+- Schedule clause 159(1): amended, on 27 August 2025, by [section 6(2)](../../../act/public/2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463245) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Schedule clause 159(1): amended, on 1 July 2025, by [section 117](../../../act/public/2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS975443) of the Local Government (Water Services Preliminary Arrangements) Act 2024 (2024 No 31).
+- Schedule clause 159(4): amended, on 27 August 2025, by [section 6(2)](../../../act/public/2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463245) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Schedule clause 159(4): amended, on 1 July 2025, by [section 117](../../../act/public/2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS975443) of the Local Government (Water Services Preliminary Arrangements) Act 2024 (2024 No 31).
+
+</details>
+
+<a id="LMS1505671"></a>
+
+#### 159A Definition of water organisation
+
+In this Part, **water organisation** has the same meaning as in [section 4](../../../act/public/2025/42-local-government-water-services-act-2025.md#LMS1004278) of the Local Government (Water Services) Act 2025.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 159A: inserted, on 27 August 2025, by [section 6(3)](../../../act/public/2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463245) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 
 </details>
 
@@ -3469,7 +3484,7 @@ An exit strategy must be established that includes—
 
 #### 160 Objectives
 
-The objectives of any government financial support to local authorities or Watercare Services Limited are to—
+The objectives of any government financial support to local authorities or water organisations are to—
 
 - (a) provide support by meeting some of the costs incurred in managing the response to and recovery from an emergency; and
 - (b) provide the minimum level of assistance required to restore to an affected community the capacity for self-help; and
@@ -3477,6 +3492,7 @@ The objectives of any government financial support to local authorities or Water
 
 <details><summary>Amendment history</summary>
 
+- Schedule clause 160: amended, on 27 August 2025, by [section 6(4)](../../../act/public/2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463245) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Schedule clause 160: amended, on 1 July 2025, by [section 117](../../../act/public/2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS975443) of the Local Government (Water Services Preliminary Arrangements) Act 2024 (2024 No 31).
 
 </details>
@@ -3508,39 +3524,43 @@ The objectives of any government financial support to local authorities or Water
 
 (7) Individuals, businesses, and local authorities have a responsibility to the extent possible to insure against, and to attempt to minimise or mitigate, risk.
 
-(8) In this clause, **local authority** has the meaning given in [clause 2(2)](#DLM6486463) but also includes Watercare Services Limited.
+(8) In this clause, **local authority** has the meaning given in [clause 2(2)](#DLM6486463) but also includes a water organisation.
 
 <details><summary>Amendment history</summary>
 
 - Schedule clause 161(8): inserted, on 1 July 2025, by [section 117](../../../act/public/2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS975443) of the Local Government (Water Services Preliminary Arrangements) Act 2024 (2024 No 31).
+- Schedule clause 161(8): amended, on 27 August 2025, by [section 6(5)](../../../act/public/2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463245) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 
 </details>
 
 <a id="DLM6486840"></a>
 
-#### 162 Government financial support to local authorities and Watercare Services Limited during response
+#### 162 Government financial support to local authorities and water organisations during response
 
 Government financial support for response activities focuses on costs incurred—
 
 - (a) by local authorities to care for directly affected people, including the costs of accommodating, transporting, feeding, and clothing people as a result of an emergency; and
-- (b) by local authorities and Watercare Services Limited to take the necessary precautions or preventive actions (whether by construction, demolition, or any other means) to reduce the immediate danger to human life, where those precautions or actions were begun during the response period; and
-- (c) by local authorities and Watercare Services Limited to take precautions or preventive actions aimed at reducing the potential consequences of an emergency, where those precautions or actions were begun in the period immediately before the emergency.
+- (b) by local authorities and water organisations to take the necessary precautions or preventive actions (whether by construction, demolition, or any other means) to reduce the immediate danger to human life, where those precautions or actions were begun during the response period; and
+- (c) by local authorities and water organisations to take precautions or preventive actions aimed at reducing the potential consequences of an emergency, where those precautions or actions were begun in the period immediately before the emergency.
 
 <details><summary>Amendment history</summary>
 
+- Schedule clause 162 heading: amended, on 27 August 2025, by [section 6(6)](../../../act/public/2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463245) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Schedule clause 162 heading: amended, on 1 July 2025, by [section 117](../../../act/public/2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS975443) of the Local Government (Water Services Preliminary Arrangements) Act 2024 (2024 No 31).
 - Schedule clause 162: amended, on 1 July 2025, by [section 117](../../../act/public/2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS975443) of the Local Government (Water Services Preliminary Arrangements) Act 2024 (2024 No 31).
 - Schedule clause 162(a): amended, on 1 July 2025, by [section 117](../../../act/public/2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS975443) of the Local Government (Water Services Preliminary Arrangements) Act 2024 (2024 No 31).
+- Schedule clause 162(b): amended, on 27 August 2025, by [section 6(7)](../../../act/public/2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463245) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Schedule clause 162(b): amended, on 1 July 2025, by [section 117](../../../act/public/2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS975443) of the Local Government (Water Services Preliminary Arrangements) Act 2024 (2024 No 31).
+- Schedule clause 162(c): amended, on 27 August 2025, by [section 6(7)](../../../act/public/2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463245) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Schedule clause 162(c): amended, on 1 July 2025, by [section 117](../../../act/public/2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS975443) of the Local Government (Water Services Preliminary Arrangements) Act 2024 (2024 No 31).
 
 </details>
 
 <a id="DLM6486841"></a>
 
-#### 163 Government financial support to local authorities and Watercare Services Limited during recovery
+#### 163 Government financial support to local authorities and water organisations during recovery
 
-(1) Government recovery assistance will normally be provided to local authorities or Watercare Services Limited only if—
+(1) Government recovery assistance will normally be provided to local authorities or water organisations only if—
 
 - (a) recovery procedures cannot be carried out without government assistance; or
 - (b) a statutory requirement for action exists or a need to invoke a statute to achieve the ends desired from the recovery process exists; or
@@ -3555,7 +3575,9 @@ Government financial support for response activities focuses on costs incurred�
 
 <details><summary>Amendment history</summary>
 
-- Schedule clause 163: heading amended, on 1 July 2025, by [section 117](../../../act/public/2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS975443) of the Local Government (Water Services Preliminary Arrangements) Act 2024 (2024 No 31).
+- Schedule clause 163 heading: amended, on 27 August 2025, by [section 6(8)](../../../act/public/2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463245) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Schedule clause 163 heading: amended, on 1 July 2025, by [section 117](../../../act/public/2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS975443) of the Local Government (Water Services Preliminary Arrangements) Act 2024 (2024 No 31).
+- Schedule clause 163(1): amended, on 27 August 2025, by [section 6(9)](../../../act/public/2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463245) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Schedule clause 163(1): amended, on 1 July 2025, by [section 117](../../../act/public/2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS975443) of the Local Government (Water Services Preliminary Arrangements) Act 2024 (2024 No 31).
 
 </details>
@@ -3640,6 +3662,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43): [section 6](../../../act/public/2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463245)
 
 Local Government (Water Services Preliminary Arrangements) Act 2024 (2024 No 31): [section 117](../../../act/public/2024/31-local-government-water-services-preliminary-arrangements-act-2024.md#LMS975443)
 
