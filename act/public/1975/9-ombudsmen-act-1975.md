@@ -9,9 +9,9 @@ assent: "1975-06-26"
 
 # Ombudsmen Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2025-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2025-08-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2025
+**Version as at:** 27 August 2025
 
 **Assent:** 26 June 1975
 
@@ -1618,8 +1618,6 @@ Takeovers Panel
 
 Tāmaki Redevelopment Company Limited
 
-Taumata Arowai–the Water Services Regulator
-
 Te Mātāwai
 
 Te Pūkenga—New Zealand Institute of Skills and Technology
@@ -1651,6 +1649,8 @@ Veterans' Affairs New Zealand
 Vice-Chancellors Committee
 
 Wānanga established under [Part 4A](../2020/38-education-and-training-act-2020.md#LMS891809) of the Education and Training Act 2020
+
+Water Services Authority—Taumata Arowai
 
 Workforce development councils established under [section 363](../2020/38-education-and-training-act-2020.md#LMS253764) of the Education and Training Act 2020
 
@@ -1962,7 +1962,7 @@ WorkSafe New Zealand
 - Schedule 1 Part 2 State Services Commission: repealed, on 24 October 2019, by [section 102(2)(g)](../2019/56-statutes-amendment-act-2019.md#LMS59036) of the Statutes Amendment Act 2019 (2019 No 56).
 - Schedule 1 Part 2 Takeovers Panel: inserted, on 25 January 2005, by [section 131(1)](../2004/115-crown-entities-act-2004.md#DLM330399) of the Crown Entities Act 2004 (2004 No 115).
 - Schedule 1 Part 2 Tāmaki Redevelopment Company Limited: inserted, on 31 August 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/251-ombudsmen-act-schedule-1tamaki-redevelopment-company-limited-order-2012.md#DLM4693013) of the Ombudsmen Act (Schedule 1—Tāmaki Redevelopment Company Limited) Order 2012 (SR 2012/251).
-- Schedule 1 Part 2 Taumata Arowai–the Water Services Regulator: inserted, on 1 March 2021, by [section 21](../2020/52-taumata-arowaithe-water-services-regulator-act-2020.md#LMS294399) of the Taumata Arowai–the Water Services Regulator Act 2020 (2020 No 52).
+- Schedule 1 Part 2 Taumata Arowai–the Water Services Regulator: repealed, on 27 August 2025, by [section 111(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Schedule 1 Part 2 Te Komihana Mo Te Reo Maori: repealed, on 20 June 1991, by section 2(6)(b) of the Maori Language Amendment Act 1991 (1991 No 40).
 - Schedule 1 Part 2 Te Mātāwai: inserted, on 30 April 2016, by [section 50](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174613) of Te Ture mō Te Reo Māori 2016/the Māori Language Act 2016 (2016 No 17).
 - Schedule 1 Part 2 Te Pūkenga—New Zealand Institute of Skills and Technology: inserted, on 25 September 2020, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
@@ -2001,6 +2001,7 @@ WorkSafe New Zealand
 - Schedule 1 Part 2 Waikato SOE Limited: repealed, on 16 April 1999, by [clause 3](../../../secondary-legislation/pco-drafted/1999/102-state-owned-enterprises-mighty-river-power-limited-order-1999.md#DLM282635) of the State-Owned Enterprises (Mighty River Power Limited) Order 1999 (SR 1999/102).
 - Schedule 1 Part 2 Wānanga established under Part 4A of the Education and Training Act 2020: inserted, on 23 August 2023, by [section 47](../2023/45-education-and-training-amendment-act-2023.md#LMS823983) of the Education and Training Amendment Act 2023 (2023 No 45).
 - Schedule 1 Part 2 Water Resources Council: repealed, on 1 April 1984, by section 2(4) of the Water and Soil Conservation Amendment Act 1983 (1983 No 151).
+- Schedule 1 Part 2 Water Services Authority—Taumata Arowai: inserted, on 27 August 2025, by [section 111(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Schedule 1 Part 2 Waterfront Industry Restructuring Authority: repealed, on 1 October 1992, by [section 51(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/66-waterfront-industry-restructuring-act-1989.md) of the Waterfront Industry Restructuring Act 1989 (1989 No 66).
 - Schedule 1 Part 2 Workforce development councils established under section 363 of the Education and Training Act 2020: inserted, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Schedule 1 Part 2 Works and Development Services Corporation (NZ) Limited: repealed, on 1 January 2003, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171048) of the Ombudsmen (Schedule 1) Order 2002 (SR 2002/385).
@@ -2110,6 +2111,8 @@ Waimakariri-Ashley Water Supply Board
 
 Wairarapa Cadet Training Farm Trust Board
 
+Water organisations within the meaning of the [Local Government (Water Services) Act 2025](../2025/42-local-government-water-services-act-2025.md#LMS1004207)
+
 Wellington Regional Water Board
 
 <details><summary>Amendment history</summary>
@@ -2176,6 +2179,7 @@ Wellington Regional Water Board
 - Schedule 1 Part 3 United councils: repealed, on 1 July 1991, by [section 25(1)](../1991/49-local-government-amendment-act-1991.md#DLM229888) of the Local Government Amendment Act 1991 (1991 No 49).
 - Schedule 1 Part 3 Waikato Electricity Authority and any electricity company as defined in section 2 of the Waikato Electricity Authority Act 1988: repealed, on 26 October 1993, by [section 79(2)](../1992/56-energy-companies-act-1992.md#DLM268363) of the Energy Companies Act 1992 (1992 No 56).
 - Schedule 1 Part 3 Waikato Valley Authority: repealed, on 1 April 1988, by section 2(c) of the Ombudsmen Amendment Act 1988 (1988 No 77).
+- Schedule 1 Part 3 Water organisations within the meaning of the Local Government (Water Services) Act 2025: inserted, on 27 August 2025, by [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 
 </details>
 
@@ -2315,6 +2319,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43): [sections 111(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582), [172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775)
+
 Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34): [sections 14](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002866), [25](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002891)
 
 Invest New Zealand Act 2025 (2025 No 33): [section 18](../2025/33-invest-new-zealand-act-2025.md#LMS1441838)
@@ -2388,8 +2394,6 @@ Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legi
 [Ombudsmen (Border Executive Board) Order 2020](../../../secondary-legislation/pco-drafted/2020/306-ombudsmen-border-executive-board-order-2020.md#LMS436120) (LI 2020/306)
 
 Education (Name Change for NZIST) Order 2020 (LI 2020/260): [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md)
-
-Taumata Arowai–the Water Services Regulator Act 2020 (2020 No 52): [section 21](../2020/52-taumata-arowaithe-water-services-regulator-act-2020.md#LMS294399)
 
 Infrastructure Funding and Financing Act 2020 (2020 No 47): [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471)
 
