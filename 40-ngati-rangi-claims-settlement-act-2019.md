@@ -9,9 +9,9 @@ assent: "2019-07-31"
 
 # Ngāti Rangi Claims Settlement Act 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/40-ngati-rangi-claims-settlement-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/40-ngati-rangi-claims-settlement-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/40-ngati-rangi-claims-settlement-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/40/en/2024-12-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/40-ngati-rangi-claims-settlement-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/40-ngati-rangi-claims-settlement-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/40-ngati-rangi-claims-settlement-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/40/en/2025-08-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 December 2024
+**Version as at:** 27 August 2025
 
 **Assent:** 31 July 2019
 
@@ -21,7 +21,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-This Act is administered by the Ministry of Justice.
+This Act is administered by Te Puni Kōkiri.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -3908,17 +3908,23 @@ The members of Te Pae Ao jointly must appoint 1 of their members to be the chair
 - (ba) [Fast-track Approvals Act 2024](../2024/56-fast-track-approvals-act-2024.md#LMS943184):
 - (c) [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531):
 - (d) [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872):
+- (da) [Local Government (Water Services) Act 2025](../2025/42-local-government-water-services-act-2025.md#LMS1004207):
 - (e) [Marine Mammals Protection Act 1978](../1978/80-marine-mammals-protection-act-1978.md#DLM25110) (in relation to the declaration of a marine mammal sanctuary, and in relation to the approval of a population management plan):
 - (f) [Marine Reserves Act 1971](../1971/15-marine-reserves-act-1971.md#DLM397837) (in relation to decisions establishing a marine reserve):
 - (g) [National Parks Act 1980](../1980/66-national-parks-act-1980.md#DLM36962):
 - (h) [New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008](../2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md#DLM1065400):
 - (i) [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304):
 - (j) [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) (in relation to preparing, varying, changing, or approving a regional policy statement, regional plan, or district plan):
-- (k) [Walking Access Act 2008](../2008/101-walking-access-act-2008.md#DLM1244000) (in relation to functions performed by the New Zealand Walking Access Commission).
+- (k) [Walking Access Act 2008](../2008/101-walking-access-act-2008.md#DLM1244000) (in relation to functions performed by the New Zealand Walking Access Commission):
+- (l) [Water Services Act 2021](../2021/36-water-services-act-2021.md#LMS374529):
+- (m) [Water Services Authority—Taumata Arowai Act 2020](../2020/52-taumata-arowaithe-water-services-regulator-act-2020.md#LMS294335).
 
 <details><summary>Amendment history</summary>
 
 - Schedule 5 clause 1(ba): inserted, on 24 December 2024, by [section 121](../2024/56-fast-track-approvals-act-2024.md#LMS943311) of the Fast-track Approvals Act 2024 (2024 No 56).
+- Schedule 5 clause 1(da): inserted, on 27 August 2025, by [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Schedule 5 clause 1(l): inserted, on 27 August 2025, by [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Schedule 5 clause 1(m): inserted, on 27 August 2025, by [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 
 </details>
 
@@ -4289,6 +4295,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43): [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775)
 
 Fast-track Approvals Act 2024 (2024 No 56): [section 121](../2024/56-fast-track-approvals-act-2024.md#LMS943311)
 
