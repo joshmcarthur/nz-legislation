@@ -9,9 +9,9 @@ assent: "1974-11-08"
 
 # Local Government Act 1974
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/66-local-government-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/66-local-government-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1974/66-local-government-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/66/en/2024-02-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/66-local-government-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/66-local-government-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1974/66-local-government-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/66/en/2025-08-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 February 2024
+**Version as at:** 27 August 2025
 
 **Assent:** 8 November 1974
 
@@ -18990,45 +18990,25 @@ and each of those expressions includes all necessary approaches and means of ent
 
 #### 647 Fire hydrants
 
-(1) In every part of the district in which there is a water supply provided under [section 130](../2002/84-local-government-act-2002.md#DLM172933) of the Local Government Act 2002, the council shall fix fire hydrants in the main pipes, other than trunk mains, of the waterworks at the most convenient places for extinguishing any fire as the council determines with the approval of Fire and Emergency New Zealand, and shall keep those fire hydrants in effective working order.
-
-(2) Where a water supply is provided in the district or in any part of the district by any other local authority, the council may arrange with that local authority to fix fire hydrants in the main pipes, other than trunk mains, situated in the district or in that part, as the case may be.
-
-(3) Fire hydrants shall be fixed at such distances from each other as the council decides with the approval of Fire and Emergency New Zealand.
-
-(4) The council shall put near each fire hydrant a conspicuous notice or a mark of a kind approved by Fire and Emergency New Zealand showing the situation of the hydrant, and that notice may, if the council thinks fit, be put on any building.
-
-(5) In this section the term **trunk main** means a main used for the purpose of conveying water from a source of supply to a filter or reservoir, or from one filter or reservoir to another filter or reservoir, or for the purpose of conveying water in bulk from one part of the limits of supply to another part of those limits, or for the purpose of giving or taking a supply of water in bulk.
-
-(6) Where the council is dissatisfied with any decision of Fire and Emergency New Zealand under this section, it may, within 1 month after receiving notice of the decision, appeal against that decision to the District Court, whose decision shall be final.
-
-1954 No 76 s 257; 1956 No 64 s 285; 1972 No 131 s 12; 1972 No 132 s 23
-
 <details><summary>Amendment history</summary>
 
-- Section 647: inserted, on 1 April 1980, by [section 2](../1979/59-local-government-amendment-act-1979.md#DLM34660) of the Local Government Amendment Act 1979 (1979 No 59).
-- Section 647(1): amended, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
-- Section 647(1): amended, on 7 July 2004, by [section 20](../2004/64-local-government-act-1974-amendment-act-2004.md#DLM304011) of the Local Government Act 1974 Amendment Act 2004 (2004 No 64).
-- Section 647(3): amended, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
-- Section 647(4): amended, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
-- Section 647(6): amended, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
-- Section 647(6): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 647: repealed, on 27 August 2025, by [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM423514"></a>
 
 #### 648 Pipes to be kept charged with water
 
-(1) Except in case of unusual drought, or of accident, or of shortage from any cause of the water supply, or during necessary repairs, connections, or inspections, or in a case of a state of emergency declared under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md), the council must at all times keep charged with water the pipes in which fire hydrants are fixed by the council under [section 647](#DLM423509).
-
-(2) Subject to the overall requirements of any controller while a state of emergency exists under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md), the council must allow all persons to take and use water from any waterworks or water race for extinguishing fire without any payment for the same.
-
 <details><summary>Amendment history</summary>
 
-- Section 648: replaced, on 1 December 2002, by [section 117](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002 (2002 No 33).
+- Section 648: repealed, on 27 August 2025, by [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM423518"></a>
 
@@ -23716,6 +23696,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43): [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775)
+
 Water Services Acts Repeal Act 2024 (2024 No 2): [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
@@ -23741,8 +23723,6 @@ Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-
 Land Transport Amendment Act 2017 (2017 No 34): [section 110(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960929)
 
 Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
-
-Fire and Emergency New Zealand Act 2017 (2017 No 17): [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
@@ -23801,8 +23781,6 @@ Resource Management Amendment Act 2003 (2003 No 23): [section 98](../2003/23-res
 Local Electoral Amendment Act 2002 (2002 No 85): [section 53(d)](../2002/85-local-electoral-amendment-act-2002.md#DLM181940)
 
 Local Government Act 2002 (2002 No 84): [sections 262](../2002/84-local-government-act-2002.md#DLM174088), [266](../2002/84-local-government-act-2002.md#DLM174092), [267(a)](../2002/84-local-government-act-2002.md#DLM174093), [270](../2002/84-local-government-act-2002.md#DLM174096)
-
-Civil Defence Emergency Management Act 2002 (2002 No 33): [section 117](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md)
 
 Local Government (Rating) Act 2002 (2002 No 6): [sections 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500), [138(1)](../2002/6-local-government-rating-act-2002.md#DLM133501), [143(1)(c)](../2002/6-local-government-rating-act-2002.md#DLM133507)
 
