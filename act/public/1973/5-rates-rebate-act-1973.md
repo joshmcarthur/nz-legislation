@@ -9,9 +9,9 @@ assent: "1973-06-13"
 
 # Rates Rebate Act 1973
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/5-rates-rebate-act-1973.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1973/5-rates-rebate-act-1973.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1973/5-rates-rebate-act-1973.md) · [Official version](https://www.legislation.govt.nz/act/public/1973/5/en/2025-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/5-rates-rebate-act-1973.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1973/5-rates-rebate-act-1973.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1973/5-rates-rebate-act-1973.md) · [Official version](https://www.legislation.govt.nz/act/public/1973/5/en/2025-08-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2025
+**Version as at:** 27 August 2025
 
 **Assent:** 13 June 1973
 
@@ -88,12 +88,14 @@ An Act to make provision for the granting of rebates of rates payable in respect
 
 **ratepayer** has the meaning given to that term in [section 10](../2002/6-local-government-rating-act-2002.md#DLM132212) of the Local Government (Rating) Act 2002
 
-**rates**, in relation to a residential property, means a general rate or targeted rate or uniform annual general charge that is assessed on the property, but does not include—
+**rates**, in relation to a residential property, means—
 
-- (a) *\[Repealed\]*
-- (b) the amount of a discount that is allowed under [section 55(3)](../2002/6-local-government-rating-act-2002.md#DLM132708) or [section 56(4)](../2002/6-local-government-rating-act-2002.md#DLM132710) of the Local Government (Rating) Act 2002, whether or not the discount has been allowed to the ratepayer in question; or
-- (c) the amount of a penalty added under [section 57](../2002/6-local-government-rating-act-2002.md#DLM132713) of the Local Government (Rating) Act 2002; or
-- (d) rates for which judgment has been entered in a court
+- (a) a general rate or targeted rate or uniform annual general charge that is assessed on the property, but does not include—
+  - (i) the amount of a discount that is allowed under [section 55(3)](../2002/6-local-government-rating-act-2002.md#DLM132708) or [56(4)](../2002/6-local-government-rating-act-2002.md#DLM132710) of the Local Government (Rating) Act 2002, whether or not the discount has been allowed to the ratepayer in question; or
+  - (ii) the amount of a penalty added under [section 57](../2002/6-local-government-rating-act-2002.md#DLM132713) of the Local Government (Rating) Act 2002; or
+  - (iii) rates for which judgment has been entered in a court; and
+- (b) charges set and collected under [section 86](../2025/42-local-government-water-services-act-2025.md#LMS1004371), [87](../2025/42-local-government-water-services-act-2025.md#LMS1010528), or [88](../2025/42-local-government-water-services-act-2025.md#LMS1004372) of the Local Government (Water Services) Act 2025; and
+- (c) charges set and collected by Watercare Services Limited for providing water supply services and wastewater services under the [Local Government (Water Services) Act 2025](../2025/42-local-government-water-services-act-2025.md#LMS1004207)
 
 **rates rebate** or **rebate** includes a refund of rates under [section 6](#DLM409698)
 
@@ -160,9 +162,7 @@ An Act to make provision for the granting of rebates of rates payable in respect
 - Section 2(1) **preceding tax year**: inserted, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 2(1) **property**: replaced, on 1 July 2021, by [section 83(1)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS290617) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
 - Section 2(1) **ratepayer**: replaced, on 1 July 2003, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
-- Section 2(1) **rates**: replaced, on 1 July 2003, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
-- Section 2(1) **rates**: amended, on 1 July 2006, by [section 4(1)(a)](../2006/29-rates-rebate-amendment-act-2006.md#DLM374374) of the Rates Rebate Amendment Act 2006 (2006 No 29).
-- Section 2(1) **rates** paragraph (a): repealed, on 1 July 2006, by [section 4(1)(b)](../2006/29-rates-rebate-amendment-act-2006.md#DLM374374) of the Rates Rebate Amendment Act 2006 (2006 No 29).
+- Section 2(1) **rates**: replaced, on 27 August 2025, by [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Section 2(1) **rating year**: replaced, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) **resident**: inserted (with effect from 1 July 2018), on 3 February 2018, by [section 4(2)](../2018/1-rates-rebate-retirement-village-residents-amendment-act-2018.md#DLM6836009) of the Rates Rebate (Retirement Village Residents) Amendment Act 2018 (2018 No 1).
 - Section 2(1) **residential property**: replaced (with effect from 1 July 2018), on 3 February 2018, by [section 4(1)](../2018/1-rates-rebate-retirement-village-residents-amendment-act-2018.md#DLM6836009) of the Rates Rebate (Retirement Village Residents) Amendment Act 2018 (2018 No 1).
@@ -619,6 +619,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43): [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775)
+
 [Rates Rebate Amendment Act 2025](../2025/31-rates-rebate-amendment-act-2025.md#LMS1441881) (2025 No 31)
 
 [Rates Rebate (Specified Amounts) Order 2025](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/63-rates-rebate-specified-amounts-order-2025.md) (SL 2025/63)
@@ -648,8 +650,6 @@ Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-proc
 Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109): [section 299](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172339)
 
 Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176)
-
-[Rates Rebate Amendment Act 2006](../2006/29-rates-rebate-amendment-act-2006.md#DLM374367) (2006 No 29)
 
 Rates Rebate Order 2006 (SR 2006/60)
 
