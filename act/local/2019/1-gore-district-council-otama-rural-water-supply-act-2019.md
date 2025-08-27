@@ -9,9 +9,9 @@ assent: "2019-05-27"
 
 # Gore District Council (Otama Rural Water Supply) Act 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2019/1-gore-district-council-otama-rural-water-supply-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/2019/1-gore-district-council-otama-rural-water-supply-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/2019/1-gore-district-council-otama-rural-water-supply-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/local/2019/1/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2019/1-gore-district-council-otama-rural-water-supply-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/2019/1-gore-district-council-otama-rural-water-supply-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/2019/1-gore-district-council-otama-rural-water-supply-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/local/2019/1/en/2025-08-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 27 August 2025
 
 **Assent:** 27 May 2019
 
@@ -77,15 +77,16 @@ In this Act, unless the context otherwise requires,—
   - (ix) all water meters:
   - (x) the electronic control and monitoring equipment installed specifically to monitor the scheme infrastructure:
   - (xi) the water treatment chlorination system; and
-- (c) includes the resource consent granted under the Resource Management Act 1991: Water Permit 202102 (to take up to 2 600 cubic metres per day of surface water from a bore for the Otama Water Supply scheme)
+- (c) includes the resource consent granted under the [Resource Management Act 1991](../../public/1991/69-resource-management-act-1991.md#DLM230264): Water Permit 202102 (to take up to 2 600 cubic metres per day of surface water from a bore for the Otama Water Supply scheme)
 
 **scheme distribution area** means the area coloured blue on the map set out in [Schedule 2](#LMS64743)
 
-**Taumata Arowai** means Taumata Arowai established under [section 8](../../public/2020/52-taumata-arowaithe-water-services-regulator-act-2020.md#LMS294381) of the Taumata Arowai–the Water Services Regulator Act 2020.
+**Water Services Authority** means the Water Services Authority—Taumata Arowai established by [section 8](../../public/2020/52-taumata-arowaithe-water-services-regulator-act-2020.md#LMS294381) of the Water Services Authority—Taumata Arowai Act 2020.
 
 <details><summary>Amendment history</summary>
 
-- Section 4 **Taumata Arowai**: inserted, on 15 November 2021, by [section 206(1)](../../public/2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
+- Section 4 **Taumata Arowai**: repealed, on 27 August 2025, by [section 111(2)](../../public/2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 4 **Water Services Authority**: inserted, on 27 August 2025, by [section 111(2)](../../public/2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 
 </details>
 
@@ -151,11 +152,11 @@ A person is eligible to vote in a referendum conducted under [section 5(1)(b)](#
 
 (2) The assessment under subsection (1)(d) must include an assessment of the Company’s ability and commitment in relation to any property within the scheme distribution area if the property were to be transferred or leased to another person.
 
-(3) In addition to the requirement under subsection (1)(d), the Company must provide a report in which it assesses, to the satisfaction of Taumata Arowai, the Company’s capacity to provide a safe drinking-water supply in accordance with any relevant regulatory requirements.
+(3) In addition to the requirement under subsection (1)(d), the Company must provide a report in which it assesses, to the satisfaction of the Water Services Authority, the Company’s capacity to provide a safe drinking-water supply in accordance with any relevant regulatory requirements.
 
 <details><summary>Amendment history</summary>
 
-- Section 8(3): amended, on 15 November 2021, by [section 206(1)](../../public/2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
+- Section 8(3): amended, on 27 August 2025, by [section 111(2)](../../public/2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 
 </details>
 
@@ -266,6 +267,6 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../../public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
+Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43): [section 111(2)](../../public/2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582)
 
-Water Services Act 2021 (2021 No 36): [section 206(1)](../../public/2021/36-water-services-act-2021.md#LMS374952)
+Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../../public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
