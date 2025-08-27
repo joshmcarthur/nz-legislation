@@ -9,11 +9,19 @@ assent: "2024-09-02"
 
 # Local Government (Water Services Preliminary Arrangements) Act 2024
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/31-local-government-water-services-preliminary-arrangements-act-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2024/31-local-government-water-services-preliminary-arrangements-act-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2024/31-local-government-water-services-preliminary-arrangements-act-2024.md) · [Official version](https://www.legislation.govt.nz/act/public/2024/31/en/2024-09-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/31-local-government-water-services-preliminary-arrangements-act-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2024/31-local-government-water-services-preliminary-arrangements-act-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2024/31-local-government-water-services-preliminary-arrangements-act-2024.md) · [Official version](https://www.legislation.govt.nz/act/public/2024/31/en/2025-08-27B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 27 August 2025
 
 **Assent:** 2 September 2024
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Department of Internal Affairs.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -85,7 +93,13 @@ This Act is the Local Government (Water Services Preliminary Arrangements) Act 2
 
 (4) [Part 4](#LMS964622) sets out specific requirements for Watercare to be financially separate from Auckland Council, including the requirement for the Minister to appoint a Crown monitor and the requirement to have a Watercare charter.
 
-(5) [Part 5](#LMS970548) amends [section 138](../2021/36-water-services-act-2021.md#LMS556268) of the Water Services Act 2021 by removing the requirement for Taumata Arowai to have regard to the hierarchy of obligations contained in the National Policy Statement for Freshwater Management when making wastewater environmental performance standards. It also authorises, in certain circumstances, the amendment to be reversed by the Governor-General making an Order in Council.
+(5) [Part 5](#LMS970548) amends [section 138](../2021/36-water-services-act-2021.md#LMS556268) of the Water Services Act 2021 by removing the requirement for the Water Services Authority to have regard to the hierarchy of obligations contained in the National Policy Statement for Freshwater Management when making wastewater environmental performance standards. It also authorises, in certain circumstances, the amendment to be reversed by the Governor-General making an Order in Council.
+
+<details><summary>Amendment history</summary>
+
+- Section 4(5): amended, on 27 August 2025, by [section 111(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
+</details>
 
 <a id="LMS964449"></a>
 
@@ -175,8 +189,6 @@ In this Act, unless the context otherwise requires,—
   - (ii) green water services infrastructure that delivers stormwater services:
   - (iii) watercourses that are part of, or related to, the infrastructure described in paragraph (a)
 
-**Taumata Arowai** means Taumata Arowai–the Water Services Regulator established by [section 8](../2020/52-taumata-arowaithe-water-services-regulator-act-2020.md#LMS294381) of the Taumata Arowai–the Water Services Regulator Act 2020
-
 **territorial authority** has the meaning set out in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the LGA2002
 
 **urban area**—
@@ -196,6 +208,8 @@ In this Act, unless the context otherwise requires,—
 - (a) water supply network:
 - (b) stormwater network:
 - (c) wastewater network
+
+**Water Services Authority** means the Water Services Authority—Taumata Arowai established by [section 8](../2020/52-taumata-arowaithe-water-services-regulator-act-2020.md#LMS294381) of the Water Services Authority—Taumata Arowai Act 2020
 
 **water services council-controlled organisation** or **WSCCO**—
 
@@ -220,6 +234,13 @@ In this Act, unless the context otherwise requires,—
 **Watercare** means Watercare Services Limited and includes any subsidiary of Watercare Services Limited
 
 **watercourse** means a watercourse that is part of, or related to, the drainage or discharge of stormwater in an urban area.
+
+<details><summary>Amendment history</summary>
+
+- Section 5 **Taumata Arowai**: repealed, on 27 August 2025, by [section 111(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 5 **Water Services Authority**: inserted, on 27 August 2025, by [section 111(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
+</details>
 
 <a id="LMS964450"></a>
 
@@ -372,7 +393,7 @@ Territorial authorities A, B, and C join together to form a joint arrangement. T
 - (c) all of the information listed in [section 13](#LMS964457):
 - (d) information on the likely form of the joint arrangement, including whether it is anticipated it will involve water services being delivered by—
   - (i) a joint WSCCO; or
-  - (ii) an arrangement described in [section 137](../2002/84-local-government-act-2002.md#DLM172944) of the LGA2002; or
+  - (ii) a joint water service provider arrangement under [section 26](../2025/42-local-government-water-services-act-2025.md#LMS1004310) of the Local Government (Water Services) Act 2025; or
   - (iii) another organisation or arrangement that the territorial authorities are considering.
 
 (2) To the extent that further information about the joint arrangement is available when the plan is submitted to the Secretary under [section 18](#LMS964463), a joint water services delivery plan may also contain that information, including—
@@ -389,6 +410,12 @@ Territorial authorities A, B, and C join together to form a joint arrangement. T
 (4) Subsection (1)(c) applies to a territorial authority’s delivery of water services relating to its stormwater network even if the delivery of those services is not part of the joint arrangement.
 
 (5) A joint plan must also comply with any requirements prescribed in rules made by the Secretary under [section 16](#LMS964460).
+
+<details><summary>Amendment history</summary>
+
+- Section 14(1)(d)(ii): replaced, on 27 August 2025, by [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
+</details>
 
 <a id="LMS964459"></a>
 
@@ -542,8 +569,8 @@ Territorial authorities A, B, and C join together to form a joint arrangement. T
 
 - (a) a government department:
 - (b) the Commission:
-- (c) Taumata Arowai:
-- (d) Crown Infrastructure Partners Limited:
+- (c) the Water Services Authority:
+- (d) National Infrastructure Funding and Financing Limited:
 - (e) any other person the Secretary considers relevant.
 
 (3) If the Secretary is not satisfied that a plan complies with the requirements in this Act, the Secretary must, as soon as reasonably practicable,—
@@ -558,6 +585,13 @@ Territorial authorities A, B, and C join together to form a joint arrangement. T
 - (a) whether the Secretary has accepted the plan; and
 - (b) if the Secretary has decided not to accept the plan, the reason for that decision.
 
+<details><summary>Amendment history</summary>
+
+- Section 20(2)(c): replaced, on 27 August 2025, by [section 111(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+- Section 20(2)(d): editorial change made by the PCO, on 11 March 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(c)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
+
 <a id="LMS964468"></a>
 
 #### 21 Publication of accepted water services delivery plan
@@ -569,7 +603,13 @@ If the Secretary notifies a territorial authority or group of 2 or more territor
   - (ii) in the case of a joint plan, on the internet site of each territorial authority to which the plan relates; and
 - (b) the Secretary must, at the same time as the Secretary notifies having accepted the plan, provide a copy of the plan to—
   - (i) the Commission; and
-  - (ii) Taumata Arowai.
+  - (ii) the Water Services Authority.
+
+<details><summary>Amendment history</summary>
+
+- Section 21(b)(ii): replaced, on 27 August 2025, by [section 111(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
+</details>
 
 ### Implementation, amendment, and monitoring of water services delivery plans
 
@@ -1341,10 +1381,16 @@ The purposes of this Part are—
 - (a) to set out consultation and decision-making requirements, in place of certain consultation and decision-making requirements set out in the LGA2002 (the **alternative requirements**), that territorial authorities—
   - (i) may use when establishing, joining, or amending—
     - (A) a water services council-controlled organisation (or are deciding whether or not to do so); or
-    - (B) a joint local government arrangement under [section 137](../2002/84-local-government-act-2002.md#DLM172944) of the LGA2002 (or are deciding whether or not to do so); and
+    - (B) a joint water service provider arrangement under [section 26](../2025/42-local-government-water-services-act-2025.md#LMS1004310) of the Local Government (Water Services) Act 2025 (or are deciding whether or not to do so); and
   - (ii) must use when consulting or making decisions in relation to an anticipated or proposed model or arrangement for delivering water services; and
   - (iii) must use if they decide to consult on a part of a water services delivery plan other than a model or arrangement described in subparagraph (ii); and
 - (b) to give territorial authorities greater flexibility in relation to WSCCOs, water services delivery plans, and joint local government arrangements by setting out additional powers to, or exemptions from, specific provisions in the LGA2002 (*see* [sections 65 to 68](#LMS964530)).
+
+<details><summary>Amendment history</summary>
+
+- Section 58(a)(i)(B): amended, on 27 August 2025, by [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
+</details>
 
 <a id="LMS973673"></a>
 
@@ -1379,7 +1425,7 @@ In this Part and, to the extent they are used in this Part, in the definitions i
 
 - (a) is deciding whether or not to establish, join, or amend—
   - (i) a water services council-controlled organisation; or
-  - (ii) a joint local government arrangement under [section 137](../2002/84-local-government-act-2002.md#DLM172944) of the LGA2002; or
+  - (ii) a joint water service provider arrangement under [section 26](../2025/42-local-government-water-services-act-2025.md#LMS1004310) of the Local Government (Water Services) Act 2025; or
 - (b) before adopting its water services delivery plan, is making decisions in relation to an anticipated or proposed model or arrangement for delivering water services in its water services delivery plan (*see* [section 13(1)(k)](#LMS964457)).
 
 (2) In the course of that decision-making process, the territorial authority—
@@ -1392,6 +1438,12 @@ In this Part and, to the extent they are used in this Part, in the definitions i
 
 (3) For the purpose of [section 60(1)](#LMS964523), the corresponding requirement for this section is in [section 77(1)(a) and (b)](../2002/84-local-government-act-2002.md#DLM172320) of the LGA2002.
 
+<details><summary>Amendment history</summary>
+
+- Section 61(1)(a)(ii): replaced, on 27 August 2025, by [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
+</details>
+
 <a id="LMS964525"></a>
 
 #### 62 Alternative requirement: consultation
@@ -1400,7 +1452,7 @@ In this Part and, to the extent they are used in this Part, in the definitions i
 
 - (a) is deciding whether or not to establish, join, or amend—
   - (i) a water services council-controlled organisation; or
-  - (ii) a joint local government arrangement under [section 137](../2002/84-local-government-act-2002.md#DLM172944) of the LGA2002; or
+  - (ii) a joint water service provider arrangement under [section 26](../2025/42-local-government-water-services-act-2025.md#LMS1004310) of the Local Government (Water Services) Act 2025; or
 - (b) when adopting its water services delivery plan, is making decisions in relation to an anticipated or proposed model or arrangement for delivering water services in its water services delivery plan (*see* [section 13(1)(k)](#LMS964457)); or
 - (c) decides to consult on a part of its water services delivery plan, other than a model or arrangement described in paragraph (b).
 
@@ -1425,6 +1477,12 @@ In this Part and, to the extent they are used in this Part, in the definitions i
 
 (8) For the purpose of [section 60(1)](#LMS964523), the corresponding requirement for this section is in [section 56(1)](../2002/84-local-government-act-2002.md#DLM171877) of the LGA2002.
 
+<details><summary>Amendment history</summary>
+
+- Section 62(1)(a)(ii): replaced, on 27 August 2025, by [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
+</details>
+
 <a id="LMS964526"></a>
 
 #### 63 Alternative requirement: consultation on amendment to long-term plan
@@ -1432,7 +1490,7 @@ In this Part and, to the extent they are used in this Part, in the definitions i
 (1) This section applies if a territorial authority is required to amend its long-term plan for the purpose of—
 
 - (a) a proposal to give effect to an anticipated or proposed model for delivering water services under a water services delivery plan (*see* [section 13(1)(k)](#LMS964457)); or
-- (b) a proposal to establish, join, or amend a WSCCO or a joint local government arrangement under [section 137](../2002/84-local-government-act-2002.md#DLM172944) of the LGA2002.
+- (b) a proposal to establish, join, or amend a WSCCO or a joint water service provider arrangement under [section 26](../2025/42-local-government-water-services-act-2025.md#LMS1004310) of the Local Government (Water Services) Act 2025.
 
 (2) The territorial authority is not required to consult on the proposal if the authority—
 
@@ -1444,6 +1502,12 @@ In this Part and, to the extent they are used in this Part, in the definitions i
 
 (4) For the purpose of [section 60(1)](#LMS964523), the corresponding requirements for this section are in [sections 93(5)](../2002/84-local-government-act-2002.md#DLM172344) and [97(2)(b)](../2002/84-local-government-act-2002.md#DLM172350) of the LGA2002.
 
+<details><summary>Amendment history</summary>
+
+- Section 63(1)(b): amended, on 27 August 2025, by [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
+</details>
+
 <a id="LMS964528"></a>
 
 #### 64 Alternative requirement: information requirements for consultation
@@ -1452,7 +1516,7 @@ In this Part and, to the extent they are used in this Part, in the definitions i
 
 - (a) in relation to whether or not to establish, join, or amend—
   - (i) a water services council-controlled organisation; or
-  - (ii) a joint local government arrangement under [section 137](../2002/84-local-government-act-2002.md#DLM172944) of the LGA2002; or
+  - (ii) a joint water service provider arrangement under [section 26](../2025/42-local-government-water-services-act-2025.md#LMS1004310) of the Local Government (Water Services) Act 2025; or
 - (b) before adopting its water services delivery plan, in relation to an anticipated or proposed model or arrangement for delivering water services in its water services delivery plan (*see* [section 13(1)(k)](#LMS964457)); or
 - (c) on a part of its water services delivery plan, other than a model or arrangement described in paragraph (b).
 
@@ -1483,13 +1547,19 @@ In this Part and, to the extent they are used in this Part, in the definitions i
 
 **strategic asset** has the meaning set out in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the LGA2002.
 
+<details><summary>Amendment history</summary>
+
+- Section 64(1)(a)(ii): replaced, on 27 August 2025, by [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
+</details>
+
 ### Additional powers and exemption
 
 <a id="LMS964530"></a>
 
 #### 65 Ability to consider joint service area
 
-When deciding whether or not to establish, join, or amend a joint WSCCO, a joint arrangement, or a joint local government arrangement under [section 137](../2002/84-local-government-act-2002.md#DLM172944) of the LGA2002, a territorial authority may, despite [sections 12(4)](../2002/84-local-government-act-2002.md#DLM171806) and [14(1)(g)](../2002/84-local-government-act-2002.md#DLM171810) of the LGA2002, also consider—
+When deciding whether or not to establish, join, or amend a joint WSCCO, a joint arrangement, or a joint water service provider arrangement under [section 26](../2025/42-local-government-water-services-act-2025.md#LMS1004310) of the Local Government (Water Services) Act 2025, a territorial authority may, despite [sections 12(4)](../2002/84-local-government-act-2002.md#DLM171806) and [14(1)(g)](../2002/84-local-government-act-2002.md#DLM171810) of the LGA2002, also consider—
 
 - (a) the impact of the joint WSCCO, the joint arrangement, or the joint local government arrangement on the communities in the joint service area (as well as the impact on the authority’s district); and
 - (b) the views of people in communities in the joint service area (as well as the views of people in the authority’s communities); and
@@ -1497,11 +1567,17 @@ When deciding whether or not to establish, join, or amend a joint WSCCO, a joint
   - (i) parties to the joint WSCCO, the joint arrangement, or the joint local government arrangement; or
   - (ii) considering whether to become parties to the joint WSCCO, the joint arrangement, or the joint local government arrangement.
 
+<details><summary>Amendment history</summary>
+
+- Section 65: amended, on 27 August 2025, by [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
+</details>
+
 <a id="LMS964531"></a>
 
 #### 66 Joint committees
 
-(1) 2 or more territorial authorities that are considering whether or not to establish or amend a joint WSCCO, a joint arrangement, or a joint local government arrangement under [section 137](../2002/84-local-government-act-2002.md#DLM172944) of the LGA2002 may use a joint committee appointed under [clause 30(1)(b)](../2002/84-local-government-act-2002.md#DLM175699) of Schedule 7 of the LGA2002 to perform 1 or more of the following tasks:
+(1) 2 or more territorial authorities that are considering whether or not to establish or amend a joint WSCCO, a joint arrangement, or a joint water service provider arrangement under [section 26](../2025/42-local-government-water-services-act-2025.md#LMS1004310) of the Local Government (Water Services) Act 2025 may use a joint committee appointed under [clause 30(1)(b)](../2002/84-local-government-act-2002.md#DLM175699) of Schedule 7 of the LGA2002 to perform 1 or more of the following tasks:
 
 - (a) identify and assess the options under [section 61(2)](#LMS964524) of this Act or [section 77(1)](../2002/84-local-government-act-2002.md#DLM172320) of the LGA2002:
 - (b) recommend a proposal to the territorial authorities for the purposes of consultation:
@@ -1514,11 +1590,17 @@ When deciding whether or not to establish, join, or amend a joint WSCCO, a joint
 
 (4) If 3 or more territorial authorities are considering whether or not to establish or amend a joint WSCCO, a joint arrangement, or a joint local government arrangement, some (but not all) of the territorial authorities may use a joint committee to perform the tasks listed in subsection (1).
 
+<details><summary>Amendment history</summary>
+
+- Section 66(1): amended, on 27 August 2025, by [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
+</details>
+
 <a id="LMS964532"></a>
 
 #### 67 Ability to conditionally approve amending long-term plan
 
-(1) This section applies if, for the purpose of establishing, joining, or amending a joint WSCCO, a joint arrangement, or a joint local government arrangement under [section 137](../2002/84-local-government-act-2002.md#DLM172944) of the LGA2002, a territorial authority is required to—
+(1) This section applies if, for the purpose of establishing, joining, or amending a joint WSCCO, a joint arrangement, or a joint water service provider arrangement under [section 26](../2025/42-local-government-water-services-act-2025.md#LMS1004310) of the Local Government (Water Services) Act 2025, a territorial authority is required to—
 
 - (a) amend its long-term plan; or
 - (b) provide for the joint WSCCO, the joint arrangement, or the joint local government arrangement when adopting its long-term plan.
@@ -1528,6 +1610,12 @@ When deciding whether or not to establish, join, or amend a joint WSCCO, a joint
 - (a) approving corresponding amendments to their long-term plans; or
 - (b) adopting their long-term plans with corresponding provisions.
 
+<details><summary>Amendment history</summary>
+
+- Section 67(1): amended, on 27 August 2025, by [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
+</details>
+
 <a id="LMS964533"></a>
 
 #### 68 Exemption from cost-effectiveness review
@@ -1535,13 +1623,19 @@ When deciding whether or not to establish, join, or amend a joint WSCCO, a joint
 (1) This section applies if a territorial authority—
 
 - (a) is deciding whether or not to establish, join, or amend a WSCCO; or
-- (b) is deciding whether or not to establish, join, or amend a joint local government arrangement under [section 137](../2002/84-local-government-act-2002.md#DLM172944) of the LGA2002; or
+- (b) is deciding whether or not to establish, join, or amend a joint water service provider arrangement under [section 26](../2025/42-local-government-water-services-act-2025.md#LMS1004310) of the Local Government (Water Services) Act 2025; or
 - (c) is deciding whether or not to change its water services delivery arrangements as part of an anticipated or proposed model or arrangement for delivering water services in its water services delivery plan (*see* [section 13(1)(k)](#LMS964457)); or
 - (d) has established, joined, or amended a WSCCO; or
 - (e) has established, joined, or amended a joint local government arrangement; or
 - (f) has changed its water services delivery arrangements as part of an anticipated or proposed model or arrangement for delivering water services in its water services delivery plan.
 
 (2) The authority is not required to undertake a review under [section 17A](../2002/84-local-government-act-2002.md#DLM6236168) of the LGA2002 in relation to the WSCCO, the anticipated or proposed model or arrangement for delivering water services, or the joint local government arrangement.
+
+<details><summary>Amendment history</summary>
+
+- Section 68(1)(b): amended, on 27 August 2025, by [section 172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
+</details>
 
 <a id="LMS964534"></a>
 
@@ -1927,7 +2021,7 @@ A Watercare charter must comprise the following 2 parts:
 
 (1) This section applies to the following (the **expenses**):
 
-- (a) expenses incurred by the Crown monitor in relation to monitoring Watercare; and
+- (a) expenses incurred by the Crown monitor in relation to performing or exercising its functions, duties, or powers under this Act; and
 - (b) the remuneration of the Crown monitor; and
 - (c) expenses incurred by the Secretary in relation to preparing or amending the Watercare charter.
 
@@ -1950,6 +2044,12 @@ A Watercare charter must comprise the following 2 parts:
 
 2022 No 77 Schedule 1 [cl 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/77-water-services-entities-act-2022.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 89(1)(a): replaced, on 27 August 2025, by [section 58](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463463) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
+</details>
+
 ### Commerce Commission’s functions, duties, and powers
 
 <a id="LMS964562"></a>
@@ -1966,13 +2066,19 @@ A Watercare charter must comprise the following 2 parts:
 
 (3) As part of its functions, duties, and powers under this Act, the Commission may—
 
-- (a) engage with any party it considers practicable (for example, Taumata Arowai); and
+- (a) engage with any party it considers practicable (for example, the Water Services Authority); and
 - (b) unless it is appointed to be the Crown monitor, provide services to the Crown monitor or the Secretary (for example, under a service-level agreement).
 
 (4) If the Minister appoints the Commission to be the Crown monitor,—
 
 - (a) the Commission has the functions, duties, and powers required to perform that role; but
 - (b) this section and the obligation under [section 76(2)(a)](#LMS973676) for the Secretary to consult the Commission do not apply.
+
+<details><summary>Amendment history</summary>
+
+- Section 90(3)(a): amended, on 27 August 2025, by [section 111(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
+</details>
 
 ### Enforcement
 
@@ -2426,6 +2532,28 @@ May be brought into force earlier by OiC. See section 2(2) & (3)
 
 There are no transitional, savings, or related provisions in this Act as enacted.
 
+<a id="LMS1507079"></a>
+
+## Part 2 Provision relating to Local Government (Water Services) (Repeals and Amendments) Act 2025
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2: inserted, on 27 August 2025, by [section 59(a)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463464) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
+</details>
+
+<a id="LMS1507078"></a>
+
+#### 1 Transitional provision relating to expenses of Crown monitor
+
+The amendment made to [section 89(1)(a)](#LMS964560) by [section 58](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463463) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 applies to all expenses described in that section that the Crown monitor incurs from 3 September 2024.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 1: inserted, on 27 August 2025, by [section 59(a)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463464) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
+
+</details>
+
 <a id="LMS964638"></a>
 
 ## Schedule 2 Consequential amendments
@@ -2569,18 +2697,22 @@ In the Schedule, heading to [clause 163](../../../secondary-legislation/pco-draf
 
 In the Schedule, [clause 163(1)](../../../secondary-legislation/pco-drafted/2015/140-national-civil-defence-emergency-management-plan-order-2015.md#DLM6486841), after “local authorities”, insert “or Watercare Services Limited”.
 
-**Legislative history**
+**Notes**
 
-2024-05-30 Introduction (Bill 52–1), first reading and referral to Finance and Expenditure Committee
+### 1 General
 
-2024-07-18 Reported from Finance and Expenditure Committee (Bill 52–2)
+This is a consolidation of the Local Government (Water Services Preliminary Arrangements) Act 2024 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2024-07-30 Second reading
+### 2 Legal status
 
-2024-08-20 Committee of the whole House (Bill 52–3)
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-2024-08-27 Third reading
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-2024-09-02 Royal assent
+### 3 Editorial and format changes
 
-This Act is administered by the Department of Internal Affairs.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43): [Part 6](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463465), [sections 111(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582), [172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775)
