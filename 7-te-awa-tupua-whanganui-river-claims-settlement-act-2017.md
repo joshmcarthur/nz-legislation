@@ -9,9 +9,9 @@ assent: "2017-03-20"
 
 # Te Awa Tupua (Whanganui River Claims Settlement) Act 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/7-te-awa-tupua-whanganui-river-claims-settlement-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/7-te-awa-tupua-whanganui-river-claims-settlement-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/7-te-awa-tupua-whanganui-river-claims-settlement-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/7/en/2024-12-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/7-te-awa-tupua-whanganui-river-claims-settlement-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/7-te-awa-tupua-whanganui-river-claims-settlement-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/7-te-awa-tupua-whanganui-river-claims-settlement-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/7/en/2025-08-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 December 2024
+**Version as at:** 27 August 2025
 
 **Assent:** 20 March 2017
 
@@ -21,7 +21,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-This Act is administered by the Ministry of Justice.
+This Act is administered by Te Puni Kōkiri.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -2533,18 +2533,20 @@ Whanganui Iwi do not include—
 - (s) [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) (in relation to preparing or changing a regional policy statement, regional plan, or district plan):
 - (t) [River Boards Act 1908](../1908/165-river-boards-act-1908.md#DLM172771):
 - (u) [Soil Conservation and Rivers Control Act 1941](../1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM230364):
-- (ua) [Taumata Arowai–the Water Services Regulator Act 2020](../2020/52-taumata-arowaithe-water-services-regulator-act-2020.md#LMS294335):
+- (ua) *\[Repealed\]*
 - (v) [Trade in Endangered Species Act 1989](../1989/18-trade-in-endangered-species-act-1989.md#DLM145965):
 - (w) [Walking Access Act 2008](../2008/101-walking-access-act-2008.md#DLM1244000):
 - (wa) [Water Services Act 2021](../2021/36-water-services-act-2021.md#LMS374529):
+- (wb) [Water Services Authority—Taumata Arowai Act 2020](../2020/52-taumata-arowaithe-water-services-regulator-act-2020.md#LMS294335):
 - (x) [Wild Animal Control Act 1977](../1977/111-wild-animal-control-act-1977.md#DLM16622):
 - (y) [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813).
 
 <details><summary>Amendment history</summary>
 
 - Schedule 2 clause 1(ba): inserted, on 24 December 2024, by [section 121](../2024/56-fast-track-approvals-act-2024.md#LMS943311) of the Fast-track Approvals Act 2024 (2024 No 56).
-- Schedule 2 clause 1(ua): inserted, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
+- Schedule 2 clause 1(ua): repealed, on 27 August 2025, by [section 111(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 - Schedule 2 clause 1(wa): inserted, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
+- Schedule 2 clause 1(wb): inserted, on 27 August 2025, by [section 111(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582) of the Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43).
 
 </details>
 
@@ -3180,6 +3182,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43): [section 111(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582)
 
 Fast-track Approvals Act 2024 (2024 No 56): [section 121](../2024/56-fast-track-approvals-act-2024.md#LMS943311)
 
