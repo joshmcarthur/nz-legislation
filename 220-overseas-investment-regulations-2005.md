@@ -10,9 +10,9 @@ gazetted: "2005-08-04"
 
 # Overseas Investment Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/220/en/2025-02-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/220/en/2025-08-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 February 2025
+**Version as at:** 28 August 2025
 
 Silvia Cartwright, Governor-General
 
@@ -3383,7 +3383,8 @@ In this subpart, **Singaporean investor**—
 - (ea) the Pacific Agreement on Closer Economic Relations Plus, done at Nuku’alofa on 14 June 2017 (**PACER Plus**):
 - (f) the Comprehensive and Progressive Agreement for Trans-Pacific Partnership, done at Santiago on 8 March 2018 (the **CPTPP Agreement**):
 - (g) the Free Trade Agreement between New Zealand and the United Kingdom of Great Britain and Northern Ireland, done at London on 28 February 2022 (the **UK FTA**):
-- (h) the Free Trade Agreement between New Zealand and the European Union, done at Brussels on 9 July 2023 (the **EU FTA**).
+- (h) the Free Trade Agreement between New Zealand and the European Union, done at Brussels on 9 July 2023 (the **EU FTA**):
+- (i) the New Zealand–United Arab Emirates Comprehensive Economic Partnership Agreement, done at Abu Dhabi on 14 January 2025 (the **UAE CEPA**).
 
 (4) [Subpart 3](#LMS151368) relates to the Protocol on Investment to the New Zealand–Australia Closer Economic Relations Trade Agreement done at Wellington on 16 February 2011 (the **Australian CER Investment Protocol**).
 
@@ -3399,6 +3400,7 @@ In this subpart, **Singaporean investor**—
 - Regulation 84(3)(f): replaced, on 31 May 2023, by [section 16](../../../act/public/2022/59-united-kingdom-free-trade-agreement-legislation-act-2022.md#LMS701552) of the United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59).
 - Regulation 84(3)(g): inserted, on 31 May 2023, by [section 16](../../../act/public/2022/59-united-kingdom-free-trade-agreement-legislation-act-2022.md#LMS701552) of the United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59).
 - Regulation 84(3)(h): inserted, on 1 May 2024, by [section 91(2)](../../../act/public/2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS912483) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
+- Regulation 84(3)(i): inserted, on 28 August 2025, by [section 6](../../../act/public/2025/37-united-arab-emirates-comprehensive-economic-partnership-agreement-legislation.md#LMS1028133) of the United Arab Emirates Comprehensive Economic Partnership Agreement Legislation Amendment Act 2025 (2025 No 37).
 
 </details>
 
@@ -3468,6 +3470,8 @@ In this subpart, **Singaporean investor**—
 **type 3 investor** is to be read in accordance with [regulation 94(1)](#LMS151319)
 
 **type 4 investor** is to be read in accordance with [regulation 96(1)](#LMS151326)
+
+**type 5 investor** is to be read in accordance with [regulation 96B(1)](#LMS1506407)
 
 **type A branch** means a branch of an enterprise if the branch—
 
@@ -3560,9 +3564,23 @@ In this subpart, **Singaporean investor**—
   - (vi) Solomon Islands:
   - (vii) Tonga:
   - (viii) Tuvalu:
-  - (ix) Vanuatu.
+  - (ix) Vanuatu
 
-(1A) *See* [regulation 84(3)](#LMS151192) for the meanings of **ANZTEC**, **Australian CER Investment Protocol**, **China FTA**, **CPTPP Agreement**, **Hong Kong CEP**, **Korea FTA**, **UK FTA**, **EU FTA**, and **PACER Plus**.
+**UAE branch** means a branch of an enterprise if the branch—
+
+- (a) is located in the UAE territory; and
+- (b) is carrying out business activities in the UAE territory
+
+**UAE enterprise** means an enterprise that is constituted or organised under the law of the United Arab Emirates
+
+**UAE individual** means a natural person who, under the laws of the United Arab Emirates,—
+
+- (a) is a national of the United Arab Emirates; or
+- (b) satisfies the criteria to be considered a permanent resident of the United Arab Emirates as defined by paragraph (a) of the definition of natural person in Article 9.1 of the UAE CEPA (including the footnote to that definition)
+
+**UAE territory** means the territory of the United Arab Emirates as defined by paragraph (a) of the definition of territory in Article 1.2 of the UAE CEPA.
+
+(1A) *See* [regulation 84(3)](#LMS151192) for the meanings of **ANZTEC**, **Australian CER Investment Protocol**, **China FTA**, **CPTPP Agreement**, **Hong Kong CEP**, **Korea FTA**, **UAE CEPA**, **UK FTA**, **EU FTA**, and **PACER Plus**.
 
 (2) *See* [regulation 98](#LMS151348) for further definitions that apply in [subpart 3](#LMS151368).
 
@@ -3586,6 +3604,7 @@ In this subpart, **Singaporean investor**—
 - Regulation 85(1) **non-NZ government investor**: revoked, on 16 June 2020, by [regulation 8](../2020/110-overseas-investment-amendment-regulations-2020.md#LMS345215) of the Overseas Investment Amendment Regulations 2020 (LI 2020/110).
 - Regulation 85(1) **P4 Agreement**: revoked, on 31 May 2023, by [section 17(4)](../../../act/public/2022/59-united-kingdom-free-trade-agreement-legislation-act-2022.md#LMS701571) of the United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59).
 - Regulation 85(1) **relevant government enterprise**: revoked, on 16 June 2020, by [regulation 8](../2020/110-overseas-investment-amendment-regulations-2020.md#LMS345215) of the Overseas Investment Amendment Regulations 2020 (LI 2020/110).
+- Regulation 85(1) **type 5 investor**: inserted, on 28 August 2025, by [section 7(1)](../../../act/public/2025/37-united-arab-emirates-comprehensive-economic-partnership-agreement-legislation.md#LMS1028146) of the United Arab Emirates Comprehensive Economic Partnership Agreement Legislation Amendment Act 2025 (2025 No 37).
 - Regulation 85(1) **type A enterprise** paragraph (a)(ia): inserted, on 12 July 2023, by [regulation 4(2)](../2023/127-overseas-investment-cptppbrunei-darussalam-amendment-regulations-2023.md#LMS853681) of the Overseas Investment (CPTPP—Brunei Darussalam) Amendment Regulations 2023 (SL 2023/127).
 - Regulation 85(1) **type A enterprise** paragraph (a)(iia): inserted, on 21 February 2023, by [regulation 4(2)](../2023/4-overseas-investment-cptppchile-amendment-regulations-2023.md#LMS812993) of the Overseas Investment (CPTPP—Chile) Amendment Regulations 2023 (SL 2023/4).
 - Regulation 85(1) **type A enterprise** paragraph (a)(iiia): inserted, on 29 November 2022, by [regulation 4(1)](../2022/284-overseas-investment-cptppmalaysia-amendment-regulations-2022.md#LMS772176) of the Overseas Investment (CPTPP—Malaysia) Amendment Regulations 2022 (SL 2022/284).
@@ -3613,7 +3632,12 @@ In this subpart, **Singaporean investor**—
 - Regulation 85(1) **type A territory** paragraph (d): inserted, on 31 May 2023, by [section 17(3)](../../../act/public/2022/59-united-kingdom-free-trade-agreement-legislation-act-2022.md#LMS701571) of the United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59).
 - Regulation 85(1) **type A territory** paragraph (e): inserted, on 1 May 2024, by [section 92(3)](../../../act/public/2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS912487) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
 - Regulation 85(1) **type A territory** paragraph (f): inserted, on 1 May 2024, by [regulation 5(3)](../2024/47-overseas-investment-pacer-plus-amendment-regulations-2024.md#LMS920772) of the Overseas Investment (PACER Plus) Amendment Regulations 2024 (SL 2024/47).
+- Regulation 85(1) **UAE branch**: inserted, on 28 August 2025, by [section 7(1)](../../../act/public/2025/37-united-arab-emirates-comprehensive-economic-partnership-agreement-legislation.md#LMS1028146) of the United Arab Emirates Comprehensive Economic Partnership Agreement Legislation Amendment Act 2025 (2025 No 37).
+- Regulation 85(1) **UAE enterprise**: inserted, on 28 August 2025, by [section 7(1)](../../../act/public/2025/37-united-arab-emirates-comprehensive-economic-partnership-agreement-legislation.md#LMS1028146) of the United Arab Emirates Comprehensive Economic Partnership Agreement Legislation Amendment Act 2025 (2025 No 37).
+- Regulation 85(1) **UAE individual**: inserted, on 28 August 2025, by [section 7(1)](../../../act/public/2025/37-united-arab-emirates-comprehensive-economic-partnership-agreement-legislation.md#LMS1028146) of the United Arab Emirates Comprehensive Economic Partnership Agreement Legislation Amendment Act 2025 (2025 No 37).
+- Regulation 85(1) **UAE territory**: inserted, on 28 August 2025, by [section 7(1)](../../../act/public/2025/37-united-arab-emirates-comprehensive-economic-partnership-agreement-legislation.md#LMS1028146) of the United Arab Emirates Comprehensive Economic Partnership Agreement Legislation Amendment Act 2025 (2025 No 37).
 - Regulation 85(1A): inserted, on 31 May 2023, by [section 17(5)](../../../act/public/2022/59-united-kingdom-free-trade-agreement-legislation-act-2022.md#LMS701571) of the United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59).
+- Regulation 85(1A): amended, on 28 August 2025, by [section 7(2)](../../../act/public/2025/37-united-arab-emirates-comprehensive-economic-partnership-agreement-legislation.md#LMS1028146) of the United Arab Emirates Comprehensive Economic Partnership Agreement Legislation Amendment Act 2025 (2025 No 37).
 - Regulation 85(1A): amended, on 1 May 2024, by [regulation 5(4)](../2024/47-overseas-investment-pacer-plus-amendment-regulations-2024.md#LMS920772) of the Overseas Investment (PACER Plus) Amendment Regulations 2024 (SL 2024/47).
 - Regulation 85(1A): amended, on 1 May 2024, by [section 92(4)](../../../act/public/2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS912487) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
 - Regulation 85(1A): amended, on 1 May 2024, by [section 92(5)](../../../act/public/2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS912487) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
@@ -3648,8 +3672,9 @@ In this subpart, **Singaporean investor**—
 
 - (a) an NZ individual or a type A individual, if this regulation is being applied for the purposes of [regulation 90(a)(ii)(B) or (iii)(B)](#LMS151295); or
 - (b) an NZ individual, a type A individual, or a Hong Kong individual, if this regulation is being applied for the purposes of [regulation 92(1)(a)(ii)(B) or (iii)(B)](#LMS151306); or
-- (c) an NZ individual, a type A individual, a Hong Kong individual, or a China individual, if this regulation is being applied for the purposes of [regulation 94(1)(a)(ii)(B) or (iii)(B)](#LMS151319); or
+- (c) an NZ individual, a type A individual, a Hong Kong individual, a China individual, or a UAE individual, if this regulation is being applied for the purposes of [regulation 94(1)(a)(ii)(B) or (iii)(B)](#LMS151319); or
 - (d) an NZ individual, a type A individual, or a China individual, if this regulation is being applied for the purposes of [regulation 96(1)(a)(ii)(B) or (iii)(B)](#LMS151326); or
+- (da) an NZ individual, a type A individual, a Hong Kong individual, or a UAE individual, if this regulation is being applied for the purposes of [regulation 96B(1)(a)(ii)(B) or (iii)(B)](#LMS1506407); or
 - (e) an NZ individual or an Australian individual (as defined in [regulation 98(1)](#LMS151348)), if this regulation is being applied for the purposes of [regulation 100(a)(ii)(B) or (iii)(B)](#LMS151355).
 
 (3) An enterprise cannot meet the **ownership and control test** in relation to a transaction if, in relation to the transaction, the enterprise—
@@ -3666,6 +3691,7 @@ In this subpart, **Singaporean investor**—
 - (b) a type 2 investor, if this regulation is being applied for the purposes of [regulation 92(1)(a)(ii)(B) or (iii)(B)](#LMS151306); or
 - (c) a type 3 investor, if this regulation is being applied for the purposes of [regulation 94(1)(a)(ii)(B) or (iii)(B)](#LMS151319); or
 - (d) a type 4 investor, if this regulation is being applied for the purposes of [regulation 96(1)(a)(ii)(B) or (iii)(B)](#LMS151326); or
+- (da) a type 5 investor, if this regulation is being applied for the purposes of [regulation 96B(1)(a)(ii)(B) or (iii)(B)](#LMS1506407); or
 - (e) an Australian non-government investor (as defined in [regulation 98(1)](#LMS151348)), if this regulation is being applied for the purposes of [regulation 100(a)(ii)(B) or (iii)(B)](#LMS151355).
 
 (6) *See* the example in [regulation 72(3)](#LMS109805).
@@ -3674,7 +3700,9 @@ In this subpart, **Singaporean investor**—
 
 - Regulation 86: inserted, on 30 December 2018, by [regulation 5](../2018/224-overseas-investment-cptpp-amendment-regulations-2018.md#LMS119666) of the Overseas Investment (CPTPP) Amendment Regulations 2018 (LI 2018/224).
 - Regulation 86(2)(b): amended, on 12 July 2023, by [regulation 5(1)](../2023/127-overseas-investment-cptppbrunei-darussalam-amendment-regulations-2023.md#LMS853682) of the Overseas Investment (CPTPP—Brunei Darussalam) Amendment Regulations 2023 (SL 2023/127).
-- Regulation 86(2)(c): amended, on 12 July 2023, by [regulation 5(2)](../2023/127-overseas-investment-cptppbrunei-darussalam-amendment-regulations-2023.md#LMS853682) of the Overseas Investment (CPTPP—Brunei Darussalam) Amendment Regulations 2023 (SL 2023/127).
+- Regulation 86(2)(c): amended, on 28 August 2025, by [section 8(1)](../../../act/public/2025/37-united-arab-emirates-comprehensive-economic-partnership-agreement-legislation.md#LMS1028147) of the United Arab Emirates Comprehensive Economic Partnership Agreement Legislation Amendment Act 2025 (2025 No 37).
+- Regulation 86(2)(da): inserted, on 28 August 2025, by [section 8(2)](../../../act/public/2025/37-united-arab-emirates-comprehensive-economic-partnership-agreement-legislation.md#LMS1028147) of the United Arab Emirates Comprehensive Economic Partnership Agreement Legislation Amendment Act 2025 (2025 No 37).
+- Regulation 86(5)(da): inserted, on 28 August 2025, by [section 8(3)](../../../act/public/2025/37-united-arab-emirates-comprehensive-economic-partnership-agreement-legislation.md#LMS1028147) of the United Arab Emirates Comprehensive Economic Partnership Agreement Legislation Amendment Act 2025 (2025 No 37).
 
 </details>
 
@@ -3717,7 +3745,8 @@ In this subpart, **Singaporean investor**—
 - (ea) Article 2 of Chapter 7 and Article 3.2 of Chapter 9 of PACER Plus:
 - (f) Article 9.12.6 of the Trans-Pacific Partnership Agreement (done at Auckland on 4 February 2016) as incorporated into the CPTPP Agreement by Article 1.1 of that agreement:
 - (g) Articles 14.10.5 and 14.10.6 of the UK FTA:
-- (h) Article 10.4(2) and (3) of the EU FTA.
+- (h) Article 10.4(2) and (3) of the EU FTA:
+- (i) paragraphs 2 and 3 of Article 9.2 of the UAE CEPA.
 
 (3) This subpart is subject to [regulation 97(2) and (3)](#LMS151328) (which deals with the interaction between this subpart and [subpart 3](#LMS151368)).
 
@@ -3730,6 +3759,7 @@ In this subpart, **Singaporean investor**—
 - Regulation 88(2)(ea): inserted, on 1 May 2024, by [regulation 6](../2024/47-overseas-investment-pacer-plus-amendment-regulations-2024.md#LMS920774) of the Overseas Investment (PACER Plus) Amendment Regulations 2024 (SL 2024/47).
 - Regulation 88(2)(g): amended, on 15 December 2024, by [regulation 5](../2024/227-overseas-investment-cptppunited-kingdom-amendment-regulations-2024.md#LMS998452) of the Overseas Investment (CPTPP—United Kingdom) Amendment Regulations 2024 (SL 2024/227).
 - Regulation 88(2)(h): inserted, on 1 May 2024, by [section 93(2)](../../../act/public/2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS912488) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
+- Regulation 88(2)(i): inserted, on 28 August 2025, by [section 9](../../../act/public/2025/37-united-arab-emirates-comprehensive-economic-partnership-agreement-legislation.md#LMS1028148) of the United Arab Emirates Comprehensive Economic Partnership Agreement Legislation Amendment Act 2025 (2025 No 37).
 
 </details>
 
@@ -3913,12 +3943,12 @@ In this Part, **type 1 investor**—
 (1) In this Part, **type 3 investor**—
 
 - (a) means any of the following who is also a type 3 service supplier:
-  - (i) a type A individual, a Hong Kong individual, or a China individual:
-  - (ii) a type A enterprise, a Hong Kong enterprise, or a China enterprise if the enterprise—
-    - (A) has substantial business activities in a type A territory, the Hong Kong area, or the China customs territory; or
+  - (i) a type A individual, a Hong Kong individual, a China individual, or a UAE individual:
+  - (ii) a type A enterprise, a Hong Kong enterprise, a China enterprise, or a UAE enterprise if the enterprise—
+    - (A) has substantial business activities in a type A territory, the Hong Kong area, the China customs territory, or the UAE territory; or
     - (B) meets the ownership and control test:
-  - (iii) a non-NZ enterprise that is acting through a type A branch, a Hong Kong branch, or a China branch of the enterprise if—
-    - (A) the branch has substantial business activities in a type A territory, the Hong Kong area, or the China customs territory; or
+  - (iii) a non-NZ enterprise that is acting through a type A branch, a Hong Kong branch, a China branch, or a UAE branch of the enterprise if—
+    - (A) the branch has substantial business activities in a type A territory, the Hong Kong area, the China customs territory, or the UAE territory; or
     - (B) the enterprise meets the ownership and control test; but
 - (b) does not include—
   - (i) a non-NZ government investor; or
@@ -3942,11 +3972,11 @@ In this Part, **type 1 investor**—
 <details><summary>Amendment history</summary>
 
 - Regulation 94: inserted, on 30 December 2018, by [regulation 5](../2018/224-overseas-investment-cptpp-amendment-regulations-2018.md#LMS119666) of the Overseas Investment (CPTPP) Amendment Regulations 2018 (LI 2018/224).
-- Regulation 94(1)(a)(i): amended, on 12 July 2023, by [regulation 7(1)](../2023/127-overseas-investment-cptppbrunei-darussalam-amendment-regulations-2023.md#LMS853685) of the Overseas Investment (CPTPP—Brunei Darussalam) Amendment Regulations 2023 (SL 2023/127).
-- Regulation 94(1)(a)(ii): amended, on 12 July 2023, by [regulation 7(2)](../2023/127-overseas-investment-cptppbrunei-darussalam-amendment-regulations-2023.md#LMS853685) of the Overseas Investment (CPTPP—Brunei Darussalam) Amendment Regulations 2023 (SL 2023/127).
-- Regulation 94(1)(a)(ii)(A): amended, on 12 July 2023, by [regulation 7(3)](../2023/127-overseas-investment-cptppbrunei-darussalam-amendment-regulations-2023.md#LMS853685) of the Overseas Investment (CPTPP—Brunei Darussalam) Amendment Regulations 2023 (SL 2023/127).
-- Regulation 94(1)(a)(iii): amended, on 12 July 2023, by [regulation 7(4)](../2023/127-overseas-investment-cptppbrunei-darussalam-amendment-regulations-2023.md#LMS853685) of the Overseas Investment (CPTPP—Brunei Darussalam) Amendment Regulations 2023 (SL 2023/127).
-- Regulation 94(1)(a)(iii)(A): amended, on 12 July 2023, by [regulation 7(5)](../2023/127-overseas-investment-cptppbrunei-darussalam-amendment-regulations-2023.md#LMS853685) of the Overseas Investment (CPTPP—Brunei Darussalam) Amendment Regulations 2023 (SL 2023/127).
+- Regulation 94(1)(a)(i): amended, on 28 August 2025, by [section 10(1)](../../../act/public/2025/37-united-arab-emirates-comprehensive-economic-partnership-agreement-legislation.md#LMS1029958) of the United Arab Emirates Comprehensive Economic Partnership Agreement Legislation Amendment Act 2025 (2025 No 37).
+- Regulation 94(1)(a)(ii): amended, on 28 August 2025, by [section 10(2)](../../../act/public/2025/37-united-arab-emirates-comprehensive-economic-partnership-agreement-legislation.md#LMS1029958) of the United Arab Emirates Comprehensive Economic Partnership Agreement Legislation Amendment Act 2025 (2025 No 37).
+- Regulation 94(1)(a)(ii)(A): amended, on 28 August 2025, by [section 10(3)](../../../act/public/2025/37-united-arab-emirates-comprehensive-economic-partnership-agreement-legislation.md#LMS1029958) of the United Arab Emirates Comprehensive Economic Partnership Agreement Legislation Amendment Act 2025 (2025 No 37).
+- Regulation 94(1)(a)(iii): amended, on 28 August 2025, by [section 10(4)](../../../act/public/2025/37-united-arab-emirates-comprehensive-economic-partnership-agreement-legislation.md#LMS1029958) of the United Arab Emirates Comprehensive Economic Partnership Agreement Legislation Amendment Act 2025 (2025 No 37).
+- Regulation 94(1)(a)(iii)(A): amended, on 28 August 2025, by [section 10(5)](../../../act/public/2025/37-united-arab-emirates-comprehensive-economic-partnership-agreement-legislation.md#LMS1029958) of the United Arab Emirates Comprehensive Economic Partnership Agreement Legislation Amendment Act 2025 (2025 No 37).
 
 </details>
 
@@ -4007,6 +4037,78 @@ In this Part, **type 1 investor**—
 <details><summary>Amendment history</summary>
 
 - Regulation 96: inserted, on 30 December 2018, by [regulation 5](../2018/224-overseas-investment-cptpp-amendment-regulations-2018.md#LMS119666) of the Overseas Investment (CPTPP) Amendment Regulations 2018 (LI 2018/224).
+
+</details>
+
+### Type 5 investors
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 28 August 2025, by [section 11](../../../act/public/2025/37-united-arab-emirates-comprehensive-economic-partnership-agreement-legislation.md#LMS1028162) of the United Arab Emirates Comprehensive Economic Partnership Agreement Legislation Amendment Act 2025 (2025 No 37).
+
+</details>
+
+<a id="LMS1506398"></a>
+
+#### 96A Alternative monetary thresholds for overseas investments in significant business assets by type 5 investors
+
+(1) This regulation applies to a transaction if every relevant investor either is a type 5 investor or is not an overseas person.
+
+(2) In applying [section 13](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358019) of the Act (overseas investments in significant business assets) to the transaction,—
+
+- (a) an alternative monetary threshold of $200 million applies in subsection (1)(a)(ii), subject to subclause (3); and
+- (b) an alternative monetary threshold of $200 million applies in subsection (1)(b)(ii) and (c).
+
+(3) Subclause (2)(a) does not apply to the acquisition by a type 5 investor (**Z**) of rights or interests in securities of a person (**A**) if—
+
+- (a) an associate of Z has—
+  - (i) a beneficial entitlement to, or a beneficial interest in, any of A’s securities; or
+  - (ii) the power to control (otherwise than indirectly through Z) the composition of A’s governing body to any extent; or
+  - (iii) a right to exercise, or to control the exercise of, any voting power (other than voting power of Z) at a meeting of A; and
+- (b) that associate is an overseas person and is not a type 5 investor.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 96A: inserted, on 28 August 2025, by [section 11](../../../act/public/2025/37-united-arab-emirates-comprehensive-economic-partnership-agreement-legislation.md#LMS1028162) of the United Arab Emirates Comprehensive Economic Partnership Agreement Legislation Amendment Act 2025 (2025 No 37).
+
+</details>
+
+<a id="LMS1506407"></a>
+
+#### 96B Definition of type 5 investor
+
+(1) In this Part, **type 5 investor**—
+
+- (a) means any of the following who is also a type 5 service supplier:
+  - (i) a type A individual, a Hong Kong individual, or a UAE individual:
+  - (ii) a type A enterprise, a Hong Kong enterprise, or a UAE enterprise if the enterprise—
+    - (A) has substantial business activities in a type A territory, the Hong Kong area, or the UAE territory; or
+    - (B) meets the ownership and control test:
+  - (iii) a non-NZ enterprise that is acting through a type A branch, a Hong Kong branch, or a UAE branch of the enterprise if—
+    - (A) the branch has substantial business activities in a type A territory, the Hong Kong area, or the UAE territory; or
+    - (B) the enterprise meets the ownership and control test; but
+- (b) does not include—
+  - (i) a non-NZ government investor; or
+  - (ii) an enterprise that is acting through an NZ branch of the enterprise.
+
+(2) In subclause (1)(a), **type 5 service supplier** means a person who—
+
+- (a) is supplying, or seeking to supply, an Annex 9-C service in New Zealand; and
+- (b) for the purpose of doing that,—
+  - (i) is investing to establish in New Zealand a commercial presence through which the person will supply the Annex 9-C service; or
+  - (ii) is investing in a commercial presence that the person has already established in New Zealand and through which the person is supplying, or will supply, the Annex 9-C service.
+
+(3) In subclause (2),—
+
+**Annex 9-C service** means a service within a sector or sub-sector that is covered by a sector-specific commitment set out in Part II of the table in Annex 9-C of the UAE CEPA (which relates to trade in services)
+
+**commercial presence** is to be read in accordance with the definition of that term in Article 9.1 of the UAE CEPA (which relates to trade in services)
+
+**supply**, in relation to a service, is to be read in accordance with the definition of supply of a service in Article 9.1 of the UAE CEPA (which relates to trade in services).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 96B: inserted, on 28 August 2025, by [section 11](../../../act/public/2025/37-united-arab-emirates-comprehensive-economic-partnership-agreement-legislation.md#LMS1028162) of the United Arab Emirates Comprehensive Economic Partnership Agreement Legislation Amendment Act 2025 (2025 No 37).
 
 </details>
 
@@ -4899,6 +5001,40 @@ No person is entitled to a refund of any fee or charge paid to the regulator for
 
 </details>
 
+<a id="LMS1506433"></a>
+
+## Part 14 Provisions relating to United Arab Emirates Comprehensive Economic Partnership Agreement Legislation Amendment Act 2025
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 14: inserted, on 28 August 2025, by [section 12(a)](../../../act/public/2025/37-united-arab-emirates-comprehensive-economic-partnership-agreement-legislation.md#LMS1028163) of the United Arab Emirates Comprehensive Economic Partnership Agreement Legislation Amendment Act 2025 (2025 No 37).
+
+</details>
+
+<a id="LMS1506434"></a>
+
+#### 31 Application
+
+The amendments made by the [United Arab Emirates Comprehensive Economic Partnership Agreement Legislation Amendment Act 2025](../../../act/public/2025/37-united-arab-emirates-comprehensive-economic-partnership-agreement-legislation.md#LMS1028115) apply only to the acquisition of rights or interests in securities or of other property, or the establishment of any business, after the commencement of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 31: inserted, on 28 August 2025, by [section 12(a)](../../../act/public/2025/37-united-arab-emirates-comprehensive-economic-partnership-agreement-legislation.md#LMS1028163) of the United Arab Emirates Comprehensive Economic Partnership Agreement Legislation Amendment Act 2025 (2025 No 37).
+
+</details>
+
+<a id="LMS1506501"></a>
+
+#### 32 No refunds
+
+No person is entitled to a refund of any fee or charge paid to the regulator for a matter under [Schedule 2](#DLM341960) on the ground that the amendments made by the [United Arab Emirates Comprehensive Economic Partnership Agreement Legislation Amendment Act 2025](../../../act/public/2025/37-united-arab-emirates-comprehensive-economic-partnership-agreement-legislation.md#LMS1028115) mean that the matter is no longer relevant (for example, that a consent that had been applied for is no longer required).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 32: inserted, on 28 August 2025, by [section 12(a)](../../../act/public/2025/37-united-arab-emirates-comprehensive-economic-partnership-agreement-legislation.md#LMS1028163) of the United Arab Emirates Comprehensive Economic Partnership Agreement Legislation Amendment Act 2025 (2025 No 37).
+
+</details>
+
 <a id="LMS619223"></a>
 
 ## Schedule 1 Prescribed terms of acquisition of fresh or seawater area, and prescribed terms and form of water areas covenant
@@ -5785,6 +5921,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+United Arab Emirates Comprehensive Economic Partnership Agreement Legislation Amendment Act 2025 (2025 No 37): Part 1 [subpart 2](../../../act/public/2025/37-united-arab-emirates-comprehensive-economic-partnership-agreement-legislation.md#LMS1028164)
 
 Overseas Investment (Build-to-rent and Similar Rental Developments) Amendment Act 2025 (2025 No 4): [Part 2](../../../act/public/2025/4-overseas-investment-build-to-rent-and-similar-rental-developments-amendment-act.md#LMS967555)
 
