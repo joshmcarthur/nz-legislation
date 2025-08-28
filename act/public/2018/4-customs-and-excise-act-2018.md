@@ -9,9 +9,9 @@ assent: "2018-03-29"
 
 # Customs and Excise Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/4-customs-and-excise-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/4-customs-and-excise-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/4-customs-and-excise-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/4/en/2025-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/4-customs-and-excise-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/4-customs-and-excise-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/4-customs-and-excise-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/4/en/2025-08-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 April 2025
+**Version as at:** 28 August 2025
 
 **Assent:** 29 March 2018
 
@@ -10451,13 +10451,15 @@ Subject to any limitation imposed by regulations, the chief executive may, witho
 
 - (a) the Free Trade Agreement between the Government of New Zealand and the Government of the People’s Republic of China done at Beijing on 7 April 2008 (the **China FTA**); or
 - (b) the Agreement Establishing the ASEAN–Australia–New Zealand Free Trade Area done at Cha-am, Phetchaburi, Thailand on 27 February 2009 (**AANZFTA**); or
-- (c) the Regional Comprehensive Economic Partnership done at Hanoi, Vietnam, on 15 November 2020 (the **RCEP**).
+- (c) the Regional Comprehensive Economic Partnership done at Hanoi, Vietnam, on 15 November 2020 (the **RCEP**); or
+- (d) the New Zealand–United Arab Emirates Comprehensive Economic Partnership Agreement done at Abu Dhabi on 14 January 2025 (the **UAE CEPA**).
 
 (7) In this section, **party to a free trade agreement** means—
 
 - (a) in relation to the China FTA, the People’s Republic of China:
 - (b) in relation to AANZFTA, a specified AANZFTA party (*see* subsection (8)):
-- (c) in relation to the RCEP, a specified RCEP party (*see* subsection (8)).
+- (c) in relation to the RCEP, a specified RCEP party (*see* subsection (8)):
+- (d) in relation to the UAE CEPA, the United Arab Emirates.
 
 (8) For the purposes of this section, the Governor-General may, by Order in Council, declare—
 
@@ -10481,7 +10483,9 @@ Subject to any limitation imposed by regulations, the chief executive may, witho
 <details><summary>Amendment history</summary>
 
 - Section 435(6)(c): inserted, on 1 January 2022, by [section 4(1)](../2021/40-regional-comprehensive-economic-partnership-rcep-legislation-act-2021.md#LMS488287) of the Regional Comprehensive Economic Partnership (RCEP) Legislation Act 2021 (2021 No 40).
+- Section 435(6)(d): inserted, on 28 August 2025, by [section 14(1)](../2025/37-united-arab-emirates-comprehensive-economic-partnership-agreement-legislation.md#LMS1028168) of the United Arab Emirates Comprehensive Economic Partnership Agreement Legislation Amendment Act 2025 (2025 No 37).
 - Section 435(7)(c): inserted, on 1 January 2022, by [section 4(2)](../2021/40-regional-comprehensive-economic-partnership-rcep-legislation-act-2021.md#LMS488287) of the Regional Comprehensive Economic Partnership (RCEP) Legislation Act 2021 (2021 No 40).
+- Section 435(7)(d): inserted, on 28 August 2025, by [section 14(2)](../2025/37-united-arab-emirates-comprehensive-economic-partnership-agreement-legislation.md#LMS1028168) of the United Arab Emirates Comprehensive Economic Partnership Agreement Legislation Amendment Act 2025 (2025 No 37).
 - Section 435(8): replaced, on 1 January 2022, by [section 4(3)](../2021/40-regional-comprehensive-economic-partnership-rcep-legislation-act-2021.md#LMS488287) of the Regional Comprehensive Economic Partnership (RCEP) Legislation Act 2021 (2021 No 40).
 - Section 435(9): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
@@ -16497,6 +16501,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+United Arab Emirates Comprehensive Economic Partnership Agreement Legislation Amendment Act 2025 (2025 No 37): Part 2 [subpart 1](../2025/37-united-arab-emirates-comprehensive-economic-partnership-agreement-legislation.md#LMS1028169)
 
 [Customs and Excise (Arrival Information) Amendment Act 2023](../2023/21-customs-and-excise-arrival-information-amendment-act-2023.md#LMS774541) (2023 No 21)
 
