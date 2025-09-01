@@ -10,9 +10,9 @@ gazetted: "2025-06-26"
 
 # Local Government Elected Members (2025/26) Determination 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/140-local-government-elected-members-2025-26-determination-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2025/140-local-government-elected-members-2025-26-determination-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2025/140-local-government-elected-members-2025-26-determination-2025.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2025/140/en/2025-07-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/140-local-government-elected-members-2025-26-determination-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2025/140-local-government-elected-members-2025-26-determination-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2025/140-local-government-elected-members-2025-26-determination-2025.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2025/140/en/2025-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 July 2025
+**Version as at:** 1 September 2025
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -229,15 +229,18 @@ where v means the purchase price of the vehicle.
 
 (3) The allowance payable to a member for eligible travel is,—
 
-- (a) for a petrol or diesel vehicle,—
-  - (i) $1.04 per kilometre for the first 14,000 kilometres of eligible travel in the determination term; and
+- (a) for a petrol vehicle,—
+  - (i) $1.17 per kilometre for the first 14,000 kilometres of eligible travel in the determination term; and
+  - (ii) 37 cents per kilometre after the first 14,000 kilometres of eligible travel in the determination term:
+- (b) for a diesel vehicle,—
+  - (i) $1.26 per kilometre for the first 14,000 kilometres of eligible travel in the determination term; and
   - (ii) 35 cents per kilometre after the first 14,000 kilometres of eligible travel in the determination term:
-- (b) for a petrol hybrid vehicle,—
-  - (i) $1.04 per kilometre for the first 14,000 kilometres of eligible travel in the determination term; and
+- (c) for a petrol hybrid vehicle,—
+  - (i) 86 cents per kilometre for the first 14,000 kilometres of eligible travel in the determination term; and
   - (ii) 21 cents per kilometre after the first 14,000 kilometres of eligible travel in the determination term:
-- (c) for an electric vehicle,—
-  - (i) $1.04 per kilometre for the first 14,000 kilometres of eligible travel in the determination term; and
-  - (ii) 12 cents per kilometre after the first 14,000 kilometres of eligible travel in the determination term.
+- (d) for an electric vehicle,—
+  - (i) $1.08 per kilometre for the first 14,000 kilometres of eligible travel in the determination term; and
+  - (ii) 19 cents per kilometre after the first 14,000 kilometres of eligible travel in the determination term.
 
 (4) However, if a member of a local authority travels from a place where the member permanently or temporarily resides that is outside the local authority area to the local authority area on local authority business, the member is only eligible for a vehicle-kilometre allowance for eligible travel after the member crosses the boundary of the local authority area.
 
@@ -245,6 +248,12 @@ where v means the purchase price of the vehicle.
 
 - (a) the member’s primary place of residence was outside the local authority area at the time of the local election, or an exceptional circumstance beyond the member’s control requires them to move outside the local authority area; and
 - (b) the Remuneration Authority determines, on an application from the member and having considered the recommendation of the mayor or regional council chairperson, that subclause (4) does not apply.
+
+<details><summary>Amendment history</summary>
+
+- Clause 11(3): replaced, on 1 September 2025, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/161-local-government-elected-members-2025-26-amendment-determination-2025.md) of the Local Government Elected Members (2025/26) Amendment Determination 2025 (SL 2025/161).
+
+</details>
 
 <a id="LMS1450220"></a>
 
@@ -347,13 +356,19 @@ where—
 
 (1) Based on a security threat and risk assessment authorised by the local authority, a local authority may reimburse the expenses of having a security system installed and monitored at a member’s primary place of residence within the local authority area up to a maximum of—
 
-- (a) $4,500 for installing the system; and
+- (a) $4,500 for purchasing and installing the system; and
 - (b) $1,000 in any year for monitoring, call-outs, and repairs.
 
 (2) A member may also be reimbursed for additional expenses for the provision of supplementary security measures at their primary place of residence within the local authority area if—
 
 - (a) the security threat and risk assessment recommends that those supplementary security measures be provided to the member; and
 - (b) the Remuneration Authority, on application from the local authority, approves reimbursement of the additional expenses arising from the provision of those supplementary security measures.
+
+<details><summary>Amendment history</summary>
+
+- Clause 15(1)(a): replaced, on 1 September 2025, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/161-local-government-elected-members-2025-26-amendment-determination-2025.md) of the Local Government Elected Members (2025/26) Amendment Determination 2025 (SL 2025/161).
+
+</details>
 
 ### Hearing fees
 
