@@ -10,9 +10,9 @@ gazetted: "2014-05-29"
 
 # District Court Rules 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/179/en/2024-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/179/en/2025-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2024
+**Version as at:** 1 September 2025
 
 **Former title:** District Courts Rules 2014
 
@@ -11335,8 +11335,7 @@ A person who becomes a defendant to a proceeding by being served under a directi
 - (o) [Part 3A](../../../act/public/1956/65-health-act-1956.md#DLM307296) and [section 126](../../../act/public/1956/65-health-act-1956.md#DLM308473) of the Health Act 1956:
 - (p) [section 105](../../../act/public/1998/110-land-transport-act-1998.md#DLM435080) of the Land Transport Act 1998:
 - (q) [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/80-layby-sales-act-1971.md) of the Layby Sales Act 1971:
-- (r) [sections 90](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94727) and [90A](../../../act/public/2001/35-local-electoral-act-2001.md#LMS906931) of the Local Electoral Act 2001:
-- (r) *\[Revoked\]*
+- (r) [sections 90](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94727), [90A](../../../act/public/2001/35-local-electoral-act-2001.md#LMS906931), [93](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94731), and [102A](../../../act/public/2001/35-local-electoral-act-2001.md#LMS189161) of the Local Electoral Act 2001:
 - (s) [section 14(4)](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263018) of the Mental Health (Compulsory Assessment and Treatment) Act 1992:
 - (t) [sections 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md), [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md), and [16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) of the Minors’ Contracts Act 1969:
 - (u) [sections 313 to 318](../../../act/public/2007/91-property-law-act-2007.md#DLM969549), [332 to 343](../../../act/public/2007/91-property-law-act-2007.md#DLM969590), and [357](../../../act/public/2007/91-property-law-act-2007.md#DLM969630) of the Property Law Act 2007:
@@ -11358,8 +11357,7 @@ SR 2009/257 [r 6.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 - Rule 20.13(1)(d): replaced, on 24 December 2020, by [section 109](../../../act/public/2020/23-arms-legislation-act-2020.md#LMS256877) of the Arms Legislation Act 2020 (2020 No 23).
 - Rule 20.13(1)(o): amended, on 4 January 2017, by [section 20(1)](../../../act/public/2016/35-health-protection-amendment-act-2016.md#DLM6459818) of the Health (Protection) Amendment Act 2016 (2016 No 35).
-- Rule 20.13(1)(r): inserted, on 1 September 2024, by [rule 9](../2024/141-district-court-amendment-rules-2024.md#LMS976745) of the District Court Amendment Rules 2024 (SL 2024/141).
-- Rule 20.13(1)(r): revoked, on 14 August 2018, by [section 38](../../../act/public/2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS25422) of the Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22).
+- Rule 20.13(1)(r): replaced, on 1 September 2025, by [rule 4](../2025/147-district-court-amendment-rules-2025.md#LMS1457527) of the District Court Amendment Rules 2025 (SL 2025/147).
 - Rule 20.13(1)(x): revoked, on 4 January 2017, by [section 20(2)](../../../act/public/2016/35-health-protection-amendment-act-2016.md#DLM6459818) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 
 </details>
@@ -19799,6 +19797,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+[District Court Amendment Rules 2025](../2025/147-district-court-amendment-rules-2025.md#LMS1457521) (SL 2025/147)
+
 [District Court (Updating References) Amendment Rules 2024](../2024/152-district-court-updating-references-amendment-rules-2024.md#LMS976865) (SL 2024/152)
 
 [District Court Amendment Rules 2024](../2024/141-district-court-amendment-rules-2024.md#LMS976733) (SL 2024/141)
@@ -19818,8 +19818,6 @@ Arms Legislation Act 2020 (2020 No 23): [section 109](../../../act/public/2020/2
 Trusts Act 2019 (2019 No 38): [section 161](../../../act/public/2019/38-trusts-act-2019.md#DLM7383110)
 
 [District Court Amendment Rules 2019](../2019/151-district-court-amendment-rules-2019.md#LMS214535) (LI 2019/151)
-
-Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22): [section 38](../../../act/public/2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS25422)
 
 [District Court Amendment Rules 2017](../2017/187-district-court-amendment-rules-2017.md#DLM7373100) (LI 2017/187)
 
