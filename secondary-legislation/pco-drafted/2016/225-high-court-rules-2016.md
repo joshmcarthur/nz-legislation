@@ -9,9 +9,9 @@ made: "2016-10-18"
 
 # High Court Rules 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/225/en/2024-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/225/en/2025-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2024
+**Version as at:** 1 September 2025
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -2271,6 +2271,21 @@ In this rule and [rules 4.58 to 4.64](#DLM6951385), unless the context otherwise
 
 1908 No 89 Schedule 2 r 26
 
+<a id="LMS1506271"></a>
+
+#### 5.6 Signature on documents
+
+If a document is signed, the name of the signatory must appear immediately below the signature and must be—
+
+- (a) legibly typed, printed, or stamped; or
+- (b) legibly written in the style of printed matter.
+
+<details><summary>Amendment history</summary>
+
+- Rule 5.6: inserted, on 1 September 2025, by [rule 4](../2025/148-high-court-amendment-rules-2025.md#LMS1457558) of the High Court Amendment Rules 2025 (SL 2025/148).
+
+</details>
+
 <a id="DLM6951401"></a>
 
 #### 5.6 Signature to be original
@@ -2391,11 +2406,17 @@ The heading of a judgment and of an order that is required to be registered unde
 - (a) first names of persons may be denoted by initials only, unless full names are necessary to distinguish between persons having the same initials:
 - (b) if 2 or more persons are joined in the same interest, the name of the first-named person may be set out, followed by the words “and another” or “and others”, as the case may be:
 - (c) places of residence and descriptions of persons (unless necessary to distinguish 2 or more persons required to be named and with the same name) and indications of the interest in which a person is a party must be omitted:
-- (d) the names of corporations must be set out without abbreviation, but without stating the fact of incorporation or referring to the registered office or making other addition.
+- (d) the names of corporations must be set out without abbreviation, but without stating the fact of incorporation or referring to the place of residence or making other addition.
 
 (2) Despite subclause (1), a fuller title may be used upon change of parties or if any party considers that a person has in a previous document been wrongly named or described or for other sufficient reason.
 
 1908 No 89 Schedule 2 r 37
+
+<details><summary>Amendment history</summary>
+
+- Rule 5.13(1)(d): amended, on 1 September 2025, by [rule 5](../2025/148-high-court-amendment-rules-2025.md#LMS1457559) of the High Court Amendment Rules 2025 (SL 2025/148).
+
+</details>
 
 <a id="DLM6951411"></a>
 
@@ -4102,13 +4123,22 @@ Any document other than an originating document required by any rule to be serve
 
 #### 6.31 Notice to defendant served outside New Zealand
 
-If a defendant is to be served out of New Zealand, the memorandum required by [rule 5.23(4)](#DLM6951424) must also include a notice, which may be in [form G 6](#DLM6953098), informing the defendant of—
+(1) Subclause (2) applies if either of the following is required to be served on a defendant who is out of New Zealand:
+
+- (a) a notice of proceeding with an attached memorandum in [form G 3](#DLM6953092), [G 4](#DLM6953094), or [G 5](#DLM6953096):
+- (b) an originating application that has attached at the end a memorandum (which may be in [form G 10](#DLM6953105)) stating the matters set out in [rule 5.44](#DLM6951457).
+
+(2) The memorandum referred to in subclause (1)(a) or (b) must include a notice, which may be in [form G 6](#DLM6953098), informing the defendant of—
 
 - (a) the scope of the jurisdiction of the court in respect of claims against persons who are not resident in New Zealand; and
 - (b) the grounds alleged by the plaintiff in relying on that jurisdiction; and
 - (c) the defendant’s right to enter an appearance and objection to the jurisdiction of the court under [rule 5.49](#DLM6951468).
 
-1908 No 89 Schedule 2 r 221
+<details><summary>Amendment history</summary>
+
+- Rule 6.31: replaced, on 1 September 2025, by [rule 6](../2025/148-high-court-amendment-rules-2025.md#LMS1457561) of the High Court Amendment Rules 2025 (SL 2025/148).
+
+</details>
 
 <a id="DLM6951560"></a>
 
@@ -7037,7 +7067,7 @@ A judgment or order may be made on an admission of facts under [rule 15.15](#DLM
 
 (4) Every brief—
 
-- (a) *\[Revoked\]*
+- (a) must be signed by the witness with a statement that the evidence is true and correct:
 - (b) must be in the words of the witness and not in the words of the lawyer involved in drafting the brief:
 - (c) must not contain evidence that is inadmissible in the proceeding:
 - (d) must not contain any material in the nature of a submission:
@@ -7066,7 +7096,7 @@ A judgment or order may be made on an admission of facts under [rule 15.15](#DLM
 <details><summary>Amendment history</summary>
 
 - Rule 9.7: replaced, on 4 February 2013, by [rule 20](../2012/409-high-court-amendment-rules-no-2-2012.md#DLM4895522) of the High Court Amendment Rules (No 2) 2012 (SR 2012/409).
-- Rule 9.7(4)(a): revoked, on 9 April 2020, by [rule 12](../2020/59-high-court-covid-19-preparedness-amendment-rules-2020.md#LMS332641) of the High Court (COVID-19 Preparedness) Amendment Rules 2020 (LI 2020/59).
+- Rule 9.7(4)(a): inserted, on 1 September 2025, by [rule 7](../2025/148-high-court-amendment-rules-2025.md#LMS1457562) of the High Court Amendment Rules 2025 (SL 2025/148).
 - Rule 9.7(6): replaced, on 1 September 2017, by [rule 17(2)](../2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md#DLM7374030) of the High Court Rules 2016 Amendment Rules (No 2) 2017 (LI 2017/191).
 - Rule 9.7(7): inserted, on 1 September 2017, by [rule 17(2)](../2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md#DLM7374030) of the High Court Rules 2016 Amendment Rules (No 2) 2017 (LI 2017/191).
 - Rule 9.7(8): inserted, on 1 September 2017, by [rule 17(2)](../2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md#DLM7374030) of the High Court Rules 2016 Amendment Rules (No 2) 2017 (LI 2017/191).
@@ -10072,6 +10102,23 @@ The plaintiff may proceed against any 1 or more defendants under [rule 15.7](#DL
 
 </details>
 
+<a id="LMS1506286"></a>
+
+#### 15.9A When amended pleading filed but not served
+
+(1) This rule applies if—
+
+- (a) the plaintiff in a proceeding files an amended pleading before trial; and
+- (b) the amended pleading is not served on the defendant in reliance on [rule 6.20](#DLM6951544).
+
+(2) Leave of the court is required before judgment is sealed under [rule 15.7](#DLM6952151) or [15.8](#DLM6952155), or entered under [rule 15.9](#DLM6952157).
+
+<details><summary>Amendment history</summary>
+
+- Rule 15.9A: inserted, on 1 September 2025, by [rule 8](../2025/148-high-court-amendment-rules-2025.md#LMS1457564) of the High Court Amendment Rules 2025 (SL 2025/148).
+
+</details>
+
 <a id="DLM6952160"></a>
 
 #### 15.10 Judgment may be set aside or varied
@@ -10243,6 +10290,7 @@ For the purposes of [rules 15.19 to 15.25](#DLM6952179), a reference to disconti
   - (i) has granted an interim injunction; or
   - (ii) made an interim order under [rule 30.4](#DLM6952972); or
   - (iii) made an interim order under [section 15](../../../act/public/2016/50-judicial-review-procedure-act-2016.md#DLM6942146) of the Judicial Review Procedure Act 2016; or
+  - (iv) has directed that the leave of the court must be obtained to discontinue the proceeding; or
 - (b) a party to the proceeding has given an undertaking to the court.
 
 (2) A plaintiff to whom an interim payment has been made, whether voluntarily or under an order made under [rule 7.70](#DLM6951692) or [7.71](#DLM6951693), may discontinue the proceeding only with the written consent of the party by whom the payment was made or with the leave of the court.
@@ -10256,6 +10304,7 @@ For the purposes of [rules 15.19 to 15.25](#DLM6952179), a reference to disconti
 <details><summary>Amendment history</summary>
 
 - Rule 15.20(1)(a)(iii): amended, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Rule 15.20(1)(a)(iv): inserted, on 1 September 2025, by [rule 9](../2025/148-high-court-amendment-rules-2025.md#LMS1457565) of the High Court Amendment Rules 2025 (SL 2025/148).
 
 </details>
 
@@ -18141,6 +18190,10 @@ The Registrar at the registry at which a document or thing is produced in compli
 - (a) whether the plaintiff consents to or opposes a panel Judge dealing with the proceeding; and
 - (b) if the plaintiff opposes a panel Judge dealing with the proceeding, the plaintiff’s grounds for opposing.
 
+**Nomination not precluded by application for summary judgment**
+
+(6A) A memorandum may be filed under subclause (2) or (5) notwithstanding that an interlocutory application for summary judgment has been made in the proceeding under [rule 12.4](#DLM6952073).
+
 **Procedure for decision**
 
 (7) The Registrar must refer a memorandum filed under this rule to the Chief High Court Judge to decide whether to assign a panel Judge to the proceeding.
@@ -18150,6 +18203,8 @@ The Registrar at the registry at which a document or thing is produced in compli
 <details><summary>Amendment history</summary>
 
 - Rule 29.2: inserted, on 1 September 2017, by [rule 4](../2017/192-high-court-rules-2016-commercial-panel-amendment-rules-2017.md#DLM7380508) of the High Court Rules 2016 (Commercial Panel) Amendment Rules 2017 (LI 2017/192).
+- Rule 29.2(6A) heading: inserted, on 1 September 2025, by [rule 10](../2025/148-high-court-amendment-rules-2025.md#LMS1457566) of the High Court Amendment Rules 2025 (SL 2025/148).
+- Rule 29.2(6A): inserted, on 1 September 2025, by [rule 10](../2025/148-high-court-amendment-rules-2025.md#LMS1457566) of the High Court Amendment Rules 2025 (SL 2025/148).
 
 </details>
 
@@ -19867,7 +19922,7 @@ Signature:
 
 [r 6.31](#DLM6951559)
 
-*Add this notice to [form G 3](#DLM6953092), [G 4](#DLM6953094), or [G 5](#DLM6953096) as appropriate.*
+*Add this notice to [form G 3](#DLM6953092), [G 4](#DLM6953094), [G 5](#DLM6953096), or [G 10](#DLM6953105) as appropriate.*
 
 Since you are resident outside New Zealand you are further notified that—
 
@@ -19899,8 +19954,8 @@ Signature:
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 form G 6: amended, on 1 September 2025, by [rule 11](../2025/148-high-court-amendment-rules-2025.md#LMS1457567) of the High Court Amendment Rules 2025 (SL 2025/148).
 - Schedule 1 form G 6: amended, on 3 June 2014, by [rule 15](../2014/127-high-court-amendment-rules-2014.md#DLM6039952) of the High Court Amendment Rules 2014 (LI 2014/127).
-- Schedule 1 form G 6: amended, on 1 January 2011, by [rule 25](../2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329049) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
 
 </details>
 
@@ -19955,7 +20010,7 @@ Signature:
 
 ### G 9 Appearance reserving rights
 
-[rr 5.52](#DLM6951473),[29.7](#DLM6952951)
+[rr 5.52](#DLM6951473), [29.7](#DLM6952951)
 
 *Complete and attach the memorandum as set out in [form G 10](#DLM6953105)*.
 
@@ -26864,11 +26919,11 @@ Deputy Registrar
 
 ## Schedule 7 Standard directions for appeals by way of case stated and references under Part 21
 
-[r 7.25(2)](#DLM6951635)
+[r 7.15(2)](#DLM6951619)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 7 heading: amended, on 1 July 2013, by [rule 22](../2013/214-high-court-amendment-rules-no-2-2013.md#DLM5192064) of the High Court Amendment Rules (No 2) 2013 (SR 2013/214).
+- Schedule 7 heading: editorial change made by the PCO, on 27 November 2025, under [sections 86(1)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(i) and (iii)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 
 </details>
 
@@ -27248,6 +27303,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[High Court Amendment Rules 2025](../2025/148-high-court-amendment-rules-2025.md#LMS1457551) (SL 2025/148)
 
 [High Court Amendment Rules 2024](../2024/151-high-court-amendment-rules-2024.md#LMS976186) (SL 2024/151)
 
