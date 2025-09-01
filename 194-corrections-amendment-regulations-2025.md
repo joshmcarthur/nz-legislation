@@ -10,7 +10,7 @@ gazetted: "2025-09-01"
 
 # Corrections Amendment Regulations 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/194-corrections-amendment-regulations-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2025/194-corrections-amendment-regulations-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2025/194-corrections-amendment-regulations-2025.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2025/194/en/2025-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/194-corrections-amendment-regulations-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2025/194-corrections-amendment-regulations-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2025/194-corrections-amendment-regulations-2025.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2025/194/en/2025-09-01B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 Cindy Kiro, Governor-General
 
@@ -335,9 +335,15 @@ In Schedule 3, [Part A](../2005/53-corrections-regulations-2005.md#DLM317502), [
 >
 > A prisoner may not be handcuffed or restrained to any part of a vehicle used for transportation.
 >
-> #### 7A
+> #### 7AA
 >
 > Subject to regulation 125(2), a prisoner may not be handcuffed or restrained to a cell grill or a door.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 22(2): editorial change made by the PCO, on 26 November 2025, under [sections 86(1)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(iii)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="LMS1467757"></a>
 
