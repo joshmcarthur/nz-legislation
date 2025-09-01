@@ -10,9 +10,9 @@ gazetted: "2021-08-10"
 
 # Smokefree Environments and Regulated Products Regulations 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/204-smokefree-environments-and-regulated-products-regulations-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/204-smokefree-environments-and-regulated-products-regulations-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/204-smokefree-environments-and-regulated-products-regulations-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/204/en/2025-06-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/204-smokefree-environments-and-regulated-products-regulations-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/204-smokefree-environments-and-regulated-products-regulations-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/204-smokefree-environments-and-regulated-products-regulations-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/204/en/2025-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 June 2025
+**Version as at:** 1 September 2025
 
 Patsy Reddy, Governor-General
 
@@ -118,8 +118,6 @@ In these regulations, unless the context otherwise requires,—
 
 **refilling**, in relation to a vaping device, means adding a vaping substance or heated tobacco product to a device so that it can be vaped, whether adding it directly or by using a pod, cartridge, or similar storage container
 
-**removable battery** means a battery that can be inspected, removed, and replaced, without damaging the battery or the device, by a person using no more than a screwdriver
-
 **required message** means the message required to be displayed on a tobacco package by [subpart 1](#LMS525061) of Part 1
 
 **reserved area** means, in relation to a surface of a package, an area no less than 32% of the total area of that surface, calculated when the package is closed
@@ -155,7 +153,7 @@ In these regulations, unless the context otherwise requires,—
 - Regulation 3 **ISO**: inserted, on 21 September 2023, by [regulation 4](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878850) of the Smokefree Environments and Regulated Products Amendment Regulations 2023 (SL 2023/201).
 - Regulation 3 **NZBN**: inserted, on 21 September 2023, by [regulation 4](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878850) of the Smokefree Environments and Regulated Products Amendment Regulations 2023 (SL 2023/201).
 - Regulation 3 **refilling**: inserted, on 21 September 2023, by [regulation 4](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878850) of the Smokefree Environments and Regulated Products Amendment Regulations 2023 (SL 2023/201).
-- Regulation 3 **removable battery**: inserted, on 21 September 2023, by [regulation 4](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878850) of the Smokefree Environments and Regulated Products Amendment Regulations 2023 (SL 2023/201).
+- Regulation 3 **removable battery**: revoked, on 1 September 2025, by [regulation 4](../2025/152-smokefree-environments-and-regulated-products-product-safety-requirements-for.md#LMS1446668) of the Smokefree Environments and Regulated Products (Product Safety Requirements for Vaping Products) Amendment Regulations 2025 (SL 2025/152).
 - Regulation 3 **reusable vaping device**: revoked, on 17 June 2025, by [section 28](../../../act/public/2024/53-smokefree-environments-and-regulated-products-amendment-act-no-2-2024.md#LMS986740) of the Smokefree Environments and Regulated Products Amendment Act (No 2) 2024 (2024 No 53).
 - Regulation 3 **single-use vaping device**: revoked, on 17 June 2025, by [section 28](../../../act/public/2024/53-smokefree-environments-and-regulated-products-amendment-act-no-2-2024.md#LMS986740) of the Smokefree Environments and Regulated Products Amendment Act (No 2) 2024 (2024 No 53).
 
@@ -2674,8 +2672,8 @@ In this Part, unless the context otherwise requires,—
 ### Part 2 Vaping devices
 
 - (19A) A vaping device must have—
-  - (a) a child safety mechanism to prevent the vaping device from being activated or accidentally operated by a child; and
-  - (b) a removable battery.
+  - (a) a child safety mechanism to prevent the vaping device from being activated or accidentally operated by a child.
+  - (b) *\[Revoked\]*
 - (19B) A child safety mechanism must not be able to be overridden or deactivated by a user.
 - (20) A vaping device must—
   - (a) be safe and fit for purpose under normal use and conditions; and
@@ -2697,6 +2695,7 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Schedule 5 clause 19A: inserted, on 21 September 2023, by [regulation 16(3)](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878891) of the Smokefree Environments and Regulated Products Amendment Regulations 2023 (SL 2023/201).
+- Schedule 5 clause 19A(b): revoked, on 1 September 2025, by [regulation 5](../2025/152-smokefree-environments-and-regulated-products-product-safety-requirements-for.md#LMS1446669) of the Smokefree Environments and Regulated Products (Product Safety Requirements for Vaping Products) Amendment Regulations 2025 (SL 2025/152).
 - Schedule 5 clause 19B: inserted, on 17 June 2025, by [section 31(3)](../../../act/public/2024/53-smokefree-environments-and-regulated-products-amendment-act-no-2-2024.md#LMS986743) of the Smokefree Environments and Regulated Products Amendment Act (No 2) 2024 (2024 No 53).
 - Schedule 5 clause 24A: revoked, on 17 June 2025, by [section 31(4)](../../../act/public/2024/53-smokefree-environments-and-regulated-products-amendment-act-no-2-2024.md#LMS986743) of the Smokefree Environments and Regulated Products Amendment Act (No 2) 2024 (2024 No 53).
 - Schedule 5 clause 25: amended, on 21 September 2023, by [regulation 16(5)](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878891) of the Smokefree Environments and Regulated Products Amendment Regulations 2023 (SL 2023/201).
@@ -3466,6 +3465,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Smokefree Environments and Regulated Products (Product Safety Requirements for Vaping Products) Amendment Regulations 2025](../2025/152-smokefree-environments-and-regulated-products-product-safety-requirements-for.md#LMS1446661) (SL 2025/152)
 
 Smokefree Environments and Regulated Products Amendment Act (No 2) 2024 (2024 No 53): [Part 2](../../../act/public/2024/53-smokefree-environments-and-regulated-products-amendment-act-no-2-2024.md#LMS986744)
 
