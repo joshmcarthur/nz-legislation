@@ -10,9 +10,9 @@ gazetted: "2014-12-04"
 
 # Veterans' Support Regulations 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/369/en/2025-06-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/369/en/2025-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 June 2025
+**Version as at:** 4 September 2025
 
 Jerry Mateparae, Governor-General
 
@@ -84,12 +84,16 @@ These regulations come into force on 7 December 2014.
 
 #### 5 Acupuncturists
 
-A person who is an acupuncturist is a treatment provider if the person is—
+A person who is an acupuncturist is a treatment provider if the person—
 
-- (a) a member of the New Zealand Register of Acupuncturists Incorporated; or
-- (b) a member of the New Zealand Acupuncture Standards Authority Incorporated who—
-  - (i) is a qualified health professional registered to practise in some other medical discipline in New Zealand who holds a recognised postgraduate qualification in acupuncture of a minimum of 120 credits (1 year full-time) at Level 8 or above on the New Zealand Register of Quality Assured Qualifications; or
-  - (ii) holds a National Diploma in Acupuncture (Level 7) or equivalent according to the criteria for the New Zealand Register of Quality Assured Qualifications.
+- (a) is registered as a practitioner of acupuncture with the Chinese Medicine Council of New Zealand, established by the [Health Practitioners Competence Assurance (Designation of Chinese Medicine Services as Health Profession) Order 2021](../2021/265-health-practitioners-competence-assurance-designation-of-chinese-medicine.md#LMS536920); and
+- (b) holds a current practising certificate.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5: replaced, on 4 September 2025, by [regulation 4](../2025/169-veterans-support-treatment-providers-amendment-regulations-2025.md#LMS1459845) of the Veterans’ Support (Treatment Providers) Amendment Regulations 2025 (SL 2025/169).
+
+</details>
 
 <a id="DLM6316612"></a>
 
@@ -97,10 +101,52 @@ A person who is an acupuncturist is a treatment provider if the person is—
 
 A person who is an audiologist is a treatment provider if the person—
 
-- (a) is a member of the New Zealand Audiological Society Incorporated; and
+- (a) is a full audiologist member of the New Zealand Audiological Society Incorporated; and
+- (aa) holds a current practising certificate; and
 - (b) when acting as an audiologist, is not acting—
-  - (i) in the course of his or her employment by a supplier of hearing aids; or
+  - (i) in the course of employment by a supplier of hearing aids; or
   - (ii) as a supplier of hearing aids.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6(a): amended, on 4 September 2025, by [regulation 5(1)](../2025/169-veterans-support-treatment-providers-amendment-regulations-2025.md#LMS1459846) of the Veterans’ Support (Treatment Providers) Amendment Regulations 2025 (SL 2025/169).
+- Regulation 6(aa): inserted, on 4 September 2025, by [regulation 5(2)](../2025/169-veterans-support-treatment-providers-amendment-regulations-2025.md#LMS1459846) of the Veterans’ Support (Treatment Providers) Amendment Regulations 2025 (SL 2025/169).
+- Regulation 6(b)(i): amended, on 4 September 2025, by [regulation 5(3)](../2025/169-veterans-support-treatment-providers-amendment-regulations-2025.md#LMS1459846) of the Veterans’ Support (Treatment Providers) Amendment Regulations 2025 (SL 2025/169).
+
+</details>
+
+<a id="LMS1510768"></a>
+
+#### 6A Audiometrists
+
+A person who is an audiometrist is a treatment provider if the person—
+
+- (a) is a full audiometrist member of the New Zealand Audiological Society Incorporated; and
+- (b) holds a current practising certificate; and
+- (c) when acting as an audiometrist, is not acting—
+  - (i) in the course of employment by a supplier of hearing aids; or
+  - (ii) as a supplier of hearing aids.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6A: inserted, on 4 September 2025, by [regulation 6](../2025/169-veterans-support-treatment-providers-amendment-regulations-2025.md#LMS1459849) of the Veterans’ Support (Treatment Providers) Amendment Regulations 2025 (SL 2025/169).
+
+</details>
+
+<a id="LMS1510774"></a>
+
+#### 6B Chinese medicine practitioners
+
+A person who is a Chinese medicine practitioner is a treatment provider if the person—
+
+- (a) is registered as a practitioner of Chinese medicine services with the Chinese Medicine Council of New Zealand, established by the [Health Practitioners Competence Assurance (Designation of Chinese Medicine Services as Health Profession) Order 2021](../2021/265-health-practitioners-competence-assurance-designation-of-chinese-medicine.md#LMS536920); and
+- (b) holds a current practising certificate.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6B: inserted, on 4 September 2025, by [regulation 6](../2025/169-veterans-support-treatment-providers-amendment-regulations-2025.md#LMS1459849) of the Veterans’ Support (Treatment Providers) Amendment Regulations 2025 (SL 2025/169).
+
+</details>
 
 <a id="DLM6316613"></a>
 
@@ -110,6 +156,21 @@ A person who is a counsellor is a treatment provider if the person is—
 
 - (a) a health practitioner under the [Health Practitioners Competence Assurance Act 2003](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203311) and counselling is within his or her scope of practice under that Act; or
 - (b) recognised by the Accident Compensation Corporation as a counsellor for the purposes of the [Accident Compensation Act 2001](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493).
+
+<a id="LMS1510772"></a>
+
+#### 7A Paramedics
+
+A person who is a paramedic is a treatment provider if the person—
+
+- (a) is registered as a paramedic with the Paramedic Council, established by the [Health Practitioners Competence Assurance (Designation of Paramedic Services as Health Profession) Order 2019](../2019/249-health-practitioners-competence-assurance-designation-of-paramedic-services-as.md#LMS239209); and
+- (b) holds a current practising certificate.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7A: inserted, on 4 September 2025, by [regulation 7](../2025/169-veterans-support-treatment-providers-amendment-regulations-2025.md#LMS1459851) of the Veterans’ Support (Treatment Providers) Amendment Regulations 2025 (SL 2025/169).
+
+</details>
 
 <a id="DLM6316614"></a>
 
@@ -2383,6 +2444,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Veterans’ Support (Treatment Providers) Amendment Regulations 2025](../2025/169-veterans-support-treatment-providers-amendment-regulations-2025.md#LMS1459838) (SL 2025/169)
 
 [Veterans’ Support Amendment Regulations (No 2) 2025](../2025/124-veterans-support-amendment-regulations-no-2-2025.md#LMS1439414) (SL 2025/124)
 
