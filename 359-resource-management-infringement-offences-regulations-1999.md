@@ -10,9 +10,9 @@ gazetted: "1999-10-14"
 
 # Resource Management (Infringement Offences) Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/359-resource-management-infringement-offences-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/359-resource-management-infringement-offences-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/359-resource-management-infringement-offences-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/359/en/2024-10-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/359-resource-management-infringement-offences-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/359-resource-management-infringement-offences-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/359-resource-management-infringement-offences-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/359/en/2025-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 October 2024
+**Version as at:** 4 September 2025
 
 Michael Hardie Boys, Governor-General
 
@@ -99,29 +99,29 @@ Every infringement offence reminder notice issued under [section 343C(4)](../../
 
 [rr 2(1)](#DLM300054), [3](#DLM300055)
 
-| **Offence specified as infringement offence** | **General description of offence** | **Infringement fee for offence**<br>**($)** |
-| --- | --- | --- |
-| [Section 338(1)(a)](../../../act/public/1991/69-resource-management-act-1991.md#DLM239038) | Contravention of [section 9](../../../act/public/1991/69-resource-management-act-1991.md#DLM231918) (restrictions on use of land) | 300 |
-|  | Contravention of [section 12](../../../act/public/1991/69-resource-management-act-1991.md#DLM231949) (restrictions on use of coastal marine area) | 500 |
-|  | Contravention of [section 13](../../../act/public/1991/69-resource-management-act-1991.md#DLM231970) (restriction on certain uses of beds of lakes and rivers) | 500 |
-|  | Contravention of [section 14](../../../act/public/1991/69-resource-management-act-1991.md#DLM231974) (restrictions relating to water) | 500 |
-|  | Contravention of [section 15(1)(a) and (b)](../../../act/public/1991/69-resource-management-act-1991.md#DLM231978) (discharge of contaminants or water into water or onto or into land where contaminant is likely to enter water) | 750 |
-|  | Contravention of [section 15(1)(c) and (d)](../../../act/public/1991/69-resource-management-act-1991.md#DLM231978) (discharge of contaminants into environment from industrial or trade premises) | 1,000 |
-|  | Contravention of [section 15(2) or (2A)](../../../act/public/1991/69-resource-management-act-1991.md#DLM231978) (discharge of contaminant into air or onto or into land) | 300 |
-| [Section 338(1)(c)](../../../act/public/1991/69-resource-management-act-1991.md#DLM239038) | Contravention of an abatement notice (other than a notice under [section 322(1)(c)](../../../act/public/1991/69-resource-management-act-1991.md#DLM238562)) | 750 |
-| [Section 338(1)(d)](../../../act/public/1991/69-resource-management-act-1991.md#DLM239038) | Contravention of a water shortage direction under [section 329](../../../act/public/1991/69-resource-management-act-1991.md#DLM239001) | 500 |
-| [Section 338(1A)](../../../act/public/1991/69-resource-management-act-1991.md#DLM239038) | Contravention of [section 15A(1)(a)](../../../act/public/1991/69-resource-management-act-1991.md#DLM231983) (dumping of waste or other matter from any ship, aircraft, or offshore installation) | 500 |
-| [Section 338(1B)](../../../act/public/1991/69-resource-management-act-1991.md#DLM239038) | Contravention of [section 15B(1) and (2)](../../../act/public/1991/69-resource-management-act-1991.md#DLM231985) (discharge in the coastal marine area of harmful substances, contaminants, or water from a ship or offshore installation) | 500 |
-| [Section 338(2)(a)](../../../act/public/1991/69-resource-management-act-1991.md#DLM239038) | Contravention of [section 22](../../../act/public/1991/69-resource-management-act-1991.md#DLM232531) (failure to provide certain information to an enforcement officer) | 300 |
-| [Section 338(2)(c)](../../../act/public/1991/69-resource-management-act-1991.md#DLM239038) | Contravention of an excessive noise direction under [section 327](../../../act/public/1991/69-resource-management-act-1991.md#DLM238596) | 500 |
-| [Section 338(2)(d)](../../../act/public/1991/69-resource-management-act-1991.md#DLM239038) | Contravention of an abatement notice for unreasonable noise under [section 322(1)(c)](../../../act/public/1991/69-resource-management-act-1991.md#DLM238562) | 750 |
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1: amended, on 30 September 2010, by [regulation 4](../2010/280-resource-management-infringement-offences-amendment-regulations-2010.md#DLM3181607) of the Resource Management (Infringement Offences) Amendment Regulations 2010 (SR 2010/280).
-- Schedule 1: amended, on 15 January 2004, by [regulation 3](../2003/385-resource-management-infringement-offences-amendment-regulations-2003.md#DLM235772) of the Resource Management (Infringement Offences) Amendment Regulations 2003 (SR 2003/385).
+- Schedule 1: replaced, on 4 September 2025, by [regulation 4](../2025/162-resource-management-infringement-offences-amendment-regulations-2025.md#LMS1459722) of the Resource Management (Infringement Offences) Amendment Regulations 2025 (SL 2025/162).
 
 </details>
+
+| **Offence specified as infringement offence** | **Description of offence** | **Infringement fee for offence (individual) ($)** | **Infringement fee for offence (company) ($)** |
+| --- | --- | --- | --- |
+| [Section 338(1)(a)](../../../act/public/1991/69-resource-management-act-1991.md#DLM239038) | Contravention of [section 9(1) and 9(2)](../../../act/public/1991/69-resource-management-act-1991.md#DLM231918) (restrictions on use of land in a manner that contravenes a national environmental standard or regional rule) | 1,500 | 3,000 |
+|  | Contravention of [section 9(3) and 9(4)](../../../act/public/1991/69-resource-management-act-1991.md#DLM231918) (restrictions on use of land in a manner that contravenes a district rule, designation, or heritage order) | 600 | 1,200 |
+|  | Contravention of [section 12](../../../act/public/1991/69-resource-management-act-1991.md#DLM231949) (restrictions on use of coastal marine area) | 1,000 | 2,000 |
+|  | Contravention of [section 13](../../../act/public/1991/69-resource-management-act-1991.md#DLM231970) (restriction on certain uses of beds of lakes and rivers) | 1,000 | 2,000 |
+|  | Contravention of [section 14](../../../act/public/1991/69-resource-management-act-1991.md#DLM231974) (restrictions relating to water) | 1,000 | 2,000 |
+|  | Contravention of [section 15(1)(a) and (b)](../../../act/public/1991/69-resource-management-act-1991.md#DLM231978) (discharge of contaminants or water into water or discharge of contaminants onto or into land where contaminant is likely to enter water) | 1,500 | 3,000 |
+|  | Contravention of [section 15(1)(c) and (d)](../../../act/public/1991/69-resource-management-act-1991.md#DLM231978) (discharge of contaminants into environment from industrial or trade premises) | 2,000 | 4,000 |
+|  | Contravention of [section 15(2) or (2A)](../../../act/public/1991/69-resource-management-act-1991.md#DLM231978) (discharge of contaminant into air or onto or into land) | 600 | 1,200 |
+| [Section 338(1)(c)](../../../act/public/1991/69-resource-management-act-1991.md#DLM239038) | Contravention of an abatement notice (other than a notice under [section 322(1)(c)](../../../act/public/1991/69-resource-management-act-1991.md#DLM238562)) | 2,000 | 4,000 |
+| [Section 338(1)(d)](../../../act/public/1991/69-resource-management-act-1991.md#DLM239038) | Contravention of a water shortage direction under [section 329](../../../act/public/1991/69-resource-management-act-1991.md#DLM239001) | 2,000 | 4,000 |
+| [Section 338(1A)](../../../act/public/1991/69-resource-management-act-1991.md#DLM239038) | Contravention of [section 15A](../../../act/public/1991/69-resource-management-act-1991.md#DLM231983) (dumping or incineration of waste or other matter in the coastal marine area) | 1,500 | 3,000 |
+| [Section 338(1B)](../../../act/public/1991/69-resource-management-act-1991.md#DLM239038) | Contravention of [section 15B(1) and (2)](../../../act/public/1991/69-resource-management-act-1991.md#DLM231985) (discharge in the coastal marine area of harmful substances, contaminants, or water from a ship or an offshore installation) | 1,500 | 3,000 |
+| [Section 338(2)(a)](../../../act/public/1991/69-resource-management-act-1991.md#DLM239038) | Contravention of [section 22](../../../act/public/1991/69-resource-management-act-1991.md#DLM232531) (failure to give certain information to an enforcement officer) | 1,000 | 2,000 |
+| [Section 338(2)(c)](../../../act/public/1991/69-resource-management-act-1991.md#DLM239038) | Contravention of an excessive noise direction under [section 327](../../../act/public/1991/69-resource-management-act-1991.md#DLM238596) | 1,000 | 2,000 |
+| [Section 338(2)(d)](../../../act/public/1991/69-resource-management-act-1991.md#DLM239038) | Contravention of an abatement notice for unreasonable noise under [section 322(1)(c)](../../../act/public/1991/69-resource-management-act-1991.md#DLM238562) | 1,500 | 3,000 |
 
 <a id="LMS412570"></a>
 
@@ -278,8 +278,8 @@ Payments by cheque should be crossed “Not Transferable”.
 |  |  |  |  |  |
 | *Further action* |  |  |  |  |
 | 2 | If you wish to raise any matter relating to circumstances of the alleged offence, you should do so by writing a letter and delivering it to the enforcement authority at the address shown on the front of this notice within 28 days after the service of a reminder notice in respect of the offence. |  |  |  |
-| 3 | If you deny liability and wish to request a hearing in the District Court in respect of the alleged offence, you must, within 28 days after the service of a reminder notice in respect of the offence, deliver to the enforcement authority at the address shown on the front page of this notice a letter requesting a court hearing in respect of the offence. The enforcement authority will then, if it decides to commence court proceedings in respect of the offence, serve you with a notice of hearing setting out the place and time at which the matter will be heard by the court.<br>**Note**: If the court finds you guilty of the offence, costs will be imposed in addition to any penalty. |  |  |  |
-| 4 | If you admit liability in respect of the alleged offence but wish to have the court consider submissions as to penalty or otherwise, you must, within 28 days after the service of a reminder notice in respect of the offence, deliver to the enforcement authority at the address shown on the front page of this notice a letter requesting a hearing in respect of the offence **and** in the same letter admit liability in respect of the offence **and** set out the submissions that you would wish to be considered by the court. The enforcement authority will then, if it decides to commence court proceedings in respect of the offence, file your letter with the court. There is no provision for an oral hearing before the court if you follow this course of action.<br>**Note**: Costs will be imposed in addition to any penalty. |  |  |  |
+| 3 | If you deny liability and wish to request a hearing in the District Court in respect of the alleged offence, you must, within 28 days after the service of a reminder notice in respect of the offence, deliver to the enforcement authority at the address shown on the front page of this notice a letter requesting a court hearing in respect of the offence. The enforcement authority will then, if it decides to commence court proceedings in respect of the offence, serve you with a notice of hearing setting out the place and time at which the matter will be heard by the court.<br>**Note**: If the court finds you guilty of the offence, the court may impose a penalty that is higher than the infringement fee and costs will be imposed in addition to any penalty. |  |  |  |
+| 4 | If you admit liability in respect of the alleged offence but wish to have the court consider submissions as to penalty or otherwise, you must, within 28 days after the service of a reminder notice in respect of the offence, deliver to the enforcement authority at the address shown on the front page of this notice a letter requesting a hearing in respect of the offence **and** in the same letter admit liability in respect of the offence **and** set out the submissions that you would wish to be considered by the court. The enforcement authority will then, if it decides to commence court proceedings in respect of the offence, file your letter with the court. There is no provision for an oral hearing before the court if you follow this course of action.<br>**Note**: The court may impose a penalty that is higher than the infringement fee and costs will be imposed in addition to any penalty. |  |  |  |
 |  |  |  |  |  |
 | *Non-payment of fee* |  |  |  |  |
 | 5 | If you do not pay the infringement fee and do not deliver a letter requesting a hearing within 28 days after the service of this notice, you will be served with a reminder notice (unless the enforcement authority decides otherwise). |  |  |  |
@@ -349,6 +349,8 @@ Full details of your rights and obligations are set out in [sections 340](../../
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2: amended, on 4 September 2025, by [regulation 5(1)](../2025/162-resource-management-infringement-offences-amendment-regulations-2025.md#LMS1459723) of the Resource Management (Infringement Offences) Amendment Regulations 2025 (SL 2025/162).
+- Schedule 2: amended, on 4 September 2025, by [regulation 5(2)](../2025/162-resource-management-infringement-offences-amendment-regulations-2025.md#LMS1459723) of the Resource Management (Infringement Offences) Amendment Regulations 2025 (SL 2025/162).
 - Schedule 2: amended, on 1 August 2023, by [regulation 51](../2023/113-resource-management-freshwater-farm-plans-regulations-2023.md#LMS849190) of the Resource Management (Freshwater Farm Plans) Regulations 2023 (SL 2023/113).
 - Schedule 2: amended, on 3 September 2020, by [regulation 20(5)](../2020/175-resource-management-stock-exclusion-regulations-2020.md#LMS379927) of the Resource Management (Stock Exclusion) Regulations 2020 (LI 2020/175).
 - Schedule 2: amended, on 30 September 2010, by [regulation 5(2)(a)](../2010/280-resource-management-infringement-offences-amendment-regulations-2010.md#DLM3181608) of the Resource Management (Infringement Offences) Amendment Regulations 2010 (SR 2010/280).
@@ -456,13 +458,17 @@ Please read the summary of rights printed on the next page.
 
 **Note**: Please read this summary. If you do not understand it, you should consult your lawyer immediately.
 
+|  |  |  |
+| --- | --- | --- |
+| 1 | You have not paid the infringement fee described on the front page, or asked for a hearing, within 28 days after you were served with the infringement notice. That is why you have been served with this reminder notice. |  |
+| 2 | You will become liable to pay **costs in addition to the infringement fee** if— |  |
+|  | (a) | you do not pay the infringement fee within 28 days after you are served with this reminder notice; and |
+|  | (b) | you do not deliver a letter requesting a hearing to the enforcement authority within 28 days after you are served with this reminder notice; and |
+|  | (c) | the enforcement authority decides to bring court proceedings against you. |
+
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
-| 1 | You have not paid the infringement fee described on the front page, or asked for a hearing, within 28 days after you were served with the infringement notice. That is why you have been served with this reminder notice. |  |  |  |
-| 2 | You will become liable to pay **costs in addition to the infringement fee** if— |  |  |  |
-|  | (a) | you do not pay the infringement fee within 28 days after you are served with this reminder notice; and |  |  |
-|  | (b) | you do not deliver a letter requesting a hearing to the enforcement authority within 28 days after you are served with this reminder notice; and |  |  |
-|  | (c) | the enforcement authority decides to bring court proceedings against you. |  |  |
+|  | **Note**: If you request a hearing and the court finds you guilty of the offence, the court may impose a penalty that is higher than the infringement fee and costs will be imposed in addition to any penalty. |  |  |  |
 | 3 | (1) | This defence is available if you are charged with an infringement offence against any of [sections 9](../../../act/public/1991/69-resource-management-act-1991.md#DLM231918), [12](../../../act/public/1991/69-resource-management-act-1991.md#DLM231949), [13](../../../act/public/1991/69-resource-management-act-1991.md#DLM231970), [14](../../../act/public/1991/69-resource-management-act-1991.md#DLM231974), and [15](../../../act/public/1991/69-resource-management-act-1991.md#DLM231978) of the Resource Management Act 1991. |  |  |
 |  | (2) | You must prove either of the following to have the defence: |  |  |
 |  |  | (a) | that— |  |
@@ -527,6 +533,7 @@ Full details of your rights and obligations are set out in [sections 340](../../
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3: amended, on 4 September 2025, by [regulation 6](../2025/162-resource-management-infringement-offences-amendment-regulations-2025.md#LMS1459724) of the Resource Management (Infringement Offences) Amendment Regulations 2025 (SL 2025/162).
 - Schedule 3: amended, on 1 August 2023, by [regulation 52](../2023/113-resource-management-freshwater-farm-plans-regulations-2023.md#LMS849191) of the Resource Management (Freshwater Farm Plans) Regulations 2023 (SL 2023/113).
 - Schedule 3: amended, on 3 September 2020, by [regulation 20(6)](../2020/175-resource-management-stock-exclusion-regulations-2020.md#LMS379927) of the Resource Management (Stock Exclusion) Regulations 2020 (LI 2020/175).
 - Schedule 3: amended, on 30 September 2010, by [regulation 6(2)](../2010/280-resource-management-infringement-offences-amendment-regulations-2010.md#DLM3181609) of the Resource Management (Infringement Offences) Amendment Regulations 2010 (SR 2010/280).
@@ -563,6 +570,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+[Resource Management (Infringement Offences) Amendment Regulations 2025](../2025/162-resource-management-infringement-offences-amendment-regulations-2025.md#LMS1459716) (SL 2025/162)
+
 Resource Management (Freshwater and Other Matters) Amendment Act 2024 (2024 No 43): [section 30](../../../act/public/2024/43-resource-management-freshwater-and-other-matters-amendment-act-2024.md#LMS962930)
 
 Resource Management (Freshwater Farm Plans) Regulations 2023 (SL 2023/113): [Part 6](../2023/113-resource-management-freshwater-farm-plans-regulations-2023.md#LMS849192)
@@ -574,5 +583,3 @@ Resource Management (Stock Exclusion) Regulations 2020 (LI 2020/175): [regulatio
 [Resource Management (Infringement Offences) Amendment Regulations (No 2) 2006](../2006/267-resource-management-infringement-offences-amendment-regulations-no-2-2006.md#DLM407144) (SR 2006/267)
 
 [Resource Management (Infringement Offences) Amendment Regulations 2006](../2006/100-resource-management-infringement-offences-amendment-regulations-2006.md#DLM378563) (SR 2006/100)
-
-[Resource Management (Infringement Offences) Amendment Regulations 2003](../2003/385-resource-management-infringement-offences-amendment-regulations-2003.md#DLM235765) (SR 2003/385)
