@@ -10,9 +10,9 @@ gazetted: "2013-12-12"
 
 # Fisheries (Amateur Fishing) Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/482/en/2024-04-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/482/en/2025-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 April 2024
+**Version as at:** 4 September 2025
 
 Jerry Mateparae, Governor-General
 
@@ -2880,7 +2880,7 @@ SR 1986/224 [r 4D](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (3) It is a defence to a charge of contravening subclause (1)(b) if the defendant satisfies the court that the blue cod to which the charge relates were taken outside the Marlborough Sounds area.
 
-(4) In subclause (1), **closed season** means the period beginning on 1 September in each year and ending with the close of 19 December in that year.
+(4) In subclause (1), **closed season** means the period beginning on 1 September in each year and ending with the close of 10 January in the next year.
 
 SR 1986/224 [r 2F](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md)
 
@@ -2888,6 +2888,7 @@ SR 1986/224 [r 2F](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 - Regulation 105(2): amended, on 20 December 2015, by [regulation 7(1)](../2015/269-fisheries-amateur-fishing-amendment-regulations-2015.md#DLM6645851) of the Fisheries (Amateur Fishing) Amendment Regulations 2015 (LI 2015/269).
 - Regulation 105(2): amended, on 20 December 2015, by [regulation 7(2)](../2015/269-fisheries-amateur-fishing-amendment-regulations-2015.md#DLM6645851) of the Fisheries (Amateur Fishing) Amendment Regulations 2015 (LI 2015/269).
+- Regulation 105(4): amended, on 4 September 2025, by [regulation 4](../2025/166-fisheries-amateur-fishing-amendment-regulations-2025.md#LMS1460957) of the Fisheries (Amateur Fishing) Amendment Regulations 2025 (SL 2025/166).
 
 </details>
 
@@ -7621,6 +7622,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Fisheries (Amateur Fishing) Amendment Regulations 2025](../2025/166-fisheries-amateur-fishing-amendment-regulations-2025.md#LMS1460950) (SL 2025/166)
 
 [Fisheries (Amateur Fishing) Amendment Regulations 2024](../2024/27-fisheries-amateur-fishing-amendment-regulations-2024.md#LMS944740) (SL 2024/27)
 
