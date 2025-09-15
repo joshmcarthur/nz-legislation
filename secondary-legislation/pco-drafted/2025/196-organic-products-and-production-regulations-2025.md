@@ -10,7 +10,7 @@ gazetted: "2025-09-18"
 
 # Organic Products and Production Regulations 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/196-organic-products-and-production-regulations-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2025/196-organic-products-and-production-regulations-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2025/196-organic-products-and-production-regulations-2025.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2025/196/en/2025-09-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/196-organic-products-and-production-regulations-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2025/196-organic-products-and-production-regulations-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2025/196-organic-products-and-production-regulations-2025.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2025/196/en/2025-09-15B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 Cindy Kiro, Governor-General
 
@@ -2859,7 +2859,7 @@ An organic management plan must provide the following details in relation to eac
   - (iii) record-keeping requirements (*see* [subpart 3](#LMS1458905) of [Part 4](#LMS1458906)); and
 - (b) specific corrective action procedures for managing foreseen breaches of the relevant organic standard or relevant export requirements; and
 - (c) general corrective action procedures for managing unforeseen breaches of the relevant organic standard or relevant export requirements, for which there is no specific corrective action specified under paragraph (b); and
-- (d) if the organic management is one of a series of organic management plans, how the plans will work together to ensure that the purposes specified in subclause (1) are met; and
+- (d) if the organic management plan is one of a series of organic management plans, how the plans will work together to ensure that the purposes specified in subclause (1) are met; and
 - (e) for importer operators,—
   - (i) how the imported product to which the plan applies would comply with the organic standard; and
   - (ii) how the operator will comply with the requirements of [regulations 120](#LMS1458908) and [121](#LMS1458909); and
@@ -2871,6 +2871,12 @@ An organic management plan must provide the following details in relation to eac
 - (b) either of the following applies:
   - (i) the product is approved under [section 62](../../../act/public/2023/14-organic-products-and-production-act-2023.md#LMS312795) of the Act:
   - (ii) it would be impracticable for the product to comply with an organic standard because the product was not produced or processed in New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 10(2)(d): editorial change made by the PCO, on 16 June 2026, under [sections 86(1)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(i)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="LMS1458959"></a>
 
