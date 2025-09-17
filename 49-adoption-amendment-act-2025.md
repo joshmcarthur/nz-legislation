@@ -9,7 +9,7 @@ assent: "2025-09-17"
 
 # Adoption Amendment Act 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/49-adoption-amendment-act-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/49-adoption-amendment-act-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/49-adoption-amendment-act-2025.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/49/en/2025-09-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/49-adoption-amendment-act-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/49-adoption-amendment-act-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/49-adoption-amendment-act-2025.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/49/en/2025-09-17B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 17 September 2025
 
@@ -27,7 +27,7 @@ This Act is the Adoption Amendment Act 2025.
 
 #### 2 Commencement
 
-(1) This Act comes into force on the day after Royal assent.
+(1) This Act comes into force on 18 September 2025
 
 (2) However, [subpart 2](#LMS1513888) of Part 1 and [subpart 2](#LMS1513920) of Part 2 come into force on the earlier of the following:
 
@@ -45,6 +45,12 @@ This Act is the Adoption Amendment Act 2025.
 | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1): editorial changes made by the PCO, on 9 October 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(m)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="LMS1513889"></a>
 
@@ -384,11 +390,17 @@ In Schedule 2, [form A 3](../../../secondary-legislation/pco-drafted/2002/261-fa
 
 #### 22 Regulation 8 amended (Affidavit by applicants)
 
-Before [regulation 8(a)](../../../secondary-legislation/pco-drafted/1959/109-adoption-regulations-1959.md#DLM13668), insert:
+Before [regulation 8(1)(a)](../../../secondary-legislation/pco-drafted/1959/109-adoption-regulations-1959.md#DLM13668), insert:
 
 > - (aaa) providing evidence of their ordinary place of residence:
 > - (aab) providing evidence of the child’s ordinary place of residence:
 > - (aac) providing evidence of the circumstances in which the application is made if their ordinary place of residence or the child’s ordinary place of residence is outside New Zealand:
+
+<details><summary>Amendment history</summary>
+
+- Section 22: editorial change made by the PCO, on 25 November 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(i)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="LMS1513905"></a>
 
@@ -494,7 +506,13 @@ commences on 1/7/27 or earlier by OIC
 
 #### 31 Regulation 8 amended (Affidavit by applicants)
 
-Revoke [regulation 8(aaa), (aab), and (aac)](../../../secondary-legislation/pco-drafted/1959/109-adoption-regulations-1959.md#DLM13668).
+Revoke [regulation 8(1)(aaa), (aab), and (aac)](../../../secondary-legislation/pco-drafted/1959/109-adoption-regulations-1959.md#DLM13668).
+
+<details><summary>Amendment history</summary>
+
+- Section 31: editorial change made by the PCO, on 25 November 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(i)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="LMS1513919"></a>
 
