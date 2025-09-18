@@ -9,9 +9,9 @@ assent: "1955-10-26"
 
 # Adoption Act 1955
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/93-adoption-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/93-adoption-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/93-adoption-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/93/en/2023-10-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/93-adoption-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/93-adoption-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/93-adoption-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/93/en/2025-09-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 October 2023
+**Version as at:** 18 September 2025
 
 **Assent:** 27 October 1955
 
@@ -41,7 +41,7 @@ This Act may be cited as the Adoption Act 1955.
 
 #### 2 Interpretation
 
-In this Act, unless the context otherwise requires,—
+(1) In this Act, unless the context otherwise requires,—
 
 **adopted child** means any person concerning whom an adoption order is in force
 
@@ -57,13 +57,46 @@ In this Act, unless the context otherwise requires,—
 
 **Commonwealth representative** means an Ambassador, High Commissioner, Minister, Chargé d'Affaires, Consular Officer, Trade Commissioner, or Tourist Commissioner of a Commonwealth country (including New Zealand); and includes any person lawfully acting for any such officer; and also includes any diplomatic secretary on the staff of any such Ambassador, High Commissioner, Minister, or Chargé d'Affaires
 
+**Contracting State** has the same meaning as in [section 2](../1997/109-adoption-intercountry-act-1997.md#DLM422499) of the Adoption (Intercountry) Act 1997
+
 **court** means the Family Court or the District Court in its civil jurisdiction; and includes the High Court acting in its jurisdiction on appeal under this Act
 
 **department** means the department for the time being responsible for the administration of the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
 
+**exempt country** means a country specified in [Schedule 1AAB](#LMS1518664)
+
+**Hague Convention** has the same meaning as Convention in [section 2](../1997/109-adoption-intercountry-act-1997.md#DLM422499) of the Adoption (Intercountry) Act 1997
+
+**Hague Convention adoption** means an adoption to which the Hague Convention applies (whether or not the adoption was made in accordance with that Convention)—
+
+- (a) that took place in a Contracting State on or after the date on which the Hague Convention entered into force in both New Zealand and the Contracting State; and
+- (b) in respect of which the adopted child was habitually resident overseas; and
+- (c) in respect of which the adoptive parent is, or both the adoptive parents are, habitually resident in New Zealand
+
 **interim order** means an interim order made under this Act
 
 **Maori** means a person who is a Maori within the meaning of [Te Ture Whenua Maori Act 1993](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289881)
+
+**overseas adoption** means an adoption, in any place outside New Zealand, that—
+
+- (a) was in accordance with the law of that place and is legally valid; and
+- (b) affords to the adoptive parent an immediate legal right that is greater than the right of any natural parent of the adopted person in relation to the day-to-day care of the person, or would have afforded such a right if the adopted person were a young child; and
+- (c) either—
+  - (i) was by order of any court, judicial authority, or public authority of—
+    - (A) a Commonwealth country; or
+    - (B) Austria; or
+    - (C) Denmark; or
+    - (D) Finland; or
+    - (E) Norway; or
+    - (F) Sweden; or
+    - (G) the Kingdom of the Netherlands; or
+    - (H) the United States of America, or of any State or territory of the United States of America; or
+    - (I) a prescribed overseas country; or
+  - (ii) affords to the adoptive parent an immediate legal right over the adopted person’s property equal to or greater than the right to the property of any natural parent of the person, if the person—
+    - (A) dies intestate with no other next of kin; and
+    - (B) at the time of death was domiciled in the place outside New Zealand and was a national of the country having jurisdiction over that place
+
+**prescribed overseas country** means a country specified in regulations made under [section 28](#DLM293338)
 
 **publish**, in relation to any advertisement, means—
 
@@ -81,35 +114,59 @@ In this Act, unless the context otherwise requires,—
   - (ii) any member of the Maori community nominated, after consultation with the Maori community, by the chief executive to carry out the duties of a social worker under this Act in respect of the adoption:
 - (b) in relation to any other application or proposed application for an adoption order, means—
   - (i) any person employed as a social worker in the department; or
-  - (ii) if the court so directs, any member of the Maori community nominated, after consultation with the Maori community, by the chief executive to carry out the duties of a social worker under this Act in respect of the adoption.
+  - (ii) if the court so directs, any member of the Maori community nominated, after consultation with the Maori community, by the chief executive to carry out the duties of a social worker under this Act in respect of the adoption
+
+**surrogacy arrangement** has the same meaning as in [section 5](../2004/92-human-assisted-reproductive-technology-act-2004.md#DLM319249) of the Human Assisted Reproductive Technology Act 2004.
+
+(2) For the purposes of the definition of overseas adoption in subsection (1), the production of a document purporting to be the original or a certified copy of an order or a record of an adoption made by a court, judicial authority, or public authority in any place outside New Zealand is, in the absence of proof to the contrary, sufficient evidence that the adoption was made and that it is legally valid according to the law of that place.
 
 1908 No 86 s 15; 1939 No 39 [s 34](../1939/39-statutes-amendment-act-1939.md#DLM228623)
 
 <details><summary>Amendment history</summary>
 
-- Section 2 **adoption order**: amended, on 24 September 1965, by section 5(2) of the Adoption Amendment Act 1965 (1965 No 32).
-- Section 2 **adoption order**: amended, on 1 April 1963, by [section 2(a)](../1962/134-adoption-amendment-act-1962.md#DLM341182) of the Adoption Amendment Act 1962 (1962 No 134).
-- Section 2 **adoptive parent**: amended, on 19 August 2013, by [section 9](../2013/20-marriage-definition-of-marriage-amendment-act-2013.md#DLM5045103) of the Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20).
-- Section 2 **chief executive**: inserted, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
-- Section 2 **child**: amended, on 1 January 1971, by [section 6](../1970/137-age-of-majority-act-1970.md#DLM396805) of the Age of Majority Act 1970 (1970 No 137).
-- Section 2 **child welfare officer**: repealed, on 1 April 1972, by [section 23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/60-department-of-social-welfare-act-1971.md) of the Department of Social Welfare Act 1971 (1971 No 60).
-- Section 2 **court**: replaced, on 1 October 1981, by [section 17(1)](../1980/161-family-courts-act-1980.md#DLM43501) of the Family Courts Act 1980 (1980 No 161).
-- Section 2 **court**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
-- Section 2 **department**: inserted, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
-- Section 2 **department**: amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
-- Section 2 **Director-General**: repealed, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
-- Section 2 **father**: repealed, on 1 January 1970, by [section 12(2)](../1969/18-status-of-children-act-1969.md#DLM391030) of the Status of Children Act 1969 (1969 No 18).
-- Section 2 **Maori**: amended, on 23 March 1995, by [section 2(1)](../1995/4-adoption-amendment-act-1995.md#DLM359344) of the Adoption Amendment Act 1995 (1995 No 4).
-- Section 2 **Registrar**: amended (with effect on 27 October 1955), on 24 September 1965, by section 2(2) of the Adoption Amendment Act 1965 (1965 No 32).
-- Section 2 **relative**: replaced, on 1 January 1970, by [section 12(2)](../1969/18-status-of-children-act-1969.md#DLM391030) of the Status of Children Act 1969 (1969 No 18).
-- Section 2 **social worker**: replaced, on 23 March 1995, by [section 2(2)](../1995/4-adoption-amendment-act-1995.md#DLM359344) of the Adoption Amendment Act 1995 (1995 No 4).
-- Section 2 **social worker** paragraph (a)(i): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
-- Section 2 **social worker** paragraph (a)(i): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
-- Section 2 **social worker** paragraph (a)(ii): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 2(1) **adoption order**: amended, on 24 September 1965, by section 5(2) of the Adoption Amendment Act 1965 (1965 No 32).
+- Section 2(1) **adoption order**: amended, on 1 April 1963, by [section 2(a)](../1962/134-adoption-amendment-act-1962.md#DLM341182) of the Adoption Amendment Act 1962 (1962 No 134).
+- Section 2(1) **adoptive parent**: amended, on 19 August 2013, by [section 9](../2013/20-marriage-definition-of-marriage-amendment-act-2013.md#DLM5045103) of the Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20).
+- Section 2(1) **chief executive**: inserted, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 2(1) **child**: amended, on 1 January 1971, by [section 6](../1970/137-age-of-majority-act-1970.md#DLM396805) of the Age of Majority Act 1970 (1970 No 137).
+- Section 2(1) **child welfare officer**: repealed, on 1 April 1972, by [section 23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/60-department-of-social-welfare-act-1971.md) of the Department of Social Welfare Act 1971 (1971 No 60).
+- Section 2(1) **Contracting State**: inserted, on 18 September 2025, by [section 4(1)](../2025/49-adoption-amendment-act-2025.md#LMS1513870) of the Adoption Amendment Act 2025 (2025 No 49).
+- Section 2(1) **court**: replaced, on 1 October 1981, by [section 17(1)](../1980/161-family-courts-act-1980.md#DLM43501) of the Family Courts Act 1980 (1980 No 161).
+- Section 2(1) **court**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 2(1) **department**: inserted, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 2(1) **department**: amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 2(1) **Director-General**: repealed, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 2(1) **exempt country**: inserted, on 18 September 2025, by [section 4(1)](../2025/49-adoption-amendment-act-2025.md#LMS1513870) of the Adoption Amendment Act 2025 (2025 No 49).
+- Section 2(1) **father**: repealed, on 1 January 1970, by [section 12(2)](../1969/18-status-of-children-act-1969.md#DLM391030) of the Status of Children Act 1969 (1969 No 18).
+- Section 2(1) **Hague Convention**: inserted, on 18 September 2025, by [section 4(1)](../2025/49-adoption-amendment-act-2025.md#LMS1513870) of the Adoption Amendment Act 2025 (2025 No 49).
+- Section 2(1) **Hague Convention adoption**: inserted, on 18 September 2025, by [section 4(1)](../2025/49-adoption-amendment-act-2025.md#LMS1513870) of the Adoption Amendment Act 2025 (2025 No 49).
+- Section 2(1) **Maori**: amended, on 23 March 1995, by [section 2(1)](../1995/4-adoption-amendment-act-1995.md#DLM359344) of the Adoption Amendment Act 1995 (1995 No 4).
+- Section 2(1) **overseas adoption**: inserted, on 18 September 2025, by [section 4(1)](../2025/49-adoption-amendment-act-2025.md#LMS1513870) of the Adoption Amendment Act 2025 (2025 No 49).
+- Section 2(1) **prescribed overseas country**: inserted, on 18 September 2025, by [section 4(1)](../2025/49-adoption-amendment-act-2025.md#LMS1513870) of the Adoption Amendment Act 2025 (2025 No 49).
+- Section 2(1) **Registrar**: amended (with effect on 27 October 1955), on 24 September 1965, by section 2(2) of the Adoption Amendment Act 1965 (1965 No 32).
+- Section 2(1) **relative**: replaced, on 1 January 1970, by [section 12(2)](../1969/18-status-of-children-act-1969.md#DLM391030) of the Status of Children Act 1969 (1969 No 18).
+- Section 2(1) **social worker**: replaced, on 23 March 1995, by [section 2(2)](../1995/4-adoption-amendment-act-1995.md#DLM359344) of the Adoption Amendment Act 1995 (1995 No 4).
+- Section 2(1) **social worker** paragraph (a)(i): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 2(1) **social worker** paragraph (a)(i): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 2(1) **social worker** paragraph (a)(ii): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 2 **social worker** paragraph (b)(i): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
-- Section 2 **social worker** paragraph (b)(i): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
-- Section 2 **social worker** paragraph (b)(ii): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
-- Section 2 **Superintendent of Child Welfare**: repealed, on 1 April 1972, by [section 23(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/60-department-of-social-welfare-act-1971.md) of the Department of Social Welfare Act 1971 (1971 No 60).
+- Section 2(1) **social worker** paragraph (b)(i): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 2(1) **social worker** paragraph (b)(ii): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 2(1) **Superintendent of Child Welfare**: repealed, on 1 April 1972, by [section 23(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/60-department-of-social-welfare-act-1971.md) of the Department of Social Welfare Act 1971 (1971 No 60).
+- Section 2(1) **surrogacy arrangement**: inserted, on 18 September 2025, by [section 4(1)](../2025/49-adoption-amendment-act-2025.md#LMS1513870) of the Adoption Amendment Act 2025 (2025 No 49).
+- Section 2(2): inserted, on 18 September 2025, by [section 4(2)](../2025/49-adoption-amendment-act-2025.md#LMS1513870) of the Adoption Amendment Act 2025 (2025 No 49).
+
+</details>
+
+<a id="LMS1518626"></a>
+
+#### 2A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS1518655) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 2A: inserted, on 18 September 2025, by [section 5](../2025/49-adoption-amendment-act-2025.md#LMS1513872) of the Adoption Amendment Act 2025 (2025 No 49).
 
 </details>
 
@@ -119,13 +176,46 @@ In this Act, unless the context otherwise requires,—
 
 #### 3 Power to make adoption orders
 
-(1) Subject to the provisions of this Act, a court may, upon an application made by any person whether domiciled in New Zealand or not, make an adoption order in respect of any child, whether domiciled in New Zealand or not.
+(1) Subject to the provisions of this Act, a court may, on an application for the purpose, make an adoption order in respect of a child.
+
+(1A) However, an application for an adoption order in respect of a child may be made only if—
+
+- (a) a Judge is satisfied that the need for the adoption arises because of an international surrogacy arrangement; or
+- (b) a Family Court Associate or Judge is satisfied that—
+  - (i) the applicant or applicants are ordinarily resident in New Zealand and the child is ordinarily resident in New Zealand; or
+  - (ii) there are exceptional circumstances that justify the making of the application.
+
+    **Example**
+
+    **Examples of exceptional circumstances for the purposes of subsection (1A)(b)(ii)**
+
+    *Example 1*
+
+    A child aged 3 years lives in an overseas country. Both of the child’s parents have died. The child’s grandmother, who lives in Auckland, is the only family member who is able to take over the child’s care and has applied to the Family Court to adopt the child. Those circumstances meet the threshold of exceptional circumstances.
+
+    *Example 2*
+
+    A child aged 5 years lives in an overseas country. The child’s father has died and the child’s mother is terminally ill and unable to care for the child. The child’s aunt, who lives in Dunedin, is the only family member who is able to take over the child’s care and has applied to the Family Court to adopt the child. Those circumstances meet the threshold of exceptional circumstances.
 
 (2) An adoption order may be made on the application of 2 spouses jointly in respect of a child.
 
 (3) An adoption order may be made in respect of the adoption of a child by the mother or father of the child, either alone or jointly with his or her spouse.
 
+(4) For the purposes of this section, a person is to be treated as **ordinarily resident in New Zealand** if—
+
+- (a) the person’s home is in New Zealand; or
+- (b) the person is residing in New Zealand with the intention of residing in New Zealand indefinitely; or
+- (c) having resided in New Zealand with the intention of establishing their home in New Zealand, or with the intention of residing in New Zealand indefinitely, the person is outside New Zealand but intends to return to establish their home in New Zealand or to reside in New Zealand indefinitely.
+
 1908 No 86 ss 16, 17; Adoption Act 1950 s 1 (UK)
+
+<details><summary>Amendment history</summary>
+
+- Section 3(1): replaced, on 18 September 2025, by [section 6(1)](../2025/49-adoption-amendment-act-2025.md#LMS1513874) of the Adoption Amendment Act 2025 (2025 No 49).
+- Section 3(1A): inserted, on 18 September 2025, by [section 6(1)](../2025/49-adoption-amendment-act-2025.md#LMS1513874) of the Adoption Amendment Act 2025 (2025 No 49).
+- Section 3(4): inserted, on 18 September 2025, by [section 6(2)](../2025/49-adoption-amendment-act-2025.md#LMS1513874) of the Adoption Amendment Act 2025 (2025 No 49).
+
+</details>
 
 <a id="DLM293129"></a>
 
@@ -580,54 +670,32 @@ provided that,—
 
 <a id="DLM293196"></a>
 
-#### 17 Effect of overseas adoption
+#### 17 Effect of overseas adoptions
 
-(1) Where a person has been adopted (whether before or after the commencement of this section) in any place outside New Zealand according to the law of that place, and the adoption is one to which this section applies, then, for the purposes of this Act and all other New Zealand enactments and laws, the adoption shall have the same effect as an adoption order validly made under this Act, and shall have no other effect.
+(1) This section applies to an overseas adoption that is not a Hague Convention adoption.
 
-(2) Subsection (1) shall apply to an adoption in any place outside New Zealand, if,—
+(2) For the purposes of this Act and all other New Zealand enactments, the adoption has the same effect as an adoption order made under this Act and no other effect.
 
-- (a) the adoption is legally valid according to the law of that place; and
-- (b) in consequence of the adoption, the adoptive parents or any adoptive parent had, or would (if the adopted person had been a young child) have had, immediately following the adoption, according to the law of that place, a right superior to that of any natural parent of the adopted person in respect of the role of providing day-to-day care for the person; and
-- (c) either—
-  - (i) the adoption order was made by any court or judicial or public authority whatsoever of a Commonwealth country, or of the United States of America, or of any State or territory of the United States of America, or of any other country which the Governor-General, by an Order in Council that is for the time being in force, has directed to be deemed to be referred to in this subparagraph; or
-  - (ii) in consequence of the adoption, the adoptive parents or any adoptive parent had, immediately following the adoption, according to the law of that place, a right superior to or equal with that of any natural parent in respect of any property of the adopted person which was capable of passing to the parents or any parent of the person in the event of the person dying intestate without other next of kin and domiciled in the place where the adoption was made and a national of the State which had jurisdiction in respect of that place—
+(3) However, if subsection (4) applies, the effect of the adoption has the following limitations:
 
-but not otherwise.
+- (a) despite [section 7(1)](../1977/61-citizenship-act-1977.md#DLM443848) of the Citizenship Act 1977, the adopted person is not a New Zealand citizen by descent as a result of the adoption (notwithstanding that under [section 3(2)(b)](../1977/61-citizenship-act-1977.md#DLM443820) of the Citizenship Act 1977 the adopted person may be deemed the child of a New Zealand citizen); and
+- (b) the adopted person cannot, as a result of the adoption, be granted—
+  - (i) a visa under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300); or
+  - (ii) entry permission under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300).
 
-(2A) The production of a document purporting to be the original or a certified copy of an order or record of adoption made by a court or a judicial or public authority in any place outside New Zealand shall, in the absence of proof to the contrary, be sufficient evidence that the adoption was made and that it is legally valid according to the law of that place.
+(4) This subsection applies if the adoption occurred in a country that is not an exempt country and the adoptive parent, or either of the adoptive parents,—
 
-(3) Nothing in this section shall restrict or alter the effect of any other adoption made in any place outside New Zealand.
+- (a) is a New Zealand citizen; or
+- (b) holds a residence class visa under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300).
 
-(4) In this section the term **New Zealand** does not include any territory in which this Act is not in force.
+(5) Nothing in subsection (3) affects—
 
-(5) This section does not apply to any adoption in another Contracting State that is an adoption—
-
-- (a) by a person habitually resident in New Zealand; and
-- (b) to which the Convention applies; and
-- (c) which takes place in that Contracting State on or after the date on which the Convention has entered into force as between New Zealand and that Contracting State.
-
-(6) In subsection (5), **Contracting State** and **Convention** have the same meaning as in the [Adoption (Intercountry) Act 1997](../1997/109-adoption-intercountry-act-1997.md#DLM422493).
-
-(7) An Order in Council under subsection (2)(c)(i) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
-
-**Example**
-
-|  |  |  |
-| --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
+- (a) the discretion of the Minister of Internal Affairs under the [Citizenship Act 1977](../1977/61-citizenship-act-1977.md#DLM443683); or
+- (b) the absolute discretion of the Minister of Immigration under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300).
 
 <details><summary>Amendment history</summary>
 
-- Section 17(2)(b): amended, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
-- Section 17(2)(c)(i): replaced, on 24 September 1965, by section 6(1) of the Adoption Amendment Act 1965 (1965 No 32).
-- Section 17(2A): inserted, on 24 September 1965, by section 6(2) of the Adoption Amendment Act 1965 (1965 No 32).
-- Section 17(5): inserted, on 1 January 1999, by [section 25](../1997/109-adoption-intercountry-act-1997.md#DLM423058) of the Adoption (Intercountry) Act 1997 (1997 No 109).
-- Section 17(6): inserted, on 1 January 1999, by [section 25](../1997/109-adoption-intercountry-act-1997.md#DLM423058) of the Adoption (Intercountry) Act 1997 (1997 No 109).
-- Section 17(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 17: replaced, on 18 September 2025, by [section 7](../2025/49-adoption-amendment-act-2025.md#LMS1513876) of the Adoption Amendment Act 2025 (2025 No 49).
 
 </details>
 
@@ -994,6 +1062,48 @@ Adoption Act 1950 s 38 (UK)
 
 </details>
 
+<a id="LMS1518637"></a>
+
+#### 27E Power to amend Schedule 1AAB by Order in Council
+
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister of Justice, amend [Schedule 1AAB](#LMS1518664) by—
+
+- (a) inserting, repealing, amending, or replacing any item in [Schedule 1AAB](#LMS1518664); or
+- (b) repealing [Schedule 1AAB](#LMS1518664) and substituting a new schedule.
+
+(2) An item in [Schedule 1AAB](#LMS1518664) may be inserted or amended subject to any specified limitation or qualification.
+
+(3) Before making a recommendation under subsection (1), the Minister of Justice must—
+
+- (a) consult—
+  - (i) the Minister of Foreign Affairs; and
+  - (ii) the Minister for Children; and
+  - (iii) the Minister of Internal Affairs; and
+  - (iv) the Minister of Immigration; and
+- (b) be satisfied that, having regard to the following matters, a country’s regulatory regime has sufficient safeguards to prevent harm to adopted persons:
+  - (i) the country’s adoption laws and practices; and
+  - (ii) whether the country is a signatory to any international adoption agreements, and the country’s record of compliance with those agreements; and
+  - (iii) the country’s relations with New Zealand; and
+  - (iv) any other matter the Minister considers relevant.
+
+(4) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 27E: inserted, on 18 September 2025, by [section 8](../2025/49-adoption-amendment-act-2025.md#LMS1513878) of the Adoption Amendment Act 2025 (2025 No 49).
+
+</details>
+
 <a id="DLM293338"></a>
 
 #### 28 Regulations
@@ -1088,6 +1198,298 @@ The enactments specified in [Schedule 1](#DLM293344) are hereby amended in the m
 - Section 31: inserted, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 31).
 
 </details>
+
+<a id="LMS1518655"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[s 2A](#LMS1518626)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 18 September 2025, by [section 9](../2025/49-adoption-amendment-act-2025.md#LMS1513879) of the Adoption Amendment Act 2025 (2025 No 49).
+
+</details>
+
+<a id="LMS1518654"></a>
+
+## Part 1 Provisions related to Adoption Amendment Act 2025
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 1: inserted, on 18 September 2025, by [section 9](../2025/49-adoption-amendment-act-2025.md#LMS1513879) of the Adoption Amendment Act 2025 (2025 No 49).
+
+</details>
+
+<a id="LMS1518649"></a>
+
+#### 1 Interpretation
+
+In this Part,—
+
+**amendment Act** means the [Adoption Amendment Act 2025](../2025/49-adoption-amendment-act-2025.md#LMS1513825)
+
+**first commencement date** means the date on which [subpart 1](../2025/49-adoption-amendment-act-2025.md#LMS1513880) of Part 1 of the amendment Act comes into force
+
+**second commencement date** means the date on which [subpart 2](../2025/49-adoption-amendment-act-2025.md#LMS1513888) of Part 1 of the amendment Act comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 1: inserted, on 18 September 2025, by [section 9](../2025/49-adoption-amendment-act-2025.md#LMS1513879) of the Adoption Amendment Act 2025 (2025 No 49).
+
+</details>
+
+<a id="LMS1518650"></a>
+
+#### 2 Adoption application made before first commencement date
+
+(1) This clause applies if an application for an adoption order is made to the court, but not determined, before the first commencement date.
+
+(2) [Section 3](#DLM293128) as in force immediately before the first commencement date continues to apply in respect of the application as if [subpart 1](../2025/49-adoption-amendment-act-2025.md#LMS1513880) of Part 1 of the amendment Act had not been enacted.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 2: inserted, on 18 September 2025, by [section 9](../2025/49-adoption-amendment-act-2025.md#LMS1513879) of the Adoption Amendment Act 2025 (2025 No 49).
+
+</details>
+
+<a id="LMS1518651"></a>
+
+#### 3 Adoption application made between first commencement date and second commencement date
+
+(1) This clause applies if an application for an adoption order is—
+
+- (a) made to the court on or after the first commencement date; but
+- (b) not determined before the second commencement date.
+
+(2) [Section 3](#DLM293128) as in force immediately before the second commencement date continues to apply in respect of the application as if [subpart 2](../2025/49-adoption-amendment-act-2025.md#LMS1513888) of Part 1 of the amendment Act had not been enacted.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 3: inserted, on 18 September 2025, by [section 9](../2025/49-adoption-amendment-act-2025.md#LMS1513879) of the Adoption Amendment Act 2025 (2025 No 49).
+
+</details>
+
+<a id="LMS1518652"></a>
+
+#### 4 Effect of overseas adoption occurring before first commencement date
+
+(1) This clause applies if a person is adopted pursuant to an overseas adoption before the first commencement date.
+
+(2) On and after the first commencement date, the limitation on the effect of the adoption set out in [section 17(3)(a)](#DLM293196) (relating to citizenship of the adopted person) does not apply (even if section 17(4) applies).
+
+(3) On and after the first commencement date, the limitation on the effect of the adoption set out in [section 17(3)(b)(i)](#DLM293196) (relating to visas) does not apply (even if section 17(4) applies) where an application for a visa has been made before the first commencement date.
+
+(4) On and after the first commencement date, the limitation on the effect of the adoption set out in [section 17(3)(b)(i)](#DLM293196) (relating to visas) does apply (if section 17(4) applies) where an application for a visa has been made after the first commencement date and before the second commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 4: inserted, on 18 September 2025, by [section 9](../2025/49-adoption-amendment-act-2025.md#LMS1513879) of the Adoption Amendment Act 2025 (2025 No 49).
+
+</details>
+
+<a id="LMS1518653"></a>
+
+#### 5 Effect of overseas adoption occurring between first commencement date and second commencement date
+
+(1) This clause applies if a person is adopted pursuant to an overseas adoption—
+
+- (a) on or after the first commencement date; but
+- (b) before the second commencement date.
+
+(2) On and after the second commencement date, the limitation on the effect of the adoption set out in [section 17(3)(a)](#DLM293196) (relating to citizenship of the adopted person), as in force immediately before the second commencement date, no longer applies (if it applied before the second commencement date).
+
+(3) On and after the second commencement date, the limitation on the effect of the adoption set out in [section 17(3)(b)(i)](#DLM293196) (relating to visas), as in force immediately before the second commencement date, continues to apply (if it applied before the second commencement date) where an application for a visa has been made but not determined before the second commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 5: inserted, on 18 September 2025, by [section 9](../2025/49-adoption-amendment-act-2025.md#LMS1513879) of the Adoption Amendment Act 2025 (2025 No 49).
+
+</details>
+
+<a id="LMS1518664"></a>
+
+## Schedule 1AAB Exempt countries
+
+[s 2](#DLM292666)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AAB: inserted, on 18 September 2025, by [section 9](../2025/49-adoption-amendment-act-2025.md#LMS1513879) of the Adoption Amendment Act 2025 (2025 No 49).
+
+</details>
+
+Albania
+
+Andorra
+
+Armenia
+
+Australia
+
+Austria
+
+Azerbaijan
+
+Belgium
+
+Belize
+
+Botswana
+
+Brazil
+
+Bulgaria
+
+Cabo Verde
+
+Canada
+
+Chile
+
+China
+
+Colombia
+
+Costa Rica
+
+Côte d'Ivoire
+
+Croatia
+
+Cuba
+
+Cyprus
+
+Czechia
+
+Denmark
+
+Dominican Republic
+
+Ecuador
+
+El Salvador
+
+Estonia
+
+Fiji
+
+Finland
+
+France
+
+Germany
+
+Greece
+
+Guyana
+
+Honduras
+
+Hungary
+
+Iceland
+
+India, if the adoption is not made under the Hindu Adoptions and Maintenance Act 1956 (India)
+
+Ireland
+
+Israel
+
+Italy
+
+Kazakhstan
+
+Kingdom of the Netherlands
+
+Kyrgyzstan
+
+Latvia
+
+Liechtenstein
+
+Lithuania
+
+Luxembourg
+
+Madagascar
+
+Malta
+
+Mauritius
+
+Mexico
+
+Monaco
+
+Mongolia
+
+Montenegro
+
+Namibia
+
+North Macedonia
+
+Norway
+
+Panama
+
+Peru
+
+Philippines
+
+Plurinational State of Bolivia
+
+Poland
+
+Portugal
+
+Republic of Korea
+
+Republic of Moldova
+
+Romania
+
+Saint Kitts and Nevis
+
+San Marino
+
+Senegal
+
+Serbia
+
+Seychelles
+
+Slovakia
+
+Slovenia
+
+South Africa
+
+Spain
+
+Sri Lanka
+
+Sweden
+
+Switzerland
+
+Thailand
+
+Togo
+
+Tonga
+
+Türkiye
+
+United Kingdom of Great Britain and Northern Ireland
+
+United States of America
+
+Uruguay
+
+Zambia
 
 <a id="DLM293344"></a>
 
@@ -1200,6 +1602,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Adoption Amendment Act 2025 (2025 No 49): [Part 1](../2025/49-adoption-amendment-act-2025.md#LMS1513889)
 
 Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25): Part 2 [subpart 1](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716040)
 
