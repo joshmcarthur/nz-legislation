@@ -9,11 +9,25 @@ assent: "2024-09-30"
 
 # Appropriation (2024/25 Estimates) Act 2024
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/38-appropriation-2024-25-estimates-act-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2024/38-appropriation-2024-25-estimates-act-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2024/38-appropriation-2024-25-estimates-act-2024.md) · [Official version](https://www.legislation.govt.nz/act/public/2024/38/en/2024-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/38-appropriation-2024-25-estimates-act-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2024/38-appropriation-2024-25-estimates-act-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2024/38-appropriation-2024-25-estimates-act-2024.md) · [Official version](https://www.legislation.govt.nz/act/public/2024/38/en/2025-09-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 18 September 2025
 
 **Assent:** 30 September 2024
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Treasury.
+
+<details><summary>Amendment history</summary>
+
+- Appropriation (2024/25 Estimates) Act 2024: repealed, on 18 September 2025, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/47-appropriation-2025-26-estimates-act-2025.md) of the Appropriation (2025/26 Estimates) Act 2025 (2025 No 47).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -1092,16 +1106,22 @@ The Acts specified in [Schedule 5](#LMS964934) are repealed.
 
 #### Appropriation (2023/24 Supplementary Estimates) Act 2024
 
-**Legislative history**
+**Notes**
 
-2024-05-30 Introduction (Bill 55–1), first reading
+### 1 General
 
-2024-07-23 Second reading
+This is a consolidation of the Appropriation (2024/25 Estimates) Act 2024 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2024-09-18 Committee of the whole House
+### 2 Legal status
 
-2024-09-24 Third reading
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-2024-09-30 Royal assent
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-This Act is administered by the Treasury.
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Appropriation (2025/26 Estimates) Act 2025 (2025 No 47): [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/47-appropriation-2025-26-estimates-act-2025.md)
