@@ -9,11 +9,25 @@ assent: "2025-05-21"
 
 # Appropriation (2023/24 Confirmation and Validation) Act 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/23-appropriation-2023-24-confirmation-and-validation-act-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/23-appropriation-2023-24-confirmation-and-validation-act-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/23-appropriation-2023-24-confirmation-and-validation-act-2025.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/23/en/2025-05-21B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/23-appropriation-2023-24-confirmation-and-validation-act-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/23-appropriation-2023-24-confirmation-and-validation-act-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/23-appropriation-2023-24-confirmation-and-validation-act-2025.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/23/en/2025-09-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 18 September 2025
 
 **Assent:** 21 May 2025
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Treasury.
+
+<details><summary>Amendment history</summary>
+
+- Appropriation (2023/24 Confirmation and Validation) Act 2025: repealed, on 18 September 2025, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/47-appropriation-2025-26-estimates-act-2025.md) of the Appropriation (2025/26 Estimates) Act 2025 (2025 No 47).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -204,16 +218,22 @@ The purpose of this Act is—
 | **Treasury, The** | Finance | **Non-Departmental Other Expenses** |  |
 |  |  | North Island Severe Weather Events – Crown Payments to Local Authorities and Other Eligible Stakeholders | 494,500 |
 
-**Legislative history**
+**Notes**
 
-2025-03-04 Introduction (Bill 129–1)
+### 1 General
 
-2025-03-25 First reading
+This is a consolidation of the Appropriation (2023/24 Confirmation and Validation) Act 2025 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2025-04-01 Second reading
+### 2 Legal status
 
-2025-05-14 Committee of the whole House, third reading
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-2025-05-21 Royal assent
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-This Act is administered by the Treasury.
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Appropriation (2025/26 Estimates) Act 2025 (2025 No 47): [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/47-appropriation-2025-26-estimates-act-2025.md)
