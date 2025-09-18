@@ -10,9 +10,9 @@ gazetted: "2002-09-19"
 
 # Family Court Rules 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/261/en/2025-06-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/261/en/2025-09-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 June 2025
+**Version as at:** 18 September 2025
 
 **Former title:** Family Courts Rules 2002
 
@@ -6289,6 +6289,9 @@ SR 1959/109 [r 7](../1959/109-adoption-regulations-1959.md#DLM13667)
 
 Applicants for an adoption order must file with the documents to be filed to make their application (*see* [rule 20(1)(c)](#DLM144174)), or file in the court before the hearing, an affidavit that—
 
+- (aaa) provides evidence of the applicants’ ordinary place of residence:
+- (aab) provides evidence of the child’s ordinary place of residence:
+- (aac) provides evidence of the circumstances in which the application is made if the applicants’ ordinary place of residence or the child’s ordinary place of residence is outside New Zealand:
 - (a) states their ages:
 - (b) gives information about their state of health:
 - (c) gives particulars of their financial circumstances:
@@ -6304,6 +6307,14 @@ Applicants for an adoption order must file with the documents to be filed to mak
 - (j) states whether the applicants or either of them has ever before applied for, but been refused, an adoption order.
 
 SR 1959/109 [r 8(1)](../1959/109-adoption-regulations-1959.md#DLM13668)
+
+<details><summary>Amendment history</summary>
+
+- Rule 244(aaa): inserted, on 18 September 2025, by [section 19](../../../act/public/2025/49-adoption-amendment-act-2025.md#LMS1513896) of the Adoption Amendment Act 2025 (2025 No 49).
+- Rule 244(aab): inserted, on 18 September 2025, by [section 19](../../../act/public/2025/49-adoption-amendment-act-2025.md#LMS1513896) of the Adoption Amendment Act 2025 (2025 No 49).
+- Rule 244(aac): inserted, on 18 September 2025, by [section 19](../../../act/public/2025/49-adoption-amendment-act-2025.md#LMS1513896) of the Adoption Amendment Act 2025 (2025 No 49).
+
+</details>
 
 <a id="DLM147531"></a>
 
@@ -12811,6 +12822,24 @@ This document is filed by \[*name and address for service, and, if filed by lawy
   | --- |
   | \*Select one. |
 
+- (2A) We are/I am\* ordinarily resident in New Zealand and the child is ordinarily resident in New Zealand.
+
+  |  |
+  | --- |
+  | \*Select one |
+
+*or*
+
+- (2A) This application is made pursuant to a surrogacy arrangement \[*details*\].
+
+*or*
+
+- (2A) We are/I am\* ordinarily resident in \[*country*\], and the child is ordinarily resident in \[*country*\] and we/I\* make this application in the following exceptional circumstances: \[*specify*\].
+
+  |  |
+  | --- |
+  | \*Select one |
+
 - (3) The following information is submitted for the purposes of re-registration of the birth:\*
 
   |  |  |
@@ -12841,6 +12870,7 @@ Signature of applicant:
 <details><summary>Amendment history</summary>
 
 - Schedule 2 form A 3: replaced, on 19 August 2013, by [rule 4(1)](../2013/300-family-courts-amendment-rules-no-2-2013.md#DLM5350808) of the Family Courts Amendment Rules (No 2) 2013 (SR 2013/300).
+- Schedule 2 form A 3: amended, on 18 September 2025, by [section 20](../../../act/public/2025/49-adoption-amendment-act-2025.md#LMS1513899) of the Adoption Amendment Act 2025 (2025 No 49).
 
 </details>
 
@@ -23387,6 +23417,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Adoption Amendment Act 2025 (2025 No 49): [sections 19–20](../../../act/public/2025/49-adoption-amendment-act-2025.md#LMS1513896)
 
 Sentencing (Reform) Amendment Act 2025 (2025 No 13):[Part 2](../../../act/public/2025/13-sentencing-reform-amendment-act-2025.md#LMS990033)
 
