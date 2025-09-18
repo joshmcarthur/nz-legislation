@@ -9,9 +9,9 @@ assent: "1977-12-01"
 
 # Citizenship Act 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/61-citizenship-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/61-citizenship-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/61-citizenship-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/61/en/2024-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/61-citizenship-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/61-citizenship-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/61-citizenship-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/61/en/2025-09-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 November 2024
+**Version as at:** 18 September 2025
 
 **Assent:** 1 December 1977
 
@@ -285,6 +285,11 @@ This Act binds the Crown.
   - (ii) grant under [section 7A](../1982/11-citizenship-western-samoa-act-1982.md#LMS1011477) of the Citizenship (Western Samoa) Act 1982; or
 - (b) his or her mother or father was a New Zealand citizen by descent, and the person would otherwise be stateless.
 
+(1A) However, subsection (1) does not apply to a person who—
+
+- (a) is an adopted child pursuant to an overseas adoption (as that term is defined in [section 2](../1955/93-adoption-act-1955.md#DLM292666) of the Adoption Act 1955); and
+- (b) by virtue of [section 17(3)](../1955/93-adoption-act-1955.md#DLM293196) of the Adoption Act 1955 cannot acquire the status of a New Zealand citizen by descent under subsection (1).
+
 (2) A person who is a New Zealand citizen by virtue of subsection (1) may apply for his or her citizenship status to be registered in accordance with regulations made under this Act.
 
 (3) For the purposes of this section, the Secretary may issue a certificate stating a person's status under this section and, in the absence of evidence to the contrary, a certificate to such effect shall be sufficient evidence of the matters stated in the certificate.
@@ -297,6 +302,7 @@ This Act binds the Crown.
 
 - Section 7(1): replaced, on 21 April 2005, by [section 6](../2005/43-citizenship-amendment-act-2005.md#DLM346746) of the Citizenship Amendment Act 2005 (2005 No 43).
 - Section 7(1)(a): replaced, on 26 November 2024, by [section 8](../2024/48-citizenship-western-samoa-restoration-amendment-act-2024.md#LMS983284) of the Citizenship (Western Samoa) (Restoration) Amendment Act 2024 (2024 No 48).
+- Section 7(1A): inserted, on 18 September 2025, by [section 16](../2025/49-adoption-amendment-act-2025.md#LMS1513892) of the Adoption Amendment Act 2025 (2025 No 49).
 - Section 7(2): replaced, on 10 December 2001, by [section 5](../2001/95-citizenship-amendment-act-no-2-2001.md#DLM121275) of the Citizenship Amendment Act (No 2) 2001 (2001 No 95).
 - Section 7(3): inserted, on 18 November 1992, by [section 5](../1992/104-citizenship-amendment-act-1992.md#DLM280676) of the Citizenship Amendment Act 1992 (1992 No 104).
 - Section 7(3): amended, on 24 October 2019, by [section 21](../2019/56-statutes-amendment-act-2019.md#LMS58907) of the Statutes Amendment Act 2019 (2019 No 56).
@@ -551,7 +557,7 @@ in accordance with the provisions of the British Nationality and New Zealand Cit
 - (a) the declarant is resident in New Zealand; or
 - (b) a state of war exists between New Zealand and any other country.
 
-(4) A person who has ceased to be a New Zealand citizen under this section may regain New Zealand citizenship only by way of a grant of citizenship under [section 8](#DLM443855) or [section 8A](#DLM443861) or [section 9](#DLM443867).
+(4) A person who has ceased to be a New Zealand citizen under this section may regain New Zealand citizenship only by way of a grant of citizenship under [section 8](#DLM443855) or [section 9](#DLM443867).
 
 1948 No 15 s 21
 
@@ -559,6 +565,7 @@ in accordance with the provisions of the British Nationality and New Zealand Cit
 
 - Section 15(3)(a): amended, on 21 April 2005, by [section 9](../2005/43-citizenship-amendment-act-2005.md#DLM346754) of the Citizenship Amendment Act 2005 (2005 No 43).
 - Section 15(4): inserted, on 10 December 2001, by [section 9](../2001/95-citizenship-amendment-act-no-2-2001.md#DLM121279) of the Citizenship Amendment Act (No 2) 2001 (2001 No 95).
+- Section 15(4): editorial change made by the PCO, on 24 April 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(o)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 
 </details>
 
@@ -988,6 +995,56 @@ In this Part,—
 
 Consents given under [section 3(5A)(b)(i) or (ii)](#DLM443820) before the commencement date continue to have effect as if the 2018 Act had not been enacted.
 
+<a id="LMS1519240"></a>
+
+## Part 2 Provisions relating to Adoption Amendment Act 2025
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 2: inserted, on 18 September 2025, by [section 17(a)](../2025/49-adoption-amendment-act-2025.md#LMS1513893) of the Adoption Amendment Act 2025 (2025 No 49).
+
+</details>
+
+<a id="LMS1519238"></a>
+
+#### 3 Interpretation
+
+In this Part,—
+
+**amendment Act** means the [Adoption Amendment Act 2025](../2025/49-adoption-amendment-act-2025.md#LMS1513825)
+
+**commencement date** means the day after the amendment Act receives Royal assent
+
+**overseas adoption** has the same meaning as in [section 2](../1955/93-adoption-act-1955.md#DLM292666) of the Adoption Act 1955.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 3: inserted, on 18 September 2025, by [section 17(a)](../2025/49-adoption-amendment-act-2025.md#LMS1513893) of the Adoption Amendment Act 2025 (2025 No 49).
+
+</details>
+
+<a id="LMS1519239"></a>
+
+#### 4 Citizenship by descent continues for persons whose adoptions outside New Zealand were recognised before commencement date
+
+(1) This clause applies if, before the commencement date, a person—
+
+- (a) was adopted pursuant to an overseas adoption that was recognised under [section 17](../1955/93-adoption-act-1955.md#DLM293196) of the Adoption Act 1955 (as then in force); and
+- (b) was deemed to be a child of a New Zealand citizen under [section 3(2)(b)](#DLM443820); and
+- (c) had the status of a New Zealand citizen by descent by virtue of [section 7(1)](#DLM443848).
+
+(2) On and after the commencement date, the person continues to be a New Zealand citizen by descent.
+
+(3) Subclause (2) applies whether or not before the commencement date an application was made under [section 7(2)](#DLM443848) to register the person’s citizenship status.
+
+(4) This clause applies despite [section 7](../2025/49-adoption-amendment-act-2025.md#LMS1513876) of the amendment Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 3: inserted, on 18 September 2025, by [section 17(a)](../2025/49-adoption-amendment-act-2025.md#LMS1513893) of the Adoption Amendment Act 2025 (2025 No 49).
+
+</details>
+
 <a id="DLM444038"></a>
 
 ## Schedule 1 Oath of allegiance
@@ -1203,6 +1260,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Adoption Amendment Act 2025 (2025 No 49): [sections 16–17](../2025/49-adoption-amendment-act-2025.md#LMS1513892)
 
 Citizenship (Western Samoa) (Restoration) Amendment Act 2024 (2024 No 48): [section 8](../2024/48-citizenship-western-samoa-restoration-amendment-act-2024.md#LMS983284)
 
