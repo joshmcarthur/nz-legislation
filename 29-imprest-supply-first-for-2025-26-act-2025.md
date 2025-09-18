@@ -9,11 +9,25 @@ assent: "2025-06-27"
 
 # Imprest Supply (First for 2025/26) Act 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/29-imprest-supply-first-for-2025-26-act-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/29-imprest-supply-first-for-2025-26-act-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/29-imprest-supply-first-for-2025-26-act-2025.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/29/en/2025-06-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/29-imprest-supply-first-for-2025-26-act-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/29-imprest-supply-first-for-2025-26-act-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/29-imprest-supply-first-for-2025-26-act-2025.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/29/en/2025-09-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 18 September 2025
 
 **Assent:** 27 June 2025
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Treasury.
+
+<details><summary>Amendment history</summary>
+
+- Imprest Supply (First for 2025/26) Act 2025: repealed, on 18 September 2025, by [section 3](#LMS1449817).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -91,10 +105,22 @@ The purposes of this Act are—
 
 (2) Capital injections made under subsection (1) must not exceed in the aggregate the sum of $1,000 million.
 
-**Legislative history**
+**Notes**
 
-2025-06-24 Introduction (Bill 176–1), first reading, second reading, third reading
+### 1 General
 
-2025-06-27 Royal assent
+This is a consolidation of the Imprest Supply (First for 2025/26) Act 2025 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-This Act is administered by the Treasury.
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Imprest Supply (First for 2025/26) Act 2025 (2025 No 29): [section 3](#LMS1449817)
