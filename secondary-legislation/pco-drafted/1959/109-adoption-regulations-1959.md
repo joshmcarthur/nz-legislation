@@ -10,9 +10,9 @@ gazetted: "1959-07-09"
 
 # Adoption Regulations 1959
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1959/109-adoption-regulations-1959.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1959/109-adoption-regulations-1959.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1959/109-adoption-regulations-1959.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1959/109/en/2023-06-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1959/109-adoption-regulations-1959.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1959/109-adoption-regulations-1959.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1959/109-adoption-regulations-1959.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1959/109/en/2025-09-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 June 2023
+**Version as at:** 18 September 2025
 
 Cobham, Governor-General
 
@@ -125,6 +125,9 @@ Before furnishing the report required under [section 10(1)](../../../act/public/
 
 (1) At any time before the date of hearing of an application for an adoption order there shall be filed in the court an affidavit by the applicants—
 
+- (aaa) providing evidence of their ordinary place of residence:
+- (aab) providing evidence of the child’s ordinary place of residence:
+- (aac) providing evidence of the circumstances in which the application is made if their ordinary place of residence or the child’s ordinary place of residence is outside New Zealand:
 - (a) stating their ages:
 - (b) giving information as to their state of health:
 - (c) giving particulars of their financial circumstances:
@@ -145,6 +148,9 @@ provided that the production of either the birth certificate or the marriage cer
 
 <details><summary>Amendment history</summary>
 
+- Regulation 8(1)(aaa): inserted, on 18 September 2025, by [section 22](../../../act/public/2025/49-adoption-amendment-act-2025.md#LMS1513902) of the Adoption Amendment Act 2025 (2025 No 49).
+- Regulation 8(1)(aab): inserted, on 18 September 2025, by [section 22](../../../act/public/2025/49-adoption-amendment-act-2025.md#LMS1513902) of the Adoption Amendment Act 2025 (2025 No 49).
+- Regulation 8(1)(aac): inserted, on 18 September 2025, by [section 22](../../../act/public/2025/49-adoption-amendment-act-2025.md#LMS1513902) of the Adoption Amendment Act 2025 (2025 No 49).
 - Regulation 8(2)(a): amended, on 15 June 2023, by [section 147](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 
 </details>
@@ -267,6 +273,24 @@ In the matter of an application by \[*name(s)*\] to adopt a child
   | --- |
   | \*Select one. |
 
+- (2A) We are/I am\* ordinarily resident in New Zealand and the child is ordinarily resident in New Zealand.
+
+  |  |
+  | --- |
+  | \*Select one |
+
+*or*
+
+- (2A) This application is made pursuant to a surrogacy arrangement \[*details*\].
+
+*or*
+
+- (2A) We are/I am\* ordinarily resident in \[*country*\], and the child is ordinarily resident in \[*country*\] and we/I\* make this application in the following exceptional circumstances: \[*specify*\].
+
+  |  |
+  | --- |
+  | \*Select one |
+
 - (3) The following information is submitted for the purposes of re-registration of the birth:\*
 
   |  |  |
@@ -297,6 +321,7 @@ Signature of applicant:
 <details><summary>Amendment history</summary>
 
 - Schedule form 1: replaced, on 19 August 2013, by [regulation 4](../2013/298-adoption-amendment-regulations-2013.md#DLM5350608) of the Adoption Amendment Regulations 2013 (SR 2013/298).
+- Schedule form 1: amended, on 18 September 2025, by [section 23](../../../act/public/2025/49-adoption-amendment-act-2025.md#LMS1513905) of the Adoption Amendment Act 2025 (2025 No 49).
 
 </details>
 
@@ -598,6 +623,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Adoption Amendment Act 2025 (2025 No 49): [sections 22](../../../act/public/2025/49-adoption-amendment-act-2025.md#LMS1513902), [23](../../../act/public/2025/49-adoption-amendment-act-2025.md#LMS1513905)
 
 Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57): [section 147](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401)
 
