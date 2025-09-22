@@ -10,7 +10,9 @@ gazetted: "2023-09-19"
 
 # Severe Weather Emergency Recovery (Resource Management—Time Extensions) Order 2023
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/253-severe-weather-emergency-recovery-resource-managementtime-extensions-order-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/253-severe-weather-emergency-recovery-resource-managementtime-extensions-order-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2023/253-severe-weather-emergency-recovery-resource-managementtime-extensions-order-2023.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/253/en/2023-09-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/253-severe-weather-emergency-recovery-resource-managementtime-extensions-order-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/253-severe-weather-emergency-recovery-resource-managementtime-extensions-order-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2023/253-severe-weather-emergency-recovery-resource-managementtime-extensions-order-2023.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/253/en/2025-09-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 22 September 2025
 
 Cindy Kiro, Governor-General
 
@@ -19,6 +21,12 @@ Cindy Kiro, Governor-General
 At Wellington this 18th day of September 2023
 
 Present:<br>Her Excellency the Governor-General in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This order is administered by the Ministry for Cities, Environment, Regions, and Transport.
 
 This order is made under [section 7](../../../act/public/2023/17-severe-weather-emergency-recovery-legislation-act-2023.md#LMS825642) of the [Severe Weather Emergency Recovery Legislation Act 2023](../../../act/public/2023/17-severe-weather-emergency-recovery-legislation-act-2023.md#LMS825598)—
 
@@ -79,14 +87,13 @@ Order is revoked (see 3(2))
 
 #### 5 Modification of limitation period that applies to certain councils in respect of certain offences
 
-(1) The 12-month limitation period in [section 338(4)](../../../act/public/1991/69-resource-management-act-1991.md#DLM239038) of the Act does not apply to Gisborne District Council or Hawke’s Bay Regional Council in respect of an offence if—
+<details><summary>Amendment history</summary>
 
-- (a) the offence is against [section 338(1)(a)](../../../act/public/1991/69-resource-management-act-1991.md#DLM239038) of the Act; and
-- (b) the contravention giving rise to the charge for the offence first became known, or should have become known, to the council during the period—
-  - (i) beginning on 8 January 2023; and
-  - (ii) ending on 20 September 2023.
+- Clause 5: revoked, on the close of 21 September 2025, by [clause 3(1)](#LMS905699).
 
-(2) Instead, despite anything to the contrary in [section 25](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, the limitation period that applies to the council in respect of the offence ends on the date that is 24 months after the date on which the contravention giving rise to the charge for the offence first became known, or should have become known, to the council.
+</details>
+
+*\[Revoked\]*
 
 <a id="LMS905707"></a>
 
@@ -212,4 +219,22 @@ Issued under the authority of the [Legislation Act 2019](../../../act/public/201
 
 Date of notification in *Gazette*: 19 September 2023.
 
-This order is administered by the Ministry for the Environment.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Severe Weather Emergency Recovery (Resource Management—Time Extensions) Order 2023 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Severe Weather Emergency Recovery (Resource Management—Time Extensions) Order 2023 (SL 2023/253): [clause 3(1)](#LMS905699)
