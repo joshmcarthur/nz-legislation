@@ -9,7 +9,7 @@ assent: "2025-09-23"
 
 # Climate Change Response (Emissions Trading Scheme—Forestry Conversion) Amendment Act 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/52-climate-change-response-emissions-trading-schemeforestry-conversion-amendment.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/52-climate-change-response-emissions-trading-schemeforestry-conversion-amendment.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/52-climate-change-response-emissions-trading-schemeforestry-conversion-amendment.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/52/en/2025-09-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/52-climate-change-response-emissions-trading-schemeforestry-conversion-amendment.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/52-climate-change-response-emissions-trading-schemeforestry-conversion-amendment.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/52-climate-change-response-emissions-trading-schemeforestry-conversion-amendment.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/52/en/2025-09-23B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 23 September 2025
 
@@ -29,9 +29,15 @@ This Act is the Climate Change Response (Emissions Trading Scheme—Forestry Con
 
 (1) This Act comes into force on 31 October 2025, except as provided in subsections (2) and (3).
 
-(2) [Sections 6](#LMS1434744), [7](#LMS1434745), [10](#LMS1434748), [11](#LMS1434751), and [13](#LMS1434754) come into force on the day after Royal assent.
+(2) [Sections 6](#LMS1434744), [7](#LMS1434745), [10](#LMS1434748), [11](#LMS1434751), and [13](#LMS1434754) come into force on 24 September 2025.
 
 (3) Subpart 4B of Part 5, as inserted by [section 17](#LMS1434803), and all other provisions that relate to LUC class 6 land permits, to the extent that they do so, that have not come into force under subsection (2) come into force on 1 January 2026.
+
+<details><summary>Amendment history</summary>
+
+- Section 2: editorial change made by the PCO, on 15 October 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(m)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="LMS1434653"></a>
 
