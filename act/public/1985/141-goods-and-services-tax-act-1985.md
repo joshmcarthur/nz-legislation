@@ -9,9 +9,9 @@ assent: "1985-12-03"
 
 # Goods and Services Tax Act 1985
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2025-08-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2025-09-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 August 2025
+**Version as at:** 24 September 2025
 
 **Assent:** 3 December 1985
 
@@ -2815,6 +2815,12 @@ by reference to the value of the goods as determined under subsection (2).
 - (a) the goods are intended solely for the use of an organisation, visiting force, expedition, or other body approved by the chief executive of the New Zealand Customs Service that may be established or temporarily based in New Zealand under an agreement or arrangement entered into by or on behalf of the Government of New Zealand with the Government of another State, the United Nations, or any other international organisation; or
 - (b) the goods are intended solely for the use of a person temporarily resident in New Zealand for the purpose of serving as a member of any approved organisation, visiting force, expedition, or other body.
 
+(1AB) Goods and services tax is not payable under subsection (1) for any goods if the chief executive of the New Zealand Customs Service is satisfied that, at the time of importation or entry for home consumption under the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920) (the **current importation**),—
+
+- (a) goods and services tax has been paid on the importation or entry for home consumption of the goods or substantially the same goods on another occasion (the **original importation**) before the current importation; and
+- (b) the goods and services tax paid on the original importation goods has not been refunded, drawnback, or otherwise remitted; and
+- (c) the goods of the current importation are goods that are the replacement, repair, or refurbishment of the original importation goods under a written warranty or a written returns policy.
+
 (1B) For the purposes of subsection (1), the value of distantly taxable goods does not include the amounts referred to in subsection (2)(a) and (c) if a registered person before the importation includes tax under [section 8](#DLM82299) at a rate of more than zero in the price of a supply of the goods.
 
 (1C) For the purposes of determining whether an item of goods in a consignment is goods to which subsection (1B) applies, the price, before the importation, of the supply of the item is treated as not including tax under [section 8](#DLM82299) at a rate of more than zero unless the information available to the New Zealand Customs Service at the time of the importation of the item—
@@ -2846,12 +2852,9 @@ by reference to the value of the goods as determined under subsection (2).
 
   provided that this paragraph shall not apply to any registered person in respect of goods imported for the purpose of carrying on that person's taxable activity if the person is entitled to make an input tax deduction under [section 20(3)](#DLM83479) in respect of the goods; and
 
-- (d) [section 147](../2018/4-customs-and-excise-act-2018.md#DLM7039420) of the Customs and Excise Act 2018, where—
-  - (i) the specifications of the imported goods are not in accordance with the specifications of the goods ordered, or the imported goods are faulty; and
-  - (ii) the recipient is either not a registered person, or is a registered person but is not entitled to make an input tax deduction under [section 20(3)](#DLM83479) in respect of the imported goods; and
-  - (iii) the person who imported the goods exports the goods—
-    - (A) in the case of goods with the wrong specifications, within 2 months after their importation, or such longer period not exceeding 12 months after their importation as may be approved by the Customs; or
-    - (B) in the case of faulty goods, within 12 months after their importation; and
+- (d) [section 147](../2018/4-customs-and-excise-act-2018.md#DLM7039420) of the Customs and Excise Act 2018, where a person imports goods and the person is either not a registered person or the person is a registered person but not entitled to make an input tax deduction under [section 20(3)](#DLM83479) in respect of the imported goods, if—
+  - (i) the imported goods or substantially the same goods are exported by the person within 12 months of the goods’ importation:
+  - (ii) the imported goods or substantially the same goods are exported by the person as a return under a written warranty or a written returns policy in effect at the time of the export; and
 - (e) reference numbers 40, 45, 70, 75, 80, 81, and 82 of Part 2 of the Tariff (as defined in [section 2(1)](../1988/155-tariff-act-1988.md#DLM136773) of the Tariff Act 1988) if—
   - (i) the goods are entitled to be entered under any of these reference numbers; or
   - (ii) the goods are entitled to be entered duty free under Part 1 of the Tariff (as so defined), but would have been entitled to be entered under any of these reference numbers if the goods had been dutiable under Part 1 of the Tariff (as so defined).
@@ -2873,6 +2876,7 @@ by reference to the value of the goods as determined under subsection (2).
 - Section 12(1)(c): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 12(1A): inserted, on 27 September 2001, by [section 3](../2001/68-goods-and-services-tax-amendment-act-2001.md#DLM112776) of the Goods and Services Tax Amendment Act 2001 (2001 No 68).
 - Section 12(1A): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 12(1AB): inserted, on 24 September 2025, by [section 17(1)](../2025/51-customs-levies-and-other-matters-amendment-act-2025.md#LMS1016162) of the Customs (Levies and Other Matters) Amendment Act 2025 (2025 No 51).
 - Section 12(1B): inserted, on 1 December 2019, by [section 17](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136896) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 12(1B): amended, on 23 March 2020, by [section 246](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS245302) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 12(1C): inserted, on 1 December 2019, by [section 17](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136896) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
@@ -2885,8 +2889,7 @@ by reference to the value of the goods as determined under subsection (2).
 - Section 12(4)(b): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 12(4)(c): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 12(4)(c) proviso: amended, on 10 October 2000 (applying on and after 10 October 2000), by [section 91(2)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71209) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 12(4)(d): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
-- Section 12(4)(d)(ii): amended, on 21 June 2005, by [section 156](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356093) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 12(4)(d): replaced, on 24 September 2025, by [section 17(2)](../2025/51-customs-levies-and-other-matters-amendment-act-2025.md#LMS1016162) of the Customs (Levies and Other Matters) Amendment Act 2025 (2025 No 51).
 - Section 12(4)(e): substituted, on 1 January 2010, by [section 9(6)](../2009/62-tariff-amendment-act-2009.md#DLM2584133) of the Tariff Amendment Act 2009 (2009 No 62).
 - Section 12(4)(f): repealed, on 10 October 2000 (applying on and after 10 October 2000), by [section 91(3)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71209) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 12(5): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
@@ -9731,6 +9734,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Customs (Levies and Other Matters) Amendment Act 2025 (2025 No 51): [Part 3](../2025/51-customs-levies-and-other-matters-amendment-act-2025.md#LMS1016163)
 
 Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43): [Part 3](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463386)
 
