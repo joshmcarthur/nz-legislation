@@ -9,9 +9,9 @@ assent: "2008-09-25"
 
 # Waste Minimisation Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/89-waste-minimisation-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/89-waste-minimisation-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/89-waste-minimisation-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/89/en/2024-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/89-waste-minimisation-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/89-waste-minimisation-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/89-waste-minimisation-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/89/en/2025-09-24B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2024
+**Version as at:** 24 September 2025
 
 **Assent:** 25 September 2008
 
@@ -121,8 +121,6 @@ This Act binds the Crown.
 
 **infringement offence** means an offence prescribed as an infringement offence under [section 59(a)](#DLM1154636)
 
-**judicial officer** means a District Court Judge, a Justice of the Peace, a Community Magistrate, or a Registrar (not being a constable)
-
 **levy** means the levy imposed by [section 26](#DLM1154593)
 
 **levy collector**, in relation to a disposal facility, means—
@@ -223,8 +221,8 @@ This Act binds the Crown.
 - Section 5(1) **emergency**: inserted, on 1 July 2024, by [section 5](../2024/21-waste-minimisation-waste-disposal-levy-amendment-act-2024.md#LMS964864) of the Waste Minimisation (Waste Disposal Levy) Amendment Act 2024 (2024 No 21).
 - Section 5(1) **emergency waste**: inserted, on 1 July 2024, by [section 5](../2024/21-waste-minimisation-waste-disposal-levy-amendment-act-2024.md#LMS964864) of the Waste Minimisation (Waste Disposal Levy) Amendment Act 2024 (2024 No 21).
 - Section 5(1) **environment**: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 5(1) **judicial officer**: editorial change made by the PCO, on 29 April 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(o)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 5(1) **hazardous substance**: inserted, on 1 July 2024, by [section 5](../2024/21-waste-minimisation-waste-disposal-levy-amendment-act-2024.md#LMS964864) of the Waste Minimisation (Waste Disposal Levy) Amendment Act 2024 (2024 No 21).
-- Section 5(1) **judicial officer**: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 5(1) **local authority**: inserted, on 1 July 2024, by [section 5](../2024/21-waste-minimisation-waste-disposal-levy-amendment-act-2024.md#LMS964864) of the Waste Minimisation (Waste Disposal Levy) Amendment Act 2024 (2024 No 21).
 - Section 5(1) **remediate**: inserted, on 1 July 2024, by [section 5](../2024/21-waste-minimisation-waste-disposal-levy-amendment-act-2024.md#LMS964864) of the Waste Minimisation (Waste Disposal Levy) Amendment Act 2024 (2024 No 21).
 - Section 5(1) **waste management and minimisation infrastructure**: inserted, on 1 July 2024, by [section 5](../2024/21-waste-minimisation-waste-disposal-levy-amendment-act-2024.md#LMS964864) of the Waste Minimisation (Waste Disposal Levy) Amendment Act 2024 (2024 No 21).
@@ -496,7 +494,7 @@ Any charge payable to the Secretary under [section 20](#DLM1235819) is recoverab
   - (i) there has been adequate consultation with persons or organisations who may be significantly affected by the regulations; and
   - (ii) without the regulations, it is likely that either—
     - (A) the objectives of any relevant accredited scheme cannot be met; or
-    - (B) the matters referred to in [section 12(3)(b)](#DLM1154576) or (d) that are included in any guidelines published under section 12 cannot be met; and
+    - (B) the matters referred to in [section 12(3)(b) or (d)](#DLM1154576) that are included in any guidelines published under section 12 cannot be met; and
   - (iii) the benefits expected from implementing the regulations exceed the costs expected from implementing the regulations; and
   - (iv) the regulations are consistent with New Zealand’s international obligations.
 
@@ -547,7 +545,8 @@ Any charge payable to the Secretary under [section 20](#DLM1235819) is recoverab
 - (d) setting fees payable for the management of a product and specifying—
   - (i) the class or classes of person who must pay the fee; and
   - (ii) the stages in the life of the product where the fee must be paid; and
-  - (iii) the purposes to which the fee must be applied:
+  - (iii) the purposes to which the fee must be applied; and
+  - (iv) the persons responsible for collecting the fees:
 - (e) requiring specified classes of person to charge a deposit on the sale of a product, requiring the deposits to be refunded in specified circumstances, and prescribing requirements for the application of any deposits not refunded:
 
 **Labelling of products**
@@ -594,11 +593,18 @@ Any charge payable to the Secretary under [section 20](#DLM1235819) is recoverab
 
 <details><summary>Amendment history</summary>
 
+- Section 23(1)(d)(iv): inserted, on 24 September 2025, by [section 13](../2025/51-customs-levies-and-other-matters-amendment-act-2025.md#LMS1016153) of the Customs (Levies and Other Matters) Amendment Act 2025 (2025 No 51).
 - Section 23(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
-### New Zealand Customs Service to provide information about priority products
+### Role of New Zealand Customs Service
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 24 September 2025, by [section 14](../2025/51-customs-levies-and-other-matters-amendment-act-2025.md#LMS1016155) of the Customs (Levies and Other Matters) Amendment Act 2025 (2025 No 51).
+
+</details>
 
 <a id="DLM1154589"></a>
 
@@ -609,6 +615,20 @@ Any charge payable to the Secretary under [section 20](#DLM1235819) is recoverab
 (2) The New Zealand Customs Service must comply with a request as soon as practicable.
 
 (3) Information provided to the Secretary under this section may be used by the Secretary only for the purpose of administering and enforcing regulations made under this Part.
+
+<a id="LMS1520023"></a>
+
+#### 24A Application of provisions of Customs and Excise Act 2018
+
+(1) This section applies if the chief executive of the New Zealand Customs Service is specified as a person responsible for collecting fees payable for the management of a product pursuant to regulations made under [section 23(1)(d)(iv)](#DLM1154587).
+
+(2) The provisions of the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920) that apply to the collection of duties (including, without limitation, [subpart 8](../2018/4-customs-and-excise-act-2018.md#DLM7245103) of Part 3 of that Act) apply, with all necessary modifications, to the collection of fees under this Act as if the fees were duties to which that Act applies.
+
+<details><summary>Amendment history</summary>
+
+- Section 24A: inserted, on 24 September 2025, by [section 15](../2025/51-customs-levies-and-other-matters-amendment-act-2025.md#LMS1016157) of the Customs (Levies and Other Matters) Amendment Act 2025 (2025 No 51).
+
+</details>
 
 <a id="DLM1154590"></a>
 
@@ -1984,7 +2004,7 @@ A territorial authority may retain the infringement fees received by it for any 
 (2) For the purposes of subsection (1), an auditor may exercise—
 
 - (a) the power of entry under [section 79(1)(a)](#DLM1154666) only if appointed an enforcement officer under [section 76(1)(b)](#DLM1154662); or
-- (b) the powers of an enforcement officer under section 79(1)(b) or (c), despite not being an enforcement officer, but must produce evidence of his or her identity and appointment as an auditor whenever reasonably required to do so.
+- (b) the powers of an enforcement officer under [section 79(1)(b) or (c)](#DLM1154666), despite not being an enforcement officer, but must produce evidence of his or her identity and appointment as an auditor whenever reasonably required to do so.
 
 (3) An auditor must not disclose to any person information obtained in the exercise of the auditor’s powers, except—
 
@@ -2200,6 +2220,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Customs (Levies and Other Matters) Amendment Act 2025 (2025 No 51): [Part 2](../2025/51-customs-levies-and-other-matters-amendment-act-2025.md#LMS1016158)
 
 [Waste Minimisation (Waste Disposal Levy) Amendment Act 2024](../2024/21-waste-minimisation-waste-disposal-levy-amendment-act-2024.md#LMS964829) (2024 No 21)
 
