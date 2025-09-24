@@ -9,9 +9,9 @@ assent: "2018-03-29"
 
 # Customs and Excise Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/4-customs-and-excise-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/4-customs-and-excise-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/4-customs-and-excise-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/4/en/2025-08-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/4-customs-and-excise-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/4-customs-and-excise-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/4-customs-and-excise-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/4/en/2025-09-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 August 2025
+**Version as at:** 24 September 2025
 
 **Assent:** 29 March 2018
 
@@ -555,7 +555,7 @@ The purposes of this Act are as follows:
 **prescribed** means prescribed by regulations, except—
 
 - (a) where it is stated that a matter is to be prescribed by the chief executive’s rules; and
-- (b) in [sections 413](#DLM7039895), [414](#DLM7039897), and [421](#DLM7039911)
+- (b) in [sections 413](#DLM7039895), [414](#DLM7039897), [414A](#LMS1519992), [414B](#LMS1520002), and [421](#DLM7039911)
 
 **prohibited exports** means goods whose exportation is prohibited under [section 95](#DLM7039308), [96](#DLM7039309), or [97](#DLM7039316) (whether conditionally or unconditionally)
 
@@ -640,6 +640,7 @@ The purposes of this Act are as follows:
 
 <details><summary>Amendment history</summary>
 
+- Section 5(1) **prescribed** paragraph (b): amended, on 24 September 2025, by [section 4](../2025/51-customs-levies-and-other-matters-amendment-act-2025.md#LMS1016138) of the Customs (Levies and Other Matters) Amendment Act 2025 (2025 No 51).
 - Section 5(1) **prohibited imports** paragraph (a): amended, on 1 July 2020, by [section 5(2)](../2020/16-customs-and-excise-tobacco-amendment-act-2020.md#LMS344525) of the Customs and Excise (Tobacco) Amendment Act 2020 (2020 No 16).
 - Section 5(1) **public service**: replaced, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 5(1) **tobacco refuse**: inserted, on 1 July 2020, by [section 5(1)](../2020/16-customs-and-excise-tobacco-amendment-act-2020.md#LMS344525) of the Customs and Excise (Tobacco) Amendment Act 2020 (2020 No 16).
@@ -2560,6 +2561,12 @@ No person may interfere with a Customs-approved export seal that has been applie
 - (b) are not goods for the purposes of [section 12](../1985/141-goods-and-services-tax-act-1985.md#DLM83048) of the Goods and Services Tax Act 1985.
 
 1996 No 27 [ss 54(2)–(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [54A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [56(2)(a), (b), (2A), (2G)–(4), (8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [56A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
+
+2027-07-01
+
+[Customs Import Prohibition (Nitrous Oxide) Order 2026](../../../secondary-legislation/pco-drafted/2026/170-customs-import-prohibition-nitrous-oxide-order-2026.md#LMS1612869)
+
+This order deemed revoked on close of 30 June 2027 unless confirmed prior to that date.
 
 **Example**
 
@@ -9885,7 +9892,13 @@ Regulations may prescribe the way in which the chief executive may sell goods un
 
 </details>
 
-### Border processing levy orders
+### Levy orders
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 24 September 2025, by [section 5](../2025/51-customs-levies-and-other-matters-amendment-act-2025.md#LMS1016140) of the Customs (Levies and Other Matters) Amendment Act 2025 (2025 No 51).
+
+</details>
 
 <a id="DLM7039895"></a>
 
@@ -9957,6 +9970,85 @@ Regulations may prescribe the way in which the chief executive may sell goods un
 
 1993 No 95 [ss 140](../1993/95-biosecurity-act-1993.md#DLM316377), [140AB](../1993/95-biosecurity-act-1993.md#DLM6490904), [141A](../1993/95-biosecurity-act-1993.md#DLM316382); 1996 No 27 [s 288C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
 
+<a id="LMS1519992"></a>
+
+#### 414A Levies for recovering costs relating to goods management
+
+(1) In this section, **specified person** means any person or class of person specified in a levy order made under subsection (3) as primarily responsible for paying a levy.
+
+(2) Every specified person is liable, while there is a levy order in force under subsection (3), to pay a levy to the chief executive in relation to the costs incurred by Customs in, or for the purpose of, performing a function under this Act, or any other legislation, relating to goods management, including (without limitation) costs incurred relating to—
+
+- (a) any of the following activities:
+  - (i) the importation or exportation of goods:
+  - (ii) the shipment, transhipment, or transport of goods:
+- (b) any of the following goods:
+  - (i) prohibited goods:
+  - (ii) craft:
+  - (iii) other prescribed goods.
+
+(3) The Governor-General may, by Order in Council, made on the recommendation of the Minister, make a levy order prescribing—
+
+- (a) the rate of levy or the basis on which the rate is to be calculated or ascertained; and
+- (b) to the extent that the order does not set an actual rate, how the actual rate of the levy is to be set; and
+- (c) when and how the levy is to be paid; and
+- (d) how the rate of levy, and any variation of the rate, is to be notified.
+
+(4) The Minister must, before recommending that a levy order be made under this section, consult the persons, representative groups, government departments, and Crown agencies that the Minister considers reasonable and appropriate to consult in the circumstances.
+
+(5) A levy order must not be made in respect of costs that are otherwise recovered, or otherwise to be recovered, under this Act.
+
+(6) A levy order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 414A: inserted, on 24 September 2025, by [section 6](../2025/51-customs-levies-and-other-matters-amendment-act-2025.md#LMS1016144) of the Customs (Levies and Other Matters) Amendment Act 2025 (2025 No 51).
+
+</details>
+
+<a id="LMS1520002"></a>
+
+#### 414B Contents of goods management levy order
+
+(1) A levy order under [section 414A](#LMS1519992)—
+
+- (a) must specify the persons or classes of persons primarily responsible for paying the levy; and
+- (b) may—
+  - (i) prescribe different rates of levy for different persons or different classes of persons, different goods or classes of goods, or on any other differential basis:
+  - (ii) prescribe a maximum rate or maximum rates of levy:
+  - (iii) prescribe persons responsible for collecting the levy from those primarily responsible for paying it:
+  - (iv) exempt certain persons or classes of persons from the requirement to pay the levy:
+  - (v) allow persons collecting the levy to recover the costs of collecting the levy and, if so, prescribe the basis on which those costs are to be calculated or ascertained:
+  - (vi) require that returns be made to the chief executive or some other person or body to enable the amounts of levy payable to be calculated, determined, or verified:
+  - (vii) provide, subject to any conditions that may be prescribed, for extensions of time for the payment of the levy:
+  - (viii) provide for the payment of additional or increased levy in the event of late payment or non-payment:
+  - (ix) provide for circumstances in which levy paid may be refunded:
+  - (x) require that levy funds payable be held on trust in separate accounts.
+
+(2) Every order must,—
+
+- (a) for the purpose of determining whether the order is being complied with, require any of the following persons to keep statements, accounts, or records of specified classes or descriptions:
+  - (i) the chief executive:
+  - (ii) persons responsible for paying the levy:
+  - (iii) persons responsible for collecting the levy; and
+- (b) provide for those statements, accounts, or records to be retained for a specified period; and
+- (c) provide for the remuneration of auditors under [section 418(2)](#DLM7039907).
+
+<details><summary>Amendment history</summary>
+
+- Section 414B: inserted, on 24 September 2025, by [section 6](../2025/51-customs-levies-and-other-matters-amendment-act-2025.md#LMS1016144) of the Customs (Levies and Other Matters) Amendment Act 2025 (2025 No 51).
+
+</details>
+
 <a id="DLM7039898"></a>
 
 #### 415 Trust accounts for levy money payable to chief executive
@@ -9984,7 +10076,7 @@ Regulations may prescribe the way in which the chief executive may sell goods un
 
 (7) In this section,—
 
-**levy order** means an order under [section 413](#DLM7039895)
+**levy order** means an order under [section 413](#DLM7039895) or [414A](#LMS1519992)
 
 **registered bank** has the meaning given to that term in [section 2(1)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199370) of the Banking (Prudential Supervision) Act 1989
 
@@ -9994,6 +10086,7 @@ Regulations may prescribe the way in which the chief executive may sell goods un
 
 <details><summary>Amendment history</summary>
 
+- Section 415(7) **levy order**: amended, on 24 September 2025, by [section 7](../2025/51-customs-levies-and-other-matters-amendment-act-2025.md#LMS1016146) of the Customs (Levies and Other Matters) Amendment Act 2025 (2025 No 51).
 - Section 415(7) **registered bank**: amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 
 </details>
@@ -10002,18 +10095,24 @@ Regulations may prescribe the way in which the chief executive may sell goods un
 
 #### 416 Effect of levy order
 
-If an order is made under [section 413](#DLM7039895),—
+If an order is made under [section 413](#DLM7039895) or [414A](#LMS1519992),—
 
 - (a) every person responsible for paying or collecting the levy must do so; and
 - (b) the chief executive may recover the levy in any court of competent jurisdiction as a debt due from any person responsible for paying or collecting it.
 
 1993 No 95 [s 141](../1993/95-biosecurity-act-1993.md#DLM316381); 1996 No 27 [s 288E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 416: amended, on 24 September 2025, by [section 8](../2025/51-customs-levies-and-other-matters-amendment-act-2025.md#LMS1016147) of the Customs (Levies and Other Matters) Amendment Act 2025 (2025 No 51).
+
+</details>
+
 <a id="DLM7039906"></a>
 
 #### 417 Compliance audits
 
-(1) While an order under [section 413](#DLM7039895) is in force, the Minister may, at the request of the chief executive, appoint 1 or more auditors to conduct an audit of the affairs of any person responsible for collecting the levy.
+(1) While an order under [section 413](#DLM7039895) or [414A](#LMS1519992) is in force, the Minister may, at the request of the chief executive, appoint 1 or more auditors to conduct an audit of the affairs of any person responsible for collecting the levy.
 
 (2) The purpose of an audit under this section is to ascertain—
 
@@ -10022,6 +10121,12 @@ If an order is made under [section 413](#DLM7039895),—
 - (c) the extent to which statements, accounts, and records are being or have been kept or properly kept.
 
 1993 No 95 [ss 141B(1)](../1993/95-biosecurity-act-1993.md#DLM316384), [141C(1)](../1993/95-biosecurity-act-1993.md#DLM316387); 1996 No 27 [s 288F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 417(1): amended, on 24 September 2025, by [section 9](../2025/51-customs-levies-and-other-matters-amendment-act-2025.md#LMS1016148) of the Customs (Levies and Other Matters) Amendment Act 2025 (2025 No 51).
+
+</details>
 
 <a id="DLM7039907"></a>
 
@@ -10040,7 +10145,7 @@ If an order is made under [section 413](#DLM7039895),—
 (3) For the purposes of conducting an audit, an auditor may—
 
 - (a) require any specified person to produce, and the person must produce, for inspection within a reasonable period specified by the auditor any statements, accounts, or records—
-  - (i) that are required to be kept under [section 414(2)](#DLM7039897); and
+  - (i) that are required to be kept under [section 414(2)](#DLM7039897) or [414B(2)](#LMS1520002); and
   - (ii) that are in that person’s possession or under that person’s control:
 - (b) take copies of, or extracts from, those statements, accounts, or records.
 
@@ -10065,15 +10170,21 @@ If an order is made under [section 413](#DLM7039895),—
 
 1993 No 95 [ss 141B(3)–(5)](../1993/95-biosecurity-act-1993.md#DLM316384), [141D](../1993/95-biosecurity-act-1993.md#DLM316389); 1996 No 27 [s 288G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 418(3)(a)(i): amended, on 24 September 2025, by [section 10](../2025/51-customs-levies-and-other-matters-amendment-act-2025.md#LMS1016149) of the Customs (Levies and Other Matters) Amendment Act 2025 (2025 No 51).
+
+</details>
+
 <a id="DLM7039908"></a>
 
 #### 419 Offences in relation to levy orders
 
-(1) A person commits an offence if the person fails to keep or maintain statements, accounts, or records that are required by an order made under [section 413](#DLM7039895) to be kept or maintained.
+(1) A person commits an offence if the person fails to keep or maintain statements, accounts, or records that are required by an order made under [section 413](#DLM7039895) or [414A](#LMS1519992) to be kept or maintained.
 
-(2) A person commits an offence if the person fails to make a return that the person is required to make by an order made under [section 413](#DLM7039895).
+(2) A person commits an offence if the person fails to make a return that the person is required to make by an order made under [section 413](#DLM7039895) or [414A](#LMS1519992).
 
-(3) A person commits an offence if the person makes a return that the person is required to make by an order made under [section 413](#DLM7039895) knowing that the return is false or misleading in a material particular.
+(3) A person commits an offence if the person makes a return that the person is required to make by an order made under [section 413](#DLM7039895) or [414A](#LMS1519992) knowing that the return is false or misleading in a material particular.
 
 (4) A person commits an offence if the person fails to comply with a requirement imposed under [section 418(3)(a)](#DLM7039907).
 
@@ -10093,6 +10204,14 @@ If an order is made under [section 413](#DLM7039895),—
 - (b) in the case of a body corporate, to a fine not exceeding $50,000.
 
 1993 No 95 [ss 154N(15), (16)](../1993/95-biosecurity-act-1993.md#DLM4759461), [154O(7)](../1993/95-biosecurity-act-1993.md#DLM4759462); 1996 No 27 [s 288H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 419(1): amended, on 24 September 2025, by [section 11](../2025/51-customs-levies-and-other-matters-amendment-act-2025.md#LMS1016150) of the Customs (Levies and Other Matters) Amendment Act 2025 (2025 No 51).
+- Section 419(2): amended, on 24 September 2025, by [section 11](../2025/51-customs-levies-and-other-matters-amendment-act-2025.md#LMS1016150) of the Customs (Levies and Other Matters) Amendment Act 2025 (2025 No 51).
+- Section 419(3): amended, on 24 September 2025, by [section 11](../2025/51-customs-levies-and-other-matters-amendment-act-2025.md#LMS1016150) of the Customs (Levies and Other Matters) Amendment Act 2025 (2025 No 51).
+
+</details>
 
 <a id="DLM7039909"></a>
 
@@ -16501,6 +16620,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Customs (Levies and Other Matters) Amendment Act 2025 (2025 No 51): [Part 1](../2025/51-customs-levies-and-other-matters-amendment-act-2025.md#LMS1016151)
 
 United Arab Emirates Comprehensive Economic Partnership Agreement Legislation Amendment Act 2025 (2025 No 37): Part 2 [subpart 1](../2025/37-united-arab-emirates-comprehensive-economic-partnership-agreement-legislation.md#LMS1028169)
 
