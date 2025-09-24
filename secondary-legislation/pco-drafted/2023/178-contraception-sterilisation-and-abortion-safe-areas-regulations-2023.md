@@ -10,9 +10,9 @@ gazetted: "2023-07-27"
 
 # Contraception, Sterilisation, and Abortion (Safe Areas) Regulations 2023
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/178-contraception-sterilisation-and-abortion-safe-areas-regulations-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/178-contraception-sterilisation-and-abortion-safe-areas-regulations-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2023/178-contraception-sterilisation-and-abortion-safe-areas-regulations-2023.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/178/en/2024-09-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/178-contraception-sterilisation-and-abortion-safe-areas-regulations-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/178-contraception-sterilisation-and-abortion-safe-areas-regulations-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2023/178-contraception-sterilisation-and-abortion-safe-areas-regulations-2023.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/178/en/2025-09-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 September 2024
+**Version as at:** 24 September 2025
 
 Rt Hon Dame Helen Winkelmann, Administrator of the Government
 
@@ -99,6 +99,9 @@ The following are safe areas:
 - (c) the area described in [clause 3](#LMS870334) of the Schedule, being—
   - (i) the premises of the Te Mahoe Unit (Wellington Regional Hospital); and
   - (ii) an area around those premises; and
+- (ca) the area described in [clause 3A](#LMS1519942) of the Schedule, being—
+  - (i) the premises of Nelson Hospital; and
+  - (ii) an area around those premises; and
 - (d) the area described in [clause 4](#LMS870337) of the Schedule, being—
   - (i) the premises of the Te Nīkau, Grey Hospital and Health Centre (Greymouth Hospital); and
   - (ii) an area around those premises; and
@@ -121,6 +124,7 @@ The following are safe areas:
 - Regulation 4(bd): inserted, on 5 October 2023, by [regulation 4(1)](232-contraception-sterilisation-and-abortion-safe-areas-amendment-regulations-2023.md#LMS884183) of the Contraception, Sterilisation, and Abortion (Safe Areas) Amendment Regulations 2023 (SL 2023/232).
 - Regulation 4(be): inserted, on 27 September 2024, by [regulation 4(2)](../2024/175-contraception-sterilisation-and-abortion-safe-areas-amendment-regulations-2024.md#LMS983426) of the Contraception, Sterilisation, and Abortion (Safe Areas) Amendment Regulations 2024 (2024/175).
 - Regulation 4(bf): inserted, on 27 September 2024, by [regulation 4(2)](../2024/175-contraception-sterilisation-and-abortion-safe-areas-amendment-regulations-2024.md#LMS983426) of the Contraception, Sterilisation, and Abortion (Safe Areas) Amendment Regulations 2024 (2024/175).
+- Regulation 4(ca): inserted, on 24 September 2025, by [regulation 4](../2025/170-contraception-sterilisation-and-abortion-safe-areas-amendment-regulations-2025.md#LMS1465534) of the Contraception, Sterilisation, and Abortion (Safe Areas) Amendment Regulations 2025 (SL 2025/170).
 - Regulation 4(g): inserted, on 5 October 2023, by [regulation 4(2)](232-contraception-sterilisation-and-abortion-safe-areas-amendment-regulations-2023.md#LMS884183) of the Contraception, Sterilisation, and Abortion (Safe Areas) Amendment Regulations 2023 (SL 2023/232).
 
 </details>
@@ -443,6 +447,56 @@ The following map is indicative only, and if there is any inconsistency between 
 
 ![Te Mahoe Unit (Wellington Regional Hospital) safe area](178-contraception-sterilisation-and-abortion-safe-areas-regulations-2023/consteschg3v2.jpg)
 
+<a id="LMS1519942"></a>
+
+#### 3A Description of Nelson Hospital safe area
+
+The Nelson Hospital safe area is the area enclosed by a line that—
+
+- (1) commences at the intersection at Motueka Street and Waimea Road (at 41°17.334′S, 173°16.323′E); then
+- (2) proceeds in a north-westerly direction to the intersection of Motueka Street and Tipahi Street (at 41°17.261′S, 173°16.188′E); then
+- (3) proceeds in a south-westerly direction to 79 Tipahi Street (at 41°17.276′S, 173°16.172′E); then
+- (4) proceeds in a north-westerly direction to 80 Tipahi Street (at 41°17.271′S, 173°16.163′E); then
+- (5) proceeds in a north-easterly direction to the intersection of Motueka Street and Tipahi Street (at 41°17.255′S, 173°16.177′E); then
+- (6) proceeds in a north-westerly direction to 30 Motueka Street (at 41°17.249′S, 173°16.167′E); then
+- (7) proceeds in a north-easterly direction to 72 Tipahi Street (at 41°17.243′S, 173°16.174′E); then
+- (8) proceeds in a south-easterly direction to the intersection of Motueka Street and Tipahi Street (at 41°17.247′S, 173°16.184′E); then
+- (9) proceeds in a north-easterly direction to the southern corner of Broads playing fields (at 41°17.198′S, 173°16.231′E); then
+- (10) proceeds in a north-westerly direction along Broads playing fields to 62A Tipahi Street (at 41°17.187′S, 173°16.209′E); then
+- (11) proceeds in a north-easterly direction across Broads playing fields to 25 Franklyn Street (at 41°17.099′S, 173°16.291′E); then
+- (12) proceeds in a south-easterly direction to the intersection of Franklyn Street and Tipahi Street (at 41°17.109′S, 173°16.313′E); then
+- (13) proceeds in a north-easterly direction to 38 Tipahi Street (at 41°17.098′S, 173°16.324′E); then
+- (14) proceeds in a south-easterly direction to 31 Franklyn Street (at 41°17.102′S, 173°16.334′E); then
+- (15) proceeds in a south-westerly direction to the intersection of Franklyn Street and Tipahi Street (at 41°17.115′S, 173°16.322′E); then
+- (16) proceeds in a south-easterly direction to the intersection of Franklyn Street and Waimea Road (at 41°17.187′S, 173°16.461′E); then
+- (17) proceeds in a north-easterly direction to 96 Waimea Road (at 41°17.174′S, 173°16.474′E); then
+- (18) proceeds in a south-easterly direction across Waimea Road to 60 Franklyn Street (at 41°17.180′S, 173°16.486′E); then
+- (19) proceeds in a south-westerly direction to the intersection of Franklyn Street and Waimea Road (at 41°17.194′S, 173°16.474′E); then
+- (20) proceeds in a south-easterly direction along the north-eastern side of Franklyn Street to 60 Franklyn Street (at 41°17.203′S, 173°16.488′E); then
+- (21) proceeds in a south-westerly direction across Franklyn Street to 60 Franklyn Street (at 41°17.209′S, 173°16.482′E); then
+- (22) proceeds in a north-westerly direction to the intersection of Franklyn Street and Waimea Road (at 41°17.203′S, 173°16.467′E); then
+- (23) proceeds in a south-westerly direction to the intersection of Motueka Street and Waimea Road (at 41°17.333′S, 173°16.347′E); then
+- (24) proceeds in a south-easterly direction to 66 Motueka Street (at 41°17.339′S, 173°16.356′E); then
+- (25) proceeds in a south-westerly direction to 105 Waimea Road (at 41°17.346′S, 173°16.350′E); then
+- (26) proceeds in a north-westerly direction to the intersection of Motueka Street and Waimea Road (at 41°17.341′S, 173°16.338′E); then
+- (27) proceeds in a south-westerly direction to 107 Waimea Road (at 41°17.350′S, 173°16.328′E); then
+- (28) proceeds in a north-westerly direction to 58 Motueka Street (at 41°17.344′S, 173°16.316′E; then
+- (29) proceeds in a north-easterly direction to the point described in paragraph (1).
+
+<a id="LMS1519944"></a>
+
+##### Map of Nelson Hospital safe area
+
+The following map is indicative only, and if there is any inconsistency between the map and the description in clause 3A, the description in clause 3A prevails.
+
+![An aerial image of the Nelson Hospital, with orange and red shading on the safe area.](178-contraception-sterilisation-and-abortion-safe-areas-regulations-2023/nelhosg1v1.jpg)
+
+<details><summary>Amendment history</summary>
+
+- Clause 3A: inserted, on 24 September 2025, by [regulation 5](../2025/170-contraception-sterilisation-and-abortion-safe-areas-amendment-regulations-2025.md#LMS1465535) of the Contraception, Sterilisation, and Abortion (Safe Areas) Amendment Regulations 2025 (SL 2025/170).
+
+</details>
+
 <a id="LMS870337"></a>
 
 #### 4 Description of Te Nīkau, Grey Hospital and Health Centre (Greymouth Hospital) safe area
@@ -584,6 +638,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Contraception, Sterilisation, and Abortion (Safe Areas) Amendment Regulations 2025](../2025/170-contraception-sterilisation-and-abortion-safe-areas-amendment-regulations-2025.md#LMS1465528) (SL 2025/170)
 
 [Contraception, Sterilisation, and Abortion (Safe Areas) Amendment Regulations 2024](../2024/175-contraception-sterilisation-and-abortion-safe-areas-amendment-regulations-2024.md#LMS983420) (SL 2024/175)
 
