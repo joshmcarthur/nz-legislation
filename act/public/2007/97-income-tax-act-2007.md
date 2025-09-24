@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2025-08-27B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2025-09-24B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 August 2025
+**Version as at:** 24 September 2025
 
 **Assent:** 1 November 2007
 
@@ -91323,14 +91323,14 @@ abatement amount, amount, caregiver, Commissioner, FamilyBoost tax credit, licen
 
 **Amount of credit**
 
-(2) Subject to subsection (3), the FamilyBoost tax credit for a tax credit quarter is equal to 25% of the licensed early childhood service fees payable by the person for that quarter up to a maximum credit amount of $975.
+(2) Subject to subsection (3), the FamilyBoost tax credit for a tax credit quarter is equal to 40% of the licensed early childhood service fees payable by the person for that quarter up to a maximum credit amount of $1,560.
 
 **Abatement of credit**
 
 (3) If the person’s tax credit income calculated under [section MH 4](#LMS976043) is greater than $35,000 for the tax credit quarter, the FamilyBoost tax credit for the tax credit quarter is the lesser of—
 
 - (a) the amount of the FamilyBoost tax credit determined under subsection (2); and
-- (b) $975 less the abatement amount.
+- (b) $1,560 less the abatement amount.
 
 **Person may apply for refund**
 
@@ -91360,6 +91360,8 @@ abatement amount, amount, caregiver, Commissioner, de facto partner, FamilyBoost
 <details><summary>Amendment history</summary>
 
 - Section MH 3: replaced (with effect on 1 July 2024), on 29 March 2025, by [section 111](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1022952) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section MH 3(2): amended (with effect on 1 July 2025), on 24 September 2025, by [section 4(1)](../2025/50-income-tax-familyboost-amendment-act-2025.md#LMS1469392) (and see [section 4(3)](../2025/50-income-tax-familyboost-amendment-act-2025.md#LMS1469392) for application) of the Income Tax (FamilyBoost) Amendment Act 2025 (2025 No 50).
+- Section MH 3(3)(b): amended (with effect on 1 July 2025), on 24 September 2025, by [section 4(1)](../2025/50-income-tax-familyboost-amendment-act-2025.md#LMS1469392) (and see [section 4(3)](../2025/50-income-tax-familyboost-amendment-act-2025.md#LMS1469392) for application) of the Income Tax (FamilyBoost) Amendment Act 2025 (2025 No 50).
 
 </details>
 
@@ -91427,11 +91429,11 @@ amount, de facto partner, FamilyBoost tax credit, other income, income year, qua
 
 **Rate of abatement**
 
-(2) Subject to subsection (3), the abatement amount is calculated at the rate of 9.75 cents for each complete dollar of the person’s tax credit income for the tax credit quarter that is greater than $35,000.
+(2) Subject to subsection (3), the abatement amount is calculated at the rate of 7 cents for each complete dollar of the person’s tax credit income for the tax credit quarter that is greater than $35,000.
 
 **Zero credit**
 
-(3) If the person’s tax credit income for the tax credit quarter is $45,000 or more, the abatement amount is $975 and the FamilyBoost tax credit amount under [section MH 3(2) and (3)](#LMS976041) is zero.
+(3) If the person’s tax credit income for the tax credit quarter is $57,286 or more, the abatement amount is $1,560 and the FamilyBoost tax credit amount under [section MH 3(2) and (3)](#LMS976041) is zero.
 
 abatement amount, amount, FamilyBoost tax credit, tax credit income, tax credit quarter
 
@@ -91439,7 +91441,9 @@ abatement amount, amount, FamilyBoost tax credit, tax credit income, tax credit 
 
 - Section MH 5: inserted, on 1 July 2024, by [section 14](../2024/19-taxation-budget-measures-act-2024.md#LMS964764) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
 - Section MH 5(1): amended (with effect on 1 July 2024), on 29 March 2025, by [section 113(1)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1023062) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section MH 5(2): amended (with effect on 1 July 2025), on 24 September 2025, by [section 5(1)](../2025/50-income-tax-familyboost-amendment-act-2025.md#LMS1469393) (and see [section 5(3)](../2025/50-income-tax-familyboost-amendment-act-2025.md#LMS1469393) for application) of the Income Tax (FamilyBoost) Amendment Act 2025 (2025 No 50).
 - Section MH 5(2): amended (with effect on 1 July 2024), on 29 March 2025, by [section 113(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1023062) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
+- Section MH 5(3): amended (with effect on 1 July 2025), on 24 September 2025, by [section 5(2)](../2025/50-income-tax-familyboost-amendment-act-2025.md#LMS1469393) (and see [section 5(3)](../2025/50-income-tax-familyboost-amendment-act-2025.md#LMS1469393) for application) of the Income Tax (FamilyBoost) Amendment Act 2025 (2025 No 50).
 - Section MH 5(3): amended (with effect on 1 July 2024), on 29 March 2025, by [section 113(2)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1023062) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section MH 5 list of defined terms **quarter**: repealed (with effect on 1 July 2024), on 29 March 2025, by [section 113(3)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1023062) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
 - Section MH 5 list of defined terms **tax credit quarter**: inserted (with effect on 1 July 2024), on 29 March 2025, by [section 113(3)](../2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md#LMS1023062) of the Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025 (2025 No 9).
@@ -145031,6 +145035,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Income Tax (FamilyBoost) Amendment Act 2025](../2025/50-income-tax-familyboost-amendment-act-2025.md#LMS1469385) (2025 No 50)
 
 Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43): [sections 35–37](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463390)
 
