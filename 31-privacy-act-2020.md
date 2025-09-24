@@ -9,9 +9,9 @@ assent: "2020-06-30"
 
 # Privacy Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/31-privacy-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/31-privacy-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/31-privacy-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/31/en/2025-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/31-privacy-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/31-privacy-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/31-privacy-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/31/en/2025-09-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 March 2025
+**Version as at:** 24 September 2025
 
 **Assent:** 30 June 2020
 
@@ -547,6 +547,14 @@ For the purposes of this Act, an action done by, or information disclosed to, a 
   - (iii) revoked:
 - (c) to assist the Minister in deciding whether, for the purposes in paragraph (a) or (b)(i) or (ii), the country should be subject to any limitation or qualification of the kind specified in [section 214(3)](#LMS138198).
 
+(3) For the purpose of providing advice to the responsible Minister under subclause (2), the Commissioner may assess the privacy laws of a particular country on an individual basis or on the basis of the country being a member of a bloc of countries however described (for example, the specified country being a member of the European Economic Area and therefore subject to the General Data Protection Regulation).
+
+<details><summary>Amendment history</summary>
+
+- Section 18(3): inserted, on 24 September 2025, by [section 12](../2025/53-privacy-amendment-act-2025.md#LMS899140) of the Privacy Amendment Act 2025 (2025 No 53).
+
+</details>
+
 <a id="LMS23331"></a>
 
 #### 19 Responsible Minister must present copy of report on operation of Act to House of Representatives
@@ -623,7 +631,7 @@ The information privacy principles are as follows:
 |  |  | (ii) | will be used for statistical or research purposes and will not be published in a form that could reasonably be expected to identify the individual concerned. |
 |  |  |  |  |
 | Information privacy principle 3 |  |  |  |
-| *Collection of information from subject* |  |  |  |
+| *Collection of personal information from individual concerned* |  |  |  |
 | (1) | If an agency collects personal information from the individual concerned, the agency must take any steps that are, in the circumstances, reasonable to ensure that the individual concerned is aware of— |  |  |
 |  | (a) | the fact that the information is being collected; and |  |
 |  | (b) | the purpose for which the information is being collected; and |  |
@@ -746,7 +754,6 @@ The information privacy principles are as follows:
 |  | **prescribed binding scheme** means a binding scheme specified in regulations made under [section 213](#LMS151131) |  |  |
 |  | **prescribed country** means a country specified in regulations made under [section 214](#LMS138198). |  |  |
 |  |  |  |  |
-|  |  |  |  |
 | Information privacy principle 13 |  |  |  |
 | *Unique identifiers* |  |  |  |
 | (1) | An agency (**A**) may assign a unique identifier to an individual for use in its operations only if that identifier is necessary to enable A to carry out 1 or more of its functions efficiently. |  |  |
@@ -760,6 +767,12 @@ The information privacy principles are as follows:
 | (5) | An agency may not require an individual to disclose any unique identifier assigned to that individual unless the disclosure is for one of the purposes in connection with which that unique identifier was assigned or is for a purpose that is directly related to one of those purposes. |  |  |
 
 1993 No 28 [s 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 22 information privacy principle 3 heading: replaced, on 24 September 2025, by [section 13](../2025/53-privacy-amendment-act-2025.md#LMS899142) of the Privacy Amendment Act 2025 (2025 No 53).
+
+</details>
 
 <a id="LMS80053"></a>
 
@@ -1149,7 +1162,7 @@ An agency must give reasonable assistance to a person who—
 
 #### 44 Responding to IPP 6 request
 
-(1) If an agency does not transfer an IPP 6 request under [section 43](#LMS23384), the agency must, as soon as is reasonably practicable, and in any case not later than 20 working days after the day on which the request is received, respond to the request.
+(1) If an agency receives an IPP 6 request and [section 43](#LMS23384) does not apply, the agency must, as soon as is reasonably practicable, and in any case not later than 20 working days after the day on which the request is received, respond to the request.
 
 (2) A response must notify the requestor that—
 
@@ -1159,6 +1172,12 @@ An agency must give reasonable assistance to a person who—
   - (i) access to that information, or some of that information, is granted; or
   - (ii) access to that information, or some of that information, is refused; or
 - (d) the agency neither confirms nor denies that it holds any personal information about the individual to whom the request relates.
+
+<details><summary>Amendment history</summary>
+
+- Section 44(1): amended, on 24 September 2025, by [section 14](../2025/53-privacy-amendment-act-2025.md#LMS899143) of the Privacy Amendment Act 2025 (2025 No 53).
+
+</details>
 
 <a id="LMS131557"></a>
 
@@ -1249,8 +1268,12 @@ An agency must give reasonable assistance to a person who—
 - (b) after consultation is undertaken (where practicable) by or on behalf of the agency with the health practitioner of the individual concerned, the agency is satisfied that—
   - (i) the information relates to the individual concerned; and
   - (ii) the disclosure of the information (being information that relates to the physical or mental health of the requestor) would be likely to prejudice the health of the individual concerned; or
-- (c) the individual concerned is under the age of 16 and the disclosure of the information would be contrary to the interests of the individual concerned; or
-- (d) the disclosure of the information (being information in respect of the individual concerned who has been convicted of an offence or is or has been detained in custody) would be likely to prejudice the safe custody or the rehabilitation of the individual concerned.
+- (c) the disclosure of the information would be contrary to the interests of—
+  - (i) the individual concerned who is under the age of 16 years; or
+  - (ii) another individual to whom the information relates who is under the age of 16 years; or
+- (d) the disclosure of the information would be likely to prejudice the safe custody or the rehabilitation of—
+  - (i) the individual concerned who has been convicted of an offence or is or has been detained in custody; or
+  - (ii) another individual to whom the information relates who has been convicted of an offence or is or has been detained in custody.
 
 (2) In this section,—
 
@@ -1267,6 +1290,13 @@ An agency must give reasonable assistance to a person who—
 **victim** has the meaning given to it in [section 8](../2005/74-prisoners-and-victims-claims-act-2005.md#DLM351419) of the Prisoners’ and Victims’ Claims Act 2005.
 
 1993 No 28 [ss 27(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), [29(1)(c), (d), (e), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 49(1)(c): replaced, on 24 September 2025, by [section 15(1)](../2025/53-privacy-amendment-act-2025.md#LMS899144) of the Privacy Amendment Act 2025 (2025 No 53).
+- Section 49(1)(d): replaced, on 24 September 2025, by [section 15(2)](../2025/53-privacy-amendment-act-2025.md#LMS899144) of the Privacy Amendment Act 2025 (2025 No 53).
+
+</details>
 
 <a id="LMS23394"></a>
 
@@ -1503,7 +1533,7 @@ An agency must give reasonable assistance to a person who—
 
 #### 63 Decision on request to correct personal information
 
-(1) As soon as is reasonably practicable after receiving a request under IPP 7(1), and in any case not later than 20 working days after receiving the request, an agency must—
+(1) If an agency receives a correction request under IPP 7(1) and [section 62](#LMS23413) does not apply, the agency must, as soon as is reasonably practicable after receiving the request and in any case not later than 20 working days after receiving the request,—
 
 - (a) decide whether to grant the request; and
 - (b) notify the requestor that—
@@ -1518,7 +1548,13 @@ An agency must give reasonable assistance to a person who—
 - (b) the requestor’s entitlement to provide a statement of the correction sought and to request that it be attached to the information (if the requestor has not done so already); and
 - (c) the requestor’s right to make a complaint to the Commissioner in respect of the agency’s refusal to correct the information.
 
-1993 No 28 [ss 6 (IPP 7(2))](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), [40(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)
+1993 No 28 [ss 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) (IPP 7(2)), [40(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 63(1): amended, on 24 September 2025, by [section 16](../2025/53-privacy-amendment-act-2025.md#LMS899145) of the Privacy Amendment Act 2025 (2025 No 53).
+
+</details>
 
 <a id="LMS134247"></a>
 
@@ -1535,7 +1571,7 @@ An agency must give reasonable assistance to a person who—
 
 (3) A notice under subsection (1)(b)(ii) must inform the requestor of the requestor’s right to make a complaint to the Commissioner in respect of the agency’s refusal to attach a statement of correction to the information.
 
-1993 No 28 [ss 6 (IPP 7(3))](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), [40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)
+1993 No 28 [ss 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) (IPP 7(3)), [40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)
 
 <a id="LMS23416"></a>
 
@@ -4772,7 +4808,7 @@ A code of practice that was issued by the Commissioner under [section 46](https:
 
 (1) In this clause, **notifiable privacy breach** has the meaning given to it in [section 112](#LMS23502) of this Act.
 
-(2) The provisions of subpart 1 of Part 6 do not apply to a notifiable privacy breach that occurred before the commencement day even if it continues after that day.
+(2) The provisions of [subpart 1](#LMS23510) of Part 6 do not apply to a notifiable privacy breach that occurred before the commencement day even if it continues after that day.
 
 <a id="LMS261719"></a>
 
@@ -4920,7 +4956,7 @@ A transfer prohibition notice that was given by the Commissioner under [section 
 | Court document processing | Particulars of proceedings in respect of which informations are to be laid or charging documents filed; the acceptance of data for and the preparation of associated documents | Police<br>Serious Fraud Office<br>Department of Corrections<br>Legal Services Commissioner, limited only to finding out whether an applicant for criminal legal aid has any charges currently pending determination by the courts |
 | Details of hearings | Details of hearings of proceedings in respect of which informations have been laid or charging documents have been filed, including convictions, sentences, and all other matters ancillary and subsequent to a determination | Police (access is limited so as to exclude details relating to young persons, being persons over 14 years but under 18 years, where the offence did not carry a liability to imprisonment)<br>New Zealand Transport Agency (access is limited to traffic cases only)<br>Serious Fraud Office (access is limited so as to exclude details relating to young persons, being persons over 14 years but under 18 years, where the offence did not carry a liability to imprisonment)<br>Department of Corrections<br>Legal Services Commissioner, for the purpose of determining an application for a grant of legal aid (access is limited so as to exclude details relating to young persons, being persons over 14 years but under 18 years, where the offence did not carry a liability to imprisonment)<br>Ministry of Justice (access for the purpose of responding to requests for criminal conviction histories) |
 | Enforcement of fines and other orders | Particulars of writs, warrants, or orders in force and issued or made on default in the payment of fines or other monetary sums ordered in proceedings; particulars of the persons to whom the writs, warrants, or orders relate; and particulars of fines, sentences, or orders imposed or made against those persons, including the amounts remaining payable thereunder and the arrangements for payment | Police<br>Department of Corrections<br>Legal Services Commissioner, for the purpose of determining an application for a grant of legal aid in relation to a criminal matter<br>Ministry of Justice (access for the purpose of responding to requests for criminal conviction histories) |
-| Non-performance of bail conditions | Records relating to failure to comply with bail conditions entered under section 39(3) of the Bail Act 2000 | Police |
+| Non-performance of bail conditions | Records relating to failure to comply with bail conditions entered under [section 39(3)](../2000/38-bail-act-2000.md#DLM68964) of the Bail Act 2000 | Police |
 
 <a id="LMS23738"></a>
 
@@ -4949,7 +4985,7 @@ A transfer prohibition notice that was given by the Commissioner under [section 
 | Firearms licences |  | Particulars of persons authorised to possess firearms in accordance with the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) | Ministry of Justice (access is limited to identity details of persons who possess firearms, where that information is required for the purpose of serving orders made under the [Family Violence Act 2018](../2018/46-family-violence-act-2018.md#DLM7159300)) |
 | Firearms prohibition order |  | Details of firearms prohibition orders made under the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) | Department of Corrections (access is limited to obtaining information about any offender who is subject to a firearms prohibition order while also subject to—<br>- (a) a full-time custodial sentence (including while released on parole or subject to conditions imposed under [section 93](../2002/9-sentencing-act-2002.md#DLM136469) of the Sentencing Act 2002); or<br>- (b) a sentence of supervision, intensive supervision, community work, or community detention; or<br>- (c) a non-association order; or<br>- (d) a sentence of home detention (including while subject to post-detention conditions); or<br>- (e) an extended supervision order; or<br>- (f) a public protection order, a prison detention order, or a protective supervision order under the [Public Safety (Public Protection Orders) Act 2014](../2014/68-public-safety-public-protection-orders-act-2014.md#DLM4751001)<br>Access is for the purpose of managing the offender’s sentence, any post-sentence conditions, any post-sentence supervision, or any order under the [Public Safety (Public Protection Orders) Act 2014](../2014/68-public-safety-public-protection-orders-act-2014.md#DLM4751001) in a manner consistent with the conditions of any firearms prohibition order) |
 | Protection orders |  | Details of protection orders made under the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) | Department of Corrections (access is limited to obtaining information about any offender who is subject to a protection order while also subject to—<br>- (a) a full-time custodial sentence (including while released on parole or subject to conditions imposed under [section 93](../2002/9-sentencing-act-2002.md#DLM136469) of the Sentencing Act 2002); or<br>- (b) a sentence of supervision, intensive supervision, community work, or community detention; or<br>- (c) a non-association order; or<br>- (d) a sentence of home detention (including while subject to post-detention conditions); or<br>- (e) an extended supervision order; or<br>- (f) a public protection order, a prison detention order, or a protective supervision order under the [Public Safety (Public Protection Orders) Act 2014](../2014/68-public-safety-public-protection-orders-act-2014.md#DLM4751001)<br>Access is for the purpose of managing the offender's sentence, any post-sentence conditions, any post-sentence supervision, or any order under the [Public Safety (Public Protection Orders) Act 2014](../2014/68-public-safety-public-protection-orders-act-2014.md#DLM4751001) in a manner consistent with any protection order) |
-| Restraining orders |  | Details of restraining orders made under the [Harassment Act 1997](../1997/92-harassment-act-1997.md#DLM417077) | Department of Corrections (access is limited to obtaining information about any offender who is subject to a restraining order while also subject to—<br>- (a) a full-time custodial sentence (including while released on parole or subject to conditions imposed under [section 93](../2002/9-sentencing-act-2002.md#DLM136469) of the Sentencing Act 2002); or<br>- (b) a sentence of supervision, intensive supervision, community work, or community detention; or<br>- (c) a non-association order; or<br>- (d) a sentence of home detention (including while subject to post-detention conditions); or<br>- (e) an extended supervision order; or<br>- (f) a public protection order, a prison detention order, or a protective supervision order under the Public Safety (Public Protection) Orders Act 2014<br>Access is for the purpose of managing the offender's sentence, any post-sentence conditions, any post-sentence supervision, or any order under the [Public Safety (Public Protection Orders) Act 2014](../2014/68-public-safety-public-protection-orders-act-2014.md#DLM4751001) in a manner consistent with any restraining order) |
+| Restraining orders |  | Details of restraining orders made under the [Harassment Act 1997](../1997/92-harassment-act-1997.md#DLM417077) | Department of Corrections (access is limited to obtaining information about any offender who is subject to a restraining order while also subject to—<br>- (a) a full-time custodial sentence (including while released on parole or subject to conditions imposed under [section 93](../2002/9-sentencing-act-2002.md#DLM136469) of the Sentencing Act 2002); or<br>- (b) a sentence of supervision, intensive supervision, community work, or community detention; or<br>- (c) a non-association order; or<br>- (d) a sentence of home detention (including while subject to post-detention conditions); or<br>- (e) an extended supervision order; or<br>- (f) a public protection order, a prison detention order, or a protective supervision order under the [Public Safety (Public Protection) Orders Act 2014](../2014/68-public-safety-public-protection-orders-act-2014.md#DLM4751001)<br>Access is for the purpose of managing the offender's sentence, any post-sentence conditions, any post-sentence supervision, or any order under the [Public Safety (Public Protection Orders) Act 2014](../2014/68-public-safety-public-protection-orders-act-2014.md#DLM4751001) in a manner consistent with any restraining order) |
 | Non-contact orders | Details of non-contact orders made under the [Victims’ Orders Against Violent Offenders Act 2014](../2014/45-victims-orders-against-violent-offenders-act-2014.md#DLM5228047) |  | Department of Corrections (access is limited to obtaining information about any offender who is subject to a non-contact order while also subject to—<br>- (a) a full-time custodial sentence (including while released on parole or subject to an extended supervision order made under [section 107I](../2002/10-parole-act-2002.md#DLM139630) of the Parole Act 2002 or to conditions imposed under [section 93](../2002/9-sentencing-act-2002.md#DLM136469) of the Sentencing Act 2002); or<br>- (b) a sentence of intensive supervision, community detention, community work, or supervision; or<br>- (c) a non-association order; or<br>- (d) a sentence of home detention (including while subject to post-detention conditions); or<br>- (e) an extended supervision order; or<br>- (f) a public protection order, a prison detention order, or a protective supervision order under the [Public Safety (Public Protection) Orders Act 2014](../2014/68-public-safety-public-protection-orders-act-2014.md#DLM4751001)<br>Access is for the purpose of managing the offender’s sentence, any post-sentence conditions, any post-sentence supervision, or any order under the [Public Safety (Public Protection Orders) Act 2014](../2014/68-public-safety-public-protection-orders-act-2014.md#DLM4751001) in a manner consistent with any non-contact order) |
 
 <a id="LMS23742"></a>
@@ -4970,7 +5006,7 @@ A transfer prohibition notice that was given by the Commissioner under [section 
 
 | **Subject** | **Description** | **Access available to** |
 | --- | --- | --- |
-| Motor vehicles register | A national register of all motor vehicles | Ministry of Justice (including for the purpose of enforcing civil debts)<br>Police<br>Serious Fraud Office<br>WorkSafe New Zealand (access is limited to name and address details of persons who are or were previously registered in respect of a specified vehicle for the purposes of enforcing the health and safety at work legislation)<br>Ministry of Business, Innovation, and Employment (access is limited to name and address details of persons who are or were previously registered in respect of a specified vehicle for the purposes of enforcing immigration legislation)<br>Ministry for Primary Industries (access is limited to name and address details of persons who are or were previously registered in respect of a specified vehicle for the purposes of enforcing fisheries legislation and any other enactment that confers enforcement powers on fisheries officers)<br>New Zealand Customs Service (access is limited to obtaining information for the purposes of enforcing legislation for which the Service has enforcement powers)<br>New Zealand Transport Agency (access is limited to obtaining information for the purposes of—<br>- (a) the Agency carrying out the functions conferred on the Agency by [section 95(1)](../2003/118-land-transport-management-act-2003.md#DLM228046) of the Land Transport Management Act 2003:<br>- (b) the Director of Land Transport carrying out the functions conferred on the Director by [section 104B](../2003/118-land-transport-management-act-2003.md#LMS475880) of the Land Transport Management Act 2003)<br>Legal Services Commissioner (access is limited to obtaining information for the purpose of determining an applicant’s financial eligibility for a grant of legal aid in relation to a criminal matter)<br>An enforcement authority under the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229).<br>Plumbers, Gasfitters, and Drainlayers Board (access is limited to name and address details of persons who are or were previously registered in respect of a specified vehicle for the purposes of the Board carrying out the functions conferred on the Board by sections 87J(3)(b) and 87K(2)(b) of the Plumbers, Gasfitters, and Drainlayers Act 2006) |
+| Motor vehicles register | A national register of all motor vehicles | Ministry of Justice (including for the purpose of enforcing civil debts)<br>Police<br>Serious Fraud Office<br>WorkSafe New Zealand (access is limited to name and address details of persons who are or were previously registered in respect of a specified vehicle for the purposes of enforcing the health and safety at work legislation)<br>Ministry of Business, Innovation, and Employment (access is limited to name and address details of persons who are or were previously registered in respect of a specified vehicle for the purposes of enforcing immigration legislation)<br>Ministry for Primary Industries (access is limited to name and address details of persons who are or were previously registered in respect of a specified vehicle for the purposes of enforcing fisheries legislation and any other enactment that confers enforcement powers on fisheries officers)<br>New Zealand Customs Service (access is limited to obtaining information for the purposes of enforcing legislation for which the Service has enforcement powers)<br>New Zealand Transport Agency (access is limited to obtaining information for the purposes of—<br>- (a) the Agency carrying out the functions conferred on the Agency by [section 95(1)](../2003/118-land-transport-management-act-2003.md#DLM228046) of the Land Transport Management Act 2003:<br>- (b) the Director of Land Transport carrying out the functions conferred on the Director by [section 104B](../2003/118-land-transport-management-act-2003.md#LMS475880) of the Land Transport Management Act 2003)<br>Legal Services Commissioner (access is limited to obtaining information for the purpose of determining an applicant’s financial eligibility for a grant of legal aid in relation to a criminal matter)<br>An enforcement authority under the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229).<br>Plumbers, Gasfitters, and Drainlayers Board (access is limited to name and address details of persons who are or were previously registered in respect of a specified vehicle for the purposes of the Board carrying out the functions conferred on the Board by [sections 87J(3)(b)](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#LMS926477) and [87K(2)(b)](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#LMS926478) of the Plumbers, Gasfitters, and Drainlayers Act 2006) |
 
 <a id="LMS23746"></a>
 
@@ -5229,6 +5265,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Privacy Amendment Act 2025](../2025/53-privacy-amendment-act-2025.md#LMS899121) (2025 No 53)
 
 Customer and Product Data Act 2025 (2025 No 14): [sections 150](../2025/14-customer-and-product-data-act-2025.md#LMS937265), [151](../2025/14-customer-and-product-data-act-2025.md#LMS937266)
 
