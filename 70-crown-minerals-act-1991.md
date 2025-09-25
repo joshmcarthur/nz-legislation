@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Crown Minerals Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/70-crown-minerals-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/70-crown-minerals-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/70-crown-minerals-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/70/en/2025-08-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/70-crown-minerals-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/70-crown-minerals-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/70-crown-minerals-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/70/en/2025-09-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 August 2025
+**Version as at:** 25 September 2025
 
 **Assent:** 22 July 1991
 
@@ -392,6 +392,8 @@ and, except in [sections 10](#DLM246310) and [11](#DLM246311), includes any petr
 
 **Tier 2 permit** has the meaning given by [section 2B(2)](#DLM5224035)
 
+**Tier 3 permit** has the meaning given by [section 2B(2A)](#DLM5224035)
+
 **Treaty of Waitangi (Te Tiriti o Waitangi)** has the same meaning as the word Treaty as defined in [section 2](../1975/114-treaty-of-waitangi-act-1975.md#DLM435375) of the Treaty of Waitangi Act 1975
 
 **underground gas storage facility** means a natural reservoir into which petroleum is injected in a gaseous state for subsequent extraction
@@ -485,6 +487,7 @@ and, except in [sections 10](#DLM246310) and [11](#DLM246311), includes any petr
 - Section 2(1) **territorial sea**: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
 - Section 2(1) **Tier 1 permit**: inserted, on 24 May 2013, by [section 9(1)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756127) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) **Tier 2 permit**: inserted, on 24 May 2013, by [section 9(1)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756127) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 2(1) **Tier 3 permit**: inserted, on 25 September 2025, by [section 5(1)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993445) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 - Section 2(1) **underground gas storage facility**: inserted, on 24 May 2013, by [section 9(1)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756127) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) **work programme**: inserted, on 24 May 2013, by [section 9(1)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756127) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) **working day** paragraph (a): replaced, on 12 April 2022, by [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
@@ -516,7 +519,7 @@ and, except in [sections 10](#DLM246310) and [11](#DLM246311), includes any petr
 
 <a id="DLM5224035"></a>
 
-#### 2B Meaning of Tier 1 permit and Tier 2 permit
+#### 2B Meaning of Tier 1 permit, Tier 2 permit, and Tier 3 permit
 
 (1) In this Act, **Tier 1 permit** means the following permits:
 
@@ -528,15 +531,52 @@ and, except in [sections 10](#DLM246310) and [11](#DLM246311), includes any petr
   - (i) relates to an underground operation or an operation that is (whether wholly or partially) 50 metres or more beyond the seaward side of the mean high-water mark; and
   - (ii) is not for a special purpose mining activity.
 
-(2) In this Act, **Tier 2 permit** means a permit that is not a Tier 1 permit.
+(2) In this Act, **Tier 2 permit** means a permit that is not a Tier 1 permit or a Tier 3 permit.
+
+(2A) In this Act, **Tier 3 permit** means a permit that—
+
+- (a) authorises mining for gold in the bed of a river, on a beach, or both; and
+- (b) does not authorise mining for any other mineral; and
+- (c) applies to an area not exceeding 50 continuous hectares; and
+- (d) authorises work in accordance with the work programme set out in [section 2BA](#LMS1521972); and
+- (e) is not a Tier 1 permit.
 
 (3) For the purposes of the Minister making an estimate for the purposes of subsection (1)(c) or (d), the life of a permit includes any extensions of duration to the permit granted under this Act.
+
+(4) In this section and [sections 2BA](#LMS1521972) and [29AB](#LMS1522008), **river** includes a stream or creek.
 
 <details><summary>Amendment history</summary>
 
 - Section 2B: inserted, on 24 May 2013, by [section 10](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756182) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 2B heading: amended, on 25 September 2025, by [section 6(1)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993448) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 - Section 2B(1)(b): repealed, on 2 December 2021, by [section 5(1)](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508557) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
 - Section 2B(1)(e): amended, on 2 December 2021, by [section 5(2)](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508557) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
+- Section 2B(2): amended, on 25 September 2025, by [section 6(2)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993448) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 2B(2A): inserted, on 25 September 2025, by [section 6(3)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993448) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 2B(4): inserted, on 25 September 2025, by [section 6(4)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993448) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+
+</details>
+
+<a id="LMS1521972"></a>
+
+#### 2BA Work programme for Tier 3 permits
+
+(1) The work programme for a Tier 3 permit is—
+
+- (a) the permit holder will mine for gold:
+- (b) the permit holder may only use the following equipment:
+  - (i) unpowered hand tools:
+  - (ii) riffle boxes and associated equipment:
+  - (iii) powered equipment not exceeding a combined total of 10 horsepower (or the equivalent of 10 horsepower) at any one time:
+  - (iv) other similar equipment that is consistent with small-scale non-commercial gold mining:
+  - (v) equipment permitted by regulations:
+- (c) a work programme that is otherwise in accordance with requirements specified in regulations.
+
+(2) For the purposes of subsection (1)(b), the permit holder may not use any equipment prohibited by regulations.
+
+<details><summary>Amendment history</summary>
+
+- Section 2BA: inserted, on 25 September 2025, by [section 7](../2025/40-crown-minerals-amendment-act-2025.md#LMS993450) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 
 </details>
 
@@ -544,23 +584,18 @@ and, except in [sections 10](#DLM246310) and [11](#DLM246311), includes any petr
 
 #### 2C Determination of permit tier status
 
-(1) This section applies to each exploration permit and mining permit whose Tier 1 (or, by default, Tier 2) status must be determined in accordance with [section 2B(1)(c) or (d)](#DLM5224035).
+(1) The Minister must determine the tier status of a permit—
 
-(2) The Minister must determine the tier status of a permit—
+- (a) on first granting the permit; and
+- (b) at any time that the permit is changed under [section 36(1)](#DLM246348).
 
-- (a) on first granting the permit, and at any time that the permit is changed under [section 36(1)](#DLM246348); or
-- (b) if the permit exists on the commencement of this section, as soon as practicable after the commencement of this section, and at any time that the permit is changed under [section 36(1)](#DLM246348).
+(2) The Minister may determine the tier status of a permit at any other time the Minister thinks fit.
 
-(3) The Minister may determine the tier status of a permit at any other time as he or she thinks fit.
-
-(4) *\[Repealed\]*
+(3) Despite subsections (1) and (2), the Minister may not make a determination that would result in a Tier 3 permit becoming a Tier 2 permit.
 
 <details><summary>Amendment history</summary>
 
-- Section 2C: inserted, on 24 May 2013, by [section 10](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756182) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 2C(2)(a): amended, on 2 December 2021, by [section 6(1)](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508558) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
-- Section 2C(2)(b): amended, on 2 December 2021, by [section 6(2)](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508558) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
-- Section 2C(4): repealed, on 2 December 2021, by [section 6(3)](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508558) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
+- Section 2C: replaced, on 25 September 2025, by [section 8](../2025/40-crown-minerals-amendment-act-2025.md#LMS993452) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 
 </details>
 
@@ -568,15 +603,20 @@ and, except in [sections 10](#DLM246310) and [11](#DLM246311), includes any petr
 
 #### 2D Consequences of change in status of permit
 
-(1) This section applies if, as a result of a determination made by the Minister under [section 2C](#DLM5224038), a Tier 1 permit becomes a Tier 2 permit or a Tier 2 permit becomes a Tier 1 permit.
+(1) This section applies if, as a result of a determination made by the Minister under [section 2C](#DLM5224038), the tier status of a permit changes.
 
 (2) The chief executive must notify the permit holder of the change in tier.
 
-(3) The change in tier takes effect for the purposes of this Act on and from the start of the permit year following the date of the notification under subsection (2).
+(3) The change in tier takes effect,—
+
+- (a) if a Tier 2 permit is being changed to a Tier 3 permit, on the date of the notification under subsection (2); or
+- (b) in any other case, at the start of the permit year following the date of the notification under subsection (2).
 
 <details><summary>Amendment history</summary>
 
 - Section 2D: inserted, on 24 May 2013, by [section 10](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756182) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 2D(1): amended, on 25 September 2025, by [section 9(1)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993453) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 2D(3): replaced, on 25 September 2025, by [section 9(2)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993453) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 
 </details>
 
@@ -695,7 +735,7 @@ The chief executive has the following functions under this Act:
 
 - (a) the mineral is—
   - (i) coal; or
-  - (ii) a mineral (other than coal) for which a Tier 2 permit would, but for this provision, be required; and
+  - (ii) a mineral (other than coal) for which a Tier 2 permit or a Tier 3 permit would, but for this provision, be required; and
 - (b) the road is within an area of land that otherwise contains privately owned minerals.
 
 (3) Subsection (1) does not prohibit prospecting or exploring for, or mining, gold in a gold fossicking area by means of hand held non-motorised machinery in accordance with [section 98](#DLM246792) or [98A](#DLM5237033).
@@ -706,6 +746,7 @@ The chief executive has the following functions under this Act:
 
 - Section 8(1)(b): amended, on 19 February 2019, by [section 4](../2019/2-crown-minerals-amendment-act-2019.md#LMS30911) of the Crown Minerals Amendment Act 2019 (2019 No 2).
 - Section 8(2A): inserted, on 24 May 2013, by [section 15(1)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756192) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 8(2A)(a)(ii): amended, on 25 September 2025, by [section 11](../2025/40-crown-minerals-amendment-act-2025.md#LMS993455) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 - Section 8(3): amended, on 24 May 2013, by [section 15(2)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756192) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 8(4): added, on 25 March 2005, by [section 87](../2005/28-ngati-awa-claims-settlement-act-2005.md#DLM340009) of the Ngāti Awa Claims Settlement Act 2005 (2005 No 28).
 
@@ -1193,7 +1234,7 @@ The Minister must notify every person who made a submission on the draft program
 - (b) the conditions on which the permit is granted; and
 - (c) the names of the permit participants; and
 - (d) the name of the permit operator; and
-- (e) if any of the minerals to which the permit applies are minerals listed in the first column of [Schedule 5](#DLM5239546), whether the permit in respect of those minerals is a Tier 1 or a Tier 2 permit.
+- (e) if any of the minerals to which the permit applies are minerals listed in the first column of [Schedule 5](#DLM5239546), whether the permit in respect of those minerals is a Tier 1, a Tier 2, or a Tier 3 permit.
 
 (4) A permit may also specify the date on which the permit expires if the permit is to expire on a date earlier than the default expiry date set out in [section 35](#DLM246346).
 
@@ -1209,6 +1250,7 @@ The Minister must notify every person who made a submission on the draft program
 
 - Section 25: replaced, on 24 May 2013, by [section 21](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756207) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 25(2A): repealed, on 6 August 2025, by [section 16(1)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993465) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 25(3)(e): amended, on 25 September 2025, by [section 16(2)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993465) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 
 </details>
 
@@ -1371,16 +1413,16 @@ Where the Minister considers it appropriate to do so, the Minister may require t
 
 <a id="DLM5227553"></a>
 
-#### 29A Process for considering application
+#### 29A Process for considering application for Tier 1 or Tier 2 permit
 
-(1) An applicant for a permit must provide to the Minister—
+(1) An applicant for a Tier 1 permit or a Tier 2 permit must provide to the Minister—
 
 - (a) the name and contact details of the proposed permit participants and the proposed permit operator; and
 - (b) a proposed work programme for the proposed permit, which may comprise committed work, or committed and contingent work; and
 - (c) in the case of an exploration permit for minerals other than petroleum, an estimate of the expected total work programme expenditure in relation to the permit; and
 - (d) any other information prescribed in the regulations.
 
-(2) Before granting a permit, the Minister must be satisfied—
+(2) Before granting a Tier 1 permit or a Tier 2 permit, the Minister must be satisfied—
 
 - (a) that the proposed work programme provided by the applicant is consistent with—
   - (i) the purpose of this Act; and
@@ -1411,12 +1453,39 @@ Where the Minister considers it appropriate to do so, the Minister may require t
 <details><summary>Amendment history</summary>
 
 - Section 29A: inserted, on 24 May 2013, by [section 24](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756212) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 29A heading: amended, on 25 September 2025, by [section 18(1)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993467) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 29A(1): amended, on 25 September 2025, by [section 18(2)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993467) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 29A(2): amended, on 25 September 2025, by [section 18(3)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993467) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 - Section 29A(2)(b): amended, on 2 December 2021, by [section 8(1)](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508561) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
 - Section 29A(2)(c): amended, on 2 December 2021, by [section 8(1)](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508561) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
 - Section 29A(2)(d): amended, on 2 December 2021, by [section 8(2)](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508561) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
 - Section 29A(2)(e): inserted, on 31 August 2023, by [section 10(1)](../2023/53-crown-minerals-amendment-act-2023.md#LMS788111) of the Crown Minerals Amendment Act 2023 (2023 No 53).
 - Section 29A(3)(b): amended, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 29A(5): amended, on 31 August 2023, by [section 10(2)](../2023/53-crown-minerals-amendment-act-2023.md#LMS788111) of the Crown Minerals Amendment Act 2023 (2023 No 53).
+
+</details>
+
+<a id="LMS1522008"></a>
+
+#### 29AB Process for considering application for Tier 3 permit
+
+(1) An applicant for a Tier 3 permit must provide to the Minister—
+
+- (a) the name and contact details of the proposed permit participants and the proposed permit operator; and
+- (b) whether the activity will be carried out in the bed of a river, on a beach, or both; and
+- (c) any other information prescribed in the regulations.
+
+(2) Before granting a Tier 3 permit, the Minister must be satisfied—
+
+- (a) that the applicant is highly likely to comply with, and give proper effect to, the work programme, taking into account—
+  - (i) the applicant’s technical capability; and
+  - (ii) the applicant’s financial capability; and
+  - (iii) any relevant information on the applicant’s failure to comply with permits or rights, or conditions in respect of those permits or rights, to prospect, explore, or mine in New Zealand or internationally; and
+- (b) that the applicant is highly likely to comply with the relevant obligations under this Act or the regulations in respect of reporting and the payment of fees and, if applicable, royalties.
+
+<details><summary>Amendment history</summary>
+
+- Section 29AB: inserted, on 25 September 2025, by [section 19](../2025/40-crown-minerals-amendment-act-2025.md#LMS993469) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 
 </details>
 
@@ -1498,7 +1567,7 @@ Where the Minister considers it appropriate to do so, the Minister may require t
 (6) On receiving a notice from a permit holder under subsection (5), the Minister shall notify the permit holder in writing of the period which in the Minister's opinion is reasonable to allow for—
 
 - (a) the carrying out of the necessary appraisal work in respect of the discovery; and
-- (b) the preparation of a work programme for the mining of the discovery; and
+- (b) the preparation of a work programme for the mining of the discovery (unless the permit is a Tier 3 permit); and
 - (c) the consideration and granting of an application for a permit to mine the discovery.
 
 (7) Subject to subsection (8) and unless the permit expressly provides otherwise, the rights referred to in subsections (1) to (3) are exclusive to the permit holder.
@@ -1511,6 +1580,7 @@ Where the Minister considers it appropriate to do so, the Minister may require t
 - Section 30(2): amended, on 24 May 2013, by [section 64](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756320) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 30(3): amended, on 24 May 2013, by [section 64](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756320) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 30(5): amended, on 24 May 2013, by [section 64](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756320) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 30(6)(b): amended, on 25 September 2025, by [section 21](../2025/40-crown-minerals-amendment-act-2025.md#LMS1002477) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 - Section 30(8): amended, on 24 May 2013, by [section 64](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756320) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 
 </details>
@@ -1773,14 +1843,21 @@ The Minister may—
 
 (6) An exploration permit for minerals other than petroleum may not be extended beyond 10 years after the commencement date specified in the permit, unless extended further under [section 35A](#DLM5228925).
 
-(7) A mining permit expires—
+(7) A mining permit (except a Tier 3 permit) expires—
 
 - (a) 40 years after the commencement date specified in the permit; or
 - (b) if an earlier expiry date is specified in the permit, on that date.
 
-(8) A mining permit may be extended only in accordance with [section 36(1), (2), and (5)](#DLM246348).
+(8) A mining permit (except a Tier 3 permit) may be extended only in accordance with [section 36(1), (2), and (5)](#DLM246348).
 
-(9) The Minister may, on the application of a permit holder, amend the commencement date of a permit, and subsection (1), (3), (5), or (7) applies accordingly, if the Minister is satisfied that—
+(8A) A Tier 3 permit expires—
+
+- (a) 10 years after the commencement date specified in the permit; or
+- (b) if an earlier expiry date is specified in the permit, on that date.
+
+(8B) A Tier 3 permit may be extended only in accordance with [section 36(1) and (2)](#DLM246348) and [section 36A](#LMS1522055).
+
+(9) The Minister may, on the application of the holder of a Tier 1 permit or a Tier 2 permit, amend the commencement date of the permit, and subsection (1), (3), (5), or (7) applies accordingly, if the Minister is satisfied that—
 
 - (a) the permit holder has been prevented from commencing activities under the permit by—
   - (i) delays in obtaining consents under any Act; or
@@ -1792,6 +1869,11 @@ The Minister may—
 <details><summary>Amendment history</summary>
 
 - Section 35: replaced, on 24 May 2013, by [section 27](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756222) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 35(7): amended, on 25 September 2025, by [section 23(1)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993474) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 35(8): amended, on 25 September 2025, by [section 23(2)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993474) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 35(8A): inserted, on 25 September 2025, by [section 23(3)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993474) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 35(8B): inserted, on 25 September 2025, by [section 23(3)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993474) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 35(9): amended, on 25 September 2025, by [section 23(4)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993474) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 - Section 35(9)(a): replaced, on 6 August 2025, by [section 23(5)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993474) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 
 </details>
@@ -1964,6 +2046,27 @@ and any such extension shall be only for such period as the Minister considers r
 - Section 36(5C): inserted, on 21 August 2003, by [section 5(3)](../2003/45-crown-minerals-amendment-act-2003.md#DLM201724) of the Crown Minerals Amendment Act 2003 (2003 No 45).
 - Section 36(5C): amended, on 24 May 2013, by [section 64](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756320) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 36(5D): inserted, on 21 August 2003, by [section 5(3)](../2003/45-crown-minerals-amendment-act-2003.md#DLM201724) of the Crown Minerals Amendment Act 2003 (2003 No 45).
+
+</details>
+
+<a id="LMS1522055"></a>
+
+#### 36A Limits on change to Tier 3 permit
+
+(1) The holder of a Tier 3 permit may make a written application under [section 36(1)(b)](#DLM246348) only to—
+
+- (a) extend the land to which the permit relates; or
+- (b) extend the duration of the permit.
+
+(2) The duration of a Tier 3 permit may only be extended if the permit holder satisfies the Minister that the discovery to which the permit relates cannot be economically depleted before the expiry date of the permit (and, in that respect, the Minister may consider the extent to which the inability to deplete the discovery during the term of the permit is due to causes or reasons beyond the permit holder’s control).
+
+(3) A permit holder may not make a written application under [section 36(1)(b)](#DLM246348) that, if granted, would result in the permit not satisfying the requirements of a Tier 3 permit as set out in [section 2B(2A)](#DLM5224035).
+
+(4) [Section 36(3), (5), and (5AA)](#DLM246348) does not apply to a Tier 3 permit.
+
+<details><summary>Amendment history</summary>
+
+- Section 36A: inserted, on 25 September 2025, by [section 25](../2025/40-crown-minerals-amendment-act-2025.md#LMS993477) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 
 </details>
 
@@ -3316,8 +3419,8 @@ a party to the dispute may apply to the District Court for that court to determi
 
 (1) The appropriate Minister may, by agreement with the permit holder concerned, enter into the following arrangements in respect of Crown land or, subject to [section 54A](#LMS160827), the common marine and coastal area:
 
-- (a) an initial access arrangement in relation to a Tier 2 permit:
-- (b) a variation to an existing access arrangement in relation to a Tier 2 permit:
+- (a) an initial access arrangement in relation to a Tier 2 permit or a Tier 3 permit:
+- (b) a variation to an existing access arrangement in relation to a Tier 2 permit or a Tier 3 permit:
 - (c) a variation to an existing access arrangement in relation to a Tier 1 permit, except if the variation is to allow access for the purpose of significant exploration or mining activities.
 
 (1AA) The Minister and the appropriate Minister may, by agreement with the permit holder concerned, enter into the following arrangements in respect of Crown land or, subject to [section 54A](#LMS160827), the common marine and coastal area:
@@ -3400,6 +3503,8 @@ all situated in the Mercury Islands.
 - Section 61 heading: amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 61(1): replaced, on 24 May 2013, by [section 41(1)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756251) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 61(1): amended, on 19 February 2019, by [section 17(1)](../2019/2-crown-minerals-amendment-act-2019.md#LMS30944) of the Crown Minerals Amendment Act 2019 (2019 No 2).
+- Section 61(1)(a): amended, on 25 September 2025, by [section 37](../2025/40-crown-minerals-amendment-act-2025.md#LMS993487) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+- Section 61(1)(b): amended, on 25 September 2025, by [section 37](../2025/40-crown-minerals-amendment-act-2025.md#LMS993487) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 - Section 61(1AA): inserted, on 24 May 2013, by [section 41(1)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756251) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 61(1AA): amended, on 19 February 2019, by [section 17(1)](../2019/2-crown-minerals-amendment-act-2019.md#LMS30944) of the Crown Minerals Amendment Act 2019 (2019 No 2).
 - Section 61(1AAB): inserted, on 24 May 2013, by [section 41(1)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756251) of the Crown Minerals Amendment Act 2013 (2013 No 14).
@@ -7404,6 +7509,7 @@ A person may be prosecuted or convicted of any offence referred to in the Act (r
   - (iii) reports must be provided to the chief executive.
 - (d) prescribing the manner in which permits may be surrendered:
 - (e) prescribing the manner in which persons wishing to apply for permits in respect of any land are to mark out or identify the land and prescribing a graticular system for the purpose of defining areas or parts of areas comprised in permits, applications for permits, or extensions of permits:
+- (ea) specifying requirements for the work programme for Tier 3 permits under [section 2BA](#LMS1521972), including permitting or prohibiting the use of specific equipment by permit holders:
 - (f) prescribing registers to be kept under this Act, the form of such registers, the matters to be entered therein, and the means by which entries shall be verified:
 - (g) providing for the keeping and provision of records, reports, information, and returns by permit holders for any purpose under this Act, and prescribing the nature of the records, reports, information, and returns, and the form, manner, and times in or at which they shall be kept or provided:
 - (gaa) prescribing the records, statements, or any other documentation or information required under other legislation that must be retained for the purposes of this Act:
@@ -7477,6 +7583,7 @@ A person may be prosecuted or convicted of any offence referred to in the Act (r
 - Section 105(1)(a): amended, on 2 December 2021, by [section 27(1)](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508748) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
 - Section 105(1)(ca): inserted, on 24 May 2013, by [section 57(2)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756299) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 105(1)(cb): replaced, on 31 August 2023, by [section 19](../2023/53-crown-minerals-amendment-act-2023.md#LMS788123) of the Crown Minerals Amendment Act 2023 (2023 No 53).
+- Section 105(1)(ea): inserted, on 25 September 2025, by [section 65(1)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993525) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 - Section 105(1)(f): amended, on 24 May 2013, by [section 57(3)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756299) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 105(1)(g): amended, on 24 May 2013, by [section 57(3)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756299) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 105(1)(gaa): inserted, on 2 December 2021, by [section 27(2)](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508748) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
@@ -8772,6 +8879,77 @@ For the purposes of [section 90(8)](#DLM246773), the reference in that subsectio
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 43: inserted, on 6 August 2025, by [section 66(a)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993526) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+
+</details>
+
+### Tier 3 permits
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 25 September 2025, by [section 66(a)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993526) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+
+</details>
+
+<a id="LMS1522116"></a>
+
+#### 44 Pre-existing applications
+
+(1) Subclause (2) applies if—
+
+- (a) a person applies for a permit before the Tier 3 commencement date; and
+- (b) if granted before the Tier 3 commencement date, the permit would be a Tier 2 permit; and
+- (c) the permit is granted on or after the Tier 3 commencement date; and
+- (d) the permit satisfies the requirements of a Tier 3 permit as set out in [section 2B(2A)](#DLM5224035); and
+- (e) the Minister determines that the permit area is an appropriate area.
+
+(2) If this subclause applies, and—
+
+- (a) if, before the permit is granted, the applicant requests the Minister to determine the application as if Tier 3 permits had not been introduced, the permit (if granted) is a Tier 2 permit:
+- (b) if paragraph (a) does not apply, the permit is a Tier 3 permit.
+
+(3) Subclause (4) applies if—
+
+- (a) a person applies for a change to a Tier 2 permit under [section 36(1)(b)](#DLM246348) before the Tier 3 commencement date; and
+- (b) were the certificate of change for the permit to be granted before the Tier 3 commencement date, the permit would remain a Tier 2 permit; and
+- (c) the certificate of change for the permit is granted in response to the application on or after the Tier 3 commencement date; and
+- (d) the permit satisfies the requirements of a Tier 3 permit as set out in [section 2B(2A)](#DLM5224035).
+
+(4) If this subclause applies, and—
+
+- (a) if, before the application is determined, the applicant requests the Minister to determine the application as if Tier 3 permits had not been introduced, the permit (if granted) is a Tier 2 permit:
+- (b) if paragraph (a) does not apply, the permit is a Tier 3 permit.
+
+(5) In this clause and [clause 45](#LMS1522117), **Tier 3 commencement date** means the date on which the provisions referred to in [section 2(2)](#DLM242543) of the Crown Minerals Amendment Act 2025 come into force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 44: inserted, on 25 September 2025, by [section 66(a)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993526) of the Crown Minerals Amendment Act 2025 (2025 No 40).
+
+</details>
+
+<a id="LMS1522117"></a>
+
+#### 45 Existing Tier 2 permits may become Tier 3 permits
+
+(1) This clause applies to a permit that is a Tier 2 permit immediately before the Tier 3 commencement date.
+
+(2) The permit holder may, by the close of 11 December 2026, make a proposal to the Minister that the permit be changed to a Tier 3 permit, including making any proposed changes to the permit necessary to meet the requirements of a Tier 3 permit.
+
+(3) The Minister must—
+
+- (a) consider whether the permit satisfies the requirements of a Tier 3 permit as set out in [section 2B(2A)](#DLM5224035); and
+- (b) determine whether the permit area is an appropriate area.
+
+(4) The Minister may accept or decline the proposal (or any later amended proposal) and, if the Minister accepts the proposal or amended proposal,—
+
+- (a) the changes proposed by the permit holder (if any) are made to the permit; and
+- (b) the permit becomes a Tier 3 permit.
+
+(5) Those changes to the permit (if any) and tier status occur, if the Minister accepts the proposal or amended proposal on or after the Tier 3 commencement date, on the date of the notification of the Minister’s decision to the permit holder.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 45: inserted, on 25 September 2025, by [section 66(a)](../2025/40-crown-minerals-amendment-act-2025.md#LMS993526) of the Crown Minerals Amendment Act 2025 (2025 No 40).
 
 </details>
 
