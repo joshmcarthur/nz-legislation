@@ -10,9 +10,9 @@ gazetted: "2007-12-20"
 
 # Crown Minerals (Minerals Other than Petroleum) Regulations 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/399-crown-minerals-minerals-and-coal-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/399-crown-minerals-minerals-and-coal-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/399-crown-minerals-minerals-and-coal-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/399/en/2024-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/399-crown-minerals-minerals-and-coal-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/399-crown-minerals-minerals-and-coal-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/399-crown-minerals-minerals-and-coal-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/399/en/2025-09-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 June 2024
+**Version as at:** 25 September 2025
 
 **Former title:** Crown Minerals (Minerals and Coal) Regulations 2007
 
@@ -89,8 +89,6 @@ These regulations come into force on 1 February 2008.
 
 **JORC Code** means the 2012 edition of the code issued by the Joint Ore Reserves Committee that comprises representatives of the Australasian Institute of Mining and Metallurgy, the Australian Institute of Geoscientists, and the Minerals Council of Australia
 
-**Minister** means the Minister for Resources
-
 **particulars** means a person's full name, address for service, email address, and contact telephone number
 
 **permit** means a permit other than a permit in respect of petroleum
@@ -113,7 +111,9 @@ These regulations come into force on 1 February 2008.
 
 **Tier 2 mining permit** means a mining permit that falls within the definition of Tier 2 permit
 
-**Tier 2 permit** has the same meaning as in [section 2B(2)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5224035) of the Act.
+**Tier 2 permit** has the same meaning as in [section 2B(2)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5224035) of the Act
+
+**Tier 3 permit** has the same meaning as in [section 2B(2A)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5224035) of the Act.
 
 (2) Unless the context otherwise requires, any term used but not defined in these regulations, but defined in the Act, has the same meaning as in the Act.
 
@@ -127,7 +127,7 @@ These regulations come into force on 1 February 2008.
 - Regulation 3(1) **current year**: revoked, on 24 May 2013, by [regulation 5(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212468) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
 - Regulation 3(1) **form prescribed by the chief executive**: inserted, on 24 May 2013, by [regulation 5(1)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212468) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
 - Regulation 3(1) **JORC Code**: inserted, on 24 May 2013, by [regulation 5(1)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212468) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Regulation 3(1) **Minister**: replaced, on 6 June 2024, by [regulation 4](../2024/57-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2024.md#LMS947762) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2024 (SL 2024/57).
+- Regulation 3(1) **Minister**: revoked, on 25 September 2025, by [regulation 4(1)](../2025/185-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2025.md#LMS1468799) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2025 (SL 2025/185).
 - Regulation 3(1) **net sales revenue**: revoked, on 24 May 2013, by [regulation 5(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212468) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
 - Regulation 3(1) **other minerals programme**: revoked, on 24 May 2013, by [regulation 5(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212468) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
 - Regulation 3(1) **past year**: revoked, on 24 May 2013, by [regulation 5(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212468) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
@@ -140,6 +140,7 @@ These regulations come into force on 1 February 2008.
 - Regulation 3(1) **Tier 1 permit**: inserted, on 24 May 2013, by [regulation 5(1)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212468) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
 - Regulation 3(1) **Tier 2 mining permit**: inserted, on 24 May 2013, by [regulation 5(1)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212468) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
 - Regulation 3(1) **Tier 2 permit**: inserted, on 24 May 2013, by [regulation 5(1)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212468) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Regulation 3(1) **Tier 3 permit**: inserted, on 25 September 2025, by [regulation 4(2)](../2025/185-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2025.md#LMS1468799) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2025 (SL 2025/185).
 
 </details>
 
@@ -464,7 +465,8 @@ The following is prescribed information for the purposes of [section 90B(1)](../
 (2) The application must be accompanied by—
 
 - (a) the prescribed fee or evidence of it having been paid; and
-- (b) the information described in [Part 3](#DLM1363102) of Schedule 2.
+- (b) the information described in [Part 3](#DLM1363102) of Schedule 2 (if the application is for a Tier 1 permit or a Tier 2 permit); and
+- (c) the information described in [Part 4](#LMS1522546) of Schedule 2 (if the application is for a Tier 3 permit).
 
 (3) This regulation does not apply to—
 
@@ -475,6 +477,8 @@ The following is prescribed information for the purposes of [section 90B(1)](../
 
 - Regulation 18 heading: amended, on 24 May 2013, by [regulation 15(1)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212609) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
 - Regulation 18(1): amended, on 24 May 2013, by [regulation 15(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212609) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Regulation 18(2)(b): amended, on 25 September 2025, by [regulation 5(1)](../2025/185-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2025.md#LMS1468800) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2025 (SL 2025/185).
+- Regulation 18(2)(c): inserted, on 25 September 2025, by [regulation 5(2)](../2025/185-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2025.md#LMS1468800) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2025 (SL 2025/185).
 
 </details>
 
@@ -588,13 +592,16 @@ The following is prescribed information for the purposes of [section 90B(1)](../
 (2) The application must be accompanied by—
 
 - (a) the prescribed fee or evidence of it having been paid; and
-- (b) the information described in [Part 4](#DLM1363106) of Schedule 3.
+- (b) the information described in [Part 4](#DLM1363106) of Schedule 3 (if the application is for a Tier 1 permit or a Tier 2 permit); and
+- (c) the information described in [Part 4A](#LMS1522566) of Schedule 3 (if the application is for a Tier 3 permit).
 
 (3) The application and accompanying material must be lodged with the chief executive.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 23(1)(b): replaced, on 24 May 2013, by [regulation 20](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212614) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Regulation 23(2)(b): amended, on 25 September 2025, by [regulation 6(1)](../2025/185-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2025.md#LMS1468801) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2025 (SL 2025/185).
+- Regulation 23(2)(c): inserted, on 25 September 2025, by [regulation 6(2)](../2025/185-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2025.md#LMS1468801) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2025 (SL 2025/185).
 - Regulation 23(3): amended, on 24 May 2013, by [regulation 42(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212662) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
 
 </details>
@@ -634,13 +641,16 @@ The following is prescribed information for the purposes of [section 90B(1)](../
 (2) The application must be accompanied by—
 
 - (a) the prescribed fee or evidence of it having been paid; and
-- (b) the information described in [Part 6](#DLM1363108) of Schedule 3.
+- (b) the information described in [Part 6](#DLM1363108) of Schedule 3 (if the application is for a Tier 1 permit or a Tier 2 permit); and
+- (c) the information described in [Part 6A](#LMS1522589) of Schedule 3 (if the application is for a Tier 3 permit).
 
 (3) The application and accompanying material must be lodged with the chief executive.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 25(1)(b): replaced, on 24 May 2013, by [regulation 22](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212616) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Regulation 25(2)(b): amended, on 25 September 2025, by [regulation 7(1)](../2025/185-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2025.md#LMS1468802) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2025 (SL 2025/185).
+- Regulation 25(2)(c): inserted, on 25 September 2025, by [regulation 7(2)](../2025/185-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2025.md#LMS1468802) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2025 (SL 2025/185).
 - Regulation 25(3): amended, on 24 May 2013, by [regulation 42(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212662) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
 
 </details>
@@ -704,7 +714,8 @@ The following is prescribed information for the purposes of [section 90B(1)](../
 (1) This regulation applies to the following applications and notices:
 
 - (a) an application to transfer all or part of a participating interest in a permit under [section 41](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246363) of the Act:
-- (b) a notice of change of control of permit participant or guarantor under [section 41A](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5230460) of the Act:
+- (b) a notice of change of control of a permit participant under [section 41AG](../../../act/public/1991/70-crown-minerals-act-1991.md#LMS1466003) of the Act:
+- (ba) a notice of change of control of a guarantor under [section 41A](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5230460) of the Act:
 - (c) an application for consent to a dealing with the permit under [section 41B](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5230466) of the Act:
 - (d) an application for consent to a change of permit operator under [section 41C](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5230468) of the Act.
 
@@ -716,13 +727,16 @@ The following is prescribed information for the purposes of [section 90B(1)](../
 (3) The application or notice must be accompanied by—
 
 - (a) the prescribed fee or evidence of it having been paid; and
-- (b) the information required under [section 41](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246363), [41A](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5230460), [41B](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5230466), or [41C](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5230468), as the case may be.
+- (b) the information required under [section 41](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246363), [41AG](../../../act/public/1991/70-crown-minerals-act-1991.md#LMS1466003),[41A](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5230460), [41B](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5230466), or [41C](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5230468), as the case may be.
 
 (4) The application or notice and accompanying material must be lodged with the chief executive.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 28: replaced, on 24 May 2013, by [regulation 25](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212619) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Regulation 28(1)(b): replaced, on 25 September 2025, by [regulation 8(1)](../2025/185-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2025.md#LMS1468803) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2025 (SL 2025/185).
+- Regulation 28(1)(ba): inserted, on 25 September 2025, by [regulation 8(1)](../2025/185-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2025.md#LMS1468803) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2025 (SL 2025/185).
+- Regulation 28(3)(b): amended, on 25 September 2025, by [regulation 8(2)](../2025/185-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2025.md#LMS1468803) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2025 (SL 2025/185).
 
 </details>
 
@@ -865,7 +879,7 @@ A notice of appeal under clause 16(3) of [Schedule 1](../../../act/public/1991/7
 
 #### 33 Permit holder must supply chief executive with reports and records on prospecting, exploration, and mining activities
 
-(1) A permit holder must supply to the chief executive, not later than 40 working days after the commencement of each permit year, any reports and records specified in subclause (2) that—
+(1) A permit holder (except a Tier 3 permit holder) must supply to the chief executive, not later than 40 working days after the commencement of each permit year, any reports and records specified in subclause (2) that—
 
 - (a) were created in the immediately preceding permit year; and
 - (b) relate to prospecting, exploration, or mining activities undertaken in relation to the permit.
@@ -891,12 +905,23 @@ A notice of appeal under clause 16(3) of [Schedule 1](../../../act/public/1991/7
 
 (5) A map or plan supplied as part of a report or record must contain the information specified in paragraph (b) of the definition of map in [regulation 4](#DLM1120051).
 
+(6) A Tier 3 permit holder must comply with a notice given under subclause (7).
+
+(7) The chief executive may, not later than 20 working days after the commencement of a permit year, give a Tier 3 permit holder notice—
+
+- (a) that the permit holder must supply to the chief executive the reports, records, or information specified in the notice (which must be reports, records, or information referred to in subclauses (1) to (5)); and
+- (b) of the reasons why the chief executive wants to have the reports, records, or information; and
+- (c) of the date by which the reports, records, or information must be supplied to the chief executive, which must be at least 40 working days after the date that the notice is given.
+
 <details><summary>Amendment history</summary>
 
 - Regulation 33 heading: replaced, on 24 May 2013, by [regulation 31(1)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212627) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
 - Regulation 33(1): replaced, on 24 May 2013, by [regulation 31(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212627) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Regulation 33(1): amended, on 25 September 2025, by [regulation 9(1)](../2025/185-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2025.md#LMS1468804) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2025 (SL 2025/185).
 - Regulation 33(2): replaced, on 24 May 2013, by [regulation 31(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212627) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
 - Regulation 33(3): replaced, on 24 May 2013, by [regulation 31(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212627) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Regulation 33(6): inserted, on 25 September 2025, by [regulation 9(2)](../2025/185-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2025.md#LMS1468804) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2025 (SL 2025/185).
+- Regulation 33(7): inserted, on 25 September 2025, by [regulation 9(2)](../2025/185-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2025.md#LMS1468804) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2025 (SL 2025/185).
 
 </details>
 
@@ -923,12 +948,15 @@ All reports and records supplied under [regulation 33](#DLM1120093) must be comp
 
 (4) The first report to be supplied under this regulation must relate to the 2013 calendar year.
 
+(5) This regulation does not apply to a Tier 3 permit.
+
 <details><summary>Amendment history</summary>
 
 - Regulation 35 heading: amended, on 24 May 2013, by [regulation 32(1)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212628) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
 - Regulation 35(1): replaced, on 24 May 2013, by [regulation 32(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212628) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
 - Regulation 35(2)(a): replaced, on 24 May 2013, by [regulation 32(3)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212628) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
 - Regulation 35(4): replaced, on 24 May 2013, by [regulation 32(4)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212628) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Regulation 35(5): inserted, on 25 September 2025, by [regulation 10](../2025/185-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2025.md#LMS1468805) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2025 (SL 2025/185).
 
 </details>
 
@@ -972,12 +1000,15 @@ All reports and records supplied under [regulation 33](#DLM1120093) must be comp
 
 (3) The first report to be supplied under this regulation must relate to the 2013 calendar year.
 
+(4) This regulation does not apply to a Tier 3 permit.
+
 <details><summary>Amendment history</summary>
 
 - Regulation 37 heading: amended, on 24 May 2013, by [regulation 34(1)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212630) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
 - Regulation 37(1): replaced, on 24 May 2013, by [regulation 34(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212630) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
 - Regulation 37(2)(a): replaced, on 24 May 2013, by [regulation 34(3)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212630) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
 - Regulation 37(3): replaced, on 24 May 2013, by [regulation 34(4)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212630) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Regulation 37(4): inserted, on 25 September 2025, by [regulation 11](../2025/185-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2025.md#LMS1468806) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2025 (SL 2025/185).
 
 </details>
 
@@ -1037,13 +1068,31 @@ All reports and records supplied under [regulation 33](#DLM1120093) must be comp
 
 </details>
 
+<a id="LMS1522471"></a>
+
+#### 39A Annual report on mining activities under Tier 3 permits
+
+(1) The holder of a Tier 3 permit must supply to the chief executive, not later than 31 March following the end of each calendar year, a report on the following matters in relation to that calendar year:
+
+- (a) whether mining activities have been confined to the permit area; and
+- (b) the number of days on which mining activities took place; and
+- (c) the amount of gold recovered under the permit.
+
+(2) The report must be in the form prescribed by the chief executive.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 39A: inserted, on 25 September 2025, by [regulation 12](../2025/185-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2025.md#LMS1468808) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2025 (SL 2025/185).
+
+</details>
+
 ### Reports and other documents on expiry or surrender of permit
 
 <a id="DLM1120102"></a>
 
 #### 40 Reports and other documents on expiry or surrender of permit
 
-(1) Subclause (2) applies to a permit holder if—
+(1) Subclause (2) applies to a permit holder (except a Tier 3 permit holder) if—
 
 - (a) the permit concerned expires in accordance with [section 35](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246346) of the Act; or
 - (b) the permit holder applies to surrender the permit concerned under [section 40(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246361) of the Act.
@@ -1057,12 +1106,23 @@ All reports and records supplied under [regulation 33](#DLM1120093) must be comp
 
 (4) To avoid doubt, this regulation does not apply to a permit holder if only a part of the permit is surrendered.
 
+(5) A Tier 3 permit holder must comply with a notice given under subclause (6).
+
+(6) The chief executive may, not later than 20 working days after an event described in subclause (1)(a) or (b), give a Tier 3 permit holder notice—
+
+- (a) that the permit holder must supply to the chief executive the data, reports, or other documents specified in the notice (which must be data, reports, or other documents referred to in subclause (2)(a)); and
+- (b) of the reasons why the chief executive wants to have the data, reports, or other documents; and
+- (c) of the date by which the data, reports, or other documents must be supplied to the chief executive, which must be at least 40 working days after the date that the notice is given.
+
 <details><summary>Amendment history</summary>
 
+- Regulation 40(1): amended, on 25 September 2025, by [regulation 13(1)](../2025/185-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2025.md#LMS1468809) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2025 (SL 2025/185).
 - Regulation 40(1)(b): amended, on 24 May 2013, by [regulation 37(1)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212634) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
 - Regulation 40(2): replaced, on 24 May 2013, by [regulation 37(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212634) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
 - Regulation 40(3): amended, on 24 May 2013, by [regulation 37(3)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212634) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
 - Regulation 40(4): inserted, on 24 May 2013, by [regulation 37(4)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212634) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Regulation 40(5): inserted, on 25 September 2025, by [regulation 13(2)](../2025/185-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2025.md#LMS1468809) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2025 (SL 2025/185).
+- Regulation 40(6): inserted, on 25 September 2025, by [regulation 13(2)](../2025/185-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2025.md#LMS1468809) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2025 (SL 2025/185).
 
 </details>
 
@@ -1070,7 +1130,7 @@ All reports and records supplied under [regulation 33](#DLM1120093) must be comp
 
 #### 41 Reports and other documents required on revocation of permit
 
-(1) Subclause (2) applies to a permit holder if the permit concerned is revoked in accordance with [section 39](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246358) of the Act.
+(1) Subclause (2) applies to a permit holder (except a Tier 3 permit holder) if the permit concerned is revoked in accordance with [section 39](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246358) of the Act.
 
 (2) The permit holder must supply to the chief executive—
 
@@ -1079,11 +1139,22 @@ All reports and records supplied under [regulation 33](#DLM1120093) must be comp
 
 (3) The documents required by subclause (2) must be supplied not later than 40 working days after the permit is revoked.
 
+(4) A Tier 3 permit holder must comply with a notice given under subclause (5).
+
+(5) The chief executive may, not later than 20 working days after revoking a Tier 3 permit, give the permit holder notice—
+
+- (a) that the permit holder must supply to the chief executive the data, reports, or other documents specified in the notice (which must be data, reports, or other documents referred to in subclause (2)(a)); and
+- (b) of the reasons why the chief executive wants to have the data, reports, or other documents; and
+- (c) of the date by which the data, reports, or other documents must be supplied to the chief executive, which must be at least 40 working days after the date that the notice is given.
+
 <details><summary>Amendment history</summary>
 
+- Regulation 41(1): amended, on 25 September 2025, by [regulation 14(1)](../2025/185-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2025.md#LMS1468810) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2025 (SL 2025/185).
 - Regulation 41(1): amended, on 24 May 2013, by [regulation 38(1)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212635) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
 - Regulation 41(2): replaced, on 24 May 2013, by [regulation 38(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212635) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
 - Regulation 41(3): amended, on 24 May 2013, by [regulation 38(3)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212635) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Regulation 41(4): inserted, on 25 September 2025, by [regulation 14(2)](../2025/185-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2025.md#LMS1468810) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2025 (SL 2025/185).
+- Regulation 41(5): inserted, on 25 September 2025, by [regulation 14(2)](../2025/185-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2025.md#LMS1468810) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2025 (SL 2025/185).
 
 </details>
 
@@ -1091,7 +1162,7 @@ All reports and records supplied under [regulation 33](#DLM1120093) must be comp
 
 #### 42 Reports and other documents required if permit area partially surrendered or relinquished
 
-(1) Subclause (2) applies to a permit holder if the permit holder—
+(1) Subclause (2) applies to a permit holder (except a Tier 3 permit holder) if the permit holder—
 
 - (a) applies to surrender part of the permit under [section 40(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246361) of the Act or as otherwise required by the conditions of the permit; or
 - (b) relinquishes part of the permit area by operation of any of [sections 35A to 35C](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5228925) of the Act.
@@ -1116,6 +1187,27 @@ All reports and records supplied under [regulation 33](#DLM1120093) must be comp
 <details><summary>Amendment history</summary>
 
 - Regulation 42: replaced, on 24 May 2013, by [regulation 39](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212636) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Regulation 42(1): amended, on 25 September 2025, by [regulation 15](../2025/185-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2025.md#LMS1468811) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2025 (SL 2025/185).
+
+</details>
+
+<a id="LMS1522530"></a>
+
+#### 42A Reports or other documents required if Tier 3 permit area partially surrendered
+
+(1) This regulation applies if the holder of a Tier 3 permit applies to surrender part of the permit under [section 40(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246361) of the Act or as otherwise required by the conditions of the permit.
+
+(2) The permit holder must comply with a notice given under subclause (3).
+
+(3) The chief executive may, not later than 20 working days after the permit holder makes the application, give the permit holder notice—
+
+- (a) that the permit holder must supply to the chief executive the reports or other documents specified in the notice (which must be reports or other documents referred to in [regulation 42(2) and (4)](#DLM1120104)); and
+- (b) of the reasons why the chief executive wants to have the reports or other documents; and
+- (c) of the date by which the reports or other documents must be supplied to the chief executive, which must be at least 40 working days after the date that the notice is given.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 42A: inserted, on 25 September 2025, by [regulation 16](../2025/185-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2025.md#LMS1468813) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2025 (SL 2025/185).
 
 </details>
 
@@ -1846,7 +1938,13 @@ A statement on any other matter the applicant considers relevant to support the 
 
 <a id="DLM1363102"></a>
 
-## Part 3 Information to accompany mining permit application under regulation 18
+## Part 3 Information to accompany mining permit application (Tier 1 or Tier 2) under regulation 18
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 3 heading: amended, on 25 September 2025, by [regulation 17(1)](../2025/185-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2025.md#LMS1468814) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2025 (SL 2025/185).
+
+</details>
 
 <a id="DLM5239808"></a>
 
@@ -2046,6 +2144,136 @@ A statement on any other matter the applicant considers relevant to support the 
 <details><summary>Amendment history</summary>
 
 - Schedule 2 Part 3 item 11: inserted, on 24 May 2013, by [regulation 44(16)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
+
+<a id="LMS1522546"></a>
+
+## Part 4 Information to accompany mining permit application (Tier 3) under regulation 18
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 4: inserted, on 25 September 2025, by [regulation 17(2)](../2025/185-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2025.md#LMS1468814) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2025 (SL 2025/185).
+
+</details>
+
+<a id="LMS1522536"></a>
+
+#### 1
+
+The particulars of the person who is responsible for the application.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 4 item 1: inserted, on 25 September 2025, by [regulation 17(2)](../2025/185-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2025.md#LMS1468814) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2025 (SL 2025/185).
+
+</details>
+
+<a id="LMS1522537"></a>
+
+#### 2
+
+A statement of the technical capability and the financial capability of the applicant, together with supporting evidence.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 4 item 2: inserted, on 25 September 2025, by [regulation 17(2)](../2025/185-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2025.md#LMS1468814) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2025 (SL 2025/185).
+
+</details>
+
+<a id="LMS1522538"></a>
+
+#### 3
+
+If the application is on behalf of 2 or more persons, an explanation of each person’s interest in the permit (including the percentage of the share of the permit that each person will hold).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 4 item 3: inserted, on 25 September 2025, by [regulation 17(2)](../2025/185-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2025.md#LMS1468814) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2025 (SL 2025/185).
+
+</details>
+
+<a id="LMS1522539"></a>
+
+#### 4
+
+If the application is on behalf of 2 or more persons, the proposed permit operator.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 4 item 4: inserted, on 25 September 2025, by [regulation 17(2)](../2025/185-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2025.md#LMS1468814) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2025 (SL 2025/185).
+
+</details>
+
+<a id="LMS1522540"></a>
+
+#### 5
+
+The area of land to which the application relates (in hectares).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 4 item 5: inserted, on 25 September 2025, by [regulation 17(2)](../2025/185-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2025.md#LMS1468814) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2025 (SL 2025/185).
+
+</details>
+
+<a id="LMS1522541"></a>
+
+#### 6
+
+A map of the permit area.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 4 item 6: inserted, on 25 September 2025, by [regulation 17(2)](../2025/185-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2025.md#LMS1468814) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2025 (SL 2025/185).
+
+</details>
+
+<a id="LMS1522542"></a>
+
+#### 7
+
+A statement outlining the basis for the applicant’s belief that gold is present in the permit area.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 4 item 7: inserted, on 25 September 2025, by [regulation 17(2)](../2025/185-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2025.md#LMS1468814) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2025 (SL 2025/185).
+
+</details>
+
+<a id="LMS1522543"></a>
+
+#### 8
+
+An estimate of the number of days per year the permit holder will conduct mining if the application is granted.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 4 item 8: inserted, on 25 September 2025, by [regulation 17(2)](../2025/185-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2025.md#LMS1468814) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2025 (SL 2025/185).
+
+</details>
+
+<a id="LMS1522544"></a>
+
+#### 9
+
+An estimate of the amount of gold that will be recovered each year.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 4 item 9: inserted, on 25 September 2025, by [regulation 17(2)](../2025/185-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2025.md#LMS1468814) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2025 (SL 2025/185).
+
+</details>
+
+<a id="LMS1522545"></a>
+
+#### 10
+
+A statement on any other matter the applicant considers relevant to support the application.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 4 item 10: inserted, on 25 September 2025, by [regulation 17(2)](../2025/185-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2025.md#LMS1468814) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2025 (SL 2025/185).
 
 </details>
 
@@ -2265,7 +2493,13 @@ If the application is to decrease the minerals to which the permit relates,—
 
 <a id="DLM1363106"></a>
 
-## Part 4 Information to accompany application under regulation 23 to extend land to which mining permit relates
+## Part 4 Information to accompany application under regulation 23 to extend land to which mining permit (Tier 1 or Tier 2) relates
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 4 heading: amended, on 25 September 2025, by [regulation 18(1)](../2025/185-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2025.md#LMS1468815) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2025 (SL 2025/185).
+
+</details>
 
 <a id="DLM1317155"></a>
 
@@ -2344,6 +2578,100 @@ The following information to accompany the estimates prepared under item 5(b)(ii
 <details><summary>Amendment history</summary>
 
 - Schedule 3 Part 4 item 6: inserted, on 24 May 2013, by [regulation 45(17)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
+
+<a id="LMS1522566"></a>
+
+## Part 4A Information to accompany application under regulation 23 to extend land to which Tier 3 permit relates
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 4A: inserted, on 25 September 2025, by [regulation 18(2)](../2025/185-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2025.md#LMS1468815) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2025 (SL 2025/185).
+
+</details>
+
+<a id="LMS1522559"></a>
+
+#### 1
+
+The reference number of the permit concerned.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 4A item 1: inserted, on 25 September 2025, by [regulation 18(2)](../2025/185-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2025.md#LMS1468815) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2025 (SL 2025/185).
+
+</details>
+
+<a id="LMS1522560"></a>
+
+#### 2
+
+The particulars of the person who is responsible for the application.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 4A item 2: inserted, on 25 September 2025, by [regulation 18(2)](../2025/185-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2025.md#LMS1468815) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2025 (SL 2025/185).
+
+</details>
+
+<a id="LMS1522561"></a>
+
+#### 3
+
+The area of land to which the proposed extension would apply (in hectares).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 4A item 3: inserted, on 25 September 2025, by [regulation 18(2)](../2025/185-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2025.md#LMS1468815) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2025 (SL 2025/185).
+
+</details>
+
+<a id="LMS1522562"></a>
+
+#### 4
+
+The total permit area (in hectares) if the application is granted.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 4A item 4: inserted, on 25 September 2025, by [regulation 18(2)](../2025/185-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2025.md#LMS1468815) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2025 (SL 2025/185).
+
+</details>
+
+<a id="LMS1522563"></a>
+
+#### 5
+
+A map showing the land for which the proposed extension is sought in relation to the existing permit area.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 4A item 5: inserted, on 25 September 2025, by [regulation 18(2)](../2025/185-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2025.md#LMS1468815) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2025 (SL 2025/185).
+
+</details>
+
+<a id="LMS1522564"></a>
+
+#### 6
+
+A statement outlining the basis for the applicant’s belief that gold is present in the area of land to which the proposed extension would apply.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 4A item 6: inserted, on 25 September 2025, by [regulation 18(2)](../2025/185-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2025.md#LMS1468815) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2025 (SL 2025/185).
+
+</details>
+
+<a id="LMS1522565"></a>
+
+#### 7
+
+A statement on any other matter the applicant considers relevant to support the application.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 4A item 7: inserted, on 25 September 2025, by [regulation 18(2)](../2025/185-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2025.md#LMS1468815) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2025 (SL 2025/185).
 
 </details>
 
@@ -2445,7 +2773,13 @@ A statement as to whether the proposed prospecting activities will investigate t
 
 <a id="DLM1363108"></a>
 
-## Part 6 Information to accompany application under regulation 25 to extend duration of mining permit
+## Part 6 Information to accompany application under regulation 25 to extend duration of mining permit (Tier 1 or Tier 2)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 6 heading: amended, on 25 September 2025, by [regulation 18(3)](../2025/185-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2025.md#LMS1468815) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2025 (SL 2025/185).
+
+</details>
 
 <a id="DLM1317166"></a>
 
@@ -2557,6 +2891,112 @@ The following information to accompany the estimates prepared under item 4(b)(ii
 <details><summary>Amendment history</summary>
 
 - Schedule 3 Part 6 item 5: inserted, on 24 May 2013, by [regulation 45(26)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
+
+<a id="LMS1522589"></a>
+
+## Part 6A Information to accompany application under regulation 25 to extend duration of Tier 3 permit
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 6A heading: inserted, on 25 September 2025, by [regulation 18(4)](../2025/185-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2025.md#LMS1468815) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2025 (SL 2025/185).
+
+</details>
+
+<a id="LMS1522581"></a>
+
+#### 1
+
+The reference number of the permit concerned.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 6A item 1: inserted, on 25 September 2025, by [regulation 18(4)](../2025/185-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2025.md#LMS1468815) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2025 (SL 2025/185).
+
+</details>
+
+<a id="LMS1522582"></a>
+
+#### 2
+
+The particulars of the person who is responsible for the application.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 6A item 2: inserted, on 25 September 2025, by [regulation 18(4)](../2025/185-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2025.md#LMS1468815) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2025 (SL 2025/185).
+
+</details>
+
+<a id="LMS1522583"></a>
+
+#### 3
+
+A statement of the duration of the extension sought.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 6A item 3: inserted, on 25 September 2025, by [regulation 18(4)](../2025/185-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2025.md#LMS1468815) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2025 (SL 2025/185).
+
+</details>
+
+<a id="LMS1522584"></a>
+
+#### 4
+
+A statement outlining the basis for the applicant’s belief that gold continues to be present in the permit area.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 6A item 4: inserted, on 25 September 2025, by [regulation 18(4)](../2025/185-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2025.md#LMS1468815) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2025 (SL 2025/185).
+
+</details>
+
+<a id="LMS1522585"></a>
+
+#### 5
+
+An estimate of the number of days per year the permit holder will conduct mining if the application is granted.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 6A item 5: inserted, on 25 September 2025, by [regulation 18(4)](../2025/185-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2025.md#LMS1468815) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2025 (SL 2025/185).
+
+</details>
+
+<a id="LMS1522586"></a>
+
+#### 6
+
+An estimate of the amount of gold that will be recovered each year.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 6A item 6: inserted, on 25 September 2025, by [regulation 18(4)](../2025/185-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2025.md#LMS1468815) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2025 (SL 2025/185).
+
+</details>
+
+<a id="LMS1522587"></a>
+
+#### 7
+
+A statement of the reasons why, in the permit holder’s opinion, the Minister should extend the duration of the permit, including an explanation as to why the discovery to which the permit relates cannot be economically depleted before the current permit expires.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 6A item 7: inserted, on 25 September 2025, by [regulation 18(4)](../2025/185-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2025.md#LMS1468815) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2025 (SL 2025/185).
+
+</details>
+
+<a id="LMS1522588"></a>
+
+#### 8
+
+A statement on any other matter the applicant considers relevant to support the application.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 6A item 8: inserted, on 25 September 2025, by [regulation 18(4)](../2025/185-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2025.md#LMS1468815) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2025 (SL 2025/185).
 
 </details>
 
@@ -3717,6 +4157,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2025](../2025/185-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2025.md#LMS1468790) (SL 2025/185)
 
 [Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2024](../2024/57-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2024.md#LMS947754) (SL 2024/57)
 
