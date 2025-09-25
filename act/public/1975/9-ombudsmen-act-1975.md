@@ -9,9 +9,9 @@ assent: "1975-06-26"
 
 # Ombudsmen Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2025-08-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2025-09-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 August 2025
+**Version as at:** 25 September 2025
 
 **Assent:** 26 June 1975
 
@@ -1291,7 +1291,7 @@ Treasury
 | Cancer Control Agency | Ministry of Health |
 | Charter School Agency | Ministry of Education |
 | Ministry for Ethnic Communities | Department of Internal Affairs |
-| National Emergency Management Agency | Department of the Prime Minister and Cabinet |
+| National Emergency Management Agency | Department of Internal Affairs |
 | Office of Treaty Settlements and Takutai Moana—Te Tari Whakatau | Ministry of Justice |
 
 <details><summary>Amendment history</summary>
@@ -1302,6 +1302,7 @@ Treasury
 - Schedule 1 Part 1A Māori Health Authority: repealed, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Schedule 1 Part 1A Ministry for Disabled People: repealed, on 1 December 2024, by [clause 4(2)](../../../secondary-legislation/pco-drafted/2024/210-ombudsmen-ministry-of-disabled-people-order-2024.md#LMS990889) of the Ombudsmen (Ministry of Disabled People) Order 2024 (SL 2024/210).
 - Schedule 1 Part 1A Ministry for Ethnic Communities: inserted, on 1 July 2021, by [clause 3](../../../secondary-legislation/pco-drafted/2021/79-ombudsmen-ministry-for-ethnic-communities-order-2021.md#LMS474737) of the Ombudsmen (Ministry for Ethnic Communities) Order 2021 (LI 2021/79).
+- Schedule 1 Part 1A National Emergency Management Agency: amended, on 25 September 2025, by [clause 4](../../../secondary-legislation/pco-drafted/2025/160-ombudsmen-national-emergency-management-agency-order-2025.md#LMS1458980) of the Ombudsmen (National Emergency Management Agency) Order 2025 (SL 2025/160).
 - Schedule 1 Part 1A Office for Māori Crown Relations—Te Arawhiti: repealed, on 12 June 2025, by [clause 4](../../../secondary-legislation/pco-drafted/2025/82-ombudsmen-office-of-treaty-settlements-and-takutai-moanate-tari-whakatau-order.md#LMS1433318) of the Ombudsmen (Office of Treaty Settlements and Takutai Moana—Te Tari Whakatau) Order 2025 (SL 2025/82).
 - Schedule 1 Part 1A Office of Treaty Settlements and Takutai Moana—Te Tari Whakatau: inserted, on 12 June 2025, by [clause 4](../../../secondary-legislation/pco-drafted/2025/82-ombudsmen-office-of-treaty-settlements-and-takutai-moanate-tari-whakatau-order.md#LMS1433318) of the Ombudsmen (Office of Treaty Settlements and Takutai Moana—Te Tari Whakatau) Order 2025 (SL 2025/82).
 - Schedule 1 Part 1A Social Wellbeing Agency: repealed, on 1 July 2024, by [clause 4(2)](../../../secondary-legislation/pco-drafted/2024/74-ombudsmen-social-investment-agency-order-2024.md#LMS958437) of the Ombudsmen (Social Investment Agency) Order 2024 (SL 2024/74).
@@ -2320,6 +2321,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 Local Government (Water Services) (Repeals and Amendments) Act 2025 (2025 No 43): [sections 111(2)](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463582), [172](../2025/43-local-government-water-services-repeals-and-amendments-act-2025.md#LMS1463775)
+
+[Ombudsmen (National Emergency Management Agency) Order 2025](../../../secondary-legislation/pco-drafted/2025/160-ombudsmen-national-emergency-management-agency-order-2025.md#LMS1458973) (SL 2025/160)
 
 Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34): [sections 14](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002866), [25](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002891)
 
