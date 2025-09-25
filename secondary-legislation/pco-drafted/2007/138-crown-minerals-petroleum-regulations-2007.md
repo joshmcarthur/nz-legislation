@@ -10,9 +10,9 @@ gazetted: "2007-05-31"
 
 # Crown Minerals (Petroleum) Regulations 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/138-crown-minerals-petroleum-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/138-crown-minerals-petroleum-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/138-crown-minerals-petroleum-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/138/en/2024-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/138-crown-minerals-petroleum-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/138-crown-minerals-petroleum-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/138-crown-minerals-petroleum-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/138/en/2025-09-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 June 2024
+**Version as at:** 25 September 2025
 
 Anand Satyanand, Governor-General
 
@@ -52,6 +52,8 @@ These regulations come into force on 1 July 2007.
 
 **Act** means the [Crown Minerals Act 1991](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM242535)
 
+**associated party**, in relation to an NPP, has the meaning given in [regulation 5AA](#LMS1522476)
+
 **calendar year** means a period of 12 months ending with 31 December
 
 **co-ordinates** means—
@@ -77,6 +79,13 @@ These regulations come into force on 1 July 2007.
 - (b) includes wet gas and residual gas remaining after the extraction of condensate from wet gas
 
 **map** has the meaning set out in [regulation 4](#DLM438007)
+
+**NPO**, in relation to an application for a permit, means the person nominated in the application as the permit operator
+
+**NPP**, in relation to an application for a permit,—
+
+- (a) means a person nominated in the application as a person who will hold a participating interest in the permit if the application is granted; and
+- (b) includes the NPO
 
 **particulars** means a person's full name, address for service, email address, and contact telephone number
 
@@ -110,10 +119,13 @@ These regulations come into force on 1 July 2007.
 
 - Regulation 3(1) **accounting profits royalty**: revoked, on 24 May 2013, by [regulation 4(1)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156508) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
 - Regulation 3(1) **ad valorem royalty**: revoked, on 24 May 2013, by [regulation 4(1)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156508) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+- Regulation 3(1) **associated party**: inserted, on 25 September 2025, by [regulation 4](../2025/188-crown-minerals-petroleum-amendment-regulations-2025.md#LMS1468573) of the Crown Minerals (Petroleum) Amendment Regulations 2025 (SL 2025/188).
 - Regulation 3(1) **calendar year**: inserted, on 24 May 2013, by [regulation 4(2)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156508) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
 - Regulation 3(1) **form prescribed by the chief executive**: inserted, on 24 May 2013, by [regulation 4(2)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156508) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
 - Regulation 3(1) **half-year**: revoked, on 24 May 2013, by [regulation 4(1)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156508) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
 - Regulation 3(1) **net sales revenue**: revoked, on 24 May 2013, by [regulation 4(1)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156508) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+- Regulation 3(1) **NPO**: inserted, on 25 September 2025, by [regulation 4](../2025/188-crown-minerals-petroleum-amendment-regulations-2025.md#LMS1468573) of the Crown Minerals (Petroleum) Amendment Regulations 2025 (SL 2025/188).
+- Regulation 3(1) **NPP**: inserted, on 25 September 2025, by [regulation 4](../2025/188-crown-minerals-petroleum-amendment-regulations-2025.md#LMS1468573) of the Crown Minerals (Petroleum) Amendment Regulations 2025 (SL 2025/188).
 - Regulation 3(1) **permit**: inserted, on 11 June 2009, by [regulation 4](../2009/126-crown-minerals-petroleum-amendment-regulations-2009.md#DLM2020937) of the Crown Minerals (Petroleum) Amendment Regulations 2009 (SR 2009/126).
 - Regulation 3(1) **Petroleum Resources Management System**: inserted, on 24 May 2013, by [regulation 4(2)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156508) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
 - Regulation 3(1) **quarter-year**: revoked, on 24 May 2013, by [regulation 4(1)](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156508) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
@@ -166,6 +178,24 @@ In these regulations, unless the context otherwise requires, **map**,—
 <details><summary>Amendment history</summary>
 
 - Regulation 5(3): inserted, on 24 May 2013, by [regulation 5](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156521) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+
+</details>
+
+<a id="LMS1522476"></a>
+
+#### 5AA Definition of associated party
+
+(1) Entities are associated parties of an NPP if the entities directly or through 1 or more intermediaries exercise control over the NPP or are controlled by, or are under common control with, the NPP. Such entities may include, but are not limited to, holding companies and subsidiaries.
+
+(2) Individuals are associated parties of an NPP if they own, directly or indirectly, an interest in the voting power of the NPP that gives them significant influence over the NPP.
+
+(3) Key management personnel are associated parties of an NPP if they have authority and responsibility for planning, directing, and controlling the activities of the NPP. Such key management personnel may include, but are not limited to, directors and officers of the NPP.
+
+(4) Entities are associated parties of an NPP if a substantial interest in their voting power is owned, directly or indirectly, by any person described in subclause (2) or (3) who is able to exercise significant influence over the entities. Such entities may include, but are not limited to, entities owned by directors or major shareholders of the NPP and entities that have a member of key management in common with the NPP.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5AA: inserted, on 25 September 2025, by [regulation 5](../2025/188-crown-minerals-petroleum-amendment-regulations-2025.md#LMS1468575) of the Crown Minerals (Petroleum) Amendment Regulations 2025 (SL 2025/188).
 
 </details>
 
@@ -435,6 +465,25 @@ The information provided under [regulation 39(2)(b)](#DLM438062) that relates to
 
 </details>
 
+<a id="LMS1522478"></a>
+
+#### 18 Application for exploration permit (unless allocated by public tender)
+
+(1) An application to the chief executive under [section 23A](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5227519) of the Act for an exploration permit must be in the form prescribed by the chief executive and signed by the applicant.
+
+(2) The application must be accompanied by—
+
+- (a) the prescribed fee or evidence of it having been paid; and
+- (b) the information described in Part 1A of [Schedule 2](#DLM438312).
+
+(3) This regulation does not apply to any process under [section 24](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246327) of the Act by which a permit is offered for allocation by public tender.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 18: inserted, on 25 September 2025, by [regulation 6](../2025/188-crown-minerals-petroleum-amendment-regulations-2025.md#LMS1468577) of the Crown Minerals (Petroleum) Amendment Regulations 2025 (SL 2025/188).
+
+</details>
+
 <a id="DLM438031"></a>
 
 #### 18 Application for exploration permit (unless allocated by public tender)
@@ -594,7 +643,8 @@ The information provided under [regulation 39(2)(b)](#DLM438062) that relates to
 (1) This regulation applies to the following applications and notices:
 
 - (a) an application to transfer all or part of a participating interest in a permit under [section 41](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246363) of the Act:
-- (b) a notice of change of control of a permit participant or a guarantor under [section 41A](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5230460) of the Act:
+- (b) a notice of change of control of a prospecting permit for petroleum under [section 41AG](../../../act/public/1991/70-crown-minerals-act-1991.md#LMS1466003) of the Act:
+- (ba) a notice of change of control of a guarantor under [section 41A](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5230460) of the Act:
 - (c) an application for consent to a dealing with the permit under [section 41B](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5230466) of the Act:
 - (d) an application for consent to a change of permit operator under [section 41C](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5230468) of the Act.
 
@@ -606,21 +656,24 @@ The information provided under [regulation 39(2)(b)](#DLM438062) that relates to
 (3) The application or notice must be accompanied by—
 
 - (a) the prescribed fee or evidence of it having been paid; and
-- (b) the information required under [section 41](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246363), [41A](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5230460), [41B](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5230466), or [41C](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5230468) of the Act, as the case may be.
+- (b) the information required under [section 41](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246363), [41AG](../../../act/public/1991/70-crown-minerals-act-1991.md#LMS1466003), [41A](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5230460), [41B](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5230466), or [41C](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5230468) of the Act, as the case may be.
 
 (4) The application or notice and accompanying material must be lodged with the chief executive.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 24: replaced, on 24 May 2013, by [regulation 24](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156542) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+- Regulation 24(1)(b): replaced, on 25 September 2025, by [regulation 7(1)](../2025/188-crown-minerals-petroleum-amendment-regulations-2025.md#LMS1468578) of the Crown Minerals (Petroleum) Amendment Regulations 2025 (SL 2025/188).
+- Regulation 24(1)(ba): inserted, on 25 September 2025, by [regulation 7(1)](../2025/188-crown-minerals-petroleum-amendment-regulations-2025.md#LMS1468578) of the Crown Minerals (Petroleum) Amendment Regulations 2025 (SL 2025/188).
+- Regulation 24(3)(b): amended, on 25 September 2025, by [regulation 7(2)](../2025/188-crown-minerals-petroleum-amendment-regulations-2025.md#LMS1468578) of the Crown Minerals (Petroleum) Amendment Regulations 2025 (SL 2025/188).
 
 </details>
 
 <a id="LMS966726"></a>
 
-#### 24A Application for consent to change of control of permit operator of Tier 1 permit
+#### 24A Application for consent to change of control of certain permit operators and permit participants
 
-(1) This regulation applies to an application for consent to a change of control of a permit operator under [section 41AC](../../../act/public/1991/70-crown-minerals-act-1991.md#LMS160768) of the Act.
+(1) This regulation applies to an application for consent to a change of control under [section 41AC](../../../act/public/1991/70-crown-minerals-act-1991.md#LMS160768) of the Act.
 
 (2) An application must be signed by—
 
@@ -634,11 +687,14 @@ The information provided under [regulation 39(2)(b)](#DLM438062) that relates to
 
 (4) The application and accompanying material must be lodged with the chief executive.
 
-(5) In this regulation, **relevant person** means a person referred to in [section 41AA(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#LMS160734) of the Act who is proposed to obtain the power referred to in that subsection.
+(5) In subclause (2)(a), **relevant person** has the meaning given in [section 41AC](../../../act/public/1991/70-crown-minerals-act-1991.md#LMS160768) of the Act.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 24A: inserted, on 6 June 2024, by [regulation 5](../2024/56-crown-minerals-petroleum-amendment-regulations-2024.md#LMS954798) of the Crown Minerals (Petroleum) Amendment Regulations 2024 (SL 2024/56).
+- Regulation 24A heading: amended, on 25 September 2025, by [regulation 8(1)](../2025/188-crown-minerals-petroleum-amendment-regulations-2025.md#LMS1468580) of the Crown Minerals (Petroleum) Amendment Regulations 2025 (SL 2025/188).
+- Regulation 24A(1): amended, on 25 September 2025, by [regulation 8(2)](../2025/188-crown-minerals-petroleum-amendment-regulations-2025.md#LMS1468580) of the Crown Minerals (Petroleum) Amendment Regulations 2025 (SL 2025/188).
+- Regulation 24A(5): replaced, on 25 September 2025, by [regulation 8(3)](../2025/188-crown-minerals-petroleum-amendment-regulations-2025.md#LMS1468580) of the Crown Minerals (Petroleum) Amendment Regulations 2025 (SL 2025/188).
 
 </details>
 
@@ -1176,8 +1232,8 @@ A permit holder may flare or vent petroleum only if—
 
 (1) Subclause (2) applies to a permit holder if—
 
-- (a) the permit concerned expires in accordance with [section 35](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5226946) of the Act; or
-- (b) the permit holder applies to surrender the permit under [section 40(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5226964) of the Act.
+- (a) the permit concerned expires in accordance with [section 35](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246346) of the Act; or
+- (b) the permit holder applies to surrender the permit under [section 40(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246361) of the Act.
 
 (2) The permit holder must supply to the chief executive—
 
@@ -1198,7 +1254,7 @@ A permit holder may flare or vent petroleum only if—
 
 #### 43 Reports and other documents required on revocation of permit
 
-(1) Subclause (2) applies to a permit holder if the permit concerned is revoked under [section 39](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5226961) of the Act.
+(1) Subclause (2) applies to a permit holder if the permit concerned is revoked under [section 39](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246358) of the Act.
 
 (2) The permit holder must supply to the chief executive—
 
@@ -1219,7 +1275,7 @@ A permit holder may flare or vent petroleum only if—
 
 (1) Subclause (2) applies to a permit holder if the permit holder—
 
-- (a) applies to surrender part of the permit under [section 40(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5226964) of the Act or as otherwise required by the conditions of the permit; or
+- (a) applies to surrender part of the permit under [section 40(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246361) of the Act or as otherwise required by the conditions of the permit; or
 - (b) relinquishes part of the permit area by operation of any of [sections 35A to 35C](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5228925) of the Act.
 
 (2) The permit holder must supply to the chief executive a list of the documents required to be supplied to the chief executive under these regulations, and indicate the documents that relate to—
@@ -1237,7 +1293,7 @@ A permit holder may flare or vent petroleum only if—
 (6) For the purposes of this regulation, a permit is **relinquished** in relation to any land if—
 
 - (a) the land is excluded from the permit by the operation of any of [sections 35A to 35C](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5228925) of the Act or the permit; or
-- (b) the relevant part of the permit is surrendered under [section 40](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5226964) of the Act or otherwise required by the conditions of the permit.
+- (b) the relevant part of the permit is surrendered under [section 40](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246361) of the Act or otherwise required by the conditions of the permit.
 
 <details><summary>Amendment history</summary>
 
@@ -1684,11 +1740,12 @@ The requirements in [regulation 24A](#LMS966726) for an application under [secti
 
 ## Schedule 2 Information to accompany permit applications
 
-[rr 17](#DLM438030), [19](#DLM438032), [20](#DLM438033), [23](#DLM438036)
+[rr 17](#DLM438030), [18](#LMS1522478), [19](#DLM438032), [20](#DLM438033), [23](#DLM438036)
 
 <details><summary>Amendment history</summary>
 
 - Schedule 2: replaced, on 24 May 2013, by [regulation 49](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156588) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+- Schedule 2 heading: amended, on 25 September 2025, by [regulation 9(1)](../2025/188-crown-minerals-petroleum-amendment-regulations-2025.md#LMS1468581) of the Crown Minerals (Petroleum) Amendment Regulations 2025 (SL 2025/188).
 
 </details>
 
@@ -1743,6 +1800,208 @@ A statement of the proposed minimum work programme that—
 
 - (a) states its objectives and estimated cost; and
 - (b) identifies the technical rationale, milestones, and deliverables of the programme.
+
+<a id="LMS1522506"></a>
+
+### Part 1A Information to accompany exploration permit application under regulation 18 (unless allocated by public tender)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 1A: inserted, on 25 September 2025, by [regulation 9(2)](../2025/188-crown-minerals-petroleum-amendment-regulations-2025.md#LMS1468581) of the Crown Minerals (Petroleum) Amendment Regulations 2025 (SL 2025/188).
+
+</details>
+
+<a id="LMS1522494"></a>
+
+#### 1
+
+If the application is on behalf of 2 or more persons,—
+
+- (a) an explanation of each NPP’s interest in the permit; and
+- (b) a statement identifying which of them is the NPO.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 1A clause 1: inserted, on 25 September 2025, by [regulation 9(2)](../2025/188-crown-minerals-petroleum-amendment-regulations-2025.md#LMS1468581) of the Crown Minerals (Petroleum) Amendment Regulations 2025 (SL 2025/188).
+
+</details>
+
+<a id="LMS1522495"></a>
+
+#### 2
+
+A proposal in relation to the duration of the permit.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 1A clause 2: inserted, on 25 September 2025, by [regulation 9(2)](../2025/188-crown-minerals-petroleum-amendment-regulations-2025.md#LMS1468581) of the Crown Minerals (Petroleum) Amendment Regulations 2025 (SL 2025/188).
+
+</details>
+
+<a id="LMS1522496"></a>
+
+#### 3
+
+A map of the permit area.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 1A clause 3: inserted, on 25 September 2025, by [regulation 9(2)](../2025/188-crown-minerals-petroleum-amendment-regulations-2025.md#LMS1468581) of the Crown Minerals (Petroleum) Amendment Regulations 2025 (SL 2025/188).
+
+</details>
+
+<a id="LMS1522497"></a>
+
+#### 4
+
+A document that sets out the geographic co-ordinates of the turning points used to construct the permit area map (even if that data is included in the map provided under clause 3).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 1A clause 4: inserted, on 25 September 2025, by [regulation 9(2)](../2025/188-crown-minerals-petroleum-amendment-regulations-2025.md#LMS1468581) of the Crown Minerals (Petroleum) Amendment Regulations 2025 (SL 2025/188).
+
+</details>
+
+<a id="LMS1522498"></a>
+
+#### 5
+
+A description of the geology of the permit area that—
+
+- (a) demonstrates the applicant’s geological understanding of the area; and
+- (b) uses figures, maps, and cross-sections (where appropriate) to convey the information; and
+- (c) identifies any reports, surveys, or other information that the applicant has reviewed; and
+- (d) includes the following information (if any):
+  - (i) a description of studies by the applicant using geophysical data from the permit area:
+  - (ii) the applicant’s interpretation of seismic data of the permit area:
+  - (iii) the applicant’s interpretation of well data in the permit area:
+  - (iv) the applicant’s interpretation of the stratigraphy of the permit area:
+  - (v) the applicant’s interpretation of the structural geology of the permit area:
+  - (vi) a description of the hydrocarbon systems within the permit area:
+  - (vii) a play fairway analysis of the permit area.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 1A clause 5: inserted, on 25 September 2025, by [regulation 9(2)](../2025/188-crown-minerals-petroleum-amendment-regulations-2025.md#LMS1468581) of the Crown Minerals (Petroleum) Amendment Regulations 2025 (SL 2025/188).
+
+</details>
+
+<a id="LMS1522499"></a>
+
+#### 6
+
+A summary of the petroleum potential of the permit area, including—
+
+- (a) details of the applicant’s understanding of the permit area (including associated risks); and
+- (b) details of the plays, leads, and prospects to be progressed as part of the proposed work programme that include—
+  - (i) maps of leads and prospects showing their spatial distribution within or adjacent to the permit area; and
+  - (ii) any estimated volumes of petroleum; and
+  - (iii) a discussion of the basis for those estimates, including any uncertainty about the inputs to the calculations.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 1A clause 6: inserted, on 25 September 2025, by [regulation 9(2)](../2025/188-crown-minerals-petroleum-amendment-regulations-2025.md#LMS1468581) of the Crown Minerals (Petroleum) Amendment Regulations 2025 (SL 2025/188).
+
+</details>
+
+<a id="LMS1522500"></a>
+
+#### 7
+
+A summary of the results of any previous prospecting and exploration work in relation to the permit area.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 1A clause 7: inserted, on 25 September 2025, by [regulation 9(2)](../2025/188-crown-minerals-petroleum-amendment-regulations-2025.md#LMS1468581) of the Crown Minerals (Petroleum) Amendment Regulations 2025 (SL 2025/188).
+
+</details>
+
+<a id="LMS1522501"></a>
+
+#### 8
+
+A statement of the proposed work programme that includes the information described in [Part 1](#LMS1522708) of Schedule 2A.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 1A clause 8: inserted, on 25 September 2025, by [regulation 9(2)](../2025/188-crown-minerals-petroleum-amendment-regulations-2025.md#LMS1468581) of the Crown Minerals (Petroleum) Amendment Regulations 2025 (SL 2025/188).
+
+</details>
+
+<a id="LMS1522502"></a>
+
+#### 9
+
+A statement of the applicant’s technical capabilities—
+
+- (a) to deliver the proposed work programme; and
+- (b) to comply with the relevant obligations imposed on a permit holder under [subparts 2](../../../act/public/1991/70-crown-minerals-act-1991.md#LMS622158) and [3](../../../act/public/1991/70-crown-minerals-act-1991.md#LMS926046) of Part 1B of the Act—
+
+that includes the information described in [Part 2](#LMS1522718) of Schedule 2A.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 1A clause 9: inserted, on 25 September 2025, by [regulation 9(2)](../2025/188-crown-minerals-petroleum-amendment-regulations-2025.md#LMS1468581) of the Crown Minerals (Petroleum) Amendment Regulations 2025 (SL 2025/188).
+
+</details>
+
+<a id="LMS1522503"></a>
+
+#### 10
+
+A statement of the applicant’s financial capabilities to—
+
+- (a) deliver the proposed work programme; and
+- (b) comply with the financial obligations imposed on a permit holder under [subparts 2](../../../act/public/1991/70-crown-minerals-act-1991.md#LMS622158) and [3](../../../act/public/1991/70-crown-minerals-act-1991.md#LMS926046) of Part 1B of the Act; and
+- (c) comply with the financial obligations imposed on a permit holder relating to payment of fees and royalties under the Act—
+
+that—
+
+- (a) takes into account all associated costs (for example, mobilisation and demobilisation costs associated with exploration drilling); and
+- (b) where relevant, is supported by credible evidence (for example, costing from suppliers); and
+- (c) includes the information described in [Part 3](#LMS1522724) of Schedule 2A.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 1A clause 10: inserted, on 25 September 2025, by [regulation 9(2)](../2025/188-crown-minerals-petroleum-amendment-regulations-2025.md#LMS1468581) of the Crown Minerals (Petroleum) Amendment Regulations 2025 (SL 2025/188).
+
+</details>
+
+<a id="LMS1522504"></a>
+
+#### 11
+
+A statement of each NPP’s compliance history—
+
+- (a) in relation to any current permit in which the NPP or an associated party holds a participating interest or an equivalent interest (if a permit from another jurisdiction); and
+- (b) in relation to any permit in which the NPP or an associated party held a participating interest or an equivalent interest (if a permit from another jurisdiction) within the 10 years before the date of the permit application—
+
+that includes the information described in [Part 4](#LMS1522735) of Schedule 2A.
+
+(*See* the definition of permit in [clause 20](#LMS1522729) of Schedule 2A.)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 1A clause 11: inserted, on 25 September 2025, by [regulation 9(2)](../2025/188-crown-minerals-petroleum-amendment-regulations-2025.md#LMS1468581) of the Crown Minerals (Petroleum) Amendment Regulations 2025 (SL 2025/188).
+
+</details>
+
+<a id="LMS1522505"></a>
+
+#### 12
+
+A statement of the NPO’s health and safety and environmental capabilities and systems—
+
+- (a) for the types of activities proposed under the permit; and
+- (b) for the purposes of meeting the requirements of the specified Acts—
+
+that includes the information described in Part 5 of Schedule 2A.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 1A clause 12: inserted, on 25 September 2025, by [regulation 9(2)](../2025/188-crown-minerals-petroleum-amendment-regulations-2025.md#LMS1468581) of the Crown Minerals (Petroleum) Amendment Regulations 2025 (SL 2025/188).
+
+</details>
 
 <a id="DLM5228574"></a>
 
@@ -1860,16 +2119,637 @@ A statement of the duration of the extension sought.
 
 A statement of the reasons why, in the permit holder's opinion, the Minister should extend the duration of the permit, including information on the following matters:
 
-- (i) the work programme to be carried out during the proposed extension period and its objectives; and
-- (ii) the results of activities undertaken by the permit holder in the permit area to date; and
-- (iii) the geology and petroleum potential of the permit area; and
-- (iv) details of any modifications to the existing work programme, production schedule, or proposed level of expenditure required to deplete the field.
+- (a) the work programme to be carried out during the proposed extension period and its objectives; and
+- (b) the results of activities undertaken by the permit holder in the permit area to date; and
+- (c) the geology and petroleum potential of the permit area; and
+- (d) details of any modifications to the existing work programme, production schedule, or proposed level of expenditure required to deplete the field.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 4 clause 2(a) paragraph number: replaced, on 25 September 2025, by [regulation 9(3)(a)](../2025/188-crown-minerals-petroleum-amendment-regulations-2025.md#LMS1468581) of the Crown Minerals (Petroleum) Amendment Regulations 2025 (SL 2025/188).
+- Schedule 2 Part 4 clause 2(b) paragraph number: replaced, on 25 September 2025, by [regulation 9(3)(b)](../2025/188-crown-minerals-petroleum-amendment-regulations-2025.md#LMS1468581) of the Crown Minerals (Petroleum) Amendment Regulations 2025 (SL 2025/188).
+- Schedule 2 Part 4 clause 2(c) paragraph number: replaced, on 25 September 2025, by [regulation 9(3)(c)](../2025/188-crown-minerals-petroleum-amendment-regulations-2025.md#LMS1468581) of the Crown Minerals (Petroleum) Amendment Regulations 2025 (SL 2025/188).
+- Schedule 2 Part 4 clause 2(d) paragraph number: replaced, on 25 September 2025, by [regulation 9(3)(d)](../2025/188-crown-minerals-petroleum-amendment-regulations-2025.md#LMS1468581) of the Crown Minerals (Petroleum) Amendment Regulations 2025 (SL 2025/188).
+
+</details>
 
 <a id="DLM5228593"></a>
 
 #### 3
 
 An explanation as to why the discovery to which the permit relates cannot be economically depleted before the current permit expires.
+
+<a id="LMS1522747"></a>
+
+## Schedule 2A Further information to accompany exploration permit application (unless allocated by public tender)
+
+[Part 1A](#LMS1522506) of Schedule 2
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2A: inserted, on 25 September 2025, by [regulation 10](../2025/188-crown-minerals-petroleum-amendment-regulations-2025.md#LMS1468582) of the Crown Minerals (Petroleum) Amendment Regulations 2025 (SL 2025/188).
+
+</details>
+
+<a id="LMS1522703"></a>
+
+#### 1
+
+In this schedule,—
+
+**commit or surrender date**, in relation to contingent work, means the date (expressed as a number of months from the commencement date of the permit) by which a decision will be made to commit to the contingent work or apply to surrender the permit
+
+**committed work** means an activity that an applicant commits to undertake as part of the work programme if their permit application is granted
+
+**contingent work** means an activity—
+
+- (a) that an applicant commits to undertake as part of the work programme if their permit application is granted; and
+- (b) that is subject to a commit or surrender date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2A clause 1: inserted, on 25 September 2025, by [regulation 10](../2025/188-crown-minerals-petroleum-amendment-regulations-2025.md#LMS1468582) of the Crown Minerals (Petroleum) Amendment Regulations 2025 (SL 2025/188).
+
+</details>
+
+<a id="LMS1522708"></a>
+
+## Part 1 Information relating to proposed work programme
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2A Part 1: inserted, on 25 September 2025, by [regulation 10](../2025/188-crown-minerals-petroleum-amendment-regulations-2025.md#LMS1468582) of the Crown Minerals (Petroleum) Amendment Regulations 2025 (SL 2025/188).
+
+</details>
+
+<a id="LMS1522704"></a>
+
+#### 2
+
+A statement identifying all committed work that, for each work,—
+
+- (a) specifies the timing for the work (expressed as a number of months from the commencement date of the permit); and
+- (b) identifies whether the applicant considers the work to be crucial or not crucial to the success of the permit.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2A clause 2: inserted, on 25 September 2025, by [regulation 10](../2025/188-crown-minerals-petroleum-amendment-regulations-2025.md#LMS1468582) of the Crown Minerals (Petroleum) Amendment Regulations 2025 (SL 2025/188).
+
+</details>
+
+<a id="LMS1522705"></a>
+
+#### 3
+
+A statement identifying any contingent work that, for each work,—
+
+- (a) specifies its commit or surrender date; and
+- (b) identifies whether the applicant considers the work to be crucial or not crucial to the success of the permit.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2A clause 3: inserted, on 25 September 2025, by [regulation 10](../2025/188-crown-minerals-petroleum-amendment-regulations-2025.md#LMS1468582) of the Crown Minerals (Petroleum) Amendment Regulations 2025 (SL 2025/188).
+
+</details>
+
+<a id="LMS1522706"></a>
+
+#### 4
+
+A quantified spatial distribution of each committed work to be undertaken within the permit area, for example,—
+
+- (a) the length of any two-dimensional geophysical survey expressed in kilometres and identified on a map; or
+- (b) the area of any three-dimensional geophysical survey expressed in square kilometres and identified on a map.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2A clause 4: inserted, on 25 September 2025, by [regulation 10](../2025/188-crown-minerals-petroleum-amendment-regulations-2025.md#LMS1468582) of the Crown Minerals (Petroleum) Amendment Regulations 2025 (SL 2025/188).
+
+</details>
+
+<a id="LMS1522707"></a>
+
+#### 5
+
+A proposal in relation to the relinquishment obligations the Minister may impose under [section 35C](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5228929) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2A clause 5: inserted, on 25 September 2025, by [regulation 10](../2025/188-crown-minerals-petroleum-amendment-regulations-2025.md#LMS1468582) of the Crown Minerals (Petroleum) Amendment Regulations 2025 (SL 2025/188).
+
+</details>
+
+<a id="LMS1522718"></a>
+
+## Part 2 Information relating to applicant’s technical capabilities
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2A Part 2: inserted, on 25 September 2025, by [regulation 10](../2025/188-crown-minerals-petroleum-amendment-regulations-2025.md#LMS1468582) of the Crown Minerals (Petroleum) Amendment Regulations 2025 (SL 2025/188).
+
+</details>
+
+<a id="LMS1522709"></a>
+
+#### 6
+
+For each NPP, the names, qualifications, professional experience, and length of tenure of—
+
+- (a) its directors (as defined in [section 6](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013); and
+- (b) its key management staff, including the chief executive and those managers responsible for health and safety and environment, operations, geoscience, engineering, drilling, and research and development.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2A clause 6: inserted, on 25 September 2025, by [regulation 10](../2025/188-crown-minerals-petroleum-amendment-regulations-2025.md#LMS1468582) of the Crown Minerals (Petroleum) Amendment Regulations 2025 (SL 2025/188).
+
+</details>
+
+<a id="LMS1522710"></a>
+
+#### 7
+
+For each NPP, the technical details of any previous operating experience undertaken in physical conditions similar to those in the permit area—
+
+- (a) within the last 10 years; and
+- (b) whether in New Zealand or internationally—
+
+including any examples of acquiring seismic data, exploration drilling, and petroleum production.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2A clause 7: inserted, on 25 September 2025, by [regulation 10](../2025/188-crown-minerals-petroleum-amendment-regulations-2025.md#LMS1468582) of the Crown Minerals (Petroleum) Amendment Regulations 2025 (SL 2025/188).
+
+</details>
+
+<a id="LMS1522711"></a>
+
+#### 8
+
+A description of, and a chart that shows, the NPO’s management structure, including any assigned hierarchical decision-making responsibilities in relation to technical decisions.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2A clause 8: inserted, on 25 September 2025, by [regulation 10](../2025/188-crown-minerals-petroleum-amendment-regulations-2025.md#LMS1468582) of the Crown Minerals (Petroleum) Amendment Regulations 2025 (SL 2025/188).
+
+</details>
+
+<a id="LMS1522712"></a>
+
+#### 9
+
+A description of, and a chart that shows, the NPO’s systems (whether in place or being prepared) for supervising operations under the permit, in accordance with good industry practice, that identifies—
+
+- (a) the operational management activities the NPO is proposing to perform itself; and
+- (b) the operational management activities the NPO is proposing to be performed by a third party; and
+- (c) what systems exist (or will exist) to cover the interface between, and control of, those third parties.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2A clause 9: inserted, on 25 September 2025, by [regulation 10](../2025/188-crown-minerals-petroleum-amendment-regulations-2025.md#LMS1468582) of the Crown Minerals (Petroleum) Amendment Regulations 2025 (SL 2025/188).
+
+</details>
+
+<a id="LMS1522713"></a>
+
+#### 10
+
+A list of any current vacancies within the structure or systems described in [clauses 8](#LMS1522711) and [9](#LMS1522712) and the NPO’s intended process to fill those vacancies.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2A clause 10: inserted, on 25 September 2025, by [regulation 10](../2025/188-crown-minerals-petroleum-amendment-regulations-2025.md#LMS1468582) of the Crown Minerals (Petroleum) Amendment Regulations 2025 (SL 2025/188).
+
+</details>
+
+<a id="LMS1522714"></a>
+
+#### 11
+
+Details of the NPO’s risk management system for the activities to be carried out under the permit.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2A clause 11: inserted, on 25 September 2025, by [regulation 10](../2025/188-crown-minerals-petroleum-amendment-regulations-2025.md#LMS1468582) of the Crown Minerals (Petroleum) Amendment Regulations 2025 (SL 2025/188).
+
+</details>
+
+<a id="LMS1522715"></a>
+
+#### 12
+
+A description of the NPO’s technical capabilities in relation to the following:
+
+- (a) exploration geology and geophysics:
+- (b) reservoir geology and engineering:
+- (c) exploration well design, drilling, and completion:
+- (d) decommissioning.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2A clause 12: inserted, on 25 September 2025, by [regulation 10](../2025/188-crown-minerals-petroleum-amendment-regulations-2025.md#LMS1468582) of the Crown Minerals (Petroleum) Amendment Regulations 2025 (SL 2025/188).
+
+</details>
+
+<a id="LMS1522716"></a>
+
+#### 13
+
+If the NPO is reliant on 1 or more other persons for the technical capabilities referred to in [clause 12](#LMS1522715) (for example, an associated party or a contractor), a description of—
+
+- (a) how they will be used to supplement the NPO’s own capabilities; and
+- (b) how they will be managed by the NPO.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2A clause 13: inserted, on 25 September 2025, by [regulation 10](../2025/188-crown-minerals-petroleum-amendment-regulations-2025.md#LMS1468582) of the Crown Minerals (Petroleum) Amendment Regulations 2025 (SL 2025/188).
+
+</details>
+
+<a id="LMS1522717"></a>
+
+#### 14
+
+Details of the NPO’s—
+
+- (a) policy for employing new or advanced technology in relation to the proposed work programme; and
+- (b) track record (if any) in introducing new technology to exploration operations.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2A clause 14: inserted, on 25 September 2025, by [regulation 10](../2025/188-crown-minerals-petroleum-amendment-regulations-2025.md#LMS1468582) of the Crown Minerals (Petroleum) Amendment Regulations 2025 (SL 2025/188).
+
+</details>
+
+<a id="LMS1522724"></a>
+
+## Part 3 Information relating to applicant’s financial capability
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2A Part 3: inserted, on 25 September 2025, by [regulation 10](../2025/188-crown-minerals-petroleum-amendment-regulations-2025.md#LMS1468582) of the Crown Minerals (Petroleum) Amendment Regulations 2025 (SL 2025/188).
+
+</details>
+
+<a id="LMS1522719"></a>
+
+#### 15
+
+A statement of the estimated costs of—
+
+- (a) all committed work; and
+- (b) any contingent work; and
+- (c) any decommissioning costs that may arise from the obligations imposed on a permit holder under [subpart 2](../../../act/public/1991/70-crown-minerals-act-1991.md#LMS622158) of Part 1B of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2A clause 15: inserted, on 25 September 2025, by [regulation 10](../2025/188-crown-minerals-petroleum-amendment-regulations-2025.md#LMS1468582) of the Crown Minerals (Petroleum) Amendment Regulations 2025 (SL 2025/188).
+
+</details>
+
+<a id="LMS1522720"></a>
+
+#### 16
+
+Subject to [clause 17](#LMS1522721), for each NPP, its annual cashflow forecast for the duration of the permit, including—
+
+- (a) any costs (including decommissioning costs) arising from any participating interest in other permits held or applied for in New Zealand; and
+- (b) any costs (including decommissioning costs) arising from any interest equivalent to a participating interest in any permit held or applied for in any other jurisdiction; and
+- (c) details of the key assumptions used to construct the forecast, including funding assumptions (for example, if the NPP is proposing to borrow money for infrastructure, the forecast must identify any amounts to be borrowed, including interest rates and repayment schedules).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2A clause 16: inserted, on 25 September 2025, by [regulation 10](../2025/188-crown-minerals-petroleum-amendment-regulations-2025.md#LMS1468582) of the Crown Minerals (Petroleum) Amendment Regulations 2025 (SL 2025/188).
+
+</details>
+
+<a id="LMS1522721"></a>
+
+#### 17
+
+The information required under [clause 16(a) and (b)](#LMS1522720) is not required to be provided if the information—
+
+- (a) was prepared at any time within the 18-month period before the date of the application; and
+- (b) has already been provided to the Minister before the application date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2A clause 17: inserted, on 25 September 2025, by [regulation 10](../2025/188-crown-minerals-petroleum-amendment-regulations-2025.md#LMS1468582) of the Crown Minerals (Petroleum) Amendment Regulations 2025 (SL 2025/188).
+
+</details>
+
+<a id="LMS1522722"></a>
+
+#### 18
+
+For each NPP,—
+
+- (a) details of any current credit rating it may have; and
+- (b) its most recent audited financial statements (but in any case, those issued no earlier than 18 months immediately before the date of the permit application); and
+- (c) interim (unaudited) financial statements if more than 6 months have elapsed since the balance date of the statements referred to in paragraph (b); and
+- (d) evidence of its financial capability for its share of the costs of the proposed work programme, for example, evidence of any—
+  - (i) share of future cash flows from any petroleum permit currently in production; or
+  - (ii) loans from banks or other financial institutions, and its capability to repay them; or
+  - (iii) loans from any other person, including its own directors (as defined in [section 6](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013), the lender’s capacity to make such loans, and the NPP’s capability to repay them; and
+- (e) if another NPP will be responsible for some or all of its share of the costs of the proposed work programme, evidence of any legally binding agreement in relation to that arrangement (for example, a deed of guarantee); and
+- (f) if an associated party of the NPP will be responsible for some or all of its share of the costs of the proposed work programme, evidence of any legally binding agreement in relation to that arrangement (for example, a deed of guarantee).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2A clause 18: inserted, on 25 September 2025, by [regulation 10](../2025/188-crown-minerals-petroleum-amendment-regulations-2025.md#LMS1468582) of the Crown Minerals (Petroleum) Amendment Regulations 2025 (SL 2025/188).
+
+</details>
+
+<a id="LMS1522723"></a>
+
+#### 19
+
+If an associated party of an NPP will be responsible for some or all of the NPP’s share of the costs, the NPP must also provide the following information as if the associated party were an NPP:
+
+- (a) the information required under [clause 16](#LMS1522720):
+- (b) the information required under [clause 18(a) to (d)](#LMS1522722).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2A clause 19: inserted, on 25 September 2025, by [regulation 10](../2025/188-crown-minerals-petroleum-amendment-regulations-2025.md#LMS1468582) of the Crown Minerals (Petroleum) Amendment Regulations 2025 (SL 2025/188).
+
+</details>
+
+<a id="LMS1522735"></a>
+
+## Part 4 Information relating to compliance history of NPP
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2A Part 4: inserted, on 25 September 2025, by [regulation 10](../2025/188-crown-minerals-petroleum-amendment-regulations-2025.md#LMS1468582) of the Crown Minerals (Petroleum) Amendment Regulations 2025 (SL 2025/188).
+
+</details>
+
+<a id="LMS1522729"></a>
+
+#### 20
+
+In this Part, and in [clause 11](#LMS1522504) of Part 1A of Schedule 2,—
+
+**NPP** means all of the following:
+
+- (a) the NPP:
+- (b) an associated party of the NPP:
+- (c) in relation to a permit issued by an authority in another jurisdiction, an equivalent to the entities described in paragraphs (a) and (b)
+
+**permit** means all of the following:
+
+- (a) a current or previous prospecting permit for any mineral:
+- (b) a current or previous mining permit for any mineral:
+- (c) a current or previous exploration permit for any mineral:
+- (d) a current or previous existing privilege for any mineral:
+- (e) any current or previous permit, licence, or other authorisation in relation to any mineral (within the meaning of [section 2](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM242543) of the Act) that—
+  - (i) was issued by an authority in another jurisdiction; and
+  - (ii) is equivalent or substantially equivalent to a permit or privilege referred to in paragraphs (a) to (d).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2A clause 20: inserted, on 25 September 2025, by [regulation 10](../2025/188-crown-minerals-petroleum-amendment-regulations-2025.md#LMS1468582) of the Crown Minerals (Petroleum) Amendment Regulations 2025 (SL 2025/188).
+
+</details>
+
+<a id="LMS1522730"></a>
+
+#### 21
+
+Details of any permit—
+
+- (a) in relation to which the NPP was a party; and
+- (b) that was revoked for non-compliance—
+  - (i) with the terms of the permit; or
+  - (ii) with any other legal obligations that applied in relation to the permit.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2A clause 21: inserted, on 25 September 2025, by [regulation 10](../2025/188-crown-minerals-petroleum-amendment-regulations-2025.md#LMS1468582) of the Crown Minerals (Petroleum) Amendment Regulations 2025 (SL 2025/188).
+
+</details>
+
+<a id="LMS1522731"></a>
+
+#### 22
+
+Details of any current investigations or other actions being taken by regulators, whether in New Zealand or internationally, for the breach of any permit in relation to which the NPP was a party, including the contact details for the person within the regulator who is dealing with the action.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2A clause 22: inserted, on 25 September 2025, by [regulation 10](../2025/188-crown-minerals-petroleum-amendment-regulations-2025.md#LMS1468582) of the Crown Minerals (Petroleum) Amendment Regulations 2025 (SL 2025/188).
+
+</details>
+
+<a id="LMS1522733"></a>
+
+#### 23
+
+Details of any failure to comply with any permit in relation to which the NPP is or was a party that—
+
+- (a) describe the relevant obligation that has been breached; and
+- (b) include details of the non-compliance; and
+- (c) give reasons why the obligation was breached—
+
+in circumstances in which **failure to comply with a permit** means any of the following:
+
+- (a) non-compliance with a work programme obligation (or an equivalent obligation, as the case may be):
+- (b) non-compliance with a permit condition:
+- (c) surrender of the permit before completing committed work (or an equivalent obligation, as the case may be):
+- (d) surrender of the permit before completing decommissioning (or an equivalent obligation, as the case may be):
+- (e) non-compliance in relation to any decommissioning or post-decommissioning obligations of the permit (or any equivalent obligations, as the case may be), including the requirement to provide or maintain financial securities:
+- (f) non-compliance with any reporting requirements relating to the permit:
+- (g) non-compliance with any requirements to pay fees or royalties:
+- (h) any other failure by the NPP to comply with any other obligation associated with the permit or imposed by or under the legislation under which the permit was granted.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2A clause 23: inserted, on 25 September 2025, by [regulation 10](../2025/188-crown-minerals-petroleum-amendment-regulations-2025.md#LMS1468582) of the Crown Minerals (Petroleum) Amendment Regulations 2025 (SL 2025/188).
+
+</details>
+
+<a id="LMS1522734"></a>
+
+#### 24
+
+Details of any mining without a permit in breach of [section 8](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246306) of the Act (or the equivalent legislation if the mining was carried out in another jurisdiction) in relation to which the NPP is or was a party.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2A clause 24: inserted, on 25 September 2025, by [regulation 10](../2025/188-crown-minerals-petroleum-amendment-regulations-2025.md#LMS1468582) of the Crown Minerals (Petroleum) Amendment Regulations 2025 (SL 2025/188).
+
+</details>
+
+<a id="LMS1522746"></a>
+
+## Part 5 Information relating to NPO’s health and safety and environmental capabilities and systems
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2A Part 5: inserted, on 25 September 2025, by [regulation 10](../2025/188-crown-minerals-petroleum-amendment-regulations-2025.md#LMS1468582) of the Crown Minerals (Petroleum) Amendment Regulations 2025 (SL 2025/188).
+
+</details>
+
+<a id="LMS1522736"></a>
+
+#### 25
+
+Details of any petroleum exploration activities—
+
+- (a) that the NPO or an associated party is currently carrying out in New Zealand; and
+- (b) that are of a kind similar to those in the proposed work programme.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2A clause 25: inserted, on 25 September 2025, by [regulation 10](../2025/188-crown-minerals-petroleum-amendment-regulations-2025.md#LMS1468582) of the Crown Minerals (Petroleum) Amendment Regulations 2025 (SL 2025/188).
+
+</details>
+
+<a id="LMS1522737"></a>
+
+#### 26
+
+If the NPO or an associated party is not currently carrying out any petroleum exploration activities in New Zealand of a similar kind to those in the proposed work programme,—
+
+- (a) details of any similar activities being carried out by the NPO or associated party in any other jurisdiction, and a summary of the health and safety and environmental regulatory framework applying within that jurisdiction; and
+- (b) a statement of the NPO’s understanding of the specified Acts and their application to the type of activities in the proposed work programme (including any iwi consultation processes prescribed in that legislation); and
+- (c) details of the health and safety and environmental risks relating to the activities in the proposed work programme; and
+- (d) details of the NPO’s systems, processes, and capabilities to—
+  - (i) meet the requirements referred to in paragraph (b); and
+  - (ii) manage the risks referred to in paragraph (c); and
+- (e) a list of the NPO’s personnel, and details of their qualifications and experience, that demonstrates that the NPO will be able to—
+  - (i) meet the requirements referred to in paragraph (b); and
+  - (ii) manage the risks referred to in paragraph (c); and
+- (f) if the NPO does not currently have any of the systems, processes, or capabilities referred to in paragraph (d), the process by which and time frame within which they will be put in place before the relevant activities in the proposed work programme are undertaken; and
+- (g) if the NPO does not currently employ any personnel referred to in paragraph (e), the process by which and time frame within which they will be employed (or contracted) before the relevant activities in the proposed work programme are undertaken.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2A clause 26: inserted, on 25 September 2025, by [regulation 10](../2025/188-crown-minerals-petroleum-amendment-regulations-2025.md#LMS1468582) of the Crown Minerals (Petroleum) Amendment Regulations 2025 (SL 2025/188).
+
+</details>
+
+<a id="LMS1522738"></a>
+
+#### 27
+
+Details of the NPO’s health and safety policies, particularly in relation to process safety within a hazardous working environment.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2A clause 27: inserted, on 25 September 2025, by [regulation 10](../2025/188-crown-minerals-petroleum-amendment-regulations-2025.md#LMS1468582) of the Crown Minerals (Petroleum) Amendment Regulations 2025 (SL 2025/188).
+
+</details>
+
+<a id="LMS1522739"></a>
+
+#### 28
+
+A description of, and a chart that shows, the NPO’s management structure in relation to health and safety that—
+
+- (a) identifies the key personnel within that structure with responsibility for process safety within a hazardous working environment; and
+- (b) specifies their previous experience in health and safety, particularly in relation to process safety within a hazardous working environment.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2A clause 28: inserted, on 25 September 2025, by [regulation 10](../2025/188-crown-minerals-petroleum-amendment-regulations-2025.md#LMS1468582) of the Crown Minerals (Petroleum) Amendment Regulations 2025 (SL 2025/188).
+
+</details>
+
+<a id="LMS1522740"></a>
+
+#### 29
+
+Details of the NPO’s safety management system (as defined in [regulation 3](../2016/18-health-and-safety-at-work-petroleum-exploration-and-extraction-regulations-2016.md#DLM6728291) of the Health and Safety at Work (Petroleum Exploration and Extraction) Regulations 2016).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2A clause 29: inserted, on 25 September 2025, by [regulation 10](../2025/188-crown-minerals-petroleum-amendment-regulations-2025.md#LMS1468582) of the Crown Minerals (Petroleum) Amendment Regulations 2025 (SL 2025/188).
+- Schedule 2A clause 29: editorial change made by the PCO, on 11 December 2025, under [sections 86(1)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(ii)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
+
+<a id="LMS1522741"></a>
+
+#### 30
+
+Details of the NPO’s compliance record with the [Health and Safety at Work Act 2015](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5976602) in relation to petroleum exploration and mining activities, for the 10 years immediately before the date of the application, that cover the following matters:
+
+- (a) any enforcement action taken under that Act against the NPO or an associated party; and
+- (b) any incidents involving fatalities, fires, explosions, or loss of containment of hazardous substances, including details of—
+  - (i) the NPO’s analysis of the causes of, and its contribution (if any) to, causing the incidents; and
+  - (ii) the NPO’s identification of actions to prevent the recurrence of the same or a similar type of incidents; and
+  - (iii) any reports produced by or for the NPO for itself or any third party in relation to the incidents; and
+- (c) the contact information for any regulator involved in any matter referred to in paragraphs (a) and (b), including the contact details for the person within the regulator who was or is dealing with the action; and
+- (d) details of any civil legal action taken against the NPO or an associated party in relation to any matter referred to in paragraphs (a) and (b) for which the NPO was responsible, whether or not that action has been determined.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2A clause 30: inserted, on 25 September 2025, by [regulation 10](../2025/188-crown-minerals-petroleum-amendment-regulations-2025.md#LMS1468582) of the Crown Minerals (Petroleum) Amendment Regulations 2025 (SL 2025/188).
+
+</details>
+
+<a id="LMS1522742"></a>
+
+#### 31
+
+If the NPO or an associated party has undertaken petroleum exploration activities in a jurisdiction other than New Zealand, in a capacity equivalent to that of a permit operator, details of its compliance record in that jurisdiction—
+
+- (a) with any legislation comparable to the [Health and Safety at Work Act 2015](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5976602) for the 10 years immediately before the date of the application; and
+- (b) that includes the matters comparable to those set out in [clause 30(a) to (d)](#LMS1522741).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2A clause 31: inserted, on 25 September 2025, by [regulation 10](../2025/188-crown-minerals-petroleum-amendment-regulations-2025.md#LMS1468582) of the Crown Minerals (Petroleum) Amendment Regulations 2025 (SL 2025/188).
+
+</details>
+
+<a id="LMS1522743"></a>
+
+#### 32
+
+Details of the NPO’s environmental policies, including details of its policies in relation to avoiding, mitigating, or remedying environmental hazards and environmental risks associated with the types of activities in the proposed work programme.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2A clause 32: inserted, on 25 September 2025, by [regulation 10](../2025/188-crown-minerals-petroleum-amendment-regulations-2025.md#LMS1468582) of the Crown Minerals (Petroleum) Amendment Regulations 2025 (SL 2025/188).
+
+</details>
+
+<a id="LMS1522744"></a>
+
+#### 33
+
+Details of the NPO’s compliance record with the [Maritime Transport Act 1994](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM334659), the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264), and the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../../../act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410) in relation to petroleum exploration and mining activities, for the 10 years immediately before the date of the application, that cover the following matters:
+
+- (a) any enforcement action taken under that legislation against it or an associated party; and
+- (b) any oil spills or other pollution of air, water, or land that resulted in a significant environmental incident; and
+- (c) the NPO’s analysis of the causes of, and its contribution (if any) to, causing the incident; and
+- (d) the NPO’s identification of actions to prevent the recurrence of the same or a similar type of incident; and
+- (e) information about any reports produced by the NPO for itself or any third party in relation to the incident; and
+- (f) the contact information for any regulator involved in any matter referred to in paragraphs (a) and (b), including the contact details for the person within the regulator who was or is dealing with the action; and
+- (g) details of any civil legal action taken against, or arbitration proceedings involving, the NPO or an associated party in relation to any environmental incident (including details of the judgment, award, or settlement to the extent that providing the information would not breach any obligation of confidentiality).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2A clause 33: inserted, on 25 September 2025, by [regulation 10](../2025/188-crown-minerals-petroleum-amendment-regulations-2025.md#LMS1468582) of the Crown Minerals (Petroleum) Amendment Regulations 2025 (SL 2025/188).
+
+</details>
+
+<a id="LMS1522745"></a>
+
+#### 34
+
+If the NPO or an associated party has undertaken petroleum exploration activities in a jurisdiction other than New Zealand, in a capacity equivalent to that of a permit operator, details of its compliance record in that jurisdiction—
+
+- (a) with any legislation comparable to the [Maritime Transport Act 1994](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM334659), the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264), and the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../../../act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410) for the 10 years immediately before the date of the application; and
+- (b) that include the matters comparable to those set out in [clause 33(a) to (g)](#LMS1522744).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2A clause 34: inserted, on 25 September 2025, by [regulation 10](../2025/188-crown-minerals-petroleum-amendment-regulations-2025.md#LMS1468582) of the Crown Minerals (Petroleum) Amendment Regulations 2025 (SL 2025/188).
+
+</details>
 
 <a id="DLM438315"></a>
 
@@ -2997,7 +3877,7 @@ Any maps, geological sections or columns, or any other data relevant to the revi
 
 ## Schedule 8 Well-drilling reports
 
-rr [45(2)](#DLM438073), [45A(2)](#DLM5226815), [45B(2)](#DLM5226816), [46(2)](#DLM438074)
+[rr 45(2)](#DLM438073), [45A(2)](#DLM5226815), [45B(2)](#DLM5226816), [46(2)](#DLM438074)
 
 <a id="DLM1193801"></a>
 
@@ -3358,6 +4238,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Crown Minerals (Petroleum) Amendment Regulations 2025](../2025/188-crown-minerals-petroleum-amendment-regulations-2025.md#LMS1468561) (SL 2025/188)
 
 [Crown Minerals (Petroleum) Amendment Regulations 2024](../2024/56-crown-minerals-petroleum-amendment-regulations-2024.md#LMS954788) (SL 2024/56)
 
