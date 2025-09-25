@@ -10,9 +10,9 @@ gazetted: "2019-05-14"
 
 # Residential Tenancies (Healthy Homes Standards) Regulations 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/88-residential-tenancies-healthy-homes-standards-regulations-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/88-residential-tenancies-healthy-homes-standards-regulations-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/88-residential-tenancies-healthy-homes-standards-regulations-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/88/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/88-residential-tenancies-healthy-homes-standards-regulations-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/88-residential-tenancies-healthy-homes-standards-regulations-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/88-residential-tenancies-healthy-homes-standards-regulations-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/88/en/2025-09-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 25 September 2025
 
 Patsy Reddy, Governor-General
 
@@ -241,6 +241,38 @@ The transitional, savings, and related provisions set out in [Schedule 1](#LMS14
 <details><summary>Amendment history</summary>
 
 - Regulation 7(2)(a): amended, on 26 November 2022, by [section 6](../../../act/public/2022/63-residential-tenancies-healthy-homes-standards-amendment-act-2022.md#LMS788159) of the Residential Tenancies (Healthy Homes Standards) Amendment Act 2022 (2022 No 63).
+
+</details>
+
+<a id="LMS1520582"></a>
+
+#### 7A Relationship to Housing Improvement Regulations 1947
+
+**Heating standard**
+
+(1) [Regulation 6](../1947/200-housing-improvement-regulations-1947.md#DLM3551) of the Housing Improvement Regulations 1947 does not apply to premises that are subject to [regulation 8](#LMS167144).
+
+**Ventilation standards**
+
+(2) [Regulation 11(3)](../1947/200-housing-improvement-regulations-1947.md#DLM3561) of the Housing Improvement Regulations 1947 does not apply to either of the following:
+
+- (a) a habitable space that is subject to [regulation 21](#LMS147230):
+- (b) a habitable space that would be subject to [regulation 21](#LMS147230) were it not for the exemption provided for in [regulation 22](#LMS148144).
+
+(3) [Regulation 9(1)](../1947/200-housing-improvement-regulations-1947.md#DLM3558) of the Housing Improvement Regulations 1947 does not apply to either of the following:
+
+- (a) a bathroom that is subject to [regulation 23](#LMS148201):
+- (b) a bathroom that would be subject to [regulation 23](#LMS148201) were it not for the exemption provided for in [regulation 24](#LMS148236).
+
+**Drainage standard**
+
+(4) [Regulation 14(1)](../1947/200-housing-improvement-regulations-1947.md#DLM3564) of the Housing Improvement Regulations 1947 does not apply to a tenancy building that is subject to [regulation 27](#LMS154158).
+
+(5) [Regulation 14(2)](../1947/200-housing-improvement-regulations-1947.md#DLM3564) of the Housing Improvement Regulations 1947 does not apply to a tenancy building that is subject to [regulation 27](#LMS154158).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7A: inserted, on 25 September 2025, by [regulation 4](../2025/181-residential-tenancies-healthy-homes-standards-amendment-regulations-2025.md#LMS1468690) of the Residential Tenancies (Healthy Homes Standards) Amendment Regulations 2025 (SL 2025/181).
 
 </details>
 
@@ -511,6 +543,41 @@ The main living room is regarded as complying with [regulation 8](#LMS167144) if
 - (b) it is not reasonably practicable to install insulation so as to comply with that regulation.
 
 (3) The exemption ceases to apply if, during the term of the tenancy, it becomes reasonably practicable to install insulation so as to comply with [regulation 13](#LMS147175) or [15](#LMS165841).
+
+<a id="LMS1520598"></a>
+
+#### 19A Partial exemption for certain ceiling insulation
+
+(1) This regulation applies if—
+
+- (a) there is ceiling insulation installed at the premises; and
+- (b) when the insulation was installed, requirements relating to thermal insulation imposed by or under an enactment or a bylaw were applicable to the premises or tenancy building; and
+- (c) the landlord is in possession of a compliance document (**document A**) that includes a certification or other statement to the effect that the premises or tenancy building, with the insulation installed, complied with those requirements; and
+- (d) the premises or tenancy building first received building consent on or after the following date for its zone:
+  - (i) 30 September 2008 for zone 1:
+  - (ii) 30 June 2008 for zone 2:
+  - (iii) 31 October 2007 for zone 3.
+
+(2) In determining whether the insulation is qualifying ceiling insulation, [regulation 14(1)(a) and (b)](#LMS164911) does not apply.
+
+(3) This exemption ceases to apply if, during the term of the tenancy, either of the following occurs:
+
+- (a) the landlord receives a request for evidence and fails to provide reasonable evidence of document A to the person making the request within 10 working days after the day on which the landlord receives the request:
+- (b) the landlord receives a Tribunal request or requirement for evidence and fails to comply with it within the time allowed by the Tribunal.
+
+(4) In this regulation,—
+
+**compliance document** means a certificate or other document issued under an enactment or a bylaw by a governmental authority or any other person (for example, a code compliance certificate issued under [section 95](../../../act/public/2004/72-building-act-2004.md#DLM306852) of the Building Act 2004 or [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/150-building-act-1991.md) of the Building Act 1991)
+
+**request for evidence** means a reasonable request for evidence of document A given to the landlord by the tenant or the chief executive acting for the purposes of the chief executive’s functions or powers under the Act
+
+**Tribunal request or requirement for evidence** means a request or requirement from the Tribunal in the course of any proceedings relating to the tenancy for the landlord to provide reasonable evidence of document A.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 19A: inserted, on 25 September 2025, by [regulation 5](../2025/181-residential-tenancies-healthy-homes-standards-amendment-regulations-2025.md#LMS1468699) of the Residential Tenancies (Healthy Homes Standards) Amendment Regulations 2025 (SL 2025/181).
+
+</details>
 
 <a id="LMS169006"></a>
 
@@ -898,7 +965,12 @@ The statement that is required to be included in a tenancy agreement under [sect
   - (i) a statement to the effect that the ceiling or floor is exempt from the requirement to have insulation; and
   - (ii) a brief description of the circumstances giving rise to the exemption.
 
-(3) If a floor does not comply with [regulation 15](#LMS165841) and the landlord relies on the exemption in [regulation 20](#LMS169006), the section 13A statement—
+(2A) If a ceiling does not comply with [regulation 13](#LMS147175) and the landlord relies on the exemption in [regulation 19A](#LMS1520598), the [section 13A](../../../act/public/1986/120-residential-tenancies-act-1986.md#DLM95024) statement must include—
+
+- (a) a statement to the effect that the ceiling’s insulation is exempt from the minimum R-value requirement and compliance with NZS 4246:2016; and
+- (b) a brief description of the circumstances giving rise to the exemption.
+
+(3) If a floor does not comply with [regulation 15](#LMS165841) and the landlord relies on the exemption in [regulation 20](#LMS169006), the [section 13A](../../../act/public/1986/120-residential-tenancies-act-1986.md#DLM95024) statement—
 
 - (a) need not include the information required by subclause (1)(b)(ii) for that floor; but
 - (b) must include—
@@ -909,6 +981,7 @@ The statement that is required to be included in a tenancy agreement under [sect
 
 <details><summary>Amendment history</summary>
 
+- Regulation 35(2A): inserted, on 25 September 2025, by [regulation 6](../2025/181-residential-tenancies-healthy-homes-standards-amendment-regulations-2025.md#LMS1468700) of the Residential Tenancies (Healthy Homes Standards) Amendment Regulations 2025 (SL 2025/181).
 - Regulation 35(3)(a): amended, on 12 May 2022, by [regulation 14](../2022/109-residential-tenancies-healthy-homes-standards-amendment-regulations-2022.md#LMS669831) of the Residential Tenancies (Healthy Homes Standards) Amendment Regulations 2022 (SL 2022/109).
 
 </details>
@@ -1431,6 +1504,28 @@ In this Part,—
 
 </details>
 
+<a id="LMS1520682"></a>
+
+## Part 3 Provision relating to Residential Tenancies (Healthy Homes Standards) Amendment Regulations 2025
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 3: inserted, on 25 September 2025, by [regulation 7(a)](../2025/181-residential-tenancies-healthy-homes-standards-amendment-regulations-2025.md#LMS1468701) of the Residential Tenancies (Healthy Homes Standards) Amendment Regulations 2025 (SL 2025/181).
+
+</details>
+
+<a id="LMS1520681"></a>
+
+#### 16 Effect of regulation 19A on transitional provisions
+
+[Regulation 19A](#LMS1520598) does not limit [clause 6](#LMS173277) or [7](#LMS165730) of this schedule (and clauses 6 and 7 of this schedule do not limit regulation 19A).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 16: inserted, on 25 September 2025, by [regulation 7(a)](../2025/181-residential-tenancies-healthy-homes-standards-amendment-regulations-2025.md#LMS1468701) of the Residential Tenancies (Healthy Homes Standards) Amendment Regulations 2025 (SL 2025/181).
+
+</details>
+
 <a id="LMS160629"></a>
 
 ## Schedule 2 Heating capacity of qualifying heaters in main living room
@@ -1718,6 +1813,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Residential Tenancies (Healthy Homes Standards) Amendment Regulations 2025 (SL 2025/181): [regulations 4–7](../2025/181-residential-tenancies-healthy-homes-standards-amendment-regulations-2025.md#LMS1468690)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
