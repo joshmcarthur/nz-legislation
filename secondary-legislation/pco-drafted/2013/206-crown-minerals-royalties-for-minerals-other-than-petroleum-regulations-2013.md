@@ -10,9 +10,9 @@ gazetted: "2013-05-23"
 
 # Crown Minerals (Royalties for Minerals Other than Petroleum) Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/206-crown-minerals-royalties-for-minerals-other-than-petroleum-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/206-crown-minerals-royalties-for-minerals-other-than-petroleum-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/206-crown-minerals-royalties-for-minerals-other-than-petroleum-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/206/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/206-crown-minerals-royalties-for-minerals-other-than-petroleum-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/206-crown-minerals-royalties-for-minerals-other-than-petroleum-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/206-crown-minerals-royalties-for-minerals-other-than-petroleum-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/206/en/2025-09-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 25 September 2025
 
 Jerry Mateparae, Governor-General
 
@@ -169,8 +169,6 @@ These regulations come into force on 24 May 2013.
 - (c) coal (within the meaning of [section 2(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM242543) of the Act)
 - (d) any output from underground coal gasification
 
-**Minister** means the Minister of Energy and Resources
-
 **net allowable APR deductions** means allowable APR deductions less capital proceeds
 
 **net forward** has the meaning given in [regulation 18(1)](#DLM5211635)
@@ -245,6 +243,8 @@ These regulations come into force on 24 May 2013.
 
 **Tier 2 permit** has the same meaning as in [section 2B(2)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5224035) of the Act
 
+**Tier 3 permit** has the same meaning as in [section 2B(2A)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5224035) of the Act
+
 **unclaimed restoration costs** means costs described in [regulation 28](#DLM5211536).
 
 (2) A term that is defined in the Act and used, but not defined, in these regulations has the same meaning as in the Act.
@@ -253,9 +253,11 @@ These regulations come into force on 24 May 2013.
 
 - Regulation 4(1) **auditor**: replaced, on 1 April 2014, by [regulation 5(1)](../2014/56-crown-minerals-royalties-for-minerals-other-than-petroleum-amendment.md#DLM5939031) of the Crown Minerals (Royalties for Minerals Other than Petroleum) Amendment Regulations 2014 (LI 2014/56).
 - Regulation 4(1) **GAAP**: amended, on 1 April 2014, by [regulation 5(2)](../2014/56-crown-minerals-royalties-for-minerals-other-than-petroleum-amendment.md#DLM5939031) of the Crown Minerals (Royalties for Minerals Other than Petroleum) Amendment Regulations 2014 (LI 2014/56).
+- Section 4(1) **Minister**: revoked, on 25 September 2025, by [regulation 4(1)](../2025/186-crown-minerals-royalties-for-minerals-other-than-petroleum-amendment.md#LMS1468770) of the Crown Minerals (Royalties for Minerals Other than Petroleum) Amendment Regulations 2025 (SL 2025/186).
 - Regulation 4(1) **permit maintenance and consent costs** paragraph (a): amended, on 23 December 2023, by [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Regulation 4(1) **PPI**: amended, on 1 September 2022, by [section 107(1)](../../../act/public/2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 - Regulation 4(1) **specific rate royalty** paragraph (a): amended, on 1 April 2014, by [regulation 5(3)](../2014/56-crown-minerals-royalties-for-minerals-other-than-petroleum-amendment.md#DLM5939031) of the Crown Minerals (Royalties for Minerals Other than Petroleum) Amendment Regulations 2014 (LI 2014/56).
+- Section 4(1) **Tier 3 permit**: inserted, on 25 September 2025, by [regulation 4(2)](../2025/186-crown-minerals-royalties-for-minerals-other-than-petroleum-amendment.md#LMS1468770) of the Crown Minerals (Royalties for Minerals Other than Petroleum) Amendment Regulations 2025 (SL 2025/186).
 
 </details>
 
@@ -421,6 +423,20 @@ These regulations come into force on 24 May 2013.
 - Regulation 14(2)(a): amended, on 1 April 2014, by [regulation 6](../2014/56-crown-minerals-royalties-for-minerals-other-than-petroleum-amendment.md#DLM5939037) of the Crown Minerals (Royalties for Minerals Other than Petroleum) Amendment Regulations 2014 (LI 2014/56).
 - Regulation 14(2)(b): amended, on 1 April 2014, by [regulation 6](../2014/56-crown-minerals-royalties-for-minerals-other-than-petroleum-amendment.md#DLM5939037) of the Crown Minerals (Royalties for Minerals Other than Petroleum) Amendment Regulations 2014 (LI 2014/56).
 - Regulation 14(2)(c): amended, on 1 April 2014, by [regulation 6](../2014/56-crown-minerals-royalties-for-minerals-other-than-petroleum-amendment.md#DLM5939037) of the Crown Minerals (Royalties for Minerals Other than Petroleum) Amendment Regulations 2014 (LI 2014/56).
+
+</details>
+
+<a id="LMS1521955"></a>
+
+#### 14A Royalty payable for Tier 3 permits
+
+(1) The holder of a Tier 3 permit must pay an *ad valorem* royalty of 1% of the net sales revenues of the minerals obtained under the permit.
+
+(2) A royalty payable under this regulation is payable for each reporting period.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14A: inserted, on 25 September 2025, by [regulation 5](../2025/186-crown-minerals-royalties-for-minerals-other-than-petroleum-amendment.md#LMS1468772) of the Crown Minerals (Royalties for Minerals Other than Petroleum) Amendment Regulations 2025 (SL 2025/186).
 
 </details>
 
@@ -1301,6 +1317,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Crown Minerals (Royalties for Minerals Other than Petroleum) Amendment Regulations 2025](../2025/186-crown-minerals-royalties-for-minerals-other-than-petroleum-amendment.md#LMS1468761) (SL 2025/186)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
