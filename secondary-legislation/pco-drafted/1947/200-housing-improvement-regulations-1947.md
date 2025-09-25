@@ -10,9 +10,9 @@ gazetted: "1947-10-17"
 
 # Housing Improvement Regulations 1947
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1947/200-housing-improvement-regulations-1947.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1947/200-housing-improvement-regulations-1947.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1947/200-housing-improvement-regulations-1947.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1947/200/en/2021-11-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1947/200-housing-improvement-regulations-1947.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1947/200-housing-improvement-regulations-1947.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1947/200-housing-improvement-regulations-1947.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1947/200/en/2025-09-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 November 2021
+**Version as at:** 25 September 2025
 
 B C Freyberg, Governor-General
 
@@ -108,10 +108,13 @@ In these regulations, unless the context otherwise requires,—
 
 provided that the minimum requirements of these regulations shall also be complied with in any case to which these regulations apply.
 
+(3) In relation to premises that are the subject of a residential tenancy agreement, *see* [regulation 7A](../2019/88-residential-tenancies-healthy-homes-standards-regulations-2019.md#LMS1520582) of the Residential Tenancies (Healthy Homes Standards) Regulations 2019, which disapplies some of these regulations in respect of those premises.
+
 <details><summary>Amendment history</summary>
 
 - Regulation 3(1)(e): inserted, on 1 January 1986, by regulation 3(1) of the Housing Improvement Regulations 1947, Amendment No 4 (SR 1985/262).
 - Regulation 3(1A): inserted, on 1 January 1986, by regulation 3(2) of the Housing Improvement Regulations 1947, Amendment No 4 (SR 1985/262).
+- Regulation 3(3): inserted, on 25 September 2025, by [regulation 9](../2025/181-residential-tenancies-healthy-homes-standards-amendment-regulations-2025.md#LMS1468704) of the Residential Tenancies (Healthy Homes Standards) Amendment Regulations 2025 (SL 2025/181).
 
 </details>
 
@@ -275,11 +278,20 @@ There shall be provided to the satisfaction of the local authority means of arti
 
 #### 14
 
-(1) The site of every house shall, to such extent as the local authority deems necessary, be provided with efficient drainage for the removal of storm water, surface water, and ground water. No house shall be occupied which is built on land which is not adequately drained or which is subject to periodic flooding in times of normal rain.
+(1) The site of every house shall, to such extent as the local authority deems necessary, be provided with efficient drainage for the removal of storm water, surface water, and ground water.
+
+(1A) No house shall be occupied which is built on land which is not adequately drained or which is subject to periodic flooding in times of normal rain.
 
 (2) Every house shall be provided with gutters, downpipes, and drains for the removal of roof water to the satisfaction of the local authority.
 
 (3) Under every part of every house where the floor is of timber construction there shall be adequate space and vents to ensure proper ventilation for the protection of the floor from damp and decay.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14(1): replaced, on 25 September 2025, by [regulation 10](../2025/181-residential-tenancies-healthy-homes-standards-amendment-regulations-2025.md#LMS1468705) of the Residential Tenancies (Healthy Homes Standards) Amendment Regulations 2025 (SL 2025/181).
+- Regulation 14(1A): inserted, on 25 September 2025, by [regulation 10](../2025/181-residential-tenancies-healthy-homes-standards-amendment-regulations-2025.md#LMS1468705) of the Residential Tenancies (Healthy Homes Standards) Amendment Regulations 2025 (SL 2025/181).
+
+</details>
 
 <a id="DLM3565"></a>
 
@@ -666,6 +678,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Residential Tenancies (Healthy Homes Standards) Amendment Regulations 2025 (SL 2025/181): [regulations 9](../2025/181-residential-tenancies-healthy-homes-standards-amendment-regulations-2025.md#LMS1468704), [10](../2025/181-residential-tenancies-healthy-homes-standards-amendment-regulations-2025.md#LMS1468705)
 
 Water Services Act 2021 (2021 No 36): [section 206(2)](../../../act/public/2021/36-water-services-act-2021.md#LMS374952)
 
