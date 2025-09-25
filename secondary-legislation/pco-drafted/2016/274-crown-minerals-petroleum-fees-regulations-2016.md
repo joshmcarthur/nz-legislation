@@ -10,9 +10,9 @@ gazetted: "2016-11-24"
 
 # Crown Minerals (Petroleum Fees) Regulations 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/274-crown-minerals-petroleum-fees-regulations-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/274-crown-minerals-petroleum-fees-regulations-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/274-crown-minerals-petroleum-fees-regulations-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/274/en/2024-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/274-crown-minerals-petroleum-fees-regulations-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/274-crown-minerals-petroleum-fees-regulations-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/274-crown-minerals-petroleum-fees-regulations-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/274/en/2025-09-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 June 2024
+**Version as at:** 25 September 2025
 
 Patsy Reddy, Governor-General
 
@@ -261,13 +261,13 @@ The [Crown Minerals (Petroleum Fees) Regulations 2006](https://github.com/joshmc
 | Application for mining permit | 30,250 |
 | Application for extension of duration of exploration permit under [section 35A](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5228925) of the Act | 16,900 |
 | Application under [section 36](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246348) of the Act (including an application to extend the duration of an exploration permit) | 3,500 |
-| Application under [section 41](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246363), [41AC](../../../act/public/1991/70-crown-minerals-act-1991.md#LMS160768), [41A](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5230460), [41B](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5230466), or [41C](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5230468) of the Act | 3,000 |
+| Application under [section 41](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246363), [41AC](../../../act/public/1991/70-crown-minerals-act-1991.md#LMS160768), [41B](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5230466), or [41C](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5230468) of the Act, or notification under [section 41AG](../../../act/public/1991/70-crown-minerals-act-1991.md#LMS1466003) or [41A](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5230460) of the Act | 3,000 |
 | **Deposit or bond payable with application for permit** |  |
 | Deposit or bond | 250,000 |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2: amended, on 6 June 2024, by [regulation 5](../2024/54-crown-minerals-petroleum-fees-amendment-regulations-2024.md#LMS954702) of the Crown Minerals (Petroleum Fees) Amendment Regulations 2024 (SL 2024/54).
+- Schedule 2: amended, on 25 September 2025, by [regulation 4](../2024/54-crown-minerals-petroleum-fees-amendment-regulations-2024.md#LMS954701) of the Crown Minerals (Petroleum Fees) Amendment Regulations 2025 (SL 2025/189).
 
 </details>
 
@@ -294,5 +294,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Crown Minerals (Petroleum Fees) Amendment Regulations 2025](../2025/189-crown-minerals-petroleum-fees-amendment-regulations-2025.md#LMS1468340) (SL 2025/189)
 
 [Crown Minerals (Petroleum Fees) Amendment Regulations 2024](../2024/54-crown-minerals-petroleum-fees-amendment-regulations-2024.md#LMS954695) (SL 2024/54)
