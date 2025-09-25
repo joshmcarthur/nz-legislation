@@ -9,9 +9,9 @@ assent: "2020-08-06"
 
 # Public Service Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/40-public-service-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/40-public-service-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/40-public-service-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/40/en/2025-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/40-public-service-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/40-public-service-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/40-public-service-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/40/en/2025-09-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2025
+**Version as at:** 25 September 2025
 
 **Assent:** 6 August 2020
 
@@ -2795,7 +2795,7 @@ The Treasury
 | Cancer Control Agency | Ministry of Health |  |  |
 | Charter School Agency | Ministry of Education |  | ✓ |
 | Ministry for Ethnic Communities | Department of Internal Affairs |  |  |
-| National Emergency Management Agency | Department of the Prime Minister and Cabinet |  |  |
+| National Emergency Management Agency | Department of Internal Affairs |  |  |
 | Office of Treaty Settlements and Takutai Moana—Te Tari Whakatau | Ministry of Justice |  |  |
 
 <details><summary>Amendment history</summary>
@@ -2806,6 +2806,7 @@ The Treasury
 - Schedule 2 Part 2 Māori Health Authority: repealed, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Schedule 2 Part 2 Ministry for Disabled People: repealed, on 1 December 2024, by [clause 4(2)](../../../secondary-legislation/pco-drafted/2024/209-public-service-ministry-of-disabled-people-order-2024.md#LMS990909) of the Public Service (Ministry of Disabled People) Order 2024 (SL 2024/209).
 - Schedule 2 Part 2 Ministry for Ethnic Communities: inserted, on 1 July 2021, by [clause 3](../../../secondary-legislation/pco-drafted/2021/75-public-service-ministry-for-ethnic-communities-order-2021.md#LMS474753) of the Public Service (Ministry for Ethnic Communities) Order 2021 (LI 2021/75).
+- Schedule 2 Part 2 National Emergency Management Agency: amended, on 25 September 2025, by [clause 4](../../../secondary-legislation/pco-drafted/2025/159-public-service-national-emergency-management-agency-order-2025.md#LMS1458641) of the Public Service (National Emergency Management Agency) Order 2025 (SL 2025/159).
 - Schedule 2 Part 2 Office for Māori Crown Relations—Te Arawhiti: repealed, on 12 June 2025, by [clause 4](../../../secondary-legislation/pco-drafted/2025/81-public-service-office-of-treaty-settlements-and-takutai-moanate-tari-whakatau.md#LMS1433298) of the Public Service (Office of Treaty Settlements and Takutai Moana—Te Tari Whakatau) Order 2025 (SL 2025/81).
 - Schedule 2 Part 2 Office of Treaty Settlements and Takutai Moana—Te Tari Whakatau: inserted, on 12 June 2025, by [clause 4](../../../secondary-legislation/pco-drafted/2025/81-public-service-office-of-treaty-settlements-and-takutai-moanate-tari-whakatau.md#LMS1433298) of the Public Service (Office of Treaty Settlements and Takutai Moana—Te Tari Whakatau) Order 2025 (SL 2025/81).
 - Schedule 2 Part 2 Social Wellbeing Agency: repealed, on 1 July 2024, by [clause 4(2)](../../../secondary-legislation/pco-drafted/2024/73-public-service-social-investment-agency-order-2024.md#LMS958932) of the Public Service (Social Investment Agency) Order 2024 (SL 2024/73).
@@ -4139,6 +4140,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Public Service (National Emergency Management Agency) Order 2025](../../../secondary-legislation/pco-drafted/2025/159-public-service-national-emergency-management-agency-order-2025.md#LMS1458634) (SL 2025/159)
 
 Oversight of Oranga Tamariki System Legislation Amendment Act 2025 (2025 No 34): [section 14](../2025/34-oversight-of-oranga-tamariki-system-legislation-amendment-act-2025.md#LMS1002866)
 
