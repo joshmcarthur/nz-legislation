@@ -10,9 +10,9 @@ gazetted: "2016-11-24"
 
 # Crown Minerals (Minerals Fees) Regulations 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/275-crown-minerals-minerals-fees-regulations-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/275-crown-minerals-minerals-fees-regulations-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/275-crown-minerals-minerals-fees-regulations-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/275/en/2024-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/275-crown-minerals-minerals-fees-regulations-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/275-crown-minerals-minerals-fees-regulations-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/275-crown-minerals-minerals-fees-regulations-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/275/en/2025-09-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 June 2024
+**Version as at:** 25 September 2025
 
 Patsy Reddy, Governor-General
 
@@ -134,6 +134,14 @@ The annual fee payable under an offshore exploration permit or an extension of t
 
 - (a) $1,790 per square kilometre or part of a square kilometre; and
 - (b) $1,000.
+
+(3) The annual fee payable under a Tier 3 permit is $1,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11(3): inserted, on 25 September 2025, by [regulation 4](../2025/187-crown-minerals-minerals-fees-amendment-regulations-2025.md#LMS1468955) of the Crown Minerals (Minerals Fees) Amendment Regulations 2025 (SL 2025/187).
+
+</details>
 
 <a id="DLM7030965"></a>
 
@@ -292,13 +300,21 @@ The [Crown Minerals (Minerals Fees) Regulations 2006](https://github.com/joshmca
 | Application for exploration permit | 3,000 |
 | Application for mining permit Tier 1 | 14,500 |
 | Application for mining permit Tier 2 | 5,000 |
+| Application for Tier 3 permit | 2,420 |
 | Application for certificate of extension of duration of permit under [section 35A](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5228925) of the Act | 3,850 |
-| Application under [section 36](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246348) of the Act (including an application to extend the duration of a permit) | 3,025 |
-| Application under [section 41](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246363), [41AC](../../../act/public/1991/70-crown-minerals-act-1991.md#LMS160768), [41A](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5230460), [41B](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5230466), or [41C](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5230468) of the Act | 2,200 |
+| Application under [section 36](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246348) of the Act (including an application to extend the duration of a permit but excluding an application relating to a Tier 3 permit) | 3,025 |
+| Application under section 36 of the Act relating to a Tier 3 permit | 1,452 |
+| Application under [section 41AC](../../../act/public/1991/70-crown-minerals-act-1991.md#LMS160768) or [41B](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5230466) of the Act | 2,200 |
+| Application under [section 41](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246363) or [41C](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5230468) of the Act, or notification under [section 41AG](../../../act/public/1991/70-crown-minerals-act-1991.md#LMS1466003) or [41A](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5230460) of the Act (excluding an application or notification relating to a Tier 3 permit) | 2,200 |
+| Application under [section 41](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246363) or [41C](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5230468) of the Act, or notification under [section 41AG](../../../act/public/1991/70-crown-minerals-act-1991.md#LMS1466003) or [41A](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5230460) of the Act, relating to a Tier 3 permit | 1,064 |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 table: amended, on 6 June 2024, by [regulation 5](../2024/55-crown-minerals-minerals-fees-amendment-regulations-2024.md#LMS954731) of the Crown Minerals (Minerals Fees) Amendment Regulations 2024 (SL 2024/55).
+- Schedule 2 table: amended, on 25 September 2025, by [regulation 5(1)](../2025/187-crown-minerals-minerals-fees-amendment-regulations-2025.md#LMS1468960) of the Crown Minerals (Minerals Fees) Amendment Regulations 2025 (SL 2025/187).
+- Schedule 2 table: amended, on 25 September 2025, by [regulation 5(2)](../2025/187-crown-minerals-minerals-fees-amendment-regulations-2025.md#LMS1468960) of the Crown Minerals (Minerals Fees) Amendment Regulations 2025 (SL 2025/187).
+- Schedule 2 table: amended, on 25 September 2025, by [regulation 5(3)](../2025/187-crown-minerals-minerals-fees-amendment-regulations-2025.md#LMS1468960) of the Crown Minerals (Minerals Fees) Amendment Regulations 2025 (SL 2025/187).
+- Schedule 2 table: amended, on 25 September 2025, by [regulation 5(4)](../2025/187-crown-minerals-minerals-fees-amendment-regulations-2025.md#LMS1468960) of the Crown Minerals (Minerals Fees) Amendment Regulations 2025 (SL 2025/187).
+- Schedule 2 table: amended, on 25 September 2025, by [regulation 5(5)](../2025/187-crown-minerals-minerals-fees-amendment-regulations-2025.md#LMS1468960) of the Crown Minerals (Minerals Fees) Amendment Regulations 2025 (SL 2025/187).
 
 </details>
 
@@ -325,5 +341,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Crown Minerals (Minerals Fees) Amendment Regulations 2025](../2025/187-crown-minerals-minerals-fees-amendment-regulations-2025.md#LMS1468949) (SL 2025/187)
 
 [Crown Minerals (Minerals Fees) Amendment Regulations 2024](../2024/55-crown-minerals-minerals-fees-amendment-regulations-2024.md#LMS954724) (SL 2024/55)
