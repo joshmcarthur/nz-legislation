@@ -10,9 +10,9 @@ gazetted: "2018-03-29"
 
 # Animal Welfare (Care and Procedures) Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/50-animal-welfare-care-and-procedures-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/50-animal-welfare-care-and-procedures-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/50-animal-welfare-care-and-procedures-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/50/en/2025-04-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/50-animal-welfare-care-and-procedures-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/50-animal-welfare-care-and-procedures-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/50-animal-welfare-care-and-procedures-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/50/en/2025-09-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 April 2025
+**Version as at:** 25 September 2025
 
 Patsy Reddy, Governor-General
 
@@ -348,6 +348,97 @@ The transitional, savings, and related provisions (if any) set out in [Schedule 
 - (d) has a dry weight of less than 500 kg
 
 **moped**, **motor vehicle**, and **motorcycle** have the same meanings as in [section 2](../../../act/public/1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998.
+
+<a id="LMS1521902"></a>
+
+#### 15A Prolonged tethering of dogs
+
+(1) The owner of, and every person in charge of, a dog must not tether the dog if 2 or more signs of prolonged tethering are evident.
+
+(2) However, subclause (1) does not apply if the tether is used under constant supervision to prevent injury to any human or animal during veterinary treatment or handling.
+
+(3) A person who fails to comply with this regulation commits an infringement offence and is liable to—
+
+- (a) an infringement fee of $500; or
+- (b) a fine imposed by a court not exceeding $1,500.
+
+(4) A person has a defence to a prosecution against this regulation if—
+
+- (a) a veterinarian has advised, in writing, that the dog should be tethered despite 2 or more signs of prolonged tethering being evident; and
+- (b) the tethering was carried out in accordance with that veterinary advice.
+
+(5) In this regulation,—
+
+**signs of prolonged tethering** means any of the following:
+
+- (a) heavily worn surfaces within the tether area:
+- (b) an accumulation of faeces or a strong smell of ammonia within the tether area:
+- (c) excessive destruction of the ground or objects within the tether area:
+- (d) the dog has a collar or tether that is locked or cannot be released without the use of tools:
+- (e) the dog has an injury (such as a pressure sore, skin abrasion, cut, or swelling) that is—
+  - (i) caused by the collar or tether; or
+  - (ii) otherwise the result of the dog being tethered:
+- (f) the dog has fly strike dermatitis:
+- (g) the dog displays signs of excessive frustration (such as excessive barking, pacing, over-grooming, or self-mutilation)
+
+**tether area** means the area that the dog can reach while tethered.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15A: inserted, on 25 September 2025, by [regulation 4](../2025/193-animal-welfare-care-and-procedures-amendment-regulations-no-2-2025.md#LMS1468876) of the Animal Welfare (Care and Procedures) Amendment Regulations (No 2) 2025 (SL 2025/193).
+
+</details>
+
+<a id="LMS1521907"></a>
+
+#### 15B Tethering of vulnerable dogs
+
+(1) The owner of, and every person in charge of, a vulnerable dog must not tether the dog when the dog is on land or premises owned or occupied by that person.
+
+(2) However, subclause (1) does not apply if the tethering is temporary and, subject to subclause (3),—
+
+- (a) is reasonably necessary to enable the owner or person in charge (or a person acting under their direction) to carry out a temporary task or activity; or
+- (b) is for the purpose of preventing injury to any human or animal during veterinary treatment or handling; or
+- (c) is for the purpose of handling the vulnerable dog for therapeutic purposes, including preventative treatment; or
+- (d) is done by—
+  - (i) an inspector or auxiliary officer while performing or exercising their functions, duties, or powers under the [Animal Welfare Act 1999](../../../act/public/1999/142-animal-welfare-act-1999.md#DLM49663); or
+  - (ii) a dog control officer, dog ranger, or warranted officer performing or exercising their functions, duties, or powers under the [Dog Control Act 1996](../../../act/public/1996/13-dog-control-act-1996.md#DLM374409); or
+- (e) in relation to a vulnerable dog in heat, the vulnerable dog is—
+  - (i) a working dog involved in driving or managing livestock; and
+  - (ii) working solo or as part of a team comprising only female dogs and neutered male dogs; or
+- (f) in relation to a vulnerable dog that is under 6 months of age, the vulnerable dog is training to become a working dog.
+
+(3) If a person relies on an exception in subclause (2)(a), (b), (c), (e), or (f), the vulnerable dog must be under constant supervision during the period of temporary tethering.
+
+(4) A person who fails to comply with this regulation commits an infringement offence and is liable to—
+
+- (a) an infringement fee of $300; or
+- (b) a fine imposed by a court not exceeding $900.
+
+(5) A person has a defence to a prosecution against this regulation if—
+
+- (a) a veterinarian has advised, in writing, that the vulnerable dog should be tethered; and
+- (b) the tethering was carried out in accordance with that veterinary advice.
+
+(6) In this regulation,—
+
+**vulnerable dog** means a dog that—
+
+- (a) is under 6 months of age; or
+- (b) is in heat; or
+- (c) is in its third trimester of pregnancy; or
+- (d) is in labour; or
+- (e) is giving birth; or
+- (f) is nursing; or
+- (g) a veterinarian has advised, in writing, should not be tethered
+
+**working dog** has the same meaning as in [section 2](../../../act/public/1996/13-dog-control-act-1996.md#DLM374415) of the Dog Control Act 1996.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15B: inserted, on 25 September 2025, by [regulation 4](../2025/193-animal-welfare-care-and-procedures-amendment-regulations-no-2-2025.md#LMS1468876) of the Animal Welfare (Care and Procedures) Amendment Regulations (No 2) 2025 (SL 2025/193).
+
+</details>
 
 ### Goats
 
@@ -3096,6 +3187,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Animal Welfare (Care and Procedures) Amendment Regulations (No 2) 2025](../2025/193-animal-welfare-care-and-procedures-amendment-regulations-no-2-2025.md#LMS1468860) (SL 2025/193)
 
 [Animal Welfare (Care and Procedures) Amendment Regulations 2025](../2025/47-animal-welfare-care-and-procedures-amendment-regulations-2025.md#LMS1027386) (SL 2025/47)
 
