@@ -10,9 +10,21 @@ gazetted: "1997-01-09"
 
 # Keno Rules 1994, Amendment No 1
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/4-keno-rules-1994-amendment-no-1.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1997/4-keno-rules-1994-amendment-no-1.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1997/4-keno-rules-1994-amendment-no-1.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1997/4/en/1997-01-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/4-keno-rules-1994-amendment-no-1.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1997/4-keno-rules-1994-amendment-no-1.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1997/4-keno-rules-1994-amendment-no-1.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1997/4/en/2025-09-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-Pursuant to section 90 of the Gaming and Lotteries Act 1977 (as substituted by section 3(1) of the Gaming and Lotteries Amendment Act 1987), the Minister of Internal Affairs hereby approves the Keno Rules 1994, Amendment No 1, which were made by the New Zealand Lotteries Commission on the 27th day of November 1996, and of which a copy is set out in the [Schedule](#DLM226879) hereto.
+**Version as at:** 29 September 2025
+
+Changes authorised by [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
+
+These rules are administered by the New Zealand Lotteries Commission.
+
+<details><summary>Amendment history</summary>
+
+- Keno Rules 1994, Amendment No 1: revoked, on 29 September 2025, pursuant to [rule 47](../2025/175-keno-rules-2025.md#LMS1466846) of the Keno Rules 2025 (SL 2025/175).
+
+</details>
+
+Pursuant to section 90 of the Gaming and Lotteries Act 1977 (as substituted by section 3(1) of the Gaming and Lotteries Amendment Act 1987), the Minister of Internal Affairs hereby approves the Keno Rules 1994, Amendment No 1, which were made by the New Zealand Lotteries Commission on the 27th day of November 1996, and of which a copy is set out in the Schedule hereto.
 
 <a id="DLM226879"></a>
 
@@ -39,8 +51,6 @@ Pursuant to section 90 of the Gaming and Lotteries Act 1977 (as substituted by s
 [Rule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/205-keno-rules-1994.md) of the principal rules is hereby amended by revoking the definition of the term **Prize Reserve Fund**, and substituting the following definition:
 
 > **Prize Reserve Fund** means the fund of that name established by the Commission pursuant to rule 20 of the Lotto Rules 1996 (SR 1996/8)
-
-.
 
 <a id="DLM226893"></a>
 
@@ -111,8 +121,20 @@ Third, they align the provision on the payment of prizes of more than $1,000 wit
 
 Fourth, they align the provision on decisions of the Commission with provisions in the rules of other games administered by the Commission. The new rule makes it clear that, while decisions of the Commission in relation to questions of fact concerning keno are binding, the jurisdiction of the courts in relation to questions of law is not affected by the rule.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 9 January 1997.
 
-These rules are administered by the New Zealand Lotteries Commission.
+**Consolidation notes**
+
+### 1 General
+
+This is a consolidation of the Keno Rules 1994, Amendment No 1 that incorporates all the amendments to those rules as at the date of the last amendment to them.
+
+### 2 About this consolidation
+
+This consolidation is not an official version of the legislation under [section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
+
+### 3 Amendments incorporated in this consolidation
+
+Keno Rules 2025 (SL 2025/175): [rule 47](../2025/175-keno-rules-2025.md#LMS1466846)
