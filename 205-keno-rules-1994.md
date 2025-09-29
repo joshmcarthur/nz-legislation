@@ -10,17 +10,23 @@ gazetted: "1994-09-22"
 
 # Keno Rules 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/205-keno-rules-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1994/205-keno-rules-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1994/205-keno-rules-1994.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1994/205/en/2019-02-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/205-keno-rules-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1994/205-keno-rules-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1994/205-keno-rules-1994.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1994/205/en/2025-09-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 February 2019
+**Version as at:** 29 September 2025
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These rules are administered by the New Zealand Lotteries Commission.
 
-Pursuant to section 90 of the Gaming and Lotteries Act 1977 (as substituted by section 3(1) of the Gaming and Lotteries Amendment Act 1987), the Minister of Internal Affairs hereby approves the [Keno Rules 1994](#DLM195630), which were made by the New Zealand Lotteries Commission on 14 September 1994, and of which a copy is set out in the [Schedule](#DLM195634).
+<details><summary>Amendment history</summary>
+
+- Keno Rules 1994: revoked, on 29 September 2025, by [rule 47](../2025/175-keno-rules-2025.md#LMS1466846) of the Keno Rules 2025 (SL 2025/175).
+
+</details>
+
+Pursuant to section 90 of the Gaming and Lotteries Act 1977 (as substituted by section 3(1) of the Gaming and Lotteries Amendment Act 1987), the Minister of Internal Affairs hereby approves the Keno Rules 1994, which were made by the New Zealand Lotteries Commission on 14 September 1994, and of which a copy is set out in the Schedule.
 
 <a id="DLM195634"></a>
 
@@ -1015,25 +1021,29 @@ Dated at Wellington this 14th day of September 1994.
 
 Warren Cooper<br>Minister of Internal Affairs.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 22 September 1994.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Keno Rules 1994 that incorporates all the amendments to those rules as at the date of the last amendment to them.
+This is a consolidation of the Keno Rules 1994 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Keno Rules 2025 (SL 2025/175): [rule 47](../2025/175-keno-rules-2025.md#LMS1466846)
 
 [Keno Amendment Rules 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/1-keno-amendment-rules-2018.md) (LI 2019/1)
 
