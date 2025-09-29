@@ -9,9 +9,9 @@ assent: "2013-12-03"
 
 # Financial Reporting Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/101-financial-reporting-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/101-financial-reporting-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/101-financial-reporting-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/101/en/2022-10-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/101-financial-reporting-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/101-financial-reporting-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/101-financial-reporting-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/101/en/2025-09-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 October 2022
+**Version as at:** 29 September 2025
 
 **Assent:** 3 December 2013
 
@@ -1618,7 +1618,12 @@ ABC Limited is not a large company in relation to the accounting period of 1 Apr
 - (a) as at the balance date of each of the 2 preceding accounting periods, the total assets of the entity and its subsidiaries (if any) exceed $22 million:
 - (b) in each of the 2 preceding accounting periods, the total revenue of the entity and its subsidiaries (if any) exceeds $11 million.
 
-(3) Despite subsections (1) and (2), an entity is not large in respect of an accounting period (**period A**) if—
+(2A) In addition,—
+
+- (a) an entity (other than an overseas company or a subsidiary of an overseas company) is **large** in respect of an accounting period if the entity has, on the balance date of the period, 1 or more subsidiaries that are large in respect of that accounting period under subsection (1):
+- (b) an overseas company or a subsidiary of an overseas company is **large** in respect of an accounting period if the entity has, on the balance date of the period, 1 or more subsidiaries that are large in respect of that accounting period under subsection (2).
+
+(3) Despite subsections (1) to (2A), an entity is not large in respect of an accounting period (**period A**) if—
 
 - (a) the entity was an inactive entity in respect of period A; and
 - (b) the entity, within 5 months after the end of period A, delivers to the Registrar a declaration, in the prescribed form, stating that it was an inactive entity in respect of period A.
@@ -1644,7 +1649,9 @@ ABC Limited is not a large company in relation to the accounting period of 1 Apr
 - Section 45(1) example: amended, on 1 January 2022, by [regulation 4(3)](../../../secondary-legislation/pco-drafted/2021/307-financial-reporting-inflation-adjustments-regulations-2021.md#LMS549134) of the Financial Reporting (Inflation Adjustments) Regulations 2021 (LI 2021/307).
 - Section 45(2)(a): amended, on 1 January 2022, by [regulation 4(4)](../../../secondary-legislation/pco-drafted/2021/307-financial-reporting-inflation-adjustments-regulations-2021.md#LMS549134) of the Financial Reporting (Inflation Adjustments) Regulations 2021 (LI 2021/307).
 - Section 45(2)(b): amended, on 1 January 2022, by [regulation 4(5)](../../../secondary-legislation/pco-drafted/2021/307-financial-reporting-inflation-adjustments-regulations-2021.md#LMS549134) of the Financial Reporting (Inflation Adjustments) Regulations 2021 (LI 2021/307).
+- Section 45(2A): inserted, on 29 September 2025, by [section 108(1)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS563309) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 - Section 45(3): replaced, on 1 July 2015, by [section 10](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188324) of the Financial Reporting Amendment Act 2014 (2014 No 64).
+- Section 45(3): amended, on 29 September 2025, by [section 108(2)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS563309) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 
 </details>
 
@@ -1652,10 +1659,11 @@ ABC Limited is not a large company in relation to the accounting period of 1 Apr
 
 #### 46 Meaning of specified not-for-profit entity
 
-For the purposes of an enactment that refers to this section, an entity is a **specified not-for-profit entity** in respect of an accounting period if, in each of the 2 preceding accounting periods of the entity, the total operating payments of the entity are $140,000 or more.
+For the purposes of an enactment that refers to this section, an entity is a **specified not-for-profit entity** in respect of an accounting period if, in each of the 2 preceding accounting periods of the entity, the total operating payments of the entity and all entities it controls (if any) are $140,000 or more.
 
 <details><summary>Amendment history</summary>
 
+- Section 46: amended, on 29 September 2025, by [section 109](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS677438) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
 - Section 46: amended, on 1 January 2022, by [regulation 5](../../../secondary-legislation/pco-drafted/2021/307-financial-reporting-inflation-adjustments-regulations-2021.md#LMS549135) of the Financial Reporting (Inflation Adjustments) Regulations 2021 (LI 2021/307).
 
 </details>
@@ -1664,7 +1672,13 @@ For the purposes of an enactment that refers to this section, an entity is a **s
 
 #### 47 Financial reporting standards must be complied with
 
-A financial reporting standard (or a part of a standard) that is expressed as applying for the purposes of [section 45(1)(a) or (b) or (2)(a) or (b)](#DLM5206501) or [46](#DLM4632962) must be applied in determining whether that provision applies (for example, the standard may define operating payments for the purposes of section 46).
+A financial reporting standard (or a part of a standard) that is expressed as applying for the purposes of [section 45(1)(a) or (b) or (2)(a) or (b)](#DLM5206501) or [46](#DLM4632962) must be applied in determining whether that provision applies (for example, the standard may define operating payments or control for the purposes of section 46).
+
+<details><summary>Amendment history</summary>
+
+- Section 47: amended, on 29 September 2025, by [section 110](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS1006942) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
 
 <a id="LMS592200"></a>
 
@@ -2248,6 +2262,32 @@ Guidance issued by the Board in accordance with [section 19A](#LMS592168) (as in
 
 </details>
 
+<a id="LMS1523798"></a>
+
+## Part 3 Provision relating to Regulatory Systems (Economic Development) Amendment Act 2025
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 3: inserted, on 29 September 2025, by [section 111(a)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS677431) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
+
+<a id="LMS1523800"></a>
+
+#### 8 Application of change to definitions of large and specified not-for-profit entity
+
+(1) [Sections 45](#DLM5206501) and [46](#DLM4632962) (as in force on and after the commencement date) apply to accounting periods that commence on or after the commencement date.
+
+(2) Sections 45 and 46 (as in force before the commencement date) continue to apply to accounting periods that commence before the commencement date.
+
+(3) In this clause, **commencement date** means the date on which [Part 10](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS563310) of the Regulatory Systems (Economic Development) Amendment Act 2025 comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 8: inserted, on 29 September 2025, by [section 111(a)](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS677431) of the Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11).
+
+</details>
+
 **Notes**
 
 ### 1 General
@@ -2265,6 +2305,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11): [Part 10](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS563310)
 
 Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
 
