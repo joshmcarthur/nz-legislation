@@ -10,9 +10,9 @@ gazetted: "2017-07-13"
 
 # Fisheries (Electronic Monitoring on Vessels) Regulations 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/156-fisheries-electronic-monitoring-on-vessels-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/156-fisheries-electronic-monitoring-on-vessels-regulations-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/156-fisheries-electronic-monitoring-on-vessels-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/156/en/2024-12-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/156-fisheries-electronic-monitoring-on-vessels-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/156-fisheries-electronic-monitoring-on-vessels-regulations-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/156-fisheries-electronic-monitoring-on-vessels-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/156/en/2025-09-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 December 2024
+**Version as at:** 29 September 2025
 
 Patsy Reddy, Governor-General
 
@@ -77,12 +77,12 @@ In these regulations, unless the context otherwise requires,—
 
 **monitored fishing** has the meaning given by [regulation 3A](#LMS791190)
 
-**permit** means a fishing permit issued under [section 91](../../../act/public/1996/88-fisheries-act-1996.md#DLM396924) of the Act or a high seas fishing permit issued under [section 113H](../../../act/public/1996/88-fisheries-act-1996.md#DLM397340) of the Act
+**permit** means a fishing permit issued under [section 91](../../../act/public/1996/88-fisheries-act-1996.md#DLM396924) of the Act or an international fishing permit for the high seas issued under [section 113H](../../../act/public/1996/88-fisheries-act-1996.md#DLM397340) of the Act
 
 **permit holder** means—
 
 - (a) a person who holds a fishing permit issued under [section 91](../../../act/public/1996/88-fisheries-act-1996.md#DLM396924) of the Act:
-- (b) a person who holds a high seas fishing permit issued under [section 113H](../../../act/public/1996/88-fisheries-act-1996.md#DLM397340) of the Act
+- (b) a person who holds an international fishing permit for the high seas issued under [section 113H](../../../act/public/1996/88-fisheries-act-1996.md#DLM397340) of the Act
 
 **purse seining** means the use of a purse seine net as defined by [regulation 3](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM76412) of the Fisheries (Commercial Fishing) Regulations 2001
 
@@ -101,6 +101,8 @@ In these regulations, unless the context otherwise requires,—
 - Regulation 3 **bottom longlining**: inserted, on 30 November 2022, by [regulation 4](../2022/187-fisheries-electronic-monitoring-on-vessels-amendment-regulations-2022.md#LMS700933) of the Fisheries (Electronic Monitoring on Vessels) Amendment Regulations 2022 (SL 2022/187).
 - Regulation 3 **Danish seining**: inserted, on 30 November 2022, by [regulation 4](../2022/187-fisheries-electronic-monitoring-on-vessels-amendment-regulations-2022.md#LMS700933) of the Fisheries (Electronic Monitoring on Vessels) Amendment Regulations 2022 (SL 2022/187).
 - Regulation 3 **monitored fishing**: inserted, on 30 November 2022, by [regulation 4](../2022/187-fisheries-electronic-monitoring-on-vessels-amendment-regulations-2022.md#LMS700933) of the Fisheries (Electronic Monitoring on Vessels) Amendment Regulations 2022 (SL 2022/187).
+- Regulation 3 **permit**: amended, on 29 September 2025, by [section 67](../../../act/public/2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819732) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+- Regulation 3 **permit holder** paragraph (b): amended, on 29 September 2025, by [section 67](../../../act/public/2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819732) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 - Regulation 3 **set netting**: inserted, on 30 November 2022, by [regulation 4](../2022/187-fisheries-electronic-monitoring-on-vessels-amendment-regulations-2022.md#LMS700933) of the Fisheries (Electronic Monitoring on Vessels) Amendment Regulations 2022 (SL 2022/187).
 - Regulation 3 **surface longlining**: inserted, on 30 November 2022, by [regulation 4](../2022/187-fisheries-electronic-monitoring-on-vessels-amendment-regulations-2022.md#LMS700933) of the Fisheries (Electronic Monitoring on Vessels) Amendment Regulations 2022 (SL 2022/187).
 - Regulation 3 **trawling**: inserted, on 30 November 2022, by [regulation 4](../2022/187-fisheries-electronic-monitoring-on-vessels-amendment-regulations-2022.md#LMS700933) of the Fisheries (Electronic Monitoring on Vessels) Amendment Regulations 2022 (SL 2022/187).
@@ -772,6 +774,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18): [section 67](../../../act/public/2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819732)
 
 [Fisheries (Electronic Monitoring on Vessels) Amendment Regulations 2024](../2024/223-fisheries-electronic-monitoring-on-vessels-amendment-regulations-2024.md#LMS998758) (SL 2024/223)
 
