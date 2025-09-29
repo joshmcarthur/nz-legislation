@@ -10,9 +10,9 @@ gazetted: "2017-07-13"
 
 # Fisheries (Reporting) Regulations 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/154-fisheries-reporting-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/154-fisheries-reporting-regulations-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/154-fisheries-reporting-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/154/en/2023-10-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/154-fisheries-reporting-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/154-fisheries-reporting-regulations-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/154-fisheries-reporting-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/154/en/2025-09-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 October 2023
+**Version as at:** 29 September 2025
 
 Patsy Reddy, Governor-General
 
@@ -31,7 +31,7 @@ These regulations are administered by the Ministry for Primary Industries.
 These regulations are made under [sections 296B](../../../act/public/1996/88-fisheries-act-1996.md#DLM399509), [297](../../../act/public/1996/88-fisheries-act-1996.md#DLM399599), and [304](../../../act/public/1996/88-fisheries-act-1996.md#DLM399935) of the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191)—
 
 - (a) on the advice and with the consent of the Executive Council; and
-- (b) in relation to the item in [Schedule 3](#DLM7324226) relating to the [Fisheries (Transfer of Functions, Duties, and Powers to Commercial Fisheries Services Limited) Order 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/333-fisheries-transfer-of-functions-duties-and-powers-to-commercial-fisheries.md), on the recommendation of the Minister for Primary Industries made after complying with [section 296B](../../../act/public/1996/88-fisheries-act-1996.md#DLM399509) of the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191).
+- (b) in relation to the item in [Schedule 3](#DLM7324226) relating to the [Fisheries (Transfer of Functions, Duties, and Powers to Commercial Fisheries Services Limited) Order 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/333-fisheries-transfer-of-functions-duties-and-powers-to-commercial-fisheries.md), on the recommendation of the Minister for Primary Industries made after complying with [section 296B](../../../act/public/1996/88-fisheries-act-1996.md#DLM399509) of the Fisheries Act 1996.
 
 **Regulations**
 
@@ -110,7 +110,7 @@ In these regulations, unless the context otherwise requires,—
 
 - (a) means—
   - (i) a person who holds a fishing permit issued under [section 91](../../../act/public/1996/88-fisheries-act-1996.md#DLM396924) of the Act:
-  - (ii) a person who holds a high seas fishing permit issued under [section 113H](../../../act/public/1996/88-fisheries-act-1996.md#DLM397340) of the Act; and
+  - (ii) a person who holds an international fishing permit issued under [section 113H(a)](../../../act/public/1996/88-fisheries-act-1996.md#DLM397340) of the Act for the high seas; and
 - (b) includes a person—
   - (i) who acts as an employee or agent of a person described in paragraph (a); and
   - (ii) whose responsibilities include reporting functions under these regulations
@@ -127,6 +127,7 @@ In these regulations, unless the context otherwise requires,—
 - Regulation 3 **fishing trip** paragraph (a)(ii)(AA): inserted, on 6 October 2023, by [regulation 104(2)](../2023/243-fisheries-amendment-regulations-2023.md#LMS892070) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 - Regulation 3 **fishing trip** paragraph (a)(ii)(AB): inserted, on 6 October 2023, by [regulation 104(2)](../2023/243-fisheries-amendment-regulations-2023.md#LMS892070) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 - Regulation 3 **fishing trip** paragraph (b)(ii): replaced, on 6 October 2023, by [regulation 104(3)](../2023/243-fisheries-amendment-regulations-2023.md#LMS892070) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+- Regulation 3 **permit holder** paragraph (a)(ii): replaced, on 29 September 2025, by [section 73](../../../act/public/2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819742) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 - Regulation 3 **permit holder** paragraph (b): replaced, on 10 January 2019, by [regulation 4](../2018/259-fisheries-reporting-amendment-regulations-2018.md#LMS140448) of the Fisheries (Reporting) Amendment Regulations 2018 (LI 2018/259).
 
 </details>
@@ -218,9 +219,12 @@ The kinds of reports provided for by these regulations are—
 - (b) the location of where the fishing trip starts; and
 - (c) any additional information specified in a circular.
 
+(3) For the purposes of this regulation, **permit holder** includes a person who holds an international fishing permit issued under [section 113H(b)](../../../act/public/1996/88-fisheries-act-1996.md#DLM397340) of the Act for the national fisheries jurisdiction of a foreign country.
+
 <details><summary>Amendment history</summary>
 
 - Regulation 7AAA: inserted, on 10 January 2019, by [regulation 7](../2018/259-fisheries-reporting-amendment-regulations-2018.md#LMS140453) of the Fisheries (Reporting) Amendment Regulations 2018 (LI 2018/259).
+- Regulation 7AAA(3): inserted, on 29 September 2025, by [section 74](../../../act/public/2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS836906) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 
 </details>
 
@@ -236,9 +240,12 @@ The kinds of reports provided for by these regulations are—
 - (b) the location of where the fishing trip ends; and
 - (c) any additional information specified in a circular.
 
+(3) For the purposes of this regulation, **permit holder** includes a person who holds an international fishing permit issued under [section 113H(b)](../../../act/public/1996/88-fisheries-act-1996.md#DLM397340) of the Act for the national fisheries jurisdiction of a foreign country.
+
 <details><summary>Amendment history</summary>
 
 - Regulation 7AAAB: inserted, on 10 January 2019, by [regulation 7](../2018/259-fisheries-reporting-amendment-regulations-2018.md#LMS140453) of the Fisheries (Reporting) Amendment Regulations 2018 (LI 2018/259).
+- Regulation 7AAB(3): inserted, on 29 September 2025, by [section 75](../../../act/public/2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS836915) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 
 </details>
 
@@ -2696,6 +2703,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18): [sections 73–75](../../../act/public/2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819742)
 
 Fisheries Amendment Regulations 2023 (SL 2023/243): [Part 11](../2023/243-fisheries-amendment-regulations-2023.md#LMS892072)
 
