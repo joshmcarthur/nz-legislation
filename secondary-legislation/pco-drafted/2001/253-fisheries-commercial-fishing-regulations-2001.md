@@ -10,9 +10,9 @@ gazetted: "2001-09-20"
 
 # Fisheries (Commercial Fishing) Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/253/en/2025-04-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/253/en/2025-09-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 April 2025
+**Version as at:** 29 September 2025
 
 Silvia Cartwright, Governor-General
 
@@ -2859,7 +2859,7 @@ A fee of $571.65 (excluding GST) per observer, per day or part of a day, is paya
 - (c) in port unloads
 - (d) high-risk and medium-risk foreign-owned New Zealand fishing vessels
 - (e) vessels fishing under special permits issued under [section 97](../../../act/public/1996/88-fisheries-act-1996.md#DLM396952) of the Fisheries Act 1996
-- (f) vessels fishing under high seas fishing permits issued under [Part 6A](../../../act/public/1996/88-fisheries-act-1996.md#DLM397306) of the Fisheries Act 1996
+- (f) vessels fishing under international fishing permits issued under [Part 6A](../../../act/public/1996/88-fisheries-act-1996.md#DLM397306) of the Fisheries Act 1996
 - (g) vessels in benthic protection areas as defined in the [Fisheries (Benthic Protection Areas) Regulations 2007](../2007/308-fisheries-benthic-protection-areas-regulations-2007.md#DLM973967)
 - (h) vessels where observer supervision has been requested by the owner or operator of a vessel
 
@@ -2867,6 +2867,7 @@ A fee of $571.65 (excluding GST) per observer, per day or part of a day, is paya
 
 - Schedule 2 Part 4 clause 13: substituted, on 1 June 2009, by [regulation 12(1)](../2009/94-fisheries-commercial-fishing-amendment-regulations-2009.md#DLM1943318) of the Fisheries (Commercial Fishing) Amendment Regulations 2009 (SR 2009/94).
 - Schedule 2 Part 4 clause 13(d): replaced, on 1 July 2016, by [regulation 4](../2016/135-fisheries-commercial-fishing-amendment-regulations-2016.md#DLM6864477) of the Fisheries (Commercial Fishing) Amendment Regulations 2016 (LI 2016/135).
+- Schedule 2 Part 4 clause 13(f): amended, on 29 September 2025, by [section 65](../../../act/public/2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819727) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 
 </details>
 
@@ -3285,6 +3286,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18): [section 65](../../../act/public/2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819727)
 
 [Fisheries (Commercial Fishing) Amendment Regulations 2025](../2025/32-fisheries-commercial-fishing-amendment-regulations-2025.md#LMS1029555) (SL 2025/32)
 
