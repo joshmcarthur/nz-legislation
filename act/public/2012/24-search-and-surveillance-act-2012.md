@@ -9,9 +9,9 @@ assent: "2012-04-05"
 
 # Search and Surveillance Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2025-07-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2025-09-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 July 2025
+**Version as at:** 29 September 2025
 
 **Assent:** 5 April 2012
 
@@ -7590,7 +7590,10 @@ Until the commencement date (within the meaning of [section 394](../2011/81-crim
 |  |  | [172(2)](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6888437) |  | FENZ inspector who has entered land or a building may seize, destroy, suppress, or take a sample of a material, substance, structure, or thing that the inspector reasonably believes is likely to imminently cause an emergency |  | All (except [subpart 3](#DLM2136781) and [sections 118](#DLM2136813) and [119](#DLM2136815)) |
 |  |  | [173(1)](../2017/17-fire-and-emergency-new-zealand-act-2017.md#LMS153400) |  | FENZ inspector who has entered land or a building may, if the inspector believes on reasonable grounds that it is necessary, take or remove a sample of any material, substance, or thing for analysis, or seize and retain any material, substance, or thing for the purpose of assessing compliance with the requirements under fire safety legislation |  | All (except [subpart 3](#DLM2136781) and [sections 118](#DLM2136813) and [119](#DLM2136815)) |
 |  |  | [174(1)](../2017/17-fire-and-emergency-new-zealand-act-2017.md#LMS153402) |  | FENZ may authorise a specified person to enter and search any land, building, vehicle, or other thing, with consent or pursuant to a warrant, if FENZ is satisfied that there are reasonable grounds to believe an offence has been committed under fire safety legislation and that the search will find evidential material |  | All (except [sections 118](#DLM2136813) and [119](#DLM2136815)) |
-| [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191) |  | [199(1)](../1996/88-fisheries-act-1996.md#DLM398609) |  | Fishery officer may examine any vessel, vehicle, premises, or other place in the course of enforcement and administration of [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191) |  | All (except [subparts 2](#DLM4355336), [3](#DLM2136781), and [8](#DLM2136883) and [section 119](#DLM2136815)) |
+| [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191) |  | [113UB](../1996/88-fisheries-act-1996.md#LMS1523158) |  | High seas fishery inspector may inspect vessel that is detained at a port under [section 113UA(2)](../1996/88-fisheries-act-1996.md#LMS1523155) of Fisheries Act 1996 |  | All (except [subparts 2](#DLM4355336) and [3](#DLM2136781) and [sections 118 to 120](#DLM2136813), [173](#DLM2136889), and [174](#DLM2136890)) |
+|  |  | [113UC](../1996/88-fisheries-act-1996.md#LMS1523160) |  | High seas fishery inspector may enter living quarters or conduct remote access search under power conferred by [section 113UB](../1996/88-fisheries-act-1996.md#LMS1523158) of Fisheries Act 1996 if authorised to do so by issuing officer |  | [Subparts 1](#DLM2136771), [3](#DLM2136781), [7](#DLM2136877), [9](#DLM2136888), and [10](#DLM2136896) |
+|  |  | [113UD](../1996/88-fisheries-act-1996.md#LMS1523163) |  | High seas fishery inspector may question and require documents from master and crew members of vessel detained at a port under [section 113UA(2)](../1996/88-fisheries-act-1996.md#LMS1523155) of Fisheries Act 1996 |  | [Subpart 5](#DLM2136842) |
+|  |  | [199(1)](../1996/88-fisheries-act-1996.md#DLM398609) |  | Fishery officer may examine any vessel, vehicle, premises, or other place in the course of enforcement and administration of [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191) |  | All (except [subparts 2](#DLM4355336), [3](#DLM2136781), and [8](#DLM2136883) and [section 119](#DLM2136815)) |
 |  |  | [199A](../1996/88-fisheries-act-1996.md#DLM4428301) |  | Fishery officer may enter, examine, and search any thing that relates to suspected offence against [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191) |  | All (except [subparts 3](#DLM2136781) and [8](#DLM2136883)) |
 |  |  | [200(1)](../1996/88-fisheries-act-1996.md#DLM398610) |  | Fishery officer may enter dwellinghouse or surrounds or Māori reservation (under power conferred elsewhere in [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191)) if authorised to do so by issuing officer |  | [Subparts 1](#DLM2136771), [3](#DLM2136781), [7](#DLM2136877), [9](#DLM2136888), and [10](#DLM2136896) |
 |  |  | [207(1)](../1996/88-fisheries-act-1996.md#DLM398625) |  | Property seized by fishery officer in relation to suspected offence against [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191) may be held |  | [Subparts 1](#DLM2136771), [5](#DLM2136842), [6](#DLM2136860), [7](#DLM2136877), [9](#DLM2136888), and [10](#DLM2136896) |
@@ -7748,6 +7751,7 @@ Until the commencement date (within the meaning of [section 394](../2011/81-crim
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2: amended, on 29 September 2025, by [section 63](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS822806) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 - Schedule 2: amended, on 31 July 2025, by [section 26(2)](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991252) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
 - Schedule 2: amended, on 1 July 2025, by [section 14](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS934111) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 - Schedule 2: amended, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
@@ -7817,6 +7821,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39): Part 1 [subpart 1](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991254)
+
+Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18): [section 63](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS822806)
 
 Gangs Act 2024 (2024 No 36): [section 39](../2024/36-gangs-act-2024.md#LMS939430)
 
