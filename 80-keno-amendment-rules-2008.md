@@ -10,9 +10,23 @@ gazetted: "2008-03-27"
 
 # Keno Amendment Rules 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/80-keno-amendment-rules-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/80-keno-amendment-rules-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/80-keno-amendment-rules-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/80/en/2008-03-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/80-keno-amendment-rules-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/80-keno-amendment-rules-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/80-keno-amendment-rules-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/80/en/2025-09-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-Pursuant to [section 243](../../../act/public/2003/51-gambling-act-2003.md#DLM209744) of the Gambling Act 2003, the Minister of Internal Affairs approves the following rules, which were made by the New Zealand Lotteries Commission on 19 March 2008.
+**Version as at:** 29 September 2025
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These rules are administered by the New Zealand Lotteries Commission.
+
+<details><summary>Amendment history</summary>
+
+- Keno Amendment Rules 2008: revoked, on 29 September 2025, pursuant to [rule 47](../2025/175-keno-rules-2025.md#LMS1466846) of the Keno Rules 2025 (SL 2025/175).
+
+</details>
+
+Pursuant to [section 243](../../../act/public/2003/51-gambling-act-2003.md#DLM209744) of the [Gambling Act 2003](../../../act/public/2003/51-gambling-act-2003.md#DLM207496), the Minister of Internal Affairs approves the following rules, which were made by the New Zealand Lotteries Commission on 19 March 2008.
 
 **Rules**
 
@@ -63,8 +77,6 @@ The following rule is inserted after [rule 1](https://github.com/joshmcarthur/nz
 
 > **coupon**, in relation to Keno, means a coupon provided by the Commission in printed form or by electronic means for use in making a player’s selection or for use in making a player's systems selection or for indicating that the player wishes to make a computer generated selection or a computer generated systems selection, as the case may be
 
-.
-
 (2) [Rule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/205-keno-rules-1994.md) is amended by inserting the following definitions in their appropriate alphabetical order:
 
 > **electronic** includes electrical, digital, magnetic, optical, electromagnetic, biometric, and photonic
@@ -74,16 +86,12 @@ The following rule is inserted after [rule 1](https://github.com/joshmcarthur/nz
 > - (a) means purchased from the Commission by electronic means; but
 > - (b) does not include a purchase made from any other retailer or a purchase made by post or other delivery service
 
-.
-
 (3) [Rule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/205-keno-rules-1994.md) is amended by revoking the definition of **ticket** and substituting the following definition:
 
 > **ticket** means a ticket that—
 >
 > - (a) records selections, the game number or numbers, cost, and other information as determined by the Commission; and
 > - (b) is either issued in printed form by a terminal or purchased electronically
-
-.
 
 <a id="DLM1220620"></a>
 
@@ -237,8 +245,26 @@ Rick Barker,<br>Minister of Internal Affairs.
 
 These rules, which come into force on 28 March 2008, amend the [Keno Rules 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/205-keno-rules-1994.md) by making a number of technical and drafting changes to enable tickets for Keno to be purchased electronically on the Lotteries Commission’s Internet site.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 27 March 2008.
 
-These rules are administered by the New Zealand Lotteries Commission.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Keno Amendment Rules 2008 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Keno Rules 2025 (SL 2025/175): [rule 47](../2025/175-keno-rules-2025.md#LMS1466846)
