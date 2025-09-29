@@ -9,9 +9,9 @@ assent: "1981-10-22"
 
 # Medicines Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/118-medicines-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/118-medicines-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/118-medicines-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/118/en/2023-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/118-medicines-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/118-medicines-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/118-medicines-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/118/en/2025-09-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 April 2023
+**Version as at:** 29 September 2025
 
 **Assent:** 23 October 1981
 
@@ -317,7 +317,7 @@ and **sale** has a corresponding meaning
 
 - Section 2(1) **analyst**: substituted, on 1 July 1992, by [section 2(1)](../1992/50-medicines-amendment-act-1992.md#DLM266220) of the Medicines Amendment Act 1992 (1992 No 50).
 - Section 2(1) **analyst**: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
-- Section 2(1) **animal**: amended, on 28 May 2002, by section 5 of the Medicines (Restricted Biotechnical Procedures) Amendment Act 2002 (2002 No 14).
+- Section 2(1) **animal**: amended, on 28 May 2002, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/14-medicines-restricted-biotechnical-procedures-amendment-act-2002.md) of the Medicines (Restricted Biotechnical Procedures) Amendment Act 2002 (2002 No 14).
 - Section 2(1) **animal remedy**: substituted, on 2 July 2001, by [section 85](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415183) of the Agricultural Compounds and Veterinary Medicines Act 1997 (1997 No 87).
 - Section 2(1) **approved laboratory**: inserted, on 1 July 1992, by [section 2(2)](../1992/50-medicines-amendment-act-1992.md#DLM266220) of the Medicines Amendment Act 1992 (1992 No 50).
 - Section 2(1) **approved laboratory**: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
@@ -2517,7 +2517,7 @@ It is a condition of every licence to operate a pharmacy that the holder of the 
 **pharmacist** includes the following persons:
 
 - (a) an administrator of the estate of a deceased pharmacist:
-- (b) an assignee, within the meaning of the Insolvency Act 2006, carrying on a pharmacy in his or her capacity as assignee of the estate of a pharmacist:
+- (b) an assignee, within the meaning of the [Insolvency Act 2006](../2006/55-insolvency-act-2006.md#DLM385298), carrying on a pharmacy in his or her capacity as assignee of the estate of a pharmacist:
 - (c) a liquidator carrying on a pharmacy under the authority of [section 260](../1993/105-companies-act-1993.md#DLM321919) and [Schedule 6](../1993/105-companies-act-1993.md#DLM323543) of the Companies Act 1993:
 - (d) a receiver or manager of the property of a company carrying on, subject to the [Receiverships Act 1993](../1993/122-receiverships-act-1993.md#DLM327640), a pharmacy comprised in that property.
 
@@ -3475,7 +3475,7 @@ Except as provided in [section 96](#DLM56502), this Act shall not apply to relat
 
 <details><summary>Amendment history</summary>
 
-- Part 7A: inserted, on 28 May 2002, by section 6 of the Medicines (Restricted Biotechnical Procedures) Amendment Act 2002 (2002 No 14).
+- Part 7A: inserted, on 28 May 2002, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/14-medicines-restricted-biotechnical-procedures-amendment-act-2002.md) of the Medicines (Restricted Biotechnical Procedures) Amendment Act 2002 (2002 No 14).
 
 </details>
 
@@ -3499,7 +3499,7 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 96A: inserted, on 28 May 2002, by section 6 of the Medicines (Restricted Biotechnical Procedures) Amendment Act 2002 (2002 No 14).
+- Section 96A: inserted, on 28 May 2002, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/14-medicines-restricted-biotechnical-procedures-amendment-act-2002.md) of the Medicines (Restricted Biotechnical Procedures) Amendment Act 2002 (2002 No 14).
 - Section 96A **cloned human organism**: repealed, on 21 August 2005, by [section 86(1)](../2004/92-human-assisted-reproductive-technology-act-2004.md#DLM319827) of the Human Assisted Reproductive Technology Act 2004 (2004 No 92).
 - Section 96A **cloning procedure**: repealed, on 21 August 2005, by [section 86(1)](../2004/92-human-assisted-reproductive-technology-act-2004.md#DLM319827) of the Human Assisted Reproductive Technology Act 2004 (2004 No 92).
 - Section 96A **genetically modified embryo**: repealed, on 21 August 2005, by [section 86(1)](../2004/92-human-assisted-reproductive-technology-act-2004.md#DLM319827) of the Human Assisted Reproductive Technology Act 2004 (2004 No 92).
@@ -3521,7 +3521,7 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 96B: inserted, on 28 May 2002, by section 6 of the Medicines (Restricted Biotechnical Procedures) Amendment Act 2002 (2002 No 14).
+- Section 96B: inserted, on 28 May 2002, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/14-medicines-restricted-biotechnical-procedures-amendment-act-2002.md) of the Medicines (Restricted Biotechnical Procedures) Amendment Act 2002 (2002 No 14).
 - Section 96B(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -3547,7 +3547,7 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 96C: inserted, on 28 May 2002, by section 6 of the Medicines (Restricted Biotechnical Procedures) Amendment Act 2002 (2002 No 14).
+- Section 96C: inserted, on 28 May 2002, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/14-medicines-restricted-biotechnical-procedures-amendment-act-2002.md) of the Medicines (Restricted Biotechnical Procedures) Amendment Act 2002 (2002 No 14).
 
 </details>
 
@@ -3575,7 +3575,7 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 96D: inserted, on 28 May 2002, by section 6 of the Medicines (Restricted Biotechnical Procedures) Amendment Act 2002 (2002 No 14).
+- Section 96D: inserted, on 28 May 2002, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/14-medicines-restricted-biotechnical-procedures-amendment-act-2002.md) of the Medicines (Restricted Biotechnical Procedures) Amendment Act 2002 (2002 No 14).
 - Section 96D(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -3604,7 +3604,7 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 96E: inserted, on 28 May 2002, by section 6 of the Medicines (Restricted Biotechnical Procedures) Amendment Act 2002 (2002 No 14).
+- Section 96E: inserted, on 28 May 2002, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/14-medicines-restricted-biotechnical-procedures-amendment-act-2002.md) of the Medicines (Restricted Biotechnical Procedures) Amendment Act 2002 (2002 No 14).
 
 </details>
 
@@ -3633,7 +3633,7 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 96F: inserted, on 28 May 2002, by section 6 of the Medicines (Restricted Biotechnical Procedures) Amendment Act 2002 (2002 No 14).
+- Section 96F: inserted, on 28 May 2002, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/14-medicines-restricted-biotechnical-procedures-amendment-act-2002.md) of the Medicines (Restricted Biotechnical Procedures) Amendment Act 2002 (2002 No 14).
 - Section 96F(3): replaced, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
 </details>
@@ -3650,7 +3650,7 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 96G: inserted, on 28 May 2002, by section 6 of the Medicines (Restricted Biotechnical Procedures) Amendment Act 2002 (2002 No 14).
+- Section 96G: inserted, on 28 May 2002, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/14-medicines-restricted-biotechnical-procedures-amendment-act-2002.md) of the Medicines (Restricted Biotechnical Procedures) Amendment Act 2002 (2002 No 14).
 
 </details>
 
@@ -3662,7 +3662,7 @@ No compensation is payable by the Crown to any person for any loss or damage ari
 
 <details><summary>Amendment history</summary>
 
-- Section 96H: inserted, on 28 May 2002, by section 6 of the Medicines (Restricted Biotechnical Procedures) Amendment Act 2002 (2002 No 14).
+- Section 96H: inserted, on 28 May 2002, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/14-medicines-restricted-biotechnical-procedures-amendment-act-2002.md) of the Medicines (Restricted Biotechnical Procedures) Amendment Act 2002 (2002 No 14).
 
 </details>
 
@@ -3682,7 +3682,7 @@ No compensation is payable by the Crown to any person for any loss or damage ari
 
 <details><summary>Amendment history</summary>
 
-- Section 96I: inserted, on 28 May 2002, by section 6 of the Medicines (Restricted Biotechnical Procedures) Amendment Act 2002 (2002 No 14).
+- Section 96I: inserted, on 28 May 2002, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/14-medicines-restricted-biotechnical-procedures-amendment-act-2002.md) of the Medicines (Restricted Biotechnical Procedures) Amendment Act 2002 (2002 No 14).
 
 </details>
 
@@ -3690,13 +3690,13 @@ No compensation is payable by the Crown to any person for any loss or damage ari
 
 #### 96J Expiry of Part
 
-(1) This Part expires on the close of 30 September 2025.
+(1) This Part expires on the close of 30 September 2030.
 
 (2) The Governor-General may, by Order in Council, before the date specified in subsection (1), on the recommendation of the Minister, specify a later date in substitution for that date.
 
 (3) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
-2025-10-01
+2030-10-01
 
 [Part 7A of this Act](#DLM53789)
 
@@ -3712,8 +3712,8 @@ No compensation is payable by the Crown to any person for any loss or damage ari
 
 <details><summary>Amendment history</summary>
 
-- Section 96J: inserted, on 28 May 2002, by section 6 of the Medicines (Restricted Biotechnical Procedures) Amendment Act 2002 (2002 No 14).
-- Section 96J(1): amended, on 29 September 2020, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/243-medicines-deferral-of-expiry-of-part-7a-order-2020.md) of the Medicines (Deferral of Expiry of Part 7A) Order 2020 (LI 2020/243).
+- Section 96J: inserted, on 28 May 2002, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/14-medicines-restricted-biotechnical-procedures-amendment-act-2002.md) of the Medicines (Restricted Biotechnical Procedures) Amendment Act 2002 (2002 No 14).
+- Section 96J(1): amended, on 29 September 2025, by [clause 4](../../../secondary-legislation/pco-drafted/2025/155-medicines-deferral-of-expiry-of-part-7a-order-2025.md#LMS1459425) of the Medicines (Deferral of Expiry of Part 7A) Order 2025 (SL 2025/155).
 - Section 96J(2): amended, on 24 May 2005, by [section 3(2)](../2005/73-medicines-specified-biotechnical-procedures-amendment-act-2005.md#DLM350817) of the Medicines (Specified Biotechnical Procedures) Amendment Act 2005 (2005 No 73).
 - Section 96J(3): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
@@ -4688,6 +4688,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+[Medicines (Deferral of Expiry of Part 7A) Order 2025](../../../secondary-legislation/pco-drafted/2025/155-medicines-deferral-of-expiry-of-part-7a-order-2025.md#LMS1459419) (SL 2025/155)
+
 Coroners Amendment Act 2023 (2023 No 8): [section 36](../2023/8-coroners-amendment-act-2023.md#LMS737324)
 
 [Medicines Amendment Act 2022](../2022/31-medicines-amendment-act-2022.md#LMS703425) (2022 No 31)
@@ -4699,8 +4701,6 @@ Drug and Substance Checking Legislation Act 2021 (2021 No 50): [section 19](../2
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 [Medicines Amendment Act 2021](../2021/16-medicines-amendment-act-2021.md#LMS496434) (2021 No 16)
-
-Medicines (Deferral of Expiry of Part 7A) Order 2020 (LI 2020/243): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/243-medicines-deferral-of-expiry-of-part-7a-order-2020.md)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
@@ -4750,7 +4750,7 @@ Corrections Act 2004 (2004 No 50): [section 206](../2004/50-corrections-act-2004
 
 [Medicines Amendment Act 2003](../2003/50-medicines-amendment-act-2003.md#DLM207426) (2003 No 50)
 
-Medicines (Restricted Biotechnical Procedures) Amendment Act 2002 (2002 No 14)
+[Medicines (Restricted Biotechnical Procedures) Amendment Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/14-medicines-restricted-biotechnical-procedures-amendment-act-2002.md) (2002 No 14)
 
 Health and Disability Services (Safety) Act 2001 (2001 No 93): [section 58(1)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905)
 
