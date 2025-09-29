@@ -10,13 +10,13 @@ gazetted: "2009-09-10"
 
 # Bullseye Rules 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/258-bullseye-rules-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/258-bullseye-rules-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/258-bullseye-rules-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/258/en/2019-02-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/258-bullseye-rules-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/258-bullseye-rules-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/258-bullseye-rules-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/258/en/2025-09-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 February 2019
+**Version as at:** 29 September 2025
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These rules are administered by the New Zealand Lotteries Commission.
 
@@ -166,6 +166,18 @@ In these rules, unless the context otherwise requires,—
 
 </details>
 
+<a id="LMS1523648"></a>
+
+#### 4A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1](#LMS1523672) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Rule 4A: inserted, on 29 September 2025, by [rule 4](../2025/176-bullseye-amendment-rules-2025.md#LMS1466671) of the Bullseye Amendment Rules 2025 (SL 2025/176).
+
+</details>
+
 <a id="DLM2329120"></a>
 
 #### 5 Bullseye
@@ -245,16 +257,15 @@ The Commission may permit players to make a selection by any 1 or more of the fo
 
 <a id="DLM2329127"></a>
 
-#### 10 Application of certain rules
+#### 10 Application of rules 11 to 17
 
-(1) This rule and [rules 11 to 17](#DLM2322712) apply to a ticket issued in printed form by a terminal, but only this rule and [rules 11](#DLM2322712), [13(1) and (3)](#DLM2322715), and [15](#DLM2322717) apply to a ticket issued electronically.
+(1) [Rules 11](#DLM2322712), [12](#DLM2322726), and [13 to 17](#DLM2322715) apply to a ticket issued in printed form by a terminal.
 
-(2) To avoid doubt, a ticket issued electronically cannot be cancelled.
+(2) [Rules 11](#DLM2322712), [12A](#LMS1523665), [13(1) and (3)](#DLM2322715), and [15](#DLM2322717) apply to a ticket issued electronically.
 
 <details><summary>Amendment history</summary>
 
-- Rule 10(1): amended, on 11 February 2019, by [rule 7(1)](../2019/2-bullseye-amendment-rules-2018.md#LMS86608) of the Bullseye Amendment Rules 2018 (LI 2019/2).
-- Rule 10(2): amended, on 11 February 2019, by [rule 7(2)](../2019/2-bullseye-amendment-rules-2018.md#LMS86608) of the Bullseye Amendment Rules 2018 (LI 2019/2).
+- Rule 10: replaced, on 29 September 2025, by [rule 5](../2025/176-bullseye-amendment-rules-2025.md#LMS1466673) of the Bullseye Amendment Rules 2025 (SL 2025/176).
 
 </details>
 
@@ -279,21 +290,43 @@ The Commission may permit players to make a selection by any 1 or more of the fo
 
 <a id="DLM2322726"></a>
 
-#### 12 Cancellation of ticket
+#### 12 Cancellation of ticket issued in printed form
 
-(1) A ticket may be cancelled only if, on the same day that it is purchased, it is returned to the issuing retailer before the close of ticket sales on that day.
+(1) A ticket issued in printed form by a terminal may be cancelled only if, on the same day that it is purchased, it is returned to the issuing retailer before the close of ticket sales on that day.
 
-(2) A ticket purchased on the day of drawing and eligible for that drawing may be cancelled only if on that day it is returned to the issuing retailer before ticket sales for the game close.
+(2) A ticket issued in printed form by a terminal purchased on the day of drawing and eligible for that drawing may be cancelled only if on that day it is returned to the issuing retailer before ticket sales for the game close.
 
-(3) On cancellation of a ticket, the player is entitled to a refund from the retailer equal to the cost of the ticket.
+(3) On cancellation of a ticket issued in printed form by a terminal, the player is entitled to a refund from the retailer equal to the cost of the ticket.
 
-(4) If a ticket for a game is cancelled, all selections recorded on the ticket are cancelled.
+(4) If a ticket issued in printed form by a terminal for a game is cancelled, all selections recorded on the ticket are cancelled.
 
 (5) This rule is subject to [rules 13(4)](#DLM2322715), [17(7)](#DLM2322707), [37(2)](#DLM2322723), and [44(5)](#DLM2322702).
 
 <details><summary>Amendment history</summary>
 
+- Rule 12 heading: amended, on 29 September 2025, by [rule 6(1)](../2025/176-bullseye-amendment-rules-2025.md#LMS1466674) of the Bullseye Amendment Rules 2025 (SL 2025/176).
+- Rule 12(1): amended, on 29 September 2025, by [rule 6(2)](../2025/176-bullseye-amendment-rules-2025.md#LMS1466674) of the Bullseye Amendment Rules 2025 (SL 2025/176).
+- Rule 12(2): amended, on 29 September 2025, by [rule 6(3)](../2025/176-bullseye-amendment-rules-2025.md#LMS1466674) of the Bullseye Amendment Rules 2025 (SL 2025/176).
+- Rule 12(3): amended, on 29 September 2025, by [rule 6(4)](../2025/176-bullseye-amendment-rules-2025.md#LMS1466674) of the Bullseye Amendment Rules 2025 (SL 2025/176).
+- Rule 12(4): amended, on 29 September 2025, by [rule 6(5)](../2025/176-bullseye-amendment-rules-2025.md#LMS1466674) of the Bullseye Amendment Rules 2025 (SL 2025/176).
 - Rule 12(5): amended, on 5 February 2015, by [rule 6](../2015/4-bullseye-amendment-rules-2014.md#DLM6322347) of the Bullseye Amendment Rules 2014 (LI 2015/4).
+
+</details>
+
+<a id="LMS1523665"></a>
+
+#### 12A Cancellation of ticket issued electronically
+
+(1) A ticket issued electronically may be cancelled only by the Commission and only if—
+
+- (a) the Commission considers on reasonable grounds that the ticket was incorrectly or fraudulently produced; or
+- (b) the ticket was issued for the purposes of system testing undertaken by the Commission.
+
+(2) If a ticket issued electronically is cancelled, all selections recorded on the ticket are cancelled.
+
+<details><summary>Amendment history</summary>
+
+- Rule 12A: inserted, on 29 September 2025, by [rule 7](../2025/176-bullseye-amendment-rules-2025.md#LMS1466676) of the Bullseye Amendment Rules 2025 (SL 2025/176).
 
 </details>
 
@@ -957,6 +990,42 @@ Neither the Commission nor any other retailer is, in any circumstances, liable f
 
 All decisions of the Commission on questions of fact concerning Bullseye (including decisions as to the validity of tickets, the identity of the bearer of any ticket, the determination of prize winners, and the amount and division of prize money) are final and binding on all players and any other person or persons concerned for any reason with these matters.
 
+<a id="LMS1523672"></a>
+
+## Schedule 1 Transitional, savings, and related provisions
+
+[r 4A](#LMS1523648)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: inserted, on 29 September 2025, by [rule 8](../2025/176-bullseye-amendment-rules-2025.md#LMS1466677) of the Bullseye Amendment Rules 2025 (SL 2025/176).
+
+</details>
+
+<a id="LMS1523671"></a>
+
+## Part 1 Provision relating to Bullseye Amendment Rules 2025
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1: inserted, on 29 September 2025, by [rule 8](../2025/176-bullseye-amendment-rules-2025.md#LMS1466677) of the Bullseye Amendment Rules 2025 (SL 2025/176).
+
+</details>
+
+<a id="LMS1523670"></a>
+
+#### 1 Cancellation of ticket issued electronically before 29 September 2025
+
+(1) This clause applies to a ticket that was issued electronically before 29 September 2025.
+
+(2) The ticket may be cancelled under [rule 12A](#LMS1523665) (as inserted by the [Bullseye Amendment Rules 2025](../2025/176-bullseye-amendment-rules-2025.md#LMS1466664)) as if it had been issued electronically on or after 29 September 2025.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 1: inserted, on 29 September 2025, by [rule 8](../2025/176-bullseye-amendment-rules-2025.md#LMS1466677) of the Bullseye Amendment Rules 2025 (SL 2025/176).
+
+</details>
+
 Dated at Auckland this 4th day of September 2009.
 
 The Common Seal of the New Zealand Lotteries Commission was, pursuant to a resolution of the Commission, affixed in the presence of:
@@ -971,25 +1040,29 @@ Dated at Wellington this 1st day of September 2009.
 
 Hon Nathan Guy,<br>Minister of Internal Affairs.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 10 September 2009.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Bullseye Rules 2009 that incorporates all the amendments to those rules as at the date of the last amendment to them.
+This is a consolidation of the Bullseye Rules 2009 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+[Bullseye Amendment Rules 2025](../2025/176-bullseye-amendment-rules-2025.md#LMS1466664) (SL 2025/176)
 
 [Bullseye Amendment Rules 2018](../2019/2-bullseye-amendment-rules-2018.md#LMS86595) (LI 2019/2)
 
