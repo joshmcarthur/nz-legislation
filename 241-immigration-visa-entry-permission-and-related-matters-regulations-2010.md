@@ -10,9 +10,9 @@ gazetted: "2010-08-12"
 
 # Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/241/en/2025-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/241/en/2025-09-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2025
+**Version as at:** 29 September 2025
 
 Anand Satyanand, Governor-General
 
@@ -1600,7 +1600,7 @@ A prescribed fee is imposed for the following matters:
 - (a) a request for a special direction:
 - (b) the grant of a residence class or temporary entry class visa under [section 61](../../../act/public/2009/51-immigration-act-2009.md#DLM1440673) of the Act:
 - (c) an application for variation of conditions imposed on any type of temporary entry class visa:
-- (d) *\[Revoked\]*
+- (d) a check of compliance with conditions imposed under immigration instructions on a Parent Boost visitor visa:
 - (daa) *\[Revoked\]*
 - (dab) *\[Revoked\]*
 - (da) a request under immigration instructions by an employer for approval in principle to recruit overseas workers under foreign crew of fishing vessels instructions:
@@ -1624,7 +1624,7 @@ A prescribed fee is imposed for the following matters:
 
 - Regulation 26AA: inserted, at 2 am on 29 November 2010, by [regulation 24](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317335) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
 - Regulation 26AA(c): replaced, on 19 February 2013, by [regulation 4](../2013/6-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2013.md#DLM5017914) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2013 (SR 2013/6).
-- Regulation 26AA(d): revoked, on 4 July 2022, by [regulation 4(1)](../2022/100-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2022.md#LMS666631) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2022 (SL 2022/100).
+- Regulation 26AA(d): inserted, on 29 September 2025, by [regulation 4](../2025/180-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2025.md#LMS1468934) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2025 (SL 2025/180).
 - Regulation 26AA(daa): revoked, on 4 July 2022, by [regulation 4(1)](../2022/100-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2022.md#LMS666631) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2022 (SL 2022/100).
 - Regulation 26AA(dab): revoked, on 4 July 2022, by [regulation 4(1)](../2022/100-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2022.md#LMS666631) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2022 (SL 2022/100).
 - Regulation 26AA(da): inserted, on 5 July 2012, by [regulation 4](../2012/117-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM4487907) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2012 (SR 2012/117).
@@ -2738,6 +2738,7 @@ Citizens of the following countries, but only if the person concerned is seeking
 | [10(1) and (2)(f)(i)](#DLM3148131) | Temporary visa application—Retirement Category visitor visa | 7,750 | 4,720 | 7,750 |
 | [10(1) and (2)(f)(i)](#DLM3148131) | Temporary visa application—group visitor visa per person (made offshore only): approved destination status (China) | - | - | 55 |
 | [10(1) and (2)(f)(i)](#DLM3148131) | Temporary visa application—group visitor visa per person: other | 86 | 63 | 86 |
+| [10(1) and (2)(f)(i)](#DLM3148131) | Temporary visa application—Parent Boost visitor visa | 1,940 | 1,390 | 1,940 |
 | *Temporary visa—student visa* |  |  |  |  |
 | [10(1) and (2)(f)(i)](#DLM3148131) | Temporary visa application—student visa | 485 | 270 | 485 |
 | *Temporary visa—work visa* |  |  |  |  |
@@ -2781,11 +2782,19 @@ Citizens of the following countries, but only if the person concerned is seeking
 | [26AA(b)](#DLM3463812) | Residence class visa granted under [section 61](../../../act/public/2009/51-immigration-act-2009.md#DLM1440673) of Act | 1,510 | - | - |
 | [26AA(b)](#DLM3463812) | Temporary entry class visa granted under [section 61](../../../act/public/2009/51-immigration-act-2009.md#DLM1440673) of Act | 640 | - | - |
 | [26AA(c)](#DLM3463812) | Application for variation of conditions imposed on any type of temporary entry class visa | 325 | 240 | 325 |
+| [26AA(d)](#DLM3463812) | Check of compliance with conditions imposed on Parent Boost visitor visa | 325 | 240 | 325 |
 | [26AA(f)](#DLM3463812) | Call-out fee where office is opened outside normal working hours in order to process immigration matter | 375 | 365 | 375 |
 | [32(1)(a) and (3)(d)](#DLM3148157) | Confirmation of immigration status | 225 | 170 | 225 |
 | [32(1)(b) and (3)(d)](#DLM3148157) | Transfer fee where visa stamp or label transferred from one passport or certificate of identity to another | 225 | 170 | 225 |
 | [33(1AA) and (1)(e)(ia)](#DLM3148158) | First endorsement of New Zealand citizenship in foreign passport | 225 | 185 | 225 |
 | [33(1AA) and (2)(e)(ia)](#DLM3148158) | Second or subsequent endorsement of New Zealand citizenship in foreign passport | 225 | 140 | 225 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4: amended, on 29 September 2025, by [regulation 5(2)](../2025/180-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2025.md#LMS1468939) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2025 (SL 2025/180).
+- Schedule 4: amended, on 29 September 2025, by [regulation 5(4)](../2025/180-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2025.md#LMS1468939) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2025 (SL 2025/180).
+
+</details>
 
 <a id="DLM3463820"></a>
 
@@ -2948,6 +2957,7 @@ A person who is applying for a visa under the Refugee Family Support Category im
 | --- | --- |
 | Applicant for group visitor visa | 85 |
 | Applicant for visitor visa | 41 |
+| Applicant for Parent Boost visitor visa | 1,060 |
 | Applicant for student visa | 265 |
 | Applicant for work visa: working holiday scheme visa | 455 |
 | Applicant for work visa: working holidaymaker extension | 455 |
@@ -2967,6 +2977,12 @@ A person who is applying for a visa under the Refugee Family Support Category im
 | Applicant for permanent resident visa—Family Category: Dependent Child | 1,400 |
 | Applicant for permanent resident visa—Family Category: any other category | 3,420 |
 | Applicant for permanent resident visa—Residence from Work Category | 3,570 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6: amended, on 29 September 2025, by [regulation 6(1)](../2025/180-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2025.md#LMS1468943) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2025 (SL 2025/180).
+
+</details>
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
@@ -2991,6 +3007,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2025](../2025/180-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2025.md#LMS1468928) (SL 2025/180)
 
 [Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 4) 2024](../2024/196-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#LMS982248) (SL 2024/196)
 
