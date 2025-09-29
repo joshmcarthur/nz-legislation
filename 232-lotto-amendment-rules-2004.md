@@ -2,6 +2,7 @@
 title: "Lotto Amendment Rules 2004"
 work: "secondary-legislation/pco-drafted/2004/232"
 number: "SR 2004/232"
+made: "2004-08-03"
 gazetted: "2004-08-05"
 ---
 
@@ -9,11 +10,21 @@ gazetted: "2004-08-05"
 
 # Lotto Amendment Rules 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/232-lotto-amendment-rules-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/232-lotto-amendment-rules-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/232-lotto-amendment-rules-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/232/en/2007-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/232-lotto-amendment-rules-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/232-lotto-amendment-rules-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/232-lotto-amendment-rules-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/232/en/2025-09-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-These rules are administered in the New Zealand Lotteries Commission.
+**Version as at:** 29 September 2025
 
-Pursuant to section [243](../../../act/public/2003/51-gambling-act-2003.md#DLM209744) of the [Gambling Act 2003](../../../act/public/2003/51-gambling-act-2003.md#DLM207496), the Minister of Internal Affairs approves the Lotto Amendment Rules 2004, as set out in the Schedule, which were made by the New Zealand Lotteries Commission on 4 August 2004
+Changes authorised by [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
+
+These rules are administered by the New Zealand Lotteries Commission.
+
+<details><summary>Amendment history</summary>
+
+- Lotto Amendment Rules 2004: revoked, on 29 September 2025, pursuant to [rule 67](../2025/174-lotto-rules-2025.md#LMS1467033) of the Lotto Rules 2025 (SL 2025/174).
+
+</details>
+
+Pursuant to [section 243](../../../act/public/2003/51-gambling-act-2003.md#DLM209744) of the [Gambling Act 2003](../../../act/public/2003/51-gambling-act-2003.md#DLM207496), the Minister of Internal Affairs approves the Lotto Amendment Rules 2004, as set out in the Schedule, which were made by the New Zealand Lotteries Commission on 4 August 2004
 
 <a id="DLM275880"></a>
 
@@ -37,20 +48,20 @@ These rules come into force on 8 August 2004.
 
 #### 3 Interpretation
 
-(1) Rule [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md) of the principal rules is amended by revoking the definition of **bonus numbers**, and substituting the following definition:
+(1) [Rule 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md) of the principal rules is amended by revoking the definition of **bonus numbers**, and substituting the following definition:
 
 > **bonus number** means the seventh number between 1 and 40 (inclusive) that is selected on a random basis at each drawing.
 
-(2) Rule [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md) of the principal rules is amended by revoking the definition of **drawing**, and substituting the following definition:
+(2) [Rule 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md) of the principal rules is amended by revoking the definition of **drawing**, and substituting the following definition:
 
 > **drawing** means—
 >
 > - (a) the process that is used to select, on a random basis, the standard lotto winning numbers, the bonus number, and the lotto strike winning numbers; and
 > - (b) the process that is used to select, on a random basis, the lotto powerball winning number.
 
-(3) Rule [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md) of the principal rules is amended by revoking the definition of **lotto millionaire winning number**.
+(3) [Rule 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md) of the principal rules is amended by revoking the definition of **lotto millionaire winning number**.
 
-(4) Rule [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md) of the principal rules is amended by revoking the definition of **lotto powerball winning number**, and substituting the following definition:
+(4) [Rule 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md) of the principal rules is amended by revoking the definition of **lotto powerball winning number**, and substituting the following definition:
 
 > **lotto powerball winning number** means the number drawn from a group of numbers between 1 and 8 (inclusive) after the standard lotto winning numbers and the bonus number have been drawn
 
@@ -58,35 +69,31 @@ These rules come into force on 8 August 2004.
 
 #### 4 Cost of selection
 
-Rule [8(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md) of the principal rules is amended by omitting the expression “50”, and substituting the expression “60”.
+[Rule 8(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md) of the principal rules is amended by omitting the expression “50”, and substituting the expression “60”.
 
 <a id="DLM275892"></a>
 
 #### 5 Selection of winning numbers
 
-(1) Rule [29(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md) of the principal rules is amended by omitting the word “numbers”, and substituting the word “number”.
+(1) [Rule 29(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md) of the principal rules is amended by omitting the word “numbers”, and substituting the word “number”.
 
-(2) Rule [29(2)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md) of the principal rules is revoked.
+(2) [Rule 29(2)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md) of the principal rules is revoked.
 
 <a id="DLM275893"></a>
 
 #### 6 Division of prizes and allocation of prize pool for standard lotto
 
-(1) Rule [31(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md) of the principal rules is amended by revoking paragraph [(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md), and substituting the following paragraph:
+(1) [Rule 31(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md) of the principal rules is amended by revoking paragraph (b), and substituting the following paragraph:
 
 > - (b) division two, being a standard lotto selection that correctly matches, in any order, 5 of the 6 standard lotto winning numbers drawn plus the bonus number drawn:
 
-.
-
-(2) Rule [31(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md) of the principal rules is amended by revoking paragraph [(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md), and substituting the following paragraph:
+(2) [Rule 31(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md) of the principal rules is amended by revoking paragraph (d), and substituting the following paragraph:
 
 > - (d) division four, being a standard lotto selection that correctly matches, in any order, 4 of the 6 standard lotto winning numbers drawn plus the bonus number drawn:
 
-.
+(3) [Rule 31(1)(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md) of the principal rules is amended by omitting the words “1 of the bonus numbers”, and substituting the words “the bonus number”.
 
-(3) Rule [31(1)(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md) of the principal rules is amended by omitting the words “1 of the bonus numbers”, and substituting the words “the bonus number”.
-
-(4) Rule [31](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md) of the principal rules is amended by revoking subclause [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md), and substituting the following subclause:
+(4) [Rule 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md) of the principal rules is amended by revoking subclause (2), and substituting the following subclause:
 
 > (2) The prize pool for a game of standard lotto determined in accordance with rule 30(1), less any amount set aside for the prize reserve fund under rule 30(2), must be allocated between the prize divisions as follows:
 >
@@ -99,29 +106,25 @@ Rule [8(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-
 
 <a id="DLM275894"></a>
 
-#### 7 Rules [31A to 31E](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md) revoked
+#### 7 Rules 31A to 31E revoked
 
-Rules [31A to 31E](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md) of the principal rules are revoked.
+[Rules 31A to 31E](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md) of the principal rules are revoked.
 
 <a id="DLM275895"></a>
 
 #### 8 Division of prizes and allocation of prize pool for lotto powerball
 
-(1) Rule [33(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md) of the principal rules is amended by revoking subparagraph [(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md), and substituting the following subparagraph:
+(1) [Rule 33(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md) of the principal rules is amended by revoking subparagraph (ii), and substituting the following subparagraph:
 
 > - (ii) a standard lotto selection it has been issued in conjunction with that correctly matches, in any order, 5 of the 6 standard lotto winning numbers drawn in that game plus the bonus number drawn in that game:
 
-.
-
-(2) Rule [33(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md) of the principal rules is amended by revoking subparagraph [(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md), and substituting the following subparagraph:
+(2) [Rule 33(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md) of the principal rules is amended by revoking subparagraph (ii), and substituting the following subparagraph:
 
 > - (ii) a standard lotto selection it has been issued in conjunction with that correctly matches, in any order, 4 of the 6 standard lotto winning numbers drawn in that game plus the bonus number drawn in that game:
 
-.
+(3) [Rule 33(1)(f)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md) of the principal rules is amended by omitting the words “1 of the bonus numbers”, and substituting the words “the bonus number”.
 
-(3) Rule [33(1)(f)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md) of the principal rules is amended by omitting the words “1 of the bonus numbers”, and substituting the words “the bonus number”.
-
-(4) Rule [33](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md) of the principal rules is amended by revoking subclause [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md), and substituting the following subclause:
+(4) [Rule 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md) of the principal rules is amended by revoking subclause (2), and substituting the following subclause:
 
 > (2) The prize pool for a game of lotto powerball determined in accordance with rule 32(1), less any amount set aside for the prize reserve fund under rule 32(2), must be allocated between the prize divisions as follows:
 >
@@ -134,15 +137,15 @@ Rules [31A to 31E](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 <a id="DLM275896"></a>
 
-#### 9 New rule [36](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md) substituted
+#### 9 New rule 36 substituted
 
-The principal rules are amended by revoking rule [36](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md), and substituting the following rule:
+The principal rules are amended by revoking [rule 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md), and substituting the following rule:
 
 <a id="DLM275897"></a>
 
 #### 36 Jackpots for standard lotto and lotto strike
 
-(1) If, as a result of any drawing, there is no division one winning selection for a game of standard lotto or lotto strike, then the portion of the available prize pool for the game that was allocated to division one in that drawing must be added (**jackpotted**), subject to the restriction in subclause [(2)](#DLM275897), to the division one allocation in the next following game of standard lotto or lotto strike, as the case may be.
+(1) If, as a result of any drawing, there is no division one winning selection for a game of standard lotto or lotto strike, then the portion of the available prize pool for the game that was allocated to division one in that drawing must be added (**jackpotted**), subject to the restriction in subclause (2), to the division one allocation in the next following game of standard lotto or lotto strike, as the case may be.
 
 (2) No jackpot may occur—
 
@@ -157,33 +160,31 @@ The principal rules are amended by revoking rule [36](https://github.com/joshmca
 
 #### 10 Prize reserve fund
 
-Rule [37(2A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md) of the principal rules is revoked.
+[Rule 37(2A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md) of the principal rules is revoked.
 
 <a id="DLM276700"></a>
 
 #### 11 More than 1 winning selection in prize division
 
-(1) Rule [39(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md) of the principal rules is amended by inserting, after the words “prize division”, the words “(except in division four of lotto strike)”.
+(1) [Rule 39(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md) of the principal rules is amended by inserting, after the words “prize division”, the words “(except in division four of lotto strike)”.
 
-(2) Rule [39(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md) of the principal rules is amended by inserting, after the word “division”, the words “(except in division four of lotto strike)”.
+(2) [Rule 39(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md) of the principal rules is amended by inserting, after the word “division”, the words “(except in division four of lotto strike)”.
 
-(3) Rule [39(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md) of the principal rules is revoked.
+(3) [Rule 39(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md) of the principal rules is revoked.
 
 <a id="DLM276701"></a>
 
 #### 12 Results
 
-Rule [41(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md) of the principal rules is amended by revoking paragraph [(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md), and substituting the following paragraph:
+[Rule 41(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md) of the principal rules is amended by revoking paragraph (b), and substituting the following paragraph:
 
 > - (b) the winning numbers and the bonus number; and
 
-.
-
 <a id="DLM276702"></a>
 
-#### 13 New rule [42A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md) inserted
+#### 13 New rule 42A inserted
 
-The principal rules are amended by inserting, after rule [42](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md), the following rule:
+The principal rules are amended by inserting, after [rule 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md), the following rule:
 
 > #### 42A Commission may offer opportunity to win alternative prize
 >
@@ -206,21 +207,15 @@ Dated at Wellington this 4th day of August 2004.
 
 The Common Seal of the New Zealand Lotteries Commission was, pursuant to a resolution of the Commission, affixed in the presence of:
 
-John Goulter,
+\[Seal\]
 
-Presiding Member,
+John Goulter,<br>Presiding Member,
 
-Trevor Hall,
-
-Chief Executive, New Zealand Lotteries Commission.
-
-\[LS\]
+Trevor Hall,<br>Chief Executive, New Zealand Lotteries Commission.
 
 Dated at Wellington this 3rd day of August 2004.
 
-GW Hawkins,
-
-Minister of Internal Affairs.
+GW Hawkins,<br>Minister of Internal Affairs.
 
 <a id="DLM276706"></a>
 
@@ -230,20 +225,34 @@ Minister of Internal Affairs.
 
 These rules, which come into force on 8 August 2004, amend the [Lotto Rules 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md). The effect of the amendments is to unwind certain changes to standard lotto and lotto powerball that were made in October 2002. Specifically, these rules—
 
-- • dispense with the guaranteed payment of $1 million to one person each week and the drawing of the lotto millionaire winning number to determine that person:
-- • reinstate the former system of dividing the division one prize pool among all division one winning ticket holders:
-- • reinstate jackpots for standard lotto when there are no division one winning ticket holders in a draw. The division one prize pool may jackpot for up to 4 consecutive weeks:
-- • dispense with 2 bonus numbers for standard lotto and lotto powerball and reinstate 1 bonus number for those forms of lotto:
-- • amend the combinations that are required for winning divisions two, four, and six of standard lotto and lotto powerball to take account of there being only 1 bonus number:
-- • readjust the allocation of the prize pool for most prize divisions for standard lotto and lotto powerball:
-- • enable the Commission to the offer a player who has won an extraordinary prize the opportunity to win an alternative prize of equal or greater value if the player agrees to any reasonable conditions relating to media appearance that the Commission determines :
-- • make other technical changes to the rules.
+- dispense with the guaranteed payment of $1 million to one person each week and the drawing of the lotto millionaire winning number to determine that person:
+- reinstate the former system of dividing the division one prize pool among all division one winning ticket holders:
+- reinstate jackpots for standard lotto when there are no division one winning ticket holders in a draw. The division one prize pool may jackpot for up to 4 consecutive weeks:
+- dispense with 2 bonus numbers for standard lotto and lotto powerball and reinstate 1 bonus number for those forms of lotto:
+- amend the combinations that are required for winning divisions two, four, and six of standard lotto and lotto powerball to take account of there being only 1 bonus number:
+- readjust the allocation of the prize pool for most prize divisions for standard lotto and lotto powerball:
+- enable the Commission to the offer a player who has won an extraordinary prize the opportunity to win an alternative prize of equal or greater value if the player agrees to any reasonable conditions relating to media appearance that the Commission determines:
+- make other technical changes to the rules.
 
 These rules also—
 
-- • amend rule [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md) of the principal rules to increase the cost of a selection for standard lotto from 50 cents to 60 cents:
-- • contain a transitional provision which provides that advance game entries and multi draw selections for a game of standard lotto, lotto strike, or lotto powerball made before the commencement of these rules remain valid after the commencement of the rules.
+- amend [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md) of the principal rules to increase the cost of a selection for standard lotto from 50 cents to 60 cents:
+- contain a transitional provision which provides that advance game entries and multi draw selections for a game of standard lotto, lotto strike, or lotto powerball made before the commencement of these rules remain valid after the commencement of the rules.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in Gazette: 5 August 2004.
+
+**Consolidation notes**
+
+### 1 General
+
+This is a consolidation of the Lotto Amendment Rules 2004 that incorporates all the amendments to those rules as at the date of the last amendment to them.
+
+### 2 About this consolidation
+
+This consolidation is not an official version of the legislation under [section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
+
+### 3 Amendments incorporated in this consolidation
+
+Lotto Rules 2025 (SL 2025/174): [rule 67](../2025/174-lotto-rules-2025.md#LMS1467033)
