@@ -9,9 +9,9 @@ assent: "1996-08-13"
 
 # Fisheries Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2025-09-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 29 September 2025
 
 **Assent:** 13 August 1996
 
@@ -120,6 +120,8 @@ An Act—
 
 **beach cast seaweed** means seaweed of any species that is unattached and cast ashore
 
+**beneficial owner** has the meaning set out in [section 113BA](#LMS1522857)
+
 **best available information** means the best information that, in the particular circumstances, is available without unreasonable cost, effort, or time
 
 **biological diversity** means the variability among living organisms, including diversity within species, between species, and of ecosystems
@@ -136,8 +138,10 @@ An Act—
 
 - (a) means a person who holds a fishing permit issued under [section 91](#DLM396924); and
 - (b) for the purposes of [sections 72](#DLM396514) and [75](#DLM396539), includes—
-  - (i) a person who holds a high seas fishing permit; and
-  - (ii) a person using a New Zealand ship who, in the judgment of the chief executive, holds a valid authority from a foreign country to take highly migratory species in the national fisheries jurisdiction of that foreign country
+  - (i) a person who holds an international fishing permit for the high seas; and
+  - (ii) a person using a New Zealand ship who—
+    - (A) holds an international fishing permit for taking a highly migratory species in the national fisheries jurisdiction of a foreign country; and
+    - (B) in the judgement of the chief executive, holds a valid authority from the foreign country to take the highly migratory species in that national fisheries jurisdiction
 
 **commercial fishing** means taking fish, aquatic life, or seaweed in circumstances where a fishing permit is required by [section 89](#DLM396909)
 
@@ -202,6 +206,8 @@ regardless of the scale, intensity, duration, or frequency of the effect; and al
 
 - (a) of a species specified in the fish farmer's registration or licence under the [Freshwater Fish Farming Regulations 1983](../../../secondary-legislation/pco-drafted/1983/278-freshwater-fish-farming-regulations-1983.md#DLM93755) for the site concerned; and
 - (b) that was not acquired in breach of [section 192A](#DLM398393)
+
+**final IUU vessel list** has the meaning set out in [section 113B](#DLM397308)
 
 **financial year** means a period of 12 months commencing on 1 July and ending with 30 June
 
@@ -309,10 +315,6 @@ regardless of the scale, intensity, duration, or frequency of the effect; and al
 
 **high seas fishery inspector** means a person who is a high seas fishery inspector under [section 113Q](#DLM397362)
 
-**high seas fishing permit** means a permit issued under [section 113H](#DLM397340)
-
-**High Seas Permit Register** means the High Seas Permit Register kept under [section 98(1)(c)](#DLM396955)
-
 **highly migratory species** means a species or stock listed in [Schedule 4B](#DLM401701)
 
 **holder**, in relation to any permit, authority, approval, permission, licence, or certificate, means the person to whom the permit, authority, approval, permission, licence, or certificate has been issued, granted, or given; and **holds** and **held** have corresponding meanings
@@ -344,6 +346,10 @@ regardless of the scale, intensity, duration, or frequency of the effect; and al
 **international fisheries organisation** means an organisation or arrangement that is defined as a global, regional, or sub-regional fisheries organisation or arrangement under [section 113B](#DLM397308)
 
 **international fisheries organisation management measure** means a measure that is within the definition of international conservation and management measures in [section 113B](#DLM397308)
+
+**international fishing permit** means a permit issued under [section 113H](#DLM397340)
+
+**International Fishing Permit Register** means the International Fishing Permit Register kept under [section 98(1)(c)](#DLM396955)
 
 **kaitiakitanga** means the exercise of guardianship; and, in relation to any fisheries resources, includes the ethic of stewardship based on the nature of the resources, as exercised by the appropriate tangata whenua in accordance with tikanga Maori
 
@@ -652,9 +658,11 @@ regardless of the scale, intensity, duration, or frequency of the effect; and al
 - Section 2(1) **asset-holding company**: inserted, on 29 November 2004, by [section 214](../2004/78-maori-fisheries-act-2004.md#DLM313622) of the Maori Fisheries Act 2004 (2004 No 78).
 - Section 2(1) **authorised stock**: repealed, on 1 October 2004, by [section 3(1)](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310551) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 2(1) **beach cast seaweed**: inserted, on 9 September 1999, by [section 2(2)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39255) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 2(1) **beneficial owner**: inserted, on 29 September 2025, by [section 4(1)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819629) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 - Section 2(1) **chief executive**: amended, on 9 September 1999, by [section 2(3)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39255) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 2(1) **coastal marine area** and **coastal permit**: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 2(1) **commercial fisher**: substituted, on 1 October 2004, by [section 3(2)](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310551) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 2(1) **commercial fisher** paragraph (b): replaced, on 29 September 2025, by [section 4(2)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819629) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 - Section 2(1) **conservation services**: inserted, on 9 September 1999, by [section 2(2)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39255) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 2(1) **court**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 2(1) **customary marine title group**: inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
@@ -665,6 +673,7 @@ regardless of the scale, intensity, duration, or frequency of the effect; and al
 - Section 2(1) **dredge oyster**: inserted, on 1 April 1998, by [section 3(1)](../1998/6-fisheries-foveaux-strait-dredge-oyster-fishery-amendment-act-1998.md#DLM424416) of the Fisheries (Foveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
 - Section 2(1) **exclusive economic zone of New Zealand** or **exclusive economic zone**: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
 - Section 2(1) **farmed fish**: inserted, on 1 January 2005, by [section 4(4)](../2004/104-fisheries-amendment-act-no-3-2004.md#DLM324125) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 2(1) **final IUU vessel list**: inserted, on 29 September 2025, by [section 4(1)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819629) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 - Section 2(1) **financial year**: inserted, on 9 September 1999, by [section 2(2)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39255) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 2(1) **fish farm**: substituted, on 1 January 2005, by [section 4(1)](../2004/104-fisheries-amendment-act-no-3-2004.md#DLM324125) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
 - Section 2(1) **fish farmer**: substituted, on 1 January 2005, by [section 4(1)](../2004/104-fisheries-amendment-act-no-3-2004.md#DLM324125) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
@@ -688,8 +697,8 @@ regardless of the scale, intensity, duration, or frequency of the effect; and al
 - Section 2(1) **harvestable spat**: inserted, on 1 January 2005, by [section 4(4)](../2004/104-fisheries-amendment-act-no-3-2004.md#DLM324125) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
 - Section 2(1) **high seas**: inserted, on 1 October 2000, by [section 2](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41070) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
 - Section 2(1) **high seas fishery inspector**: inserted, on 1 October 2000, by [section 2](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41070) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
-- Section 2(1) **high seas fishing permit**: inserted, on 1 October 2000, by [section 2](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41070) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
-- Section 2(1) **High Seas Permit Register**: inserted, on 1 October 2000, by [section 2](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41070) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 2(1) **high seas fishing permit**: repealed, on 29 September 2025, by [section 4(3)(a)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819629) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+- Section 2(1) **High Seas Permit Register**: repealed, on 29 September 2025, by [section 4(3)(b)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819629) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 - Section 2(1) **highly migratory species**: inserted, on 1 October 2004, by [section 3(4)](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310551) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 2(1) **individual catch entitlement**: repealed, on 1 October 2004, by [section 3(5)](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310551) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 2(1) **individual transferable quota** paragraph (b): substituted, on 9 September 1999, by [section 2(5)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39255) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
@@ -700,6 +709,8 @@ regardless of the scale, intensity, duration, or frequency of the effect; and al
 - Section 2(1) **internal waters of New Zealand**: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
 - Section 2(1) **international fisheries organisation**: inserted, on 1 October 2004, by [section 3(6)](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310551) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 2(1) **international fisheries organisation management measure**: inserted, on 1 October 2004, by [section 3(6)](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310551) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 2(1) **international fishing permit**: inserted, on 29 September 2025, by [section 4(1)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819629) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+- Section 2(1) **International Fishing Permit Register**: inserted, on 29 September 2025, by [section 4(1)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819629) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 - Section 2(1) **long-term viability**: inserted, on 9 September 1999, by [section 2(2)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39255) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 2(1) **mandated iwi organisation**: inserted, on 29 November 2004, by [section 214](../2004/78-maori-fisheries-act-2004.md#DLM313622) of the Maori Fisheries Act 2004 (2004 No 78).
 - Section 2(1) **multi-species stock**: inserted, on 9 September 1999, by [section 2(2)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39255) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
@@ -1000,7 +1011,7 @@ that apply to the coastal marine area and are considered by the Minister to be r
 
 #### 12 Consultation
 
-(1) Before doing anything under any of [sections 11(1), 11(4)](#DLM395397), [11A(1)](#DLM395502), [13(1), 13(4), 13(7)](#DLM395507) , [14(1), 14(3), 14(6)](#DLM395514), [14B(1)](#DLM395520), [15(1), and 15(2)](#DLM395524) or recommending the making of an Order in Council under [section 13(9)](#DLM395507) or [section 14(8)](#DLM395514) or [section 14A(1)](#DLM395518), the Minister shall—
+(1) Before doing anything under any of [sections 11(1), 11(4)](#DLM395397), [11A(1)](#DLM395502), [13(1), 13(4), 13(7)](#DLM395507), [14(1), 14(3), 14(6)](#DLM395514), [14B(1)](#DLM395520), [15(1), and 15(2)](#DLM395524) or recommending the making of an Order in Council under [section 13(9)](#DLM395507) or [section 14(8)](#DLM395514) or [section 14A(1)](#DLM395518), the Minister shall—
 
 - (a) consult with such persons or organisations as the Minister considers are representative of those classes of persons having an interest in the stock or the effects of fishing on the aquatic environment in the area concerned, including Maori, environmental, commercial, and recreational interests; and
 - (b) provide for the input and participation of tangata whenua having—
@@ -2021,13 +2032,23 @@ The Minister may recommend the alteration of any quota management area under [se
 - (a) either,—
   - (i) *\[Repealed\]*
   - (ii) was issued a fishing permit under [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/87-fisheries-amendment-act-1994.md) of the Fisheries Amendment Act 1994; or
-  - (iii) in the case of any highly migratory species outside New Zealand fisheries waters or tuna inside New Zealand fisheries waters, at any time during any applicable qualifying year,—
-    - (A) held a fishing permit or high seas fishing permit issued under [section 63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the Fisheries Act 1983 or under [section 91](#DLM396924) or [section 113H](#DLM397340) that authorised the holder to take the stock; or
-    - (B) in the judgment of the chief executive, held a valid authority to take the stock using a New Zealand ship in the national fisheries jurisdiction of a foreign country; or
+  - (iii) in the case of any highly migratory species outside New Zealand fisheries waters or tuna inside New Zealand fisheries waters, at any time during any applicable qualifying year, held the relevant authority to take the stock; or
   - (iv) in any other case, held, at any time during any applicable qualifying year, a fishing permit issued under [section 63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the Fisheries Act 1983 for any species of fish, aquatic life, or seaweed; and
 - (b) in any case, is not an overseas person or, if an overseas person, either has obtained consent under the overseas investment fishing provisions to acquire provisional catch history or quota or is exempt from the requirement for that consent,—
 
 and has provided the chief executive with eligible returns for the stock for the applicable qualifying year or qualifying years.
+
+(1A) For the purposes of subsection (1)(a)(iii), **relevant authority** means any of the following:
+
+- (a) a fishing permit issued under [section 63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the Fisheries Act 1983 or under [section 91](#DLM396924) that authorised the holder to take the stock:
+- (b) in relation to any time before [section 5](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819631) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 came into force,—
+  - (i) a high seas fishing permit under [section 113H](#DLM397340) that authorised the holder to take the stock; or
+  - (ii) what in the judgement of the chief executive was a valid authority to take the stock using a New Zealand ship in the national fisheries jurisdiction of a foreign country:
+- (c) in relation to any later time,—
+  - (i) an international fishing permit for the high seas that authorised the holder to take the stock; or
+  - (ii) both—
+    - (A) an international fishing permit for the national fisheries jurisdiction of a foreign country that authorised the holder to take the stock; and
+    - (B) what in the judgement of the chief executive was a valid authority under the law of that country to take the stock using a New Zealand ship in that national fisheries jurisdiction.
 
 (2) For the purposes of this Part, an **eligible return**—
 
@@ -2042,8 +2063,9 @@ and has provided the chief executive with eligible returns for the stock for the
 
 - Section 32(1): amended, on 1 October 2004, by [section 10(1)(a)](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310582) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 32(1)(a)(i): repealed, on 1 October 2004, by [section 10(1)(b)](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310582) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 32(1)(a)(iii): substituted, on 1 October 2004, by [section 10(2)](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310582) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 32(1)(a)(iii): replaced, on 29 September 2025, by [section 5(1)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819631) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 - Section 32(1)(b): substituted, on 25 August 2005, by [section 75](../2005/82-overseas-investment-act-2005.md#DLM358540) of the Overseas Investment Act 2005 (2005 No 82).
+- Section 32(1A): inserted, on 29 September 2025, by [section 5(2)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819631) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 - Section 32(2): substituted, on 1 October 2004, by [section 10(3)](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310582) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 
 </details>
@@ -2056,14 +2078,16 @@ and has provided the chief executive with eligible returns for the stock for the
 
 (2) The deceased's estate must be treated as the holder of the fishing permit for the purposes of this Part.
 
-(3) Where this Part requires that a person, at the date of publication of a notice under [section 18](#DLM395538), hold either a fishing permit that is current or (in the case of a controlled fishery) a controlled fishery licence, before eligibility for provisional catch history or quota can be determined or provisional catch history or quota allocated, it is sufficient if the deceased held a current fishing permit or licence (as the case may be) at the date of his or her death.
+(3) Where this Part requires that a person, at the date of publication of a notice under [section 18](#DLM395538), hold a fishing permit that is current before eligibility for provisional catch history or quota can be determined or provisional catch history or quota allocated, it is sufficient if the deceased held a current fishing permit at the date of the deceased’s death.
 
-(4) In this section, **fishing permit** includes a high seas fishing permit issued under [section 113H](#DLM397340).
+(4) In this section, **fishing permit** includes an international fishing permit issued under [section 113H](#DLM397340).
 
 <details><summary>Amendment history</summary>
 
 - Section 32A: inserted, on 9 September 1999, by [section 12](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39909) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 32A(3): replaced, on 29 September 2025, by [section 6(1)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819632) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 - Section 32A(4): added, on 1 October 2004, by [section 11](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310584) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 32A(4): amended, on 29 September 2025, by [section 6(2)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819632) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 
 </details>
 
@@ -2152,11 +2176,9 @@ and has provided the chief executive with eligible returns for the stock for the
 (1) The chief executive shall, as soon as practicable after the publication of a notice under [section 18](#DLM395538) declaring any stock to be subject to the quota management system,—
 
 - (a) decide whether, in the chief executive's opinion, a person is eligible to be allocated provisional catch history in accordance with this Act; and
-- (b) if the person is eligible to be allocated provisional catch history, determine whether, in the chief executive's opinion, the person is eligible to be allocated quota under [section 47](#DLM395984) because,—
-  - (i) in the case of a stock that was a controlled fishery as at the date of the publication of the notice declaring the stock to be subject to the quota management system, the person was a holder of both a controlled fishery licence for that stock and a current fishing permit; or
-  - (ii) in any other case,—
-    - (A) the person was a holder of a fishing permit as at the date of the publication of the notice declaring the stock to be subject to the quota management system; and
-    - (B) the person is not an overseas person or, if an overseas person, either has obtained consent under the overseas investment fishing provisions to acquire provisional catch history or quota or is exempt from the requirement for that consent; and
+- (b) if the person is eligible to be allocated provisional catch history, determine whether, in the chief executive’s opinion, the person is eligible to be allocated quota under [section 47](#DLM395984) because—
+  - (i) the person was a holder of a fishing permit as at the date of the publication of the notice declaring the stock to be subject to the quota management system; and
+  - (ii) the person is not an overseas person or, if an overseas person, either has obtained consent under the overseas investment fishing provisions to acquire provisional catch history or quota or is exempt from the requirement for that consent; and
 - (c) if [section 33(a)(i)](#DLM395921) applies, determine both the relevant period of 12 consecutive months that is to be the person's qualifying year and the quantum of the person's eligible catch during that period; and
 - (d) if paragraph (a)(ii) or paragraph (b) or paragraph (c) of [section 33](#DLM395921) applies, decide the period of 12 consecutive months within the qualifying years which the chief executive will nominate for the purpose of calculating the person's provisional catch history (which period is to maximise the person's eligible catch) and the quantum of the person's eligible catch during that period.
 
@@ -2200,7 +2222,7 @@ under this Act, may, on or before the date specified in the public notification 
 
 <details><summary>Amendment history</summary>
 
-- Section 35(1)(b)(ii)(B): substituted, on 25 August 2005, by [section 75](../2005/82-overseas-investment-act-2005.md#DLM358540) of the Overseas Investment Act 2005 (2005 No 82).
+- Section 35(1)(b): replaced, on 29 September 2025, by [section 7](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819633) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 - Section 35(1)(c): amended, on 1 October 2004, by [section 14(1)(a)](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310588) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 35(1)(d): amended, on 1 October 2004, by [section 14(1)(b)](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310588) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 35(2)(e): substituted, on 23 June 1998, by [section 10(1)](../1998/67-fisheries-remedial-issues-amendment-act-1998.md#DLM427243) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
@@ -2416,21 +2438,30 @@ If the chief executive allocates a number of quota shares to any person or incre
 
 #### 45 Criteria of eligibility to receive quota
 
-A person is eligible to receive quota for any stock declared by notice in the *Gazette* under [section 18](#DLM395538) to be subject to the quota management system if the person—
+(1) A person is eligible to receive quota for any stock declared by notice in the *Gazette* under [section 18](#DLM395538) to be subject to the quota management system if the person—
 
 - (a) at the date of the publication of the notice is—
-  - (i) a holder of a fishing permit or a high seas fishing permit (or, in the judgment of the chief executive, a person holding a valid authority to fish in the national fisheries jurisdiction of a foreign country; or
-  - (ii) in the case of a stock that was a controlled fishery on the date of the publication of the notice, a holder of both a controlled fishery licence for the stock and a fishing permit; or
+  - (i) a holder of a relevant authority; or
+  - (ii) *\[Repealed\]*
   - (iii) the estate of a fishing permit holder to which [section 32A](#DLM395914) applies; and
 - (b) is not an overseas person or, if an overseas person, either has obtained consent under the overseas investment fishing provisions to acquire provisional catch history or quota or is exempt from the requirement for that consent; and
 - (c) has obtained for the stock, whether by an allocation or a transfer in accordance with this Act, provisional catch history that is recorded in that person's name in the Quota Register.
 
+(2) In this section, **relevant authority** means any of the following:
+
+- (a) a fishing permit:
+- (b) an international fishing permit for the high seas:
+- (c) both—
+  - (i) an international fishing permit for the national fisheries jurisdiction of a foreign country; and
+  - (ii) what in the judgement of the chief executive is a valid authority under the law of that country to fish using a New Zealand ship in that national fisheries jurisdiction.
+
 <details><summary>Amendment history</summary>
 
-- Section 45(a)(i): substituted, on 1 October 2004, by [section 17](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310591) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 45(a)(ii): amended, on 9 September 1999, by [section 16(1)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39916) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 45(a)(iii): added, on 9 September 1999, by [section 16(2)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39916) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 45(b): substituted, on 25 August 2005, by [section 75](../2005/82-overseas-investment-act-2005.md#DLM358540) of the Overseas Investment Act 2005 (2005 No 82).
+- Section 45(1)(a)(i): replaced, on 29 September 2025, by [section 8(1)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819635) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+- Section 45(1)(a)(ii): amended, on 9 September 1999, by [section 16(1)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39916) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 45(1)(a)(iii): added, on 9 September 1999, by [section 16(2)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39916) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 45(1)(b): substituted, on 25 August 2005, by [section 75](../2005/82-overseas-investment-act-2005.md#DLM358540) of the Overseas Investment Act 2005 (2005 No 82).
+- Section 45(2): inserted, on 29 September 2025, by [section 8(2)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819635) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 
 </details>
 
@@ -2438,10 +2469,11 @@ A person is eligible to receive quota for any stock declared by notice in the *G
 
 #### 46 Withholding of quota for non-payment of cost recovery levies or deemed values
 
-If a fishing permit or high seas fishing permit has been suspended under this Act for non-payment of levies payable under [Part 14](#DLM399327) or deemed value amounts payable under this Part, the chief executive may, until the levies or deemed value amounts are paid in full, withhold any quota that would, but for this section, have been allocated in respect of any provisional catch history held by the permit holder.
+If a fishing permit or an international fishing permit has been suspended under this Act for non-payment of levies payable under [Part 14](#DLM399327) or deemed value amounts payable under this Part, the chief executive may, until the levies or deemed value amounts are paid in full, withhold any quota that would, but for this section, have been allocated in respect of any provisional catch history held by the permit holder.
 
 <details><summary>Amendment history</summary>
 
+- Section 46: amended, on 29 September 2025, by [section 9](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819636) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 - Section 46: amended, on 1 October 2004, by [section 18](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310592) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 
 </details>
@@ -2528,11 +2560,12 @@ shall, on and from that date, be conclusive and shall be permanently fixed for a
 
 #### 49A Surrender of quota to Crown
 
-Any owner of quota who does not also hold any fishing permit, high seas fishing permit, licence, vessel registration, or approval under this Act may, if the quota is not subject to any caveat, mortgage, or other interest registered on the quota register (other than a settlement quota interest), surrender that quota to the Crown.
+Any owner of quota who does not also hold any fishing permit, international fishing permit, licence, vessel registration, or approval under this Act may, if the quota is not subject to any caveat, mortgage, or other interest registered on the quota register (other than a settlement quota interest), surrender that quota to the Crown.
 
 <details><summary>Amendment history</summary>
 
 - Section 49A: inserted, on 1 October 2004, by [section 22](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310596) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 49A: amended, on 29 September 2025, by [section 10](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819637) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 - Section 49A: amended, on 29 November 2004, by [section 214](../2004/78-maori-fisheries-act-2004.md#DLM313622) of the Maori Fisheries Act 2004 (2004 No 78).
 
 </details>
@@ -2670,12 +2703,12 @@ Any owner of quota who does not also hold any fishing permit, high seas fishing 
 
 - (a) *\[Repealed\]*
 - (b) in any case,—
-  - (i) a decision of the chief executive to the effect that the person is or is not eligible to receive provisional catch history under [section 32(1)(a)](#DLM395907) either because that person held or did not hold a fishing permit or high seas fishing permit (or authorisation referred to in [section 45(a)(i)](#DLM395977)) or controlled fishery licence at any time during the applicable qualifying year or years; or
+  - (i) a decision of the chief executive to the effect that the person is or is not eligible to receive provisional catch history under [section 32(1)(a)](#DLM395907) either because that person held or did not hold a relevant authority (as defined in [section 32(1A)](#DLM395907)) at any time during the applicable qualifying year or years; or
   - (ii) a decision of the chief executive to the effect that the person has, or does not have, eligible catch in the qualifying year or years entitling the person to be allocated provisional catch history; or
   - (iii) a decision of the chief executive as to the quantum of eligible catch reported in any eligible returns made by any person eligible to receive provisional catch history, on the ground that—
     - (A) the information on the relevant returns held by the chief executive has been incorrectly recorded by the chief executive; or
     - (B) the chief executive has excluded fish, aquatic life, or seaweed that was lawfully taken and lawfully reported in eligible returns from the person's eligible catch; or
-  - (iv) a decision of the chief executive to the effect that the person is or is not eligible to be allocated quota under paragraph (b)(i) or paragraph (b)(ii)(A) of [section 35(1)](#DLM395930) either because that person held or did not hold a fishing permit or high seas fishing permit (or authorisation referred to in [section 45(a)(i)](#DLM395977)) or controlled fishery licence as at the date of the publication of the notice under [section 18](#DLM395538) declaring the stock to be a quota management stock; or
+  - (iv) a decision of the chief executive to the effect that the person is or is not eligible to be allocated quota under [section 35(1)(b)(ii)(A)](#DLM395930) either because that person held or did not hold a fishing permit as at the date of the publication of the notice under [section 18](#DLM395538) declaring the stock to be a quota management stock; or
   - (v) an allocation of provisional catch history that is different from the amount to which the person is entitled under [section 34](#DLM395924).
 
 (2) Any person notified by the chief executive under [section 36(1)(c)(ii)](#DLM395945) that he or she is not eligible to receive provisional catch history because of the operation of [section 32(1)(b)](#DLM395907) may, on or before the date specified in the notification to that person,—
@@ -2693,8 +2726,8 @@ Any owner of quota who does not also hold any fishing permit, high seas fishing 
 - Section 51(1): amended, on 1 October 2004, by [section 24(1)(a)](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310599) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 51(1)(a): repealed, on 1 October 2004, by [section 24(1)(b)](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310599) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 51(1)(b): amended, on 1 October 2004, by [section 24(1)(c)](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310599) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 51(1)(b)(i): amended, on 1 October 2004, by [section 24(1)(d)](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310599) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 51(1)(b)(iv): amended, on 1 October 2004, by [section 24(1)(d)](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310599) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 51(1)(b)(i): amended, on 29 September 2025, by [section 11(1)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819638) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+- Section 51(1)(b)(iv): replaced, on 29 September 2025, by [section 11(2)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819638) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 - Section 51(2): amended, on 1 October 2004, by [section 24(2)(a)](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310599) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 51(2): amended, on 1 October 2004, by [section 24(2)(b)](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310599) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 
@@ -3975,8 +4008,10 @@ Before setting any interim deemed value rate or annual deemed value rate under [
 
 (1) In this section and [sections 76A](#DLM2914104), [78](#DLM396562), [79](#DLM396575), and [80](#DLM396585), unless the context otherwise requires, **commercial fisher** means any person who, at any time during the relevant fishing year,—
 
-- (a) held a fishing permit or a high seas fishing permit; or
-- (b) was a person using a New Zealand ship who, in the judgment of the chief executive, held a valid authority to fish against New Zealand's national allocation of highly migratory species in the national fisheries jurisdiction of a foreign country.
+- (a) held a fishing permit or an international fishing permit for the high seas; or
+- (b) was a person using a New Zealand ship who—
+  - (i) held an international fishing permit for taking highly migratory species in the national fisheries jurisdiction of a foreign country; and
+  - (ii) in the judgement of the chief executive, held a valid authority from the foreign country to fish against New Zealand’s national allocation of highly migratory species in that national fisheries jurisdiction.
 
 (1A) As soon as practicable after the 15th day of each month (other than the first month) of every fishing year, the chief executive must, in accordance with regulations made for that purpose under [section 297](#DLM399599), in respect of every commercial fisher,—
 
@@ -4027,6 +4062,8 @@ Before setting any interim deemed value rate or annual deemed value rate under [
 
 - Section 76(1): substituted, on 1 October 2004, by [section 30](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310905) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 76(1): amended, on 20 April 2010, by [section 4(1)](../2010/16-fisheries-amendment-act-2010.md#DLM2853228) of the Fisheries Amendment Act 2010 (2010 No 16).
+- Section 76(1)(a): amended, on 29 September 2025, by [section 12(1)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819639) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+- Section 76(1)(b): replaced, on 29 September 2025, by [section 12(2)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819639) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 - Section 76(1A): inserted, on 1 October 2001, by [section 27(1)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39938) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 76(1B): inserted, on 1 October 2001, by [section 27(1)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39938) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 76(2): amended, on 1 October 2001, by [section 27(2)(a)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39938) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
@@ -5052,15 +5089,36 @@ under the authority of a fishing permit unless that person is the holder of that
 
 #### 94 Right of review against decisions made under delegated authority
 
-If any decision in respect of a fishing permit or high seas fishing permit is made under this Part or [Part 6A](#DLM397306) by any person acting under the delegated authority of the chief executive or by any person or organisation acting pursuant to an arrangement or contract with the chief executive, the applicant for the fishing permit or high seas fishing permit or the holder of the permit, as the case may be, is entitled to have the decision reviewed by the chief executive or by a person designated by the chief executive who was not involved in the making of the original decision.
+(1) If any decision in respect of a fishing permit or an international fishing permit is made under this Part or [Part 6A](#DLM397306) by any person acting under the delegated authority of the chief executive or by any person or organisation acting pursuant to an arrangement or contract with the chief executive, the applicant for the fishing permit or international fishing permit or the holder of the permit, as the case may be, is entitled to have the decision reviewed by the chief executive or by a person designated by the chief executive (the **reviewer**) who was not involved in the making of the original decision.
+
+(2) A reviewer must make a decision on a review that relates to an international fishing permit by the end of the 40th working day after the chief executive receives the application for review.
+
+(3) If the review also relates to the application of [section 113HA(6)](#LMS1523076) (relevant vessels and persons must not be on final IUU vessel list), the reviewer must consult in accordance with [section 113HA(7)(c)](#LMS1523076) before making the decision.
+
+(4) The time limit under subsection (2) does not include the following periods (if any):
+
+- (a) the period that—
+  - (i) starts when the reviewer requests further information from the applicant; and
+  - (ii) ends when the reviewer receives the information:
+- (b) the period that—
+  - (i) starts when the reviewer starts to consult in accordance with [section 113HA(7)(c)](#LMS1523076); and
+  - (ii) ends when the consultation is complete:
+- (c) the period that—
+  - (i) starts when the reviewer provides the applicant with an opportunity to comment on a draft decision; and
+  - (ii) ends when the reviewer receives the applicant’s comments on the draft decision.
 
 1983 No 14 [s 63(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md)
 
 <details><summary>Amendment history</summary>
 
-- Section 94: amended, on 1 October 2001, by [section 8(a)](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41090) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
-- Section 94: amended, on 1 October 2001, by [section 8(b)](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41090) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
-- Section 94: amended, on 1 October 2001, by [section 8(c)](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41090) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 94(1): amended, on 29 September 2025, by [section 13(1)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819641) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+- Section 94(1): amended, on 29 September 2025, by [section 13(2)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819641) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+- Section 94(1): amended, on 29 September 2025, by [section 13(3)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819641) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+- Section 94(1): amended, on 1 October 2001, by [section 8(b)](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41090) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 94(1): amended, on 1 October 2001, by [section 8(c)](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41090) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 94(2): inserted, on 29 September 2025, by [section 13(4)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819641) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+- Section 94(3): inserted, on 29 September 2025, by [section 13(4)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819641) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+- Section 94(4): inserted, on 29 September 2025, by [section 13(4)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819641) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 
 </details>
 
@@ -5151,13 +5209,13 @@ If any decision in respect of a fishing permit or high seas fishing permit is ma
 
 - (a) a register to be called the Fishing Vessel Register:
 - (b) a register to be called the Permit Register:
-- (c) a register to be called the High Seas Permit Register.
+- (c) a register to be called the International Fishing Permit Register.
 
 (2) The registers may be kept in the form of information stored by means of a computer.
 
 (3) The registers may be kept in conjunction with any other register required to be kept under this Act.
 
-(4) The Crown owns all information contained in the Fishing Vessel Register or the Permit Register or the High Seas Permit Register that is required by this Act to be contained in that register.
+(4) The Crown owns all information contained in the Fishing Vessel Register or the Permit Register or the International Fishing Permit Register that is required by this Act to be contained in that register.
 
 (5) The chief executive shall, by notice in the *Gazette*, appoint the places at which the registers are to be located and state the hours when they are to be open for inspection by the public.
 
@@ -5166,6 +5224,8 @@ If any decision in respect of a fishing permit or high seas fishing permit is ma
 <details><summary>Amendment history</summary>
 
 - Section 98(1)(c): added, on 1 October 2001, by [section 9(1)](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41091) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 98(1)(c): amended, on 29 September 2025, by [section 14](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819642) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+- Section 98(4): amended, on 29 September 2025, by [section 14](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819642) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 - Section 98(4): amended, on 1 October 2001, by [section 9(2)](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41091) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
 
 </details>
@@ -5208,13 +5268,15 @@ The Permit Register and the Fishing Vessel Register must each contain all the pa
 
 <a id="DLM396964"></a>
 
-#### 101A Matters to be shown in High Seas Permit Register
+#### 101A Matters to be shown in International Fishing Permit Register
 
-The High Seas Permit Register must contain all the particulars required by regulations made under [section 297](#DLM399599).
+The International Fishing Permit Register must contain all the particulars required by regulations made under [section 297](#DLM399599).
 
 <details><summary>Amendment history</summary>
 
 - Section 101A: inserted, on 1 October 2001, by [section 10](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41092) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 101A heading: amended, on 29 September 2025, by [section 15(1)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819643) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+- Section 101A: amended, on 29 September 2025, by [section 15(2)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819643) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 
 </details>
 
@@ -5222,7 +5284,7 @@ The High Seas Permit Register must contain all the particulars required by regul
 
 #### 102 Access to registers
 
-(1) The Permit Register, the Fishing Vessel Register, and the High Seas Permit Register are open for inspection by members of the public on payment of the prescribed fee (if any) during the hours stated by notice in the *Gazette* under [section 98(5)](#DLM396955).
+(1) The Permit Register, the Fishing Vessel Register, and the International Fishing Permit Register are open for inspection by members of the public on payment of the prescribed fee (if any) during the hours stated by notice in the *Gazette* under [section 98(5)](#DLM396955).
 
 (2) Subject to subsection (3), the chief executive shall, upon request and payment of a reasonable charge fixed by the chief executive, supply to any person copies of all or any part of a register.
 
@@ -5233,6 +5295,7 @@ The High Seas Permit Register must contain all the particulars required by regul
 <details><summary>Amendment history</summary>
 
 - Section 102 heading: amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Section 102(1): amended, on 29 September 2025, by [section 16](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819644) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 - Section 102(1): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 102(1): amended, on 1 October 2001, by [section 11](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41094) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
 - Section 102(2): amended, on 9 September 1999, pursuant to [section 90(2)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM41015) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
@@ -5663,6 +5726,7 @@ the operator's successors, representatives, or assigns shall, as soon as practic
 - (a) in the case of fish, aquatic life, or seaweed taken outside New Zealand fisheries waters,—
   - (i) the fish, aquatic life, or seaweed was landed in any country other than New Zealand before being brought into New Zealand fisheries waters; or
   - (ii) the person has, before the entry into New Zealand fisheries waters, obtained the approval of the chief executive to possess that fish, aquatic life or seaweed, and acted in accordance with such conditions as the chief executive may think fit to impose; or
+  - (iii) the vessel entered New Zealand fisheries waters to comply with a direction under [section 113U(3)](#DLM397371) to bring the vessel to a port; or
 - (b) the fish, aquatic life, or seaweed were lawfully taken by that vessel within New Zealand fisheries waters; or
 - (c) the fish, aquatic life, or seaweed were lawfully received by that vessel within New Zealand or New Zealand fisheries waters.
 
@@ -5681,6 +5745,7 @@ the operator's successors, representatives, or assigns shall, as soon as practic
 
 <details><summary>Amendment history</summary>
 
+- Section 113(1)(a)(iii): inserted, on 29 September 2025, by [section 17](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS821765) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 - Section 113(5): inserted, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -5689,23 +5754,22 @@ the operator's successors, representatives, or assigns shall, as soon as practic
 
 #### 113A All fishing within foreign fishing jurisdiction to be authorised
 
-(1) No New Zealand national, and no person using a ship that is registered under the [Ship Registration Act 1992](../1992/89-ship-registration-act-1992.md#DLM275026) or that flies the New Zealand flag, may take or transport fish, aquatic life, or seaweed in the national fisheries jurisdiction of a foreign country unless the fish, aquatic life, or seaweed is taken or transported under, and in accordance with, the laws of that jurisdiction.
-
-(2) Every person who contravenes subsection (1) commits an offence and is liable to the penalty set out in [section 252(3)](#DLM398820).
-
 <details><summary>Amendment history</summary>
 
-- Section 113A: inserted, on 1 May 2001, by [section 15](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41099) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 113A: repealed, on 29 September 2025, by [section 18](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819645) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 
 </details>
 
+*\[Repealed\]*
+
 <a id="DLM397306"></a>
 
-## Part 6A High seas fishing
+## Part 6A International fishing
 
 <details><summary>Amendment history</summary>
 
 - Part 6A: inserted, on 1 May 2001, by [section 16](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41901) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Part 6A heading: replaced, on 29 September 2025, by [section 19](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819647) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 
 </details>
 
@@ -5715,32 +5779,199 @@ the operator's successors, representatives, or assigns shall, as soon as practic
 
 In this Part, unless the context otherwise requires,—
 
+**beneficial owner** has the meaning set out in [section 113BA](#LMS1522857)
+
 **FAO Compliance Agreement** means the Agreement to Promote Compliance with International Conservation and Management Measures by Fishing Vessels on the High Seas, done at Rome on 24 November 1993
+
+**final IUU vessel list** means a list that—
+
+- (a) identifies vessels that a global, regional, or subregional fisheries organisation or arrangement determines have been used to carry out or assist IUU fishing; and
+- (b) has been adopted by the global, regional, or subregional fisheries organisation or arrangement as the final version of the list; and
+- (c) is published on, or available via a link that is published on, an Internet site maintained by or on behalf of the Ministry
 
 **flag State**, in relation to a vessel that is not a New Zealand ship, means—
 
 - (a) the State in which the vessel is registered; or
 - (b) if the vessel is unregistered, the State whose flag the vessel flies
 
-**foreign high seas inspector** means a person who is duly authorised, by a State that is a member of or is a participant in a global, regional, or subregional fisheries organisation or arrangement, to exercise the enforcement powers of an inspector in relation to the area covered by the organisation or arrangement under—
+**foreign high seas inspector** means a person who is duly authorised, by a State that is a member of or is a participant in a notified global, regional, or subregional fisheries organisation or arrangement, to exercise the enforcement powers of an inspector in relation to the area covered by the organisation or arrangement under—
 
 - (a) the Fish Stocks Agreement; or
 - (b) the boarding and inspection procedures of the organisation or arrangement
 
-**global, regional, or subregional fisheries organisation or arrangement** means an agreement or arrangement notified in the *Gazette* in accordance with [section 113C](#DLM397324)
+**global, regional, or subregional fisheries organisation or arrangement** means an agreement or arrangement established to conserve and manage the fish stocks of an area, region, or subregion
 
-**international conservation and management measures** means measures to conserve or manage 1 or more species of living marine resources, which measures are—
+**international conservation and management measures** means measures adopted by a global, regional, or subregional fisheries organisation or arrangement to conserve or manage 1 or more species of living marine resources
 
-- (a) adopted by a global, regional, or subregional fisheries organisation or arrangement; and
-- (b) notified in the *Gazette* in accordance with [section 113C](#DLM397324)
+**IUU fishing** has the meaning set out in [section 113BB](#LMS1522874)
+
+**notified global, regional, or subregional fisheries organisation or arrangement** means a global, regional, or subregional fisheries organisation or arrangement that is notified in accordance with [section 113C](#DLM397324)
 
 **participating State** means a foreign State or an organisation of foreign States that is certified by the Secretary of Foreign Affairs and Trade under [section 113C](#DLM397324) as being a party to the Fish Stocks Agreement
 
-**serious violation** has the meaning given to it by Article 21.11 of the Fish Stocks Agreement.
+**serious violation** has the meaning given to it by Article 21.11 of the Fish Stocks Agreement
+
+**ship without nationality** means a vessel that—
+
+- (a) is not registered in, or otherwise entitled to fly the flag or display the marks of registry of, any State; or
+- (b) sails under the flags of 2 or more States, or under the flags of a State, using them according to convenience
+
+**undermine the effectiveness of international conservation and management measures** has the meaning set out in [section 113BC](#LMS1522877).
 
 <details><summary>Amendment history</summary>
 
 - Section 113B: inserted, on 1 May 2001, by [section 16](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41901) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 113B **beneficial owner**: inserted, on 29 September 2025, by [section 20(1)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819667) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+- Section 113B **final IUU vessel list**: inserted, on 29 September 2025, by [section 20(1)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819667) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+- Section 113B **foreign high seas inspector**: amended, on 29 September 2025, by [section 20(2)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819667) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+- Section 113B **global, regional, or subregional fisheries organisation or arrangement**: replaced, on 29 September 2025, by [section 20(3)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819667) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+- Section 113B **international conservation and management measures**: replaced, on 29 September 2025, by [section 20(4)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819667) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+- Section 113B **IUU fishing**: inserted, on 29 September 2025, by [section 20(1)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819667) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+- Section 113B **notified global, regional, or subregional fisheries organisation or arrangement**: inserted, on 29 September 2025, by [section 20(1)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819667) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+- Section 113B **ship without nationality**: inserted, on 29 September 2025, by [section 20(1)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819667) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+- Section 113B **undermine the effectiveness of international conservation and management measures**: inserted, on 29 September 2025, by [section 20(1)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819667) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+
+</details>
+
+<a id="LMS1522857"></a>
+
+#### 113BA Meaning of beneficial owner
+
+(1) In this Part, **beneficial owner**, in relation to a vessel, means any of the following persons:
+
+- (a) if the vessel is owned by an unlisted company, a person who directly or indirectly owns or controls—
+  - (i) at least 25% of the ordinary shares in the company; or
+  - (ii) shares that in aggregate carry the right to exercise or control the exercise of at least 25% of the voting power at a meeting of the company:
+- (b) if the vessel is owned by a body corporate other than a company, a person who directly or indirectly has the right to exercise or control the exercise of at least 25% of the voting power at a meeting of the body corporate:
+- (c) if the vessel is partnership property, a person who directly or indirectly—
+  - (i) has a beneficial interest in or entitlement to at least 25% of the partnership’s income or assets; or
+  - (ii) has the right to exercise or control the exercise of at least 25% of the voting power at a meeting of the partnership:
+- (d) if the vessel is trust property, a person who directly or indirectly—
+  - (i) has a beneficial interest in or entitlement to at least 25% of the trust property of the trust; or
+  - (ii) controls the trust:
+- (e) in any other case, a person who has effective ownership or control of the vessel (other than by being the vessel’s owner, operator, or master).
+
+**Meaning of unlisted company**
+
+(2) For the purposes of subsection (1)(a), an **unlisted company** is a company that is not a party to a listing agreement with a stock exchange (as defined in [section 2(1)](../1993/105-companies-act-1993.md#DLM319576) of the Companies Act 1993).
+
+**Meaning of control of trust**
+
+(3) For the purposes of subsection (1)(d)(ii), a person **controls** a trust if the person has a power (whether exercisable alone, jointly with another person, or with the consent of another person) under the instrument creating the trust or by law to do 1 or more of the following:
+
+- (a) dispose of, advance, lend, invest, pay, or apply trust property:
+- (b) vary or terminate the trust:
+- (c) add or remove a person as a beneficiary or to or from a class of beneficiaries:
+- (d) appoint or remove trustees or give another person control over the trust:
+- (e) direct, withhold consent to, or veto the exercise of, a power referred to in paragraphs (a) to (d).
+
+**Exceptions**
+
+(4) Neither a court of law nor the Crown is considered to—
+
+- (a) control a trust as the result of having a power referred to in subsection (3); or
+- (b) have effective control of a vessel as described in subsection (1)(e) as the result of having any power in relation to the vessel.
+
+(5) A person under the age of 18 years is not considered to be a beneficial owner of a vessel in any circumstances.
+
+<details><summary>Amendment history</summary>
+
+- Section 113BA: inserted, on 29 September 2025, by [section 21](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819671) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+
+</details>
+
+<a id="LMS1522874"></a>
+
+#### 113BB Meaning of IUU fishing
+
+(1) In this Part, **IUU fishing** means fishing that—
+
+- (a) is illegal, unreported, or unregulated, as those terms are defined in subsections (2) to (4); or
+- (b) otherwise comes within the definition of IUU fishing (or an equivalent term or terms) as defined by either or both of the following:
+  - (i) a relevant global, regional, or subregional fisheries organisation or arrangement:
+  - (ii) the law of the national fisheries jurisdiction in which the fishing is carried out.
+
+(2) Fishing is **illegal** if 1 or more of the following apply:
+
+- (a) the fishing is carried out by a vessel—
+  - (i) whose flag State is party to a relevant global, regional, or subregional fisheries organisation or arrangement; and
+  - (ii) in contravention of an international conservation and management measure of the organisation or arrangement that is binding on the flag State:
+- (b) the fishing is carried out in the national fisheries jurisdiction of a country without the permission of that country or in contravention of its law:
+- (c) the fishing otherwise contravenes either or both of the following:
+  - (i) international obligations that apply to the fishing, including obligations undertaken by co-operating non-members of a relevant global, regional, or subregional fisheries organisation or arrangement:
+  - (ii) domestic laws that apply to the fishing.
+
+(3) Fishing is **unreported** if it is not reported, or is misreported, in contravention of either or both of the following:
+
+- (a) reporting procedures of a relevant global, regional, or subregional fisheries organisation or arrangement that apply to the fishing:
+- (b) domestic laws that apply to the fishing.
+
+(4) Fishing is **unregulated** if—
+
+- (a) there is a relevant global, regional, or subregional fisheries organisation or arrangement, and—
+  - (i) the fishing is carried out by a ship without nationality; or
+  - (ii) the fishing—
+    - (A) is carried out by a vessel whose flag State is not bound by the international conservation and management measures of the organisation or arrangement; and
+    - (B) is inconsistent with 1 or more of those measures; or
+- (b) there is no relevant global, regional, or subregional fisheries organisation or arrangement, and the fishing is inconsistent with State responsibilities for the conservation of living marine resources under international law.
+
+(5) In this section,—
+
+**co-operating non-member**, in relation to a relevant global, regional, or subregional fisheries organisation or arrangement, means a State that—
+
+- (a) is not a party to the organisation or arrangement; but
+- (b) has undertaken to comply with international conservation and management measures of the organisation or arrangement
+
+**relevant global, regional, or subregional fisheries organisation or arrangement**, in relation to fishing, means a global, regional, or subregional fisheries organisation or arrangement that—
+
+- (a) is responsible for a fish stock that is affected by the fishing; and
+- (b) covers the area, region, or subregion of the high seas in which the fishing is carried out.
+
+<details><summary>Amendment history</summary>
+
+- Section 113BB: inserted, on 29 September 2025, by [section 21](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819671) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+
+</details>
+
+<a id="LMS1522877"></a>
+
+#### 113BC Meaning of undermine effectiveness of international conservation and management measures
+
+(1) In this Part, **undermine the effectiveness of international conservation and management measures** means to carry out a relevant activity that the chief executive considers undermines the effectiveness of international conservation and management measures.
+
+(2) A **relevant activity** is an activity that constitutes 1 or more of the following:
+
+- (a) IUU fishing:
+- (b) transhipping or participating in fishing operations with a vessel that is on a final IUU vessel list:
+- (c) fishing using a ship without nationality:
+- (d) fishing without a licence, permit, or other authorisation required under the law of the country in whose national fisheries jurisdiction the fishing is carried out:
+- (e) taking a stock in contravention of a prohibition imposed by or under this Act:
+- (f) the contravention of a condition of an international fishing permit:
+- (g) the contravention of any other requirement imposed by or under this Act or other legislation on—
+  - (i) the size of fish, aquatic life, or seaweed that may be transhipped or landed; or
+  - (ii) records and reports required in relation to the taking of fish, aquatic life, or seaweed:
+- (h) falsifying a document, or using a false or invalid document, that is required by or under this Act or other legislation that relates to the management of fisheries:
+- (i) falsifying or concealing the identity or registration of, or markings on, a vessel in contravention of requirements imposed by or under this Act:
+- (j) concealing, tampering with, or disposing of evidence that is relevant to an investigation under—
+  - (i) this Act; or
+  - (ii) the law of another country (in relation to fishing in the national fisheries jurisdiction of that country):
+- (k) obstructing a fisheries officer, a high seas fishery inspector, or an observer in the performance or exercise of their functions, duties, or powers under this Act:
+- (l) any other fishing-related activity that contravenes or is inconsistent with either or both of the following:
+  - (i) the law of the country in whose national fisheries jurisdiction the activity is carried out; or
+  - (ii) an international conservation and management measure of a relevant global, regional, or subregional fisheries organisation or arrangement (as defined in [section 113BB(5)](#LMS1522874)).
+
+(3) In determining whether a relevant activity undermines the effectiveness of international conservation and management measures, the chief executive must have regard to—
+
+- (a) the degree of culpability of the owner, operator, notified user, or master of the vessel on or from which the activity was carried out; and
+- (b) the harm that was or may be done to the environment as a result of the activity; and
+- (c) the value of the fish, aquatic life, or seaweed taken in connection with the activity; and
+- (d) the extent to which the activity contravened or was inconsistent with the measures; and
+- (e) the extent to which the activity was repeated; and
+- (f) any other matter the chief executive considers relevant.
+
+<details><summary>Amendment history</summary>
+
+- Section 113BC: inserted, on 29 September 2025, by [section 21](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819671) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 
 </details>
 
@@ -5748,12 +5979,9 @@ In this Part, unless the context otherwise requires,—
 
 #### 113C Notification and certification by Secretary of Foreign Affairs and Trade
 
-(1) The Secretary of Foreign Affairs and Trade may from time to time, by notice in the *Gazette*, give notice of—
+(1) The Secretary of Foreign Affairs and Trade may from time to time, by notice in the *Gazette*, give notice of a global, regional, or subregional fisheries organisation or arrangement.
 
-- (a) a global, regional, or subregional fisheries organisation or arrangement; or
-- (b) international conservation and management measures.
-
-(2) A notice given under subsection (1) must specify where a copy of the constitution of the organisation or a copy of the arrangement or international conservation and management measures, as the case may be, may be obtained.
+(2) A notice given under subsection (1) must specify where a copy of the constitution of the organisation or a copy of the arrangement, as the case may be, may be obtained.
 
 (3) The Secretary of Foreign Affairs and Trade may sign a certificate stating that a specified State is or is not—
 
@@ -5767,37 +5995,55 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 113C: inserted, on 1 May 2001, by [section 16](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41901) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 113C(1): replaced, on 29 September 2025, by [section 22](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS830347) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+- Section 113C(2): replaced, on 29 September 2025, by [section 22](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS830347) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 - Section 113C(3)(d): amended, on 1 October 2001, by [section 18(a)](../2001/65-fisheries-amendment-act-2001.md#DLM112714) of the Fisheries Amendment Act 2001 (2001 No 65).
 - Section 113C(3)(d): amended, on 1 October 2001, by [section 18(b)](../2001/65-fisheries-amendment-act-2001.md#DLM112714) of the Fisheries Amendment Act 2001 (2001 No 65).
 
 </details>
 
-### Requirements as to taking of fish on high seas
+### Requirements relating to international fishing
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 1 May 2001, by [section 16](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41901) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Heading: replaced, on 29 September 2025, by [section 23](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819673) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+
+</details>
+
+<a id="LMS1522942"></a>
+
+#### 113DAAA All fishing within foreign jurisdiction to be in accordance with local law
+
+(1) No New Zealand national, and no person using a ship that is registered under the [Ship Registration Act 1992](../1992/89-ship-registration-act-1992.md#DLM275026) or that flies the New Zealand flag, may take or transport fish, aquatic life, or seaweed in the national fisheries jurisdiction of a foreign country unless the fish, aquatic life, or seaweed is taken or transported under, and in accordance with, the laws of that jurisdiction.
+
+(2) Every person who contravenes subsection (1) commits an offence and is liable to the penalty set out in [section 252(3)](#DLM398820).
+
+(3) *See also* [section 113D](#DLM397327) (which relates to permitting and other requirements on the use of a New Zealand ship to take (for sale) or transport fish, etc, in the national fisheries jurisdiction of a foreign country).
+
+<details><summary>Amendment history</summary>
+
+- Section 113DAAA: inserted, on 29 September 2025, by [section 24](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819675) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 
 </details>
 
 <a id="DLM397327"></a>
 
-#### 113D Taking and transportation of fish, etc, on high seas using New Zealand ships
+#### 113D Taking and transportation of fish, etc, outside New Zealand fisheries waters using New Zealand ships
 
-(1) No person may use a New Zealand ship, or a tender of that ship, to take (by any method) on the high seas any fish, aquatic life, or seaweed for sale, unless—
+(1) No person may use a New Zealand ship, or a tender of that ship, to take (by any method) on the high seas or in the national fisheries jurisdiction of a foreign country any fish, aquatic life, or seaweed for sale, unless—
 
-- (a) that person does so under the authority of, and in accordance with, a current high seas fishing permit issued in respect of that ship; and
+- (a) that person does so under the authority of, and in accordance with, a current international fishing permit issued in respect of that ship; and
 - (b) the ship is registered—
   - (i) under the [Ship Registration Act 1992](../1992/89-ship-registration-act-1992.md#DLM275026); and
   - (ii) in the Fishing Vessel Register as a fishing vessel; and
 - (c) the holder of the permit is named in the Fishing Vessel Register as an operator of that vessel.
 
-(2) No person may use a New Zealand ship, or a tender of that ship, to transport any fish, aquatic life, or seaweed on the high seas, unless—
+(2) No person may use a New Zealand ship, or a tender of that ship, to transport any fish, aquatic life, or seaweed on the high seas or in the national fisheries jurisdiction of a foreign country, unless—
 
-- (a) that person does so under the authority of, and in accordance with, a current high seas fishing permit issued in respect of that ship; and
+- (a) that person does so under the authority of, and in accordance with, a current international fishing permit issued in respect of that ship; and
 - (b) the fish, aquatic life, or seaweed was taken—
-  - (i) on the high seas under the authority of, and in accordance with, a high seas fishing permit or an authorisation issued by a State to which [section 113E(2)](#DLM397331) applies; or
-  - (ii) in the national fisheries jurisdiction of a foreign State under, and in accordance with, the laws of that State; and
+  - (i) on the high seas under the authority of, and in accordance with, an international fishing permit or an authorisation issued by a State to which [section 113E(2)](#DLM397331) applies; or
+  - (ii) in the national fisheries jurisdiction of a foreign State under, and in accordance with, the laws of that State and the international fishing permit; and
 - (c) the ship is registered—
   - (i) under the [Ship Registration Act 1992](../1992/89-ship-registration-act-1992.md#DLM275026); and
   - (ii) in the Fishing Vessel Register as either a fish carrier or a fishing vessel; and
@@ -5810,7 +6056,7 @@ In this Part, unless the context otherwise requires,—
   - (i) approval under [section 110(1)](#DLM396997) is obtained before transportation on the high seas commences; and
   - (ii) the transportation is in accordance with any conditions of that approval.
 
-(4) No person may take or transport any fish, aquatic life, or seaweed under the authority of a high seas fishing permit unless that person is—
+(4) No person may take or transport any fish, aquatic life, or seaweed under the authority of an international fishing permit unless that person is—
 
 - (a) the holder of that permit; or
 - (b) an employee or agent of the holder of the permit; or
@@ -5821,8 +6067,16 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 113D: inserted, on 1 May 2001, by [section 16](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41901) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 113D heading: amended, on 29 September 2025, by [section 25(1)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819676) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+- Section 113D(1): amended, on 29 September 2025, by [section 25(2)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819676) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+- Section 113D(1)(a): amended, on 29 September 2025, by [section 25(3)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819676) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+- Section 113D(2): amended, on 29 September 2025, by [section 25(2)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819676) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+- Section 113D(2)(a): amended, on 29 September 2025, by [section 25(3)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819676) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+- Section 113D(2)(b)(i): amended, on 29 September 2025, by [section 25(4)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819676) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 - Section 113D(2)(b)(i): amended, on 1 October 2001, by [section 19(1)](../2001/65-fisheries-amendment-act-2001.md#DLM112715) of the Fisheries Amendment Act 2001 (2001 No 65).
+- Section 113D(2)(b)(ii): amended, on 29 September 2025, by [section 25(5)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819676) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 - Section 113D(3): substituted, on 1 October 2001, by [section 19(2)](../2001/65-fisheries-amendment-act-2001.md#DLM112715) of the Fisheries Amendment Act 2001 (2001 No 65).
+- Section 113D(4): amended, on 29 September 2025, by [section 25(4)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819676) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 
 </details>
 
@@ -5861,12 +6115,17 @@ In this Part, unless the context otherwise requires,—
 
 - (a) the applicant is a citizen of another country and that country has jurisdiction over the applicant's proposed fishing activities on the high seas; and
 - (b) New Zealand is not a participant in, or a member of, or has not accepted the obligations of, a global, regional, or subregional fisheries organisation or arrangement that covers the area of the high seas in which the applicant proposes to take or transport fish, aquatic life, or seaweed; and
-- (c) the applicant has not engaged in fishing or transportation—
-  - (i) in a manner that undermined the effectiveness of international conservation and management measures; and
-  - (ii) that has resulted in a high seas fishing permit, or an equivalent authorisation granted by a participating State or a party to the FAO Compliance Agreement, being suspended or revoked during the 3 years immediately preceding the application (**the 3-year period**); and
-- (d) the applicant has not engaged in fishing or transportation on the high seas during the 3-year period—
-  - (i) without a high seas fishing permit (or equivalent authorisation granted by a participating State), if a high seas fishing permit was required for that fishing or transportation; and
-  - (ii) in a manner that undermined the effectiveness of international conservation and management measures.
+- (c) the vessel to which the application relates has not been used to engage in—
+  - (i) a relevant activity at any time within the 3 years immediately before the application was made; or
+  - (ii) a relevant activity that occurred at any earlier time and is the subject of—
+    - (A) an ongoing prosecution for an offence against this Part; or
+    - (B) a sentence that has not been served or a fine that has not been paid for an offence against this Part.
+- (d) *\[Repealed\]*
+
+(1A) For the purposes of subsection (1)(c),—
+
+- (a) a vessel is used to engage in a **relevant activity** if it is used for fishing or transportation in a manner that undermines the effectiveness of international conservation and management measures:
+- (b) a prosecution is **ongoing** until any rights of appeal against conviction or sentence are exhausted or have expired.
 
 (2) An exemption granted by the Minister must be limited to 1 or more of the following, as specified in the exemption:
 
@@ -5881,22 +6140,25 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 113F: inserted, on 1 May 2001, by [section 16](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41901) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 113F(1)(c): replaced, on 29 September 2025, by [section 26(1)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819679) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+- Section 113F(1)(d): repealed, on 29 September 2025, by [section 26(1)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819679) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+- Section 113F(1A): inserted, on 29 September 2025, by [section 26(2)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819679) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 
 </details>
 
-### Issue of high seas fishing permits
+### Issue of international fishing permits
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 1 May 2001, by [section 16](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41901) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Heading: replaced, on 29 September 2025, by [section 27](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819681) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 
 </details>
 
 <a id="DLM397338"></a>
 
-#### 113G Application for high seas fishing permit
+#### 113G Application for international fishing permit
 
-An application for a high seas fishing permit—
+An application for an international fishing permit—
 
 - (a) may be made only by the operator of a vessel that is registered in the Fishing Vessel Register as either a fish carrier or a fishing vessel; and
 - (b) must be made to the chief executive in the approved form.
@@ -5904,49 +6166,133 @@ An application for a high seas fishing permit—
 <details><summary>Amendment history</summary>
 
 - Section 113G: inserted, on 1 May 2001, by [section 16](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41901) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 113G heading: amended, on 29 September 2025, by [section 28(1)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819682) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+- Section 113G: amended, on 29 September 2025, by [section 28(2)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819682) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 
 </details>
 
 <a id="DLM397340"></a>
 
-#### 113H Issue of high seas fishing permit
+#### 113H Chief executive may issue international fishing permit for high seas or national fisheries jurisdiction
 
-(1) The chief executive may issue a high seas fishing permit only if the chief executive is satisfied that—
+The chief executive may issue an international fishing permit for either or both of the following:
 
-- (a) the vessel to which the permit relates is registered—
-  - (i) under the [Ship Registration Act 1992](../1992/89-ship-registration-act-1992.md#DLM275026); and
-  - (ii) in the Fishing Vessel Register as either a fish carrier or a fishing vessel; and
-- (b) the applicant has not engaged in fishing or transportation—
-  - (i) in a manner that undermined the effectiveness of international conservation and management measures; and
-  - (ii) that has resulted in a high seas fishing permit, or an equivalent authorisation granted by a participating State or a party to the FAO Compliance Agreement, being suspended or revoked during the 3 years immediately preceding the application (**the 3-year period**); and
-- (c) the applicant has not engaged in fishing or transportation on the high seas during the 3-year period—
-  - (i) without a high seas fishing permit (or equivalent authorisation granted by a participating State), if a high seas fishing permit was required for that fishing or transportation; and
-  - (ii) in a manner that undermined the effectiveness of international conservation and management measures.
-
-(2) Before issuing a high seas fishing permit, the chief executive may have regard to—
-
-- (a) the previous offending history (if any), in relation to fishing or transportation (whether within the national fisheries jurisdiction of New Zealand or another country, or on the high seas), of the vessel's owner, operator, foreign charterparty, notified user, master, or crew; and
-- (b) such other matters as the chief executive considers relevant.
-
-(3) The chief executive may, but is not required to, issue a high seas fishing permit to a person even though that person may—
-
-- (a) owe the Crown a levy payable under [Part 14](#DLM399327); or
-- (b) have unpaid and overdue deemed value amounts of more than $1,000; or
-- (c) hold a fishing permit that is subject to conditions by virtue of or under [section 78(1) or (2)](#DLM396562).
+- (a) the high seas:
+- (b) the national fisheries jurisdiction of a foreign country.
 
 <details><summary>Amendment history</summary>
 
-- Section 113H: inserted, on 1 May 2001, by [section 16](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41901) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 113H: replaced, on 29 September 2025, by [section 29](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819687) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+
+</details>
+
+<a id="LMS1523076"></a>
+
+#### 113HA Criteria that must be met before international fishing permit is issued
+
+(1) Before issuing an international fishing permit, the chief executive must be satisfied that the criteria set out in this section are met.
+
+**Applicant vessel must be registered**
+
+(2) The applicant vessel must be registered—
+
+- (a) under the [Ship Registration Act 1992](../1992/89-ship-registration-act-1992.md#DLM275026); and
+- (b) in the Fishing Vessel Register as either a fish carrier or a fishing vessel.
+
+**Applicant vessel must be authorised by relevant foreign country (section 113H(b) permits)**
+
+(3) For an international fishing permit under [section 113H(b)](#DLM397340), the applicant vessel must be authorised by the relevant foreign country to fish within that country’s national fisheries jurisdiction.
+
+**Applicant vessel must not have undermined effectiveness of international conservation and management measures**
+
+(4) The applicant vessel must not have been used to engage in—
+
+- (a) a relevant activity at any time within the 3 years immediately before the application was made; or
+- (b) a relevant activity that occurred at any earlier time and is the subject of—
+  - (i) an ongoing prosecution for an offence against this Part; or
+  - (ii) a sentence that has not been served or a fine that has not been paid for an offence against this Part.
+
+(5) For the purposes of subsection (4),—
+
+- (a) a vessel is used to engage in a **relevant activity** if it is used for fishing or transportation in a manner that undermines the effectiveness of international conservation and management measures:
+- (b) a prosecution is **ongoing** until any rights of appeal against conviction or sentence are exhausted or have expired.
+
+**Relevant vessels and persons must not be on final IUU vessel list**
+
+(6) None of the following may be listed on a final IUU vessel list:
+
+- (a) the applicant vessel:
+- (b) a relevant person:
+- (c) a vessel linked to a relevant person.
+
+(7) However, subsection (6) does not apply to a listing on a final IUU vessel list if—
+
+- (a) New Zealand is not a party to the global, regional, or subregional fisheries organisation or arrangement that adopted the final IUU vessel list; and
+- (b) the chief executive is satisfied that the applicant vessel, relevant person, or vessel linked to a relevant person was listed on the final IUU vessel list as the result of an unfair process (for example, because an adversely affected party was not given a reasonable opportunity to comment on the proposal to list the vessel or person); and
+- (c) before being satisfied of that matter, the chief executive consults—
+  - (i) the global, regional, or subregional fisheries organisation or arrangement that adopted the final IUU vessel list; and
+  - (ii) if the listing relates to a vessel that is not a New Zealand ship, the flag State of that other vessel.
+
+(8) In this section and [section 113HB](#LMS1523077),—
+
+**applicant vessel** means the vessel to which the application for the international fishing permit relates
+
+**relevant person** means a person who is 1 or more of the following in relation to the applicant vessel:
+
+- (a) owner:
+- (b) beneficial owner:
+- (c) operator:
+- (d) foreign charterparty:
+- (e) notified user:
+- (f) master
+
+**vessel linked to a relevant person** means a vessel (other than the applicant vessel) in relation to which a relevant person is 1 or more of the following:
+
+- (a) owner:
+- (b) beneficial owner:
+- (c) operator:
+- (d) foreign charterparty:
+- (e) notified user:
+- (f) master.
+
+<details><summary>Amendment history</summary>
+
+- Section 113HA: inserted, on 29 September 2025, by [section 29](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819687) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+
+</details>
+
+<a id="LMS1523077"></a>
+
+#### 113HB Other considerations before international fishing permit is issued
+
+(1) The chief executive may, but is not required to, issue an international fishing permit, taking into account—
+
+- (a) previous non-compliance (if any) by a relevant person or a crew member of the applicant vessel with requirements that—
+  - (i) are imposed by or under this Act or other legislation; and
+  - (ii) relate to fishing or transportation; and
+- (b) that an operator may—
+  - (i) owe the Crown a levy payable under [Part 14](#DLM399327); or
+  - (ii) have unpaid and overdue deemed value amounts of more than $1,000; or
+  - (iii) hold a fishing permit that is subject to conditions by virtue of or under [section 78(1) or (2)](#DLM396562); and
+- (c) any other matters that the chief executive considers relevant.
+
+(2) The chief executive may take into account the non-compliance whether it occurred within the national fisheries jurisdiction of New Zealand or another country or on the high seas.
+
+(3) Subsections (1) and (2) do not apply to non-compliance that must be considered under [section 113HA(4)](#LMS1523076).
+
+<details><summary>Amendment history</summary>
+
+- Section 113HB: inserted, on 29 September 2025, by [section 29](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819687) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 
 </details>
 
 <a id="DLM397343"></a>
 
-#### 113I Term and content of high seas fishing permit
+#### 113I Term and content of international fishing permit
 
-(1) A high seas fishing permit may be issued for a period not exceeding 5 years.
+(1) An international fishing permit may be issued for a period not exceeding 5 years.
 
-(2) A high seas fishing permit must specify—
+(2) An international fishing permit must specify—
 
 - (a) the name of the permit holder; and
 - (b) the fishing vessel or fish carrier to which the permit relates; and
@@ -5955,6 +6301,9 @@ An application for a high seas fishing permit—
 <details><summary>Amendment history</summary>
 
 - Section 113I: inserted, on 1 May 2001, by [section 16](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41901) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 113I heading: amended, on 29 September 2025, by [section 30(1)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819688) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+- Section 113I(1): amended, on 29 September 2025, by [section 30(2)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819688) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+- Section 113I(2): amended, on 29 September 2025, by [section 30(2)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819688) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 
 </details>
 
@@ -5970,24 +6319,38 @@ An application for a high seas fishing permit—
 
 #### 113J Compliance with conditions and regulations
 
-(1) A person taking fish, aquatic life, or seaweed under the authority of a high seas fishing permit must comply with—
+(1) A person taking fish, aquatic life, or seaweed under the authority of an international fishing permit must comply with—
 
 - (a) any conditions to which the permit is subject under [section 113K](#DLM397348); and
 - (b) any regulations made under [section 297](#DLM399599).
 
-(2) Every person who contravenes a condition to which a high seas fishing permit is subject under [section 113K](#DLM397348) commits an offence and is liable to the penalty set out in [section 252(5)](#DLM398820).
+(2) Every person who contravenes a condition to which an international fishing permit is subject under [section 113K](#DLM397348) commits an offence and is liable to the penalty set out in [section 252(5)](#DLM398820).
+
+(3) Without limiting the application of [section 241](#DLM398695), it is a defence to any offence under subsection (2) if the defendant proves that—
+
+- (a) the defendant was in the national fisheries jurisdiction of a foreign country when the contravention occurred; and
+- (b) the contravention was necessary to comply with the law of the foreign country.
+
+(4) A defendant is not, without leave of the court, entitled to rely on the defence unless the defendant has, within 20 working days after pleading not guilty to the offence, served on the prosecutor a notice in writing that specifies—
+
+- (a) the relevant law of the foreign country; and
+- (b) the reasons why the contravention was necessary to comply with the law.
 
 <details><summary>Amendment history</summary>
 
 - Section 113J: inserted, on 1 May 2001, by [section 16](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41901) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 113J(1): amended, on 29 September 2025, by [section 31(1)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819689) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+- Section 113J(2): amended, on 29 September 2025, by [section 31(1)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819689) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+- Section 113J(3): inserted, on 29 September 2025, by [section 31(2)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819689) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+- Section 113J(4): inserted, on 29 September 2025, by [section 31(2)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819689) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 
 </details>
 
 <a id="DLM397348"></a>
 
-#### 113K Conditions of high seas fishing permit
+#### 113K Conditions of international fishing permit
 
-(1) A high seas fishing permit may be subject to such conditions as the chief executive considers appropriate, including conditions relating to the following matters:
+(1) An international fishing permit may be subject to such conditions as the chief executive considers appropriate, including conditions relating to the following matters:
 
 - (a) the areas in which fishing or transportation is authorised:
 - (b) the seasons, times, and particular voyages during which fishing or transportation is authorised:
@@ -6006,29 +6369,35 @@ An application for a high seas fishing permit—
 - (o) the installation on the vessel and the maintenance of any automatic location communicator or other equipment for the identification and location of the vessel, and of adequate navigational equipment to enable the vessel to fix its position, and the payment of any associated prescribed fees and charges by the permit holder:
 - (p) the carriage on board the vessel of specified charts, publications, and instruments:
 - (q) the disposal of fish, aquatic life, and seaweed:
-- (r) measures to give effect to international conservation and management measures.
+- (r) measures to give effect to international conservation and management measures that have been adopted by a notified global, regional, or subregional fisheries organisation or arrangement.
 
-(2) The chief executive may from time to time, by written notice to the holder of a high seas fishing permit, amend, add to, or revoke any conditions of the permit with effect from the date specified in the notice.
+(2) The chief executive may from time to time, by written notice to the holder of an international fishing permit, amend, add to, or revoke any conditions of the permit with effect from the date specified in the notice.
 
 (3) If the chief executive considers it expedient to do so, the chief executive may—
 
-- (a) require the high seas fishing permit holder to surrender the permit; and
+- (a) require the international fishing permit holder to surrender the permit; and
 - (b) replace that permit with a new permit containing new conditions.
 
-(4) A condition imposed on a high seas fishing permit under this section is not invalid merely because the condition is more restrictive or more onerous than any conditions that are or may be imposed on fishing by any regulations made under this Act.
+(4) A condition imposed on an international fishing permit under this section is not invalid merely because the condition is more restrictive or more onerous than any conditions that are or may be imposed on fishing by any regulations made under this Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 113K: inserted, on 1 May 2001, by [section 16](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41901) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 113K heading: amended, on 29 September 2025, by [section 32(1)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819690) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+- Section 113K(1): amended, on 29 September 2025, by [section 32(2)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819690) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 - Section 113K(1)(n): replaced, on 1 November 2022, by [section 7](../2022/56-fisheries-amendment-act-2022.md#LMS675060) of the Fisheries Amendment Act 2022 (2022 No 56).
+- Section 113K(1)(r): amended, on 29 September 2025, by [section 32(3)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819690) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+- Section 113K(2): amended, on 29 September 2025, by [section 32(4)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819690) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+- Section 113K(3)(a): amended, on 29 September 2025, by [section 32(5)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819690) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+- Section 113K(4): amended, on 29 September 2025, by [section 32(4)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819690) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 
 </details>
 
 <a id="DLM397350"></a>
 
-#### 113L High seas fishing permit to be carried on vessel
+#### 113L International fishing permit to be carried on vessel
 
-(1) A person taking or transporting fish, aquatic life, or seaweed under the authority of a high seas fishing permit must—
+(1) A person taking or transporting fish, aquatic life, or seaweed under the authority of an international fishing permit must—
 
 - (a) carry the permit (or a copy of the permit) on board the vessel to which the permit relates at all times; and
 - (b) show the permit to a fishery officer or high seas fishery inspector or foreign high seas inspector on demand.
@@ -6038,6 +6407,8 @@ An application for a high seas fishing permit—
 <details><summary>Amendment history</summary>
 
 - Section 113L: inserted, on 1 May 2001, by [section 16](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41901) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 113L heading: amended, on 29 September 2025, by [section 33(1)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819691) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+- Section 113L(1): amended, on 29 September 2025, by [section 33(2)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819691) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 
 </details>
 
@@ -6045,46 +6416,64 @@ An application for a high seas fishing permit—
 
 #### 113M Notification of change of ownership of vessel
 
-(1) The holder of a high seas fishing permit must notify the chief executive within 5 working days of any change of ownership or operator of the vessel to which the permit relates.
+(1) The holder of an international fishing permit must notify the chief executive within 5 working days of any change of ownership or operator of the vessel to which the permit relates.
 
 (2) Every person who contravenes subsection (1) commits an offence and is liable to the penalty set out in [section 252(6)](#DLM398820).
 
 <details><summary>Amendment history</summary>
 
 - Section 113M: inserted, on 1 May 2001, by [section 16](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41901) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 113M(1): amended, on 29 September 2025, by [section 34](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819692) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 
 </details>
 
-### Suspension and revocation of high seas fishing permits
+### Suspension and revocation of international fishing permits
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 1 May 2001, by [section 16](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41901) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Heading: replaced, on 29 September 2025, by [section 35](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819694) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 
 </details>
 
 <a id="DLM397355"></a>
 
-#### 113N Chief executive may suspend or revoke high seas fishing permit
+#### 113N Chief executive may suspend or revoke international fishing permit
 
-(1) The chief executive may revoke a high seas fishing permit if the chief executive is satisfied that any information or evidence supplied with the application for the permit was false or misleading in any material particular.
+(1) The chief executive may revoke an international fishing permit if the chief executive is satisfied that any information or evidence supplied with the application for the permit was false or misleading in any material particular.
 
-(2) The chief executive may suspend or revoke a high seas fishing permit if the chief executive is satisfied that—
+(2) The chief executive may suspend or revoke an international fishing permit if the chief executive is satisfied that—
 
 - (a) the vessel to which the permit relates is no longer—
   - (i) registered under the [Ship Registration Act 1992](../1992/89-ship-registration-act-1992.md#DLM275026); or
   - (ii) registered in the Fishing Vessel Register as either a fish carrier or a fishing vessel; or
 - (b) the permit holder, or any person authorised to fish under the authority of the permit, has been convicted of an offence against this Part; or
-- (c) the permit holder has been convicted of a fishing-related offence under the laws of a country other than New Zealand; or
+- (c) the permit holder, or any person authorised to fish under the authority of the permit, has been convicted of a fishing-related offence under the laws of a country other than New Zealand; or
+- (ca) there is evidence that the permit holder, or any person authorised to fish under the authority of the permit, has undermined the effectiveness of international conservation and management measures; or
 - (d) the permit holder is no longer the owner or operator of the vessel.
 
-(3) A person may, in writing, request that the chief executive revoke a high seas fishing permit issued to that person.
+(2A) The chief executive may also suspend or revoke an international fishing permit—
 
-(4) A request made under subsection (3) must be accompanied by the high seas fishing permit and any copies of the permit.
+- (a) at the request of a foreign country whose authorisation to fish in its national fisheries jurisdiction was relied on to issue the permit; or
+- (b) if the chief executive believes on reasonable grounds that an offence has been committed in relation to the vessel to which the permit relates by the permit holder, or any person authorised to fish under the authority of the permit.
+
+(3) A person may, in writing, request that the chief executive revoke an international fishing permit issued to that person.
+
+(4) A request made under subsection (3) must be accompanied by the international fishing permit and any copies of the permit.
+
+(5) In subsection (2A)(b), **offence** means an offence committed within the national fisheries jurisdiction of New Zealand for which a penalty under [section 252(1)(a) to (c)](#DLM398820) would apply on conviction.
 
 <details><summary>Amendment history</summary>
 
 - Section 113N: inserted, on 1 May 2001, by [section 16](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41901) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 113N heading: amended, on 29 September 2025, by [section 36(1)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819695) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+- Section 113N(1): amended, on 29 September 2025, by [section 36(2)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819695) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+- Section 113N(2): amended, on 29 September 2025, by [section 36(2)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819695) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+- Section 113N(2)(c): amended, on 29 September 2025, by [section 36(3)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819695) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+- Section 113N(2)(ca): inserted, on 29 September 2025, by [section 36(4)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819695) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+- Section 113N(2A): inserted, on 29 September 2025, by [section 36(5)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819695) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+- Section 113N(3): amended, on 29 September 2025, by [section 36(2)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819695) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+- Section 113N(4): amended, on 29 September 2025, by [section 36(6)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819695) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+- Section 113N(5): inserted, on 29 September 2025, by [section 36(7)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819695) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 
 </details>
 
@@ -6092,7 +6481,7 @@ An application for a high seas fishing permit—
 
 #### 113O Procedure to be followed before suspending or revoking permit
 
-Before suspending or revoking a high seas fishing permit under [section 113N(1) or (2)](#DLM397355), the chief executive must—
+Before suspending or revoking an international fishing permit under [section 113N(1) or (2)](#DLM397355), the chief executive must—
 
 - (a) give the permit holder not less than 7 days' notice in writing of the chief executive's intention to suspend or revoke the permit; and
 - (b) include in or with the notice a statement—
@@ -6105,6 +6494,7 @@ Before suspending or revoking a high seas fishing permit under [section 113N(1) 
 <details><summary>Amendment history</summary>
 
 - Section 113O: inserted, on 1 May 2001, by [section 16](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41901) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 113O: amended, on 29 September 2025, by [section 37](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819696) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 
 </details>
 
@@ -6112,12 +6502,12 @@ Before suspending or revoking a high seas fishing permit under [section 113N(1) 
 
 #### 113P Effect of suspension or revocation of permit
 
-(1) Where the chief executive revokes a high seas fishing permit under [section 113N](#DLM397355),—
+(1) Where the chief executive revokes an international fishing permit under [section 113N](#DLM397355),—
 
-- (a) the high seas fishing permit is cancelled immediately and ceases to have any effect for the purposes of this Act; and
+- (a) the international fishing permit is cancelled immediately and ceases to have any effect for the purposes of this Act; and
 - (b) the permit holder must ensure that the permit and any copies of the permit are surrendered immediately to the chief executive.
 
-(2) Where the chief executive suspends a high seas fishing permit under [section 113N](#DLM397355),—
+(2) Where the chief executive suspends an international fishing permit under [section 113N](#DLM397355),—
 
 - (a) the suspension is for the period specified by the chief executive under [section 113O(b)](#DLM397357); and
 - (b) the permit does not authorise fishing or transportation; but
@@ -6128,6 +6518,9 @@ Before suspending or revoking a high seas fishing permit under [section 113N(1) 
 <details><summary>Amendment history</summary>
 
 - Section 113P: inserted, on 1 May 2001, by [section 16](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41901) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 113P(1): amended, on 29 September 2025, by [section 38(1)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819697) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+- Section 113P(1)(a): amended, on 29 September 2025, by [section 38(2)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819697) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+- Section 113P(2): amended, on 29 September 2025, by [section 38(1)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819697) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 
 </details>
 
@@ -6174,7 +6567,7 @@ For the purposes of the administration and enforcement of this Part, a high seas
 
 #### 113S Powers of high seas fishery inspectors in relation to foreign vessels
 
-(1) A high seas fishery inspector may, for the purpose of ensuring compliance with international conservation and management measures adopted by a global, regional, or subregional fisheries organisation or arrangement of which New Zealand is a member or in which New Zealand is a participant, board and inspect a vessel in an area of the high seas that is covered by that organisation or arrangement, or in New Zealand fisheries waters, if—
+(1) A high seas fishery inspector may, for the purpose of ensuring compliance with international conservation and management measures adopted by a notified global, regional, or subregional fisheries organisation or arrangement of which New Zealand is a member or in which New Zealand is a participant, board and inspect a vessel in an area of the high seas that is covered by that organisation or arrangement, or in New Zealand fisheries waters, if—
 
 - (a) the vessel is not registered under the [Ship Registration Act 1992](../1992/89-ship-registration-act-1992.md#DLM275026); and
 - (b) the flag State of the vessel is—
@@ -6189,7 +6582,35 @@ For the purposes of the administration and enforcement of this Part, a high seas
 <details><summary>Amendment history</summary>
 
 - Section 113S: inserted, on 1 May 2001, by [section 16](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41901) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 113S(1): amended, on 29 September 2025, by [section 39](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819698) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 - Section 113S(1)(b)(ii): substituted, on 1 October 2004, by [section 39](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310915) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+
+</details>
+
+<a id="LMS1523149"></a>
+
+#### 113SA Powers of high seas fishery inspectors to verify nationality of vessels
+
+(1) This section applies if a high seas fishery inspector—
+
+- (a) intends to board and inspect a vessel for the purposes of [section 113S](#DLM397366); but
+- (b) suspects on reasonable grounds that [section 113S(1)(b)](#DLM397366) may not apply to the vessel because it is a ship without nationality.
+
+(2) The high seas fishery inspector may board and inspect the vessel for any evidence relevant to whether it has nationality and, if so, what the nationality is.
+
+(3) In exercising those powers, the high seas fishery inspector must—
+
+- (a) give the master of the vessel evidence of the inspector’s identity and of the fact that the inspector is a high seas fishery inspector; and
+- (b) provide to the master of the vessel a copy of a report on the boarding and inspection, including any objection or statement that the master has advised the high seas fishery inspector that the master wishes to have included in the report.
+
+(4) If, after exercising those powers, the high seas fishery inspector is satisfied that the vessel is—
+
+- (a) a ship without nationality, [section 113R](#DLM397364) applies as if the vessel were registered under the [Ship Registration Act 1992](../1992/89-ship-registration-act-1992.md#DLM275026) or flying the New Zealand flag:
+- (b) a ship with nationality, [sections 113S](#DLM397366) and [113T to 113V](#DLM397369) apply according to their terms (except that section 113T(1)(a) does not require the high seas fisheries inspector to again give evidence of their identity and position as a high seas fishery inspector to the master of the vessel).
+
+<details><summary>Amendment history</summary>
+
+- Section 113SA: inserted, on 29 September 2025, by [section 40](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS820783) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 
 </details>
 
@@ -6226,7 +6647,7 @@ For the purposes of the administration and enforcement of this Part, a high seas
 
 <a id="DLM397371"></a>
 
-#### 113U Investigation of serious violations
+#### 113U Investigation of serious violations: powers to remain on and direct vessel to port
 
 (1) If, as a result of a boarding and inspection under [section 113S(1)](#DLM397366), a high seas fishery inspector believes that the vessel has been used to commit a serious violation,—
 
@@ -6251,16 +6672,145 @@ For the purposes of the administration and enforcement of this Part, a high seas
 <details><summary>Amendment history</summary>
 
 - Section 113U: inserted, on 1 May 2001, by [section 16](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41901) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 113U heading: replaced, on 29 September 2025, by [section 41](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819700) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+
+</details>
+
+<a id="LMS1523155"></a>
+
+#### 113UA Investigation of serious violations: power to detain vessel at port
+
+(1) This section applies to a vessel that is directed to a port under [section 113U(3)](#DLM397371).
+
+(2) A high seas fishery inspector may detain the vessel at the port for as long as is reasonably necessary to enable the inspector to investigate the serious violation (but *see* subsection (5)).
+
+(3) The high seas fishery inspector must notify the chief executive of the detention as soon as practicable after the detention starts.
+
+(4) The chief executive must, as soon as practicable after receiving the notice, advise the authorities of the vessel’s flag State of—
+
+- (a) the name and location of the port at which the vessel is detained; and
+- (b) the results of the investigation carried out in relation to the vessel.
+
+(5) The chief executive must direct the release of the vessel,—
+
+- (a) if they believe on reasonable grounds that the serious violation took place on the high seas, on request of the vessel’s flag State; or
+- (b) if they believe on reasonable grounds that the serious violation took place in New Zealand fisheries waters, on payment of a bond that they consider is reasonable, having regard to—
+  - (i) the gravity of the serious violation under investigation; and
+  - (ii) if the serious violation constitutes an offence under this Act, the applicable penalty; and
+  - (iii) the value of the vessel and its cargo.
+
+<details><summary>Amendment history</summary>
+
+- Section 113UA: inserted, on 29 September 2025, by [section 42](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819703) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+
+</details>
+
+<a id="LMS1523158"></a>
+
+#### 113UB Investigation of serious violations: search powers while vessel at port
+
+(1) This section applies to a vessel that is detained at a port under [section 113UA(2)](#LMS1523155).
+
+(2) A high seas fishery inspector may, for the purpose of investigating the serious violation and at any reasonable time, inspect 1 or more of the following:
+
+- (a) the vessel:
+- (b) the vessel’s authorisation to fish, or transport fish, aquatic life, or seaweed, in the relevant area of the high seas:
+- (c) the vessel’s fishing gear and equipment:
+- (d) the vessel’s facilities:
+- (e) fish and fish products on the vessel:
+- (f) the vessel’s records and other relevant documents.
+
+(3) A high seas fishery inspector may, for the purposes of inspecting any of those things, do 1 or more of the following:
+
+- (a) open, or direct any person to open, a thing that may be inspected:
+- (b) take any sample of a thing that may be inspected, for forensic or other scientific testing:
+- (c) conduct a remote access search (as defined in [section 3(1)](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012):
+- (d) take or make, in accordance with [section 206](#DLM398623), a copy of a record or document that may be inspected.
+
+(4) [Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770) of the Search and Surveillance Act 2012 (other than [subparts 2](../2012/24-search-and-surveillance-act-2012.md#DLM4355336) and [3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781) and [sections 118 to 120](../2012/24-search-and-surveillance-act-2012.md#DLM2136813), [173](../2012/24-search-and-surveillance-act-2012.md#DLM2136889), and [174](../2012/24-search-and-surveillance-act-2012.md#DLM2136890)) applies in respect of the powers conferred by this section.
+
+(5) This section is subject to [section 113UC](#LMS1523160) (search warrant required to enter living quarters or conduct remote access search).
+
+<details><summary>Amendment history</summary>
+
+- Section 113UB: inserted, on 29 September 2025, by [section 42](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819703) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+
+</details>
+
+<a id="LMS1523160"></a>
+
+#### 113UC Investigation of serious violations: search warrant required to enter living quarters or conduct remote access search
+
+(1) A high seas fishery inspector must not exercise a power under [section 113UB](#LMS1523158) to do either or both of the following without a search warrant:
+
+- (a) enter any living quarters on a vessel:
+- (b) conduct a remote access search.
+
+(2) A high seas fishery inspector must apply for a search warrant in accordance with [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781) of Part 4 of the Search and Surveillance Act 2012.
+
+(3) An issuing officer (as defined in [section 3(1)](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012) must not issue a search warrant unless the officer is satisfied that the high seas fishery inspector has reasonable grounds for requiring, as the case may be,—
+
+- (a) entry into the living quarters:
+- (b) the conduct of a remote access search.
+
+(4) [Subparts 1](../2012/24-search-and-surveillance-act-2012.md#DLM2136771), [3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781), [7](../2012/24-search-and-surveillance-act-2012.md#DLM2136877), [9](../2012/24-search-and-surveillance-act-2012.md#DLM2136888), and [10](../2012/24-search-and-surveillance-act-2012.md#DLM2136896) of Part 4 of the Search and Surveillance Act 2012 apply.
+
+(5) In this section, **living quarters**—
+
+- (a) means an area of a vessel in which people live; but
+- (b) does not include—
+  - (i) a communal area (for example, a mess deck or canteen); or
+  - (ii) a work area (for example, the bridge or the master’s office).
+
+<details><summary>Amendment history</summary>
+
+- Section 113UC: inserted, on 29 September 2025, by [section 42](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819703) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+
+</details>
+
+<a id="LMS1523163"></a>
+
+#### 113UD Investigation of serious violations: powers to detain, question, etc, master and crew
+
+(1) This section applies if—
+
+- (a) a vessel is detained at a port under [section 113UA(2)](#LMS1523155); and
+- (b) the authorities of the vessel’s flag State request or consent to the exercise of 1 or more specified powers.
+
+(2) The high seas fishery inspector may, for the purpose of investigating the serious violation and at any reasonable time, exercise any specified power in relation to which the authorities have made a request or given their consent.
+
+(3) The **specified powers** are the powers to do 1 or more of the following in relation to the vessel’s master or a member of its crew (a **person**):
+
+- (a) detain the person on board the vessel:
+- (b) direct the person to any other place for questioning and detain the person at that location:
+- (c) question the person:
+- (d) require the person to provide an answer, including any explanation or information concerning any vessel, or any place or thing, or any fish, aquatic life, or seaweed, or fishing method, gear, apparatus, record, document, article, device, or thing relating to the taking or possession of any fish, aquatic life, or seaweed:
+- (e) require the person to produce any records or documents that are in their possession or control and may be relevant to the investigation:
+- (f) take or make a copy of the record or document in accordance with [section 206](#DLM398623).
+
+(4) The power to detain a person under subsection (3)(a) or (b) ceases to apply when the earliest of the following occurs:
+
+- (a) if the person is on the vessel, the vessel ceases to be detained:
+- (b) if the person is not, or is no longer, on the vessel, a high seas fishery inspector is satisfied that continued detention of the person is no longer reasonably necessary to investigate the serious violation:
+- (c) in any case, the flag State of the vessel requests that the person’s detention end.
+
+(5) [Subpart 5](../2012/24-search-and-surveillance-act-2012.md#DLM2136842) of Part 4 of the Search and Surveillance Act 2012 applies in respect of the powers conferred by this section.
+
+(6) Nothing in this section affects [section 60](../2006/69-evidence-act-2006.md#DLM393672) of the Evidence Act 2006.
+
+<details><summary>Amendment history</summary>
+
+- Section 113UD: inserted, on 29 September 2025, by [section 42](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819703) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 
 </details>
 
 <a id="DLM397374"></a>
 
-#### 113V Boarding and inspection procedures modified by global, regional, or subregional fisheries organisation or arrangement
+#### 113V Boarding and inspection procedures modified by notified global, regional, or subregional fisheries organisation or arrangement
 
 (1) This section applies where—
 
-- (a) a global, regional, or subregional fisheries organisation or arrangement of which New Zealand is a member, or in which New Zealand is a participant, establishes procedures for boarding and inspection of vessels as provided in Article 21.2 of the Fish Stocks Agreement; and
+- (a) a notified global, regional, or subregional fisheries organisation or arrangement of which New Zealand is a member, or in which New Zealand is a participant, establishes procedures for boarding and inspection of vessels as provided in Article 21.2 of the Fish Stocks Agreement; and
 - (b) a high seas fishery inspector boards and inspects a foreign vessel under [section 113S(1)](#DLM397366) for the purpose of ensuring compliance with international conservation and management measures established by that organisation or arrangement.
 
 (2) To the extent that the procedures established by the organisation or arrangement are different from the requirements of [section 113T](#DLM397369) or [section 113U](#DLM397371), the high seas fishery inspector and the chief executive must comply with the procedures established by the organisation or arrangement.
@@ -6268,6 +6818,8 @@ For the purposes of the administration and enforcement of this Part, a high seas
 <details><summary>Amendment history</summary>
 
 - Section 113V: inserted, on 1 May 2001, by [section 16](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41901) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 113V heading: amended, on 29 September 2025, by [section 43(1)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819704) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+- Section 113V(1): amended, on 29 September 2025, by [section 43(2)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819704) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 
 </details>
 
@@ -6275,7 +6827,7 @@ For the purposes of the administration and enforcement of this Part, a high seas
 
 #### 113W Persons on New Zealand ships to co-operate with foreign high seas inspectors
 
-(1) The master of a ship must co-operate with a foreign high seas inspector appointed by a participating State that is a member of or participant in a global, regional, or subregional fisheries organisation or arrangement where—
+(1) The master of a ship must co-operate with a foreign high seas inspector appointed by a participating State that is a member of or participant in a notified global, regional, or subregional fisheries organisation or arrangement where—
 
 - (a) the ship—
   - (i) is registered under the [Ship Registration Act 1992](../1992/89-ship-registration-act-1992.md#DLM275026); or
@@ -6283,7 +6835,7 @@ For the purposes of the administration and enforcement of this Part, a high seas
 - (b) the ship is on the high seas in an area covered by that organisation or arrangement.
 - (c) *\[Repealed\]*
 
-(2) The master of a ship must co-operate with a foreign high seas inspector appointed in relation to an area covered by a global, regional, or subregional fisheries organisation or arrangement where—
+(2) The master of a ship must co-operate with a foreign high seas inspector appointed in relation to an area covered by a notified global, regional, or subregional fisheries organisation or arrangement where—
 
 - (a) the ship—
   - (i) is registered under the [Ship Registration Act 1992](../1992/89-ship-registration-act-1992.md#DLM275026); or
@@ -6306,8 +6858,10 @@ For the purposes of the administration and enforcement of this Part, a high seas
 <details><summary>Amendment history</summary>
 
 - Section 113W: inserted, on 1 May 2001, by [section 16](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41901) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 113W(1): amended, on 29 September 2025, by [section 44](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819705) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 - Section 113W(1)(b): amended, on 1 October 2004, by [section 40(1)](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310916) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 113W(1)(c): repealed, on 1 October 2004, by [section 40(1)](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310916) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 113W(2): amended, on 29 September 2025, by [section 44](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819705) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 - Section 113W(2)(ba): inserted, on 1 October 2004, by [section 40(2)](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310916) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 
 </details>
@@ -6321,7 +6875,7 @@ For the purposes of the administration and enforcement of this Part, a high seas
 - (a) the inspector has boarded the ship under—
   - (i) the Agreement; or
   - (ii) boarding and inspection procedures established as provided in Article 21.2 of the Agreement; and
-- (b) the chief executive receives a report from the inspector stating that there is evidence that the ship has taken or transported fish, aquatic life, or seaweed in contravention of international conservation and management measures.
+- (b) the chief executive receives a report from the inspector stating that there is evidence that the ship has taken or transported fish, aquatic life, or seaweed in contravention of international conservation and management measures that have been adopted by a notified global, regional, or subregional fisheries organisation or arrangement.
 
 (2) If the chief executive authorises the foreign high seas inspector to investigate under Article 21.6(b) of the Fish Stocks Agreement,—
 
@@ -6333,12 +6887,13 @@ For the purposes of the administration and enforcement of this Part, a high seas
 <details><summary>Amendment history</summary>
 
 - Section 113X: inserted, on 1 May 2001, by [section 16](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41901) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 113X(1)(b): amended, on 29 September 2025, by [section 45](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS830352) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 
 </details>
 
 <a id="DLM397383"></a>
 
-#### 113Y Chief executive may withdraw authorisation to fish under high seas fishing permit
+#### 113Y Chief executive may withdraw authorisation to fish under international fishing permit
 
 (1) This section applies where the chief executive receives a report from a foreign high seas inspector that a person on a ship is—
 
@@ -6347,11 +6902,13 @@ For the purposes of the administration and enforcement of this Part, a high seas
   - (i) the Fish Stocks Agreement; or
   - (ii) boarding and inspection procedures established as provided in Article 21.2 of the Agreement.
 
-(2) The chief executive may, by notice to the master of the ship (which notice may be given orally or by any form of electronic communication), suspend the high seas fishing permit under which the ship is taking or transporting fish.
+(2) The chief executive may, by notice to the master of the ship (which notice may be given orally or by any form of electronic communication), suspend the international fishing permit under which the ship is taking or transporting fish.
 
 <details><summary>Amendment history</summary>
 
 - Section 113Y: inserted, on 1 May 2001, by [section 16](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41901) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 113Y heading: amended, on 29 September 2025, by [section 46(1)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819706) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+- Section 113Y(2): amended, on 29 September 2025, by [section 46(2)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819706) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 
 </details>
 
@@ -6365,7 +6922,7 @@ For the purposes of the administration and enforcement of this Part, a high seas
 
 <a id="DLM397386"></a>
 
-#### 113Z Administrative penalties for high seas fisheries offences
+#### 113Z Administrative penalties for offences outside New Zealand fisheries waters
 
 (1) This section—
 
@@ -6375,8 +6932,19 @@ For the purposes of the administration and enforcement of this Part, a high seas
 (2) The chief executive may cause notice in writing, in the approved form, to be served on a person if the chief executive has reasonable cause to believe that—
 
 - (a) an offence to which this section applies may have been committed by that person; and
-- (b) having regard to all the circumstances relating to the alleged offence, it is minor; and
+- (b) either of the following applies:
+  - (i) if the alleged offence is an offence against [section 113J(2)](#DLM397345) (contravening a condition of an international fishing permit), it is not a serious offence:
+  - (ii) in any other case, the alleged offence is minor; and
 - (c) having regard to the previous conduct of the vessel and of that person, it would be appropriate to impose a penalty under this section.
+
+(2A) In considering whether there is reasonable cause to believe that an alleged offence against [section 113J(2)](#DLM397345) is not a serious offence, the chief executive must have regard to—
+
+- (a) the degree of culpability of the person; and
+- (b) the harm that was or may be done to the environment as a result of the alleged offence; and
+- (c) the value of the fish, aquatic life, or seaweed taken in connection with the alleged offence; and
+- (d) the extent to which the alleged offence contravened the condition; and
+- (e) the extent to which the alleged offence was repeated; and
+- (f) any other matter the chief executive considers relevant.
 
 (3) A notice given under subsection (2) must—
 
@@ -6389,7 +6957,10 @@ For the purposes of the administration and enforcement of this Part, a high seas
 <details><summary>Amendment history</summary>
 
 - Section 113Z: inserted, on 1 May 2001, by [section 16](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41901) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 113Z heading: amended, on 29 September 2025, by [section 47(1)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819707) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 - Section 113Z(1)(b): amended, on 4 October 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
+- Section 113Z(2): replaced, on 29 September 2025, by [section 47(2)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819707) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+- Section 113Z(2A): inserted, on 29 September 2025, by [section 47(2)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819707) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 
 </details>
 
@@ -6436,7 +7007,12 @@ A person on whom a notice under [section 113Z](#DLM397386) is served who does no
 
 #### 113ZC Amount of administrative penalty
 
-(1) If the person admits an offence under [section 113ZB](#DLM397390), the chief executive may, after taking into account any submissions made by the person under that section, impose on that person a monetary penalty not exceeding one-third of the maximum monetary penalty to which the person would be liable if the person were convicted of the offence by a court.
+(1) If a person admits an offence under [section 113ZB](#DLM397390), the chief executive may impose on the person a monetary penalty not exceeding—
+
+- (a) one-half of the maximum monetary penalty, if the offence is against [section 113J(2)](#DLM397345) (contravening a condition of an international fishing permit):
+- (b) one-third of the maximum monetary penalty, in any other case.
+
+(1A) Before imposing the penalty, the chief executive must take into account any submissions made by the person under [section 113ZB](#DLM397390).
 
 (2) If the chief executive imposes a penalty on a person under this section in respect of an offence, the chief executive must cause a notice in writing, in the approved form, of the particulars of the penalty to be served on the person.
 
@@ -6446,11 +7022,35 @@ A person on whom a notice under [section 113Z](#DLM397386) is served who does no
 
 (5) Despite the provisions of this Act, or any other enactment, where a person admits an offence under [section 113ZB](#DLM397390), no charging document may be filed against that person in respect of the offence.
 
+(6) In this section, **maximum monetary penalty** means the maximum monetary penalty to which the person would be liable if they were convicted of the offence by a court.
+
 <details><summary>Amendment history</summary>
 
 - Section 113ZC: inserted, on 1 May 2001, by [section 16](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41901) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 113ZC(1): replaced, on 29 September 2025, by [section 49(1)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819710) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+- Section 113ZC(1A): inserted, on 29 September 2025, by [section 49(1)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819710) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 - Section 113ZC(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 113ZC(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 113ZC(6): inserted, on 29 September 2025, by [section 49(2)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819710) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+
+</details>
+
+<a id="LMS1523293"></a>
+
+#### 113ZCA Publication of decisions on administrative penalties
+
+The chief executive must, for each penalty imposed under [section 113ZC](#DLM397392), publish the following on an Internet site maintained by or on behalf of the Ministry:
+
+- (a) the date and location of the offence; and
+- (b) the nature of the offence; and
+- (c) the name of each person on whom the penalty was imposed; and
+- (d) the name of the vessel involved in the offence; and
+- (e) the matters considered by the chief executive under [section 113Z(2A)](#DLM397386) when considering whether the alleged offence was not a serious offence or was minor; and
+- (f) the amount of the penalty imposed.
+
+<details><summary>Amendment history</summary>
+
+- Section 113ZCA: inserted, on 29 September 2025, by [section 48](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819709) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 
 </details>
 
@@ -6468,7 +7068,7 @@ A person on whom a notice under [section 113Z](#DLM397386) is served who does no
 
 (1) The master of a fishing vessel or fish carrier that is not a New Zealand ship, a New Zealand fishing vessel, or a registered fish carrier, who intends to bring the vessel into the internal waters or a port of New Zealand, must give the chief executive at least 72 hours' notice, in the approved manner, of his or her intention to do so.
 
-(2) If the chief executive is satisfied that a vessel has undermined international conservation and management measures, the chief executive may, by notice to the master of a vessel to which subsection (1) applies, direct the vessel—
+(2) If the chief executive is satisfied that a vessel has undermined the effectiveness of international conservation and management measures, the chief executive may, by notice to the master of a vessel to which subsection (1) applies, direct the vessel—
 
 - (a) not to enter the internal waters or a port of New Zealand; or
 - (b) if it has entered the internal waters or a port of New Zealand, to leave those waters or that port.
@@ -6496,6 +7096,7 @@ A person on whom a notice under [section 113Z](#DLM397386) is served who does no
 
 - Section 113ZD: inserted, on 1 May 2001, by [section 16](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41901) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
 - Section 113ZD(1): amended, on 1 October 2004, by [section 41(1)](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310917) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 113ZD(2): amended, on 29 September 2025, by [section 50](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819711) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 - Section 113ZD(2)(a): amended, on 1 October 2004, by [section 41(1)](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310917) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 113ZD(2)(b): substituted, on 1 October 2004, by [section 41(2)](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310917) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 113ZD(3): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
@@ -6512,7 +7113,7 @@ A person on whom a notice under [section 113Z](#DLM397386) is served who does no
 
 (1) This section applies to proceedings for offences under the following sections:
 
-- (a) [section 113A](#DLM397304) (illegal fishing or transportation in the fisheries jurisdiction of a foreign country):
+- (a) [section 113DAAA](#LMS1522942) (illegal fishing or transportation in the fisheries jurisdiction of a foreign country):
 - (b) [section 113E](#DLM397331) (unlawful use of foreign vessel on high seas by New Zealand national).
 
 (2) Despite anything in any other enactment, those proceedings may not be instituted in any court except with the consent of the Attorney-General and on the Attorney-General's certificate that it is expedient that the proceedings should be instituted.
@@ -6522,6 +7123,7 @@ A person on whom a notice under [section 113Z](#DLM397386) is served who does no
 <details><summary>Amendment history</summary>
 
 - Section 113ZE: inserted, on 1 May 2001, by [section 16](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41901) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 113ZE(1)(a): amended, on 29 September 2025, by [section 51](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS821863) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 
 </details>
 
@@ -6529,7 +7131,7 @@ A person on whom a notice under [section 113Z](#DLM397386) is served who does no
 
 #### 113ZF Authorised agent
 
-A document required to be served on the holder of a high seas fishing permit is deemed to have been duly served if it is—
+A document required to be served on the holder of an international fishing permit is deemed to have been duly served if it is—
 
 - (a) delivered to a representative person for the time being specified under [section 103(2)(c)](#DLM396970) or [section 105(2)(c)](#DLM396982) in relation to the vessel; or
 - (b) sent to that person by post at the address notified or last notified to the chief executive; or
@@ -6538,6 +7140,7 @@ A document required to be served on the holder of a high seas fishing permit is 
 <details><summary>Amendment history</summary>
 
 - Section 113ZF: inserted, on 1 May 2001, by [section 16](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41901) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 113ZF: amended, on 29 September 2025, by [section 52](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819712) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 
 </details>
 
@@ -9679,13 +10282,14 @@ The following persons shall keep such accounts and records, and provide to the c
 - (f) fish farmers and holders of spat catching permits:
 - (g) persons who provide vessels for hire for the purpose of enabling persons to take fish, aquatic life, or seaweed:
 - (h) persons who take fish, aquatic life, or seaweed otherwise than for the purpose of sale.
-- (i) holders of high seas fishing permits issued under [section 113H](#DLM397340):
+- (i) holders of international fishing permits issued under [section 113H](#DLM397340):
 - (j) holders of exemptions granted under [section 113F](#DLM397334).
 
 <details><summary>Amendment history</summary>
 
 - Section 189(b): substituted, on 26 May 2001, by [section 21](../2001/33-fisheries-remedial-issues-amendment-act-2001.md#DLM92747) of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
 - Section 189(i): added, on 1 May 2001, by [section 17](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41958) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 189(i): amended, on 29 September 2025, by [section 53](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819713) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 - Section 189(j): added, on 1 May 2001, by [section 17](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41958) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
 
 </details>
@@ -9715,7 +10319,7 @@ The following persons shall keep such accounts and records, and provide to the c
 
 #### 191 Disposal of fish by commercial fishers
 
-(1A) In this section and [section 192](#DLM398390), **commercial fisher** includes a person who holds a high seas fishing permit issued under [section 113H](#DLM397340).
+(1A) In this section and [section 192](#DLM398390), **commercial fisher** includes a person who holds an international fishing permit issued under [section 113H](#DLM397340).
 
 (1) No commercial fisher may sell or otherwise dispose of fish, aquatic life, or seaweed, taken by the commercial fisher in that capacity, except—
 
@@ -9743,7 +10347,7 @@ taken by the commercial fisher to any person who is not a licensed fish receiver
 - (b) lawfully abandoned or returned, in accordance with [section 72](#DLM396514), to the sea or waters from which the fish, aquatic life, or seaweed was taken; or
 - (c) lawfully used by the commercial fisher who took the fish, aquatic life, or seaweed as bait, or consumed on board the vessel from which the fish, aquatic life, or seaweed was taken; or
 - (d) lawfully taken on the high seas and landed in any country other than New Zealand; or
-- (e) lawfully taken on the high seas and transhipped in accordance with a high seas fishing permit issued under [section 113H](#DLM397340).
+- (e) lawfully taken on the high seas and transhipped in accordance with an international fishing permit issued under [section 113H](#DLM397340).
 
 (6) Every commercial fisher commits an offence and is liable to the penalty set out in [section 252(3)](#DLM398820) who contravenes any provision of this section.
 
@@ -9757,6 +10361,7 @@ taken by the commercial fisher to any person who is not a licensed fish receiver
 <details><summary>Amendment history</summary>
 
 - Section 191(1A): inserted, on 1 October 2001, by [section 18(1)](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41959) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 191(1A): amended, on 29 September 2025, by [section 54](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819714) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 - Section 191(1): replaced, on 1 November 2022, by [section 8](../2022/56-fisheries-amendment-act-2022.md#LMS675061) of the Fisheries Amendment Act 2022 (2022 No 56).
 - Section 191(2)(b): substituted, on 1 April 1998, by [section 8](../1998/6-fisheries-foveaux-strait-dredge-oyster-fishery-amendment-act-1998.md#DLM424422) of the Fisheries (Foveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
 - Section 191(2)(ba): inserted, on 1 April 1998, by [section 8](../1998/6-fisheries-foveaux-strait-dredge-oyster-fishery-amendment-act-1998.md#DLM424422) of the Fisheries (Foveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
@@ -9764,6 +10369,7 @@ taken by the commercial fisher to any person who is not a licensed fish receiver
 - Section 191(5)(d): added, on 1 October 2001, by [section 18(3)](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41959) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
 - Section 191(5)(d): amended, on 1 October 2001, by [section 22](../2001/33-fisheries-remedial-issues-amendment-act-2001.md#DLM92748) of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
 - Section 191(5)(e): added, on 1 October 2001, by [section 18(3)](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41959) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 191(5)(e): amended, on 29 September 2025, by [section 54](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819714) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 - Section 191(7): inserted, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -10720,29 +11326,57 @@ the master of the vessel or, in the case of transhipment, the master of each ves
 
 <a id="DLM398676"></a>
 
-#### 229 Obstructing fishery officers
+#### 229 Obstructing fishery officers or high seas fishery inspectors
 
 (1) Every person commits an offence who—
 
 - (a) resists or obstructs, or aids, abets, incites, or encourages any other person to resist or obstruct,—
-  - (i) any fishery officer executing his or her powers or duties; or
-  - (ii) any person assisting a fishery officer in accordance with [section 219](#DLM398653); or
-  - (iii) any person acting under the directions of a fishery officer in accordance with [section 196(3)](#DLM398601); or
+  - (i) any fishery officer or high seas fishery inspector executing his or her powers or duties; or
+  - (ii) any person assisting a fishery officer or high seas fishery inspector in accordance with [section 219](#DLM398653); or
+  - (iii) any person acting under the directions of—
+    - (A) a fishery officer in accordance with [section 196(3)](#DLM398601); or
+    - (B) a high seas fishery inspector in accordance with [section 113Q(2) and (3)](#DLM397362); or
 - (b) uses threatening language or behaves in a threatening manner towards—
-  - (i) any fishery officer executing his or her powers or duties; or
-  - (ii) any person assisting a fishery officer in accordance with [section 219](#DLM398653); or
-  - (iii) any person acting under the directions of a fishery officer in accordance with [section 196(3)](#DLM398601); or
-- (c) fails to comply with any lawful requirement of any fishery officer; or
-- (d) provides to any fishery officer any particulars that are false or misleading in any material respect; or
-- (e) personates or falsely claims to be a fishery officer or a person lawfully assisting a fishery officer.
+  - (i) any fishery officer or high seas fishery inspector executing his or her powers or duties; or
+  - (ii) any person assisting a fishery officer or high seas fishery inspector in accordance with [section 219](#DLM398653); or
+  - (iii) any person acting under the directions of—
+    - (A) a fishery officer in accordance with [section 196(3)](#DLM398601); or
+    - (B) a high seas fishery inspector in accordance with [section 113Q(2) and (3)](#DLM397362); or
+- (c) fails to comply with any lawful requirement of any fishery officer or high seas fishery inspector; or
+- (d) provides to any fishery officer or high seas fishery inspector any particulars that are false or misleading in any material respect; or
+- (e) personates or falsely claims to be a fishery officer or high seas fishery inspector or a person lawfully assisting a fishery officer or high seas fishery inspector.
 
-(2) Every person who refuses to allow any fishery officer, any person assisting a fishery officer in accordance with [section 219](#DLM398653), or any person acting under the directions of a fishery officer in accordance with [section 196(3)](#DLM398601), to exercise any of the powers conferred on that fishery officer or person by this Act shall be deemed to be obstructing that fishery officer or person.
+(2) Every person who refuses to allow—
+
+- (a) any fishery officer or high seas fishery inspector; or
+- (b) any person assisting a fishery officer or high seas fishery inspector in accordance with [section 219](#DLM398653); or
+- (c) any person acting under the directions of—
+  - (i) a fishery officer in accordance with [section 196(3)](#DLM398601); or
+  - (ii) a high seas fishery inspector in accordance with [section 113Q(2) and (3)](#DLM397362)—
+
+to exercise any of the powers conferred on that fishery officer, high seas fishery inspector, or person by this Act is deemed to be obstructing that fishery officer, high seas fishery inspector, or person.
 
 (3) For the avoidance of doubt, this section applies whenever a fishery officer exercises powers under [section 215](#DLM398645), even if such powers are exercised extra-territorially.
 
 (4) Every person who commits an offence against subsection (1) is liable to the penalty set out in [section 252(3)](#DLM398820).
 
 1983 No 14 [ss 95](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), [107](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md); 1986 No 34 s 27(1); 1990 No 29 [s 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/29-fisheries-amendment-act-1990.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 229 heading: amended, on 29 September 2025, by [section 55(1)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819715) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+- Section 229(1)(a)(i): amended, on 29 September 2025, by [section 55(2)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819715) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+- Section 229(1)(a)(ii): amended, on 29 September 2025, by [section 55(2)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819715) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+- Section 229(1)(a)(iii): replaced, on 29 September 2025, by [section 55(3)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819715) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+- Section 229(1)(b)(i): amended, on 29 September 2025, by [section 55(2)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819715) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+- Section 229(1)(b)(ii): amended, on 29 September 2025, by [section 55(2)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819715) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+- Section 229(1)(b)(iii): replaced, on 29 September 2025, by [section 55(4)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819715) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+- Section 229(1)(c): amended, on 29 September 2025, by [section 55(2)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819715) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+- Section 229(1)(d): amended, on 29 September 2025, by [section 55(2)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819715) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+- Section 229(1)(e): amended, on 29 September 2025, by [section 55(2)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819715) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+- Section 229(2): replaced, on 29 September 2025, by [section 55(5)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819715) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+
+</details>
 
 <a id="DLM398677"></a>
 
@@ -10838,6 +11472,71 @@ any false communication, application, record, or return prescribed by or in acco
 (2) Every person convicted of an offence against subsection (1) is liable to the same penalty as that set out in [section 252](#DLM398820) for the offence for which the premises were used.
 
 1983 No 14 [ss 98A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), [107](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md); 1990 No 29 [s 45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/29-fisheries-amendment-act-1990.md)
+
+<a id="LMS1523325"></a>
+
+#### 235A Assisting, etc, IUU-listed vessel
+
+(1) This section applies to conduct carried out in New Zealand, in New Zealand fisheries waters, on the high seas, or in the national fisheries jurisdiction of a foreign country.
+
+(2) The owner, beneficial owner, operator, notified user, and master of a New Zealand fishing vessel each commit an offence if the vessel is used to—
+
+- (a) assist an IUU-listed vessel with fishing for fish or with processing fish; or
+- (b) tranship fish to or from an IUU-listed vessel.
+
+(3) A New Zealand national commits an offence who—
+
+- (a) assists an IUU-listed vessel with fishing for fish or with processing fish; or
+- (b) tranships fish to or from an IUU-listed vessel; or
+- (c) is engaged or employed as, or otherwise is, a master or crew member of an IUU-listed vessel; or
+- (d) provides, or enters into an agreement to provide, a master or crew for an IUU-listed vessel; or
+- (e) is, or enters into an agreement to be, the operator or owner of an IUU-listed vessel; or
+- (f) is, or enters into an agreement that would have the effect of making the New Zealand national, the beneficial owner of an IUU-listed vessel.
+
+**Defence**
+
+(4) Without limiting the application of [section 241](#DLM398695), it is a defence to any offence under subsection (2) or (3)(a) to (d) if the defendant proves that the contravention—
+
+- (a) was necessary—
+  - (i) to save or prevent danger to human life; or
+  - (ii) to avert a serious threat to the vessel; or
+  - (iii) in the case of *force majeure* caused by stress of weather, to secure the safety of the vessel; and
+- (b) was a reasonable step to take in all the circumstances; and
+- (c) was likely to result in less harm to the human life or vessel referred to in paragraph (a) than would otherwise have occurred; and
+- (d) was done in a way that minimised the likelihood of harm to other human life, other vessels, and to fish and aquatic life.
+
+(5) A defendant is not, without leave of the court, entitled to rely on the defence unless the defendant has, within 30 days after the service of the summons, served on the prosecutor a notice in writing that specifies—
+
+- (a) the reasons why the contravention was necessary and was a reasonable step to take in the circumstances; and
+- (b) the harm that was likely to occur but for the contravention; and
+- (c) how the contravention was done in a way that minimised the likelihood of harm to other human life, other vessels, and to fish, aquatic life, and seaweed.
+
+**Consent of Attorney-General required for certain proceedings**
+
+(6) Subsection (7) applies to proceedings for an offence under this section that is carried out on the high seas or in the national fisheries jurisdiction of a foreign country.
+
+(7) Despite anything in any other enactment, proceedings for the offence may not be instituted in any court except with the consent of the Attorney-General and on the Attorney-General’s certificate that it is expedient that the proceedings should be instituted.
+
+**Definitions**
+
+(8) In this section,—
+
+**assist** means to carry out any action with or in support of an IUU-listed vessel in relation to fishing, for example,—
+
+- (a) sharing catch or fishing gear with an IUU-listed vessel:
+- (b) net-sharing with an IUU-listed vessel (where **net-sharing** is the use by one vessel of a purse seine to catch fish that is then collected from the sea and stored in the hold of another vessel):
+- (c) sharing the co-ordinates of a fish aggregating device with an IUU-listed vessel (where a **fish aggregating device** is a floating device that attracts fish):
+- (d) providing fuel to an IUU-listed vessel, including providing assistance with the logistics of loading and distributing the fuel among tanks on the vessel:
+- (e) providing fishing-related personnel, fishing gear, and other fishing-related supplies at sea to an IUU-listed vessel:
+- (f) transporting fish that have been caught by an IUU-listed vessel and have not previously been landed
+
+**IUU-listed vessel** means a vessel that is on a final IUU vessel list.
+
+<details><summary>Amendment history</summary>
+
+- Section 235A: inserted, on 29 September 2025, by [section 56](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819718) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+
+</details>
 
 ### Proceedings, defences, etc
 
@@ -11204,8 +11903,8 @@ If it is provided in this Act that any presumption is to apply in respect of any
 - (f) [section 110(6)](#DLM396997) (landing fish outside New Zealand):
 - (g) [section 112(4)](#DLM397301) (fishing unlawfully in the territorial sea):
 - (h) [section 113(4)](#DLM397303) (possession of fish by vessels other than New Zealand ships):
-- (ha) [section 113A(2)](#DLM397304) (unlawfully taking fish in foreign fishing jurisdiction):
-- (hb) [section 113D(5)](#DLM397327) (unlawfully taking fish on high seas):
+- (ha) [section 113DAAA(2)](#LMS1522942) (unlawfully taking fish in foreign fishing jurisdiction):
+- (hb) [section 113D(5)](#DLM397327) (unlawfully taking fish outside New Zealand fisheries waters):
 - (hc) [section 113E(3)](#DLM397331) (unlawful use of foreign vessel on high seas by New Zealand national):
 - (hd) [section 113W(4)](#DLM397376) (failing to co-operate with foreign high seas inspector):
 - (he) [section 190(2)](#DLM398380) (failure to comply with specification of chief executive in relation to records, returns, etc):
@@ -11216,6 +11915,8 @@ If it is provided in this Act that any presumption is to apply in respect of any
 - (l) [section 229(1)](#DLM398676) (obstructing fishery officers):
 - (m) [section 230(1)](#DLM398677) (neglecting or refusing to supply particulars or improperly disclosing information):
 - (n) [section 232(1) and (2)](#DLM398680) (buying, selling, or possessing fish contrary to this Act):
+- (na) [section 235A(2)](#LMS1523325) (New Zealand fishing vessel assisting or transhipping with IUU-listed vessel):
+- (nb) [section 235A(3)](#LMS1523325) (New Zealand national assisting, transhipping with, being crew of, etc, IUU-listed vessel):
 - (o) [section 271(2)](#DLM399360) (failure to keep or provide records or returns):
 - (p) [section 296ZC(3)(a)](#DLM399583) (failure by an approved service delivery organisation to supply information to the Minister):
 - (q) [section 296ZD(2)](#DLM399585) (failure by an approved service delivery organisation to have information audited).
@@ -11237,8 +11938,8 @@ If it is provided in this Act that any presumption is to apply in respect of any
 - (ga) [section 106A(10)](#DLM6241305) (using vessel while consent to registration suspended):
 - (h) [section 107(9)](#DLM396987) (failure to notify chief executive):
 - (ha) [section 186A(8)](#DLM397974) or [section 186B(7)](#DLM397977) (contravention, other than by individual for purposes other than sale, of notice closing area or prohibiting or restricting fishing methods):
-- (hb) [section 113J(2)](#DLM397345) (breach of condition on high seas fishing permit):
-- (hc) [section 113L(2)](#DLM397350) (failing to carry high seas fishing permit on vessel):
+- (hb) [section 113J(2)](#DLM397345) (breach of condition on international fishing permit):
+- (hc) [section 113L(2)](#DLM397350) (failing to carry international fishing permit on vessel):
 - (hd) [section 113ZD(4)](#DLM397395) (bringing a foreign ship into internal waters of New Zealand when prohibited):
 - (he) [section 186P(2)](#DLM398318) (fish farming other than in accordance with registration or exemption):
 - (i) [section 226(2)](#DLM398671) (provisions relating to food and accommodation for observers):
@@ -11253,7 +11954,7 @@ If it is provided in this Act that any presumption is to apply in respect of any
 
 (6) Every person convicted of an offence against any of the following provisions is liable to a fine not exceeding $5,000:
 
-- (a) [section 113M(2)](#DLM397352) (failure by holder of high seas fishing permit to notify chief executive of change of vessel's ownership or operator):
+- (a) [section 113M(2)](#DLM397352) (failure by holder of international fishing permit to notify chief executive of change of vessel's ownership or operator):
 - (b) [section 121(3)](#DLM397616) (unlawfully releasing sensitive information):
 - (c) [section 186A(8)](#DLM397974) or [section 186B(7)](#DLM397977) (contravention by individual, for purposes other than sale, of notice closing area, or prohibiting or restricting fishing methods):
 - (ca) [section 186N(3)](#DLM398314) (failing to notify change of information in Fish Farmer Register):
@@ -11278,12 +11979,16 @@ If it is provided in this Act that any presumption is to apply in respect of any
 - Section 252(3)(cc): inserted, on 1 October 2001, by [section 23(1)](../2001/65-fisheries-amendment-act-2001.md#DLM112722) of the Fisheries Amendment Act 2001 (2001 No 65).
 - Section 252(3)(cd): inserted, on 1 October 2001, by [section 23(1)](../2001/65-fisheries-amendment-act-2001.md#DLM112722) of the Fisheries Amendment Act 2001 (2001 No 65).
 - Section 252(3)(ha): inserted, on 1 October 2001, by [section 25(1)](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41969) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 252(3)(ha): amended, on 29 September 2025, by [section 57(1)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819719) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 - Section 252(3)(hb): inserted, on 1 October 2001, by [section 25(1)](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41969) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 252(3)(hb): amended, on 29 September 2025, by [section 57(2)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819719) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 - Section 252(3)(hc): inserted, on 1 October 2001, by [section 25(1)](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41969) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
 - Section 252(3)(hd): inserted, on 1 October 2001, by [section 25(1)](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41969) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
 - Section 252(3)(he): inserted as (ha), on 23 June 1998, by [section 21(1)](../1998/67-fisheries-remedial-issues-amendment-act-1998.md#DLM427255) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
 - Section 252(3)(he) number: substituted, on 1 October 2001, by [section 23(2)](../2001/65-fisheries-amendment-act-2001.md#DLM112722) of the Fisheries Amendment Act 2001 (2001 No 65).
 - Section 252(3)(ja): inserted, on 1 January 2005, by [section 11(1)](../2004/104-fisheries-amendment-act-no-3-2004.md#DLM324310) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 252(3)(na): inserted, on 29 September 2025, by [section 57(3)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819719) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+- Section 252(3)(nb): inserted, on 29 September 2025, by [section 57(3)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819719) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 - Section 252(3)(o): added on 1 October 2001, by [section 58(4)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39978) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 252(3)(p): added on 1 October 2001, by [section 58(4)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39978) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 252(3)(q): added on 1 October 2001, by [section 58(4)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39978) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
@@ -11294,7 +11999,9 @@ If it is provided in this Act that any presumption is to apply in respect of any
 - Section 252(5)(ha): inserted, on 1 October 2001, by [section 21(2)](../1998/67-fisheries-remedial-issues-amendment-act-1998.md#DLM427255) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
 - Section 252(5)(ha): amended, on 1 October 2004, by [section 47(1)](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310925) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 252(5)(hb): inserted, on 1 October 2001, by [section 25(2)](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41969) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 252(5)(hb): amended, on 29 September 2025, by [section 57(4)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819719) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 - Section 252(5)(hc): inserted, on 1 October 2001, by [section 25(2)](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41969) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 252(5)(hc): amended, on 29 September 2025, by [section 57(4)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819719) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 - Section 252(5)(hd): inserted, on 1 October 2001, by [section 25(2)](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41969) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
 - Section 252(5)(he): inserted, on 1 January 2005, by [section 11(2)](../2004/104-fisheries-amendment-act-no-3-2004.md#DLM324310) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
 - Section 252(5)(j): amended, on 1 October 2001, by [section 58(5)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39978) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
@@ -11303,6 +12010,7 @@ If it is provided in this Act that any presumption is to apply in respect of any
 - Section 252(5)(o): added, on 1 October 2001, by [section 21(4)](../1998/67-fisheries-remedial-issues-amendment-act-1998.md#DLM427255) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
 - Section 252(5A): inserted, on 1 November 2022, by [section 11(4)](../2022/56-fisheries-amendment-act-2022.md#LMS675065) of the Fisheries Amendment Act 2022 (2022 No 56).
 - Section 252(6): substituted, on 1 October 2001, by [section 23(3)](../2001/65-fisheries-amendment-act-2001.md#DLM112722) of the Fisheries Amendment Act 2001 (2001 No 65).
+- Section 252(6)(a): amended, on 29 September 2025, by [section 57(4)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819719) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 - Section 252(6)(c): amended, on 1 October 2004, by [section 47(2)](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310925) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 252(6)(ca): inserted, on 1 January 2005, by [section 11(3)](../2004/104-fisheries-amendment-act-no-3-2004.md#DLM324310) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
 - Section 252(7): amended, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
@@ -12104,7 +12812,7 @@ Without limiting anything in [section 264](#DLM399335), but subject to [section 
 
 #### 269 Suspension of permit, licence, or registration where levies unpaid
 
-(1) The chief executive may, by notice in writing, after giving a person notice in writing of the chief executive's intention to do so, suspend a fishing permit or special permit or licensed fish receiver's licence or controlled fishery licence or fish farmer's registration held by the person if—
+(1) The chief executive may, by notice in writing, after giving a person notice in writing of the chief executive's intention to do so, suspend a fishing permit or special permit or licensed fish receiver's licence or fish farmer's registration held by the person if—
 
 - (a) the person is liable to pay a levy imposed under [section 264](#DLM399335); and
 - (b) the person does not pay the levy in full within 2 months after the date on which payment of the levy is due, or within the time allowed under an arrangement with the chief executive, as the case may be; and
@@ -12112,9 +12820,9 @@ Without limiting anything in [section 264](#DLM399335), but subject to [section 
 
 (2) The chief executive may suspend a permit, licence, or registration under subsection (1) regardless of whether or not the levy has been imposed on the person as a holder of a permit, licence, or registration.
 
-(3) If the person holds 2 or more fishing permits or special permits or licensed fish receiver's licences or controlled fishery licences, or holds any combination of 2 or more of them, the chief executive may suspend such of the permits or licences, as he or she considers appropriate.
+(3) If the person holds 2 or more fishing permits or special permits or licensed fish receiver's licences, or holds any combination of 2 or more of them, the chief executive may suspend such of the permits or licences, as he or she considers appropriate.
 
-(4) A fishing permit or special permit or licensed fish receiver's licence or controlled fishery licence suspended under this section has no effect during the period of the suspension.
+(4) A fishing permit or special permit or licensed fish receiver's licence suspended under this section has no effect during the period of the suspension.
 
 (5) While a fish farmer registration is suspended under this section, no fish, aquatic life, or seaweed is to be transferred onto or off the fish farm specified in the registration.
 
@@ -12123,15 +12831,19 @@ Without limiting anything in [section 264](#DLM399335), but subject to [section 
 - (a) must lift a suspension under this section if the outstanding levy is paid to the chief executive:
 - (b) may, conditionally or unconditionally, lift a suspension under this section if the chief executive and the person liable to pay the outstanding amount of the levy enter into an arrangement for repayment of that amount.
 
-(7) A court may at any time, on application by the holder of a fishing permit, special permit, licensed fish receiver's licence, controlled fishery licence, or fish farmer registration that has been suspended under this section, make an order lifting the suspension subject to any sureties and conditions specified by the court.
+(7) A court may at any time, on application by the holder of a fishing permit, special permit, licensed fish receiver's licence, or fish farmer registration that has been suspended under this section, make an order lifting the suspension subject to any sureties and conditions specified by the court.
 
 <details><summary>Amendment history</summary>
 
 - Section 269: substituted, on 1 January 2005, by [section 13](../2004/104-fisheries-amendment-act-no-3-2004.md#DLM324312) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 269(1): amended, on 29 September 2025, by [section 58(1)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819720) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 - Section 269(1)(a): substituted, on 20 April 2010, by [section 6(6)](../2010/19-ministry-of-agriculture-and-fisheries-restructuring-amendment-act-2010.md#DLM2853309) of the Ministry of Agriculture and Fisheries (Restructuring) Amendment Act 2010 (2010 No 19).
 - Section 269(1)(b): amended, on 20 April 2010, by [section 6(7)](../2010/19-ministry-of-agriculture-and-fisheries-restructuring-amendment-act-2010.md#DLM2853309) of the Ministry of Agriculture and Fisheries (Restructuring) Amendment Act 2010 (2010 No 19).
 - Section 269(1)(c): substituted, on 20 April 2010, by [section 6(8)](../2010/19-ministry-of-agriculture-and-fisheries-restructuring-amendment-act-2010.md#DLM2853309) of the Ministry of Agriculture and Fisheries (Restructuring) Amendment Act 2010 (2010 No 19).
+- Section 269(3): amended, on 29 September 2025, by [section 58(2)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819720) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+- Section 269(4): amended, on 29 September 2025, by [section 58(1)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819720) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 - Section 269(6)(a): amended, on 20 April 2010, by [section 6(9)](../2010/19-ministry-of-agriculture-and-fisheries-restructuring-amendment-act-2010.md#DLM2853309) of the Ministry of Agriculture and Fisheries (Restructuring) Amendment Act 2010 (2010 No 19).
+- Section 269(7): amended, on 29 September 2025, by [section 58(3)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819720) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 
 </details>
 
@@ -13571,7 +14283,7 @@ An auditor must, before disclosing information to the Minister under [section 29
 - (q) providing for the operation of registers under [sections 98](#DLM396955), [124](#DLM397621), [186K](#DLM398308), and [186ZE](#DLM398353), including the electronic transmission of information:
 - (qa) prescribing, for the purposes of [section 158(1)](#DLM397905), when an instrument (including an application) is to be treated as having been received for registration, and different rules may be prescribed for different types of instruments and for instruments presented by different means:
 - (r) *\[Repealed\]*
-- (s) prescribing such particulars and matters as are required to be shown in the Permit Register, the High Seas Permit Register, the Fishing Vessel Register, a Quota Register, and an Annual Catch Entitlement Register:
+- (s) prescribing such particulars and matters as are required to be shown in the Permit Register, the International Fishing Permit Register, the Fishing Vessel Register, a Quota Register, and an Annual Catch Entitlement Register:
 - (sa) specifying the order in which the chief executive is to action transactions specified in the regulations for the purposes of [section 63](#DLM396370):
 - (t) specifying reasons on the basis of which applications to correct a register may be made under [section 164](#DLM397931), and on the basis of which the chief executive may correct a register under [section 165](#DLM397933):
 - (u) setting out conditions and other provisions that apply to approvals given under [section 296](#DLM399501) for the electronic transmission of accounts, records, returns, transactions, information, notices, objections, requests, applications, or other documents:
@@ -13670,6 +14382,7 @@ An auditor must, before disclosing information to the Minister under [section 29
 - Section 297(1)(q): amended, on 1 January 2005, by [section 17](../2004/104-fisheries-amendment-act-no-3-2004.md#DLM324317) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
 - Section 297(1)(qa): inserted, on 26 May 2001, by [section 25](../2001/33-fisheries-remedial-issues-amendment-act-2001.md#DLM92751) of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
 - Section 297(1)(r): repealed, on 9 September 1999, by [section 66(5)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM40366) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 297(1)(s): amended, on 29 September 2025, by [section 59](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819721) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 - Section 297(1)(s): amended, on 1 May 2001, by [section 26(3)](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41971) of the Fisheries Act 1996 Amendment Act (No 2) Act 1999 (1999 No 103).
 - Section 297(1)(sa): inserted, on 9 September 1999, by [section 66(6)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM40366) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 297(1)(t): amended, on 9 September 1999, pursuant to [section 90(2)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM41015) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
@@ -16095,6 +16808,80 @@ The repeal of the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legisl
 <details><summary>Amendment history</summary>
 
 - Schedule 1AA clause 8: inserted, on 1 November 2022, by [section 20(a)](../2022/56-fisheries-amendment-act-2022.md#LMS675092) of the Fisheries Amendment Act 2022 (2022 No 56).
+
+</details>
+
+<a id="LMS1523433"></a>
+
+### Part 4 Provisions relating to Fisheries (International Fishing and Other Matters) Amendment Act 2025
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 4: inserted, on 29 September 2025, by [section 60(a)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819722) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+
+</details>
+
+<a id="LMS1523436"></a>
+
+#### 9 Meaning of commencement
+
+In this Part, **commencement** means the date on which this Part comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 9: inserted, on 29 September 2025, by [section 60(a)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819722) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+
+</details>
+
+<a id="LMS1523447"></a>
+
+#### 10 Existing high seas fishing permits continue as international fishing permits
+
+(1) An existing high seas fishing permit continues as an international fishing permit for the high seas.
+
+(2) The permit is subject to the same terms and conditions, and the same expiry date, as applied immediately before commencement.
+
+(3) In this clause, **existing high seas fishing permit** means a high seas fishing permit that was in effect immediately before commencement.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 10: inserted, on 29 September 2025, by [section 60(a)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819722) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+
+</details>
+
+<a id="LMS1523448"></a>
+
+#### 11 Review against decisions made under delegated authority
+
+[Section 94(2) to (4)](#DLM396943) does not apply to a review that is started before commencement in relation to a high seas fishing permit.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 11: inserted, on 29 September 2025, by [section 60(a)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819722) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+
+</details>
+
+<a id="LMS1523449"></a>
+
+#### 12 Applications for high seas fishing permits
+
+This Act as in force immediately before commencement continues to apply to an application for a high seas fishing permit that is made before commencement.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 12: inserted, on 29 September 2025, by [section 60(a)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819722) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+
+</details>
+
+<a id="LMS1523450"></a>
+
+#### 13 High Seas Permit Register continues as International Fishing Permit Register
+
+The High Seas Permit Register, as it is immediately before commencement, continues as the International Fishing Permit Register.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 13: inserted, on 29 September 2025, by [section 60(a)](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819722) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 
 </details>
 
@@ -19609,11 +20396,13 @@ Sea moss (*Gracilaria* spp.)
 
 ### Part D Controlled fishery licence levy
 
-| **Fishery** | **Levy** <br>**($ per boat authority)** |
-| --- | --- |
-| Foveaux Strait dredge oyster | 485.70 |
-| Lake Ellesmere eels | 31.38 |
-| Coromandel scallops | 31.38 |
+<details><summary>Amendment history</summary>
+
+- Schedule 10 Part D: repealed, on 29 September 2025, by [section 61](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819723) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM402082"></a>
 
@@ -20456,6 +21245,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18): [Part 1](../2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819724)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
