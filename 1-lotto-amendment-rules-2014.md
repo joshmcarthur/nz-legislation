@@ -10,9 +10,23 @@ gazetted: "2015-01-08"
 
 # Lotto Amendment Rules 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/1-lotto-amendment-rules-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/1-lotto-amendment-rules-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/1-lotto-amendment-rules-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/1/en/2014-12-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/1-lotto-amendment-rules-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/1-lotto-amendment-rules-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/1-lotto-amendment-rules-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/1/en/2025-09-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-Pursuant to [section 243](../../../act/public/2003/51-gambling-act-2003.md#DLM209744) of the Gambling Act 2003, the New Zealand Lotteries Commission (Lotto New Zealand) makes the following rules after approval by the Minister of Internal Affairs.
+**Version as at:** 29 September 2025
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These rules are administered by the New Zealand Lotteries Commission.
+
+<details><summary>Amendment history</summary>
+
+- Lotto Amendment Rules 2014: revoked, on 29 September 2025, pursuant to [rule 67](../2025/174-lotto-rules-2025.md#LMS1467033) of the Lotto Rules 2025 (SL 2025/174).
+
+</details>
+
+Pursuant to [section 243](../../../act/public/2003/51-gambling-act-2003.md#DLM209744) of the [Gambling Act 2003](../../../act/public/2003/51-gambling-act-2003.md#DLM207496), the New Zealand Lotteries Commission (Lotto New Zealand) makes the following rules after approval by the Minister of Internal Affairs.
 
 **Rules**
 
@@ -46,8 +60,6 @@ These rules amend the [Lotto Rules 2000](https://github.com/joshmcarthur/nz-legi
 
 > **Act** means the Gambling Act 2003
 
-.
-
 (2) In [rule 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md), revoke the definition of **advance game entry**.
 
 (3) In [rule 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md), insert in its appropriate alphabetical order:
@@ -60,8 +72,6 @@ These rules amend the [Lotto Rules 2000](https://github.com/joshmcarthur/nz-legi
 >   - (iii) a lotto strike selection; but
 > - (b) does not include a multi-draw selection
 
-.
-
 (4) In [rule 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md), definition of **Commission**, replace “established” with “continued”.
 
 (5) In [rule 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md), revoke the definition of **mail order retailer**.
@@ -69,8 +79,6 @@ These rules amend the [Lotto Rules 2000](https://github.com/joshmcarthur/nz-legi
 (6) In [rule 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md), replace the definition of **multi draw selection** with:
 
 > **multi-draw selection** means a selection for 2 or more games of standard lotto, lotto powerball, or lotto strike
-
-.
 
 (7) In [rule 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md), insert in their appropriate alphabetical order:
 
@@ -81,15 +89,11 @@ These rules amend the [Lotto Rules 2000](https://github.com/joshmcarthur/nz-legi
 > - (a) is issued in printed form by a terminal; and
 > - (b) the Commission has determined as being valid for the purpose of processing a new ticket
 
-.
-
 (8) In [rule 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md), definition of **purchased electronically**, paragraph (b), delete “or a purchase made by post or other delivery service”.
 
 (9) In [rule 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md), replace the definition of **standard lotto selection** with:
 
 > **standard lotto selection** means the selection of 6 numbers between 1 and 40 (inclusive) in accordance with these rules; and includes the numbers selected
-
-.
 
 (10) In [rule 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md), definition of **terminal**, after “installed”, insert “or approved”.
 
@@ -318,8 +322,26 @@ These rules, which come into force on 5 February 2015, amend the [Lotto Rules 20
 
 These rules are a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 8 January 2015.
 
-These rules are administered by the New Zealand Lotteries Commission.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Lotto Amendment Rules 2014 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Lotto Rules 2025 (SL 2025/174): [rule 67](../2025/174-lotto-rules-2025.md#LMS1467033)
