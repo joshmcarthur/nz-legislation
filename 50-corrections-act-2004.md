@@ -9,9 +9,9 @@ assent: "2004-06-03"
 
 # Corrections Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/50-corrections-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/50-corrections-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/50-corrections-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/50/en/2025-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/50-corrections-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/50-corrections-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/50-corrections-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/50/en/2025-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2025
+**Version as at:** 30 September 2025
 
 **Assent:** 3 June 2004
 
@@ -1793,31 +1793,26 @@ The chief executive must ensure that, as far as is practicable, every prisoner i
 
 <a id="DLM295463"></a>
 
-#### 51 Management plans
+#### 51 Case management plans
 
-(1) This section applies to every prisoner who is—
+(1) This section applies to 1 or more classes of prisoners prescribed by regulations made under this Act.
 
-- (a) sentenced to imprisonment for a term of more than 2 months; or
-- (b) in custody for a continuous period of more than 2 months on remand.
+(2) The chief executive must ensure that an individual case management plan is devised for every prisoner to whom this section applies.
 
-(2) The chief executive must ensure that an individual management plan is devised for every prisoner to whom this section applies.
-
-(3) Each plan must be prepared, and revised at regular intervals, in accordance with any prescribed requirements and any relevant instructions issued under [section 196](#DLM297114).
+(3) Each plan must be prepared, and revised at regular intervals, in accordance with any requirements prescribed by regulations made under this Act and any relevant instructions issued under [section 196](#DLM297114).
 
 (3A) A plan may comprise more than 1 document, and those documents may be kept in different physical or electronic locations.
 
-(4) Each plan must—
-
-- (a) be based on an assessment of the needs, capacities, and disposition of the prisoner; and
-- (b) make provision for the safe, secure, and humane containment of the prisoner; and
-- (c) outline how the prisoner can make constructive use of his or her time in the prison (including, in the case of a person sentenced to imprisonment, ways of addressing offending behaviour and preventing reoffending); and
-- (d) outline how the prisoner may be prepared for eventual release from the prison and successful reintegration into the community; and
-- (e) include any prescribed matter or other matter required to be included in the plan by instructions issued under [section 196](#DLM297114); and
-- (f) be consistent with the resources available to the chief executive to manage the prisoner.
+(4) Each case management plan must be consistent with the resources available to the chief executive to manage the prisoner.
 
 <details><summary>Amendment history</summary>
 
+- Section 51 heading: replaced, on 30 September 2025, by [section 11(1)](../2024/41-corrections-amendment-act-2024.md#LMS856367) of the Corrections Amendment Act 2024 (2024 No 41).
+- Section 51(1): replaced, on 30 September 2025, by [section 11(2)](../2024/41-corrections-amendment-act-2024.md#LMS856367) of the Corrections Amendment Act 2024 (2024 No 41).
+- Section 51(2): amended, on 30 September 2025, by [section 11(3)](../2024/41-corrections-amendment-act-2024.md#LMS856367) of the Corrections Amendment Act 2024 (2024 No 41).
+- Section 51(3): amended, on 30 September 2025, by [section 11(4)](../2024/41-corrections-amendment-act-2024.md#LMS856367) of the Corrections Amendment Act 2024 (2024 No 41).
 - Section 51(3A): inserted, on 29 October 2019, by [section 9](../2019/57-corrections-amendment-act-2019.md#LMS23128) of the Corrections Amendment Act 2019 (2019 No 57).
+- Section 51(4): replaced, on 30 September 2025, by [section 11(5)](../2024/41-corrections-amendment-act-2024.md#LMS856367) of the Corrections Amendment Act 2024 (2024 No 41).
 
 </details>
 
@@ -1865,7 +1860,7 @@ The chief executive must ensure that, as far as is practicable, every prisoner i
   - (i) rehabilitation of the prisoner; or
   - (ii) reintegration of the prisoner into the community on his or her release:
 - (c) to place that prisoner in a prison closer to his or her family:
-- (d) to respond to the needs of that prisoner, as identified in the management plan:
+- (d) to respond to the needs of that prisoner, as identified in the case management plan:
 - (e) to ensure the safety of that prisoner or any other person:
 - (f) to implement a change in the security classification of that prisoner:
 - (g) to provide medical or psychiatric care for that prisoner:
@@ -1894,6 +1889,12 @@ The chief executive must ensure that, as far as is practicable, every prisoner i
 (5) A decision by the chief executive to transfer a prisoner must be made in the prescribed manner.
 
 SR 2000/81 rr 35(1)(b), 36
+
+<details><summary>Amendment history</summary>
+
+- Section 54(1)(d): amended, on 30 September 2025, by [section 13](../2024/41-corrections-amendment-act-2024.md#LMS856368) of the Corrections Amendment Act 2024 (2024 No 41).
+
+</details>
 
 <a id="DLM295469"></a>
 
@@ -2908,12 +2909,13 @@ A parenting agreement to which [section 81A(2)(c)](#DLM4040600) relates must inc
   - (i) attend any parenting education programmes specified; and
   - (ii) facilitate arrangements for the child to receive any necessary health and well-being checks and any treatment required as a result of those checks; and
   - (iii) participate in any treatment or counselling required to address any mental health or substance abuse issues identified; and
-  - (iv) attend any programmes identified in her management plan; and
+  - (iv) attend any programmes identified in her case management plan; and
   - (v) co-operate in a planned separation from the child when the placement ends.
 
 <details><summary>Amendment history</summary>
 
 - Section 81B: inserted, on 19 September 2011, by [section 5](../2008/88-corrections-mothers-with-babies-amendment-act-2008.md#DLM1131603) of the Corrections (Mothers with Babies) Amendment Act 2008 (2008 No 88).
+- Section 81B(d)(iv): amended, on 30 September 2025, by [section 19](../2024/41-corrections-amendment-act-2024.md#LMS856378) of the Corrections Amendment Act 2024 (2024 No 41).
 
 </details>
 
@@ -3402,7 +3404,7 @@ Nothing in this Act authorises or permits the internal examination of any body o
 
 #### 94A Prisoner’s preference in relation to searches
 
-(1) Despite sections [92D(2)(a)](#LMS278709) and [94(1) and (1A)](#DLM296034), if the chief executive has determined under regulations made under this Act that a prisoner is to be detained in a prison for male prisoners or a prison for female prisoners, the prisoner may choose the sex of a person who is to—
+(1) Despite [sections 92D(2)(a)](#LMS278709) and [94(1) and (1A)](#DLM296034), if the chief executive has determined under regulations made under this Act that a prisoner is to be detained in a prison for male prisoners or a prison for female prisoners, the prisoner may choose the sex of a person who is to—
 
 - (a) carry out any specified search of the prisoner; or
 - (b) view any specified image of the prisoner; or
