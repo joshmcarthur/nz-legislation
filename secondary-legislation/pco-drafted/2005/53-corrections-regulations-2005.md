@@ -10,9 +10,9 @@ gazetted: "2005-03-10"
 
 # Corrections Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/53/en/2024-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/53/en/2025-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2024
+**Version as at:** 30 September 2025
 
 Silvia Cartwright, Governor-General
 
@@ -1020,9 +1020,15 @@ Any staff member conducting a review of a security classification under [section
 - (c) whether the prisoner has co-operated with staff members while serving his or her sentence:
 - (d) whether the prisoner has engaged in any misconduct while serving his or her sentence or has been involved in any reported incidents:
 - (e) whether the prisoner has—
-  - (i) displayed motivation to achieve the objectives set out in his or her management plan; and
+  - (i) displayed motivation to achieve the objectives set out in his or her case management plan; and
   - (ii) achieved those objectives:
 - (f) any additional matter specified in writing by the chief executive as a matter to be taken into account in conducting a review of a security classification under [section 47(3)](../../../act/public/2004/50-corrections-act-2004.md#DLM295458) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 48(e)(i): amended, on 30 September 2025, by [section 55](../../../act/public/2024/41-corrections-amendment-act-2024.md#LMS856506) of the Corrections Amendment Act 2024 (2024 No 41).
+
+</details>
 
 <a id="DLM315850"></a>
 
@@ -1260,7 +1266,7 @@ The unit manager must ensure that,—
 A staff member must take the following factors into account when undertaking a review of a prisoner's placement:
 
 - (a) whether the prisoner has, during his or her placement,—
-  - (i) displayed motivation to achieve the objectives set out in his or her management plan; and
+  - (i) displayed motivation to achieve the objectives set out in his or her case management plan; and
   - (ii) achieved those objectives:
 - (b) whether the prisoner has co-operated with staff members during his or her placement:
 - (c) whether the prisoner has engaged in any misconduct during his or her placement:
@@ -1269,6 +1275,7 @@ A staff member must take the following factors into account when undertaking a r
 <details><summary>Amendment history</summary>
 
 - Regulation 52J: inserted, on 19 July 2007, by [regulation 5](../2007/168-corrections-amendment-regulations-2007.md#DLM440473) of the Corrections Amendment Regulations 2007 (SR 2007/168).
+- Regulation 52J(a)(i): amended, on 30 September 2025, by [section 56](../../../act/public/2024/41-corrections-amendment-act-2024.md#LMS856507) of the Corrections Amendment Act 2024 (2024 No 41).
 
 </details>
 
@@ -1490,7 +1497,8 @@ SR 2000/81 r 149
 (1) A cell used for the accommodation of a prisoner who is subject to a segregation direction issued under [section 60(1)(b)](../../../act/public/2004/50-corrections-act-2004.md#DLM295475) of the Act  must, in addition to the features and items described in [regulation 57(1)](#DLM316200), and, if applicable, [regulation 58](#DLM316202),—
 
 - (a) have the features and contain the items specified in [Part E](#DLM317099) of Schedule 2; and
-- (b) so far as is practicable in the circumstances, have the features and contain the items specified in [Part F](#DLM317500) of Schedule 2.
+- (b) so far as is practicable in the circumstances, have the features and contain the items specified in [Part F](#DLM317500) of Schedule 2; and
+- (c) have suitable privacy screening, if the prison manager decides under [regulation 61A(3)](#LMS1523920) that privacy screening is safe to be provided to the prisoner in their cell.
 
 (2) Despite subclause (1), the chief executive may approve, for the accommodation of prisoners who are subject to a segregation direction issued under [section 60(1)(b)](../../../act/public/2004/50-corrections-act-2004.md#DLM295475) of the Act, the use in a prison of cells that do not comply with subclause (1), if the chief executive is satisfied that it is not practicable in the circumstances to avoid using those cells for the accommodation of prisoners of that kind.
 
@@ -1507,7 +1515,35 @@ SR 2000/81 r 153
 <details><summary>Amendment history</summary>
 
 - Regulation 61(1): amended, on 28 April 2020, by [section 39](../../../act/public/2019/57-corrections-amendment-act-2019.md#LMS23178) of the Corrections Amendment Act 2019 (2019 No 57).
+- Regulation 61(1)(c): inserted, on 30 September 2025, by [regulation 4](../2025/194-corrections-amendment-regulations-2025.md#LMS1467727) of the Corrections Amendment Regulations 2025 (SL 2025/194).
 - Regulation 61(2): amended, on 28 April 2020, by [section 39](../../../act/public/2019/57-corrections-amendment-act-2019.md#LMS23178) of the Corrections Amendment Act 2019 (2019 No 57).
+
+</details>
+
+<a id="LMS1523920"></a>
+
+#### 61A Privacy screening in cells used for the assessment of prisoners’ mental health
+
+(1) For the purposes of [regulation 61(1)(c)](#DLM316205), a health centre manager must recommend to the prison manager whether the prisoner is safe to have privacy screening in their cell and whether any measures are necessary to support the safety of the prisoner in having the privacy screening, including (without limitation) measures relating to—
+
+- (a) observations of the prisoner:
+- (b) the duration or specific times the prisoner should have privacy screening:
+- (c) the type of privacy screening that should be provided to the prisoner (for example, whether fixed or moveable).
+
+(2) The health centre manager must record a recommendation under subclause (1) on the prisoner’s prison record.
+
+(3) After receiving a recommendation from the health centre manager under subclause (1),—
+
+- (a) the prison manager must decide, having regard to the health centre manager’s recommendations, whether the prisoner is safe to have privacy screening in their cell; and
+- (b) if the prison manager decides that the prisoner is safe to have privacy screening, the prison manager must ensure that suitable privacy screening is provided to the prisoner in their cell, along with any measures that the prison manager decides are necessary to support the safety of the prisoner in having the privacy screening.
+
+(4) If there is a change in circumstances that may affect whether it is safe for the prisoner to have privacy screening in their cell, the prison manager must review their decision made under subclause (3)(a) and may remake the decision.
+
+(5) For the purposes of subclause (4), the prison manager does not first require a recommendation from the health centre manager.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 61A: inserted, on 30 September 2025, by [regulation 5](../2025/194-corrections-amendment-regulations-2025.md#LMS1467729) of the Corrections Amendment Regulations 2025 (SL 2025/194).
 
 </details>
 
@@ -1517,11 +1553,17 @@ SR 2000/81 r 153
 
 (1) A prisoner subject to a segregation direction must be detained, so far as is practicable in the circumstances and if it is not inconsistent with the purposes of the segregation direction, under the same conditions as if he or she were not subject to a segregation direction.
 
-(2) A prisoner referred to in subclause (1) must not be denied access to activities consistent with the fulfilment of his or her prisoner management plan, or to his or her authorised property, simply because he or she is subject to a segregation direction.
+(2) A prisoner referred to in subclause (1) must not be denied access to activities consistent with the fulfilment of his or her case management plan, or to his or her authorised property, simply because he or she is subject to a segregation direction.
 
 (3) Subclause (2) is subject to [section 69(4)(b)](../../../act/public/2004/50-corrections-act-2004.md#DLM295489) of the Act.
 
 SR 2000/81 r 155
+
+<details><summary>Amendment history</summary>
+
+- Regulation 62(2): amended, on 30 September 2025, by [section 57](../../../act/public/2024/41-corrections-amendment-act-2024.md#LMS856508) of the Corrections Amendment Act 2024 (2024 No 41).
+
+</details>
 
 <a id="DLM316207"></a>
 
@@ -1539,17 +1581,35 @@ SR 2000/81 r 155
 (4) After visiting a prisoner under subclause (2), the health centre manager must recommend to the prison manager—
 
 - (a) whether or not the prisoner should be denied access, under [section 69(2)(c)](../../../act/public/2004/50-corrections-act-2004.md#DLM295489) of the Act, to all or any of the minimum entitlements referred to in section 69, or, if the prisoner has already been denied access to all or any of those entitlements under section 69(2)(c), whether the prisoner should continue to be denied access to those entitlements:
-- (b) whether or not the prisoner should be denied access to any other item (such as clothing).
+- (b) whether or not the prisoner should be denied access to any other item (such as clothing):
+- (c) whether the prisoner is safe to have privacy screening in their cell and whether any measures are necessary to support the safety of the prisoner in having the privacy screening, including (without limitation) measures relating to—
+  - (i) observations of the prisoner:
+  - (ii) the duration or specific times the prisoner should have privacy screening:
+  - (iii) the type of privacy screening that should be provided to the prisoner (for example, whether fixed or moveable).
 
 (5) The health centre manager must record a recommendation under subclause (4) on the prisoner’s prison record.
 
 (6) Before the health centre manager makes a recommendation under subclause (4) that relates to a matter outside his or her scope of practice, he or she must consult a registered health professional whose scope of practice includes that matter.
 
-(7) As far as is practicable in the circumstances and consistent with maintaining the prisoner’s safety, an at-risk prisoner must be detained under the same conditions as if he or she were not at risk of self-harm, including access to activities in accordance with his or her management plan and access to authorised property.
+(6A) After receiving a recommendation from the health centre manager under subclause (4)(c),—
+
+- (a) the prison manager must decide, having regard to the health centre manager’s recommendations, whether the prisoner is safe to have privacy screening in their cell; and
+- (b) if the prisoner manager decides that the prisoner is safe to have privacy screening, the prison manager must ensure that suitable privacy screening is provided to the prisoner in their cell, along with any measures that are necessary to support the safety of the prisoner in having the privacy screening.
+
+(6B) If there is a change in circumstances that may affect whether it is safe for the prisoner to have privacy screening in their cell, the prison manager must review their decision made under subclause (6A)(a) and may remake the decision.
+
+(6C) For the purposes of subclause (6B), the prison manager does not first require a recommendation from the health centre manager.
+
+(7) As far as is practicable in the circumstances and consistent with maintaining the prisoner’s safety, an at-risk prisoner must be detained under the same conditions as if he or she were not at risk of self-harm, including access to activities in accordance with his or her case management plan and access to authorised property.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 63: replaced, on 28 April 2020, by [section 40](../../../act/public/2019/57-corrections-amendment-act-2019.md#LMS23180) of the Corrections Amendment Act 2019 (2019 No 57).
+- Regulation 63(4)(c): inserted, on 30 September 2025, by [regulation 6(1)](../2025/194-corrections-amendment-regulations-2025.md#LMS1467730) of the Corrections Amendment Regulations 2025 (SL 2025/194).
+- Regulation 63(6A): inserted, on 30 September 2025, by [regulation 6(2)](../2025/194-corrections-amendment-regulations-2025.md#LMS1467730) of the Corrections Amendment Regulations 2025 (SL 2025/194).
+- Regulation 63(6B): inserted, on 30 September 2025, by [regulation 6(2)](../2025/194-corrections-amendment-regulations-2025.md#LMS1467730) of the Corrections Amendment Regulations 2025 (SL 2025/194).
+- Regulation 63(6C): inserted, on 30 September 2025, by [regulation 6(2)](../2025/194-corrections-amendment-regulations-2025.md#LMS1467730) of the Corrections Amendment Regulations 2025 (SL 2025/194).
+- Regulation 63(7): amended, on 30 September 2025, by [section 58](../../../act/public/2024/41-corrections-amendment-act-2024.md#LMS856509) of the Corrections Amendment Act 2024 (2024 No 41).
 
 </details>
 
@@ -1592,6 +1652,39 @@ SR 2000/81 r 155
 <a id="DLM316209"></a>
 
 ## Part 7 Prisoner treatment and welfare
+
+### Case management plans
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 September 2025, by [regulation 7](../2025/194-corrections-amendment-regulations-2025.md#LMS1467733) of the Corrections Amendment Regulations 2025 (SL 2025/194).
+
+</details>
+
+<a id="LMS1523945"></a>
+
+#### 65AAA Case management plans for certain prisoners
+
+(1) This regulation applies to every prisoner who is—
+
+- (a) sentenced to imprisonment for a term of more than 2 months; or
+- (b) in custody for a continuous period of more than 2 months on remand.
+
+(2) The case management plan devised for the prisoner under [section 51](../../../act/public/2004/50-corrections-act-2004.md#DLM295463) of the Act must—
+
+- (a) be tailored to the individual prisoner and include an assessment of the needs, capacities, and disposition of the prisoner; and
+- (b) make provision for the safe, secure, and humane treatment of the prisoner; and
+- (c) outline how the prisoner can make constructive use of their time in the prison (including, in the case of a person sentenced to imprisonment, ways of addressing offending behaviour and preventing reoffending); and
+- (d) outline how the prisoner may be prepared for eventual release from the prison and successful reintegration into the community; and
+- (e) be consistent with the resources available to the chief executive to manage the prisoner.
+
+(3) The case management plan must be reviewed whenever there is a significant change in the prisoner’s circumstances.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 65AAA: inserted, on 30 September 2025, by [regulation 7](../2025/194-corrections-amendment-regulations-2025.md#LMS1467733) of the Corrections Amendment Regulations 2025 (SL 2025/194).
+
+</details>
 
 ### Accommodation
 
@@ -1818,27 +1911,18 @@ SR 2000/81 r 55
 
 <a id="DLM316217"></a>
 
-#### 70 Physical appearance of prisoners detained in prison
+#### 70 Haircuts and facial hair
 
-(1) Unless the health centre manager directs otherwise on the grounds of health, safety, or cleanliness, a prisoner may keep or adopt the hair style of the prisoner's choice.
+(1) A prisoner may—
 
-(2) A prisoner may not grow a beard or moustache after reception to a prison, unless the prisoner first obtains the prison manager's approval.
+- (a) keep or adopt a hair style of their choice:
+- (b) grow or retain facial hair.
 
-(3) A prisoner may retain any beard or moustache the prisoner had on reception without first obtaining the prison manager's approval.
-
-(4) A prisoner must shave a beard or moustache if the health centre manager so directs on the grounds of health, safety, or cleanliness.
-
-(5) Subclauses (2) and (3) are subject to subclause (4).
-
-(6) This regulation applies to prisoners detained under the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300), but does not apply to accused prisoners.
-
-SR 2000/81 r 57
+(2) For the purposes of subclause (1), the manager of a prison must ensure that tools for maintaining haircuts and grooming or removing facial hair are available to every prisoner as far as is reasonably practicable, having regard to available resources, safety, and security.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 70(1): amended, on 4 June 2013, by [regulation 13(1)](../2013/197-corrections-amendment-regulations-2013.md#DLM5191520) of the Corrections Amendment Regulations 2013 (SR 2013/197).
-- Regulation 70(4): amended, on 4 June 2013, by [regulation 13(2)](../2013/197-corrections-amendment-regulations-2013.md#DLM5191520) of the Corrections Amendment Regulations 2013 (SR 2013/197).
-- Regulation 70(6): amended, at 2 am on 29 November 2010, by [section 406(2)](../../../act/public/2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Regulation 70: replaced, on 30 September 2025, by [regulation 8](../2025/194-corrections-amendment-regulations-2025.md#LMS1467735) of the Corrections Amendment Regulations 2025 (SL 2025/194).
 
 </details>
 
@@ -2104,36 +2188,27 @@ SR 2000/81 rr 98, 99
 
 <a id="DLM316233"></a>
 
-#### 84 Copying of correspondence
+#### 84 Copying of correspondence and mail
 
-(1) No correspondence to or from a prisoner may be copied unless—
+(1) No correspondence or mail to or from a prisoner may be copied unless—
 
-- (a) it is correspondence between the prisoner and the department; or
-- (b) it is copied in order for an authorised person (as defined in [section 103A](../../../act/public/2004/50-corrections-act-2004.md#DLM1955248) of the Act) to read the correspondence for the purpose of ascertaining whether it may be withheld under [section 108(1)](../../../act/public/2004/50-corrections-act-2004.md#DLM296051) of the Act; or
-- (c) it is copied for the purpose of disclosing information under [section 110A](../../../act/public/2004/50-corrections-act-2004.md#DLM1955267) of the Act; or
+- (a) it is correspondence or mail between the prisoner and the department; or
+- (b) it is copied in order for an authorised person (as defined in[section 103A](../../../act/public/2004/50-corrections-act-2004.md#DLM1955248) of the Act) to ascertain whether it may be withheld under [section 108(1)](../../../act/public/2004/50-corrections-act-2004.md#DLM296051) of the Act; or
+- (c) it is copied for the purpose of disclosing information under[section 110A](../../../act/public/2004/50-corrections-act-2004.md#DLM1955267) of the Act; or
 - (d) it is copied in order to obtain legal advice to determine—
-  - (i) whether there are sufficient grounds to withhold the correspondence under [section 108(1)](../../../act/public/2004/50-corrections-act-2004.md#DLM296051) of the Act; or
-  - (ii) whether correspondence that is withheld under [section 108(1)](../../../act/public/2004/50-corrections-act-2004.md#DLM296051) of the Act should be forwarded to an enforcement officer; or
-  - (iii) whether mail may be disclosed for any other applicable purpose set out in the Act (including any of the purposes set out in [section 110A(b)](../../../act/public/2004/50-corrections-act-2004.md#DLM1955267) of the Act); or
-- (da) it is copied for an intelligence purpose under [subpart 4A](../../../act/public/2004/50-corrections-act-2004.md#LMS996617) of Part 2 of the Act; or
-- (e) it is copied for the purpose of complying with any enactment or rule of law; or
-- (f) it is copied for the purpose of having it translated into English or te reo Māori; or
-- (g) the prisoner who sent or received the mail consents to a copy being made.
+  - (i) whether there are sufficient grounds to withhold the correspondence or mail under [section 108(1)](../../../act/public/2004/50-corrections-act-2004.md#DLM296051) of the Act; or
+  - (ii) whether correspondence or mail that is withheld under [section 108(1)](../../../act/public/2004/50-corrections-act-2004.md#DLM296051) of the Act should be forwarded to an enforcement officer; or
+  - (iii) whether the correspondence or mail may be disclosed for any other applicable purpose set out in the Act (including any of the purposes set out in [section 110A(b)](../../../act/public/2004/50-corrections-act-2004.md#DLM1955267) of the Act); or
+- (e) it is copied for an intelligence purpose under [subpart 4A](../../../act/public/2004/50-corrections-act-2004.md#LMS996617) of Part 2 of the Act; or
+- (f) it is copied for the purpose of complying with any legislation or rule of law; or
+- (g) it is copied for the purpose of having it translated into English or te reo Māori; or
+- (h) the prisoner who sent or received the correspondence or mail consents to a copy being made.
 
 (2) A copy made under subclause (1) must be destroyed when it is no longer required for the purpose for which it was made or any other applicable purpose set out in the Act or in this regulation.
 
-SR 2000/81 r 105
-
 <details><summary>Amendment history</summary>
 
-- Regulation 84(1)(b): replaced, on 1 April 2022, by [regulation 4(1)](../2022/23-corrections-amendment-regulations-2022.md#LMS639509) of the Corrections Amendment Regulations 2022 (SL 2022/23).
-- Regulation 84(1)(c): replaced, on 1 April 2022, by [regulation 4(1)](../2022/23-corrections-amendment-regulations-2022.md#LMS639509) of the Corrections Amendment Regulations 2022 (SL 2022/23).
-- Regulation 84(1)(d): inserted, on 1 April 2022, by [regulation 4(1)](../2022/23-corrections-amendment-regulations-2022.md#LMS639509) of the Corrections Amendment Regulations 2022 (SL 2022/23).
-- Regulation 84(1)(da): inserted, on 1 October 2024, by [section 59](../../../act/public/2024/41-corrections-amendment-act-2024.md#LMS856510) of the Corrections Amendment Act 2024 (2024 No 41).
-- Regulation 84(1)(e): inserted, on 1 April 2022, by [regulation 4(1)](../2022/23-corrections-amendment-regulations-2022.md#LMS639509) of the Corrections Amendment Regulations 2022 (SL 2022/23).
-- Regulation 84(1)(f): inserted, on 1 April 2022, by [regulation 4(1)](../2022/23-corrections-amendment-regulations-2022.md#LMS639509) of the Corrections Amendment Regulations 2022 (SL 2022/23).
-- Regulation 84(1)(g): inserted, on 1 April 2022, by [regulation 4(1)](../2022/23-corrections-amendment-regulations-2022.md#LMS639509) of the Corrections Amendment Regulations 2022 (SL 2022/23).
-- Regulation 84(2): inserted, on 1 April 2022, by [regulation 4(2)](../2022/23-corrections-amendment-regulations-2022.md#LMS639509) of the Corrections Amendment Regulations 2022 (SL 2022/23).
+- Regulation 84: replaced, on 30 September 2025, by [regulation 9](../2025/194-corrections-amendment-regulations-2025.md#LMS1467737) of the Corrections Amendment Regulations 2025 (SL 2025/194).
 
 </details>
 
@@ -2708,18 +2783,21 @@ SR 2000/81 r 91
 - (a) the approval of the manager, the prisoner, and the visitor; or
 - (b) the approval of the chief executive, and the prisoner under [regulation 109](#DLM316265).
 
-(2) Subclause (1) does not forbid the use of security surveillance cameras or other technology in a prison if—
+(2) Subclause (1) does not forbid the use of the following in a visiting area of a prison:
 
-- (a) the cameras or other technology—
-  - (i) record only visual images; or
-  - (ii) record sound and visual images for an intelligence purpose under [subpart 4A](../../../act/public/2004/50-corrections-act-2004.md#LMS996617) of Part 2 of the Act; and
-- (b) notices are prominently displayed in visiting areas that inform visitors that they are in use in those areas.
+- (a) a body-worn camera worn by an officer in accordance with [regulation 129A](#LMS1524077):
+- (b) security surveillance cameras or other technology if the cameras or other technology—
+  - (i) records only visual images; or
+  - (ii) records sound and visual images for an intelligence purpose under [subpart 4A](../../../act/public/2004/50-corrections-act-2004.md#LMS996617) of Part 2 of the Act.
+
+(3) Written notice must be prominently displayed in visiting areas of a prison that inform visitors that security surveillance cameras, body-worn cameras, or other technology are or may be in use (as applicable) in those areas.
 
 SR 2000/81 r 92
 
 <details><summary>Amendment history</summary>
 
-- Regulation 113(2): replaced, on 1 October 2024, by [section 60](../../../act/public/2024/41-corrections-amendment-act-2024.md#LMS856511) of the Corrections Amendment Act 2024 (2024 No 41).
+- Regulation 113(2): replaced, on 30 September 2025, by [regulation 10](../2025/194-corrections-amendment-regulations-2025.md#LMS1467738) of the Corrections Amendment Regulations 2025 (SL 2025/194).
+- Regulation 113(3): inserted, on 30 September 2025, by [regulation 10](../2025/194-corrections-amendment-regulations-2025.md#LMS1467738) of the Corrections Amendment Regulations 2025 (SL 2025/194).
 
 </details>
 
@@ -2854,10 +2932,11 @@ SR 2000/81 r 29
 
 <a id="DLM316277"></a>
 
-## Part 9 Use of force, less-lethal weapons, and mechanical restraints
+## Part 9 Use of force, less-lethal weapons, mechanical restraints, and body-worn cameras
 
 <details><summary>Amendment history</summary>
 
+- Part 9 heading: amended, on 30 September 2025, by [regulation 11](../2025/194-corrections-amendment-regulations-2025.md#LMS1467739) of the Corrections Amendment Regulations 2025 (SL 2025/194).
 - Part 9 heading: amended, on 1 October 2024, by [section 61](../../../act/public/2024/41-corrections-amendment-act-2024.md#LMS933285) of the Corrections Amendment Act 2024 (2024 No 41).
 
 </details>
@@ -3175,7 +3254,7 @@ SR 2000/81 r 145
 
 <a id="DLM316288"></a>
 
-#### 125 Additional circumstances for use of handcuffs and waist restraints
+#### 125 Additional circumstances for use of handcuffs, waist restraints, and drop pins
 
 (1) In addition to any situation described in [section 83(1)](../../../act/public/2004/50-corrections-act-2004.md#DLM296018) of the Act, handcuffs or waist restraints used in conjunction with handcuffs may be applied on a prisoner—
 
@@ -3183,16 +3262,32 @@ SR 2000/81 r 145
 - (aa) by an officer for the purpose of allowing the prisoner to receive medical treatment if the prisoner’s temporary removal is subject to a condition, imposed under [section 64(1)(c)](../../../act/public/2004/50-corrections-act-2004.md#DLM295480) of the Act, that the handcuffs or restraints must be applied while the prisoner is receiving treatment; and
 - (b) by an officer for the purpose of escorting a prisoner within a prison only if the officer has reasonable grounds to believe that it is necessary in the circumstances.
 
+(2) Drop pins used in conjunction with handcuffs may only be used—
+
+- (a) in the case of a prisoner who is subject to a segregation direction under [section 58](../../../act/public/2004/50-corrections-act-2004.md#DLM295473) or [60(1)(b)](../../../act/public/2004/50-corrections-act-2004.md#DLM295475) of the Act or who is an at-risk prisoner, if all of the following apply:
+  - (i) the drop pin is used in conjunction with handcuffs for the purpose of escorting the prisoner; and
+  - (ii) the use of a drop pin in conjunction with handcuffs—
+    - (A) has been approved for the prisoner because of the risk of injury or harm they pose to any person; and
+    - (B) is recorded on the prisoner’s file; and
+  - (iii) the drop pin is used for no longer than is reasonably necessary for the purposes of applying or removing the handcuffs to facilitate the escort; and
+  - (iv) the prisoner is not left unattended while handcuffed and restrained by the drop pin to the cell grill or the door:
+- (b) in the case of any other prisoner, if all of the following apply:
+  - (i) the drop pin is used in conjunction with handcuffs for the purpose of escorting the prisoner; and
+  - (ii) the officer who is facilitating the escort has reasonable grounds to believe that the prisoner may pose an imminent threat of injury or harm to any person; and
+  - (iii) the drop pin is used for no longer than is reasonably necessary for the purposes of applying or removing the handcuffs to facilitate the escort; and
+  - (iv) the prisoner is not left unattended while handcuffed and restrained by the drop pin to the cell grill or the door.
+
 (2) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
+- Regulation 125 heading: amended, on 30 September 2025, by [regulation 12(1)](../2025/194-corrections-amendment-regulations-2025.md#LMS1467740) of the Corrections Amendment Regulations 2025 (SL 2025/194).
 - Regulation 125 heading: amended, on 17 September 2017, by [regulation 17(1)](../2017/242-corrections-amendment-regulations-no-2-2017.md#DLM7395285) of the Corrections Amendment Regulations (No 2) 2017 (LI 2017/242).
-- Regulation 125 heading: amended, on 9 August 2007, by [regulation 4(1)](../2007/192-corrections-amendment-regulations-no-2-2007.md#DLM442456) of the Corrections Amendment Regulations (No 2) 2007 (SR 2007/192).
 - Regulation 125(1): amended, on 17 September 2017, by [regulation 17(2)](../2017/242-corrections-amendment-regulations-no-2-2017.md#DLM7395285) of the Corrections Amendment Regulations (No 2) 2017 (LI 2017/242).
 - Regulation 125(1): amended, on 22 September 2011, by [regulation 15(1)](../2011/284-corrections-amendment-regulations-2011.md#DLM3952123) of the Corrections Amendment Regulations 2011 (SR 2011/284).
 - Regulation 125(1)(aa): inserted, on 17 September 2017, by [regulation 17(3)](../2017/242-corrections-amendment-regulations-no-2-2017.md#DLM7395285) of the Corrections Amendment Regulations (No 2) 2017 (LI 2017/242).
 - Regulation 125(1)(b): amended, on 22 September 2011, by [regulation 15(2)](../2011/284-corrections-amendment-regulations-2011.md#DLM3952123) of the Corrections Amendment Regulations 2011 (SR 2011/284).
+- Regulation 125(2): inserted, on 30 September 2025, by [regulation 12(2)](../2025/194-corrections-amendment-regulations-2025.md#LMS1467740) of the Corrections Amendment Regulations 2025 (SL 2025/194).
 - Regulation 125(2): revoked, on 22 September 2011, by [regulation 15(3)](../2011/284-corrections-amendment-regulations-2011.md#DLM3952123) of the Corrections Amendment Regulations 2011 (SR 2011/284).
 
 </details>
@@ -3221,17 +3316,22 @@ SR 2000/81 r 145
 
 #### 127 Reporting use of mechanical restraint
 
-(1) A staff member who uses a mechanical restraint on a prisoner in any circumstances other than the use of handcuffs or a waist restraint used in conjunction with handcuffs while escorting a prisoner (whether inside or outside a prison), must promptly report the use of the restraint to the manager.
+(1) A staff member who uses a mechanical restraint on a prisoner in any circumstances must promptly report the use of the restraint to the prison manager.
 
-(2) The manager to whom the report is made must—
+(2) The prison manager to whom the report is made must—
 
 - (a) ensure that a written record of the report is made, signed, and kept, and a copy of the report is forwarded promptly to the chief executive; and
 - (b) report the use of the restraint on the prisoner to a Visiting Justice, and in the case of a contract prison, to a monitor.
 
+(3) Nothing in this regulation applies to—
+
+- (a) handcuffs used while escorting a prisoner (whether inside or outside a prison):
+- (b) a waist restraint used in conjunction with handcuffs while escorting a prisoner (whether inside or outside a prison):
+- (c) a drop pin used in conjunction with handcuffs for the purpose of escorting a prisoner under [regulation 125(2)(a)](#DLM316288).
+
 <details><summary>Amendment history</summary>
 
-- Regulation 127(1): amended, on 22 September 2011, by [regulation 16](../2011/284-corrections-amendment-regulations-2011.md#DLM3952124) of the Corrections Amendment Regulations 2011 (SR 2011/284).
-- Regulation 127(1): amended, on 9 August 2007, by [regulation 5](../2007/192-corrections-amendment-regulations-no-2-2007.md#DLM442457) of the Corrections Amendment Regulations (No 2) 2007 (SR 2007/192).
+- Regulation 127: replaced, on 30 September 2025, by [regulation 13](../2025/194-corrections-amendment-regulations-2025.md#LMS1467742) of the Corrections Amendment Regulations 2025 (SL 2025/194).
 
 </details>
 
@@ -3277,6 +3377,31 @@ All reports on the use of force, a less-lethal weapon, or a mechanical restraint
 - Regulation 129(d): amended, on 1 October 2024, by [section 67(2)](../../../act/public/2024/41-corrections-amendment-act-2024.md#LMS933290) of the Corrections Amendment Act 2024 (2024 No 41).
 - Regulation 129(e): amended, on 1 October 2024, by [section 67(2)](../../../act/public/2024/41-corrections-amendment-act-2024.md#LMS933290) of the Corrections Amendment Act 2024 (2024 No 41).
 - Regulation 129(f): amended, on 1 October 2024, by [section 67(2)](../../../act/public/2024/41-corrections-amendment-act-2024.md#LMS933290) of the Corrections Amendment Act 2024 (2024 No 41).
+
+</details>
+
+### Use of body-worn cameras
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 September 2025, by [regulation 14](../2025/194-corrections-amendment-regulations-2025.md#LMS1467745) of the Corrections Amendment Regulations 2025 (SL 2025/194).
+
+</details>
+
+<a id="LMS1524077"></a>
+
+#### 129A Use of body-worn cameras
+
+(1) An officer exercising their powers or performing their functions under [section 14](../../../act/public/2004/50-corrections-act-2004.md#DLM295412) of the Act may use and activate a body-worn camera affixed to the officer’s person to record sound and visual images, but only if the officer—
+
+- (a) has reasonable grounds to believe that using and activating the camera is necessary for the purpose of maintaining the security or good order of the prison, or ensuring the safety of any person; and
+- (b) has regard to the humane treatment of prisoners when using and activating the camera.
+
+(2) However, a body-worn camera may not be activated to record sound and visual images of a prisoner while a strip search of the prisoner is being conducted unless an officer has reasonable grounds to believe there is an imminent risk of injury or harm to the prisoner or any other person.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 129A: inserted, on 30 September 2025, by [regulation 14](../2025/194-corrections-amendment-regulations-2025.md#LMS1467745) of the Corrections Amendment Regulations 2025 (SL 2025/194).
 
 </details>
 
@@ -4043,10 +4168,10 @@ The penalty of forfeiture or postponement of privileges that may be imposed on a
 
 - (a) the opportunity to be in common areas of the prison after the evening meal:
 - (b) the opportunity to make telephone calls other than those to which a prisoner is entitled under the Act or these regulations:
-- (c) participation in a recreational activity, course, or programme that is not part of the prisoner's management plan:
+- (c) participation in a recreational activity, course, or programme that is not part of the prisoner's case management plan:
 - (d) use of, or access to, films, videotapes, records, cassettes, or compact discs:
 - (e) use of a television, radio, audio cassette player, compact disc player, or other electronic equipment used for recreational purposes:
-- (f) use of a musical instrument, unless it is part of a prisoner's management plan:
+- (f) use of a musical instrument, unless it is part of a prisoner's case management plan:
 - (g) pursuit of a hobby:
 - (h) purchase of anything other than essential toiletries, writing materials, and stamps:
 - (i) the opportunity for physical exercise beyond the minimum entitlement conferred by [section 69(1)(a)](../../../act/public/2004/50-corrections-act-2004.md#DLM295489) of the Act:
@@ -4055,6 +4180,8 @@ The penalty of forfeiture or postponement of privileges that may be imposed on a
 <details><summary>Amendment history</summary>
 
 - Regulation 158: replaced, on 4 June 2013, by [regulation 22](../2013/197-corrections-amendment-regulations-2013.md#DLM5191531) of the Corrections Amendment Regulations 2013 (SR 2013/197).
+- Regulation 158(c): amended, on 30 September 2025, by [section 68](../../../act/public/2024/41-corrections-amendment-act-2024.md#LMS856513) of the Corrections Amendment Act 2024 (2024 No 41).
+- Regulation 158(f): amended, on 30 September 2025, by [section 68](../../../act/public/2024/41-corrections-amendment-act-2024.md#LMS856513) of the Corrections Amendment Act 2024 (2024 No 41).
 
 </details>
 
@@ -4433,18 +4560,15 @@ A prisoner, including any accused prisoner, under the age of 18 years must not b
 
 #### 180 Chief executive may approve mixing of young and adult prisoners
 
-(1) If the chief executive is satisfied that it is in the best interests of a young prisoner or class of young prisoners, the chief executive may, in respect of a prison, approve the mixing of the young prisoner or class of young prisoners with a prisoner or class of prisoners who are 18 years or older.
+(1) If satisfied that it is in the best interests of a young prisoner or class of young prisoners, the chief executive may, in respect of a prison, approve the mixing of the young prisoner or class of young prisoners with a prisoner or class of prisoners who are 18 years or older.
 
-(2) The chief executive may not approve the mixing of accused prisoners with other prisoners under subclause (1) unless [regulation 186](#DLM317070) applies.
+(2) However, the chief executive may not approve the mixing of accused prisoners with other prisoners under subclause (1) unless [regulation 186](#DLM317070) applies.
 
 (3) This regulation is subject to [regulation 179A](#DLM4054154).
 
-SR 2000/81 r 133
-
 <details><summary>Amendment history</summary>
 
-- Regulation 180(1): replaced, on 6 July 2023, by [regulation 16](../2023/110-corrections-amendment-regulations-2023.md#LMS848883) of the Corrections Amendment Regulations 2023 (SL 2023/110).
-- Regulation 180(3): inserted, on 22 September 2011, by [regulation 29](../2011/284-corrections-amendment-regulations-2011.md#DLM3952152) of the Corrections Amendment Regulations 2011 (SR 2011/284).
+- Regulation 180: replaced, on 30 September 2025, by [regulation 15](../2025/194-corrections-amendment-regulations-2025.md#LMS1467747) of the Corrections Amendment Regulations 2025 (SL 2025/194).
 
 </details>
 
@@ -4496,11 +4620,12 @@ SR 2000/81 r 135
 
 #### 184 Immigration Act 2009 detainees subject to same regime as accused prisoners
 
-Prisoners who are detained under the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300) are subject to the same regime and have the same entitlements as accused prisoners except as provided under [regulation 70](#DLM316217) and [regulation 188](#DLM317072).
+Prisoners who are detained under the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300) are subject to the same regime and have the same entitlements as accused prisoners.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 184 heading: amended, at 2 am on 29 November 2010, by [section 406(2)](../../../act/public/2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Regulation 184: amended, on 30 September 2025, by [regulation 16](../2025/194-corrections-amendment-regulations-2025.md#LMS1467748) of the Corrections Amendment Regulations 2025 (SL 2025/194).
 - Regulation 184: amended, at 2 am on 29 November 2010, by [section 406(2)](../../../act/public/2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 
 </details>
@@ -4530,16 +4655,24 @@ Prisoners who are detained under the [Immigration Act 2009](../../../act/public/
 
 (4) An approval under subclause (3) must be written, and may relate to a prisoner, a class of prisoners, or to all prisoners.
 
+(4A) Despite subclause (3), an accused prisoner may mix with other prisoners while the accused prisoner is attending a non-offence-based programme, but only if—
+
+- (a) the prison manager considers that the accused prisoner’s participation in the programme is desirable in order to promote the accused prisoner’s reintegration into the community on release; and
+- (b) it is not practicable or therapeutic to provide the programme for the accused prisoner separately from other prisoners; and
+- (c) the accused prisoner has been consulted and consents to mixing with the other prisoners while they are participating in the programme; and
+- (d) the prison manager has taken into account the needs of the other prisoners participating in the programme and is satisfied that the mixing of the accused prisoner with other the prisoners is appropriate.
+
 (5) As far as practicable, 2 or more accused prisoners who are awaiting trial in the same case must not be permitted to communicate with each other.
 
-(6) This regulation does not apply to female accused prisoners who are allowed to keep their children with them in prison under [section 81A](../../../act/public/2004/50-corrections-act-2004.md#DLM4040600) of the Act.
+(6) Nothing in this regulation, except subclause (4A), applies to female accused prisoners who are allowed to keep their children with them in prison under [section 81A](../../../act/public/2004/50-corrections-act-2004.md#DLM4040600) of the Act.
 
 SR 2000/81 r 134
 
 <details><summary>Amendment history</summary>
 
+- Regulation 186(4A): inserted, on 30 September 2025, by [regulation 17(1)](../2025/194-corrections-amendment-regulations-2025.md#LMS1467749) of the Corrections Amendment Regulations 2025 (SL 2025/194).
 - Regulation 186(5): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
-- Regulation 186(6): inserted, on 19 September 2011, by [section 7(8)](../../../act/public/2008/88-corrections-mothers-with-babies-amendment-act-2008.md#DLM1131612) of the Corrections (Mothers with Babies) Amendment Act 2008 (2008 No 88).
+- Regulation 186(6): replaced, on 30 September 2025, by [regulation 17(2)](../2025/194-corrections-amendment-regulations-2025.md#LMS1467749) of the Corrections Amendment Regulations 2025 (SL 2025/194).
 
 </details>
 
@@ -4555,18 +4688,13 @@ SR 2000/81 r 135
 
 #### 188 Physical appearance of prisoners awaiting trial
 
-(1) Unless a health centre manager directs otherwise on the grounds of health, safety, or cleanliness, the hairstyle and facial hairstyle of a prisoner awaiting trial or during trial may be cut or shaved only to the extent necessary to preserve the appearance of that prisoner at the time of his or her reception to the prison.
-
-(2) This regulation does not apply to prisoners detained under the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300).
-
-SR 2000/81 r 136
-
 <details><summary>Amendment history</summary>
 
-- Regulation 188(1): amended, on 4 June 2013, by [regulation 23](../2013/197-corrections-amendment-regulations-2013.md#DLM5191533) of the Corrections Amendment Regulations 2013 (SR 2013/197).
-- Regulation 188(2): amended, at 2 am on 29 November 2010, by [section 406(2)](../../../act/public/2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Regulation 188: revoked, on 30 September 2025, by [regulation 18](../2025/194-corrections-amendment-regulations-2025.md#LMS1467750) of the Corrections Amendment Regulations 2025 (SL 2025/194).
 
 </details>
+
+*\[Revoked\]*
 
 ### Prisoners detained for non-payment of money
 
@@ -4715,57 +4843,69 @@ The schedules set out further provisions and forms for the purposes of these reg
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1AA: inserted, on 6 July 2023, by [regulation 17](../2023/110-corrections-amendment-regulations-2023.md#LMS848884) of the Corrections Amendment Regulations 2023 (SL 2023/110).
+- Schedule 1AA: replaced, on 30 September 2025, by [regulation 19](../2025/194-corrections-amendment-regulations-2025.md#LMS1467751) of the Corrections Amendment Regulations 2025 (SL 2025/194).
 
 </details>
 
 <a id="LMS867688"></a>
 
-## Part 1 Provisions relating to Corrections Amendment Regulations 2023
+## Part 1 Provisions relating to Corrections Amendment Regulations 2025
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1AA Part 1: inserted, on 6 July 2023, by [regulation 17](../2023/110-corrections-amendment-regulations-2023.md#LMS848884) of the Corrections Amendment Regulations 2023 (SL 2023/110).
+- Schedule 1AA Part 1: replaced, on 30 September 2025, by [regulation 19](../2025/194-corrections-amendment-regulations-2025.md#LMS1467751) of the Corrections Amendment Regulations 2025 (SL 2025/194).
 
 </details>
 
 <a id="LMS867685"></a>
 
-#### 1 Interpretation for this Part
+#### 1 Interpretation
 
-For the purposes of this Part,—
+In this Part,—
 
-**2023 regulations** means the [Corrections Amendment Regulations 2023](../2023/110-corrections-amendment-regulations-2023.md#LMS848856)
+**amendment regulations** means the [Corrections Amendment Regulations 2025](../2025/194-corrections-amendment-regulations-2025.md#LMS1467721)
 
-**commencement date** means 6 July 2023.
+**updated requirements**,—
+
+- (a) in relation to a cell to which [clause 2](#LMS867686) or [3](#LMS867687) applies, means the requirements of [Part C](#DLM317097) of Schedule 2 as replaced by the amendment regulations that apply to the cell:
+- (b) in relation to a cell to which [clause 4](#LMS1524072) or [5](#LMS1524078)  applies, means the requirements of [Part E](#DLM317099) of Schedule 2 as replaced by the amendment regulations that apply to the cell:
+- (c) in relation to a cell to which [clause 6](#LMS1524080) applies, means the requirements of [Part A](#DLM317574) of Schedule 6 as replaced by the amendment regulations that apply to the cell.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1AA clause 1: inserted, on 6 July 2023, by [regulation 17](../2023/110-corrections-amendment-regulations-2023.md#LMS848884) of the Corrections Amendment Regulations 2023 (SL 2023/110).
+- Schedule 1AA clause 1: replaced, on 30 September 2025, by [regulation 19](../2025/194-corrections-amendment-regulations-2025.md#LMS1467751) of the Corrections Amendment Regulations 2025 (SL 2025/194).
+
+</details>
+
+### At-risk cells
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 September 2025, by [regulation 19](../2025/194-corrections-amendment-regulations-2025.md#LMS1467751) of the Corrections Amendment Regulations 2025 (SL 2025/194).
 
 </details>
 
 <a id="LMS867686"></a>
 
-#### 2 Continuation of Part E of Schedule 2 in relation to cell existing immediately before commencement date
+#### 2 Compliance with updated requirements for at-risk cells
 
-(1) Despite [regulation 18](../2023/110-corrections-amendment-regulations-2023.md#LMS848885) of the 2023 regulations, [Part E of Schedule 2](#DLM317094) as it read immediately before the commencement date continues to apply to a cell that existed immediately before the commencement date.
+(1) This clause applies in relation to an at-risk cell in existence before commencement of this clause.
 
-(2) This clause expires on the fifth anniversary of the commencement date.
+(2) Despite [regulation 2(1)](../2025/194-corrections-amendment-regulations-2025.md#LMS1467725) of the amendment regulations, a cell to which this clause applies need not comply with the updated requirements for the cell until 6 July 2028.
+
+(3) However, nothing in this clause prevents the at-risk cell from complying with the updated requirements for the cell earlier than 6 July 2028 if, in all the circumstances, it is feasible to do so.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1AA clause 2: inserted, on 6 July 2023, by [regulation 17](../2023/110-corrections-amendment-regulations-2023.md#LMS848884) of the Corrections Amendment Regulations 2023 (SL 2023/110).
+- Schedule 1AA clause 2: replaced, on 30 September 2025, by [regulation 19](../2025/194-corrections-amendment-regulations-2025.md#LMS1467751) of the Corrections Amendment Regulations 2025 (SL 2025/194).
 
 </details>
 
 <a id="LMS867687"></a>
 
-#### 3 Continuation of Part A of Schedule 6 in relation to cell existing immediately before commencement date
+#### 3 Compliance by health centre manager with obligation in regulation 63(4)(c)
 
-(1) Despite [regulation 20](../2023/110-corrections-amendment-regulations-2023.md#LMS848889) of the 2023 regulations, [Part A of Schedule 6](#DLM317573) as it read immediately before the commencement date continues to apply to a cell that existed immediately before the commencement date.
-
-(2) This clause expires on the fifth anniversary of the commencement date.
+Despite [regulation 2(1)](../2025/194-corrections-amendment-regulations-2025.md#LMS1467725) of the amendment regulations, a health centre manager need not comply with the obligation set out in [regulation 63(4)(c)](#DLM316207) (as inserted by [regulation 6](../2025/194-corrections-amendment-regulations-2025.md#LMS1467730) of the amendment regulations) until 6 July 2028.
 
 2028-07-06
 
@@ -4775,7 +4915,93 @@ Clause 2 and 3 expire
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1AA clause 3: inserted, on 6 July 2023, by [regulation 17](../2023/110-corrections-amendment-regulations-2023.md#LMS848884) of the Corrections Amendment Regulations 2023 (SL 2023/110).
+- Schedule 1AA clause 3: replaced, on 30 September 2025, by [regulation 19](../2025/194-corrections-amendment-regulations-2025.md#LMS1467751) of the Corrections Amendment Regulations 2025 (SL 2025/194).
+
+</details>
+
+### Cells used for assessment of prisoners’ mental health
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 September 2025, by [regulation 19](../2025/194-corrections-amendment-regulations-2025.md#LMS1467751) of the Corrections Amendment Regulations 2025 (SL 2025/194).
+
+</details>
+
+<a id="LMS1524072"></a>
+
+#### 4 Compliance with updated requirements for cells used for assessment of prisoners’ mental health
+
+(1) This clause applies in relation to a cell—
+
+- (a) in existence before the commencement of this clause; and
+- (b) used to accommodate prisoners who are subject to a segregation direction made under [section 60(1)(b)](../../../act/public/2004/50-corrections-act-2004.md#DLM295475) of the Act.
+
+(2) Despite [regulation 2(1)](../2025/194-corrections-amendment-regulations-2025.md#LMS1467725) of the amendment regulations, a cell to which this clause applies need not comply with the updated requirements for the cell until 6 July 2028.
+
+(3) However, nothing in this clause prevents a cell from complying with the updated requirements for the cell before 6 July 2028 if, in all the circumstances, it is feasible to do so.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 4: inserted, on 30 September 2025, by [regulation 19](../2025/194-corrections-amendment-regulations-2025.md#LMS1467751) of the Corrections Amendment Regulations 2025 (SL 2025/194).
+
+</details>
+
+<a id="LMS1524078"></a>
+
+#### 5 Compliance by health centre manager with obligation in regulation 61A(1)
+
+Despite [regulation 2(1)](../2025/194-corrections-amendment-regulations-2025.md#LMS1467725) of the amendment regulations, the health centre manager need not comply with the obligation under [regulation 61A(1)](#LMS1523920) (as inserted by [regulation 5](../2025/194-corrections-amendment-regulations-2025.md#LMS1467729) of the amendment regulations) until 6 July 2028.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 5: inserted, on 30 September 2025, by [regulation 19](../2025/194-corrections-amendment-regulations-2025.md#LMS1467751) of the Corrections Amendment Regulations 2025 (SL 2025/194).
+
+</details>
+
+### Cells used for penalty of cell confinement
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 September 2025, by [regulation 19](../2025/194-corrections-amendment-regulations-2025.md#LMS1467751) of the Corrections Amendment Regulations 2025 (SL 2025/194).
+
+</details>
+
+<a id="LMS1524080"></a>
+
+#### 6 Compliance with updated requirements for cells used for penalty of cell confinement
+
+(1) This clause applies to a cell—
+
+- (a) in existence before the commencement of this clause; and
+- (b) used to accommodate prisoners on whom a penalty of cell confinement has been imposed.
+
+(2) A cell to which this clause applies need not comply with the updated requirements for the cell until 6 July 2028.
+
+(3) However, nothing in this clause prevents the cell from complying with the updated requirements for the cell before 6 July 2028 if, in all the circumstances, it is feasible to do so.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 6: inserted, on 30 September 2025, by [regulation 19](../2025/194-corrections-amendment-regulations-2025.md#LMS1467751) of the Corrections Amendment Regulations 2025 (SL 2025/194).
+
+</details>
+
+### Risk categories for remand prisoners
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 September 2025, by [regulation 19](../2025/194-corrections-amendment-regulations-2025.md#LMS1467751) of the Corrections Amendment Regulations 2025 (SL 2025/194).
+
+</details>
+
+<a id="LMS1524082"></a>
+
+#### 7 Risk categories assigned to remand prisoners before commencement of Part 4A
+
+Despite [regulation 2(2)](../2025/194-corrections-amendment-regulations-2025.md#LMS1467725) of the amendment regulations, nothing prevents a risk category from being assigned to a remand prisoner before 30 September 2028 in accordance with Part 4A (as inserted by [regulation 25](../2025/194-corrections-amendment-regulations-2025.md#LMS1467772) of the amendment regulations), or the review or reconsideration of any risk category assigned to a remand prisoner before that date, as if Part 4A applied in respect of the remand prisoner.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 7: inserted, on 30 September 2025, by [regulation 19](../2025/194-corrections-amendment-regulations-2025.md#LMS1467751) of the Corrections Amendment Regulations 2025 (SL 2025/194).
 
 </details>
 
@@ -4835,7 +5061,7 @@ Hand washing facilities
 
 Intercom, alarm, or call button
 
-Privacy screening consistent with safe custodial management
+Privacy screening
 
 Reflective surface (such as polished stainless steel) for personal grooming
 
@@ -4847,21 +5073,31 @@ Storage for authorised property
 
 Toilet
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part B: amended, on 30 September 2025, by [regulation 20](../2025/194-corrections-amendment-regulations-2025.md#LMS1467752) of the Corrections Amendment Regulations 2025 (SL 2025/194).
+
+</details>
+
 <a id="DLM317097"></a>
 
 ### Part C Items and features of cells for prisoners at risk of self-harm
 
-A cut down knife located outside the cell but in the vicinity.
+<details><summary>Amendment history</summary>
 
-A window that allows a complete view of the inside of the cell from a vantage point outside the cell door.
+- Schedule 2 Part C: replaced, on 30 September 2025, by [regulation 20](../2025/194-corrections-amendment-regulations-2025.md#LMS1467752) of the Corrections Amendment Regulations 2025 (SL 2025/194).
 
-Artificial lighting that is controlled only from outside the cell.
+</details>
 
-Furniture and fittings within the cell that are free from features that could facilitate self-harm (in particular hanging or garrotting).
+A cut-down knife located outside the cell but in the vicinity of the cell
 
-Intercom, alarm, or call button.
+A window that allows a staff member a complete view of the cell from a vantage point outside the cell door, excluding any area of the cell that is concealed by privacy screening (if the prison manager has decided under [regulation 63(6A)](#DLM316207) that the prisoner is safe to have privacy screening in their cell)
 
-No privacy screening or any other barrier that prevents a full view of the cell from the door window.
+Artificial lighting that is controlled from inside the cell and is capable of being overridden externally, unless the cell has been designed with artificial lighting that is controlled only from outside the cell
+
+Furniture and fittings within the cell that are free from features that could facilitate self-harm (in particular, hanging or garrotting)
+
+Intercom, alarm, or call button
 
 <a id="DLM317098"></a>
 
@@ -4873,21 +5109,19 @@ Located close to the prison's health centre
 
 ### Part E Items and features of cells for assessment of prisoners’ mental health
 
-A window that allows a staff member to view the cell from a vantage point outside the cell door, excluding an area of the cell that is concealed by privacy screening.
-
-Furniture and fittings within the cell that are free from features that could facilitate self-harm (in particular hanging or garrotting).
-
-Intercom, alarm, or call button.
-
-Privacy screening consistent with safe custodial management.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 2 Part E: amended, on 6 July 2023, by [regulation 18(a)](../2023/110-corrections-amendment-regulations-2023.md#LMS848885) of the Corrections Amendment Regulations 2023 (SL 2023/110).
-- Schedule 2 Part E: amended, on 6 July 2023, by [regulation 18(b)](../2023/110-corrections-amendment-regulations-2023.md#LMS848885) of the Corrections Amendment Regulations 2023 (SL 2023/110).
-- Schedule 2 Part E: amended, on 6 July 2023, by [regulation 18(c)](../2023/110-corrections-amendment-regulations-2023.md#LMS848885) of the Corrections Amendment Regulations 2023 (SL 2023/110).
+- Schedule 2 Part E: replaced, on 30 September 2025, by [regulation 20](../2025/194-corrections-amendment-regulations-2025.md#LMS1467752) of the Corrections Amendment Regulations 2025 (SL 2025/194).
 
 </details>
+
+A window that allows a staff member a complete view of the cell from a vantage point outside the cell door, excluding any area of the cell that is concealed by privacy screening (if any) provided in respect of the prisoner under [regulation 61(1)(c)](#DLM316205)
+
+Artificial lighting that is controlled from inside the cell and is capable of being overridden externally, unless the cell has been designed with artificial lighting that is controlled only from outside the cell
+
+Furniture and fittings within the cell that are free from features that could facilitate self-harm (in particular, hanging or garrotting)
+
+Intercom, alarm, or call button
 
 <a id="DLM317500"></a>
 
@@ -4931,7 +5165,7 @@ Intercom, alarm, or call button
 
 A reflective surface (such as polished stainless steel) for personal grooming
 
-Privacy screening consistent with safe custodial management (including, in the case of a shared cell, privacy screening of the toilet and shower from view by other cell occupants)
+Privacy screening (including, in the case of a shared cell, privacy screening of the toilet and shower from view by other cell occupants)
 
 Natural lighting
 
@@ -4951,6 +5185,7 @@ Automatic fire detector
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3 Part A: amended, on 30 September 2025, by [regulation 21](../2025/194-corrections-amendment-regulations-2025.md#LMS1467753) of the Corrections Amendment Regulations 2025 (SL 2025/194).
 - Schedule 3 Part A: amended, on 29 October 2019, by [section 44(1)](../../../act/public/2019/57-corrections-amendment-act-2019.md#LMS23185) of the Corrections Amendment Act 2019 (2019 No 57).
 - Schedule 3 Part A: amended, on 29 October 2019, by [section 44(2)](../../../act/public/2019/57-corrections-amendment-act-2019.md#LMS23185) of the Corrections Amendment Act 2019 (2019 No 57).
 - Schedule 3 Part A: amended, on 29 October 2019, by [section 44(3)](../../../act/public/2019/57-corrections-amendment-act-2019.md#LMS23185) of the Corrections Amendment Act 2019 (2019 No 57).
@@ -4975,10 +5210,11 @@ Automatic fire detector
 
 Intercom, alarm, or call button (in the case of a shared cell)
 
-Privacy screening consistent with safe custodial management (including, in the case of a shared cell, privacy screening of the toilet and shower from view by other cell occupants)
+Privacy screening (including, in the case of a shared cell, privacy screening of the toilet and shower from view by other cell occupants)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3 Part B: amended, on 30 September 2025, by [regulation 21](../2025/194-corrections-amendment-regulations-2025.md#LMS1467753) of the Corrections Amendment Regulations 2025 (SL 2025/194).
 - Schedule 3 Part B: amended, on 29 October 2019, by [section 44(4)](../../../act/public/2019/57-corrections-amendment-act-2019.md#LMS23185) of the Corrections Amendment Act 2019 (2019 No 57).
 - Schedule 3 Part B: amended, on 29 October 2019, by [section 44(5)](../../../act/public/2019/57-corrections-amendment-act-2019.md#LMS23185) of the Corrections Amendment Act 2019 (2019 No 57).
 - Schedule 3 Part B: amended, on 29 October 2019, by [section 44(6)](../../../act/public/2019/57-corrections-amendment-act-2019.md#LMS23185) of the Corrections Amendment Act 2019 (2019 No 57).
@@ -4997,7 +5233,7 @@ Intercom, alarm, or call button
 
 A reflective surface (such as polished stainless steel) for personal grooming
 
-Privacy screening consistent with safe custodial management
+Privacy screening
 
 Running potable water
 
@@ -5008,6 +5244,12 @@ Storage for authorised property
 Toilet
 
 Hand washing facilities
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part C: amended, on 30 September 2025, by [regulation 21](../2025/194-corrections-amendment-regulations-2025.md#LMS1467753) of the Corrections Amendment Regulations 2025 (SL 2025/194).
+
+</details>
 
 <a id="DLM7449841"></a>
 
@@ -5343,6 +5585,7 @@ The mechanical restraints authorised for use by a staff member are—
 
 - (a) handcuffs for general use, which must be of a type approved by the chief executive (but a type may be approved only if the chief executive is satisfied that the handcuffs can be safely and humanely applied in a manner that minimises discomfort to a prisoner, for long periods if necessary):
 - (b) handcuffs for emergency use, which must be of a type approved by the chief executive (but a type may be approved only if the chief executive is satisfied that they can be safely and humanely applied, for short periods):
+- (c) drop pins used in conjunction with handcuffs:
 - (c) *\[Revoked\]*
 - (d) *\[Revoked\]*
 - (e) *\[Revoked\]*
@@ -5357,6 +5600,7 @@ The mechanical restraints authorised for use by a staff member are—
 
 - Schedule 5 clause 3(a): replaced, on 17 September 2017, by [regulation 21(1)](../2017/242-corrections-amendment-regulations-no-2-2017.md#DLM7395289) of the Corrections Amendment Regulations (No 2) 2017 (LI 2017/242).
 - Schedule 5 clause 3(b): replaced, on 17 September 2017, by [regulation 21(1)](../2017/242-corrections-amendment-regulations-no-2-2017.md#DLM7395289) of the Corrections Amendment Regulations (No 2) 2017 (LI 2017/242).
+- Schedule 5 clause 3(c): inserted, on 30 September 2025, by [regulation 22(1)](../2025/194-corrections-amendment-regulations-2025.md#LMS1467756) of the Corrections Amendment Regulations 2025 (SL 2025/194).
 - Schedule 5 clause 3(c): revoked, on 17 September 2017, by [regulation 21(1)](../2017/242-corrections-amendment-regulations-no-2-2017.md#DLM7395289) of the Corrections Amendment Regulations (No 2) 2017 (LI 2017/242).
 - Schedule 5 clause 3(d): revoked, on 17 September 2017, by [regulation 21(1)](../2017/242-corrections-amendment-regulations-no-2-2017.md#DLM7395289) of the Corrections Amendment Regulations (No 2) 2017 (LI 2017/242).
 - Schedule 5 clause 3(e): revoked, on 17 September 2017, by [regulation 21(1)](../2017/242-corrections-amendment-regulations-no-2-2017.md#DLM7395289) of the Corrections Amendment Regulations (No 2) 2017 (LI 2017/242).
@@ -5412,10 +5656,26 @@ Despite [clause 5](#DLM317536), a staff member may use a mechanical restraint of
 
 #### 7
 
-A prisoner may not be handcuffed or restrained to—
+A prisoner may not be handcuffed or restrained to any part of a vehicle used for transportation.
 
-- (a) any part of a vehicle used for transportation; or
-- (b) a cell grill.
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 7: replaced, on 30 September 2025, by [regulation 22(2)](../2025/194-corrections-amendment-regulations-2025.md#LMS1467756) of the Corrections Amendment Regulations 2025 (SL 2025/194).
+
+</details>
+
+<a id="LMS1553163"></a>
+
+#### 7AA
+
+Subject to [regulation 125(2)](#DLM316288), a prisoner may not be handcuffed or restrained to a cell grill or a door.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 7AA: inserted, on 30 September 2025, by [regulation 22(2)](../2025/194-corrections-amendment-regulations-2025.md#LMS1467756) of the Corrections Amendment Regulations 2025 (SL 2025/194).
+- Schedule 5 clause 7AA clause number: editorial change made by the PCO on 4 February 2026 under [sections 86(1)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(iii) and (iv)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="DLM7449854"></a>
 
@@ -5728,6 +5988,12 @@ In this schedule,—
 
 ### Part A Mandatory items and features
 
+<details><summary>Amendment history</summary>
+
+- Schedule 6 Part A: replaced, on 30 September 2025, by [regulation 23](../2025/194-corrections-amendment-regulations-2025.md#LMS1467757) of the Corrections Amendment Regulations 2025 (SL 2025/194).
+
+</details>
+
 A window that allows a staff member to view the cell from a vantage point outside the cell door, excluding an area of the cell that is concealed by privacy screening
 
 Artificial lighting
@@ -5740,19 +6006,11 @@ Heating as appropriate for climatic conditions
 
 Natural lighting
 
-Privacy screening consistent with safe custodial management
+Privacy screening
 
 Raised sleeping platform
 
 Fresh or conditioned air
-
-<details><summary>Amendment history</summary>
-
-- Schedule 6 Part A: amended, on 6 July 2023, by [regulation 20(a)](../2023/110-corrections-amendment-regulations-2023.md#LMS848889) of the Corrections Amendment Regulations 2023 (SL 2023/110).
-- Schedule 6 Part A: amended, on 6 July 2023, by [regulation 20(b)](../2023/110-corrections-amendment-regulations-2023.md#LMS848889) of the Corrections Amendment Regulations 2023 (SL 2023/110).
-- Schedule 6 Part A: amended, on 6 July 2023, by [regulation 20(c)](../2023/110-corrections-amendment-regulations-2023.md#LMS848889) of the Corrections Amendment Regulations 2023 (SL 2023/110).
-
-</details>
 
 <a id="DLM317575"></a>
 
@@ -6121,10 +6379,16 @@ Before imposing any penalty or postponing imposing a penalty, the person holding
 
 #### 36
 
-If a penalty is imposed on a prisoner as a result of a disciplinary hearing, the person holding the hearing must promptly record and sign in the punishment book—
+If a penalty is imposed on a prisoner as a result of a disciplinary hearing, the person holding the hearing must promptly record and sign—
 
 - (a) a statement of the nature of any offence for which a penalty is imposed, together with the name of the offender, the date of the offence, and the particulars of the penalty; and
 - (b) if the hearing is an appeal, the particulars and result of any appeal.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 36: amended, on 30 September 2025, by [regulation 24](../2025/194-corrections-amendment-regulations-2025.md#LMS1467758) of the Corrections Amendment Regulations 2025 (SL 2025/194).
+
+</details>
 
 <a id="DLM317823"></a>
 
@@ -6690,6 +6954,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Corrections Amendment Regulations 2025](../2025/194-corrections-amendment-regulations-2025.md#LMS1467721) (SL 2025/194)
 
 Corrections Amendment Act 2024 (2024 No 41): [Part 2](../../../act/public/2024/41-corrections-amendment-act-2024.md#LMS856517)
 
