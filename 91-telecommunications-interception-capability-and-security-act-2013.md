@@ -9,9 +9,9 @@ assent: "2013-11-11"
 
 # Telecommunications (Interception Capability and Security) Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/91-telecommunications-interception-capability-and-security-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/91-telecommunications-interception-capability-and-security-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/91-telecommunications-interception-capability-and-security-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/91/en/2023-11-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/91-telecommunications-interception-capability-and-security-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/91-telecommunications-interception-capability-and-security-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/91-telecommunications-interception-capability-and-security-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/91/en/2025-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 November 2023
+**Version as at:** 1 October 2025
 
 **Assent:** 11 November 2013
 
@@ -57,20 +57,6 @@ This Act is the Telecommunications (Interception Capability and Security) Act 20
 
 **authorised person** means any person authorised to execute or assist in the execution of an interception warrant or other lawful interception authority
 
-**call associated data**, in relation to a telecommunication,—
-
-- (a) means information—
-  - (i) that is generated as a result of the making of the telecommunication (whether or not the telecommunication is sent or received successfully); and
-  - (ii) that identifies the origin, direction, destination, or termination of the telecommunication; and
-- (b) includes, without limitation, any of the following information:
-  - (i) the number from which the telecommunication originates:
-  - (ii) the number to which the telecommunication is sent:
-  - (iii) if the telecommunication is diverted from one number to another number, those numbers:
-  - (iv) the time at which the telecommunication is sent:
-  - (v) the duration of the telecommunication:
-  - (vi) if the telecommunication is generated from a mobile telephone, the point at which the telecommunication first enters a network; but
-- (c) does not include the content of the telecommunication
-
 **chief executive** means a person occupying the position of chief executive, by whatever name called, or the person who performs substantially the same function
 
 **classified security information** has the meaning given by [section 3A](#LMS925310)
@@ -111,7 +97,7 @@ This Act is the Telecommunications (Interception Capability and Security) Act 20
 
 **interception warrant** means—
 
-- (a) a warrant issued under [section 53](../2012/24-search-and-surveillance-act-2012.md#DLM2136707) of the Search and Surveillance Act 2012:
+- (a) a surveillance device warrant issued under [section 53](../2012/24-search-and-surveillance-act-2012.md#DLM2136707) of the Search and Surveillance Act 2012 or [subpart 6](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#LMS1524507) of Part 3 of the Mutual Assistance in Criminal Matters Act 1992; or
 - (b) an intelligence warrant issued under [Part 4](../2017/10-intelligence-and-security-act-2017.md#DLM6921002) of the Intelligence and Security Act 2017
 
 **law enforcement agency** means—
@@ -142,19 +128,6 @@ This Act is the Telecommunications (Interception Capability and Security) Act 20
 
 - (a) the design, build, or operation of a public telecommunications network; or
 - (b) any interconnection to or between public telecommunications networks in New Zealand or with telecommunications networks overseas
-
-**number**—
-
-- (a) means the address used by a network operator or a telecommunications service for the purposes of—
-  - (i) directing a telecommunication to its intended destination; and
-  - (ii) identifying the origin of a telecommunication; and
-- (b) includes, without limitation, any of the following:
-  - (i) a telephone number:
-  - (ii) a mobile telephone number:
-  - (iii) a unique identifier for a telecommunication device (for example, an electronic serial number or a Media Access Control address):
-  - (iv) a user account identifier:
-  - (v) an Internet Protocol address:
-  - (vi) an email address
 
 **other lawful interception authority**—
 
@@ -222,6 +195,8 @@ This Act is the Telecommunications (Interception Capability and Security) Act 20
 
 **telephone device** means any terminal device capable of being used for transmitting or receiving any communications over a network designed for the transmission of voice frequency communication
 
+**traffic data** has the meaning given in [section 3AB](#LMS1525258)
+
 **wholesale network service** means a service, other than an infrastructure-level service or a purely resold telecommunications service, that—
 
 - (a) is provided by a network operator (**network operator A**) only to 1 or more other network operators; and
@@ -231,17 +206,21 @@ This Act is the Telecommunications (Interception Capability and Security) Act 20
 
 <details><summary>Amendment history</summary>
 
+- Section 3(1) **call associated data**: repealed, on 1 October 2025, by [section 49(1)](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991384) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
 - Section 3(1) **classified information**: repealed, on 28 November 2023, by [section 47](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782151) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 - Section 3(1) **classified security information**: inserted, on 28 November 2023, by [section 47](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782151) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 - Section 3(1) **Director**: replaced, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 3(1) **interception warrant**: replaced, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 3(1) **interception warrant** paragraph (a): replaced, on 1 October 2025, by [section 49(3)](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991384) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
 - Section 3(1) **Minister responsible for the Government Communications Security Bureau**: amended, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 3(1) **network**: inserted, on 13 November 2018, by [section 40](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111659) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+- Section 3(1) **number**: repealed, on 1 October 2025, by [section 49(1)](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991384) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
 - Section 3(1) **other lawful interception authority**: replaced, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 3(1) **telecommunication**: inserted, on 13 November 2018, by [section 40](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111659) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
 - Section 3(1) **telecommunication link**: inserted, on 13 November 2018, by [section 40](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111659) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
 - Section 3(1) **telecommunications service**: inserted, on 13 November 2018, by [section 40](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111659) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
 - Section 3(1) **telephone device**: inserted, on 13 November 2018, by [section 40](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111659) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+- Section 3(1) **traffic data**: inserted, on 1 October 2025, by [section 49(2)](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991384) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
 - Section 3(2): repealed, on 13 November 2018, by [section 40](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111659) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
 
 </details>
@@ -276,6 +255,52 @@ This Act is the Telecommunications (Interception Capability and Security) Act 20
 <details><summary>Amendment history</summary>
 
 - Section 3A: inserted, on 28 November 2023, by [section 48](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782155) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+
+</details>
+
+<a id="LMS1525258"></a>
+
+#### 3AB Meaning of traffic data
+
+(1) In this Act, **traffic data**, in relation to a telecommunication,—
+
+- (a) means information that is generated as a result of the making of the telecommunication (whether or not the telecommunication is sent or received successfully) and that identifies all or any of the following, as applicable to the telecommunication:
+  - (i) the nature of the telecommunication (including, for example, email and instant messaging):
+  - (ii) the path of the telecommunication, including (for example) the origin, direction, and destination of the telecommunication and, if the telecommunication is diverted from one number to another number, those numbers:
+  - (iii) the time at which, and date on which, the telecommunication is sent:
+  - (iv) the duration of the telecommunication:
+  - (v) the termination of the telecommunication:
+  - (vi) the size of any data or files transmitted by way of the telecommunication; but
+- (b) excludes the content of the telecommunication.
+
+(2) In subsection (1),—
+
+- (a) a reference to information identifying the **origin of a telecommunication** is a reference to information identifying—
+  - (i) the number from which the telecommunication originates; and
+  - (ii) if the telecommunication is generated from a mobile telephone, the point at which the telecommunication first enters a network; and
+- (b) a reference to information identifying the **destination of a telecommunication** is a reference to information identifying the number to which the telecommunication is sent.
+
+(3) In subsection (2), **number**, in relation to a telecommunication, means the number, identifier, or address used by a network operator or a service provider for the purposes of—
+
+- (a) identifying the origin of the telecommunication; and
+- (b) directing the telecommunication to its intended destination.
+
+**Example**
+
+**Examples**
+
+Examples of a number, as defined, include the following:
+
+- a telephone number:
+- a mobile telephone number:
+- a unique identifier for a telecommunication device (for example, an electronic serial number or a Media Access Control address):
+- a user account identifier:
+- an Internet Protocol address:
+- an email address.
+
+<details><summary>Amendment history</summary>
+
+- Section 3AB: inserted, on 1 October 2025, by [section 50](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991390) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
 
 </details>
 
@@ -372,14 +397,27 @@ The purpose of this Act in relation to network security is to prevent, sufficien
 (1) A public telecommunications network or a telecommunications service has full interception capability if every surveillance agency that is authorised under an interception warrant or any other lawful interception authority to intercept telecommunications or services on that network, or the network operator concerned, is able to—
 
 - (a) identify and intercept telecommunications without intercepting telecommunications that are not authorised to be intercepted under the warrant or lawful authority; and
-- (b) obtain call associated data relating to telecommunications (other than telecommunications that are not authorised to be intercepted under the warrant or lawful authority); and
-- (c) obtain call associated data and the content of telecommunications (other than telecommunications that are not authorised to be intercepted under the warrant or lawful authority) in a useable format; and
+- (b) obtain traffic data relating to telecommunications (other than telecommunications that are not authorised to be intercepted under the warrant or lawful authority); and
+- (c) obtain traffic data and the content of telecommunications (other than telecommunications that are not authorised to be intercepted under the warrant or lawful authority) in a useable format; and
 - (d) carry out the interception of telecommunications unobtrusively, without unduly interfering with any telecommunications, and in a manner that protects the privacy of telecommunications that are not authorised to be intercepted under the warrant or lawful authority; and
 - (e) undertake the actions referred to in paragraphs (a) to (d) efficiently and effectively and,—
   - (i) if it is reasonably achievable, at the time of transmission of the telecommunication; or
   - (ii) if it is not reasonably achievable, as close as practicable to that time.
 
-(2) If a network operator, or an employee or agent of a network operator, undertakes the interception of a telecommunication on behalf of a surveillance agency under subsection (1), the interception must be taken to be complete when the network operator provides the call associated data or the content of the telecommunication, or both, to the surveillance agency.
+(2) If a network operator, or an employee or agent of a network operator, undertakes the interception of a telecommunication on behalf of a surveillance agency under subsection (1), the interception must be taken to be complete when the network operator provides the traffic data or the content of the telecommunication, or both, to the surveillance agency.
+
+(2A) Nothing in subsection (1)(b) or (c) requires a network operator to be able to obtain specified traffic data relating to a telecommunication carried over a public data network that they own, control, or operate to the extent that the telecommunication is transmitted using a service that—
+
+- (a) is dependent on Internet access; and
+- (b) is provided by someone other than the network operator.
+
+**Example**
+
+**Guidance note**
+
+This subsection relates to telecommunications that pass “over the top” of a public data network using Internet-dependent services provided by a person other than the network operator that owns, controls, or operates the public data network.
+
+For example, an effect of this subsection is that the network operator is not required to be able to obtain information that identifies the nature of a telecommunication as an email or instant message if the network operator does not provide a related email or instant messaging service.
 
 (3) A network operator must, in order to comply with subsection (1)(c), decrypt a telecommunication on that operator's public telecommunications network or telecommunications service if—
 
@@ -393,10 +431,24 @@ The purpose of this Act in relation to network security is to prevent, sufficien
   - (ii) supplied by the operator as an agent for that product; and
 - (b) ensure that a surveillance agency has the ability to decrypt any telecommunication.
 
-(5) In subsection (1)(c), **useable format** means—
+(5) In this section,—
+
+**specified traffic data**, in relation to a telecommunication, means traffic data that identifies the nature of the telecommunication (*see* [section 3AB(1)(a)(i)](#LMS1525258))
+
+**useable format** means—
 
 - (a) a format that is determined by a notice issued under [section 42](#DLM5178076); or
 - (b) a format that is acceptable to the network operator and the surveillance agency executing the interception warrant or other lawful interception authority.
+
+<details><summary>Amendment history</summary>
+
+- Section 10(1)(b): amended, on 1 October 2025, by [section 51(1)](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991391) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+- Section 10(1)(c): amended, on 1 October 2025, by [section 51(1)](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991391) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+- Section 10(2): amended, on 1 October 2025, by [section 51(1)](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991391) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+- Section 10(2A): inserted, on 1 October 2025, by [section 51(2)](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991391) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+- Section 10(5): replaced, on 1 October 2025, by [section 51(3)](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991391) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
 
 <a id="DLM5178033"></a>
 
@@ -412,7 +464,7 @@ The purpose of this Act in relation to network security is to prevent, sufficien
 
 - (a) must pre-deploy access points at suitable and sufficient concentration points on the network or service to allow an interception warrant or any other lawful interception authority relating to any of its customers to be given effect:
 - (b) must reserve 1 or more network interfaces (that is, delivery ports) to which interception equipment can connect in order to deliver intercepted telecommunications to the surveillance agency; and
-- (c) must reserve, for each reserved interface referred to in paragraph (b), sufficient bandwidth to deliver intercepted telecommunications content and call associated data to the relevant surveillance agency; and
+- (c) must reserve, for each reserved interface referred to in paragraph (b), sufficient bandwidth to deliver intercepted telecommunications content and traffic data to the relevant surveillance agency; and
 - (d) when presented with an interception warrant or any other lawful interception authority must, free of charge,—
   - (i) provide a suitable access point in its public telecommunications network or service for interception equipment:
   - (ii) co-operate with authorised persons and allow them access to its premises:
@@ -420,6 +472,12 @@ The purpose of this Act in relation to network security is to prevent, sufficien
 - (e) must, when compliance with the Act is required to be tested, comply with paragraphs (a) to (d).
 
 (2) A network operator referred to in [section 13](#DLM5178038) or [14](#DLM5178041) is not eligible for reimbursement under [section 115](#DLM5178182) if the network operator's network or service was intercept ready only.
+
+<details><summary>Amendment history</summary>
+
+- Section 11(1)(c): amended, on 1 October 2025, by [section 52](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991392) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
 
 <a id="DLM5178036"></a>
 
@@ -663,8 +721,8 @@ A network operator that provides an infrastructure-level service must, despite a
 - (a) making available any of the person's officers, employees, or agents who are able to provide any reasonable technical assistance that may be necessary for the agency to intercept a telecommunication or otherwise give effect to the warrant or lawful authority; and
 - (b) taking all other reasonable steps that are necessary for the purpose of giving effect to the warrant or lawful authority, which may include, but are not limited to, assistance to—
   - (i) identify and intercept telecommunications without intercepting telecommunications that are not authorised to be intercepted under the warrant or lawful authority; and
-  - (ii) obtain call associated data relating to telecommunications (other than telecommunications that are not authorised to be intercepted under the warrant or lawful authority); and
-  - (iii) obtain call associated data and the content of telecommunications (other than telecommunications that are not authorised to be intercepted under the warrant or lawful authority) in a useable format; and
+  - (ii) obtain traffic data relating to telecommunications (other than telecommunications that are not authorised to be intercepted under the warrant or lawful authority); and
+  - (iii) obtain traffic data and the content of telecommunications (other than telecommunications that are not authorised to be intercepted under the warrant or lawful authority) in a useable format; and
   - (iv) carry out the interception of telecommunications unobtrusively, without unduly interfering with any telecommunications, and in a manner that protects the privacy of telecommunications that are not authorised to be intercepted under the warrant or lawful authority; and
   - (v) undertake the actions referred to in subparagraphs (i) to (iv) efficiently and effectively and,—
     - (A) if it is reasonably achievable, at the time of transmission of the telecommunication; or
@@ -690,6 +748,13 @@ A network operator that provides an infrastructure-level service must, despite a
   - (ii) the surveillance agency executing the warrant or lawful authority.
 
 (8) Nothing in this section affects the application of the common law defence of foreign state compulsion to a service provider outside New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Section 24(3)(b)(ii): amended, on 1 October 2025, by [section 53](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991393) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+- Section 24(3)(b)(iii): amended, on 1 October 2025, by [section 53](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991393) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
 
 <a id="DLM5178055"></a>
 
@@ -1144,7 +1209,7 @@ Every person who, under an interception warrant or any other lawful interception
 
 #### 42 Notice relating to formatting
 
-(1) The Minister may determine the format in which call associated data and the content of a telecommunication must be able to be obtained under an interception warrant or any other lawful interception authority.
+(1) The Minister may determine the format in which traffic data and the content of a telecommunication must be able to be obtained under an interception warrant or any other lawful interception authority.
 
 (2) Before making a determination under subsection (1), the Minister must consult the telecommunications industry by—
 
@@ -1171,6 +1236,7 @@ Every person who, under an interception warrant or any other lawful interception
 
 <details><summary>Amendment history</summary>
 
+- Section 42(1): amended, on 1 October 2025, by [section 54](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991394) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
 - Section 42(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 42(3): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 42(4): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
@@ -1193,10 +1259,18 @@ Every person who, under an interception warrant or any other lawful interception
 
 #### 44 Formatting before commencement of this Act
 
-A public telecommunications network or a telecommunications service that immediately before the commencement of this Act complied with [section 8(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/19-telecommunications-interception-capability-act-2004.md) of the Telecommunications (Interception Capability) Act 2004 by obtaining the call associated data and the content of telecommunications in a format that was able to be used by a surveillance agency—
+(1) A public telecommunications network or a telecommunications service that immediately before the commencement of this Act complied with [section 8(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/19-telecommunications-interception-capability-act-2004.md) of the Telecommunications (Interception Capability) Act 2004 by obtaining the call associated data and the content of telecommunications in a format that was able to be used by a surveillance agency—
 
 - (a) is not subject to [section 10(5)(a)](#DLM5178031) or [24(7)(a)](#DLM5178053) of this Act; and
 - (b) may continue to use the format that it used immediately before the commencement of this Act for the purpose of [section 10(1)(c)](#DLM5178031) or [24(3)(b)(iii)](#DLM5178053) of this Act.
+
+(2) In this section, **call associated data** has the meaning given in [section 3(1)](#DLM5177930), as in force immediately before the commencement of [section 49(1)](#DLM5178094) of the Budapest Convention and Related Matters Legislation Amendment Act 2025.
+
+<details><summary>Amendment history</summary>
+
+- Section 44(2): inserted, on 1 October 2025, by [section 55](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991396) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
 
 <a id="LMS925355"></a>
 
@@ -2624,6 +2698,30 @@ The amendments made to this Act by the 2022 Act apply only in relation to any re
 
 </details>
 
+<a id="LMS1525294"></a>
+
+## Part 2 Provision relating to Budapest Convention and Related Matters Legislation Amendment Act 2025
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 2: inserted, on 1 October 2025, by [section 56(a)](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS1023966) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
+
+<a id="LMS1525293"></a>
+
+#### 4 Duty to assist
+
+(1) [Section 24](#DLM5178053), as amended by the amendment Act, applies in relation to the execution of a surveillance device warrant issued under the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500) only if the warrant is issued after [section 55(3)(g)](../2012/24-search-and-surveillance-act-2012.md#DLM2136709) of that Act (as inserted by the amendment Act) commences.
+
+(2) In this clause, **amendment Act** means the [Budapest Convention and Related Matters Legislation Amendment Act 2025](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991042).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 4: inserted, on 1 October 2025, by [section 56(a)](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS1023966) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
+
 <a id="DLM5178196"></a>
 
 ## Schedule 1 Consequential amendments
@@ -2701,6 +2799,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39): Part 1 [subpart 3](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991398)
 
 Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72): [sections 47–61](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782151)
 
