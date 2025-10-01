@@ -10,9 +10,9 @@ gazetted: "2019-01-24"
 
 # Judicial Officers Superannuation Determination 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/5-judicial-superannuation-determination-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/5-judicial-superannuation-determination-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/5-judicial-superannuation-determination-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/5/en/2023-05-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/5-judicial-superannuation-determination-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/5-judicial-superannuation-determination-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/5-judicial-superannuation-determination-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/5/en/2025-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 May 2023
+**Version as at:** 1 October 2025
 
 **Former title:** Judicial Superannuation Determination 2019
 
@@ -117,7 +117,7 @@ This determination applies to the following judicial officers:
 
 (1) The maximum subsidy (inclusive of any income tax payable on it) on contributions paid, in any year, to a retirement scheme by a judicial officer is,—
 
-- (a) in the case of a chief coroner, deputy chief coroner, or coroner (other than a chief coroner or deputy chief coroner who is a Judge), 37.5% of the gross salary and National Duty Coroner allowance actually paid to the chief coroner, deputy chief coroner, or coroner in that year; and
+- (a) in the case of a chief coroner, deputy chief coroner, or coroner (other than a chief coroner or deputy chief coroner who is a Judge), 37.5% of the gross salary actually paid to the chief coroner, deputy chief coroner, or coroner in that year; and
 - (ab) in the case of an appointed Judge of the Court Martial Appeal Court or the Chief Judge or any other Judge of the Court Martial (other than a Judge of the Court Martial who is a District Court Judge), 37.5% of the gross salary and allowances actually paid to the judicial officer in that year; and
 - (b) in the case of any other judicial officer to whom this determination applies, 37.5% of the judicial officer’s salary.
 
@@ -136,6 +136,7 @@ This determination applies to the following judicial officers:
 <details><summary>Amendment history</summary>
 
 - Clause 5: replaced (with effect on 1 January 2020), on 5 March 2020, by [clause 7](../2020/30-judicial-officers-superannuation-amendment-determination-2020.md#LMS320375) of the Judicial Officers Superannuation Amendment Determination 2020 (LI 2020/30).
+- Clause 5(1)(a): amended, on 1 October 2025, by [clause 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/220-judicial-officers-salaries-and-allowances-2025-26-determination-2025.md) of the Judicial Officers Salaries and Allowances (2025/26) Determination 2025 (SL 2025/220).
 - Clause 5(1)(ab): replaced (with effect on 1 October 2021), on 24 March 2022, by [clause 4(1)](../2022/78-judicial-officers-superannuation-amendment-determination-2022.md#LMS658476) of the Judicial Officers Superannuation Amendment Determination 2022 (SL 2022/78).
 - Clause 5(2)(b)(iia): inserted (with effect on 11 April 2023), on 11 May 2023, by [clause 4](../2023/76-judicial-officers-superannuation-amendment-determination-2023.md#LMS839119) of the Judicial Officers Superannuation Amendment Determination 2023 (SL 2023/76).
 - Clause 5(2)(b)(iii): replaced (with effect on 1 October 2021), on 24 March 2022, by [clause 4(2)](../2022/78-judicial-officers-superannuation-amendment-determination-2022.md#LMS658476) of the Judicial Officers Superannuation Amendment Determination 2022 (SL 2022/78).
@@ -219,6 +220,7 @@ Len Cook,<br>Member.
 
 **Note: The following explanatory memorandum should be read in conjunction with the explanatory memorandum(s) appended to the:**
 
+- **Judicial Officers Salaries and Allowances (2025/26) Determination 2025**
 - **Judicial Officers Superannuation Amendment Determination 2023**
 - **Judicial Officers Superannuation Amendment Determination 2022**
 - **Judicial Officers Superannuation Amendment Determination (No 2) 2020**
@@ -242,6 +244,7 @@ The Authority sought and received advice from an independent firm of actuaries w
 
 **Note: The preceding explanatory memorandum should be read in conjunction with the explanatory memorandum(s) appended to the:**
 
+- **Judicial Officers Salaries and Allowances (2025/26) Determination 2025**
 - **Judicial Officers Superannuation Amendment Determination 2023**
 - **Judicial Officers Superannuation Amendment Determination 2022**
 - **Judicial Officers Superannuation Amendment Determination (No 2) 2020**
@@ -268,6 +271,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Judicial Officers Salaries and Allowances (2025/26) Determination 2025 (SL 2025/220): [clause 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/220-judicial-officers-salaries-and-allowances-2025-26-determination-2025.md)
 
 [Judicial Officers Superannuation Amendment Determination 2023](../2023/76-judicial-officers-superannuation-amendment-determination-2023.md#LMS839113) (SL 2023/76)
 
