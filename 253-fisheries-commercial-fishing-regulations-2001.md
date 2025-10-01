@@ -10,9 +10,9 @@ gazetted: "2001-09-20"
 
 # Fisheries (Commercial Fishing) Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/253/en/2025-09-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/253/en/2025-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 September 2025
+**Version as at:** 1 October 2025
 
 Silvia Cartwright, Governor-General
 
@@ -2852,7 +2852,7 @@ The fees payable in respect of an application for a special permit under [sectio
 
 #### 13 Supervision by observers
 
-A fee of $571.65 (excluding GST) per observer, per day or part of a day, is payable by the vessel operator for the supervision by observers of the following:
+A fee of $1,029.54 (excluding GST) per observer, per day or part of a day, is payable by the vessel operator for the supervision by observers of the following:
 
 - (a) conversion factors
 - (b) transhipments. If more than 1 person is liable to pay a fee under this clause in respect of the period during which an observer is on board a vessel, the chief executive may divide the total fee payable between those persons on a proportionate basis, having regard to the percentage of total transhipment hours taken up by each relevant transhipment
@@ -2866,6 +2866,7 @@ A fee of $571.65 (excluding GST) per observer, per day or part of a day, is paya
 <details><summary>Amendment history</summary>
 
 - Schedule 2 Part 4 clause 13: substituted, on 1 June 2009, by [regulation 12(1)](../2009/94-fisheries-commercial-fishing-amendment-regulations-2009.md#DLM1943318) of the Fisheries (Commercial Fishing) Amendment Regulations 2009 (SR 2009/94).
+- Schedule 2 Part 4 clause 13: amended, on 1 October 2025, by [regulation 4](../2025/184-fisheries-commercial-fishing-amendment-regulations-no-2-2025.md#LMS1468424) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2025 (SL 2025/184).
 - Schedule 2 Part 4 clause 13(d): replaced, on 1 July 2016, by [regulation 4](../2016/135-fisheries-commercial-fishing-amendment-regulations-2016.md#DLM6864477) of the Fisheries (Commercial Fishing) Amendment Regulations 2016 (LI 2016/135).
 - Schedule 2 Part 4 clause 13(f): amended, on 29 September 2025, by [section 65](../../../act/public/2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819727) of the Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18).
 
@@ -3286,6 +3287,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2025](../2025/184-fisheries-commercial-fishing-amendment-regulations-no-2-2025.md#LMS1468418) (SL 2025/184)
 
 Fisheries (International Fishing and Other Matters) Amendment Act 2025 (2025 No 18): [section 65](../../../act/public/2025/18-fisheries-international-fishing-and-other-matters-amendment-act-2025.md#LMS819727)
 
