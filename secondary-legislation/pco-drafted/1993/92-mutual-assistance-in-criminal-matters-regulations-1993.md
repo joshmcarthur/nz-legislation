@@ -10,9 +10,9 @@ gazetted: "1993-04-22"
 
 # Mutual Assistance in Criminal Matters Regulations 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/92-mutual-assistance-in-criminal-matters-regulations-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1993/92-mutual-assistance-in-criminal-matters-regulations-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1993/92-mutual-assistance-in-criminal-matters-regulations-1993.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1993/92/en/2023-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/92-mutual-assistance-in-criminal-matters-regulations-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1993/92-mutual-assistance-in-criminal-matters-regulations-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1993/92-mutual-assistance-in-criminal-matters-regulations-1993.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1993/92/en/2025-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2023
+**Version as at:** 1 October 2025
 
 Catherine A Tizard, Governor-General
 
@@ -203,32 +203,13 @@ Judge of the High Court:<br>(*or* Registrar of the High Court)
 
 ### 4 Authorisation to apply for search warrant
 
-[Section 43](../../../act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM274456), Mutual Assistance in Criminal Matters Act 1992
-
-**To** \[*full name*\], constable
-
-I have received a request from \[*country*\] under [section 43(1)](../../../act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM274456) of the Mutual Assistance in Criminal Matters Act 1992, to assist in obtaining \[*briefly describe the article or thing*\] by search and seizure.
-
-I am satisfied—
-
-- (a) that the request relates to a criminal matter in that foreign country in respect of the offence of \[*specify offence*\], being an offence punishable by imprisonment for a term of 2 years or more; and
-- (b) that there are reasonable grounds for believing that the article (*or* thing) is relevant to those proceedings and is located in New Zealand,—
-
-and in my opinion nothing in the [Mutual Assistance in Criminal Matters Act 1992](../../../act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM273056) precludes the granting of this request.
-
-I hereby authorise you to apply to an issuing officer (within the meaning of [section 3](../../../act/public/2012/24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012) for a search warrant in accordance with [section 44](../../../act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM274458) of the Mutual Assistance in Criminal Matters Act 1992 in respect of that article (*or* thing).
-
-Dated at: \[*place, date*\]
-
-Attorney-General:
-
 <details><summary>Amendment history</summary>
 
-- Schedule form 4: amended, on 1 October 2012, by [regulation 4(1)](../2012/242-mutual-assistance-in-criminal-matters-amendment-regulations-2012.md#DLM4687090) of the Mutual Assistance in Criminal Matters Amendment Regulations 2012 (SR 2012/242).
-- Schedule form 4: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Schedule form 4: amended, on 1 May 2000, by [regulation 3](../2000/34-mutual-assistance-in-criminal-matters-amendment-regulations-2000.md#DLM3412) of the Mutual Assistance in Criminal Matters Amendment Regulations 2000 (SR 2000/34).
+- Schedule form 4: revoked, on 1 October 2025, by [section 47](../../../act/public/2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991377) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM173050"></a>
 
@@ -404,6 +385,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39): [section 47](../../../act/public/2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991377)
 
 Witnesses and Interpreters Fees, Allowances, and Expenses Regulations 2023 (SL 2023/18): [regulation 16(1)](../2023/18-witnesses-and-interpreters-fees-allowances-and-expenses-regulations-2023.md#LMS814378)
 
