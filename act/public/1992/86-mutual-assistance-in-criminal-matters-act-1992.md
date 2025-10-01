@@ -9,9 +9,9 @@ assent: "1992-09-25"
 
 # Mutual Assistance in Criminal Matters Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/86/en/2023-07-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/86/en/2025-10-01B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 July 2023
+**Version as at:** 1 October 2025
 
 **Assent:** 25 September 1992
 
@@ -49,6 +49,8 @@ An Act to facilitate the provision and obtaining of international assistance in 
 
 **Commissioner** means the Commissioner of Police
 
+**constable** has the same meaning as in [section 4](../2008/72-policing-act-2008.md#DLM1102132) of the Policing Act 2008
+
 **convention country** means any foreign country that is a party to a convention referred to in column 1 of the table in the [Schedule](#DLM275002)
 
 **criminal investigation** means,—
@@ -65,7 +67,7 @@ An Act to facilitate the provision and obtaining of international assistance in 
 
 **document** has the same meaning as in [section 5(1)](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451012) of the Criminal Proceeds (Recovery) Act 2009
 
-**examination order** means an order issued under [section 107](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451302) of the Criminal Proceeds (Recovery) Act 2009
+**evidential material** has the same meaning as in [section 3(1)](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012
 
 **financial institution** has the same meaning as in [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) of the Financial Transactions Reporting Act 1996
 
@@ -113,12 +115,19 @@ an offence against the law of that foreign country
 
 **forfeiture order** has the same meaning as in [section 5(1)](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451012) of the Criminal Proceeds (Recovery) Act 2009
 
+**highly restricted surveillance** means—
+
+- (a) surveillance by means of an interception device; or
+- (b) trespass surveillance other than by means of a tracking device
+
 **instrument forfeiture order** has the same meaning as in [section 5(1)](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451012) of the Criminal Proceeds (Recovery) Act 2009
 
 **instrument of crime**,—
 
 - (a) in relation to [Part 2](#DLM274046), has the same meaning as in [section 5(1)](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451012) of the Criminal Proceeds (Recovery) Act 2009; and
 - (b) in relation to [Part 3](#DLM274075), means any property used, wholly or in part, to commit or facilitate the commission of a foreign qualifying forfeiture offence
+
+**interception device** has the same meaning as in [section 3(1)](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012
 
 **Judge** means a Judge of the High Court
 
@@ -135,8 +144,6 @@ an offence against the law of that foreign country
 **prisoner** means a person who is for the time being in the legal custody of any person under the [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848)
 
 **process** means any summons, warrant, order, or other document issued out of any court, or by any Judge, Master, District Court Judge, Justice, Community Magistrate, or Registrar
-
-**production order** means an order made under [section 105](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451299) of the Criminal Proceeds (Recovery) Act 2009
 
 **profit forfeiture order** has the same meaning as in [section 5(1)](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451012) of the Criminal Proceeds (Recovery) Act 2009
 
@@ -164,6 +171,8 @@ an offence against the law of that foreign country
   - (i) it is punishable by imprisonment for a term of 4 years or more; and
   - (ii) there are reasonable grounds to suspect that it is transnational in nature (as defined in articles 3(2) and 18(1) of that convention) and involves an organised criminal group (as defined in article 2(a) of that convention)
 
+**surveillance device** has the same meaning as in [section 3(1)](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012
+
 **tainted property**,—
 
 - (a) in relation to [Part 2](#DLM274046), has the same meaning as in [section 5(1)](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451012) of the Criminal Proceeds (Recovery) Act 2009; and
@@ -175,7 +184,13 @@ an offence against the law of that foreign country
     - (A) acquired as a result of more than 1 activity if at least 1 of those activities is a significant foreign criminal activity; or
     - (B) directly or indirectly derived from more than 1 activity if at least 1 of those activities is a significant foreign criminal activity
 
-**unlawfully benefited from significant foreign criminal activity** means a person has knowingly, directly or indirectly, derived a benefit from significant foreign criminal activity (whether or not the person deriving the benefit undertook or was involved in the significant foreign criminal activity).
+**tracking device** has the same meaning as in [section 3(1)](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012
+
+**trespass surveillance** has the same meaning as in [section 3(1)](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012
+
+**unlawfully benefited from significant foreign criminal activity** means a person has knowingly, directly or indirectly, derived a benefit from significant foreign criminal activity (whether or not the person deriving the benefit undertook or was involved in the significant foreign criminal activity)
+
+**visual surveillance device** has the same meaning as in [section 3(1)](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012.
 
 (2) A reference in this Act to criminal proceedings or a criminal investigation includes proceedings or investigations into the following matters:
 
@@ -210,10 +225,12 @@ a reference in this Act to the Central Authority of that foreign country, in rel
 
 - Section 2(1) **assets forfeiture order**: inserted, on 1 December 2009, by [section 5(1)](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935909) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
 - Section 2(1) **Commissioner**: inserted, on 1 December 2009, by [section 5(2)](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935909) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+- Section 2(1) **constable**: inserted, on 1 October 2025, by [section 29(1)](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991274) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
 - Section 2(1) **convention country**: inserted, on 1 March 1999, by [section 2](../1998/15-mutual-assistance-in-criminal-matters-amendment-act-1998.md#DLM425341) of the Mutual Assistance in Criminal Matters Amendment Act 1998 (1998 No 15).
 - Section 2(1) **convention country**: amended, on 18 June 2002, by [section 3(1)](../2002/23-mutual-assistance-in-criminal-matters-amendment-act-2002.md#DLM146230) of the Mutual Assistance in Criminal Matters Amendment Act 2002 (2002 No 23).
 - Section 2(1) **document**: substituted, on 1 December 2009, by [section 5(2)](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935909) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
-- Section 2(1) **examination order**: inserted, on 1 December 2009, by [section 5(2)](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935909) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+- Section 2(1) **evidential material**: inserted, on 1 October 2025, by [section 29(1)](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991274) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+- Section 2(1) **examination order**: repealed, on 1 October 2025, by [section 29(2)](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991274) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
 - Section 2(1) **financial institution**: substituted, on 1 December 2009, by [section 5(2)](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935909) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
 - Section 2(1) **foreign drug-dealing offence**: repealed, on 1 December 2009, by [section 5(3)](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935909) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
 - Section 2(1) **foreign forfeiture order**: substituted, on 1 December 2009, by [section 5(4)](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935909) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
@@ -223,8 +240,10 @@ a reference in this Act to the Central Authority of that foreign country, in rel
 - Section 2(1) **foreign restraining order**: substituted, on 1 December 2009, by [section 5(6)](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935909) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
 - Section 2(1) **foreign serious offence**: repealed, on 1 December 2009, by [section 5(7)](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935909) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
 - Section 2(1) **forfeiture order**: substituted, on 1 December 2009, by [section 5(9)](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935909) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+- Section 2(1) **highly restricted surveillance**: inserted, on 1 October 2025, by [section 29(1)](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991274) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
 - Section 2(1) **instrument forfeiture order**: inserted, on 1 December 2009, by [section 5(9)](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935909) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
 - Section 2(1) **instrument of crime**: inserted, on 1 December 2009, by [section 5(9)](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935909) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+- Section 2(1) **interception device**: inserted, on 1 October 2025, by [section 29(1)](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991274) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
 - Section 2(1) **monitoring order**: repealed, on 1 December 2009, by [section 5(10)](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935909) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
 - Section 2(1) **pecuniary penalty order**: repealed, on 1 December 2009, by [section 5(11)](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935909) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
 - Section 2(1) **penal institution**: repealed, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
@@ -232,7 +251,7 @@ a reference in this Act to the Central Authority of that foreign country, in rel
 - Section 2(1) **prisoner**: amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 2(1) **Proceeds of Crime Act**: repealed, on 1 December 2009, by [section 5(12)](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935909) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
 - Section 2(1) **process**: amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
-- Section 2(1) **production order**: substituted, on 1 December 2009, by [section 5(13)](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935909) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+- Section 2(1) **production order**: repealed, on 1 October 2025, by [section 29(2)](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991274) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
 - Section 2(1) **profit forfeiture order**: inserted, on 1 December 2009, by [section 5(13)](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935909) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
 - Section 2(1) **property**: substituted, on 1 December 2009, by [section 5(14)](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935909) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
 - Section 2(1) **property-tracking document**: repealed, on 1 December 2009, by [section 5(14)](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935909) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
@@ -241,8 +260,12 @@ a reference in this Act to the Central Authority of that foreign country, in rel
 - Section 2(1) **serious offence**: repealed, on 1 December 2009, by [section 5(15)](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935909) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
 - Section 2(1) **significant criminal activity**: inserted, on 1 December 2009, by [section 5(15)](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935909) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
 - Section 2(1) **significant foreign criminal activity**: inserted, on 1 December 2009, by [section 5(15)](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935909) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+- Section 2(1) **surveillance device**: inserted, on 1 October 2025, by [section 29(1)](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991274) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
 - Section 2(1) **tainted property**: substituted, on 1 December 2009, by [section 5(15)](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935909) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+- Section 2(1) **tracking device**: inserted, on 1 October 2025, by [section 29(1)](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991274) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+- Section 2(1) **trespass surveillance**: inserted, on 1 October 2025, by [section 29(1)](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991274) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
 - Section 2(1) **unlawfully benefited from significant foreign criminal activity**: added, on 1 December 2009, by [section 5(15)](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935909) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+- Section 2(1) **visual surveillance device**: inserted, on 1 October 2025, by [section 29(1)](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991274) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
 - Section 2(2): substituted, on 1 December 2009, by [section 5(16)](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935909) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
 - Section 2(6): added, on 18 June 2002, by [section 3(3)](../2002/23-mutual-assistance-in-criminal-matters-amendment-act-2002.md#DLM146230) of the Mutual Assistance in Criminal Matters Amendment Act 2002 (2002 No 23).
 
@@ -262,9 +285,9 @@ a reference in this Act to the Central Authority of that foreign country, in rel
 (2A) An investigation certified by the Attorney-General to have commenced in New Zealand relating to the restraint or forfeiture of property must be treated as a criminal investigation for the purposes of [Part 2](#DLM274046) if the property—
 
 - (a) is, or is proposed to be, the subject of an application for—
-  - (i) a restraining order under section 24A of the Criminal Proceeds (Recovery) Act 2009 (the **CPR Act**); or
+  - (i) a restraining order under [section 24A](../2009/8-criminal-proceeds-recovery-act-2009.md#LMS877544) of the Criminal Proceeds (Recovery) Act 2009 (the **CPR Act**); or
   - (ii) a type 2 assets forfeiture order (within the meaning of the CPR Act); or
-- (b) is the subject of a restraining order under section 24A of the CPR Act.
+- (b) is the subject of a restraining order under [section 24A](../2009/8-criminal-proceeds-recovery-act-2009.md#LMS877544) of the CPR Act.
 
 (2B) Subsection (2A) applies despite the related proceedings being civil in nature.
 
@@ -300,7 +323,7 @@ a reference in this Act to the Central Authority of that foreign country, in rel
 
 (2A) A proceeding certified by the Attorney-General to have been instituted in respect of the forfeiture or restraint of property by way of an application for any of the following orders must be treated as a criminal proceeding for the purposes of [Part 2](#DLM274046) despite being civil in nature:
 
-- (a) a restraining order under section 24A of the Criminal Proceeds (Recovery) Act 2009:
+- (a) a restraining order under [section 24A](../2009/8-criminal-proceeds-recovery-act-2009.md#LMS877544) of the Criminal Proceeds (Recovery) Act 2009:
 - (b) a type 2 assets forfeiture order (within the meaning of that Act).
 
 (3) A proceeding certified by the Central Authority of the requesting country to have been instituted in respect of the forfeiture or restraint of property that is, or is suspected on reasonable grounds to be or to be likely to be, any of the things referred to in subsection (4) must be treated as a criminal proceeding despite being civil in nature.
@@ -318,6 +341,18 @@ a reference in this Act to the Central Authority of that foreign country, in rel
 
 - Section 2B: inserted, on 1 December 2009, by [section 6](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935972) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
 - Section 2B(2A): inserted, on 27 July 2023, by [section 51](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS748188) of the Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6).
+
+</details>
+
+<a id="LMS1523983"></a>
+
+#### 2C Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS1524754) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 2C: inserted, on 1 October 2025, by [section 30](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS1024659) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
 
 </details>
 
@@ -566,15 +601,66 @@ Mutual Assistance in Criminal Matters Act 1987 s 21 (Aust)
 
 The Attorney-General may request a foreign country to assist in effecting service of any process where the Attorney-General is satisfied that, for the purposes of, or in connection with, any criminal matter, it is necessary or desirable to serve that process on a person or an authority in the foreign country.
 
-### Assistance in obtaining articles or things
+### Assistance in obtaining things
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 1 October 2025, by [section 31](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991280) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
 
 <a id="DLM274068"></a>
 
-#### 20 Assistance in obtaining article or thing
+#### 20 Assistance in obtaining thing
 
-(1) Subject to subsection (2), where the Attorney-General is satisfied that there are reasonable grounds for believing that an article or thing is in a foreign country and would, if produced, be relevant to any criminal matter in New Zealand, the Attorney-General may request the foreign country to assist in obtaining, by search and seizure if necessary, the article or thing.
+(1) The Attorney-General may request a foreign country to assist in obtaining or accessing a thing, by search and seizure if necessary, if satisfied that there are reasonable grounds to believe that the thing—
 
-(2) No request may be made under this section for assistance in obtaining an article or thing by search and seizure unless the Attorney-General is satisfied that there are reasonable grounds for believing that the article or thing would, if produced, be relevant to any criminal matter in respect of an offence against the law of New Zealand punishable by imprisonment for a term of 2 years or more.
+- (a) is in the foreign country or, if it is an intangible thing (for example, computer data or a computer program), is under the control of a person who is present in the foreign country; and
+- (b) is relevant to a criminal matter in respect of an offence against the law of New Zealand.
+
+(2) The Attorney-General may request assistance in obtaining the thing by search and seizure only if the offence is punishable by imprisonment for a term of 2 years or more.
+
+<details><summary>Amendment history</summary>
+
+- Section 20: replaced, on 1 October 2025, by [section 31](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991280) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
+
+### Assistance relating to surveillance devices
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 October 2025, by [section 31](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991280) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
+
+<a id="LMS1524004"></a>
+
+#### 20A Assistance in obtaining information by means of surveillance device
+
+(1) The Attorney-General may request a foreign country to assist in obtaining information by means of a surveillance device if satisfied that there are reasonable grounds to believe that—
+
+- (a) at least 1 of the following applies:
+  - (i) a place, vehicle, or other thing that would be the object of the surveillance is or will be in the foreign country:
+  - (ii) a person who would be the object of the surveillance is or will be present in the foreign country; and
+- (b) the information is or will be relevant to a criminal matter in respect of an offence against the law of New Zealand that is punishable by imprisonment for a term of 2 years or more.
+
+(2) If satisfied that there are reasonable grounds to believe that the foreign country would be likely to collect any of the information by means of highly restricted surveillance (if it were to grant the request), the Attorney-General may make the request only if the offence is an eligible offence for that surveillance.
+
+(3) In this section, **eligible offence**, for highly restricted surveillance, means—
+
+- (a) an offence that is punishable by imprisonment for a term of 7 years or more; or
+- (b) an offence against any of the following provisions of the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md):
+  - (i) for trespass surveillance other than by means of a tracking device, [section 16(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [16A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [42A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [42B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [43AA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [44AA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [44A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [50AA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [50A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [50B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [50C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [50CA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [50D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [53A(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), or [55A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md):
+  - (ii) for surveillance by means of an interception device, [section 16(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [16A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [42A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [42B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [44A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [50A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [50B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [50C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [50D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [53A(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), or [55A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md); or
+- (c) an offence against [section 25](../2013/53-psychoactive-substances-act-2013.md#DLM5043034), [26](../2013/53-psychoactive-substances-act-2013.md#DLM5043035), or [70](../2013/53-psychoactive-substances-act-2013.md#DLM5043096) of the Psychoactive Substances Act 2013; or
+- (d) an offence against [section 308A](../1961/43-crimes-act-1961.md#LMS834283) of the Crimes Act 1961.
+
+<details><summary>Amendment history</summary>
+
+- Section 20A: inserted, on 1 October 2025, by [section 31](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991280) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
 
 ### Request to enforce orders under Criminal Proceeds (Recovery) Act 2009
 
@@ -603,11 +689,11 @@ The Attorney-General may request a foreign country to assist in effecting servic
 
 </details>
 
-### Request to issue warrant or order in foreign country
+### Requests to issue warrants and orders similar to those under Criminal Proceeds (Recovery) Act 2009
 
 <details><summary>Amendment history</summary>
 
-- Heading: substituted, on 1 December 2009, by [section 8](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935976) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+- Heading: replaced, on 1 October 2025, by [section 32](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991282) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
 
 </details>
 
@@ -651,7 +737,23 @@ consents to the use of the evidence, information, document, or article for any o
 
 ## Part 3 Requests to New Zealand
 
+<a id="LMS1524075"></a>
+
+### Subpart 1 Preliminary provisions
+
+<details><summary>Amendment history</summary>
+
+- Subpart 1 heading: inserted, on 1 October 2025, by [section 33](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991284) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
+
 ### Preliminary provisions
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 October 2025, by [section 33](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991284) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
 
 <a id="DLM274077"></a>
 
@@ -887,7 +989,23 @@ Assistance under this Part may be provided to a requesting country subject to su
 
 Mutual Assistance in Criminal Matters Act 1987 s 9 (Aust)
 
+<a id="LMS1524118"></a>
+
+### Subpart 2 Assistance in locating or identifying persons
+
+<details><summary>Amendment history</summary>
+
+- Subpart 2 heading: inserted, on 1 October 2025, by [section 34](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991286) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
+
 ### Assistance in locating or identifying persons
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 October 2025, by [section 34](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991286) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
 
 <a id="DLM274412"></a>
 
@@ -914,7 +1032,23 @@ the Attorney-General may authorise, in writing, assistance in accordance with th
 
 </details>
 
+<a id="LMS1524120"></a>
+
+### Subpart 3 Assistance in obtaining evidence in New Zealand
+
+<details><summary>Amendment history</summary>
+
+- Subpart 3 heading: inserted, on 1 October 2025, by [section 35](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991288) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
+
 ### Assistance in obtaining evidence in New Zealand
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 October 2025, by [section 35](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991288) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
 
 <a id="DLM274415"></a>
 
@@ -1012,7 +1146,23 @@ Nothing in this Act limits or affects the [Evidence Act 2006](../2006/69-evidenc
 
 </details>
 
+<a id="LMS1524122"></a>
+
+### Subpart 4 Assistance in arranging attendance of person in foreign country
+
+<details><summary>Amendment history</summary>
+
+- Subpart 4 heading: inserted, on 1 October 2025, by [section 36](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991290) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
+
 ### Assistance in obtaining attendance of persons in foreign country
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 October 2025, by [section 36](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991290) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
 
 <a id="DLM274424"></a>
 
@@ -1213,56 +1363,130 @@ Mutual Assistance in Criminal Matters Act 1987 s 29 (Aust)
 
 </details>
 
+<a id="LMS1524130"></a>
+
+### Subpart 5 Requests for search warrants and production orders
+
+<details><summary>Amendment history</summary>
+
+- Subpart 5 heading: inserted, on 1 October 2025, by [section 37](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991299) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
+
+### Interpretation
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 1 October 2025, by [section 37](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991299) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
+
+<a id="LMS1524129"></a>
+
+#### 42A Interpretation
+
+(1) In this subpart,—
+
+**document** has the same meaning as in [section 70](../2012/24-search-and-surveillance-act-2012.md#DLM2136737) of the Search and Surveillance Act 2012
+
+**notifiable person** has the same meaning as in [section 49A](#LMS1524194).
+
+(2) In this subpart, a reference to a thing that is produced under a production order is a reference to a document that is produced under a production order.
+
+<details><summary>Amendment history</summary>
+
+- Section 42A: inserted, on 1 October 2025, by [section 37](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991299) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
+
+### Requests
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 October 2025, by [section 38](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991307) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
+
+<a id="LMS1524134"></a>
+
+#### 43 Assistance in obtaining thing
+
+(1) A foreign country may request the Attorney-General to assist in obtaining—
+
+- (a) a thing under a search warrant; or
+- (b) a document under a production order.
+
+(2) The Attorney-General may authorise the New Zealand Police to apply to a Judge for a search warrant or a production order under this subpart if the Attorney-General is satisfied—
+
+- (a) that the request relates to a criminal matter in respect of an offence against the law of that foreign country that is punishable by imprisonment for a term of 2 years or more; and
+- (b) that there are reasonable grounds to believe that the thing or document is relevant to the criminal matter; and
+- (c) that there are reasonable grounds to believe that,—
+  - (i) for a request for assistance in obtaining a thing under a search warrant, the thing is in New Zealand; or
+  - (ii) for a request for assistance in obtaining a document under a production order, the document is in the possession or under the control of a person who could be served and comply with the order in New Zealand if it were made (for example, because they are an individual living in New Zealand or a company that is registered in New Zealand).
+
+<details><summary>Amendment history</summary>
+
+- Section 43: replaced, on 1 October 2025, by [section 38](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991307) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
+
 ### Search warrants
 
-<a id="DLM274456"></a>
-
-#### 43 Assistance in obtaining article or thing by search and seizure
-
-(1) A foreign country may request the Attorney-General to assist in obtaining an article or thing by search and seizure.
-
-(2) Where, on receipt of a request made under subsection (1) by a foreign country, the Attorney-General is satisfied—
-
-- (a) that the request relates to a criminal matter in that foreign country in respect of an offence punishable by imprisonment for a term of 2 years or more; and
-- (b) that there are reasonable grounds for believing that an article or thing relevant to the proceedings is located in New Zealand,—
-
-the Attorney-General may authorise a constable, to apply to an issuing officer (within the meaning of [section 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012) for a search warrant in accordance with [section 44](#DLM274458) of this Act.
-
-Mutual Assistance in Criminal Matters Act 1987 s 15(1) (Aust)
-
 <details><summary>Amendment history</summary>
 
-- Section 43(1): amended, on 1 March 1999, by [section 9](../1998/15-mutual-assistance-in-criminal-matters-amendment-act-1998.md#DLM425348) of the Mutual Assistance in Criminal Matters Amendment Act 1998 (1998 No 15).
-- Section 43(2): amended, on 1 October 2012, by [section 335(2)](../2012/24-search-and-surveillance-act-2012.md#DLM2137145) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 43(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Heading: inserted, on 1 October 2025, by [section 38](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991307) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
 
 </details>
 
-<a id="DLM274458"></a>
+<a id="LMS1524208"></a>
 
-#### 44 Search warrants
+#### 44 Applications, issue, etc
 
-(1) An issuing officer who, on an application made in the manner provided in [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781) of Part 4 of the Search and Surveillance Act 2012, is satisfied that there are reasonable grounds for believing that there is in or on any place or thing—
+(1) If the Attorney-General authorises the New Zealand Police to apply for a search warrant, a constable may apply for a search warrant in the manner provided in [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781) of Part 4 of the Search and Surveillance Act 2012.
 
-- (a) any thing upon or in respect of which any offence under the law of a foreign country punishable by imprisonment for a term of 2 years or more has been, or is suspected of having been, committed; or
-- (b) any thing which there are reasonable grounds for believing will be evidence as to the commission of any such offence; or
-- (c) any thing which there are reasonable grounds for believing is intended to be used for the purpose of committing any such offence—
+(2) On an application by a constable to a Judge, the Judge may issue a search warrant in relation to a place, vehicle, or other thing if satisfied that there are reasonable grounds—
 
-may issue a search warrant in respect of that thing.
+- (a) to suspect that an offence against the law of a foreign country punishable by imprisonment for a term of 2 years or more has been or will be committed; and
+- (b) to believe that the search will find evidential material in respect of the offence in or on the place, vehicle, or other thing.
 
-(2) An application for a warrant under subsection (1) may be made only by a constable authorised under [section 43(2)](#DLM274456).
+(3) [Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770) of the Search and Surveillance Act 2012, except for [subpart 6](../2012/24-search-and-surveillance-act-2012.md#DLM2136860) of that Part, applies in relation to an application made, and a search warrant issued, under this section.
 
-(3) The provisions of [Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770) of the Search and Surveillance Act 2012 (except [subpart 6](../2012/24-search-and-surveillance-act-2012.md#DLM2136860)) apply.
+(4) For that purpose, a reference in [section 101](../2012/24-search-and-surveillance-act-2012.md#DLM2136792) of that Act (retention of documents) to the District Court is to be read as if it were a reference to the High Court.
 
 <details><summary>Amendment history</summary>
 
-- Section 44(1): amended, on 1 October 2012, by [section 335(3)](../2012/24-search-and-surveillance-act-2012.md#DLM2137145) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 44(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 44(3): inserted, on 1 October 2012, by [section 335(4)](../2012/24-search-and-surveillance-act-2012.md#DLM2137145) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 44: replaced, on 1 October 2025, by [section 38](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991307) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
 
 </details>
 
-<a id="DLM274459"></a>
+### Production orders
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 October 2025, by [section 38](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991307) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
+
+<a id="LMS1524162"></a>
+
+#### 45 General provisions: applications and making
+
+(1) If the Attorney-General authorises the New Zealand Police to apply for a production order, a constable may apply to a Judge for a production order.
+
+(2) On an application by a constable, a Judge may make a production order against a person if satisfied that there are reasonable grounds—
+
+- (a) to suspect that an offence against the law of a foreign country punishable by imprisonment for a term of 2 years or more has been or will be committed; and
+- (b) to believe that the document sought by the proposed order—
+  - (i) is evidential material in respect of the offence; and
+  - (ii) is in the possession or under the control of the person, or will come into the possession or under the control of the person while the order is in force.
+
+<details><summary>Amendment history</summary>
+
+- Section 45: inserted, on 1 October 2025, by [section 38](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991307) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
+
+<a id="LMS1524179"></a>
 
 #### 45 Form and content of search warrant
 
@@ -1274,7 +1498,59 @@ may issue a search warrant in respect of that thing.
 
 *\[Repealed\]*
 
-<a id="DLM274460"></a>
+<a id="LMS1524180"></a>
+
+#### 46 Applicable provisions of Search and Surveillance Act 2012
+
+**Provisions about applications for production orders**
+
+(1) [Section 71(2)](../2012/24-search-and-surveillance-act-2012.md#DLM2136746) of the Search and Surveillance Act 2012 applies to an application made under [section 45](#LMS1524162).
+
+(2) The following provisions of the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500) apply in relation to an application made under [section 45](#LMS1524162):
+
+- (a) [section 98(2)](../2012/24-search-and-surveillance-act-2012.md#DLM2136789) (requirements for further information):
+- (b) [section 99](../2012/24-search-and-surveillance-act-2012.md#DLM2136790) (verification of an application):
+- (c) [section 100](../2012/24-search-and-surveillance-act-2012.md#DLM2136791) (mode of an application):
+- (d) [section 101](../2012/24-search-and-surveillance-act-2012.md#DLM2136792) (retention of documents about applications).
+
+(3) Those provisions apply as if—
+
+- (a) a reference in those provisions to an application for a search warrant, or to a search warrant, included (respectively) a reference to an application, or to a production order, made under [section 45](#LMS1524162); and
+- (b) a reference in those provisions to the District Court were a reference to the High Court.
+
+**Provisions about production orders**
+
+(4) The following provisions of the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500) apply in relation to a production order made under [section 45](#LMS1524162):
+
+- (a) [section 75](../2012/24-search-and-surveillance-act-2012.md#DLM2136750) (form and content of a production order):
+- (b) [section 76](../2012/24-search-and-surveillance-act-2012.md#DLM2136751) (duration of a production order):
+
+(5) The following provisions of the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500) apply in relation to a production order made under [section 45](#LMS1524162) as if a reference in those provisions to an investigation were a reference to the criminal matter concerned:
+
+- (a) [section 78](../2012/24-search-and-surveillance-act-2012.md#DLM2136753) (documents produced under a production order):
+- (b) [section 79](../2012/24-search-and-surveillance-act-2012.md#DLM2136754) (requiring a copy of a retained document to be given).
+
+(6) [Section 105](../2012/24-search-and-surveillance-act-2012.md#DLM2136797) of the Search and Surveillance Act 2012 (transmission of a search warrant) applies in relation to a production order made under [section 45](#LMS1524162) as if a reference in [section 105](../2012/24-search-and-surveillance-act-2012.md#DLM2136797) of that Act to a search warrant included a reference to that production order.
+
+(7) [Section 107](../2012/24-search-and-surveillance-act-2012.md#DLM2136799) of the Search and Surveillance Act 2012 (when a search warrant is invalid) applies to a production order made under [section 45](#LMS1524162)—
+
+- (a) as if a reference in [section 107](../2012/24-search-and-surveillance-act-2012.md#DLM2136799) of that Act to a search warrant were a reference to that production order; and
+- (b) as if a reference in [section 107](../2012/24-search-and-surveillance-act-2012.md#DLM2136799) of that Act to the grounds or conditions for lawful issue of a warrant were a reference to the matters that the Judge must be satisfied of under [section 45(2)](#LMS1524162).
+
+(8) The following provisions of [Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770) of the Search and Surveillance Act 2012 apply in relation to a production order made under [section 45](#LMS1524162):
+
+- (a) [subpart 5](../2012/24-search-and-surveillance-act-2012.md#DLM2136842) (privilege and confidentiality):
+- (b) [subpart 7](../2012/24-search-and-surveillance-act-2012.md#DLM2136877) (immunities):
+- (c) [subpart 9](../2012/24-search-and-surveillance-act-2012.md#DLM2136888) (offences):
+- (d) [subpart 10](../2012/24-search-and-surveillance-act-2012.md#DLM2136896) (miscellaneous provisions dealing with the effect of court proceedings and with service of orders and notices).
+
+<details><summary>Amendment history</summary>
+
+- Section 46: inserted, on 1 October 2025, by [section 38](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991307) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
+
+<a id="LMS1524210"></a>
 
 #### 46 Powers conferred by warrant
 
@@ -1286,7 +1562,7 @@ may issue a search warrant in respect of that thing.
 
 *\[Repealed\]*
 
-<a id="DLM274461"></a>
+<a id="LMS1524212"></a>
 
 #### 46A Power to stop vehicles
 
@@ -1298,7 +1574,7 @@ may issue a search warrant in respect of that thing.
 
 *\[Repealed\]*
 
-<a id="DLM274463"></a>
+<a id="LMS1524214"></a>
 
 #### 47 Person executing warrant to produce evidence of authority
 
@@ -1310,7 +1586,7 @@ may issue a search warrant in respect of that thing.
 
 *\[Repealed\]*
 
-<a id="DLM274464"></a>
+<a id="LMS1524216"></a>
 
 #### 48 Notice of execution of warrant
 
@@ -1322,33 +1598,681 @@ may issue a search warrant in respect of that thing.
 
 *\[Repealed\]*
 
-<a id="DLM274465"></a>
-
-#### 49 Custody and disposal of things seized
-
-(1) Where any constable seizes any thing pursuant to a warrant issued under [section 44](#DLM274458), that constable shall deliver the thing into the custody of the Commissioner of Police.
-
-(2) Where a thing is delivered into the custody of the Commissioner of Police under subsection (1), the Commissioner of Police shall arrange for the thing to be kept for a period not exceeding 1 month from the day on which the thing was seized pending a direction in writing from the Attorney-General as to the manner in which the thing is to be dealt with (which may include a direction that the thing be sent to an appropriate authority of a foreign country).
-
-(3) Where, before the expiry of the period referred to in subsection (2), the Attorney-General gives a direction in respect of the thing, the thing shall be dealt with in accordance with the direction.
-
-(4) If no direction is given by the Attorney-General before the expiry of the period referred to in subsection (2), the Commissioner of Police shall arrange for the thing to be returned to the person from whose possession it was seized as soon as practicable after that period has expired.
+### Custody and disposal of things seized or produced
 
 <details><summary>Amendment history</summary>
 
-- Section 49(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Heading: inserted, on 1 October 2025, by [section 39](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991323) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
 
 </details>
 
-<a id="DLM274466"></a>
+<a id="LMS1524223"></a>
 
-#### 50 Attorney-General to provide certificate as to search and seizure
+#### 49 General provisions
 
-Where, pursuant to a request made under [section 43](#DLM274456) by a foreign country, a search warrant is issued under [section 44](#DLM274458), the Attorney-General shall, at the request of the Central Authority of that foreign country, provide such certification as that Central Authority may require concerning the result of any search conducted pursuant to the warrant, the place and circumstances of the seizure of any thing pursuant to the warrant, and the custody of any thing so seized.
+(1) Any thing seized or produced under a search warrant issued or a production order made under this subpart must—
+
+- (a) be delivered into the custody of the Commissioner; and
+- (b) be kept in the custody of the Commissioner until otherwise dealt with in accordance with this section.
+
+(2) The thing must be dealt with in accordance with any written direction that the Attorney-General gives to the Commissioner (subject to [section 49A](#LMS1524194)).
+
+(3) The Commissioner must arrange for the thing to be returned to the appropriate person, as soon as practicable after the prescribed period for the thing ends, if the Attorney-General has not given a direction under this section, or a copy of a [section 49A](#LMS1524194) notice, relating to the thing to the Commissioner before the end of that prescribed period.
+
+(4) In this section,—
+
+**appropriate person**, for the return of a thing, means the person who—
+
+- (a) possessed the thing immediately before it was seized under the search warrant; or
+- (b) produced it under the production order
+
+**prescribed period**, in relation to a thing, means the period of 1 month starting on the day on which the thing is seized or produced
+
+**section 49A notice** means a written notice given by the Attorney-General under [section 49A](#LMS1524194).
+
+<details><summary>Amendment history</summary>
+
+- Section 49: replaced, on 1 October 2025, by [section 39](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991323) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
+
+<a id="LMS1524194"></a>
+
+#### 49A Sending thing out of New Zealand
+
+(1) The Attorney-General may direct the Commissioner under [section 49](#LMS1524223) to arrange for the thing—
+
+- (a) to be transferred to the custody of the Attorney-General, or of any other person specified in the direction, for sending to an appropriate authority of a foreign country; or
+- (b) to be sent to an appropriate authority of a foreign country.
+
+(2) However, the thing may be sent out of New Zealand only if—
+
+- (a) one of the following applies:
+  - (i) the Attorney-General has given written notice to each notifiable person of the Attorney-General’s intention to give a direction that would result in the thing being sent out of New Zealand and has provided a copy of that notice to the Commissioner:
+  - (ii) the Attorney-General is satisfied that the notifiable person is deceased, or that all reasonable steps have been taken to identify or contact the person but the person cannot be identified or contacted:
+  - (iii) a Judge has dispensed with the obligation to give written notice to the notifiable person under [section 49B](#LMS1524195); and
+- (b) any proceeding in New Zealand that is commenced by a notifiable person and relates to the search warrant, production order, or the proposed direction has been finally disposed of; and
+- (c) the foreign country has given undertakings about any matter that the Attorney-General considers appropriate.
+
+(3) Subsection (2)(b) does not prevent the thing from being sent out of New Zealand with the agreement of the notifiable person referred to in that provision.
+
+(4) A notice that is required to be given under this section to a notifiable person must be given at least 10 working days before a direction of a kind referred to in subsection (1) is given.
+
+(5) The notice must inform the notifiable person of each of the following:
+
+- (a) the terms of the proposed direction (but only to the extent that it relates to the thing):
+- (b) the date on which the Attorney-General proposes to give the direction:
+- (c) that the notice is given for the purposes of subsection (2)(a):
+- (d) the effect of subsections (2) and (3):
+- (e) any specific or general arrangements that may apply to the return, disposal, destruction, or forfeiture of the thing:
+- (f) a physical or an electronic address that the notifiable person may use for inquiries or other communications about the notice and proposed direction.
+
+(6) [Section 181](../2012/24-search-and-surveillance-act-2012.md#DLM2136898) of the Search and Surveillance Act 2012 applies to the giving of a notice for the purposes of this section in the same way as it applies to the giving of a notice for the purposes of that Act.
+
+(7) In this section, **notifiable person**, in relation to a thing, means—
+
+- (a) any person who has been identified in connection with the request under [section 43](#LMS1524134) as someone who it is suspected has committed or will commit the offence concerned; or
+- (b) in the case of a thing that was seized under a search warrant,—
+  - (i) the person who appears to the Attorney-General to be the owner of the thing; or
+  - (ii) the person who possessed the thing immediately before it was seized under a search warrant; or
+  - (iii) the occupier of the place, or the person in charge of the vehicle or other thing, from which the seizure took place; or
+- (c) in the case of a thing that was produced under a production order and contains information about an identifiable individual, that individual (but only if the central purpose of the production order was to obtain information about that individual); or
+- (d) any other person who the Attorney-General is satisfied there are reasonable grounds to suspect has committed or will commit the offence concerned.
+
+<details><summary>Amendment history</summary>
+
+- Section 49A: inserted, on 1 October 2025, by [section 39](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991323) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
+
+<a id="LMS1524195"></a>
+
+#### 49B Dispensing with obligation to give notice
+
+**Application**
+
+(1) The Attorney-General may authorise the New Zealand Police to apply for a dispensation from the Attorney-General’s obligation to give notice under [section 49A](#LMS1524194) of the Attorney-General’s intention to direct that a thing seized under a search warrant or produced under a production order be sent out of New Zealand.
+
+(2) If the Attorney-General authorises the New Zealand Police to apply for a dispensation from the Attorney-General’s obligation to give notice under that section relating to a thing, a constable may apply to a Judge for a dispensation from that obligation to give notice relating to the thing.
+
+(3) A constable may make the application after the application for the search warrant or production order is made but before the Attorney-General makes a direction of a kind referred to in [section 49A(1)](#LMS1524194).
+
+(4) A constable may also make the application at the same time as applying for—
+
+- (a) a search warrant that would authorise the seizure of the thing; or
+- (b) a production order that would require a person to produce the thing.
+
+**Test for dispensation**
+
+(5) The Judge may dispense with the Attorney-General’s obligation to give any notice under [section 49A](#LMS1524194) relating to the thing if the Judge is satisfied—
+
+- (a) that compliance with that obligation would endanger the safety of any person; or
+- (b) that—
+  - (i) compliance with that obligation would prejudice ongoing investigations (whether relating to an offence against the law of a foreign country or New Zealand) or proceedings for an offence against the law of a foreign country; and
+  - (ii) the public interest in avoiding that prejudice outweighs the public interest in the Attorney-General giving the notice.
+
+(6) The public interest in avoiding prejudice to ongoing investigations or proceedings includes the public interest in avoiding that prejudice so as to maintain co-operation between New Zealand and the foreign country concerned in respect of criminal investigations or criminal proceedings.
+
+(7) The public interest in avoiding prejudice to ongoing proceedings includes the public interest in avoiding undue delay of those proceedings.
+
+(8) The public interest in the Attorney-General giving the notice includes the public interest in ensuring that the seized or produced thing is not sent out of New Zealand before—
+
+- (a) the notifiable person concerned has an opportunity—
+  - (i) to commence proceedings in New Zealand challenging the legality of the proposed direction or the issue, making, or execution of the search warrant or production order; and
+  - (ii) to obtain an order that the thing not be sent out of New Zealand; and
+- (b) if the notifiable person commences proceedings of that kind, those proceedings are finally disposed of or the notifiable person agrees to the thing being sent out of New Zealand.
+
+**Conditions on dispensation**
+
+(9) The Judge may impose any conditions on a dispensation under this section that relate to sending the thing out of New Zealand.
+
+(10) Those conditions may include a condition requiring steps to be taken to avoid the risk of things seized or produced under the warrant or production order being sent out of New Zealand that are not evidential material in respect of the offence concerned.
+
+(11) If a constable applies for the dispensation at the same time as applying for a search warrant, the conditions of the dispensation may be included as conditions of the warrant.
+
+<details><summary>Amendment history</summary>
+
+- Section 49B: inserted, on 1 October 2025, by [section 39](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991323) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
+
+### Certificate
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 October 2025, by [section 39](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991323) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
+
+<a id="LMS1524224"></a>
+
+#### 50 Attorney-General to provide certificate as to search and seizure, or production
+
+(1) If a search warrant or a production order is issued or made under this subpart, the Attorney-General must, at the request of the Central Authority of the foreign country concerned, provide a certificate to the Central Authority about the relevant matters.
+
+(2) The **relevant matters**, for a search warrant, are—
+
+- (a) the result of any search conducted under the warrant; and
+- (b) if any thing was seized under the warrant,—
+  - (i) the place at which the thing was seized; and
+  - (ii) the circumstances in which the thing was seized; and
+  - (iii) the custody of the thing.
+
+(3) The **relevant matters**, for a production order, are—
+
+- (a) the result of the production order; and
+- (b) the custody of documents produced under the order.
+
+<details><summary>Amendment history</summary>
+
+- Section 50: replaced, on 1 October 2025, by [section 39](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991323) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
+
+<a id="LMS1524507"></a>
+
+### Subpart 6 Requests for surveillance device warrants
+
+<details><summary>Amendment history</summary>
+
+- Subpart 6 heading: inserted, on 1 October 2025, by [section 40](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991368) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
+
+### Interpretation
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 October 2025, by [section 40](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991368) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
+
+<a id="LMS1524473"></a>
+
+#### 50A Interpretation
+
+In this subpart,—
+
+**District Court Judge** means a Judge appointed under the [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200)
+
+**eligible offence**, for highly restricted surveillance, means—
+
+- (a) an offence that would be punishable by imprisonment for a term of 7 years or more if the offence were committed in New Zealand; or
+- (b) an offence that relates to the same or substantially similar conduct as an offence against any of the following provisions of the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md):
+  - (i) for trespass surveillance other than by means of a tracking device, [section 16(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [16A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [42A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [42B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [43AA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [44AA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [44A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [50AA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [50A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [50B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [50C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [50CA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [50D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [53A(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), or [55A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md):
+  - (ii) for surveillance by means of an interception device, section [16(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [16A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [42A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [42B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [44A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [50A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [50B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [50C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [50D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [53A(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), or [55A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md); or
+- (c) an offence that relates to the same or substantially similar conduct as an offence against [section 25](../2013/53-psychoactive-substances-act-2013.md#DLM5043034), [26](../2013/53-psychoactive-substances-act-2013.md#DLM5043035), or [70](../2013/53-psychoactive-substances-act-2013.md#DLM5043096) of the Psychoactive Substances Act 2013; or
+- (d) an offence against [section 308A](../1961/43-crimes-act-1961.md#LMS834283) of the Crimes Act 1961
+
+**material** includes intangible material (for example, computer data or a computer program)
+
+**raw surveillance data**—
+
+- (a) means actual video recordings or actual audio recordings; and
+- (b) includes full transcripts, or substantial parts of transcripts, of audio recordings.
+
+<details><summary>Amendment history</summary>
+
+- Section 50A: inserted, on 1 October 2025, by [section 40](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991368) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
+
+### Requests
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 October 2025, by [section 40](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991368) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
+
+<a id="LMS1524475"></a>
+
+#### 50B Assistance in obtaining evidential material under surveillance device warrant
+
+(1) A foreign country may request the Attorney-General to assist in obtaining information under a surveillance device warrant.
+
+(2) The Attorney-General may authorise the New Zealand Police to apply to a Judge for a surveillance device warrant under this subpart if satisfied that—
+
+- (a) the request relates to a criminal matter in respect of an offence against the law of the foreign country that would be punishable by imprisonment for a term of 2 years or more if the offence were committed in New Zealand; and
+- (b) there are reasonable grounds to believe that the information that would be obtained under the proposed surveillance device warrant if it were issued is relevant to the criminal matter; and
+- (c) there are reasonable grounds to believe that—
+  - (i) a place, vehicle, or other thing that would be the object of the surveillance device warrant if that warrant were issued is or will be in New Zealand; or
+  - (ii) a person who would be the object of the surveillance device warrant if that warrant were issued is or will be present in New Zealand; and
+- (d) the foreign country has given appropriate undertakings about—
+  - (i) retaining or destroying raw surveillance data, excerpts from raw surveillance data, and any information obtained from raw surveillance data; and
+  - (ii) any other matter that the Attorney-General considers appropriate.
+
+<details><summary>Amendment history</summary>
+
+- Section 50B: inserted, on 1 October 2025, by [section 40](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991368) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
+
+### General provisions: applications, issue, and authorised activities
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 October 2025, by [section 40](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991368) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
+
+<a id="LMS1524477"></a>
+
+#### 50C Applications, issue, and authorised activities
+
+(1) If the Attorney-General authorises the New Zealand Police to apply for a surveillance device warrant, a constable may apply to a Judge for a surveillance device warrant.
+
+(2) On an application by a constable to a Judge, the Judge may issue a surveillance device warrant if satisfied that there are reasonable grounds—
+
+- (a) to suspect that an offence against the law of a foreign country has been or will be committed that would be punishable by imprisonment for a term of 2 years or more if the offence were committed in New Zealand; and
+- (b) to believe that the proposed use of the surveillance warrant will obtain information that is evidential material in respect of the offence.
+
+(3) The surveillance device warrant may authorise 1 or more of the activities specified in [section 46(1)](../2012/24-search-and-surveillance-act-2012.md#DLM2136695) of the Search and Surveillance Act 2012.
+
+(4) However, the Judge may issue a surveillance device warrant that allows highly restricted surveillance only if also satisfied that there are reasonable grounds to suspect that the offence is an eligible offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 50C: inserted, on 1 October 2025, by [section 40](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991368) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
+
+### Other applicable provisions of Search and Surveillance Act 2012
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 October 2025, by [section 40](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991368) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
+
+<a id="LMS1524479"></a>
+
+#### 50D Applications and retention of documents
+
+(1) [Section 49](../2012/24-search-and-surveillance-act-2012.md#DLM2136703) of the Search and Surveillance Act 2012 applies in relation to an application made under this subpart.
+
+(2) The following provisions of the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500) apply in relation to an application made under this subpart:
+
+- (a) [section 98(2)](../2012/24-search-and-surveillance-act-2012.md#DLM2136789) (requirements for further information):
+- (b) [section 99](../2012/24-search-and-surveillance-act-2012.md#DLM2136790) (verification of an application):
+- (c) [section 100](../2012/24-search-and-surveillance-act-2012.md#DLM2136791) (mode of an application):
+- (d) [section 101](../2012/24-search-and-surveillance-act-2012.md#DLM2136792) (retention of documents).
+
+(3) Those provisions apply as if—
+
+- (a) a reference in those provisions to an application for a search warrant or to a search warrant included (respectively) a reference to an application made or a surveillance device warrant issued under this subpart; and
+- (b) a reference in those provisions to the District Court were a reference to the High Court.
+
+<details><summary>Amendment history</summary>
+
+- Section 50D: inserted, on 1 October 2025, by [section 40](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991368) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
+
+<a id="LMS1524480"></a>
+
+#### 50E Restriction on issue of warrant facilitating surveillance of communications between lawyer and client
+
+[Section 54](../2012/24-search-and-surveillance-act-2012.md#DLM2136708) of the Search and Surveillance Act 2012 applies in relation to the issue of a surveillance device warrant under this subpart.
+
+<details><summary>Amendment history</summary>
+
+- Section 50E: inserted, on 1 October 2025, by [section 40](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991368) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
+
+<a id="LMS1524481"></a>
+
+#### 50F Form and content of warrant
+
+(1) [Section 55](../2012/24-search-and-surveillance-act-2012.md#DLM2136709) of the Search and Surveillance Act 2012 applies in relation to a surveillance device warrant issued under this subpart.
+
+(2) For that purpose, a reference in that section to a provision of the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500) that is applied by this subpart is to be read as a reference to that provision as so applied.
+
+(3) [Section 55(3)(h)](../2012/24-search-and-surveillance-act-2012.md#DLM2136709) of that Act, as applied by this section, does not authorise highly restricted surveillance.
+
+<details><summary>Amendment history</summary>
+
+- Section 50F: inserted, on 1 October 2025, by [section 40](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991368) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
+
+<a id="LMS1524482"></a>
+
+#### 50G Persons authorised by warrant
+
+[Section 56](../2012/24-search-and-surveillance-act-2012.md#DLM2136711) of the Search and Surveillance Act 2012 applies to a surveillance device warrant issued under this subpart.
+
+<details><summary>Amendment history</summary>
+
+- Section 50G: inserted, on 1 October 2025, by [section 40](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991368) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
+
+<a id="LMS1524483"></a>
+
+#### 50H Surveillance device warrant reports
+
+**Timing and content of report**
+
+(1) [Section 59](../2012/24-search-and-surveillance-act-2012.md#DLM2136715) of the Search and Surveillance Act 2012 applies in relation to a surveillance device warrant issued under this subpart, with the following modifications:
+
+- (a) a reference in that section to a provision of the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500) that is applied by this subpart is to be read as a reference to that provision as so applied:
+- (b) a reference in that section to criminal proceedings is a reference only to criminal proceedings brought in New Zealand.
+
+**Judge’s actions on receipt of report**
+
+(2) [Section 61(1)](../2012/24-search-and-surveillance-act-2012.md#DLM2136717) of the Search and Surveillance Act 2012 applies in relation to a surveillance device warrant issued under this subpart, as modified by this section.
+
+(3) A reference in [section 61(1)](../2012/24-search-and-surveillance-act-2012.md#DLM2136717) of that Act to a surveillance device warrant report received under [section 59](../2012/24-search-and-surveillance-act-2012.md#DLM2136715) of that Act is to be read as a reference to a report received under subsection (1).
+
+(4) A Judge may make an order under subsection (2) that a person who is the subject of surveillance be notified only if the Judge is satisfied—
+
+- (a) that the public interest in notifying the person outweighs potential prejudice to any 1 or more of the following:
+  - (i) any investigation of the New Zealand Police:
+  - (ii) the safety of informants or undercover officers:
+  - (iii) the supply of information to the New Zealand Police:
+  - (iv) any international relationships of New Zealand, including of the New Zealand Police:
+  - (v) New Zealand’s interest in maintaining co-operation with the foreign country concerned in respect of criminal investigations; and
+- (b) that one or both of the following apply:
+  - (i) the warrant should not have been issued:
+  - (ii) there has been a serious breach of any of the conditions of the warrant or of any applicable legislation.
+
+<details><summary>Amendment history</summary>
+
+- Section 50H: inserted, on 1 October 2025, by [section 40](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991368) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
+
+<a id="LMS1524484"></a>
+
+#### 50I Raw surveillance data and other information acquired by assistant
+
+[Section 64A](../2012/24-search-and-surveillance-act-2012.md#LMS1464217) of the Search and Surveillance Act 2012 applies in relation to a surveillance device warrant issued under this subpart.
+
+<details><summary>Amendment history</summary>
+
+- Section 50I: inserted, on 1 October 2025, by [section 40](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991368) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
+
+<a id="LMS1524485"></a>
+
+#### 50J Transmission of warrant
+
+[Section 105](../2012/24-search-and-surveillance-act-2012.md#DLM2136797) of the Search and Surveillance Act 2012 applies in relation to a surveillance device warrant issued under this subpart as if a reference in that section to a search warrant were a reference to that surveillance device warrant.
+
+<details><summary>Amendment history</summary>
+
+- Section 50J: inserted, on 1 October 2025, by [section 40](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991368) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
+
+<a id="LMS1524486"></a>
+
+#### 50K When warrant is invalid
+
+[Section 107](../2012/24-search-and-surveillance-act-2012.md#DLM2136799) of the Search and Surveillance Act 2012 applies to a surveillance device warrant issued under this subpart—
+
+- (a) as if a reference in that section to a search warrant were a reference to that surveillance device warrant; and
+- (b) as if a reference in that section to the grounds or conditions for lawful issue of a search warrant were a reference to the matters that the Judge must be satisfied of under [section 50C(2)](#LMS1524477) and (if applicable) section 50C(4).
+
+<details><summary>Amendment history</summary>
+
+- Section 50K: inserted, on 1 October 2025, by [section 40](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991368) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
+
+<a id="LMS1524487"></a>
+
+#### 50L Privilege and confidentiality
+
+[Subpart 5](../2012/24-search-and-surveillance-act-2012.md#DLM2136842) of Part 4 of the Search and Surveillance Act 2012 applies in relation to a surveillance device warrant issued under this subpart.
+
+<details><summary>Amendment history</summary>
+
+- Section 50L: inserted, on 1 October 2025, by [section 40](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991368) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
+
+<a id="LMS1524488"></a>
+
+#### 50M Immunities and offences
+
+[Subparts 7](../2012/24-search-and-surveillance-act-2012.md#DLM2136877) and [9](../2012/24-search-and-surveillance-act-2012.md#DLM2136888) of Part 4 of the Search and Surveillance Act 2012 apply in relation to a surveillance device warrant issued under this subpart.
+
+<details><summary>Amendment history</summary>
+
+- Section 50M: inserted, on 1 October 2025, by [section 40](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991368) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
+
+<a id="LMS1524489"></a>
+
+#### 50N Effect of court proceedings
+
+[Section 180](../2012/24-search-and-surveillance-act-2012.md#DLM2136897) of the Search and Surveillance Act 2012 applies in relation to a surveillance device warrant issued under this subpart.
+
+<details><summary>Amendment history</summary>
+
+- Section 50N: inserted, on 1 October 2025, by [section 40](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991368) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
+
+### Dealing with material collected under warrant
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 October 2025, by [section 40](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991368) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
+
+<a id="LMS1524491"></a>
+
+#### 50O Collected material to be delivered into custody of Commissioner
+
+Any material collected under a surveillance device warrant must—
+
+- (a) be delivered into the custody of the Commissioner; and
+- (b) be kept in the custody of the Commissioner until otherwise dealt with in accordance with—
+  - (i) an order of a District Court Judge under [section 140](../2012/24-search-and-surveillance-act-2012.md#DLM2136850) of the Search and Surveillance Act 2012, as applied by [section 50L](#LMS1524487); or
+  - (ii) a direction that a Judge gives under [section 61(1)(a)](../2012/24-search-and-surveillance-act-2012.md#DLM2136717) of that Act, as applied by [section 50H](#LMS1524483), after receiving a surveillance device warrant report relating to the warrant; or
+  - (iii) any of [sections 50P to 50T](#LMS1524492); or
+  - (iv) the [Public Records Act 2005](../2005/40-public-records-act-2005.md#DLM345528) or any other legislation or rule of law.
+
+<details><summary>Amendment history</summary>
+
+- Section 50O: inserted, on 1 October 2025, by [section 40](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991368) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
+
+<a id="LMS1524492"></a>
+
+#### 50P Sections 50Q to 50T subject to Judge’s order or direction about destruction or retention of material
+
+[Sections 50Q to 50T](#LMS1524493) are subject to—
+
+- (a) any order that a District Court Judge gives under [section 140](../2012/24-search-and-surveillance-act-2012.md#DLM2136850) of the Search and Surveillance Act 2012, as applied by [section 50L](#LMS1524487), requiring a record of a communication or information made in consequence of surveillance to be destroyed; and
+- (b) any direction that a Judge gives under [section 61(1)(a)](../2012/24-search-and-surveillance-act-2012.md#DLM2136717) of the Search and Surveillance Act 2012, as applied by [section 50H](#LMS1524483), after receiving a surveillance device warrant report relating to a warrant.
+
+<details><summary>Amendment history</summary>
+
+- Section 50P: inserted, on 1 October 2025, by [section 40](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991368) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
+
+<a id="LMS1524493"></a>
+
+#### 50Q Attorney-General’s direction relating to collected material generally
+
+The material must be dealt with in accordance with any written direction that the Attorney-General gives to the Commissioner.
+
+<details><summary>Amendment history</summary>
+
+- Section 50Q: inserted, on 1 October 2025, by [section 40](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991368) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
+
+<a id="LMS1524495"></a>
+
+#### 50R Direction relating to sending material to foreign country
+
+(1) Without limiting [section 50Q](#LMS1524493), the Attorney-General may direct the Commissioner to arrange for the material (or any part of that material)—
+
+- (a) to be transferred to the custody of the Attorney-General, or of any other person specified in the direction, for sending to an appropriate authority of a foreign country; or
+- (b) to be sent to an appropriate authority of a foreign country.
+
+(2) However, the material (or any part of that material) may be sent out of New Zealand only if the Attorney-General is satisfied that—
+
+- (a) a Judge has been provided with a surveillance device warrant report, as required by [section 50H(1)](#LMS1524483), relating to the warrant; and
+- (b) the Judge has completed the Judge’s review of the report; and
+- (c) the foreign country has given the appropriate undertakings about retaining or destroying raw surveillance data, excerpts from raw surveillance data, and any information obtained from raw surveillance data; and
+- (d) the foreign country has given any other undertakings that the Attorney-General considers appropriate.
+
+(3) For the purposes of subsection (2)(c), the **appropriate undertakings** are undertakings to the effect of the following:
+
+- (a) except as provided by paragraph (b), the foreign country will retain material collected under the surveillance device warrant that is raw surveillance data and sent to it under this section for no longer than—
+  - (i) is required for the purposes of criminal proceedings for the offence in relation to which the data was collected under the warrant; or
+  - (ii) 5 years if criminal proceedings for that offence have not commenced (but only for as long as the data is required for an ongoing investigation by an appropriate authority of the foreign country):
+- (b) the foreign country will retain any excerpts from the raw surveillance data longer than is provided for in paragraph (a)(i) or (ii) only if the appropriate authority of the foreign country is satisfied on reasonable grounds that the excerpts may be required for a future investigation by that authority:
+- (c) the foreign country will retain information that is obtained from the raw surveillance data but that is not itself raw surveillance data only if the appropriate authority of the foreign country suspects on reasonable grounds that the information may be relevant to an ongoing or a future investigation by that authority:
+- (d) the foreign country will ensure that the raw surveillance data, excerpts, and information are destroyed as soon as practicable after they cease to be retained in accordance with paragraphs (a), (b), and (c) (subject to any law of the foreign country requiring the record to be retained as part of a court record).
+
+<details><summary>Amendment history</summary>
+
+- Section 50R: inserted, on 1 October 2025, by [section 40](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991368) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
+
+<a id="LMS1524497"></a>
+
+#### 50S Retention and destruction of raw surveillance data, etc, that is specified evidential material relating to New Zealand offence
+
+(1) [Sections 63](../2012/24-search-and-surveillance-act-2012.md#DLM3330218) and [64](../2012/24-search-and-surveillance-act-2012.md#DLM3330219) of the Search and Surveillance Act 2012 apply to—
+
+- (a) specified evidential material relating to a New Zealand offence to the extent that the material—
+  - (i) is raw surveillance data; and
+  - (ii) is not the subject of a direction referred to in [section 50R(1)](#LMS1524495) (relating to sending material to a foreign country); and
+- (b) excerpts from that data; and
+- (c) information obtained from that data that is not itself raw surveillance data.
+
+(2) For that purpose, [section 63](../2012/24-search-and-surveillance-act-2012.md#DLM3330218) of that Act is to be applied as if a reference in that section to a direction given under [section 61(1)(a)](../2012/24-search-and-surveillance-act-2012.md#DLM2136717) of that Act were a reference to that provision as applied by [section 50H](#LMS1524483).
+
+(3) In this section, **specified evidential material**, in relation to a New Zealand offence, means evidential material that a person obtains in relation to an offence against the law of New Zealand in the course of carrying out activities authorised by a surveillance device warrant issued under this subpart.
+
+<details><summary>Amendment history</summary>
+
+- Section 50S: inserted, on 1 October 2025, by [section 40](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991368) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
+
+<a id="LMS1524502"></a>
+
+#### 50T Destruction or retention of other raw surveillance data, etc, that remains in New Zealand
+
+(1) This section applies to the extent that any of the material collected under the surveillance device warrant is raw surveillance data that—
+
+- (a) is not specified evidential material relating to a New Zealand offence; and
+- (b) is not the subject of a direction referred to in [section 50R(1)](#LMS1524495) (relating to sending material to a foreign country).
+
+(2) The Commissioner must ensure that the raw surveillance data, excerpts from that data, and information obtained from that data are deleted or erased as soon as practicable after the prescribed period for the data ends.
+
+(3) Subsection (2) does not apply to the data, excerpts, or information to the extent that a direction given by the Attorney-General under [section 50Q](#LMS1524493) before the prescribed period ends requires the Commissioner—
+
+- (a) to delete or erase the data, excerpts, or information before the prescribed period ends; or
+- (b) to keep the data, excerpts, or information after the prescribed period ends.
+
+(4) In this section,—
+
+**prescribed period**, in relation to raw surveillance data that is collected under a surveillance device warrant, means the period of 5 years that starts on the day on which the raw surveillance data is collected under the warrant
+
+**specified evidential material**, in relation to a New Zealand offence, has the meaning given to it in [section 50S](#LMS1524497).
+
+<details><summary>Amendment history</summary>
+
+- Section 50T: inserted, on 1 October 2025, by [section 40](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991368) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
+
+### Other
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 October 2025, by [section 40](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991368) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
+
+<a id="LMS1524504"></a>
+
+#### 50U Admissibility of evidential material relating to New Zealand offence
+
+(1) This section applies to evidential material obtained in relation to an offence against the law of New Zealand in the course of carrying out activities authorised by a surveillance device warrant issued under this subpart if a surveillance device warrant could have been issued under the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500) in relation to that offence.
+
+(2) The evidential material is not inadmissible in criminal proceedings in New Zealand merely because the surveillance device warrant was issued in relation to an offence against the law of a foreign country.
+
+2012 No 24 [s 57](../2012/24-search-and-surveillance-act-2012.md#DLM3330216)
+
+<details><summary>Amendment history</summary>
+
+- Section 50U: inserted, on 1 October 2025, by [section 40](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991368) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
+
+<a id="LMS1524506"></a>
+
+#### 50V Annual reporting by Commissioner of Police
+
+(1) The Commissioner must include the following information in every annual report that the Commissioner prepares for the purposes of [section 43](../1989/44-public-finance-act-1989.md#DLM162464) of the Public Finance Act 1989:
+
+- (a) the number of applications under this subpart that were granted or refused in the period covered by the report:
+- (b) the number of surveillance device warrants issued under this subpart in the period covered by the report that authorised the use of a surveillance device, and the number in respect of each kind of surveillance device:
+- (c) the number of surveillance device warrants issued under this subpart during the period covered by the report that authorised entry into private premises:
+- (d) for each kind of surveillance device authorised by a surveillance device warrant issued under this subpart during the period covered by the report, the numbers of that kind of device used—
+  - (i) for a period of no more than 24 hours:
+  - (ii) for a period of more than 24 hours but no more than 3 days:
+  - (iii) for a period of more than 3 days but no more than 7 days:
+  - (iv) for a period of more than 7 days but no more than 21 days:
+  - (v) for a period of more than 21 days but no more than 60 days:
+- (e) the number of persons charged in criminal proceedings instituted in a foreign country where the collection of evidential material relevant to those proceedings was, so far as the Commissioner is aware, significantly assisted by carrying out activities under the authority of a surveillance device warrant issued under this subpart in the period covered by the report:
+- (f) if a Judge has reported to the Commissioner under [section 61(1)](../2012/24-search-and-surveillance-act-2012.md#DLM2136717) of the Search and Surveillance Act 2012 (as applied by [section 50H](#LMS1524483)) about a breach of any of the conditions of a surveillance device warrant issued under this subpart,—
+  - (i) the number of those reports; and
+  - (ii) details of the breaches reported.
+
+(2) This section does not require the Commissioner to include in any annual report information about any prescribed surveillance, or surveillance of a prescribed kind, in any prescribed area or an area of a prescribed kind.
+
+(3) In this section, **kind of surveillance device** means any of the following:
+
+- (a) an interception device:
+- (b) a visual surveillance device:
+- (c) a tracking device.
+
+2012 No 24 [ss 170(1)(f), (2)(e), (3)](../2012/24-search-and-surveillance-act-2012.md#DLM3330254), [172](../2012/24-search-and-surveillance-act-2012.md#DLM2136887)
+
+<details><summary>Amendment history</summary>
+
+- Section 50V: inserted, on 1 October 2025, by [section 40](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991368) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
+
+<a id="LMS1524728"></a>
+
+### Subpart 7 Assistance in arranging service of process
+
+<details><summary>Amendment history</summary>
+
+- Subpart 7 heading: inserted, on 1 October 2025, by [section 41](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991370) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
 
 ### Assistance in arranging service of process
 
-<a id="DLM274468"></a>
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 October 2025, by [section 41](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991370) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
+
+<a id="LMS1524227"></a>
 
 #### 51 Assistance in arranging service
 
@@ -1358,7 +2282,7 @@ Where, pursuant to a request made under [section 43](#DLM274456) by a foreign co
 
 - (a) that the request relates to a criminal matter in the foreign country; and
 - (b) that there are reasonable grounds for believing that the person to be served is in New Zealand; and
-- (c) where the request relates to the service of a summons to appear as a witness in the foreign country, that the foreign country has given an adequate undertaking in respect of the matters specified in [section 52](#DLM274470),—
+- (c) where the request relates to the service of a summons to appear as a witness in the foreign country, that the foreign country has given an adequate undertaking in respect of the matters specified in [section 52](#LMS1524228),—
 
 the Attorney-General may authorise assistance in accordance with this section.
 
@@ -1379,27 +2303,37 @@ Mutual Assistance in Criminal Matters Act 1987 s 38 (Aust)
 
 </details>
 
-<a id="DLM274470"></a>
+<a id="LMS1524228"></a>
 
 #### 52 Undertaking required from foreign country
 
-Where, pursuant to [section 51](#DLM274468), a foreign country requests the assistance of the Attorney-General in effecting the service, on any person, of a summons to appear as a witness in that foreign country, the Attorney-General shall, before authorising assistance in accordance with that section, obtain an undertaking from the foreign country that the person to whom the request relates will not be subject to any penalty or liability or otherwise prejudiced in law by reason only of that person’s refusal or failure to comply with the summons, notwithstanding any contrary statement in the summons.
+Where, pursuant to [section 51](#LMS1524227), a foreign country requests the assistance of the Attorney-General in effecting the service, on any person, of a summons to appear as a witness in that foreign country, the Attorney-General shall, before authorising assistance in accordance with that section, obtain an undertaking from the foreign country that the person to whom the request relates will not be subject to any penalty or liability or otherwise prejudiced in law by reason only of that person’s refusal or failure to comply with the summons, notwithstanding any contrary statement in the summons.
 
-<a id="DLM274471"></a>
+<a id="LMS1524229"></a>
 
 #### 53 Penalty not to be imposed for failure to comply with summons
 
-Where, pursuant to [section 51](#DLM274468), a foreign country requests the assistance of the Attorney-General in effecting the service, on any person, of a summons to appear as a witness in that foreign country, the person to whom the request relates shall not be subject to any penalty or liability or otherwise prejudiced in law by reason only of that person’s refusal or failure to comply with the summons, notwithstanding any contrary statement in the summons.
+Where, pursuant to [section 51](#LMS1524227), a foreign country requests the assistance of the Attorney-General in effecting the service, on any person, of a summons to appear as a witness in that foreign country, the person to whom the request relates shall not be subject to any penalty or liability or otherwise prejudiced in law by reason only of that person’s refusal or failure to comply with the summons, notwithstanding any contrary statement in the summons.
+
+<a id="LMS1524732"></a>
+
+### Subpart 8 Requests to enforce foreign restraining orders and foreign forfeiture orders
+
+<details><summary>Amendment history</summary>
+
+- Subpart 8 heading: inserted, on 1 October 2025, by [section 42](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991372) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
 
 ### Requests to enforce foreign restraining orders and foreign forfeiture orders
 
 <details><summary>Amendment history</summary>
 
-- Heading: substituted, on 1 December 2009, by [section 10](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935982) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+- Heading: repealed, on 1 October 2025, by [section 42](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991372) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
 
 </details>
 
-<a id="DLM274473"></a>
+<a id="LMS1524233"></a>
 
 #### 54 Request to enforce foreign restraining order
 
@@ -1422,7 +2356,7 @@ Where, pursuant to [section 51](#DLM274468), a foreign country requests the assi
 
 </details>
 
-<a id="DLM274475"></a>
+<a id="LMS1524235"></a>
 
 #### 55 Request to enforce foreign forfeiture order
 
@@ -1445,11 +2379,11 @@ Where, pursuant to [section 51](#DLM274468), a foreign country requests the assi
 
 </details>
 
-<a id="DLM274477"></a>
+<a id="LMS1524238"></a>
 
 #### 56 Method for registering foreign orders in New Zealand
 
-(1) If the High Court is satisfied that a foreign order that the Commissioner has applied to register under [section 54](#DLM274473) or [55](#DLM274475) is in force in a foreign country, the High Court must make an order that it be registered in New Zealand.
+(1) If the High Court is satisfied that a foreign order that the Commissioner has applied to register under [section 54](#LMS1524233) or [55](#LMS1524235) is in force in a foreign country, the High Court must make an order that it be registered in New Zealand.
 
 (3) A foreign order, or an amendment to a foreign order (an **amendment**), may be registered in the High Court in New Zealand by registering either of the following under the prescribed procedure:
 
@@ -1470,18 +2404,18 @@ Where, pursuant to [section 51](#DLM274468), a foreign country requests the assi
 
 </details>
 
-<a id="DLM274478"></a>
+<a id="LMS1524240"></a>
 
 #### 57 Effect of registering foreign orders in New Zealand
 
-(1) A foreign restraining order registered in New Zealand under [section 56](#DLM274477) has effect, and may be enforced, as if it is a restraining order—
+(1) A foreign restraining order registered in New Zealand under [section 56](#LMS1524238) has effect, and may be enforced, as if it is a restraining order—
 
 - (a) made by the High Court under the [Criminal Proceeds (Recovery) Act 2009](../2009/8-criminal-proceeds-recovery-act-2009.md#BILL-SCDRAFT-7242); and
 - (b) entered on the date it is registered.
 
 (2) Subsection (1) is subject to [sections 136 to 139](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451340) of the Criminal Proceeds (Recovery) Act 2009.
 
-(3) A foreign forfeiture order registered in New Zealand under [section 56](#DLM274477) has effect, and may be enforced, as if it is a forfeiture order—
+(3) A foreign forfeiture order registered in New Zealand under [section 56](#LMS1524238) has effect, and may be enforced, as if it is a forfeiture order—
 
 - (a) made by the High Court under the [Criminal Proceeds (Recovery) Act 2009](../2009/8-criminal-proceeds-recovery-act-2009.md#BILL-SCDRAFT-7242); and
 - (b) entered on the date it is registered.
@@ -1494,7 +2428,7 @@ Where, pursuant to [section 51](#DLM274468), a foreign country requests the assi
 
 </details>
 
-<a id="DLM274479"></a>
+<a id="LMS1524243"></a>
 
 #### 58 Cancelling registration of foreign orders in New Zealand
 
@@ -1507,7 +2441,7 @@ Where, pursuant to [section 51](#DLM274468), a foreign country requests the assi
 
 - (a) that the order has, since being registered in New Zealand, ceased to have effect in the foreign country in which it was made; or
 - (b) that cancelling the order is appropriate having regard to arrangements entered into between New Zealand and the foreign country in relation to the enforcing of orders of that kind; or
-- (c) that the registration of the order in New Zealand contravened [section 56](#DLM274477); or
+- (c) that the registration of the order in New Zealand contravened [section 56](#LMS1524238); or
 - (d) *\[Repealed\]*
 - (e) that, after consultation with the foreign country where the order was made, it is desirable that the registration of the foreign order be cancelled; or
 - (f) that the foreign order has been discharged, wholly or in part.
@@ -1521,15 +2455,25 @@ Where, pursuant to [section 51](#DLM274468), a foreign country requests the assi
 
 </details>
 
+<a id="LMS1524736"></a>
+
+### Subpart 9 Requests for warrants and orders under Criminal Proceeds (Recovery) Act 2009
+
+<details><summary>Amendment history</summary>
+
+- Subpart 9 heading: inserted, on 1 October 2025, by [section 43](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991374) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
+
 ### Requests by foreign countries for orders or warrants in New Zealand
 
 <details><summary>Amendment history</summary>
 
-- Heading: substituted, on 1 December 2009, by [section 10](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935982) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+- Heading: repealed, on 1 October 2025, by [section 43](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991374) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
 
 </details>
 
-<a id="DLM274481"></a>
+<a id="LMS1524247"></a>
 
 #### 59 Request for search warrant in New Zealand
 
@@ -1561,7 +2505,7 @@ Where, pursuant to [section 51](#DLM274468), a foreign country requests the assi
 
 </details>
 
-<a id="DLM274483"></a>
+<a id="LMS1524249"></a>
 
 #### 60 Interim foreign restraining order
 
@@ -1582,13 +2526,13 @@ Where, pursuant to [section 51](#DLM274468), a foreign country requests the assi
 
 </details>
 
-<a id="DLM274485"></a>
+<a id="LMS1524251"></a>
 
 #### 61 Request for production order in New Zealand
 
 (1) A foreign country may request the Attorney-General to make an application for a production order in New Zealand.
 
-(2) After a request is made, the Attorney-General may authorise the Commissioner to make an application to a Judge under [section 104](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451298) of the Criminal Proceeds (Recovery) Act 2009 if the Attorney-General is satisfied that—
+(2) After a request is made, the Attorney-General may authorise the Commissioner to make an application to a Judge under [section 104](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451298) of the Criminal Proceeds (Recovery) Act 2009 for a production order under [section 105](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451299) of that Act if the Attorney-General is satisfied that—
 
 - (a) the request relates to a criminal investigation that relates to—
   - (i) tainted property (as defined in relation to [Part 3](#DLM274075)); or
@@ -1600,16 +2544,17 @@ Where, pursuant to [section 51](#DLM274468), a foreign country requests the assi
 <details><summary>Amendment history</summary>
 
 - Section 61: substituted, on 1 December 2009, by [section 10](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935982) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+- Section 61(2): amended, on 1 October 2025, by [section 44](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991375) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
 
 </details>
 
-<a id="DLM274488"></a>
+<a id="LMS1524253"></a>
 
 #### 62 Request for examination order in New Zealand
 
 (1) A foreign country may request the Attorney-General to make an application for the issue of an examination order in New Zealand.
 
-(2) After a request is made, the Attorney-General may authorise the Commissioner to make an application under [section 106](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451300) of the Criminal Proceeds (Recovery) Act 2009 if the Attorney-General is satisfied—
+(2) After a request is made, the Attorney-General may authorise the Commissioner to make an application under [section 106](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451300) of the Criminal Proceeds (Recovery) Act 2009 for an examination order under [section 107](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451302) of that Act if the Attorney-General is satisfied—
 
 - (a) that the request relates to a criminal investigation that relates to—
   - (i) tainted property (as defined in relation to [Part 3](#DLM274075)); or
@@ -1621,6 +2566,7 @@ Where, pursuant to [section 51](#DLM274468), a foreign country requests the assi
 <details><summary>Amendment history</summary>
 
 - Section 62: substituted, on 1 December 2009, by [section 10](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935982) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+- Section 62(2): amended, on 1 October 2025, by [section 45](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991376) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
 
 </details>
 
@@ -1727,6 +2673,174 @@ Mutual Assistance in Criminal Matters Act 1987 s 44 (Aust)
 
 - Section 65(1)(a): substituted, on 1 March 1999, by [section 7](../1998/15-mutual-assistance-in-criminal-matters-amendment-act-1998.md#DLM425346) of the Mutual Assistance in Criminal Matters Amendment Act 1998 (1998 No 15).
 - Section 65(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
+<a id="LMS1524754"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[s 2C](#LMS1523983)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 1 October 2025, by [section 46](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS1024661) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
+
+<a id="LMS1524753"></a>
+
+## Part 1 Provisions relating to Budapest Convention and Related Matters Legislation Amendment Act 2025
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 1: inserted, on 1 October 2025, by [section 46](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS1024661) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
+
+### Interpretation
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA heading: inserted, on 1 October 2025, by [section 46](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS1024661) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
+
+<a id="LMS1524742"></a>
+
+#### 1 Interpretation
+
+(1) In this Part, **amendment Act** means the [Budapest Convention and Related Matters Legislation Amendment Act 2025](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991042).
+
+(2) In this Part,—
+
+- (a) a reference to a new provision is a reference to the provision as inserted or replaced by the amendment Act; and
+- (b) a reference to an old provision is a reference to the provision as in force immediately before it is replaced by the amendment Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 1: inserted, on 1 October 2025, by [section 46](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS1024661) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
+
+### Requests by New Zealand for assistance
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA heading: inserted, on 1 October 2025, by [section 46](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS1024661) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
+
+<a id="LMS1524744"></a>
+
+#### 2 Request by New Zealand for assistance in obtaining thing
+
+A reference in new [section 20](#DLM274068) to an offence includes a reference to an offence committed or suspected to have been committed before that section commences.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 2: inserted, on 1 October 2025, by [section 46](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS1024661) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
+
+<a id="LMS1524745"></a>
+
+#### 3 Request by New Zealand for assistance in obtaining information by means of surveillance device
+
+References in new [section 20A](#LMS1524004) to an offence include references to an offence committed or suspected to have been committed before that section commences.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 3: inserted, on 1 October 2025, by [section 46](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS1024661) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
+
+### Requests to New Zealand for search warrants and production orders
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA heading: inserted, on 1 October 2025, by [section 46](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS1024661) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
+
+<a id="LMS1524747"></a>
+
+#### 4 Requests relating to suspected offences committed before commencement of new provisions
+
+References in new [sections 43(2)](#LMS1524134), [44(2)](#LMS1524208), and [45(2)](#LMS1524179) to an offence against the law of a foreign country include references to an offence against the law of the foreign country committed or suspected to have been committed before those provisions commence.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 4: inserted, on 1 October 2025, by [section 46](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS1024661) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
+
+<a id="LMS1524748"></a>
+
+#### 5 Search warrants: existing requests, authorisations, and applications
+
+(1) New [section 43(2)](#LMS1524134) applies in relation to a request that a foreign country has made under old section 43 but only if, immediately before new section 43(2) commences, the Attorney-General has not decided whether to authorise a constable to apply for a search warrant.
+
+(2) Old section 44 continues to apply in relation to an application for a search warrant that a constable makes after new [section 44](#LMS1524208) commences if, before that commencement, the constable was authorised under old section 43(2) to make the application.
+
+(3) Old section 44 continues to apply in relation to an application for a search warrant—
+
+- (a) that a constable makes before new [section 44](#LMS1524208) commences; but
+- (b) that is not finally determined before that commencement.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 5: inserted, on 1 October 2025, by [section 46](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS1024661) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
+
+<a id="LMS1524749"></a>
+
+#### 6 Search warrants: custody and disposal of things seized
+
+Old section 49 continues to apply in relation to anything seized pursuant to a search warrant that is issued—
+
+- (a) under old section 44 before new [sections 44](#LMS1524208) and [49](#LMS1524223) commence; or
+- (b) under old section 44, as applied by [clause 5(2) or (3)](#LMS1524748).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 6: inserted, on 1 October 2025, by [section 46](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS1024661) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
+
+<a id="LMS1524750"></a>
+
+#### 7 Search warrants: Attorney-General to provide certificate as to search and seizure
+
+Old section 50 continues to apply in relation to a request by the Central Authority of a foreign country for a certificate concerning a search conducted, and any seizure of any thing and the custody of any thing seized, pursuant to a search warrant that is issued—
+
+- (a) under old section 44 before new [sections 44](#LMS1524208) and [50](#LMS1524224) commence; or
+- (b) under old section 44, as applied by [clause 5(2) or (3)](#LMS1524748).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 7: inserted, on 1 October 2025, by [section 46](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS1024661) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
+
+### Requests to New Zealand for surveillance device warrants
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA heading: inserted, on 1 October 2025, by [section 46](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS1024661) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
+
+</details>
+
+<a id="LMS1524752"></a>
+
+#### 8 Requests relating to suspected offences committed before commencement of new provisions
+
+References in new [sections 50B(2)](#LMS1524475) and [50C(2) and (4)](#LMS1524477) to an offence against the law of a foreign country include references to an offence against the law of the foreign country that is committed or suspected to have been committed before those provisions commence.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 8: inserted, on 1 October 2025, by [section 46](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS1024661) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
 
 </details>
 
@@ -2022,6 +3136,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39): Part 1 [subpart 2](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991378)
 
 Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6): Part 2 [subpart 2](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS748189)
 
