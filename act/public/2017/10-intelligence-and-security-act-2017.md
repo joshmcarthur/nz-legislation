@@ -9,9 +9,9 @@ assent: "2017-03-28"
 
 # Intelligence and Security Act 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/10-intelligence-and-security-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/10-intelligence-and-security-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/10-intelligence-and-security-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/10/en/2025-01-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/10-intelligence-and-security-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/10-intelligence-and-security-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/10-intelligence-and-security-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/10/en/2025-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 January 2025
+**Version as at:** 1 October 2025
 
 **Assent:** 28 March 2017
 
@@ -146,7 +146,7 @@ In this Act, unless the context otherwise requires,—
 - (a) the New Zealand Security Intelligence Service:
 - (b) the Government Communications Security Bureau
 
-**Intelligence and Security Committee** or **Committee** means the Intelligence and Security Committee continued by section 192
+**Intelligence and Security Committee** or **Committee** means the Intelligence and Security Committee continued by [section 192](#DLM6921216)
 
 **intelligence warrant** has the meaning given to it by [section 47](#DLM6921004)
 
@@ -167,8 +167,8 @@ In this Act, unless the context otherwise requires,—
   - (iii) an unincorporated body of persons, being a body of which more than 50% of the members are New Zealand persons under subparagraphs (i), (ii), or (iv); or
   - (iv) a body corporate that is incorporated in New Zealand; but
 - (b) does not include—
-  - (i) any company within the meaning of the Companies Act 1993 that is, for the purposes of that Act, a subsidiary of any body corporate incorporated outside New Zealand; or
-  - (ii) any company within the meaning of the Companies Act 1993, or building society, in which—
+  - (i) any company within the meaning of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) that is, for the purposes of that Act, a subsidiary of any body corporate incorporated outside New Zealand; or
+  - (ii) any company within the meaning of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), or building society, in which—
     - (A) 25% or more of any class of shares is held by any overseas person or overseas persons; or
     - (B) the right to exercise or control the exercise of 25% or more of the voting power at any meeting of the company or building society is held by any overseas person or overseas persons; or
   - (iii) a person acting in his or her capacity as a nominee of an overseas person, whether or not that person is also an overseas person
@@ -2564,7 +2564,7 @@ In this subpart, unless the context otherwise requires,—
     - (D) credit card number details:
     - (E) IP addresses:
     - (F) billing information and records:
-    - (G) call associated data (within the meaning of [section 3](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5177930) of the Telecommunications (Interception Capability and Security) Act 2013):
+    - (G) traffic data (within the meaning of [section 3AB](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#LMS1525258) of the Telecommunications (Interception Capability and Security) Act 2013):
     - (H) device-related information:
     - (I) details of mobile data usage:
     - (J) information on linked accounts:
@@ -2598,7 +2598,7 @@ In this subpart, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 144 **business records** paragraph (a)(i)(G): amended, on 13 November 2018, by [section 40](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111659) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+- Section 144 **business records** paragraph (a)(i)(G): amended, on 1 October 2025, by [section 57](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991397) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
 - Section 144 **telecommunication**: replaced, on 13 November 2018, by [section 40](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111659) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
 - Section 144 **telecommunications network operator**: amended, on 13 November 2018, by [section 40](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111659) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
 
@@ -5085,7 +5085,7 @@ In [section 402(a)](../2009/51-immigration-act-2009.md#DLM1441235), after “tra
 
 #### 280 Amendments to Land Transport Act 1998
 
-[Sections 281](#DLM6921389) and [282](#DLM6921399) amend the Land Transport Act 1998.
+[Sections 281](#DLM6921389) and [282](#DLM6921399) amend the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612).
 
 2017-09-28
 
@@ -6688,6 +6688,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39): [section 57](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991397)
 
 Inspector-General of Defence Act 2023 (2023 No 42): [section 56](../2023/42-inspector-general-of-defence-act-2023.md#LMS717728)
 
