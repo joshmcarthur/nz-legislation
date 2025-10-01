@@ -10,9 +10,9 @@ gazetted: "2024-08-29"
 
 # Fisheries (Cost Recovery Levies for Fisheries Services) Order 2024
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/174-fisheries-cost-recovery-levies-for-fisheries-services-order-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2024/174-fisheries-cost-recovery-levies-for-fisheries-services-order-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2024/174-fisheries-cost-recovery-levies-for-fisheries-services-order-2024.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2024/174/en/2025-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/174-fisheries-cost-recovery-levies-for-fisheries-services-order-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2024/174-fisheries-cost-recovery-levies-for-fisheries-services-order-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2024/174-fisheries-cost-recovery-levies-for-fisheries-services-order-2024.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2024/174/en/2025-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2025
+**Version as at:** 1 October 2025
 
 Cindy Kiro, Governor-General
 
@@ -27,6 +27,12 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 Note 4 at the end of this version provides a list of the amendments included in it.
 
 This order is administered by the Ministry for Primary Industries.
+
+<details><summary>Amendment history</summary>
+
+- Fisheries (Cost Recovery Levies for Fisheries Services) Order 2024: revoked, on 1 October 2025, by [clause 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/182-fisheries-cost-recovery-levies-for-fisheries-services-order-2025.md) of the Fisheries (Cost Recovery Levies for Fisheries Services) Order 2025 (SL 2025/182).
+
+</details>
 
 This order is made under [section 264](../../../act/public/1996/88-fisheries-act-1996.md#DLM399335) of the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191)—
 
@@ -847,5 +853,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Fisheries (Cost Recovery Levies for Fisheries Services) Order 2025 (SL 2025/182): [clause 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2025/182-fisheries-cost-recovery-levies-for-fisheries-services-order-2025.md)
 
 [Fisheries (Cost Recovery Levies for Fisheries Services) Amendment Order 2024](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/273-fisheries-cost-recovery-levies-for-fisheries-services-amendment-order-2024.md) (SL 2024/273)
