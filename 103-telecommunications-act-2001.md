@@ -9,9 +9,9 @@ assent: "2001-12-19"
 
 # Telecommunications Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/103-telecommunications-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/103-telecommunications-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/103-telecommunications-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/103/en/2025-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/103-telecommunications-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/103-telecommunications-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/103-telecommunications-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/103/en/2025-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 March 2025
+**Version as at:** 1 October 2025
 
 **Assent:** 19 December 2001
 
@@ -3692,9 +3692,9 @@ Chorus must give undertakings that—
 
 **affected land** means any land that, immediately before it was transferred by the Crown to Telecom pursuant to [section 4(4)](../1990/20-finance-act-1990.md#DLM203567) of the Finance Act 1990, was held by the Crown under the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426) for a public work
 
-**land** has the same meaning as in section 2 of the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426)
+**land** has the same meaning as in [section 2](../1981/35-public-works-act-1981.md#DLM45433) of the Public Works Act 1981
 
-**working day** has the same meaning as in section 2 of the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426).
+**working day** has the same meaning as in [section 2](../1981/35-public-works-act-1981.md#DLM45433) of the Public Works Act 1981.
 
 <details><summary>Amendment history</summary>
 
@@ -3718,7 +3718,7 @@ Chorus must give undertakings that—
 (1) Chorus is approved as a requiring authority, as a network utility operator, under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) for the following purposes:
 
 - (a) constructing or operating, or proposing to construct or operate, a network for the purpose of telecommunication as defined in [section 5](#DLM124974) of this Act; and
-- (b) constructing or operating, or proposing to construct or operate, a network for the purpose of radiocommunications as defined in section 2(1) of the [Radiocommunications Act 1989](../1989/148-radiocommunications-act-1989.md#DLM195575).
+- (b) constructing or operating, or proposing to construct or operate, a network for the purpose of radiocommunications as defined in [section 2(1)](../1989/148-radiocommunications-act-1989.md#DLM195581) of the Radiocommunications Act 1989.
 
 (2) [Part 8](../1991/69-resource-management-act-1991.md#DLM236204) of the Resource Management Act 1991 applies with necessary modifications as if the approval had been given under [section 167](../1991/69-resource-management-act-1991.md#DLM236219) of that Act.
 
@@ -3986,10 +3986,10 @@ The purpose of this subpart is to ensure that—
 
 #### 69XR Prepayments
 
-(1) For the purposes of the Income Tax Act 2007,—
+(1) For the purposes of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300),—
 
 - (a) for the vesting year, the relevant Telecom company is treated as having an unexpired amount of expenditure under [section EA 3](../2007/97-income-tax-act-2007.md#DLM1514272) of that Act (the **unexpired portion**) for expenditure connected with the designated assets and liabilities, calculated by applying [section EA 3(4) to (7)](../2007/97-income-tax-act-2007.md#DLM1514272) of that Act as if the day before the appointed day were the end of an income year:
-- (b) the relevant Telecom company has, for the vesting year, income under section CH 2 of that Act for the unexpired portion described in paragraph (a):
+- (b) the relevant Telecom company has, for the vesting year, income under [section CH 2](../2007/97-income-tax-act-2007.md#DLM1512848) of that Act for the unexpired portion described in paragraph (a):
 - (c) for an income year starting after the appointed day, the relevant Telecom company is not allowed a deduction for the unexpired portion under [section DB 50](../2007/97-income-tax-act-2007.md#DLM1513728) of that Act, and no part of the unexpired portion is income under [section CH 2](../2007/97-income-tax-act-2007.md#DLM1512848) of that Act:
 - (d) the relevant Chorus company has, for the vesting year, a deduction for the unexpired portion described in paragraph (a) under [section DB 50](../2007/97-income-tax-act-2007.md#DLM1513728) of that Act:
 - (e) for the vesting year and any subsequent income year, [section EA 3](../2007/97-income-tax-act-2007.md#DLM1514272) of that Act applies to the relevant Chorus company as if that member had been allowed a deduction under that Act for expenditure to which paragraph (a) applies.
@@ -5766,17 +5766,26 @@ The Minister must revoke a declaration if the Minister is satisfied that a netwo
 
 (1) An operator must not agree to the connection of a telephone analyser to a network that is owned or operated by an operator unless the connection is for 1 or more of the following purposes:
 
-- (a) to enable a person to whom the operator provides telecommunications services to obtain call associated data that relates to telecommunications between the person and other persons:
+- (a) to enable a person to whom the operator provides telecommunications services to obtain traffic data that relates to telecommunications between the person and other persons:
 - (b) to maintain the network:
 - (c) to detect, investigate, or prosecute any offence against [section 112](#DLM127408).
 
-(2) In subsection (1), **telephone analyser** and **call associated data** have the same meanings as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/116-telecommunications-act-1987.md) of the Telecommunications (Residual Provisions) Act 1987.
+(2) In this section,—
+
+**telephone analyser** means any device—
+
+- (a) that can be connected to any part of a network, or to any line, apparatus, or equipment connected to any part of a network; and
+- (b) that is designed to record or enable the recording of traffic data, but cannot record or monitor, or enable the recording or monitoring of, the content of any telecommunication
+
+**traffic data** has the same meaning as in [section 3AB](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#LMS1525258) of the Telecommunications (Interception Capability and Security) Act 2013.
 
 1987 No 116 [s 6(2A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/116-telecommunications-act-1987.md)
 
 <details><summary>Amendment history</summary>
 
+- Section 107(1)(a): amended, on 1 October 2025, by [section 57](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991397) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
 - Section 107(1)(c): amended, on 13 November 2018, by [section 39(6)](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111658) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+- Section 107(2): replaced, on 1 October 2025, by [section 57](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991397) of the Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39).
 
 </details>
 
@@ -6517,7 +6526,7 @@ If the telephone cabinet or appliance must be placed on a road urgently and it i
 (6) The amount of payment required under this section must be determined—
 
 - (a) by agreement between the person liable for the payment and the person to whom it is payable; or
-- (b) failing such agreement, by arbitration under the Arbitration Act 1996, with 1 arbitrator to be appointed by each party and an umpire to be appointed by those arbitrators before entering upon their reference.
+- (b) failing such agreement, by arbitration under the [Arbitration Act 1996](../1996/99-arbitration-act-1996.md#DLM403276), with 1 arbitrator to be appointed by each party and an umpire to be appointed by those arbitrators before entering upon their reference.
 
 1992 No 122 [s 33](../1992/122-electricity-act-1992.md#DLM282488); 1992 No 124 [s 34](../1992/124-gas-act-1992.md#DLM285789)
 
@@ -12835,7 +12844,7 @@ The following standard access principles apply to designated access services and
 
 - (a) *principle 1*: the access provider must provide the service to the access seeker in a timely manner:
 - (b) *principle 2*: the service must be supplied to a standard that is consistent with international best practice:
-- (c) *principle 3:* the access provider must provide the service on terms and conditions (excluding price) that are consistent with those terms and conditions on which the access provider provides the service to itself:
+- (c) *principle 3*: the access provider must provide the service on terms and conditions (excluding price) that are consistent with those terms and conditions on which the access provider provides the service to itself:
 - (d) *principle 4*: the access provider must, if requested, provide an access seeker with information about a designated access service or specified service at the same level of detail, and within the same time frame, that the access provider would provide that information had it been requested by one of its own business units.
 
 <details><summary>Amendment history</summary>
@@ -15313,6 +15322,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Budapest Convention and Related Matters Legislation Amendment Act 2025 (2025 No 39): [section 57](../2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md#LMS991397)
 
 Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11): [Part 22](../2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS563372)
 
