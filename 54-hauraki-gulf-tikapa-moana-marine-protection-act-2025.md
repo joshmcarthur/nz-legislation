@@ -9,7 +9,7 @@ assent: "2025-10-10"
 
 # Hauraki Gulf / Tīkapa Moana Marine Protection Act 2025
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/54-hauraki-gulf-tikapa-moana-marine-protection-act-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/54-hauraki-gulf-tikapa-moana-marine-protection-act-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/54-hauraki-gulf-tikapa-moana-marine-protection-act-2025.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/54/en/2025-10-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2025/54-hauraki-gulf-tikapa-moana-marine-protection-act-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2025/54-hauraki-gulf-tikapa-moana-marine-protection-act-2025.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2025/54-hauraki-gulf-tikapa-moana-marine-protection-act-2025.md) · [Official version](https://www.legislation.govt.nz/act/public/2025/54/en/2025-10-10B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 10 October 2025
 
@@ -27,7 +27,13 @@ This Act is the Hauraki Gulf / Tīkapa Moana Marine Protection Act 2025.
 
 #### 2 Commencement
 
-This Act comes into force on the 15th day after Royal assent.
+This Act comes into force on 25 October 2025.
+
+<details><summary>Amendment history</summary>
+
+- Section 2: editorial change made by the PCO, on 24 October 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(m)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="LMS882794"></a>
 
