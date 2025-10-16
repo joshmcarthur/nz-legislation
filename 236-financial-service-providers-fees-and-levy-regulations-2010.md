@@ -10,9 +10,9 @@ gazetted: "2010-08-12"
 
 # Financial Service Providers (Fees) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/236-financial-service-providers-fees-and-levy-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/236-financial-service-providers-fees-and-levy-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/236-financial-service-providers-fees-and-levy-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/236/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/236-financial-service-providers-fees-and-levy-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/236-financial-service-providers-fees-and-levy-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/236-financial-service-providers-fees-and-levy-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/236/en/2025-10-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2017
+**Version as at:** 16 October 2025
 
 Anand Satyanand, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 9th day of August 2010
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
@@ -34,7 +34,7 @@ These regulations are administered by the Ministry of Business, Innovation, and 
 
 </details>
 
-Pursuant to [sections 44](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109552) and [78A](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM3080372) of the Financial Service Providers (Registration and Dispute Resolution) Act 2008, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and on the recommendation of the Minister of Commerce, and on the recommendation of the Minister of Consumer Affairs made after consultation in accordance with [section 78A](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM3080372) of that Act, makes the following regulations.
+Pursuant to [sections 44](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109552) and [78A](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM3080372) of the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and on the recommendation of the Minister of Commerce, and on the recommendation of the Minister of Consumer Affairs made after consultation in accordance with [section 78A](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM3080372) of that Act, makes the following regulations.
 
 **Regulations**
 
@@ -70,10 +70,17 @@ These regulations come into force on 16 August 2010.
 
 **supplement** means the fee payable in respect of a criminal record check for the purposes of [section 14](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109511) of the Act, which is carried out by the appropriate department at the request of the Registrar, being,—
 
-- (a) in the case of an applicant or a registered financial service provider who is an individual or a corporation sole, $39.38:
-- (b) in the case of an applicant or a registered financial service provider that is a body corporate or an unincorporated body, the sum of $39.38 multiplied by the number of relevant persons.
+- (a) in the case of an applicant or a registered financial service provider who is an individual or a corporation sole, $13:
+- (b) in the case of an applicant or a registered financial service provider that is a body corporate or an unincorporated body, the sum of $13 multiplied by the number of relevant persons.
 
 (2) Any term or expression that is defined in the [Act](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400) and used, but not defined, in these regulations has the same meaning as in the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3(1) **supplement** paragraph (a): amended, on 16 October 2025, by [regulation 4](../2025/202-financial-service-providers-fees-amendment-regulations-2025.md#LMS1508786) of the Financial Service Providers (Fees) Amendment Regulations 2025 (SL 2025/202).
+- Regulation 3(1) **supplement** paragraph (b): amended, on 16 October 2025, by [regulation 4](../2025/202-financial-service-providers-fees-amendment-regulations-2025.md#LMS1508786) of the Financial Service Providers (Fees) Amendment Regulations 2025 (SL 2025/202).
+
+</details>
 
 <a id="DLM3143742"></a>
 
@@ -105,7 +112,13 @@ The fee in respect of an annual confirmation of a registered financial service p
 
 (1) If the Registrar does not propose to check whether or not an individual or a corporation sole is disqualified under [section 14(2)(d) to (f)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109511) of the Act, the Registrar must waive the supplement.
 
-(2) If the Registrar does not propose to check whether or not 1 or more relevant persons are disqualified under [section 14(2)(d) to (f)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109511) of the Act, the Registrar must waive the supplement or, if checks are to be carried out on 1 or more relevant persons, part of the supplement (being the sum of $39.38 multiplied by the number of relevant persons in respect of whom no check is proposed).
+(2) If the Registrar does not propose to check whether or not 1 or more relevant persons are disqualified under [section 14(2)(d) to (f)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109511) of the Act, the Registrar must waive the supplement or, if checks are to be carried out on 1 or more relevant persons, part of the supplement (being the sum of $13 multiplied by the number of relevant persons in respect of whom no check is proposed).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6(2): amended, on 16 October 2025, by [regulation 5](../2025/202-financial-service-providers-fees-amendment-regulations-2025.md#LMS1508787) of the Financial Service Providers (Fees) Amendment Regulations 2025 (SL 2025/202).
+
+</details>
 
 <a id="DLM3143744"></a>
 
@@ -133,25 +146,29 @@ The fees set by these regulations include goods and services tax.
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 12 August 2010.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Financial Service Providers (Fees) Regulations 2010 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Financial Service Providers (Fees) Regulations 2010 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+[Financial Service Providers (Fees) Amendment Regulations 2025](../2025/202-financial-service-providers-fees-amendment-regulations-2025.md#LMS1508779) (SL 2025/202)
 
 [Financial Service Providers (Fees) Amendment Regulations 2017](../2017/141-financial-service-providers-fees-amendment-regulations-2017.md#DLM7297021) (LI 2017/141)
 
