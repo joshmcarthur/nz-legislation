@@ -9,9 +9,9 @@ assent: "1981-01-21"
 
 # Family Proceedings Act 1980
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/94-family-proceedings-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/94-family-proceedings-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/94-family-proceedings-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/94/en/2023-10-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/94-family-proceedings-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/94-family-proceedings-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/94-family-proceedings-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/94/en/2025-10-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 October 2023
+**Version as at:** 17 October 2025
 
 **Assent:** 21 January 1981
 
@@ -220,6 +220,18 @@ where the law of the country in which each of the parties is domiciled at the ti
 - Section 2 **social worker** paragraph (a): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 2 **social worker** paragraph (a): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 2 **social worker** paragraph (a): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+
+</details>
+
+<a id="LMS1532261"></a>
+
+#### 2A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS1532286) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 2A: inserted, on 17 October 2025, by [section 4](../2024/42-family-proceedings-dissolution-of-marriage-or-civil-union-for-family-violence.md#LMS945715) of the Family Proceedings (Dissolution of Marriage or Civil Union for Family Violence) Amendment Act 2024 (2024 No 42).
 
 </details>
 
@@ -858,9 +870,9 @@ The rules of law relating to an application for an order dissolving a marriage o
 
 <a id="DLM40295"></a>
 
-#### 37 Application for dissolution of marriage or civil union
+#### 37 Application for dissolution of marriage or civil union: irreconcilable breakdown
 
-(1) An application for an order dissolving a marriage or civil union may be made—
+(1) An application for an order dissolving a marriage or civil union may be made on the ground set out in [section 39(1)](#DLM40403)—
 
 - (a) by either party to the marriage or civil union; or
 - (b) jointly by both parties to the marriage or civil union.
@@ -873,7 +885,8 @@ The rules of law relating to an application for an order dissolving a marriage o
 
 <details><summary>Amendment history</summary>
 
-- Section 37 heading: amended, on 26 April 2005, by [section 44(1)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
+- Section 37 heading: replaced, on 17 October 2025, by [section 5(1)](../2024/42-family-proceedings-dissolution-of-marriage-or-civil-union-for-family-violence.md#LMS954686) of the Family Proceedings (Dissolution of Marriage or Civil Union for Family Violence) Amendment Act 2024 (2024 No 42).
+- Section 37(1): amended, on 17 October 2025, by [section 5(2)](../2024/42-family-proceedings-dissolution-of-marriage-or-civil-union-for-family-violence.md#LMS954686) of the Family Proceedings (Dissolution of Marriage or Civil Union for Family Violence) Amendment Act 2024 (2024 No 42).
 - Section 37(1): amended, on 26 April 2005, by [section 44(1)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
 - Section 37(1)(a): amended, on 26 April 2005, by [section 44(1)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
 - Section 37(1)(b): amended, on 26 April 2005, by [section 44(1)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
@@ -885,11 +898,11 @@ The rules of law relating to an application for an order dissolving a marriage o
 
 <a id="DLM40299"></a>
 
-#### 38 Power to make order for dissolution
+#### 38 Power to make order for dissolution: irreconcilable breakdown
 
-(1) Subject to subsection (2), every application for an order dissolving a marriage or civil union shall be heard and determined by the Family Court.
+(1) Subject to subsection (2), every application for an order dissolving a marriage or civil union made on the ground set out in [section 39(1)](#DLM40403) must be heard and determined by the Family Court.
 
-(2) A Registrar may make an order dissolving a marriage or civil union where—
+(2) A Registrar may make an order dissolving a marriage or civil union on the ground set out in [section 39(1)](#DLM40403) if—
 
 - (a) the proceedings are undefended; and
 - (b) in the case of a joint application, both applicants consent to the order being made in their absence; and
@@ -902,19 +915,19 @@ The rules of law relating to an application for an order dissolving a marriage o
 
 <details><summary>Amendment history</summary>
 
-- Section 38 heading: amended, on 26 April 2005, by [section 44(2)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
+- Section 38 heading: replaced, on 17 October 2025, by [section 6(1)](../2024/42-family-proceedings-dissolution-of-marriage-or-civil-union-for-family-violence.md#LMS841534) of the Family Proceedings (Dissolution of Marriage or Civil Union for Family Violence) Amendment Act 2024 (2024 No 42).
 - Section 38: replaced, on 1 July 1994, by section 6 of the Family Proceedings Amendment Act 1994 (1994 No 32).
-- Section 38(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
-- Section 38(1): amended, on 26 April 2005, by [section 44(1)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
+- Section 38(1): replaced, on 17 October 2025, by [section 6(2)](../2024/42-family-proceedings-dissolution-of-marriage-or-civil-union-for-family-violence.md#LMS841534) of the Family Proceedings (Dissolution of Marriage or Civil Union for Family Violence) Amendment Act 2024 (2024 No 42).
+- Section 38(2): amended, on 17 October 2025, by [section 6(3)](../2024/42-family-proceedings-dissolution-of-marriage-or-civil-union-for-family-violence.md#LMS841534) of the Family Proceedings (Dissolution of Marriage or Civil Union for Family Violence) Amendment Act 2024 (2024 No 42).
 - Section 38(2): amended, on 26 April 2005, by [section 44(1)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
 
 </details>
 
 <a id="DLM40403"></a>
 
-#### 39 Grounds for dissolution
+#### 39 Ground for dissolution: irreconcilable breakdown
 
-(1) An application for an order dissolving a marriage or civil union may be made only on the ground that the marriage or civil union has broken down irreconcilably.
+(1) An application for an order dissolving a marriage or civil union may be made on the ground that the marriage or civil union has broken down irreconcilably.
 
 (2) The ground for the order is established in law if, and only if, the court is satisfied that the parties to the marriage or civil union are living apart, and have been living apart for the period of 2 years immediately preceding the filing of the application for an order dissolving the marriage or civil union; and no proof of any other matter shall be required to establish the ground.
 
@@ -925,11 +938,71 @@ The rules of law relating to an application for an order dissolving a marriage o
 <details><summary>Amendment history</summary>
 
 - Section 39: replaced, on 11 June 1985, by section 2 of the Family Proceedings Amendment Act (No 2) 1985 (1985 No 85).
-- Section 39 heading: amended, on 26 April 2005, by [section 44(2)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
+- Section 39 heading: replaced, on 17 October 2025, by [section 7(1)](../2024/42-family-proceedings-dissolution-of-marriage-or-civil-union-for-family-violence.md#LMS841535) of the Family Proceedings (Dissolution of Marriage or Civil Union for Family Violence) Amendment Act 2024 (2024 No 42).
+- Section 39(1): amended, on 17 October 2025, by [section 7(2)](../2024/42-family-proceedings-dissolution-of-marriage-or-civil-union-for-family-violence.md#LMS841535) of the Family Proceedings (Dissolution of Marriage or Civil Union for Family Violence) Amendment Act 2024 (2024 No 42).
 - Section 39(1): amended, on 26 April 2005, by [section 44(1)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
 - Section 39(2): amended, on 26 April 2005, by [section 44(1)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
 - Section 39(3): amended, on 26 April 2005, by [section 44(1)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
 - Section 39(4): amended, on 26 April 2005, by [section 44(1)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
+
+</details>
+
+<a id="LMS1532275"></a>
+
+#### 39A Additional ground for dissolution: protected person under protection order
+
+**Application for dissolution**
+
+(1) A party to a marriage or civil union (the **applicant**) may apply for an order dissolving the marriage or civil union on the ground that the applicant is a protected person under a protection order made against the applicant’s spouse or civil union partner.
+
+(2) The parties to a marriage or civil union may apply jointly for an order dissolving the marriage or civil union on the ground in subsection (1) if each party is a protected person under a protection order that is made against the other party.
+
+(3) An application under subsection (1) or (2) may be made only if, at the time of the filing of the application, at least 1 party to the marriage or civil union is domiciled in New Zealand.
+
+(4) The parties to the marriage or civil union need not—
+
+- (a) be living apart at the time an application is made under subsection (1) or (2) (the **application**); or
+- (b) have been living apart for the period of 2 years immediately before the filing of the application.
+
+**Evidence**
+
+(5) The following is sufficient evidence that the applicant is a protected person:
+
+- (a) a copy of the protection order; and
+- (b) if the protection order is a registered foreign protection order, evidence of its registration under [section 219](../2018/46-family-violence-act-2018.md#LMS113332) of the Family Violence Act 2018.
+
+**Order for dissolution**
+
+(6) A Registrar, or the Family Court, must make an order dissolving the marriage or civil union if satisfied that—
+
+- (a) the ground in subsection (1) is established; and
+- (b) any appeal rights in respect of the protection order have been exhausted or have expired; and
+- (c) the matters in [section 45](#DLM40429) have been addressed.
+
+(7) A Registrar may only make an order under subsection (6) if the proceedings are undefended.
+
+(8) An order made under subsection (6) continues in force even if the protection order relied upon to establish the ground in subsection (1)—
+
+- (a) is discharged under [section 109](../2018/46-family-violence-act-2018.md#LMS113172) of the Family Violence Act 2018:
+- (b) is a registered foreign protection order that—
+  - (i) has its registration cancelled under [section 223](../2018/46-family-violence-act-2018.md#LMS113336) of the Family Violence Act 2018:
+  - (ii) ceases to be enforceable in the country in which it was made.
+
+(9) In this section,—
+
+**protection order** means—
+
+- (a) a final protection order made under the [Family Violence Act 2018](../2018/46-family-violence-act-2018.md#DLM7159300); or
+- (b) a protection order—
+  - (i) made under [section 123B](../2002/9-sentencing-act-2002.md#DLM3051172) of the Sentencing Act 2002; and
+  - (ii) that becomes a final order under [section 123G](../2002/9-sentencing-act-2002.md#DLM3051177) of the Sentencing Act 2002; or
+- (c) a registered foreign protection order
+
+**protected person** and **registered foreign protection order** have the meanings given in [section 8](../2018/46-family-violence-act-2018.md#LMS112963) of the Family Violence Act 2018.
+
+<details><summary>Amendment history</summary>
+
+- Section 39A: inserted, on 17 October 2025, by [section 8](../2024/42-family-proceedings-dissolution-of-marriage-or-civil-union-for-family-violence.md#LMS954693) of the Family Proceedings (Dissolution of Marriage or Civil Union for Family Violence) Amendment Act 2024 (2024 No 42).
 
 </details>
 
@@ -4353,7 +4426,7 @@ Neither the dismissal of an application under this Act by the District Court or 
 
 (8) *\[Repealed\]*
 
-(9) Except in the case of an order made under [section 34](#DLM40287) or [section 39(4)](#DLM40403) or where the court making the order appealed from otherwise directs, the operation of an order made under this Act shall not be suspended by an appeal under this section, and every order made under this Act may be enforced in the same manner in all respects as if no appeal under this section were pending.
+(9) Except in the case of an order made under [section 34](#DLM40287), [39(4)](#DLM40403), or [39A(6)](#LMS1532275) or where the court making the order appealed from otherwise directs, the operation of an order made under this Act shall not be suspended by an appeal under this section, and every order made under this Act may be enforced in the same manner in all respects as if no appeal under this section were pending.
 
 1963 No 71 s 73; 1968 No 62 s 124
 
@@ -4379,6 +4452,7 @@ Neither the dismissal of an application under this Act by the District Court or 
 - Section 174(5): amended, on 1 January 2004, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 - Section 174(7): repealed, on 1 January 2004, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 - Section 174(8): repealed, on 1 January 2004, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
+- Section 174(9): amended, on 17 October 2025, by [section 10](../2024/42-family-proceedings-dissolution-of-marriage-or-civil-union-for-family-violence.md#LMS841546) of the Family Proceedings (Dissolution of Marriage or Civil Union for Family Violence) Amendment Act 2024 (2024 No 42).
 
 </details>
 
@@ -4388,7 +4462,7 @@ Neither the dismissal of an application under this Act by the District Court or 
 
 (1) Subject to subsections (2) to (5), a party to any proceedings under this Act before the High Court (other than proceedings on an appeal under [section 174](#DLM41865)) may appeal to the Court of Appeal, against any order or decision of the court or of a Judge of the court, within 28 days after the making of the order or decision.
 
-(2) Where an order dissolving a marriage or civil union is made in the High Court under [section 34](#DLM40287) or [section 39(4)](#DLM40403) in any proceedings that have been transferred to that court under [section 14](161-family-courts-act-1980.md#DLM42291) of the Family Court Act 1980, [section 42](#DLM40414) of this Act shall apply in respect of that order and shall have effect as if, for the words “High Court”, there were substituted the words “Court of Appeal”.
+(2) Where an order dissolving a marriage or civil union is made in the High Court under [section 34](#DLM40287), [39(4)](#DLM40403), or [39A(6)](#LMS1532275) in any proceedings that have been transferred to that court under [section 14](161-family-courts-act-1980.md#DLM42291) of the Family Court Act 1980, [section 42](#DLM40414) of this Act shall apply in respect of that order and shall have effect as if, for the words “High Court”, there were substituted the words “Court of Appeal”.
 
 (3) Notwithstanding subsection (1), where an order dissolving a marriage or civil union is made by the High Court in undefended proceedings, no appeal shall lie to the Court of Appeal against the order.
 
@@ -4402,6 +4476,7 @@ Neither the dismissal of an application under this Act by the District Court or 
 
 <details><summary>Amendment history</summary>
 
+- Section 175(2): amended, on 17 October 2025, by [section 11](../2024/42-family-proceedings-dissolution-of-marriage-or-civil-union-for-family-violence.md#LMS841547) of the Family Proceedings (Dissolution of Marriage or Civil Union for Family Violence) Amendment Act 2024 (2024 No 42).
 - Section 175(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 175(2): amended, on 26 April 2005, by [section 44(1)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
 - Section 175(3): amended, on 26 April 2005, by [section 44(1)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
@@ -4827,6 +4902,56 @@ If any counselling or mediation has been arranged under [Part 2](#DLM40071) befo
 
 </details>
 
+<a id="LMS1532286"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[s 2A](#LMS1532261)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 17 October 2025, by [section 9](../2024/42-family-proceedings-dissolution-of-marriage-or-civil-union-for-family-violence.md#LMS954694) of the Family Proceedings (Dissolution of Marriage or Civil Union for Family Violence) Amendment Act 2024 (2024 No 42).
+
+</details>
+
+<a id="LMS1532285"></a>
+
+## Part 1 Provisions relating to Family Proceedings (Dissolution of Marriage or Civil Union for Family Violence) Amendment Act 2024
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 1: inserted, on 17 October 2025, by [section 9](../2024/42-family-proceedings-dissolution-of-marriage-or-civil-union-for-family-violence.md#LMS954694) of the Family Proceedings (Dissolution of Marriage or Civil Union for Family Violence) Amendment Act 2024 (2024 No 42).
+
+</details>
+
+<a id="LMS1532283"></a>
+
+#### 1 Interpretation
+
+In this Part,—
+
+**amendment Act** means the [Family Proceedings (Dissolution of Marriage or Civil Union for Family Violence) Amendment Act 2024](../2024/42-family-proceedings-dissolution-of-marriage-or-civil-union-for-family-violence.md#LMS841527)
+
+**commencement** means the date on which the amendment Act comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 1: inserted, on 17 October 2025, by [section 9](../2024/42-family-proceedings-dissolution-of-marriage-or-civil-union-for-family-violence.md#LMS954694) of the Family Proceedings (Dissolution of Marriage or Civil Union for Family Violence) Amendment Act 2024 (2024 No 42).
+
+</details>
+
+<a id="LMS1532284"></a>
+
+#### 2 Persons with protection orders before commencement
+
+A person who is a protected person under a protection order that is in force immediately before commencement is a protected person for the purposes of [section 39A(1)](#LMS1532275).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 2: inserted, on 17 October 2025, by [section 9](../2024/42-family-proceedings-dissolution-of-marriage-or-civil-union-for-family-violence.md#LMS954694) of the Family Proceedings (Dissolution of Marriage or Civil Union for Family Violence) Amendment Act 2024 (2024 No 42).
+
+</details>
+
 <a id="DLM42220"></a>
 
 ## Schedule 1 Enactments amended
@@ -5036,6 +5161,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Family Proceedings (Dissolution of Marriage or Civil Union for Family Violence) Amendment Act 2024](../2024/42-family-proceedings-dissolution-of-marriage-or-civil-union-for-family-violence.md#LMS841527) (2024 No 42)
 
 Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25): Part 2 [subpart 4](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716087)
 
